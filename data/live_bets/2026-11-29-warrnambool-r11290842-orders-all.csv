@@ -1,0 +1,123 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2026-11-29,Warrnambool,1,,2,Deekaysgift,WIN,10.96,49.19,1.05,52,1 of 2,1.05u,8.20,
+2026-11-29,Warrnambool,1,,2,Deekaysgift,WIN,13.70,49.19,0.25,12,2 of 2,1.30u,8.20,
+2026-11-29,Warrnambool,1,,6,Mauna Loa,WIN,10.36,46.61,1.12,56,1 of 3,1.12u,7.77,
+2026-11-29,Warrnambool,1,,6,Mauna Loa,WIN,12.95,46.61,0.27,14,2 of 3,1.39u,7.77,
+2026-11-29,Warrnambool,1,,6,Mauna Loa,WIN,17.09,46.61,1.39,70,3 of 3,2.78u,7.77,opens $17.09+ (2.2x ours): stake doubled
+2026-11-29,Warrnambool,1,,7,Nothin' Surer,WIN,6.06,28.01,2.03,101,1 of 3,2.03u,4.67,
+2026-11-29,Warrnambool,1,,7,Nothin' Surer,WIN,7.57,28.01,0.46,23,2 of 3,2.49u,4.67,
+2026-11-29,Warrnambool,1,,7,Nothin' Surer,WIN,10.27,28.01,2.49,125,3 of 3,4.98u,4.67,opens $10.27+ (2.2x ours): stake doubled
+2026-11-29,Warrnambool,1,,8,Sophia's Legacy,WIN,11.35,50.84,1.02,51,1 of 2,1.02u,8.47,
+2026-11-29,Warrnambool,1,,8,Sophia's Legacy,WIN,14.19,50.84,0.24,12,2 of 2,1.26u,8.47,
+2026-11-29,Warrnambool,1,,9,Stormin' Angel,WIN,4.76,22.27,2.70,135,1 of 3,2.70u,3.71,
+2026-11-29,Warrnambool,1,,9,Stormin' Angel,WIN,5.95,22.27,0.57,28,2 of 3,3.27u,3.71,
+2026-11-29,Warrnambool,1,,9,Stormin' Angel,WIN,8.17,22.27,3.27,164,3 of 3,6.54u,3.71,opens $8.17+ (2.2x ours): stake doubled
+2026-11-29,Warrnambool,2,,7,Amber Smile,WIN,5.58,15.01,2.24,112,1 of 3,2.24u,4.31,EARLY: $15 or shorter only
+2026-11-29,Warrnambool,2,,7,Amber Smile,WIN,6.97,15.01,0.49,24,2 of 3,2.73u,4.31,EARLY: $15 or shorter only
+2026-11-29,Warrnambool,2,,7,Amber Smile,WIN,9.49,15.01,2.73,136,3 of 3,5.46u,4.31,EARLY: $15 or shorter only; opens $9.49+ (2.2x ours): stake doubled
+2026-11-29,Warrnambool,2,,8,Brazen Panda,WIN,6.05,27.94,2.04,102,1 of 3,2.04u,4.66,
+2026-11-29,Warrnambool,2,,8,Brazen Panda,WIN,7.56,27.94,0.45,22,2 of 3,2.49u,4.66,
+2026-11-29,Warrnambool,2,,8,Brazen Panda,WIN,10.25,27.94,2.49,125,3 of 3,4.98u,4.66,opens $10.25+ (2.2x ours): stake doubled
+2026-11-29,Warrnambool,2,,13,Celestaria,WIN,12.84,57.20,0.89,44,1 of 2,0.89u,9.53,
+2026-11-29,Warrnambool,2,,13,Celestaria,WIN,16.05,57.20,0.21,10,2 of 2,1.10u,9.53,
+2026-11-29,Warrnambool,2,,5,Niccotein,WIN,8.81,39.98,1.34,67,1 of 3,1.34u,6.66,
+2026-11-29,Warrnambool,2,,5,Niccotein,WIN,11.01,39.98,0.31,16,2 of 3,1.65u,6.66,
+2026-11-29,Warrnambool,2,,5,Niccotein,WIN,14.66,39.98,1.65,82,3 of 3,3.30u,6.66,opens $14.66+ (2.2x ours): stake doubled
+2026-11-29,Warrnambool,2,,10,Veneto Street,WIN,11.08,49.70,1.04,52,1 of 2,1.04u,8.28,
+2026-11-29,Warrnambool,2,,10,Veneto Street,WIN,13.85,49.70,0.25,12,2 of 2,1.29u,8.28,
+2026-11-29,Warrnambool,3,,3,Boggy Creek Boys,WIN,11.80,52.77,0.97,48,1 of 2,0.97u,8.79,
+2026-11-29,Warrnambool,3,,3,Boggy Creek Boys,WIN,14.75,52.77,0.24,12,2 of 2,1.21u,8.79,
+2026-11-29,Warrnambool,3,,5,Cachink,WIN,8.13,37.04,1.46,73,1 of 3,1.46u,6.17,
+2026-11-29,Warrnambool,3,,5,Cachink,WIN,10.16,37.04,0.34,17,2 of 3,1.80u,6.17,
+2026-11-29,Warrnambool,3,,5,Cachink,WIN,13.58,37.04,1.80,90,3 of 3,3.60u,6.17,opens $13.58+ (2.2x ours): stake doubled
+2026-11-29,Warrnambool,3,,9,Celestial Splendor,WIN,8.14,37.07,1.46,73,1 of 3,1.46u,6.18,
+2026-11-29,Warrnambool,3,,9,Celestial Splendor,WIN,10.18,37.07,0.34,17,2 of 3,1.80u,6.18,
+2026-11-29,Warrnambool,3,,9,Celestial Splendor,WIN,13.60,37.07,1.80,90,3 of 3,3.60u,6.18,opens $13.60+ (2.2x ours): stake doubled
+2026-11-29,Warrnambool,3,,11,Chantra,WIN,12.46,55.55,0.92,46,1 of 2,0.92u,9.26,
+2026-11-29,Warrnambool,3,,11,Chantra,WIN,15.58,55.55,0.22,11,2 of 2,1.14u,9.26,
+2026-11-29,Warrnambool,3,,10,Just My Lot,WIN,4.74,22.14,2.73,136,1 of 3,2.73u,3.69,
+2026-11-29,Warrnambool,3,,10,Just My Lot,WIN,5.93,22.14,0.57,28,2 of 3,3.30u,3.69,
+2026-11-29,Warrnambool,3,,10,Just My Lot,WIN,8.12,22.14,3.30,165,3 of 3,6.60u,3.69,opens $8.12+ (2.2x ours): stake doubled
+2026-11-29,Warrnambool,3,,8,The Daily Planet,WIN,13.95,61.87,0.81,40,1 of 2,0.81u,10.31,
+2026-11-29,Warrnambool,3,,8,The Daily Planet,WIN,17.44,61.87,0.20,10,2 of 2,1.01u,10.31,
+2026-11-29,Warrnambool,4,,8,Colour Our World,WIN,5.98,27.64,2.07,103,1 of 3,2.07u,4.61,
+2026-11-29,Warrnambool,4,,8,Colour Our World,WIN,7.48,27.64,0.46,23,2 of 3,2.53u,4.61,
+2026-11-29,Warrnambool,4,,8,Colour Our World,WIN,10.14,27.64,2.53,126,3 of 3,5.06u,4.61,opens $10.14+ (2.2x ours): stake doubled
+2026-11-29,Warrnambool,4,,6,Cute Girl,WIN,7.66,34.96,1.56,78,1 of 3,1.56u,5.83,
+2026-11-29,Warrnambool,4,,6,Cute Girl,WIN,9.57,34.96,0.36,18,2 of 3,1.92u,5.83,
+2026-11-29,Warrnambool,4,,6,Cute Girl,WIN,12.82,34.96,1.92,96,3 of 3,3.84u,5.83,opens $12.82+ (2.2x ours): stake doubled
+2026-11-29,Warrnambool,4,,1,El James,WIN,10.45,47.01,1.11,56,1 of 3,1.11u,7.84,
+2026-11-29,Warrnambool,4,,1,El James,WIN,13.06,47.01,0.26,13,2 of 3,1.37u,7.84,
+2026-11-29,Warrnambool,4,,1,El James,WIN,17.24,47.01,1.37,68,3 of 3,2.74u,7.84,opens $17.24+ (2.2x ours): stake doubled
+2026-11-29,Warrnambool,4,,14,My Rosalie,WIN,10.60,47.63,1.09,55,1 of 3,1.09u,7.94,
+2026-11-29,Warrnambool,4,,14,My Rosalie,WIN,13.25,47.63,0.26,13,2 of 3,1.35u,7.94,
+2026-11-29,Warrnambool,4,,14,My Rosalie,WIN,17.47,47.63,1.35,68,3 of 3,2.70u,7.94,opens $17.47+ (2.2x ours): stake doubled
+2026-11-29,Warrnambool,4,,10,My Uncle Did It,WIN,11.95,53.41,0.96,48,1 of 2,0.96u,8.90,
+2026-11-29,Warrnambool,4,,10,My Uncle Did It,WIN,14.94,53.41,0.23,12,2 of 2,1.19u,8.90,
+2026-11-29,Warrnambool,5,,2,Endean Ace,WIN,11.55,51.72,1.00,50,1 of 2,1.00u,8.62,
+2026-11-29,Warrnambool,5,,2,Endean Ace,WIN,14.44,51.72,0.23,12,2 of 2,1.23u,8.62,
+2026-11-29,Warrnambool,5,,9,Fuwari,WIN,8.16,37.17,1.45,72,1 of 3,1.45u,6.19,
+2026-11-29,Warrnambool,5,,9,Fuwari,WIN,10.20,37.17,0.34,17,2 of 3,1.79u,6.19,
+2026-11-29,Warrnambool,5,,9,Fuwari,WIN,13.63,37.17,1.79,90,3 of 3,3.58u,6.19,opens $13.63+ (2.2x ours): stake doubled
+2026-11-29,Warrnambool,5,,1,Haiiro,WIN,5.54,25.72,2.25,112,1 of 3,2.25u,4.29,
+2026-11-29,Warrnambool,5,,1,Haiiro,WIN,6.92,25.72,0.50,25,2 of 3,2.75u,4.29,
+2026-11-29,Warrnambool,5,,1,Haiiro,WIN,9.44,25.72,2.75,138,3 of 3,5.50u,4.29,opens $9.44+ (2.2x ours): stake doubled
+2026-11-29,Warrnambool,5,,7,Phoenician,WIN,11.43,51.19,1.01,50,1 of 2,1.01u,8.53,
+2026-11-29,Warrnambool,5,,7,Phoenician,WIN,14.29,51.19,0.24,12,2 of 2,1.25u,8.53,
+2026-11-29,Warrnambool,5,,5,Sanika,WIN,11.26,50.46,1.02,51,1 of 2,1.02u,8.41,
+2026-11-29,Warrnambool,5,,5,Sanika,WIN,14.07,50.46,0.25,12,2 of 2,1.27u,8.41,
+2026-11-29,Warrnambool,5,,11,Warrandyte Road,WIN,17.68,77.54,0.63,32,1 of 2,0.63u,12.92,
+2026-11-29,Warrnambool,5,,11,Warrandyte Road,WIN,22.10,77.54,0.16,8,2 of 2,0.79u,12.92,
+2026-11-29,Warrnambool,6,,11,Crickwood,WIN,10.20,15.01,1.14,57,1 of 1,1.14u,7.66,EARLY: $15 or shorter only
+2026-11-29,Warrnambool,6,,9,Miss Ellaneous,WIN,14.51,64.24,0.78,39,1 of 2,0.78u,10.71,
+2026-11-29,Warrnambool,6,,9,Miss Ellaneous,WIN,18.14,64.24,0.19,10,2 of 2,0.97u,10.71,
+2026-11-29,Warrnambool,6,,6,Neziha,WIN,15.66,69.07,0.72,36,1 of 2,0.72u,11.51,
+2026-11-29,Warrnambool,6,,6,Neziha,WIN,19.57,69.07,0.18,9,2 of 2,0.90u,11.51,
+2026-11-29,Warrnambool,6,,7,Restless Wind,WIN,12.67,15.01,0.49,24,1 of 1,0.49u,9.41,EARLY: $15 or shorter only
+2026-11-29,Warrnambool,6,,3,Royal Sway,WIN,9.40,42.49,1.25,62,1 of 3,1.25u,7.08,
+2026-11-29,Warrnambool,6,,3,Royal Sway,WIN,11.75,42.49,0.29,14,2 of 3,1.54u,7.08,
+2026-11-29,Warrnambool,6,,3,Royal Sway,WIN,15.58,42.49,1.54,77,3 of 3,3.08u,7.08,opens $15.58+ (2.2x ours): stake doubled
+2026-11-29,Warrnambool,6,,1,Southern Crescent,WIN,8.18,37.24,1.45,72,1 of 3,1.45u,6.21,
+2026-11-29,Warrnambool,6,,1,Southern Crescent,WIN,10.22,37.24,0.34,17,2 of 3,1.79u,6.21,
+2026-11-29,Warrnambool,6,,1,Southern Crescent,WIN,13.66,37.24,1.79,90,3 of 3,3.58u,6.21,opens $13.66+ (2.2x ours): stake doubled
+2026-11-29,Warrnambool,6,,12,Tennessee Song,WIN,11.42,15.01,1.01,50,1 of 1,1.01u,8.53,EARLY: $15 or shorter only
+2026-11-29,Warrnambool,7,,13,Gwen's Girl,WIN,6.84,31.43,1.77,88,1 of 3,1.77u,5.24,
+2026-11-29,Warrnambool,7,,13,Gwen's Girl,WIN,8.55,31.43,0.40,20,2 of 3,2.17u,5.24,
+2026-11-29,Warrnambool,7,,13,Gwen's Girl,WIN,11.53,31.43,2.17,108,3 of 3,4.34u,5.24,opens $11.53+ (2.2x ours): stake doubled
+2026-11-29,Warrnambool,7,,5,Kid Dynamite,WIN,5.96,27.54,2.08,104,1 of 3,2.08u,4.59,
+2026-11-29,Warrnambool,7,,5,Kid Dynamite,WIN,7.45,27.54,0.46,23,2 of 3,2.54u,4.59,
+2026-11-29,Warrnambool,7,,5,Kid Dynamite,WIN,10.10,27.54,2.54,127,3 of 3,5.08u,4.59,opens $10.10+ (2.2x ours): stake doubled
+2026-11-29,Warrnambool,7,,6,Killiana,WIN,13.38,59.45,0.85,42,1 of 2,0.85u,9.91,
+2026-11-29,Warrnambool,7,,6,Killiana,WIN,16.73,59.45,0.21,10,2 of 2,1.06u,9.91,
+2026-11-29,Warrnambool,7,,14,Majesticity,WIN,15.26,67.37,0.74,37,1 of 2,0.74u,11.23,
+2026-11-29,Warrnambool,7,,14,Majesticity,WIN,19.07,67.37,0.18,9,2 of 2,0.92u,11.23,
+2026-11-29,Warrnambool,7,,9,Wintery,WIN,7.23,15.01,1.67,84,1 of 3,1.67u,5.52,EARLY: $15 or shorter only
+2026-11-29,Warrnambool,7,,9,Wintery,WIN,9.04,15.01,0.38,19,2 of 3,2.05u,5.52,EARLY: $15 or shorter only
+2026-11-29,Warrnambool,7,,9,Wintery,WIN,12.14,15.01,2.05,102,3 of 3,4.10u,5.52,EARLY: $15 or shorter only; opens $12.14+ (2.2x ours): stake doubled
+2026-11-29,Warrnambool,8,,2,Diwali,WIN,12.42,55.42,0.92,46,1 of 2,0.92u,9.24,
+2026-11-29,Warrnambool,8,,2,Diwali,WIN,15.53,55.42,0.22,11,2 of 2,1.14u,9.24,
+2026-11-29,Warrnambool,8,,3,Genrichero,WIN,9.70,43.81,1.20,60,1 of 3,1.20u,7.30,
+2026-11-29,Warrnambool,8,,3,Genrichero,WIN,12.12,43.81,0.28,14,2 of 3,1.48u,7.30,
+2026-11-29,Warrnambool,8,,3,Genrichero,WIN,16.07,43.81,1.48,74,3 of 3,2.96u,7.30,opens $16.07+ (2.2x ours): stake doubled
+2026-11-29,Warrnambool,8,,6,Legend Beast,WIN,7.85,35.80,1.52,76,1 of 3,1.52u,5.97,
+2026-11-29,Warrnambool,8,,6,Legend Beast,WIN,9.81,35.80,0.35,18,2 of 3,1.87u,5.97,
+2026-11-29,Warrnambool,8,,6,Legend Beast,WIN,13.13,35.80,1.87,94,3 of 3,3.74u,5.97,opens $13.13+ (2.2x ours): stake doubled
+2026-11-29,Warrnambool,8,,13,The Cunning Fox,WIN,5.72,26.50,2.18,109,1 of 3,2.18u,4.42,
+2026-11-29,Warrnambool,8,,13,The Cunning Fox,WIN,7.15,26.50,0.48,24,2 of 3,2.66u,4.42,
+2026-11-29,Warrnambool,8,,13,The Cunning Fox,WIN,9.72,26.50,2.66,133,3 of 3,5.32u,4.42,opens $9.72+ (2.2x ours): stake doubled
+2026-11-29,Warrnambool,9,,11,Asal,WIN,7.21,33.05,1.67,84,1 of 3,1.67u,5.51,
+2026-11-29,Warrnambool,9,,11,Asal,WIN,9.01,33.05,0.38,19,2 of 3,2.05u,5.51,
+2026-11-29,Warrnambool,9,,11,Asal,WIN,12.12,33.05,2.05,102,3 of 3,4.10u,5.51,opens $12.12+ (2.2x ours): stake doubled
+2026-11-29,Warrnambool,9,,9,Corro,WIN,11.87,53.09,0.97,48,1 of 2,0.97u,8.85,
+2026-11-29,Warrnambool,9,,9,Corro,WIN,14.84,53.09,0.23,12,2 of 2,1.20u,8.85,
+2026-11-29,Warrnambool,9,,2,Dantooine,WIN,3.00,3.99,4.16,208,1 of 2,4.16u,2.52,EARLY: $15 or shorter only; opens under $4: edge 1.15
+2026-11-29,Warrnambool,9,,2,Dantooine,WIN,3.75,3.99,0.99,50,2 of 2,5.15u,2.52,EARLY: $15 or shorter only; opens under $4: edge 1.15
+2026-11-29,Warrnambool,9,,2,Dantooine,WIN,4.00,15.01,4.51,226,1 of 3,4.51u,2.52,EARLY: $15 or shorter only
+2026-11-29,Warrnambool,9,,2,Dantooine,WIN,4.00,15.01,0.84,42,2 of 3,5.35u,2.52,EARLY: $15 or shorter only
+2026-11-29,Warrnambool,9,,2,Dantooine,WIN,5.55,15.01,4.65,233,3 of 3,10.00u,2.52,EARLY: $15 or shorter only; opens $5.55+ (2.2x ours): stake doubled
+2026-11-29,Warrnambool,9,,12,She's A Jett,WIN,13.13,58.43,0.87,44,1 of 2,0.87u,9.74,
+2026-11-29,Warrnambool,9,,12,She's A Jett,WIN,16.41,58.43,0.21,10,2 of 2,1.08u,9.74,
+2026-11-29,Warrnambool,9,,4,Stonecoat,WIN,15.67,69.10,0.72,36,1 of 2,0.72u,11.52,
+2026-11-29,Warrnambool,9,,4,Stonecoat,WIN,19.59,69.10,0.17,8,2 of 2,0.89u,11.52,
+2026-11-29,Warrnambool,9,,10,Zetheros,WIN,15.24,67.29,0.74,37,1 of 2,0.74u,11.21,
+2026-11-29,Warrnambool,9,,10,Zetheros,WIN,19.05,67.29,0.18,9,2 of 2,0.92u,11.21,
