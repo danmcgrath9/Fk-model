@@ -1426,3 +1426,18 @@ Sat 14 Nov is priced by the model with no hand shade for the leader bias.
 - Rules (paper at Betfair SP) on the day: held-on-backtest rules -1.93u, the rest +17.62u, all rules +15.69u.
 - Running record: since live (9 Oct) +396.55u (208 bets, 47 won, +$19,827 at $50); the model +178.88u since 2 Nov
   (96 bets, 22 won), price against Betfair SP 1.34x (68 of 94 beat it).
+## Saturday 28 Nov Sandown, Woolamai and Yarra Valley settled (Form King results, Sun 5:30am)
+- Open book (paper; sheets of record at Form King's open): 4 bets, 4.94u. Sandown: Franked Up R3 1.43u at $8, 7th
+  (Betfair SP $7.25); Lafarna R6 1.33u at $10, 7th (Betfair SP $8.80). Yarra Valley (paper): Jingu Express R6 1.53u at
+  $13.33, WON (Betfair SP $11.20), +18.86u; Mythic R7 0.65u at $18, 6th (Betfair SP $24). Woolamai (paper): no bets at the
+  open. +15.45u (+$773 at $50), 3 of 4 beat Betfair SP (1.08x). No TAB deduction reported. Cavill Avenue R6 won (open
+  under the sheet's $3.30 minimum, so not in the open book).
+- No-Mercer card (card_sat28_plain_open, Form King's opens; Cavill Avenue 10u at $2.20 by founder override, Lafarna off
+  the card): Franked Up lost, Cavill Avenue won +12.00u, Jingu Express won +18.86u, Mythic lost; +28.78u (+$1,439).
+  Mercer card (card_sat28_mercer_now, prices at 8:44am: $4.40, $2.05, $7.50, $19): +18.37u (+$918). Neither marked posted.
+- The 9am bets (Sandown R9, the founder's own): Nobler 7.59u at $2.65, 3rd (Betfair SP $2.45); Roulette King 2.68u at $7,
+  8th (Betfair SP $7.80); -10.27u (-$514), 1 of 2 beat Betfair SP. Old rule: none.
+- Back book: no backs. BetMatic: nothing sent (send hold).
+- Rules (paper at Betfair SP) on the day: held-on-backtest rules +4.47u, the rest +23.46u, all rules +27.93u.
+- Running record: since live (9 Oct) +412.00u (212 bets, 48 won, +$20,600 at $50); the model +194.33u since 2 Nov
+  (100 bets, 23 won), price against Betfair SP 1.33x (71 of 98 beat it).
