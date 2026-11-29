@@ -9789,6 +9789,7 @@ published November, so there is no BSP yet.
 | 25 Nov | 45812865122 | 52 | 52 | 50 | 7 | 7 | 3 | 3.06 | 16.82 | -1.37 | 0 | 0 | 4, 2, +6.30 (+157.5%) | 2, 1, +2.80 (+140.0%) |
 | 26 Nov | 45992573997 | 50 | 50 | 42 | 5 | 5 | 1 | 2.55 | 10.69 | -4.49 | 0 | 0 | 4, 1, +2.00 (+50.0%) | 3, 1, +3.00 (+100.0%) |
 | 27 Nov | 46141042388 | 47 | 47 | 26 | 6 | 6 | 3 | 2.53 | 11.19 | +0.76 | 0 | 0 | 3, 1, -0.40 (-13.3%) | 2, 0, -2.00 (-100.0%) |
+| 28 Nov | 46258602034 | 24 | 24 | 13 | 6 | 6 | 3 | 2.53 | 18.94 | +13.06 | 2 | 0 | 1, 1, +4.00 (+400.0%) | 0 |
 
 All four 15 Nov bets opened shorter on TAB than GRV's evening price (TAB at 24% to 49% of it) and below the card's own
 blended price, the same pattern as the first nine nights. Two won, at TAB's first price less the deduction: +5.77
@@ -9918,10 +9919,21 @@ bets at 1.1x and one won, -0.40 units: Dr. Bill (Healesville R5) at $2.60; Stalk
 (Geelong R6) lost. At 1.2x it took Stalking and Regal Jyle, -2.00. The kept rows of earlier days stay as first
 scored.
 
-The card as sent so far, 6 to 27 Nov: 143 bets, 141 settled (one refund, one void), 58 winners against 58.30 expected
-at the prices taken (A/E 0.99), 326.42 units staked, -14.61 units won (-4.5% at the card's units, -0.8% flat), -9.27
-at the best first price of three. The rule at TAB's open has made no bet yet. The corrected blend so far: 27 bets at
-1.1x (10 won, +39.60 units) and 15 at 1.2x (5 won, +18.30), each day as first scored; Blue Storm's +5.00 at both is in
+Six 28 Nov bets on the card as sent, three won: +13.06 units on 18.94 staked (+69.0% at the card's units, +46.7%
+flat), +15.16 at the best first price of three. Time Meddler (Warragul R7) won at $5.00, +16.00 at its 4 units, and
+Mookaite (Warragul R11) at $1.80; Slick Nitro (Sandown Park R6) won at TAB's first $5.00 less a 75c deduction for
+scratchings, paying $2.00. Power Squeeze (Sandown Park R8), Scribe (Sandown Park R3) and Whiskey Whiskers (Sandown
+Park R6) lost. TAB had opened all 12 Sandown Park races on 25 Nov, days before the card (made at about 11:00pm on 27
+Nov), so the four Sandown bets' first prices came before the card and could not have been taken; the two Warragul
+first prices came at 8:57 and 9:05am on race morning, after it. Power Squeeze and Whiskey Whiskers were still 1.3x
+the card's blended price at TAB's first price, both from Sandown's early market, and the rule at TAB's open made no
+bet. The corrected blend took one bet at 1.1x, Time Meddler at $5.00, and it won, +4.00 units; it took none at 1.2x.
+The kept rows of earlier days stay as first scored.
+
+The card as sent so far, 6 to 28 Nov: 149 bets, 147 settled (one refund, one void), 61 winners against 60.83 expected
+at the prices taken (A/E 1.00), 345.36 units staked, -1.55 units won (-0.4% at the card's units, +1.1% flat), +5.89
+at the best first price of three. The rule at TAB's open has made no bet yet. The corrected blend so far: 28 bets at
+1.1x (11 won, +43.60 units) and 15 at 1.2x (5 won, +18.30), each day as first scored; Blue Storm's +5.00 at both is in
 those totals and came from a market TAB opened before the card.
 
 Results go here as they come in.
