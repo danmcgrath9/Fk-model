@@ -55,8 +55,9 @@ if bwf:
     csv.field_size_limit(10 ** 9)
     t = open(bwf).read(); a2 = t.find("CSV-BEGIN") + 9; b2 = t.find("CSV-END"); b2 = b2 if b2 > 0 else len(t)
     f2 = lambda x: float(x) if x not in ("", None) and float(x) > 1.011 else None
-    trk = norm(venue.split()[0]); got = {}
+    trk = norm(venue.split()[0]); got = {}; bw_scr = set()   # runners Betwatch shows scratched: Form King's scratchings can run hours late (25 Nov, 30 Nov)
     for r in csv.DictReader(io.StringIO(t[a2:b2].strip())):
+        if r["date"] == pre[:10] and norm(r["track"]).startswith(trk) and r["scr_min"]: bw_scr.add((int(r["race"]), norm(r["name"])))
         if r["date"] != pre[:10] or not norm(r["track"]).startswith(trk) or r["scr_min"]: continue
         ps = {m: f2(r[f"{m}_0900"]) for m in MAJORS}; ps = {m: x for m, x in ps.items() if x}
         k = (int(r["race"]), norm(r["name"]))
@@ -66,10 +67,11 @@ if bwf:
         best = max(ps.values()); otherb = [x.split(":")[0] for x in (r.get("x9") or "").split(";") if ":" in x and f2(x.split(":")[1]) and float(x.split(":")[1]) > best]
         got[k] = dict(avg=statistics.median(ps.values()), best=best, open=first if first and ps.get("tab") else None, tab=ps.get("tab"), num=mk[k]["num"],
                       bookies=" / ".join(m for m, x in ps.items() if x == best), longer=(f"${other:.2f} {' / '.join(otherb)}" if otherb else ""))
-    if len(got) >= 0.8 * len(mk):
+    live = [k for k in mk if k not in bw_scr]   # the cover test counts only runners still running
+    if len(got) >= 0.8 * len(live):
         mk, SRC, GUARD = got, "majors-median", 1.20
     else:
-        print(f"MAJORS FILE covers {len(got)} of {len(mk)} runners: falling back to Form King's average (NOT the tested price)")
+        print(f"MAJORS FILE covers {len(got)} of {len(live)} runners: falling back to Form King's average (NOT the tested price)")
 v6 = json.load(open(f"{L}/{pre}-{tag}-v6.json"))
 fs = set()
 if os.path.exists(f"{L}/{pre}-{tag}-first-starters.json"):
