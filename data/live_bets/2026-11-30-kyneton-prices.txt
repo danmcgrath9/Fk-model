@@ -1,138 +1,143 @@
-# Kyneton Mon 30 Nov, Soft (15mm+ rain), final fields; market open in R1,2,3,4,5,6,7,8,9,10; PROVISIONAL: 7 runners without a rider
-1, Perfectly Fine, 4.00, 4.00, fk_open 4.20
-1, Prestige Magic, 27.00, 27.00, fk_open 16.50
-1, Flash Inquiry, 8.00, 8.00, fk_open 5.50
-1, Kermie, 7.00, 7.00, fk_open 8.50
-1, Lucky Leoni, 14.00, 14.00, fk_open 9.75
-1, Chestnut Teal, 16.00, 16.00, fk_open 20.00
-1, Roses For Rita, 71.00, 71.00, fk_open 113.50
-1, Celestaria, 16.00, 16.00, fk_open 18.50
-1, Hot Samba, 8.50, 8.50, fk_open 7.00
-1, Tiffany, 3.50, 3.50, fk_open 4.20
-1, Native Grace, 10.00, 10.00, fk_open 7.00
-2, It's Justa Guess, SCR, fk_open 71.00
-2, Frosted Amber, 14.00, 14.00, fk_open 9.00
-2, Mo Mo's Choise, 61.00, 61.00, fk_open 41.00
-2, Bellitsy, 19.00, 19.00, fk_open 14.00
-2, Pretty Stylish, 12.00, 12.00, fk_open 12.00
-2, Love Rustler, 3.20, 3.20, fk_open 2.90
-2, Prestige Erick, 13.00, 13.00, fk_open 12.00
-2, Spirit Of Omaha, SCR, fk_open 51.00
-2, Parak, 8.50, 8.50, fk_open 10.00
-2, Begonia, SCR, fk_open 6.00
-2, Chasing Atlantis, 27.00, 27.00, fk_open 14.00
-2, Ubique, 13.00, 13.00, fk_open 14.00
-2, Bold Amore, 51.00, 51.00, fk_open 26.00
-2, Avedis, 6.00, 6.00, fk_open 9.00
-2, Take Cover, 5.50, 5.50, fk_open 4.80
-2, Silver Tsar, SCR, fk_open 4.40
-3, Daniel Boone, 4.20, 4.20, fk_open 3.95
-3, Angel Don't Cry, SCR, fk_open 81.00
-3, Jack Will, 6.00, 6.00, fk_open 6.00
-3, Dimachaerus, SCR, fk_open 51.00
-3, Symphony Sista, 4.60, 4.60, fk_open 4.70
-3, Numbersneverseen, 51.00, 51.00, fk_open 32.50
-3, Beast Fighter, 2.80, 2.80, fk_open 2.50
-3, Shalwedash, 101.00, 101.00, fk_open 101.00
-3, My Infinity, 41.00, 41.00, fk_open 101.00
-3, Musical Journey, 13.00, 13.00, fk_open 11.50
-3, Pandoro, 7.00, 7.00, fk_open 6.25
-3, Alabama Flame, SCR, fk_open 7.00
-4, Grinding Away, 27.00, 27.00, fk_open 14.50
-4, Style Guide, 27.00, 27.00, fk_open 14.50
-4, Wizardess, SCR, fk_open 71.00
-4, Good Lordy Me, 20.00, 20.00, fk_open 41.00
-4, Almorina, 8.00, 8.00, fk_open 12.00
-4, Empress Of China, 51.00, 51.00, fk_open 34.00
-4, Rough Act, 71.00, 71.00, fk_open 34.00
-4, Deelamour, SCR, fk_open 81.00
-4, Ghaluge, 151.00, 151.00, fk_open 101.00
-4, Te Taniwha, 7.50, 7.50, fk_open 10.00
-4, Poorlittlerichkid, 10.00, 10.00, fk_open 6.50
-4, Princess Of Sol, 5.00, 5.00, fk_open 3.55
-4, Typhoon Bassett, SCR, fk_open 81.00
-4, Chancellor, 6.50, 6.50, fk_open 6.50
-4, Fiorente Charm, 4.40, 4.40, fk_open 4.90
-4, Prestige Blackjack, 7.00, 7.00, fk_open 8.75
-5, Nightynight, 16.00, 16.00, fk_open 11.00
-5, Our Smokeshow, 10.00, 10.00, fk_open 7.00
-5, Brassi Road, SCR, fk_open 15.00
-5, Nightowl, 8.00, 8.00, fk_open 8.50
-5, Battle Point, 81.00, 81.00, fk_open 101.00
-5, Danzagrunt, 151.00, 151.00, fk_open 101.00
-5, Dirty Robber, 19.00, 19.00, fk_open 51.00
-5, Diggers Aim, 15.00, 15.00, fk_open 11.00
-5, Wondering Spirit, 8.00, 8.00, fk_open 14.00
-5, African Grey, 10.00, 10.00, fk_open 14.00
-5, Hurco, 6.00, 6.00, fk_open 8.50
-5, Our Pierro, 3.80, 3.80, fk_open 3.10
-5, Cashemcowboy, 7.00, 7.00, fk_open 6.00
-6, Surely Special, 3.40, 3.40, fk_open 2.60
-6, They Call Me Dusty, 126.00, 126.00, fk_open 101.00
-6, Baby Rider, 31.00, 31.00, fk_open 26.00
-6, Graham, 61.00, 61.00, fk_open 51.00
-6, Blonde Suspect, SCR, fk_open 81.00
-6, Rippa Buddy, 19.00, 19.00, fk_open 23.00
-6, Tarakash, 6.50, 6.50, fk_open 9.75
-6, Mannerheim, 26.00, 26.00, fk_open 23.00
-6, Late Harvest, 10.00, 10.00, fk_open 9.50
-6, Holly's Star, 11.00, 11.00, fk_open 7.50
-6, Eminent Ella, 26.00, 26.00, fk_open 19.00
-6, Stole Him, 5.50, 5.50, fk_open 3.65
-6, Fierce Fiasco, 13.00, 13.00, fk_open 11.00
-6, Birdie Time, 31.00, 31.00, fk_open 26.00
-7, Diamond War, 41.00, 41.00, fk_open 41.00
-7, Elle Mcfearsome, 16.00, 16.00, fk_open 33.50
-7, Jewel Bay, 10.00, 10.00, fk_open 9.75
-7, Swycho, SCR, fk_open 9.00
-7, Into You, 5.00, 5.00, fk_open 3.95
-7, Kilmer, SCR, fk_open 13.00
-7, Sensational Ruler, 18.00, 18.00, fk_open 26.00
-7, Darn Hot Miss, 4.80, 4.80, fk_open 7.25
-7, Blaze Away, SCR, fk_open 7.00
-7, King Maywin, SCR, fk_open 15.00
-7, Accuser, 10.00, 10.00, fk_open 13.00
-7, Model Gigi, 3.10, 3.10, fk_open 2.50
-7, Tiger Fox, 8.50, 8.50, fk_open 3.95
-8, Magic Drum, SCR, fk_open 37.00
-8, Snappy Pierro, 8.50, 8.50, fk_open 20.33
-8, Smashing Ruby, 26.00, 26.00, fk_open 76.00
-8, Divine Vicky, 21.00, 21.00, fk_open 22.00
+# Kyneton Mon 30 Nov, Soft (15mm+ rain), final fields; market open in R1,2,3,4,5,6,7,8,9,10; PROVISIONAL: 2 runners without a rider
+1, Perfectly Fine, 2.25, 2.25, fk_open 4.20
+1, Prestige Magic, SCR
+1, Flash Inquiry, SCR
+1, Kermie, 4.00, 4.00, fk_open 8.50
+1, Lucky Leoni, 5.25, 5.25, fk_open 9.75
+1, Chestnut Teal, 3.80, 3.80, fk_open 20.00
+1, Media Darling, SCR
+1, Roses For Rita, SCR
+1, Celestaria, SCR
+1, Hot Samba, SCR
+1, Tiffany, SCR
+1, Native Grace, SCR
+2, It's Justa Guess, 21.00, 21.00, fk_open 71.00
+2, Frosted Amber, SCR
+2, Mo Mo's Choise, SCR
+2, Bellitsy, SCR
+2, Pretty Stylish, SCR
+2, Love Rustler, SCR
+2, Prestige Erick, 6.00, 6.00, fk_open 12.00
+2, Spirit Of Omaha, 29.00, 29.00, fk_open 51.00
+2, Parak, SCR
+2, Begonia, SCR
+2, Chasing Atlantis, 13.00, 13.00, fk_open 14.00
+2, Ubique, 8.00, 8.00, fk_open 14.00
+2, Bold Amore, 23.00, 23.00, fk_open 26.00
+2, Many Peaks, SCR
+2, Avedis, 3.10, 3.10, fk_open 9.00
+2, Take Cover, SCR
+2, Silver Tsar, 2.60, 2.60, fk_open 4.40
+3, Daniel Boone, SCR
+3, Angel Don't Cry, 19.00, 19.00, fk_open 81.00
+3, Jack Will, SCR
+3, Dimachaerus, 10.00, 10.00, fk_open 51.00
+3, Symphony Sista, 2.40, 2.40, fk_open 4.70
+3, Numbersneverseen, 23.00, 23.00, fk_open 32.50
+3, Beast Fighter, SCR
+3, Shalwedash, SCR
+3, My Infinity, 34.00, 34.00, fk_open 101.00
+3, Musical Journey, SCR
+3, Pandoro, SCR
+3, Alabama Flame, 1.95, 1.95, fk_open 7.00
+4, Grinding Away, 15.00, 15.00, fk_open 14.50
+4, Style Guide, 16.00, 16.00, fk_open 14.50
+4, Wizardess, SCR
+4, Good Lordy Me, SCR
+4, Almorina, 5.50, 5.50, fk_open 12.00
+4, Empress Of China, 27.00, 27.00, fk_open 34.00
+4, Rough Act, SCR
+4, Deelamour, SCR
+4, Foxalation, SCR
+4, Ghaluge, 81.00, 81.00, fk_open 101.00
+4, Te Taniwha, 5.25, 5.25, fk_open 10.00
+4, Poorlittlerichkid, 6.50, 6.50, fk_open 6.50
+4, Princess Of Sol, SCR
+4, Typhoon Bassett, SCR
+4, Chancellor, SCR
+4, Fiorente Charm, 3.10, 3.10, fk_open 4.90
+4, Prestige Blackjack, 5.00, 5.00, fk_open 8.75
+5, Nightynight, 7.50, 7.50, fk_open 11.00
+5, Gymkhana, SCR
+5, Our Smokeshow, 8.50, 8.50, fk_open 7.00
+5, Brassi Road, 23.00, 23.00, fk_open 15.00
+5, Nightowl, 4.80, 4.80, fk_open 8.50
+5, Battle Point, 15.00, 15.00, fk_open 101.00
+5, Danzagrunt, 101.00, 101.00, fk_open 101.00
+5, Dirty Robber, SCR
+5, Diggers Aim, 11.00, 11.00, fk_open 11.00
+5, Wondering Spirit, SCR
+5, African Grey, SCR
+5, Hurco, SCR
+5, Our Pierro, 2.50, 2.50, fk_open 3.10
+5, Cashemcowboy, 5.50, 5.50, fk_open 6.00
+6, Surely Special, 2.25, 2.25, fk_open 2.60
+6, They Call Me Dusty, SCR
+6, Baby Rider, 12.00, 12.00, fk_open 26.00
+6, Graham, SCR
+6, Blonde Suspect, 51.00, 51.00, fk_open 81.00
+6, Rippa Buddy, SCR
+6, Tarakash, SCR
+6, Mannerheim, SCR
+6, Late Harvest, 5.00, 5.00, fk_open 9.50
+6, Holly's Star, 5.50, 5.50, fk_open 7.50
+6, Eminent Ella, SCR
+6, Stole Him, SCR
+6, Fierce Fiasco, 6.75, 6.75, fk_open 11.00
+6, Birdie Time, 7.50, 7.50, fk_open 26.00
+7, Diamond War, SCR
+7, Elle Mcfearsome, SCR
+7, Jewel Bay, 9.50, 9.50, fk_open 9.75
+7, Swycho, 6.50, 6.50, fk_open 9.00
+7, Into You, 4.60, 4.60, fk_open 3.95
+7, Kilmer, 15.00, 15.00, fk_open 13.00
+7, Sensational Ruler, 13.00, 13.00, fk_open 26.00
+7, Darn Hot Miss, SCR
+7, Blaze Away, SCR
+7, King Maywin, SCR
+7, Accuser, 9.00, 9.00, fk_open 13.00
+7, Model Gigi, 3.30, 3.30, fk_open 2.50
+7, Tiger Fox, 6.00, 6.00, fk_open 3.95
+8, Magic Drum, SCR
+8, Snappy Pierro, 7.00, 7.00, fk_open 20.33
+8, Smashing Ruby, 15.00, 15.00, fk_open 76.00
+8, Divine Vicky, SCR
 8, Snow On Her, 151.00, 151.00, fk_open 113.50
 8, Kilmister, 151.00, 151.00, fk_open 113.50
-8, Artpark, 6.50, 6.50, fk_open 4.90
+8, Artpark, SCR
 8, Deep Joy, 151.00, 151.00, fk_open 113.50
-8, More Give It, 9.00, 9.00, fk_open 5.75
-8, Colt Forty Five, 4.00, 4.00, fk_open 2.35
-8, Please Me Do, 5.50, 5.50, fk_open 6.75
-8, Affirmative Lad, 11.00, 11.00, fk_open 24.00
-8, Olatunde, 4.80, 4.80, fk_open 7.75
-8, Krasnoludek, 26.00, 26.00, fk_open 17.00
-9, Thunder Park, 16.00, 16.00, fk_open 16.00
-9, Mahjing, SCR, fk_open 81.00
-9, Spinhof, 41.00, 41.00, fk_open 34.00
-9, Count Of Anjou, 151.00, 151.00, fk_open 101.00
-9, Asawin, 4.60, 4.60, fk_open 3.40
-9, Stormyfriendship, 126.00, 126.00, fk_open 101.00
-9, Flying D'amore, 101.00, 101.00, fk_open 101.00
-9, Montrock, 23.00, 23.00, fk_open 16.00
-9, Blue Moon Summit, 16.00, 16.00, fk_open 16.00
-9, Snappy Beau, 16.00, 16.00, fk_open 16.00
-9, Tipping Rain, 8.50, 8.50, fk_open 4.60
-9, Adieu Grasse, 5.00, 5.00, fk_open 3.80
-9, Very Torquee, 6.00, 6.00, fk_open 6.00
-9, Onlooker, 16.00, 16.00, fk_open 16.00
-10, Snappy Secret, 51.00, 51.00, fk_open 51.00
-10, Turn Up The Night, 19.00, 19.00, fk_open 14.00
-10, Soju, 9.00, 9.00, fk_open 9.00
-10, Gaylord, 12.00, 12.00, fk_open 12.00
-10, Strike Gold, SCR, fk_open 21.00
-10, Jackie's Maid, 8.00, 8.00, fk_open 7.50
-10, Our Little Star, 19.00, 19.00, fk_open 19.00
-10, Packers Journey, 12.00, 12.00, fk_open 9.00
-10, Heidi Dancer, SCR, fk_open 51.00
-10, Works Dirty, SCR, fk_open 81.00
-10, Oak Park Mia, 18.00, 18.00, fk_open 14.00
-10, Dynamite Dancer, 2.90, 2.90, fk_open 2.70
-10, Lil Orlov, 7.00, 7.00, fk_open 6.50
-10, Caribbean Villa, 7.50, 7.50, fk_open 6.50
+8, More Give It, 7.00, 7.00, fk_open 5.75
+8, Colt Forty Five, 3.60, 3.60, fk_open 2.35
+8, Please Me Do, 3.90, 3.90, fk_open 6.75
+8, Affirmative Lad, SCR
+8, Olatunde, 3.40, 3.40, fk_open 7.75
+8, Krasnoludek, SCR
+9, Thunder Park, 7.50, 7.50, fk_open 16.00
+9, Mahjing, 51.00, 51.00, fk_open 81.00
+9, Spinhof, 17.00, 17.00, fk_open 34.00
+9, Count Of Anjou, 41.00, 41.00, fk_open 101.00
+9, Asawin, 3.30, 3.30, fk_open 3.40
+9, Stormyfriendship, 41.00, 41.00, fk_open 101.00
+9, Flying D'amore, 34.00, 34.00, fk_open 101.00
+9, Montrock, 14.00, 14.00, fk_open 16.00
+9, Blue Moon Summit, SCR
+9, Snappy Beau, 8.50, 8.50, fk_open 16.00
+9, Tipping Rain, SCR
+9, Adieu Grasse, 4.00, 4.00, fk_open 3.80
+9, Very Torquee, SCR
+9, Onlooker, 5.50, 5.50, fk_open 16.00
+10, Snappy Secret, 12.00, 12.00, fk_open 51.00
+10, Turn Up The Night, SCR
+10, Soju, 4.20, 4.20, fk_open 9.00
+10, Gaylord, SCR
+10, Strike Gold, SCR
+10, Jackie's Maid, 4.20, 4.20, fk_open 7.50
+10, Our Little Star, 8.00, 8.00, fk_open 19.00
+10, Brave Carol, SCR
+10, Packers Journey, 5.50, 5.50, fk_open 9.00
+10, Heidi Dancer, SCR
+10, Works Dirty, 7.00, 7.00, fk_open 81.00
+10, Oak Park Mia, 6.00, 6.00, fk_open 14.00
+10, Dynamite Dancer, SCR
+10, Lil Orlov, SCR
+10, Caribbean Villa, SCR
