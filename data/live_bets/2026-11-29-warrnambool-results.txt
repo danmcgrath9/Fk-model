@@ -1,0 +1,102 @@
+## warrnambool-20261129: 101 entries
+R1 Mauna Loa                finish 1  SP 3.6  BSP 3.48
+R1 Deekaysgift              finish 2  SP 8.5  BSP 11.5
+R1 Sophia's Legacy          finish 3  SP 6.0  BSP 7.5
+R1 Balgownie Miss           finish 4  SP 18.0  BSP 27.0
+R1 Crimson Flame            finish 5  SP 9.5  BSP 13.0
+R1 Stormin' Angel           finish 6  SP 4.6  BSP 7.33
+R1 Nothin' Surer            finish 7  SP 3.7  BSP 4.43
+R2 Amber Smile              finish 1  SP 3.1  BSP 3.1
+R2 Niccotein                finish 2  SP 6.5  BSP 8.16
+R2 Celestaria               finish 3  SP 10.0  BSP 13.0
+R2 Star Kells               finish 4  SP 12.0  BSP 15.04
+R2 Brazen Panda             finish 5  SP 3.9  BSP 4.4
+R2 Crafty Queen             finish 6  SP 21.0  BSP 29.0
+R2 Zephyr's Reward          finish 7  SP 31.0  BSP 56.84
+R2 Don't Say No Mikki       finish 8  SP 41.0  BSP 48.83
+R2 Hughie's Spirit          finish 9  SP 51.0  BSP 65.0
+R2 Veneto Street            finish 10  SP 6.5  BSP 9.6
+R2 Flaws And Sins           finish 11  SP 101.0  BSP 330.24
+R2 Challenging              finish 12  SP 101.0  BSP 305.78
+R2 A Little Reward          finish 13  SP 201.0  BSP 920.0
+R3 Share The Stars          finish 1  SP 5.0  BSP 6.38
+R3 So Long Ago              finish 2  SP 11.0  BSP 11.5
+R3 Celestial Splendor       finish 3  SP 6.5  BSP 8.0
+R3 Exclude                  finish 4  SP 51.0  BSP 80.0
+R3 Tauri                    finish 5  SP 13.0  BSP 14.5
+R3 Chantra                  finish 6  SP 13.0  BSP 14.5
+R3 Boggy Creek Boys         finish 7  SP 11.0  BSP 13.78
+R3 Cachink                  finish 8  SP 10.0  BSP 12.05
+R3 The Daily Planet         finish 9  SP 16.0  BSP 19.76
+R3 Just My Lot              finish 10  SP 3.1  BSP 3.95
+R3 Bare To Witness          finish 11  SP 101.0  BSP 206.31
+R4 My Rosalie               finish 1  SP 3.1  BSP 3.71
+R4 Cute Girl                finish 2  SP 6.5  BSP 6.91
+R4 El James                 finish 3  SP 9.0  BSP 12.5
+R4 Lightning Express        finish 4  SP 26.0  BSP 33.33
+R4 Colour Our World         finish 5  SP 4.6  BSP 5.66
+R4 I'mnodrummerboy          finish 6  SP 26.0  BSP 33.61
+R4 Eminent Ella             finish 7  SP 101.0  BSP 174.94
+R4 Philharmonic             finish 8  SP 18.0  BSP 22.97
+R4 Super Snitch             finish 9  SP 13.0  BSP 20.0
+R4 Spanish Snitzel          finish 10  SP 101.0  BSP 626.79
+R4 Unamerican               finish 11  SP 81.0  BSP 130.56
+R4 Flying Basil             finish 12  SP 18.0  BSP 19.83
+R4 My Uncle Did It          finish 13  SP 9.5  BSP 10.71
+R5 Fuwari                   finish 1  SP 9.5  BSP 13.49
+R5 Endean Ace               finish 2  SP 4.2  BSP 5.3
+R5 Topspin                  finish 3  SP 17.0  BSP 23.0
+R5 Haiiro                   finish 4  SP 3.4  BSP 3.8
+R5 Devoted To You           finish 5  SP 15.0  BSP 23.0
+R5 Warrandyte Road          finish 6  SP 7.5  BSP 8.74
+R5 Sanika                   finish 6  SP 7.5  BSP 8.95
+R5 Rollin'ontheriver        finish 8  SP 31.0  BSP 47.2
+R5 Final Impact             finish 9  SP 101.0  BSP 217.17
+R5 Phoenician               finish 10  SP 11.0  BSP 14.5
+R5 Hula Beat                finish 11  SP 26.0  BSP 38.0
+R5 Reel Hot                 finish 12  SP 151.0  BSP 340.0
+R6 Royal Sway               finish 1  SP 6.0  BSP 5.87
+R6 Thailess                 finish 2  SP 11.0  BSP 14.94
+R6 Southern Crescent        finish 3  SP 6.5  BSP 8.0
+R6 Restless Wind            finish 4  SP 7.0  BSP 9.29
+R6 Neziha                   finish 5  SP 7.5  BSP 8.72
+R6 Crickwood                finish 6  SP 5.0  BSP 5.92
+R6 Tennessee Song           finish 7  SP 7.5  BSP 8.47
+R6 Miss Ellaneous           finish 8  SP 10.0  BSP 13.6
+R6 She's Impeccable         finish 9  SP 17.0  BSP 21.02
+R6 Ballynacally             finish 10  SP 31.0  BSP 40.8
+R7 Wintery                  finish 1  SP 2.9  BSP 3.47
+R7 Gwen's Girl              finish 2  SP 3.5  BSP 3.9
+R7 Killiana                 finish 3  SP 12.0  BSP 14.73
+R7 Talkin' Italian          finish 4  SP 20.0  BSP 27.0
+R7 Fileeta                  finish 5  SP 51.0  BSP 88.73
+R7 Kid Dynamite             finish 6  SP 6.0  BSP 7.2
+R7 Prince Sonic             finish 7  SP 101.0  BSP 230.0
+R7 Weapon Clear             finish 8  SP 21.0  BSP 30.09
+R7 Monix                    finish 9  SP 31.0  BSP 65.0
+R7 Majesticity              finish 10  SP 9.0  BSP 12.64
+R7 Peace Centre             finish 11  SP 14.0  BSP 17.5
+R8 The Cunning Fox          finish 1  SP 3.2  BSP 4.04
+R8 Roaring Engine           finish 2  SP 21.0  BSP 28.2
+R8 Mister Popcorn           finish 3  SP 31.0  BSP 50.0
+R8 Genrichero               finish 4  SP 9.0  BSP 11.5
+R8 Legend Beast             finish 5  SP 7.0  BSP 7.56
+R8 Diwali                   finish 6  SP 6.0  BSP 6.14
+R8 Three Reel Roses         finish 7  SP 9.0  BSP 12.0
+R8 Tempest Moon             finish 8  SP 8.5  BSP 8.4
+R8 Kicking King             finish 9  SP 101.0  BSP 159.59
+R8 Matthew Mark             finish 10  SP 51.0  BSP 78.52
+R8 Farag                    finish 11  SP 9.0  BSP 11.0
+R8 Smokin' Rohie            finish 12  SP 81.0  BSP 140.0
+R8 I Love This Song         finish 13  SP 101.0  BSP 177.9
+R8 Legs Power               finish 14  SP 151.0  BSP 478.04
+R9 Asal                     finish 1  SP 6.0  BSP 7.82
+R9 Dantooine                finish 2  SP 1.75  BSP 2.08
+R9 Corro                    finish 3  SP 8.0  BSP 9.2
+R9 She's A Jett             finish 4  SP 8.5  BSP 9.69
+R9 Drunken Sailor           finish 5  SP 51.0  BSP 130.0
+R9 Stonecoat                finish 6  SP 21.0  BSP 26.4
+R9 Zetheros                 finish 7  SP 8.5  BSP 9.2
+R9 Owl Witness              finish 8  SP 101.0  BSP 340.0
+R9 Amizetta                 finish 9  SP 61.0  BSP 144.72
+R9 Jet Jitsu                finish 10  SP 61.0  BSP 140.0

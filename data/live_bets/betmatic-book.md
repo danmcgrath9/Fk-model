@@ -1441,3 +1441,17 @@ Sat 14 Nov is priced by the model with no hand shade for the leader bias.
 - Rules (paper at Betfair SP) on the day: held-on-backtest rules +4.47u, the rest +23.46u, all rules +27.93u.
 - Running record: since live (9 Oct) +412.00u (212 bets, 48 won, +$20,600 at $50); the model +194.33u since 2 Nov
   (100 bets, 23 won), price against Betfair SP 1.33x (71 of 98 beat it).
+## Sunday 29 Nov Traralgon and Warrnambool settled (Form King results, Mon 5:30am)
+- Open book (paper; sheets of record at Form King's open): 8 bets, 10.08u. Warrnambool: Celestaria R2 0.73u at $27, 3rd
+  (Betfair SP $13); Cachink R3 0.84u at $23, 8th ($12.05); My Uncle Did It R4 0.77u at $23, 13th ($10.71); Topspin R5 0.56u
+  at $23, 3rd ($23); Miss Ellaneous R6 0.60u at $19, 8th ($13.60); Wintery R7 1.43u at $10, WON ($3.47), +12.87u.
+  Traralgon (paper): Zouie R3 2.00u at $6.45, 3rd ($4.50); Oceana Dream R7 3.15u at $3.90, 3rd ($2.59). +4.22u (+$211 at
+  $50), 7 of 8 beat Betfair SP (1.71x). No TAB deduction reported.
+- No-Mercer card (card_sun29_plain_open, Form King's opens; Zouie at $6.45): the same, +4.22u (+$211). Mercer card
+  (card_sun29_mercer_now, prices at 10:02am Sat): Wintery won at $5.50, the rest lost, -2.22u (-$111). Neither marked posted.
+- The 9am bets (the founder's own): Traralgon R6 Great Prosperity 1.65u at $6.50, 2nd (Betfair SP $5.60); Warrnambool R5
+  Warrandyte Road 1.73u at $8.50, 6th (Betfair SP $8.74); -3.38u (-$169), 1 of 2 beat Betfair SP. Old rule: none.
+- Back book: no backs. BetMatic: nothing sent (send hold).
+- Rules (paper at Betfair SP) on the day: held-on-backtest rules +6.64u, the rest +27.71u, all rules +34.35u.
+- Running record: since live (9 Oct) +416.22u (220 bets, 49 won, +$20,811 at $50); the model +198.55u since 2 Nov
+  (108 bets, 24 won), price against Betfair SP 1.34x (78 of 106 beat it).
