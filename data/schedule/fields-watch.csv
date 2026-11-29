@@ -243,3 +243,4 @@ observed_utc,date,state,track,status,races,meeting_id
 2026-11-28T12:15:06+00:00,2026-11-28,QLD,Toowoomba,RESULTED,8,toowoomba-20261128
 2026-11-28T22:12:33+00:00,2026-11-29,NSW,Grafton,ABANDONED,7,grafton-20261129
 2026-11-28T22:12:33+00:00,2026-11-29,QLD,Sunshine Coast Poly Track,ABANDONED,8,sunshine-coast-poly-20261129
+2026-11-29T01:57:31+00:00,2026-11-29,TAS,Hobart,INTERIM_RESULTS,10,hobart-20261129
