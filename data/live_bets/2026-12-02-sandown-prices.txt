@@ -49,14 +49,6 @@
 3, Redders, 0, 0
 3, Holding Captive, 0, 0
 3, Alzaro, 0, 0
-4, Give It A Year, 0, 0
-4, Farmelia, 0, 0
-4, Angelic Rise, 0, 0
-4, Profumo, 0, 0
-4, Luna Vega, 0, 0
-4, Ride Like Michelle, 0, 0
-4, Palmento, 0, 0
-4, Relinquishing, 0, 0
 4, Blondeau, 0, 0
 4, Vail Mountain, 0, 0
 4, Empressive Enuff, 0, 0
@@ -125,6 +117,14 @@
 4, Centenary Florin, 0, 0
 4, Exploit, 0, 0
 4, Grifter, 0, 0
+4, Give It A Year, 0, 0
+4, Farmelia, 0, 0
+4, Angelic Rise, 0, 0
+4, Profumo, 0, 0
+4, Luna Vega, 0, 0
+4, Ride Like Michelle, 0, 0
+4, Palmento, 0, 0
+4, Relinquishing, 0, 0
 5, Dela Bella, 0, 0
 5, Enigmatise, 0, 0
 5, She Nailed It, 0, 0

@@ -48,14 +48,6 @@
 3|4|Redders|False|False
 3|7|Holding Captive|False|False
 3|9|Alzaro|False|False
-4|1|Give It A Year|False|False
-4|6|Farmelia|False|False
-4|5|Angelic Rise|False|False
-4|2|Profumo|False|False
-4|4|Luna Vega|False|False
-4|8|Ride Like Michelle|False|False
-4|3|Palmento|False|False
-4|7|Relinquishing|False|False
 4|50|Blondeau|False|False
 4|620|Vail Mountain|False|False
 4|190|Empressive Enuff|False|False
@@ -124,6 +116,14 @@
 4|90|Centenary Florin|False|False
 4|210|Exploit|False|False
 4|250|Grifter|False|False
+4|1|Give It A Year|False|False
+4|6|Farmelia|False|False
+4|5|Angelic Rise|False|False
+4|2|Profumo|False|False
+4|4|Luna Vega|False|False
+4|8|Ride Like Michelle|False|False
+4|3|Palmento|False|False
+4|7|Relinquishing|False|False
 5|8|Dela Bella|False|False
 5|11|Enigmatise|False|False
 5|10|She Nailed It|False|False
