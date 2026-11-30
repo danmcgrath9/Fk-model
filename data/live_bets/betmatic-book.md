@@ -1455,3 +1455,18 @@ Sat 14 Nov is priced by the model with no hand shade for the leader bias.
 - Rules (paper at Betfair SP) on the day: held-on-backtest rules +6.64u, the rest +27.71u, all rules +34.35u.
 - Running record: since live (9 Oct) +416.22u (220 bets, 49 won, +$20,811 at $50); the model +198.55u since 2 Nov
   (108 bets, 24 won), price against Betfair SP 1.34x (78 of 106 beat it).
+## Monday 30 Nov Kyneton settled (Form King results, Tue 5:30am)
+- Open book (paper; sheet of record at Form King's open, merged sheet): 7 bets, 9.82u. Chestnut Teal R1 0.58u at $20, 2nd
+  (Betfair SP $4.83); Avedis R2 1.64u at $9, WON ($2.25), +13.12u; Almorina R4 1.02u at $12, 5th ($6.40); Jewel Bay R7
+  1.24u at $9.75, 6th ($17.98); Accuser R7 0.88u at $13, 3rd ($7.63); Snappy Pierro R8 2.80u at $20.33, 3rd ($6.47);
+  Olatunde R8 1.66u at $7.75, 5th ($3.10). Good Lordy Me, African Grey, Mannerheim and Affirmative Lad scratched before
+  the open book filled them. +4.94u (+$247 at $50), 6 of 7 beat Betfair SP (2.30x). No TAB deduction reported.
+- No-Mercer card (card_mon30_plain_open, Form King's opens, scratched horses removed): the same, +4.94u (+$247). Mercer
+  card (card_mon30_mercer_now, prices at 10:31am Mon): Avedis won at $2.70, the rest lost, -5.39u (-$270). Neither
+  marked posted.
+- The 9am bet (the founder's own): Snappy Pierro R8 2.21u at $7, 3rd (Betfair SP $6.47), -2.21u (-$111), beat Betfair SP.
+  Old rule: none.
+- Back book: no backs. BetMatic: nothing sent (send hold).
+- Rules (paper at Betfair SP) on the day: held-on-backtest rules -4.53u, the rest +5.88u, all rules +1.35u.
+- Running record: since live (9 Oct) +421.16u (227 bets, 50 won, +$21,058 at $50); the model +203.49u since 2 Nov
+  (115 bets, 25 won), price against Betfair SP 1.37x (84 of 113 beat it).
