@@ -1,0 +1,21 @@
+{
+ "day": "Wednesday",
+ "date": "2 December",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "Sandown",
+   "note": "",
+   "bets": [
+    {
+     "race": 3,
+     "time": "4:15PM",
+     "horse": "Redders",
+     "price": "$10",
+     "units": "0.71u",
+     "rated": "$6.53"
+    }
+   ]
+  }
+ ]
+}

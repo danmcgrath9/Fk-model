@@ -1,0 +1,22 @@
+{
+ "day": "Wednesday",
+ "date": "2 December",
+ "footer": "Win bets.",
+ "brand": true,
+ "prices_as_at": "2026-11-30T22:11",
+ "meetings": [
+  {
+   "name": "Sandown",
+   "note": "",
+   "bets": [
+    {
+     "race": 3,
+     "time": "4:15PM",
+     "horse": "Redders",
+     "price": "$5.50",
+     "units": "0.71u"
+    }
+   ]
+  }
+ ]
+}
