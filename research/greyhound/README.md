@@ -9790,6 +9790,7 @@ published November, so there is no BSP yet.
 | 26 Nov | 45992573997 | 50 | 50 | 42 | 5 | 5 | 1 | 2.55 | 10.69 | -4.49 | 0 | 0 | 4, 1, +2.00 (+50.0%) | 3, 1, +3.00 (+100.0%) |
 | 27 Nov | 46141042388 | 47 | 47 | 26 | 6 | 6 | 3 | 2.53 | 11.19 | +0.76 | 0 | 0 | 3, 1, -0.40 (-13.3%) | 2, 0, -2.00 (-100.0%) |
 | 28 Nov | 46258602034 | 24 | 24 | 13 | 6 | 6 | 3 | 2.53 | 18.94 | +13.06 | 2 | 0 | 1, 1, +4.00 (+400.0%) | 0 |
+| 29 Nov | 46411573941 | 23 | 24 | 17 | 2 | 2 | 0 | 0.57 | 5.13 | -5.13 | 0 | 0 | 3, 0, -3.00 (-100.0%) | 1, 0, -1.00 (-100.0%) |
 
 All four 15 Nov bets opened shorter on TAB than GRV's evening price (TAB at 24% to 49% of it) and below the card's own
 blended price, the same pattern as the first nine nights. Two won, at TAB's first price less the deduction: +5.77
@@ -9930,10 +9931,18 @@ the card's blended price at TAB's first price, both from Sandown's early market,
 bet. The corrected blend took one bet at 1.1x, Time Meddler at $5.00, and it won, +4.00 units; it took none at 1.2x.
 The kept rows of earlier days stay as first scored.
 
-The card as sent so far, 6 to 28 Nov: 149 bets, 147 settled (one refund, one void), 61 winners against 60.83 expected
-at the prices taken (A/E 1.00), 345.36 units staked, -1.55 units won (-0.4% at the card's units, +1.1% flat), +5.89
-at the best first price of three. The rule at TAB's open has made no bet yet. The corrected blend so far: 28 bets at
-1.1x (11 won, +43.60 units) and 15 at 1.2x (5 won, +18.30), each day as first scored; Blue Storm's +5.00 at both is in
+Two 29 Nov bets on the card as sent, both lost: -5.13 units on 5.13 staked, the same at the best first price of
+three. Chevy The Beast (Healesville R12) lost at $4.40 and Indy's Charm (Healesville R4) at $2.90. TAB's first
+Healesville prices came at 8:00 and 8:07am on race morning, after the card (made at about 10:55pm on 28 Nov), so both
+bets could have been taken. Neither was still 1.3x the card's blended price at TAB's open, and the rule at TAB's open
+made no bet. The corrected blend took three bets at 1.1x and all three lost, -3.00 units: Indy's Charm, Willow Star
+(Healesville R9) and Chevy The Beast. At 1.2x it took Chevy The Beast, -1.00. The kept rows of earlier days stay as
+first scored.
+
+The card as sent so far, 6 to 29 Nov: 151 bets, 149 settled (one refund, one void), 61 winners against 61.40 expected
+at the prices taken (A/E 0.99), 350.49 units staked, -6.68 units won (-1.9% at the card's units, -0.2% flat), +0.76
+at the best first price of three. The rule at TAB's open has made no bet yet. The corrected blend so far: 31 bets at
+1.1x (11 won, +40.60 units) and 16 at 1.2x (5 won, +17.30), each day as first scored; Blue Storm's +5.00 at both is in
 those totals and came from a market TAB opened before the card.
 
 Results go here as they come in.
