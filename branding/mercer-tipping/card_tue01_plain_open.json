@@ -16,26 +16,18 @@
      "rated": "$2.83"
     },
     {
-     "race": 2,
-     "time": "2:00PM",
-     "horse": "Deal Done Fast",
-     "price": "$4.40",
-     "units": "6.81u",
-     "rated": "$2.11"
-    },
-    {
      "race": 5,
      "time": "3:30PM",
      "horse": "Till Queen",
-     "price": "$11",
-     "units": "1.84u",
+     "price": "$8.83",
+     "units": "1.50u",
      "rated": "$6.04"
     },
     {
      "race": 6,
      "time": "4:00PM",
      "horse": "Miss Cotoletta",
-     "price": "$15",
+     "price": "$16",
      "units": "0.78u",
      "rated": "$10.72"
     },
