@@ -1,0 +1,175 @@
+# Sandown Lakeside Wed 2 Dec, official going, final fields; no market yet; PROVISIONAL: 102 runners without a rider
+1, Give It A Year, 0, 0
+1, Farmelia, 0, 0
+1, Angelic Rise, 0, 0
+1, Determined Rose, 0, 0
+1, Hellfire Jess, 0, 0
+1, Profumo, 0, 0
+1, Luna Vega, 0, 0
+1, Fammi, 0, 0
+1, Hazardous, 0, 0
+1, Pretty Panther, 0, 0
+1, Running Rich, 0, 0
+1, Ride Like Michelle, 0, 0
+1, Palmento, 0, 0
+1, Panchenko, 0, 0
+1, Relinquishing, 0, 0
+1, Mystic River Queen, 0, 0
+1, Lady Catalina, 0, 0
+1, Whatwashethinking, 0, 0
+1, Exceed And Believe, 0, 0
+1, Spin Class, 0, 0
+1, Roll With It, 0, 0
+1, Abydos, 0, 0
+1, Royal Maximus, 0, 0
+1, Deal Done Fast, 0, 0
+1, Brighthill, 0, 0
+1, Baccano, 0, 0
+1, Royal Canvas, 0, 0
+1, Savfield, 0, 0
+1, Propellant, 0, 0
+2, Charlotte's Web, 0, 0
+2, Silver Lightning, 0, 0
+2, Begonia, 0, 0
+2, Ottolenghi, 0, 0
+2, Blue And Gold, 0, 0
+2, Doolin, 0, 0
+2, Mongolian Eagle, 0, 0
+2, Pinasette, 0, 0
+2, Smart Step, 0, 0
+2, Rwanda, 0, 0
+2, Contarini, 0, 0
+2, Sondera, 0, 0
+3, Ten Warriors, 0, 0
+3, Charming Nic, 0, 0
+3, Oceanella, 0, 0
+3, Art's Alive, 0, 0
+3, General Blu, 0, 0
+3, Deliberate Ploy, 0, 0
+3, Redders, 0, 0
+3, Holding Captive, 0, 0
+3, Alzaro, 0, 0
+4, Give It A Year, 0, 0
+4, Farmelia, 0, 0
+4, Angelic Rise, 0, 0
+4, Profumo, 0, 0
+4, Luna Vega, 0, 0
+4, Ride Like Michelle, 0, 0
+4, Palmento, 0, 0
+4, Relinquishing, 0, 0
+4, Blondeau, 0, 0
+4, Vail Mountain, 0, 0
+4, Empressive Enuff, 0, 0
+4, Alpinova, 0, 0
+4, Master Copy, 0, 0
+4, Headstock, 0, 0
+4, Bow Ribbon, 0, 0
+4, Savvie Blanc, 0, 0
+4, Tanganyika, 0, 0
+4, Quafftide, 0, 0
+4, Dantooine, 0, 0
+4, Turned Down, 0, 0
+4, Enigmatise, 0, 0
+4, French Navy, 0, 0
+4, Efferato, 0, 0
+4, Vivacissimo, 0, 0
+4, Doubtfree, 0, 0
+4, Surperb Frost, 0, 0
+4, Ryanman, 0, 0
+4, Paparazzo, 0, 0
+4, Dobkins, 0, 0
+4, Move The Torana, 0, 0
+4, Orovero, 0, 0
+4, Hustle, 0, 0
+4, Recycle King, 0, 0
+4, Sumo Sandy, 0, 0
+4, Romuald, 0, 0
+4, Wolf Twenty One, 0, 0
+4, Veins Within Rock, 0, 0
+4, Zourain, 0, 0
+4, Legacy Bay, 0, 0
+4, Antalian, 0, 0
+4, M'lady Rose, 0, 0
+4, Oyster Lane, 0, 0
+4, Corro, 0, 0
+4, Princing, 0, 0
+4, Venetian Choice, 0, 0
+4, Shoma, 0, 0
+4, There Were Roses, 0, 0
+4, Oak Park Mia, 0, 0
+4, Brass In Pocket, 0, 0
+4, Siriusly Bright, 0, 0
+4, Pasadena, 0, 0
+4, Stockman's Choice, 0, 0
+4, Himalayan, 0, 0
+4, Gazerati, 0, 0
+4, Beautifully, 0, 0
+4, The Mean Fiddler, 0, 0
+4, Jackpot Park, 0, 0
+4, Ole Royale, 0, 0
+4, Discover Lupino, 0, 0
+4, Lathlain, 0, 0
+4, Just My Lot, 0, 0
+4, Cherry Hills, 0, 0
+4, Buthelezi, 0, 0
+4, Mount Sabyinyo, 0, 0
+4, Imponderable, 0, 0
+4, White Hot Mama, 0, 0
+4, Perfect Night, 0, 0
+4, Circus Lights, 0, 0
+4, Goodness, 0, 0
+4, Danzsin, 0, 0
+4, Alzaro, 0, 0
+4, Shintono, 0, 0
+4, Savanina, 0, 0
+4, Centenary Florin, 0, 0
+4, Exploit, 0, 0
+4, Grifter, 0, 0
+5, Dela Bella, 0, 0
+5, Enigmatise, 0, 0
+5, She Nailed It, 0, 0
+5, M'lady Rose, 0, 0
+5, So You Excel, 0, 0
+5, Farakta, 0, 0
+5, Gazerati, 0, 0
+5, The Mean Fiddler, 0, 0
+5, Mister Martini, 0, 0
+5, Lunaman, 0, 0
+5, Exploit, 0, 0
+6, Cable Dancer, 0, 0
+6, Saveadateforme, 0, 0
+6, Gymkhana, 0, 0
+6, Vizie, 0, 0
+6, Hard To Go Wrong, SCR
+6, Pure Grunt, 0, 0
+6, Just Berrilliant, 0, 0
+6, Dundonald, 0, 0
+6, Almago, 0, 0
+6, Fiery Deal, 0, 0
+6, Sarapo, 0, 0
+6, Cushioned, 0, 0
+6, Lunar Force, 0, 0
+6, The Flying Popov, 0, 0
+6, Epeiric, 0, 0
+6, Millsy's Award, 0, 0
+6, She's Got The Cash, 0, 0
+7, Escarpa, 0, 0
+7, Lady Sadler, 0, 0
+7, Legacy Bay, 0, 0
+7, Antalian, 0, 0
+7, Parvenu, 0, 0
+7, Brass In Pocket, 0, 0
+7, Befuddle, 0, 0
+7, Till Queen, 0, 0
+7, Carriedo, 0, 0
+8, Vail Mountain, 0, 0
+8, Master Copy, 0, 0
+8, Efferato, 0, 0
+8, Vivacissimo, 0, 0
+8, Orovero, 0, 0
+8, Zourain, 0, 0
+8, Beautifully, 0, 0
+8, Ole Royale, 0, 0
+8, Discover Lupino, 0, 0
+8, White Hot Mama, 0, 0
+8, Centenary Florin, 0, 0

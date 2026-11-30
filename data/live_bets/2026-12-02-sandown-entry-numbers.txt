@@ -1,0 +1,174 @@
+1|50|Give It A Year|False|False
+1|40|Farmelia|False|False
+1|10|Angelic Rise|False|False
+1|20|Determined Rose|False|False
+1|70|Hellfire Jess|False|False
+1|140|Profumo|False|False
+1|90|Luna Vega|False|False
+1|30|Fammi|False|False
+1|60|Hazardous|False|False
+1|130|Pretty Panther|False|False
+1|170|Running Rich|False|False
+1|160|Ride Like Michelle|False|False
+1|110|Palmento|False|False
+1|120|Panchenko|False|False
+1|150|Relinquishing|False|False
+1|100|Mystic River Queen|False|False
+1|80|Lady Catalina|False|False
+1|6|Whatwashethinking|False|False
+1|4|Exceed And Believe|False|False
+1|12|Spin Class|False|False
+1|11|Roll With It|False|False
+1|1|Abydos|False|False
+1|5|Royal Maximus|False|False
+1|3|Deal Done Fast|False|False
+1|2|Brighthill|False|False
+1|7|Baccano|False|False
+1|9|Royal Canvas|False|False
+1|10|Savfield|False|False
+1|8|Propellant|False|False
+2|8|Charlotte's Web|False|False
+2|2|Silver Lightning|False|False
+2|7|Begonia|False|False
+2|9|Ottolenghi|False|False
+2|3|Blue And Gold|False|False
+2|4|Doolin|False|False
+2|1|Mongolian Eagle|False|False
+2|5|Pinasette|False|False
+2|6|Smart Step|False|False
+2|11|Rwanda|False|False
+2|10|Contarini|False|False
+2|12|Sondera|False|False
+3|2|Ten Warriors|False|False
+3|1|Charming Nic|False|False
+3|8|Oceanella|False|False
+3|5|Art's Alive|False|False
+3|6|General Blu|False|False
+3|3|Deliberate Ploy|False|False
+3|4|Redders|False|False
+3|7|Holding Captive|False|False
+3|9|Alzaro|False|False
+4|1|Give It A Year|False|False
+4|6|Farmelia|False|False
+4|5|Angelic Rise|False|False
+4|2|Profumo|False|False
+4|4|Luna Vega|False|False
+4|8|Ride Like Michelle|False|False
+4|3|Palmento|False|False
+4|7|Relinquishing|False|False
+4|50|Blondeau|False|False
+4|620|Vail Mountain|False|False
+4|190|Empressive Enuff|False|False
+4|10|Alpinova|False|False
+4|340|Master Copy|False|False
+4|260|Headstock|False|False
+4|60|Bow Ribbon|False|False
+4|510|Savvie Blanc|False|False
+4|580|Tanganyika|False|False
+4|460|Quafftide|False|False
+4|130|Dantooine|False|False
+4|610|Turned Down|False|False
+4|200|Enigmatise|False|False
+4|220|French Navy|False|False
+4|180|Efferato|False|False
+4|650|Vivacissimo|False|False
+4|170|Doubtfree|False|False
+4|570|Surperb Frost|False|False
+4|490|Ryanman|False|False
+4|420|Paparazzo|False|False
+4|160|Dobkins|False|False
+4|370|Move The Torana|False|False
+4|400|Orovero|False|False
+4|280|Hustle|False|False
+4|470|Recycle King|False|False
+4|560|Sumo Sandy|False|False
+4|480|Romuald|False|False
+4|670|Wolf Twenty One|False|False
+4|630|Veins Within Rock|False|False
+4|680|Zourain|False|False
+4|330|Legacy Bay|False|False
+4|30|Antalian|False|False
+4|350|M'lady Rose|False|False
+4|410|Oyster Lane|False|False
+4|120|Corro|False|False
+4|450|Princing|False|False
+4|640|Venetian Choice|False|False
+4|530|Shoma|False|False
+4|600|There Were Roses|False|False
+4|380|Oak Park Mia|False|False
+4|70|Brass In Pocket|False|False
+4|540|Siriusly Bright|False|False
+4|430|Pasadena|False|False
+4|550|Stockman's Choice|False|False
+4|270|Himalayan|False|False
+4|230|Gazerati|False|False
+4|40|Beautifully|False|False
+4|590|The Mean Fiddler|False|False
+4|300|Jackpot Park|False|False
+4|390|Ole Royale|False|False
+4|150|Discover Lupino|False|False
+4|320|Lathlain|False|False
+4|310|Just My Lot|False|False
+4|100|Cherry Hills|False|False
+4|80|Buthelezi|False|False
+4|360|Mount Sabyinyo|False|False
+4|290|Imponderable|False|False
+4|660|White Hot Mama|False|False
+4|440|Perfect Night|False|False
+4|110|Circus Lights|False|False
+4|240|Goodness|False|False
+4|140|Danzsin|False|False
+4|20|Alzaro|False|False
+4|520|Shintono|False|False
+4|500|Savanina|False|False
+4|90|Centenary Florin|False|False
+4|210|Exploit|False|False
+4|250|Grifter|False|False
+5|8|Dela Bella|False|False
+5|11|Enigmatise|False|False
+5|10|She Nailed It|False|False
+5|5|M'lady Rose|False|False
+5|9|So You Excel|False|False
+5|7|Farakta|False|False
+5|2|Gazerati|False|False
+5|3|The Mean Fiddler|False|False
+5|4|Mister Martini|False|False
+5|1|Lunaman|False|False
+5|6|Exploit|False|False
+6|1|Cable Dancer|False|False
+6|3|Saveadateforme|False|False
+6|12|Gymkhana|False|False
+6|15|Vizie|False|False
+6|17|Hard To Go Wrong|True|False
+6|5|Pure Grunt|False|False
+6|2|Just Berrilliant|False|False
+6|8|Dundonald|False|False
+6|7|Almago|False|False
+6|14|Fiery Deal|False|False
+6|10|Sarapo|False|False
+6|13|Cushioned|False|False
+6|6|Lunar Force|False|False
+6|4|The Flying Popov|False|False
+6|16|Epeiric|False|False
+6|9|Millsy's Award|False|False
+6|11|She's Got The Cash|False|False
+7|5|Escarpa|False|False
+7|3|Lady Sadler|False|False
+7|7|Legacy Bay|False|False
+7|8|Antalian|False|False
+7|1|Parvenu|False|False
+7|9|Brass In Pocket|False|False
+7|2|Befuddle|False|False
+7|6|Till Queen|False|False
+7|4|Carriedo|False|False
+8|2|Vail Mountain|False|False
+8|3|Master Copy|False|False
+8|8|Efferato|False|False
+8|4|Vivacissimo|False|False
+8|6|Orovero|False|False
+8|1|Zourain|False|False
+8|10|Beautifully|False|False
+8|5|Ole Royale|False|False
+8|9|Discover Lupino|False|False
+8|7|White Hot Mama|False|False
+8|11|Centenary Florin|False|False
