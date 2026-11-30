@@ -33,7 +33,7 @@
 2|9|Ottolenghi|False|False
 2|3|Blue And Gold|False|False
 2|4|Doolin|False|False
-2|1|Mongolian Eagle|False|False
+2|1|Mongolian Eagle|False|True
 2|5|Pinasette|False|False
 2|6|Smart Step|False|False
 2|11|Rwanda|False|False
@@ -126,9 +126,9 @@
 4|7|Relinquishing|False|False
 5|8|Dela Bella|False|False
 5|11|Enigmatise|False|False
-5|10|She Nailed It|False|False
+5|10|She Nailed It|False|True
 5|5|M'lady Rose|False|False
-5|9|So You Excel|False|False
+5|9|So You Excel|False|True
 5|7|Farakta|False|False
 5|2|Gazerati|False|False
 5|3|The Mean Fiddler|False|False
