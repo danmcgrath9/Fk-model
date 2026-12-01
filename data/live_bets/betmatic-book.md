@@ -1470,3 +1470,18 @@ Sat 14 Nov is priced by the model with no hand shade for the leader bias.
 - Rules (paper at Betfair SP) on the day: held-on-backtest rules -4.53u, the rest +5.88u, all rules +1.35u.
 - Running record: since live (9 Oct) +421.16u (227 bets, 50 won, +$21,058 at $50); the model +203.49u since 2 Nov
   (115 bets, 25 won), price against Betfair SP 1.37x (84 of 113 beat it).
+## Tuesday 1 Dec Bendigo settled (Form King results, Wed 5:30am)
+- Open book (paper; sheet of record r11271621 at Form King's open): 5 bets, 8.76u. Victorious Dream R1 4.60u at $6, 4th
+  (Betfair SP $4.20); Till Queen R5 1.50u at $8.83, 2nd ($2.68); Miss Cotoletta R6 0.78u at $16, WON ($5.00), +11.70u;
+  Hotspur Reale R7 0.79u at $26, 2nd ($7.17); Running Rich R7 1.09u at $11, WON ($3.49), +10.90u. +15.71u (+$786 at
+  $50), 5 of 5 beat Betfair SP (2.13x). No TAB deduction reported.
+- No-Mercer card (card_tue01_plain_open, Form King's opens, Deal Done Fast scratched and removed): the same, +15.71u
+  (+$786). Mercer card (card_tue01_mercer_now, prices at 8:32am Tue): Miss Cotoletta won at $4.60 and Running Rich at
+  $4.50, the rest lost, -0.27u (-$13). Neither marked posted.
+- The 9am bet (the founder's own): Thundering Shadow R3 2.17u at $10, 4th (Betfair SP $13.50), -2.17u (-$109), did not
+  beat Betfair SP. Old rule: none.
+- Back book: no backs. BetMatic: nothing sent (send hold).
+- Rules (paper at Betfair SP) on the day: held-on-backtest rules -4.71u, the rest -31.00u (a $15-$40 lay won), all
+  rules -35.71u.
+- Running record: since live (9 Oct) +436.87u (232 bets, 52 won, +$21,844 at $50); the model +219.20u since 2 Nov
+  (120 bets, 27 won), price against Betfair SP 1.40x (89 of 118 beat it).
