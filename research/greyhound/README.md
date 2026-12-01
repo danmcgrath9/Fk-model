@@ -9791,6 +9791,7 @@ published November, so there is no BSP yet.
 | 27 Nov | 46141042388 | 47 | 47 | 26 | 6 | 6 | 3 | 2.53 | 11.19 | +0.76 | 0 | 0 | 3, 1, -0.40 (-13.3%) | 2, 0, -2.00 (-100.0%) |
 | 28 Nov | 46258602034 | 24 | 24 | 13 | 6 | 6 | 3 | 2.53 | 18.94 | +13.06 | 2 | 0 | 1, 1, +4.00 (+400.0%) | 0 |
 | 29 Nov | 46411573941 | 23 | 24 | 17 | 2 | 2 | 0 | 0.57 | 5.13 | -5.13 | 0 | 0 | 3, 0, -3.00 (-100.0%) | 1, 0, -1.00 (-100.0%) |
+| 30 Nov | 46638837647 | 51 | 51 | 31 | 18 | 18 | 8 | 6.96 | 50.19 | +14.96 | 1 | 0 | 0 | 0 |
 
 All four 15 Nov bets opened shorter on TAB than GRV's evening price (TAB at 24% to 49% of it) and below the card's own
 blended price, the same pattern as the first nine nights. Two won, at TAB's first price less the deduction: +5.77
@@ -9939,8 +9940,18 @@ made no bet. The corrected blend took three bets at 1.1x and all three lost, -3.
 (Healesville R9) and Chevy The Beast. At 1.2x it took Chevy The Beast, -1.00. The kept rows of earlier days stay as
 first scored.
 
-The card as sent so far, 6 to 29 Nov: 151 bets, 149 settled (one refund, one void), 61 winners against 61.40 expected
-at the prices taken (A/E 0.99), 350.49 units staked, -6.68 units won (-1.9% at the card's units, -0.2% flat), +0.76
+Eighteen 30 Nov bets on the card as sent, eight won: +14.96 units on 50.19 staked (+29.8% at the card's units, +15.2%
+flat), +16.34 at the best first price of three. Flying Boo (Ballarat R3) won at TAB's first $6.00 less a 25c
+deduction for scratchings, paying $4.75, +13.39 at its 3.57 units, and Silken Kennedy (Ballarat R6) paid $3.62 after
+a 23c deduction, +10.47 at 4 units. Aston Ostuni (Healesville R9), Go Harry Go (Warrnambool R10), Scott The Pop
+(Ballarat R10), Follow That Tune (Ballarat R7), Zipping Bangalow (Warrnambool R12) and Mccreery (Healesville R3) also
+won; all four Healesville R11 bets lost. TAB's first prices came between 7:10am (Healesville) and 8:08am
+(Warrnambool) on race morning, after the card (made at about 10:57pm on 29 Nov), so every bet could have been taken.
+Flying Boo was still 1.3x the card's blended price at TAB's first price, and the rule at TAB's open made no bet. The
+corrected blend took no bet at 1.1x or 1.2x. The kept rows of earlier days stay as first scored.
+
+The card as sent so far, 6 to 30 Nov: 169 bets, 167 settled (one refund, one void), 69 winners against 68.36 expected
+at the prices taken (A/E 1.01), 400.68 units staked, +8.28 units won (+2.1% at the card's units, +1.4% flat), +17.10
 at the best first price of three. The rule at TAB's open has made no bet yet. The corrected blend so far: 31 bets at
 1.1x (11 won, +40.60 units) and 16 at 1.2x (5 won, +17.30), each day as first scored; Blue Storm's +5.00 at both is in
 those totals and came from a market TAB opened before the card.
