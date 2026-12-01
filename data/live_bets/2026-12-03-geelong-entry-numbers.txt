@@ -1,0 +1,100 @@
+1|2|Parak|False|False
+1|1|Flamingo Flyer|False|False
+1|3|Top Speed|False|False
+1|10|Tricky Miss|False|False
+1|8|Imamagnus|False|False
+1|5|Minello|False|False
+1|9|Kirkstone|False|False
+1|6|Take Cover|False|False
+1|4|Ballsintheair|False|False
+1|7|East Indies|False|False
+2|4|Tandarra|False|False
+2|5|Verismo|False|False
+2|2|Riveting|False|False
+2|1|Cybersecurity|False|False
+2|6|Are Forever|False|False
+2|7|Cruise On Bye|False|False
+2|10|Rwanda|False|False
+2|8|Hot Samba|False|False
+2|3|Run Run Win|False|False
+2|9|Lilac Storm|False|False
+2|11|Tiffany|False|False
+3|1|Fear The Impact|False|False
+3|9|Unannounced|False|False
+3|3|Unaipon|False|False
+3|2|Fram Strait|False|False
+3|7|Ottolenghi|False|False
+3|8|Transmitting|False|False
+3|13|Storm Bella|False|False
+3|5|Pinamilloy|False|False
+3|12|Pretend|False|False
+3|10|Emerald Lady|False|False
+3|4|Artistic Power|False|False
+3|11|Huntrix|False|False
+3|6|Slugger|False|False
+4|6|Turquoise Parrot|False|False
+4|2|Better Shape Up|False|False
+4|5|Rough Act|False|False
+4|4|Montoya Mak|False|False
+4|3|Chiquitipapa|False|False
+4|11|Rapid Fury|False|False
+4|10|Miss Fine|False|False
+4|1|Barossa Bourbon|False|False
+4|9|The Pallet Man|False|False
+4|7|Gunnatippatinnie|False|False
+4|8|Stoneflight|False|False
+5|9|Fashion Fighter|False|False
+5|3|Diamond War|False|False
+5|4|Gunado|False|False
+5|2|Winston|False|False
+5|6|Nothin' Wong Here|False|False
+5|1|Ryanman|False|False
+5|10|Sotomayor|False|False
+5|8|Winning Toast|False|False
+5|7|Bertrand|False|False
+5|5|Strangethingdesire|False|False
+6|4|Warchime|False|False
+6|14|Rippa Buddy|False|False
+6|11|Monsun's Pride|False|False
+6|3|Desert Anthem|False|False
+6|2|Patsy's Star|False|False
+6|7|Marco Polo|False|False
+6|13|Dirty Robber|False|False
+6|6|Al's Diemen|False|False
+6|10|Hurco|False|False
+6|8|Stuntman|False|False
+6|1|Couldthisbetheone|False|False
+6|9|Which Floor|False|False
+6|5|Lunar Force|False|False
+6|12|Open Fire|False|False
+7|2|Maximillius|False|False
+7|4|Mr Assertive|False|False
+7|3|Masked Marauder|False|False
+7|5|My Zephyr|False|False
+7|7|Miss Toronado|False|False
+7|8|Superliv|False|False
+7|1|Surprisatic|False|False
+7|13|Wild Roses Grow|False|False
+7|6|Dynamite Dancer|False|False
+7|11|Swoboda|False|False
+7|12|Lady Of Pompeii|False|False
+7|9|Mr Natural|False|False
+7|10|Mayfair Street|False|False
+8|15|Blondeau|True|False
+8|1|Buzitup|False|False
+8|2|Royal Infantry|False|False
+8|12|Edges Diamond|False|False
+8|3|Les Braves|False|False
+8|18|Keep Thinking|True|False
+8|7|Jamesjohno|False|False
+8|10|Oyster Lane|False|False
+8|17|Classy Sassy|True|False
+8|9|Osaka Castle|False|False
+8|6|Coronation Turbo|False|False
+8|16|Celestra|True|False
+8|11|Big Vee|False|False
+8|8|Le Beau Gosse|False|False
+8|5|Barossa Baron|False|False
+8|4|Whiskey Joe|False|False
+8|13|Hey Jessie|False|False
+8|14|Celtic Spy|False|False
