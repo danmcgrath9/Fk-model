@@ -3,7 +3,7 @@
  "date": "2 December",
  "footer": "Win bets.",
  "brand": true,
- "prices_as_at": "2026-12-01T12:12",
+ "prices_as_at": "2026-12-02T08:42",
  "meetings": [
   {
    "name": "Sandown",
@@ -13,7 +13,7 @@
      "race": 3,
      "time": "4:15PM",
      "horse": "Redders",
-     "price": "$5.50",
+     "price": "$4.80",
      "units": "0.71u"
     }
    ]
