@@ -15,7 +15,7 @@
 1|150|Relinquishing|False|False
 1|100|Mystic River Queen|False|False
 1|80|Lady Catalina|False|False
-1|6|Whatwashethinking|False|False
+1|6|Whatwashethinking|False|True
 1|4|Exceed And Believe|False|False
 1|12|Spin Class|False|False
 1|11|Roll With It|False|False
@@ -23,10 +23,10 @@
 1|5|Royal Maximus|False|False
 1|3|Deal Done Fast|False|False
 1|2|Brighthill|False|False
-1|7|Baccano|False|False
+1|7|Baccano|False|True
 1|9|Royal Canvas|False|False
 1|10|Savfield|False|False
-1|8|Propellant|False|False
+1|8|Propellant|False|True
 2|8|Charlotte's Web|False|False
 2|2|Silver Lightning|False|False
 2|7|Begonia|False|False
@@ -36,7 +36,7 @@
 2|1|Mongolian Eagle|False|True
 2|5|Pinasette|False|False
 2|6|Smart Step|False|False
-2|11|Rwanda|False|False
+2|11|Rwanda|False|True
 2|10|Contarini|False|False
 2|12|Sondera|False|False
 3|2|Ten Warriors|False|False
@@ -47,7 +47,7 @@
 3|3|Deliberate Ploy|False|False
 3|4|Redders|False|False
 3|7|Holding Captive|False|False
-3|9|Alzaro|False|False
+3|9|Alzaro|False|True
 4|50|Blondeau|False|False
 4|620|Vail Mountain|False|False
 4|190|Empressive Enuff|False|False
@@ -117,12 +117,12 @@
 4|210|Exploit|False|False
 4|250|Grifter|False|False
 4|1|Give It A Year|False|False
-4|6|Farmelia|False|False
+4|6|Farmelia|False|True
 4|5|Angelic Rise|False|False
 4|2|Profumo|False|False
 4|4|Luna Vega|False|False
-4|8|Ride Like Michelle|False|False
-4|3|Palmento|False|False
+4|8|Ride Like Michelle|False|True
+4|3|Palmento|False|True
 4|7|Relinquishing|False|False
 5|8|Dela Bella|False|False
 5|11|Enigmatise|False|False
@@ -133,8 +133,8 @@
 5|2|Gazerati|False|False
 5|3|The Mean Fiddler|False|False
 5|4|Mister Martini|False|False
-5|1|Lunaman|False|False
-5|6|Exploit|False|False
+5|1|Lunaman|False|True
+5|6|Exploit|False|True
 6|1|Cable Dancer|False|False
 6|3|Saveadateforme|False|False
 6|12|Gymkhana|False|False
@@ -146,8 +146,8 @@
 6|7|Almago|False|False
 6|14|Fiery Deal|False|False
 6|10|Sarapo|False|False
-6|13|Cushioned|False|False
-6|6|Lunar Force|False|False
+6|13|Cushioned|False|True
+6|6|Lunar Force|False|True
 6|4|The Flying Popov|False|False
 6|16|Epeiric|False|False
 6|9|Millsy's Award|False|False
@@ -155,19 +155,19 @@
 7|5|Escarpa|False|False
 7|3|Lady Sadler|False|False
 7|7|Legacy Bay|False|False
-7|8|Antalian|False|False
+7|8|Antalian|False|True
 7|1|Parvenu|False|False
 7|9|Brass In Pocket|False|False
 7|2|Befuddle|False|False
-7|6|Till Queen|False|False
+7|6|Till Queen|False|True
 7|4|Carriedo|False|False
 8|2|Vail Mountain|False|False
 8|3|Master Copy|False|False
 8|8|Efferato|False|False
 8|4|Vivacissimo|False|False
-8|6|Orovero|False|False
-8|1|Zourain|False|False
-8|10|Beautifully|False|False
+8|6|Orovero|False|True
+8|1|Zourain|False|True
+8|10|Beautifully|False|True
 8|5|Ole Royale|False|False
 8|9|Discover Lupino|False|False
 8|7|White Hot Mama|False|False
