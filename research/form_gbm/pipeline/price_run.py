@@ -310,6 +310,10 @@ def main():
                             capture_output=True, text=True)
         if mk.returncode or ds.returncode:
             log(f"STOP {mid}: {(mk.stdout + mk.stderr + ds.stdout + ds.stderr)[-300:]}"); res.append((mid, False, 0, W / f"{mid}-price.log")); continue
+        if a.scratchings_from:   # TAB's first price beside Form King's open (founder, 2 Dec 2026: "Yes using tabs")
+            tf = subprocess.run([sys.executable, str(L.parent.parent / "scripts" / "tab_first_from_betwatch.py"), a.scratchings_from,
+                                 str(L / f"{P}-prices.txt")], capture_output=True, text=True)
+            log(f"{mid}: {(tf.stdout.strip() or tf.stderr.strip()[-200:])}")
         info[mid]["mk"] = mk.stdout.strip(); ready.append((mid, P, npz, scr, nums, head, title, SN))
     # B. ONE price_day3 for every meeting: its networks train on the whole history (about 3 minutes), so once a run
     def model_run(subset, tag, allow):

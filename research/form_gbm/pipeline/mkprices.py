@@ -57,6 +57,27 @@ for l in body:
     else:
         res.append(l); n_in += 1
         if em: em_in.append(f"R{rn} {name}")
+# TAB's first price (founder, 2 Dec 2026: "Yes using tabs"; scripts/tab_first_from_betwatch.py writes it as "tab_open X"
+# beside fk_open) is the first price, so it never changes: carry it over from the file being replaced, or every re-price
+# would wipe it and the open book would quietly fall back to Form King's open.
+import os
+_tab = {}
+if os.path.exists(out):
+    for l in open(out):
+        pa = [x.strip() for x in l.split("#")[0].split(",")]
+        mm = re.search(r"tab_open\s+[\d.]+", ", ".join(pa[3:])) if len(pa) >= 3 and pa[0].isdigit() else None
+        if mm:
+            _tab[(int(pa[0]), norm(pa[1]))] = mm.group(0)
+if _tab:
+    for i, l in enumerate(res):
+        pa = [x.strip() for x in l.split(",")]
+        if len(pa) >= 3 and pa[0].isdigit() and not pa[2].upper().startswith("SCR") and "tab_open" not in l:
+            k = (int(pa[0]), norm(pa[1]))
+            if k in _tab:
+                while len(pa) < 5:
+                    pa.append("")
+                pa[4] = (pa[4] + " " + _tab[k]).strip()
+                res[i] = ", ".join(pa)
 open(out, "w").write("\n".join(res) + "\n")
 print(f"{out.split('/')[-1]} priced {n_in} SCR {n_scr} emergencies in: {em_in}"
       + ("" if race_morning else " (not race morning: every emergency SCR)"))
