@@ -1,4 +1,4 @@
-# Mornington Fri 4 Dec, official going, final fields; no market yet; PROVISIONAL: 13 runners without a rider
+# Mornington Fri 4 Dec, official going, final fields; no market yet; PROVISIONAL: 6 runners without a rider
 1, Pointy, 0, 0
 1, Dancell, 0, 0
 1, Albina, 0, 0
@@ -71,7 +71,6 @@
 7, Velvet City, SCR
 7, Hustle, 0, 0
 7, Recycle King, 0, 0
-7, Affirmative Lad, SCR
 7, Salarae, 0, 0
 7, Tillya Tepe, 0, 0
 7, Heidi Dancer, 0, 0

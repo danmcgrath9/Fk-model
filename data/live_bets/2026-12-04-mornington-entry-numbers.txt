@@ -70,7 +70,6 @@
 7|18|Velvet City|True|False
 7|10|Hustle|False|False
 7|7|Recycle King|False|False
-7|16|Affirmative Lad|True|False
 7|11|Salarae|False|False
 7|12|Tillya Tepe|False|False
 7|14|Heidi Dancer|False|False

@@ -1,58 +1,55 @@
 date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
-2026-12-04,Cranbourne,1,,3,Cybersecurity,WIN,7.22,33.05,1.67,84,1 of 3,1.67u,5.51,
-2026-12-04,Cranbourne,1,,3,Cybersecurity,WIN,9.03,33.05,0.38,19,2 of 3,2.05u,5.51,
-2026-12-04,Cranbourne,1,,3,Cybersecurity,WIN,12.12,33.05,2.05,102,3 of 3,4.10u,5.51,opens $12.12+ (2.2x ours): stake doubled
-2026-12-04,Cranbourne,2,,2,Ciphered,WIN,15.03,66.44,0.75,38,1 of 2,0.75u,11.07,
-2026-12-04,Cranbourne,2,,2,Ciphered,WIN,18.79,66.44,0.18,9,2 of 2,0.93u,11.07,
-2026-12-04,Cranbourne,2,,8,Cirque De Coco,WIN,6.56,30.20,1.86,93,1 of 3,1.86u,5.03,
-2026-12-04,Cranbourne,2,,8,Cirque De Coco,WIN,8.20,30.20,0.42,21,2 of 3,2.28u,5.03,
-2026-12-04,Cranbourne,2,,8,Cirque De Coco,WIN,11.08,30.20,2.28,114,3 of 3,4.56u,5.03,opens $11.08+ (2.2x ours): stake doubled
-2026-12-04,Cranbourne,3,,4,Bardia's Dream,WIN,14.33,63.47,0.79,40,1 of 2,0.79u,10.58,
-2026-12-04,Cranbourne,3,,4,Bardia's Dream,WIN,17.91,63.47,0.19,10,2 of 2,0.98u,10.58,
-2026-12-04,Cranbourne,3,,7,Chasing Rainbows,WIN,10.02,45.15,1.16,58,1 of 3,1.16u,7.53,
-2026-12-04,Cranbourne,3,,7,Chasing Rainbows,WIN,12.52,45.15,0.28,14,2 of 3,1.44u,7.53,
-2026-12-04,Cranbourne,3,,7,Chasing Rainbows,WIN,16.56,45.15,1.44,72,3 of 3,2.88u,7.53,opens $16.56+ (2.2x ours): stake doubled
-2026-12-04,Cranbourne,3,,3,Heiwana Tamashi,WIN,7.11,32.58,1.70,85,1 of 3,1.70u,5.43,
-2026-12-04,Cranbourne,3,,3,Heiwana Tamashi,WIN,8.89,32.58,0.38,19,2 of 3,2.08u,5.43,
-2026-12-04,Cranbourne,3,,3,Heiwana Tamashi,WIN,11.95,32.58,2.08,104,3 of 3,4.16u,5.43,opens $11.95+ (2.2x ours): stake doubled
-2026-12-04,Cranbourne,3,,2,Highland Harley,WIN,7.05,32.34,1.71,86,1 of 3,1.71u,5.39,
-2026-12-04,Cranbourne,3,,2,Highland Harley,WIN,8.81,32.34,0.39,20,2 of 3,2.10u,5.39,
-2026-12-04,Cranbourne,3,,2,Highland Harley,WIN,11.86,32.34,2.10,105,3 of 3,4.20u,5.39,opens $11.86+ (2.2x ours): stake doubled
-2026-12-04,Cranbourne,3,,8,King Maywin,WIN,8.67,39.37,1.36,68,1 of 3,1.36u,6.56,
-2026-12-04,Cranbourne,3,,8,King Maywin,WIN,10.84,39.37,0.32,16,2 of 3,1.68u,6.56,
-2026-12-04,Cranbourne,3,,8,King Maywin,WIN,14.44,39.37,1.68,84,3 of 3,3.36u,6.56,opens $14.44+ (2.2x ours): stake doubled
-2026-12-04,Cranbourne,3,,1,Regal Might,WIN,8.76,39.77,1.34,67,1 of 3,1.34u,6.63,
-2026-12-04,Cranbourne,3,,1,Regal Might,WIN,10.95,39.77,0.32,16,2 of 3,1.66u,6.63,
-2026-12-04,Cranbourne,3,,1,Regal Might,WIN,14.59,39.77,1.66,83,3 of 3,3.32u,6.63,opens $14.59+ (2.2x ours): stake doubled
-2026-12-04,Cranbourne,4,,6,Amawasha,WIN,19.55,85.28,0.57,28,1 of 2,0.57u,14.21,
-2026-12-04,Cranbourne,4,,6,Amawasha,WIN,24.44,85.28,0.14,7,2 of 2,0.71u,14.21,
-2026-12-04,Cranbourne,4,,5,Certainly Quiet,WIN,8.92,40.43,1.32,66,1 of 3,1.32u,6.74,
-2026-12-04,Cranbourne,4,,5,Certainly Quiet,WIN,11.15,40.43,0.31,16,2 of 3,1.63u,6.74,
-2026-12-04,Cranbourne,4,,5,Certainly Quiet,WIN,14.83,40.43,1.63,82,3 of 3,3.26u,6.74,opens $14.83+ (2.2x ours): stake doubled
-2026-12-04,Cranbourne,4,,4,Foix,WIN,7.36,33.69,1.63,82,1 of 3,1.63u,5.62,
-2026-12-04,Cranbourne,4,,4,Foix,WIN,9.20,33.69,0.37,18,2 of 3,2.00u,5.62,
-2026-12-04,Cranbourne,4,,4,Foix,WIN,12.36,33.69,2.00,100,3 of 3,4.00u,5.62,opens $12.36+ (2.2x ours): stake doubled
-2026-12-04,Cranbourne,4,,7,Navy Heart,WIN,8.29,37.70,1.43,72,1 of 3,1.43u,6.28,
-2026-12-04,Cranbourne,4,,7,Navy Heart,WIN,10.36,37.70,0.33,16,2 of 3,1.76u,6.28,
-2026-12-04,Cranbourne,4,,7,Navy Heart,WIN,13.83,37.70,1.76,88,3 of 3,3.52u,6.28,opens $13.83+ (2.2x ours): stake doubled
-2026-12-04,Cranbourne,4,,3,Slane,WIN,8.56,38.87,1.38,69,1 of 3,1.38u,6.48,
-2026-12-04,Cranbourne,4,,3,Slane,WIN,10.70,38.87,0.32,16,2 of 3,1.70u,6.48,
-2026-12-04,Cranbourne,4,,3,Slane,WIN,14.26,38.87,1.70,85,3 of 3,3.40u,6.48,opens $14.26+ (2.2x ours): stake doubled
-2026-12-04,Cranbourne,4,,1,Yahoo Bar,WIN,5.61,26.03,2.22,111,1 of 3,2.22u,4.34,
-2026-12-04,Cranbourne,4,,1,Yahoo Bar,WIN,7.01,26.03,0.49,24,2 of 3,2.71u,4.34,
-2026-12-04,Cranbourne,4,,1,Yahoo Bar,WIN,9.55,26.03,2.71,136,3 of 3,5.42u,4.34,opens $9.55+ (2.2x ours): stake doubled
-2026-12-04,Cranbourne,5,,4,Chandler,WIN,3.84,3.99,3.02,151,1 of 1,3.02u,3.18,opens under $4: edge 1.15
-2026-12-04,Cranbourne,5,,4,Chandler,WIN,4.05,19.09,3.29,164,1 of 3,3.29u,3.18,
-2026-12-04,Cranbourne,5,,4,Chandler,WIN,5.06,19.09,0.67,34,2 of 3,3.96u,3.18,
-2026-12-04,Cranbourne,5,,4,Chandler,WIN,7.01,19.09,3.96,198,3 of 3,7.92u,3.18,opens $7.01+ (2.2x ours): stake doubled
-2026-12-04,Cranbourne,5,,2,Farcited,WIN,7.70,35.17,1.55,78,1 of 3,1.55u,5.86,
-2026-12-04,Cranbourne,5,,2,Farcited,WIN,9.62,35.17,0.36,18,2 of 3,1.91u,5.86,
-2026-12-04,Cranbourne,5,,2,Farcited,WIN,12.90,35.17,1.91,96,3 of 3,3.82u,5.86,opens $12.90+ (2.2x ours): stake doubled
-2026-12-04,Cranbourne,5,,3,Headbanger,WIN,6.76,31.08,1.79,90,1 of 3,1.79u,5.18,
-2026-12-04,Cranbourne,5,,3,Headbanger,WIN,8.45,31.08,0.41,20,2 of 3,2.20u,5.18,
-2026-12-04,Cranbourne,5,,3,Headbanger,WIN,11.40,31.08,2.20,110,3 of 3,4.40u,5.18,opens $11.40+ (2.2x ours): stake doubled
-2026-12-04,Cranbourne,5,,5,Viasain,WIN,15.37,67.87,0.73,36,1 of 2,0.73u,11.31,
-2026-12-04,Cranbourne,5,,5,Viasain,WIN,19.21,67.87,0.18,9,2 of 2,0.91u,11.31,
+2026-12-04,Cranbourne,1,,3,Cybersecurity,WIN,8.01,36.50,1.49,74,1 of 3,1.49u,6.08,
+2026-12-04,Cranbourne,1,,3,Cybersecurity,WIN,10.01,36.50,0.34,17,2 of 3,1.83u,6.08,
+2026-12-04,Cranbourne,1,,3,Cybersecurity,WIN,13.39,36.50,1.83,92,3 of 3,3.66u,6.08,opens $13.39+ (2.2x ours): stake doubled
+2026-12-04,Cranbourne,2,,2,Ciphered,WIN,16.72,73.52,0.67,34,1 of 2,0.67u,12.25,
+2026-12-04,Cranbourne,2,,2,Ciphered,WIN,20.90,73.52,0.17,8,2 of 2,0.84u,12.25,
+2026-12-04,Cranbourne,2,,8,Cirque De Coco,WIN,6.46,29.73,1.89,94,1 of 3,1.89u,4.96,
+2026-12-04,Cranbourne,2,,8,Cirque De Coco,WIN,8.07,29.73,0.43,22,2 of 3,2.32u,4.96,
+2026-12-04,Cranbourne,2,,8,Cirque De Coco,WIN,10.91,29.73,2.32,116,3 of 3,4.64u,4.96,opens $10.91+ (2.2x ours): stake doubled
+2026-12-04,Cranbourne,3,,4,Bardia's Dream,WIN,16.32,71.82,0.69,34,1 of 2,0.69u,11.97,
+2026-12-04,Cranbourne,3,,4,Bardia's Dream,WIN,20.40,71.82,0.17,8,2 of 2,0.86u,11.97,
+2026-12-04,Cranbourne,3,,7,Chasing Rainbows,WIN,11.25,50.41,1.03,52,1 of 2,1.03u,8.40,
+2026-12-04,Cranbourne,3,,7,Chasing Rainbows,WIN,14.06,50.41,0.24,12,2 of 2,1.27u,8.40,
+2026-12-04,Cranbourne,3,,3,Heiwana Tamashi,WIN,7.99,36.42,1.49,74,1 of 3,1.49u,6.07,
+2026-12-04,Cranbourne,3,,3,Heiwana Tamashi,WIN,9.99,36.42,0.34,17,2 of 3,1.83u,6.07,
+2026-12-04,Cranbourne,3,,3,Heiwana Tamashi,WIN,13.36,36.42,1.83,92,3 of 3,3.66u,6.07,opens $13.36+ (2.2x ours): stake doubled
+2026-12-04,Cranbourne,3,,2,Highland Harley,WIN,4.77,22.30,2.69,134,1 of 3,2.69u,3.72,
+2026-12-04,Cranbourne,3,,2,Highland Harley,WIN,5.96,22.30,0.58,29,2 of 3,3.27u,3.72,
+2026-12-04,Cranbourne,3,,2,Highland Harley,WIN,8.18,22.30,3.27,164,3 of 3,6.54u,3.72,opens $8.18+ (2.2x ours): stake doubled
+2026-12-04,Cranbourne,3,,8,King Maywin,WIN,9.79,44.17,1.19,60,1 of 3,1.19u,7.36,
+2026-12-04,Cranbourne,3,,8,King Maywin,WIN,12.24,44.17,0.28,14,2 of 3,1.47u,7.36,
+2026-12-04,Cranbourne,3,,8,King Maywin,WIN,16.20,44.17,1.47,74,3 of 3,2.94u,7.36,opens $16.20+ (2.2x ours): stake doubled
+2026-12-04,Cranbourne,3,,1,Regal Might,WIN,9.29,42.05,1.26,63,1 of 3,1.26u,7.01,
+2026-12-04,Cranbourne,3,,1,Regal Might,WIN,11.61,42.05,0.29,14,2 of 3,1.55u,7.01,
+2026-12-04,Cranbourne,3,,1,Regal Might,WIN,15.42,42.05,1.55,78,3 of 3,3.10u,7.01,opens $15.42+ (2.2x ours): stake doubled
+2026-12-04,Cranbourne,4,,5,Certainly Quiet,WIN,6.54,30.11,1.87,94,1 of 3,1.87u,5.02,
+2026-12-04,Cranbourne,4,,5,Certainly Quiet,WIN,8.18,30.11,0.41,20,2 of 3,2.28u,5.02,
+2026-12-04,Cranbourne,4,,5,Certainly Quiet,WIN,11.04,30.11,2.28,114,3 of 3,4.56u,5.02,opens $11.04+ (2.2x ours): stake doubled
+2026-12-04,Cranbourne,4,,4,Foix,WIN,8.07,36.78,1.47,74,1 of 3,1.47u,6.13,
+2026-12-04,Cranbourne,4,,4,Foix,WIN,10.09,36.78,0.34,17,2 of 3,1.81u,6.13,
+2026-12-04,Cranbourne,4,,4,Foix,WIN,13.49,36.78,1.81,90,3 of 3,3.62u,6.13,opens $13.49+ (2.2x ours): stake doubled
+2026-12-04,Cranbourne,4,,7,Navy Heart,WIN,9.13,41.36,1.28,64,1 of 3,1.28u,6.89,
+2026-12-04,Cranbourne,4,,7,Navy Heart,WIN,11.41,41.36,0.30,15,2 of 3,1.58u,6.89,
+2026-12-04,Cranbourne,4,,7,Navy Heart,WIN,15.17,41.36,1.58,79,3 of 3,3.16u,6.89,opens $15.17+ (2.2x ours): stake doubled
+2026-12-04,Cranbourne,4,,3,Slane,WIN,9.56,43.20,1.22,61,1 of 3,1.22u,7.20,
+2026-12-04,Cranbourne,4,,3,Slane,WIN,11.95,43.20,0.29,14,2 of 3,1.51u,7.20,
+2026-12-04,Cranbourne,4,,3,Slane,WIN,15.84,43.20,1.51,76,3 of 3,3.02u,7.20,opens $15.84+ (2.2x ours): stake doubled
+2026-12-04,Cranbourne,4,,1,Yahoo Bar,WIN,6.25,28.81,1.97,98,1 of 3,1.97u,4.80,
+2026-12-04,Cranbourne,4,,1,Yahoo Bar,WIN,7.81,28.81,0.44,22,2 of 3,2.41u,4.80,
+2026-12-04,Cranbourne,4,,1,Yahoo Bar,WIN,10.57,28.81,2.41,120,3 of 3,4.82u,4.80,opens $10.57+ (2.2x ours): stake doubled
+2026-12-04,Cranbourne,5,,4,Chandler,WIN,3.78,3.99,3.07,154,1 of 1,3.07u,3.14,opens under $4: edge 1.15
+2026-12-04,Cranbourne,5,,4,Chandler,WIN,4.00,18.82,3.36,168,1 of 3,3.36u,3.14,
+2026-12-04,Cranbourne,5,,4,Chandler,WIN,4.99,18.82,0.68,34,2 of 3,4.04u,3.14,
+2026-12-04,Cranbourne,5,,4,Chandler,WIN,6.91,18.82,4.04,202,3 of 3,8.08u,3.14,opens $6.91+ (2.2x ours): stake doubled
+2026-12-04,Cranbourne,5,,2,Farcited,WIN,7.62,34.80,1.57,78,1 of 3,1.57u,5.80,
+2026-12-04,Cranbourne,5,,2,Farcited,WIN,9.53,34.80,0.36,18,2 of 3,1.93u,5.80,
+2026-12-04,Cranbourne,5,,2,Farcited,WIN,12.76,34.80,1.93,96,3 of 3,3.86u,5.80,opens $12.76+ (2.2x ours): stake doubled
+2026-12-04,Cranbourne,5,,3,Headbanger,WIN,6.91,31.72,1.75,88,1 of 3,1.75u,5.29,
+2026-12-04,Cranbourne,5,,3,Headbanger,WIN,8.64,31.72,0.40,20,2 of 3,2.15u,5.29,
+2026-12-04,Cranbourne,5,,3,Headbanger,WIN,11.64,31.72,2.15,108,3 of 3,4.30u,5.29,opens $11.64+ (2.2x ours): stake doubled
+2026-12-04,Cranbourne,5,,5,Viasain,WIN,15.16,66.97,0.75,38,1 of 2,0.75u,11.16,
+2026-12-04,Cranbourne,5,,5,Viasain,WIN,18.95,66.97,0.18,9,2 of 2,0.93u,11.16,
 2026-12-04,Cranbourne,6,,8,Claymore Mine,WIN,14.08,62.43,0.81,40,1 of 2,0.81u,10.40,
 2026-12-04,Cranbourne,6,,8,Claymore Mine,WIN,17.60,62.43,0.19,10,2 of 2,1.00u,10.40,
 2026-12-04,Cranbourne,6,,5,La Belle Grande,WIN,13.27,59.01,0.86,43,1 of 2,0.86u,9.84,
@@ -80,14 +77,14 @@ date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollar
 2026-12-04,Cranbourne,7,,6,Sumo Sandy,WIN,9.92,44.73,1.18,59,1 of 3,1.18u,7.45,
 2026-12-04,Cranbourne,7,,6,Sumo Sandy,WIN,12.40,44.73,0.27,14,2 of 3,1.45u,7.45,
 2026-12-04,Cranbourne,7,,6,Sumo Sandy,WIN,16.41,44.73,1.45,72,3 of 3,2.90u,7.45,opens $16.41+ (2.2x ours): stake doubled
-2026-12-04,Cranbourne,8,,3,Blue Light Disco,WIN,5.64,15.01,2.22,111,1 of 3,2.22u,4.36,EARLY: $15 or shorter only
-2026-12-04,Cranbourne,8,,3,Blue Light Disco,WIN,7.05,15.01,0.48,24,2 of 3,2.70u,4.36,EARLY: $15 or shorter only
-2026-12-04,Cranbourne,8,,3,Blue Light Disco,WIN,9.59,15.01,2.70,135,3 of 3,5.40u,4.36,EARLY: $15 or shorter only; opens $9.59+ (2.2x ours): stake doubled
-2026-12-04,Cranbourne,8,,4,Can't Be Reel,WIN,15.68,69.17,0.72,36,1 of 2,0.72u,11.53,
-2026-12-04,Cranbourne,8,,4,Can't Be Reel,WIN,19.60,69.17,0.17,8,2 of 2,0.89u,11.53,
-2026-12-04,Cranbourne,8,,6,In A Tizzy,WIN,9.98,44.98,1.17,58,1 of 3,1.17u,7.50,
-2026-12-04,Cranbourne,8,,6,In A Tizzy,WIN,12.48,44.98,0.27,14,2 of 3,1.44u,7.50,
-2026-12-04,Cranbourne,8,,6,In A Tizzy,WIN,16.50,44.98,1.44,72,3 of 3,2.88u,7.50,opens $16.50+ (2.2x ours): stake doubled
-2026-12-04,Cranbourne,8,,9,Lady Lola,WIN,10.78,15.01,1.07,54,1 of 1,1.07u,8.07,EARLY: $15 or shorter only
-2026-12-04,Cranbourne,8,,1,Onavuitton,WIN,11.60,51.93,0.99,50,1 of 2,0.99u,8.66,
-2026-12-04,Cranbourne,8,,1,Onavuitton,WIN,14.50,51.93,0.24,12,2 of 2,1.23u,8.66,
+2026-12-04,Cranbourne,8,,3,Blue Light Disco,WIN,5.62,15.01,2.22,111,1 of 3,2.22u,4.35,EARLY: $15 or shorter only
+2026-12-04,Cranbourne,8,,3,Blue Light Disco,WIN,7.03,15.01,0.49,24,2 of 3,2.71u,4.35,EARLY: $15 or shorter only
+2026-12-04,Cranbourne,8,,3,Blue Light Disco,WIN,9.57,15.01,2.71,136,3 of 3,5.42u,4.35,EARLY: $15 or shorter only; opens $9.57+ (2.2x ours): stake doubled
+2026-12-04,Cranbourne,8,,4,Can't Be Reel,WIN,15.65,69.02,0.72,36,1 of 2,0.72u,11.50,
+2026-12-04,Cranbourne,8,,4,Can't Be Reel,WIN,19.56,69.02,0.18,9,2 of 2,0.90u,11.50,
+2026-12-04,Cranbourne,8,,6,In A Tizzy,WIN,9.95,44.88,1.17,58,1 of 3,1.17u,7.48,
+2026-12-04,Cranbourne,8,,6,In A Tizzy,WIN,12.44,44.88,0.27,14,2 of 3,1.44u,7.48,
+2026-12-04,Cranbourne,8,,6,In A Tizzy,WIN,16.46,44.88,1.44,72,3 of 3,2.88u,7.48,opens $16.46+ (2.2x ours): stake doubled
+2026-12-04,Cranbourne,8,,9,Lady Lola,WIN,10.76,15.01,1.08,54,1 of 1,1.08u,8.05,EARLY: $15 or shorter only
+2026-12-04,Cranbourne,8,,1,Onavuitton,WIN,11.81,52.80,0.97,48,1 of 2,0.97u,8.80,
+2026-12-04,Cranbourne,8,,1,Onavuitton,WIN,14.76,52.80,0.23,12,2 of 2,1.20u,8.80,
