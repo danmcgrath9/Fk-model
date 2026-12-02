@@ -9792,6 +9792,7 @@ published November, so there is no BSP yet.
 | 28 Nov | 46258602034 | 24 | 24 | 13 | 6 | 6 | 3 | 2.53 | 18.94 | +13.06 | 2 | 0 | 1, 1, +4.00 (+400.0%) | 0 |
 | 29 Nov | 46411573941 | 23 | 24 | 17 | 2 | 2 | 0 | 0.57 | 5.13 | -5.13 | 0 | 0 | 3, 0, -3.00 (-100.0%) | 1, 0, -1.00 (-100.0%) |
 | 30 Nov | 46638837647 | 51 | 51 | 31 | 18 | 18 | 8 | 6.96 | 50.19 | +14.96 | 1 | 0 | 0 | 0 |
+| 1 Dec | 46873666306 | 38 | 38 | 31 | 5 | 5 | 1 | 2.32 | 11.65 | -9.26 | 1 | 0 | 0 | 0 |
 
 All four 15 Nov bets opened shorter on TAB than GRV's evening price (TAB at 24% to 49% of it) and below the card's own
 blended price, the same pattern as the first nine nights. Two won, at TAB's first price less the deduction: +5.77
@@ -9950,10 +9951,18 @@ won; all four Healesville R11 bets lost. TAB's first prices came between 7:10am 
 Flying Boo was still 1.3x the card's blended price at TAB's first price, and the rule at TAB's open made no bet. The
 corrected blend took no bet at 1.1x or 1.2x. The kept rows of earlier days stay as first scored.
 
-The card as sent so far, 6 to 30 Nov: 169 bets, 167 settled (one refund, one void), 69 winners against 68.36 expected
-at the prices taken (A/E 1.01), 400.68 units staked, +8.28 units won (+2.1% at the card's units, +1.4% flat), +17.10
-at the best first price of three. The rule at TAB's open has made no bet yet. The corrected blend so far: 31 bets at
-1.1x (11 won, +40.60 units) and 16 at 1.2x (5 won, +17.30), each day as first scored; Blue Storm's +5.00 at both is in
-those totals and came from a market TAB opened before the card.
+Five 1 Dec bets on the card as sent, one won: -9.26 units on 11.65 staked (-79.5% at the card's units, -64.0%
+flat), the same at the best first price of three. Power Affect (Geelong R13) won at TAB's first $1.80, +1.06 at its
+1.33 units; Paw Meowth (Geelong R2), Elite Intention (Warragul R10), Brindle Road (Horsham R9) and Candy Stride
+(Horsham R10) lost. TAB's first prices came between 6:59am (Warragul) and 7:54am (Geelong) on race morning, after
+the card (made at about 10:57pm on 30 Nov), so every bet could have been taken. Elite Intention was still 1.3x the
+card's blended price at TAB's first $3.10, and the rule at TAB's open made no bet. The corrected blend took no bet at
+1.1x or 1.2x. The kept rows of earlier days stay as first scored.
+
+The card as sent so far, 6 Nov to 1 Dec: 174 bets, 172 settled (one refund, one void), 70 winners against 70.68
+expected at the prices taken (A/E 0.99), 412.33 units staked, -0.98 units won (-0.2% at the card's units, -0.5% flat),
++7.84 at the best first price of three. The rule at TAB's open has made no bet yet. The corrected blend so far: 31
+bets at 1.1x (11 won, +40.60 units) and 16 at 1.2x (5 won, +17.30), each day as first scored; Blue Storm's +5.00 at
+both is in those totals and came from a market TAB opened before the card.
 
 Results go here as they come in.
