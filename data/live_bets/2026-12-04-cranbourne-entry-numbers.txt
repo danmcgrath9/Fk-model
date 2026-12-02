@@ -56,7 +56,6 @@
 6|10|Our Yonglee|False|False
 7|2|Fridge Monster|False|False
 7|3|Ruakaka Raider|False|False
-7|10|Sinister Sauce|False|False
 7|1|Dubai Watch|False|False
 7|6|Sumo Sandy|False|False
 7|7|Rogan|False|False

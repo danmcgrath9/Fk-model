@@ -1,4 +1,4 @@
-# Cranbourne Fri 4 Dec, official going, final fields; no market yet; PROVISIONAL: 14 runners without a rider
+# Cranbourne Fri 4 Dec, official going, final fields; no market yet; PROVISIONAL: 9 runners without a rider
 1, Think Sassy, 0, 0
 1, Burst Of Light, 0, 0
 1, Thinkyahot, 0, 0
@@ -57,7 +57,6 @@
 6, Our Yonglee, 0, 0
 7, Fridge Monster, 0, 0
 7, Ruakaka Raider, 0, 0
-7, Sinister Sauce, 0, 0
 7, Dubai Watch, 0, 0
 7, Sumo Sandy, 0, 0
 7, Rogan, 0, 0
