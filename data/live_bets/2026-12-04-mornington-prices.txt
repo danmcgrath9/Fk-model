@@ -68,7 +68,6 @@
 7, Ravens Bay, SCR
 7, Marilyn's Edge, 0, 0
 7, Every Little Thing, 0, 0
-7, Velvet City, SCR
 7, Hustle, 0, 0
 7, Recycle King, 0, 0
 7, Salarae, 0, 0
@@ -77,12 +76,10 @@
 7, The Birthday Party, 0, 0
 7, Pinot For Mike, 0, 0
 7, Pure Silk, SCR
-7, Sun Devil, 0, 0
 8, Sleeping Tiger, SCR
 8, Ilovediamonds, 0, 0
 8, Mystery Blonde, SCR
 8, Simply Luscious, 0, 0
-8, Saxon Blood, 0, 0
 8, Stahnado, 0, 0
 8, Eternal Darkness, 0, 0
 8, Tower Bridge, 0, 0

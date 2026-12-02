@@ -1,0 +1,8 @@
+race,race_id,horse,plan,price,price_now,open,fk_open,tab_open,model_price,value,angles,stake,hurdle,result,returned
+1,CRAN_041226_1,Thinkyahot,top_pick,0.0,0.0,0.0,,,4.69,-1.0,Already run to today's class; Back in trip after being handy; Above the field in all three sections,1.0,no,,
+3,CRAN_041226_3,Highland Harley,top_pick,0.0,0.0,0.0,,,3.69,-1.0,,1.0,no,,
+4,CRAN_041226_4,Yahoo Bar,top_pick,0.0,0.0,0.0,,,4.78,-1.0,Class drop (rating); Blinkers first time,1.0,no,,
+5,CRAN_041226_5,Chandler,top_pick,0.0,0.0,0.0,,,3.12,-1.0,Proven wet on a wet track,1.0,no,,
+6,CRAN_041226_6,Lucky Single,top_pick,0.0,0.0,0.0,,,2.59,-1.0,Proven wet on a wet track; EARLY ONLY: bet near the open,1.0,no,,
+7,CRAN_041226_7,Rainsun,top_pick,0.0,0.0,0.0,,,2.91,-1.0,; EARLY ONLY: bet near the open,1.0,no,,
+8,CRAN_041226_8,Blue Light Disco,top_pick,0.0,0.0,0.0,,,4.45,-1.0,New career-best last start; Above the field in all three sections; EARLY ONLY: bet near the open,1.0,no,,
