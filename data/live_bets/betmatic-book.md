@@ -1485,3 +1485,15 @@ Sat 14 Nov is priced by the model with no hand shade for the leader bias.
   rules -35.71u.
 - Running record: since live (9 Oct) +436.87u (232 bets, 52 won, +$21,844 at $50); the model +219.20u since 2 Nov
   (120 bets, 27 won), price against Betfair SP 1.40x (89 of 118 beat it).
+## Wednesday 2 Dec Sandown settled (Form King results, Thu 5:30am)
+- Open book (paper; sheet of record r11301319, open = the longer of Form King's open and TAB's first price, founder 2
+  Dec): 2 bets, 3.24u. Redders R3 0.71u at $10, 5th (Betfair SP $6.20); She's Got The Cash R6 2.53u at TAB's $4.80, 9th
+  ($2.39). -3.24u (-$162 at $50), 2 of 2 beat Betfair SP (1.91x). No TAB deduction reported.
+- No-Mercer card (card_wed02_plain_open, TAB opens): the same, -3.24u (-$162). Mercer card (card_wed02_mercer_now,
+  prices at 1:46pm Wed): Redders $5, She's Got The Cash $3.40, both lost, -3.24u (-$162). Neither marked posted.
+- The 9am bet (the founder's own): Relinquishing R4 0.55u at $15 (Betr), 4th (Betfair SP $15.50), -0.55u (-$28), did
+  not beat Betfair SP. Old rule: none.
+- Back book: no backs. BetMatic: nothing sent (send hold).
+- Rules (paper at Betfair SP) on the day: held-on-backtest rules +8.00u, the rest -3.17u, all rules +4.83u.
+- Running record: since live (9 Oct) +448.17u (239 bets, 53 won, +$22,409 at $50); the model +230.50u since 2 Nov
+  (127 bets, 28 won).

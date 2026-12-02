@@ -1,0 +1,154 @@
+## sandown-lakeside-20261202: 153 entries
+R1 Royal Maximus            finish 1  SP 6  BSP 8.32
+R1 Savfield                 finish 2  SP 3.9  BSP 5.89
+R1 Deal Done Fast           finish 3  SP 1.9  BSP 1.98
+R1 Abydos                   finish 4  SP 5  BSP 7.0
+R1 Exceed And Believe       finish 5  SP 101  BSP 379.0
+R1 Royal Canvas             finish 6  SP 41  BSP 62.6
+R1 Brighthill               finish 7  SP 61  BSP 164.35
+R1 Spin Class               finish 8  SP 201  BSP 960.0
+R1 Roll With It             finish 9  SP 201  BSP 429.39
+R1 Pretty Panther           finish None  SP None  BSP None
+R1 Running Rich             finish None  SP None  BSP None
+R1 Ride Like Michelle       finish None  SP None  BSP None
+R1 Palmento                 finish None  SP None  BSP None
+R1 Panchenko                finish None  SP None  BSP None
+R1 Relinquishing            finish None  SP None  BSP None
+R1 Mystic River Queen       finish None  SP None  BSP None
+R1 Lady Catalina            finish None  SP None  BSP None
+R1 Give It A Year           finish None  SP None  BSP None
+R1 Farmelia                 finish None  SP None  BSP None
+R1 Angelic Rise             finish None  SP None  BSP None
+R1 Determined Rose          finish None  SP None  BSP None
+R1 Hellfire Jess            finish None  SP None  BSP None
+R1 Profumo                  finish None  SP None  BSP None
+R1 Luna Vega                finish None  SP None  BSP None
+R1 Fammi                    finish None  SP None  BSP None
+R1 Hazardous                finish None  SP None  BSP None
+R2 Contarini                finish 1  SP 3.9  BSP 4.9
+R2 Ottolenghi               finish 2  SP 2.15  BSP 2.01
+R2 Begonia                  finish 3  SP 16  BSP 22.85
+R2 Charlotte's Web          finish 4  SP 19  BSP 32.0
+R2 Smart Step               finish 5  SP 15  BSP 28.0
+R2 Sondera                  finish 6  SP 13  BSP 20.0
+R2 Pinasette                finish 7  SP 7  BSP 8.74
+R2 Doolin                   finish 8  SP 41  BSP 55.0
+R2 Blue And Gold            finish 9  SP 18  BSP 24.9
+R2 Silver Lightning         finish 10  SP 101  BSP 310.7
+R3 Holding Captive          finish 1  SP 5  BSP 5.79
+R3 General Blu              finish 2  SP 2.7  BSP 2.69
+R3 Ten Warriors             finish 3  SP 8  BSP 11.0
+R3 Oceanella                finish 4  SP 15  BSP 29.0
+R3 Redders                  finish 5  SP 5  BSP 6.2
+R3 Art's Alive              finish 6  SP 21  BSP 38.91
+R3 Charming Nic             finish 7  SP 13  BSP 22.72
+R3 Deliberate Ploy          finish 8  SP 7.5  BSP 8.8
+R4 Give It A Year           finish 1  SP 4.8  BSP 7.2
+R4 Profumo                  finish 2  SP 3.3  BSP 3.55
+R4 Luna Vega                finish 3  SP 2.05  BSP 2.06
+R4 Relinquishing            finish 4  SP 13  BSP 15.5
+R4 Angelic Rise             finish 5  SP 13  BSP 15.13
+R4 Enigmatise               finish None  SP None  BSP None
+R4 French Navy              finish None  SP None  BSP None
+R4 Efferato                 finish None  SP None  BSP None
+R4 Vivacissimo              finish None  SP None  BSP None
+R4 Doubtfree                finish None  SP None  BSP None
+R4 Surperb Frost            finish None  SP None  BSP None
+R4 Ryanman                  finish None  SP None  BSP None
+R4 Paparazzo                finish None  SP None  BSP None
+R4 Dobkins                  finish None  SP None  BSP None
+R4 Move The Torana          finish None  SP None  BSP None
+R4 Orovero                  finish None  SP None  BSP None
+R4 Hustle                   finish None  SP None  BSP None
+R4 Recycle King             finish None  SP None  BSP None
+R4 Sumo Sandy               finish None  SP None  BSP None
+R4 Romuald                  finish None  SP None  BSP None
+R4 Wolf Twenty One          finish None  SP None  BSP None
+R4 Veins Within Rock        finish None  SP None  BSP None
+R4 Zourain                  finish None  SP None  BSP None
+R4 Legacy Bay               finish None  SP None  BSP None
+R4 Antalian                 finish None  SP None  BSP None
+R4 M'lady Rose              finish None  SP None  BSP None
+R4 Oyster Lane              finish None  SP None  BSP None
+R4 Corro                    finish None  SP None  BSP None
+R4 Princing                 finish None  SP None  BSP None
+R4 Venetian Choice          finish None  SP None  BSP None
+R4 Shoma                    finish None  SP None  BSP None
+R4 There Were Roses         finish None  SP None  BSP None
+R4 Oak Park Mia             finish None  SP None  BSP None
+R4 Brass In Pocket          finish None  SP None  BSP None
+R4 Siriusly Bright          finish None  SP None  BSP None
+R4 Pasadena                 finish None  SP None  BSP None
+R4 Stockman's Choice        finish None  SP None  BSP None
+R4 Himalayan                finish None  SP None  BSP None
+R4 Gazerati                 finish None  SP None  BSP None
+R4 Beautifully              finish None  SP None  BSP None
+R4 The Mean Fiddler         finish None  SP None  BSP None
+R4 Jackpot Park             finish None  SP None  BSP None
+R4 Ole Royale               finish None  SP None  BSP None
+R4 Discover Lupino          finish None  SP None  BSP None
+R4 Lathlain                 finish None  SP None  BSP None
+R4 Just My Lot              finish None  SP None  BSP None
+R4 Cherry Hills             finish None  SP None  BSP None
+R4 Buthelezi                finish None  SP None  BSP None
+R4 Mount Sabyinyo           finish None  SP None  BSP None
+R4 Imponderable             finish None  SP None  BSP None
+R4 Blondeau                 finish None  SP None  BSP None
+R4 Vail Mountain            finish None  SP None  BSP None
+R4 Empressive Enuff         finish None  SP None  BSP None
+R4 Alpinova                 finish None  SP None  BSP None
+R4 Master Copy              finish None  SP None  BSP None
+R4 Headstock                finish None  SP None  BSP None
+R4 Bow Ribbon               finish None  SP None  BSP None
+R4 White Hot Mama           finish None  SP None  BSP None
+R4 Perfect Night            finish None  SP None  BSP None
+R4 Circus Lights            finish None  SP None  BSP None
+R4 Goodness                 finish None  SP None  BSP None
+R4 Danzsin                  finish None  SP None  BSP None
+R4 Alzaro                   finish None  SP None  BSP None
+R4 Savvie Blanc             finish None  SP None  BSP None
+R4 Savanina                 finish None  SP None  BSP None
+R4 Centenary Florin         finish None  SP None  BSP None
+R4 Exploit                  finish None  SP None  BSP None
+R4 Grifter                  finish None  SP None  BSP None
+R4 Shintono                 finish None  SP None  BSP None
+R4 Tanganyika               finish None  SP None  BSP None
+R4 Quafftide                finish None  SP None  BSP None
+R4 Dantooine                finish None  SP None  BSP None
+R4 Turned Down              finish None  SP None  BSP None
+R5 Gazerati                 finish 1  SP 2.2  BSP 2.17
+R5 Mister Martini           finish 2  SP 18  BSP 30.0
+R5 Farakta                  finish 3  SP 3.7  BSP 4.8
+R5 The Mean Fiddler         finish 4  SP 7  BSP 10.0
+R5 M'lady Rose              finish 5  SP 4.8  BSP 5.44
+R5 Dela Bella               finish 6  SP 21  BSP 41.73
+R5 Enigmatise               finish 7  SP 151  BSP 520.0
+R6 Sarapo                   finish 1  SP 8  BSP 10.0
+R6 Almago                   finish 2  SP 4.2  BSP 4.2
+R6 Millsy's Award           finish 3  SP 41  BSP 101.36
+R6 Hard To Go Wrong         finish 4  SP 101  BSP 359.88
+R6 Dundonald                finish 5  SP 51  BSP 119.85
+R6 Cable Dancer             finish 6  SP 19  BSP 35.53
+R6 The Flying Popov         finish 7  SP 8  BSP 10.0
+R6 Gymkhana                 finish 8  SP 101  BSP 230.0
+R6 She's Got The Cash       finish 9  SP 2.3  BSP 2.39
+R6 Saveadateforme           finish 10  SP 31  BSP 58.15
+R6 Epeiric                  finish 11  SP 31  BSP 85.52
+R6 Pure Grunt               finish 12  SP 26  BSP 56.79
+R6 Just Berrilliant         finish 13  SP 31  BSP 59.94
+R6 Fiery Deal               finish 14  SP 26  BSP 36.0
+R7 Carriedo                 finish 1  SP 3  BSP 2.91
+R7 Befuddle                 finish 2  SP 3.1  BSP 3.6
+R7 Parvenu                  finish 3  SP 11  BSP 16.9
+R7 Lady Sadler              finish 4  SP 11  BSP 14.57
+R7 Escarpa                  finish 5  SP 10  BSP 15.0
+R7 Legacy Bay               finish 6  SP 7.5  BSP 8.0
+R7 Brass In Pocket          finish 7  SP 8.5  BSP 11.0
+R8 Ole Royale               finish 1  SP 9.5  BSP 16.0
+R8 Discover Lupino          finish 2  SP 9  BSP 11.0
+R8 Centenary Florin         finish 3  SP 2  BSP 2.16
+R8 White Hot Mama           finish 4  SP 13  BSP 16.0
+R8 Efferato                 finish 5  SP 6.5  BSP 8.15
+R8 Vivacissimo              finish 6  SP 4.8  BSP 4.79
+R8 Vail Mountain            finish 7  SP 51  BSP 95.0
+R8 Master Copy              finish 8  SP 101  BSP 168.83
