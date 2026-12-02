@@ -1,0 +1,147 @@
+# Ballarat Sat 5 Dec, official going, final fields; no market yet; PROVISIONAL: 6 runners without a rider
+1, Stakes, 0, 0
+1, Fontein Jewel, 0, 0
+1, Tweeter, 0, 0
+1, Pure Pelt, 0, 0
+1, Savanina, 0, 0
+1, Aston, 0, 0
+1, Mountjoy, 0, 0
+1, Obambulate, 0, 0
+1, Grifter, 0, 0
+2, Sistine Express, 0, 0
+2, Choir Point, 0, 0
+2, Mcgaw, 0, 0
+2, Clevor Trever, 0, 0
+2, Col Klink, 0, 0
+2, Teine Aulelei, 0, 0
+2, Pray Tell, 0, 0
+2, Purple Streak, 0, 0
+2, The Speed Machine, 0, 0
+3, Yoomee Wonder, 0, 0
+3, Short Reply, 0, 0
+3, Thailess, 0, 0
+3, Quiseen, 0, 0
+3, Kokako, 0, 0
+3, Husk, 0, 0
+3, Sussex Duchess, 0, 0
+3, Mckeyla, 0, 0
+3, Xarpo, 0, 0
+3, Queen Peta, 0, 0
+3, Beyond Mysti, 0, 0
+3, Catwalk Icon, 0, 0
+3, Miss Ole, 0, 0
+3, Marsept, 0, 0
+4, Jennyanydots, 0, 0
+4, Some People Callme, 0, 0
+4, Full Credit, 0, 0
+4, Castellar, 0, 0
+4, Miss Slipstream, 0, 0
+4, You're Two Vain, 0, 0
+4, Sea Poem, 0, 0
+4, Wingsandpropellers, 0, 0
+4, Fluent, 0, 0
+4, Big Sexy, 0, 0
+4, Sought After, 0, 0
+4, Makarim, 0, 0
+4, Prestige Lucky, 0, 0
+4, Mahershala, 0, 0
+4, Vivid Sun, 0, 0
+4, Violet Lovebug, 0, 0
+5, Van Roy, SCR
+5, Brung King, 0, 0
+5, Surprise Coming, 0, 0
+5, No Fuss, 0, 0
+5, Delivering, 0, 0
+5, Skippers Canyon, 0, 0
+5, Two Wolves, 0, 0
+5, World's My Oyster, 0, 0
+5, Didn't Miss Many, 0, 0
+5, Lario, SCR
+5, Untapped, SCR
+5, Geffina, 0, 0
+5, Midnite Storm, 0, 0
+5, Party Crasher, 0, 0
+5, Santa Ana Moon, SCR
+5, Taung, 0, 0
+5, Stung, 0, 0
+5, Options, 0, 0
+5, Just A Journey, 0, 0
+5, Russian Choice, 0, 0
+6, Brilliant Bull Ant, 0, 0
+6, Gypsy Storm, 0, 0
+6, Overcast, 0, 0
+6, Hiney's Bar, 0, 0
+6, Front Page Edition, 0, 0
+6, Celestial Blue, 0, 0
+6, Gamadale Paddy, 0, 0
+6, Hells Gates, 0, 0
+6, Carnevale, 0, 0
+6, Resonant, 0, 0
+6, Magna Sententia, 0, 0
+6, Bella Blaze, 0, 0
+7, Unflinching, 0, 0
+7, Press Down, 0, 0
+7, Port Albert, 0, 0
+7, Philosopher, 0, 0
+7, Perilous Fighter, 0, 0
+7, Holy Racket, 0, 0
+7, Verdoux, 0, 0
+7, Gentle Steel, 0, 0
+7, Tennessee Spirit, 0, 0
+7, Bred 'em All, 0, 0
+8, My Brothers Keeper, SCR
+8, Wealdstone, 0, 0
+8, Foujita San, 0, 0
+8, Grand Pierro, 0, 0
+8, Aftermath, 0, 0
+8, Bullets High, 0, 0
+8, Fiorenot, 0, 0
+8, Dragoon, SCR
+8, Navy King, SCR
+8, The Pendragon, 0, 0
+8, Jenni Multabella, 0, 0
+8, Statuario, 0, 0
+8, Breathless Spirit, 0, 0
+8, Prince Eric, 0, 0
+8, Chiringita, 0, 0
+8, Roulette King, 0, 0
+8, Jackknife, SCR
+8, Yauson, 0, 0
+8, Geneva, 0, 0
+8, Silvasista, 0, 0
+9, Bianco Vilano, 0, 0
+9, Tempesti, 0, 0
+9, Virtuous Circle, SCR
+9, My Brothers Keeper, SCR
+9, Male Model, SCR
+9, Aftermath, SCR
+9, Torranzino, 0, 0
+9, Berkeley Square, 0, 0
+9, Deakin, 0, 0
+9, Quietness, 0, 0
+9, Wymark, 0, 0
+9, Revelare, 0, 0
+9, Relentless Voyager, 0, 0
+9, Jenni's Meadow, 0, 0
+9, Military Academy, 0, 0
+9, Travolta, 0, 0
+9, Augustus, 0, 0
+9, Too Darn Discreet, 0, 0
+9, Saganti, 0, 0
+9, Single Choice, 0, 0
+10, Maracourt, 0, 0
+10, First Encounter, 0, 0
+10, He'll Rip, 0, 0
+10, Dashing Duchess, 0, 0
+10, Keep Your Cool, 0, 0
+10, Le Zebra, 0, 0
+10, Porter, 0, 0
+10, Grid Girl, 0, 0
+10, The Western Front, 0, 0
+10, Cardi Bee, 0, 0
+10, Bustling, 0, 0
+10, Everain, 0, 0
+10, Mometz, 0, 0
+10, Shady Thinker, 0, 0
+10, Currawood, 0, 0
+10, Ferivia, 0, 0
