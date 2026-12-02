@@ -1,0 +1,77 @@
+race,horse,ours,lay_if_bsp_at_least,lay_if_bsp_at_most,price_now,note,band
+1,Minello,2.50,8.00,12,3.00,first starter: excluded,8-12
+1,Minello,2.50,15.00,40,3.00,first starter: excluded,15-40
+1,Top Speed,6.43,10.29,12,4.80,,8-12
+1,Top Speed,6.43,15.00,40,4.80,,15-40
+1,Kirkstone,7.26,11.61,12,3.60,,8-12
+1,Kirkstone,7.26,15.00,40,3.60,,15-40
+1,Take Cover,9.28,15.00,40,11.00,first starter: excluded,15-40
+1,Flamingo Flyer,13.44,20.16,40,11.00,,15-40
+1,Parak,21.66,32.49,40,13.00,,15-40
+1,Ballsintheair,24.10,36.15,40,12.00,,15-40
+2,Verismo,2.97,8.00,12,2.35,,8-12
+2,Verismo,2.97,15.00,40,2.35,,15-40
+2,Riveting,4.34,8.00,12,7.50,first starter: excluded,8-12
+2,Riveting,4.34,15.00,40,7.50,first starter: excluded,15-40
+2,Tiffany,7.39,11.82,12,4.40,,8-12
+2,Tiffany,7.39,15.00,40,4.40,,15-40
+2,Rwanda,13.46,20.19,40,21.00,,15-40
+2,Lilac Storm,17.95,26.92,40,29.00,,15-40
+2,Are Forever,24.55,36.83,40,31.00,first starter: excluded,15-40
+2,Hot Samba,25.06,37.59,40,12.00,,15-40
+2,Cruise On Bye,25.22,37.83,40,8.50,,15-40
+2,Run Run Win,25.63,38.44,40,13.00,,15-40
+3,Pinamilloy,3.67,8.00,12,2.40,,8-12
+3,Pinamilloy,3.67,15.00,40,2.40,,15-40
+3,Artistic Power,4.59,8.00,12,4.00,first starter: excluded,8-12
+3,Artistic Power,4.59,15.00,40,4.00,first starter: excluded,15-40
+3,Unannounced,6.64,10.62,12,7.00,,8-12
+3,Unannounced,6.64,15.00,40,7.00,,15-40
+3,Unaipon,10.11,15.16,40,11.00,first starter: excluded,15-40
+3,Fear The Impact,11.97,17.95,40,10.00,,15-40
+3,Slugger,14.02,21.03,40,10.00,,15-40
+4,Stoneflight,1.90,8.00,12,1.70,,8-12
+4,Stoneflight,1.90,15.00,40,1.70,,15-40
+4,The Pallet Man,2.73,8.00,12,2.00,,8-12
+4,The Pallet Man,2.73,15.00,40,2.00,,15-40
+4,Chiquitipapa,20.96,31.44,40,41.00,,15-40
+4,Montoya Mak,24.02,36.03,40,9.50,,15-40
+5,Sotomayor,3.60,8.00,12,2.90,,8-12
+5,Sotomayor,3.60,15.00,40,2.90,,15-40
+5,Nothin' Wong Here,4.39,8.00,12,3.00,,8-12
+5,Nothin' Wong Here,4.39,15.00,40,3.00,,15-40
+5,Gunado,6.29,10.06,12,5.00,,8-12
+5,Gunado,6.29,15.00,40,5.00,,15-40
+5,Strangethingdesire,11.44,17.16,40,12.00,,15-40
+5,Ryanman,12.14,18.22,40,9.50,,15-40
+5,Winston,14.01,21.01,40,9.50,,15-40
+5,Winning Toast,25.34,38.01,40,41.00,,15-40
+6,Desert Anthem,3.15,8.00,12,2.80,,8-12
+6,Desert Anthem,3.15,15.00,40,2.80,,15-40
+6,Lunar Force,7.83,15.00,40,6.50,,15-40
+6,Which Floor,9.97,15.00,40,6.50,,15-40
+6,Hurco,13.51,20.26,40,12.00,,15-40
+6,Couldthisbetheone,13.74,20.61,40,13.00,,15-40
+6,Marco Polo,13.82,20.72,40,9.50,,15-40
+6,Open Fire,14.64,21.97,40,12.00,,15-40
+6,Al's Diemen,16.05,24.07,40,19.00,,15-40
+6,Monsun's Pride,16.66,24.99,40,12.00,,15-40
+7,Mr Natural,2.93,8.00,12,2.35,,8-12
+7,Mr Natural,2.93,15.00,40,2.35,,15-40
+7,Dynamite Dancer,4.70,8.00,12,3.10,,8-12
+7,Dynamite Dancer,4.70,15.00,40,3.10,,15-40
+7,Miss Toronado,8.13,15.00,40,7.50,,15-40
+7,My Zephyr,8.70,15.00,40,9.00,,15-40
+7,Surprisatic,12.76,19.14,40,11.00,,15-40
+7,Mayfair Street,21.71,32.57,40,26.00,,15-40
+7,Swoboda,22.34,33.50,40,23.00,,15-40
+8,Whiskey Joe,4.42,8.00,12,3.40,,8-12
+8,Whiskey Joe,4.42,15.00,40,3.40,,15-40
+8,Oyster Lane,7.90,15.00,40,9.50,,15-40
+8,Celtic Spy,8.40,15.00,40,8.00,,15-40
+8,Le Beau Gosse,10.04,15.07,40,7.50,,15-40
+8,Jamesjohno,11.73,17.60,40,7.50,,15-40
+8,Blondeau,13.42,20.12,40,9.00,,15-40
+8,Hey Jessie,14.07,21.10,40,12.00,,15-40
+8,Les Braves,17.23,25.84,40,23.00,,15-40
+8,Buzitup,19.94,29.92,40,21.00,,15-40
