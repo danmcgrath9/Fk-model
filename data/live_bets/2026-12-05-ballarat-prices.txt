@@ -1,13 +1,13 @@
-# Ballarat Sat 5 Dec, official going, final fields; market open in R6,9; PROVISIONAL: 2 runners without a rider
-1, Stakes, 0, 0
-1, Fontein Jewel, 0, 0
-1, Tweeter, 0, 0
-1, Pure Pelt, 0, 0
-1, Savanina, 0, 0
-1, Aston, 0, 0
-1, Mountjoy, 0, 0
-1, Obambulate, 0, 0
-1, Grifter, 0, 0
+# Ballarat Sat 5 Dec, official going, final fields; market open in R1,6,8,9,10; PROVISIONAL: 1 runners without a rider
+1, Stakes, 3.60, 3.60, fk_open 3.30
+1, Fontein Jewel, 9.00, 9.00, fk_open 6.50
+1, Tweeter, 23.00, 23.00, fk_open 15.00
+1, Pure Pelt, 11.00, 11.00, fk_open 11.00
+1, Savanina, 23.00, 23.00, fk_open 15.00
+1, Aston, 7.00, 7.00, fk_open 10.00
+1, Mountjoy, 5.00, 5.00, fk_open 6.50
+1, Obambulate, 5.00, 5.00, fk_open 4.20
+1, Grifter, 11.00, 11.00, fk_open 11.00
 2, Sistine Express, 0, 0
 2, Choir Point, 0, 0
 2, Mcgaw, 0, 0
@@ -67,18 +67,18 @@
 5, Options, 0, 0
 5, Just A Journey, 0, 0
 5, Russian Choice, 0, 0
-6, Brilliant Bull Ant, 71.00, 71.00, fk_open 51.00
-6, Gypsy Storm, 41.00, 41.00, fk_open 31.00
+6, Brilliant Bull Ant, 81.00, 81.00, fk_open 51.00
+6, Gypsy Storm, 35.00, 35.00, fk_open 31.00
 6, Overcast, 13.00, 13.00, fk_open 15.00
-6, Hiney's Bar, 126.00, 126.00, fk_open 81.00
-6, Front Page Edition, 13.00, 13.00, fk_open 17.00
-6, Celestial Blue, 9.50, 9.50, fk_open 12.50
-6, Gamadale Paddy, 12.00, 12.00, fk_open 12.50
-6, Hells Gates, 15.00, 15.00, fk_open 10.50
-6, Carnevale, 6.50, 6.50, fk_open 4.70
-6, Resonant, 21.00, 21.00, fk_open 17.00
-6, Magna Sententia, 2.00, 2.00, fk_open 1.97
-6, Bella Blaze, 21.00, 21.00, fk_open 21.00
+6, Hiney's Bar, 101.00, 101.00, fk_open 81.00
+6, Front Page Edition, 10.00, 10.00, fk_open 17.00
+6, Celestial Blue, 9.00, 9.00, fk_open 12.50
+6, Gamadale Paddy, 21.00, 21.00, fk_open 12.50
+6, Hells Gates, 16.00, 16.00, fk_open 10.50
+6, Carnevale, 6.00, 6.00, fk_open 4.70
+6, Resonant, 20.00, 20.00, fk_open 17.00
+6, Magna Sententia, 2.10, 2.10, fk_open 1.97
+6, Bella Blaze, 19.00, 19.00, fk_open 21.00
 7, Unflinching, 0, 0
 7, Press Down, 0, 0
 7, Port Albert, 0, 0
@@ -89,59 +89,59 @@
 7, Gentle Steel, 0, 0
 7, Tennessee Spirit, 0, 0
 7, Bred 'em All, 0, 0
-8, My Brothers Keeper, SCR
-8, Wealdstone, 0, 0
-8, Foujita San, 0, 0
-8, Grand Pierro, 0, 0
-8, Aftermath, 0, 0
-8, Bullets High, 0, 0
-8, Fiorenot, 0, 0
-8, Dragoon, SCR
-8, Navy King, SCR
-8, The Pendragon, 0, 0
-8, Jenni Multabella, 0, 0
-8, Statuario, 0, 0
-8, Breathless Spirit, 0, 0
-8, Prince Eric, 0, 0
-8, Chiringita, 0, 0
-8, Roulette King, 0, 0
-8, Jackknife, SCR
-8, Yauson, 0, 0
-8, Geneva, 0, 0
-8, Silvasista, 0, 0
-9, Bianco Vilano, 18.00, 18.00, fk_open 22.00
+8, My Brothers Keeper, SCR, fk_open 26.00
+8, Wealdstone, 51.00, 51.00, fk_open 41.00
+8, Foujita San, 26.00, 26.00, fk_open 19.00
+8, Grand Pierro, 71.00, 71.00, fk_open 51.00
+8, Aftermath, 14.00, 14.00, fk_open 14.00
+8, Bullets High, 34.00, 34.00, fk_open 41.00
+8, Fiorenot, 8.50, 8.50, fk_open 6.50
+8, Dragoon, SCR, fk_open 51.00
+8, Navy King, SCR, fk_open 81.00
+8, The Pendragon, 31.00, 31.00, fk_open 26.00
+8, Jenni Multabella, 4.00, 4.00, fk_open 4.40
+8, Statuario, 34.00, 34.00, fk_open 31.00
+8, Breathless Spirit, 16.00, 16.00, fk_open 23.00
+8, Prince Eric, 23.00, 23.00, fk_open 19.00
+8, Chiringita, 16.00, 16.00, fk_open 16.00
+8, Roulette King, 14.00, 14.00, fk_open 12.00
+8, Jackknife, SCR, fk_open 13.00
+8, Yauson, 3.30, 3.30, fk_open 3.60
+8, Geneva, 8.50, 8.50, fk_open 10.00
+8, Silvasista, 31.00, 31.00, fk_open 23.00
+9, Bianco Vilano, 17.00, 17.00, fk_open 22.00
 9, Tempesti, 26.00, 26.00, fk_open 22.00
 9, Virtuous Circle, SCR, fk_open 41.00
 9, My Brothers Keeper, SCR, fk_open 41.00
 9, Male Model, SCR, fk_open 126.00
 9, Aftermath, SCR, fk_open 17.00
-9, Torranzino, 14.00, 14.00, fk_open 10.00
-9, Berkeley Square, 10.00, 10.00, fk_open 11.50
-9, Deakin, 27.00, 27.00, fk_open 15.50
+9, Torranzino, 16.00, 16.00, fk_open 10.00
+9, Berkeley Square, 13.00, 13.00, fk_open 11.50
+9, Deakin, 26.00, 26.00, fk_open 15.50
 9, Quietness, 41.00, 41.00, fk_open 34.00
-9, Wymark, 23.00, 23.00, fk_open 26.00
-9, Revelare, 5.50, 5.50, fk_open 5.00
-9, Relentless Voyager, 5.50, 5.50, fk_open 6.25
+9, Wymark, 21.00, 21.00, fk_open 26.00
+9, Revelare, 7.00, 7.00, fk_open 5.00
+9, Relentless Voyager, 6.00, 6.00, fk_open 6.25
 9, Jenni's Meadow, 6.50, 6.50, fk_open 10.00
-9, Military Academy, 27.00, 27.00, fk_open 18.50
+9, Military Academy, 23.00, 23.00, fk_open 18.50
 9, Travolta, 14.00, 14.00, fk_open 15.50
-9, Augustus, 46.00, 46.00, fk_open 22.00
-9, Too Darn Discreet, 5.00, 5.00, fk_open 5.40
-9, Saganti, 26.00, 26.00, fk_open 26.00
-9, Single Choice, 51.00, 51.00, fk_open 32.50
-10, Maracourt, 0, 0
-10, First Encounter, 0, 0
-10, He'll Rip, 0, 0
-10, Dashing Duchess, 0, 0
-10, Keep Your Cool, 0, 0
-10, Le Zebra, 0, 0
-10, Porter, 0, 0
-10, Grid Girl, 0, 0
-10, The Western Front, 0, 0
-10, Cardi Bee, 0, 0
-10, Bustling, 0, 0
-10, Everain, 0, 0
-10, Mometz, 0, 0
-10, Shady Thinker, 0, 0
-10, Currawood, 0, 0
-10, Ferivia, 0, 0
+9, Augustus, 41.00, 41.00, fk_open 22.00
+9, Too Darn Discreet, 5.50, 5.50, fk_open 5.40
+9, Saganti, 21.00, 21.00, fk_open 26.00
+9, Single Choice, 41.00, 41.00, fk_open 32.50
+10, Maracourt, 31.00, 31.00, fk_open 16.00
+10, First Encounter, 27.00, 27.00, fk_open 26.00
+10, He'll Rip, 10.00, 10.00, fk_open 7.75
+10, Dashing Duchess, 81.00, 81.00, fk_open 51.00
+10, Keep Your Cool, 16.00, 16.00, fk_open 13.50
+10, Le Zebra, 101.00, 101.00, fk_open 66.00
+10, Porter, 7.50, 7.50, fk_open 7.25
+10, Grid Girl, 13.00, 13.00, fk_open 9.50
+10, The Western Front, 81.00, 81.00, fk_open 41.00
+10, Cardi Bee, 8.00, 8.00, fk_open 8.25
+10, Bustling, 7.00, 7.00, fk_open 12.00
+10, Everain, 5.50, 5.50, fk_open 7.33
+10, Mometz, 10.00, 10.00, fk_open 12.50
+10, Shady Thinker, 9.00, 9.00, fk_open 5.00
+10, Currawood, 35.00, 35.00, fk_open 32.50
+10, Ferivia, 21.00, 21.00, fk_open 22.00
