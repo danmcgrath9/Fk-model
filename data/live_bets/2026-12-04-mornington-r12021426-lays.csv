@@ -1,0 +1,84 @@
+race,horse,ours,lay_if_bsp_at_least,lay_if_bsp_at_most,price_now,note,band
+1,Idmiston,3.73,8.00,12,0,,8-12
+1,Idmiston,3.73,15.00,40,0,,15-40
+1,Hanna's List,4.27,8.00,12,0,first starter: excluded,8-12
+1,Hanna's List,4.27,15.00,40,0,first starter: excluded,15-40
+1,Queen's English,6.95,11.13,12,0,,8-12
+1,Queen's English,6.95,15.00,40,0,,15-40
+1,Wolfmaama,8.82,15.00,40,0,,15-40
+1,Albina,14.97,22.46,40,0,first starter: excluded,15-40
+1,Pointy,16.69,25.03,40,0,first starter: excluded,15-40
+1,Kirkabetta,20.52,30.78,40,0,first starter: excluded,15-40
+1,Dancell,23.19,34.79,40,0,,15-40
+2,Excelamidas,5.08,8.12,12,0,first starter: excluded,8-12
+2,Excelamidas,5.08,15.00,40,0,first starter: excluded,15-40
+2,Minello,5.32,8.51,12,0,first starter: excluded,8-12
+2,Minello,5.32,15.00,40,0,first starter: excluded,15-40
+2,Winner Dragon,5.76,9.21,12,0,first starter: excluded,8-12
+2,Winner Dragon,5.76,15.00,40,0,first starter: excluded,15-40
+2,Haruhi,6.56,10.50,12,0,,8-12
+2,Haruhi,6.56,15.00,40,0,,15-40
+2,Wewillsee,6.68,10.68,12,0,first starter: excluded,8-12
+2,Wewillsee,6.68,15.00,40,0,first starter: excluded,15-40
+2,Time Poor,15.95,23.93,40,0,,15-40
+3,Weeping Wonder,1.56,8.00,12,0,,8-12
+3,Weeping Wonder,1.56,15.00,40,0,,15-40
+3,Thommo,8.02,15.00,40,0,,15-40
+3,Crush Puppy,13.58,20.37,40,0,,15-40
+3,French Gift,18.06,27.09,40,0,,15-40
+4,Mumbai Maharani,4.22,8.00,12,0,,8-12
+4,Mumbai Maharani,4.22,15.00,40,0,,15-40
+4,Marbles,4.80,8.00,12,0,,8-12
+4,Marbles,4.80,15.00,40,0,,15-40
+4,Vale Of Tralee,4.86,8.00,12,0,first starter: excluded,8-12
+4,Vale Of Tralee,4.86,15.00,40,0,first starter: excluded,15-40
+4,Velocite Belle,7.12,11.39,12,0,,8-12
+4,Velocite Belle,7.12,15.00,40,0,,15-40
+4,Atlantic Dancer,18.73,28.10,40,0,first starter: excluded,15-40
+4,Hattitude,20.87,31.31,40,0,first starter: excluded,15-40
+4,Native Grace,24.05,36.08,40,0,first starter: excluded,15-40
+5,Cushioned,3.97,8.00,12,0,,8-12
+5,Cushioned,3.97,15.00,40,0,,15-40
+5,Parera,5.55,8.88,12,0,,8-12
+5,Parera,5.55,15.00,40,0,,15-40
+5,Snakeinthegrass,7.18,11.48,12,0,,8-12
+5,Snakeinthegrass,7.18,15.00,40,0,,15-40
+5,Helioson,10.65,15.97,40,0,,15-40
+5,Wondering Spirit,11.69,17.54,40,0,,15-40
+5,Ballistic Romeo,13.34,20.01,40,0,,15-40
+5,Idling Behind,16.82,25.23,40,0,,15-40
+5,Soul Mistress,22.78,34.17,40,0,,15-40
+5,Wolves' Den,22.84,34.26,40,0,,15-40
+6,Surperb Frost,3.60,8.00,12,0,,8-12
+6,Surperb Frost,3.60,15.00,40,0,,15-40
+6,Aubaine,7.54,15.00,40,0,,15-40
+6,Sabeeria,10.46,15.70,40,0,,15-40
+6,Sheanadh,11.07,16.61,40,0,,15-40
+6,Diamanda,11.72,17.59,40,0,,15-40
+6,Isdell,12.31,18.46,40,0,,15-40
+6,Strangethingdesire,14.68,22.03,40,0,,15-40
+6,Lottaroc,19.41,29.12,40,0,,15-40
+6,Fullproof,20.96,31.44,40,0,,15-40
+6,Korobeiniki,22.87,34.31,40,0,,15-40
+7,Marilyn's Edge,5.63,9.00,12,0,,8-12
+7,Marilyn's Edge,5.63,15.00,40,0,,15-40
+7,Stolen Art,7.81,15.00,40,0,,15-40
+7,Pinot For Mike,7.93,15.00,40,0,,15-40
+7,Salarae,8.87,15.00,40,0,,15-40
+7,Every Little Thing,9.15,15.00,40,0,,15-40
+7,Recycle King,9.73,15.00,40,0,,15-40
+7,Helluva Barty,19.08,28.61,40,0,,15-40
+7,The Birthday Party,22.65,33.98,40,0,,15-40
+7,Sun Devil,24.24,36.35,40,0,,15-40
+7,Tillya Tepe,24.34,36.51,40,0,,15-40
+8,Mystic River Queen,4.62,8.00,12,0,,8-12
+8,Mystic River Queen,4.62,15.00,40,0,,15-40
+8,Mad About Magnus,6.39,10.22,12,0,,8-12
+8,Mad About Magnus,6.39,15.00,40,0,,15-40
+8,Quickaz,7.37,11.80,12,0,,8-12
+8,Quickaz,7.37,15.00,40,0,,15-40
+8,Neotropical,7.66,15.00,40,0,,15-40
+8,Ride Like Michelle,11.77,17.65,40,0,,15-40
+8,Tower Bridge,11.86,17.78,40,0,,15-40
+8,Ilovediamonds,11.91,17.87,40,0,,15-40
+8,Eternal Darkness,18.95,28.42,40,0,,15-40
