@@ -1,0 +1,11 @@
+race,race_id,horse,plan,price,price_now,open,fk_open,tab_open,model_price,value,angles,stake,hurdle,result,returned
+1,BRAT_051226_1,Aston,top_pick,0.0,0.0,0.0,,,4.9,-1.0,Above the field in all three sections,1.0,no,,
+2,BRAT_051226_2,Clevor Trever,top_pick,0.0,0.0,0.0,,,2.89,-1.0,Beaten by the pace last start; Already run to today's class; Proven wet on a wet track; Late 600 beyond the tempo,1.0,no,,
+3,BRAT_051226_3,Queen Peta,top_pick,0.0,0.0,0.0,,,1.99,-1.0,Already run to today's class; Well backed before a bad last run,1.0,no,,
+4,BRAT_051226_4,Mahershala,top_pick,0.0,0.0,0.0,,,4.01,-1.0,Back in trip after being handy; Late 600 beyond the tempo; Above the field in all three sections,1.0,no,,
+5,BRAT_051226_5,Skippers Canyon,top_pick,0.0,0.0,0.0,,,6.96,-1.0,,1.0,no,,
+6,BRAT_051226_6,Magna Sententia,top_pick,2.0,2.0,1.97,1.97,,2.14,-0.078,Already run to today's class; Class drop (rating); Above the field in all three sections,1.0,no,,
+7,BRAT_051226_7,Bred 'em All,top_pick,0.0,0.0,0.0,,,2.62,-1.0,,1.0,no,,
+8,BRAT_051226_8,Jenni Multabella,top_pick,0.0,0.0,0.0,,,3.56,-1.0,,1.0,no,,
+9,BRAT_051226_9,Too Darn Discreet,top_pick,5.0,5.0,5.4,5.4,,7.08,-0.237,Late 600 beyond the tempo,1.0,no,,
+10,BRAT_051226_10,Cardi Bee,top_pick,0.0,0.0,0.0,,,6.51,-1.0,; EARLY ONLY: bet near the open,1.0,no,,

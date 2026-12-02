@@ -1,4 +1,4 @@
-# Ballarat Sat 5 Dec, official going, final fields; no market yet; PROVISIONAL: 6 runners without a rider
+# Ballarat Sat 5 Dec, official going, final fields; market open in R6,9; PROVISIONAL: 2 runners without a rider
 1, Stakes, 0, 0
 1, Fontein Jewel, 0, 0
 1, Tweeter, 0, 0
@@ -67,18 +67,18 @@
 5, Options, 0, 0
 5, Just A Journey, 0, 0
 5, Russian Choice, 0, 0
-6, Brilliant Bull Ant, 0, 0
-6, Gypsy Storm, 0, 0
-6, Overcast, 0, 0
-6, Hiney's Bar, 0, 0
-6, Front Page Edition, 0, 0
-6, Celestial Blue, 0, 0
-6, Gamadale Paddy, 0, 0
-6, Hells Gates, 0, 0
-6, Carnevale, 0, 0
-6, Resonant, 0, 0
-6, Magna Sententia, 0, 0
-6, Bella Blaze, 0, 0
+6, Brilliant Bull Ant, 71.00, 71.00, fk_open 51.00
+6, Gypsy Storm, 41.00, 41.00, fk_open 31.00
+6, Overcast, 13.00, 13.00, fk_open 15.00
+6, Hiney's Bar, 126.00, 126.00, fk_open 81.00
+6, Front Page Edition, 13.00, 13.00, fk_open 17.00
+6, Celestial Blue, 9.50, 9.50, fk_open 12.50
+6, Gamadale Paddy, 12.00, 12.00, fk_open 12.50
+6, Hells Gates, 15.00, 15.00, fk_open 10.50
+6, Carnevale, 6.50, 6.50, fk_open 4.70
+6, Resonant, 21.00, 21.00, fk_open 17.00
+6, Magna Sententia, 2.00, 2.00, fk_open 1.97
+6, Bella Blaze, 21.00, 21.00, fk_open 21.00
 7, Unflinching, 0, 0
 7, Press Down, 0, 0
 7, Port Albert, 0, 0
@@ -109,26 +109,26 @@
 8, Yauson, 0, 0
 8, Geneva, 0, 0
 8, Silvasista, 0, 0
-9, Bianco Vilano, 0, 0
-9, Tempesti, 0, 0
-9, Virtuous Circle, SCR
-9, My Brothers Keeper, SCR
-9, Male Model, SCR
-9, Aftermath, SCR
-9, Torranzino, 0, 0
-9, Berkeley Square, 0, 0
-9, Deakin, 0, 0
-9, Quietness, 0, 0
-9, Wymark, 0, 0
-9, Revelare, 0, 0
-9, Relentless Voyager, 0, 0
-9, Jenni's Meadow, 0, 0
-9, Military Academy, 0, 0
-9, Travolta, 0, 0
-9, Augustus, 0, 0
-9, Too Darn Discreet, 0, 0
-9, Saganti, 0, 0
-9, Single Choice, 0, 0
+9, Bianco Vilano, 18.00, 18.00, fk_open 22.00
+9, Tempesti, 26.00, 26.00, fk_open 22.00
+9, Virtuous Circle, SCR, fk_open 41.00
+9, My Brothers Keeper, SCR, fk_open 41.00
+9, Male Model, SCR, fk_open 126.00
+9, Aftermath, SCR, fk_open 17.00
+9, Torranzino, 14.00, 14.00, fk_open 10.00
+9, Berkeley Square, 10.00, 10.00, fk_open 11.50
+9, Deakin, 27.00, 27.00, fk_open 15.50
+9, Quietness, 41.00, 41.00, fk_open 34.00
+9, Wymark, 23.00, 23.00, fk_open 26.00
+9, Revelare, 5.50, 5.50, fk_open 5.00
+9, Relentless Voyager, 5.50, 5.50, fk_open 6.25
+9, Jenni's Meadow, 6.50, 6.50, fk_open 10.00
+9, Military Academy, 27.00, 27.00, fk_open 18.50
+9, Travolta, 14.00, 14.00, fk_open 15.50
+9, Augustus, 46.00, 46.00, fk_open 22.00
+9, Too Darn Discreet, 5.00, 5.00, fk_open 5.40
+9, Saganti, 26.00, 26.00, fk_open 26.00
+9, Single Choice, 51.00, 51.00, fk_open 32.50
 10, Maracourt, 0, 0
 10, First Encounter, 0, 0
 10, He'll Rip, 0, 0
