@@ -1,0 +1,64 @@
+{
+ "day": "Saturday",
+ "date": "5 December",
+ "footer": "Win bets.",
+ "brand": true,
+ "prices_as_at": "2026-12-02T15:39",
+ "meetings": [
+  {
+   "name": "Ballarat",
+   "note": "R7 not open yet",
+   "bets": [
+    {
+     "race": 1,
+     "time": "12:20PM",
+     "horse": "Aston",
+     "price": "$8",
+     "units": "2.35u"
+    },
+    {
+     "race": 1,
+     "time": "12:20PM",
+     "horse": "Pure Pelt",
+     "price": "$11",
+     "units": "1.09u"
+    },
+    {
+     "race": 5,
+     "time": "2:35PM",
+     "horse": "Didn't Miss Many",
+     "price": "$9",
+     "units": "0.98u"
+    },
+    {
+     "race": 6,
+     "time": "3:10PM",
+     "horse": "Bella Blaze",
+     "price": "$20",
+     "units": "0.57u"
+    },
+    {
+     "race": 8,
+     "time": "4:25PM",
+     "horse": "Breathless Spirit",
+     "price": "$19",
+     "units": "0.60u"
+    },
+    {
+     "race": 9,
+     "time": "5:05PM",
+     "horse": "Saganti",
+     "price": "$21",
+     "units": "0.72u"
+    },
+    {
+     "race": 10,
+     "time": "5:40PM",
+     "horse": "Bustling",
+     "price": "$7.50",
+     "units": "1.44u"
+    }
+   ]
+  }
+ ]
+}
