@@ -1,0 +1,101 @@
+# Geelong Thu 3 Dec, official going, final fields; no market yet
+1, Parak, 0, 0
+1, Flamingo Flyer, 0, 0
+1, Top Speed, 0, 0
+1, Tricky Miss, 0, 0
+1, Imamagnus, 0, 0
+1, Minello, 0, 0
+1, Kirkstone, 0, 0
+1, Take Cover, 0, 0
+1, Ballsintheair, 0, 0
+1, East Indies, 0, 0
+2, Tandarra, 0, 0
+2, Verismo, 0, 0
+2, Riveting, 0, 0
+2, Cybersecurity, 0, 0
+2, Are Forever, 0, 0
+2, Cruise On Bye, 0, 0
+2, Rwanda, 0, 0
+2, Hot Samba, 0, 0
+2, Run Run Win, 0, 0
+2, Lilac Storm, 0, 0
+2, Tiffany, 0, 0
+3, Fear The Impact, 0, 0
+3, Unannounced, 0, 0
+3, Unaipon, 0, 0
+3, Fram Strait, 0, 0
+3, Ottolenghi, 0, 0
+3, Transmitting, 0, 0
+3, Storm Bella, 0, 0
+3, Pinamilloy, 0, 0
+3, Pretend, 0, 0
+3, Emerald Lady, 0, 0
+3, Artistic Power, 0, 0
+3, Huntrix, 0, 0
+3, Slugger, 0, 0
+4, Turquoise Parrot, 0, 0
+4, Better Shape Up, 0, 0
+4, Rough Act, 0, 0
+4, Montoya Mak, 0, 0
+4, Chiquitipapa, 0, 0
+4, Rapid Fury, 0, 0
+4, Miss Fine, 0, 0
+4, Barossa Bourbon, 0, 0
+4, The Pallet Man, 0, 0
+4, Gunnatippatinnie, 0, 0
+4, Stoneflight, 0, 0
+5, Fashion Fighter, 0, 0
+5, Diamond War, 0, 0
+5, Gunado, 0, 0
+5, Winston, 0, 0
+5, Nothin' Wong Here, 0, 0
+5, Ryanman, 0, 0
+5, Sotomayor, 0, 0
+5, Winning Toast, 0, 0
+5, Bertrand, 0, 0
+5, Strangethingdesire, 0, 0
+6, Warchime, 0, 0
+6, Rippa Buddy, 0, 0
+6, Monsun's Pride, 0, 0
+6, Desert Anthem, 0, 0
+6, Patsy's Star, 0, 0
+6, Marco Polo, 0, 0
+6, Dirty Robber, 0, 0
+6, Al's Diemen, 0, 0
+6, Hurco, 0, 0
+6, Stuntman, 0, 0
+6, Couldthisbetheone, 0, 0
+6, Which Floor, 0, 0
+6, Lunar Force, 0, 0
+6, Open Fire, 0, 0
+7, Maximillius, 0, 0
+7, Mr Assertive, 0, 0
+7, Masked Marauder, 0, 0
+7, My Zephyr, 0, 0
+7, Miss Toronado, 0, 0
+7, Superliv, 0, 0
+7, Surprisatic, 0, 0
+7, Wild Roses Grow, 0, 0
+7, Dynamite Dancer, 0, 0
+7, Swoboda, 0, 0
+7, Lady Of Pompeii, 0, 0
+7, Mr Natural, 0, 0
+7, Mayfair Street, 0, 0
+8, Blondeau, SCR
+8, Buzitup, 0, 0
+8, Royal Infantry, 0, 0
+8, Edges Diamond, 0, 0
+8, Les Braves, 0, 0
+8, Keep Thinking, SCR
+8, Jamesjohno, 0, 0
+8, Oyster Lane, 0, 0
+8, Classy Sassy, SCR
+8, Osaka Castle, 0, 0
+8, Coronation Turbo, 0, 0
+8, Celestra, SCR
+8, Big Vee, 0, 0
+8, Le Beau Gosse, 0, 0
+8, Barossa Baron, 0, 0
+8, Whiskey Joe, 0, 0
+8, Hey Jessie, 0, 0
+8, Celtic Spy, 0, 0

@@ -39,7 +39,7 @@
 4|3|Chiquitipapa|False|False
 4|11|Rapid Fury|False|False
 4|10|Miss Fine|False|False
-4|1|Barossa Bourbon|False|False
+4|1|Barossa Bourbon|False|True
 4|9|The Pallet Man|False|False
 4|7|Gunnatippatinnie|False|False
 4|8|Stoneflight|False|False
@@ -67,7 +67,7 @@
 6|9|Which Floor|False|False
 6|5|Lunar Force|False|False
 6|12|Open Fire|False|False
-7|2|Maximillius|False|False
+7|2|Maximillius|False|True
 7|4|Mr Assertive|False|False
 7|3|Masked Marauder|False|False
 7|5|My Zephyr|False|False
@@ -83,7 +83,7 @@
 8|15|Blondeau|True|False
 8|1|Buzitup|False|False
 8|2|Royal Infantry|False|False
-8|12|Edges Diamond|False|False
+8|12|Edges Diamond|False|True
 8|3|Les Braves|False|False
 8|18|Keep Thinking|True|False
 8|7|Jamesjohno|False|False
@@ -92,9 +92,9 @@
 8|9|Osaka Castle|False|False
 8|6|Coronation Turbo|False|False
 8|16|Celestra|True|False
-8|11|Big Vee|False|False
+8|11|Big Vee|False|True
 8|8|Le Beau Gosse|False|False
-8|5|Barossa Baron|False|False
+8|5|Barossa Baron|False|True
 8|4|Whiskey Joe|False|False
 8|13|Hey Jessie|False|False
 8|14|Celtic Spy|False|False
