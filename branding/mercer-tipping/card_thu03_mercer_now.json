@@ -1,0 +1,22 @@
+{
+ "day": "Thursday",
+ "date": "3 December",
+ "footer": "Win bets.",
+ "brand": true,
+ "prices_as_at": "2026-12-02T13:46",
+ "meetings": [
+  {
+   "name": "Geelong",
+   "note": "",
+   "bets": [
+    {
+     "race": 7,
+     "time": "6:30PM",
+     "horse": "My Zephyr",
+     "price": "$11",
+     "units": "0.73u"
+    }
+   ]
+  }
+ ]
+}

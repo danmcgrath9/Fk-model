@@ -1,114 +1,114 @@
 # Kyneton Tue 17 Nov, official going, final fields; market open in R1,2,3,4,5,6,7,8
-1, Tandarra, 51.00, 51.00, fk_open 81.00
+1, Tandarra, 51.00, 51.00, fk_open 81.00 tab_open 81
 1, Tufflee, SCR, last 18.00, fk_open 10.00
-1, Rentier, 5.75, 5.75, fk_open 10.00
-1, Berardo, 34.00, 34.00, fk_open 81.00
+1, Rentier, 5.75, 5.75, fk_open 10.00 tab_open 10
+1, Berardo, 34.00, 34.00, fk_open 81.00 tab_open 81
 1, Doolin, SCR
 1, Magna Peak, SCR, last 61.00, fk_open 41.00
-1, Kirkstone, 17.00, 17.00, fk_open 11.00
-1, Slugger, 9.50, 9.50, fk_open 13.00
+1, Kirkstone, 17.00, 17.00, fk_open 11.00 tab_open 11
+1, Slugger, 9.50, 9.50, fk_open 13.00 tab_open 13
 1, Gordacious, SCR, last 27.00, fk_open 19.00
-1, Contarini, 7.00, 7.00, fk_open 21.00
+1, Contarini, 7.00, 7.00, fk_open 21.00 tab_open 21
 1, Cosmic Voyage, SCR, last 6.00, fk_open 4.20
-1, Crimson Storm, 8.50, 8.50, fk_open 8.50
-1, Voltrix, 1.55, 1.55, fk_open 2.70
-1, Lilac Storm, 61.00, 61.00, fk_open 151.00
-2, Charlotte's Web, 6.00, 6.00, fk_open 6.00
+1, Crimson Storm, 8.50, 8.50, fk_open 8.50 tab_open 8.5
+1, Voltrix, 1.55, 1.55, fk_open 2.70 tab_open 2.7
+1, Lilac Storm, 61.00, 61.00, fk_open 151.00 tab_open 151
+2, Charlotte's Web, 6.00, 6.00, fk_open 6.00 tab_open 6
 2, La Shadow, SCR
-2, Angel Don't Cry, 126.00, 126.00, fk_open 81.00
-2, Ravens Glow, 3.20, 3.20, fk_open 2.40
-2, Oak Park Mia, 16.00, 16.00, fk_open 11.00
-2, Dear Heart, 18.00, 18.00, fk_open 26.00
-2, Pretty Stylish, 6.25, 6.25, fk_open 26.00
-2, Spirit Of Omaha, 71.00, 71.00, fk_open 101.00
-2, Cirque, 5.00, 5.00, fk_open 7.00
-2, Janie's Got A Gun, 20.00, 20.00, fk_open 13.00
-2, Shalwedash, 41.00, 41.00, fk_open 26.00
-2, Scentrique, 4.60, 4.60, fk_open 11.00
-2, Madame Petite, 5.25, 5.25, fk_open 5.00
+2, Angel Don't Cry, 126.00, 126.00, fk_open 81.00 tab_open 81
+2, Ravens Glow, 3.20, 3.20, fk_open 2.40 tab_open 2.4
+2, Oak Park Mia, 16.00, 16.00, fk_open 11.00 tab_open 11
+2, Dear Heart, 18.00, 18.00, fk_open 26.00 tab_open 26
+2, Pretty Stylish, 6.25, 6.25, fk_open 26.00 tab_open 26
+2, Spirit Of Omaha, 71.00, 71.00, fk_open 101.00 tab_open 101
+2, Cirque, 5.00, 5.00, fk_open 7.00 tab_open 7
+2, Janie's Got A Gun, 20.00, 20.00, fk_open 13.00 tab_open 13
+2, Shalwedash, 41.00, 41.00, fk_open 26.00 tab_open 26
+2, Scentrique, 4.60, 4.60, fk_open 11.00 tab_open 11
+2, Madame Petite, 5.25, 5.25, fk_open 5.00 tab_open 5
 2, Sisterly, SCR
-3, Tycoonette, 20.00, 20.00, fk_open 21.00
-3, Blue Light Disco, 1.55, 1.55, fk_open 2.90
-3, Rockbourg, 41.00, 41.00, fk_open 61.00
-3, Precious Alicia, 41.00, 41.00, fk_open 34.00
+3, Tycoonette, 20.00, 20.00, fk_open 21.00 tab_open 21
+3, Blue Light Disco, 1.55, 1.55, fk_open 2.90 tab_open 2.9
+3, Rockbourg, 41.00, 41.00, fk_open 61.00 tab_open 61
+3, Precious Alicia, 41.00, 41.00, fk_open 34.00 tab_open 34
 3, Wyandra, SCR
-3, Costly Exercise, 19.00, 19.00, fk_open 19.00
-3, Thundering Shadow, 23.00, 23.00, fk_open 26.00
+3, Costly Exercise, 19.00, 19.00, fk_open 19.00 tab_open 19
+3, Thundering Shadow, 23.00, 23.00, fk_open 26.00 tab_open 26
 3, The Sheriff, SCR
 3, Pray For Elegance, SCR, last 9.50, fk_open 6.00
-3, Mistressof Mayfair, 3.90, 3.90, fk_open 4.20
-3, Lunetta, 5.50, 5.50, fk_open 4.20
-3, Victimised, 6.50, 6.50, fk_open 5.00
+3, Mistressof Mayfair, 3.90, 3.90, fk_open 4.20 tab_open 4.2
+3, Lunetta, 5.50, 5.50, fk_open 4.20 tab_open 4.2
+3, Victimised, 6.50, 6.50, fk_open 5.00 tab_open 5
 3, Snowy Mountains, SCR, last 23.00, fk_open 21.00
-4, Gypsy Moon, 51.00, 51.00, fk_open 81.00
-4, Platinum Rush, 5.00, 5.00, fk_open 12.00
-4, Ghaluge, 41.00, 41.00, fk_open 81.00
-4, Royal Business, 6.50, 6.50, fk_open 15.00
-4, Crush Puppy, 8.50, 8.50, fk_open 23.00
-4, Beast Fighter, 4.20, 4.20, fk_open 12.00
+4, Gypsy Moon, 51.00, 51.00, fk_open 81.00 tab_open 81
+4, Platinum Rush, 5.00, 5.00, fk_open 12.00 tab_open 12
+4, Ghaluge, 41.00, 41.00, fk_open 81.00 tab_open 81
+4, Royal Business, 6.50, 6.50, fk_open 15.00 tab_open 15
+4, Crush Puppy, 8.50, 8.50, fk_open 23.00 tab_open 23
+4, Beast Fighter, 4.20, 4.20, fk_open 12.00 tab_open 12
 4, Silky Seth, SCR, last 3.20, fk_open 6.50
 4, Thankful Smile, SCR, last 2.45, fk_open 3.00
-4, Edge Of Wonder, 5.00, 5.00, fk_open 19.00
+4, Edge Of Wonder, 5.00, 5.00, fk_open 19.00 tab_open 19
 4, Pinazaki, SCR
 4, Saint Willo, SCR, last 7.00, fk_open 9.50
-4, Lipstick Legal, 20.00, 20.00, fk_open 51.00
-4, Exploit, 4.40, 4.40, fk_open 34.00
-5, Hell's Itch, 31.00, 31.00, fk_open 71.00
-5, Bow Ribbon, 3.70, 3.70, fk_open 5.00
-5, Swycho, 6.75, 6.75, fk_open 13.00
-5, Strike First, 12.00, 12.00, fk_open 26.00
-5, Into You, 6.50, 6.50, fk_open 9.00
-5, Knock Of Beers, 31.00, 31.00, fk_open 71.00
+4, Lipstick Legal, 20.00, 20.00, fk_open 51.00 tab_open 51
+4, Exploit, 4.40, 4.40, fk_open 34.00 tab_open 34
+5, Hell's Itch, 31.00, 31.00, fk_open 71.00 tab_open 71
+5, Bow Ribbon, 3.70, 3.70, fk_open 5.00 tab_open 5
+5, Swycho, 6.75, 6.75, fk_open 13.00 tab_open 13
+5, Strike First, 12.00, 12.00, fk_open 26.00 tab_open 26
+5, Into You, 6.50, 6.50, fk_open 9.00 tab_open 9
+5, Knock Of Beers, 31.00, 31.00, fk_open 71.00 tab_open 71
 5, Smash Blue, SCR, last 7.00, fk_open 6.00
-5, Winning Toast, 6.00, 6.00, fk_open 21.00
-5, Sensational Ruler, 12.00, 12.00, fk_open 17.00
+5, Winning Toast, 6.00, 6.00, fk_open 21.00 tab_open 21
+5, Sensational Ruler, 12.00, 12.00, fk_open 17.00 tab_open 17
 5, Black Aces, SCR
 5, Emanating, SCR, last 2.20, fk_open 2.00
-5, Royal Heritage, 4.20, 4.20, fk_open 5.00
-5, Hollerasaurous, 19.00, 19.00, fk_open 26.00
-6, Surely Special, 8.00, 8.00, fk_open 4.00
-6, Baby Rider, 71.00, 71.00, fk_open 51.00
-6, Blonde Suspect, 151.00, 151.00, fk_open 81.00
-6, Nightynight, 19.00, 19.00, fk_open 26.00
-6, Women In Uniform, 17.00, 17.00, fk_open 13.00
-6, Crossoverkid, 7.50, 7.50, fk_open 19.00
-6, Our Smokeshow, 23.00, 23.00, fk_open 31.00
-6, Grunnettan, 34.00, 34.00, fk_open 51.00
-6, Brassi Road, 67.00, 67.00, fk_open 51.00
+5, Royal Heritage, 4.20, 4.20, fk_open 5.00 tab_open 5
+5, Hollerasaurous, 19.00, 19.00, fk_open 26.00 tab_open 26
+6, Surely Special, 8.00, 8.00, fk_open 4.00 tab_open 4
+6, Baby Rider, 71.00, 71.00, fk_open 51.00 tab_open 51
+6, Blonde Suspect, 151.00, 151.00, fk_open 81.00 tab_open 81
+6, Nightynight, 19.00, 19.00, fk_open 26.00 tab_open 26
+6, Women In Uniform, 17.00, 17.00, fk_open 13.00 tab_open 13
+6, Crossoverkid, 7.50, 7.50, fk_open 19.00 tab_open 19
+6, Our Smokeshow, 23.00, 23.00, fk_open 31.00 tab_open 31
+6, Grunnettan, 34.00, 34.00, fk_open 51.00 tab_open 51
+6, Brassi Road, 67.00, 67.00, fk_open 51.00 tab_open 51
 6, Reel Latino, SCR
-6, Share The Stars, 4.40, 4.40, fk_open 11.00
+6, Share The Stars, 4.40, 4.40, fk_open 11.00 tab_open 11
 6, Cheron Finale, SCR, last 61.00, fk_open 21.00
-6, Cliste, 12.00, 12.00, fk_open 8.50
-6, Soul Mistress, 9.00, 9.00, fk_open 7.00
-6, Winter Nights, 1.95, 1.95, fk_open 2.50
-6, Olympiad, 23.00, 23.00, fk_open 26.00
-7, Marlion's Dream, 7.00, 7.00, fk_open 51.00
-7, Fashion Fighter, 41.00, 41.00, fk_open 51.00
-7, Spinhof, 23.00, 23.00, fk_open 26.00
-7, Divine Vicky, 13.00, 13.00, fk_open 23.00
-7, Asawin, 19.00, 19.00, fk_open 26.00
+6, Cliste, 12.00, 12.00, fk_open 8.50 tab_open 8.5
+6, Soul Mistress, 9.00, 9.00, fk_open 7.00 tab_open 7
+6, Winter Nights, 1.95, 1.95, fk_open 2.50 tab_open 2.5
+6, Olympiad, 23.00, 23.00, fk_open 26.00 tab_open 26
+7, Marlion's Dream, 7.00, 7.00, fk_open 51.00 tab_open 51
+7, Fashion Fighter, 41.00, 41.00, fk_open 51.00 tab_open 51
+7, Spinhof, 23.00, 23.00, fk_open 26.00 tab_open 26
+7, Divine Vicky, 13.00, 13.00, fk_open 23.00 tab_open 23
+7, Asawin, 19.00, 19.00, fk_open 26.00 tab_open 26
 7, Strike Gold, SCR, last 41.00, fk_open 51.00
-7, Mickidamuzz, 41.00, 41.00, fk_open 81.00
+7, Mickidamuzz, 41.00, 41.00, fk_open 81.00 tab_open 81
 7, Manchego, SCR, last 4.00, fk_open 2.90
 7, Pull My Finger, SCR, last 15.00, fk_open 11.00
-7, Nicaloha, 20.00, 20.00, fk_open 16.00
-7, Romuald, 9.50, 9.50, fk_open 7.50
-7, Rattle'n'roll, 7.50, 7.50, fk_open 8.50
-7, O'mosa, 23.00, 23.00, fk_open 51.00
-7, Back Up Barbie, 15.00, 15.00, fk_open 14.00
-7, Hotspur Reale, 3.80, 3.80, fk_open 7.50
-7, Adieu Grasse, 7.50, 7.50, fk_open 12.00
-7, Eeteedee, 4.40, 4.40, fk_open 4.20
-8, Adki, 16.00, 16.00, fk_open 16.00
-8, Turnaquid, 17.00, 17.00, fk_open 26.00
-8, Snow On Her, 81.00, 81.00, fk_open 81.00
-8, Our Little Star, 5.50, 5.50, fk_open 5.00
-8, Showtime Kistena, 7.00, 7.00, fk_open 6.00
-8, Enigmatise, 10.00, 10.00, fk_open 11.00
-8, Brave Carol, 11.00, 11.00, fk_open 16.00
-8, Deep Joy, 41.00, 41.00, fk_open 61.00
-8, Costae, 23.00, 23.00, fk_open 21.00
-8, Flying Straz, 14.00, 14.00, fk_open 8.50
-8, Smoke Screen, 7.50, 7.50, fk_open 7.00
-8, True Spirit, 9.00, 9.00, fk_open 7.00
-8, Bliss Bomb, 2.60, 2.60, fk_open 2.60
+7, Nicaloha, 20.00, 20.00, fk_open 16.00 tab_open 16
+7, Romuald, 9.50, 9.50, fk_open 7.50 tab_open 7.5
+7, Rattle'n'roll, 7.50, 7.50, fk_open 8.50 tab_open 8.5
+7, O'mosa, 23.00, 23.00, fk_open 51.00 tab_open 51
+7, Back Up Barbie, 15.00, 15.00, fk_open 14.00 tab_open 14
+7, Hotspur Reale, 3.80, 3.80, fk_open 7.50 tab_open 7.5
+7, Adieu Grasse, 7.50, 7.50, fk_open 12.00 tab_open 12
+7, Eeteedee, 4.40, 4.40, fk_open 4.20 tab_open 4.2
+8, Adki, 16.00, 16.00, fk_open 16.00 tab_open 16
+8, Turnaquid, 17.00, 17.00, fk_open 26.00 tab_open 26
+8, Snow On Her, 81.00, 81.00, fk_open 81.00 tab_open 81
+8, Our Little Star, 5.50, 5.50, fk_open 5.00 tab_open 5
+8, Showtime Kistena, 7.00, 7.00, fk_open 6.00 tab_open 6
+8, Enigmatise, 10.00, 10.00, fk_open 11.00 tab_open 11
+8, Brave Carol, 11.00, 11.00, fk_open 16.00 tab_open 16
+8, Deep Joy, 41.00, 41.00, fk_open 61.00 tab_open 61
+8, Costae, 23.00, 23.00, fk_open 21.00 tab_open 21
+8, Flying Straz, 14.00, 14.00, fk_open 8.50 tab_open 8.5
+8, Smoke Screen, 7.50, 7.50, fk_open 7.00 tab_open 7
+8, True Spirit, 9.00, 9.00, fk_open 7.00 tab_open 7
+8, Bliss Bomb, 2.60, 2.60, fk_open 2.60 tab_open 2.6

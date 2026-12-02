@@ -1,122 +1,122 @@
 # Geelong Sat 7 Nov, Dead (Form King), final field after scratchings, re-priced Sat 10am
-1, Quarters, 29.00, 29.00, fk_open 15.60
-1, Alpine Point, 4.80, 4.80, fk_open 4.00
+1, Quarters, 29.00, 29.00, fk_open 15.60 tab_open 15
+1, Alpine Point, 4.80, 4.80, fk_open 4.00 tab_open 3.9
 1, Riveting, SCR
-1, Hollywood Hustler, 51.00, 51.00, fk_open 26.20
-1, Brookelinda, 5.50, 5.50, fk_open 8.00
+1, Hollywood Hustler, 51.00, 51.00, fk_open 26.20 tab_open 26
+1, Brookelinda, 5.50, 5.50, fk_open 8.00 tab_open 8
 1, Optimus, SCR
-1, Exacting Standard, 5.50, 5.50, fk_open 3.92
-1, Truant, 7.50, 7.50, fk_open 6.50
-1, Rubicube, 31.00, 31.00, fk_open 19.40
+1, Exacting Standard, 5.50, 5.50, fk_open 3.92 tab_open 3.9
+1, Truant, 7.50, 7.50, fk_open 6.50 tab_open 6.5
+1, Rubicube, 31.00, 31.00, fk_open 19.40 tab_open 19
 1, Superwill, SCR
-1, Mystic River Queen, 2.20, 2.20, fk_open 2.78
-2, Welcometodetroit, 67.00, 67.00, fk_open 21.00
-2, Unannounced, 41.00, 41.00, fk_open 16.00
+1, Mystic River Queen, 2.20, 2.20, fk_open 2.78 tab_open 2.8
+2, Welcometodetroit, 67.00, 67.00, fk_open 21.00 tab_open 21
+2, Unannounced, 41.00, 41.00, fk_open 16.00 tab_open 16
 2, Rock About, SCR
-2, Lei, 15.00, 15.00, fk_open 8.50
-2, Gypsy Storm, 41.00, 41.00, fk_open 21.00
-2, Bundedo, 101.00, 101.00, fk_open 41.00
+2, Lei, 15.00, 15.00, fk_open 8.50 tab_open 8.5
+2, Gypsy Storm, 41.00, 41.00, fk_open 21.00 tab_open 21
+2, Bundedo, 101.00, 101.00, fk_open 41.00 tab_open 41
 2, Storm Bella, SCR
 2, Velocite Belle, SCR
 2, De Niro, SCR
-2, Prestige Blackjack, 31.00, 31.00, fk_open 13.00
-2, I'm A Believer, 23.00, 23.00, fk_open 11.00
-2, Scoot, 2.30, 2.30, fk_open 2.30
-2, Run Run Win, 7.00, 7.00, fk_open 13.00
-2, Magna Sententia, 2.20, 2.20, fk_open 3.00
-3, Couldbetracy, 151.00, 151.00, fk_open 101.00
-3, Zwasp, 61.00, 61.00, fk_open 51.00
-3, Brutal Tempo, 5.50, 5.50, fk_open 6.50
-3, Love 'n' Glory, 8.50, 8.50, fk_open 5.00
-3, Jezebel Jenni, 29.00, 29.00, fk_open 17.00
-3, Awaywiththepixies, 71.00, 71.00, fk_open 23.00
-3, Deal Done Fast, 2.35, 2.35, fk_open 2.90
-3, Fantasy Reel, 151.00, 151.00, fk_open 101.00
-3, Dame Of Dubai, 4.40, 4.40, fk_open 5.00
-3, Flying Riches, 51.00, 51.00, fk_open 23.00
+2, Prestige Blackjack, 31.00, 31.00, fk_open 13.00 tab_open 13
+2, I'm A Believer, 23.00, 23.00, fk_open 11.00 tab_open 11
+2, Scoot, 2.30, 2.30, fk_open 2.30 tab_open 2.3
+2, Run Run Win, 7.00, 7.00, fk_open 13.00 tab_open 13
+2, Magna Sententia, 2.20, 2.20, fk_open 3.00 tab_open 3
+3, Couldbetracy, 151.00, 151.00, fk_open 101.00 tab_open 101
+3, Zwasp, 61.00, 61.00, fk_open 51.00 tab_open 51
+3, Brutal Tempo, 5.50, 5.50, fk_open 6.50 tab_open 6.5
+3, Love 'n' Glory, 8.50, 8.50, fk_open 5.00 tab_open 5
+3, Jezebel Jenni, 29.00, 29.00, fk_open 17.00 tab_open 17
+3, Awaywiththepixies, 71.00, 71.00, fk_open 23.00 tab_open 23
+3, Deal Done Fast, 2.35, 2.35, fk_open 2.90 tab_open 2.9
+3, Fantasy Reel, 151.00, 151.00, fk_open 101.00 tab_open 101
+3, Dame Of Dubai, 4.40, 4.40, fk_open 5.00 tab_open 5
+3, Flying Riches, 51.00, 51.00, fk_open 23.00 tab_open 23
 3, Tecknoking, SCR
 3, Seven Sons, SCR
-3, Written Velocity, 16.00, 16.00, fk_open 10.00
-3, Zametovka, 9.00, 9.00, fk_open 7.50
-3, Bronx Brawler, 101.00, 101.00, fk_open 51.00
-4, Lucky Compass, 34.00, 34.00, fk_open 31.00
-4, Ti Tree Lad, 26.00, 26.00, fk_open 26.00
-4, First Tosen, 151.00, 151.00, fk_open 81.00
-4, Savethebesttillast, 19.00, 19.00, fk_open 14.00
-4, Trinity's D'oro, 26.00, 26.00, fk_open 31.00
-4, Last Bus Home, 91.00, 91.00, fk_open 81.00
+3, Written Velocity, 16.00, 16.00, fk_open 10.00 tab_open 10
+3, Zametovka, 9.00, 9.00, fk_open 7.50 tab_open 7.5
+3, Bronx Brawler, 101.00, 101.00, fk_open 51.00 tab_open 51
+4, Lucky Compass, 34.00, 34.00, fk_open 31.00 tab_open 31
+4, Ti Tree Lad, 26.00, 26.00, fk_open 26.00 tab_open 26
+4, First Tosen, 151.00, 151.00, fk_open 81.00 tab_open 81
+4, Savethebesttillast, 19.00, 19.00, fk_open 14.00 tab_open 14
+4, Trinity's D'oro, 26.00, 26.00, fk_open 31.00 tab_open 31
+4, Last Bus Home, 91.00, 91.00, fk_open 81.00 tab_open 81
 4, Strike First, SCR
-4, Kaddari, 51.00, 51.00, fk_open 31.00
+4, Kaddari, 51.00, 51.00, fk_open 31.00 tab_open 31
 4, Sensational Ruler, SCR
 4, Skydream, SCR
 4, Koolatah Queen, SCR
-4, The Quiet Immortal, 5.50, 5.50, fk_open 3.80
+4, The Quiet Immortal, 5.50, 5.50, fk_open 3.80 tab_open 3.8
 4, Our Pierro, SCR
-4, Birdie Time, 21.00, 21.00, fk_open 19.00
-4, Just My Lot, 3.70, 3.70, fk_open 2.70
-4, Perfect Night, 2.35, 2.35, fk_open 3.80
-4, Shades Of Stardom, 9.50, 9.50, fk_open 7.50
-5, Spirit Angel, 6.50, 6.50, fk_open 5.33
-5, Gymkhana, 8.50, 8.50, fk_open 8.25
+4, Birdie Time, 21.00, 21.00, fk_open 19.00 tab_open 19
+4, Just My Lot, 3.70, 3.70, fk_open 2.70 tab_open 2.7
+4, Perfect Night, 2.35, 2.35, fk_open 3.80 tab_open 3.8
+4, Shades Of Stardom, 9.50, 9.50, fk_open 7.50 tab_open 7.5
+5, Spirit Angel, 6.50, 6.50, fk_open 5.33 tab_open 5.5
+5, Gymkhana, 8.50, 8.50, fk_open 8.25 tab_open 8.5
 5, Tosen Glory, SCR
-5, A Blue Star, 51.00, 51.00, fk_open 33.25
-5, I'mfallinforyou, 17.00, 17.00, fk_open 10.75
-5, Cuban Dawn, 29.00, 29.00, fk_open 20.50
-5, Devine Grunt, 7.00, 7.00, fk_open 5.88
-5, Pro Velocity, 51.00, 51.00, fk_open 33.25
+5, A Blue Star, 51.00, 51.00, fk_open 33.25 tab_open 34
+5, I'mfallinforyou, 17.00, 17.00, fk_open 10.75 tab_open 11
+5, Cuban Dawn, 29.00, 29.00, fk_open 20.50 tab_open 21
+5, Devine Grunt, 7.00, 7.00, fk_open 5.88 tab_open 6
+5, Pro Velocity, 51.00, 51.00, fk_open 33.25 tab_open 34
 5, Wondering Spirit, SCR
-5, So Long Ago, 5.75, 5.75, fk_open 7.25
-5, Sakakibara, 9.00, 9.00, fk_open 8.25
+5, So Long Ago, 5.75, 5.75, fk_open 7.25 tab_open 7.5
+5, Sakakibara, 9.00, 9.00, fk_open 8.25 tab_open 8.5
 5, Mike's Hope, SCR
-5, Ballistic Romeo, 8.50, 8.50, fk_open 9.75
+5, Ballistic Romeo, 8.50, 8.50, fk_open 9.75 tab_open 10
 5, Mr Margolin, SCR
-5, Epeiric, 4.80, 4.80, fk_open 4.28
-5, Caledonian Summer, 11.00, 11.00, fk_open 11.75
-6, Raven's Silver, 15.00, 15.00, fk_open 13.00
-6, Mont Saint Michel, 41.00, 41.00, fk_open 23.00
-6, Our Little Star, 15.00, 15.00, fk_open 16.00
-6, I'm Da Boss, 14.00, 14.00, fk_open 8.00
+5, Epeiric, 4.80, 4.80, fk_open 4.28 tab_open 4.4
+5, Caledonian Summer, 11.00, 11.00, fk_open 11.75 tab_open 12
+6, Raven's Silver, 15.00, 15.00, fk_open 13.00 tab_open 13
+6, Mont Saint Michel, 41.00, 41.00, fk_open 23.00 tab_open 23
+6, Our Little Star, 15.00, 15.00, fk_open 16.00 tab_open 16
+6, I'm Da Boss, 14.00, 14.00, fk_open 8.00 tab_open 8
 6, Edges Diamond, SCR
 6, Zane Zena, SCR
-6, Master Jack, 35.00, 35.00, fk_open 19.00
+6, Master Jack, 35.00, 35.00, fk_open 19.00 tab_open 19
 6, Glisk, SCR
-6, Olatunde, 5.50, 5.50, fk_open 8.00
-6, Chasing Rainbows, 2.10, 2.10, fk_open 2.10
-6, Posh Diamante, 5.00, 5.00, fk_open 4.80
+6, Olatunde, 5.50, 5.50, fk_open 8.00 tab_open 8
+6, Chasing Rainbows, 2.10, 2.10, fk_open 2.10 tab_open 2.1
+6, Posh Diamante, 5.00, 5.00, fk_open 4.80 tab_open 4.8
 6, Stein, SCR
 6, Fox Phire, SCR
 6, Strength Within, SCR
-6, Crank, 8.50, 8.50, fk_open 6.50
-7, Bullets High, 51.00, 51.00, fk_open 23.50
-7, Just Berrilliant, 81.00, 81.00, fk_open 34.17
-7, Fridge Monster, 10.00, 10.00, fk_open 22.67
-7, Desert Anthem, 10.00, 10.00, fk_open 22.17
+6, Crank, 8.50, 8.50, fk_open 6.50 tab_open 6.5
+7, Bullets High, 51.00, 51.00, fk_open 23.50 tab_open 23
+7, Just Berrilliant, 81.00, 81.00, fk_open 34.17 tab_open 34
+7, Fridge Monster, 10.00, 10.00, fk_open 22.67 tab_open 23
+7, Desert Anthem, 10.00, 10.00, fk_open 22.17 tab_open 23
 7, Coco Jen, SCR
-7, Miss Castelvecchio, 6.00, 6.00, fk_open 7.42
-7, World's My Oyster, 29.00, 29.00, fk_open 13.50
-7, Lario, 12.00, 12.00, fk_open 8.67
-7, Geffina, 34.00, 34.00, fk_open 23.00
-7, Shaalute, 7.50, 7.50, fk_open 13.00
+7, Miss Castelvecchio, 6.00, 6.00, fk_open 7.42 tab_open 7.5
+7, World's My Oyster, 29.00, 29.00, fk_open 13.50 tab_open 13
+7, Lario, 12.00, 12.00, fk_open 8.67 tab_open 8.5
+7, Geffina, 34.00, 34.00, fk_open 23.00 tab_open 23
+7, Shaalute, 7.50, 7.50, fk_open 13.00 tab_open 13
 7, Bold Strike, SCR
-7, Taung, 9.50, 9.50, fk_open 4.33
-7, Romantic Encounter, 5.00, 5.00, fk_open 6.00
-7, Jareth, 8.00, 8.00, fk_open 7.25
-7, Kurakka, 7.50, 7.50, fk_open 6.17
+7, Taung, 9.50, 9.50, fk_open 4.33 tab_open 4.2
+7, Romantic Encounter, 5.00, 5.00, fk_open 6.00 tab_open 6
+7, Jareth, 8.00, 8.00, fk_open 7.25 tab_open 7.5
+7, Kurakka, 7.50, 7.50, fk_open 6.17 tab_open 6
 8, High Altitude, SCR
-8, Lika Wreckin' Ball, 51.00, 51.00, fk_open 31.00
-8, Brutify, 9.00, 9.00, fk_open 12.00
-8, Sara's Rocket, 31.00, 31.00, fk_open 16.00
-8, I Said So, 7.50, 7.50, fk_open 6.50
-8, Manhattan Empire, 51.00, 51.00, fk_open 31.00
+8, Lika Wreckin' Ball, 51.00, 51.00, fk_open 31.00 tab_open 34
+8, Brutify, 9.00, 9.00, fk_open 12.00 tab_open 14
+8, Sara's Rocket, 31.00, 31.00, fk_open 16.00 tab_open 18
+8, I Said So, 7.50, 7.50, fk_open 6.50 tab_open 7.5
+8, Manhattan Empire, 51.00, 51.00, fk_open 31.00 tab_open 34
 8, Swing Your Magic, SCR
-8, You Said What, 41.00, 41.00, fk_open 18.00
-8, Tipsy Gypsy, 21.00, 21.00, fk_open 16.00
-8, Bee Admired, 3.90, 3.90, fk_open 5.50
-8, Miss Ellaneous, 9.00, 9.00, fk_open 4.80
-8, Farside, 21.00, 21.00, fk_open 16.00
-8, Succaforyou, 10.00, 10.00, fk_open 8.00
-8, Share The Music, 4.00, 4.00, fk_open 2.80
+8, You Said What, 41.00, 41.00, fk_open 18.00 tab_open 21
+8, Tipsy Gypsy, 21.00, 21.00, fk_open 16.00 tab_open 18
+8, Bee Admired, 3.90, 3.90, fk_open 5.50 tab_open 6.5
+8, Miss Ellaneous, 9.00, 9.00, fk_open 4.80 tab_open 5.5
+8, Farside, 21.00, 21.00, fk_open 16.00 tab_open 18
+8, Succaforyou, 10.00, 10.00, fk_open 8.00 tab_open 9
+8, Share The Music, 4.00, 4.00, fk_open 2.80 tab_open 3.2
 8, Cherry Hills, SCR
-8, Somebody Told Me, 23.00, 23.00, fk_open 16.00
-8, Aurora Storm, 51.00, 51.00, fk_open 41.00
+8, Somebody Told Me, 23.00, 23.00, fk_open 16.00 tab_open 18
+8, Aurora Storm, 51.00, 51.00, fk_open 41.00 tab_open 51
 8, Zetheros, SCR

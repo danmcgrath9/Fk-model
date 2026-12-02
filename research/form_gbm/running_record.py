@@ -20,7 +20,7 @@ import collections, csv, glob, math, os, re, sys
 
 here = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, here)
-from opens import parse_opens
+from opens import parse_opens, book_open
 
 L = os.path.join(here, "../../data/live_bets")
 OUT = os.path.join(L, "running-record.md")
@@ -87,7 +87,7 @@ def open_book():
             if len(pa) >= 3 and pa[0].isdigit():
                 scr = pa[2].upper().startswith("SCR")
                 fk, tab = (None, None) if scr else parse_opens(", ".join(pa[3:]))
-                px[(int(pa[0]), norm(pa[1]))] = (fk or tab, scr)
+                px[(int(pa[0]), norm(pa[1]))] = (book_open(fk, tab), scr)
         fin = finishes(res)
         ded = reported_deductions(P)
         by = collections.OrderedDict()
@@ -145,7 +145,7 @@ def main():
     days = sorted({r["date"] for r in ob})
     out = ["# Running record", "",
            "Rebuilt by research/form_gbm/running_record.py after every settle (founder, 16 Nov 2026: \"just want you to keep a "
-           "record of it\"). The model = the open book: every sheet-of-record order that fills at Form King's opening price, "
+           "record of it\"). The model = the open book: every sheet-of-record order that fills at the open (the longer of Form King's opening price and TAB's first price, founder 2 Dec 2026), "
            "a winner paid after TAB's deduction for its race as the founder reported it (no figure reported = the price "
            "taken), units as on the sheet (paper, not what BetMatic placed). The 9am list = "
            "the founder's own bets at the listed price, per bookie, assuming every listed horse was bet.", ""]

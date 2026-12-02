@@ -1,0 +1,21 @@
+{
+ "day": "Thursday",
+ "date": "3 December",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "Geelong",
+   "note": "",
+   "bets": [
+    {
+     "race": 7,
+     "time": "6:30PM",
+     "horse": "My Zephyr",
+     "price": "$16",
+     "units": "0.73u",
+     "rated": "$11.33"
+    }
+   ]
+  }
+ ]
+}

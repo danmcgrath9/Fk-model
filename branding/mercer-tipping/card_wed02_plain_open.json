@@ -14,6 +14,14 @@
      "price": "$10",
      "units": "0.71u",
      "rated": "$6.53"
+    },
+    {
+     "race": 6,
+     "time": "6:00PM",
+     "horse": "She's Got The Cash",
+     "price": "$4.80",
+     "units": "2.53u",
+     "rated": "$3.29"
     }
    ]
   }

@@ -1,104 +1,104 @@
 # Pakenham Park Fri 13 Nov, official going, final fields; market open in R1,2,3,4,5,6,7,8
-1, Kuheylan, 9.50, 9.50, fk_open 9.00
-1, Roll With It, 21.00, 21.00, fk_open 21.00
-1, Fulham Fox, 27.00, 27.00, fk_open 51.00
+1, Kuheylan, 9.50, 9.50, fk_open 9.00 tab_open 9
+1, Roll With It, 21.00, 21.00, fk_open 21.00 tab_open 21
+1, Fulham Fox, 27.00, 27.00, fk_open 51.00 tab_open 51
 1, Oda Mae, SCR, last 34.00, fk_open 26.00
 1, Open Fire, SCR, last 6.50, fk_open 6.00
-1, Lady Of Alsace, 27.00, 27.00, fk_open 26.00
+1, Lady Of Alsace, 27.00, 27.00, fk_open 26.00 tab_open 26
 1, Queen Of The Top, SCR
-1, Ambition In Bloom, 3.60, 3.60, fk_open 4.40
+1, Ambition In Bloom, 3.60, 3.60, fk_open 4.40 tab_open 4.4
 1, Helizangel, SCR, last 9.50, fk_open 13.00
-1, Star Je Taime, 2.00, 2.00, fk_open 2.90
-1, Zapatch, 31.00, 31.00, fk_open 41.00
-1, Via Theresa, 4.60, 4.60, fk_open 8.00
-2, Dempsey, 151.00, 151.00, fk_open 61.00
-2, Foxalation, 26.00, 26.00, fk_open 18.00
+1, Star Je Taime, 2.00, 2.00, fk_open 2.90 tab_open 2.9
+1, Zapatch, 31.00, 31.00, fk_open 41.00 tab_open 41
+1, Via Theresa, 4.60, 4.60, fk_open 8.00 tab_open 8
+2, Dempsey, 151.00, 151.00, fk_open 61.00 tab_open 61
+2, Foxalation, 26.00, 26.00, fk_open 18.00 tab_open 18
 2, Dextrose, SCR, last 23.00, fk_open 13.00
-2, Asparagus, 81.00, 81.00, fk_open 41.00
-2, Symphony Royale, 151.00, 151.00, fk_open 81.00
-2, Galivad, 6.00, 6.00, fk_open 4.90
-2, Barossa Bourbon, 151.00, 151.00, fk_open 81.00
-2, Tecknoking, 14.00, 14.00, fk_open 10.00
-2, Blue And Gold, 12.00, 12.00, fk_open 10.00
-2, Mongolian Hero, 1.90, 1.90, fk_open 3.05
-2, Capital Affair, 8.50, 8.50, fk_open 5.50
-2, Royal Canvas, 5.50, 5.50, fk_open 4.90
+2, Asparagus, 81.00, 81.00, fk_open 41.00 tab_open 41
+2, Symphony Royale, 151.00, 151.00, fk_open 81.00 tab_open 81
+2, Galivad, 6.00, 6.00, fk_open 4.90 tab_open 4.8
+2, Barossa Bourbon, 151.00, 151.00, fk_open 81.00 tab_open 81
+2, Tecknoking, 14.00, 14.00, fk_open 10.00 tab_open 10
+2, Blue And Gold, 12.00, 12.00, fk_open 10.00 tab_open 10
+2, Mongolian Hero, 1.90, 1.90, fk_open 3.05 tab_open 3.1
+2, Capital Affair, 8.50, 8.50, fk_open 5.50 tab_open 5.5
+2, Royal Canvas, 5.50, 5.50, fk_open 4.90 tab_open 4.8
 2, King Campania, SCR
-2, Shamakita, 18.00, 18.00, fk_open 21.00
-3, Reelness, 126.00, 126.00, fk_open 101.00
-3, Hill Of Olives, 51.00, 51.00, fk_open 76.00
-3, Kokeshi, 4.50, 4.50, fk_open 4.20
-3, Heavy Is The Head, 6.00, 6.00, fk_open 6.00
-3, Scentrique, 6.50, 6.50, fk_open 6.50
-3, Shipping Steel, 61.00, 61.00, fk_open 101.00
-3, Iftihar, 6.25, 6.25, fk_open 5.50
-3, Amber Smile, 9.50, 9.50, fk_open 12.00
-3, Calexpo, 9.50, 9.50, fk_open 15.00
-3, Percipient, 4.00, 4.00, fk_open 4.60
-3, Smart Step, 10.00, 10.00, fk_open 7.50
+2, Shamakita, 18.00, 18.00, fk_open 21.00 tab_open 21
+3, Reelness, 126.00, 126.00, fk_open 101.00 tab_open 101
+3, Hill Of Olives, 51.00, 51.00, fk_open 76.00 tab_open 71
+3, Kokeshi, 4.50, 4.50, fk_open 4.20 tab_open 4.2
+3, Heavy Is The Head, 6.00, 6.00, fk_open 6.00 tab_open 6
+3, Scentrique, 6.50, 6.50, fk_open 6.50 tab_open 6.5
+3, Shipping Steel, 61.00, 61.00, fk_open 101.00 tab_open 101
+3, Iftihar, 6.25, 6.25, fk_open 5.50 tab_open 5.5
+3, Amber Smile, 9.50, 9.50, fk_open 12.00 tab_open 15
+3, Calexpo, 9.50, 9.50, fk_open 15.00 tab_open 15
+3, Percipient, 4.00, 4.00, fk_open 4.60 tab_open 4.6
+3, Smart Step, 10.00, 10.00, fk_open 7.50 tab_open 7.5
 3, Slugger, SCR
-3, Cruise On Bye, 17.00, 17.00, fk_open 13.00
-3, Miss Home Body, 21.00, 21.00, fk_open 23.00
+3, Cruise On Bye, 17.00, 17.00, fk_open 13.00 tab_open 13
+3, Miss Home Body, 21.00, 21.00, fk_open 23.00 tab_open 23
 3, Activating, SCR
-3, Snow Cabin, 8.50, 8.50, fk_open 7.50
-4, Corona Lad, 13.00, 13.00, fk_open 10.00
-4, Port Philip, 41.00, 41.00, fk_open 34.00
-4, Superstock, 5.00, 5.00, fk_open 7.00
-4, Verifier, 9.00, 9.00, fk_open 9.00
-4, Chocolate Royal, 15.00, 15.00, fk_open 34.00
-4, Amawasha, 21.00, 21.00, fk_open 11.00
-4, Opus, 91.00, 91.00, fk_open 34.00
-4, Foix, 11.00, 11.00, fk_open 9.00
-4, So Brave, 9.00, 9.00, fk_open 10.00
-4, Melek, 2.70, 2.70, fk_open 2.90
-4, Celtic Park, 8.00, 8.00, fk_open 4.40
-5, Diggers Aim, 151.00, 151.00, fk_open 41.00
-5, Balance, 13.00, 13.00, fk_open 5.50
-5, Brass In Pocket, 7.00, 7.00, fk_open 7.00
-5, Gazerati, 5.50, 5.50, fk_open 4.60
-5, Cool Savanna, 71.00, 71.00, fk_open 31.00
-5, King Maywin, 14.00, 14.00, fk_open 10.00
-5, In A Tizzy, 5.25, 5.25, fk_open 5.00
-5, Lomu, 4.80, 4.80, fk_open 9.00
-5, Autumn Rainbow, 8.50, 8.50, fk_open 10.00
-5, Jarbardar, 5.00, 5.00, fk_open 5.50
-6, Bifrost, 9.00, 9.00, fk_open 7.00
+3, Snow Cabin, 8.50, 8.50, fk_open 7.50 tab_open 7.5
+4, Corona Lad, 13.00, 13.00, fk_open 10.00 tab_open 10
+4, Port Philip, 41.00, 41.00, fk_open 34.00 tab_open 34
+4, Superstock, 5.00, 5.00, fk_open 7.00 tab_open 7
+4, Verifier, 9.00, 9.00, fk_open 9.00 tab_open 9
+4, Chocolate Royal, 15.00, 15.00, fk_open 34.00 tab_open 34
+4, Amawasha, 21.00, 21.00, fk_open 11.00 tab_open 11
+4, Opus, 91.00, 91.00, fk_open 34.00 tab_open 34
+4, Foix, 11.00, 11.00, fk_open 9.00 tab_open 9
+4, So Brave, 9.00, 9.00, fk_open 10.00 tab_open 10
+4, Melek, 2.70, 2.70, fk_open 2.90 tab_open 2.9
+4, Celtic Park, 8.00, 8.00, fk_open 4.40 tab_open 4.4
+5, Diggers Aim, 151.00, 151.00, fk_open 41.00 tab_open 41
+5, Balance, 13.00, 13.00, fk_open 5.50 tab_open 5.5
+5, Brass In Pocket, 7.00, 7.00, fk_open 7.00 tab_open 7
+5, Gazerati, 5.50, 5.50, fk_open 4.60 tab_open 4.6
+5, Cool Savanna, 71.00, 71.00, fk_open 31.00 tab_open 31
+5, King Maywin, 14.00, 14.00, fk_open 10.00 tab_open 10
+5, In A Tizzy, 5.25, 5.25, fk_open 5.00 tab_open 5
+5, Lomu, 4.80, 4.80, fk_open 9.00 tab_open 9
+5, Autumn Rainbow, 8.50, 8.50, fk_open 10.00 tab_open 10
+5, Jarbardar, 5.00, 5.00, fk_open 5.50 tab_open 5.5
+6, Bifrost, 9.00, 9.00, fk_open 7.00 tab_open 7
 6, Free To Play, SCR, last 101.00, fk_open 101.00
-6, Mr Tickles, 15.00, 15.00, fk_open 9.00
-6, Abovethefrostline, 35.00, 35.00, fk_open 21.00
-6, Laura's Gold, 23.00, 23.00, fk_open 19.00
-6, Eureka Rose, 41.00, 41.00, fk_open 34.00
-6, Favour The Bold, 11.00, 11.00, fk_open 13.00
-6, Inside Man, 101.00, 101.00, fk_open 81.00
-6, Affirmative Lad, 21.00, 21.00, fk_open 19.00
-6, Hello Romeo, 6.25, 6.25, fk_open 7.00
-6, Mad About Magnus, 2.50, 2.50, fk_open 3.00
-6, Bel Lupa, 3.50, 3.50, fk_open 3.20
-7, Blondeau, 34.00, 34.00, fk_open 20.00
+6, Mr Tickles, 15.00, 15.00, fk_open 9.00 tab_open 9
+6, Abovethefrostline, 35.00, 35.00, fk_open 21.00 tab_open 21
+6, Laura's Gold, 23.00, 23.00, fk_open 19.00 tab_open 19
+6, Eureka Rose, 41.00, 41.00, fk_open 34.00 tab_open 34
+6, Favour The Bold, 11.00, 11.00, fk_open 13.00 tab_open 13
+6, Inside Man, 101.00, 101.00, fk_open 81.00 tab_open 81
+6, Affirmative Lad, 21.00, 21.00, fk_open 19.00 tab_open 19
+6, Hello Romeo, 6.25, 6.25, fk_open 7.00 tab_open 7
+6, Mad About Magnus, 2.50, 2.50, fk_open 3.00 tab_open 3
+6, Bel Lupa, 3.50, 3.50, fk_open 3.20 tab_open 3.2
+7, Blondeau, 34.00, 34.00, fk_open 20.00 tab_open 19
 7, Nation State, SCR
-7, Overactive, 17.00, 17.00, fk_open 12.50
-7, Some People Callme, 9.00, 9.00, fk_open 11.50
-7, Ten Warriors, 4.60, 4.60, fk_open 4.50
-7, Efferato, 19.00, 19.00, fk_open 20.00
-7, Sussex Duchess, 9.50, 9.50, fk_open 13.00
-7, King West, 10.00, 10.00, fk_open 5.50
-7, Bardia's Dream, 9.50, 9.50, fk_open 14.50
-7, Blankfield, 6.00, 6.00, fk_open 7.25
-7, Yum, 10.00, 10.00, fk_open 8.25
-7, Fatty Finn, 12.00, 12.00, fk_open 16.50
-7, Deliberate Ploy, 12.00, 12.00, fk_open 11.00
-7, Cattle Camp, 4.80, 4.80, fk_open 6.00
-8, Warchime, 81.00, 81.00, fk_open 71.00
-8, Russian Front, 19.00, 19.00, fk_open 13.00
-8, Jewel Bay, 31.00, 31.00, fk_open 34.00
-8, Ruakaka Raider, 14.00, 14.00, fk_open 17.00
-8, Hey Bella, 16.00, 16.00, fk_open 15.00
-8, Lots Of Time, 21.00, 21.00, fk_open 18.00
-8, Blue Bandit, 12.00, 12.00, fk_open 15.00
-8, Orovero, 4.60, 4.60, fk_open 6.50
-8, Sumo Sandy, 4.40, 4.40, fk_open 4.40
-8, Zourain, 11.00, 11.00, fk_open 11.00
-8, Little Richo, 4.20, 4.20, fk_open 6.00
-8, Katsumi Orochi, 10.00, 10.00, fk_open 9.00
-8, Let It Beel, 7.50, 7.50, fk_open 10.00
-8, Light Moves, 5.50, 5.50, fk_open 4.80
+7, Overactive, 17.00, 17.00, fk_open 12.50 tab_open 12
+7, Some People Callme, 9.00, 9.00, fk_open 11.50 tab_open 11
+7, Ten Warriors, 4.60, 4.60, fk_open 4.50 tab_open 4.4
+7, Efferato, 19.00, 19.00, fk_open 20.00 tab_open 19
+7, Sussex Duchess, 9.50, 9.50, fk_open 13.00 tab_open 13
+7, King West, 10.00, 10.00, fk_open 5.50 tab_open 5.5
+7, Bardia's Dream, 9.50, 9.50, fk_open 14.50 tab_open 14
+7, Blankfield, 6.00, 6.00, fk_open 7.25 tab_open 7
+7, Yum, 10.00, 10.00, fk_open 8.25 tab_open 8
+7, Fatty Finn, 12.00, 12.00, fk_open 16.50 tab_open 16
+7, Deliberate Ploy, 12.00, 12.00, fk_open 11.00 tab_open 11
+7, Cattle Camp, 4.80, 4.80, fk_open 6.00 tab_open 6.5
+8, Warchime, 81.00, 81.00, fk_open 71.00 tab_open 71
+8, Russian Front, 19.00, 19.00, fk_open 13.00 tab_open 13
+8, Jewel Bay, 31.00, 31.00, fk_open 34.00 tab_open 34
+8, Ruakaka Raider, 14.00, 14.00, fk_open 17.00 tab_open 17
+8, Hey Bella, 16.00, 16.00, fk_open 15.00 tab_open 15
+8, Lots Of Time, 21.00, 21.00, fk_open 18.00 tab_open 18
+8, Blue Bandit, 12.00, 12.00, fk_open 15.00 tab_open 15
+8, Orovero, 4.60, 4.60, fk_open 6.50 tab_open 6.5
+8, Sumo Sandy, 4.40, 4.40, fk_open 4.40 tab_open 4.4
+8, Zourain, 11.00, 11.00, fk_open 11.00 tab_open 11
+8, Little Richo, 4.20, 4.20, fk_open 6.00 tab_open 6
+8, Katsumi Orochi, 10.00, 10.00, fk_open 9.00 tab_open 9
+8, Let It Beel, 7.50, 7.50, fk_open 10.00 tab_open 10
+8, Light Moves, 5.50, 5.50, fk_open 4.80 tab_open 4.8

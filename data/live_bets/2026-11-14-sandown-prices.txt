@@ -1,16 +1,16 @@
 # Sandown Hillside Sat 14 Nov, official going, final fields; market open in R1,2,3,4,5,6,7,8,9,10; PROVISIONAL: 1 runners without a rider
-1, Affluential, 151.00, 151.00, fk_open 81.00
-1, Cable Dancer, 0, 0
-1, Shaiyhar, 67.00, 67.00, fk_open 41.00
-1, House Of Lords, 16.00, 16.00, fk_open 7.00
+1, Affluential, 151.00, 151.00, fk_open 81.00 tab_open 81
+1, Cable Dancer, 0, 0, tab_open 17
+1, Shaiyhar, 67.00, 67.00, fk_open 41.00 tab_open 41
+1, House Of Lords, 16.00, 16.00, fk_open 7.00 tab_open 7
 1, Federer, SCR
-1, Suffolk Star, 0, 0
-1, Mr O'reilly, 5.00, 5.00, fk_open 7.50
-1, Fiorowngood, 6.00, 6.00, fk_open 8.50
-1, Bur Dubai, 0, 0
-1, Johnich, 10.00, 10.00, fk_open 7.00
-1, Ichnusa, 2.40, 2.40, fk_open 3.00
-1, Dad And Dave, 11.00, 11.00, fk_open 9.50
+1, Suffolk Star, 0, 0, tab_open 41
+1, Mr O'reilly, 5.00, 5.00, fk_open 7.50 tab_open 7.5
+1, Fiorowngood, 6.00, 6.00, fk_open 8.50 tab_open 8.5
+1, Bur Dubai, 0, 0, tab_open 12
+1, Johnich, 10.00, 10.00, fk_open 7.00 tab_open 7
+1, Ichnusa, 2.40, 2.40, fk_open 3.00 tab_open 3
+1, Dad And Dave, 11.00, 11.00, fk_open 9.50 tab_open 9.5
 2, Oceans Blue, 0, 0
 2, Unkechaug, 0, 0
 2, Caddington, 0, 0
@@ -32,69 +32,69 @@
 2, Calamari Ring, 0, 0
 2, Autumn Rainbow, 0, 0
 2, Lady Catalina, 0, 0
-2, Nation State, 0, 0
+2, Nation State, 0, 0, tab_open 11
 2, Suspect, SCR
-2, Skippers Canyon, 10.00, 10.00, fk_open 15.00
-2, Charming Nic, 0, 0
-2, Mometz, 0, 0
-2, Fluent, 0, 0
-2, Alero, 0, 0
-2, Parvenu, 6.25, 6.25, fk_open 6.00
-2, Chicago Blues, 0, 0
-2, Bacash, 5.00, 5.00, fk_open 8.00
-2, Befuddle, 7.00, 7.00, fk_open 10.00
-2, Just A Journey, 12.00, 12.00, fk_open 13.00
-2, Karren, 2.60, 2.60, fk_open 3.30
-2, Ruska Roma, 8.00, 8.00, fk_open 11.00
-3, El Rocko, 23.00, 23.00, fk_open 18.00
-3, Roadcone, 0, 0
-3, Porter, 3.30, 3.30, fk_open 3.10
-3, Grid Girl, 12.00, 12.00, fk_open 6.25
-3, Oak Beach, 13.00, 13.00, fk_open 12.00
-3, Currawood, 0, 0
-3, Ferivia, 10.00, 10.00, fk_open 13.50
-3, Fundamental Nature, 2.20, 2.20, fk_open 2.73
-3, Impulsive Reaction, 19.00, 19.00, fk_open 15.50
+2, Skippers Canyon, 10.00, 10.00, fk_open 15.00 tab_open 15
+2, Charming Nic, 0, 0, tab_open 61
+2, Mometz, 0, 0, tab_open 18
+2, Fluent, 0, 0, tab_open 21
+2, Alero, 0, 0, tab_open 17
+2, Parvenu, 6.25, 6.25, fk_open 6.00 tab_open 6
+2, Chicago Blues, 0, 0, tab_open 17
+2, Bacash, 5.00, 5.00, fk_open 8.00 tab_open 8
+2, Befuddle, 7.00, 7.00, fk_open 10.00 tab_open 10
+2, Just A Journey, 12.00, 12.00, fk_open 13.00 tab_open 13
+2, Karren, 2.60, 2.60, fk_open 3.30 tab_open 3.3
+2, Ruska Roma, 8.00, 8.00, fk_open 11.00 tab_open 11
+3, El Rocko, 23.00, 23.00, fk_open 18.00 tab_open 17
+3, Roadcone, 0, 0, tab_open 10
+3, Porter, 3.30, 3.30, fk_open 3.10 tab_open 3.2
+3, Grid Girl, 12.00, 12.00, fk_open 6.25 tab_open 6
+3, Oak Beach, 13.00, 13.00, fk_open 12.00 tab_open 13
+3, Currawood, 0, 0, tab_open 34
+3, Ferivia, 10.00, 10.00, fk_open 13.50 tab_open 13
+3, Fundamental Nature, 2.20, 2.20, fk_open 2.73 tab_open 2.7
+3, Impulsive Reaction, 19.00, 19.00, fk_open 15.50 tab_open 15
 4, Rick's Cafe, SCR
-4, Flag Flyer, 0, 0
-4, Durban Harbour, 51.00, 51.00, fk_open 23.00
-4, Dragoon, 26.00, 26.00, fk_open 26.00
-4, Nearing Liberty, 18.00, 18.00, fk_open 19.00
-4, Revolver, 0, 0
-4, Coco Jen, 0, 0
-4, Two Wolves, 0, 0
+4, Flag Flyer, 0, 0, tab_open 31
+4, Durban Harbour, 51.00, 51.00, fk_open 23.00 tab_open 23
+4, Dragoon, 26.00, 26.00, fk_open 26.00 tab_open 26
+4, Nearing Liberty, 18.00, 18.00, fk_open 19.00 tab_open 19
+4, Revolver, 0, 0, tab_open 12
+4, Coco Jen, 0, 0, tab_open 51
+4, Two Wolves, 0, 0, tab_open 9.5
 4, Politely Dun, SCR
-4, Oceana Dream, 7.50, 7.50, fk_open 5.50
-4, Terrortorian, 0, 0
-4, The Muffin Man, 5.50, 5.50, fk_open 17.00
-4, Brave Danza, 6.00, 6.00, fk_open 5.50
-4, Jackknife, 34.00, 34.00, fk_open 34.00
-4, Killenaule, 5.00, 5.00, fk_open 5.00
-4, Falls Of Acharn, 11.00, 11.00, fk_open 19.00
-4, Geneva, 4.40, 4.40, fk_open 7.50
-5, Milsons Point, 9.00, 9.00, fk_open 9.17
-5, Strong Tempo, 9.00, 9.00, fk_open 5.25
-5, Meness, 61.00, 61.00, fk_open 28.50
-5, Hydro Rush, 16.00, 16.00, fk_open 13.00
-5, Consulate, 6.50, 6.50, fk_open 5.27
-5, Fast Freddie, 14.00, 14.00, fk_open 18.00
-5, Harry Lime, 8.00, 8.00, fk_open 7.25
-5, Viking Kid, 126.00, 126.00, fk_open 63.50
+4, Oceana Dream, 7.50, 7.50, fk_open 5.50 tab_open 5.5
+4, Terrortorian, 0, 0, tab_open 14
+4, The Muffin Man, 5.50, 5.50, fk_open 17.00 tab_open 17
+4, Brave Danza, 6.00, 6.00, fk_open 5.50 tab_open 5.5
+4, Jackknife, 34.00, 34.00, fk_open 34.00 tab_open 34
+4, Killenaule, 5.00, 5.00, fk_open 5.00 tab_open 5
+4, Falls Of Acharn, 11.00, 11.00, fk_open 19.00 tab_open 19
+4, Geneva, 4.40, 4.40, fk_open 7.50 tab_open 7.5
+5, Milsons Point, 9.00, 9.00, fk_open 9.17 tab_open 9.5
+5, Strong Tempo, 9.00, 9.00, fk_open 5.25 tab_open 5.5
+5, Meness, 61.00, 61.00, fk_open 28.50 tab_open 31
+5, Hydro Rush, 16.00, 16.00, fk_open 13.00 tab_open 15
+5, Consulate, 6.50, 6.50, fk_open 5.27 tab_open 4.8
+5, Fast Freddie, 14.00, 14.00, fk_open 18.00 tab_open 21
+5, Harry Lime, 8.00, 8.00, fk_open 7.25 tab_open 8.5
+5, Viking Kid, 126.00, 126.00, fk_open 63.50 tab_open 101
 5, Katoto, SCR
-5, Magna Sententia, 4.40, 4.40, fk_open 7.17
-5, Anglais, 14.00, 14.00, fk_open 16.50
-5, Star Of Macedon, 5.00, 5.00, fk_open 6.50
-6, Unflinching, 71.00, 71.00, fk_open 56.00
-6, Philosopher, 0, 0
-6, Oak Hill, 7.00, 7.00, fk_open 8.75
-6, Don't Hope Do, 5.50, 5.50, fk_open 4.90
-6, Lake Forest, 0, 0
-6, Tennessee Spirit, 10.00, 10.00, fk_open 12.50
-6, Mcgaw, 0, 0
-6, Saluted, 14.00, 14.00, fk_open 14.50
-6, Bred 'em All, 3.20, 3.20, fk_open 2.75
-6, Thanks Gorgeous, 21.00, 21.00, fk_open 17.50
-6, Pallaton, 8.00, 8.00, fk_open 9.25
+5, Magna Sententia, 4.40, 4.40, fk_open 7.17 tab_open 7
+5, Anglais, 14.00, 14.00, fk_open 16.50 tab_open 15
+5, Star Of Macedon, 5.00, 5.00, fk_open 6.50 tab_open 6.5
+6, Unflinching, 71.00, 71.00, fk_open 56.00 tab_open 51
+6, Philosopher, 0, 0, tab_open 10
+6, Oak Hill, 7.00, 7.00, fk_open 8.75 tab_open 8.5
+6, Don't Hope Do, 5.50, 5.50, fk_open 4.90 tab_open 4.8
+6, Lake Forest, 0, 0, tab_open 12
+6, Tennessee Spirit, 10.00, 10.00, fk_open 12.50 tab_open 12
+6, Mcgaw, 0, 0, tab_open 17
+6, Saluted, 14.00, 14.00, fk_open 14.50 tab_open 14
+6, Bred 'em All, 3.20, 3.20, fk_open 2.75 tab_open 2.7
+6, Thanks Gorgeous, 21.00, 21.00, fk_open 17.50 tab_open 17
+6, Pallaton, 8.00, 8.00, fk_open 9.25 tab_open 9.5
 7, Unflinching, 0, 0
 7, Philosopher, 0, 0
 7, Oak Hill, 0, 0
@@ -111,53 +111,53 @@
 7, Bred 'em All, 0, 0
 7, Thanks Gorgeous, 0, 0
 7, Pallaton, 0, 0
-7, Caddington, 11.00, 11.00, fk_open 11.00
-7, Semantics, 14.00, 14.00, fk_open 15.50
-7, Cavill Avenue, 51.00, 51.00, fk_open 51.00
-7, Nishioka, 20.00, 20.00, fk_open 17.50
-7, Angels Fury, 19.00, 19.00, fk_open 17.50
-7, Affari, 6.75, 6.75, fk_open 6.25
-7, Natural Fling, 4.40, 4.40, fk_open 3.20
-7, Ciaron's Star, 8.00, 8.00, fk_open 9.75
+7, Caddington, 11.00, 11.00, fk_open 11.00 tab_open 11
+7, Semantics, 14.00, 14.00, fk_open 15.50 tab_open 15
+7, Cavill Avenue, 51.00, 51.00, fk_open 51.00 tab_open 51
+7, Nishioka, 20.00, 20.00, fk_open 17.50 tab_open 17
+7, Angels Fury, 19.00, 19.00, fk_open 17.50 tab_open 17
+7, Affari, 6.75, 6.75, fk_open 6.25 tab_open 6.5
+7, Natural Fling, 4.40, 4.40, fk_open 3.20 tab_open 3.2
+7, Ciaron's Star, 8.00, 8.00, fk_open 9.75 tab_open 9.5
 7, Chayan, SCR
-7, Sequinned, 6.00, 6.00, fk_open 8.00
-7, Rubi's Choice, 81.00, 81.00, fk_open 61.00
-7, Aroused, 7.50, 7.50, fk_open 8.75
-7, Almost An Angel, 0, 0
-7, Calamari Ring, 23.00, 23.00, fk_open 34.00
-7, Lady Catalina, 41.00, 41.00, fk_open 34.00
-8, Jimmysstar, 4.00, 4.00, fk_open 4.47
-8, Desert Lightning, 0, 0
-8, Pericles, 5.50, 5.50, fk_open 6.50
-8, War Machine, 21.00, 21.00, fk_open 12.33
-8, Splash Back, 11.00, 11.00, fk_open 11.00
-8, Angel Capital, 0, 0
-8, Shadhavar, 4.40, 4.40, fk_open 7.00
-8, Beiwacht, 2.90, 2.90, fk_open 4.23
-9, Smokin' Romans, 0, 0
-9, Vauban, 51.00, 51.00, fk_open 41.00
-9, Asterix, 41.00, 41.00, fk_open 34.00
-9, Knight's Choice, 0, 0
-9, Torranzino, 51.00, 51.00, fk_open 41.00
-9, She's A Hustler, 10.00, 10.00, fk_open 10.00
-9, Kingswood, 3.80, 3.80, fk_open 3.60
-9, Middle Earth, 26.00, 26.00, fk_open 26.00
-9, Juja Kibo, 4.80, 4.80, fk_open 6.00
-9, Small Fry, 3.50, 3.50, fk_open 2.80
-9, Travolta, 8.00, 8.00, fk_open 8.50
-9, Darkbonee, 21.00, 21.00, fk_open 11.00
-9, Strictly Business, 126.00, 126.00, fk_open 101.00
-10, Merrigold, 0, 0
-10, Betwitchery, 0, 0
-10, On Display, 0, 0
-10, Astral Flame, 0, 0
-10, Bossy Benita, 35.00, 35.00, fk_open 61.00
-10, Superfabulistic, 6.00, 6.00, fk_open 6.50
-10, Terilee, 17.00, 17.00, fk_open 15.00
+7, Sequinned, 6.00, 6.00, fk_open 8.00 tab_open 8
+7, Rubi's Choice, 81.00, 81.00, fk_open 61.00 tab_open 61
+7, Aroused, 7.50, 7.50, fk_open 8.75 tab_open 8.5
+7, Almost An Angel, 0, 0, tab_open 101
+7, Calamari Ring, 23.00, 23.00, fk_open 34.00 tab_open 34
+7, Lady Catalina, 41.00, 41.00, fk_open 34.00 tab_open 34
+8, Jimmysstar, 4.00, 4.00, fk_open 4.47 tab_open 4.2
+8, Desert Lightning, 0, 0, tab_open 61
+8, Pericles, 5.50, 5.50, fk_open 6.50 tab_open 5.5
+8, War Machine, 21.00, 21.00, fk_open 12.33 tab_open 15
+8, Splash Back, 11.00, 11.00, fk_open 11.00 tab_open 13
+8, Angel Capital, 0, 0, tab_open 4.6
+8, Shadhavar, 4.40, 4.40, fk_open 7.00 tab_open 7
+8, Beiwacht, 2.90, 2.90, fk_open 4.23 tab_open 3.5
+9, Smokin' Romans, 0, 0, tab_open 101
+9, Vauban, 51.00, 51.00, fk_open 41.00 tab_open 41
+9, Asterix, 41.00, 41.00, fk_open 34.00 tab_open 34
+9, Knight's Choice, 0, 0, tab_open 26
+9, Torranzino, 51.00, 51.00, fk_open 41.00 tab_open 41
+9, She's A Hustler, 10.00, 10.00, fk_open 10.00 tab_open 10
+9, Kingswood, 3.80, 3.80, fk_open 3.60 tab_open 3.6
+9, Middle Earth, 26.00, 26.00, fk_open 26.00 tab_open 26
+9, Juja Kibo, 4.80, 4.80, fk_open 6.00 tab_open 6
+9, Small Fry, 3.50, 3.50, fk_open 2.80 tab_open 2.8
+9, Travolta, 8.00, 8.00, fk_open 8.50 tab_open 8.5
+9, Darkbonee, 21.00, 21.00, fk_open 11.00 tab_open 11
+9, Strictly Business, 126.00, 126.00, fk_open 101.00 tab_open 101
+10, Merrigold, 0, 0, tab_open 17
+10, Betwitchery, 0, 0, tab_open 81
+10, On Display, 0, 0, tab_open 13
+10, Astral Flame, 0, 0, tab_open 17
+10, Bossy Benita, 35.00, 35.00, fk_open 61.00 tab_open 61
+10, Superfabulistic, 6.00, 6.00, fk_open 6.50 tab_open 6.5
+10, Terilee, 17.00, 17.00, fk_open 15.00 tab_open 15
 10, Cilacap, SCR
 10, Davida, SCR
-10, Concord Connie, 1.70, 1.70, fk_open 2.10
-10, Naraghi, 101.00, 101.00, fk_open 101.00
-10, Russian Choice, 0, 0
-10, Savitri, 8.00, 8.00, fk_open 5.50
-10, Tomato Toastie, 10.00, 10.00, fk_open 15.00
+10, Concord Connie, 1.70, 1.70, fk_open 2.10 tab_open 2.1
+10, Naraghi, 101.00, 101.00, fk_open 101.00 tab_open 151
+10, Russian Choice, 0, 0, tab_open 101
+10, Savitri, 8.00, 8.00, fk_open 5.50 tab_open 5.5
+10, Tomato Toastie, 10.00, 10.00, fk_open 15.00 tab_open 15

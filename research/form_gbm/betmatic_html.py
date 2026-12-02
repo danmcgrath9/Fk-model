@@ -17,7 +17,7 @@ open bets only, no top-ups (founder, 2 Nov). --results settles at our price with
 """
 import argparse, csv, glob, html, json, os, re, sys, collections
 here = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, here)
-from opens import parse_opens
+from opens import parse_opens, book_open
 from deductions import race_deductions
 L = os.path.join(here, "../../data/live_bets")
 norm = lambda s: re.sub(r"[^a-z0-9]", "", s.lower())
@@ -35,7 +35,7 @@ def main():
         if len(pa) >= 3 and pa[0].isdigit():
             scr = pa[2].upper().startswith("SCR")
             fk, tab = (None, None) if scr else parse_opens(", ".join(pa[3:]))
-            px[(int(pa[0]), norm(pa[1]))] = (None if scr else float(pa[2]), fk or tab, scr)
+            px[(int(pa[0]), norm(pa[1]))] = (None if scr else float(pa[2]), book_open(fk, tab), scr)
     won = {}
     if a.results:
         for l in open(a.results):

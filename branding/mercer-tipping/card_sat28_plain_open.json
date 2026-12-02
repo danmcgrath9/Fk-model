@@ -33,7 +33,7 @@
      "race": 6,
      "time": "4:01PM",
      "horse": "Jingu Express",
-     "price": "$13.33",
+     "price": "$14",
      "units": "1.53u",
      "rated": "$7.13"
     },
@@ -41,7 +41,7 @@
      "race": 7,
      "time": "4:41PM",
      "horse": "Mythic",
-     "price": "$18",
+     "price": "$19",
      "units": "0.65u",
      "rated": "$12.70"
     }

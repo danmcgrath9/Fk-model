@@ -1,110 +1,110 @@
 # Echuca Tue 3 Nov (going SOFT 7, founder), re-priced Tue 9:30am on the final field with all 1 Nov rules; prices 9:33am Tue
 1, Graham, SCR, last 5.00, fk_open 4.80
-1, Mutsuhito, 7.50, 7.50, fk_open 7.50
-1, Grunnettan, 12.00, 12.00, fk_open 14.00
-1, Serin, 41.00, 41.00, fk_open 51.00
-1, Frozen Tide, 1.90, 1.90, fk_open 4.40
-1, Crackerjack Hatch, 4.60, 4.60, fk_open 4.40
+1, Mutsuhito, 7.50, 7.50, fk_open 7.50 tab_open 7.5
+1, Grunnettan, 12.00, 12.00, fk_open 14.00 tab_open 14
+1, Serin, 41.00, 41.00, fk_open 51.00 tab_open 51
+1, Frozen Tide, 1.90, 1.90, fk_open 4.40 tab_open 4.4
+1, Crackerjack Hatch, 4.60, 4.60, fk_open 4.40 tab_open 4.4
 1, Burning Sensation, SCR, last 11.00, fk_open 11.00
-1, Salina Special, 6.00, 6.00, fk_open 4.00
-1, Earthly Crown, 15.00, 15.00, fk_open 13.00
-2, The Cunning Fox, 2.05, 2.05, fk_open 1.75
-2, Benbulben, 31.00, 31.00, fk_open 23.00
-2, Roaring Engine, 3.40, 3.40, fk_open 2.80
-2, Smokin' Rohie, 8.00, 8.00, fk_open 16.00
-2, Call Me Francis, 31.00, 31.00, fk_open 31.00
+1, Salina Special, 6.00, 6.00, fk_open 4.00 tab_open 4
+1, Earthly Crown, 15.00, 15.00, fk_open 13.00 tab_open 13
+2, The Cunning Fox, 2.05, 2.05, fk_open 1.75 tab_open 1.75
+2, Benbulben, 31.00, 31.00, fk_open 23.00 tab_open 23
+2, Roaring Engine, 3.40, 3.40, fk_open 2.80 tab_open 2.8
+2, Smokin' Rohie, 8.00, 8.00, fk_open 16.00 tab_open 16
+2, Call Me Francis, 31.00, 31.00, fk_open 31.00 tab_open 31
 2, Larryoctane, SCR, last 16.00, fk_open 13.00
-2, Tempest Moon, 5.00, 5.00, fk_open 9.00
+2, Tempest Moon, 5.00, 5.00, fk_open 9.00 tab_open 9
 2, Black Rutile, SCR
-2, Devoted To You, 26.00, 26.00, fk_open 23.00
+2, Devoted To You, 26.00, 26.00, fk_open 23.00 tab_open 23
 2, Phoenician, SCR
-3, See No City, 10.00, 10.00, fk_open 31.00
-3, Bambu Babe, 41.00, 41.00, fk_open 41.00
-3, Salarae, 10.00, 10.00, fk_open 13.00
-3, Bon Over, 11.00, 11.00, fk_open 13.00
+3, See No City, 10.00, 10.00, fk_open 31.00 tab_open 34
+3, Bambu Babe, 41.00, 41.00, fk_open 41.00 tab_open 34
+3, Salarae, 10.00, 10.00, fk_open 13.00 tab_open 13
+3, Bon Over, 11.00, 11.00, fk_open 13.00 tab_open 13
 3, Iron Stupa, SCR, last 7.50, fk_open 9.50
-3, The Old Man, 5.50, 5.50, fk_open 16.00
-3, Scusies, 35.00, 35.00, fk_open 31.00
-3, Ninetyfiveinafifty, 4.40, 4.40, fk_open 6.50
-3, Lady Courrege, 19.00, 19.00, fk_open 17.00
-3, Charleanor, 27.00, 27.00, fk_open 21.00
+3, The Old Man, 5.50, 5.50, fk_open 16.00 tab_open 15
+3, Scusies, 35.00, 35.00, fk_open 31.00 tab_open 41
+3, Ninetyfiveinafifty, 4.40, 4.40, fk_open 6.50 tab_open 6
+3, Lady Courrege, 19.00, 19.00, fk_open 17.00 tab_open 18
+3, Charleanor, 27.00, 27.00, fk_open 21.00 tab_open 19
 3, Peace Seeker, SCR, last 18.00, fk_open 15.00
 3, Accolades, SCR, last 6.00, fk_open 4.80
-3, Miss Verona, 4.00, 4.00, fk_open 4.20
-3, Frewdamoss, 9.50, 9.50, fk_open 16.00
+3, Miss Verona, 4.00, 4.00, fk_open 4.20 tab_open 3.5
+3, Frewdamoss, 9.50, 9.50, fk_open 16.00 tab_open 19
 3, Boots Off, SCR
-3, Teddy's Trotter, 31.00, 31.00, fk_open 46.00
+3, Teddy's Trotter, 31.00, 31.00, fk_open 46.00 tab_open 81
 3, Inside Word, SCR, last 15.00, fk_open 12.00
 3, Gangland, SCR, last 3.30, fk_open 3.20
-4, Wayne's Dream, 34.00, 34.00, fk_open 28.50
+4, Wayne's Dream, 34.00, 34.00, fk_open 28.50 tab_open 26
 4, Gravitational Girl, SCR
 4, Time Tells All, SCR
 4, He's Fierce, SCR
-4, Oriane, 126.00, 126.00, fk_open 66.00
+4, Oriane, 126.00, 126.00, fk_open 66.00 tab_open 71
 4, Immortal Truth, SCR, last 13.00, fk_open 8.50
 4, Inspiring, SCR, last 12.00, fk_open 9.50
-4, Join In The Dance, 26.00, 26.00, fk_open 15.00
+4, Join In The Dance, 26.00, 26.00, fk_open 15.00 tab_open 15
 4, Russian Tide, SCR, last 67.00, fk_open 43.50
-4, Dark Galaxy, 4.60, 4.60, fk_open 14.00
-4, Hegely, 7.00, 7.00, fk_open 4.50
-4, Bold Amore, 12.00, 12.00, fk_open 16.00
-4, Thundering Shadow, 23.00, 23.00, fk_open 76.00
-4, Kiss Me In Paris, 4.20, 4.20, fk_open 3.70
-4, Xtra Black, 5.00, 5.00, fk_open 8.00
+4, Dark Galaxy, 4.60, 4.60, fk_open 14.00 tab_open 15
+4, Hegely, 7.00, 7.00, fk_open 4.50 tab_open 4.2
+4, Bold Amore, 12.00, 12.00, fk_open 16.00 tab_open 15
+4, Thundering Shadow, 23.00, 23.00, fk_open 76.00 tab_open 71
+4, Kiss Me In Paris, 4.20, 4.20, fk_open 3.70 tab_open 3.7
+4, Xtra Black, 5.00, 5.00, fk_open 8.00 tab_open 8
 4, Pragmatic Lady, SCR, last 34.00, fk_open 26.00
-4, Duchess Xenia, 10.00, 10.00, fk_open 21.50
-4, Mighty Ruler, 13.00, 13.00, fk_open 8.00
-5, Celestial Option, 5.75, 5.75, fk_open 13.00
+4, Duchess Xenia, 10.00, 10.00, fk_open 21.50 tab_open 23
+4, Mighty Ruler, 13.00, 13.00, fk_open 8.00 tab_open 8
+5, Celestial Option, 5.75, 5.75, fk_open 13.00 tab_open 14
 5, Back Up Barbie, SCR
 5, Money Bags, SCR, last 71.00, fk_open 37.50
-5, Some Chance, 9.50, 9.50, fk_open 7.00
+5, Some Chance, 9.50, 9.50, fk_open 7.00 tab_open 6.5
 5, Apple Eyes, SCR
-5, Orthotropic, 31.00, 31.00, fk_open 26.75
-5, Beast Fighter, 3.50, 3.50, fk_open 3.50
-5, Coil, 11.00, 11.00, fk_open 9.25
-5, Tallingas Petey, 26.00, 26.00, fk_open 32.50
-5, Storming Camelot, 34.00, 34.00, fk_open 33.00
-5, Honeyplotkin, 23.00, 23.00, fk_open 52.67
-5, Casamar, 3.60, 3.60, fk_open 13.13
-5, Amelloides, 10.00, 10.00, fk_open 8.25
-5, Snow Party, 21.00, 21.00, fk_open 30.33
+5, Orthotropic, 31.00, 31.00, fk_open 26.75 tab_open 23
+5, Beast Fighter, 3.50, 3.50, fk_open 3.50 tab_open 3.5
+5, Coil, 11.00, 11.00, fk_open 9.25 tab_open 9
+5, Tallingas Petey, 26.00, 26.00, fk_open 32.50 tab_open 31
+5, Storming Camelot, 34.00, 34.00, fk_open 33.00 tab_open 31
+5, Honeyplotkin, 23.00, 23.00, fk_open 52.67 tab_open 51
+5, Casamar, 3.60, 3.60, fk_open 13.13 tab_open 17
+5, Amelloides, 10.00, 10.00, fk_open 8.25 tab_open 8
+5, Snow Party, 21.00, 21.00, fk_open 30.33 tab_open 31
 5, Edge Of Wonder, SCR
 5, Crimson Flame, SCR, last 16.00, fk_open 10.33
 5, Our Brud, SCR
 5, Poetic Passage, SCR, last 6.00, fk_open 4.50
 6, Count Of Toulouse, SCR, last 8.50, fk_open 14.00
-6, Bow Ribbon, 2.90, 2.90, fk_open 5.50
+6, Bow Ribbon, 2.90, 2.90, fk_open 5.50 tab_open 5.5
 6, Elle Mcfearsome, SCR, last 23.00, fk_open 16.00
-6, San Marco, 81.00, 81.00, fk_open 31.00
-6, Here Comes Wozza, 8.50, 8.50, fk_open 9.00
-6, Black Adam, 10.00, 10.00, fk_open 7.50
+6, San Marco, 81.00, 81.00, fk_open 31.00 tab_open 31
+6, Here Comes Wozza, 8.50, 8.50, fk_open 9.00 tab_open 9
+6, Black Adam, 10.00, 10.00, fk_open 7.50 tab_open 7.5
 6, Lika Wreckin' Ball, SCR
-6, Bakersbend, 11.00, 11.00, fk_open 17.00
-6, Reel Latino, 8.50, 8.50, fk_open 23.00
+6, Bakersbend, 11.00, 11.00, fk_open 17.00 tab_open 17
+6, Reel Latino, 8.50, 8.50, fk_open 23.00 tab_open 23
 6, Flying Jude, SCR, last 5.50, fk_open 13.00
-6, Shipstern Bluff, 9.00, 9.00, fk_open 12.00
-6, Bucks Night, 151.00, 151.00, fk_open 41.00
+6, Shipstern Bluff, 9.00, 9.00, fk_open 12.00 tab_open 12
+6, Bucks Night, 151.00, 151.00, fk_open 41.00 tab_open 41
 6, Sir Basil, SCR, last 23.00, fk_open 11.00
-6, Ice Quake, 4.40, 4.40, fk_open 4.20
+6, Ice Quake, 4.40, 4.40, fk_open 4.20 tab_open 4.2
 6, Hellish Lee, SCR
-6, Hexed, 31.00, 31.00, fk_open 16.00
-6, Stepify, 21.00, 21.00, fk_open 9.00
+6, Hexed, 31.00, 31.00, fk_open 16.00 tab_open 16
+6, Stepify, 21.00, 21.00, fk_open 9.00 tab_open 9
 6, Don'tpushsend, SCR
-7, Sheila, 51.00, 51.00, fk_open 51.00
-7, Bridgeitall, 9.50, 9.50, fk_open 13.00
-7, Laura's Gold, 8.50, 8.50, fk_open 11.00
-7, Lady Maestro, 5.00, 5.00, fk_open 6.00
-7, Altruist, 15.00, 15.00, fk_open 14.00
-7, Blue Moon Summit, 13.00, 13.00, fk_open 10.00
+7, Sheila, 51.00, 51.00, fk_open 51.00 tab_open 71
+7, Bridgeitall, 9.50, 9.50, fk_open 13.00 tab_open 13
+7, Laura's Gold, 8.50, 8.50, fk_open 11.00 tab_open 18
+7, Lady Maestro, 5.00, 5.00, fk_open 6.00 tab_open 5.5
+7, Altruist, 15.00, 15.00, fk_open 14.00 tab_open 21
+7, Blue Moon Summit, 13.00, 13.00, fk_open 10.00 tab_open 10
 7, Just Remember It, SCR, last 10.00, fk_open 9.00
 7, Prandium Tempus, SCR, last 26.00, fk_open 23.00
 7, She's Elusive, SCR
 7, Magnea, SCR, last 41.00, fk_open 31.00
-7, Shelly's Legacy, 6.50, 6.50, fk_open 13.00
-7, Bronco Revolution, 13.00, 13.00, fk_open 17.00
+7, Shelly's Legacy, 6.50, 6.50, fk_open 13.00 tab_open 13
+7, Bronco Revolution, 13.00, 13.00, fk_open 17.00 tab_open 17
 7, Miss Toronado, SCR, last 6.00, fk_open 6.00
-7, Ottalaus, 7.50, 7.50, fk_open 8.00
-7, Postwar, 10.00, 10.00, fk_open 10.00
+7, Ottalaus, 7.50, 7.50, fk_open 8.00 tab_open 7.5
+7, Postwar, 10.00, 10.00, fk_open 10.00 tab_open 8.5
 7, Winter Hail, SCR
-7, Astari, 7.50, 7.50, fk_open 7.00
-7, Tallingas Chief, 21.00, 21.00, fk_open 17.00
+7, Astari, 7.50, 7.50, fk_open 7.00 tab_open 6.5
+7, Tallingas Chief, 21.00, 21.00, fk_open 17.00 tab_open 15

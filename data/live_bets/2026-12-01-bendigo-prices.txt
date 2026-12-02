@@ -1,113 +1,113 @@
 # Bendigo Tue 1 Dec, Soft (15mm+ rain), final fields; market open in R1,2,3,4,5,6,7,8
-1, Victorious Dream, 3.50, 3.50, fk_open 6.00
+1, Victorious Dream, 3.50, 3.50, fk_open 6.00 tab_open 6
 1, Action Point, SCR, last 9.00, fk_open 11.00
 1, Tequila's Bro, SCR, last 26.00, fk_open 15.00
-1, Jaffa Cake, 19.00, 19.00, fk_open 15.00
+1, Jaffa Cake, 19.00, 19.00, fk_open 15.00 tab_open 15
 1, Baccano, SCR, last 17.00, fk_open 11.00
 1, Aquafy, SCR, fk_open 101.00
-1, Power Of The Moon, 2.50, 2.50, fk_open 3.50
+1, Power Of The Moon, 2.50, 2.50, fk_open 3.50 tab_open 3.5
 1, Royal Canvas, SCR, last 23.00, fk_open 15.00
-1, Fullboardsupport, 6.25, 6.25, fk_open 4.40
-1, Stunning Kitty, 51.00, 51.00, fk_open 26.00
-1, Tagged, 3.40, 3.40, fk_open 4.40
-2, Si Si Sir, 126.00, 126.00, fk_open 101.00
+1, Fullboardsupport, 6.25, 6.25, fk_open 4.40 tab_open 4.4
+1, Stunning Kitty, 51.00, 51.00, fk_open 26.00 tab_open 26
+1, Tagged, 3.40, 3.40, fk_open 4.40 tab_open 4.4
+2, Si Si Sir, 126.00, 126.00, fk_open 101.00 tab_open 101
 2, Exceed And Believe, SCR, last 71.00, fk_open 51.00
 2, Empress Of China, SCR, last 81.00, fk_open 81.00
 2, Deal Done Fast, SCR, fk_open 4.15
-2, Freshwater Fox, 41.00, 41.00, fk_open 26.00
-2, Maggie Moo, 41.00, 41.00, fk_open 51.00
-2, Upcoming, 16.00, 16.00, fk_open 15.50
-2, Sihaya, 6.00, 6.00, fk_open 6.00
-2, Cape Radstock, 41.00, 41.00, fk_open 51.00
-2, Moab, 6.00, 6.00, fk_open 15.50
-2, Belle Flamme, 5.25, 5.25, fk_open 15.50
-2, Russian Monarch, 26.00, 26.00, fk_open 26.00
-2, Classical Power, 18.00, 18.00, fk_open 51.00
-2, Interrogate, 3.30, 3.30, fk_open 3.55
-2, Genomic, 6.00, 6.00, fk_open 11.50
+2, Freshwater Fox, 41.00, 41.00, fk_open 26.00 tab_open 26
+2, Maggie Moo, 41.00, 41.00, fk_open 51.00 tab_open 51
+2, Upcoming, 16.00, 16.00, fk_open 15.50 tab_open 15
+2, Sihaya, 6.00, 6.00, fk_open 6.00 tab_open 6
+2, Cape Radstock, 41.00, 41.00, fk_open 51.00 tab_open 51
+2, Moab, 6.00, 6.00, fk_open 15.50 tab_open 15
+2, Belle Flamme, 5.25, 5.25, fk_open 15.50 tab_open 15
+2, Russian Monarch, 26.00, 26.00, fk_open 26.00 tab_open 26
+2, Classical Power, 18.00, 18.00, fk_open 51.00 tab_open 51
+2, Interrogate, 3.30, 3.30, fk_open 3.55 tab_open 3.5
+2, Genomic, 6.00, 6.00, fk_open 11.50 tab_open 11
 2, Ardad Ned, SCR
-3, Lean And Keen, 101.00, 101.00, fk_open 113.50
+3, Lean And Keen, 101.00, 101.00, fk_open 113.50 tab_open 101
 3, Mathletes, SCR
 3, Immortal Truth, SCR
 3, Chasing Atlantis, SCR, last 61.00, fk_open 51.00
-3, Big Boy Bowie, 2.90, 2.90, fk_open 4.70
+3, Big Boy Bowie, 2.90, 2.90, fk_open 4.70 tab_open 4.6
 3, Divine Bellini, SCR
-3, Thundering Shadow, 10.00, 10.00, fk_open 28.50
-3, Red Mink, 13.00, 13.00, fk_open 20.00
+3, Thundering Shadow, 10.00, 10.00, fk_open 28.50 tab_open 26
+3, Red Mink, 13.00, 13.00, fk_open 20.00 tab_open 19
 3, Nyad, SCR, last 7.50, fk_open 7.25
 3, She Excels, SCR, last 6.50, fk_open 10.00
 3, Xtra Black, SCR
-3, Brookelinda, 6.75, 6.75, fk_open 28.50
+3, Brookelinda, 6.75, 6.75, fk_open 28.50 tab_open 26
 3, Cherry On Toff, SCR, fk_open 8.25
-3, Skadoodle, 1.95, 1.95, fk_open 4.70
+3, Skadoodle, 1.95, 1.95, fk_open 4.70 tab_open 4.6
 3, Cupani, SCR, last 4.60, fk_open 10.00
 3, Capital Storm, SCR
 3, Adhara, SCR
-4, He's Our Boy, 61.00, 61.00, fk_open 56.00
-4, Source Of Delight, 6.50, 6.50, fk_open 10.00
-4, Kinky Mistress, 12.00, 12.00, fk_open 11.50
-4, Scusies, 91.00, 91.00, fk_open 126.00
-4, Beast Fighter, 10.00, 10.00, fk_open 11.50
-4, Kokeshi, 4.80, 4.80, fk_open 6.25
+4, He's Our Boy, 61.00, 61.00, fk_open 56.00 tab_open 51
+4, Source Of Delight, 6.50, 6.50, fk_open 10.00 tab_open 11
+4, Kinky Mistress, 12.00, 12.00, fk_open 11.50 tab_open 11
+4, Scusies, 91.00, 91.00, fk_open 126.00 tab_open 101
+4, Beast Fighter, 10.00, 10.00, fk_open 11.50 tab_open 11
+4, Kokeshi, 4.80, 4.80, fk_open 6.25 tab_open 6
 4, Amber Smile, SCR
-4, Mistressof Mayfair, 2.30, 2.30, fk_open 3.20
+4, Mistressof Mayfair, 2.30, 2.30, fk_open 3.20 tab_open 3.1
 4, Edge Of Wonder, SCR, last 51.00, fk_open 56.00
-4, Honeysuckle Hill, 51.00, 51.00, fk_open 28.50
+4, Honeysuckle Hill, 51.00, 51.00, fk_open 28.50 tab_open 26
 4, Doolin, SCR, fk_open 28.50
-4, Calexpo, 5.00, 5.00, fk_open 15.33
+4, Calexpo, 5.00, 5.00, fk_open 15.33 tab_open 19
 4, Mauna Loa, SCR
-4, Roses For Rita, 41.00, 41.00, fk_open 26.00
+4, Roses For Rita, 41.00, 41.00, fk_open 26.00 tab_open 26
 4, Alabama Flame, SCR, fk_open 9.00
-5, Heavenly Eagle, 19.00, 19.00, fk_open 56.00
-5, Bow Ribbon, 6.00, 6.00, fk_open 11.50
-5, Quafftide, 9.00, 9.00, fk_open 11.50
+5, Heavenly Eagle, 19.00, 19.00, fk_open 56.00 tab_open 51
+5, Bow Ribbon, 6.00, 6.00, fk_open 11.50 tab_open 11
+5, Quafftide, 9.00, 9.00, fk_open 11.50 tab_open 11
 5, Stormyfriendship, SCR, last 81.00, fk_open 81.00
-5, Brave Carol, 34.00, 34.00, fk_open 113.50
+5, Brave Carol, 34.00, 34.00, fk_open 113.50 tab_open 101
 5, Veins Within Rock, SCR
 5, Twisted Love, SCR, fk_open 11.50
-5, Zourain, 5.50, 5.50, fk_open 8.25
+5, Zourain, 5.50, 5.50, fk_open 8.25 tab_open 8
 5, Lady Of Lubeck, SCR, fk_open 6.25
 5, Beautifully, SCR, last 5.00, fk_open 7.25
-5, Till Queen, 2.70, 2.70, fk_open 8.83
-5, Cherry Hills, 3.40, 3.40, fk_open 4.50
+5, Till Queen, 2.70, 2.70, fk_open 8.83 tab_open 11
+5, Cherry Hills, 3.40, 3.40, fk_open 4.50 tab_open 4.4
 5, Perfect Night, SCR
-6, El Salto, 41.00, 41.00, fk_open 81.00
-6, Barnage, 16.00, 16.00, fk_open 26.00
-6, Cumboogle, 41.00, 41.00, fk_open 81.00
-6, Over Shady, 34.00, 34.00, fk_open 81.00
-6, Thinking Of Gerty, 6.50, 6.50, fk_open 13.50
-6, Loving Mandy, 29.00, 29.00, fk_open 56.00
-6, Divine Thoughts, 15.00, 15.00, fk_open 26.00
+6, El Salto, 41.00, 41.00, fk_open 81.00 tab_open 81
+6, Barnage, 16.00, 16.00, fk_open 26.00 tab_open 26
+6, Cumboogle, 41.00, 41.00, fk_open 81.00 tab_open 81
+6, Over Shady, 34.00, 34.00, fk_open 81.00 tab_open 81
+6, Thinking Of Gerty, 6.50, 6.50, fk_open 13.50 tab_open 15
+6, Loving Mandy, 29.00, 29.00, fk_open 56.00 tab_open 51
+6, Divine Thoughts, 15.00, 15.00, fk_open 26.00 tab_open 26
 6, Majesticity, SCR, last 14.00, fk_open 6.25
-6, Miss Cotoletta, 4.60, 4.60, fk_open 16.00
+6, Miss Cotoletta, 4.60, 4.60, fk_open 16.00 tab_open 15
 6, Noetzie, SCR
 6, Du Clisson, SCR, last 12.00, fk_open 21.00
-6, Mystic Reign, 23.00, 23.00, fk_open 56.00
-6, It's A Yes, 3.60, 3.60, fk_open 11.50
+6, Mystic Reign, 23.00, 23.00, fk_open 56.00 tab_open 51
+6, It's A Yes, 3.60, 3.60, fk_open 11.50 tab_open 11
 6, Killiana, SCR
 6, Yolo, SCR, last 10.00, fk_open 11.50
 6, Chandler, SCR, fk_open 3.60
 6, Freshen, SCR
-6, Prestar, 3.60, 3.60, fk_open 4.50
-7, Villa Capitalista, 18.00, 18.00, fk_open 15.50
+6, Prestar, 3.60, 3.60, fk_open 4.50 tab_open 4.4
+7, Villa Capitalista, 18.00, 18.00, fk_open 15.50 tab_open 15
 7, Doc's Nipper, SCR, last 26.00, fk_open 15.00
-7, Hotspur Reale, 11.00, 11.00, fk_open 26.00
+7, Hotspur Reale, 11.00, 11.00, fk_open 26.00 tab_open 26
 7, Astiquer, SCR, fk_open 8.25
-7, Eeny Meeny, 4.00, 4.00, fk_open 3.45
-7, Strong Box, 23.00, 23.00, fk_open 26.00
+7, Eeny Meeny, 4.00, 4.00, fk_open 3.45 tab_open 3.4
+7, Strong Box, 23.00, 23.00, fk_open 26.00 tab_open 26
 7, Chasing Rainbows, SCR, last 7.00, fk_open 8.25
-7, Vintell, 11.00, 11.00, fk_open 15.00
-7, Super Scholar, 41.00, 41.00, fk_open 56.00
+7, Vintell, 11.00, 11.00, fk_open 15.00 tab_open 15
+7, Super Scholar, 41.00, 41.00, fk_open 56.00 tab_open 51
 7, Gattino Veloce, SCR, last 13.00, fk_open 15.00
-7, Best Of The Best, 11.00, 11.00, fk_open 15.50
-7, Alzaro, 6.50, 6.50, fk_open 8.25
-7, Farmelia, 8.50, 8.50, fk_open 6.00
-7, Running Rich, 4.50, 4.50, fk_open 11.00
-7, Palmento, 10.00, 10.00, fk_open 26.00
+7, Best Of The Best, 11.00, 11.00, fk_open 15.50 tab_open 15
+7, Alzaro, 6.50, 6.50, fk_open 8.25 tab_open 8
+7, Farmelia, 8.50, 8.50, fk_open 6.00 tab_open 6
+7, Running Rich, 4.50, 4.50, fk_open 11.00 tab_open 11
+7, Palmento, 10.00, 10.00, fk_open 26.00 tab_open 26
 8, Surfy Pete, SCR, last 20.00, fk_open 23.00
 8, Queen Of Tuscany, SCR, fk_open 26.00
 8, Alternate, SCR, last 34.00, fk_open 26.00
-8, Jawsome Rob, 6.00, 6.00, fk_open 26.00
+8, Jawsome Rob, 6.00, 6.00, fk_open 26.00 tab_open 26
 8, Desert Anthem, SCR, fk_open 3.30
 8, Patsy's Star, SCR, fk_open 26.00
 8, Holly's Star, SCR, last 41.00, fk_open 26.00
@@ -115,10 +115,10 @@
 8, Rogan, SCR, last 31.00, fk_open 26.00
 8, Olney, SCR, last 27.00, fk_open 26.00
 8, Blazing Sword, SCR
-8, Positivo, 3.80, 3.80, fk_open 15.00
-8, Akari Spirit, 4.80, 4.80, fk_open 8.00
-8, Cool Savanna, 5.50, 5.50, fk_open 15.00
+8, Positivo, 3.80, 3.80, fk_open 15.00 tab_open 15
+8, Akari Spirit, 4.80, 4.80, fk_open 8.00 tab_open 8
+8, Cool Savanna, 5.50, 5.50, fk_open 15.00 tab_open 15
 8, Madesian, SCR, last 12.00, fk_open 15.00
 8, Which Floor, SCR, last 5.50, fk_open 4.20
 8, Strangethingdesire, SCR
-8, Set Me Free, 3.10, 3.10, fk_open 8.00
+8, Set Me Free, 3.10, 3.10, fk_open 8.00 tab_open 8

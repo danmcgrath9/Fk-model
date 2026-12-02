@@ -24,6 +24,15 @@ def open_used(field):
     fk, tab = parse_opens(field)
     return (fk, "fk") if fk else (tab, "tab") if tab else (None, None)
 
+def book_open(fk, tab):
+    """The open the open book fills at (founder, 2 Dec 2026, on Thursday's Geelong sheet filling nothing at Form King's
+    open while TAB opened My Zephyr at $16 against a $15.40 minimum: "Yes using tabs"): the LONGER of Form King's open
+    and TAB's first price, either one when only one is recorded. Form King's open is its average; TAB goes up first and
+    runs a bit higher, and TAB is where the open book's orders are taken. open_used() above is unchanged: the blend and
+    the value-at-open rule were fitted on Form King's open."""
+    vals = [v for v in (fk, tab) if v]
+    return max(vals) if vals else None
+
 if __name__ == "__main__":
     for f in ["fk_open 8.50", "8.5", "fk_open 8.50 tab_open 9.00", "tab_open 9", "", "SCR", "tab_open 9.00 fk_open 8.50"]:
         print(repr(f), parse_opens(f), open_used(f))

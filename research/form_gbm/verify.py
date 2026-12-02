@@ -35,7 +35,7 @@ import argparse, collections, csv, datetime as dt, glob, html, json, os, re, sub
 here = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, here)
 import running_record as rr
-from opens import parse_opens
+from opens import parse_opens, book_open
 
 norm = rr.norm
 UNIT_DEFAULT = 50.0                                  # founder, 14 Nov 2026: "$50 units"
@@ -61,7 +61,7 @@ def read_prices(L, P):
                 now = None if scr else float(pa[2])
             except ValueError:
                 now = None
-            px[(int(pa[0]), norm(pa[1]))] = dict(now=now if now and now > 1 else None, open=fk or tab, scr=scr)
+            px[(int(pa[0]), norm(pa[1]))] = dict(now=now if now and now > 1 else None, open=book_open(fk, tab), scr=scr)
     return px
 
 

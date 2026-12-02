@@ -1,122 +1,122 @@
 # Cranbourne Sat 21 Nov, official going, final fields; market open in R1,2,3,4,5,6,7,8,9,10
-1, Doubt Time, 2.80, 2.80, fk_open 2.55
-1, Ladhar, 15.00, 15.00, fk_open 6.00
-1, Mongolian Hero, 5.50, 5.50, fk_open 7.25
+1, Doubt Time, 2.80, 2.80, fk_open 2.55 tab_open 2.5
+1, Ladhar, 15.00, 15.00, fk_open 6.00 tab_open 6
+1, Mongolian Hero, 5.50, 5.50, fk_open 7.25 tab_open 8
 1, Sound Byte, SCR
-1, Valaroso, 2.25, 2.25, fk_open 2.55
-1, Obambulate, 13.00, 13.00, fk_open 15.50
-2, Zain Blue, 21.00, 21.00, fk_open 26.00
-2, Ryanman, 81.00, 81.00, fk_open 26.00
-2, Santa Ana Moon, 11.00, 11.00, fk_open 8.00
-2, Warrior Within, 67.00, 67.00, fk_open 101.00
-2, Currawood, 0, 0
-2, You Sexy Thing, 6.50, 6.50, fk_open 6.00
-2, Bajaria, 4.60, 4.60, fk_open 6.00
-2, Loft Vega, 7.50, 7.50, fk_open 8.00
-2, Dirty Look, 1.90, 1.90, fk_open 1.80
-3, Fluent, 51.00, 51.00, fk_open 51.00
-3, Xarpo, 15.00, 15.00, fk_open 11.00
-3, Davida, 20.00, 20.00, fk_open 15.00
-3, Rohesia, 13.00, 13.00, fk_open 8.00
-3, Naifah, 7.00, 7.00, fk_open 6.00
-3, Swift Force, 2.80, 2.80, fk_open 2.70
-3, Torsheen, 4.60, 4.60, fk_open 6.00
-3, Marsept, 3.60, 3.60, fk_open 4.00
-4, Highland Harley, 6.50, 6.50, fk_open 11.00
-4, Small Town Hero, 13.00, 13.00, fk_open 11.00
-4, Nation State, 7.00, 7.00, fk_open 8.00
-4, Hustle In Heels, 0, 0
-4, Legacy Bel, 41.00, 41.00, fk_open 26.00
-4, Interest Point, 5.50, 5.50, fk_open 6.00
-4, Sugar Schnapps, 0, 0
-4, Art's Alive, 27.00, 27.00, fk_open 26.00
-4, Jackpot Park, 0, 0
-4, Col Klink, 3.90, 3.90, fk_open 6.00
-4, Stakes, 3.30, 3.30, fk_open 4.00
-5, Affluential, 19.00, 19.00, fk_open 15.00
-5, Slane, 13.00, 13.00, fk_open 11.00
-5, Superstock, 11.00, 11.00, fk_open 11.00
-5, Tishman, 4.80, 4.80, fk_open 11.00
-5, Budjik Boy, 15.00, 15.00, fk_open 15.00
-5, So Brave, 0, 0
-5, Hawk Power, 13.00, 13.00, fk_open 15.00
-5, Power Pivot, 7.00, 7.00, fk_open 6.00
-5, Bur Dubai, 0, 0
+1, Valaroso, 2.25, 2.25, fk_open 2.55 tab_open 2.5
+1, Obambulate, 13.00, 13.00, fk_open 15.50 tab_open 15
+2, Zain Blue, 21.00, 21.00, fk_open 26.00 tab_open 26
+2, Ryanman, 81.00, 81.00, fk_open 26.00 tab_open 26
+2, Santa Ana Moon, 11.00, 11.00, fk_open 8.00 tab_open 8
+2, Warrior Within, 67.00, 67.00, fk_open 101.00 tab_open 101
+2, Currawood, 0, 0, tab_open 26
+2, You Sexy Thing, 6.50, 6.50, fk_open 6.00 tab_open 6
+2, Bajaria, 4.60, 4.60, fk_open 6.00 tab_open 6
+2, Loft Vega, 7.50, 7.50, fk_open 8.00 tab_open 8
+2, Dirty Look, 1.90, 1.90, fk_open 1.80 tab_open 1.8
+3, Fluent, 51.00, 51.00, fk_open 51.00 tab_open 51
+3, Xarpo, 15.00, 15.00, fk_open 11.00 tab_open 11
+3, Davida, 20.00, 20.00, fk_open 15.00 tab_open 15
+3, Rohesia, 13.00, 13.00, fk_open 8.00 tab_open 8
+3, Naifah, 7.00, 7.00, fk_open 6.00 tab_open 6
+3, Swift Force, 2.80, 2.80, fk_open 2.70 tab_open 2.8
+3, Torsheen, 4.60, 4.60, fk_open 6.00 tab_open 6
+3, Marsept, 3.60, 3.60, fk_open 4.00 tab_open 4
+4, Highland Harley, 6.50, 6.50, fk_open 11.00 tab_open 11
+4, Small Town Hero, 13.00, 13.00, fk_open 11.00 tab_open 11
+4, Nation State, 7.00, 7.00, fk_open 8.00 tab_open 8
+4, Hustle In Heels, 0, 0, tab_open 15
+4, Legacy Bel, 41.00, 41.00, fk_open 26.00 tab_open 26
+4, Interest Point, 5.50, 5.50, fk_open 6.00 tab_open 6
+4, Sugar Schnapps, 0, 0, tab_open 15
+4, Art's Alive, 27.00, 27.00, fk_open 26.00 tab_open 26
+4, Jackpot Park, 0, 0, tab_open 6
+4, Col Klink, 3.90, 3.90, fk_open 6.00 tab_open 6
+4, Stakes, 3.30, 3.30, fk_open 4.00 tab_open 4
+5, Affluential, 19.00, 19.00, fk_open 15.00 tab_open 15
+5, Slane, 13.00, 13.00, fk_open 11.00 tab_open 11
+5, Superstock, 11.00, 11.00, fk_open 11.00 tab_open 11
+5, Tishman, 4.80, 4.80, fk_open 11.00 tab_open 11
+5, Budjik Boy, 15.00, 15.00, fk_open 15.00 tab_open 15
+5, So Brave, 0, 0, tab_open 15
+5, Hawk Power, 13.00, 13.00, fk_open 15.00 tab_open 15
+5, Power Pivot, 7.00, 7.00, fk_open 6.00 tab_open 6
+5, Bur Dubai, 0, 0, tab_open 15
 5, Mickidabeel, SCR
-5, Ardashir, 3.80, 3.80, fk_open 8.00
-5, Dad And Dave, 4.60, 4.60, fk_open 4.60
+5, Ardashir, 3.80, 3.80, fk_open 8.00 tab_open 8
+5, Dad And Dave, 4.60, 4.60, fk_open 4.60 tab_open 4.6
 6, Flying Mikki, SCR
 6, Itsukushima, SCR
-6, Just Berrilliant, 81.00, 81.00, fk_open 101.00
-6, Chakado, 12.00, 12.00, fk_open 14.00
-6, Coco Jen, 17.00, 17.00, fk_open 18.00
-6, Jenni Multabella, 1.65, 1.65, fk_open 3.00
-6, Lario, 7.00, 7.00, fk_open 8.00
-6, Champagne Jenni, 13.00, 13.00, fk_open 26.00
-6, Chest Of Gold, 0, 0
-6, Taung, 0, 0
-6, Spex, 8.50, 8.50, fk_open 15.00
-6, Cooly, 0, 0
-6, Stung, 0, 0
-6, Tiptop Tori, 12.00, 12.00, fk_open 15.00
-7, Celsius Star, 7.00, 7.00, fk_open 16.00
-7, Ka Ying Cheer, 16.00, 16.00, fk_open 8.25
-7, Fission, 11.00, 11.00, fk_open 8.25
-7, Elouyou, 9.00, 9.00, fk_open 8.25
+6, Just Berrilliant, 81.00, 81.00, fk_open 101.00 tab_open 101
+6, Chakado, 12.00, 12.00, fk_open 14.00 tab_open 15
+6, Coco Jen, 17.00, 17.00, fk_open 18.00 tab_open 18
+6, Jenni Multabella, 1.65, 1.65, fk_open 3.00 tab_open 3
+6, Lario, 7.00, 7.00, fk_open 8.00 tab_open 8
+6, Champagne Jenni, 13.00, 13.00, fk_open 26.00 tab_open 26
+6, Chest Of Gold, 0, 0, tab_open 51
+6, Taung, 0, 0, tab_open 11
+6, Spex, 8.50, 8.50, fk_open 15.00 tab_open 15
+6, Cooly, 0, 0, tab_open 15
+6, Stung, 0, 0, tab_open 15
+6, Tiptop Tori, 12.00, 12.00, fk_open 15.00 tab_open 15
+7, Celsius Star, 7.00, 7.00, fk_open 16.00 tab_open 15
+7, Ka Ying Cheer, 16.00, 16.00, fk_open 8.25 tab_open 8
+7, Fission, 11.00, 11.00, fk_open 8.25 tab_open 8
+7, Elouyou, 9.00, 9.00, fk_open 8.25 tab_open 8
 7, Laa De Sha, SCR
-7, Mytemptation, 14.00, 14.00, fk_open 11.50
-7, Stoli Bolli, 5.50, 5.50, fk_open 4.60
-7, Mometz, 21.00, 21.00, fk_open 16.00
-7, Markdel, 5.50, 5.50, fk_open 9.50
-7, Alero, 5.00, 5.00, fk_open 10.25
-7, Brave Design, 9.50, 9.50, fk_open 16.00
+7, Mytemptation, 14.00, 14.00, fk_open 11.50 tab_open 11
+7, Stoli Bolli, 5.50, 5.50, fk_open 4.60 tab_open 4.4
+7, Mometz, 21.00, 21.00, fk_open 16.00 tab_open 15
+7, Markdel, 5.50, 5.50, fk_open 9.50 tab_open 11
+7, Alero, 5.00, 5.00, fk_open 10.25 tab_open 11
+7, Brave Design, 9.50, 9.50, fk_open 16.00 tab_open 15
 7, Job Done, SCR
-8, Just Folk, 6.00, 6.00, fk_open 9.00
-8, St Lawrence, 13.00, 13.00, fk_open 26.00
-8, Pinstriped, 11.00, 11.00, fk_open 13.00
-8, Amenable, 6.50, 6.50, fk_open 11.00
-8, Freedom Rally, 11.00, 11.00, fk_open 26.00
-8, Hughes, 0, 0
-8, Another Wil, 0, 0
-8, Cartoon Graveyard, 34.00, 34.00, fk_open 51.00
-8, Aztec Ruler, 21.00, 21.00, fk_open 26.00
-8, Alder, 51.00, 51.00, fk_open 51.00
-8, Air Assault, 15.00, 15.00, fk_open 11.00
-8, Scheelite, 27.00, 27.00, fk_open 26.00
-8, Regal Zeus, 21.00, 21.00, fk_open 26.00
-8, On Display, 0, 0
-8, Warnie, 3.60, 3.60, fk_open 4.60
-8, Cote Atlantique, 0, 0
-8, Astral Flame, 12.00, 12.00, fk_open 15.00
-8, Miss Playlounge, 0, 0
-9, Mazu, 4.60, 4.60, fk_open 6.75
-9, Meridius, 8.00, 8.00, fk_open 11.00
-9, Desert Lightning, 34.00, 34.00, fk_open 37.50
-9, Zou Sensation, 41.00, 41.00, fk_open 28.50
-9, Arkansaw Kid, 21.00, 21.00, fk_open 15.00
-9, Watchme Win, 14.00, 14.00, fk_open 9.00
-9, Charm Stone, 13.00, 13.00, fk_open 9.00
-9, Perilous Fighter, 81.00, 81.00, fk_open 113.50
-9, Gentle Steel, 41.00, 41.00, fk_open 56.00
-9, Immortal Star, 35.00, 35.00, fk_open 28.50
-9, Ndola, 9.00, 9.00, fk_open 9.00
-9, Smooth Chino, 3.10, 3.10, fk_open 2.50
-9, Jenni The Fox, 81.00, 81.00, fk_open 56.00
-9, Inkaruna, 12.00, 12.00, fk_open 15.00
-10, Unflinching, 81.00, 81.00, fk_open 51.00
-10, Mr Tickles, 71.00, 71.00, fk_open 101.00
+8, Just Folk, 6.00, 6.00, fk_open 9.00 tab_open 9
+8, St Lawrence, 13.00, 13.00, fk_open 26.00 tab_open 26
+8, Pinstriped, 11.00, 11.00, fk_open 13.00 tab_open 13
+8, Amenable, 6.50, 6.50, fk_open 11.00 tab_open 11
+8, Freedom Rally, 11.00, 11.00, fk_open 26.00 tab_open 26
+8, Hughes, 0, 0, tab_open 18
+8, Another Wil, 0, 0, tab_open 7
+8, Cartoon Graveyard, 34.00, 34.00, fk_open 51.00 tab_open 51
+8, Aztec Ruler, 21.00, 21.00, fk_open 26.00 tab_open 26
+8, Alder, 51.00, 51.00, fk_open 51.00 tab_open 51
+8, Air Assault, 15.00, 15.00, fk_open 11.00 tab_open 11
+8, Scheelite, 27.00, 27.00, fk_open 26.00 tab_open 26
+8, Regal Zeus, 21.00, 21.00, fk_open 26.00 tab_open 26
+8, On Display, 0, 0, tab_open 11
+8, Warnie, 3.60, 3.60, fk_open 4.60 tab_open 4.6
+8, Cote Atlantique, 0, 0, tab_open 8
+8, Astral Flame, 12.00, 12.00, fk_open 15.00 tab_open 15
+8, Miss Playlounge, 0, 0, tab_open 51
+9, Mazu, 4.60, 4.60, fk_open 6.75 tab_open 7
+9, Meridius, 8.00, 8.00, fk_open 11.00 tab_open 11
+9, Desert Lightning, 34.00, 34.00, fk_open 37.50 tab_open 34
+9, Zou Sensation, 41.00, 41.00, fk_open 28.50 tab_open 26
+9, Arkansaw Kid, 21.00, 21.00, fk_open 15.00 tab_open 15
+9, Watchme Win, 14.00, 14.00, fk_open 9.00 tab_open 9
+9, Charm Stone, 13.00, 13.00, fk_open 9.00 tab_open 9
+9, Perilous Fighter, 81.00, 81.00, fk_open 113.50 tab_open 101
+9, Gentle Steel, 41.00, 41.00, fk_open 56.00 tab_open 51
+9, Immortal Star, 35.00, 35.00, fk_open 28.50 tab_open 26
+9, Ndola, 9.00, 9.00, fk_open 9.00 tab_open 9
+9, Smooth Chino, 3.10, 3.10, fk_open 2.50 tab_open 2.5
+9, Jenni The Fox, 81.00, 81.00, fk_open 56.00 tab_open 51
+9, Inkaruna, 12.00, 12.00, fk_open 15.00 tab_open 15
+10, Unflinching, 81.00, 81.00, fk_open 51.00 tab_open 51
+10, Mr Tickles, 71.00, 71.00, fk_open 101.00 tab_open 101
 10, Philosopher, SCR
-10, Castellar, 0, 0
-10, Always Enuff, 41.00, 41.00, fk_open 51.00
-10, Mainmankash, 9.00, 9.00, fk_open 11.00
-10, Fieldelo, 0, 0
-10, You're Two Vain, 7.00, 7.00, fk_open 13.00
-10, Sharing Moments, 15.00, 15.00, fk_open 11.00
-10, Lake Forest, 0, 0
-10, Choir Point, 4.20, 4.20, fk_open 4.00
+10, Castellar, 0, 0, tab_open 18
+10, Always Enuff, 41.00, 41.00, fk_open 51.00 tab_open 51
+10, Mainmankash, 9.00, 9.00, fk_open 11.00 tab_open 11
+10, Fieldelo, 0, 0, tab_open 6
+10, You're Two Vain, 7.00, 7.00, fk_open 13.00 tab_open 13
+10, Sharing Moments, 15.00, 15.00, fk_open 11.00 tab_open 11
+10, Lake Forest, 0, 0, tab_open 26
+10, Choir Point, 4.20, 4.20, fk_open 4.00 tab_open 4
 10, Wintery, SCR
-10, I'm Foxing, 3.70, 3.70, fk_open 4.40
-10, Saluted, 11.00, 11.00, fk_open 11.00
-10, Yolo, 0, 0
-10, Cannyworth, 20.00, 20.00, fk_open 26.00
-10, Gin Twist, 6.00, 6.00, fk_open 11.00
+10, I'm Foxing, 3.70, 3.70, fk_open 4.40 tab_open 4.4
+10, Saluted, 11.00, 11.00, fk_open 11.00 tab_open 11
+10, Yolo, 0, 0, tab_open 26
+10, Cannyworth, 20.00, 20.00, fk_open 26.00 tab_open 26
+10, Gin Twist, 6.00, 6.00, fk_open 11.00 tab_open 11

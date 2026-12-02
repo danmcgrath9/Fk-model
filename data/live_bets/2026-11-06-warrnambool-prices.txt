@@ -1,81 +1,81 @@
 # Warrnambool Fri 6 Nov, Dead (Form King Fri; priced Dead 4), final field after scratchings, re-priced Fri 9:45am
-1, No Need For Tears, 201.00, 201.00, fk_open 151.00
-1, Wizardess, 101.00, 101.00, fk_open 27.67
-1, Habondia, 11.00, 11.00, fk_open 17.00
-1, Cee Rose, 201.00, 201.00, fk_open 142.67
-1, Symphony Sista, 6.00, 6.00, fk_open 3.77
-1, Queen Mileyva, 17.00, 17.00, fk_open 17.33
-1, Catch A Princess, 15.00, 15.00, fk_open 11.67
-1, Plucky Enuff, 2.80, 2.80, fk_open 3.03
-1, Moab, 12.00, 12.00, fk_open 24.00
+1, No Need For Tears, 201.00, 201.00, fk_open 151.00 tab_open 151
+1, Wizardess, 101.00, 101.00, fk_open 27.67 tab_open 26
+1, Habondia, 11.00, 11.00, fk_open 17.00 tab_open 17
+1, Cee Rose, 201.00, 201.00, fk_open 142.67 tab_open 151
+1, Symphony Sista, 6.00, 6.00, fk_open 3.77 tab_open 3.7
+1, Queen Mileyva, 17.00, 17.00, fk_open 17.33 tab_open 18
+1, Catch A Princess, 15.00, 15.00, fk_open 11.67 tab_open 11
+1, Plucky Enuff, 2.80, 2.80, fk_open 3.03 tab_open 3
+1, Moab, 12.00, 12.00, fk_open 24.00 tab_open 26
 1, Vulcana, SCR
-1, Sophia's Legacy, 4.00, 4.00, fk_open 4.60
-1, Vanara Princess, 6.50, 6.50, fk_open 5.17
-2, Salsbury Hill, 19.00, 19.00, fk_open 16.33
-2, Seethru, 3.30, 3.30, fk_open 4.87
-2, Frosty Night, 26.00, 26.00, fk_open 17.50
-2, Il Cielo, 13.00, 13.00, fk_open 9.00
-2, Racey Casey, 2.70, 2.70, fk_open 2.30
-2, Fully Justified, 17.00, 17.00, fk_open 15.67
-2, Till Queen, 3.70, 3.70, fk_open 3.00
-3, Turquoise Parrot, 51.00, 51.00, fk_open 49.33
-3, Blues Jazz, 67.00, 67.00, fk_open 26.33
-3, A Little Reward, 61.00, 61.00, fk_open 29.00
-3, Dramatic Dream, 4.80, 4.80, fk_open 3.70
-3, Big Vee, 2.50, 2.50, fk_open 2.73
-3, Native Dance, 8.00, 8.00, fk_open 5.75
-3, Flaws And Sins, 151.00, 151.00, fk_open 126.00
-3, Bringbackthebiff, 34.00, 34.00, fk_open 45.33
-3, Victimised, 2.35, 2.35, fk_open 2.90
-4, Miss Lil, 13.00, 13.00, fk_open 26.00
-4, Last Piece, 71.00, 71.00, fk_open 26.00
-4, Mamzelle Raine, 7.50, 7.50, fk_open 13.00
-4, Royal Vega, 201.00, 201.00, fk_open 51.00
-4, Pee Plater, 2.60, 2.60, fk_open 6.75
-4, Danseur Noble, 8.00, 8.00, fk_open 2.90
-4, Madame Petite, 2.70, 2.70, fk_open 2.40
-4, Gunnatippatinnie, 15.00, 15.00, fk_open 4.30
-5, Francine, 23.00, 23.00, fk_open 17.00
-5, Hay Joe, 21.00, 21.00, fk_open 23.00
-5, Prince Sonic, 41.00, 41.00, fk_open 34.00
-5, Time To Rumble, 71.00, 71.00, fk_open 41.00
-5, Sioux Warrior, 23.00, 23.00, fk_open 17.00
-5, Just Bolts, 5.50, 5.50, fk_open 5.50
-5, Kid Dynamite, 2.05, 2.05, fk_open 2.60
-5, Hellfire Jess, 5.50, 5.50, fk_open 4.20
-5, What Once Was, 5.50, 5.50, fk_open 3.30
-6, Dantooine, 4.40, 4.40, fk_open 4.80
-6, Ballynacally, 7.50, 7.50, fk_open 5.25
-6, Dobkins, 9.50, 9.50, fk_open 7.25
-6, Thinking Sensation, 8.50, 8.50, fk_open 7.25
-6, Corro, 6.00, 6.00, fk_open 5.50
-6, Brazenga, 27.00, 27.00, fk_open 18.00
-6, Azzacool, 7.00, 7.00, fk_open 9.75
-6, Danzsin, 4.60, 4.60, fk_open 4.80
-6, Zetheros, 18.00, 18.00, fk_open 14.50
+1, Sophia's Legacy, 4.00, 4.00, fk_open 4.60 tab_open 4.8
+1, Vanara Princess, 6.50, 6.50, fk_open 5.17 tab_open 5
+2, Salsbury Hill, 19.00, 19.00, fk_open 16.33 tab_open 16
+2, Seethru, 3.30, 3.30, fk_open 4.87 tab_open 5
+2, Frosty Night, 26.00, 26.00, fk_open 17.50 tab_open 19
+2, Il Cielo, 13.00, 13.00, fk_open 9.00 tab_open 8.5
+2, Racey Casey, 2.70, 2.70, fk_open 2.30 tab_open 2.25
+2, Fully Justified, 17.00, 17.00, fk_open 15.67 tab_open 16
+2, Till Queen, 3.70, 3.70, fk_open 3.00 tab_open 2.8
+3, Turquoise Parrot, 51.00, 51.00, fk_open 49.33 tab_open 51
+3, Blues Jazz, 67.00, 67.00, fk_open 26.33 tab_open 26
+3, A Little Reward, 61.00, 61.00, fk_open 29.00 tab_open 26
+3, Dramatic Dream, 4.80, 4.80, fk_open 3.70 tab_open 4
+3, Big Vee, 2.50, 2.50, fk_open 2.73 tab_open 2.6
+3, Native Dance, 8.00, 8.00, fk_open 5.75 tab_open 6
+3, Flaws And Sins, 151.00, 151.00, fk_open 126.00 tab_open 151
+3, Bringbackthebiff, 34.00, 34.00, fk_open 45.33 tab_open 51
+3, Victimised, 2.35, 2.35, fk_open 2.90 tab_open 2.6
+4, Miss Lil, 13.00, 13.00, fk_open 26.00 tab_open 26
+4, Last Piece, 71.00, 71.00, fk_open 26.00 tab_open 26
+4, Mamzelle Raine, 7.50, 7.50, fk_open 13.00 tab_open 13
+4, Royal Vega, 201.00, 201.00, fk_open 51.00 tab_open 51
+4, Pee Plater, 2.60, 2.60, fk_open 6.75 tab_open 7.5
+4, Danseur Noble, 8.00, 8.00, fk_open 2.90 tab_open 2.9
+4, Madame Petite, 2.70, 2.70, fk_open 2.40 tab_open 2.4
+4, Gunnatippatinnie, 15.00, 15.00, fk_open 4.30 tab_open 4.2
+5, Francine, 23.00, 23.00, fk_open 17.00 tab_open 17
+5, Hay Joe, 21.00, 21.00, fk_open 23.00 tab_open 23
+5, Prince Sonic, 41.00, 41.00, fk_open 34.00 tab_open 34
+5, Time To Rumble, 71.00, 71.00, fk_open 41.00 tab_open 41
+5, Sioux Warrior, 23.00, 23.00, fk_open 17.00 tab_open 17
+5, Just Bolts, 5.50, 5.50, fk_open 5.50 tab_open 5.5
+5, Kid Dynamite, 2.05, 2.05, fk_open 2.60 tab_open 2.6
+5, Hellfire Jess, 5.50, 5.50, fk_open 4.20 tab_open 4.2
+5, What Once Was, 5.50, 5.50, fk_open 3.30 tab_open 3.3
+6, Dantooine, 4.40, 4.40, fk_open 4.80 tab_open 4.6
+6, Ballynacally, 7.50, 7.50, fk_open 5.25 tab_open 5
+6, Dobkins, 9.50, 9.50, fk_open 7.25 tab_open 7
+6, Thinking Sensation, 8.50, 8.50, fk_open 7.25 tab_open 7.5
+6, Corro, 6.00, 6.00, fk_open 5.50 tab_open 5
+6, Brazenga, 27.00, 27.00, fk_open 18.00 tab_open 19
+6, Azzacool, 7.00, 7.00, fk_open 9.75 tab_open 11
+6, Danzsin, 4.60, 4.60, fk_open 4.80 tab_open 4.6
+6, Zetheros, 18.00, 18.00, fk_open 14.50 tab_open 15
 7, Unamerican, SCR
 7, Duhlata, SCR
-7, Hula Beat, 20.00, 20.00, fk_open 15.75
-7, Dandruff, 13.00, 13.00, fk_open 10.00
-7, Jenny The Beaver, 5.00, 5.00, fk_open 5.00
-7, First Innings, 7.50, 7.50, fk_open 7.63
-7, Dschingis Prestige, 15.00, 15.00, fk_open 12.00
-7, Callawadda, 11.00, 11.00, fk_open 10.25
-7, Genrichero, 3.40, 3.40, fk_open 4.00
-7, No Rumours, 8.50, 8.50, fk_open 10.13
-7, Initial Moment, 15.00, 15.00, fk_open 10.33
-7, Milady, 11.00, 11.00, fk_open 10.25
+7, Hula Beat, 20.00, 20.00, fk_open 15.75 tab_open 15
+7, Dandruff, 13.00, 13.00, fk_open 10.00 tab_open 10
+7, Jenny The Beaver, 5.00, 5.00, fk_open 5.00 tab_open 5
+7, First Innings, 7.50, 7.50, fk_open 7.63 tab_open 8
+7, Dschingis Prestige, 15.00, 15.00, fk_open 12.00 tab_open 12
+7, Callawadda, 11.00, 11.00, fk_open 10.25 tab_open 10
+7, Genrichero, 3.40, 3.40, fk_open 4.00 tab_open 4
+7, No Rumours, 8.50, 8.50, fk_open 10.13 tab_open 11
+7, Initial Moment, 15.00, 15.00, fk_open 10.33 tab_open 10
+7, Milady, 11.00, 11.00, fk_open 10.25 tab_open 10
 7, Sanika, SCR
 7, Phoenician, SCR
-7, Haiiro, 13.00, 13.00, fk_open 10.00
-8, Spanish Snitzel, 81.00, 81.00, fk_open 66.00
-8, Super Snitch, 10.00, 10.00, fk_open 11.50
-8, Charming Deel, 2.45, 2.45, fk_open 2.33
-8, Vizie, 13.00, 13.00, fk_open 11.50
-8, Kiwiesque, 34.00, 34.00, fk_open 32.50
-8, Reel Hot, 71.00, 71.00, fk_open 61.00
-8, Parkrun, 10.00, 10.00, fk_open 9.25
-8, The Daily Planet, 12.00, 12.00, fk_open 15.00
-8, Limosa, 7.00, 7.00, fk_open 6.00
-8, Catch The Moon, 6.50, 6.50, fk_open 5.75
-8, Carnival Riches, 10.00, 10.00, fk_open 8.75
+7, Haiiro, 13.00, 13.00, fk_open 10.00 tab_open 9.5
+8, Spanish Snitzel, 81.00, 81.00, fk_open 66.00 tab_open 81
+8, Super Snitch, 10.00, 10.00, fk_open 11.50 tab_open 11
+8, Charming Deel, 2.45, 2.45, fk_open 2.33 tab_open 2.25
+8, Vizie, 13.00, 13.00, fk_open 11.50 tab_open 12
+8, Kiwiesque, 34.00, 34.00, fk_open 32.50 tab_open 34
+8, Reel Hot, 71.00, 71.00, fk_open 61.00 tab_open 61
+8, Parkrun, 10.00, 10.00, fk_open 9.25 tab_open 9
+8, The Daily Planet, 12.00, 12.00, fk_open 15.00 tab_open 16
+8, Limosa, 7.00, 7.00, fk_open 6.00 tab_open 6
+8, Catch The Moon, 6.50, 6.50, fk_open 5.75 tab_open 5.5
+8, Carnival Riches, 10.00, 10.00, fk_open 8.75 tab_open 8.5

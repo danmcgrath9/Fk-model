@@ -1,95 +1,95 @@
 # Ararat Sun 8 Nov, Dead (Form King Sun; priced Slow Thu/Fri), final field after scratchings, re-priced Sun 9:50am
-1, Matthew Mark, 10.00, 10.00, fk_open 8.50
-1, Final Impact, 101.00, 101.00, fk_open 101.00
-1, Semper Fortis, 8.00, 8.00, fk_open 8.50
-1, Legend Beast, 3.90, 3.90, fk_open 3.40
-1, Trump Card, 12.00, 12.00, fk_open 8.50
-1, Topspin, 31.00, 31.00, fk_open 17.00
-1, Kawhia, 41.00, 41.00, fk_open 81.00
-1, I Love This Song, 8.50, 8.50, fk_open 17.00
+1, Matthew Mark, 10.00, 10.00, fk_open 8.50 tab_open 8.5
+1, Final Impact, 101.00, 101.00, fk_open 101.00 tab_open 101
+1, Semper Fortis, 8.00, 8.00, fk_open 8.50 tab_open 8.5
+1, Legend Beast, 3.90, 3.90, fk_open 3.40 tab_open 3.4
+1, Trump Card, 12.00, 12.00, fk_open 8.50 tab_open 8.5
+1, Topspin, 31.00, 31.00, fk_open 17.00 tab_open 17
+1, Kawhia, 41.00, 41.00, fk_open 81.00 tab_open 81
+1, I Love This Song, 8.50, 8.50, fk_open 17.00 tab_open 17
 1, Motiver, SCR, last 9.00, fk_open 8.50
-1, Black Rutile, 16.00, 16.00, fk_open 13.00
-1, Three Reel Roses, 7.50, 7.50, fk_open 13.00
-1, Eye For An Eye, 4.80, 4.80, fk_open 4.40
-1, Legs Power, 15.00, 15.00, fk_open 26.00
-2, Daniel Boone, 5.00, 5.00, fk_open 5.50
+1, Black Rutile, 16.00, 16.00, fk_open 13.00 tab_open 13
+1, Three Reel Roses, 7.50, 7.50, fk_open 13.00 tab_open 13
+1, Eye For An Eye, 4.80, 4.80, fk_open 4.40 tab_open 4.4
+1, Legs Power, 15.00, 15.00, fk_open 26.00 tab_open 26
+2, Daniel Boone, 5.00, 5.00, fk_open 5.50 tab_open 5.5
 2, Community Gaz, SCR
-2, Dimachaerus, 31.00, 31.00, fk_open 17.00
-2, Incoherent, 5.50, 5.50, fk_open 5.50
-2, Classical Power, 29.00, 29.00, fk_open 11.00
-2, Fire Type, 4.60, 4.60, fk_open 4.40
-2, Typhoon Bassett, 21.00, 21.00, fk_open 13.00
-2, Mystery Pearl, 5.50, 5.50, fk_open 9.00
-2, Minty, 71.00, 71.00, fk_open 51.00
-2, Model Gigi, 5.50, 5.50, fk_open 4.40
-2, Poetic Passage, 7.50, 7.50, fk_open 7.50
-3, Hughie's Spirit, 31.00, 31.00, fk_open 26.00
-3, Charlotte's Web, 17.00, 17.00, fk_open 51.00
-3, General Blu, 1.55, 1.55, fk_open 2.40
-3, Hellofacury, 9.50, 9.50, fk_open 4.40
-3, Dream For Free, 8.00, 8.00, fk_open 4.40
-3, Buchan Outkast, 151.00, 151.00, fk_open 101.00
+2, Dimachaerus, 31.00, 31.00, fk_open 17.00 tab_open 17
+2, Incoherent, 5.50, 5.50, fk_open 5.50 tab_open 5.5
+2, Classical Power, 29.00, 29.00, fk_open 11.00 tab_open 11
+2, Fire Type, 4.60, 4.60, fk_open 4.40 tab_open 4.4
+2, Typhoon Bassett, 21.00, 21.00, fk_open 13.00 tab_open 13
+2, Mystery Pearl, 5.50, 5.50, fk_open 9.00 tab_open 9
+2, Minty, 71.00, 71.00, fk_open 51.00 tab_open 51
+2, Model Gigi, 5.50, 5.50, fk_open 4.40 tab_open 4.4
+2, Poetic Passage, 7.50, 7.50, fk_open 7.50 tab_open 7.5
+3, Hughie's Spirit, 31.00, 31.00, fk_open 26.00 tab_open 26
+3, Charlotte's Web, 17.00, 17.00, fk_open 51.00 tab_open 51
+3, General Blu, 1.55, 1.55, fk_open 2.40 tab_open 2.4
+3, Hellofacury, 9.50, 9.50, fk_open 4.40 tab_open 4.4
+3, Dream For Free, 8.00, 8.00, fk_open 4.40 tab_open 4.4
+3, Buchan Outkast, 151.00, 151.00, fk_open 101.00 tab_open 101
 3, Alpine Point, SCR, last 18.00, fk_open 6.00
-3, Pray For Elegance, 6.00, 6.00, fk_open 9.00
-3, Optimus, 11.00, 11.00, fk_open 13.00
-3, Cast A Line, 101.00, 101.00, fk_open 51.00
-4, Midnight Devil, 7.00, 7.00, fk_open 7.00
-4, Masked Marauder, 9.00, 9.00, fk_open 10.00
-4, Southern Crescent, 4.80, 4.80, fk_open 6.50
+3, Pray For Elegance, 6.00, 6.00, fk_open 9.00 tab_open 9
+3, Optimus, 11.00, 11.00, fk_open 13.00 tab_open 13
+3, Cast A Line, 101.00, 101.00, fk_open 51.00 tab_open 51
+4, Midnight Devil, 7.00, 7.00, fk_open 7.00 tab_open 7
+4, Masked Marauder, 9.00, 9.00, fk_open 10.00 tab_open 10
+4, Southern Crescent, 4.80, 4.80, fk_open 6.50 tab_open 6.5
 4, Edges Diamond, SCR, last 11.00, fk_open 21.00
-4, Bold Bordeaux, 4.80, 4.80, fk_open 7.50
+4, Bold Bordeaux, 4.80, 4.80, fk_open 7.50 tab_open 7.5
 4, Brazenga, SCR, last 26.00, fk_open 41.00
-4, Superliv, 7.00, 7.00, fk_open 9.50
+4, Superliv, 7.00, 7.00, fk_open 9.50 tab_open 9.5
 4, Chasing Rainbows, SCR, last 3.40, fk_open 3.30
-4, Restless Wind, 2.70, 2.70, fk_open 3.20
-5, Power Of Hindsight, 126.00, 126.00, fk_open 101.00
-5, All Chips In, 61.00, 61.00, fk_open 101.00
-5, Roll With It, 126.00, 126.00, fk_open 101.00
-5, Almorina, 7.00, 7.00, fk_open 7.50
+4, Restless Wind, 2.70, 2.70, fk_open 3.20 tab_open 3.2
+5, Power Of Hindsight, 126.00, 126.00, fk_open 101.00 tab_open 101
+5, All Chips In, 61.00, 61.00, fk_open 101.00 tab_open 101
+5, Roll With It, 126.00, 126.00, fk_open 101.00 tab_open 101
+5, Almorina, 7.00, 7.00, fk_open 7.50 tab_open 7.5
 5, Brighthill, SCR
-5, Helichrysum, 67.00, 67.00, fk_open 51.00
-5, Pneuma, 16.00, 16.00, fk_open 11.00
-5, Imminent Touch, 151.00, 151.00, fk_open 101.00
-5, Paycheck, 23.00, 23.00, fk_open 26.00
-5, Vulcana, 2.45, 2.45, fk_open 2.25
-5, Trigger Warning, 15.00, 15.00, fk_open 26.00
-5, Nialah, 3.20, 3.20, fk_open 3.90
+5, Helichrysum, 67.00, 67.00, fk_open 51.00 tab_open 51
+5, Pneuma, 16.00, 16.00, fk_open 11.00 tab_open 11
+5, Imminent Touch, 151.00, 151.00, fk_open 101.00 tab_open 101
+5, Paycheck, 23.00, 23.00, fk_open 26.00 tab_open 26
+5, Vulcana, 2.45, 2.45, fk_open 2.25 tab_open 2.25
+5, Trigger Warning, 15.00, 15.00, fk_open 26.00 tab_open 26
+5, Nialah, 3.20, 3.20, fk_open 3.90 tab_open 3.9
 5, High Yield, SCR
-5, Selita's Fury, 6.50, 6.50, fk_open 7.50
-6, Raging Bull, 10.00, 10.00, fk_open 6.00
-6, Affluential, 34.00, 34.00, fk_open 26.00
-6, Cable Dancer, 5.50, 5.50, fk_open 10.00
-6, Slane, 12.00, 12.00, fk_open 14.00
-6, Tikemyson, 15.00, 15.00, fk_open 13.00
-6, Male Model, 23.00, 23.00, fk_open 15.00
-6, Unseen Ruler, 14.00, 14.00, fk_open 11.00
+5, Selita's Fury, 6.50, 6.50, fk_open 7.50 tab_open 7.5
+6, Raging Bull, 10.00, 10.00, fk_open 6.00 tab_open 6
+6, Affluential, 34.00, 34.00, fk_open 26.00 tab_open 26
+6, Cable Dancer, 5.50, 5.50, fk_open 10.00 tab_open 10
+6, Slane, 12.00, 12.00, fk_open 14.00 tab_open 14
+6, Tikemyson, 15.00, 15.00, fk_open 13.00 tab_open 13
+6, Male Model, 23.00, 23.00, fk_open 15.00 tab_open 15
+6, Unseen Ruler, 14.00, 14.00, fk_open 11.00 tab_open 11
 6, Any Luck, SCR, last 46.00, fk_open 26.00
-6, Aftermath, 3.60, 3.60, fk_open 2.50
-6, Saveadateforme, 10.00, 10.00, fk_open 11.00
-6, Budjik Boy, 12.00, 12.00, fk_open 17.00
-6, Nothingelsematters, 7.50, 7.50, fk_open 6.50
-6, Thedoctoroflove, 21.00, 21.00, fk_open 15.00
-7, Celsius Star, 5.50, 5.50, fk_open 4.80
-7, Black Storm, 10.00, 10.00, fk_open 7.50
-7, Precious Charm, 26.00, 26.00, fk_open 23.00
-7, Stonecoat, 31.00, 31.00, fk_open 15.00
-7, Tuff Tu Mus, 26.00, 26.00, fk_open 15.00
-7, Buzitup, 23.00, 23.00, fk_open 15.00
-7, Surprise Coming, 23.00, 23.00, fk_open 15.00
+6, Aftermath, 3.60, 3.60, fk_open 2.50 tab_open 2.5
+6, Saveadateforme, 10.00, 10.00, fk_open 11.00 tab_open 11
+6, Budjik Boy, 12.00, 12.00, fk_open 17.00 tab_open 17
+6, Nothingelsematters, 7.50, 7.50, fk_open 6.50 tab_open 6.5
+6, Thedoctoroflove, 21.00, 21.00, fk_open 15.00 tab_open 15
+7, Celsius Star, 5.50, 5.50, fk_open 4.80 tab_open 4.8
+7, Black Storm, 10.00, 10.00, fk_open 7.50 tab_open 7.5
+7, Precious Charm, 26.00, 26.00, fk_open 23.00 tab_open 23
+7, Stonecoat, 31.00, 31.00, fk_open 15.00 tab_open 15
+7, Tuff Tu Mus, 26.00, 26.00, fk_open 15.00 tab_open 15
+7, Buzitup, 23.00, 23.00, fk_open 15.00 tab_open 15
+7, Surprise Coming, 23.00, 23.00, fk_open 15.00 tab_open 15
 7, Fridge Monster, SCR
 7, Laa De Sha, SCR
-7, Rue De Royale, 4.00, 4.00, fk_open 3.80
-7, Sergeant Major, 4.00, 4.00, fk_open 6.00
-7, Miss Mahjong, 9.00, 9.00, fk_open 15.00
-7, Princess Que, 7.00, 7.00, fk_open 9.50
-8, Just Call Me Jonny, 6.00, 6.00, fk_open 9.00
-8, Razzo Rosso, 8.50, 8.50, fk_open 9.50
-8, Cat Noir, 3.50, 3.50, fk_open 6.50
-8, Sound Of Jura, 12.00, 12.00, fk_open 8.00
-8, Don Rubio, 11.00, 11.00, fk_open 9.50
+7, Rue De Royale, 4.00, 4.00, fk_open 3.80 tab_open 3.8
+7, Sergeant Major, 4.00, 4.00, fk_open 6.00 tab_open 6
+7, Miss Mahjong, 9.00, 9.00, fk_open 15.00 tab_open 15
+7, Princess Que, 7.00, 7.00, fk_open 9.50 tab_open 9.5
+8, Just Call Me Jonny, 6.00, 6.00, fk_open 9.00 tab_open 9
+8, Razzo Rosso, 8.50, 8.50, fk_open 9.50 tab_open 9.5
+8, Cat Noir, 3.50, 3.50, fk_open 6.50 tab_open 6.5
+8, Sound Of Jura, 12.00, 12.00, fk_open 8.00 tab_open 8
+8, Don Rubio, 11.00, 11.00, fk_open 9.50 tab_open 9.5
 8, Sinister Sauce, SCR
 8, Miss Castelvecchio, SCR
-8, My Uncle Did It, 7.00, 7.00, fk_open 8.50
-8, Littlebitcheeky, 51.00, 51.00, fk_open 61.00
-8, Bold Strike, 3.30, 3.30, fk_open 3.60
+8, My Uncle Did It, 7.00, 7.00, fk_open 8.50 tab_open 8.5
+8, Littlebitcheeky, 51.00, 51.00, fk_open 61.00 tab_open 61
+8, Bold Strike, 3.30, 3.30, fk_open 3.60 tab_open 3.6
 8, Carnival Riches, SCR

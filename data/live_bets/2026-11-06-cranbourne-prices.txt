@@ -1,90 +1,90 @@
 # Cranbourne Fri 6 Nov, Slow (Form King Fri; Soft 6 RV Stewards Thu), final field after scratchings, re-priced Fri 9:50am
-1, Cowboykickedfive, 12.00, 12.00, fk_open 9.50
-1, Whatwashethinking, 41.00, 41.00, fk_open 51.00
-1, Immortal Diva, 101.00, 101.00, fk_open 101.00
-1, Parera, 7.00, 7.00, fk_open 7.00
+1, Cowboykickedfive, 12.00, 12.00, fk_open 9.50 tab_open 9.5
+1, Whatwashethinking, 41.00, 41.00, fk_open 51.00 tab_open 51
+1, Immortal Diva, 101.00, 101.00, fk_open 101.00 tab_open 101
+1, Parera, 7.00, 7.00, fk_open 7.00 tab_open 7
 1, Dempsey, SCR, last 41.00, fk_open 51.00
-1, Quemax, 2.80, 2.80, fk_open 2.90
-1, The Long Mover, 101.00, 101.00, fk_open 81.00
-1, Fram Strait, 13.00, 13.00, fk_open 10.00
+1, Quemax, 2.80, 2.80, fk_open 2.90 tab_open 2.9
+1, The Long Mover, 101.00, 101.00, fk_open 81.00 tab_open 81
+1, Fram Strait, 13.00, 13.00, fk_open 10.00 tab_open 10
 1, Smashing Success, SCR
-1, Propellant, 7.50, 7.50, fk_open 6.50
-1, Sondera, 2.45, 2.45, fk_open 3.30
-2, Silver Lightning, 5.50, 5.50, fk_open 15.00
-2, Native Spirit, 31.00, 31.00, fk_open 21.00
-2, Faro Lady, 8.50, 8.50, fk_open 21.00
-2, Fanfire, 14.00, 14.00, fk_open 21.00
-2, Toy Maker, 7.00, 7.00, fk_open 21.00
-2, Vespers, 5.00, 5.00, fk_open 5.00
+1, Propellant, 7.50, 7.50, fk_open 6.50 tab_open 6.5
+1, Sondera, 2.45, 2.45, fk_open 3.30 tab_open 3.3
+2, Silver Lightning, 5.50, 5.50, fk_open 15.00 tab_open 15
+2, Native Spirit, 31.00, 31.00, fk_open 21.00 tab_open 21
+2, Faro Lady, 8.50, 8.50, fk_open 21.00 tab_open 21
+2, Fanfire, 14.00, 14.00, fk_open 21.00 tab_open 21
+2, Toy Maker, 7.00, 7.00, fk_open 21.00 tab_open 21
+2, Vespers, 5.00, 5.00, fk_open 5.00 tab_open 5
 2, Gangland, SCR, last 4.80, fk_open 4.00
-2, Lonnegan, 5.50, 5.50, fk_open 7.50
-2, Engulf, 3.30, 3.30, fk_open 3.80
+2, Lonnegan, 5.50, 5.50, fk_open 7.50 tab_open 7.5
+2, Engulf, 3.30, 3.30, fk_open 3.80 tab_open 3.8
 2, Pocket Watch, SCR, last 3.10, fk_open 5.00
-3, Action Point, 2.60, 2.60, fk_open 8.25
-3, Blue And Gold, 4.80, 4.80, fk_open 5.50
-3, Teen Torque, 6.25, 6.25, fk_open 4.30
-3, Wollemi, 5.00, 5.00, fk_open 4.50
+3, Action Point, 2.60, 2.60, fk_open 8.25 tab_open 9
+3, Blue And Gold, 4.80, 4.80, fk_open 5.50 tab_open 5.5
+3, Teen Torque, 6.25, 6.25, fk_open 4.30 tab_open 4.2
+3, Wollemi, 5.00, 5.00, fk_open 4.50 tab_open 4.4
 3, I'm A Believer, SCR
-3, Around The Marx, 34.00, 34.00, fk_open 32.50
-3, Swift Action, 29.00, 29.00, fk_open 18.50
-3, Activating, 151.00, 151.00, fk_open 81.00
-3, Civic Square, 5.00, 5.00, fk_open 3.65
+3, Around The Marx, 34.00, 34.00, fk_open 32.50 tab_open 31
+3, Swift Action, 29.00, 29.00, fk_open 18.50 tab_open 18
+3, Activating, 151.00, 151.00, fk_open 81.00 tab_open 81
+3, Civic Square, 5.00, 5.00, fk_open 3.65 tab_open 3.6
 3, Poetic Passage, SCR, last 11.00, fk_open 8.25
 4, Gypsy Moon, SCR, last 81.00, fk_open 101.00
-4, Silver Snow, 7.00, 7.00, fk_open 4.40
-4, Community Gaz, 81.00, 81.00, fk_open 34.00
-4, Hellica, 9.50, 9.50, fk_open 31.00
-4, Upcoming, 41.00, 41.00, fk_open 21.00
-4, Sweet Champagne, 31.00, 31.00, fk_open 31.00
-4, Seinfeld, 3.60, 3.60, fk_open 3.65
-4, Royal Business, 31.00, 31.00, fk_open 17.50
-4, Rock About, 3.80, 3.80, fk_open 6.00
-4, Full Zoom, 16.00, 16.00, fk_open 51.00
-4, Trentino, 13.00, 13.00, fk_open 8.50
-4, Shields, 18.00, 18.00, fk_open 10.00
-4, La Velocita, 6.00, 6.00, fk_open 4.80
+4, Silver Snow, 7.00, 7.00, fk_open 4.40 tab_open 4.4
+4, Community Gaz, 81.00, 81.00, fk_open 34.00 tab_open 34
+4, Hellica, 9.50, 9.50, fk_open 31.00 tab_open 31
+4, Upcoming, 41.00, 41.00, fk_open 21.00 tab_open 21
+4, Sweet Champagne, 31.00, 31.00, fk_open 31.00 tab_open 31
+4, Seinfeld, 3.60, 3.60, fk_open 3.65 tab_open 3.6
+4, Royal Business, 31.00, 31.00, fk_open 17.50 tab_open 17
+4, Rock About, 3.80, 3.80, fk_open 6.00 tab_open 6.5
+4, Full Zoom, 16.00, 16.00, fk_open 51.00 tab_open 51
+4, Trentino, 13.00, 13.00, fk_open 8.50 tab_open 8.5
+4, Shields, 18.00, 18.00, fk_open 10.00 tab_open 10
+4, La Velocita, 6.00, 6.00, fk_open 4.80 tab_open 4.8
 5, Illuminance, SCR, last 12.00, fk_open 17.00
-5, Claymore Mine, 16.00, 16.00, fk_open 17.00
-5, Brutal World, 13.00, 13.00, fk_open 12.50
-5, O'mosa, 101.00, 101.00, fk_open 113.50
-5, Mykindakandy, 12.00, 12.00, fk_open 9.50
-5, Layla, 2.15, 2.15, fk_open 3.20
+5, Claymore Mine, 16.00, 16.00, fk_open 17.00 tab_open 16
+5, Brutal World, 13.00, 13.00, fk_open 12.50 tab_open 14
+5, O'mosa, 101.00, 101.00, fk_open 113.50 tab_open 101
+5, Mykindakandy, 12.00, 12.00, fk_open 9.50 tab_open 9
+5, Layla, 2.15, 2.15, fk_open 3.20 tab_open 3.4
 5, Redders, SCR
-5, Marsept, 1.85, 1.85, fk_open 1.98
+5, Marsept, 1.85, 1.85, fk_open 1.98 tab_open 1.95
 5, Sayalero, SCR, last 26.00, fk_open 20.00
 6, Midnight Devil, SCR, last 13.00, fk_open 7.00
-6, Highland Harley, 14.00, 14.00, fk_open 8.00
+6, Highland Harley, 14.00, 14.00, fk_open 8.00 tab_open 8
 6, Mr Tickles, SCR, last 14.00, fk_open 12.00
-6, Speir, 5.00, 5.00, fk_open 8.00
-6, Pano's Pride, 10.00, 10.00, fk_open 8.00
-6, Weapon Clear, 9.50, 9.50, fk_open 6.00
-6, Room For Bingo, 10.00, 10.00, fk_open 8.00
-6, Mainmankash, 2.60, 2.60, fk_open 2.15
-6, Monix, 29.00, 29.00, fk_open 17.00
-6, Magnabelle Royale, 4.20, 4.20, fk_open 6.00
+6, Speir, 5.00, 5.00, fk_open 8.00 tab_open 8
+6, Pano's Pride, 10.00, 10.00, fk_open 8.00 tab_open 8
+6, Weapon Clear, 9.50, 9.50, fk_open 6.00 tab_open 6
+6, Room For Bingo, 10.00, 10.00, fk_open 8.00 tab_open 8
+6, Mainmankash, 2.60, 2.60, fk_open 2.15 tab_open 2.15
+6, Monix, 29.00, 29.00, fk_open 17.00 tab_open 17
+6, Magnabelle Royale, 4.20, 4.20, fk_open 6.00 tab_open 6
 7, Shaime, SCR, last 34.00, fk_open 51.00
-7, She's Pretty Rich, 21.00, 21.00, fk_open 37.50
-7, Jewel Bay, 13.00, 13.00, fk_open 21.00
+7, She's Pretty Rich, 21.00, 21.00, fk_open 37.50 tab_open 34
+7, Jewel Bay, 13.00, 13.00, fk_open 21.00 tab_open 21
 7, Buzitup, SCR, last 12.00, fk_open 6.50
-7, Regal Might, 7.50, 7.50, fk_open 8.50
-7, Blue Bandit, 12.00, 12.00, fk_open 17.00
-7, Waco Kid, 18.00, 18.00, fk_open 19.00
+7, Regal Might, 7.50, 7.50, fk_open 8.50 tab_open 8.5
+7, Blue Bandit, 12.00, 12.00, fk_open 17.00 tab_open 17
+7, Waco Kid, 18.00, 18.00, fk_open 19.00 tab_open 19
 7, Untapped, SCR, last 7.00, fk_open 7.50
 7, Sumo Sandy, SCR, last 5.00, fk_open 4.10
-7, Bit Of Shoosh, 15.00, 15.00, fk_open 15.00
-7, Kastun Star, 12.00, 12.00, fk_open 17.00
+7, Bit Of Shoosh, 15.00, 15.00, fk_open 15.00 tab_open 15
+7, Kastun Star, 12.00, 12.00, fk_open 17.00 tab_open 17
 7, Zourain, SCR, last 10.00, fk_open 9.50
-7, Onavuitton, 4.20, 4.20, fk_open 8.00
-7, Couldthisbetheone, 11.00, 11.00, fk_open 14.00
-7, Discover Lupino, 6.50, 6.50, fk_open 17.00
-7, Lyrics 'n' Song, 5.00, 5.00, fk_open 4.60
-8, Toronova, 151.00, 151.00, fk_open 151.00
-8, Savvie Blanc, 14.00, 14.00, fk_open 13.00
-8, Finance Shogun, 7.00, 7.00, fk_open 10.00
-8, Ashau Valley, 51.00, 51.00, fk_open 51.00
-8, Sinister Sauce, 12.00, 12.00, fk_open 11.00
-8, Surperb Frost, 7.50, 7.50, fk_open 4.60
+7, Onavuitton, 4.20, 4.20, fk_open 8.00 tab_open 8.5
+7, Couldthisbetheone, 11.00, 11.00, fk_open 14.00 tab_open 14
+7, Discover Lupino, 6.50, 6.50, fk_open 17.00 tab_open 17
+7, Lyrics 'n' Song, 5.00, 5.00, fk_open 4.60 tab_open 4.6
+8, Toronova, 151.00, 151.00, fk_open 151.00 tab_open 151
+8, Savvie Blanc, 14.00, 14.00, fk_open 13.00 tab_open 13
+8, Finance Shogun, 7.00, 7.00, fk_open 10.00 tab_open 10
+8, Ashau Valley, 51.00, 51.00, fk_open 51.00 tab_open 51
+8, Sinister Sauce, 12.00, 12.00, fk_open 11.00 tab_open 11
+8, Surperb Frost, 7.50, 7.50, fk_open 4.60 tab_open 4.6
 8, Rogan, SCR, last 14.00, fk_open 11.00
 8, Power And The Beat, SCR, last 4.60, fk_open 10.00  # late scratching (founder, Fri 9:45pm)
-8, Mount Sabyinyo, 4.40, 4.40, fk_open 4.40
-8, Hedjet, 3.10, 3.10, fk_open 2.60
+8, Mount Sabyinyo, 4.40, 4.40, fk_open 4.40 tab_open 4.4
+8, Hedjet, 3.10, 3.10, fk_open 2.60 tab_open 2.6

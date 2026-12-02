@@ -17,37 +17,37 @@
 1, Mystic River Queen, 0, 0
 1, Lady Catalina, 0, 0
 1, Whatwashethinking, SCR, last 41.00, fk_open 26.00
-1, Exceed And Believe, 101.00, 101.00, fk_open 113.50
-1, Spin Class, 201.00, 201.00, fk_open 113.50
-1, Roll With It, 126.00, 126.00, fk_open 91.00
-1, Abydos, 4.50, 4.50, fk_open 5.83
-1, Royal Maximus, 4.80, 4.80, fk_open 4.10
-1, Deal Done Fast, 2.45, 2.45, fk_open 2.65
-1, Brighthill, 31.00, 31.00, fk_open 26.00
+1, Exceed And Believe, 101.00, 101.00, fk_open 113.50 tab_open 101
+1, Spin Class, 201.00, 201.00, fk_open 113.50 tab_open 101
+1, Roll With It, 126.00, 126.00, fk_open 91.00 tab_open 81
+1, Abydos, 4.50, 4.50, fk_open 5.83 tab_open 6
+1, Royal Maximus, 4.80, 4.80, fk_open 4.10 tab_open 4
+1, Deal Done Fast, 2.45, 2.45, fk_open 2.65 tab_open 2.6
+1, Brighthill, 31.00, 31.00, fk_open 26.00 tab_open 26
 1, Baccano, SCR
-1, Royal Canvas, 26.00, 26.00, fk_open 22.00
-1, Savfield, 3.90, 3.90, fk_open 4.10
+1, Royal Canvas, 26.00, 26.00, fk_open 22.00 tab_open 21
+1, Savfield, 3.90, 3.90, fk_open 4.10 tab_open 4.2
 1, Propellant, SCR, last 151.00, fk_open 66.00
-2, Charlotte's Web, 10.00, 10.00, fk_open 9.00
-2, Silver Lightning, 151.00, 151.00, fk_open 71.00
-2, Begonia, 18.00, 18.00, fk_open 15.00
-2, Ottolenghi, 3.10, 3.10, fk_open 2.80
-2, Blue And Gold, 10.00, 10.00, fk_open 6.00
-2, Doolin, 23.00, 23.00, fk_open 31.00
+2, Charlotte's Web, 10.00, 10.00, fk_open 9.00 tab_open 9
+2, Silver Lightning, 151.00, 151.00, fk_open 71.00 tab_open 71
+2, Begonia, 18.00, 18.00, fk_open 15.00 tab_open 15
+2, Ottolenghi, 3.10, 3.10, fk_open 2.80 tab_open 2.8
+2, Blue And Gold, 10.00, 10.00, fk_open 6.00 tab_open 6
+2, Doolin, 23.00, 23.00, fk_open 31.00 tab_open 31
 2, Mongolian Eagle, SCR
-2, Pinasette, 10.00, 10.00, fk_open 7.00
-2, Smart Step, 13.00, 13.00, fk_open 15.00
+2, Pinasette, 10.00, 10.00, fk_open 7.00 tab_open 7
+2, Smart Step, 13.00, 13.00, fk_open 15.00 tab_open 15
 2, Rwanda, SCR, fk_open 15.00
-2, Contarini, 3.60, 3.60, fk_open 8.00
-2, Sondera, 7.50, 7.50, fk_open 7.00
-3, Ten Warriors, 7.00, 7.00, fk_open 6.50
-3, Charming Nic, 10.00, 10.00, fk_open 15.00
-3, Oceanella, 11.00, 11.00, fk_open 10.50
-3, Art's Alive, 23.00, 23.00, fk_open 56.00
-3, General Blu, 3.70, 3.70, fk_open 3.05
-3, Deliberate Ploy, 6.00, 6.00, fk_open 6.75
-3, Redders, 4.80, 4.80, fk_open 10.00
-3, Holding Captive, 6.50, 6.50, fk_open 5.75
+2, Contarini, 3.60, 3.60, fk_open 8.00 tab_open 8
+2, Sondera, 7.50, 7.50, fk_open 7.00 tab_open 7
+3, Ten Warriors, 7.00, 7.00, fk_open 6.50 tab_open 6
+3, Charming Nic, 10.00, 10.00, fk_open 15.00 tab_open 14
+3, Oceanella, 11.00, 11.00, fk_open 10.50 tab_open 10
+3, Art's Alive, 23.00, 23.00, fk_open 56.00 tab_open 51
+3, General Blu, 3.70, 3.70, fk_open 3.05 tab_open 3
+3, Deliberate Ploy, 6.00, 6.00, fk_open 6.75 tab_open 6.5
+3, Redders, 4.80, 4.80, fk_open 10.00 tab_open 10
+3, Holding Captive, 6.50, 6.50, fk_open 5.75 tab_open 5.5
 3, Alzaro, SCR, last 4.40, fk_open 4.90
 4, Blondeau, 0, 0
 4, Vail Mountain, 0, 0
@@ -117,59 +117,59 @@
 4, Centenary Florin, 0, 0
 4, Exploit, 0, 0
 4, Grifter, 0, 0
-4, Give It A Year, 3.90, 3.90, fk_open 5.50
+4, Give It A Year, 3.90, 3.90, fk_open 5.50 tab_open 5.5
 4, Farmelia, SCR, fk_open 4.67
-4, Angelic Rise, 9.50, 9.50, fk_open 7.67
-4, Profumo, 3.10, 3.10, fk_open 4.60
-4, Luna Vega, 2.50, 2.50, fk_open 3.20
+4, Angelic Rise, 9.50, 9.50, fk_open 7.67 tab_open 7
+4, Profumo, 3.10, 3.10, fk_open 4.60 tab_open 4.6
+4, Luna Vega, 2.50, 2.50, fk_open 3.20 tab_open 3.2
 4, Ride Like Michelle, SCR, fk_open 9.33
 4, Palmento, SCR
-4, Relinquishing, 15.00, 15.00, fk_open 31.00
-5, Dela Bella, 18.00, 18.00, fk_open 14.50
-5, Enigmatise, 81.00, 81.00, fk_open 101.00
+4, Relinquishing, 15.00, 15.00, fk_open 31.00 tab_open 31
+5, Dela Bella, 18.00, 18.00, fk_open 14.50 tab_open 14
+5, Enigmatise, 81.00, 81.00, fk_open 101.00 tab_open 101
 5, She Nailed It, SCR
-5, M'lady Rose, 3.90, 3.90, fk_open 3.10
+5, M'lady Rose, 3.90, 3.90, fk_open 3.10 tab_open 3.1
 5, So You Excel, SCR
-5, Farakta, 4.60, 4.60, fk_open 4.40
-5, Gazerati, 2.60, 2.60, fk_open 5.00
-5, The Mean Fiddler, 4.80, 4.80, fk_open 8.25
-5, Mister Martini, 12.00, 12.00, fk_open 12.50
+5, Farakta, 4.60, 4.60, fk_open 4.40 tab_open 4.4
+5, Gazerati, 2.60, 2.60, fk_open 5.00 tab_open 5
+5, The Mean Fiddler, 4.80, 4.80, fk_open 8.25 tab_open 8
+5, Mister Martini, 12.00, 12.00, fk_open 12.50 tab_open 12
 5, Lunaman, SCR, fk_open 5.37
 5, Exploit, SCR, fk_open 12.50
-6, Cable Dancer, 9.50, 9.50, fk_open 6.50
-6, Saveadateforme, 31.00, 31.00, fk_open 26.00
-6, Gymkhana, 81.00, 81.00, fk_open 61.00
-6, Vizie, 18.00, 18.00, fk_open 34.00
-6, Hard To Go Wrong, 126.00, 126.00, fk_open 126.00
-6, Pure Grunt, 17.00, 17.00, fk_open 17.00
-6, Just Berrilliant, 51.00, 51.00, fk_open 81.00
-6, Dundonald, 51.00, 51.00, fk_open 51.00
-6, Almago, 5.50, 5.50, fk_open 6.00
-6, Fiery Deal, 23.00, 23.00, fk_open 21.00
-6, Sarapo, 6.00, 6.00, fk_open 8.33
+6, Cable Dancer, 9.50, 9.50, fk_open 6.50 tab_open 6.5
+6, Saveadateforme, 31.00, 31.00, fk_open 26.00 tab_open 26
+6, Gymkhana, 81.00, 81.00, fk_open 61.00 tab_open 61
+6, Vizie, 18.00, 18.00, fk_open 34.00 tab_open 34
+6, Hard To Go Wrong, 126.00, 126.00, fk_open 126.00 tab_open 126
+6, Pure Grunt, 17.00, 17.00, fk_open 17.00 tab_open 16
+6, Just Berrilliant, 51.00, 51.00, fk_open 81.00 tab_open 81
+6, Dundonald, 51.00, 51.00, fk_open 51.00 tab_open 51
+6, Almago, 5.50, 5.50, fk_open 6.00 tab_open 6
+6, Fiery Deal, 23.00, 23.00, fk_open 21.00 tab_open 21
+6, Sarapo, 6.00, 6.00, fk_open 8.33 tab_open 9
 6, Cushioned, SCR, last 10.00, fk_open 8.75
 6, Lunar Force, SCR, fk_open 24.50
-6, The Flying Popov, 7.50, 7.50, fk_open 7.00
-6, Epeiric, 23.00, 23.00, fk_open 17.50
-6, Millsy's Award, 31.00, 31.00, fk_open 13.00
-6, She's Got The Cash, 3.70, 3.70, fk_open 4.60
-7, Escarpa, 7.00, 7.00, fk_open 13.00
-7, Lady Sadler, 8.00, 8.00, fk_open 10.00
-7, Legacy Bay, 8.50, 8.50, fk_open 6.75
+6, The Flying Popov, 7.50, 7.50, fk_open 7.00 tab_open 7
+6, Epeiric, 23.00, 23.00, fk_open 17.50 tab_open 17
+6, Millsy's Award, 31.00, 31.00, fk_open 13.00 tab_open 13
+6, She's Got The Cash, 3.70, 3.70, fk_open 4.60 tab_open 4.8
+7, Escarpa, 7.00, 7.00, fk_open 13.00 tab_open 13
+7, Lady Sadler, 8.00, 8.00, fk_open 10.00 tab_open 10
+7, Legacy Bay, 8.50, 8.50, fk_open 6.75 tab_open 6.5
 7, Antalian, SCR
-7, Parvenu, 6.50, 6.50, fk_open 5.75
-7, Brass In Pocket, 7.00, 7.00, fk_open 7.00
-7, Befuddle, 3.90, 3.90, fk_open 3.75
+7, Parvenu, 6.50, 6.50, fk_open 5.75 tab_open 5.5
+7, Brass In Pocket, 7.00, 7.00, fk_open 7.00 tab_open 7.5
+7, Befuddle, 3.90, 3.90, fk_open 3.75 tab_open 3.7
 7, Till Queen, SCR, last 26.00, fk_open 26.00
-7, Carriedo, 4.00, 4.00, fk_open 3.15
-8, Vail Mountain, 31.00, 31.00, fk_open 34.00
-8, Master Copy, 41.00, 41.00, fk_open 34.00
-8, Efferato, 6.00, 6.00, fk_open 11.00
-8, Vivacissimo, 6.00, 6.00, fk_open 5.50
+7, Carriedo, 4.00, 4.00, fk_open 3.15 tab_open 3.1
+8, Vail Mountain, 31.00, 31.00, fk_open 34.00 tab_open 34
+8, Master Copy, 41.00, 41.00, fk_open 34.00 tab_open 34
+8, Efferato, 6.00, 6.00, fk_open 11.00 tab_open 11
+8, Vivacissimo, 6.00, 6.00, fk_open 5.50 tab_open 5.5
 8, Orovero, SCR, last 8.50, fk_open 15.00
 8, Zourain, SCR, fk_open 17.50
 8, Beautifully, SCR, last 4.00, fk_open 6.00
-8, Ole Royale, 7.00, 7.00, fk_open 11.00
-8, Discover Lupino, 6.00, 6.00, fk_open 7.50
-8, White Hot Mama, 11.00, 11.00, fk_open 18.00
-8, Centenary Florin, 2.60, 2.60, fk_open 2.75
+8, Ole Royale, 7.00, 7.00, fk_open 11.00 tab_open 11
+8, Discover Lupino, 6.00, 6.00, fk_open 7.50 tab_open 7.5
+8, White Hot Mama, 11.00, 11.00, fk_open 18.00 tab_open 18
+8, Centenary Florin, 2.60, 2.60, fk_open 2.75 tab_open 2.7
