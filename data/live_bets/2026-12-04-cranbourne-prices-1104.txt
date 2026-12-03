@@ -1,0 +1,77 @@
+# Cranbourne Fri 4 Dec, official going, final fields; no market yet; PROVISIONAL: 1 runners without a rider
+1, Think Sassy, 0, 0
+1, Burst Of Light, 0, 0
+1, Thinkyahot, 0, 0
+1, Many Peaks, 0, 0
+1, Riveting, 0, 0
+1, Cybersecurity, 0, 0
+1, Kirkstone, 0, 0
+1, Pen To Paper, 0, 0
+1, All Wong Road, 0, 0
+1, Joking, 0, 0
+2, Ciphered, 0, 0
+2, Prestige Magic, 0, 0
+2, Edge Of Wonder, 0, 0
+2, Jayzeeah, 0, 0
+2, Beryllium, 0, 0
+2, Just Say Thanks, 0, 0
+2, Promisesneverkept, 0, 0
+2, Miss Sherlock, 0, 0
+2, Cirque De Coco, 0, 0
+2, Havingaverygoodday, 0, 0
+3, Highland Harley, 0, 0
+3, Regal Might, 0, 0
+3, Brave Carol, 0, 0
+3, Edges Diamond, 0, 0
+3, Queensbury, 0, 0
+3, Bardia's Dream, 0, 0
+3, Chasing Rainbows, 0, 0
+3, King Maywin, 0, 0
+3, Heiwana Tamashi, 0, 0
+4, Slane, 0, 0
+4, Avenues, 0, 0
+4, Amawasha, 0, 0
+4, Foix, 0, 0
+4, Yahoo Bar, 0, 0
+4, Limosa, 0, 0
+4, Navy Heart, 0, 0
+4, Certainly Quiet, 0, 0
+5, Aquilion Girl, 0, 0
+5, Free To Play, 0, 0
+5, Tookay Pete, 0, 0
+5, Viasain, 0, 0
+5, Headbanger, 0, 0
+5, Farcited, 0, 0
+5, Blethyn, 0, 0
+5, Chandler, 0, 0
+5, Vivid Sun, 0, 0
+6, Power Cable, 0, 0
+6, She's Pretty Rich, 0, 0
+6, Winter Grace, 0, 0
+6, Claymore Mine, 0, 0
+6, Lots Of Time, 0, 0
+6, La Belle Grande, 0, 0
+6, Antalian, 0, 0
+6, Siriusly Bright, 0, 0
+6, Lucky Single, 0, 0
+6, Our Yonglee, 0, 0
+7, Fridge Monster, 0, 0
+7, Ruakaka Raider, 0, 0
+7, Dubai Watch, 0, 0
+7, Sumo Sandy, 0, 0
+7, Rogan, 0, 0
+7, Madesian, 0, 0
+7, Alexander Thegreat, 0, 0
+7, Super Paradise, 0, 0
+7, Rainsun, 0, 0
+8, Blue Light Disco, 0, 0
+8, Big Big Knight, 0, 0
+8, Astiquer, 0, 0
+8, Onavuitton, 0, 0
+8, Can't Be Reel, 0, 0
+8, Jundah, 0, 0
+8, Stein, 0, 0
+8, In A Tizzy, 0, 0
+8, Lady Of Pompeii, 0, 0
+8, Vegas Missile, 0, 0
+8, Lady Lola, 0, 0

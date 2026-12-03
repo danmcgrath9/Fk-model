@@ -1,77 +1,78 @@
-# Cranbourne Fri 4 Dec, official going, final fields; no market yet; PROVISIONAL: 1 runners without a rider
-1, Think Sassy, 0, 0
-1, Burst Of Light, 0, 0
-1, Thinkyahot, 0, 0
-1, Many Peaks, 0, 0
-1, Riveting, 0, 0
-1, Cybersecurity, 0, 0
-1, Kirkstone, 0, 0
-1, Pen To Paper, 0, 0
-1, All Wong Road, 0, 0
-1, Joking, 0, 0
-2, Ciphered, 0, 0
-2, Prestige Magic, 0, 0
-2, Edge Of Wonder, 0, 0
-2, Jayzeeah, 0, 0
-2, Beryllium, 0, 0
-2, Just Say Thanks, 0, 0
-2, Promisesneverkept, 0, 0
-2, Miss Sherlock, 0, 0
-2, Cirque De Coco, 0, 0
-2, Havingaverygoodday, 0, 0
-3, Highland Harley, 0, 0
-3, Regal Might, 0, 0
-3, Brave Carol, 0, 0
-3, Edges Diamond, 0, 0
-3, Queensbury, 0, 0
-3, Bardia's Dream, 0, 0
-3, Chasing Rainbows, 0, 0
-3, King Maywin, 0, 0
-3, Heiwana Tamashi, 0, 0
-4, Slane, 0, 0
-4, Avenues, 0, 0
-4, Amawasha, 0, 0
-4, Foix, 0, 0
-4, Yahoo Bar, 0, 0
-4, Limosa, 0, 0
-4, Navy Heart, 0, 0
-4, Certainly Quiet, 0, 0
-5, Aquilion Girl, 0, 0
-5, Free To Play, 0, 0
-5, Tookay Pete, 0, 0
-5, Viasain, 0, 0
-5, Headbanger, 0, 0
-5, Farcited, 0, 0
-5, Blethyn, 0, 0
-5, Chandler, 0, 0
-5, Vivid Sun, 0, 0
-6, Power Cable, 0, 0
-6, She's Pretty Rich, 0, 0
-6, Winter Grace, 0, 0
-6, Claymore Mine, 0, 0
-6, Lots Of Time, 0, 0
-6, La Belle Grande, 0, 0
-6, Antalian, 0, 0
-6, Siriusly Bright, 0, 0
-6, Lucky Single, 0, 0
-6, Our Yonglee, 0, 0
-7, Fridge Monster, 0, 0
-7, Ruakaka Raider, 0, 0
-7, Dubai Watch, 0, 0
-7, Sumo Sandy, 0, 0
-7, Rogan, 0, 0
-7, Madesian, 0, 0
-7, Alexander Thegreat, 0, 0
-7, Super Paradise, 0, 0
-7, Rainsun, 0, 0
-8, Blue Light Disco, 0, 0
-8, Big Big Knight, 0, 0
-8, Astiquer, 0, 0
-8, Onavuitton, 0, 0
-8, Can't Be Reel, 0, 0
-8, Jundah, 0, 0
-8, Stein, 0, 0
-8, In A Tizzy, 0, 0
-8, Lady Of Pompeii, 0, 0
-8, Vegas Missile, 0, 0
-8, Lady Lola, 0, 0
+# Cranbourne Fri 4 Dec, official going, final fields; market open in R1,2,3,4,5,6,7,8; PROVISIONAL: 1 runners without a rider
+1, Think Sassy, 151.00, 151.00, fk_open 151.00 tab_open 151
+1, Burst Of Light, 5.00, 5.00, fk_open 6.00 tab_open 6
+1, Thinkyahot, 4.40, 4.40, fk_open 4.80 tab_open 4.8
+1, Many Peaks, 10.00, 10.00, fk_open 15.50 tab_open 15
+1, Riveting, 9.50, 9.50, fk_open 4.40 tab_open 4.4
+1, Cybersecurity, 4.40, 4.40, fk_open 7.00 tab_open 7
+1, Kirkstone, 15.00, 15.00, fk_open 13.50 tab_open 13
+1, Pen To Paper, 7.50, 7.50, fk_open 6.00 tab_open 6
+1, All Wong Road, 18.00, 18.00, fk_open 8.00 tab_open 8
+1, Joking, 7.50, 7.50, fk_open 8.00 tab_open 8
+2, Ciphered, 5.00, 5.00, fk_open 4.10 tab_open 4
+2, Prestige Magic, 71.00, 71.00, fk_open 23.00 tab_open 23
+2, Edge Of Wonder, 151.00, 151.00, fk_open 61.00 tab_open 61
+2, Jayzeeah, 17.00, 17.00, fk_open 14.50 tab_open 14
+2, Beryllium, 71.00, 71.00, fk_open 41.00 tab_open 41
+2, Just Say Thanks, 23.00, 23.00, fk_open 23.00 tab_open 23
+2, Promisesneverkept, 3.20, 3.20, fk_open 3.20 tab_open 3.2
+2, Miss Sherlock, 9.50, 9.50, fk_open 9.50 tab_open 9.5
+2, Cirque De Coco, 4.40, 4.40, fk_open 3.60 tab_open 3.6
+2, Havingaverygoodday, 3.60, 3.60, fk_open 5.50 tab_open 5.5
+3, Highland Harley, 3.00, 3.00, fk_open 4.33 tab_open 4.8
+3, Regal Might, 6.00, 6.00, fk_open 4.90 tab_open 4.8
+3, Brave Carol, 41.00, 41.00, fk_open 26.00 tab_open 26
+3, Edges Diamond, 23.00, 23.00, fk_open 15.50 tab_open 15
+3, Queensbury, 26.00, 26.00, fk_open 15.50 tab_open 15
+3, Bardia's Dream, 7.00, 7.00, fk_open 10.00 tab_open 10
+3, Chasing Rainbows, 4.20, 4.20, fk_open 4.40 tab_open 4.4
+3, King Maywin, 11.00, 11.00, fk_open 10.00 tab_open 10
+3, Heiwana Tamashi, 6.50, 6.50, fk_open 3.45 tab_open 3.4
+4, Slane, 8.00, 8.00, fk_open 6.00 tab_open 6
+4, Avenues, 15.00, 15.00, fk_open 15.00 tab_open 15
+4, Amawasha, 9.00, 9.00, fk_open 8.75 tab_open 8.5
+4, Foix, 5.00, 5.00, fk_open 5.00 tab_open 5
+4, Yahoo Bar, 4.60, 4.60, fk_open 3.70 tab_open 3.7
+4, Limosa, 23.00, 23.00, fk_open 23.50 tab_open 26
+4, Navy Heart, 3.90, 3.90, fk_open 4.00 tab_open 4
+4, Certainly Quiet, 4.50, 4.50, fk_open 4.40 tab_open 4.4
+5, Aquilion Girl, 151.00, 151.00, fk_open 151.00 tab_open 151
+5, Free To Play, 151.00, 151.00, fk_open 151.00 tab_open 151
+5, Tookay Pete, 151.00, 151.00, fk_open 151.00 tab_open 151
+5, Viasain, 8.00, 8.00, fk_open 10.00 tab_open 10
+5, Headbanger, 5.50, 5.50, fk_open 4.40 tab_open 4.4
+5, Farcited, 5.50, 5.50, fk_open 13.00 tab_open 13
+5, Blethyn, 10.00, 10.00, fk_open 7.50 tab_open 7.5
+5, Chandler, 2.30, 2.30, fk_open 2.10 tab_open 2.1
+5, Vivid Sun, 5.00, 5.00, fk_open 3.50 tab_open 3.5
+6, Power Cable, 41.00, 41.00, fk_open 28.50 tab_open 26
+6, She's Pretty Rich, 9.00, 9.00, fk_open 11.00 tab_open 11
+6, Winter Grace, 34.00, 34.00, fk_open 28.50 tab_open 26
+6, Claymore Mine, 10.00, 10.00, fk_open 8.25 tab_open 8
+6, Lots Of Time, 16.00, 16.00, fk_open 10.50 tab_open 10
+6, La Belle Grande, 8.00, 8.00, fk_open 5.50 tab_open 5.5
+6, Antalian, 16.00, 16.00, fk_open 11.50 tab_open 11
+6, Siriusly Bright, SCR
+6, Lucky Single, 2.05, 2.05, fk_open 2.80 tab_open 3
+6, Our Yonglee, 12.00, 12.00, fk_open 13.50 tab_open 13
+7, Fridge Monster, 4.80, 4.80, fk_open 10.00 tab_open 10
+7, Ruakaka Raider, 11.00, 11.00, fk_open 12.00 tab_open 12
+7, Sinister Sauce, SCR
+7, Dubai Watch, 8.00, 8.00, fk_open 5.00 tab_open 5
+7, Sumo Sandy, 4.20, 4.20, fk_open 8.00 tab_open 8
+7, Rogan, 19.00, 19.00, fk_open 11.50 tab_open 11
+7, Madesian, 16.00, 16.00, fk_open 10.50 tab_open 10
+7, Alexander Thegreat, 7.50, 7.50, fk_open 6.00 tab_open 6
+7, Super Paradise, 51.00, 51.00, fk_open 21.00 tab_open 21
+7, Rainsun, 3.00, 3.00, fk_open 2.40 tab_open 2.4
+8, Blue Light Disco, 3.30, 3.30, fk_open 3.00 tab_open 2.8
+8, Big Big Knight, 16.00, 16.00, fk_open 6.50 tab_open 6
+8, Astiquer, 7.00, 7.00, fk_open 4.80 tab_open 4.6
+8, Onavuitton, 7.00, 7.00, fk_open 7.50 tab_open 10
+8, Can't Be Reel, 13.00, 13.00, fk_open 17.00 tab_open 15
+8, Jundah, 8.50, 8.50, fk_open 8.75 tab_open 8
+8, Stein, 51.00, 51.00, fk_open 92.25 tab_open 81
+8, In A Tizzy, 7.50, 7.50, fk_open 11.20 tab_open 15
+8, Lady Of Pompeii, 13.00, 13.00, fk_open 15.60 tab_open 16
+8, Vegas Missile, 23.00, 23.00, fk_open 28.50 tab_open 26
+8, Lady Lola, 11.00, 11.00, fk_open 9.25 tab_open 8.5

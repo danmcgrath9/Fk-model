@@ -51,11 +51,12 @@
 6|6|Lots Of Time|False|False
 6|5|La Belle Grande|False|False
 6|4|Antalian|False|False
-6|2|Siriusly Bright|False|False
+6|2|Siriusly Bright|False|True
 6|7|Lucky Single|False|False
 6|10|Our Yonglee|False|False
 7|2|Fridge Monster|False|False
 7|3|Ruakaka Raider|False|False
+7|10|Sinister Sauce|False|True
 7|1|Dubai Watch|False|False
 7|6|Sumo Sandy|False|False
 7|7|Rogan|False|False

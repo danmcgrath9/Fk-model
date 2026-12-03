@@ -1,0 +1,85 @@
+race,horse,ours,lay_if_bsp_at_least,lay_if_bsp_at_most,price_now,note,band
+1,Thinkyahot,4.70,8.00,12,4.40,,8-12
+1,Thinkyahot,4.70,15.00,40,4.40,,15-40
+1,Pen To Paper,4.96,8.00,12,7.50,first starter: excluded,8-12
+1,Pen To Paper,4.96,15.00,40,7.50,first starter: excluded,15-40
+1,Cybersecurity,6.07,9.71,12,4.40,,8-12
+1,Cybersecurity,6.07,15.00,40,4.40,,15-40
+1,Burst Of Light,8.96,15.00,40,5.00,first starter: excluded,15-40
+1,Riveting,10.04,15.06,40,9.50,first starter: excluded,15-40
+1,Joking,13.68,20.53,40,7.50,first starter: excluded,15-40
+1,All Wong Road,17.96,26.94,40,18.00,first starter: excluded,15-40
+1,Kirkstone,24.04,36.06,40,15.00,,15-40
+1,Many Peaks,25.77,38.66,40,10.00,first starter: excluded,15-40
+2,Havingaverygoodday,3.10,8.00,12,3.60,first starter: excluded,8-12
+2,Havingaverygoodday,3.10,15.00,40,3.60,first starter: excluded,15-40
+2,Cirque De Coco,5.32,8.52,12,4.40,,8-12
+2,Cirque De Coco,5.32,15.00,40,4.40,,15-40
+2,Miss Sherlock,6.19,9.90,12,9.50,first starter: excluded,8-12
+2,Miss Sherlock,6.19,15.00,40,9.50,first starter: excluded,15-40
+2,Promisesneverkept,6.92,11.07,12,3.20,first starter: excluded,8-12
+2,Promisesneverkept,6.92,15.00,40,3.20,first starter: excluded,15-40
+2,Ciphered,13.28,19.92,40,5.00,,15-40
+2,Just Say Thanks,24.28,36.42,40,23.00,first starter: excluded,15-40
+3,Highland Harley,3.69,8.00,12,3.00,,8-12
+3,Highland Harley,3.69,15.00,40,3.00,,15-40
+3,Heiwana Tamashi,6.07,9.72,12,6.50,,8-12
+3,Heiwana Tamashi,6.07,15.00,40,6.50,,15-40
+3,Regal Might,7.20,11.53,12,6.00,,8-12
+3,Regal Might,7.20,15.00,40,6.00,,15-40
+3,King Maywin,7.41,11.85,12,11.00,,8-12
+3,King Maywin,7.41,15.00,40,11.00,,15-40
+3,Chasing Rainbows,8.43,15.00,40,4.20,,15-40
+3,Bardia's Dream,11.55,17.32,40,7.00,,15-40
+3,Queensbury,25.91,38.86,40,26.00,,15-40
+4,Yahoo Bar,4.80,8.00,12,4.60,,8-12
+4,Yahoo Bar,4.80,15.00,40,4.60,,15-40
+4,Certainly Quiet,5.00,8.00,12,4.50,,8-12
+4,Certainly Quiet,5.00,15.00,40,4.50,,15-40
+4,Foix,6.13,9.81,12,5.00,,8-12
+4,Foix,6.13,15.00,40,5.00,,15-40
+4,Navy Heart,6.90,11.04,12,3.90,,8-12
+4,Navy Heart,6.90,15.00,40,3.90,,15-40
+4,Slane,7.21,11.53,12,8.00,,8-12
+4,Slane,7.21,15.00,40,8.00,,15-40
+4,Avenues,15.41,23.12,40,15.00,,15-40
+4,Amawasha,16.33,24.50,40,9.00,,15-40
+5,Chandler,3.12,8.00,12,2.30,,8-12
+5,Chandler,3.12,15.00,40,2.30,,15-40
+5,Headbanger,5.32,8.50,12,5.50,,8-12
+5,Headbanger,5.32,15.00,40,5.50,,15-40
+5,Farcited,5.78,9.24,12,5.50,,8-12
+5,Farcited,5.78,15.00,40,5.50,,15-40
+5,Vivid Sun,8.44,15.00,40,5.00,,15-40
+5,Blethyn,9.83,15.00,40,10.00,,15-40
+5,Viasain,11.17,16.76,40,8.00,,15-40
+6,Lucky Single,2.34,8.00,12,2.05,,8-12
+6,Lucky Single,2.34,15.00,40,2.05,,15-40
+6,She's Pretty Rich,7.70,15.00,40,9.00,,15-40
+6,La Belle Grande,8.28,15.00,40,8.00,,15-40
+6,Claymore Mine,8.91,15.00,40,10.00,,15-40
+6,Lots Of Time,17.81,26.72,40,16.00,,15-40
+6,Our Yonglee,17.92,26.88,40,12.00,,15-40
+6,Antalian,20.43,30.64,40,16.00,,15-40
+7,Rainsun,2.91,8.00,12,3.00,,8-12
+7,Rainsun,2.91,15.00,40,3.00,,15-40
+7,Fridge Monster,5.42,8.68,12,4.80,,8-12
+7,Fridge Monster,5.42,15.00,40,4.80,,15-40
+7,Sumo Sandy,7.38,11.82,12,4.20,,8-12
+7,Sumo Sandy,7.38,15.00,40,4.20,,15-40
+7,Alexander Thegreat,8.14,15.00,40,7.50,,15-40
+7,Dubai Watch,13.53,20.29,40,8.00,,15-40
+7,Ruakaka Raider,17.13,25.70,40,11.00,,15-40
+7,Madesian,20.20,30.30,40,16.00,,15-40
+8,Blue Light Disco,4.45,8.00,12,3.30,,8-12
+8,Blue Light Disco,4.45,15.00,40,3.30,,15-40
+8,In A Tizzy,7.44,11.90,12,7.50,,8-12
+8,In A Tizzy,7.44,15.00,40,7.50,,15-40
+8,Lady Lola,7.97,15.00,40,11.00,,15-40
+8,Onavuitton,8.64,15.00,40,7.00,,15-40
+8,Astiquer,11.13,16.69,40,7.00,,15-40
+8,Can't Be Reel,11.59,17.38,40,13.00,,15-40
+8,Big Big Knight,16.92,25.38,40,16.00,,15-40
+8,Jundah,17.00,25.50,40,8.50,,15-40
+8,Vegas Missile,19.41,29.12,40,23.00,,15-40
+8,Lady Of Pompeii,25.29,37.94,40,13.00,,15-40
