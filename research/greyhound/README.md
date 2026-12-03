@@ -9793,6 +9793,7 @@ published November, so there is no BSP yet.
 | 29 Nov | 46411573941 | 23 | 24 | 17 | 2 | 2 | 0 | 0.57 | 5.13 | -5.13 | 0 | 0 | 3, 0, -3.00 (-100.0%) | 1, 0, -1.00 (-100.0%) |
 | 30 Nov | 46638837647 | 51 | 51 | 31 | 18 | 18 | 8 | 6.96 | 50.19 | +14.96 | 1 | 0 | 0 | 0 |
 | 1 Dec | 46873666306 | 38 | 38 | 31 | 5 | 5 | 1 | 2.32 | 11.65 | -9.26 | 1 | 0 | 0 | 0 |
+| 2 Dec | 47098336758 | 47 | 47 | 38 | 10 | 10 | 2 | 3.65 | 20.13 | -17.45 | 0 | 0 | 6, 0, -6.00 (-100.0%) | 1, 0, -1.00 (-100.0%) |
 
 All four 15 Nov bets opened shorter on TAB than GRV's evening price (TAB at 24% to 49% of it) and below the card's own
 blended price, the same pattern as the first nine nights. Two won, at TAB's first price less the deduction: +5.77
@@ -9959,10 +9960,19 @@ the card (made at about 10:57pm on 30 Nov), so every bet could have been taken. 
 card's blended price at TAB's first $3.10, and the rule at TAB's open made no bet. The corrected blend took no bet at
 1.1x or 1.2x. The kept rows of earlier days stay as first scored.
 
-The card as sent so far, 6 Nov to 1 Dec: 174 bets, 172 settled (one refund, one void), 70 winners against 70.68
-expected at the prices taken (A/E 0.99), 412.33 units staked, -0.98 units won (-0.2% at the card's units, -0.5% flat),
-+7.84 at the best first price of three. The rule at TAB's open has made no bet yet. The corrected blend so far: 31
-bets at 1.1x (11 won, +40.60 units) and 16 at 1.2x (5 won, +17.30), each day as first scored; Blue Storm's +5.00 at
+Ten 2 Dec bets on the card as sent, two won: -17.45 units on 20.13 staked (-86.7% at the card's units, -47.5% flat),
+-17.42 at the best first price of three. Chappy's Totem (Bendigo R8) won at TAB's first $2.15, +0.85 at its 0.74
+units, and Simply Friends (Traralgon R11) at $3.10, +0.73 at 0.35 units; the other eight lost, Extravaganza (Ballarat
+R4) and Petali (The Meadows R7) at 4 units each. TAB's first prices came between 7:28am (Traralgon) and 8:21am
+(Ballarat) on race morning, after the card (made at about 10:59pm on 1 Dec), so every bet could have been taken. None
+was still 1.3x the card's blended price at TAB's first price, and the rule at TAB's open made no bet. The corrected
+blend took six bets at 1.1x and all six lost, -6.00 units: Miles Lee Rose, Moraine Merlin, Paw Minty, Sphinx Keeping,
+Stalking and Wah Elm. At 1.2x it took Sphinx Keeping, -1.00. The kept rows of earlier days stay as first scored.
+
+The card as sent so far, 6 Nov to 2 Dec: 184 bets, 182 settled (one refund, one void), 72 winners against 74.33
+expected at the prices taken (A/E 0.97), 432.46 units staked, -18.43 units won (-4.3% at the card's units, -3.1% flat),
+-9.58 at the best first price of three. The rule at TAB's open has made no bet yet. The corrected blend so far: 37
+bets at 1.1x (11 won, +34.60 units) and 17 at 1.2x (5 won, +16.30), each day as first scored; Blue Storm's +5.00 at
 both is in those totals and came from a market TAB opened before the card.
 
 Results go here as they come in.
