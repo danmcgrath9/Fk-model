@@ -3,7 +3,7 @@
  "date": "4 December",
  "footer": "Win bets.",
  "brand": true,
- "prices_as_at": "2026-12-03T12:41",
+ "prices_as_at": "2026-12-03T14:38",
  "meetings": [
   {
    "name": "Cranbourne",
@@ -41,14 +41,14 @@
      "race": 8,
      "time": "9:45PM",
      "horse": "In A Tizzy",
-     "price": "$8",
+     "price": "$8.50",
      "units": "1.46u"
     },
     {
      "race": 8,
      "time": "9:45PM",
      "horse": "Can't Be Reel",
-     "price": "$15",
+     "price": "$16",
      "units": "0.72u"
     }
    ]
