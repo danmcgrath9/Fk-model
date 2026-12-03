@@ -3,7 +3,7 @@
  "date": "4 December",
  "footer": "Win bets.",
  "brand": true,
- "prices_as_at": "2026-12-03T11:02",
+ "prices_as_at": "2026-12-03T12:41",
  "meetings": [
   {
    "name": "Cranbourne",
@@ -41,15 +41,49 @@
      "race": 8,
      "time": "9:45PM",
      "horse": "In A Tizzy",
-     "price": "$7.50",
+     "price": "$8",
      "units": "1.46u"
     },
     {
      "race": 8,
      "time": "9:45PM",
      "horse": "Can't Be Reel",
-     "price": "$13",
+     "price": "$15",
      "units": "0.72u"
+    }
+   ]
+  },
+  {
+   "name": "Mornington",
+   "note": "",
+   "bets": [
+    {
+     "race": 4,
+     "time": "2:55PM",
+     "horse": "Marbles",
+     "price": "$5",
+     "units": "1.88u"
+    },
+    {
+     "race": 4,
+     "time": "2:55PM",
+     "horse": "Velocite Belle",
+     "price": "$8",
+     "units": "1.48u"
+    },
+    {
+     "race": 7,
+     "time": "4:50PM",
+     "horse": "Stolen Art",
+     "price": "$7.50",
+     "units": "1.19u"
+    },
+    {
+     "race": 8,
+     "time": "5:30PM",
+     "horse": "Tower Bridge",
+     "price": "$11",
+     "units": "0.82u"
     }
    ]
   }
