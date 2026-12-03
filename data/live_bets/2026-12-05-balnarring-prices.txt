@@ -56,7 +56,6 @@
 5, Grand Sage, 0, 0
 5, Eight Under, 0, 0
 5, Juniors Queen, 0, 0
-5, Ain't Tellin, SCR
 5, Artie Lady, 0, 0
 6, Bologna Baby, 0, 0
 6, Doppio, 0, 0

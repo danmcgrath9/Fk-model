@@ -1,77 +1,79 @@
 date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
-2026-12-05,Balnarring,1,,1,Ashen Glow,WIN,5.22,24.29,2.42,121,1 of 3,2.42u,4.05,
-2026-12-05,Balnarring,1,,1,Ashen Glow,WIN,6.52,24.29,0.53,26,2 of 3,2.95u,4.05,
-2026-12-05,Balnarring,1,,1,Ashen Glow,WIN,8.91,24.29,2.95,148,3 of 3,5.90u,4.05,opens $8.91+ (2.2x ours): stake doubled
-2026-12-05,Balnarring,1,,3,Galagacisco,WIN,8.88,40.27,1.33,66,1 of 3,1.33u,6.71,
-2026-12-05,Balnarring,1,,3,Galagacisco,WIN,11.10,40.27,0.30,15,2 of 3,1.63u,6.71,
-2026-12-05,Balnarring,1,,3,Galagacisco,WIN,14.77,40.27,1.63,82,3 of 3,3.26u,6.71,opens $14.77+ (2.2x ours): stake doubled
-2026-12-05,Balnarring,1,,4,Ghazi,WIN,16.96,74.52,0.66,33,1 of 2,0.66u,12.42,
-2026-12-05,Balnarring,1,,4,Ghazi,WIN,21.20,74.52,0.16,8,2 of 2,0.82u,12.42,
-2026-12-05,Balnarring,1,,5,Helter Peltzer,WIN,17.51,76.82,0.64,32,1 of 2,0.64u,12.80,
-2026-12-05,Balnarring,1,,5,Helter Peltzer,WIN,21.89,76.82,0.16,8,2 of 2,0.80u,12.80,
-2026-12-05,Balnarring,1,,8,Jupiter's Girl,WIN,6.15,28.37,2.01,100,1 of 3,2.01u,4.73,
-2026-12-05,Balnarring,1,,8,Jupiter's Girl,WIN,7.69,28.37,0.44,22,2 of 3,2.45u,4.73,
-2026-12-05,Balnarring,1,,8,Jupiter's Girl,WIN,10.41,28.37,2.45,123,3 of 3,4.90u,4.73,opens $10.41+ (2.2x ours): stake doubled
-2026-12-05,Balnarring,2,,1,Fantasy Crowned,WIN,5.26,24.48,2.40,120,1 of 3,2.40u,4.08,
-2026-12-05,Balnarring,2,,1,Fantasy Crowned,WIN,6.57,24.48,0.52,26,2 of 3,2.92u,4.08,
-2026-12-05,Balnarring,2,,1,Fantasy Crowned,WIN,8.98,24.48,2.92,146,3 of 3,5.84u,4.08,opens $8.98+ (2.2x ours): stake doubled
-2026-12-05,Balnarring,2,,7,Moonlight Romance,WIN,6.31,29.08,1.95,98,1 of 3,1.95u,4.85,
-2026-12-05,Balnarring,2,,7,Moonlight Romance,WIN,7.89,29.08,0.43,22,2 of 3,2.38u,4.85,
-2026-12-05,Balnarring,2,,7,Moonlight Romance,WIN,10.67,29.08,2.38,119,3 of 3,4.76u,4.85,opens $10.67+ (2.2x ours): stake doubled
-2026-12-05,Balnarring,2,,10,Reisner,WIN,6.85,31.46,1.77,88,1 of 3,1.77u,5.24,
-2026-12-05,Balnarring,2,,10,Reisner,WIN,8.56,31.46,0.40,20,2 of 3,2.17u,5.24,
-2026-12-05,Balnarring,2,,10,Reisner,WIN,11.54,31.46,2.17,108,3 of 3,4.34u,5.24,opens $11.54+ (2.2x ours): stake doubled
-2026-12-05,Balnarring,3,,3,Freddy's Shock,WIN,7.91,36.08,1.51,76,1 of 3,1.51u,6.01,
-2026-12-05,Balnarring,3,,3,Freddy's Shock,WIN,9.89,36.08,0.34,17,2 of 3,1.85u,6.01,
-2026-12-05,Balnarring,3,,3,Freddy's Shock,WIN,13.24,36.08,1.85,92,3 of 3,3.70u,6.01,opens $13.24+ (2.2x ours): stake doubled
-2026-12-05,Balnarring,3,,6,Miss Himalaya,WIN,9.05,41.01,1.30,65,1 of 3,1.30u,6.83,
-2026-12-05,Balnarring,3,,6,Miss Himalaya,WIN,11.31,41.01,0.30,15,2 of 3,1.60u,6.83,
-2026-12-05,Balnarring,3,,6,Miss Himalaya,WIN,15.04,41.01,1.60,80,3 of 3,3.20u,6.83,opens $15.04+ (2.2x ours): stake doubled
-2026-12-05,Balnarring,3,,7,The Crusader,WIN,8.88,40.26,1.33,66,1 of 3,1.33u,6.71,
-2026-12-05,Balnarring,3,,7,The Crusader,WIN,11.10,40.26,0.30,15,2 of 3,1.63u,6.71,
-2026-12-05,Balnarring,3,,7,The Crusader,WIN,14.77,40.26,1.63,82,3 of 3,3.26u,6.71,opens $14.77+ (2.2x ours): stake doubled
-2026-12-05,Balnarring,3,,10,Wilma Wombat,WIN,9.58,43.28,1.22,61,1 of 3,1.22u,7.21,
-2026-12-05,Balnarring,3,,10,Wilma Wombat,WIN,11.97,43.28,0.29,14,2 of 3,1.51u,7.21,
-2026-12-05,Balnarring,3,,10,Wilma Wombat,WIN,15.87,43.28,1.51,76,3 of 3,3.02u,7.21,opens $15.87+ (2.2x ours): stake doubled
-2026-12-05,Balnarring,4,,2,Downtown Man,WIN,17.23,75.66,0.65,32,1 of 2,0.65u,12.61,
-2026-12-05,Balnarring,4,,2,Downtown Man,WIN,21.54,75.66,0.16,8,2 of 2,0.81u,12.61,
-2026-12-05,Balnarring,4,,3,Good Lordy Me,WIN,3.35,3.99,3.59,180,1 of 1,3.59u,2.80,opens under $4: edge 1.15
-2026-12-05,Balnarring,4,,3,Good Lordy Me,WIN,4.00,16.79,3.90,195,1 of 3,3.90u,2.80,
-2026-12-05,Balnarring,4,,3,Good Lordy Me,WIN,4.42,16.79,0.77,38,2 of 3,4.67u,2.80,
-2026-12-05,Balnarring,4,,3,Good Lordy Me,WIN,6.16,16.79,4.67,234,3 of 3,9.34u,2.80,opens $6.16+ (2.2x ours): stake doubled
-2026-12-05,Balnarring,4,,4,The Village Fox,WIN,5.95,27.49,2.08,104,1 of 3,2.08u,4.58,
-2026-12-05,Balnarring,4,,4,The Village Fox,WIN,7.44,27.49,0.46,23,2 of 3,2.54u,4.58,
-2026-12-05,Balnarring,4,,4,The Village Fox,WIN,10.09,27.49,2.54,127,3 of 3,5.08u,4.58,opens $10.09+ (2.2x ours): stake doubled
-2026-12-05,Balnarring,4,,6,Zephartie,WIN,14.72,65.10,0.77,38,1 of 2,0.77u,10.85,
-2026-12-05,Balnarring,4,,6,Zephartie,WIN,18.40,65.10,0.19,10,2 of 2,0.96u,10.85,
-2026-12-05,Balnarring,5,,5,Artie Lady,WIN,5.83,26.96,2.14,107,1 of 3,2.14u,4.49,
-2026-12-05,Balnarring,5,,5,Artie Lady,WIN,7.29,26.96,0.46,23,2 of 3,2.60u,4.49,
-2026-12-05,Balnarring,5,,5,Artie Lady,WIN,9.89,26.96,2.60,130,3 of 3,5.20u,4.49,opens $9.89+ (2.2x ours): stake doubled
-2026-12-05,Balnarring,5,,1,Eight Under,WIN,14.15,62.70,0.80,40,1 of 2,0.80u,10.45,
-2026-12-05,Balnarring,5,,1,Eight Under,WIN,17.69,62.70,0.20,10,2 of 2,1.00u,10.45,
-2026-12-05,Balnarring,5,,9,Everett,WIN,14.00,62.09,0.81,40,1 of 2,0.81u,10.35,
-2026-12-05,Balnarring,5,,9,Everett,WIN,17.50,62.09,0.20,10,2 of 2,1.01u,10.35,
-2026-12-05,Balnarring,5,,4,Grand Sage,WIN,8.01,36.52,1.48,74,1 of 3,1.48u,6.09,
-2026-12-05,Balnarring,5,,4,Grand Sage,WIN,10.01,36.52,0.35,18,2 of 3,1.83u,6.09,
-2026-12-05,Balnarring,5,,4,Grand Sage,WIN,13.39,36.52,1.83,92,3 of 3,3.66u,6.09,opens $13.39+ (2.2x ours): stake doubled
-2026-12-05,Balnarring,5,,10,Juniors Queen,WIN,19.39,84.62,0.58,29,1 of 2,0.58u,14.10,
-2026-12-05,Balnarring,5,,10,Juniors Queen,WIN,24.24,84.62,0.14,7,2 of 2,0.72u,14.10,
-2026-12-05,Balnarring,5,,7,Tussock,WIN,7.58,34.63,1.58,79,1 of 3,1.58u,5.77,
-2026-12-05,Balnarring,5,,7,Tussock,WIN,9.47,34.63,0.36,18,2 of 3,1.94u,5.77,
-2026-12-05,Balnarring,5,,7,Tussock,WIN,12.70,34.63,1.94,97,3 of 3,3.88u,5.77,opens $12.70+ (2.2x ours): stake doubled
-2026-12-05,Balnarring,6,,1,Billie Stardom,WIN,15.98,70.43,0.71,36,1 of 2,0.71u,11.74,
-2026-12-05,Balnarring,6,,1,Billie Stardom,WIN,19.98,70.43,0.17,8,2 of 2,0.88u,11.74,
-2026-12-05,Balnarring,6,,3,Bologna Baby,WIN,10.42,46.88,1.11,56,1 of 3,1.11u,7.81,
-2026-12-05,Balnarring,6,,3,Bologna Baby,WIN,13.03,46.88,0.27,14,2 of 3,1.38u,7.81,
-2026-12-05,Balnarring,6,,3,Bologna Baby,WIN,17.19,46.88,1.38,69,3 of 3,2.76u,7.81,opens $17.19+ (2.2x ours): stake doubled
-2026-12-05,Balnarring,6,,4,Doppio,WIN,7.30,33.40,1.65,82,1 of 3,1.65u,5.57,
-2026-12-05,Balnarring,6,,4,Doppio,WIN,9.12,33.40,0.38,19,2 of 3,2.03u,5.57,
-2026-12-05,Balnarring,6,,4,Doppio,WIN,12.25,33.40,2.03,101,3 of 3,4.06u,5.57,opens $12.25+ (2.2x ours): stake doubled
-2026-12-05,Balnarring,6,,2,Guthrie,WIN,3.05,3.99,4.09,204,1 of 2,4.09u,2.55,opens under $4: edge 1.15
-2026-12-05,Balnarring,6,,2,Guthrie,WIN,3.81,3.99,0.97,48,2 of 2,5.06u,2.55,opens under $4: edge 1.15
-2026-12-05,Balnarring,6,,2,Guthrie,WIN,4.00,15.33,4.44,222,1 of 3,4.44u,2.55,
-2026-12-05,Balnarring,6,,2,Guthrie,WIN,4.03,15.33,0.83,42,2 of 3,5.27u,2.55,
-2026-12-05,Balnarring,6,,2,Guthrie,WIN,5.62,15.33,4.73,237,3 of 3,10.00u,2.55,opens $5.62+ (2.2x ours): stake doubled
-2026-12-05,Balnarring,6,,5,Princess Chic,WIN,6.02,27.81,2.05,102,1 of 3,2.05u,4.64,
-2026-12-05,Balnarring,6,,5,Princess Chic,WIN,7.52,27.81,0.46,23,2 of 3,2.51u,4.64,
-2026-12-05,Balnarring,6,,5,Princess Chic,WIN,10.20,27.81,2.51,125,3 of 3,5.02u,4.64,opens $10.20+ (2.2x ours): stake doubled
+2026-12-05,Balnarring,1,,1,Ashen Glow,WIN,5.25,24.42,2.41,120,1 of 3,2.41u,4.07,
+2026-12-05,Balnarring,1,,1,Ashen Glow,WIN,6.56,24.42,0.52,26,2 of 3,2.93u,4.07,
+2026-12-05,Balnarring,1,,1,Ashen Glow,WIN,8.96,24.42,2.93,146,3 of 3,5.86u,4.07,opens $8.96+ (2.2x ours): stake doubled
+2026-12-05,Balnarring,1,,3,Galagacisco,WIN,8.83,40.07,1.33,66,1 of 3,1.33u,6.68,
+2026-12-05,Balnarring,1,,3,Galagacisco,WIN,11.04,40.07,0.31,16,2 of 3,1.64u,6.68,
+2026-12-05,Balnarring,1,,3,Galagacisco,WIN,14.70,40.07,1.64,82,3 of 3,3.28u,6.68,opens $14.70+ (2.2x ours): stake doubled
+2026-12-05,Balnarring,1,,4,Ghazi,WIN,17.07,74.96,0.66,33,1 of 2,0.66u,12.49,
+2026-12-05,Balnarring,1,,4,Ghazi,WIN,21.34,74.96,0.16,8,2 of 2,0.82u,12.49,
+2026-12-05,Balnarring,1,,5,Helter Peltzer,WIN,17.78,77.95,0.63,32,1 of 2,0.63u,12.99,
+2026-12-05,Balnarring,1,,5,Helter Peltzer,WIN,22.23,77.95,0.15,8,2 of 2,0.78u,12.99,
+2026-12-05,Balnarring,1,,8,Jupiter's Girl,WIN,6.06,27.98,2.04,102,1 of 3,2.04u,4.66,
+2026-12-05,Balnarring,1,,8,Jupiter's Girl,WIN,7.57,27.98,0.45,22,2 of 3,2.49u,4.66,
+2026-12-05,Balnarring,1,,8,Jupiter's Girl,WIN,10.27,27.98,2.49,125,3 of 3,4.98u,4.66,opens $10.27+ (2.2x ours): stake doubled
+2026-12-05,Balnarring,2,,1,Fantasy Crowned,WIN,5.29,24.61,2.38,119,1 of 3,2.38u,4.10,
+2026-12-05,Balnarring,2,,1,Fantasy Crowned,WIN,6.61,24.61,0.52,26,2 of 3,2.90u,4.10,
+2026-12-05,Balnarring,2,,1,Fantasy Crowned,WIN,9.03,24.61,2.90,145,3 of 3,5.80u,4.10,opens $9.03+ (2.2x ours): stake doubled
+2026-12-05,Balnarring,2,,7,Moonlight Romance,WIN,6.32,29.14,1.94,97,1 of 3,1.94u,4.86,
+2026-12-05,Balnarring,2,,7,Moonlight Romance,WIN,7.90,29.14,0.43,22,2 of 3,2.37u,4.86,
+2026-12-05,Balnarring,2,,7,Moonlight Romance,WIN,10.69,29.14,2.37,118,3 of 3,4.74u,4.86,opens $10.69+ (2.2x ours): stake doubled
+2026-12-05,Balnarring,2,,10,Reisner,WIN,6.78,31.14,1.79,90,1 of 3,1.79u,5.19,
+2026-12-05,Balnarring,2,,10,Reisner,WIN,8.47,31.14,0.41,20,2 of 3,2.20u,5.19,
+2026-12-05,Balnarring,2,,10,Reisner,WIN,11.42,31.14,2.20,110,3 of 3,4.40u,5.19,opens $11.42+ (2.2x ours): stake doubled
+2026-12-05,Balnarring,3,,3,Freddy's Shock,WIN,7.94,36.18,1.50,75,1 of 3,1.50u,6.03,
+2026-12-05,Balnarring,3,,3,Freddy's Shock,WIN,9.93,36.18,0.35,18,2 of 3,1.85u,6.03,
+2026-12-05,Balnarring,3,,3,Freddy's Shock,WIN,13.27,36.18,1.85,92,3 of 3,3.70u,6.03,opens $13.27+ (2.2x ours): stake doubled
+2026-12-05,Balnarring,3,,6,Miss Himalaya,WIN,8.92,40.45,1.32,66,1 of 3,1.32u,6.74,
+2026-12-05,Balnarring,3,,6,Miss Himalaya,WIN,11.15,40.45,0.31,16,2 of 3,1.63u,6.74,
+2026-12-05,Balnarring,3,,6,Miss Himalaya,WIN,14.84,40.45,1.63,82,3 of 3,3.26u,6.74,opens $14.84+ (2.2x ours): stake doubled
+2026-12-05,Balnarring,3,,7,The Crusader,WIN,8.79,39.89,1.34,67,1 of 3,1.34u,6.65,
+2026-12-05,Balnarring,3,,7,The Crusader,WIN,10.99,39.89,0.31,16,2 of 3,1.65u,6.65,
+2026-12-05,Balnarring,3,,7,The Crusader,WIN,14.63,39.89,1.65,82,3 of 3,3.30u,6.65,opens $14.63+ (2.2x ours): stake doubled
+2026-12-05,Balnarring,3,,10,Wilma Wombat,WIN,9.51,43.00,1.23,62,1 of 3,1.23u,7.17,
+2026-12-05,Balnarring,3,,10,Wilma Wombat,WIN,11.89,43.00,0.29,14,2 of 3,1.52u,7.17,
+2026-12-05,Balnarring,3,,10,Wilma Wombat,WIN,15.77,43.00,1.52,76,3 of 3,3.04u,7.17,opens $15.77+ (2.2x ours): stake doubled
+2026-12-05,Balnarring,4,,2,Downtown Man,WIN,17.34,76.11,0.65,32,1 of 2,0.65u,12.68,
+2026-12-05,Balnarring,4,,2,Downtown Man,WIN,21.68,76.11,0.15,8,2 of 2,0.80u,12.68,
+2026-12-05,Balnarring,4,,3,Good Lordy Me,WIN,3.38,3.99,3.56,178,1 of 1,3.56u,2.82,opens under $4: edge 1.15
+2026-12-05,Balnarring,4,,3,Good Lordy Me,WIN,4.00,16.90,3.88,194,1 of 3,3.88u,2.82,
+2026-12-05,Balnarring,4,,3,Good Lordy Me,WIN,4.46,16.90,0.75,38,2 of 3,4.63u,2.82,
+2026-12-05,Balnarring,4,,3,Good Lordy Me,WIN,6.20,16.90,4.63,232,3 of 3,9.26u,2.82,opens $6.20+ (2.2x ours): stake doubled
+2026-12-05,Balnarring,4,,1,Nic Says No,WIN,20.67,89.95,0.54,27,1 of 2,0.54u,14.99,
+2026-12-05,Balnarring,4,,1,Nic Says No,WIN,25.84,89.95,0.13,6,2 of 2,0.67u,14.99,
+2026-12-05,Balnarring,4,,4,The Village Fox,WIN,5.99,27.68,2.07,103,1 of 3,2.07u,4.61,
+2026-12-05,Balnarring,4,,4,The Village Fox,WIN,7.49,27.68,0.45,22,2 of 3,2.52u,4.61,
+2026-12-05,Balnarring,4,,4,The Village Fox,WIN,10.15,27.68,2.52,126,3 of 3,5.04u,4.61,opens $10.15+ (2.2x ours): stake doubled
+2026-12-05,Balnarring,4,,6,Zephartie,WIN,14.66,64.86,0.77,38,1 of 2,0.77u,10.81,
+2026-12-05,Balnarring,4,,6,Zephartie,WIN,18.32,64.86,0.19,10,2 of 2,0.96u,10.81,
+2026-12-05,Balnarring,5,,5,Artie Lady,WIN,5.96,27.57,2.07,103,1 of 3,2.07u,4.60,
+2026-12-05,Balnarring,5,,5,Artie Lady,WIN,7.45,27.57,0.46,23,2 of 3,2.53u,4.60,
+2026-12-05,Balnarring,5,,5,Artie Lady,WIN,10.12,27.57,2.53,126,3 of 3,5.06u,4.60,opens $10.12+ (2.2x ours): stake doubled
+2026-12-05,Balnarring,5,,1,Eight Under,WIN,14.27,63.24,0.79,40,1 of 2,0.79u,10.54,
+2026-12-05,Balnarring,5,,1,Eight Under,WIN,17.84,63.24,0.20,10,2 of 2,0.99u,10.54,
+2026-12-05,Balnarring,5,,9,Everett,WIN,13.99,62.05,0.81,40,1 of 2,0.81u,10.34,
+2026-12-05,Balnarring,5,,9,Everett,WIN,17.49,62.05,0.20,10,2 of 2,1.01u,10.34,
+2026-12-05,Balnarring,5,,4,Grand Sage,WIN,7.91,36.09,1.50,75,1 of 3,1.50u,6.01,
+2026-12-05,Balnarring,5,,4,Grand Sage,WIN,9.89,36.09,0.35,18,2 of 3,1.85u,6.01,
+2026-12-05,Balnarring,5,,4,Grand Sage,WIN,13.24,36.09,1.85,92,3 of 3,3.70u,6.01,opens $13.24+ (2.2x ours): stake doubled
+2026-12-05,Balnarring,5,,10,Juniors Queen,WIN,18.90,82.58,0.59,30,1 of 2,0.59u,13.76,
+2026-12-05,Balnarring,5,,10,Juniors Queen,WIN,23.62,82.58,0.15,8,2 of 2,0.74u,13.76,
+2026-12-05,Balnarring,5,,7,Tussock,WIN,7.59,34.70,1.58,79,1 of 3,1.58u,5.78,
+2026-12-05,Balnarring,5,,7,Tussock,WIN,9.49,34.70,0.36,18,2 of 3,1.94u,5.78,
+2026-12-05,Balnarring,5,,7,Tussock,WIN,12.73,34.70,1.94,97,3 of 3,3.88u,5.78,opens $12.73+ (2.2x ours): stake doubled
+2026-12-05,Balnarring,6,,1,Billie Stardom,WIN,16.05,70.72,0.70,35,1 of 2,0.70u,11.79,
+2026-12-05,Balnarring,6,,1,Billie Stardom,WIN,20.06,70.72,0.17,8,2 of 2,0.87u,11.79,
+2026-12-05,Balnarring,6,,3,Bologna Baby,WIN,10.25,46.17,1.13,56,1 of 3,1.13u,7.69,
+2026-12-05,Balnarring,6,,3,Bologna Baby,WIN,12.81,46.17,0.27,14,2 of 3,1.40u,7.69,
+2026-12-05,Balnarring,6,,3,Bologna Baby,WIN,16.93,46.17,1.40,70,3 of 3,2.80u,7.69,opens $16.93+ (2.2x ours): stake doubled
+2026-12-05,Balnarring,6,,4,Doppio,WIN,7.29,33.37,1.65,82,1 of 3,1.65u,5.56,
+2026-12-05,Balnarring,6,,4,Doppio,WIN,9.11,33.37,0.38,19,2 of 3,2.03u,5.56,
+2026-12-05,Balnarring,6,,4,Doppio,WIN,12.24,33.37,2.03,101,3 of 3,4.06u,5.56,opens $12.24+ (2.2x ours): stake doubled
+2026-12-05,Balnarring,6,,2,Guthrie,WIN,3.07,3.99,4.05,202,1 of 2,4.05u,2.57,opens under $4: edge 1.15
+2026-12-05,Balnarring,6,,2,Guthrie,WIN,3.84,3.99,0.96,48,2 of 2,5.01u,2.57,opens under $4: edge 1.15
+2026-12-05,Balnarring,6,,2,Guthrie,WIN,4.00,15.43,4.39,219,1 of 3,4.39u,2.57,
+2026-12-05,Balnarring,6,,2,Guthrie,WIN,4.05,15.43,0.82,41,2 of 3,5.21u,2.57,
+2026-12-05,Balnarring,6,,2,Guthrie,WIN,5.66,15.43,4.79,240,3 of 3,10.00u,2.57,opens $5.66+ (2.2x ours): stake doubled
+2026-12-05,Balnarring,6,,5,Princess Chic,WIN,5.99,27.69,2.06,103,1 of 3,2.06u,4.62,
+2026-12-05,Balnarring,6,,5,Princess Chic,WIN,7.49,27.69,0.46,23,2 of 3,2.52u,4.62,
+2026-12-05,Balnarring,6,,5,Princess Chic,WIN,10.16,27.69,2.52,126,3 of 3,5.04u,4.62,opens $10.16+ (2.2x ours): stake doubled

@@ -23,7 +23,6 @@
 2|1|Cyclone Warning|False|False
 2|5|No Worries|False|False
 2|2|Gold Decree|False|False
-2|3|Iron Stupa|False|False
 2|12|Ninetyfiveinafifty|False|False
 2|15|Sharp Remark|True|False
 2|11|Mirraway|False|False
@@ -106,7 +105,6 @@
 7|9|Golden Age|False|False
 7|6|Wild Irish Rover|False|False
 7|18|Apple Cider|True|False
-7|11|Iliad|False|False
 7|7|Bridgeitall|False|False
 7|8|Cilento|False|False
 7|13|Amore Lunare|False|False

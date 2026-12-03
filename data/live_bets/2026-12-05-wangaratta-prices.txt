@@ -1,4 +1,4 @@
-# Wangaratta Sat 5 Dec, official going, final fields; no market yet; PROVISIONAL: 27 runners without a rider
+# Wangaratta Sat 5 Dec, official going, final fields; no market yet; PROVISIONAL: 13 runners without a rider
 1, Wayne's Dream, 0, 0
 1, Brilliant Beagle, 0, 0
 1, Summoned Lou, 0, 0
@@ -24,7 +24,6 @@
 2, Cyclone Warning, 0, 0
 2, No Worries, 0, 0
 2, Gold Decree, 0, 0
-2, Iron Stupa, 0, 0
 2, Ninetyfiveinafifty, 0, 0
 2, Sharp Remark, SCR
 2, Mirraway, 0, 0
@@ -107,7 +106,6 @@
 7, Golden Age, 0, 0
 7, Wild Irish Rover, 0, 0
 7, Apple Cider, SCR
-7, Iliad, 0, 0
 7, Bridgeitall, 0, 0
 7, Cilento, 0, 0
 7, Amore Lunare, 0, 0
