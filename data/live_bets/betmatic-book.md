@@ -1497,3 +1497,15 @@ Sat 14 Nov is priced by the model with no hand shade for the leader bias.
 - Rules (paper at Betfair SP) on the day: held-on-backtest rules +8.00u, the rest -3.17u, all rules +4.83u.
 - Running record: since live (9 Oct) +448.17u (239 bets, 53 won, +$22,409 at $50); the model +230.50u since 2 Nov
   (127 bets, 28 won).
+## Thursday 3 Dec Geelong settled (Form King results, Fri 5:30am)
+- Open book (paper; sheet of record r12011319, open = the longer of Form King's open and TAB's first price): 1 bet,
+  0.73u. My Zephyr R7 0.73u at TAB's $16, 6th (Betfair SP $7.34). -0.73u (-$36 at $50), beat Betfair SP (2.18x).
+  No TAB deduction reported.
+- No-Mercer card (card_thu03_plain_open): the same, -0.73u (-$36). Mercer card (card_thu03_mercer_now, $9 at 8:40am
+  Thu): -0.73u (-$36). Neither marked posted.
+- The 9am bet (the founder's own): Flamingo Flyer R1 0.66u at $11 (Betr), 7th (Betfair SP $19.50), -0.66u (-$33), did
+  not beat Betfair SP. Old rule: none.
+- Back book: no backs. BetMatic: nothing sent (send hold).
+- Rules (paper at Betfair SP) on the day: held-on-backtest rules no bets, the rest +19.87u, all rules +19.87u.
+- Running record: since live (9 Oct) +447.44u (240 bets, 53 won, +$22,372 at $50); the model +229.77u since 2 Nov
+  (128 bets, 28 won).

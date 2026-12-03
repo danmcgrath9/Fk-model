@@ -1,0 +1,82 @@
+## geelong-20261203: 81 entries
+R1 Kirkstone                finish 1  SP 4.4  BSP 5.9
+R1 Minello                  finish 2  SP 2.6  BSP 2.75
+R1 Top Speed                finish 3  SP 4.6  BSP 3.75
+R1 East Indies              finish 4  SP 21  BSP 46.0
+R1 Imamagnus                finish 5  SP 61  BSP 140.0
+R1 Parak                    finish 6  SP 16  BSP 25.0
+R1 Flamingo Flyer           finish 7  SP 11  BSP 19.5
+R1 Ballsintheair            finish 8  SP 14  BSP 17.5
+R1 Take Cover               finish 9  SP 10  BSP 17.0
+R2 Verismo                  finish 1  SP 2.15  BSP 2.16
+R2 Rwanda                   finish 2  SP 19  BSP 28.0
+R2 Cruise On Bye            finish 3  SP 15  BSP 22.0
+R2 Lilac Storm              finish 4  SP 19  BSP 23.0
+R2 Tandarra                 finish 5  SP 61  BSP 130.0
+R2 Tiffany                  finish 6  SP 4.8  BSP 5.6
+R2 Hot Samba                finish 7  SP 20  BSP 34.0
+R2 Riveting                 finish 8  SP 5  BSP 6.2
+R2 Run Run Win              finish 9  SP 16  BSP 22.0
+R3 Pinamilloy               finish 1  SP 2.2  BSP 2.26
+R3 Fear The Impact          finish 2  SP 11  BSP 15.0
+R3 Slugger                  finish 3  SP 12  BSP 17.0
+R3 Artistic Power           finish 4  SP 3.6  BSP 5.0
+R3 Unannounced              finish 5  SP 8  BSP 9.8
+R3 Fram Strait              finish 6  SP 91  BSP 140.0
+R3 Huntrix                  finish 7  SP 101  BSP 254.54
+R3 Transmitting             finish 8  SP 41  BSP 120.89
+R3 Unaipon                  finish 9  SP 15  BSP 19.5
+R3 Emerald Lady             finish 10  SP 26  BSP 60.0
+R3 Storm Bella              finish 11  SP 41  BSP 65.0
+R4 Stoneflight              finish 1  SP 1.85  BSP 2.24
+R4 The Pallet Man           finish 2  SP 1.95  BSP 1.96
+R4 Montoya Mak              finish 3  SP 12  BSP 25.0
+R4 Rough Act                finish 4  SP 91  BSP 330.0
+R4 Gunnatippatinnie         finish 5  SP 91  BSP 340.0
+R4 Turquoise Parrot         finish 6  SP 101  BSP 810.0
+R4 Chiquitipapa             finish 7  SP 31  BSP 74.05
+R4 Rapid Fury               finish 8  SP 91  BSP 199.3
+R5 Nothin' Wong Here        finish 1  SP 2.8  BSP 2.9
+R5 Winston                  finish 2  SP 12  BSP 14.24
+R5 Ryanman                  finish 3  SP 8  BSP 12.5
+R5 Diamond War              finish 4  SP 71  BSP 136.89
+R5 Gunado                   finish 5  SP 4.8  BSP 6.2
+R5 Sotomayor                finish 6  SP 3.4  BSP 3.7
+R5 Fashion Fighter          finish 7  SP 51  BSP 130.0
+R5 Winning Toast            finish 8  SP 61  BSP 141.8
+R5 Bertrand                 finish 9  SP 31  BSP 40.61
+R5 Strangethingdesire       finish 10  SP 15  BSP 29.0
+R6 Desert Anthem            finish 1  SP 2.2  BSP 2.72
+R6 Al's Diemen              finish 2  SP 31  BSP 44.22
+R6 Which Floor              finish 3  SP 9  BSP 12.5
+R6 Monsun's Pride           finish 4  SP 8.5  BSP 8.8
+R6 Dirty Robber             finish 5  SP 71  BSP 90.0
+R6 Warchime                 finish 6  SP 71  BSP 91.52
+R6 Hurco                    finish 7  SP 8  BSP 8.73
+R6 Lunar Force              finish 8  SP 8.5  BSP 11.75
+R6 Rippa Buddy              finish 9  SP 81  BSP 136.01
+R6 Open Fire                finish 10  SP 16  BSP 19.5
+R6 Marco Polo               finish 11  SP 11  BSP 14.92
+R6 Couldthisbetheone        finish 12  SP 21  BSP 28.0
+R6 Patsy's Star             finish 13  SP 81  BSP 118.75
+R7 Surprisatic              finish 1  SP 9.5  BSP 11.46
+R7 Miss Toronado            finish 2  SP 4.6  BSP 4.8
+R7 Masked Marauder          finish 3  SP 12  BSP 14.13
+R7 Dynamite Dancer          finish 4  SP 2.2  BSP 2.72
+R7 Swoboda                  finish 5  SP 9  BSP 11.0
+R7 My Zephyr                finish 6  SP 6  BSP 7.34
+R7 Mayfair Street           finish 7  SP 18  BSP 22.0
+R7 Wild Roses Grow          finish 8  SP 151  BSP 826.06
+R8 Le Beau Gosse            finish 1  SP 6  BSP 6.6
+R8 Whiskey Joe              finish 2  SP 3.2  BSP 3.35
+R8 Coronation Turbo         finish 3  SP 51  BSP 70.0
+R8 Classy Sassy             finish 4  SP 16  BSP 21.0
+R8 Les Braves               finish 5  SP 21  BSP 24.63
+R8 Blondeau                 finish 6  SP 11  BSP 12.93
+R8 Jamesjohno               finish 7  SP 9  BSP 12.71
+R8 Celtic Spy               finish 8  SP 9.5  BSP 12.0
+R8 Buzitup                  finish 8  SP 31  BSP 47.08
+R8 Hey Jessie               finish 10  SP 14  BSP 20.9
+R8 Royal Infantry           finish 11  SP 41  BSP 65.0
+R8 Osaka Castle             finish 12  SP 151  BSP 191.7
+R8 Oyster Lane              finish 13  SP 6.5  BSP 9.4
