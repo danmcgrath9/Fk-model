@@ -1,0 +1,79 @@
+race,horse,ours,lay_if_bsp_at_least,lay_if_bsp_at_most,price_now,note,band
+1,Long Island Oyster,3.93,8.00,12,4.80,,8-12
+1,Long Island Oyster,3.93,15.00,40,4.80,,15-40
+1,Cupani,8.13,15.00,40,2.90,first starter: excluded,15-40
+1,Promisesneverkept,8.80,15.00,40,6.00,first starter: excluded,15-40
+1,Courvet,9.29,15.00,40,8.00,first starter: excluded,15-40
+1,Vale Of Tralee,14.98,22.47,40,9.00,first starter: excluded,15-40
+1,Prolific Angel,15.51,23.27,40,12.00,,15-40
+1,Press Jonkit,16.65,24.97,40,17.00,,15-40
+1,Hooray Henrietta,16.74,25.11,40,11.00,first starter: excluded,15-40
+1,Indigo Smile,18.72,28.08,40,34.00,,15-40
+1,Tricky Miss,19.80,29.70,40,18.00,,15-40
+2,Pennies,3.20,8.00,12,2.25,first starter: excluded,8-12
+2,Pennies,3.20,15.00,40,2.25,first starter: excluded,15-40
+2,She Excels,6.17,9.87,12,5.00,first starter: excluded,8-12
+2,She Excels,6.17,15.00,40,5.00,first starter: excluded,15-40
+2,Queen's English,9.46,15.00,40,6.00,,15-40
+2,Amber Queen,11.13,16.70,40,10.00,,15-40
+2,Magnusaurus Rex,11.64,17.47,40,13.00,,15-40
+2,Danforth,21.33,32.00,40,31.00,first starter: excluded,15-40
+2,Kirkabetta,22.19,33.28,40,21.00,first starter: excluded,15-40
+2,Locard,24.81,37.21,40,11.00,,15-40
+3,Via Theresa,3.76,8.00,12,2.70,,8-12
+3,Via Theresa,3.76,15.00,40,2.70,,15-40
+3,Helizangel,4.04,8.00,12,3.40,,8-12
+3,Helizangel,4.04,15.00,40,3.40,,15-40
+3,Wavelets,6.59,10.55,12,7.00,,8-12
+3,Wavelets,6.59,15.00,40,7.00,,15-40
+3,Celestique,7.13,11.41,12,6.00,,8-12
+3,Celestique,7.13,15.00,40,6.00,,15-40
+3,She's Astunnerarch,11.58,17.37,40,8.00,,15-40
+4,Princing,3.19,8.00,12,4.60,,8-12
+4,Princing,3.19,15.00,40,4.60,,15-40
+4,Galant Knight,6.75,10.80,12,3.70,,8-12
+4,Galant Knight,6.75,15.00,40,3.70,,15-40
+4,Princess Toro,6.86,10.98,12,4.60,,8-12
+4,Princess Toro,6.86,15.00,40,4.60,,15-40
+4,Zovozo,7.27,11.63,12,8.50,,8-12
+4,Zovozo,7.27,15.00,40,8.50,,15-40
+4,Geffina,10.89,16.33,40,6.00,,15-40
+4,Aubaine,11.04,16.55,40,4.40,,15-40
+4,Lots Of Time,23.06,34.59,40,13.00,,15-40
+5,Weeping Wonder,2.01,8.00,12,0,,8-12
+5,Weeping Wonder,2.01,15.00,40,0,,15-40
+5,Thankful Smile,5.30,8.47,12,0,,8-12
+5,Thankful Smile,5.30,15.00,40,0,,15-40
+5,Nistra,10.89,16.34,40,0,first starter: excluded,15-40
+5,Blizzabella,17.33,26.00,40,0,first starter: excluded,15-40
+5,Scentrique,21.81,32.71,40,0,,15-40
+6,Undisputable,6.36,10.17,12,0,,8-12
+6,Undisputable,6.36,15.00,40,0,,15-40
+6,Thaimor,9.14,15.00,40,0,,15-40
+6,Tommyess,9.42,15.00,40,0,,15-40
+6,Glam Award,10.72,16.09,40,0,,15-40
+6,Sea Trader,13.34,20.01,40,0,,15-40
+6,Tatakai Uta,13.59,20.39,40,0,,15-40
+6,Determined Rose,15.10,22.65,40,0,,15-40
+6,Interest Point,15.23,22.85,40,0,,15-40
+6,Favour The Bold,16.05,24.08,40,0,,15-40
+6,Insain Harry,16.13,24.19,40,0,,15-40
+6,Regal Secret,17.16,25.74,40,0,,15-40
+7,Buccleuch,2.25,8.00,12,2.10,,8-12
+7,Buccleuch,2.25,15.00,40,2.10,,15-40
+7,Space Rider,7.28,11.65,12,7.00,,8-12
+7,Space Rider,7.28,15.00,40,7.00,,15-40
+7,Roadcone,10.20,15.30,40,5.00,,15-40
+7,No Fuss,11.09,16.63,40,8.50,,15-40
+7,Air Assault,14.00,20.99,40,13.00,,15-40
+7,Midnite Storm,16.45,24.67,40,16.00,,15-40
+8,Himalayan,6.12,9.80,12,0,,8-12
+8,Himalayan,6.12,15.00,40,0,,15-40
+8,The Muffin Man,6.73,10.77,12,0,,8-12
+8,The Muffin Man,6.73,15.00,40,0,,15-40
+8,Feeling Dusty,7.99,15.00,40,0,,15-40
+8,Orovero,8.94,15.00,40,0,,15-40
+8,Princess Geisha,9.65,15.00,40,0,,15-40
+8,Waco Kid,10.75,16.12,40,0,,15-40
+8,Katsumi Orochi,12.29,18.43,40,0,,15-40
+8,Sinister Sauce,25.81,38.71,40,0,,15-40

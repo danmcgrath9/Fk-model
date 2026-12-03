@@ -25,7 +25,6 @@
 2|7|Gunnah's Conker|False|False
 2|3|Magic Jo|False|False
 2|6|Duchess Xenia|False|False
-2|14|Spellbinding|False|False
 2|12|Queen's English|False|False
 2|2|Danforth|False|False
 2|5|Amber Queen|False|False
@@ -55,7 +54,6 @@
 5|9|Oh La Belle|False|False
 5|11|Shalwedash|False|False
 5|10|Scentrique|False|False
-5|2|Diamond Virtue|False|False
 5|12|Thankful Smile|False|False
 5|6|Nistra|False|False
 5|7|Stomping Ground|False|False
@@ -80,7 +78,6 @@
 6|6|Undisputable|False|False
 6|12|Determined Rose|False|False
 7|8|Ocean Beyond|False|False
-7|12|Maracourt|False|False
 7|4|Precious Charm|False|False
 7|1|Diamond Scene|False|False
 7|9|Bullets High|False|False
