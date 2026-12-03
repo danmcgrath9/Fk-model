@@ -1,0 +1,65 @@
+# Balnarring Sat 5 Dec, official going (RAIN UNKNOWN: every weather source failed), final fields; no market yet; PROVISIONAL: 3 runners without a rider; PAPER ONLY (the model has 0 races at this venue, 0 since the 3 Jun holdout)
+1, Blue Label, 0, 0
+1, Triple Match, 0, 0
+1, Ghazi, 0, 0
+1, Bay Of Joy, 0, 0
+1, Galagacisco, 0, 0
+1, Jupiter's Girl, 0, 0
+1, Ashen Glow, 0, 0
+1, Miss Belajo, 0, 0
+1, The Dorkstar, 0, 0
+1, Helter Peltzer, 0, 0
+2, Anything But, 0, 0
+2, Phoenix Flyer, 0, 0
+2, Kahungunu, SCR
+2, Persuasive Star, 0, 0
+2, Fantasy Crowned, 0, 0
+2, Royal Summer, 0, 0
+2, Strum, SCR
+2, Gijima Gal, SCR
+2, Reisner, 0, 0
+2, Banjette, 0, 0
+2, Mogao, SCR
+2, Stellar Madame, 0, 0
+2, Moonlight Romance, 0, 0
+2, Fervi, 0, 0
+3, Jenni Of Avalon, 0, 0
+3, Mexican Fiddler, SCR
+3, Disclevaboy, SCR
+3, Midivani, 0, 0
+3, Wilma Wombat, 0, 0
+3, Freddy's Shock, 0, 0
+3, Miss Himalaya, 0, 0
+3, Liberty Rae, 0, 0
+3, Crying Cougar, SCR
+3, Alpine Fox, 0, 0
+3, Nuggies, 0, 0
+3, Desert Boots, SCR
+3, The Crusader, 0, 0
+4, Nasrin, 0, 0
+4, Downtown Man, 0, 0
+4, Nic Says No, 0, 0
+4, Last Bus Home, 0, 0
+4, Enough War, 0, 0
+4, Shintaro Samurai, 0, 0
+4, The Village Fox, 0, 0
+4, Wallace And Gromit, 0, 0
+4, Good Lordy Me, 0, 0
+4, Zephartie, 0, 0
+5, Little Richie Turf, 0, 0
+5, Lika Mosh, 0, 0
+5, Sacra, 0, 0
+5, Popeye The Sailor, SCR
+5, Aria Electra, 0, 0
+5, Everett, 0, 0
+5, Tussock, 0, 0
+5, Grand Sage, 0, 0
+5, Eight Under, 0, 0
+5, Juniors Queen, 0, 0
+5, Ain't Tellin, SCR
+5, Artie Lady, 0, 0
+6, Bologna Baby, 0, 0
+6, Doppio, 0, 0
+6, Billie Stardom, 0, 0
+6, Guthrie, 0, 0
+6, Princess Chic, 0, 0

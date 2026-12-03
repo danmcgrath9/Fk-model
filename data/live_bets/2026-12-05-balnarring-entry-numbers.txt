@@ -1,0 +1,64 @@
+1|2|Blue Label|False|False
+1|10|Triple Match|False|False
+1|4|Ghazi|False|False
+1|7|Bay Of Joy|False|False
+1|3|Galagacisco|False|False
+1|8|Jupiter's Girl|False|False
+1|1|Ashen Glow|False|False
+1|9|Miss Belajo|False|False
+1|6|The Dorkstar|False|False
+1|5|Helter Peltzer|False|False
+2|3|Anything But|False|False
+2|2|Phoenix Flyer|False|False
+2|14|Kahungunu|True|False
+2|4|Persuasive Star|False|False
+2|1|Fantasy Crowned|False|False
+2|8|Royal Summer|False|False
+2|13|Strum|True|False
+2|11|Gijima Gal|True|False
+2|10|Reisner|False|False
+2|9|Banjette|False|False
+2|12|Mogao|True|False
+2|5|Stellar Madame|False|False
+2|7|Moonlight Romance|False|False
+2|6|Fervi|False|False
+3|9|Jenni Of Avalon|False|False
+3|14|Mexican Fiddler|True|False
+3|13|Disclevaboy|True|False
+3|8|Midivani|False|False
+3|10|Wilma Wombat|False|False
+3|3|Freddy's Shock|False|False
+3|6|Miss Himalaya|False|False
+3|4|Liberty Rae|False|False
+3|11|Crying Cougar|True|False
+3|1|Alpine Fox|False|False
+3|5|Nuggies|False|False
+3|12|Desert Boots|True|False
+3|7|The Crusader|False|False
+4|10|Nasrin|False|False
+4|2|Downtown Man|False|False
+4|1|Nic Says No|False|False
+4|9|Last Bus Home|False|False
+4|7|Enough War|False|False
+4|8|Shintaro Samurai|False|False
+4|4|The Village Fox|False|False
+4|5|Wallace And Gromit|False|False
+4|3|Good Lordy Me|False|False
+4|6|Zephartie|False|False
+5|2|Little Richie Turf|False|False
+5|3|Lika Mosh|False|False
+5|6|Sacra|False|False
+5|12|Popeye The Sailor|True|False
+5|8|Aria Electra|False|False
+5|9|Everett|False|False
+5|7|Tussock|False|False
+5|4|Grand Sage|False|False
+5|1|Eight Under|False|False
+5|10|Juniors Queen|False|False
+5|11|Ain't Tellin|True|False
+5|5|Artie Lady|False|False
+6|3|Bologna Baby|False|False
+6|4|Doppio|False|False
+6|1|Billie Stardom|False|False
+6|2|Guthrie|False|False
+6|5|Princess Chic|False|False

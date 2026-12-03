@@ -1,0 +1,108 @@
+# Werribee Sun 6 Dec, official going, final fields; no market yet; PROVISIONAL: 21 runners without a rider; PAPER ONLY (the model has 68 races at this venue, 0 since the 3 Jun holdout)
+1, Finnish Girl, 0, 0
+1, Contemplate Kate, 0, 0
+1, Doubt It's Love, 0, 0
+1, Forceofone, SCR
+1, Long Island Oyster, 0, 0
+1, Blues Traveler, 0, 0
+1, Hooray Henrietta, 0, 0
+1, Tricky Miss, 0, 0
+1, Indigo Smile, 0, 0
+1, Press Jonkit, 0, 0
+1, Prolific Angel, 0, 0
+1, Promisesneverkept, 0, 0
+1, Courvet, 0, 0
+1, Cupani, 0, 0
+1, Vale Of Tralee, 0, 0
+2, Aerial Pursuit, SCR
+2, Locard, 0, 0
+2, Pennies, 0, 0
+2, She Excels, 0, 0
+2, I Love To Run, 0, 0
+2, Magnusaurus Rex, 0, 0
+2, Kirkabetta, 0, 0
+2, Orchid Sky, SCR
+2, On A Profit, SCR
+2, Gunnah's Conker, 0, 0
+2, Magic Jo, 0, 0
+2, Duchess Xenia, 0, 0
+2, Spellbinding, 0, 0
+2, Queen's English, 0, 0
+2, Danforth, 0, 0
+2, Amber Queen, 0, 0
+2, Capital Storm, 0, 0
+3, Wavelets, 0, 0
+3, Cee Rose, 0, 0
+3, Deelamour, 0, 0
+3, She's Astunnerarch, 0, 0
+3, Hopkins Star, 0, 0
+3, Sweet Champagne, 0, 0
+3, Fulham Fox, 0, 0
+3, Oda Mae, 0, 0
+3, Celestique, 0, 0
+3, Helizangel, 0, 0
+3, Ruby From Zadar, 0, 0
+3, Via Theresa, 0, 0
+4, Lots Of Time, 0, 0
+4, Geffina, 0, 0
+4, Shadeelaa, 0, 0
+4, Princess Toro, 0, 0
+4, Galant Knight, 0, 0
+4, Princing, 0, 0
+4, Zovozo, 0, 0
+4, Aubaine, 0, 0
+5, Daniel Boone, 0, 0
+5, Fulhamzedge, 0, 0
+5, Oh La Belle, 0, 0
+5, Shalwedash, 0, 0
+5, Scentrique, 0, 0
+5, Diamond Virtue, 0, 0
+5, Thankful Smile, 0, 0
+5, Nistra, 0, 0
+5, Stomping Ground, 0, 0
+5, Blizzabella, 0, 0
+5, Frewdamoss, 0, 0
+5, Dissident Woods, 0, 0
+5, King Campania, 0, 0
+5, Weeping Wonder, 0, 0
+6, Mr Assertive, 0, 0
+6, Pano's Pride, 0, 0
+6, Thaimor, 0, 0
+6, Interest Point, 0, 0
+6, Favour The Bold, 0, 0
+6, Tommyess, 0, 0
+6, Regal Secret, 0, 0
+6, Insain Harry, 0, 0
+6, Big Kapow, SCR
+6, Sea Trader, 0, 0
+6, Glam Award, 0, 0
+6, Tatakai Uta, 0, 0
+6, Zourosa, 0, 0
+6, Undisputable, 0, 0
+6, Determined Rose, 0, 0
+7, Ocean Beyond, 0, 0
+7, Maracourt, 0, 0
+7, Precious Charm, 0, 0
+7, Diamond Scene, 0, 0
+7, Bullets High, 0, 0
+7, Tuff Tu Mus, 0, 0
+7, Roadcone, 0, 0
+7, No Fuss, 0, 0
+7, Air Assault, 0, 0
+7, Midnite Storm, 0, 0
+7, Buccleuch, 0, 0
+7, Space Rider, 0, 0
+8, Van Roy, 0, 0
+8, Alternate, 0, 0
+8, Feeling Dusty, 0, 0
+8, Sinister Sauce, 0, 0
+8, Hey Bella, 0, 0
+8, En Flique, 0, 0
+8, Waco Kid, 0, 0
+8, Manhattan Empire, 0, 0
+8, Orovero, 0, 0
+8, The Muffin Man, 0, 0
+8, Himalayan, 0, 0
+8, Katsumi Orochi, 0, 0
+8, Princess Geisha, 0, 0
+8, Sunlit Serenade, 0, 0

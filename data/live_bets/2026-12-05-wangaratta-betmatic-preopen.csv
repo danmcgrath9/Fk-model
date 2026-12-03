@@ -1,0 +1,101 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2026-12-05,Wangaratta,1,,13,Orchid Sky,WIN,6.02,15.01,2.05,102,1 of 3,2.05u,4.63,EARLY: $15 or shorter only
+2026-12-05,Wangaratta,1,,13,Orchid Sky,WIN,7.52,15.01,0.46,23,2 of 3,2.51u,4.63,EARLY: $15 or shorter only
+2026-12-05,Wangaratta,1,,13,Orchid Sky,WIN,10.20,15.01,2.51,125,3 of 3,5.02u,4.63,EARLY: $15 or shorter only; opens $10.20+ (2.2x ours): stake doubled
+2026-12-05,Wangaratta,2,,7,King Koruna,WIN,9.41,42.56,1.24,62,1 of 3,1.24u,7.09,
+2026-12-05,Wangaratta,2,,7,King Koruna,WIN,11.76,42.56,0.29,14,2 of 3,1.53u,7.09,
+2026-12-05,Wangaratta,2,,7,King Koruna,WIN,15.61,42.56,1.53,76,3 of 3,3.06u,7.09,opens $15.61+ (2.2x ours): stake doubled
+2026-12-05,Wangaratta,2,,4,Magnus Maximus,WIN,18.65,81.54,0.60,30,1 of 2,0.60u,13.59,
+2026-12-05,Wangaratta,2,,4,Magnus Maximus,WIN,23.31,81.54,0.15,8,2 of 2,0.75u,13.59,
+2026-12-05,Wangaratta,2,,14,Miss Verona,WIN,7.51,34.32,1.60,80,1 of 3,1.60u,5.72,
+2026-12-05,Wangaratta,2,,14,Miss Verona,WIN,9.39,34.32,0.36,18,2 of 3,1.96u,5.72,
+2026-12-05,Wangaratta,2,,14,Miss Verona,WIN,12.59,34.32,1.96,98,3 of 3,3.92u,5.72,opens $12.59+ (2.2x ours): stake doubled
+2026-12-05,Wangaratta,2,,12,Ninetyfiveinafifty,WIN,14.26,63.16,0.80,40,1 of 2,0.80u,10.53,
+2026-12-05,Wangaratta,2,,12,Ninetyfiveinafifty,WIN,17.82,63.16,0.19,10,2 of 2,0.99u,10.53,
+2026-12-05,Wangaratta,2,,8,Plinian,WIN,15.06,66.57,0.75,38,1 of 2,0.75u,11.09,
+2026-12-05,Wangaratta,2,,8,Plinian,WIN,18.82,66.57,0.18,9,2 of 2,0.93u,11.09,
+2026-12-05,Wangaratta,3,,6,Jezebel Jenni,WIN,14.59,64.56,0.78,39,1 of 2,0.78u,10.76,
+2026-12-05,Wangaratta,3,,6,Jezebel Jenni,WIN,18.24,64.56,0.18,9,2 of 2,0.96u,10.76,
+2026-12-05,Wangaratta,3,,8,Lei,WIN,4.71,22.01,2.75,138,1 of 3,2.75u,3.67,
+2026-12-05,Wangaratta,3,,8,Lei,WIN,5.89,22.01,0.57,28,2 of 3,3.32u,3.67,
+2026-12-05,Wangaratta,3,,8,Lei,WIN,8.08,22.01,3.32,166,3 of 3,6.64u,3.67,opens $8.08+ (2.2x ours): stake doubled
+2026-12-05,Wangaratta,3,,11,Royal Overture,WIN,7.30,33.42,1.65,82,1 of 3,1.65u,5.57,
+2026-12-05,Wangaratta,3,,11,Royal Overture,WIN,9.12,33.42,0.37,18,2 of 3,2.02u,5.57,
+2026-12-05,Wangaratta,3,,11,Royal Overture,WIN,12.26,33.42,2.02,101,3 of 3,4.04u,5.57,opens $12.26+ (2.2x ours): stake doubled
+2026-12-05,Wangaratta,3,,12,She's Astunnerarch,WIN,9.58,43.29,1.22,61,1 of 3,1.22u,7.21,
+2026-12-05,Wangaratta,3,,12,She's Astunnerarch,WIN,11.97,43.29,0.29,14,2 of 3,1.51u,7.21,
+2026-12-05,Wangaratta,3,,12,She's Astunnerarch,WIN,15.88,43.29,1.51,76,3 of 3,3.02u,7.21,opens $15.88+ (2.2x ours): stake doubled
+2026-12-05,Wangaratta,4,,1,Celestial Option,WIN,14.24,63.09,0.80,40,1 of 2,0.80u,10.51,
+2026-12-05,Wangaratta,4,,1,Celestial Option,WIN,17.80,63.09,0.19,10,2 of 2,0.99u,10.51,
+2026-12-05,Wangaratta,4,,11,Kaddari,WIN,12.55,55.94,0.91,46,1 of 2,0.91u,9.32,
+2026-12-05,Wangaratta,4,,11,Kaddari,WIN,15.69,55.94,0.22,11,2 of 2,1.13u,9.32,
+2026-12-05,Wangaratta,4,,5,Riverlea Prince,WIN,17.34,76.08,0.65,32,1 of 2,0.65u,12.68,
+2026-12-05,Wangaratta,4,,5,Riverlea Prince,WIN,21.68,76.08,0.16,8,2 of 2,0.81u,12.68,
+2026-12-05,Wangaratta,4,,10,Stand By Me Ned,WIN,18.86,82.45,0.59,30,1 of 2,0.59u,13.74,
+2026-12-05,Wangaratta,4,,10,Stand By Me Ned,WIN,23.57,82.45,0.15,8,2 of 2,0.74u,13.74,
+2026-12-05,Wangaratta,4,,7,Strummer,WIN,6.76,31.05,1.80,90,1 of 3,1.80u,5.18,
+2026-12-05,Wangaratta,4,,7,Strummer,WIN,8.45,31.05,0.40,20,2 of 3,2.20u,5.18,
+2026-12-05,Wangaratta,4,,7,Strummer,WIN,11.39,31.05,2.20,110,3 of 3,4.40u,5.18,opens $11.39+ (2.2x ours): stake doubled
+2026-12-05,Wangaratta,4,,12,Sweater Girl,WIN,12.02,53.71,0.95,48,1 of 2,0.95u,8.95,
+2026-12-05,Wangaratta,4,,12,Sweater Girl,WIN,15.02,53.71,0.23,12,2 of 2,1.18u,8.95,
+2026-12-05,Wangaratta,4,,3,Too Big,WIN,13.08,58.20,0.87,44,1 of 2,0.87u,9.70,
+2026-12-05,Wangaratta,4,,3,Too Big,WIN,16.35,58.20,0.21,10,2 of 2,1.08u,9.70,
+2026-12-05,Wangaratta,5,,1,Bakersbend,WIN,11.59,51.87,0.99,50,1 of 2,0.99u,8.65,
+2026-12-05,Wangaratta,5,,1,Bakersbend,WIN,14.49,51.87,0.24,12,2 of 2,1.23u,8.65,
+2026-12-05,Wangaratta,5,,10,Darken,WIN,14.94,66.05,0.76,38,1 of 2,0.76u,11.01,
+2026-12-05,Wangaratta,5,,10,Darken,WIN,18.68,66.05,0.18,9,2 of 2,0.94u,11.01,
+2026-12-05,Wangaratta,5,,4,Mutsuhito,WIN,16.62,73.10,0.68,34,1 of 2,0.68u,12.18,
+2026-12-05,Wangaratta,5,,4,Mutsuhito,WIN,20.78,73.10,0.16,8,2 of 2,0.84u,12.18,
+2026-12-05,Wangaratta,5,,2,Reel Latino,WIN,18.32,80.17,0.61,30,1 of 2,0.61u,13.36,
+2026-12-05,Wangaratta,5,,2,Reel Latino,WIN,22.90,80.17,0.15,8,2 of 2,0.76u,13.36,
+2026-12-05,Wangaratta,5,,14,Rivazza,WIN,17.03,74.82,0.66,33,1 of 2,0.66u,12.47,
+2026-12-05,Wangaratta,5,,14,Rivazza,WIN,21.29,74.82,0.16,8,2 of 2,0.82u,12.47,
+2026-12-05,Wangaratta,5,,5,Salina Special,WIN,9.57,43.25,1.22,61,1 of 3,1.22u,7.21,
+2026-12-05,Wangaratta,5,,5,Salina Special,WIN,11.96,43.25,0.29,14,2 of 3,1.51u,7.21,
+2026-12-05,Wangaratta,5,,5,Salina Special,WIN,15.86,43.25,1.51,76,3 of 3,3.02u,7.21,opens $15.86+ (2.2x ours): stake doubled
+2026-12-05,Wangaratta,5,,3,Wambeen,WIN,7.98,36.37,1.49,74,1 of 3,1.49u,6.06,
+2026-12-05,Wangaratta,5,,3,Wambeen,WIN,9.98,36.37,0.35,18,2 of 3,1.84u,6.06,
+2026-12-05,Wangaratta,5,,3,Wambeen,WIN,13.34,36.37,1.84,92,3 of 3,3.68u,6.06,opens $13.34+ (2.2x ours): stake doubled
+2026-12-05,Wangaratta,6,,14,Boudica Warrior,WIN,17.20,75.52,0.65,32,1 of 2,0.65u,12.59,
+2026-12-05,Wangaratta,6,,14,Boudica Warrior,WIN,21.50,75.52,0.16,8,2 of 2,0.81u,12.59,
+2026-12-05,Wangaratta,6,,4,Densetsu,WIN,13.65,60.59,0.83,42,1 of 2,0.83u,10.10,
+2026-12-05,Wangaratta,6,,4,Densetsu,WIN,17.06,60.59,0.20,10,2 of 2,1.03u,10.10,
+2026-12-05,Wangaratta,6,,6,Jumpin' Jewellette,WIN,16.77,73.73,0.67,34,1 of 2,0.67u,12.29,
+2026-12-05,Wangaratta,6,,6,Jumpin' Jewellette,WIN,20.96,73.73,0.16,8,2 of 2,0.83u,12.29,
+2026-12-05,Wangaratta,6,,7,She's Elusive,WIN,7.45,34.09,1.61,80,1 of 3,1.61u,5.68,
+2026-12-05,Wangaratta,6,,7,She's Elusive,WIN,9.31,34.09,0.37,18,2 of 3,1.98u,5.68,
+2026-12-05,Wangaratta,6,,7,She's Elusive,WIN,12.50,34.09,1.98,99,3 of 3,3.96u,5.68,opens $12.50+ (2.2x ours): stake doubled
+2026-12-05,Wangaratta,6,,2,Winter Hail,WIN,9.40,42.49,1.25,62,1 of 3,1.25u,7.08,
+2026-12-05,Wangaratta,6,,2,Winter Hail,WIN,11.75,42.49,0.29,14,2 of 3,1.54u,7.08,
+2026-12-05,Wangaratta,6,,2,Winter Hail,WIN,15.59,42.49,1.54,77,3 of 3,3.08u,7.08,opens $15.59+ (2.2x ours): stake doubled
+2026-12-05,Wangaratta,7,,14,Alpinova,WIN,16.47,72.47,0.68,34,1 of 2,0.68u,12.08,
+2026-12-05,Wangaratta,7,,14,Alpinova,WIN,20.59,72.47,0.17,8,2 of 2,0.85u,12.08,
+2026-12-05,Wangaratta,7,,1,Black Adam,WIN,9.34,42.26,1.25,62,1 of 3,1.25u,7.04,
+2026-12-05,Wangaratta,7,,1,Black Adam,WIN,11.68,42.26,0.30,15,2 of 3,1.55u,7.04,
+2026-12-05,Wangaratta,7,,1,Black Adam,WIN,15.50,42.26,1.55,78,3 of 3,3.10u,7.04,opens $15.50+ (2.2x ours): stake doubled
+2026-12-05,Wangaratta,7,,7,Bridgeitall,WIN,17.76,77.87,0.63,32,1 of 2,0.63u,12.98,
+2026-12-05,Wangaratta,7,,7,Bridgeitall,WIN,22.20,77.87,0.15,8,2 of 2,0.78u,12.98,
+2026-12-05,Wangaratta,7,,8,Cilento,WIN,18.33,80.22,0.61,30,1 of 2,0.61u,13.37,
+2026-12-05,Wangaratta,7,,8,Cilento,WIN,22.91,80.22,0.15,8,2 of 2,0.76u,13.37,
+2026-12-05,Wangaratta,7,,12,Point Of Ecstasy,WIN,14.81,65.48,0.76,38,1 of 2,0.76u,10.91,
+2026-12-05,Wangaratta,7,,12,Point Of Ecstasy,WIN,18.51,65.48,0.19,10,2 of 2,0.95u,10.91,
+2026-12-05,Wangaratta,7,,5,Ponte Arcobaleno,WIN,11.66,52.18,0.99,50,1 of 2,0.99u,8.70,
+2026-12-05,Wangaratta,7,,5,Ponte Arcobaleno,WIN,14.57,52.18,0.23,12,2 of 2,1.22u,8.70,
+2026-12-05,Wangaratta,7,,10,Smoke Screen,WIN,9.10,41.20,1.29,64,1 of 3,1.29u,6.87,
+2026-12-05,Wangaratta,7,,10,Smoke Screen,WIN,11.38,41.20,0.30,15,2 of 3,1.59u,6.87,
+2026-12-05,Wangaratta,7,,10,Smoke Screen,WIN,15.11,41.20,1.59,80,3 of 3,3.18u,6.87,opens $15.11+ (2.2x ours): stake doubled
+2026-12-05,Wangaratta,8,,13,Cumbrian Queen,WIN,6.94,31.86,1.75,88,1 of 3,1.75u,5.31,
+2026-12-05,Wangaratta,8,,13,Cumbrian Queen,WIN,8.68,31.86,0.39,20,2 of 3,2.14u,5.31,
+2026-12-05,Wangaratta,8,,13,Cumbrian Queen,WIN,11.69,31.86,2.14,107,3 of 3,4.28u,5.31,opens $11.69+ (2.2x ours): stake doubled
+2026-12-05,Wangaratta,8,,8,Dubai Fountain,WIN,17.36,76.17,0.65,32,1 of 2,0.65u,12.69,
+2026-12-05,Wangaratta,8,,8,Dubai Fountain,WIN,21.70,76.17,0.15,8,2 of 2,0.80u,12.69,
+2026-12-05,Wangaratta,8,,6,Hell's Itch,WIN,18.96,82.86,0.59,30,1 of 2,0.59u,13.81,
+2026-12-05,Wangaratta,8,,6,Hell's Itch,WIN,23.70,82.86,0.14,7,2 of 2,0.73u,13.81,
+2026-12-05,Wangaratta,8,,9,Impending Swan,WIN,5.40,25.09,2.33,116,1 of 3,2.33u,4.18,
+2026-12-05,Wangaratta,8,,9,Impending Swan,WIN,6.75,25.09,0.50,25,2 of 3,2.83u,4.18,
+2026-12-05,Wangaratta,8,,9,Impending Swan,WIN,9.21,25.09,2.83,142,3 of 3,5.66u,4.18,opens $9.21+ (2.2x ours): stake doubled
+2026-12-05,Wangaratta,8,,1,Keep At 'em,WIN,17.84,78.21,0.63,32,1 of 2,0.63u,13.03,
+2026-12-05,Wangaratta,8,,1,Keep At 'em,WIN,22.30,78.21,0.15,8,2 of 2,0.78u,13.03,
+2026-12-05,Wangaratta,8,,3,Tasman Park,WIN,10.15,45.71,1.15,57,1 of 3,1.15u,7.62,
+2026-12-05,Wangaratta,8,,3,Tasman Park,WIN,12.69,45.71,0.27,14,2 of 3,1.42u,7.62,
+2026-12-05,Wangaratta,8,,3,Tasman Park,WIN,16.76,45.71,1.42,71,3 of 3,2.84u,7.62,opens $16.76+ (2.2x ours): stake doubled

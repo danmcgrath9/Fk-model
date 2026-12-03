@@ -1,0 +1,90 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2026-12-06,Werribee,1,,4,Long Island Oyster,WIN,5.15,15.01,2.47,124,1 of 3,2.47u,4.00,EARLY: $15 or shorter only
+2026-12-06,Werribee,1,,4,Long Island Oyster,WIN,6.44,15.01,0.53,26,2 of 3,3.00u,4.00,EARLY: $15 or shorter only
+2026-12-06,Werribee,1,,4,Long Island Oyster,WIN,8.79,15.01,3.00,150,3 of 3,6.00u,4.00,EARLY: $15 or shorter only; opens $8.79+ (2.2x ours): stake doubled
+2026-12-06,Werribee,2,,5,Amber Queen,WIN,14.47,64.06,0.78,39,1 of 2,0.78u,10.68,
+2026-12-06,Werribee,2,,5,Amber Queen,WIN,18.09,64.06,0.19,10,2 of 2,0.97u,10.68,
+2026-12-06,Werribee,2,,4,Magnusaurus Rex,WIN,15.93,70.22,0.71,36,1 of 2,0.71u,11.70,
+2026-12-06,Werribee,2,,4,Magnusaurus Rex,WIN,19.91,70.22,0.17,8,2 of 2,0.88u,11.70,
+2026-12-06,Werribee,2,,12,Queen's English,WIN,12.92,57.51,0.88,44,1 of 2,0.88u,9.59,
+2026-12-06,Werribee,2,,12,Queen's English,WIN,16.15,57.51,0.22,11,2 of 2,1.10u,9.59,
+2026-12-06,Werribee,3,,9,Celestique,WIN,10.03,45.21,1.16,58,1 of 3,1.16u,7.54,
+2026-12-06,Werribee,3,,9,Celestique,WIN,12.54,45.21,0.27,14,2 of 3,1.43u,7.54,
+2026-12-06,Werribee,3,,9,Celestique,WIN,16.58,45.21,1.43,72,3 of 3,2.86u,7.54,opens $16.58+ (2.2x ours): stake doubled
+2026-12-06,Werribee,3,,10,Helizangel,WIN,5.00,23.34,2.54,127,1 of 3,2.54u,3.89,
+2026-12-06,Werribee,3,,10,Helizangel,WIN,6.25,23.34,0.55,28,2 of 3,3.09u,3.89,
+2026-12-06,Werribee,3,,10,Helizangel,WIN,8.56,23.34,3.09,154,3 of 3,6.18u,3.89,opens $8.56+ (2.2x ours): stake doubled
+2026-12-06,Werribee,3,,6,She's Astunnerarch,WIN,14.96,66.11,0.76,38,1 of 2,0.76u,11.02,
+2026-12-06,Werribee,3,,6,She's Astunnerarch,WIN,18.70,66.11,0.18,9,2 of 2,0.94u,11.02,
+2026-12-06,Werribee,3,,12,Via Theresa,WIN,4.87,22.74,2.63,132,1 of 3,2.63u,3.79,
+2026-12-06,Werribee,3,,12,Via Theresa,WIN,6.09,22.74,0.56,28,2 of 3,3.19u,3.79,
+2026-12-06,Werribee,3,,12,Via Theresa,WIN,8.34,22.74,3.19,160,3 of 3,6.38u,3.79,opens $8.34+ (2.2x ours): stake doubled
+2026-12-06,Werribee,3,,8,Wavelets,WIN,9.02,40.89,1.30,65,1 of 3,1.30u,6.81,
+2026-12-06,Werribee,3,,8,Wavelets,WIN,11.27,40.89,0.31,16,2 of 3,1.61u,6.81,
+2026-12-06,Werribee,3,,8,Wavelets,WIN,15.00,40.89,1.61,80,3 of 3,3.22u,6.81,opens $15.00+ (2.2x ours): stake doubled
+2026-12-06,Werribee,4,,6,Aubaine,WIN,14.83,65.58,0.76,38,1 of 2,0.76u,10.93,
+2026-12-06,Werribee,4,,6,Aubaine,WIN,18.54,65.58,0.19,10,2 of 2,0.95u,10.93,
+2026-12-06,Werribee,4,,3,Galant Knight,WIN,9.89,44.61,1.18,59,1 of 3,1.18u,7.43,
+2026-12-06,Werribee,4,,3,Galant Knight,WIN,12.36,44.61,0.28,14,2 of 3,1.46u,7.43,
+2026-12-06,Werribee,4,,3,Galant Knight,WIN,16.36,44.61,1.46,73,3 of 3,2.92u,7.43,opens $16.36+ (2.2x ours): stake doubled
+2026-12-06,Werribee,4,,1,Geffina,WIN,14.16,62.75,0.80,40,1 of 2,0.80u,10.46,
+2026-12-06,Werribee,4,,1,Geffina,WIN,17.70,62.75,0.20,10,2 of 2,1.00u,10.46,
+2026-12-06,Werribee,4,,5,Princess Toro,WIN,9.23,41.75,1.27,64,1 of 3,1.27u,6.96,
+2026-12-06,Werribee,4,,5,Princess Toro,WIN,11.54,41.75,0.30,15,2 of 3,1.57u,6.96,
+2026-12-06,Werribee,4,,5,Princess Toro,WIN,15.31,41.75,1.57,78,3 of 3,3.14u,6.96,opens $15.31+ (2.2x ours): stake doubled
+2026-12-06,Werribee,4,,2,Princing,WIN,3.69,3.99,3.18,159,1 of 1,3.18u,3.06,opens under $4: edge 1.15
+2026-12-06,Werribee,4,,2,Princing,WIN,4.00,18.38,3.46,173,1 of 3,3.46u,3.06,
+2026-12-06,Werribee,4,,2,Princing,WIN,4.86,18.38,0.70,35,2 of 3,4.16u,3.06,
+2026-12-06,Werribee,4,,2,Princing,WIN,6.74,18.38,4.16,208,3 of 3,8.32u,3.06,opens $6.74+ (2.2x ours): stake doubled
+2026-12-06,Werribee,4,,8,Zovozo,WIN,9.56,43.19,1.22,61,1 of 3,1.22u,7.20,
+2026-12-06,Werribee,4,,8,Zovozo,WIN,11.95,43.19,0.29,14,2 of 3,1.51u,7.20,
+2026-12-06,Werribee,4,,8,Zovozo,WIN,15.84,43.19,1.51,76,3 of 3,3.02u,7.20,opens $15.84+ (2.2x ours): stake doubled
+2026-12-06,Werribee,5,,12,Thankful Smile,WIN,6.89,15.01,1.76,88,1 of 3,1.76u,5.27,EARLY: $15 or shorter only
+2026-12-06,Werribee,5,,12,Thankful Smile,WIN,8.61,15.01,0.39,20,2 of 3,2.15u,5.27,EARLY: $15 or shorter only
+2026-12-06,Werribee,5,,12,Thankful Smile,WIN,11.61,15.01,2.15,108,3 of 3,4.30u,5.27,EARLY: $15 or shorter only; opens $11.61+ (2.2x ours): stake doubled
+2026-12-06,Werribee,5,,8,Weeping Wonder,WIN,2.45,3.99,5.56,278,1 of 2,5.56u,2.08,opens under $4: edge 1.15
+2026-12-06,Werribee,5,,8,Weeping Wonder,WIN,3.06,3.99,1.21,60,2 of 2,6.77u,2.08,opens under $4: edge 1.15
+2026-12-06,Werribee,5,,8,Weeping Wonder,WIN,4.00,12.45,6.01,300,1 of 3,6.01u,2.08,
+2026-12-06,Werribee,5,,8,Weeping Wonder,WIN,4.00,12.45,0.98,49,2 of 3,6.99u,2.08,
+2026-12-06,Werribee,5,,8,Weeping Wonder,WIN,4.57,12.45,3.01,150,3 of 3,10.00u,2.08,opens $4.57+ (2.2x ours): stake doubled
+2026-12-06,Werribee,6,,12,Determined Rose,WIN,19.29,84.23,0.58,29,1 of 2,0.58u,14.04,
+2026-12-06,Werribee,6,,12,Determined Rose,WIN,24.11,84.23,0.14,7,2 of 2,0.72u,14.04,
+2026-12-06,Werribee,6,,7,Sea Trader,WIN,17.84,78.21,0.63,32,1 of 2,0.63u,13.03,
+2026-12-06,Werribee,6,,7,Sea Trader,WIN,22.30,78.21,0.15,8,2 of 2,0.78u,13.03,
+2026-12-06,Werribee,6,,8,Tatakai Uta,WIN,16.83,73.96,0.67,34,1 of 2,0.67u,12.33,
+2026-12-06,Werribee,6,,8,Tatakai Uta,WIN,21.04,73.96,0.16,8,2 of 2,0.83u,12.33,
+2026-12-06,Werribee,6,,9,Thaimor,WIN,11.11,49.83,1.04,52,1 of 2,1.04u,8.31,
+2026-12-06,Werribee,6,,9,Thaimor,WIN,13.89,49.83,0.24,12,2 of 2,1.28u,8.31,
+2026-12-06,Werribee,6,,11,Tommyess,WIN,14.42,63.85,0.79,40,1 of 2,0.79u,10.64,
+2026-12-06,Werribee,6,,11,Tommyess,WIN,18.02,63.85,0.19,10,2 of 2,0.98u,10.64,
+2026-12-06,Werribee,7,,2,Air Assault,WIN,18.46,80.79,0.61,30,1 of 2,0.61u,13.46,
+2026-12-06,Werribee,7,,2,Air Assault,WIN,23.08,80.79,0.14,7,2 of 2,0.75u,13.46,
+2026-12-06,Werribee,7,,3,Buccleuch,WIN,2.76,3.99,4.67,234,1 of 2,4.67u,2.33,opens under $4: edge 1.15
+2026-12-06,Werribee,7,,3,Buccleuch,WIN,3.45,3.99,1.08,54,2 of 2,5.75u,2.33,opens under $4: edge 1.15
+2026-12-06,Werribee,7,,3,Buccleuch,WIN,4.00,13.96,5.07,254,1 of 3,5.07u,2.33,
+2026-12-06,Werribee,7,,3,Buccleuch,WIN,4.00,13.96,0.90,45,2 of 3,5.97u,2.33,
+2026-12-06,Werribee,7,,3,Buccleuch,WIN,5.12,13.96,4.03,202,3 of 3,10.00u,2.33,opens $5.12+ (2.2x ours): stake doubled
+2026-12-06,Werribee,7,,11,No Fuss,WIN,15.44,68.16,0.73,36,1 of 2,0.73u,11.36,
+2026-12-06,Werribee,7,,11,No Fuss,WIN,19.30,68.16,0.18,9,2 of 2,0.91u,11.36,
+2026-12-06,Werribee,7,,6,Roadcone,WIN,13.60,60.39,0.84,42,1 of 2,0.84u,10.07,
+2026-12-06,Werribee,7,,6,Roadcone,WIN,17.00,60.39,0.20,10,2 of 2,1.04u,10.07,
+2026-12-06,Werribee,7,,7,Space Rider,WIN,9.86,44.49,1.18,59,1 of 3,1.18u,7.41,
+2026-12-06,Werribee,7,,7,Space Rider,WIN,12.32,44.49,0.28,14,2 of 3,1.46u,7.41,
+2026-12-06,Werribee,7,,7,Space Rider,WIN,16.32,44.49,1.46,73,3 of 3,2.92u,7.41,opens $16.32+ (2.2x ours): stake doubled
+2026-12-06,Werribee,8,,2,Feeling Dusty,WIN,10.50,47.23,1.10,55,1 of 3,1.10u,7.87,
+2026-12-06,Werribee,8,,2,Feeling Dusty,WIN,13.12,47.23,0.26,13,2 of 3,1.36u,7.87,
+2026-12-06,Werribee,8,,2,Feeling Dusty,WIN,17.32,47.23,1.36,68,3 of 3,2.72u,7.87,opens $17.32+ (2.2x ours): stake doubled
+2026-12-06,Werribee,8,,7,Himalayan,WIN,8.52,38.71,1.39,70,1 of 3,1.39u,6.45,
+2026-12-06,Werribee,8,,7,Himalayan,WIN,10.65,38.71,0.32,16,2 of 3,1.71u,6.45,
+2026-12-06,Werribee,8,,7,Himalayan,WIN,14.20,38.71,1.71,86,3 of 3,3.42u,6.45,opens $14.20+ (2.2x ours): stake doubled
+2026-12-06,Werribee,8,,5,Katsumi Orochi,WIN,16.45,72.38,0.68,34,1 of 2,0.68u,12.06,
+2026-12-06,Werribee,8,,5,Katsumi Orochi,WIN,20.56,72.38,0.17,8,2 of 2,0.85u,12.06,
+2026-12-06,Werribee,8,,4,Orovero,WIN,12.14,54.21,0.95,48,1 of 2,0.95u,9.04,
+2026-12-06,Werribee,8,,4,Orovero,WIN,15.18,54.21,0.22,11,2 of 2,1.17u,9.04,
+2026-12-06,Werribee,8,,9,Princess Geisha,WIN,13.55,60.20,0.84,42,1 of 2,0.84u,10.03,
+2026-12-06,Werribee,8,,9,Princess Geisha,WIN,16.94,60.20,0.20,10,2 of 2,1.04u,10.03,
+2026-12-06,Werribee,8,,11,The Muffin Man,WIN,8.75,39.69,1.35,68,1 of 3,1.35u,6.61,
+2026-12-06,Werribee,8,,11,The Muffin Man,WIN,10.94,39.69,0.31,16,2 of 3,1.66u,6.61,
+2026-12-06,Werribee,8,,11,The Muffin Man,WIN,14.56,39.69,1.66,83,3 of 3,3.32u,6.61,opens $14.56+ (2.2x ours): stake doubled
+2026-12-06,Werribee,8,,6,Waco Kid,WIN,14.66,64.87,0.77,38,1 of 2,0.77u,10.81,
+2026-12-06,Werribee,8,,6,Waco Kid,WIN,18.32,64.87,0.19,10,2 of 2,0.96u,10.81,

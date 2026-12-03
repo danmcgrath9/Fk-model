@@ -1,0 +1,139 @@
+# Wangaratta Sat 5 Dec, official going, final fields; no market yet; PROVISIONAL: 27 runners without a rider
+1, Wayne's Dream, 0, 0
+1, Brilliant Beagle, 0, 0
+1, Summoned Lou, 0, 0
+1, Inscribed, SCR
+1, Last Dandelion, SCR
+1, Swift Rosette, SCR
+1, Shoot Through, 0, 0
+1, Tara's Crown, 0, 0
+1, Noddy's Girl, 0, 0
+1, Forceofone, 0, 0
+1, Aerial Pursuit, 0, 0
+1, Howcoulditbeworse, 0, 0
+1, Bon's Bounty, 0, 0
+1, The Cleaning Maid, 0, 0
+1, Nic The Treasure, 0, 0
+1, Orchid Sky, 0, 0
+1, Cultural Interest, SCR
+1, Comanche Fire, 0, 0
+2, Princess Prussia, SCR
+2, Frosted Amber, 0, 0
+2, Magnus Maximus, 0, 0
+2, Norenson, SCR
+2, Cyclone Warning, 0, 0
+2, No Worries, 0, 0
+2, Gold Decree, 0, 0
+2, Iron Stupa, 0, 0
+2, Ninetyfiveinafifty, 0, 0
+2, Sharp Remark, SCR
+2, Mirraway, 0, 0
+2, Miss Verona, 0, 0
+2, Fierce'n Free, 0, 0
+2, Plinian, 0, 0
+2, King Koruna, 0, 0
+2, Sandzibar, SCR
+2, Hightailoutahere, 0, 0
+2, Wookeeta, 0, 0
+3, All Too Swift, SCR
+3, Haunted Kynexion, SCR
+3, La Shadow, 0, 0
+3, Asami, 0, 0
+3, Jezebel Jenni, 0, 0
+3, Money Bags, 0, 0
+3, She's Astunnerarch, 0, 0
+3, Fiore Darancio, 0, 0
+3, Reel Raider, 0, 0
+3, Titan's Soul, 0, 0
+3, Apple Eyes, 0, 0
+3, Royal Overture, 0, 0
+3, Lei, 0, 0
+3, Typhoon Bassett, SCR
+3, Melbourne Miss, 0, 0
+3, Aquafy, 0, 0
+3, Astatine, SCR
+3, Kayla Marie, 0, 0
+4, Sheer Lunacy, 0, 0
+4, Blonde Suspect, SCR
+4, Bellakai, 0, 0
+4, High Country Star, 0, 0
+4, Stand By Me Ned, 0, 0
+4, Harry Devil, 0, 0
+4, Too Big, 0, 0
+4, Strummer, 0, 0
+4, Kaddari, 0, 0
+4, Darating, 0, 0
+4, Celestial Option, 0, 0
+4, Runway Ruler, 0, 0
+4, Sweater Girl, 0, 0
+4, No Overtaking, 0, 0
+4, Riverlea Prince, 0, 0
+5, Wambeen, 0, 0
+5, Mutsuhito, 0, 0
+5, Grunnettan, 0, 0
+5, It'swhatyoumakeit, 0, 0
+5, Brassi Road, SCR
+5, Rivazza, 0, 0
+5, Bakersbend, 0, 0
+5, Darken, 0, 0
+5, Reel Latino, 0, 0
+5, Scandoval, 0, 0
+5, Ruscello, 0, 0
+5, Burning Sensation, 0, 0
+5, Ashen Knight, 0, 0
+5, Salina Special, 0, 0
+5, Slippery Thinker, 0, 0
+6, Raging Monkey, SCR
+6, Kamchatka, 0, 0
+6, El Salto, 0, 0
+6, Dissalto, 0, 0
+6, Shadow Black, 0, 0
+6, Densetsu, 0, 0
+6, Bargino, 0, 0
+6, Overtoux, SCR
+6, Jumpin' Jewellette, 0, 0
+6, Boudica Warrior, 0, 0
+6, Momentice, 0, 0
+6, Ellie's Song, 0, 0
+6, She's Elusive, 0, 0
+6, Quick Spell, SCR
+6, French Lolly, SCR
+6, Titus Augustus, 0, 0
+6, Winter Hail, 0, 0
+6, Gamadale Possum, 0, 0
+7, Swift Hit, 0, 0
+7, Wannabeapoodle, SCR
+7, Alpinova, 0, 0
+7, Golden Age, 0, 0
+7, Wild Irish Rover, 0, 0
+7, Apple Cider, SCR
+7, Iliad, 0, 0
+7, Bridgeitall, 0, 0
+7, Cilento, 0, 0
+7, Amore Lunare, 0, 0
+7, Moonbird, 0, 0
+7, Kazotsky, SCR
+7, Black Adam, 0, 0
+7, Point Of Ecstasy, 0, 0
+7, Ballistic Blue, 0, 0
+7, Ponte Arcobaleno, 0, 0
+7, Rowdy Anthem, SCR
+7, Smoke Screen, 0, 0
+8, Lord Domino, 0, 0
+8, Tasman Park, 0, 0
+8, Cumbrian Queen, 0, 0
+8, Hell's Itch, 0, 0
+8, Samurai Star, 0, 0
+8, Beauer, 0, 0
+8, Larza City, SCR
+8, Wallaby Jack, SCR
+8, Le Glacon, 0, 0
+8, I Am Vengeance, 0, 0
+8, Keep At 'em, 0, 0
+8, Impending Swan, 0, 0
+8, La Plage, 0, 0
+8, Silver Top Ridge, SCR
+8, Costae, 0, 0
+8, Dubai Fountain, 0, 0
+8, Artie Lady, SCR
+8, Sweet But Sassy, 0, 0

@@ -1,0 +1,107 @@
+1|10|Finnish Girl|False|False
+1|8|Contemplate Kate|False|False
+1|9|Doubt It's Love|False|False
+1|15|Forceofone|True|False
+1|4|Long Island Oyster|False|False
+1|1|Blues Traveler|False|False
+1|12|Hooray Henrietta|False|False
+1|13|Tricky Miss|False|False
+1|3|Indigo Smile|False|False
+1|5|Press Jonkit|False|False
+1|6|Prolific Angel|False|False
+1|7|Promisesneverkept|False|False
+1|2|Courvet|False|False
+1|11|Cupani|False|False
+1|14|Vale Of Tralee|False|False
+2|17|Aerial Pursuit|True|False
+2|10|Locard|False|False
+2|11|Pennies|False|False
+2|13|She Excels|False|False
+2|8|I Love To Run|False|False
+2|4|Magnusaurus Rex|False|False
+2|9|Kirkabetta|False|False
+2|16|Orchid Sky|True|False
+2|15|On A Profit|True|False
+2|7|Gunnah's Conker|False|False
+2|3|Magic Jo|False|False
+2|6|Duchess Xenia|False|False
+2|14|Spellbinding|False|False
+2|12|Queen's English|False|False
+2|2|Danforth|False|False
+2|5|Amber Queen|False|False
+2|1|Capital Storm|False|False
+3|8|Wavelets|False|False
+3|1|Cee Rose|False|False
+3|2|Deelamour|False|False
+3|6|She's Astunnerarch|False|False
+3|4|Hopkins Star|False|False
+3|7|Sweet Champagne|False|False
+3|3|Fulham Fox|False|False
+3|5|Oda Mae|False|False
+3|9|Celestique|False|False
+3|10|Helizangel|False|False
+3|11|Ruby From Zadar|False|False
+3|12|Via Theresa|False|False
+4|7|Lots Of Time|False|False
+4|1|Geffina|False|False
+4|4|Shadeelaa|False|False
+4|5|Princess Toro|False|False
+4|3|Galant Knight|False|False
+4|2|Princing|False|False
+4|8|Zovozo|False|False
+4|6|Aubaine|False|False
+5|1|Daniel Boone|False|False
+5|3|Fulhamzedge|False|False
+5|9|Oh La Belle|False|False
+5|11|Shalwedash|False|False
+5|10|Scentrique|False|False
+5|2|Diamond Virtue|False|False
+5|12|Thankful Smile|False|False
+5|6|Nistra|False|False
+5|7|Stomping Ground|False|False
+5|13|Blizzabella|False|False
+5|14|Frewdamoss|False|False
+5|4|Dissident Woods|False|False
+5|5|King Campania|False|False
+5|8|Weeping Wonder|False|False
+6|5|Mr Assertive|False|False
+6|1|Pano's Pride|False|False
+6|9|Thaimor|False|False
+6|3|Interest Point|False|False
+6|4|Favour The Bold|False|False
+6|11|Tommyess|False|False
+6|10|Regal Secret|False|False
+6|2|Insain Harry|False|False
+6|15|Big Kapow|True|False
+6|7|Sea Trader|False|False
+6|13|Glam Award|False|False
+6|8|Tatakai Uta|False|False
+6|14|Zourosa|False|False
+6|6|Undisputable|False|False
+6|12|Determined Rose|False|False
+7|8|Ocean Beyond|False|False
+7|12|Maracourt|False|False
+7|4|Precious Charm|False|False
+7|1|Diamond Scene|False|False
+7|9|Bullets High|False|False
+7|5|Tuff Tu Mus|False|False
+7|6|Roadcone|False|False
+7|11|No Fuss|False|False
+7|2|Air Assault|False|False
+7|10|Midnite Storm|False|False
+7|3|Buccleuch|False|False
+7|7|Space Rider|False|False
+8|1|Van Roy|False|False
+8|3|Alternate|False|False
+8|2|Feeling Dusty|False|False
+8|14|Sinister Sauce|False|False
+8|12|Hey Bella|False|False
+8|8|En Flique|False|False
+8|6|Waco Kid|False|False
+8|13|Manhattan Empire|False|False
+8|4|Orovero|False|False
+8|11|The Muffin Man|False|False
+8|7|Himalayan|False|False
+8|5|Katsumi Orochi|False|False
+8|9|Princess Geisha|False|False
+8|10|Sunlit Serenade|False|False
