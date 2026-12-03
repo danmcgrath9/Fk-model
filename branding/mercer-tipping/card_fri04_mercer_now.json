@@ -3,7 +3,7 @@
  "date": "4 December",
  "footer": "Win bets.",
  "brand": true,
- "prices_as_at": "2026-12-03T14:38",
+ "prices_as_at": "2026-12-04T08:40",
  "meetings": [
   {
    "name": "Cranbourne",
@@ -13,7 +13,7 @@
      "race": 3,
      "time": "7:15PM",
      "horse": "Highland Harley",
-     "price": "$3",
+     "price": "$2.70",
      "units": "2.72u"
     },
     {
@@ -27,28 +27,28 @@
      "race": 5,
      "time": "8:15PM",
      "horse": "Farcited",
-     "price": "$5.50",
+     "price": "$5",
      "units": "3.88u"
     },
     {
      "race": 7,
      "time": "9:15PM",
      "horse": "Fridge Monster",
-     "price": "$4.80",
+     "price": "$5",
      "units": "2.09u"
     },
     {
      "race": 8,
      "time": "9:45PM",
      "horse": "In A Tizzy",
-     "price": "$8.50",
+     "price": "$3.80",
      "units": "1.46u"
     },
     {
      "race": 8,
      "time": "9:45PM",
      "horse": "Can't Be Reel",
-     "price": "$16",
+     "price": "$6",
      "units": "0.72u"
     }
    ]
@@ -61,28 +61,28 @@
      "race": 4,
      "time": "2:55PM",
      "horse": "Marbles",
-     "price": "$5",
+     "price": "$3.10",
      "units": "1.88u"
     },
     {
      "race": 4,
      "time": "2:55PM",
      "horse": "Velocite Belle",
-     "price": "$8",
+     "price": "$7.50",
      "units": "1.48u"
     },
     {
      "race": 7,
      "time": "4:50PM",
      "horse": "Stolen Art",
-     "price": "$7.50",
+     "price": "$6.50",
      "units": "1.19u"
     },
     {
      "race": 8,
      "time": "5:30PM",
      "horse": "Tower Bridge",
-     "price": "$11",
+     "price": "$10",
      "units": "0.82u"
     }
    ]
