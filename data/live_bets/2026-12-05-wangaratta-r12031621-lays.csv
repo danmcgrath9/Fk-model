@@ -1,0 +1,88 @@
+race,horse,ours,lay_if_bsp_at_least,lay_if_bsp_at_most,price_now,note,band
+1,Orchid Sky,4.61,8.00,12,0,,8-12
+1,Orchid Sky,4.61,15.00,40,0,,15-40
+1,Howcoulditbeworse,5.06,8.09,12,0,first starter: excluded,8-12
+1,Howcoulditbeworse,5.06,15.00,40,0,first starter: excluded,15-40
+1,Forceofone,6.96,11.13,12,0,,8-12
+1,Forceofone,6.96,15.00,40,0,,15-40
+1,Brilliant Beagle,12.02,18.03,40,0,,15-40
+1,Comanche Fire,13.03,19.55,40,0,first starter: excluded,15-40
+1,Nic The Treasure,14.45,21.68,40,0,first starter: excluded,15-40
+1,Tara's Crown,14.98,22.46,40,0,,15-40
+1,Shoot Through,26.00,39.01,40,0,first starter: excluded,15-40
+2,Miss Verona,5.11,8.18,12,0,,8-12
+2,Miss Verona,5.11,15.00,40,0,,15-40
+2,Hightailoutahere,6.16,9.86,12,0,first starter: excluded,8-12
+2,Hightailoutahere,6.16,15.00,40,0,first starter: excluded,15-40
+2,King Koruna,6.34,10.15,12,0,,8-12
+2,King Koruna,6.34,15.00,40,0,,15-40
+2,Ninetyfiveinafifty,9.40,15.00,40,0,,15-40
+2,Plinian,9.65,15.00,40,0,,15-40
+2,Wookeeta,10.41,15.61,40,0,first starter: excluded,15-40
+2,Magnus Maximus,11.93,17.90,40,0,,15-40
+2,Frosted Amber,24.61,36.91,40,0,,15-40
+3,Lei,3.42,8.00,12,0,,8-12
+3,Lei,3.42,15.00,40,0,,15-40
+3,She's Astunnerarch,7.25,11.59,12,0,,8-12
+3,She's Astunnerarch,7.25,15.00,40,0,,15-40
+3,Royal Overture,7.33,11.73,12,0,,8-12
+3,Royal Overture,7.33,15.00,40,0,,15-40
+3,Reel Raider,8.67,15.00,40,0,,15-40
+3,Jezebel Jenni,10.45,15.67,40,0,,15-40
+3,Apple Eyes,14.13,21.19,40,0,,15-40
+3,Titan's Soul,21.98,32.98,40,0,,15-40
+4,Strummer,5.39,8.62,12,0,,8-12
+4,Strummer,5.39,15.00,40,0,,15-40
+4,Celestial Option,9.12,15.00,40,0,,15-40
+4,Sweater Girl,9.42,15.00,40,0,,15-40
+4,Kaddari,9.66,15.00,40,0,,15-40
+4,Too Big,10.04,15.06,40,0,,15-40
+4,Riverlea Prince,12.99,19.48,40,0,,15-40
+4,Stand By Me Ned,14.79,22.19,40,0,,15-40
+4,Harry Devil,15.38,23.08,40,0,,15-40
+4,Darating,16.99,25.49,40,0,,15-40
+5,Wambeen,6.08,9.73,12,0,,8-12
+5,Wambeen,6.08,15.00,40,0,,15-40
+5,Bakersbend,6.40,10.23,12,0,,8-12
+5,Bakersbend,6.40,15.00,40,0,,15-40
+5,Salina Special,7.25,11.60,12,0,,8-12
+5,Salina Special,7.25,15.00,40,0,,15-40
+5,Darken,9.04,15.00,40,0,,15-40
+5,Mutsuhito,12.18,18.27,40,0,,15-40
+5,Rivazza,12.83,19.25,40,0,,15-40
+5,Grunnettan,20.61,30.91,40,0,,15-40
+5,Reel Latino,22.54,33.82,40,0,,15-40
+5,It'swhatyoumakeit,25.32,37.98,40,0,,15-40
+6,She's Elusive,5.42,8.67,12,0,,8-12
+6,She's Elusive,5.42,15.00,40,0,,15-40
+6,Winter Hail,6.92,11.08,12,0,,8-12
+6,Winter Hail,6.92,15.00,40,0,,15-40
+6,Shadow Black,7.31,11.70,12,0,,8-12
+6,Shadow Black,7.31,15.00,40,0,,15-40
+6,Densetsu,8.04,15.00,40,0,,15-40
+6,Boudica Warrior,12.28,18.43,40,0,,15-40
+6,Jumpin' Jewellette,12.47,18.71,40,0,,15-40
+6,Kamchatka,14.90,22.35,40,0,,15-40
+6,El Salto,17.97,26.95,40,0,,15-40
+7,Smoke Screen,6.60,10.56,12,0,,8-12
+7,Smoke Screen,6.60,15.00,40,0,,15-40
+7,Black Adam,6.71,10.73,12,0,,8-12
+7,Black Adam,6.71,15.00,40,0,,15-40
+7,Ponte Arcobaleno,8.40,15.00,40,0,,15-40
+7,Point Of Ecstasy,10.99,16.49,40,0,,15-40
+7,Alpinova,11.79,17.68,40,0,,15-40
+7,Bridgeitall,11.97,17.95,40,0,,15-40
+7,Cilento,13.06,19.59,40,0,,15-40
+7,Moonbird,15.14,22.72,40,0,,15-40
+7,Amore Lunare,20.69,31.03,40,0,,15-40
+7,Ballistic Blue,26.11,39.17,40,0,,15-40
+8,Impending Swan,3.35,8.00,12,0,,8-12
+8,Impending Swan,3.35,15.00,40,0,,15-40
+8,Cumbrian Queen,6.26,10.02,12,0,,8-12
+8,Cumbrian Queen,6.26,15.00,40,0,,15-40
+8,Tasman Park,8.27,15.00,40,0,,15-40
+8,Dubai Fountain,10.63,15.94,40,0,,15-40
+8,Keep At 'em,13.96,20.95,40,0,,15-40
+8,Hell's Itch,14.36,21.55,40,0,,15-40
+8,Lord Domino,19.85,29.77,40,0,,15-40
+8,Sweet But Sassy,21.13,31.70,40,0,,15-40
