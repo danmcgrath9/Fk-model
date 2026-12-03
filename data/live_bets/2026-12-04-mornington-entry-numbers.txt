@@ -63,33 +63,25 @@
 6|11|Sabeeria|False|False
 7|2|Umgawa|False|False
 7|3|Helluva Barty|False|False
-7|4|Quafftide|False|True
 7|5|Stolen Art|False|False
 7|17|Ravens Bay|True|False
 7|1|Marilyn's Edge|False|False
 7|13|Every Little Thing|False|False
-7|18|Velvet City|True|True
 7|10|Hustle|False|False
 7|7|Recycle King|False|False
-7|16|Affirmative Lad|True|True
 7|11|Salarae|False|False
 7|12|Tillya Tepe|False|False
 7|14|Heidi Dancer|False|False
 7|9|The Birthday Party|False|False
 7|8|Pinot For Mike|False|False
 7|15|Pure Silk|True|False
-7|6|Sun Devil|False|True
-8|15|Sleeping Tiger|True|False
-8|2|Superset|False|True
 8|3|Ilovediamonds|False|False
 8|14|Mystery Blonde|True|False
 8|8|Simply Luscious|False|False
-8|1|Saxon Blood|False|True
 8|9|Stahnado|False|False
 8|6|Eternal Darkness|False|False
 8|5|Tower Bridge|False|False
 8|4|Mad About Magnus|False|False
-8|13|Pacific Chill|True|False
 8|7|Quickaz|False|False
 8|12|Neotropical|False|False
 8|10|Ride Like Michelle|False|False

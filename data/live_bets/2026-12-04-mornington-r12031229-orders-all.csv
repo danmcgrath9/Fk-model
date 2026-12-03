@@ -1,0 +1,71 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2026-12-04,Mornington,1,,4,Idmiston,WIN,5.04,15.01,2.53,126,1 of 3,2.53u,3.91,EARLY: $15 or shorter only
+2026-12-04,Mornington,1,,4,Idmiston,WIN,6.30,15.01,0.54,27,2 of 3,3.07u,3.91,EARLY: $15 or shorter only
+2026-12-04,Mornington,1,,4,Idmiston,WIN,8.62,15.01,3.07,154,3 of 3,6.14u,3.91,EARLY: $15 or shorter only; opens $8.62+ (2.2x ours): stake doubled
+2026-12-04,Mornington,1,,7,Queen's English,WIN,10.36,46.63,1.12,56,1 of 3,1.12u,7.77,
+2026-12-04,Mornington,1,,7,Queen's English,WIN,12.95,46.63,0.26,13,2 of 3,1.38u,7.77,
+2026-12-04,Mornington,1,,7,Queen's English,WIN,17.10,46.63,1.38,69,3 of 3,2.76u,7.77,opens $17.10+ (2.2x ours): stake doubled
+2026-12-04,Mornington,1,,9,Wolfmaama,WIN,12.55,15.01,0.50,25,1 of 1,0.50u,9.32,EARLY: $15 or shorter only
+2026-12-04,Mornington,3,,6,Thommo,WIN,10.98,49.26,1.05,52,1 of 2,1.05u,8.21,
+2026-12-04,Mornington,3,,6,Thommo,WIN,13.73,49.26,0.25,12,2 of 2,1.30u,8.21,
+2026-12-04,Mornington,4,,7,Marbles,WIN,6.30,29.05,1.95,98,1 of 3,1.95u,4.84,
+2026-12-04,Mornington,4,,7,Marbles,WIN,7.88,29.05,0.43,22,2 of 3,2.38u,4.84,
+2026-12-04,Mornington,4,,7,Marbles,WIN,10.66,29.05,2.38,119,3 of 3,4.76u,4.84,opens $10.66+ (2.2x ours): stake doubled
+2026-12-04,Mornington,4,,4,Mumbai Maharani,WIN,5.54,25.70,2.26,113,1 of 3,2.26u,4.28,
+2026-12-04,Mornington,4,,4,Mumbai Maharani,WIN,6.92,25.70,0.49,24,2 of 3,2.75u,4.28,
+2026-12-04,Mornington,4,,4,Mumbai Maharani,WIN,9.43,25.70,2.75,138,3 of 3,5.50u,4.28,opens $9.43+ (2.2x ours): stake doubled
+2026-12-04,Mornington,4,,12,Velocite Belle,WIN,9.68,43.70,1.21,60,1 of 3,1.21u,7.28,
+2026-12-04,Mornington,4,,12,Velocite Belle,WIN,12.10,43.70,0.28,14,2 of 3,1.49u,7.28,
+2026-12-04,Mornington,4,,12,Velocite Belle,WIN,16.03,43.70,1.49,74,3 of 3,2.98u,7.28,opens $16.03+ (2.2x ours): stake doubled
+2026-12-04,Mornington,5,,5,Ballistic Romeo,WIN,19.27,84.16,0.58,29,1 of 2,0.58u,14.03,
+2026-12-04,Mornington,5,,5,Ballistic Romeo,WIN,24.09,84.16,0.14,7,2 of 2,0.72u,14.03,
+2026-12-04,Mornington,5,,1,Cushioned,WIN,5.17,24.07,2.45,123,1 of 3,2.45u,4.01,
+2026-12-04,Mornington,5,,1,Cushioned,WIN,6.46,24.07,0.53,26,2 of 3,2.98u,4.01,
+2026-12-04,Mornington,5,,1,Cushioned,WIN,8.83,24.07,2.98,149,3 of 3,5.96u,4.01,opens $8.83+ (2.2x ours): stake doubled
+2026-12-04,Mornington,5,,2,Helioson,WIN,14.32,63.44,0.79,40,1 of 2,0.79u,10.57,
+2026-12-04,Mornington,5,,2,Helioson,WIN,17.90,63.44,0.19,10,2 of 2,0.98u,10.57,
+2026-12-04,Mornington,5,,6,Parera,WIN,7.21,33.02,1.67,84,1 of 3,1.67u,5.50,
+2026-12-04,Mornington,5,,6,Parera,WIN,9.01,33.02,0.38,19,2 of 3,2.05u,5.50,
+2026-12-04,Mornington,5,,6,Parera,WIN,12.11,33.02,2.05,102,3 of 3,4.10u,5.50,opens $12.11+ (2.2x ours): stake doubled
+2026-12-04,Mornington,5,,7,Snakeinthegrass,WIN,9.52,43.02,1.23,62,1 of 3,1.23u,7.17,
+2026-12-04,Mornington,5,,7,Snakeinthegrass,WIN,11.90,43.02,0.29,14,2 of 3,1.52u,7.17,
+2026-12-04,Mornington,5,,7,Snakeinthegrass,WIN,15.78,43.02,1.52,76,3 of 3,3.04u,7.17,opens $15.78+ (2.2x ours): stake doubled
+2026-12-04,Mornington,5,,3,Wondering Spirit,WIN,15.89,70.02,0.71,36,1 of 2,0.71u,11.67,
+2026-12-04,Mornington,5,,3,Wondering Spirit,WIN,19.86,70.02,0.17,8,2 of 2,0.88u,11.67,
+2026-12-04,Mornington,6,,2,Aubaine,WIN,7.04,32.28,1.72,86,1 of 3,1.72u,5.38,
+2026-12-04,Mornington,6,,2,Aubaine,WIN,8.80,32.28,0.39,20,2 of 3,2.11u,5.38,
+2026-12-04,Mornington,6,,2,Aubaine,WIN,11.84,32.28,2.11,106,3 of 3,4.22u,5.38,opens $11.84+ (2.2x ours): stake doubled
+2026-12-04,Mornington,6,,3,Diamanda,WIN,17.20,75.53,0.65,32,1 of 2,0.65u,12.59,
+2026-12-04,Mornington,6,,3,Diamanda,WIN,21.50,75.53,0.16,8,2 of 2,0.81u,12.59,
+2026-12-04,Mornington,6,,6,Isdell,WIN,18.33,80.24,0.61,30,1 of 2,0.61u,13.37,
+2026-12-04,Mornington,6,,6,Isdell,WIN,22.91,80.24,0.15,8,2 of 2,0.76u,13.37,
+2026-12-04,Mornington,6,,11,Sabeeria,WIN,15.21,67.20,0.74,37,1 of 2,0.74u,11.20,
+2026-12-04,Mornington,6,,11,Sabeeria,WIN,19.01,67.20,0.18,9,2 of 2,0.92u,11.20,
+2026-12-04,Mornington,6,,7,Sheanadh,WIN,16.14,71.07,0.70,35,1 of 2,0.70u,11.85,
+2026-12-04,Mornington,6,,7,Sheanadh,WIN,20.18,71.07,0.17,8,2 of 2,0.87u,11.85,
+2026-12-04,Mornington,6,,1,Surperb Frost,WIN,4.78,22.36,2.69,134,1 of 3,2.69u,3.73,
+2026-12-04,Mornington,6,,1,Surperb Frost,WIN,5.98,22.36,0.57,28,2 of 3,3.26u,3.73,
+2026-12-04,Mornington,6,,1,Surperb Frost,WIN,8.20,22.36,3.26,163,3 of 3,6.52u,3.73,opens $8.20+ (2.2x ours): stake doubled
+2026-12-04,Mornington,7,,13,Every Little Thing,WIN,11.80,52.78,0.97,48,1 of 2,0.97u,8.80,
+2026-12-04,Mornington,7,,13,Every Little Thing,WIN,14.75,52.78,0.23,12,2 of 2,1.20u,8.80,
+2026-12-04,Mornington,7,,1,Marilyn's Edge,WIN,7.22,33.06,1.67,84,1 of 3,1.67u,5.51,
+2026-12-04,Mornington,7,,1,Marilyn's Edge,WIN,9.03,33.06,0.38,19,2 of 3,2.05u,5.51,
+2026-12-04,Mornington,7,,1,Marilyn's Edge,WIN,12.13,33.06,2.05,102,3 of 3,4.10u,5.51,opens $12.13+ (2.2x ours): stake doubled
+2026-12-04,Mornington,7,,7,Recycle King,WIN,12.79,15.01,0.49,24,1 of 1,0.49u,9.49,EARLY: $15 or shorter only
+2026-12-04,Mornington,7,,11,Salarae,WIN,11.20,50.23,1.03,52,1 of 2,1.03u,8.37,
+2026-12-04,Mornington,7,,11,Salarae,WIN,14.00,50.23,0.24,12,2 of 2,1.27u,8.37,
+2026-12-04,Mornington,7,,5,Stolen Art,WIN,9.71,43.84,1.20,60,1 of 3,1.20u,7.31,
+2026-12-04,Mornington,7,,5,Stolen Art,WIN,12.14,43.84,0.28,14,2 of 3,1.48u,7.31,
+2026-12-04,Mornington,7,,5,Stolen Art,WIN,16.08,43.84,1.48,74,3 of 3,2.96u,7.31,opens $16.08+ (2.2x ours): stake doubled
+2026-12-04,Mornington,8,,3,Ilovediamonds,WIN,15.13,66.86,0.75,38,1 of 2,0.75u,11.14,
+2026-12-04,Mornington,8,,3,Ilovediamonds,WIN,18.91,66.86,0.18,9,2 of 2,0.93u,11.14,
+2026-12-04,Mornington,8,,4,Mad About Magnus,WIN,8.19,37.29,1.45,72,1 of 3,1.45u,6.21,
+2026-12-04,Mornington,8,,4,Mad About Magnus,WIN,10.24,37.29,0.33,16,2 of 3,1.78u,6.21,
+2026-12-04,Mornington,8,,4,Mad About Magnus,WIN,13.68,37.29,1.78,89,3 of 3,3.56u,6.21,opens $13.68+ (2.2x ours): stake doubled
+2026-12-04,Mornington,8,,11,Mystic River Queen,WIN,6.14,28.33,2.01,100,1 of 3,2.01u,4.72,
+2026-12-04,Mornington,8,,11,Mystic River Queen,WIN,7.67,28.33,0.44,22,2 of 3,2.45u,4.72,
+2026-12-04,Mornington,8,,11,Mystic River Queen,WIN,10.39,28.33,2.45,123,3 of 3,4.90u,4.72,opens $10.39+ (2.2x ours): stake doubled
+2026-12-04,Mornington,8,,12,Neotropical,WIN,10.70,48.08,1.08,54,1 of 2,1.08u,8.01,
+2026-12-04,Mornington,8,,12,Neotropical,WIN,13.38,48.08,0.26,13,2 of 2,1.34u,8.01,
+2026-12-04,Mornington,8,,5,Tower Bridge,WIN,13.82,61.31,0.82,41,1 of 2,0.82u,10.22,
+2026-12-04,Mornington,8,,5,Tower Bridge,WIN,17.27,61.31,0.20,10,2 of 2,1.02u,10.22,
