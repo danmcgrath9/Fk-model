@@ -1,0 +1,61 @@
+{
+ "day": "Friday",
+ "date": "4 December",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "Cranbourne",
+   "note": "",
+   "bets": [
+    {
+     "race": 3,
+     "time": "7:15PM",
+     "horse": "Highland Harley",
+     "price": "$4.80",
+     "units": "2.72u",
+     "rated": "$3.69"
+    },
+    {
+     "race": 3,
+     "time": "7:15PM",
+     "horse": "King Maywin",
+     "price": "$10",
+     "units": "1.18u",
+     "rated": "$7.40"
+    },
+    {
+     "race": 5,
+     "time": "8:15PM",
+     "horse": "Farcited",
+     "price": "$13",
+     "units": "3.88u",
+     "rated": "$5.78"
+    },
+    {
+     "race": 7,
+     "time": "9:15PM",
+     "horse": "Fridge Monster",
+     "price": "$10",
+     "units": "2.09u",
+     "rated": "$5.42"
+    },
+    {
+     "race": 8,
+     "time": "9:45PM",
+     "horse": "In A Tizzy",
+     "price": "$15",
+     "units": "1.46u",
+     "rated": "$7.43"
+    },
+    {
+     "race": 8,
+     "time": "9:45PM",
+     "horse": "Can't Be Reel",
+     "price": "$17",
+     "units": "0.72u",
+     "rated": "$11.58"
+    }
+   ]
+  }
+ ]
+}

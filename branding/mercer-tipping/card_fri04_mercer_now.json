@@ -1,0 +1,57 @@
+{
+ "day": "Friday",
+ "date": "4 December",
+ "footer": "Win bets.",
+ "brand": true,
+ "prices_as_at": "2026-12-03T11:02",
+ "meetings": [
+  {
+   "name": "Cranbourne",
+   "note": "",
+   "bets": [
+    {
+     "race": 3,
+     "time": "7:15PM",
+     "horse": "Highland Harley",
+     "price": "$3",
+     "units": "2.72u"
+    },
+    {
+     "race": 3,
+     "time": "7:15PM",
+     "horse": "King Maywin",
+     "price": "$11",
+     "units": "1.18u"
+    },
+    {
+     "race": 5,
+     "time": "8:15PM",
+     "horse": "Farcited",
+     "price": "$5.50",
+     "units": "3.88u"
+    },
+    {
+     "race": 7,
+     "time": "9:15PM",
+     "horse": "Fridge Monster",
+     "price": "$4.80",
+     "units": "2.09u"
+    },
+    {
+     "race": 8,
+     "time": "9:45PM",
+     "horse": "In A Tizzy",
+     "price": "$7.50",
+     "units": "1.46u"
+    },
+    {
+     "race": 8,
+     "time": "9:45PM",
+     "horse": "Can't Be Reel",
+     "price": "$13",
+     "units": "0.72u"
+    }
+   ]
+  }
+ ]
+}
