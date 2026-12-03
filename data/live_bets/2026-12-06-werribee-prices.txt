@@ -1,4 +1,4 @@
-# Werribee Sun 6 Dec, official going, final fields; no market yet; PROVISIONAL: 21 runners without a rider; PAPER ONLY (the model has 68 races at this venue, 0 since the 3 Jun holdout)
+# Werribee Sun 6 Dec, official going, final fields; market open in R7; PROVISIONAL: 21 runners without a rider; PAPER ONLY (the model has 68 races at this venue, 0 since the 3 Jun holdout)
 1, Finnish Girl, 0, 0
 1, Contemplate Kate, 0, 0
 1, Doubt It's Love, 0, 0
@@ -80,18 +80,18 @@
 6, Zourosa, 0, 0
 6, Undisputable, 0, 0
 6, Determined Rose, 0, 0
-7, Ocean Beyond, 0, 0
+7, Ocean Beyond, 101.00, 101.00, fk_open 101.00
 7, Maracourt, 0, 0
-7, Precious Charm, 0, 0
-7, Diamond Scene, 0, 0
-7, Bullets High, 0, 0
-7, Tuff Tu Mus, 0, 0
-7, Roadcone, 0, 0
-7, No Fuss, 0, 0
-7, Air Assault, 0, 0
-7, Midnite Storm, 0, 0
-7, Buccleuch, 0, 0
-7, Space Rider, 0, 0
+7, Precious Charm, 41.00, 41.00, fk_open 41.00
+7, Diamond Scene, 19.00, 19.00, fk_open 18.00
+7, Bullets High, 10.00, 10.00, fk_open 10.00
+7, Tuff Tu Mus, 34.00, 34.00, fk_open 34.00
+7, Roadcone, 5.00, 5.00, fk_open 5.00
+7, No Fuss, 8.50, 8.50, fk_open 14.00
+7, Air Assault, 13.00, 13.00, fk_open 12.00
+7, Midnite Storm, 16.00, 16.00, fk_open 15.00
+7, Buccleuch, 2.15, 2.15, fk_open 2.10
+7, Space Rider, 6.50, 6.50, fk_open 6.50
 8, Van Roy, 0, 0
 8, Alternate, 0, 0
 8, Feeling Dusty, 0, 0
