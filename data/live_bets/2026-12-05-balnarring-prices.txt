@@ -1,4 +1,4 @@
-# Balnarring Sat 5 Dec, official going (RAIN UNKNOWN: every weather source failed), final fields; no market yet; PROVISIONAL: 3 runners without a rider; PAPER ONLY (the model has 0 races at this venue, 0 since the 3 Jun holdout)
+# Balnarring Sat 5 Dec, official going (RAIN UNKNOWN: every weather source failed), final fields; no market yet; PAPER ONLY (the model has 0 races at this venue, 0 since the 3 Jun holdout)
 1, Blue Label, 0, 0
 1, Triple Match, 0, 0
 1, Ghazi, 0, 0
