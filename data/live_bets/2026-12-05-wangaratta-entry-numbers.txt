@@ -98,7 +98,6 @@
 6|15|French Lolly|True|False
 6|1|Titus Augustus|False|False
 6|2|Winter Hail|False|False
-6|5|Gamadale Possum|False|False
 7|3|Swift Hit|False|False
 7|15|Wannabeapoodle|True|False
 7|14|Alpinova|False|False

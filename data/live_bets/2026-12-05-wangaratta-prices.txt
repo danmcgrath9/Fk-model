@@ -1,4 +1,4 @@
-# Wangaratta Sat 5 Dec, official going, final fields; no market yet; PROVISIONAL: 13 runners without a rider
+# Wangaratta Sat 5 Dec, official going, final fields; no market yet; PROVISIONAL: 12 runners without a rider
 1, Wayne's Dream, 0, 0
 1, Brilliant Beagle, 0, 0
 1, Summoned Lou, 0, 0
@@ -99,7 +99,6 @@
 6, French Lolly, SCR
 6, Titus Augustus, 0, 0
 6, Winter Hail, 0, 0
-6, Gamadale Possum, 0, 0
 7, Swift Hit, 0, 0
 7, Wannabeapoodle, SCR
 7, Alpinova, 0, 0
