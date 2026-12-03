@@ -1,89 +1,97 @@
-# Mornington Fri 4 Dec, official going, final fields; market open in R1,2,3,4,5,6,7,8; PROVISIONAL: 2 runners without a rider
-1, Pointy, 31.00, 31.00, fk_open 11.00 tab_open 11
-1, Dancell, 15.00, 15.00, fk_open 13.00 tab_open 13
-1, Albina, 16.00, 16.00, fk_open 7.50 tab_open 7.5
-1, Idmiston, 2.50, 2.50, fk_open 3.10 tab_open 3.1
-1, Thunder Dragon, 81.00, 81.00, fk_open 26.00 tab_open 26
-1, Kirkabetta, 10.00, 10.00, fk_open 5.50 tab_open 5.5
+# Mornington Fri 4 Dec, official going, final fields; market open in R1,2,3,4,5,6,7,8
+1, Pointy, 19.00, 19.00, fk_open 11.00 tab_open 11
+1, Dancell, 21.00, 21.00, fk_open 13.00 tab_open 13
+1, Albina, 31.00, 31.00, fk_open 7.50 tab_open 7.5
+1, Idmiston, 1.90, 1.90, fk_open 3.10 tab_open 3.1
+1, Thunder Dragon, 201.00, 201.00, fk_open 26.00 tab_open 26
+1, Kirkabetta, 20.00, 20.00, fk_open 5.50 tab_open 5.5
 1, Hanna's List, 5.50, 5.50, fk_open 5.50 tab_open 5.5
 1, Queen's English, 4.20, 4.20, fk_open 5.50 tab_open 5.5
-1, Wolfmaama, 8.50, 8.50, fk_open 7.50 tab_open 7.5
-2, Baltic, 61.00, 61.00, fk_open 34.00 tab_open 34
-2, Leelamon, 31.00, 31.00, fk_open 15.00 tab_open 15
-2, Time Poor, 16.00, 16.00, fk_open 12.00 tab_open 12
-2, Excelamidas, 5.50, 5.50, fk_open 6.50 tab_open 6.5
-2, Minello, 6.50, 6.50, fk_open 9.00 tab_open 9
-2, Haruhi, 4.20, 4.20, fk_open 6.50 tab_open 6.5
-2, Wewillsee, 4.20, 4.20, fk_open 3.10 tab_open 3.1
-2, Winner Dragon, 4.50, 4.50, fk_open 3.30 tab_open 3.3
-2, Ballsintheair, 41.00, 41.00, fk_open 26.00 tab_open 26
+1, Wolfmaama, 10.00, 10.00, fk_open 7.50 tab_open 7.5
+2, Baltic, 81.00, 81.00, fk_open 34.00 tab_open 34
+2, Leelamon, 34.00, 34.00, fk_open 15.00 tab_open 15
+2, Time Poor, 15.00, 15.00, fk_open 12.00 tab_open 12
+2, Excelamidas, 4.40, 4.40, fk_open 6.50 tab_open 6.5
+2, Minello, SCR, last 6.50, fk_open 9.00
+2, Haruhi, 4.40, 4.40, fk_open 6.50 tab_open 6.5
+2, Wewillsee, 3.10, 3.10, fk_open 3.10 tab_open 3.1
+2, Winner Dragon, 3.30, 3.30, fk_open 3.30 tab_open 3.3
+2, Ballsintheair, SCR, last 41.00, fk_open 26.00
 2, Aerial Icon, 23.00, 23.00, fk_open 19.00 tab_open 19
-3, Golden Mask, 81.00, 81.00, fk_open 37.50 tab_open 34
-3, French Gift, 8.50, 8.50, fk_open 5.75 tab_open 6
+3, Golden Mask, 126.00, 126.00, fk_open 37.50 tab_open 34
+3, French Gift, 10.00, 10.00, fk_open 5.75 tab_open 6
 3, Crush Puppy, 21.00, 21.00, fk_open 10.50 tab_open 10
-3, Barossa Bourbon, 201.00, 201.00, fk_open 64.00 tab_open 61
-3, Dissident Woods, 35.00, 35.00, fk_open 14.50 tab_open 13
-3, Thommo, 4.00, 4.00, fk_open 3.10 tab_open 3.2
-3, Diamond Dawn, 81.00, 81.00, fk_open 24.50 tab_open 23
-3, Runaway Rose, 18.00, 18.00, fk_open 13.00 tab_open 12
-3, Propellant, 71.00, 71.00, fk_open 27.00 tab_open 23
-3, Weeping Wonder, 1.40, 1.40, fk_open 2.22 tab_open 2.15
-4, Rockbourg, 67.00, 67.00, fk_open 26.00 tab_open 26
-4, Atlantic Dancer, 17.00, 17.00, fk_open 9.00 tab_open 9
-4, Mumbai Maharani, 3.40, 3.40, fk_open 3.50 tab_open 3.5
-4, Fanfire, 51.00, 51.00, fk_open 31.00 tab_open 31
-4, Imperial Meeting, 71.00, 71.00, fk_open 41.00 tab_open 41
-4, Setfortakeoff, 126.00, 126.00, fk_open 81.00 tab_open 81
-4, Real Tears, 18.00, 18.00, fk_open 10.00 tab_open 10
-4, Hattitude, 6.50, 6.50, fk_open 5.00 tab_open 5
-4, Velocite Belle, 8.00, 8.00, fk_open 16.00 tab_open 16
-4, Marbles, 5.00, 5.00, fk_open 8.00 tab_open 8
-4, Vale Of Tralee, 5.50, 5.50, fk_open 5.00 tab_open 5
-4, Native Grace, 13.00, 13.00, fk_open 8.00 tab_open 8
-5, Idling Behind, 13.00, 13.00, fk_open 9.50 tab_open 9.5
-5, Parera, 6.50, 6.50, fk_open 5.50 tab_open 5.5
-5, Wondering Spirit, 7.50, 7.50, fk_open 15.00 tab_open 15
-5, Soul Mistress, 17.00, 17.00, fk_open 12.00 tab_open 12
-5, Ballistic Romeo, 9.50, 9.50, fk_open 14.00 tab_open 14
-5, Cushioned, 2.90, 2.90, fk_open 3.20 tab_open 3.2
-5, Hexed, 27.00, 27.00, fk_open 21.00 tab_open 21
+3, Barossa Bourbon, 61.00, 61.00, fk_open 64.00 tab_open 61
+3, Dissident Woods, 31.00, 31.00, fk_open 14.50 tab_open 13
+3, Thommo, 5.50, 5.50, fk_open 3.10 tab_open 3.2
+3, Diamond Dawn, 61.00, 61.00, fk_open 24.50 tab_open 23
+3, Runaway Rose, 23.00, 23.00, fk_open 13.00 tab_open 12
+3, Propellant, 81.00, 81.00, fk_open 27.00 tab_open 23
+3, Weeping Wonder, 1.30, 1.30, fk_open 2.22 tab_open 2.15
+4, Rockbourg, SCR, fk_open 26.00
+4, Atlantic Dancer, 11.00, 11.00, fk_open 9.00 tab_open 9
+4, Mumbai Maharani, 2.50, 2.50, fk_open 3.50 tab_open 3.5
+4, Fanfire, 41.00, 41.00, fk_open 31.00 tab_open 31
+4, Imperial Meeting, SCR, last 151.00, fk_open 41.00
+4, Setfortakeoff, SCR, last 151.00, fk_open 81.00
+4, Real Tears, SCR, fk_open 10.00
+4, Hattitude, 6.25, 6.25, fk_open 5.00 tab_open 5
+4, Velocite Belle, 7.50, 7.50, fk_open 16.00 tab_open 16
+4, Marbles, 3.10, 3.10, fk_open 8.00 tab_open 8
+4, Vale Of Tralee, SCR, fk_open 5.00
+4, Native Grace, 9.00, 9.00, fk_open 8.00 tab_open 8
+5, Idling Behind, 12.00, 12.00, fk_open 9.50 tab_open 9.5
+5, Parera, 6.00, 6.00, fk_open 5.50 tab_open 5.5
+5, Wondering Spirit, SCR, last 7.50, fk_open 15.00
+5, Soul Mistress, 12.00, 12.00, fk_open 12.00 tab_open 12
+5, Ballistic Romeo, SCR, fk_open 14.00
+5, Cushioned, 2.30, 2.30, fk_open 3.20 tab_open 3.2
+5, Hexed, 21.00, 21.00, fk_open 21.00 tab_open 21
 5, Helioson, 7.50, 7.50, fk_open 5.50 tab_open 5.5
-5, Wolves' Den, 16.00, 16.00, fk_open 10.00 tab_open 10
-5, Snakeinthegrass, 7.50, 7.50, fk_open 5.50 tab_open 5.5
-6, Diamanda, 16.00, 16.00, fk_open 16.00 tab_open 15
-6, Isdell, 13.00, 13.00, fk_open 13.00 tab_open 13
-6, Lottaroc, 10.00, 10.00, fk_open 9.50 tab_open 10
-6, Korobeiniki, 19.00, 19.00, fk_open 18.00 tab_open 19
-6, Mrs Gossip, 201.00, 201.00, fk_open 201.00 tab_open 151
-6, Fullproof, 27.00, 27.00, fk_open 26.00 tab_open 26
-6, Shrewsbury Road, 18.00, 18.00, fk_open 17.00 tab_open 19
-6, Surperb Frost, 3.40, 3.40, fk_open 3.40 tab_open 3.3
-6, Sheanadh, 9.50, 9.50, fk_open 9.50 tab_open 9.5
-6, Aubaine, 3.70, 3.70, fk_open 3.60 tab_open 3.6
-6, Strangethingdesire, 10.00, 10.00, fk_open 10.00 tab_open 8
-6, Sabeeria, 10.00, 10.00, fk_open 10.00 tab_open 9
-7, Umgawa, 27.00, 27.00, fk_open 23.00 tab_open 23
-7, Helluva Barty, 23.00, 23.00, fk_open 21.00 tab_open 21
-7, Stolen Art, 7.50, 7.50, fk_open 10.00 tab_open 10
-7, Ravens Bay, SCR, fk_open 19.00
-7, Marilyn's Edge, 6.50, 6.50, fk_open 5.00 tab_open 5
-7, Every Little Thing, 9.00, 9.00, fk_open 8.50 tab_open 8.5
-7, Hustle, 27.00, 27.00, fk_open 17.00 tab_open 17
-7, Recycle King, 8.00, 8.00, fk_open 8.00 tab_open 8
-7, Salarae, 9.50, 9.50, fk_open 9.50 tab_open 9.5
-7, Tillya Tepe, 17.00, 17.00, fk_open 13.00 tab_open 13
-7, Heidi Dancer, 26.00, 26.00, fk_open 19.00 tab_open 19
-7, The Birthday Party, 10.00, 10.00, fk_open 8.00 tab_open 8
-7, Pinot For Mike, 5.00, 5.00, fk_open 5.50 tab_open 5.5
-7, Pure Silk, SCR, fk_open 21.00
-8, Ilovediamonds, 12.00, 12.00, fk_open 9.50 tab_open 9.5
-8, Mystery Blonde, SCR, fk_open 42.00
-8, Simply Luscious, 41.00, 41.00, fk_open 32.50 tab_open 34
-8, Stahnado, 21.00, 21.00, fk_open 17.33 tab_open 17
-8, Eternal Darkness, 13.00, 13.00, fk_open 13.67 tab_open 14
-8, Tower Bridge, 14.00, 14.00, fk_open 13.50 tab_open 14
+5, Wolves' Den, 9.50, 9.50, fk_open 10.00 tab_open 10
+5, Snakeinthegrass, 6.50, 6.50, fk_open 5.50 tab_open 5.5
+6, Diamanda, 14.00, 14.00, fk_open 16.00 tab_open 15
+6, Isdell, SCR, fk_open 13.00
+6, Lottaroc, 9.50, 9.50, fk_open 9.50 tab_open 10
+6, Korobeiniki, 17.00, 17.00, fk_open 18.00 tab_open 19
+6, Mrs Gossip, 126.00, 126.00, fk_open 201.00 tab_open 151
+6, Fullproof, 26.00, 26.00, fk_open 26.00 tab_open 26
+6, Shrewsbury Road, 15.00, 15.00, fk_open 17.00 tab_open 19
+6, Surperb Frost, 3.20, 3.20, fk_open 3.40 tab_open 3.3
+6, Sheanadh, 6.50, 6.50, fk_open 9.50 tab_open 9.5
+6, Aubaine, 3.30, 3.30, fk_open 3.60 tab_open 3.6
+6, Strangethingdesire, SCR, last 10.00, fk_open 10.00
+6, Sabeeria, 9.00, 9.00, fk_open 10.00 tab_open 9
+7, Umgawa, SCR, fk_open 23.00
+7, Helluva Barty, SCR, last 23.00, fk_open 21.00
+7, Quafftide, SCR
+7, Stolen Art, 6.50, 6.50, fk_open 10.00 tab_open 10
+7, Ravens Bay, 13.00, 13.00, fk_open 19.00 tab_open 19
+7, Marilyn's Edge, 5.00, 5.00, fk_open 5.00 tab_open 5
+7, Every Little Thing, 6.00, 6.00, fk_open 8.50 tab_open 8.5
+7, Velvet City, SCR
+7, Hustle, SCR, last 27.00, fk_open 17.00
+7, Recycle King, SCR, last 6.00, fk_open 8.00
+7, Affirmative Lad, SCR
+7, Salarae, 7.50, 7.50, fk_open 9.50 tab_open 9.5
+7, Tillya Tepe, SCR, last 17.00, fk_open 13.00
+7, Heidi Dancer, SCR, fk_open 19.00
+7, The Birthday Party, 8.50, 8.50, fk_open 8.00 tab_open 8
+7, Pinot For Mike, 3.30, 3.30, fk_open 5.50 tab_open 5.5
+7, Pure Silk, 13.00, 13.00, fk_open 21.00 tab_open 21
+7, Sun Devil, SCR
+8, Sleeping Tiger, SCR
+8, Superset, SCR
+8, Ilovediamonds, 13.00, 13.00, fk_open 9.50 tab_open 9.5
+8, Mystery Blonde, SCR, last 61.00, fk_open 42.00
+8, Simply Luscious, 51.00, 51.00, fk_open 32.50 tab_open 34
+8, Saxon Blood, SCR
+8, Stahnado, 19.00, 19.00, fk_open 17.33 tab_open 17
+8, Eternal Darkness, 10.00, 10.00, fk_open 13.67 tab_open 14
+8, Tower Bridge, 10.00, 10.00, fk_open 13.50 tab_open 14
 8, Mad About Magnus, 5.00, 5.00, fk_open 5.00 tab_open 5
-8, Quickaz, 4.40, 4.40, fk_open 5.07 tab_open 6
-8, Neotropical, 6.00, 6.00, fk_open 6.00 tab_open 5.5
-8, Ride Like Michelle, 7.50, 7.50, fk_open 6.25 tab_open 5.5
-8, Mystic River Queen, 4.80, 4.80, fk_open 4.33 tab_open 4.2
+8, Pacific Chill, SCR
+8, Quickaz, 3.80, 3.80, fk_open 5.07 tab_open 6
+8, Neotropical, 5.00, 5.00, fk_open 6.00 tab_open 5.5
+8, Ride Like Michelle, SCR, fk_open 6.25
+8, Mystic River Queen, 4.60, 4.60, fk_open 4.33 tab_open 4.2

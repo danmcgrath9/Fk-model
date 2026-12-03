@@ -2,12 +2,12 @@
 1|1|Burst Of Light|False|False
 1|2|Thinkyahot|False|False
 1|5|Many Peaks|False|False
-1|7|Riveting|False|False
+1|7|Riveting|False|True
 1|3|Cybersecurity|False|False
-1|10|Kirkstone|False|False
-1|6|Pen To Paper|False|False
+1|10|Kirkstone|False|True
+1|6|Pen To Paper|False|True
 1|9|All Wong Road|False|False
-1|4|Joking|False|False
+1|4|Joking|False|True
 2|2|Ciphered|False|False
 2|10|Prestige Magic|False|False
 2|3|Edge Of Wonder|False|False
@@ -20,8 +20,8 @@
 2|4|Havingaverygoodday|False|False
 3|2|Highland Harley|False|False
 3|1|Regal Might|False|False
-3|9|Brave Carol|False|False
-3|6|Edges Diamond|False|False
+3|9|Brave Carol|False|True
+3|6|Edges Diamond|False|True
 3|5|Queensbury|False|False
 3|4|Bardia's Dream|False|False
 3|7|Chasing Rainbows|False|False
@@ -32,7 +32,7 @@
 4|6|Amawasha|False|False
 4|4|Foix|False|False
 4|1|Yahoo Bar|False|False
-4|8|Limosa|False|False
+4|8|Limosa|False|True
 4|7|Navy Heart|False|False
 4|5|Certainly Quiet|False|False
 5|8|Aquilion Girl|False|False
@@ -43,7 +43,7 @@
 5|2|Farcited|False|False
 5|1|Blethyn|False|False
 5|4|Chandler|False|False
-5|7|Vivid Sun|False|False
+5|7|Vivid Sun|False|True
 6|9|Power Cable|False|False
 6|1|She's Pretty Rich|False|False
 6|3|Winter Grace|False|False
@@ -62,16 +62,16 @@
 7|7|Rogan|False|False
 7|9|Madesian|False|False
 7|5|Alexander Thegreat|False|False
-7|8|Super Paradise|False|False
+7|8|Super Paradise|False|True
 7|4|Rainsun|False|False
-8|3|Blue Light Disco|False|False
-8|2|Big Big Knight|False|False
+8|3|Blue Light Disco|False|True
+8|2|Big Big Knight|False|True
 8|5|Astiquer|False|False
 8|1|Onavuitton|False|False
 8|4|Can't Be Reel|False|False
-8|7|Jundah|False|False
-8|10|Stein|False|False
+8|7|Jundah|False|True
+8|10|Stein|False|True
 8|6|In A Tizzy|False|False
 8|11|Lady Of Pompeii|False|False
-8|8|Vegas Missile|False|False
+8|8|Vegas Missile|False|True
 8|9|Lady Lola|False|False

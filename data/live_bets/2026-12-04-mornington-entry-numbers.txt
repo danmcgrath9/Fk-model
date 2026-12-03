@@ -11,11 +11,11 @@
 2|8|Leelamon|False|False
 2|1|Time Poor|False|False
 2|3|Excelamidas|False|False
-2|4|Minello|False|False
+2|4|Minello|False|True
 2|10|Haruhi|False|False
 2|5|Wewillsee|False|False
 2|6|Winner Dragon|False|False
-2|2|Ballsintheair|False|False
+2|2|Ballsintheair|False|True
 2|9|Aerial Icon|False|False
 3|3|Golden Mask|False|False
 3|2|French Gift|False|False
@@ -27,30 +27,30 @@
 3|10|Runaway Rose|False|False
 3|5|Propellant|False|False
 3|7|Weeping Wonder|False|False
-4|5|Rockbourg|False|False
+4|5|Rockbourg|False|True
 4|1|Atlantic Dancer|False|False
 4|4|Mumbai Maharani|False|False
 4|2|Fanfire|False|False
-4|3|Imperial Meeting|False|False
-4|10|Setfortakeoff|False|False
-4|9|Real Tears|False|False
+4|3|Imperial Meeting|False|True
+4|10|Setfortakeoff|False|True
+4|9|Real Tears|False|True
 4|6|Hattitude|False|False
 4|12|Velocite Belle|False|False
 4|7|Marbles|False|False
-4|11|Vale Of Tralee|False|False
+4|11|Vale Of Tralee|False|True
 4|8|Native Grace|False|False
 5|10|Idling Behind|False|False
 5|6|Parera|False|False
-5|3|Wondering Spirit|False|False
+5|3|Wondering Spirit|False|True
 5|9|Soul Mistress|False|False
-5|5|Ballistic Romeo|False|False
+5|5|Ballistic Romeo|False|True
 5|1|Cushioned|False|False
 5|8|Hexed|False|False
 5|2|Helioson|False|False
 5|4|Wolves' Den|False|False
 5|7|Snakeinthegrass|False|False
 6|3|Diamanda|False|False
-6|6|Isdell|False|False
+6|6|Isdell|False|True
 6|10|Lottaroc|False|False
 6|4|Korobeiniki|False|False
 6|12|Mrs Gossip|False|False
@@ -59,30 +59,38 @@
 6|1|Surperb Frost|False|False
 6|7|Sheanadh|False|False
 6|2|Aubaine|False|False
-6|5|Strangethingdesire|False|False
+6|5|Strangethingdesire|False|True
 6|11|Sabeeria|False|False
-7|2|Umgawa|False|False
-7|3|Helluva Barty|False|False
+7|2|Umgawa|False|True
+7|3|Helluva Barty|False|True
+7|4|Quafftide|False|True
 7|5|Stolen Art|False|False
 7|17|Ravens Bay|True|False
 7|1|Marilyn's Edge|False|False
 7|13|Every Little Thing|False|False
-7|10|Hustle|False|False
-7|7|Recycle King|False|False
+7|18|Velvet City|True|True
+7|10|Hustle|False|True
+7|7|Recycle King|False|True
+7|16|Affirmative Lad|True|True
 7|11|Salarae|False|False
-7|12|Tillya Tepe|False|False
-7|14|Heidi Dancer|False|False
+7|12|Tillya Tepe|False|True
+7|14|Heidi Dancer|False|True
 7|9|The Birthday Party|False|False
 7|8|Pinot For Mike|False|False
 7|15|Pure Silk|True|False
+7|6|Sun Devil|False|True
+8|15|Sleeping Tiger|True|True
+8|2|Superset|False|True
 8|3|Ilovediamonds|False|False
-8|14|Mystery Blonde|True|False
+8|14|Mystery Blonde|True|True
 8|8|Simply Luscious|False|False
+8|1|Saxon Blood|False|True
 8|9|Stahnado|False|False
 8|6|Eternal Darkness|False|False
 8|5|Tower Bridge|False|False
 8|4|Mad About Magnus|False|False
+8|13|Pacific Chill|True|True
 8|7|Quickaz|False|False
 8|12|Neotropical|False|False
-8|10|Ride Like Michelle|False|False
+8|10|Ride Like Michelle|False|True
 8|11|Mystic River Queen|False|False

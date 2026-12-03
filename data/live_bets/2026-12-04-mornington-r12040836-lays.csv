@@ -1,0 +1,79 @@
+race,horse,ours,lay_if_bsp_at_least,lay_if_bsp_at_most,price_now,note,band
+1,Hanna's List,3.64,8.00,12,5.50,first starter: excluded,8-12
+1,Hanna's List,3.64,15.00,40,5.50,first starter: excluded,15-40
+1,Idmiston,3.93,8.00,12,1.90,,8-12
+1,Idmiston,3.93,15.00,40,1.90,,15-40
+1,Queen's English,7.88,15.00,40,4.20,,15-40
+1,Wolfmaama,9.26,15.00,40,10.00,,15-40
+1,Albina,13.70,20.56,40,31.00,first starter: excluded,15-40
+1,Pointy,18.56,27.84,40,19.00,first starter: excluded,15-40
+1,Kirkabetta,21.36,32.05,40,20.00,first starter: excluded,15-40
+1,Dancell,23.73,35.60,40,21.00,,15-40
+2,Winner Dragon,3.83,8.00,12,3.30,first starter: excluded,8-12
+2,Winner Dragon,3.83,15.00,40,3.30,first starter: excluded,15-40
+2,Excelamidas,3.94,8.00,12,4.40,first starter: excluded,8-12
+2,Excelamidas,3.94,15.00,40,4.40,first starter: excluded,15-40
+2,Wewillsee,5.18,8.29,12,3.10,first starter: excluded,8-12
+2,Wewillsee,5.18,15.00,40,3.10,first starter: excluded,15-40
+2,Haruhi,6.10,9.76,12,4.40,,8-12
+2,Haruhi,6.10,15.00,40,4.40,,15-40
+2,Time Poor,15.64,23.46,40,15.00,,15-40
+2,Aerial Icon,21.83,32.74,40,23.00,first starter: excluded,15-40
+3,Weeping Wonder,1.54,8.00,12,1.30,,8-12
+3,Weeping Wonder,1.54,15.00,40,1.30,,15-40
+3,Thommo,8.19,15.00,40,5.50,,15-40
+3,Crush Puppy,13.89,20.84,40,21.00,,15-40
+3,French Gift,18.41,27.61,40,10.00,,15-40
+4,Mumbai Maharani,3.25,8.00,12,2.50,,8-12
+4,Mumbai Maharani,3.25,15.00,40,2.50,,15-40
+4,Marbles,3.85,8.00,12,3.10,,8-12
+4,Marbles,3.85,15.00,40,3.10,,15-40
+4,Velocite Belle,5.44,8.70,12,7.50,,8-12
+4,Velocite Belle,5.44,15.00,40,7.50,,15-40
+4,Hattitude,10.87,16.31,40,6.25,first starter: excluded,15-40
+4,Atlantic Dancer,12.24,18.36,40,11.00,first starter: excluded,15-40
+4,Native Grace,15.73,23.60,40,9.00,first starter: excluded,15-40
+5,Cushioned,3.66,8.00,12,2.30,,8-12
+5,Cushioned,3.66,15.00,40,2.30,,15-40
+5,Parera,4.46,8.00,12,6.00,,8-12
+5,Parera,4.46,15.00,40,6.00,,15-40
+5,Snakeinthegrass,5.77,9.24,12,6.50,,8-12
+5,Snakeinthegrass,5.77,15.00,40,6.50,,15-40
+5,Helioson,8.90,15.00,40,7.50,,15-40
+5,Idling Behind,13.29,19.93,40,12.00,,15-40
+5,Soul Mistress,18.26,27.40,40,12.00,,15-40
+5,Wolves' Den,19.72,29.58,40,9.50,,15-40
+6,Surperb Frost,3.33,8.00,12,3.20,,8-12
+6,Surperb Frost,3.33,15.00,40,3.20,,15-40
+6,Aubaine,4.58,8.00,12,3.30,,8-12
+6,Aubaine,4.58,15.00,40,3.30,,15-40
+6,Diamanda,9.83,15.00,40,14.00,,15-40
+6,Sabeeria,10.13,15.20,40,9.00,,15-40
+6,Sheanadh,10.18,15.27,40,6.50,,15-40
+6,Lottaroc,18.08,27.12,40,9.50,,15-40
+6,Korobeiniki,20.36,30.54,40,17.00,,15-40
+6,Fullproof,20.61,30.92,40,26.00,,15-40
+7,Marilyn's Edge,5.33,8.53,12,5.00,,8-12
+7,Marilyn's Edge,5.33,15.00,40,5.00,,15-40
+7,Pinot For Mike,5.65,9.04,12,3.30,,8-12
+7,Pinot For Mike,5.65,15.00,40,3.30,,15-40
+7,Salarae,6.89,11.02,12,7.50,,8-12
+7,Salarae,6.89,15.00,40,7.50,,15-40
+7,Stolen Art,7.01,11.21,12,6.50,,8-12
+7,Stolen Art,7.01,15.00,40,6.50,,15-40
+7,Every Little Thing,7.42,11.88,12,6.00,,8-12
+7,Every Little Thing,7.42,15.00,40,6.00,,15-40
+7,Pure Silk,9.84,15.00,40,13.00,,15-40
+7,The Birthday Party,17.15,25.73,40,8.50,,15-40
+7,Ravens Bay,18.85,28.28,40,13.00,,15-40
+8,Mystic River Queen,4.26,8.00,12,4.60,,8-12
+8,Mystic River Queen,4.26,15.00,40,4.60,,15-40
+8,Mad About Magnus,5.65,9.03,12,5.00,,8-12
+8,Mad About Magnus,5.65,15.00,40,5.00,,15-40
+8,Quickaz,6.48,10.38,12,3.80,,8-12
+8,Quickaz,6.48,15.00,40,3.80,,15-40
+8,Neotropical,6.73,10.76,12,5.00,,8-12
+8,Neotropical,6.73,15.00,40,5.00,,15-40
+8,Tower Bridge,9.29,15.00,40,10.00,,15-40
+8,Ilovediamonds,12.20,18.29,40,13.00,,15-40
+8,Eternal Darkness,16.06,24.09,40,10.00,,15-40
