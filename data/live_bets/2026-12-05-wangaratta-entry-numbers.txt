@@ -17,7 +17,9 @@
 1|15|Cultural Interest|True|False
 1|6|Comanche Fire|False|False
 2|18|Princess Prussia|True|False
+2|10|Frosted Amber|False|False
 2|4|Magnus Maximus|False|False
+2|16|Norenson|True|False
 2|1|Cyclone Warning|False|False
 2|5|No Worries|False|False
 2|2|Gold Decree|False|False
@@ -67,6 +69,7 @@
 5|3|Wambeen|False|False
 5|4|Mutsuhito|False|False
 5|8|Grunnettan|False|False
+5|12|It'swhatyoumakeit|False|False
 5|15|Brassi Road|True|False
 5|14|Rivazza|False|False
 5|1|Bakersbend|False|False

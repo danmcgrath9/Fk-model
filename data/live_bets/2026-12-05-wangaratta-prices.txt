@@ -1,133 +1,136 @@
-# Wangaratta Sat 5 Dec, official going, final fields; market open in R1,2,3,4,5,6,7,8; PROVISIONAL: 9 runners without a rider
-1, Wayne's Dream, 126.00, 126.00, fk_open 51.00
-1, Brilliant Beagle, 7.50, 7.50, fk_open 8.00
-1, Summoned Lou, 26.00, 26.00, fk_open 31.00
-1, Inscribed, SCR, fk_open 81.00
-1, Last Dandelion, SCR, fk_open 51.00
-1, Swift Rosette, SCR, fk_open 81.00
-1, Shoot Through, 18.00, 18.00, fk_open 9.00
-1, Tara's Crown, 21.00, 21.00, fk_open 17.00
-1, Noddy's Girl, 81.00, 81.00, fk_open 26.00
-1, Forceofone, 7.00, 7.00, fk_open 8.00
-1, Aerial Pursuit, 15.00, 15.00, fk_open 13.00
-1, Howcoulditbeworse, 6.50, 6.50, fk_open 4.40
-1, Bon's Bounty, 23.00, 23.00, fk_open 18.00
-1, The Cleaning Maid, 71.00, 71.00, fk_open 26.00
-1, Nic The Treasure, 27.00, 27.00, fk_open 12.00
-1, Orchid Sky, 2.40, 2.40, fk_open 5.00
-1, Cultural Interest, SCR, fk_open 51.00
-1, Comanche Fire, 13.00, 13.00, fk_open 7.50
-2, Princess Prussia, SCR, fk_open 74.00
-2, Magnus Maximus, 11.00, 11.00, fk_open 10.50
-2, Cyclone Warning, 35.00, 35.00, fk_open 34.00
-2, No Worries, 23.00, 23.00, fk_open 19.00
-2, Gold Decree, 41.00, 41.00, fk_open 34.50
-2, Ninetyfiveinafifty, 4.00, 4.00, fk_open 4.80
-2, Sharp Remark, SCR, fk_open 26.50
-2, Mirraway, 23.00, 23.00, fk_open 20.00
-2, Miss Verona, 5.50, 5.50, fk_open 5.50
-2, Fierce'n Free, 35.00, 35.00, fk_open 26.00
-2, Plinian, 7.50, 7.50, fk_open 10.25
-2, King Koruna, 5.50, 5.50, fk_open 4.60
-2, Sandzibar, SCR, fk_open 32.50
-2, Hightailoutahere, 7.00, 7.00, fk_open 8.50
-2, Wookeeta, 10.00, 10.00, fk_open 9.50
-3, All Too Swift, SCR, fk_open 81.00
-3, Haunted Kynexion, SCR, fk_open 126.00
-3, La Shadow, 81.00, 81.00, fk_open 41.00
-3, Asami, 71.00, 71.00, fk_open 34.00
-3, Jezebel Jenni, 6.50, 6.50, fk_open 6.50
-3, Money Bags, 46.00, 46.00, fk_open 23.00
-3, She's Astunnerarch, 5.50, 5.50, fk_open 5.50
-3, Fiore Darancio, 16.00, 16.00, fk_open 26.00
-3, Reel Raider, 7.50, 7.50, fk_open 7.00
-3, Titan's Soul, 23.00, 23.00, fk_open 11.00
-3, Apple Eyes, 9.50, 9.50, fk_open 6.00
-3, Royal Overture, 5.50, 5.50, fk_open 5.00
-3, Lei, 3.80, 3.80, fk_open 5.00
-3, Typhoon Bassett, SCR, fk_open 81.00
-3, Melbourne Miss, 151.00, 151.00, fk_open 71.00
-3, Aquafy, 46.00, 46.00, fk_open 41.00
-3, Astatine, SCR, fk_open 81.00
-3, Kayla Marie, 67.00, 67.00, fk_open 23.00
-4, Sheer Lunacy, 13.00, 13.00, fk_open 18.50
-4, Blonde Suspect, SCR, fk_open 81.00
-4, Bellakai, 71.00, 71.00, fk_open 41.00
-4, High Country Star, 19.00, 19.00, fk_open 16.50
-4, Stand By Me Ned, 13.00, 13.00, fk_open 7.50
-4, Harry Devil, 13.00, 13.00, fk_open 7.75
-4, Too Big, 9.00, 9.00, fk_open 10.50
-4, Strummer, 5.50, 5.50, fk_open 6.75
-4, Kaddari, 10.00, 10.00, fk_open 7.50
-4, Darating, 19.00, 19.00, fk_open 14.00
-4, Celestial Option, 7.50, 7.50, fk_open 7.25
-4, Runway Ruler, 51.00, 51.00, fk_open 34.50
-4, Sweater Girl, 5.00, 5.00, fk_open 7.50
-4, No Overtaking, 14.00, 14.00, fk_open 11.00
-4, Riverlea Prince, 13.00, 13.00, fk_open 11.50
-5, Wambeen, 5.00, 5.00, fk_open 6.00
-5, Mutsuhito, 16.00, 16.00, fk_open 13.00
-5, Grunnettan, 17.00, 17.00, fk_open 19.00
-5, Brassi Road, SCR, fk_open 34.00
-5, Rivazza, 10.00, 10.00, fk_open 8.50
-5, Bakersbend, 7.50, 7.50, fk_open 5.00
-5, Darken, 8.00, 8.00, fk_open 7.50
-5, Reel Latino, 10.00, 10.00, fk_open 13.00
-5, Scandoval, 81.00, 81.00, fk_open 41.00
-5, Ruscello, 21.00, 21.00, fk_open 11.00
-5, Burning Sensation, 26.00, 26.00, fk_open 19.00
-5, Ashen Knight, 26.00, 26.00, fk_open 9.50
-5, Salina Special, 5.00, 5.00, fk_open 7.00
-5, Slippery Thinker, 10.00, 10.00, fk_open 15.00
-6, Raging Monkey, SCR, fk_open 19.00
-6, Kamchatka, 17.00, 17.00, fk_open 11.00
-6, El Salto, 16.00, 16.00, fk_open 16.50
-6, Dissalto, 26.00, 26.00, fk_open 26.00
-6, Shadow Black, 6.00, 6.00, fk_open 5.75
-6, Densetsu, 6.00, 6.00, fk_open 8.25
-6, Bargino, 23.00, 23.00, fk_open 23.00
-6, Overtoux, SCR, fk_open 23.50
-6, Jumpin' Jewellette, 16.00, 16.00, fk_open 13.50
-6, Boudica Warrior, 9.00, 9.00, fk_open 8.75
-6, Momentice, 23.00, 23.00, fk_open 15.00
-6, Ellie's Song, 151.00, 151.00, fk_open 96.00
-6, She's Elusive, 3.90, 3.90, fk_open 4.30
-6, Quick Spell, SCR, fk_open 53.50
-6, French Lolly, SCR, fk_open 18.00
-6, Titus Augustus, 15.00, 15.00, fk_open 15.00
-6, Winter Hail, 10.00, 10.00, fk_open 6.00
-7, Swift Hit, 17.00, 17.00, fk_open 19.00
-7, Wannabeapoodle, SCR, fk_open 23.00
-7, Alpinova, 12.00, 12.00, fk_open 10.00
-7, Golden Age, 10.00, 10.00, fk_open 16.00
-7, Wild Irish Rover, 34.00, 34.00, fk_open 26.00
-7, Apple Cider, SCR, fk_open 18.00
-7, Bridgeitall, 14.00, 14.00, fk_open 13.00
-7, Cilento, 8.50, 8.50, fk_open 7.00
-7, Amore Lunare, 21.00, 21.00, fk_open 9.50
-7, Moonbird, 26.00, 26.00, fk_open 23.00
-7, Kazotsky, SCR, fk_open 13.00
-7, Black Adam, 8.00, 8.00, fk_open 15.00
-7, Point Of Ecstasy, 12.00, 12.00, fk_open 9.50
-7, Ballistic Blue, 13.00, 13.00, fk_open 15.00
-7, Ponte Arcobaleno, 5.00, 5.00, fk_open 4.20
-7, Rowdy Anthem, SCR, fk_open 31.00
-7, Smoke Screen, 5.00, 5.00, fk_open 5.00
-8, Lord Domino, 8.50, 8.50, fk_open 11.00
-8, Tasman Park, 12.00, 12.00, fk_open 9.50
-8, Cumbrian Queen, 6.50, 6.50, fk_open 4.40
-8, Hell's Itch, 9.00, 9.00, fk_open 9.50
-8, Samurai Star, 51.00, 51.00, fk_open 41.00
-8, Beauer, 14.00, 14.00, fk_open 10.00
-8, Larza City, SCR, fk_open 41.00
-8, Wallaby Jack, SCR, fk_open 21.00
-8, Le Glacon, 51.00, 51.00, fk_open 34.00
-8, I Am Vengeance, 51.00, 51.00, fk_open 34.00
-8, Keep At 'em, 20.00, 20.00, fk_open 14.00
-8, Impending Swan, 3.20, 3.20, fk_open 5.00
-8, La Plage, 35.00, 35.00, fk_open 23.00
-8, Silver Top Ridge, SCR, fk_open 18.00
-8, Costae, 34.00, 34.00, fk_open 34.00
-8, Dubai Fountain, 6.00, 6.00, fk_open 5.00
-8, Artie Lady, SCR, fk_open 18.00
-8, Sweet But Sassy, 14.00, 14.00, fk_open 11.00
+# Wangaratta Sat 5 Dec, official going, final fields; no market yet; PROVISIONAL: 12 runners without a rider
+1, Wayne's Dream, 0, 0
+1, Brilliant Beagle, 0, 0
+1, Summoned Lou, 0, 0
+1, Inscribed, SCR
+1, Last Dandelion, SCR
+1, Swift Rosette, SCR
+1, Shoot Through, 0, 0
+1, Tara's Crown, 0, 0
+1, Noddy's Girl, 0, 0
+1, Forceofone, 0, 0
+1, Aerial Pursuit, 0, 0
+1, Howcoulditbeworse, 0, 0
+1, Bon's Bounty, 0, 0
+1, The Cleaning Maid, 0, 0
+1, Nic The Treasure, 0, 0
+1, Orchid Sky, 0, 0
+1, Cultural Interest, SCR
+1, Comanche Fire, 0, 0
+2, Princess Prussia, SCR
+2, Frosted Amber, 0, 0
+2, Magnus Maximus, 0, 0
+2, Norenson, SCR
+2, Cyclone Warning, 0, 0
+2, No Worries, 0, 0
+2, Gold Decree, 0, 0
+2, Ninetyfiveinafifty, 0, 0
+2, Sharp Remark, SCR
+2, Mirraway, 0, 0
+2, Miss Verona, 0, 0
+2, Fierce'n Free, 0, 0
+2, Plinian, 0, 0
+2, King Koruna, 0, 0
+2, Sandzibar, SCR
+2, Hightailoutahere, 0, 0
+2, Wookeeta, 0, 0
+3, All Too Swift, SCR
+3, Haunted Kynexion, SCR
+3, La Shadow, 0, 0
+3, Asami, 0, 0
+3, Jezebel Jenni, 0, 0
+3, Money Bags, 0, 0
+3, She's Astunnerarch, 0, 0
+3, Fiore Darancio, 0, 0
+3, Reel Raider, 0, 0
+3, Titan's Soul, 0, 0
+3, Apple Eyes, 0, 0
+3, Royal Overture, 0, 0
+3, Lei, 0, 0
+3, Typhoon Bassett, SCR
+3, Melbourne Miss, 0, 0
+3, Aquafy, 0, 0
+3, Astatine, SCR
+3, Kayla Marie, 0, 0
+4, Sheer Lunacy, 0, 0
+4, Blonde Suspect, SCR
+4, Bellakai, 0, 0
+4, High Country Star, 0, 0
+4, Stand By Me Ned, 0, 0
+4, Harry Devil, 0, 0
+4, Too Big, 0, 0
+4, Strummer, 0, 0
+4, Kaddari, 0, 0
+4, Darating, 0, 0
+4, Celestial Option, 0, 0
+4, Runway Ruler, 0, 0
+4, Sweater Girl, 0, 0
+4, No Overtaking, 0, 0
+4, Riverlea Prince, 0, 0
+5, Wambeen, 0, 0
+5, Mutsuhito, 0, 0
+5, Grunnettan, 0, 0
+5, It'swhatyoumakeit, 0, 0
+5, Brassi Road, SCR
+5, Rivazza, 0, 0
+5, Bakersbend, 0, 0
+5, Darken, 0, 0
+5, Reel Latino, 0, 0
+5, Scandoval, 0, 0
+5, Ruscello, 0, 0
+5, Burning Sensation, 0, 0
+5, Ashen Knight, 0, 0
+5, Salina Special, 0, 0
+5, Slippery Thinker, 0, 0
+6, Raging Monkey, SCR
+6, Kamchatka, 0, 0
+6, El Salto, 0, 0
+6, Dissalto, 0, 0
+6, Shadow Black, 0, 0
+6, Densetsu, 0, 0
+6, Bargino, 0, 0
+6, Overtoux, SCR
+6, Jumpin' Jewellette, 0, 0
+6, Boudica Warrior, 0, 0
+6, Momentice, 0, 0
+6, Ellie's Song, 0, 0
+6, She's Elusive, 0, 0
+6, Quick Spell, SCR
+6, French Lolly, SCR
+6, Titus Augustus, 0, 0
+6, Winter Hail, 0, 0
+7, Swift Hit, 0, 0
+7, Wannabeapoodle, SCR
+7, Alpinova, 0, 0
+7, Golden Age, 0, 0
+7, Wild Irish Rover, 0, 0
+7, Apple Cider, SCR
+7, Bridgeitall, 0, 0
+7, Cilento, 0, 0
+7, Amore Lunare, 0, 0
+7, Moonbird, 0, 0
+7, Kazotsky, SCR
+7, Black Adam, 0, 0
+7, Point Of Ecstasy, 0, 0
+7, Ballistic Blue, 0, 0
+7, Ponte Arcobaleno, 0, 0
+7, Rowdy Anthem, SCR
+7, Smoke Screen, 0, 0
+8, Lord Domino, 0, 0
+8, Tasman Park, 0, 0
+8, Cumbrian Queen, 0, 0
+8, Hell's Itch, 0, 0
+8, Samurai Star, 0, 0
+8, Beauer, 0, 0
+8, Larza City, SCR
+8, Wallaby Jack, SCR
+8, Le Glacon, 0, 0
+8, I Am Vengeance, 0, 0
+8, Keep At 'em, 0, 0
+8, Impending Swan, 0, 0
+8, La Plage, 0, 0
+8, Silver Top Ridge, SCR
+8, Costae, 0, 0
+8, Dubai Fountain, 0, 0
+8, Artie Lady, SCR
+8, Sweet But Sassy, 0, 0
