@@ -1509,3 +1509,18 @@ Sat 14 Nov is priced by the model with no hand shade for the leader bias.
 - Rules (paper at Betfair SP) on the day: held-on-backtest rules no bets, the rest +19.87u, all rules +19.87u.
 - Running record: since live (9 Oct) +447.44u (240 bets, 53 won, +$22,372 at $50); the model +229.77u since 2 Nov
   (128 bets, 28 won).
+## Friday 4 Dec Cranbourne and Mornington settled (Form King results, Sat 5:30am)
+- Open book (paper; sheet of record r12021622 for both, open = the longer of Form King's open and TAB's first price):
+  10 bets, 17.42u. Cranbourne: Highland Harley R3 2.72u at TAB's $4.80, WON (Betfair SP $2.02), +10.34u; King Maywin
+  R3 1.18u at $10, 2nd ($25.00); Farcited R5 3.88u at $13, 3rd ($8.40); Fridge Monster R7 2.09u at $10, 7th ($7.15); In
+  A Tizzy R8 1.46u at $15, 5th ($3.56); Can't Be Reel R8 0.72u at $17, 2nd ($6.00). Mornington: Marbles R4 1.88u at $8,
+  2nd ($2.96); Velocite Belle R4 1.48u at $16, 5th ($9.16); Stolen Art R7 1.19u at $10, 4th ($6.61); Tower Bridge R8
+  0.82u at $14, 5th ($9.66). -4.36u (-$218 at $50), 9 of 10 beat Betfair SP (1.78x). No TAB deduction reported.
+- No-Mercer card (card_fri04_plain_open, TAB opens): the same, -4.36u (-$218). Mercer card (card_fri04_mercer_now,
+  prices at 8:40am Fri): Highland Harley won at $2.70, the rest lost, -10.08u (-$504). Neither marked posted.
+- The 9am bets: none (Fri 8:30 list empty). Old rule: none.
+- Back book: no backs. BetMatic: nothing sent (send hold).
+- Rules (paper at Betfair SP) on the day: held-on-backtest rules +0.47u, the rest -24.88u (a $25-$40 drifter we would have laid won),
+  all rules -24.41u.
+- Running record: since live (9 Oct) +443.08u (250 bets, 54 won, +$22,154 at $50); the model +225.41u since 2 Nov
+  (138 bets, 29 won), price against Betfair SP 1.46x (108 of 136 beat it).
