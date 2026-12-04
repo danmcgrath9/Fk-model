@@ -2,7 +2,7 @@
 1|10|Triple Match|False|False
 1|4|Ghazi|False|False
 1|7|Bay Of Joy|False|False
-1|3|Galagacisco|False|False
+1|3|Galagacisco|False|True
 1|8|Jupiter's Girl|False|False
 1|1|Ashen Glow|False|False
 1|9|Miss Belajo|False|False
@@ -23,6 +23,7 @@
 2|7|Moonlight Romance|False|False
 2|6|Fervi|False|False
 3|9|Jenni Of Avalon|False|False
+3|2|Monsoon Reins|False|True
 3|14|Mexican Fiddler|True|False
 3|13|Disclevaboy|True|False
 3|8|Midivani|False|False
@@ -33,7 +34,7 @@
 3|11|Crying Cougar|True|False
 3|1|Alpine Fox|False|False
 3|5|Nuggies|False|False
-3|12|Desert Boots|True|False
+3|12|Desert Boots|True|True
 3|7|The Crusader|False|False
 4|10|Nasrin|False|False
 4|2|Downtown Man|False|False
@@ -55,6 +56,7 @@
 5|4|Grand Sage|False|False
 5|1|Eight Under|False|False
 5|10|Juniors Queen|False|False
+5|11|Ain't Tellin|True|True
 5|5|Artie Lady|False|False
 6|3|Bologna Baby|False|False
 6|4|Doppio|False|False

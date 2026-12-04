@@ -3,7 +3,7 @@
 1, Triple Match, 0, 0
 1, Ghazi, 0, 0
 1, Bay Of Joy, 0, 0
-1, Galagacisco, 0, 0
+1, Galagacisco, SCR
 1, Jupiter's Girl, 0, 0
 1, Ashen Glow, 0, 0
 1, Miss Belajo, 0, 0
@@ -11,27 +11,28 @@
 1, Helter Peltzer, 0, 0
 2, Anything But, 0, 0
 2, Phoenix Flyer, 0, 0
-2, Kahungunu, SCR
+2, Kahungunu, 0, 0
 2, Persuasive Star, 0, 0
 2, Fantasy Crowned, 0, 0
 2, Royal Summer, 0, 0
-2, Strum, SCR
-2, Gijima Gal, SCR
+2, Strum, 0, 0
+2, Gijima Gal, 0, 0
 2, Reisner, 0, 0
 2, Banjette, 0, 0
-2, Mogao, SCR
+2, Mogao, 0, 0
 2, Stellar Madame, 0, 0
 2, Moonlight Romance, 0, 0
 2, Fervi, 0, 0
 3, Jenni Of Avalon, 0, 0
-3, Mexican Fiddler, SCR
-3, Disclevaboy, SCR
+3, Monsoon Reins, SCR
+3, Mexican Fiddler, 0, 0
+3, Disclevaboy, 0, 0
 3, Midivani, 0, 0
 3, Wilma Wombat, 0, 0
 3, Freddy's Shock, 0, 0
 3, Miss Himalaya, 0, 0
 3, Liberty Rae, 0, 0
-3, Crying Cougar, SCR
+3, Crying Cougar, 0, 0
 3, Alpine Fox, 0, 0
 3, Nuggies, 0, 0
 3, Desert Boots, SCR
@@ -49,13 +50,14 @@
 5, Little Richie Turf, 0, 0
 5, Lika Mosh, 0, 0
 5, Sacra, 0, 0
-5, Popeye The Sailor, SCR
+5, Popeye The Sailor, 0, 0
 5, Aria Electra, 0, 0
 5, Everett, 0, 0
 5, Tussock, 0, 0
 5, Grand Sage, 0, 0
 5, Eight Under, 0, 0
 5, Juniors Queen, 0, 0
+5, Ain't Tellin, SCR
 5, Artie Lady, 0, 0
 6, Bologna Baby, 0, 0
 6, Doppio, 0, 0

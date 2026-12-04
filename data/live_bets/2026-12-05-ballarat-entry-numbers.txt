@@ -2,7 +2,7 @@
 1|1|Fontein Jewel|False|False
 1|6|Tweeter|False|False
 1|5|Pure Pelt|False|False
-1|9|Savanina|False|False
+1|9|Savanina|False|True
 1|7|Aston|False|False
 1|8|Mountjoy|False|False
 1|2|Obambulate|False|False
@@ -13,22 +13,22 @@
 2|2|Clevor Trever|False|False
 2|3|Col Klink|False|False
 2|7|Teine Aulelei|False|False
-2|5|Pray Tell|False|False
+2|5|Pray Tell|False|True
 2|4|Purple Streak|False|False
 2|9|The Speed Machine|False|False
 3|13|Yoomee Wonder|False|False
 3|14|Short Reply|False|False
 3|12|Thailess|False|False
 3|1|Quiseen|False|False
-3|4|Kokako|False|False
+3|4|Kokako|False|True
 3|2|Husk|False|False
 3|10|Sussex Duchess|False|False
 3|5|Mckeyla|False|False
 3|3|Xarpo|False|False
 3|9|Queen Peta|False|False
-3|11|Beyond Mysti|False|False
+3|11|Beyond Mysti|False|True
 3|6|Catwalk Icon|False|False
-3|8|Miss Ole|False|False
+3|8|Miss Ole|False|True
 3|7|Marsept|False|False
 4|8|Jennyanydots|False|False
 4|5|Some People Callme|False|False
@@ -36,30 +36,30 @@
 4|4|Castellar|False|False
 4|14|Miss Slipstream|False|False
 4|3|You're Two Vain|False|False
-4|11|Sea Poem|False|False
+4|11|Sea Poem|False|True
 4|6|Wingsandpropellers|False|False
-4|12|Fluent|False|False
+4|12|Fluent|False|True
 4|7|Big Sexy|False|False
 4|2|Sought After|False|False
 4|16|Makarim|False|False
 4|13|Prestige Lucky|False|False
 4|10|Mahershala|False|False
 4|15|Vivid Sun|False|False
-4|9|Violet Lovebug|False|False
-5|20|Van Roy|True|False
+4|9|Violet Lovebug|False|True
+5|20|Van Roy|True|True
 5|6|Brung King|False|False
 5|13|Surprise Coming|False|False
-5|2|No Fuss|False|False
-5|12|Delivering|False|False
+5|2|No Fuss|False|True
+5|12|Delivering|False|True
 5|4|Skippers Canyon|False|False
 5|5|Two Wolves|False|False
 5|11|World's My Oyster|False|False
 5|3|Didn't Miss Many|False|False
-5|17|Lario|True|False
-5|18|Untapped|True|False
-5|14|Geffina|False|False
+5|17|Lario|True|True
+5|18|Untapped|True|True
+5|14|Geffina|False|True
 5|1|Midnite Storm|False|False
-5|9|Party Crasher|False|False
+5|9|Party Crasher|False|True
 5|19|Santa Ana Moon|True|False
 5|10|Taung|False|False
 5|16|Stung|False|False
@@ -75,7 +75,7 @@
 6|7|Gamadale Paddy|False|False
 6|8|Hells Gates|False|False
 6|5|Carnevale|False|False
-6|4|Resonant|False|False
+6|4|Resonant|False|True
 6|3|Magna Sententia|False|False
 6|12|Bella Blaze|False|False
 7|9|Unflinching|False|False
@@ -88,14 +88,14 @@
 7|1|Gentle Steel|False|False
 7|10|Tennessee Spirit|False|False
 7|5|Bred 'em All|False|False
-8|20|My Brothers Keeper|True|False
+8|20|My Brothers Keeper|True|True
 8|12|Wealdstone|False|False
 8|9|Foujita San|False|False
 8|5|Grand Pierro|False|False
-8|4|Aftermath|False|False
-8|8|Bullets High|False|False
+8|4|Aftermath|False|True
+8|8|Bullets High|False|True
 8|6|Fiorenot|False|False
-8|19|Dragoon|True|False
+8|19|Dragoon|True|True
 8|18|Navy King|True|False
 8|1|The Pendragon|False|False
 8|16|Jenni Multabella|False|False
@@ -110,9 +110,9 @@
 8|15|Silvasista|False|False
 9|5|Bianco Vilano|False|False
 9|16|Tempesti|False|False
-9|17|Virtuous Circle|True|False
-9|19|My Brothers Keeper|True|False
-9|20|Male Model|True|False
+9|17|Virtuous Circle|True|True
+9|19|My Brothers Keeper|True|True
+9|20|Male Model|True|True
 9|18|Aftermath|True|False
 9|7|Torranzino|False|False
 9|3|Berkeley Square|False|False
@@ -126,9 +126,9 @@
 9|4|Travolta|False|False
 9|1|Augustus|False|False
 9|9|Too Darn Discreet|False|False
-9|14|Saganti|False|False
+9|14|Saganti|False|True
 9|15|Single Choice|False|False
-10|10|Maracourt|False|False
+10|10|Maracourt|False|True
 10|15|First Encounter|False|False
 10|8|He'll Rip|False|False
 10|3|Dashing Duchess|False|False
@@ -139,8 +139,8 @@
 10|1|The Western Front|False|False
 10|16|Cardi Bee|False|False
 10|2|Bustling|False|False
-10|11|Everain|False|False
+10|11|Everain|False|True
 10|14|Mometz|False|False
-10|12|Shady Thinker|False|False
+10|12|Shady Thinker|False|True
 10|13|Currawood|False|False
-10|9|Ferivia|False|False
+10|9|Ferivia|False|True
