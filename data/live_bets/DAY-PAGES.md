@@ -41,3 +41,5 @@ re-price, settling). A meeting the rules keep on paper is named so, e.g. "Balnar
 | Fri 4 Dec | https://claude.ai/artifact/6dWDuH4wB3Wi5GVaXVHNx3 | Cranbourne (provisional) 4xa6JCq9b65wYeEoAxYSAF, Mornington (provisional) 5qqgiQXSDL2EcZ9BYWQVRJ |
 | Sat 5 Dec | https://claude.ai/artifact/ENJXBn6KmNP2DSEouowTUD | Ballarat (provisional) DLRaGcYKkwzmWaHTsMQcWc, Balnarring (paper) X5SGXLMuSTTV4J6bzhcnNN, Wangaratta (provisional) M1AS7HYpyfJkqvb52Zcsj5 |
 | Sun 6 Dec | https://claude.ai/artifact/L4sCfwYdLjoB6DV978hRKA | Werribee (paper) VaDQo4xJ6ZF9YSiYbbFQHs |
+| Mon 7 Dec | https://claude.ai/artifact/P9vWJi5wkc7Lbsd22Yd6PU | Hamilton (provisional) 77Xg7DvpXAssSFpe3LDUtc |
+| Tue 8 Dec | https://claude.ai/artifact/31T6vv36jgZRqc4JRn7Bx6 | Stony Creek (paper) Hk8L3HWhpBsbHrSsPSVmTx |
