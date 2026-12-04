@@ -1,0 +1,9 @@
+race,race_id,horse,plan,price,price_now,open,fk_open,tab_open,model_price,value,angles,stake,hurdle,result,returned
+1,WANG_051226_1,Orchid Sky,top_pick,2.4,2.4,5.0,5.0,,4.79,0.043,Blinkers first time; EARLY ONLY: bet near the open,1.0,no,,
+2,WANG_051226_2,Miss Verona,top_pick,5.5,5.5,5.5,5.5,,5.22,0.053,,1.0,no,,
+3,WANG_051226_3,Lei,top_pick,3.8,3.8,5.0,5.0,,3.74,0.338,"Third-up, improving",1.0,no,,
+4,WANG_051226_4,Strummer,top_pick,5.5,5.5,6.75,6.75,,5.81,0.161,Already run to today's class,1.0,no,,
+5,WANG_051226_5,Bakersbend,top_pick,7.5,7.5,5.0,5.0,,5.71,-0.124,Beaten by the pace last start; Late 600 beyond the tempo,1.0,no,,
+6,WANG_051226_6,She's Elusive,top_pick,3.9,3.9,4.3,4.3,,5.37,-0.199,Class drop (rating); Above the field in all three sections,1.0,no,,
+7,WANG_051226_7,Smoke Screen,top_pick,5.0,5.0,5.0,5.0,,6.33,-0.21,,1.0,no,,
+8,WANG_051226_8,Impending Swan,top_pick,3.2,3.2,5.0,5.0,,3.66,0.365,Beaten by the pace last start,1.0,no,,
