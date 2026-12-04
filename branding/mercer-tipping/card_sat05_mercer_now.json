@@ -3,7 +3,7 @@
  "date": "5 December",
  "footer": "Win bets.",
  "brand": true,
- "prices_as_at": "2026-12-02T16:32",
+ "prices_as_at": "2026-12-05T08:42",
  "meetings": [
   {
    "name": "Ballarat",
@@ -13,43 +13,70 @@
      "race": 1,
      "time": "12:20PM",
      "horse": "Aston",
-     "price": "$8.50",
+     "price": "$6",
      "units": "2.35u"
     },
     {
      "race": 1,
      "time": "12:20PM",
      "horse": "Pure Pelt",
-     "price": "$11",
+     "price": "$12",
      "units": "1.09u"
     },
     {
      "race": 5,
      "time": "2:35PM",
      "horse": "Didn't Miss Many",
-     "price": "$11",
+     "price": "$9.50",
      "units": "0.98u"
     },
     {
      "race": 6,
      "time": "3:10PM",
      "horse": "Bella Blaze",
-     "price": "$20",
+     "price": "$19",
      "units": "0.57u"
     },
     {
      "race": 8,
      "time": "4:25PM",
      "horse": "Breathless Spirit",
-     "price": "$19",
+     "price": "$20",
      "units": "0.60u"
     },
     {
      "race": 10,
      "time": "5:40PM",
      "horse": "Bustling",
-     "price": "$7.50",
+     "price": "$5.50",
      "units": "1.44u"
+    }
+   ]
+  },
+  {
+   "name": "Wangaratta",
+   "note": "",
+   "bets": [
+    {
+     "race": 3,
+     "time": "2:16PM",
+     "horse": "Lei",
+     "price": "$3.80",
+     "units": "3.00u"
+    },
+    {
+     "race": 7,
+     "time": "4:41PM",
+     "horse": "Black Adam",
+     "price": "$6",
+     "units": "3.26u"
+    },
+    {
+     "race": 8,
+     "time": "5:24PM",
+     "horse": "Impending Swan",
+     "price": "$3.50",
+     "units": "3.08u"
     }
    ]
   }

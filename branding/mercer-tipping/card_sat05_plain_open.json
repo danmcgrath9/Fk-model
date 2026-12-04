@@ -56,6 +56,36 @@
      "rated": "$7.52"
     }
    ]
+  },
+  {
+   "name": "Wangaratta",
+   "note": "",
+   "bets": [
+    {
+     "race": 3,
+     "time": "2:16PM",
+     "horse": "Lei",
+     "price": "$5",
+     "units": "3.00u",
+     "rated": "$3.42"
+    },
+    {
+     "race": 7,
+     "time": "4:41PM",
+     "horse": "Black Adam",
+     "price": "$15",
+     "units": "3.26u",
+     "rated": "$6.71"
+    },
+    {
+     "race": 8,
+     "time": "5:24PM",
+     "horse": "Impending Swan",
+     "price": "$5",
+     "units": "3.08u",
+     "rated": "$3.35"
+    }
+   ]
   }
  ]
 }
