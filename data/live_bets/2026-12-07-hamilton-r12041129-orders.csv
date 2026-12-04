@@ -1,0 +1,96 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2026-12-07,Hamilton,1,,7,Silent Devotion,WIN,5.15,23.97,2.47,124,1 of 3,2.47u,3.99,
+2026-12-07,Hamilton,1,,7,Silent Devotion,WIN,6.44,23.97,0.53,26,2 of 3,3.00u,3.99,
+2026-12-07,Hamilton,1,,7,Silent Devotion,WIN,8.79,23.97,3.00,150,3 of 3,6.00u,3.99,opens $8.79+ (2.2x ours): stake doubled
+2026-12-07,Hamilton,1,,10,Victimised,WIN,8.80,39.92,1.34,67,1 of 3,1.34u,6.65,
+2026-12-07,Hamilton,1,,10,Victimised,WIN,11.00,39.92,0.31,16,2 of 3,1.65u,6.65,
+2026-12-07,Hamilton,1,,10,Victimised,WIN,14.64,39.92,1.65,82,3 of 3,3.30u,6.65,opens $14.64+ (2.2x ours): stake doubled
+2026-12-07,Hamilton,2,,4,Johnny Tightlips,WIN,5.15,23.98,2.46,123,1 of 3,2.46u,4.00,
+2026-12-07,Hamilton,2,,4,Johnny Tightlips,WIN,6.44,23.98,0.53,26,2 of 3,2.99u,4.00,
+2026-12-07,Hamilton,2,,4,Johnny Tightlips,WIN,8.80,23.98,2.99,150,3 of 3,5.98u,4.00,opens $8.80+ (2.2x ours): stake doubled
+2026-12-07,Hamilton,2,,6,Pare Brise,WIN,3.87,3.99,2.99,150,1 of 1,2.99u,3.21,EARLY: $15 or shorter only; opens under $4: edge 1.15
+2026-12-07,Hamilton,2,,6,Pare Brise,WIN,4.09,15.01,3.26,163,1 of 3,3.26u,3.21,EARLY: $15 or shorter only
+2026-12-07,Hamilton,2,,6,Pare Brise,WIN,5.11,15.01,0.66,33,2 of 3,3.92u,3.21,EARLY: $15 or shorter only
+2026-12-07,Hamilton,2,,6,Pare Brise,WIN,7.06,15.01,3.92,196,3 of 3,7.84u,3.21,EARLY: $15 or shorter only; opens $7.06+ (2.2x ours): stake doubled
+2026-12-07,Hamilton,2,,14,Vain Beauty,WIN,15.71,69.27,0.72,36,1 of 2,0.72u,11.54,
+2026-12-07,Hamilton,2,,14,Vain Beauty,WIN,19.64,69.27,0.17,8,2 of 2,0.89u,11.54,
+2026-12-07,Hamilton,3,,11,Ambisaam,WIN,13.76,15.01,0.45,22,1 of 1,0.45u,10.18,EARLY: $15 or shorter only
+2026-12-07,Hamilton,3,,1,Fire Type,WIN,10.06,45.34,1.16,58,1 of 3,1.16u,7.56,
+2026-12-07,Hamilton,3,,1,Fire Type,WIN,12.58,45.34,0.27,14,2 of 3,1.43u,7.56,
+2026-12-07,Hamilton,3,,1,Fire Type,WIN,16.63,45.34,1.43,72,3 of 3,2.86u,7.56,opens $16.63+ (2.2x ours): stake doubled
+2026-12-07,Hamilton,3,,9,Unclaimed,WIN,8.60,39.07,1.37,68,1 of 3,1.37u,6.51,
+2026-12-07,Hamilton,3,,9,Unclaimed,WIN,10.75,39.07,0.32,16,2 of 3,1.69u,6.51,
+2026-12-07,Hamilton,3,,9,Unclaimed,WIN,14.33,39.07,1.69,84,3 of 3,3.38u,6.51,opens $14.33+ (2.2x ours): stake doubled
+2026-12-07,Hamilton,3,,10,Vellure,WIN,2.73,3.99,4.75,238,1 of 2,4.75u,2.30,opens under $4: edge 1.15
+2026-12-07,Hamilton,3,,10,Vellure,WIN,3.41,3.99,1.09,55,2 of 2,5.84u,2.30,opens under $4: edge 1.15
+2026-12-07,Hamilton,3,,10,Vellure,WIN,4.00,13.80,5.14,257,1 of 3,5.14u,2.30,
+2026-12-07,Hamilton,3,,10,Vellure,WIN,4.00,13.80,0.92,46,2 of 3,6.06u,2.30,
+2026-12-07,Hamilton,3,,10,Vellure,WIN,5.07,13.80,3.94,197,3 of 3,10.00u,2.30,opens $5.07+ (2.2x ours): stake doubled
+2026-12-07,Hamilton,4,,9,Apadana,WIN,9.48,42.86,1.23,62,1 of 3,1.23u,7.14,
+2026-12-07,Hamilton,4,,9,Apadana,WIN,11.85,42.86,0.29,14,2 of 3,1.52u,7.14,
+2026-12-07,Hamilton,4,,9,Apadana,WIN,15.72,42.86,1.52,76,3 of 3,3.04u,7.14,opens $15.72+ (2.2x ours): stake doubled
+2026-12-07,Hamilton,4,,2,Better Shape Up,WIN,7.93,36.16,1.50,75,1 of 3,1.50u,6.03,
+2026-12-07,Hamilton,4,,2,Better Shape Up,WIN,9.91,36.16,0.35,18,2 of 3,1.85u,6.03,
+2026-12-07,Hamilton,4,,2,Better Shape Up,WIN,13.26,36.16,1.85,92,3 of 3,3.70u,6.03,opens $13.26+ (2.2x ours): stake doubled
+2026-12-07,Hamilton,4,,10,Catch A Princess,WIN,8.25,37.52,1.44,72,1 of 3,1.44u,6.25,
+2026-12-07,Hamilton,4,,10,Catch A Princess,WIN,10.31,37.52,0.33,16,2 of 3,1.77u,6.25,
+2026-12-07,Hamilton,4,,10,Catch A Princess,WIN,13.76,37.52,1.77,88,3 of 3,3.54u,6.25,opens $13.76+ (2.2x ours): stake doubled
+2026-12-07,Hamilton,4,,3,Champagne Sabre,WIN,18.46,80.76,0.61,30,1 of 2,0.61u,13.46,
+2026-12-07,Hamilton,4,,3,Champagne Sabre,WIN,23.08,80.76,0.14,7,2 of 2,0.75u,13.46,
+2026-12-07,Hamilton,4,,11,Lady Colonist,WIN,13.28,59.05,0.86,43,1 of 2,0.86u,9.84,
+2026-12-07,Hamilton,4,,11,Lady Colonist,WIN,16.60,59.05,0.20,10,2 of 2,1.06u,9.84,
+2026-12-07,Hamilton,5,,4,Castelli In Aria,WIN,5.32,24.73,2.37,118,1 of 3,2.37u,4.12,
+2026-12-07,Hamilton,5,,4,Castelli In Aria,WIN,6.65,24.73,0.52,26,2 of 3,2.89u,4.12,
+2026-12-07,Hamilton,5,,4,Castelli In Aria,WIN,9.07,24.73,2.89,144,3 of 3,5.78u,4.12,opens $9.07+ (2.2x ours): stake doubled
+2026-12-07,Hamilton,5,,2,Parkrun,WIN,19.37,84.57,0.58,29,1 of 2,0.58u,14.09,
+2026-12-07,Hamilton,5,,2,Parkrun,WIN,24.21,84.57,0.14,7,2 of 2,0.72u,14.09,
+2026-12-07,Hamilton,5,,3,Surfy Pete,WIN,8.33,37.88,1.42,71,1 of 3,1.42u,6.31,
+2026-12-07,Hamilton,5,,3,Surfy Pete,WIN,10.41,37.88,0.33,16,2 of 3,1.75u,6.31,
+2026-12-07,Hamilton,5,,3,Surfy Pete,WIN,13.89,37.88,1.75,88,3 of 3,3.50u,6.31,opens $13.89+ (2.2x ours): stake doubled
+2026-12-07,Hamilton,5,,5,Tell Me Why,WIN,9.77,44.09,1.19,60,1 of 3,1.19u,7.35,
+2026-12-07,Hamilton,5,,5,Tell Me Why,WIN,12.21,44.09,0.28,14,2 of 3,1.47u,7.35,
+2026-12-07,Hamilton,5,,5,Tell Me Why,WIN,16.17,44.09,1.47,74,3 of 3,2.94u,7.35,opens $16.17+ (2.2x ours): stake doubled
+2026-12-07,Hamilton,5,,6,The Cellist,WIN,4.70,21.96,2.76,138,1 of 3,2.76u,3.66,
+2026-12-07,Hamilton,5,,6,The Cellist,WIN,5.88,21.96,0.57,28,2 of 3,3.33u,3.66,
+2026-12-07,Hamilton,5,,6,The Cellist,WIN,8.06,21.96,3.33,166,3 of 3,6.66u,3.66,opens $8.06+ (2.2x ours): stake doubled
+2026-12-07,Hamilton,6,,3,Cliste,WIN,7.75,35.39,1.54,77,1 of 3,1.54u,5.90,
+2026-12-07,Hamilton,6,,3,Cliste,WIN,9.69,35.39,0.35,18,2 of 3,1.89u,5.90,
+2026-12-07,Hamilton,6,,3,Cliste,WIN,12.98,35.39,1.89,94,3 of 3,3.78u,5.90,opens $12.98+ (2.2x ours): stake doubled
+2026-12-07,Hamilton,6,,4,Duke Of Clarence,WIN,19.49,85.03,0.57,28,1 of 2,0.57u,14.17,
+2026-12-07,Hamilton,6,,4,Duke Of Clarence,WIN,24.36,85.03,0.14,7,2 of 2,0.71u,14.17,
+2026-12-07,Hamilton,6,,12,Initial Moment,WIN,19.02,83.09,0.59,30,1 of 2,0.59u,13.85,
+2026-12-07,Hamilton,6,,12,Initial Moment,WIN,23.77,83.09,0.14,7,2 of 2,0.73u,13.85,
+2026-12-07,Hamilton,6,,8,Julep,WIN,11.52,51.57,1.00,50,1 of 2,1.00u,8.60,
+2026-12-07,Hamilton,6,,8,Julep,WIN,14.40,51.57,0.24,12,2 of 2,1.24u,8.60,
+2026-12-07,Hamilton,6,,2,State Of Affairs,WIN,11.85,52.98,0.97,48,1 of 2,0.97u,8.83,
+2026-12-07,Hamilton,6,,2,State Of Affairs,WIN,14.81,52.98,0.23,12,2 of 2,1.20u,8.83,
+2026-12-07,Hamilton,7,,3,Abby's Crossword,WIN,11.97,53.50,0.96,48,1 of 2,0.96u,8.92,
+2026-12-07,Hamilton,7,,3,Abby's Crossword,WIN,14.96,53.50,0.23,12,2 of 2,1.19u,8.92,
+2026-12-07,Hamilton,7,,6,Dobkins,WIN,20.54,89.41,0.54,27,1 of 2,0.54u,14.90,
+2026-12-07,Hamilton,7,,6,Dobkins,WIN,25.67,89.41,0.14,7,2 of 2,0.68u,14.90,
+2026-12-07,Hamilton,7,,1,Hellberg,WIN,10.65,47.85,1.09,55,1 of 3,1.09u,7.98,
+2026-12-07,Hamilton,7,,1,Hellberg,WIN,13.31,47.85,0.26,13,2 of 3,1.35u,7.98,
+2026-12-07,Hamilton,7,,1,Hellberg,WIN,17.55,47.85,1.35,68,3 of 3,2.70u,7.98,opens $17.55+ (2.2x ours): stake doubled
+2026-12-07,Hamilton,7,,5,Hellofacury,WIN,4.67,21.87,2.76,138,1 of 3,2.76u,3.64,
+2026-12-07,Hamilton,7,,5,Hellofacury,WIN,5.84,21.87,0.58,29,2 of 3,3.34u,3.64,
+2026-12-07,Hamilton,7,,5,Hellofacury,WIN,8.02,21.87,3.34,167,3 of 3,6.68u,3.64,opens $8.02+ (2.2x ours): stake doubled
+2026-12-07,Hamilton,7,,8,Power Of Time,WIN,8.98,40.68,1.31,66,1 of 3,1.31u,6.78,
+2026-12-07,Hamilton,7,,8,Power Of Time,WIN,11.23,40.68,0.31,16,2 of 3,1.62u,6.78,
+2026-12-07,Hamilton,7,,8,Power Of Time,WIN,14.92,40.68,1.62,81,3 of 3,3.24u,6.78,opens $14.92+ (2.2x ours): stake doubled
+2026-12-07,Hamilton,7,,2,Somebody Told Me,WIN,12.09,54.01,0.95,48,1 of 2,0.95u,9.00,
+2026-12-07,Hamilton,7,,2,Somebody Told Me,WIN,15.11,54.01,0.22,11,2 of 2,1.17u,9.00,
+2026-12-07,Hamilton,8,,8,Becauseyou're Mine,WIN,7.94,36.19,1.50,75,1 of 3,1.50u,6.03,
+2026-12-07,Hamilton,8,,8,Becauseyou're Mine,WIN,9.93,36.19,0.35,18,2 of 3,1.85u,6.03,
+2026-12-07,Hamilton,8,,8,Becauseyou're Mine,WIN,13.28,36.19,1.85,92,3 of 3,3.70u,6.03,opens $13.28+ (2.2x ours): stake doubled
+2026-12-07,Hamilton,8,,1,Big Vee,WIN,8.21,37.38,1.44,72,1 of 3,1.44u,6.23,
+2026-12-07,Hamilton,8,,1,Big Vee,WIN,10.26,37.38,0.34,17,2 of 3,1.78u,6.23,
+2026-12-07,Hamilton,8,,1,Big Vee,WIN,13.71,37.38,1.78,89,3 of 3,3.56u,6.23,opens $13.71+ (2.2x ours): stake doubled
+2026-12-07,Hamilton,8,,5,I'm Da Boss,WIN,13.70,60.81,0.83,42,1 of 2,0.83u,10.13,
+2026-12-07,Hamilton,8,,5,I'm Da Boss,WIN,17.12,60.81,0.20,10,2 of 2,1.03u,10.13,
+2026-12-07,Hamilton,8,,6,Icy Pole,WIN,7.43,33.98,1.62,81,1 of 3,1.62u,5.66,
+2026-12-07,Hamilton,8,,6,Icy Pole,WIN,9.29,33.98,0.36,18,2 of 3,1.98u,5.66,
+2026-12-07,Hamilton,8,,6,Icy Pole,WIN,12.46,33.98,1.98,99,3 of 3,3.96u,5.66,opens $12.46+ (2.2x ours): stake doubled
+2026-12-07,Hamilton,8,,9,Mosquito Award,WIN,14.33,63.49,0.79,40,1 of 2,0.79u,10.58,
+2026-12-07,Hamilton,8,,9,Mosquito Award,WIN,17.91,63.49,0.19,10,2 of 2,0.98u,10.58,
+2026-12-07,Hamilton,8,,13,Smoke Screen,WIN,18.01,78.91,0.62,31,1 of 2,0.62u,13.15,
+2026-12-07,Hamilton,8,,13,Smoke Screen,WIN,22.51,78.91,0.15,8,2 of 2,0.77u,13.15,

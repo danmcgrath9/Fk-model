@@ -1,0 +1,119 @@
+# Hamilton Mon 7 Dec, official going, final fields; no market yet; PROVISIONAL: 19 runners without a rider
+1, Jondens Boy, 0, 0
+1, The Cleaning Maid, 0, 0
+1, Everrose, 0, 0
+1, Marvellous Marvin, 0, 0
+1, Alsvid, 0, 0
+1, Silent Devotion, 0, 0
+1, The Silver Diamond, 0, 0
+1, Victimised, 0, 0
+1, Spellbinding, 0, 0
+1, Wookeeta, 0, 0
+2, Smart And Mighty, 0, 0
+2, A Little Reward, 0, 0
+2, Malawi Man, 0, 0
+2, Set Boom, 0, 0
+2, Slightly Salty, 0, 0
+2, San Marco Kid, 0, 0
+2, Full Of Knowledge, 0, 0
+2, Johnny Tightlips, 0, 0
+2, Billy Be Good, 0, 0
+2, Tikiela, 0, 0
+2, Pare Brise, 0, 0
+2, Vain Beauty, 0, 0
+2, Flaming Phoenix, 0, 0
+2, Pure Pace, 0, 0
+3, Tarin's Rock, 0, 0
+3, Mo Mo's Choise, 0, 0
+3, Keepy Uppy, SCR
+3, Ambisaam, 0, 0
+3, Malbec, SCR
+3, Tycoon Iggy, 0, 0
+3, Jack Will, 0, 0
+3, Rose Of Lima, 0, 0
+3, Inthepink, 0, 0
+3, Fire Type, 0, 0
+3, Unclaimed, 0, 0
+3, Song'n'dance, 0, 0
+3, Vellure, 0, 0
+3, Nothin' Surer, 0, 0
+3, Overthinker, 0, 0
+3, Musical Journey, 0, 0
+4, Champagne Sabre, 0, 0
+4, Power Of Hindsight, SCR
+4, Bologna Baby, SCR
+4, Xiguous Equus, SCR
+4, Sloane Raider, 0, 0
+4, Granite Hill, 0, 0
+4, Miss Delightful, 0, 0
+4, Better Shape Up, 0, 0
+4, Lady Colonist, 0, 0
+4, Awaywiththepixies, 0, 0
+4, Crackerofanight, 0, 0
+4, Money Bags, 0, 0
+4, Khan Capital, 0, 0
+4, Apadana, 0, 0
+4, Catch A Princess, 0, 0
+4, Water Mill, 0, 0
+4, Typhoon Bassett, 0, 0
+5, Surfy Pete, 0, 0
+5, Mallee Maid, 0, 0
+5, High Altitude, 0, 0
+5, Quizlet, 0, 0
+5, Chica Con Suerte, 0, 0
+5, The Cast Off, 0, 0
+5, Castelli In Aria, 0, 0
+5, Sara's Rocket, 0, 0
+5, Ain't Tellin, 0, 0
+5, Parkrun, 0, 0
+5, Tell Me Why, 0, 0
+5, Caledonian Summer, 0, 0
+5, The Cellist, 0, 0
+6, Semper Fortis, SCR
+6, Hoodys Horse, 0, 0
+6, Last Raider, 0, 0
+6, Circa, SCR
+6, Maputo, 0, 0
+6, Initial Moment, 0, 0
+6, Duke Of Clarence, 0, 0
+6, State Of Affairs, 0, 0
+6, High Heeled, 0, 0
+6, Limosa, 0, 0
+6, Cliste, 0, 0
+6, Meritage, 0, 0
+6, Under Control, 0, 0
+6, I'mnodrummerboy, 0, 0
+6, Creusa, 0, 0
+6, Julep, 0, 0
+7, Our Ellie Rose, 0, 0
+7, Ask For More, SCR
+7, All The Way Baby, 0, 0
+7, Bare To Witness, 0, 0
+7, Tarshin, 0, 0
+7, Hellberg, 0, 0
+7, The Bantam, 0, 0
+7, Dobkins, 0, 0
+7, Power Of Time, 0, 0
+7, Abby's Crossword, 0, 0
+7, Darn Hot Miss, 0, 0
+7, Black Aces, 0, 0
+7, Two Stroke Baby, 0, 0
+7, Hellofacury, 0, 0
+7, Somebody Told Me, 0, 0
+8, Galaxy Turf, SCR
+8, Monsoon Reins, SCR
+8, Knuckle, 0, 0
+8, The Mount, 0, 0
+8, Don't Matta Me, SCR
+8, I'm Da Boss, 0, 0
+8, Flying Capital, 0, 0
+8, Icy Pole, 0, 0
+8, Becauseyou're Mine, 0, 0
+8, Mosquito Award, 0, 0
+8, Rattle'n'roll, 0, 0
+8, Noubentekh, 0, 0
+8, Smoke Screen, 0, 0
+8, True Spirit, 0, 0
+8, Big Vee, 0, 0
+8, Invisible Caravan, 0, 0
+8, Pee Plater, 0, 0

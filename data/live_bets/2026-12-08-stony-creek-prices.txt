@@ -1,0 +1,109 @@
+# Stony Creek Tue 8 Dec, official going (RAIN UNKNOWN: every weather source failed), final fields; no market yet; PROVISIONAL: 8 runners without a rider; PAPER ONLY (the model has 37 races at this venue, 0 since the 3 Jun holdout)
+1, Dame De Liban, SCR
+1, Assertive Sway, 0, 0
+1, Mag Max, SCR
+1, Rockbourg, 0, 0
+1, Inner Thoughts, 0, 0
+1, Montostratus, SCR
+1, Help Her Wedgey, 0, 0
+1, Honky Dory, 0, 0
+1, Peiriant, 0, 0
+1, Kiss Me In Paris, 0, 0
+1, Barbielicious, 0, 0
+1, Our Bee Gee, SCR
+1, Boridi, 0, 0
+1, Leah Jet, 0, 0
+1, Pen To Paper, 0, 0
+1, Zou Owe Me, 0, 0
+2, Highland Storm, 0, 0
+2, Chopper Roller, 0, 0
+2, Welkin Star, 0, 0
+2, Somethingintheair, 0, 0
+2, Satellite Chester, SCR
+2, Hirarkee, 0, 0
+2, Dexter, 0, 0
+2, Community Gaz, SCR
+2, Sweet Champagne, SCR
+2, Erupt, 0, 0
+2, Royal Business, 0, 0
+2, Oda Mae, 0, 0
+2, Asparagus, 0, 0
+2, Go Go Ruby, SCR
+2, Urban Creed, 0, 0
+2, Cosmic Snitz, 0, 0
+3, Clydebank Robber, 0, 0
+3, Call Me Francis, 0, 0
+3, Ashoka Tano, SCR
+3, Chronic, 0, 0
+3, Spin Class, SCR
+3, Hot Opera, 0, 0
+3, Vadar, 0, 0
+3, Jakbe Nimble, 0, 0
+3, The Long Mover, 0, 0
+3, Hansard, SCR
+3, Sarazain, SCR
+3, Zeffirelli, 0, 0
+3, Katiya, 0, 0
+3, Shuwaib, 0, 0
+3, Who'llstoplorraine, 0, 0
+3, Aces Full, 0, 0
+4, Redwood Shadow, 0, 0
+4, The Kings Gospel, 0, 0
+4, Mac Kalhoun, 0, 0
+4, In Your Hands, SCR
+4, Mannerheim, 0, 0
+4, Love Sparkles, 0, 0
+4, Opus, 0, 0
+4, Larryoctane, 0, 0
+4, Good Lordy Me, 0, 0
+4, Grey Sabre, 0, 0
+4, African Grey, 0, 0
+4, Ballistic Romeo, 0, 0
+4, Stole Him, 0, 0
+5, The Cruiser, SCR
+5, Danerich Dan, 0, 0
+5, Annoy'en One, SCR
+5, Italian Informant, SCR
+5, La Cache A Vin, 0, 0
+5, Irresistible Sir, 0, 0
+5, Mont Saint Michel, 0, 0
+5, Unriddle, 0, 0
+5, King Ben, 0, 0
+5, Frederick, 0, 0
+5, Express Guard, 0, 0
+5, Vaafee, 0, 0
+5, O'mosa, 0, 0
+5, Stewart, 0, 0
+5, Wilf, 0, 0
+6, Wind Dreamer, 0, 0
+6, Sunset Beauty, 0, 0
+6, Peintre's Pride, SCR
+6, Belriah, SCR
+6, Iliad, 0, 0
+6, Miss Lil, SCR
+6, Network Error, 0, 0
+6, Laura's Gold, 0, 0
+6, Shubael, 0, 0
+6, Intimeofneed, 0, 0
+6, Shyleah, 0, 0
+6, Cinque Ponte, 0, 0
+6, Brazen Fling, 0, 0
+6, Reelness, SCR
+6, Rock Glory, 0, 0
+6, Beau Strada, 0, 0
+7, Cudmore Street, 0, 0
+7, Dane On Tour, 0, 0
+7, Russian Roni, 0, 0
+7, Chambers Bay, 0, 0
+7, Samurai Star, SCR
+7, Ricky Runs, 0, 0
+7, Sinhalese, SCR
+7, Trinity's D'oro, 0, 0
+7, Scholl Deep, SCR
+7, Strike First, 0, 0
+7, Jazzanski, 0, 0
+7, She Nailed It, SCR
+7, Clinger, 0, 0
+7, Tassadar, 0, 0
+7, No Overtaking, 0, 0
+7, So You Excel, 0, 0
