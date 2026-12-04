@@ -3,6 +3,6 @@
  "holdout_kl": 0.0816,
  "races": "5541 2026-12-03",
  "trained_through": "2026-12-03",
- "trained_utc": "2026-12-03T23:07Z",
+ "trained_utc": "2026-12-04T12:30Z",
  "note": "holdout KL is a did-anything-break check, not a comparison with the live model"
 }
