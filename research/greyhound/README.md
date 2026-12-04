@@ -9794,6 +9794,7 @@ published November, so there is no BSP yet.
 | 30 Nov | 46638837647 | 51 | 51 | 31 | 18 | 18 | 8 | 6.96 | 50.19 | +14.96 | 1 | 0 | 0 | 0 |
 | 1 Dec | 46873666306 | 38 | 38 | 31 | 5 | 5 | 1 | 2.32 | 11.65 | -9.26 | 1 | 0 | 0 | 0 |
 | 2 Dec | 47098336758 | 47 | 47 | 38 | 10 | 10 | 2 | 3.65 | 20.13 | -17.45 | 0 | 0 | 6, 0, -6.00 (-100.0%) | 1, 0, -1.00 (-100.0%) |
+| 3 Dec | 47269188541 | 50 | 50 | 39 | 17 | 17 | 6 | 6.80 | 34.16 | -2.19 | 0 | 0 | 4, 0, -4.00 (-100.0%) | 0 |
 
 All four 15 Nov bets opened shorter on TAB than GRV's evening price (TAB at 24% to 49% of it) and below the card's own
 blended price, the same pattern as the first nine nights. Two won, at TAB's first price less the deduction: +5.77
@@ -9969,10 +9970,25 @@ was still 1.3x the card's blended price at TAB's first price, and the rule at TA
 blend took six bets at 1.1x and all six lost, -6.00 units: Miles Lee Rose, Moraine Merlin, Paw Minty, Sphinx Keeping,
 Stalking and Wah Elm. At 1.2x it took Sphinx Keeping, -1.00. The kept rows of earlier days stay as first scored.
 
-The card as sent so far, 6 Nov to 2 Dec: 184 bets, 182 settled (one refund, one void), 72 winners against 74.33
-expected at the prices taken (A/E 0.97), 432.46 units staked, -18.43 units won (-4.3% at the card's units, -3.1% flat),
--9.58 at the best first price of three. The rule at TAB's open has made no bet yet. The corrected blend so far: 37
-bets at 1.1x (11 won, +34.60 units) and 17 at 1.2x (5 won, +16.30), each day as first scored; Blue Storm's +5.00 at
+Seventeen 3 Dec bets on the card as sent, six won: -2.19 units on 34.16 staked (-6.4% at the card's units, -15.4%
+flat), -0.78 at the best first price of three. Mega Cool (Shepparton R3) won at TAB's first $2.80, +2.84 at its 1.58
+units; Suta's Delight (Shepparton R4) at $3.30, +3.34 at 1.45; Cash In Space (Shepparton R13) at $2.50, paid $2.275
+after a 15c deduction, +5.10 at 4 units; Bowie Sunny (Warragul R12) at $2.50, +2.06 at 1.37; Sky Falcon (Warrnambool
+R3) at $1.80, +3.00 at 3.75; and Opawa Leo (Warrnambool R11) at $1.70, +1.44 at 2.05. The other eleven lost, Figure Of
+Speech (Shepparton R8) at 4 units. TAB opened Shepparton at about 7:13pm to 7:30pm on 2 Dec, BEFORE the card (made at
+about 10:55pm on 2 Dec), so none of the eight Shepparton bets (Mega Cool, Suta's Delight, Paw Incineroar, Ivory
+Quill, Dim Sim Rixi, Figure Of Speech, Bogan Bend and Cash In Space, +0.54 units on 17.77 staked) could have been
+taken at TAB's first price; without them the day was -2.73 on 16.39. Sandown's first prices came at about 7:12am,
+Warragul's 7:42am and Warrnambool's 7:55am to 8:00am on race morning, after the card. None was still 1.3x the card's
+blended price at TAB's first price, and the rule at TAB's open made no bet. The corrected blend took four bets at
+1.1x and all four lost, -4.00 units: Maxi Grin (Sandown R8), and Miss My Brother, Paw Manny and Grapefruit Zippy at
+Shepparton, from the market TAB opened before the card. It took no bet at 1.2x. The kept rows of earlier days stay
+as first scored.
+
+The card as sent so far, 6 Nov to 3 Dec: 201 bets, 199 settled (one refund, one void), 78 winners against 81.13
+expected at the prices taken (A/E 0.96), 466.62 units staked, -20.62 units won (-4.4% at the card's units, -4.1% flat),
+-10.36 at the best first price of three. The rule at TAB's open has made no bet yet. The corrected blend so far: 41
+bets at 1.1x (11 won, +30.60 units) and 17 at 1.2x (5 won, +16.30), each day as first scored; Blue Storm's +5.00 at
 both is in those totals and came from a market TAB opened before the card.
 
 Results go here as they come in.
