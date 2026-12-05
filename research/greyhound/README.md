@@ -9795,6 +9795,7 @@ published November, so there is no BSP yet.
 | 1 Dec | 46873666306 | 38 | 38 | 31 | 5 | 5 | 1 | 2.32 | 11.65 | -9.26 | 1 | 0 | 0 | 0 |
 | 2 Dec | 47098336758 | 47 | 47 | 38 | 10 | 10 | 2 | 3.65 | 20.13 | -17.45 | 0 | 0 | 6, 0, -6.00 (-100.0%) | 1, 0, -1.00 (-100.0%) |
 | 3 Dec | 47269188541 | 50 | 50 | 39 | 17 | 17 | 6 | 6.80 | 34.16 | -2.19 | 0 | 0 | 4, 0, -4.00 (-100.0%) | 0 |
+| 4 Dec | 47515687557 | 47 | 48 | 32 | 6 | 6 | 3 | 2.31 | 15.94 | +10.22 | 0 | 0 | 2, 2, +13.40 (+670.0%) | 1, 1, +2.40 (+240.0%) |
 
 All four 15 Nov bets opened shorter on TAB than GRV's evening price (TAB at 24% to 49% of it) and below the card's own
 blended price, the same pattern as the first nine nights. Two won, at TAB's first price less the deduction: +5.77
@@ -9985,10 +9986,20 @@ blended price at TAB's first price, and the rule at TAB's open made no bet. The 
 Shepparton, from the market TAB opened before the card. It took no bet at 1.2x. The kept rows of earlier days stay
 as first scored.
 
-The card as sent so far, 6 Nov to 3 Dec: 201 bets, 199 settled (one refund, one void), 78 winners against 81.13
-expected at the prices taken (A/E 0.96), 466.62 units staked, -20.62 units won (-4.4% at the card's units, -4.1% flat),
--10.36 at the best first price of three. The rule at TAB's open has made no bet yet. The corrected blend so far: 41
-bets at 1.1x (11 won, +30.60 units) and 17 at 1.2x (5 won, +16.30), each day as first scored; Blue Storm's +5.00 at
+Six 4 Dec bets on the card as sent, three won: +10.22 units on 15.94 staked (+64.1% at the card's units, +10.3%
+flat), +12.20 at the best first price of three. Chevy The Beast (Healesville R11) won at TAB's first $2.80, +7.20 at its
+4 units; Did Not (Bendigo R4) at $2.00, paid $1.92 after an 8c deduction, +3.68 at 4 units; and Analyzation (Geelong
+R8) at $1.90, +3.45 at 3.83 units. Berserker Viking (Bendigo R11), Despicable Andy (Healesville R12) and Scooby Dooby
+Doo (Traralgon R7) lost. TAB's first prices came between 6:52am (Healesville) and 8:10am (Bendigo) on race morning,
+after the card (made at about 11:02pm on 3 Dec), so every bet could have been taken. None was still 1.3x the card's
+blended price at TAB's first price, and the rule at TAB's open made no bet. The corrected blend took two bets at 1.1x
+and both won, +13.40 units: Diamond Archie (Bendigo R10) at $12.00, +11.00, and Step Up Boys (Healesville R1) at
+$3.40, +2.40. At 1.2x it took Step Up Boys, +2.40. The kept rows of earlier days stay as first scored.
+
+The card as sent so far, 6 Nov to 4 Dec: 207 bets, 205 settled (one refund, one void), 81 winners against 83.44
+expected at the prices taken (A/E 0.97), 482.56 units staked, -10.40 units won (-2.2% at the card's units, -3.7% flat),
++1.84 at the best first price of three. The rule at TAB's open has made no bet yet. The corrected blend so far: 43
+bets at 1.1x (13 won, +44.00 units) and 18 at 1.2x (6 won, +18.70), each day as first scored; Blue Storm's +5.00 at
 both is in those totals and came from a market TAB opened before the card.
 
 Results go here as they come in.
