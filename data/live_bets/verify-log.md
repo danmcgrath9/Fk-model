@@ -2,11 +2,16 @@
 
 research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop the send or the message once the gate enforces; CHECK = read it; INFO = a note.
 
+## 2026-12-06 08:40 (observe), from 2026-12-06: 0 would block, 0 to check, 0 notes
+- clean
+
 ## 2026-12-06 05:31 (observe), from 2026-12-06: 0 would block, 0 to check, 0 notes
 - clean
 
+
 ## 2026-12-05 08:42 (observe), from 2026-12-05: 0 would block, 0 to check, 0 notes
 - clean
+
 
 
 ## 2026-12-05 08:39 (observe), from 2026-12-05: 0 would block, 4 to check, 0 notes
@@ -14,6 +19,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 - CHECK card card_sat05_mercer_now.json: Ballarat R1 Aston: card $8.5 against $6 at the last pull
 - CHECK card card_sat05_mercer_now.json: Ballarat R5 Didn't Miss Many: card $11 against $9 at the last pull
 - CHECK card card_sat05_mercer_now.json: Ballarat R10 Bustling: card $7.5 against $5.5 at the last pull
+
 
 
 
@@ -30,6 +36,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-05 05:27 (observe), from 2026-12-05: 0 would block, 4 to check, 0 notes
 - CHECK card card_sat05_mercer_now.json: prices are 3655 minutes old: pull again before it is posted
 - CHECK card card_sat05_mercer_now.json: Ballarat R5 Didn't Miss Many: card $11 against $9 at the last pull
@@ -40,10 +47,12 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-04 12:23 (observe), from 2026-12-04: 0 would block, 3 to check, 0 notes
 - CHECK card card_fri04_mercer_now.json: prices are 223 minutes old: pull again before it is posted
 - CHECK card card_sat05_mercer_now.json: prices are 2631 minutes old: pull again before it is posted
 - CHECK card card_sat05_mercer_now.json: Ballarat R5 Didn't Miss Many: card $11 against $9 at the last pull
+
 
 
 
@@ -61,9 +70,11 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-04 08:40 (observe), from 2026-12-04: 0 would block, 2 to check, 0 notes
 - CHECK card card_sat05_mercer_now.json: prices are 2409 minutes old: pull again before it is posted
 - CHECK card card_sat05_mercer_now.json: Ballarat R5 Didn't Miss Many: card $11 against $9 at the last pull
+
 
 
 
@@ -89,11 +100,13 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-03 12:41 (observe), from 2026-12-03: 0 would block, 4 to check, 0 notes
 - CHECK card card_fri04_mercer_now.json: Cranbourne R8 Can't Be Reel: card $15 against $13 at the last pull
 - CHECK card card_sat05_mercer_now.json: prices are 1210 minutes old: pull again before it is posted
 - CHECK card card_sat05_mercer_now.json: Ballarat R5 Didn't Miss Many: card $11 against $9 at the last pull
 - CHECK card card_thu03_mercer_now.json: prices are 242 minutes old: pull again before it is posted
+
 
 
 
@@ -119,9 +132,11 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-03 08:40 (observe), from 2026-12-03: 0 would block, 2 to check, 0 notes
 - CHECK card card_sat05_mercer_now.json: prices are 968 minutes old: pull again before it is posted
 - CHECK card card_sat05_mercer_now.json: Ballarat R5 Didn't Miss Many: card $11 against $9 at the last pull
+
 
 
 
@@ -154,6 +169,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-02 16:33 (observe), from 2026-12-02: 0 would block, 3 to check, 0 notes
 - CHECK card card_sat05_mercer_now.json: Ballarat R5 Didn't Miss Many: card $11 against $9 at the last pull
 - CHECK card card_thu03_mercer_now.json: prices are 168 minutes old: pull again before it is posted
@@ -172,9 +188,11 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-02 15:34 (observe), from 2026-12-02: 0 would block, 2 to check, 0 notes
 - CHECK card card_thu03_mercer_now.json: prices are 108 minutes old: pull again before it is posted
 - CHECK card card_wed02_mercer_now.json: prices are 108 minutes old: pull again before it is posted
+
 
 
 
@@ -209,9 +227,11 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-02 13:47 (observe), from 2026-12-02: 0 would block, 2 to check, 0 notes
 - CHECK settle card card_sat28_plain_open.json: Sandown R6 Cavill Avenue: on the card, not in the running record
 - CHECK settle card card_sat28_plain_open.json: sandown R6 Lafarna 1.33u: in the running record, not on the card
+
 
 
 
@@ -263,6 +283,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-02 13:34 (observe), from 2026-12-02: 0 would block, 1 to check, 0 notes
 - CHECK card card_wed02_mercer_now.json: prices are 77 minutes old: pull again before it is posted
 
@@ -284,8 +305,10 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-02 12:29 (observe), from 2026-12-02: 0 would block, 0 to check, 0 notes
 - clean
+
 
 
 
@@ -329,8 +352,10 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-02 11:28 (observe), from 2026-12-02: 0 would block, 1 to check, 0 notes
 - CHECK card card_wed02_mercer_now.json: prices are 167 minutes old: pull again before it is posted
+
 
 
 
@@ -378,10 +403,12 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-02 05:23 (observe), from 2026-12-02: 0 would block, 3 to check, 0 notes
 - CHECK card card_wed02_mercer_now.json: prices are 1032 minutes old: pull again before it is posted
 - CHECK settle card card_sat28_plain_open.json: Sandown R6 Cavill Avenue: on the card, not in the running record
 - CHECK settle card card_sat28_plain_open.json: sandown R6 Lafarna 1.33u: in the running record, not on the card
+
 
 
 
@@ -434,8 +461,10 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-01 12:21 (observe), from 2026-12-01: 0 would block, 1 to check, 0 notes
 - CHECK card card_tue01_mercer_now.json: prices are 229 minutes old: pull again before it is posted
+
 
 
 
@@ -491,9 +520,11 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-01 11:25 (observe), from 2026-12-01: 0 would block, 2 to check, 0 notes
 - CHECK card card_tue01_mercer_now.json: prices are 173 minutes old: pull again before it is posted
 - CHECK card card_wed02_mercer_now.json: prices are 794 minutes old: pull again before it is posted
+
 
 
 
@@ -553,6 +584,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-01 08:40 (observe), from 2026-12-01: 4 would block, 11 to check, 0 notes
 - BLOCK card card_tue01_mercer_now.json: Bendigo R2 Deal Done Fast: scratched, and the card does not mark it
 - BLOCK card card_tue01_plain_open.json: Bendigo R2 Deal Done Fast: scratched, and the card does not mark it
@@ -569,6 +601,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 - CHECK card card_tue01_plain_open.json: Bendigo R2 Deal Done Fast: the prices file has no opening price yet, so the card's $4.40 is unconfirmed
 - CHECK card card_tue01_plain_open.json: Bendigo R5 Till Queen: card 1.84u, the sheet fills 1.50u at the open
 - CHECK card card_wed02_mercer_now.json: prices are 630 minutes old: pull again before it is posted
+
 
 
 
@@ -647,6 +680,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-11-30 22:23 (observe), from 2026-11-30: 0 would block, 14 to check, 0 notes
 - CHECK card card_mon30_mercer_now.json: prices are 713 minutes old: pull again before it is posted
 - CHECK card card_tue01_mercer_now.json: prices are 3545 minutes old: pull again before it is posted
@@ -694,6 +728,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-11-30 13:25 (observe), from 2026-11-30: 0 would block, 14 to check, 0 notes
 - CHECK card card_mon30_mercer_now.json: prices are 174 minutes old: pull again before it is posted
 - CHECK card card_tue01_mercer_now.json: prices are 3006 minutes old: pull again before it is posted
@@ -709,6 +744,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 - CHECK card card_tue01_plain_open.json: Bendigo R6 Miss Cotoletta: the prices file has no opening price yet, so the card's $15 is unconfirmed
 - CHECK card card_tue01_plain_open.json: Bendigo R7 Running Rich: the prices file has no opening price yet, so the card's $11 is unconfirmed
 - CHECK card card_tue01_plain_open.json: Bendigo R7 Hotspur Reale: the prices file has no opening price yet, so the card's $26 is unconfirmed
+
 
 
 
@@ -791,6 +827,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-11-30 11:36 (observe), from 2026-11-30: 0 would block, 14 to check, 0 notes
 - CHECK card card_mon30_mercer_now.json: prices are 66 minutes old: pull again before it is posted
 - CHECK card card_tue01_mercer_now.json: prices are 2898 minutes old: pull again before it is posted
@@ -806,6 +843,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 - CHECK card card_tue01_plain_open.json: Bendigo R6 Miss Cotoletta: the prices file has no opening price yet, so the card's $15 is unconfirmed
 - CHECK card card_tue01_plain_open.json: Bendigo R7 Running Rich: the prices file has no opening price yet, so the card's $11 is unconfirmed
 - CHECK card card_tue01_plain_open.json: Bendigo R7 Hotspur Reale: the prices file has no opening price yet, so the card's $26 is unconfirmed
+
 
 
 
@@ -891,6 +929,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-11-30 08:43 (observe), from 2026-11-30: 0 would block, 18 to check, 0 notes
 - CHECK card card_mon30_mercer_now.json: prices are 2600 minutes old: pull again before it is posted
 - CHECK card card_mon30_mercer_now.json: Kyneton R1 Chestnut Teal: card $16 against $3.8 at the last pull
@@ -910,6 +949,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 - CHECK card card_tue01_plain_open.json: Bendigo R6 Miss Cotoletta: the prices file has no opening price yet, so the card's $15 is unconfirmed
 - CHECK card card_tue01_plain_open.json: Bendigo R7 Running Rich: the prices file has no opening price yet, so the card's $11 is unconfirmed
 - CHECK card card_tue01_plain_open.json: Bendigo R7 Hotspur Reale: the prices file has no opening price yet, so the card's $26 is unconfirmed
+
 
 
 
@@ -1020,6 +1060,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-11-30 05:26 (observe), from 2026-11-30: 0 would block, 16 to check, 0 notes
 - CHECK card card_mon30_mercer_now.json: prices are 2403 minutes old: pull again before it is posted
 - CHECK card card_tue01_mercer_now.json: prices are 2528 minutes old: pull again before it is posted
@@ -1037,6 +1078,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 - CHECK card card_tue01_plain_open.json: Bendigo R7 Hotspur Reale: the prices file has no opening price yet, so the card's $26 is unconfirmed
 - CHECK settle card card_sat28_plain_open.json: Sandown R6 Cavill Avenue: on the card, not in the running record
 - CHECK settle card card_sat28_plain_open.json: sandown R6 Lafarna 1.33u: in the running record, not on the card
+
 
 
 
@@ -1099,6 +1141,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 - CHECK card card_tue01_plain_open.json: Bendigo R6 Miss Cotoletta: the prices file has no opening price yet, so the card's $15 is unconfirmed
 - CHECK card card_tue01_plain_open.json: Bendigo R7 Running Rich: the prices file has no opening price yet, so the card's $11 is unconfirmed
 - CHECK card card_tue01_plain_open.json: Bendigo R7 Hotspur Reale: the prices file has no opening price yet, so the card's $26 is unconfirmed
+
 
 
 
@@ -1204,6 +1247,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-11-29 05:32 (observe), from 2026-11-29: 0 would block, 19 to check, 0 notes
 - CHECK card card_mon30_mercer_now.json: prices are 969 minutes old: pull again before it is posted
 - CHECK card card_sun29_mercer_now.json: prices are 1171 minutes old: pull again before it is posted
@@ -1224,6 +1268,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 - CHECK card card_tue01_plain_open.json: Bendigo R7 Hotspur Reale: the prices file has no opening price yet, so the card's $26 is unconfirmed
 - CHECK settle card card_sat28_plain_open.json: Sandown R6 Cavill Avenue: on the card, not in the running record
 - CHECK settle card card_sat28_plain_open.json: sandown R6 Lafarna 1.33u: in the running record, not on the card
+
 
 
 
@@ -1288,6 +1333,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 - CHECK card card_tue01_plain_open.json: Bendigo R6 Miss Cotoletta: the prices file has no opening price yet, so the card's $15 is unconfirmed
 - CHECK card card_tue01_plain_open.json: Bendigo R7 Running Rich: the prices file has no opening price yet, so the card's $11 is unconfirmed
 - CHECK card card_tue01_plain_open.json: Bendigo R7 Hotspur Reale: the prices file has no opening price yet, so the card's $26 is unconfirmed
+
 
 
 
@@ -1415,6 +1461,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-11-28 11:19 (observe), from 2026-11-28: 0 would block, 20 to check, 0 notes
 - CHECK card card_sat28_mercer_now.json: prices are 155 minutes old: pull again before it is posted
 - CHECK card card_sat28_mercer_now.json: Sandown R6 Cavill Avenue: on the card, and Form King's open $1.9 fills nothing on the sheet
@@ -1436,6 +1483,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 - CHECK card card_tue01_plain_open.json: Bendigo R6 Miss Cotoletta: the prices file has no opening price yet, so the card's $15 is unconfirmed
 - CHECK card card_tue01_plain_open.json: Bendigo R7 Running Rich: the prices file has no opening price yet, so the card's $11 is unconfirmed
 - CHECK card card_tue01_plain_open.json: Bendigo R7 Hotspur Reale: the prices file has no opening price yet, so the card's $26 is unconfirmed
+
 
 
 
@@ -1535,6 +1583,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-11-28 08:52 (observe), from 2026-11-28: 0 would block, 5 to check, 0 notes
 - CHECK card card_sat28_mercer_now.json: Sandown R6 Cavill Avenue: on the card, and Form King's open $1.9 fills nothing on the sheet
 - CHECK card card_sat28_mercer_now.json: Sandown R6 Lafarna 1.33u is an open-book bet and is not on the card
@@ -1588,12 +1637,14 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-11-28 08:45 (observe), from 2026-11-28: 0 would block, 5 to check, 0 notes
 - CHECK card card_sat28_mercer_now.json: Sandown R6 Cavill Avenue: on the card, and Form King's open $1.9 fills nothing on the sheet
 - CHECK card card_sat28_mercer_now.json: Sandown R6 Lafarna 1.33u is an open-book bet and is not on the card
 - CHECK card card_sat28_plain_open.json: Sandown R6 Cavill Avenue: on the card, and Form King's open $1.9 fills nothing on the sheet
 - CHECK card card_sat28_plain_open.json: Sandown R6 Lafarna 1.33u is an open-book bet and is not on the card
 - CHECK card card_sun29_mercer_now.json: prices are 1198 minutes old: pull again before it is posted
+
 
 
 
@@ -1699,6 +1750,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-11-28 08:41 (observe), from 2026-11-28: 0 would block, 6 to check, 0 notes
 - CHECK card card_sat28_mercer_now.json: prices are 1194 minutes old: pull again before it is posted
 - CHECK card card_sat28_mercer_now.json: Sandown R6 Cavill Avenue: on the card, and Form King's open $1.9 fills nothing on the sheet
@@ -1706,6 +1758,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 - CHECK card card_sat28_plain_open.json: Sandown R6 Cavill Avenue: on the card, and Form King's open $1.9 fills nothing on the sheet
 - CHECK card card_sat28_plain_open.json: Sandown R6 Lafarna 1.33u is an open-book bet and is not on the card
 - CHECK card card_sun29_mercer_now.json: prices are 1194 minutes old: pull again before it is posted
+
 
 
 
@@ -1844,6 +1897,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-11-27 16:28 (observe), from 2026-11-27: 0 would block, 7 to check, 0 notes
 - CHECK card card_fri27_mercer_now.json: prices are 447 minutes old: pull again before it is posted
 - CHECK card card_sat28_mercer_now.json: prices are 221 minutes old: pull again before it is posted
@@ -1904,6 +1958,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-11-27 15:27 (observe), from 2026-11-27: 0 would block, 7 to check, 0 notes
 - CHECK card card_fri27_mercer_now.json: prices are 386 minutes old: pull again before it is posted
 - CHECK card card_sat28_mercer_now.json: prices are 160 minutes old: pull again before it is posted
@@ -1912,6 +1967,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 - CHECK card card_sat28_plain_open.json: Sandown R6 Cavill Avenue: on the card, and Form King's open $1.9 fills nothing on the sheet
 - CHECK card card_sat28_plain_open.json: Sandown R6 Lafarna 1.33u is an open-book bet and is not on the card
 - CHECK card card_sun29_mercer_now.json: prices are 160 minutes old: pull again before it is posted
+
 
 
 
@@ -2027,12 +2083,14 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-11-27 13:27 (observe), from 2026-11-27: 0 would block, 5 to check, 0 notes
 - CHECK card card_fri27_mercer_now.json: prices are 266 minutes old: pull again before it is posted
 - CHECK card card_sat28_mercer_now.json: Sandown R6 Cavill Avenue: on the card, and Form King's open $1.9 fills nothing on the sheet
 - CHECK card card_sat28_mercer_now.json: Sandown R6 Lafarna 1.33u is an open-book bet and is not on the card
 - CHECK card card_sat28_plain_open.json: Sandown R6 Cavill Avenue: on the card, and Form King's open $1.9 fills nothing on the sheet
 - CHECK card card_sat28_plain_open.json: Sandown R6 Lafarna 1.33u is an open-book bet and is not on the card
+
 
 
 
@@ -2150,6 +2208,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-11-27 12:27 (observe), from 2026-11-27: 0 would block, 6 to check, 0 notes
 - CHECK card card_fri27_mercer_now.json: prices are 206 minutes old: pull again before it is posted
 - CHECK card card_sat28_mercer_now.json: prices are 446 minutes old: pull again before it is posted
@@ -2157,6 +2216,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 - CHECK card card_sat28_mercer_now.json: Sandown R6 Cavill Avenue: the prices file has no opening price yet, so the card's $2.20 is unconfirmed
 - CHECK card card_sat28_plain_open.json: Sandown R3 Franked Up: the prices file has no opening price yet, so the card's $8 is unconfirmed
 - CHECK card card_sat28_plain_open.json: Sandown R6 Cavill Avenue: the prices file has no opening price yet, so the card's $2.20 is unconfirmed
+
 
 
 
@@ -2279,75 +2339,9 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-11-27 09:19 (observe), from 2026-11-27: 0 would block, 5 to check, 0 notes
 - CHECK card card_sat28_mercer_now.json: prices are 259 minutes old: pull again before it is posted
-- CHECK card card_sat28_mercer_now.json: Sandown R3 Franked Up: the prices file has no opening price yet, so the card's $4.60 is unconfirmed
-- CHECK card card_sat28_mercer_now.json: Sandown R6 Cavill Avenue: the prices file has no opening price yet, so the card's $2.20 is unconfirmed
-- CHECK card card_sat28_plain_open.json: Sandown R3 Franked Up: the prices file has no opening price yet, so the card's $8 is unconfirmed
-- CHECK card card_sat28_plain_open.json: Sandown R6 Cavill Avenue: the prices file has no opening price yet, so the card's $2.20 is unconfirmed
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-## 2026-11-27 09:02 (observe), from 2026-11-27: 0 would block, 7 to check, 0 notes
-- CHECK card card_fri27_mercer_now.json: Pakenham R5 Alexander Thegreat: card $10 against $6.5 at the last pull
-- CHECK card card_fri27_mercer_now.json: Pakenham R7 Hook 'n' Spur: card $6 against $5.25 at the last pull
-- CHECK card card_sat28_mercer_now.json: prices are 241 minutes old: pull again before it is posted
 - CHECK card card_sat28_mercer_now.json: Sandown R3 Franked Up: the prices file has no opening price yet, so the card's $4.60 is unconfirmed
 - CHECK card card_sat28_mercer_now.json: Sandown R6 Cavill Avenue: the prices file has no opening price yet, so the card's $2.20 is unconfirmed
 - CHECK card card_sat28_plain_open.json: Sandown R3 Franked Up: the prices file has no opening price yet, so the card's $8 is unconfirmed
