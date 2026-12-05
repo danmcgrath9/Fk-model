@@ -1,0 +1,102 @@
+## wangaratta-20261205: 101 entries
+R1 Brilliant Beagle         finish 1  SP 4.4  BSP 5.25
+R1 Orchid Sky               finish 2  SP 1.95  BSP 2.03
+R1 Forceofone               finish 3  SP 8.0  BSP 10.49
+R1 Nic The Treasure         finish 4  SP 8.0  BSP 10.79
+R1 Tara's Crown             finish 5  SP 17.0  BSP 20.85
+R1 Noddy's Girl             finish 6  SP 61.0  BSP 91.27
+R1 Bon's Bounty             finish 7  SP 41.0  BSP 54.24
+R1 Summoned Lou             finish 8  SP 26.0  BSP 30.53
+R1 Wayne's Dream            finish 9  SP 101.0  BSP 201.19
+R1 Comanche Fire            finish 10  SP 31.0  BSP 43.11
+R1 Last Dandelion           finish 11  SP 151.0  BSP 799.73
+R2 Plinian                  finish 1  SP 4.8  BSP 6.09
+R2 King Koruna              finish 2  SP 3.8  BSP 5.24
+R2 Sharp Remark             finish 3  SP 31.0  BSP 75.0
+R2 Miss Verona              finish 4  SP 4.8  BSP 7.14
+R2 Ninetyfiveinafifty       finish 5  SP 2.6  BSP 2.84
+R2 Mirraway                 finish 6  SP 26.0  BSP 43.83
+R2 Princess Prussia         finish 7  SP 61.0  BSP 97.81
+R2 Gold Decree              finish 8  SP 91.0  BSP 200.15
+R2 No Worries               finish 9  SP 31.0  BSP 43.66
+R2 Fierce'n Free            finish 10  SP 81.0  BSP 163.34
+R2 Cyclone Warning          finish 11  SP 61.0  BSP 100.0
+R2 Sandzibar                finish 12  SP 101.0  BSP 400.67
+R3 Apple Eyes               finish 1  SP 7.5  BSP 10.13
+R3 Lei                      finish 2  SP 3.5  BSP 3.65
+R3 Asami                    finish 3  SP 26.0  BSP 34.0
+R3 She's Astunnerarch       finish 4  SP 6.0  BSP 7.43
+R3 Aquafy                   finish 5  SP 26.0  BSP 46.0
+R3 Typhoon Bassett          finish 6  SP 61.0  BSP 130.0
+R3 La Shadow                finish 7  SP 71.0  BSP 208.59
+R3 Reel Raider              finish 8  SP 6.5  BSP 9.0
+R3 Fiore Darancio           finish 9  SP 9.5  BSP 11.5
+R3 Astatine                 finish 10  SP 61.0  BSP 100.0
+R3 Money Bags               finish 11  SP 41.0  BSP 65.56
+R3 Titan's Soul             finish 12  SP 21.0  BSP 27.43
+R3 Jezebel Jenni            finish 13  SP 5.5  BSP 7.2
+R3 Haunted Kynexion         finish 14  SP 151.0  BSP 1000.0
+R4 Sweater Girl             finish 1  SP 3.7  BSP 4.42
+R4 Too Big                  finish 2  SP 7.5  BSP 10.5
+R4 Strummer                 finish 3  SP 4.2  BSP 5.35
+R4 Runway Ruler             finish 4  SP 51.0  BSP 93.89
+R4 Bellakai                 finish 5  SP 51.0  BSP 76.94
+R4 Sheer Lunacy             finish 6  SP 18.0  BSP 24.56
+R4 Blonde Suspect           finish 7  SP 101.0  BSP 275.91
+R4 Celestial Option         finish 8  SP 5.0  BSP 5.9
+R4 Kaddari                  finish 9  SP 13.0  BSP 17.5
+R4 Stand By Me Ned          finish 10  SP 16.0  BSP 19.57
+R4 Riverlea Prince          finish 11  SP 16.0  BSP 21.8
+R4 Darating                 finish 12  SP 20.0  BSP 27.0
+R4 High Country Star        finish 13  SP 26.0  BSP 36.0
+R5 Salina Special           finish 1  SP 2.8  BSP 2.8
+R5 Brassi Road              finish 2  SP 26.0  BSP 54.1
+R5 Bakersbend               finish 3  SP 7.0  BSP 8.67
+R5 Slippery Thinker         finish 4  SP 12.0  BSP 17.8
+R5 Reel Latino              finish 5  SP 7.5  BSP 8.89
+R5 Grunnettan               finish 6  SP 14.0  BSP 20.39
+R5 Mutsuhito                finish 7  SP 10.0  BSP 18.55
+R5 Darken                   finish 8  SP 5.5  BSP 7.4
+R5 Ruscello                 finish 9  SP 26.0  BSP 54.1
+R5 Burning Sensation        finish 10  SP 19.0  BSP 37.33
+R5 Scandoval                finish 11  SP 51.0  BSP 108.21
+R6 She's Elusive            finish 1  SP 4.2  BSP 5.0
+R6 Densetsu                 finish 2  SP 6.0  BSP 6.8
+R6 French Lolly             finish 3  SP 9.0  BSP 9.9
+R6 Jumpin' Jewellette       finish 4  SP 16.0  BSP 20.0
+R6 Momentice                finish 5  SP 61.0  BSP 100.0
+R6 Shadow Black             finish 6  SP 4.6  BSP 6.6
+R6 El Salto                 finish 7  SP 16.0  BSP 19.88
+R6 Ellie's Song             finish 8  SP 151.0  BSP 293.07
+R6 Winter Hail              finish 9  SP 11.0  BSP 13.85
+R6 Kamchatka                finish 10  SP 12.0  BSP 14.55
+R6 Dissalto                 finish 11  SP 61.0  BSP 90.95
+R6 Titus Augustus           finish 12  SP 26.0  BSP 30.84
+R6 Bargino                  finish 13  SP 41.0  BSP 49.04
+R6 Boudica Warrior          finish 14  SP 11.0  BSP 16.5
+R7 Point Of Ecstasy         finish 1  SP 13.0  BSP 18.5
+R7 Swift Hit                finish 2  SP 10.0  BSP 12.82
+R7 Black Adam               finish 3  SP 4.0  BSP 4.4
+R7 Kazotsky                 finish 4  SP 11.0  BSP 17.47
+R7 Ballistic Blue           finish 5  SP 21.0  BSP 29.79
+R7 Bridgeitall              finish 6  SP 16.0  BSP 24.0
+R7 Moonbird                 finish 7  SP 21.0  BSP 29.0
+R7 Golden Age               finish 8  SP 7.0  BSP 7.82
+R7 Alpinova                 finish 9  SP 9.0  BSP 11.48
+R7 Cilento                  finish 10  SP 13.0  BSP 14.38
+R7 Wannabeapoodle           finish 11  SP 13.0  BSP 17.63
+R7 Rowdy Anthem             finish 12  SP 51.0  BSP 90.0
+R7 Amore Lunare             finish 13  SP 41.0  BSP 66.96
+R8 Keep At 'em              finish 1  SP 31.0  BSP 65.0
+R8 Hell's Itch              finish 2  SP 10.0  BSP 14.0
+R8 Impending Swan           finish 3  SP 3.0  BSP 3.17
+R8 Tasman Park              finish 4  SP 11.0  BSP 14.5
+R8 Sweet But Sassy          finish 5  SP 9.0  BSP 10.04
+R8 Lord Domino              finish 6  SP 11.0  BSP 16.29
+R8 I Am Vengeance           finish 7  SP 31.0  BSP 51.49
+R8 Dubai Fountain           finish 8  SP 4.2  BSP 4.8
+R8 Samurai Star             finish 9  SP 91.0  BSP 210.0
+R8 Cumbrian Queen           finish 10  SP 8.0  BSP 11.0
+R8 Costae                   finish 11  SP 61.0  BSP 82.23
+R8 Le Glacon                finish 12  SP 51.0  BSP 85.0
+R8 Beauer                   finish 13  SP 26.0  BSP 38.0

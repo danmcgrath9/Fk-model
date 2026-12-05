@@ -1790,3 +1790,64 @@ date,meeting,rule,side,race,horse,ours,open,bsp,won,units,late_scr
 2026-12-04,mornington,L812x16,LAY,8,Mad About Magnus,5.65,5.0,9.31,0,0.92,0
 2026-12-04,mornington,L812x16,LAY,8,Mystic River Queen,4.26,4.33,9.84,0,0.92,0
 2026-12-04,mornington,L1540x15,LAY,8,Ilovediamonds,12.2,9.5,19.0,0,0.92,0
+2026-12-05,ballarat,L1540x15,LAY,1,Pure Pelt,6.92,11.0,15.82,0,0.92,0
+2026-12-05,ballarat,B35firm,BACK,1,Aston,5.19,10.0,4.8,1,3.496,0
+2026-12-05,ballarat,B47firm,BACK,1,Aston,5.19,10.0,4.8,1,3.496,0
+2026-12-05,ballarat,BfavX16,BACK,10,He'll Rip,8.45,7.75,5.2,1,3.864,0
+2026-12-05,ballarat,B47x16,BACK,10,He'll Rip,8.45,7.75,5.2,1,3.864,0
+2026-12-05,ballarat,B47firm,BACK,10,Keep Your Cool,9.98,13.5,6.71,0,-1.0,0
+2026-12-05,ballarat,L812x16,LAY,10,Bustling,5.01,12.0,8.18,0,0.92,0
+2026-12-05,ballarat,L812x16,LAY,10,Cardi Bee,4.58,8.25,8.0,0,0.92,0
+2026-12-05,ballarat,L1540x15,LAY,2,Teine Aulelei,10.1,6.75,19.08,0,0.92,0
+2026-12-05,ballarat,L1540x15,LAY,4,Wingsandpropellers,12.08,51.0,23.39,0,0.92,1
+2026-12-05,ballarat,L1215drift,LAY,4,Miss Slipstream,10.6,7.25,13.36,0,0.92,1
+2026-12-05,ballarat,L1540x15,LAY,5,Two Wolves,13.07,11.5,20.0,0,0.92,0
+2026-12-05,ballarat,L2540drift2,LAY,5,Santa Ana Moon,15.54,13.0,27.0,0,0.92,0
+2026-12-05,ballarat,L1540x15,LAY,5,Santa Ana Moon,15.54,13.0,27.0,0,0.92,0
+2026-12-05,ballarat,L1215drift,LAY,6,Hells Gates,16.45,10.5,13.5,0,0.92,0
+2026-12-05,ballarat,L1540x15,LAY,6,Bella Blaze,12.96,21.0,25.0,0,0.92,0
+2026-12-05,ballarat,L1540x15,LAY,7,Gentle Steel,11.55,10.5,17.6,0,0.92,0
+2026-12-05,ballarat,L2540drift2,LAY,8,Jackknife,44.32,13.0,34.0,0,0.92,0
+2026-12-05,ballarat,L1540x15,LAY,8,Breathless Spirit,12.96,23.0,25.49,0,0.92,0
+2026-12-05,ballarat,L1215drift,LAY,8,Geneva,21.52,10.0,14.5,0,0.92,0
+2026-12-05,ballarat,L1540x15,LAY,8,Roulette King,20.23,12.0,40.0,0,0.92,0
+2026-12-05,ballarat,BfavX16,BACK,9,Revelare,8.05,5.0,4.23,0,-1.0,1
+2026-12-05,ballarat,B47x16,BACK,9,Revelare,8.05,5.0,4.23,0,-1.0,1
+2026-12-05,wangaratta,B47firm,BACK,1,Brilliant Beagle,10.2,8.0,5.25,1,3.91,1
+2026-12-05,wangaratta,B47x16,BACK,1,Brilliant Beagle,10.2,8.0,5.25,1,3.91,1
+2026-12-05,wangaratta,L2540worse,LAY,1,Summoned Lou,62.46,31.0,30.53,0,0.92,1
+2026-12-05,wangaratta,L1540x15,LAY,1,Tara's Crown,11.33,17.0,20.85,0,0.92,1
+2026-12-05,wangaratta,L812x16,LAY,1,Forceofone,5.29,8.0,10.49,0,0.92,1
+2026-12-05,wangaratta,B47firm,BACK,2,Plinian,6.91,10.25,6.09,1,4.6828,0
+2026-12-05,wangaratta,L2540drift2,LAY,3,Titan's Soul,17.03,11.0,27.43,0,0.92,0
+2026-12-05,wangaratta,L1540x15,LAY,3,Titan's Soul,17.03,11.0,27.43,0,0.92,0
+2026-12-05,wangaratta,L812firm,LAY,3,Fiore Darancio,39.07,26.0,11.5,0,0.92,0
+2026-12-05,wangaratta,L2540worse,LAY,3,Asami,82.07,34.0,34.0,0,0.92,0
+2026-12-05,wangaratta,L1540x15,LAY,4,Stand By Me Ned,12.29,7.5,19.57,0,0.92,0
+2026-12-05,wangaratta,L2540drift2,LAY,4,High Country Star,31.97,16.5,36.0,0,0.92,0
+2026-12-05,wangaratta,L1540x15,LAY,4,Darating,14.87,14.0,27.0,0,0.92,0
+2026-12-05,wangaratta,B35firm,BACK,4,Sweater Girl,8.27,7.5,4.42,1,3.1464,0
+2026-12-05,wangaratta,BfavX16,BACK,4,Sweater Girl,8.27,7.5,4.42,1,3.1464,0
+2026-12-05,wangaratta,B47firm,BACK,4,Sweater Girl,8.27,7.5,4.42,1,3.1464,0
+2026-12-05,wangaratta,B47x16,BACK,4,Sweater Girl,8.27,7.5,4.42,1,3.1464,0
+2026-12-05,wangaratta,L1540x15,LAY,4,Kaddari,8.59,7.5,17.5,0,0.92,0
+2026-12-05,wangaratta,L1540x15,LAY,4,Riverlea Prince,11.91,11.5,21.8,0,0.92,0
+2026-12-05,wangaratta,L812x16,LAY,5,Bakersbend,4.35,5.0,8.67,0,0.92,1
+2026-12-05,wangaratta,L1540x15,LAY,5,Mutsuhito,8.59,13.0,18.55,0,0.92,1
+2026-12-05,wangaratta,L2540drift2,LAY,6,Titus Augustus,31.42,15.0,30.84,0,0.92,0
+2026-12-05,wangaratta,L812firm,LAY,6,French Lolly,64.74,18.0,9.9,0,0.92,0
+2026-12-05,wangaratta,L1215drift,LAY,6,Winter Hail,7.26,6.0,13.85,0,0.92,0
+2026-12-05,wangaratta,L1540x15,LAY,6,Jumpin' Jewellette,12.54,13.5,20.0,0,0.92,0
+2026-12-05,wangaratta,L1215drift,LAY,6,Kamchatka,15.87,11.0,14.55,0,0.92,0
+2026-12-05,wangaratta,L1540x15,LAY,7,Point Of Ecstasy,9.67,9.5,18.5,1,-17.5,1
+2026-12-05,wangaratta,L1215drift,LAY,7,Cilento,11.35,7.0,14.38,0,0.92,1
+2026-12-05,wangaratta,L1540x15,LAY,7,Bridgeitall,10.1,13.0,24.0,0,0.92,1
+2026-12-05,wangaratta,B35firm,BACK,7,Black Adam,5.25,15.0,4.4,0,-1.0,1
+2026-12-05,wangaratta,B47firm,BACK,7,Black Adam,5.25,15.0,4.4,0,-1.0,1
+2026-12-05,wangaratta,L1540x15,LAY,7,Moonbird,12.3,23.0,29.0,0,0.92,1
+2026-12-05,wangaratta,L2540drift2,LAY,8,Beauer,32.43,10.0,38.0,0,0.92,1
+2026-12-05,wangaratta,B35firm,BACK,8,Impending Swan,3.33,5.0,3.17,0,-1.0,1
+2026-12-05,wangaratta,L812x16,LAY,8,Cumbrian Queen,6.16,4.4,11.0,0,0.92,1
+2026-12-05,wangaratta,B47x16,BACK,8,Dubai Fountain,10.63,5.0,4.8,0,-1.0,1
+2026-12-05,wangaratta,L1215drift,LAY,8,Hell's Itch,13.79,9.5,14.0,0,0.92,1
+2026-12-05,wangaratta,L1215drift,LAY,8,Tasman Park,8.12,9.5,14.5,0,0.92,1

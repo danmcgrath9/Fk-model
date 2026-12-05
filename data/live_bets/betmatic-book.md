@@ -1524,3 +1524,20 @@ Sat 14 Nov is priced by the model with no hand shade for the leader bias.
   all rules -24.41u.
 - Running record: since live (9 Oct) +443.08u (250 bets, 54 won, +$22,154 at $50); the model +225.41u since 2 Nov
   (138 bets, 29 won), price against Betfair SP 1.46x (108 of 136 beat it).
+## Saturday 5 Dec Ballarat, Balnarring and Wangaratta settled (Form King results, Sun 5:30am)
+- Open book (paper; open = the longer of Form King's open and TAB's first price; Balnarring paper only, no bets):
+  9 bets, 16.37u. Ballarat: Aston R1 2.35u at $10, WON (Betfair SP $4.80), +21.15u; Pure Pelt R1 1.09u at $11, 8th
+  ($15.82); Didn't Miss Many R5 0.98u at $13, 9th ($9.96); Bella Blaze R6 0.57u at $21, 9th ($25.00); Breathless Spirit
+  R8 0.60u at $23, 6th ($25.49); Bustling R10 1.44u at $13, 2nd ($8.18); Saganti R9 scratched. Wangaratta (pre-open
+  prices; the 12:15 Fri re-price ran after the open and is not the record): Lei R3 3.00u at $5, 2nd ($3.65); Black Adam
+  R7 3.26u at $15, 3rd ($4.40); Impending Swan R8 3.08u at $5, 3rd ($3.17). +7.13u (+$357 at $50), 6 of 9 beat Betfair
+  SP (1.67x). No TAB deduction reported.
+- No-Mercer card (card_sat05_plain_open): the same, +7.13u (+$357). Mercer card (card_sat05_mercer_now, prices at
+  8:42am Sat): Aston won at $6, the rest lost, -2.27u (-$114). Neither marked posted.
+- The 9am bet (the founder's own): Black Adam R7 1.52u at $6 (Sportsbet/PointsBet), 3rd (Betfair SP $4.40), -1.52u
+  (-$76), beat Betfair SP. Old rule: none.
+- Back book (paper, back-if-favourite): He'll Rip R10 Ballarat won, Revelare R9 lost, +2.86u; Sweater Girl R4
+  Wangaratta won, +3.15u. BetMatic: nothing sent (send hold).
+- Rules (paper at Betfair SP) on the day: held-on-backtest rules +15.40u, the rest +38.55u, all rules +53.95u.
+- Running record: since live (9 Oct) +450.21u (259 bets, 55 won, +$22,510 at $50); the model +232.54u since 2 Nov
+  (147 bets, 30 won), price against Betfair SP 1.47x (114 of 145 beat it).
