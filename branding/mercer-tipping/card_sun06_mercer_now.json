@@ -1,0 +1,29 @@
+{
+ "day": "Sunday",
+ "date": "6 December",
+ "footer": "Win bets.",
+ "brand": true,
+ "prices_as_at": "2026-12-06T12:38",
+ "meetings": [
+  {
+   "name": "Werribee",
+   "note": "",
+   "bets": [
+    {
+     "race": 1,
+     "time": "1:40PM",
+     "horse": "Long Island Oyster",
+     "price": "$4.80",
+     "units": "3.08u"
+    },
+    {
+     "race": 4,
+     "time": "3:25PM",
+     "horse": "Princing",
+     "price": "$2.45",
+     "units": "3.54u"
+    }
+   ]
+  }
+ ]
+}

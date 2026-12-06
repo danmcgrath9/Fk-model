@@ -1,0 +1,29 @@
+{
+ "day": "Sunday",
+ "date": "6 December",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "Werribee",
+   "note": "",
+   "bets": [
+    {
+     "race": 1,
+     "time": "1:40PM",
+     "horse": "Long Island Oyster",
+     "price": "$7",
+     "units": "3.08u",
+     "rated": "$3.91"
+    },
+    {
+     "race": 4,
+     "time": "3:25PM",
+     "horse": "Princing",
+     "price": "$4.60",
+     "units": "3.54u",
+     "rated": "$3.02"
+    }
+   ]
+  }
+ ]
+}
