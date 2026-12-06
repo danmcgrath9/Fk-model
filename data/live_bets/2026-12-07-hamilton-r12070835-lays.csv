@@ -1,0 +1,82 @@
+race,horse,ours,lay_if_bsp_at_least,lay_if_bsp_at_most,price_now,note,band
+1,Silent Devotion,3.35,8.00,12,3.00,,8-12
+1,Silent Devotion,3.35,15.00,40,3.00,,15-40
+1,Wookeeta,4.82,8.00,12,5.00,first starter: excluded,8-12
+1,Wookeeta,4.82,15.00,40,5.00,first starter: excluded,15-40
+1,The Silver Diamond,5.72,9.15,12,10.00,first starter: excluded,8-12
+1,The Silver Diamond,5.72,15.00,40,10.00,first starter: excluded,15-40
+1,Victimised,6.14,9.83,12,4.60,,8-12
+1,Victimised,6.14,15.00,40,4.60,,15-40
+1,Marvellous Marvin,14.78,22.18,40,5.00,first starter: excluded,15-40
+1,Alsvid,22.57,33.85,40,17.00,first starter: excluded,15-40
+2,Pare Brise,3.20,8.00,12,2.40,,8-12
+2,Pare Brise,3.20,15.00,40,2.40,,15-40
+2,Johnny Tightlips,4.23,8.00,12,3.90,,8-12
+2,Johnny Tightlips,4.23,15.00,40,3.90,,15-40
+2,Pure Pace,7.01,11.22,12,4.80,first starter: excluded,8-12
+2,Pure Pace,7.01,15.00,40,4.80,first starter: excluded,15-40
+2,Flaming Phoenix,7.56,15.00,40,6.00,,15-40
+2,Vain Beauty,11.39,17.09,40,9.50,,15-40
+3,Vellure,2.35,8.00,12,2.20,,8-12
+3,Vellure,2.35,15.00,40,2.20,,15-40
+3,Unclaimed,6.24,9.98,12,6.50,,8-12
+3,Unclaimed,6.24,15.00,40,6.50,,15-40
+3,Fire Type,7.70,15.00,40,5.50,,15-40
+3,Ambisaam,9.92,15.00,40,9.50,,15-40
+3,Nothin' Surer,22.73,34.10,40,7.00,,15-40
+4,Better Shape Up,5.15,8.23,12,5.50,,8-12
+4,Better Shape Up,5.15,15.00,40,5.50,,15-40
+4,Catch A Princess,5.70,9.13,12,4.20,,8-12
+4,Catch A Princess,5.70,15.00,40,4.20,,15-40
+4,Apadana,6.43,10.29,12,6.00,,8-12
+4,Apadana,6.43,15.00,40,6.00,,15-40
+4,Champagne Sabre,11.14,16.71,40,13.00,,15-40
+4,Crackerofanight,12.51,18.77,40,7.50,,15-40
+4,Khan Capital,12.98,19.46,40,12.00,,15-40
+4,Miss Delightful,14.35,21.52,40,16.00,,15-40
+4,Granite Hill,17.39,26.08,40,12.00,,15-40
+4,Water Mill,17.71,26.56,40,10.00,,15-40
+5,The Cellist,3.62,8.00,12,4.00,,8-12
+5,The Cellist,3.62,15.00,40,4.00,,15-40
+5,Castelli In Aria,4.31,8.00,12,2.90,,8-12
+5,Castelli In Aria,4.31,15.00,40,2.90,,15-40
+5,Surfy Pete,6.05,9.68,12,6.00,,8-12
+5,Surfy Pete,6.05,15.00,40,6.00,,15-40
+5,Tell Me Why,7.30,11.68,12,4.40,,8-12
+5,Tell Me Why,7.30,15.00,40,4.40,,15-40
+5,Parkrun,14.12,21.17,40,19.00,,15-40
+5,Sara's Rocket,18.37,27.56,40,14.00,,15-40
+5,Caledonian Summer,25.01,37.52,40,15.00,,15-40
+6,Cliste,6.03,9.64,12,4.20,,8-12
+6,Cliste,6.03,15.00,40,4.20,,15-40
+6,State Of Affairs,8.53,15.00,40,9.50,,15-40
+6,Julep,8.80,15.00,40,7.00,,15-40
+6,Maputo,12.56,18.84,40,6.50,,15-40
+6,I'mnodrummerboy,13.23,19.84,40,17.00,,15-40
+6,Initial Moment,14.91,22.36,40,17.00,,15-40
+6,Limosa,15.26,22.89,40,8.50,,15-40
+6,Duke Of Clarence,15.33,23.00,40,16.00,,15-40
+6,Under Control,15.56,23.34,40,19.00,,15-40
+6,Last Raider,16.97,25.46,40,13.00,,15-40
+6,Hoodys Horse,20.52,30.79,40,16.00,,15-40
+7,Hellofacury,3.52,8.00,12,4.40,,8-12
+7,Hellofacury,3.52,15.00,40,4.40,,15-40
+7,Power Of Time,6.77,10.83,12,7.50,,8-12
+7,Power Of Time,6.77,15.00,40,7.50,,15-40
+7,Hellberg,7.26,11.62,12,4.20,,8-12
+7,Hellberg,7.26,15.00,40,4.20,,15-40
+7,Abby's Crossword,9.37,15.00,40,5.50,,15-40
+7,Somebody Told Me,9.76,15.00,40,7.50,,15-40
+7,Dobkins,14.64,21.96,40,13.00,,15-40
+7,All The Way Baby,25.57,38.35,40,46.00,,15-40
+8,I'm Da Boss,5.21,8.34,12,6.50,,8-12
+8,I'm Da Boss,5.21,15.00,40,6.50,,15-40
+8,Icy Pole,5.94,9.51,12,4.80,,8-12
+8,Icy Pole,5.94,15.00,40,4.80,,15-40
+8,Big Vee,6.06,9.70,12,4.60,,8-12
+8,Big Vee,6.06,15.00,40,4.60,,15-40
+8,Becauseyou're Mine,6.31,10.10,12,6.00,,8-12
+8,Becauseyou're Mine,6.31,15.00,40,6.00,,15-40
+8,Mosquito Award,12.12,18.18,40,8.50,,15-40
+8,Smoke Screen,15.35,23.03,40,10.00,,15-40
+8,Rattle'n'roll,15.85,23.78,40,9.50,,15-40

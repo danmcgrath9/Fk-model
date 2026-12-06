@@ -1,0 +1,11 @@
+race,race_id,horse,plan,price,price_now,open,fk_open,tab_open,model_price,value,angles,stake,hurdle,result,returned
+1,HTON_071226_1,Silent Devotion,top_pick,3.0,3.0,2.9,2.9,2.9,3.25,-0.109,Already run to today's class; Proven wet on a wet track; Class drop (rating); Blinkers first time,1.0,no,,
+2,HTON_071226_2,Pare Brise,top_pick,2.4,2.4,2.4,2.4,2.4,3.08,-0.221,Already run to today's class; Above the field in all three sections; EARLY ONLY: bet near the open,1.0,no,,
+3,HTON_071226_3,Vellure,top_pick,2.2,2.2,3.55,3.55,3.5,2.55,0.391,Already run to today's class; Class drop (rating),1.0,no,,
+4,HTON_071226_4,Better Shape Up,top_pick,5.5,5.5,6.0,6.0,6.0,5.34,0.124,,1.0,no,,
+5,HTON_071226_5,The Cellist,top_pick,4.0,4.0,4.0,4.0,4.0,3.76,0.064,Already run to today's class; Above the field in all three sections,1.0,no,,
+6,HTON_071226_6,Cliste,top_pick,4.2,4.2,6.0,6.0,6.0,6.19,-0.03,"Beaten by the pace last start; Third-up, improving",1.0,no,,
+7,HTON_071226_7,Hellofacury,EDGE,4.4,4.4,4.4,4.4,4.4,3.67,0.2,"Third-up, improving; Late 600 beyond the tempo; Above the field in all three sections",2.19,no,,
+7,HTON_071226_7,Hellofacury,value_20c,4.4,4.4,4.4,4.4,4.4,3.67,0.2,"Third-up, improving; Late 600 beyond the tempo; Above the field in all three sections",2.19,no,,
+7,HTON_071226_7,Hellofacury,top_pick,4.4,4.4,4.4,4.4,4.4,3.67,0.2,"Third-up, improving; Late 600 beyond the tempo; Above the field in all three sections",1.0,no,,
+8,HTON_071226_8,Big Vee,top_pick,4.6,4.6,4.8,4.8,4.6,5.73,-0.162,,1.0,no,,

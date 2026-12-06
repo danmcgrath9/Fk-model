@@ -1,119 +1,114 @@
-# Hamilton Mon 7 Dec, official going, final fields; no market yet; PROVISIONAL: 19 runners without a rider
-1, Jondens Boy, 0, 0, tab_open 26
-1, The Cleaning Maid, 0, 0, tab_open 26
-1, Everrose, 0, 0, tab_open 15
-1, Marvellous Marvin, 0, 0, tab_open 6
-1, Alsvid, 0, 0, tab_open 8
-1, Silent Devotion, 0, 0, tab_open 2.9
-1, The Silver Diamond, 0, 0, tab_open 15
-1, Victimised, 0, 0, tab_open 4.4
-1, Spellbinding, 0, 0, tab_open 51
-1, Wookeeta, 0, 0, tab_open 4.4
-2, Smart And Mighty, 0, 0, tab_open 26
-2, A Little Reward, 0, 0, tab_open 101
-2, Malawi Man, 0, 0, tab_open 51
-2, Set Boom, 0, 0, tab_open 51
-2, Slightly Salty, 0, 0, tab_open 51
-2, San Marco Kid, 0, 0
-2, Full Of Knowledge, 0, 0, tab_open 51
-2, Johnny Tightlips, 0, 0, tab_open 3.5
-2, Billy Be Good, 0, 0, tab_open 51
-2, Tikiela, 0, 0, tab_open 15
-2, Pare Brise, 0, 0, tab_open 2.4
-2, Vain Beauty, 0, 0, tab_open 6
-2, Flaming Phoenix, 0, 0, tab_open 8
-2, Pure Pace, 0, 0, tab_open 8
-3, Tarin's Rock, 0, 0, tab_open 101
-3, Mo Mo's Choise, 0, 0, tab_open 11
-3, Keepy Uppy, SCR
-3, Ambisaam, 0, 0, tab_open 6
-3, Malbec, SCR
-3, Tycoon Iggy, 0, 0, tab_open 101
-3, Jack Will, 0, 0, tab_open 11
-3, Rose Of Lima, 0, 0, tab_open 26
-3, Inthepink, 0, 0, tab_open 51
-3, Fire Type, 0, 0, tab_open 4.4
-3, Unclaimed, 0, 0, tab_open 8
-3, Song'n'dance, 0, 0, tab_open 101
-3, Vellure, 0, 0, tab_open 3.5
-3, Nothin' Surer, 0, 0, tab_open 11
-3, Overthinker, 0, 0, tab_open 11
-3, Musical Journey, 0, 0, tab_open 15
-4, Champagne Sabre, 0, 0, tab_open 8
-4, Power Of Hindsight, SCR
-4, Bologna Baby, SCR
-4, Xiguous Equus, SCR
-4, Sloane Raider, 0, 0, tab_open 11
-4, Granite Hill, 0, 0, tab_open 26
-4, Miss Delightful, 0, 0, tab_open 15
-4, Better Shape Up, 0, 0, tab_open 6
-4, Lady Colonist, 0, 0, tab_open 11
-4, Awaywiththepixies, 0, 0, tab_open 101
-4, Crackerofanight, 0, 0, tab_open 8
-4, Money Bags, 0, 0
-4, Khan Capital, 0, 0, tab_open 15
-4, Apadana, 0, 0, tab_open 4.4
-4, Catch A Princess, 0, 0, tab_open 8
-4, Water Mill, 0, 0, tab_open 6
-4, Typhoon Bassett, 0, 0, tab_open 51
-5, Surfy Pete, 0, 0, tab_open 8
-5, Mallee Maid, 0, 0, tab_open 101
-5, High Altitude, 0, 0, tab_open 51
-5, Quizlet, 0, 0, tab_open 101
-5, Chica Con Suerte, 0, 0, tab_open 101
-5, The Cast Off, 0, 0, tab_open 101
-5, Castelli In Aria, 0, 0, tab_open 3
-5, Sara's Rocket, 0, 0, tab_open 11
-5, Ain't Tellin, 0, 0, tab_open 51
-5, Parkrun, 0, 0, tab_open 15
-5, Tell Me Why, 0, 0, tab_open 4
-5, Caledonian Summer, 0, 0, tab_open 8
-5, The Cellist, 0, 0, tab_open 4
-6, Semper Fortis, SCR
-6, Hoodys Horse, 0, 0, tab_open 26
-6, Last Raider, 0, 0, tab_open 11
-6, Circa, SCR
-6, Maputo, 0, 0, tab_open 6
-6, Initial Moment, 0, 0, tab_open 15
-6, Duke Of Clarence, 0, 0, tab_open 15
-6, State Of Affairs, 0, 0, tab_open 8
-6, High Heeled, 0, 0, tab_open 51
-6, Limosa, 0, 0, tab_open 11
-6, Cliste, 0, 0, tab_open 6
-6, Meritage, 0, 0, tab_open 15
-6, Under Control, 0, 0, tab_open 15
-6, I'mnodrummerboy, 0, 0, tab_open 8
-6, Creusa, 0, 0, tab_open 15
-6, Julep, 0, 0, tab_open 6
-7, Our Ellie Rose, 0, 0, tab_open 101
-7, Ask For More, SCR
-7, All The Way Baby, 0, 0, tab_open 26
-7, Bare To Witness, 0, 0, tab_open 51
-7, Tarshin, 0, 0, tab_open 15
-7, Hellberg, 0, 0, tab_open 6
-7, The Bantam, 0, 0, tab_open 26
-7, Dobkins, 0, 0, tab_open 11
-7, Power Of Time, 0, 0, tab_open 11
-7, Abby's Crossword, 0, 0, tab_open 4.4
-7, Darn Hot Miss, 0, 0, tab_open 11
-7, Black Aces, 0, 0, tab_open 15
-7, Two Stroke Baby, 0, 0, tab_open 11
-7, Hellofacury, 0, 0, tab_open 4.4
-7, Somebody Told Me, 0, 0, tab_open 8
-8, Galaxy Turf, SCR
-8, Monsoon Reins, SCR
-8, Knuckle, 0, 0, tab_open 51
-8, The Mount, 0, 0, tab_open 26
-8, Don't Matta Me, SCR
-8, I'm Da Boss, 0, 0, tab_open 11
-8, Flying Capital, 0, 0, tab_open 8
-8, Icy Pole, 0, 0, tab_open 8
-8, Becauseyou're Mine, 0, 0, tab_open 6
-8, Mosquito Award, 0, 0, tab_open 15
-8, Rattle'n'roll, 0, 0, tab_open 11
-8, Noubentekh, 0, 0, tab_open 26
-8, Smoke Screen, 0, 0, tab_open 6
-8, True Spirit, 0, 0, tab_open 11
-8, Big Vee, 0, 0, tab_open 4.6
-8, Invisible Caravan, 0, 0, tab_open 26
-8, Pee Plater, 0, 0, tab_open 15
+# Hamilton Mon 7 Dec, official going, final fields; market open in R1,2,3,4,5,6,7,8; PROVISIONAL: 1 runners without a rider
+1, Jondens Boy, 71.00, 71.00, fk_open 26.00 tab_open 26
+1, The Cleaning Maid, 71.00, 71.00, fk_open 26.00 tab_open 26
+1, Everrose, SCR, fk_open 15.00
+1, Marvellous Marvin, 5.00, 5.00, fk_open 6.00 tab_open 6
+1, Alsvid, 17.00, 17.00, fk_open 8.00 tab_open 8
+1, Silent Devotion, 3.00, 3.00, fk_open 2.90 tab_open 2.9
+1, The Silver Diamond, 10.00, 10.00, fk_open 15.00 tab_open 15
+1, Victimised, 4.60, 4.60, fk_open 4.40 tab_open 4.4
+1, Spellbinding, 61.00, 61.00, fk_open 51.00 tab_open 51
+1, Wookeeta, 5.00, 5.00, fk_open 4.40 tab_open 4.4
+2, Smart And Mighty, 41.00, 41.00, fk_open 26.00 tab_open 26
+2, A Little Reward, 151.00, 151.00, fk_open 101.00 tab_open 101
+2, Malawi Man, 81.00, 81.00, fk_open 51.00 tab_open 51
+2, Set Boom, 71.00, 71.00, fk_open 51.00 tab_open 51
+2, Slightly Salty, 151.00, 151.00, fk_open 51.00 tab_open 51
+2, Full Of Knowledge, 71.00, 71.00, fk_open 51.00 tab_open 51
+2, Johnny Tightlips, 3.90, 3.90, fk_open 3.50 tab_open 3.5
+2, Billy Be Good, 61.00, 61.00, fk_open 51.00 tab_open 51
+2, Tikiela, 41.00, 41.00, fk_open 15.00 tab_open 15
+2, Pare Brise, 2.40, 2.40, fk_open 2.40 tab_open 2.4
+2, Vain Beauty, 9.50, 9.50, fk_open 6.00 tab_open 6
+2, Flaming Phoenix, 6.00, 6.00, fk_open 8.00 tab_open 8
+2, Pure Pace, 4.80, 4.80, fk_open 8.00 tab_open 8
+3, Tarin's Rock, 151.00, 151.00, fk_open 101.00 tab_open 101
+3, Mo Mo's Choise, 19.00, 19.00, fk_open 11.00 tab_open 11
+3, Keepy Uppy, SCR, fk_open 51.00
+3, Ambisaam, 9.50, 9.50, fk_open 6.00 tab_open 6
+3, Malbec, SCR, fk_open 81.00
+3, Tycoon Iggy, 151.00, 151.00, fk_open 101.00 tab_open 101
+3, Jack Will, 21.00, 21.00, fk_open 11.00 tab_open 11
+3, Rose Of Lima, 41.00, 41.00, fk_open 26.00 tab_open 26
+3, Inthepink, 101.00, 101.00, fk_open 51.00 tab_open 51
+3, Fire Type, 5.50, 5.50, fk_open 4.40 tab_open 4.4
+3, Unclaimed, 6.50, 6.50, fk_open 7.00 tab_open 8
+3, Song'n'dance, 151.00, 151.00, fk_open 101.00 tab_open 101
+3, Vellure, 2.20, 2.20, fk_open 3.55 tab_open 3.5
+3, Nothin' Surer, 7.00, 7.00, fk_open 11.00 tab_open 11
+3, Overthinker, 21.00, 21.00, fk_open 11.00 tab_open 11
+3, Musical Journey, 26.00, 26.00, fk_open 15.50 tab_open 15
+4, Champagne Sabre, 13.00, 13.00, fk_open 8.00 tab_open 8
+4, Power Of Hindsight, 151.00, 151.00, fk_open 101.00 tab_open 101
+4, Bologna Baby, 126.00, 126.00, fk_open 81.00 tab_open 81
+4, Xiguous Equus, 91.00, 91.00, fk_open 81.00 tab_open 81
+4, Sloane Raider, 27.00, 27.00, fk_open 11.00 tab_open 11
+4, Granite Hill, 12.00, 12.00, fk_open 26.00 tab_open 26
+4, Miss Delightful, 16.00, 16.00, fk_open 15.00 tab_open 15
+4, Better Shape Up, 5.50, 5.50, fk_open 6.00 tab_open 6
+4, Lady Colonist, SCR, fk_open 11.00
+4, Awaywiththepixies, 151.00, 151.00, fk_open 101.00 tab_open 101
+4, Crackerofanight, 7.50, 7.50, fk_open 8.00 tab_open 8
+4, Khan Capital, 12.00, 12.00, fk_open 15.00 tab_open 15
+4, Apadana, 6.00, 6.00, fk_open 4.40 tab_open 4.4
+4, Catch A Princess, 4.20, 4.20, fk_open 8.00 tab_open 8
+4, Water Mill, 10.00, 10.00, fk_open 6.00 tab_open 6
+5, Surfy Pete, 6.00, 6.00, fk_open 8.00 tab_open 8
+5, Mallee Maid, 101.00, 101.00, fk_open 101.00 tab_open 101
+5, High Altitude, 51.00, 51.00, fk_open 51.00 tab_open 51
+5, Quizlet, 101.00, 101.00, fk_open 91.00 tab_open 101
+5, Chica Con Suerte, 126.00, 126.00, fk_open 101.00 tab_open 101
+5, The Cast Off, 101.00, 101.00, fk_open 96.00 tab_open 101
+5, Castelli In Aria, 2.90, 2.90, fk_open 2.95 tab_open 3
+5, Sara's Rocket, 14.00, 14.00, fk_open 12.00 tab_open 11
+5, Ain't Tellin, SCR, fk_open 51.00
+5, Parkrun, 19.00, 19.00, fk_open 15.00 tab_open 15
+5, Tell Me Why, 4.40, 4.40, fk_open 4.30 tab_open 4
+5, Caledonian Summer, 15.00, 15.00, fk_open 8.00 tab_open 8
+5, The Cellist, 4.00, 4.00, fk_open 4.00 tab_open 4
+6, Semper Fortis, SCR, fk_open 15.00
+6, Hoodys Horse, 16.00, 16.00, fk_open 18.33 tab_open 26
+6, Last Raider, 13.00, 13.00, fk_open 11.50 tab_open 11
+6, Circa, SCR, fk_open 26.00
+6, Maputo, 6.50, 6.50, fk_open 6.00 tab_open 6
+6, Initial Moment, 17.00, 17.00, fk_open 15.50 tab_open 15
+6, Duke Of Clarence, 16.00, 16.00, fk_open 15.50 tab_open 15
+6, State Of Affairs, 9.50, 9.50, fk_open 8.25 tab_open 8
+6, High Heeled, 91.00, 91.00, fk_open 56.00 tab_open 51
+6, Limosa, 8.50, 8.50, fk_open 9.75 tab_open 11
+6, Cliste, 4.20, 4.20, fk_open 6.00 tab_open 6
+6, Meritage, 18.00, 18.00, fk_open 15.50 tab_open 15
+6, Under Control, 19.00, 19.00, fk_open 15.50 tab_open 15
+6, I'mnodrummerboy, 17.00, 17.00, fk_open 8.25 tab_open 8
+6, Creusa, 18.00, 18.00, fk_open 15.50 tab_open 15
+6, Julep, 7.00, 7.00, fk_open 6.00 tab_open 6
+7, Our Ellie Rose, 151.00, 151.00, fk_open 126.00 tab_open 101
+7, Ask For More, 151.00, 151.00, fk_open 81.00 tab_open 81
+7, All The Way Baby, 46.00, 46.00, fk_open 28.50 tab_open 26
+7, Bare To Witness, 101.00, 101.00, fk_open 56.00 tab_open 51
+7, Tarshin, 27.00, 27.00, fk_open 16.33 tab_open 15
+7, Hellberg, 4.20, 4.20, fk_open 6.25 tab_open 6
+7, The Bantam, 35.00, 35.00, fk_open 28.50 tab_open 26
+7, Dobkins, 13.00, 13.00, fk_open 12.00 tab_open 11
+7, Power Of Time, 7.50, 7.50, fk_open 10.17 tab_open 11
+7, Abby's Crossword, 5.50, 5.50, fk_open 4.60 tab_open 4.4
+7, Black Aces, 23.00, 23.00, fk_open 16.33 tab_open 15
+7, Two Stroke Baby, 27.00, 27.00, fk_open 12.00 tab_open 11
+7, Hellofacury, 4.40, 4.40, fk_open 4.40 tab_open 4.4
+7, Somebody Told Me, 7.50, 7.50, fk_open 7.00 tab_open 8
+8, Galaxy Turf, 126.00, 126.00, fk_open 81.00 tab_open 81
+8, Monsoon Reins, 31.00, 31.00, fk_open 15.00 tab_open 15
+8, Knuckle, 101.00, 101.00, fk_open 56.00 tab_open 51
+8, The Mount, 34.00, 34.00, fk_open 28.50 tab_open 26
+8, Don't Matta Me, SCR, fk_open 26.00
+8, I'm Da Boss, 6.50, 6.50, fk_open 9.25 tab_open 11
+8, Icy Pole, 4.80, 4.80, fk_open 7.67 tab_open 8
+8, Becauseyou're Mine, 6.00, 6.00, fk_open 6.25 tab_open 6
+8, Mosquito Award, 8.50, 8.50, fk_open 13.50 tab_open 15
+8, Rattle'n'roll, 9.50, 9.50, fk_open 11.50 tab_open 11
+8, Noubentekh, 35.00, 35.00, fk_open 28.50 tab_open 26
+8, Smoke Screen, 10.00, 10.00, fk_open 6.25 tab_open 6
+8, True Spirit, SCR, fk_open 11.50
+8, Big Vee, 4.60, 4.60, fk_open 4.80 tab_open 4.6
+8, Invisible Caravan, 51.00, 51.00, fk_open 28.50 tab_open 26
+8, Pee Plater, 27.00, 27.00, fk_open 16.50 tab_open 15
