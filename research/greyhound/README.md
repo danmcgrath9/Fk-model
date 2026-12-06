@@ -9796,6 +9796,7 @@ published November, so there is no BSP yet.
 | 2 Dec | 47098336758 | 47 | 47 | 38 | 10 | 10 | 2 | 3.65 | 20.13 | -17.45 | 0 | 0 | 6, 0, -6.00 (-100.0%) | 1, 0, -1.00 (-100.0%) |
 | 3 Dec | 47269188541 | 50 | 50 | 39 | 17 | 17 | 6 | 6.80 | 34.16 | -2.19 | 0 | 0 | 4, 0, -4.00 (-100.0%) | 0 |
 | 4 Dec | 47515687557 | 47 | 48 | 32 | 6 | 6 | 3 | 2.31 | 15.94 | +10.22 | 0 | 0 | 2, 2, +13.40 (+670.0%) | 1, 1, +2.40 (+240.0%) |
+| 5 Dec | 47645173545 | 24 | 24 | 12 | 3 | 3 | 0 | 0.92 | 4.72 | -4.72 | 0 | 0 | 1, 0, -1.00 (-100.0%) | 0 |
 
 All four 15 Nov bets opened shorter on TAB than GRV's evening price (TAB at 24% to 49% of it) and below the card's own
 blended price, the same pattern as the first nine nights. Two won, at TAB's first price less the deduction: +5.77
@@ -9996,10 +9997,18 @@ blended price at TAB's first price, and the rule at TAB's open made no bet. The 
 and both won, +13.40 units: Diamond Archie (Bendigo R10) at $12.00, +11.00, and Step Up Boys (Healesville R1) at
 $3.40, +2.40. At 1.2x it took Step Up Boys, +2.40. The kept rows of earlier days stay as first scored.
 
-The card as sent so far, 6 Nov to 4 Dec: 207 bets, 205 settled (one refund, one void), 81 winners against 83.44
-expected at the prices taken (A/E 0.97), 482.56 units staked, -10.40 units won (-2.2% at the card's units, -3.7% flat),
-+1.84 at the best first price of three. The rule at TAB's open has made no bet yet. The corrected blend so far: 43
-bets at 1.1x (13 won, +44.00 units) and 18 at 1.2x (6 won, +18.70), each day as first scored; Blue Storm's +5.00 at
+Three 5 Dec bets on the card as sent, none won: -4.72 units on 4.72 staked (-100.0% at the card's units, -100.0%
+flat), -4.72 at the best first price of three. Paw Jaxson (The Meadows R10) lost at TAB's first $3.70, Geraldton Crew
+(The Meadows R12) at $3.00 and Cessna Titan (Cranbourne R10) at $3.30. TAB's first prices came between 7:41am
+(Cranbourne) and 7:54am (The Meadows) on race morning, after the card (made at about 10:53pm on 4 Dec), so every bet
+could have been taken. None was still 1.3x the card's blended price at TAB's first price, and the rule at TAB's open
+made no bet. The corrected blend took one bet at 1.1x, Kiwi Birchip (The Meadows R5) at $4.80, which lost, -1.00
+unit. It took no bet at 1.2x. The kept rows of earlier days stay as first scored.
+
+The card as sent so far, 6 Nov to 5 Dec: 210 bets, 208 settled (one refund, one void), 81 winners against 84.36
+expected at the prices taken (A/E 0.96), 487.28 units staked, -15.12 units won (-3.1% at the card's units, -5.1% flat),
+-2.88 at the best first price of three. The rule at TAB's open has made no bet yet. The corrected blend so far: 44
+bets at 1.1x (13 won, +43.00 units) and 18 at 1.2x (6 won, +18.70), each day as first scored; Blue Storm's +5.00 at
 both is in those totals and came from a market TAB opened before the card.
 
 Results go here as they come in.
