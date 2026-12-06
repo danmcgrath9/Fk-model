@@ -1541,3 +1541,13 @@ Sat 14 Nov is priced by the model with no hand shade for the leader bias.
 - Rules (paper at Betfair SP) on the day: held-on-backtest rules +15.40u, the rest +38.55u, all rules +53.95u.
 - Running record: since live (9 Oct) +450.21u (259 bets, 55 won, +$22,510 at $50); the model +232.54u since 2 Nov
   (147 bets, 30 won), price against Betfair SP 1.47x (114 of 145 beat it).
+## Sunday 6 Dec Werribee settled (Form King results, Mon 5:30am)
+- Open book (paper only; open = the longer of Form King's open and TAB's first price): 2 bets, 6.62u. Long Island
+  Oyster R1 3.08u at $7, WON (Betfair SP $4.00), +18.48u; Princing R4 3.54u at $4.60, 2nd ($3.03). +14.94u (+$747 at
+  $50), 2 of 2 beat Betfair SP (1.62x). No TAB deduction reported.
+- No-Mercer card (card_sun06_plain_open): the same, +14.94u (+$747). Mercer card (card_sun06_mercer_now, prices at
+  12:38pm Sun): Long Island Oyster won at $4.80, +8.16u (+$408). Neither marked posted.
+- The 9am bets: none. Old rule: none. Back book: no backs. BetMatic: nothing sent (send hold).
+- Rules (paper at Betfair SP) on the day: held-on-backtest rules +5.65u, the rest +3.99u, all rules +9.64u.
+- Running record: since live (9 Oct) +465.15u (261 bets, 56 won, +$23,257 at $50); the model +247.48u since 2 Nov
+  (149 bets, 31 won), price against Betfair SP 1.48x (116 of 147 beat it).
