@@ -133,6 +133,9 @@ def cmd_delete(a) -> int:
     ids = sorted(manifest)
     url = load_settings().database_url
     with connect(url, autocommit=True) as conn:
+        # A full disk locks the project read-only (18 Nov and 7 Dec 2026); this session lifts the lock for itself so
+        # the delete that frees the disk can run, as scripts/db_slim.py does.
+        conn.execute("set session characteristics as transaction read write")
         def sizes() -> str:
             db_mb, e_mb = conn.execute(
                 "select pg_database_size(current_database()), pg_total_relation_size('fk.entries')").fetchone()
