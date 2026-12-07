@@ -1,0 +1,36 @@
+{
+ "day": "Tuesday",
+ "date": "8 December",
+ "footer": "Win bets.",
+ "brand": true,
+ "prices_as_at": "2026-12-08T10:14",
+ "meetings": [
+  {
+   "name": "Stony Creek",
+   "note": "",
+   "bets": [
+    {
+     "race": 3,
+     "time": "3:00PM",
+     "horse": "Zeffirelli",
+     "price": "$2",
+     "units": "8.42u"
+    },
+    {
+     "race": 6,
+     "time": "4:30PM",
+     "horse": "Intimeofneed",
+     "price": "$2.40",
+     "units": "3.88u"
+    },
+    {
+     "race": 7,
+     "time": "5:00PM",
+     "horse": "Tassadar",
+     "price": "$12",
+     "units": "1.41u"
+    }
+   ]
+  }
+ ]
+}

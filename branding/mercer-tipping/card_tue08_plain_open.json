@@ -1,0 +1,37 @@
+{
+ "day": "Tuesday",
+ "date": "8 December",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "Stony Creek",
+   "note": "",
+   "bets": [
+    {
+     "race": 3,
+     "time": "3:00PM",
+     "horse": "Zeffirelli",
+     "price": "$3",
+     "units": "8.42u",
+     "rated": "$1.79"
+    },
+    {
+     "race": 6,
+     "time": "4:30PM",
+     "horse": "Intimeofneed",
+     "price": "$7",
+     "units": "3.88u",
+     "rated": "$3.24"
+    },
+    {
+     "race": 7,
+     "time": "5:00PM",
+     "horse": "Tassadar",
+     "price": "$8.50",
+     "units": "1.41u",
+     "rated": "$6.38"
+    }
+   ]
+  }
+ ]
+}
