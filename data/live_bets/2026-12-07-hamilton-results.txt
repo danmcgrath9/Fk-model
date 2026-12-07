@@ -1,0 +1,105 @@
+## hamilton-20261207: 104 entries (from Betwatch, 8 Dec: the database is read-only. 'unplaced' = ran, out of the first four; SP = TAB's last price before the jump; BSP rounded)
+R1 Silent Devotion          finish 1  SP 2.50  BSP 2.93
+R1 Victimised               finish 2  SP 6.50  BSP 7.47
+R1 Marvellous Marvin        finish 3  SP 9  BSP 13.50
+R1 The Silver Diamond       finish 4  SP 9  BSP 9.29
+R1 Alsvid                   finish unplaced  SP 12  BSP 14.54
+R1 Jondens Boy              finish unplaced  SP 61  BSP 95
+R1 Wookeeta                 finish unplaced  SP 3.10  BSP 3.15
+R1 Spellbinding             finish unplaced  SP 81  BSP 120
+R1 The Cleaning Maid        finish unplaced  SP 81  BSP 196.55
+R2 Pare Brise               finish 1  SP 2.60  BSP 2.79
+R2 Flaming Phoenix          finish 2  SP 6  BSP 7.60
+R2 Vain Beauty              finish 3  SP 11  BSP 15.50
+R2 Full Of Knowledge        finish 4  SP 41  BSP 60
+R2 A Little Reward          finish unplaced  SP 151  BSP 1000
+R2 Billy Be Good            finish unplaced  SP 71  BSP 160
+R2 Johnny Tightlips         finish unplaced  SP 5  BSP 8
+R2 Malawi Man               finish unplaced  SP 81  BSP 179.23
+R2 Set Boom                 finish unplaced  SP 71  BSP 90
+R2 Smart And Mighty         finish unplaced  SP 34  BSP 83.52
+R2 Pure Pace                finish unplaced  SP 3.70  BSP 3.63
+R2 Slightly Salty           finish unplaced  SP 151  BSP 362.55
+R2 Tikiela                  finish unplaced  SP 41  BSP 50
+R3 Nothin' Surer            finish 1  SP 7.50  BSP 11.32
+R3 Vellure                  finish 2  SP 1.70  BSP 1.72
+R3 Unclaimed                finish 3  SP 5.50  BSP 7
+R3 Jack Will                finish 4  SP 21  BSP 36
+R3 Fire Type                finish unplaced  SP 9.50  BSP 13
+R3 Inthepink                finish unplaced  SP 151  BSP 394.52
+R3 Mo Mo's Choise           finish unplaced  SP 23  BSP 43.05
+R3 Tarin's Rock             finish unplaced  SP 151  BSP 650
+R3 Tycoon Iggy              finish unplaced  SP 151  BSP 1000
+R3 Musical Journey          finish unplaced  SP 51  BSP 123.58
+R3 Song'n'dance             finish unplaced  SP 151  BSP 635.42
+R3 Ambisaam                 finish unplaced  SP 19  BSP 30
+R3 Rose Of Lima             finish unplaced  SP 151  BSP 1000
+R3 Overthinker              finish unplaced  SP 41  BSP 55
+R4 Granite Hill             finish 1  SP 10  BSP 10.83
+R4 Apadana                  finish 2  SP 9.50  BSP 14
+R4 Miss Delightful          finish 3  SP 19  BSP 27
+R4 Catch A Princess         finish 4  SP 3.50  BSP 3.30
+R4 Awaywiththepixies        finish unplaced  SP 151  BSP 479.69
+R4 Better Shape Up          finish unplaced  SP 4  BSP 5.30
+R4 Champagne Sabre          finish unplaced  SP 11  BSP 18.12
+R4 Crackerofanight          finish unplaced  SP 8  BSP 10.73
+R4 Khan Capital             finish unplaced  SP 14  BSP 12.77
+R4 Water Mill               finish unplaced  SP 11  BSP 16.45
+R4 Sloane Raider            finish unplaced  SP 26  BSP 34.43
+R4 Power Of Hindsight       finish unplaced  SP 151  BSP 790.54
+R4 Bologna Baby             finish unplaced  SP 151  BSP 812.76
+R4 Xiguous Equus            finish unplaced  SP 151  BSP 412.46
+R5 Sara's Rocket            finish 1  SP 15  BSP 20.21
+R5 Tell Me Why              finish 2  SP 7  BSP 10.37
+R5 The Cellist              finish 3  SP 3.70  BSP 5.10
+R5 Castelli In Aria         finish 4  SP 2.90  BSP 2.68
+R5 Caledonian Summer        finish unplaced  SP 34  BSP 85
+R5 Parkrun                  finish unplaced  SP 12  BSP 21.66
+R5 Surfy Pete               finish unplaced  SP 4.20  BSP 4.50
+R5 High Altitude            finish unplaced  SP 61  BSP 110
+R5 Quizlet                  finish unplaced  SP 151  BSP 554.85
+R5 The Cast Off             finish unplaced  SP 151  BSP 709.12
+R5 Chica Con Suerte         finish unplaced  SP 151  BSP 898.77
+R5 Mallee Maid              finish unplaced  SP 151  BSP 441.89
+R6 Cliste                   finish 1  SP 4  BSP 6.58
+R6 Initial Moment           finish 2  SP 26  BSP 33.49
+R6 Maputo                   finish 3  SP 6.50  BSP 5.27
+R6 Under Control            finish 4  SP 14  BSP 14.12
+R6 State Of Affairs         finish unplaced  SP 10  BSP 15.50
+R6 Duke Of Clarence         finish unplaced  SP 9.50  BSP 11.50
+R6 Hoodys Horse             finish unplaced  SP 19  BSP 32
+R6 I'mnodrummerboy          finish unplaced  SP 12  BSP 12.44
+R6 Last Raider              finish unplaced  SP 15  BSP 24
+R6 Julep                    finish unplaced  SP 7.50  BSP 8.60
+R6 High Heeled              finish unplaced  SP 151  BSP 671.25
+R6 Limosa                   finish unplaced  SP 12  BSP 14.50
+R6 Creusa                   finish unplaced  SP 19  BSP 26
+R6 Meritage                 finish unplaced  SP 26  BSP 30.45
+R7 Power Of Time            finish 1  SP 4.60  BSP 5.20
+R7 The Bantam               finish 2  SP 34  BSP 42
+R7 Hellofacury              finish 3  SP 3.40  BSP 3.50
+R7 Abby's Crossword         finish 4  SP 7.50  BSP 10.45
+R7 Hellberg                 finish unplaced  SP 5  BSP 5.80
+R7 Somebody Told Me         finish unplaced  SP 7  BSP 11.50
+R7 Black Aces               finish unplaced  SP 16  BSP 23
+R7 Dobkins                  finish unplaced  SP 19  BSP 17.50
+R7 Two Stroke Baby          finish unplaced  SP 51  BSP 90
+R7 All The Way Baby         finish unplaced  SP 71  BSP 115.97
+R7 Bare To Witness          finish unplaced  SP 71  BSP 140
+R7 Tarshin                  finish unplaced  SP 51  BSP 65
+R7 Our Ellie Rose           finish unplaced  SP 61  BSP 437.39
+R7 Ask For More             finish unplaced  SP 151  BSP 1000
+R8 Rattle'n'roll            finish 1  SP 12  BSP 15.00
+R8 Smoke Screen             finish 2  SP 10  BSP 18
+R8 Pee Plater               finish 3  SP 41  BSP 48
+R8 I'm Da Boss              finish 4  SP 6  BSP 6.04
+R8 Big Vee                  finish unplaced  SP 3.90  BSP 5.70
+R8 Icy Pole                 finish unplaced  SP 5  BSP 6.80
+R8 Invisible Caravan        finish unplaced  SP 71  BSP 120
+R8 Becauseyou're Mine       finish unplaced  SP 5  BSP 5.51
+R8 Mosquito Award           finish unplaced  SP 10  BSP 10
+R8 The Mount                finish unplaced  SP 18  BSP 14.04
+R8 Knuckle                  finish unplaced  SP 151  BSP 460.17
+R8 Noubentekh               finish unplaced  SP 51  BSP 53.62
+R8 Monsoon Reins            finish unplaced  SP 71  BSP 125.06
+R8 Galaxy Turf              finish unplaced  SP 151  BSP 962.29

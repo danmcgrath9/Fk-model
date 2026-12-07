@@ -1551,3 +1551,15 @@ Sat 14 Nov is priced by the model with no hand shade for the leader bias.
 - Rules (paper at Betfair SP) on the day: held-on-backtest rules +5.65u, the rest +3.99u, all rules +9.64u.
 - Running record: since live (9 Oct) +465.15u (261 bets, 56 won, +$23,257 at $50); the model +247.48u since 2 Nov
   (149 bets, 31 won), price against Betfair SP 1.48x (116 of 147 beat it).
+## Monday 7 Dec Hamilton settled (Betwatch results, Tue 5:30am: the database is read-only, its disk is full)
+- Results from Betwatch (finish, TAB's last price as SP, Betfair SP), as on 18 Nov; Form King's results will replace
+  them once the database can be written again.
+- Open book (paper; open = the longer of Form King's open and TAB's first price): 4 bets, 9.56u. Vellure R3 5.84u at
+  $3.55, 2nd (Betfair SP $1.72); Power Of Time R7 1.31u at $11, WON ($5.20), +13.10u; Icy Pole R8 1.62u at $8,
+  unplaced ($6.80); Mosquito Award R8 0.79u at $15, unplaced ($10). +4.85u (+$243 at $50), 4 of 4 beat Betfair SP
+  (1.83x). No TAB deduction reported. No cards made for Monday.
+- The 9am bets: none. Old rule: none. Back book (paper, back-if-favourite): Maputo R6 3rd, -1.00u. BetMatic: nothing
+  sent (send hold).
+- Rules (paper at Betfair SP) on the day: held-on-backtest rules -3.00u, the rest +5.75u, all rules +2.75u.
+- Running record: since live (9 Oct) +470.00u (265 bets, 57 won, +$23,500 at $50); the model +252.33u since 2 Nov
+  (153 bets, 32 won), price against Betfair SP 1.49x (120 of 151 beat it).
