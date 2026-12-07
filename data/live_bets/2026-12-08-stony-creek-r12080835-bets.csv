@@ -1,0 +1,11 @@
+race,race_id,horse,plan,price,price_now,open,fk_open,tab_open,model_price,value,angles,stake,hurdle,result,returned
+2,S CK_081226_2,Somethingintheair,top_pick,4.6,4.6,3.5,3.5,3.5,4.08,-0.142,,1.0,no,,
+3,S CK_081226_3,Zeffirelli,value_20c,2.3,2.3,2.78,2.78,3.0,1.9,0.461,; EARLY ONLY: bet near the open,5.98,no,,
+3,S CK_081226_3,Zeffirelli,top_pick,2.3,2.3,2.78,2.78,3.0,1.9,0.461,; EARLY ONLY: bet near the open,1.0,no,,
+4,S CK_081226_4,Stole Him,top_pick,4.6,4.6,6.25,6.25,7.0,4.74,0.32,Above the field in all three sections,1.0,no,,
+5,S CK_081226_5,Unriddle,top_pick,2.6,2.6,2.4,2.4,2.4,3.38,-0.291,,1.0,no,,
+6,S CK_081226_6,Intimeofneed,EDGE,4.4,4.4,7.0,7.0,7.0,3.29,1.126,Class drop (rating); Blinkers first time,3.59,no,,
+6,S CK_081226_6,Intimeofneed,value_20c,4.4,4.4,7.0,7.0,7.0,3.29,1.126,Class drop (rating); Blinkers first time,3.59,no,,
+6,S CK_081226_6,Intimeofneed,top_pick,4.4,4.4,7.0,7.0,7.0,3.29,1.126,Class drop (rating); Blinkers first time,1.0,no,,
+7,S CK_081226_7,Trinity's D'oro,top_pick,5.5,5.5,7.5,7.5,7.5,6.91,0.086,,1.0,no,,
+7,S CK_081226_7,Tassadar,value_20c,10.0,10.0,8.5,8.5,8.5,6.99,0.216,,1.7,no,,

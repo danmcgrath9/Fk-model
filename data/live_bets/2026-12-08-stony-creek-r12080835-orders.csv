@@ -1,0 +1,79 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2026-12-08,Stony Creek,1,,1,Peiriant,WIN,7.11,15.01,1.70,85,1 of 3,1.70u,5.43,EARLY: $15 or shorter only
+2026-12-08,Stony Creek,1,,1,Peiriant,WIN,8.89,15.01,0.39,20,2 of 3,2.09u,5.43,EARLY: $15 or shorter only
+2026-12-08,Stony Creek,1,,1,Peiriant,WIN,11.95,15.01,2.09,104,3 of 3,4.18u,5.43,EARLY: $15 or shorter only; opens $11.95+ (2.2x ours): stake doubled
+2026-12-08,Stony Creek,1,,8,Rockbourg,WIN,15.30,67.58,0.74,37,1 of 2,0.74u,11.26,
+2026-12-08,Stony Creek,1,,8,Rockbourg,WIN,19.12,67.58,0.18,9,2 of 2,0.92u,11.26,
+2026-12-08,Stony Creek,2,,10,Cosmic Snitz,WIN,6.16,28.41,2.00,100,1 of 3,2.00u,4.74,
+2026-12-08,Stony Creek,2,,10,Cosmic Snitz,WIN,7.70,28.41,0.45,22,2 of 3,2.45u,4.74,
+2026-12-08,Stony Creek,2,,10,Cosmic Snitz,WIN,10.42,28.41,2.45,123,3 of 3,4.90u,4.74,opens $10.42+ (2.2x ours): stake doubled
+2026-12-08,Stony Creek,2,,6,Royal Business,WIN,6.21,28.65,1.98,99,1 of 3,1.98u,4.77,
+2026-12-08,Stony Creek,2,,6,Royal Business,WIN,7.76,28.65,0.44,22,2 of 3,2.42u,4.77,
+2026-12-08,Stony Creek,2,,6,Royal Business,WIN,10.51,28.65,2.42,121,3 of 3,4.84u,4.77,opens $10.51+ (2.2x ours): stake doubled
+2026-12-08,Stony Creek,2,,7,Somethingintheair,WIN,5.57,25.86,2.24,112,1 of 3,2.24u,4.31,
+2026-12-08,Stony Creek,2,,7,Somethingintheair,WIN,6.96,25.86,0.49,24,2 of 3,2.73u,4.31,
+2026-12-08,Stony Creek,2,,7,Somethingintheair,WIN,9.49,25.86,2.73,136,3 of 3,5.46u,4.31,opens $9.49+ (2.2x ours): stake doubled
+2026-12-08,Stony Creek,2,,9,Welkin Star,WIN,6.97,32.00,1.73,86,1 of 3,1.73u,5.33,
+2026-12-08,Stony Creek,2,,9,Welkin Star,WIN,8.71,32.00,0.40,20,2 of 3,2.13u,5.33,
+2026-12-08,Stony Creek,2,,9,Welkin Star,WIN,11.74,32.00,2.13,106,3 of 3,4.26u,5.33,opens $11.74+ (2.2x ours): stake doubled
+2026-12-08,Stony Creek,3,,10,Hot Opera,WIN,11.21,50.24,1.03,52,1 of 2,1.03u,8.37,
+2026-12-08,Stony Creek,3,,10,Hot Opera,WIN,14.01,50.24,0.24,12,2 of 2,1.27u,8.37,
+2026-12-08,Stony Creek,3,,8,Vadar,WIN,15.28,67.47,0.74,37,1 of 2,0.74u,11.25,
+2026-12-08,Stony Creek,3,,8,Vadar,WIN,19.10,67.47,0.18,9,2 of 2,0.92u,11.25,
+2026-12-08,Stony Creek,3,,9,Zeffirelli,WIN,2.07,3.99,7.21,360,1 of 3,7.21u,1.77,EARLY: $15 or shorter only; opens under $4: edge 1.15
+2026-12-08,Stony Creek,3,,9,Zeffirelli,WIN,2.59,3.99,1.34,67,2 of 3,8.55u,1.77,EARLY: $15 or shorter only; opens under $4: edge 1.15
+2026-12-08,Stony Creek,3,,9,Zeffirelli,WIN,3.90,3.99,1.45,72,3 of 3,10.00u,1.77,EARLY: $15 or shorter only; opens under $4: edge 1.15; opens $3.90+ (2.2x ours): stake doubled
+2026-12-08,Stony Creek,3,,9,Zeffirelli,WIN,4.00,10.62,10.00,500,1 of 1,10.00u,1.77,EARLY: $15 or shorter only; opens $4.00+ (2.2x ours): stake doubled
+2026-12-08,Stony Creek,4,,1,Ballistic Romeo,WIN,11.06,49.62,1.04,52,1 of 2,1.04u,8.27,
+2026-12-08,Stony Creek,4,,1,Ballistic Romeo,WIN,13.83,49.62,0.25,12,2 of 2,1.29u,8.27,
+2026-12-08,Stony Creek,4,,4,Larryoctane,WIN,9.02,40.86,1.30,65,1 of 3,1.30u,6.81,
+2026-12-08,Stony Creek,4,,4,Larryoctane,WIN,11.27,40.86,0.31,16,2 of 3,1.61u,6.81,
+2026-12-08,Stony Creek,4,,4,Larryoctane,WIN,14.99,40.86,1.61,80,3 of 3,3.22u,6.81,opens $14.99+ (2.2x ours): stake doubled
+2026-12-08,Stony Creek,4,,8,Love Sparkles,WIN,9.16,41.48,1.28,64,1 of 3,1.28u,6.91,
+2026-12-08,Stony Creek,4,,8,Love Sparkles,WIN,11.45,41.48,0.30,15,2 of 3,1.58u,6.91,
+2026-12-08,Stony Creek,4,,8,Love Sparkles,WIN,15.21,41.48,1.58,79,3 of 3,3.16u,6.91,opens $15.21+ (2.2x ours): stake doubled
+2026-12-08,Stony Creek,4,,3,Mannerheim,WIN,14.78,65.38,0.77,38,1 of 2,0.77u,10.90,
+2026-12-08,Stony Creek,4,,3,Mannerheim,WIN,18.47,65.38,0.18,9,2 of 2,0.95u,10.90,
+2026-12-08,Stony Creek,4,,10,Opus,WIN,20.29,88.38,0.55,28,1 of 2,0.55u,14.73,
+2026-12-08,Stony Creek,4,,10,Opus,WIN,25.36,88.38,0.13,6,2 of 2,0.68u,14.73,
+2026-12-08,Stony Creek,4,,6,Stole Him,WIN,5.57,25.86,2.24,112,1 of 3,2.24u,4.31,
+2026-12-08,Stony Creek,4,,6,Stole Him,WIN,6.96,25.86,0.49,24,2 of 3,2.73u,4.31,
+2026-12-08,Stony Creek,4,,6,Stole Him,WIN,9.49,25.86,2.73,136,3 of 3,5.46u,4.31,opens $9.49+ (2.2x ours): stake doubled
+2026-12-08,Stony Creek,4,,5,The Kings Gospel,WIN,15.70,69.23,0.72,36,1 of 2,0.72u,11.54,
+2026-12-08,Stony Creek,4,,5,The Kings Gospel,WIN,19.62,69.23,0.17,8,2 of 2,0.89u,11.54,
+2026-12-08,Stony Creek,5,,4,Express Guard,WIN,18.86,82.41,0.59,30,1 of 2,0.59u,13.74,
+2026-12-08,Stony Creek,5,,4,Express Guard,WIN,23.57,82.41,0.15,8,2 of 2,0.74u,13.74,
+2026-12-08,Stony Creek,5,,7,Irresistible Sir,WIN,14.35,63.55,0.79,40,1 of 2,0.79u,10.59,
+2026-12-08,Stony Creek,5,,7,Irresistible Sir,WIN,17.94,63.55,0.19,10,2 of 2,0.98u,10.59,
+2026-12-08,Stony Creek,5,,9,Mont Saint Michel,WIN,15.84,69.83,0.71,36,1 of 2,0.71u,11.64,
+2026-12-08,Stony Creek,5,,9,Mont Saint Michel,WIN,19.80,69.83,0.17,8,2 of 2,0.88u,11.64,
+2026-12-08,Stony Creek,5,,8,Stewart,WIN,9.92,44.73,1.18,59,1 of 3,1.18u,7.45,
+2026-12-08,Stony Creek,5,,8,Stewart,WIN,12.40,44.73,0.27,14,2 of 3,1.45u,7.45,
+2026-12-08,Stony Creek,5,,8,Stewart,WIN,16.41,44.73,1.45,72,3 of 3,2.90u,7.45,opens $16.41+ (2.2x ours): stake doubled
+2026-12-08,Stony Creek,5,,1,Unriddle,WIN,4.69,21.95,2.75,138,1 of 3,2.75u,3.66,
+2026-12-08,Stony Creek,5,,1,Unriddle,WIN,5.86,21.95,0.58,29,2 of 3,3.33u,3.66,
+2026-12-08,Stony Creek,5,,1,Unriddle,WIN,8.05,21.95,3.33,166,3 of 3,6.66u,3.66,opens $8.05+ (2.2x ours): stake doubled
+2026-12-08,Stony Creek,6,,2,Intimeofneed,WIN,3.36,3.99,3.59,180,1 of 1,3.59u,2.80,opens under $4: edge 1.15
+2026-12-08,Stony Creek,6,,2,Intimeofneed,WIN,4.00,16.82,3.91,196,1 of 3,3.91u,2.80,
+2026-12-08,Stony Creek,6,,2,Intimeofneed,WIN,4.44,16.82,0.75,38,2 of 3,4.66u,2.80,
+2026-12-08,Stony Creek,6,,2,Intimeofneed,WIN,6.17,16.82,4.66,233,3 of 3,9.32u,2.80,opens $6.17+ (2.2x ours): stake doubled
+2026-12-08,Stony Creek,6,,10,Laura's Gold,WIN,10.94,49.09,1.06,53,1 of 2,1.06u,8.18,
+2026-12-08,Stony Creek,6,,10,Laura's Gold,WIN,13.67,49.09,0.25,12,2 of 2,1.31u,8.18,
+2026-12-08,Stony Creek,6,,3,Shubael,WIN,14.37,63.67,0.79,40,1 of 2,0.79u,10.61,
+2026-12-08,Stony Creek,6,,3,Shubael,WIN,17.96,63.67,0.19,10,2 of 2,0.98u,10.61,
+2026-12-08,Stony Creek,6,,11,Wind Dreamer,WIN,11.96,53.45,0.96,48,1 of 2,0.96u,8.91,
+2026-12-08,Stony Creek,6,,11,Wind Dreamer,WIN,14.95,53.45,0.23,12,2 of 2,1.19u,8.91,
+2026-12-08,Stony Creek,7,,1,Clinger,WIN,11.36,50.89,1.01,50,1 of 2,1.01u,8.48,
+2026-12-08,Stony Creek,7,,1,Clinger,WIN,14.20,50.89,0.25,12,2 of 2,1.26u,8.48,
+2026-12-08,Stony Creek,7,,8,Dane On Tour,WIN,11.54,51.65,1.00,50,1 of 2,1.00u,8.61,
+2026-12-08,Stony Creek,7,,8,Dane On Tour,WIN,14.42,51.65,0.23,12,2 of 2,1.23u,8.61,
+2026-12-08,Stony Creek,7,,10,No Overtaking,WIN,11.42,51.16,1.01,50,1 of 2,1.01u,8.53,
+2026-12-08,Stony Creek,7,,10,No Overtaking,WIN,14.28,51.16,0.24,12,2 of 2,1.25u,8.53,
+2026-12-08,Stony Creek,7,,3,Strike First,WIN,17.55,76.96,0.64,32,1 of 2,0.64u,12.83,
+2026-12-08,Stony Creek,7,,3,Strike First,WIN,21.94,76.96,0.16,8,2 of 2,0.80u,12.83,
+2026-12-08,Stony Creek,7,,7,Tassadar,WIN,8.07,36.75,1.48,74,1 of 3,1.48u,6.12,
+2026-12-08,Stony Creek,7,,7,Tassadar,WIN,10.09,36.75,0.34,17,2 of 3,1.82u,6.12,
+2026-12-08,Stony Creek,7,,7,Tassadar,WIN,13.48,36.75,1.82,91,3 of 3,3.64u,6.12,opens $13.48+ (2.2x ours): stake doubled
+2026-12-08,Stony Creek,7,,12,Trinity's D'oro,WIN,8.23,37.48,1.44,72,1 of 3,1.44u,6.25,
+2026-12-08,Stony Creek,7,,12,Trinity's D'oro,WIN,10.29,37.48,0.33,16,2 of 3,1.77u,6.25,
+2026-12-08,Stony Creek,7,,12,Trinity's D'oro,WIN,13.75,37.48,1.77,88,3 of 3,3.54u,6.25,opens $13.75+ (2.2x ours): stake doubled

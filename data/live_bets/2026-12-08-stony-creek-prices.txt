@@ -1,109 +1,107 @@
-# Stony Creek Tue 8 Dec, official going (RAIN UNKNOWN: every weather source failed), final fields; no market yet; PROVISIONAL: 8 runners without a rider; PAPER ONLY (the model has 37 races at this venue, 0 since the 3 Jun holdout)
-1, Dame De Liban, SCR
-1, Assertive Sway, 0, 0, tab_open 26
-1, Mag Max, SCR
-1, Rockbourg, 0, 0, tab_open 11
-1, Inner Thoughts, 0, 0, tab_open 26
-1, Montostratus, SCR
-1, Help Her Wedgey, 0, 0, tab_open 51
-1, Honky Dory, 0, 0, tab_open 19
-1, Peiriant, 0, 0, tab_open 7.5
-1, Kiss Me In Paris, 0, 0, tab_open 15
-1, Barbielicious, 0, 0, tab_open 11
-1, Our Bee Gee, SCR
-1, Boridi, 0, 0, tab_open 2.3
-1, Leah Jet, 0, 0, tab_open 11
-1, Pen To Paper, 0, 0, tab_open 5.5
-1, Zou Owe Me, 0, 0, tab_open 11
-2, Highland Storm, 0, 0, tab_open 26
-2, Chopper Roller, 0, 0, tab_open 26
-2, Welkin Star, 0, 0, tab_open 9.5
-2, Somethingintheair, 0, 0, tab_open 3.5
-2, Satellite Chester, SCR
-2, Hirarkee, 0, 0, tab_open 19
-2, Dexter, 0, 0, tab_open 101
-2, Community Gaz, SCR
-2, Sweet Champagne, SCR
-2, Erupt, 0, 0, tab_open 5.5
-2, Royal Business, 0, 0, tab_open 5.5
-2, Oda Mae, 0, 0, tab_open 26
-2, Asparagus, 0, 0, tab_open 26
-2, Go Go Ruby, SCR
-2, Urban Creed, 0, 0, tab_open 5.5
-2, Cosmic Snitz, 0, 0, tab_open 5.5
-3, Clydebank Robber, 0, 0, tab_open 14
-3, Call Me Francis, 0, 0, tab_open 12
-3, Ashoka Tano, SCR
-3, Chronic, 0, 0, tab_open 8.5
-3, Spin Class, SCR
-3, Hot Opera, 0, 0, tab_open 7
-3, Vadar, 0, 0, tab_open 7
-3, Jakbe Nimble, 0, 0, tab_open 10
-3, The Long Mover, 0, 0, tab_open 12
-3, Hansard, SCR
-3, Sarazain, SCR
-3, Zeffirelli, 0, 0, tab_open 3
-3, Katiya, 0, 0, tab_open 26
-3, Shuwaib, 0, 0, tab_open 5.5
-3, Who'llstoplorraine, 0, 0, tab_open 26
-3, Aces Full, 0, 0, tab_open 101
-4, Redwood Shadow, 0, 0, tab_open 26
-4, The Kings Gospel, 0, 0, tab_open 6
-4, Mac Kalhoun, 0, 0, tab_open 26
-4, In Your Hands, SCR
-4, Mannerheim, 0, 0, tab_open 11
-4, Love Sparkles, 0, 0, tab_open 7.5
-4, Opus, 0, 0, tab_open 10
-4, Larryoctane, 0, 0, tab_open 5.5
-4, Good Lordy Me, 0, 0
-4, Grey Sabre, 0, 0, tab_open 6.5
-4, African Grey, 0, 0, tab_open 12
-4, Ballistic Romeo, 0, 0, tab_open 6
-4, Stole Him, 0, 0, tab_open 7
-5, The Cruiser, SCR
-5, Danerich Dan, 0, 0, tab_open 19
-5, Annoy'en One, SCR
-5, Italian Informant, SCR
-5, La Cache A Vin, 0, 0, tab_open 13
-5, Irresistible Sir, 0, 0, tab_open 8.5
-5, Mont Saint Michel, 0, 0, tab_open 12
-5, Unriddle, 0, 0, tab_open 2.4
-5, King Ben, 0, 0, tab_open 51
-5, Frederick, 0, 0, tab_open 9.5
-5, Express Guard, 0, 0, tab_open 12
-5, Vaafee, 0, 0, tab_open 10
-5, O'mosa, 0, 0, tab_open 19
-5, Stewart, 0, 0, tab_open 9
-5, Wilf, 0, 0, tab_open 9
-6, Wind Dreamer, 0, 0, tab_open 4.8
-6, Sunset Beauty, 0, 0, tab_open 10
-6, Peintre's Pride, SCR
-6, Belriah, SCR
-6, Iliad, 0, 0, tab_open 11
-6, Miss Lil, SCR
-6, Network Error, 0, 0, tab_open 9
-6, Laura's Gold, 0, 0, tab_open 6.5
-6, Shubael, 0, 0, tab_open 9.5
-6, Intimeofneed, 0, 0, tab_open 7
-6, Shyleah, 0, 0, tab_open 23
-6, Cinque Ponte, 0, 0, tab_open 12
-6, Brazen Fling, 0, 0, tab_open 15
-6, Reelness, SCR
-6, Rock Glory, 0, 0, tab_open 26
-6, Beau Strada, 0, 0, tab_open 5
-7, Cudmore Street, 0, 0
-7, Dane On Tour, 0, 0, tab_open 6
-7, Russian Roni, 0, 0, tab_open 8
-7, Chambers Bay, 0, 0, tab_open 12
-7, Samurai Star, SCR
-7, Ricky Runs, 0, 0, tab_open 8.5
-7, Sinhalese, SCR
-7, Trinity's D'oro, 0, 0, tab_open 7.5
-7, Scholl Deep, SCR
-7, Strike First, 0, 0, tab_open 8.5
-7, Jazzanski, 0, 0, tab_open 21
-7, She Nailed It, SCR
-7, Clinger, 0, 0, tab_open 7.5
-7, Tassadar, 0, 0, tab_open 8.5
-7, No Overtaking, 0, 0, tab_open 6.5
-7, So You Excel, 0, 0, tab_open 9
+# Stony Creek Tue 8 Dec, official going (RAIN UNKNOWN: every weather source failed), final fields; market open in R1,2,3,4,5,6,7; PROVISIONAL: 3 runners without a rider; PAPER ONLY (the model has 37 races at this venue, 0 since the 3 Jun holdout)
+1, Dame De Liban, 61.00, 61.00, fk_open 51.00 tab_open 51
+1, Assertive Sway, 81.00, 81.00, fk_open 26.00 tab_open 26
+1, Mag Max, SCR, fk_open 51.00
+1, Rockbourg, 11.00, 11.00, fk_open 11.00 tab_open 11
+1, Inner Thoughts, 19.00, 19.00, fk_open 26.00 tab_open 26
+1, Montostratus, SCR, fk_open 51.00
+1, Help Her Wedgey, 151.00, 151.00, fk_open 51.00 tab_open 51
+1, Honky Dory, 8.00, 8.00, fk_open 19.00 tab_open 19
+1, Peiriant, 5.50, 5.50, fk_open 7.50 tab_open 7.5
+1, Kiss Me In Paris, 31.00, 31.00, fk_open 15.00 tab_open 15
+1, Barbielicious, 26.00, 26.00, fk_open 11.00 tab_open 11
+1, Our Bee Gee, SCR, fk_open 51.00
+1, Boridi, SCR, fk_open 2.30
+1, Leah Jet, 7.00, 7.00, fk_open 11.00 tab_open 11
+1, Pen To Paper, 4.40, 4.40, fk_open 5.50 tab_open 5.5
+1, Zou Owe Me, 26.00, 26.00, fk_open 11.00 tab_open 11
+2, Highland Storm, 61.00, 61.00, fk_open 26.00 tab_open 26
+2, Chopper Roller, 41.00, 41.00, fk_open 26.00 tab_open 26
+2, Welkin Star, 5.00, 5.00, fk_open 8.50 tab_open 9.5
+2, Somethingintheair, 4.60, 4.60, fk_open 3.50 tab_open 3.5
+2, Satellite Chester, 51.00, 51.00, fk_open 81.00 tab_open 81
+2, Hirarkee, 35.00, 35.00, fk_open 19.00 tab_open 19
+2, Dexter, 151.00, 151.00, fk_open 101.00 tab_open 101
+2, Community Gaz, SCR, fk_open 51.00
+2, Sweet Champagne, SCR, fk_open 51.00
+2, Erupt, SCR, fk_open 5.50
+2, Royal Business, 7.00, 7.00, fk_open 5.50 tab_open 5.5
+2, Oda Mae, 21.00, 21.00, fk_open 26.00 tab_open 26
+2, Asparagus, 41.00, 41.00, fk_open 26.00 tab_open 26
+2, Go Go Ruby, 51.00, 51.00, fk_open 81.00 tab_open 81
+2, Urban Creed, SCR, fk_open 5.50
+2, Cosmic Snitz, 5.50, 5.50, fk_open 5.50 tab_open 5.5
+3, Clydebank Robber, 26.00, 26.00, fk_open 16.00 tab_open 14
+3, Call Me Francis, 15.00, 15.00, fk_open 13.50 tab_open 12
+3, Ashoka Tano, SCR, fk_open 51.00
+3, Chronic, 11.00, 11.00, fk_open 9.25 tab_open 8.5
+3, Spin Class, SCR, fk_open 26.00
+3, Hot Opera, 9.00, 9.00, fk_open 7.75 tab_open 7
+3, Vadar, 5.50, 5.50, fk_open 5.77 tab_open 7
+3, Jakbe Nimble, 14.00, 14.00, fk_open 11.00 tab_open 10
+3, The Long Mover, 19.00, 19.00, fk_open 13.50 tab_open 12
+3, Hansard, SCR, fk_open 81.00
+3, Sarazain, SCR, fk_open 81.00
+3, Zeffirelli, 2.30, 2.30, fk_open 2.78 tab_open 3
+3, Katiya, 21.00, 21.00, fk_open 30.33 tab_open 26
+3, Shuwaib, 8.50, 8.50, fk_open 6.00 tab_open 5.5
+3, Who'llstoplorraine, 26.00, 26.00, fk_open 30.33 tab_open 26
+3, Aces Full, 151.00, 151.00, fk_open 126.00 tab_open 101
+4, Redwood Shadow, 31.00, 31.00, fk_open 26.00 tab_open 26
+4, The Kings Gospel, 9.00, 9.00, fk_open 6.00 tab_open 6
+4, Mac Kalhoun, 41.00, 41.00, fk_open 26.00 tab_open 26
+4, In Your Hands, 101.00, 101.00, fk_open 76.00 tab_open 71
+4, Mannerheim, 15.00, 15.00, fk_open 11.00 tab_open 11
+4, Love Sparkles, 7.00, 7.00, fk_open 7.50 tab_open 7.5
+4, Opus, 14.00, 14.00, fk_open 10.00 tab_open 10
+4, Larryoctane, 6.50, 6.50, fk_open 5.50 tab_open 5.5
+4, Grey Sabre, 7.50, 7.50, fk_open 6.50 tab_open 6.5
+4, African Grey, SCR, fk_open 12.00
+4, Ballistic Romeo, 6.50, 6.50, fk_open 6.00 tab_open 6
+4, Stole Him, 4.60, 4.60, fk_open 6.25 tab_open 7
+5, The Cruiser, SCR, fk_open 41.00
+5, Danerich Dan, 23.00, 23.00, fk_open 19.00 tab_open 19
+5, Annoy'en One, SCR, fk_open 71.00
+5, Italian Informant, SCR, fk_open 26.00
+5, La Cache A Vin, 26.00, 26.00, fk_open 13.00 tab_open 13
+5, Irresistible Sir, 12.00, 12.00, fk_open 8.50 tab_open 8.5
+5, Mont Saint Michel, 13.00, 13.00, fk_open 12.00 tab_open 12
+5, Unriddle, 2.60, 2.60, fk_open 2.40 tab_open 2.4
+5, King Ben, 81.00, 81.00, fk_open 51.00 tab_open 51
+5, Frederick, 12.00, 12.00, fk_open 9.50 tab_open 9.5
+5, Express Guard, 10.00, 10.00, fk_open 12.00 tab_open 12
+5, Vaafee, 11.00, 11.00, fk_open 10.00 tab_open 10
+5, O'mosa, 14.00, 14.00, fk_open 19.00 tab_open 19
+5, Stewart, 6.00, 6.00, fk_open 9.00 tab_open 9
+5, Wilf, 9.00, 9.00, fk_open 9.00 tab_open 9
+6, Wind Dreamer, 6.50, 6.50, fk_open 4.80 tab_open 4.8
+6, Sunset Beauty, 13.00, 13.00, fk_open 10.00 tab_open 10
+6, Peintre's Pride, SCR, fk_open 41.00
+6, Belriah, SCR, fk_open 81.00
+6, Iliad, 23.00, 23.00, fk_open 11.00 tab_open 11
+6, Miss Lil, SCR, fk_open 81.00
+6, Network Error, 8.00, 8.00, fk_open 9.00 tab_open 9
+6, Laura's Gold, 6.50, 6.50, fk_open 6.50 tab_open 6.5
+6, Shubael, 8.50, 8.50, fk_open 9.50 tab_open 9.5
+6, Intimeofneed, 4.40, 4.40, fk_open 7.00 tab_open 7
+6, Shyleah, 23.00, 23.00, fk_open 23.00 tab_open 23
+6, Cinque Ponte, 11.00, 11.00, fk_open 12.00 tab_open 12
+6, Brazen Fling, 21.00, 21.00, fk_open 15.00 tab_open 15
+6, Reelness, 61.00, 61.00, fk_open 81.00 tab_open 81
+6, Rock Glory, 51.00, 51.00, fk_open 26.00 tab_open 26
+6, Beau Strada, SCR, fk_open 5.00
+7, Dane On Tour, 6.50, 6.50, fk_open 6.00 tab_open 6
+7, Russian Roni, 20.00, 20.00, fk_open 8.00 tab_open 8
+7, Chambers Bay, 11.00, 11.00, fk_open 12.00 tab_open 12
+7, Samurai Star, SCR, fk_open 51.00
+7, Ricky Runs, 9.00, 9.00, fk_open 8.50 tab_open 8.5
+7, Sinhalese, SCR, fk_open 41.00
+7, Trinity's D'oro, 5.50, 5.50, fk_open 7.50 tab_open 7.5
+7, Scholl Deep, 16.00, 16.00, fk_open 17.00 tab_open 17
+7, Strike First, 10.00, 10.00, fk_open 8.50 tab_open 8.5
+7, Jazzanski, 31.00, 31.00, fk_open 21.00 tab_open 21
+7, She Nailed It, SCR, fk_open 6.50
+7, Clinger, 7.00, 7.00, fk_open 7.50 tab_open 7.5
+7, Tassadar, 10.00, 10.00, fk_open 8.50 tab_open 8.5
+7, No Overtaking, 5.00, 5.00, fk_open 6.50 tab_open 6.5
+7, So You Excel, 12.00, 12.00, fk_open 9.00 tab_open 9
