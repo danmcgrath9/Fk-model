@@ -9797,6 +9797,7 @@ published November, so there is no BSP yet.
 | 3 Dec | 47269188541 | 50 | 50 | 39 | 17 | 17 | 6 | 6.80 | 34.16 | -2.19 | 0 | 0 | 4, 0, -4.00 (-100.0%) | 0 |
 | 4 Dec | 47515687557 | 47 | 48 | 32 | 6 | 6 | 3 | 2.31 | 15.94 | +10.22 | 0 | 0 | 2, 2, +13.40 (+670.0%) | 1, 1, +2.40 (+240.0%) |
 | 5 Dec | 47645173545 | 24 | 24 | 12 | 3 | 3 | 0 | 0.92 | 4.72 | -4.72 | 0 | 0 | 1, 0, -1.00 (-100.0%) | 0 |
+| 6 Dec | 47812575395 | 24 | 24 | 18 | 7 | 7 | 1 | 2.21 | 13.52 | -7.85 | 0 | 0 | 3, 1, +1.40 (+46.7%) | 0 |
 
 All four 15 Nov bets opened shorter on TAB than GRV's evening price (TAB at 24% to 49% of it) and below the card's own
 blended price, the same pattern as the first nine nights. Two won, at TAB's first price less the deduction: +5.77
@@ -10005,10 +10006,20 @@ could have been taken. None was still 1.3x the card's blended price at TAB's fir
 made no bet. The corrected blend took one bet at 1.1x, Kiwi Birchip (The Meadows R5) at $4.80, which lost, -1.00
 unit. It took no bet at 1.2x. The kept rows of earlier days stay as first scored.
 
-The card as sent so far, 6 Nov to 5 Dec: 210 bets, 208 settled (one refund, one void), 81 winners against 84.36
-expected at the prices taken (A/E 0.96), 487.28 units staked, -15.12 units won (-3.1% at the card's units, -5.1% flat),
--2.88 at the best first price of three. The rule at TAB's open has made no bet yet. The corrected blend so far: 44
-bets at 1.1x (13 won, +43.00 units) and 18 at 1.2x (6 won, +18.70), each day as first scored; Blue Storm's +5.00 at
+Seven 6 Dec bets on the card as sent, one won: -7.85 units on 13.52 staked (-58.1% at the card's units, -61.4% flat),
+-7.22 at the best first price of three. Paw Nina (Bendigo R3) won at TAB's first $2.70, +3.57 at 2.1 units. Mega Cool
+(Bendigo R3), Rothwell Bonnie (Bendigo R9), Ivory Quill, Trenton's Miss and Red Cabang (all Bendigo R10) and Matilda
+Rose (Sale R11) lost. TAB's first prices came between 7:49am (Bendigo) and 8:12am (Sale) on race morning, after the
+card (made at about 10:55pm on 5 Dec), so every bet could have been taken. None was still 1.3x the card's blended
+price at TAB's first price, and the rule at TAB's open made no bet. The corrected blend took three bets at 1.1x and
+one won, +1.40 units: Heathcote Rupee (Bendigo R7) at $4.40, +3.40; Star Meli (Bendigo R7) and Dr. Zaiden (Sale R9)
+lost. It took no bet at 1.2x. This run is the first after Sunday's weekly train refitted the correction, and it now
+also finds 1.1x bets on 30 Nov and 1 Dec; the kept rows of earlier days stay as first scored.
+
+The card as sent so far, 6 Nov to 6 Dec: 217 bets, 215 settled (one refund, one void), 82 winners against 86.57
+expected at the prices taken (A/E 0.95), 500.80 units staked, -22.97 units won (-4.6% at the card's units, -6.9% flat),
+-10.10 at the best first price of three. The rule at TAB's open has made no bet yet. The corrected blend so far: 47
+bets at 1.1x (14 won, +44.40 units) and 18 at 1.2x (6 won, +18.70), each day as first scored; Blue Storm's +5.00 at
 both is in those totals and came from a market TAB opened before the card.
 
 Results go here as they come in.
