@@ -43,7 +43,7 @@ def log(msg):
     print(f"[{dt.datetime.now(MEL):%H:%M:%S}] {msg}", flush=True)
 
 
-def dispatch_and_wait(inputs) -> str:
+def dispatch_and_wait(inputs, _retried=False) -> str:
     t0 = dt.datetime.now(dt.timezone.utc) - dt.timedelta(seconds=5)
     gh("/actions/workflows/fk-price-run.yml/dispatches", {"ref": "main", "inputs": inputs})
     log(f"fk price run dispatched {inputs}")
@@ -63,6 +63,12 @@ def dispatch_and_wait(inputs) -> str:
             log("pricing files are up"); return str(run)
         r = gh(f"/actions/runs/{run}")
         if r["status"] == "completed":
+            # 8 Dec 2026: every pipeline workflow shares the fk-daily-pull queue, and GitHub cancels a run that is waiting
+            # in it when another run joins (Kyneton's 4:16pm riders re-price, replaced by fk-allstates at 4:18pm, so the
+            # retry landed after the market opened). A cancelled run is dispatched once more, at once.
+            if r["conclusion"] == "cancelled" and not _retried:
+                log(f"fk price run {run} was cancelled before it pushed (another run joined the queue): dispatching it again")
+                return dispatch_and_wait(inputs, _retried=True)
             sys.exit(f"STOP: fk price run {run} {r['conclusion']} without pushing its pricing files")
 
 
