@@ -9638,6 +9638,210 @@ race 3 it backed Echo Hunter at $3.40 against its own $3.10. Its drift to $5 is 
 and over 39,856 runners with two or more crossers the model's chances held up. Nothing changes the card. The inputs
 stay in `topaz_cross.py`.
 
+## Test 103: the minimum bet's window, every bookmaker, midday to a minute before the jump (8 Dec 2026, gh topaz run 47992568773, `topaz_round84.py`, ROUND84_FIT=none)
+
+Founder: "Is there a way we win at Sportsbet etc", then "Surely you can get better and find rules etc and models that
+are better than those markets when MBL laws hit".
+
+Test 92 found the model's edge gone by midday at TAB's price. Greyhound Racing Victoria's minimum bet limit makes TAB,
+Sportsbet, Ladbrokes and the rest lay a fixed-odds win bet, up to a set amount, after midday at meetings whose first
+race starts at 2pm or later. This round looks for anything that beats those books in that window. It covers every
+book in the Betwatch files, at eight moments, with models refitted for each moment.
+
+**Our own model is not in it.** The saved walks of our model (the walk caches) were evicted from the Actions cache,
+because nothing had read them for seven days. The first run (47990095809) stopped on the missing walk. Rebuilding
+them takes about five hours of runner time. So this run uses the market's information only: TAB's open and each
+book's price at the moment. Test 92 already found our model worth -0.2% a unit at TAB's midday price.
+
+**The test, stated before the run** (round 84's docstring):
+- the scope: meetings from 2pm, runners that ran, February 2025 on;
+- the moments: midday, and 120, 60, 30, 15, 5, 2 and 1 minutes before the advertised start;
+- the models, conditional logits each fitted on one half and judged on the other:
+  - the market alone;
+  - TAB's open + the market;
+  - TAB's open + each book;
+  - boosted trees on everything known at the moment;
+- the rules, flat stakes, fair price under $15:
+  - each model at the best price, 5% and 10%+;
+  - the last logit at each book's own price;
+  - a book 0, 5 or 10% over the other books' fair price;
+  - the market shortened or eased 30% since TAB's open;
+  - every runner by its best-price band.
+
+Every rule is judged by the corrected BSP per half, and staked to win $500 ($1,000 metro; amounts not confirmed).
+"Found" means positive in both halves and two standard errors above zero in each. 168 rule and moment pairs are
+tried.
+
+The data: 90,650 runners in 13,113 races, February 2025 to 12 November 2026. TAB prices the whole field at every
+moment; Ladbrokes 96%; Sportsbet 91% at midday and 94% from two hours before.
+
+**The books' prices against the corrected BSP**, every runner at the best of the three, a bet (Feb 2025 to Jan 2026 /
+Feb 2026 on):
+
+| best price | midday | 2 hours before | 5 minutes before | 1 minute before |
+|---|---|---|---|---|
+| under $2 | -8.6% / -8.3% | -8.8% / -9.6% | -9.6% / -9.2% | -9.9% / -8.9% |
+| $2 to $4 | -16.9% / -17.5% | -17.0% / -18.2% | -16.0% / -16.9% | -12.5% / -12.6% |
+| $4 to $8 | -29.0% / -29.2% | -28.8% / -29.2% | -25.4% / -25.8% | -17.3% / -17.4% |
+| $8 to $15 | -40.2% / -41.8% | -39.8% / -40.5% | -34.3% / -35.2% | -24.7% / -25.6% |
+| $15 and over | -52.8% / -56.4% | -51.4% / -52.9% | -45.5% / -48.1% | -42.7% / -45.3% |
+
+**The rules without a model, at one minute before** (every other moment is no better):
+
+| rule | bets | Feb 2025 to Jan 2026 | Feb 2026 on | realised flat ROI | losing months |
+|---|---|---|---|---|---|
+| a book 0%+ over the other books' fair price | 1,313 | -18.7% (1.1%) | -19.6% (1.1%) | -8.9% | 12 of 22 |
+| a book 10%+ over the other books' fair price | 297 | -19.5% (3.3%) | -23.2% (2.8%) | -26.0% | 13 of 22 |
+| shortened 30%+ since TAB's open, best price | 12,968 | -14.0% (0.2%) | -12.7% (0.2%) | -12.6% | 22 of 22 |
+| eased 30%+ since TAB's open, best price | 6,661 | -25.0% (0.3%) | -26.5% (0.3%) | -27.4% | 22 of 22 |
+
+**Which book knows most** (the TAB's open + each book logit, fitted on Feb 2026 on; inputs are log chances):
+
+| moment | TAB's open | TAB | Ladbrokes | Sportsbet |
+|---|---|---|---|---|
+| midday | -0.16 | 0.37 | 0.49 | 0.57 |
+| 1 hour before | -0.14 | 0.57 | 0.36 | 0.46 |
+| 15 minutes before | -0.13 | 0.53 | 0.49 | 0.35 |
+| 5 minutes before | -0.10 | 0.06 | 0.22 | 1.01 |
+| 2 minutes before | -0.09 | -0.12 | 1.02 | 0.37 |
+| 1 minute before | -0.05 | 0.02 | 1.14 | 0.07 |
+
+The other half's fit agrees: Ladbrokes 1.18 and 1.02 at two and one minutes before, TAB -0.23 and 0.02.
+
+**What counts as found or worth watching**, flat, by the corrected BSP:
+
+| moment | rule | bets | a month | Feb 2025 to Jan 2026 | Feb 2026 on | realised flat ROI | realised units | losing months | minimum bet, expected $ a month | realised $ a month |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 minute before | TAB's open + each book, best price, 5%+ | 119 | 5.7 | +16.3% (4.0%) | +22.8% (3.2%) | +18.3% | +21.8 | 10 of 21 | +152 | +138 |
+| 1 minute before | the same, 10%+ | 48 | 2.5 | +26.6% (8.0%) | +38.1% (5.9%) | +43.4% | +20.9 | 11 of 19 | +106 | +131 |
+| 1 minute before | the same, TAB's price only, 5%+ | 66 | 3.5 | +17.0% (4.8%) | +25.0% (5.1%) | +17.0% | +11.2 | 12 of 19 | +103 | +12 |
+| 1 minute before | the same, Sportsbet's price only, 5%+ (watching) | 56 | 3.1 | +13.5% (7.0%) | +24.2% (4.5%) | +19.1% | +10.7 | 7 of 18 | +79 | +165 |
+| 2 minutes before | TAB's open + each book, best price, 5%+ | 157 | 7.1 | +10.9% (3.2%) | +16.0% (2.9%) | +43.2% | +67.8 | 12 of 22 | +103 | +232 |
+| 2 minutes before | the same, 10%+ | 54 | 3.4 | +19.6% (7.3%) | +28.0% (7.2%) | +39.1% | +21.1 | 10 of 16 | +56 | +153 |
+| 2 minutes before | the same, TAB's price only, 5%+ | 127 | 5.8 | +7.3% (2.9%) | +17.1% (3.2%) | +29.5% | +37.5 | 12 of 22 | +89 | +149 |
+| 5 minutes before | TAB's open + each book, best price, 5%+ | 15 | 1.7 | -20.6% (12.4%) | +17.2% (15.4%) | -79.3% | -11.9 | 8 of 9 | -23 | -306 |
+| 2 hours before | the market, best price, 10%+ | 12 | 3.0 | +23.3% (9.1%) | +86.4% (17.2%) | +81.7% | +9.8 | 1 of 4 | +155 | +170 |
+| 2 hours before | TAB's open + each book, Sportsbet's price only, 5%+ | 11 | 2.8 | +22.7% (10.5%) | +86.4% (17.2%) | +98.2% | +10.8 | 1 of 4 | +153 | +178 |
+| 2 hours before | boosted trees, best price, 10%+ | 16 | 2.3 | +19.8% (8.0%) | +86.4% (17.2%) | +36.3% | +5.8 | 5 of 7 | +86 | -67 |
+
+The five-minute row is shown for contrast; it is neither found nor watched.
+
+What it shows:
+
+- **The books are poor value at every price in this window.** The best of the three loses 9% a bet on favourites and
+  43% to 56% on dogs at $15 and over, against the corrected BSP. The losses shrink toward the jump but never reach zero.
+- **No rule without a model beats them.** These all lose in both halves at every moment:
+  - backing a book that is out of line with the other two;
+  - backing dogs the market has shortened since TAB's open;
+  - backing dogs it has eased.
+- **From midday to five minutes before, the market's models find nothing worth taking.** Three rules two hours before
+  pass the test, but each is 11 to 16 bets in 21 months, bet in only four to seven months. Their second half is the same
+  handful of bets: the identical +86.4% (17.2%) under three different rules. The hour before and the half hour before
+  find nothing. These are chance, not a finding.
+- **In the last two minutes Ladbrokes leads.** Its price takes all of the model's weight and TAB's takes none.
+  Backing the best price (usually TAB's or Sportsbet's) where the Ladbrokes-led chance is 5% over it made:
+  - +16% and +23% a bet at one minute before;
+  - +11% and +16% at two minutes before.
+
+  That is about six bets a month. Staked to win the minimum bet, it is worth +$100 to +$150 a month by the corrected
+  BSP. Five minutes before, the same rule loses. So the window is about two minutes long.
+
+What it means: in the minimum bet's window, the market's own information beats the books only in the last two
+minutes, where Ladbrokes moves first and TAB and Sportsbet follow. That is a lag between books, and it may be a lag in
+how Betwatch records them rather than one a bettor can take. Test 104 checks it: the same bets struck 5 to 30 seconds
+late, and how finely Betwatch records each book. Even if it holds, it is about six bets a month, worth about $100 to
+$150 a month at the minimum bet. Our own model is not in this test. Test 92 found it worth nothing at TAB's midday
+price, so a five-hour rebuild of its saved walks is unlikely to change the answer. Nothing goes on paper yet.
+
+## Test 104: the last two minutes, struck seconds late (8 Dec 2026, gh topaz run 47997131088, `topaz_round85.py`)
+
+Test 103 found one thing in the minimum bet's window. In the last two minutes before the start, Ladbrokes' price
+carries the model's weight, and the best price (TAB's or Sportsbet's) beats the Ladbrokes-led chance by 5% or more
+about six times a month. Is that a gap a bettor can take, or only the order in which Betwatch records the books?
+
+**The test, stated before the run** (round 85's docstring). The data and model are as Test 103: TAB's open + each
+book, fitted on each half and judged on the other. It covers 5 minutes, 2 minutes, 1 minute and 30 seconds before the
+advertised start. It reports:
+- the bet decided at the moment and struck at the bet book's price 0, 5, 10, 20 and 30 seconds later, two ways:
+  - taking whatever price the book shows then;
+  - re-checking: the bet stands only if that price is still 5% over the model's chance;
+- a price with an expected value of 100% or more, set aside as a likely error;
+- the bets split by:
+  - which book was best;
+  - whether Ladbrokes had changed in the 30 seconds before;
+  - how long the bet book's price had stood;
+  - the fair price;
+  - what the bet book did before the start;
+- how finely Betwatch records each book.
+
+**How finely each book is recorded**, the last five minutes before the start, races since February 2025:
+
+| book | gaps between successive changes of one dog's price | median gap, seconds | under 5 seconds | under 15 seconds | races where the book changed a price in the last two minutes |
+|---|---|---|---|---|---|
+| TAB | 300,825 | 49 | 1% | 6% | 98% |
+| Ladbrokes | 858,251 | 21 | 1% | 34% | 99% |
+| Sportsbet | 613,328 | 30 | 2% | 17% | 97% |
+
+**Struck late**, the best price, corrected BSP per bet (Feb 2025 to Jan 2026 / Feb 2026 on), bets:
+
+| moment | struck | takes the new price | bets | re-checks the price | bets |
+|---|---|---|---|---|---|
+| 2 minutes before | at once | +11.8% / +16.0% | 155 | | |
+| 2 minutes before | 5 seconds later | +9.3% / +12.4% | 155 | +12.3% / +16.6% | 128 |
+| 2 minutes before | 10 seconds later | +8.3% / +10.5% | 155 | +14.0% / +17.5% | 113 |
+| 2 minutes before | 20 seconds later | +5.3% / +5.5% | 155 | +13.4% / +19.2% | 81 |
+| 2 minutes before | 30 seconds later | +4.0% / +3.5% | 155 | +13.1% / +23.2% | 68 |
+| 1 minute before | at once | +16.3% / +22.8% | 119 | | |
+| 1 minute before | 5 seconds later | +13.2% / +21.7% | 119 | +15.2% / +23.0% | 110 |
+| 1 minute before | 10 seconds later | +7.8% / +18.3% | 119 | +10.6% / +22.3% | 91 |
+| 1 minute before | 20 seconds later | +6.1% / +14.1% | 119 | +9.4% / +22.2% | 77 |
+| 1 minute before | 30 seconds later | +4.6% / +13.1% | 119 | +8.9% / +20.9% | 73 |
+| 30 seconds before | at once | +16.4% / +25.3% | 99 | | |
+| 30 seconds before | 10 seconds later | +10.4% / +21.3% | 99 | +14.2% / +25.9% | 81 |
+
+Five minutes before, the rule makes 15 bets in 21 months and loses (-20.6% / +17.2%), at once or late.
+
+**The bets at one minute before, split**, corrected BSP per bet:
+
+| split | bets | Feb 2025 to Jan 2026 | Feb 2026 on | realised flat ROI |
+|---|---|---|---|---|
+| best price TAB's | 65 | +17.0% (4.8%) | +23.2% (4.9%) | +13.9% |
+| best price Sportsbet's | 54 | +15.4% (7.0%) | +22.4% (4.3%) | +23.5% |
+| Ladbrokes changed in the 30 seconds before | 86 | +22.8% (4.7%) | +24.3% (3.9%) | +20.1% |
+| Ladbrokes had not changed for 30 seconds | 33 | -1.2% (5.8%) | +18.9% (5.9%) | +13.6% |
+| the bet book's price had stood 10 minutes or more | 39 | +11.5% (4.2%) | +18.6% (4.9%) | +14.7% |
+| the bet book then shortened before the start (afterwards) | 69 | +18.0% (4.6%) | +27.0% (4.7%) | +55.4% |
+| the bet book then held to the start (afterwards) | 49 | +12.5% (7.9%) | +18.8% (4.6%) | -31.5% |
+
+At two minutes before, 124 of the 155 bets' books shortened before the start.
+
+**Staked to win the minimum bet**, expected dollars a month by the corrected BSP:
+- one minute before, struck at once: +$152;
+- 5 seconds late: +$127, or +$134 re-checked;
+- 10 seconds late: +$86, or +$103 re-checked.
+
+What it shows:
+
+- **Ladbrokes leads, and the edge is strongest just after it moves.** At one minute before, bets where Ladbrokes had
+  changed in the previous 30 seconds made +23% and +24% a bet. Where it had not, they made -1% and +19%. Most of the
+  bet books then shortened before the start: 58% at one minute, 80% at two. So TAB and Sportsbet follow Ladbrokes,
+  and the bet is a race to their old price.
+- **It survives a short delay, and fades with a long one.** Struck 10 seconds late at the new price, the one-minute
+  rule still makes +8% and +18%. Struck 30 seconds late, it makes +5% and +13%. Re-checking the price keeps it near
+  +10% and +22%, on about three bets in four.
+- **The data cannot settle how much of the lag is real.** Betwatch records TAB more coarsely than Ladbrokes. The median
+  gap between TAB's recorded changes is 49 seconds; Ladbrokes' is 21. Only 6% of TAB's gaps are under 15 seconds,
+  against 34% of Ladbrokes'. A TAB price recorded as standing may already have moved on TAB's own screen. Sportsbet,
+  recorded at 30 seconds, shows the same edge (+15% and +22%), which argues the lag is at least partly real.
+- **It is small.** About five or six bets a month, at most +$100 to +$150 a month staked to win the minimum bet. The
+  realised results bounce: the one-minute rule realised +18%, the 30-second rule -6% on the same expected edge.
+
+What it means: this is the only thing found that beats the books inside the minimum bet's window, and it is a speed
+trade, not a model. Taking it means watching Ladbrokes, TAB and Sportsbet live in the last two minutes of every
+meeting from 2pm, and betting within about ten seconds of Ladbrokes moving. Whether TAB and Sportsbet are really that
+slow, or only recorded that slowly, cannot be told from Betwatch's history. A live paper watcher, or a handful of real
+bets, would tell. Even if it is real, it is worth about $100 a month at the minimum bet. Nothing changes the card.
+
 ## The band sheet, live: BetMatic orders for TAB's open, set the night before (20 Nov 2026, `topaz_sheet.py`, `gh-betmatic-sheet.yml`)
 
 Founder, on 20 Nov: "We need to create like a betmatic sheet to bet before open". This puts Test 101's sheet on the
@@ -9798,6 +10002,7 @@ published November, so there is no BSP yet.
 | 4 Dec | 47515687557 | 47 | 48 | 32 | 6 | 6 | 3 | 2.31 | 15.94 | +10.22 | 0 | 0 | 2, 2, +13.40 (+670.0%) | 1, 1, +2.40 (+240.0%) |
 | 5 Dec | 47645173545 | 24 | 24 | 12 | 3 | 3 | 0 | 0.92 | 4.72 | -4.72 | 0 | 0 | 1, 0, -1.00 (-100.0%) | 0 |
 | 6 Dec | 47812575395 | 24 | 24 | 18 | 7 | 7 | 1 | 2.21 | 13.52 | -7.85 | 0 | 0 | 3, 1, +1.40 (+46.7%) | 0 |
+| 7 Dec | 48052108797 | 47 | 47 | 42 | 10 | 10 | 2 | 3.95 | 18.45 | -9.74 | 0 | 0 | 2, 0, -2.00 (-100.0%) | 1, 0, -1.00 (-100.0%) |
 
 All four 15 Nov bets opened shorter on TAB than GRV's evening price (TAB at 24% to 49% of it) and below the card's own
 blended price, the same pattern as the first nine nights. Two won, at TAB's first price less the deduction: +5.77
@@ -10016,10 +10221,20 @@ one won, +1.40 units: Heathcote Rupee (Bendigo R7) at $4.40, +3.40; Star Meli (B
 lost. It took no bet at 1.2x. This run is the first after Sunday's weekly train refitted the correction, and it now
 also finds 1.1x bets on 30 Nov and 1 Dec; the kept rows of earlier days stay as first scored.
 
-The card as sent so far, 6 Nov to 6 Dec: 217 bets, 215 settled (one refund, one void), 82 winners against 86.57
-expected at the prices taken (A/E 0.95), 500.80 units staked, -22.97 units won (-4.6% at the card's units, -6.9% flat),
--10.10 at the best first price of three. The rule at TAB's open has made no bet yet. The corrected blend so far: 47
-bets at 1.1x (14 won, +44.40 units) and 18 at 1.2x (6 won, +18.70), each day as first scored; Blue Storm's +5.00 at
+Ten 7 Dec bets on the card as sent, two won: -9.74 units on 18.45 staked (-52.8% at the card's units, -12.0% flat),
+-9.29 at the best first price of three. Chattahooche (Shepparton R14) won at TAB's first $7.50, +5.00 at 0.77 units,
+and Scheming Mclean (Warrnambool R6) at $1.30, +0.68 at 2.26 units. Prince Pedro, Miss My Brother, Polly Gold and Ever
+So Clever (all Ballarat), Essence and Merry Merriwa (Shepparton), and Mini Milky and All Net (both Warrnambool R9) lost.
+TAB's first prices came between 6:54am (Shepparton) and 8:07am (Ballarat) on race morning, after the card (made at
+about 10:59pm on 6 Dec), so every bet could have been taken. None was still 1.3x the card's blended price at TAB's
+first price, and the rule at TAB's open made no bet. The corrected blend took two bets at 1.1x and both lost, -2.00
+units: Misty Shadow (Ballarat R4) at $5.00 and Glimmering (Sandown R4) at $4.60. At 1.2x it took Glimmering, -1.00.
+The kept rows of earlier days stay as first scored.
+
+The card as sent so far, 6 Nov to 7 Dec: 227 bets, 225 settled (one refund, one void), 84 winners against 90.52
+expected at the prices taken (A/E 0.93), 519.25 units staked, -32.71 units won (-6.3% at the card's units, -7.2% flat),
+-19.39 at the best first price of three. The rule at TAB's open has made no bet yet. The corrected blend so far: 49
+bets at 1.1x (14 won, +42.40 units) and 19 at 1.2x (6 won, +17.70), each day as first scored; Blue Storm's +5.00 at
 both is in those totals and came from a market TAB opened before the card.
 
 Results go here as they come in.
