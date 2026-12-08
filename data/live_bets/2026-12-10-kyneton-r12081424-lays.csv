@@ -1,0 +1,92 @@
+race,horse,ours,lay_if_bsp_at_least,lay_if_bsp_at_most,price_now,note,band
+1,Mike's Hope,6.10,9.77,12,0,,8-12
+1,Mike's Hope,6.10,15.00,40,0,,15-40
+1,Hurco,7.41,11.85,12,0,,8-12
+1,Hurco,7.41,15.00,40,0,,15-40
+1,So Long Ago,8.10,15.00,40,0,,15-40
+1,Donegal Soul,8.26,15.00,40,0,,15-40
+1,Vizie,11.13,16.69,40,0,,15-40
+1,African Grey,11.84,17.76,40,0,,15-40
+1,Our Smokeshow,12.25,18.38,40,0,,15-40
+1,Aseventy Seven,13.34,20.01,40,0,,15-40
+1,Tarakash,19.42,29.13,40,0,,15-40
+2,Bo Loco,3.33,8.00,12,0,first starter: excluded,8-12
+2,Bo Loco,3.33,15.00,40,0,first starter: excluded,15-40
+2,Some Chance,5.21,8.34,12,0,,8-12
+2,Some Chance,5.21,15.00,40,0,,15-40
+2,Frewdamoss,5.38,8.61,12,0,,8-12
+2,Frewdamoss,5.38,15.00,40,0,,15-40
+2,The Secret,7.91,15.00,40,0,,15-40
+2,Tycoonette,10.86,16.30,40,0,,15-40
+2,Makeshift,24.39,36.59,40,0,first starter: excluded,15-40
+2,Masbah,24.52,36.78,40,0,,15-40
+3,Meleys,3.81,8.00,12,0,,8-12
+3,Meleys,3.81,15.00,40,0,,15-40
+3,Exploit,6.72,10.75,12,0,,8-12
+3,Exploit,6.72,15.00,40,0,,15-40
+3,Camelot Time,7.05,11.28,12,0,,8-12
+3,Camelot Time,7.05,15.00,40,0,,15-40
+3,Lygon Street Luigi,8.94,15.00,40,0,,15-40
+3,Contours,9.51,15.00,40,0,,15-40
+3,Ryanman,9.99,15.00,40,0,,15-40
+3,Sacro Catino,11.66,17.49,40,0,,15-40
+4,Savannah Queen,3.16,8.00,12,0,,8-12
+4,Savannah Queen,3.16,15.00,40,0,,15-40
+4,Red Rabbit,4.09,8.00,12,0,,8-12
+4,Red Rabbit,4.09,15.00,40,0,,15-40
+4,Diamond Chain,5.63,9.01,12,0,first starter: excluded,8-12
+4,Diamond Chain,5.63,15.00,40,0,first starter: excluded,15-40
+4,Luminaza,18.22,27.34,40,0,,15-40
+4,Frosted Amber,24.42,36.62,40,0,,15-40
+5,Incontestable,3.24,8.00,12,0,,8-12
+5,Incontestable,3.24,15.00,40,0,,15-40
+5,Magnoliah,3.55,8.00,12,0,first starter: excluded,8-12
+5,Magnoliah,3.55,15.00,40,0,first starter: excluded,15-40
+5,Faith In Zadar,7.25,11.61,12,0,,8-12
+5,Faith In Zadar,7.25,15.00,40,0,,15-40
+5,Opora,11.48,17.21,40,0,first starter: excluded,15-40
+6,Sunday Zoomies,3.62,8.00,12,0,first starter: excluded,8-12
+6,Sunday Zoomies,3.62,15.00,40,0,first starter: excluded,15-40
+6,Bohemian Rhapsody,3.89,8.00,12,0,,8-12
+6,Bohemian Rhapsody,3.89,15.00,40,0,,15-40
+6,Mount Atlas,8.43,15.00,40,0,,15-40
+6,Celestial Magnate,12.23,18.34,40,0,,15-40
+6,Boridi,17.21,25.81,40,0,,15-40
+6,Sound System,17.65,26.47,40,0,,15-40
+6,Flash Inquiry,21.93,32.90,40,0,,15-40
+6,Indigo Smile,22.52,33.77,40,0,,15-40
+7,Done Leavy,7.20,11.51,12,0,,8-12
+7,Done Leavy,7.20,15.00,40,0,,15-40
+7,Stormbourg,8.02,15.00,40,0,,15-40
+7,Three Musketeers,8.22,15.00,40,0,,15-40
+7,Please Me Do,8.44,15.00,40,0,,15-40
+7,Twister,10.52,15.78,40,0,,15-40
+7,Al Prancer,10.78,16.16,40,0,,15-40
+7,Pacific Glamour,11.45,17.18,40,0,,15-40
+7,Extreme Turbo,12.65,18.98,40,0,,15-40
+7,Cumboogle,15.61,23.42,40,0,,15-40
+8,Eton Affair,4.06,8.00,12,0,,8-12
+8,Eton Affair,4.06,15.00,40,0,,15-40
+8,Satoshi,5.93,9.48,12,0,,8-12
+8,Satoshi,5.93,15.00,40,0,,15-40
+8,Unobscured,6.89,11.02,12,0,,8-12
+8,Unobscured,6.89,15.00,40,0,,15-40
+8,Stein,10.26,15.38,40,0,,15-40
+8,Soju,12.59,18.89,40,0,,15-40
+8,Affirmative Lad,18.11,27.17,40,0,,15-40
+8,Helluva Barty,18.48,27.72,40,0,,15-40
+8,Divine Vicky,19.04,28.56,40,0,,15-40
+8,Showtime Kistena,21.45,32.18,40,0,,15-40
+9,Nitro Sonic,4.32,8.00,12,0,,8-12
+9,Nitro Sonic,4.32,15.00,40,0,,15-40
+9,Outer Banks,5.97,9.56,12,0,,8-12
+9,Outer Banks,5.97,15.00,40,0,,15-40
+9,Gunz,7.44,11.90,12,0,,8-12
+9,Gunz,7.44,15.00,40,0,,15-40
+9,Dream For Free,12.72,19.08,40,0,,15-40
+9,Packers Journey,13.82,20.73,40,0,,15-40
+9,Lil Orlov,14.53,21.79,40,0,,15-40
+9,Illuminance,16.97,25.45,40,0,,15-40
+9,Sir Loyne,17.24,25.85,40,0,,15-40
+9,Tango Jewel,17.45,26.18,40,0,,15-40
+9,Eeteedee,22.46,33.70,40,0,,15-40
