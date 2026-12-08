@@ -213,3 +213,16 @@ It stays the one definition of the settle and the settle message.
 - **P10:** move `exchain.sh` and the card builder `mkcards_after.py` from the scratch folder into `research/form_gbm/pipeline/`. Replace `pull25.py`, which is edited by hand for each day, with `pull_day.py <date> <track> [<track>...]`. Make `rebuild_model.sh` copy them like the other helpers.
 - **H2:** in `price_run.py`, when the GitHub run is cancelled before it started, dispatch it once more. Alternatively, keep `fk-allstates` out of 11:00am to 5:00pm.
 - **H1:** create `data/live_bets/harness-problems.md` with a one-line header.
+
+## Applied, 9 Dec 2026 (founder: "For 2 - As long as we have the most up to date order in betmatic sitting. The rest make your call as long as we have the most effective bets on")
+
+- The three routine prompts were replaced with the proposed versions above, with one change to the riders rule at the founder's word:
+  - a provisional meeting is re-priced at every later fire until its riders are all in or its market opens;
+  - each re-price before the open replaces the pre-open sheet;
+  - once the hold is lifted, the meeting's BetMatic orders are cancelled and the new sheet sent, so BetMatic always holds the newest order.
+- The dated "never send Donald, Wangaratta, Kyneton" list was dropped (P9). The send hold itself is unchanged, word for word.
+- The 5:14 routine now holds the whole settle itself; the 8:30 routine points to it. Before, each pointed at the other.
+- Code (commit 78093881):
+  - `price_run.py` re-dispatches a run GitHub cancelled in the queue (H2);
+  - `pull_day.py`, `exchain.sh` and `mkcards_after.py` are in `research/form_gbm/pipeline/` (P10);
+  - `data/live_bets/harness-problems.md` is the problems log (H1).
