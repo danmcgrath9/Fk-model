@@ -1,0 +1,10 @@
+race,race_id,horse,plan,price,price_now,open,fk_open,tab_open,model_price,value,angles,stake,hurdle,result,returned
+1,KYNE_101226_1,Mike's Hope,top_pick,4.6,4.6,3.1,3.1,,5.38,-0.424,,1.0,no,,
+3,KYNE_101226_3,Exploit,value_20c,9.0,9.0,8.75,8.75,,7.21,0.213,,1.14,no,,
+3,KYNE_101226_3,Meleys,top_pick,3.2,3.2,1.9,1.9,,3.3,-0.425,,1.0,no,,
+4,KYNE_101226_4,Savannah Queen,top_pick,4.2,4.2,3.3,3.3,,3.27,0.009,Already run to today's class; Proven wet on a wet track; Class drop (rating); Blinkers first time,1.0,no,,
+5,KYNE_101226_5,Incontestable,top_pick,2.4,2.4,3.3,3.3,,3.26,0.011,Already run to today's class; Class drop (rating),1.0,no,,
+7,KYNE_101226_7,Done Leavy,top_pick,4.8,4.8,5.5,5.5,,6.75,-0.185,,1.0,no,,
+7,KYNE_101226_7,Please Me Do,value_20c,8.5,8.5,12.0,12.0,,6.79,0.768,,1.24,no,,
+8,KYNE_101226_8,Eton Affair,top_pick,6.0,6.0,5.0,5.0,,4.3,0.162,Beaten by the pace last start; Already run to today's class; Back in trip after being handy; Class drop (rating); Above the field in all three sections,1.0,no,,
+9,KYNE_101226_9,Nitro Sonic,top_pick,4.2,4.2,7.5,7.5,,4.76,0.576,,1.0,no,,

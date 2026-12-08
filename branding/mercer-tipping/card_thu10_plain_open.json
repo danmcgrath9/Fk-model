@@ -1,0 +1,45 @@
+{
+ "day": "Thursday",
+ "date": "10 December",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "Kyneton",
+   "note": "",
+   "bets": [
+    {
+     "race": 7,
+     "time": "6:00PM",
+     "horse": "Stormbourg",
+     "price": "$14",
+     "units": "1.34u",
+     "rated": "$8.02"
+    },
+    {
+     "race": 7,
+     "time": "6:00PM",
+     "horse": "Please Me Do",
+     "price": "$12",
+     "units": "1.02u",
+     "rated": "$8.44"
+    },
+    {
+     "race": 7,
+     "time": "6:00PM",
+     "horse": "Pacific Glamour",
+     "price": "$26",
+     "units": "0.90u",
+     "rated": "$11.45"
+    },
+    {
+     "race": 9,
+     "time": "7:00PM",
+     "horse": "Nitro Sonic",
+     "price": "$7.50",
+     "units": "2.73u",
+     "rated": "$4.32"
+    }
+   ]
+  }
+ ]
+}

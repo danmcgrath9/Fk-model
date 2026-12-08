@@ -1,0 +1,43 @@
+{
+ "day": "Thursday",
+ "date": "10 December",
+ "footer": "Win bets.",
+ "brand": true,
+ "prices_as_at": "2026-12-08T19:05",
+ "meetings": [
+  {
+   "name": "Kyneton",
+   "note": "",
+   "bets": [
+    {
+     "race": 7,
+     "time": "6:00PM",
+     "horse": "Stormbourg",
+     "price": "$9",
+     "units": "1.34u"
+    },
+    {
+     "race": 7,
+     "time": "6:00PM",
+     "horse": "Please Me Do",
+     "price": "$8.50",
+     "units": "1.02u"
+    },
+    {
+     "race": 7,
+     "time": "6:00PM",
+     "horse": "Pacific Glamour",
+     "price": "$21",
+     "units": "0.90u"
+    },
+    {
+     "race": 9,
+     "time": "7:00PM",
+     "horse": "Nitro Sonic",
+     "price": "$4.20",
+     "units": "2.73u"
+    }
+   ]
+  }
+ ]
+}
