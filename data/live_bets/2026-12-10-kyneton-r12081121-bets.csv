@@ -1,0 +1,8 @@
+race,race_id,horse,plan,price,price_now,open,fk_open,tab_open,model_price,value,angles,stake,hurdle,result,returned
+1,KYNE_101226_1,Mike's Hope,top_pick,0.0,0.0,0.0,,,5.83,-1.0,,1.0,no,,
+3,KYNE_101226_3,Meleys,top_pick,0.0,0.0,0.0,,,3.76,-1.0,,1.0,no,,
+4,KYNE_101226_4,Red Rabbit,top_pick,0.0,0.0,0.0,,,3.48,-1.0,; EARLY ONLY: bet near the open,1.0,no,,
+5,KYNE_101226_5,Incontestable,top_pick,0.0,0.0,0.0,,,3.45,-1.0,Already run to today's class; Class drop (rating),1.0,no,,
+7,KYNE_101226_7,Done Leavy,top_pick,0.0,0.0,0.0,,,6.86,-1.0,,1.0,no,,
+8,KYNE_101226_8,Eton Affair,top_pick,0.0,0.0,0.0,,,4.14,-1.0,Beaten by the pace last start; Already run to today's class; Back in trip after being handy; Class drop (rating); Above the field in all three sections,1.0,no,,
+9,KYNE_101226_9,Nitro Sonic,top_pick,0.0,0.0,0.0,,,4.67,-1.0,,1.0,no,,

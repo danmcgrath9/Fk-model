@@ -1,0 +1,144 @@
+# Kyneton Thu 10 Dec, official going, final fields; no market yet; PROVISIONAL: 32 runners without a rider
+1, Graham, 0, 0
+1, Aseventy Seven, 0, 0
+1, Dubai Legend, SCR
+1, Real Alliance, 0, 0
+1, Tarakash, 0, 0
+1, Our Smokeshow, 0, 0
+1, Vizie, 0, 0
+1, Eight Under, 0, 0
+1, Lika Wreckin' Ball, 0, 0
+1, Battle Point, SCR
+1, So Long Ago, 0, 0
+1, Donegal Soul, 0, 0
+1, Gold Gladiator, 0, 0
+1, African Grey, 0, 0
+1, Mike's Hope, 0, 0
+1, Hurco, 0, 0
+2, Tycoonette, 0, 0
+2, Bambu Babe, 0, 0
+2, The Secret, 0, 0
+2, Makeshift, 0, 0
+2, Aloof, 0, 0
+2, Some Chance, 0, 0
+2, Sweet Champagne, SCR
+2, Cirque, SCR
+2, Reliability, SCR
+2, Charming Chords, SCR
+2, Frewdamoss, 0, 0
+2, Masbah, 0, 0
+2, Bo Loco, 0, 0
+3, Tolpuddle, SCR
+3, Lygon Street Luigi, 0, 0
+3, Jewel Bay, 0, 0
+3, Sacro Catino, 0, 0
+3, Ryanman, 0, 0
+3, Darn Hot Miss, 0, 0
+3, Emanating, SCR
+3, Meleys, 0, 0
+3, Contours, 0, 0
+3, Royal Heritage, SCR
+3, Salt Spray, SCR
+3, Camelot Time, 0, 0
+3, Exploit, 0, 0
+4, It's Justa Guess, SCR
+4, Frosted Amber, 0, 0
+4, Lethal Lass, 0, 0
+4, Luminaza, 0, 0
+4, Bellitsy, 0, 0
+4, Pretty Stylish, SCR
+4, Red Rabbit, 0, 0
+4, Toy Maker, SCR
+4, Savannah Queen, 0, 0
+4, Bidu, 0, 0
+4, Torzannie, 0, 0
+4, Noblesse Bleu, 0, 0
+4, Real Tears, 0, 0
+4, Mrs Wynn, 0, 0
+4, Heavenly, 0, 0
+4, Diamond Chain, 0, 0
+4, Moore Hart, SCR
+4, Bossy Babe, 0, 0
+5, Mywifeisnothere, 0, 0
+5, Release The Fox, SCR
+5, Magnoliah, 0, 0
+5, Alodie, 0, 0
+5, Dagger One, 0, 0
+5, Crystallise, 0, 0
+5, Faith In Zadar, 0, 0
+5, Epic Fury, 0, 0
+5, Incontestable, 0, 0
+5, Call Me Charlie, SCR
+5, Western Edge, SCR
+5, See Me No More, 0, 0
+5, I Can Do, SCR
+5, Five Landings, 0, 0
+5, Sparks Win, 0, 0
+5, Proud Witness, 0, 0
+5, Opora, 0, 0
+6, Andshelovesyou, 0, 0
+6, Flash Inquiry, 0, 0
+6, Sound System, 0, 0
+6, Spirited Dee, 0, 0
+6, Celestial Magnate, 0, 0
+6, Sunday Zoomies, 0, 0
+6, Indigo Smile, 0, 0
+6, Spirit Of Nicconi, 0, 0
+6, Bohemian Rhapsody, 0, 0
+6, Boridi, 0, 0
+6, Mount Atlas, 0, 0
+6, Shouldacouldawooda, 0, 0
+6, Hurricane Ram, 0, 0
+6, Assuringly, SCR
+7, Cumboogle, 0, 0
+7, Turnaquid, 0, 0
+7, Hillbily Kynection, SCR
+7, Lady Maestro, SCR
+7, Flux, SCR
+7, Three Musketeers, 0, 0
+7, Montrock, SCR
+7, Al Prancer, 0, 0
+7, Flying Straz, 0, 0
+7, Stormbourg, 0, 0
+7, Please Me Do, 0, 0
+7, Done Leavy, 0, 0
+7, True Spirit, 0, 0
+7, Twister, 0, 0
+7, Pacific Glamour, 0, 0
+7, Lange Nelle, 0, 0
+7, Extreme Turbo, 0, 0
+8, Helluva Barty, 0, 0
+8, Divine Vicky, 0, 0
+8, Squagaga, SCR
+8, Soju, 0, 0
+8, Flying D'amore, SCR
+8, Showtime Kistena, 0, 0
+8, Diamond Mila, SCR
+8, Justa Cowboy, 0, 0
+8, Dame I Am, SCR
+8, Affirmative Lad, 0, 0
+8, Regal Reggie, 0, 0
+8, Unobscured, 0, 0
+8, Eton Affair, 0, 0
+8, Hegely, 0, 0
+8, Gamadale Possum, 0, 0
+8, Stein, 0, 0
+8, Satoshi, 0, 0
+9, Snappy Secret, SCR
+9, Tookay Pete, 0, 0
+9, Turn Up The Night, SCR
+9, Tango Jewel, 0, 0
+9, Maximillius, 0, 0
+9, Illuminance, 0, 0
+9, Edges Diamond, SCR
+9, Packers Journey, 0, 0
+9, Angling For Info, 0, 0
+9, Colt Forty Five, 0, 0
+9, Outer Banks, 0, 0
+9, Gunz, 0, 0
+9, Dream For Free, 0, 0
+9, Sir Loyne, 0, 0
+9, Lil Orlov, 0, 0
+9, Eeteedee, 0, 0
+9, Vegas Missile, SCR
+9, Nitro Sonic, 0, 0

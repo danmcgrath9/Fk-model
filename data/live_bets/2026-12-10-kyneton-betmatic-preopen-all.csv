@@ -1,0 +1,92 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2026-12-10,Kyneton,1,,2,Aseventy Seven,WIN,17.79,77.98,0.63,32,1 of 2,0.63u,13.00,
+2026-12-10,Kyneton,1,,2,Aseventy Seven,WIN,22.24,77.98,0.15,8,2 of 2,0.78u,13.00,
+2026-12-10,Kyneton,1,,6,Hurco,WIN,9.73,43.91,1.20,60,1 of 3,1.20u,7.32,
+2026-12-10,Kyneton,1,,6,Hurco,WIN,12.16,43.91,0.28,14,2 of 3,1.48u,7.32,
+2026-12-10,Kyneton,1,,6,Hurco,WIN,16.11,43.91,1.48,74,3 of 3,2.96u,7.32,opens $16.11+ (2.2x ours): stake doubled
+2026-12-10,Kyneton,1,,3,Mike's Hope,WIN,7.66,34.99,1.56,78,1 of 3,1.56u,5.83,
+2026-12-10,Kyneton,1,,3,Mike's Hope,WIN,9.57,34.99,0.36,18,2 of 3,1.92u,5.83,
+2026-12-10,Kyneton,1,,3,Mike's Hope,WIN,12.83,34.99,1.92,96,3 of 3,3.84u,5.83,opens $12.83+ (2.2x ours): stake doubled
+2026-12-10,Kyneton,1,,1,Our Smokeshow,WIN,16.11,70.96,0.70,35,1 of 2,0.70u,11.83,
+2026-12-10,Kyneton,1,,1,Our Smokeshow,WIN,20.14,70.96,0.17,8,2 of 2,0.87u,11.83,
+2026-12-10,Kyneton,1,,9,So Long Ago,WIN,10.35,46.56,1.12,56,1 of 3,1.12u,7.76,
+2026-12-10,Kyneton,1,,9,So Long Ago,WIN,12.94,46.56,0.27,14,2 of 3,1.39u,7.76,
+2026-12-10,Kyneton,1,,9,So Long Ago,WIN,17.08,46.56,1.39,70,3 of 3,2.78u,7.76,opens $17.08+ (2.2x ours): stake doubled
+2026-12-10,Kyneton,1,,5,Vizie,WIN,18.05,79.07,0.62,31,1 of 2,0.62u,13.18,
+2026-12-10,Kyneton,1,,5,Vizie,WIN,22.56,79.07,0.15,8,2 of 2,0.77u,13.18,
+2026-12-10,Kyneton,2,,8,Frewdamoss,WIN,6.56,30.20,1.86,93,1 of 3,1.86u,5.03,
+2026-12-10,Kyneton,2,,8,Frewdamoss,WIN,8.20,30.20,0.42,21,2 of 3,2.28u,5.03,
+2026-12-10,Kyneton,2,,8,Frewdamoss,WIN,11.08,30.20,2.28,114,3 of 3,4.56u,5.03,opens $11.08+ (2.2x ours): stake doubled
+2026-12-10,Kyneton,2,,4,Some Chance,WIN,7.09,32.50,1.70,85,1 of 3,1.70u,5.42,
+2026-12-10,Kyneton,2,,4,Some Chance,WIN,8.86,32.50,0.39,20,2 of 3,2.09u,5.42,
+2026-12-10,Kyneton,2,,4,Some Chance,WIN,11.92,32.50,2.09,104,3 of 3,4.18u,5.42,opens $11.92+ (2.2x ours): stake doubled
+2026-12-10,Kyneton,2,,5,The Secret,WIN,9.86,44.48,1.18,59,1 of 3,1.18u,7.41,
+2026-12-10,Kyneton,2,,5,The Secret,WIN,12.32,44.48,0.28,14,2 of 3,1.46u,7.41,
+2026-12-10,Kyneton,2,,5,The Secret,WIN,16.32,44.48,1.46,73,3 of 3,2.92u,7.41,opens $16.32+ (2.2x ours): stake doubled
+2026-12-10,Kyneton,2,,6,Tycoonette,WIN,20.51,89.28,0.54,27,1 of 2,0.54u,14.88,
+2026-12-10,Kyneton,2,,6,Tycoonette,WIN,25.64,89.28,0.14,7,2 of 2,0.68u,14.88,
+2026-12-10,Kyneton,3,,8,Exploit,WIN,13.78,61.18,0.82,41,1 of 2,0.82u,10.20,
+2026-12-10,Kyneton,3,,8,Exploit,WIN,17.22,61.18,0.20,10,2 of 2,1.02u,10.20,
+2026-12-10,Kyneton,3,,4,Lygon Street Luigi,WIN,11.05,49.57,1.04,52,1 of 2,1.04u,8.26,
+2026-12-10,Kyneton,3,,4,Lygon Street Luigi,WIN,13.81,49.57,0.25,12,2 of 2,1.29u,8.26,
+2026-12-10,Kyneton,3,,6,Meleys,WIN,4.82,22.53,2.66,133,1 of 3,2.66u,3.76,
+2026-12-10,Kyneton,3,,6,Meleys,WIN,6.03,22.53,0.57,28,2 of 3,3.23u,3.76,
+2026-12-10,Kyneton,3,,6,Meleys,WIN,8.27,22.53,3.23,162,3 of 3,6.46u,3.76,opens $8.27+ (2.2x ours): stake doubled
+2026-12-10,Kyneton,3,,1,Ryanman,WIN,12.43,55.45,0.92,46,1 of 2,0.92u,9.24,
+2026-12-10,Kyneton,3,,1,Ryanman,WIN,15.54,55.45,0.22,11,2 of 2,1.14u,9.24,
+2026-12-10,Kyneton,3,,7,Sacro Catino,WIN,15.44,68.14,0.73,36,1 of 2,0.73u,11.36,
+2026-12-10,Kyneton,3,,7,Sacro Catino,WIN,19.30,68.14,0.18,9,2 of 2,0.91u,11.36,
+2026-12-10,Kyneton,4,,5,Luminaza,WIN,17.89,78.38,0.63,32,1 of 2,0.63u,13.06,
+2026-12-10,Kyneton,4,,5,Luminaza,WIN,22.36,78.38,0.15,8,2 of 2,0.78u,13.06,
+2026-12-10,Kyneton,4,,6,Red Rabbit,WIN,4.45,15.01,2.94,147,1 of 3,2.94u,3.48,EARLY: $15 or shorter only
+2026-12-10,Kyneton,4,,6,Red Rabbit,WIN,5.56,15.01,0.61,30,2 of 3,3.55u,3.48,EARLY: $15 or shorter only
+2026-12-10,Kyneton,4,,6,Red Rabbit,WIN,7.65,15.01,3.55,178,3 of 3,7.10u,3.48,EARLY: $15 or shorter only; opens $7.65+ (2.2x ours): stake doubled
+2026-12-10,Kyneton,4,,7,Savannah Queen,WIN,7.14,32.73,1.69,84,1 of 3,1.69u,5.46,
+2026-12-10,Kyneton,4,,7,Savannah Queen,WIN,8.92,32.73,0.38,19,2 of 3,2.07u,5.46,
+2026-12-10,Kyneton,4,,7,Savannah Queen,WIN,12.01,32.73,2.07,103,3 of 3,4.14u,5.46,opens $12.01+ (2.2x ours): stake doubled
+2026-12-10,Kyneton,5,,9,Faith In Zadar,WIN,10.13,45.63,1.15,57,1 of 3,1.15u,7.60,
+2026-12-10,Kyneton,5,,9,Faith In Zadar,WIN,12.66,45.63,0.27,14,2 of 3,1.42u,7.60,
+2026-12-10,Kyneton,5,,9,Faith In Zadar,WIN,16.73,45.63,1.42,71,3 of 3,2.84u,7.60,opens $16.73+ (2.2x ours): stake doubled
+2026-12-10,Kyneton,5,,4,Incontestable,WIN,4.42,20.72,2.97,148,1 of 3,2.97u,3.45,
+2026-12-10,Kyneton,5,,4,Incontestable,WIN,5.53,20.72,0.61,30,2 of 3,3.58u,3.45,
+2026-12-10,Kyneton,5,,4,Incontestable,WIN,7.60,20.72,3.58,179,3 of 3,7.16u,3.45,opens $7.60+ (2.2x ours): stake doubled
+2026-12-10,Kyneton,6,,6,Mount Atlas,WIN,11.17,50.10,1.03,52,1 of 2,1.03u,8.35,
+2026-12-10,Kyneton,6,,6,Mount Atlas,WIN,13.96,50.10,0.25,12,2 of 2,1.28u,8.35,
+2026-12-10,Kyneton,7,,6,Cumboogle,WIN,20.63,89.76,0.54,27,1 of 2,0.54u,14.96,
+2026-12-10,Kyneton,7,,6,Cumboogle,WIN,25.79,89.76,0.13,6,2 of 2,0.67u,14.96,
+2026-12-10,Kyneton,7,,2,Extreme Turbo,WIN,16.37,72.04,0.69,34,1 of 2,0.69u,12.01,
+2026-12-10,Kyneton,7,,2,Extreme Turbo,WIN,20.46,72.04,0.16,8,2 of 2,0.85u,12.01,
+2026-12-10,Kyneton,7,,10,Pacific Glamour,WIN,15.04,66.45,0.75,38,1 of 2,0.75u,11.08,
+2026-12-10,Kyneton,7,,10,Pacific Glamour,WIN,18.80,66.45,0.18,9,2 of 2,0.93u,11.08,
+2026-12-10,Kyneton,7,,11,Please Me Do,WIN,10.99,49.31,1.05,52,1 of 2,1.05u,8.22,
+2026-12-10,Kyneton,7,,11,Please Me Do,WIN,13.74,49.31,0.25,12,2 of 2,1.30u,8.22,
+2026-12-10,Kyneton,7,,5,Stormbourg,WIN,14.61,64.67,0.78,39,1 of 2,0.78u,10.78,
+2026-12-10,Kyneton,7,,5,Stormbourg,WIN,18.26,64.67,0.18,9,2 of 2,0.96u,10.78,
+2026-12-10,Kyneton,7,,4,Three Musketeers,WIN,10.43,46.91,1.11,56,1 of 3,1.11u,7.82,
+2026-12-10,Kyneton,7,,4,Three Musketeers,WIN,13.04,46.91,0.27,14,2 of 3,1.38u,7.82,
+2026-12-10,Kyneton,7,,4,Three Musketeers,WIN,17.20,46.91,1.38,69,3 of 3,2.76u,7.82,opens $17.20+ (2.2x ours): stake doubled
+2026-12-10,Kyneton,7,,1,Twister,WIN,14.15,62.74,0.80,40,1 of 2,0.80u,10.46,
+2026-12-10,Kyneton,7,,1,Twister,WIN,17.69,62.74,0.20,10,2 of 2,1.00u,10.46,
+2026-12-10,Kyneton,8,,6,Satoshi,WIN,7.96,36.30,1.49,74,1 of 3,1.49u,6.05,
+2026-12-10,Kyneton,8,,6,Satoshi,WIN,9.95,36.30,0.35,18,2 of 3,1.84u,6.05,
+2026-12-10,Kyneton,8,,6,Satoshi,WIN,13.32,36.30,1.84,92,3 of 3,3.68u,6.05,opens $13.32+ (2.2x ours): stake doubled
+2026-12-10,Kyneton,8,,10,Soju,WIN,17.94,78.61,0.63,32,1 of 2,0.63u,13.10,
+2026-12-10,Kyneton,8,,10,Soju,WIN,22.43,78.61,0.15,8,2 of 2,0.78u,13.10,
+2026-12-10,Kyneton,8,,8,Stein,WIN,13.15,58.49,0.87,44,1 of 2,0.87u,9.75,
+2026-12-10,Kyneton,8,,8,Stein,WIN,16.44,58.49,0.21,10,2 of 2,1.08u,9.75,
+2026-12-10,Kyneton,8,,7,Unobscured,WIN,8.95,15.01,1.32,66,1 of 3,1.32u,6.76,EARLY: $15 or shorter only
+2026-12-10,Kyneton,8,,7,Unobscured,WIN,11.19,15.01,0.30,15,2 of 3,1.62u,6.76,EARLY: $15 or shorter only
+2026-12-10,Kyneton,8,,7,Unobscured,WIN,14.88,15.01,1.62,81,3 of 3,3.24u,6.76,EARLY: $15 or shorter only; opens $14.88+ (2.2x ours): stake doubled
+2026-12-10,Kyneton,9,,7,Dream For Free,WIN,18.79,82.14,0.60,30,1 of 2,0.60u,13.69,
+2026-12-10,Kyneton,9,,7,Dream For Free,WIN,23.49,82.14,0.14,7,2 of 2,0.74u,13.69,
+2026-12-10,Kyneton,9,,3,Gunz,WIN,10.48,47.15,1.11,56,1 of 3,1.11u,7.86,
+2026-12-10,Kyneton,9,,3,Gunz,WIN,13.10,47.15,0.26,13,2 of 3,1.37u,7.86,
+2026-12-10,Kyneton,9,,3,Gunz,WIN,17.29,47.15,1.37,68,3 of 3,2.74u,7.86,opens $17.29+ (2.2x ours): stake doubled
+2026-12-10,Kyneton,9,,11,Nitro Sonic,WIN,6.07,28.02,2.04,102,1 of 3,2.04u,4.67,
+2026-12-10,Kyneton,9,,11,Nitro Sonic,WIN,7.59,28.02,0.45,22,2 of 3,2.49u,4.67,
+2026-12-10,Kyneton,9,,11,Nitro Sonic,WIN,10.28,28.02,2.49,125,3 of 3,4.98u,4.67,opens $10.28+ (2.2x ours): stake doubled
+2026-12-10,Kyneton,9,,6,Outer Banks,WIN,8.57,38.92,1.38,69,1 of 3,1.38u,6.49,
+2026-12-10,Kyneton,9,,6,Outer Banks,WIN,10.71,38.92,0.32,16,2 of 3,1.70u,6.49,
+2026-12-10,Kyneton,9,,6,Outer Banks,WIN,14.28,38.92,1.70,85,3 of 3,3.40u,6.49,opens $14.28+ (2.2x ours): stake doubled
+2026-12-10,Kyneton,9,,12,Packers Journey,WIN,20.01,87.21,0.56,28,1 of 2,0.56u,14.53,
+2026-12-10,Kyneton,9,,12,Packers Journey,WIN,25.01,87.21,0.13,6,2 of 2,0.69u,14.53,
