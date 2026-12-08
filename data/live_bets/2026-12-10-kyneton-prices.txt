@@ -1,4 +1,4 @@
-# Kyneton Thu 10 Dec, official going, final fields; no market yet; PROVISIONAL: 32 runners without a rider
+# Kyneton Thu 10 Dec, official going, final fields; no market yet; PROVISIONAL: 11 runners without a rider
 1, Graham, 0, 0
 1, Aseventy Seven, 0, 0
 1, Dubai Legend, SCR
@@ -66,7 +66,6 @@
 5, Dagger One, 0, 0
 5, Crystallise, 0, 0
 5, Faith In Zadar, 0, 0
-5, Epic Fury, 0, 0
 5, Incontestable, 0, 0
 5, Call Me Charlie, SCR
 5, Western Edge, SCR
@@ -87,7 +86,6 @@
 6, Bohemian Rhapsody, 0, 0
 6, Boridi, 0, 0
 6, Mount Atlas, 0, 0
-6, Shouldacouldawooda, 0, 0
 6, Hurricane Ram, 0, 0
 6, Assuringly, SCR
 7, Cumboogle, 0, 0
@@ -120,7 +118,6 @@
 8, Regal Reggie, 0, 0
 8, Unobscured, 0, 0
 8, Eton Affair, 0, 0
-8, Hegely, 0, 0
 8, Gamadale Possum, 0, 0
 8, Stein, 0, 0
 8, Satoshi, 0, 0
@@ -132,8 +129,6 @@
 9, Illuminance, 0, 0
 9, Edges Diamond, SCR
 9, Packers Journey, 0, 0
-9, Angling For Info, 0, 0
-9, Colt Forty Five, 0, 0
 9, Outer Banks, 0, 0
 9, Gunz, 0, 0
 9, Dream For Free, 0, 0
