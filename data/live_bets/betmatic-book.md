@@ -1563,3 +1563,16 @@ Sat 14 Nov is priced by the model with no hand shade for the leader bias.
 - Rules (paper at Betfair SP) on the day: held-on-backtest rules -3.00u, the rest +5.75u, all rules +2.75u.
 - Running record: since live (9 Oct) +470.00u (265 bets, 57 won, +$23,500 at $50); the model +252.33u since 2 Nov
   (153 bets, 32 won), price against Betfair SP 1.49x (120 of 151 beat it).
+## Tuesday 8 Dec Stony Creek settled (Form King results, Wed 5:30am)
+- Open book (paper only; open = the longer of Form King's open and TAB's first price): 3 bets, 13.71u. Zeffirelli R3
+  8.42u at $3, WON (no Betfair SP for R3), +16.84u; Intimeofneed R6 3.88u at $7, 2nd ($2.76); Tassadar R7 1.41u at
+  $8.50, 12th ($12.50). +11.55u (+$578 at $50), 1 of 2 beat Betfair SP (1.79x). No TAB deduction reported.
+- No-Mercer card (card_tue08_plain_open): the same, +11.55u (+$578). Mercer card (card_tue08_mercer_now, prices at
+  10:13am Tue): Zeffirelli won at $2, the rest lost, +3.13u (+$157). Neither marked posted.
+- The 9am bet (the founder's own): Intimeofneed R6 2.78u at $3.10 (TAB / PointsBet), 2nd (Betfair SP $2.76), -2.78u
+  (-$139), beat Betfair SP. Since 19 Nov: 11 bets, 0 won, -24.74u (-$1,237), 6 of 11 beat Betfair SP. Old rule: 6
+  horses, Somethingintheair R2 won, -$155 a bookie.
+- Back book (paper, back-if-favourite): No Overtaking R7 won, +3.13u. BetMatic: nothing sent (send hold).
+- Rules (paper at Betfair SP) on the day: held-on-backtest rules +2.43u, the rest -5.83u, all rules -3.40u.
+- Running record: since live (9 Oct) +481.55u (268 bets, 58 won, +$24,077 at $50); the model +263.88u since 2 Nov
+  (156 bets, 33 won), price against Betfair SP 1.49x (121 of 153 beat it).
