@@ -20,7 +20,9 @@ a corrected BSP:
     not yet scratched), only when the book prices that whole field; the market's chance is the mean of the books'
   - the models, conditional logits on log chances, each fitted on one half and judged on the other (fitted on Feb 2025
     to Jan 2026, judged Feb 2026 on, and the other way round), so every figure below is out of sample:
-      * ours as it stood at TAB's open (the saved fit named by ROUND84_FIT, default r79:c_v, Test 98's model), no refit
+      * ours as it stood at TAB's open (the saved fit named by ROUND84_FIT, default r79:c_v, Test 98's model), no refit.
+        ROUND84_FIT=none runs without ours (no saved walk needed): the market, TAB's open + the market, TAB's open +
+        each book, and the boosted trees from the second
       * the market alone at the moment (its power fitted)
       * ours + the market at the moment
       * ours + TAB's open + the market at the moment (the market's move since the open)
@@ -438,8 +440,10 @@ def market_columns(t: pd.DataFrame, lab: str, books: list) -> pd.DataFrame:
                          "ran_mass": ran_mass}, index=t.index), S, P
 
 
-def analyse(t: pd.DataFrame, books: list, t0: float) -> list:
-    """Every rule at every moment; returns the rows that count as found or worth watching."""
+def analyse(t: pd.DataFrame, books: list, t0: float, has_ours: bool = True) -> list:
+    """Every rule at every moment; returns the rows that count as found or worth watching. Without ours (no saved
+    walk), the models are the market's alone: the market, TAB's open + the market, TAB's open + each book, and the
+    boosted trees from the second."""
     warnings.simplefilter("ignore", RuntimeWarning)
     race = t.race_id.values
     open_share = t.open_share.values.astype(float)
@@ -478,14 +482,19 @@ def analyse(t: pd.DataFrame, books: list, t0: float) -> list:
         t2 = t.assign(_mkt=mc.mkt.values, _open=open_share, _ours=ours, _best=mc.best.values)
         for j, b in enumerate(books):
             t2[f"_b{j}"] = S[:, j]
-        specs = {
-            "the market at the moment": ["_mkt"],
-            "ours + the market": ["_ours", "_mkt"],
-            "ours + TAB's open + the market": ["_ours", "_open", "_mkt"],
-            "ours + TAB's open + each book": ["_ours", "_open"] + [f"_b{j}" for j in range(len(books))],
-        }
-        models = {"ours at TAB's open (no refit)": np.where(
-            valid_races(race, inw & np.isfinite(ours)), ours, np.nan)}
+        each = [f"_b{j}" for j in range(len(books))]
+        if has_ours:
+            specs = {"the market at the moment": ["_mkt"], "ours + the market": ["_ours", "_mkt"],
+                     "ours + TAB's open + the market": ["_ours", "_open", "_mkt"],
+                     "ours + TAB's open + each book": ["_ours", "_open"] + each}
+            models = {"ours at TAB's open (no refit)": np.where(
+                valid_races(race, inw & np.isfinite(ours)), ours, np.nan)}
+            gbm_base = specs["ours + TAB's open + the market"]
+        else:
+            specs = {"the market at the moment": ["_mkt"], "TAB's open + the market": ["_open", "_mkt"],
+                     "TAB's open + each book": ["_open"] + each}
+            models = {}
+            gbm_base = specs["TAB's open + the market"]
         for nm, cols in specs.items():
             p, w = cross_fit(t2, cols, inw)
             models[nm] = p
@@ -495,7 +504,7 @@ def analyse(t: pd.DataFrame, books: list, t0: float) -> list:
             for fname, wv in w.items():
                 print(f"| {lab} | {nm} | {fname} | " + ", ".join(f"{n} {v:.2f}" for n, v in zip(names, wv)) + " |")
         if GBM:
-            pg, kept = gbm_cross_fit(t2, specs["ours + TAB's open + the market"], len(books), inw)
+            pg, kept = gbm_cross_fit(t2, gbm_base, len(books), inw)
             models["boosted trees on everything known then"] = pg
             for fname, k in kept.items():
                 print(f"| {lab} | boosted trees on everything known then | {fname} | {k} trees kept (of "
@@ -511,7 +520,7 @@ def analyse(t: pd.DataFrame, books: list, t0: float) -> list:
             for e in EVS:
                 m = base & (ev >= e)
                 results.append(("model", lab, f"{nm}, best price, {e:.0%}+", judge(t, m, best_paid)))
-            if nm == "ours + TAB's open + each book":
+            if nm.endswith("each book"):
                 for j, b in enumerate(books):
                     pb = P[:, j]
                     with np.errstate(invalid="ignore"):
@@ -564,6 +573,23 @@ def analyse(t: pd.DataFrame, books: list, t0: float) -> list:
     return keep
 
 
+def field_no_walk(d: str) -> pd.DataFrame:
+    """The field at TAB's first price without a saved walk: round 50's runners (results, BSP, GRV's tip and the weight
+    change) from May 2023, TAB's first book from Betwatch, the dogs scratched after it, and the terms the corrected
+    BSP needs."""
+    import topaz_round33 as R33
+    import topaz_round50 as R50
+    import topaz_round57 as R57
+    df, _, _, note = R50.base(d)
+    print(note)
+    df = df[df.date >= R50.BW_FROM].reset_index(drop=True)
+    df["p_x"] = np.nan
+    fr = R33.load(os.environ["BETWATCH_DIR"], times=(0,))
+    x = R33.at_time(df, fr, 0)
+    ok = pd.Series((x.price > 1).values).groupby(x.race_id.values).transform("all").values
+    return R57.term_columns(x[ok].reset_index(drop=True))
+
+
 def main(d, label):
     t0 = time.monotonic()
     bdir = os.environ.get("BETWATCH_DIR", "")
@@ -572,16 +598,21 @@ def main(d, label):
         print("No Betwatch files (BETWATCH_DIR): nothing to test")
         return 1
     import topaz_round58 as R58
-    import topaz_round62 as R62
     import topaz_round67 as R67
-    x, _, _, _ = R62.field(d, t0)
-    if not R67.read_saved(x, FIT_TAG, FIT_COL):
-        print(f"The saved fit corr_{FIT_TAG} (column {FIT_COL}) is not in the walk cache: nothing to test")
-        return 1
+    has_ours = FIT_TAG.lower() != "none"
+    if has_ours:
+        import topaz_round62 as R62
+        x, _, _, _ = R62.field(d, t0)
+        if not R67.read_saved(x, FIT_TAG, FIT_COL):
+            print(f"The saved fit corr_{FIT_TAG} (column {FIT_COL}) is not in the walk cache: nothing to test")
+            return 1
+    else:
+        x = field_no_walk(d)
+        print("No model of ours (ROUND84_FIT=none): the market's models and the rules only.\n")
     x["open_share"] = x.p_book / x.groupby("race_id").p_book.transform("sum")
     t = x[x.is_ran.astype(bool).values].reset_index(drop=True)
     t["q_bsp"], _ = R58.corrected_bsp(t)
-    t["p_ours"] = R67.model_chance(t, FIT_COL)
+    t["p_ours"] = R67.model_chance(t, FIT_COL) if has_ours else np.nan
     t = t[in_period(t, SINCE, None)].reset_index(drop=True)
     bw = load_window(bdir)
     if bw.empty:
@@ -598,7 +629,7 @@ def main(d, label):
           f"{int(inw.sum()):,} in {t.race_id[inw].nunique():,} races, to {t.date[inw].max():%d %b %Y}. Books: "
           f"{', '.join(books)}. A corrected BSP for {np.isfinite(t.q_bsp.values[inw].astype(float)).mean():.0%} of "
           f"them. Our model: corr_{FIT_TAG} column {FIT_COL}. {(time.monotonic() - t0) / 60:.0f} minutes in.\n")
-    keep = analyse(t, books, t0)
+    keep = analyse(t, books, t0, has_ours)
     print("\n## 7. What counts as found (positive in both halves, two standard errors above zero in each), and worth "
           f"watching (positive in both, two standard errors in one)\n\n{HEAD}")
     for lab, rule, j in sorted(keep, key=lambda r: (r[2].get("mbl_ev", 0)), reverse=True):
