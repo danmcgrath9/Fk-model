@@ -1,0 +1,10 @@
+race,race_id,horse,plan,price,price_now,open,fk_open,tab_open,model_price,value,angles,stake,hurdle,result,returned
+1,SANL_091226_1,On A Journey,top_pick,2.4,2.4,3.2,3.2,3.2,2.85,0.124,Class drop (rating); Above the field in all three sections; EARLY ONLY: bet near the open,1.0,no,,
+2,SANL_091226_2,Percipient,top_pick,2.65,2.65,3.6,3.6,3.6,2.74,0.314,Already run to today's class; Above the field in all three sections,1.0,no,,
+3,SANL_091226_3,Farakta,top_pick,5.0,5.0,4.4,4.4,4.4,4.76,-0.075,Class drop (rating),1.0,no,,
+4,SANL_091226_4,No Rumours,EDGE,18.0,18.0,17.0,17.0,17.0,12.55,0.354,Class drop (rating),0.91,no,,
+4,SANL_091226_4,No Rumours,value_20c,18.0,18.0,17.0,17.0,17.0,12.55,0.354,Class drop (rating),0.91,no,,
+4,SANL_091226_4,Ardashir,top_pick,3.6,3.6,5.0,5.0,5.0,4.14,0.208,,1.0,no,,
+5,SANL_091226_5,Vim Vitae,top_pick,3.5,3.5,6.25,6.25,7.0,4.3,0.455,Beaten by the pace last start; Already run to today's class; New career-best last start; Class drop (rating),1.0,no,,
+6,SANL_091226_6,Rohesia,top_pick,3.2,3.2,3.75,3.75,3.6,5.13,-0.27,Already run to today's class,1.0,no,,
+7,SANL_091226_7,Yes Yoshi,top_pick,4.0,4.0,4.3,4.3,4.2,4.35,-0.011,Already run to today's class,1.0,no,,

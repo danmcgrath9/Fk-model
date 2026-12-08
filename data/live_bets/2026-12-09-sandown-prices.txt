@@ -1,88 +1,89 @@
 # Sandown Lakeside Wed 9 Dec, official going, final fields; market open in R1,2,3,4,5,6,7; PROVISIONAL: 2 runners without a rider
-1, She Got Me Again, 126.00, 126.00, fk_open 61.00
-1, Monumentum, 5.00, 5.00, fk_open 5.50
-1, Silent Protest, 101.00, 101.00, fk_open 81.00
-1, Vixen Vibes, 21.00, 21.00, fk_open 11.00
-1, Pretend, 151.00, 151.00, fk_open 101.00
-1, Blue Ivy, 10.00, 10.00, fk_open 11.00
-1, Takasago, 5.00, 5.00, fk_open 4.40
-1, Briagolong, 251.00, 251.00, fk_open 101.00
-1, Just Jean, 23.00, 23.00, fk_open 11.00
-1, On A Journey, 3.00, 3.00, fk_open 3.20
-1, Nautique, 7.00, 7.00, fk_open 9.00
-1, Moore Hart, 151.00, 151.00, fk_open 61.00
-1, Assuringly, 10.00, 10.00, fk_open 8.00
-2, Dear Heart, 101.00, 101.00, fk_open 34.00
-2, Shields, 6.50, 6.50, fk_open 3.70
-2, Diamond Virtue, 20.00, 20.00, fk_open 12.00
-2, Boots Off, 7.50, 7.50, fk_open 7.50
-2, Percipient, 2.90, 2.90, fk_open 3.60
-2, On Fire Zachariah, 27.00, 27.00, fk_open 51.00
-2, Honshu Hero, 8.00, 8.00, fk_open 7.50
-2, Sondera, 3.70, 3.70, fk_open 4.40
-2, Isitmeoryou, 15.00, 15.00, fk_open 12.00
-3, Hidden Witness, 35.00, 35.00, fk_open 23.00
-3, Crimson Miss, 15.00, 15.00, fk_open 8.50
-3, Flash Of Dallas, 61.00, 61.00, fk_open 23.00
-3, En Flique, 23.00, 23.00, fk_open 14.00
-3, Mahmudah, 8.50, 8.50, fk_open 8.50
-3, Shipstern Bluff, 31.00, 31.00, fk_open 16.00
-3, Fenestella, 14.00, 14.00, fk_open 12.00
-3, Farakta, 4.80, 4.80, fk_open 4.40
-3, Dame Of Dubai, 3.40, 3.40, fk_open 4.60
-3, Imponderable, 4.80, 4.80, fk_open 5.50
-3, Angling Angel, 12.00, 12.00, fk_open 7.00
-4, Spirit Angel, 19.00, 19.00, fk_open 8.00
-4, Samuel Langhorne, 11.00, 11.00, fk_open 7.50
-4, Gymkhana, 27.00, 27.00, fk_open 19.00
-4, Catani Gardens, 34.00, 34.00, fk_open 26.00
-4, Chocolate Royal, 6.25, 6.25, fk_open 12.00
-4, Callawadda, 17.00, 17.00, fk_open 12.00
-4, No Rumours, 19.00, 19.00, fk_open 17.00
-4, Kilna, 35.00, 35.00, fk_open 19.00
-4, Diggers Aim, 35.00, 35.00, fk_open 17.00
-4, Off'n'gawn, 15.00, 15.00, fk_open 12.00
-4, Ardashir, 3.90, 3.90, fk_open 5.00
-4, My Rosalie, 6.00, 6.00, fk_open 6.00
-4, Sixty Grand, 7.50, 7.50, fk_open 6.00
-5, Overactive, 15.00, 15.00, fk_open 12.50
-5, Second Fix, 81.00, 81.00, fk_open 41.00
-5, Macy Moon, 35.00, 35.00, fk_open 41.00
-5, Feeling Dusty, 17.00, 17.00, fk_open 8.25
-5, Waco Kid, 21.00, 21.00, fk_open 22.00
-5, Prince Magnetite, 51.00, 51.00, fk_open 22.00
-5, King's Coronation, 8.50, 8.50, fk_open 13.50
-5, Torn, 61.00, 61.00, fk_open 26.00
-5, Warish, 126.00, 126.00, fk_open 61.00
-5, Harbour Town, 4.80, 4.80, fk_open 4.90
-5, Solar Army, 71.00, 71.00, fk_open 32.50
-5, Loft Vega, 2.70, 2.70, fk_open 2.60
-5, Vim Vitae, 5.50, 5.50, fk_open 6.25
-5, Move It, 26.00, 26.00, fk_open 26.00
-6, Russian Meteor, 41.00, 41.00, fk_open 23.00
-6, Seethru, 9.00, 9.00, fk_open 8.50
-6, Delivering, 11.00, 11.00, fk_open 19.00
-6, Ten Warriors, 10.00, 10.00, fk_open 7.00
-6, Paparazzo, 41.00, 41.00, fk_open 23.00
-6, Curse It, 10.00, 10.00, fk_open 10.00
-6, Chicago Blues, 11.00, 11.00, fk_open 8.50
-6, Silver Bullet, 11.00, 11.00, fk_open 7.00
-6, Rohesia, 3.50, 3.50, fk_open 3.75
-6, Naraghi, 8.00, 8.00, fk_open 14.00
-6, Buthelezi, 13.00, 13.00, fk_open 14.00
-6, Matahga, 34.00, 34.00, fk_open 9.00
-7, Nation State, 16.00, 16.00, fk_open 13.00
-7, Fire Tribe, 151.00, 151.00, fk_open 41.00
-7, Cameron Falls, 101.00, 101.00, fk_open 51.00
-7, Blue Light Disco, 3.80, 3.80, fk_open 4.70
-7, Sea Poem, 23.00, 23.00, fk_open 18.50
-7, Insain Harry, 71.00, 71.00, fk_open 32.50
-7, Lightwatch, 91.00, 91.00, fk_open 81.00
-7, Beyond Mysti, 19.00, 19.00, fk_open 9.75
-7, Jackpot Park, 5.00, 5.00, fk_open 7.50
-7, Jundah, 21.00, 21.00, fk_open 26.00
-7, Pravaha, 35.00, 35.00, fk_open 19.00
-7, Pray Tell, 6.25, 6.25, fk_open 5.00
-7, Yes Yoshi, 4.80, 4.80, fk_open 4.30
-7, Crank, 23.00, 23.00, fk_open 18.50
-7, Senza Nome, 34.00, 34.00, fk_open 20.00
+1, She Got Me Again, SCR, fk_open 61.00
+1, Monumentum, 4.20, 4.20, fk_open 5.50 tab_open 5.5
+1, Silent Protest, 81.00, 81.00, fk_open 81.00 tab_open 81
+1, Vixen Vibes, 14.00, 14.00, fk_open 11.00 tab_open 11
+1, Pretend, 91.00, 91.00, fk_open 101.00 tab_open 101
+1, Blue Ivy, 5.00, 5.00, fk_open 11.00 tab_open 11
+1, Takasago, SCR, fk_open 4.40
+1, Briagolong, 101.00, 101.00, fk_open 101.00 tab_open 101
+1, Just Jean, 15.00, 15.00, fk_open 11.00 tab_open 11
+1, On A Journey, 2.40, 2.40, fk_open 3.20 tab_open 3.2
+1, Nautique, 5.00, 5.00, fk_open 9.00 tab_open 9
+1, Moore Hart, SCR, last 151.00, fk_open 61.00
+1, Assuringly, SCR, fk_open 8.00
+2, Dear Heart, 71.00, 71.00, fk_open 34.00 tab_open 34
+2, Shields, 5.50, 5.50, fk_open 3.70 tab_open 3.5
+2, Diamond Virtue, 19.00, 19.00, fk_open 12.00 tab_open 12
+2, Boots Off, SCR, fk_open 7.50
+2, Percipient, 2.65, 2.65, fk_open 3.60 tab_open 3.6
+2, On Fire Zachariah, 19.00, 19.00, fk_open 51.00 tab_open 51
+2, Honshu Hero, 8.00, 8.00, fk_open 7.50 tab_open 7.5
+2, Sondera, 2.70, 2.70, fk_open 4.40 tab_open 4.4
+2, Isitmeoryou, SCR, fk_open 12.00
+3, Hidden Witness, 27.00, 27.00, fk_open 23.00 tab_open 23
+3, Crimson Miss, 16.00, 16.00, fk_open 8.50 tab_open 8.5
+3, Flash Of Dallas, 61.00, 61.00, fk_open 23.00 tab_open 23
+3, En Flique, 21.00, 21.00, fk_open 14.00 tab_open 14
+3, Mahmudah, 8.00, 8.00, fk_open 8.50 tab_open 8.5
+3, Shipstern Bluff, 26.00, 26.00, fk_open 16.00 tab_open 16
+3, Fenestella, 14.00, 14.00, fk_open 12.00 tab_open 12
+3, Farakta, 5.00, 5.00, fk_open 4.40 tab_open 4.4
+3, Dame Of Dubai, 3.40, 3.40, fk_open 4.60 tab_open 4.6
+3, Imponderable, 4.40, 4.40, fk_open 5.50 tab_open 5.5
+3, Angling Angel, 12.00, 12.00, fk_open 7.00 tab_open 7
+4, Spirit Angel, 17.00, 17.00, fk_open 8.00 tab_open 8
+4, Samuel Langhorne, 11.00, 11.00, fk_open 7.50 tab_open 7.5
+4, Gymkhana, 27.00, 27.00, fk_open 19.00 tab_open 19
+4, Catani Gardens, SCR, last 34.00, fk_open 26.00
+4, Chocolate Royal, 5.50, 5.50, fk_open 12.00 tab_open 12
+4, Callawadda, 17.00, 17.00, fk_open 12.00 tab_open 12
+4, No Rumours, 18.00, 18.00, fk_open 17.00 tab_open 17
+4, Kilna, 35.00, 35.00, fk_open 19.00 tab_open 19
+4, Diggers Aim, 35.00, 35.00, fk_open 17.00 tab_open 17
+4, Off'n'gawn, 16.00, 16.00, fk_open 12.00 tab_open 12
+4, Ardashir, 3.60, 3.60, fk_open 5.00 tab_open 5
+4, My Rosalie, 6.00, 6.00, fk_open 6.00 tab_open 6
+4, Sixty Grand, 8.00, 8.00, fk_open 6.00 tab_open 6
+5, Overactive, 8.50, 8.50, fk_open 12.50 tab_open 13
+5, Second Fix, 41.00, 41.00, fk_open 41.00 tab_open 41
+5, Macy Moon, 31.00, 31.00, fk_open 41.00 tab_open 41
+5, Feeling Dusty, 9.50, 9.50, fk_open 8.25 tab_open 8
+5, Waco Kid, 14.00, 14.00, fk_open 22.00 tab_open 21
+5, Prince Magnetite, 23.00, 23.00, fk_open 22.00 tab_open 21
+5, King's Coronation, 5.50, 5.50, fk_open 13.50 tab_open 13
+5, Torn, SCR, fk_open 26.00
+5, Warish, 71.00, 71.00, fk_open 61.00 tab_open 61
+5, Harbour Town, 3.60, 3.60, fk_open 4.90 tab_open 4.8
+5, Solar Army, 26.00, 26.00, fk_open 32.50 tab_open 31
+5, Loft Vega, SCR, fk_open 2.60
+5, Vim Vitae, 3.50, 3.50, fk_open 6.25 tab_open 7
+5, Move It, SCR, last 26.00, fk_open 26.00
+6, Russian Meteor, 27.00, 27.00, fk_open 23.00 tab_open 23
+6, Seethru, 7.50, 7.50, fk_open 8.50 tab_open 8.5
+6, Delivering, 8.00, 8.00, fk_open 19.00 tab_open 19
+6, Ten Warriors, 9.00, 9.00, fk_open 7.00 tab_open 7
+6, Paparazzo, SCR, fk_open 23.00
+6, Curse It, 9.50, 9.50, fk_open 10.00 tab_open 10
+6, Chicago Blues, 10.00, 10.00, fk_open 8.50 tab_open 8.5
+6, Silver Bullet, 11.00, 11.00, fk_open 7.00 tab_open 7
+6, Rohesia, 3.20, 3.20, fk_open 3.75 tab_open 3.6
+6, Naraghi, 6.50, 6.50, fk_open 14.00 tab_open 14
+6, Buthelezi, SCR, last 13.00, fk_open 14.00
+6, Matahga, 31.00, 31.00, fk_open 9.00 tab_open 9
+7, Nation State, 11.00, 11.00, fk_open 13.00 tab_open 13
+7, Fire Tribe, 201.00, 201.00, fk_open 41.00 tab_open 41
+7, Cameron Falls, 151.00, 151.00, fk_open 51.00 tab_open 51
+7, Blue Light Disco, 3.30, 3.30, fk_open 4.70 tab_open 4.6
+7, Sea Poem, 27.00, 27.00, fk_open 18.50 tab_open 18
+7, Insain Harry, SCR, fk_open 32.50
+7, Adenauer, SCR
+7, Lightwatch, SCR, fk_open 81.00
+7, Beyond Mysti, 21.00, 21.00, fk_open 9.75 tab_open 9.5
+7, Jackpot Park, 5.00, 5.00, fk_open 7.50 tab_open 8.5
+7, Jundah, 21.00, 21.00, fk_open 26.00 tab_open 26
+7, Pravaha, SCR, fk_open 19.00
+7, Pray Tell, 5.75, 5.75, fk_open 5.00 tab_open 5
+7, Yes Yoshi, 4.00, 4.00, fk_open 4.30 tab_open 4.2
+7, Crank, SCR, last 23.00, fk_open 18.50
+7, Senza Nome, 41.00, 41.00, fk_open 20.00 tab_open 23
