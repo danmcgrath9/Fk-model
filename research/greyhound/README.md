@@ -10002,6 +10002,7 @@ published November, so there is no BSP yet.
 | 4 Dec | 47515687557 | 47 | 48 | 32 | 6 | 6 | 3 | 2.31 | 15.94 | +10.22 | 0 | 0 | 2, 2, +13.40 (+670.0%) | 1, 1, +2.40 (+240.0%) |
 | 5 Dec | 47645173545 | 24 | 24 | 12 | 3 | 3 | 0 | 0.92 | 4.72 | -4.72 | 0 | 0 | 1, 0, -1.00 (-100.0%) | 0 |
 | 6 Dec | 47812575395 | 24 | 24 | 18 | 7 | 7 | 1 | 2.21 | 13.52 | -7.85 | 0 | 0 | 3, 1, +1.40 (+46.7%) | 0 |
+| 7 Dec | 48052108797 | 47 | 47 | 42 | 10 | 10 | 2 | 3.95 | 18.45 | -9.74 | 0 | 0 | 2, 0, -2.00 (-100.0%) | 1, 0, -1.00 (-100.0%) |
 
 All four 15 Nov bets opened shorter on TAB than GRV's evening price (TAB at 24% to 49% of it) and below the card's own
 blended price, the same pattern as the first nine nights. Two won, at TAB's first price less the deduction: +5.77
@@ -10220,10 +10221,20 @@ one won, +1.40 units: Heathcote Rupee (Bendigo R7) at $4.40, +3.40; Star Meli (B
 lost. It took no bet at 1.2x. This run is the first after Sunday's weekly train refitted the correction, and it now
 also finds 1.1x bets on 30 Nov and 1 Dec; the kept rows of earlier days stay as first scored.
 
-The card as sent so far, 6 Nov to 6 Dec: 217 bets, 215 settled (one refund, one void), 82 winners against 86.57
-expected at the prices taken (A/E 0.95), 500.80 units staked, -22.97 units won (-4.6% at the card's units, -6.9% flat),
--10.10 at the best first price of three. The rule at TAB's open has made no bet yet. The corrected blend so far: 47
-bets at 1.1x (14 won, +44.40 units) and 18 at 1.2x (6 won, +18.70), each day as first scored; Blue Storm's +5.00 at
+Ten 7 Dec bets on the card as sent, two won: -9.74 units on 18.45 staked (-52.8% at the card's units, -12.0% flat),
+-9.29 at the best first price of three. Chattahooche (Shepparton R14) won at TAB's first $7.50, +5.00 at 0.77 units,
+and Scheming Mclean (Warrnambool R6) at $1.30, +0.68 at 2.26 units. Prince Pedro, Miss My Brother, Polly Gold and Ever
+So Clever (all Ballarat), Essence and Merry Merriwa (Shepparton), and Mini Milky and All Net (both Warrnambool R9) lost.
+TAB's first prices came between 6:54am (Shepparton) and 8:07am (Ballarat) on race morning, after the card (made at
+about 10:59pm on 6 Dec), so every bet could have been taken. None was still 1.3x the card's blended price at TAB's
+first price, and the rule at TAB's open made no bet. The corrected blend took two bets at 1.1x and both lost, -2.00
+units: Misty Shadow (Ballarat R4) at $5.00 and Glimmering (Sandown R4) at $4.60. At 1.2x it took Glimmering, -1.00.
+The kept rows of earlier days stay as first scored.
+
+The card as sent so far, 6 Nov to 7 Dec: 227 bets, 225 settled (one refund, one void), 84 winners against 90.52
+expected at the prices taken (A/E 0.93), 519.25 units staked, -32.71 units won (-6.3% at the card's units, -7.2% flat),
+-19.39 at the best first price of three. The rule at TAB's open has made no bet yet. The corrected blend so far: 49
+bets at 1.1x (14 won, +42.40 units) and 19 at 1.2x (6 won, +17.70), each day as first scored; Blue Storm's +5.00 at
 both is in those totals and came from a market TAB opened before the card.
 
 Results go here as they come in.
