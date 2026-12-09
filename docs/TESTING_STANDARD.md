@@ -69,3 +69,17 @@ A result is "holds" only if it passes all three in both halves. Results go in do
   20 stables with the biggest first-half edge, backed from barrier 1-4 in the second half, won 1.08x the open and 1.06x BSP
   and returned -1.5% at the open and -13.4% at BSP; live month 20 won from 165 against 22.8 expected. The 20 with the
   weakest edge returned -25.9% at the open. Worth keeping an eye on as the record grows; no angle and no model change now.
+
+## Everything in at once (10 Dec 2026, t_all_ab.py; founder: "If it makes our model slightly better, wouldn't we incorporate all of these?")
+- 24 inputs (step-up, the five scan gaps, went back last start, wide draw then inside, each stable's inside-against-wide
+  record from earlier races only), stage-1 trees trained before 3 Jun, scored 3 Jun - 9 Nov.
+- 3 Jun - 8 Oct, the period the ideas were picked on: log loss 1.9087 -> 1.9045, profit +890.7u -> +974.5u.
+- 9 Oct - 9 Nov, the live weeks: log loss 1.8931 -> 1.8951 (worse), profit +347.1u -> +263.2u. On the winner's chance, the
+  month no idea was picked on came out -0.0026 (above zero in 32% of resamples).
+- Whole holdout: profit +1,237.8u -> +1,237.7u, the same. The trees gave all 24 inputs together 2.5% of their weight and
+  did not close any of the five gaps.
+- Verdict: not promoted. On the races the ideas were picked from they help; on the races after, they do not. Founder's
+  challenge on the same day ("Whose to say that these are just small samples and the backtest is right?"): fair, and the
+  answer is that the June-October backtest picked the ideas, so it cannot judge them; the clean months are small, so
+  neither side is proven. The way to settle it is the all-states archive: every idea here was chosen on Victoria, so
+  the other states are fresh races (about 5x the data).
