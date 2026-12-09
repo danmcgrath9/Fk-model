@@ -1,0 +1,9 @@
+race,race_id,horse,plan,price,price_now,open,fk_open,tab_open,model_price,value,angles,stake,hurdle,result,returned
+1,CRAN_111226_1,Brandon Bay,top_pick,0.0,0.0,0.0,,,2.06,-1.0,Class drop (rating); EARLY ONLY: bet near the open,1.0,no,,
+2,CRAN_111226_2,Takasago,top_pick,0.0,0.0,0.0,,,2.9,-1.0,Already run to today's class; Class drop (rating),1.0,no,,
+3,CRAN_111226_3,Swiss Impact,top_pick,0.0,0.0,0.0,,,2.98,-1.0,Beaten by the pace last start; Already run to today's class; Class drop (rating),1.0,no,,
+4,CRAN_111226_4,Bemm River,top_pick,0.0,0.0,0.0,,,2.53,-1.0,Already run to today's class; EARLY ONLY: bet near the open,1.0,no,,
+5,CRAN_111226_5,Defarzio,top_pick,0.0,0.0,0.0,,,4.0,-1.0,Late 600 beyond the tempo; EARLY ONLY: bet near the open,1.0,no,,
+6,CRAN_111226_6,Hotspur Reale,top_pick,0.0,0.0,0.0,,,3.48,-1.0,Above the field in all three sections,1.0,no,,
+7,CRAN_111226_7,Mongolian Hero,top_pick,0.0,0.0,0.0,,,3.11,-1.0,New career-best last start; Class drop (rating),1.0,no,,
+8,CRAN_111226_8,Jetsetter Jack,top_pick,0.0,0.0,0.0,,,2.7,-1.0,"Already run to today's class; New career-best last start; Third-up, improving; Late 600 beyond the tempo; Above the field in all three sections",1.0,no,,
