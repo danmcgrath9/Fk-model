@@ -47,3 +47,14 @@ A result is "holds" only if it passes all three in both halves. Results go in do
 - Finished 7th+ last start, usually finishes top 6 (8,547): 0.96x and 0.93x BSP. If anything punters forgive these too
   much; our price has them right (0.97x, 0.95x; live month 42 won vs 42.9).
 - Verdict: no angle, no model change. The market and our price already allow for a bad last run.
+
+## Drew wide and went back, now drawn 1-6 (10 Dec 2026, t_wide_back.py; tested at the open AND at BSP)
+- The group: usually settles midfield or closer, last start drawn in the outer 40% and settled in the back 30%, today
+  barrier 1-6. The idea works on the track: in 1,633 such runs (2025-26) the horse settled 0.87 of the way back last start
+  and 0.50 this time, about 4 places closer in a 12-runner field (2 pairs), against 2.8 places for the same horses still
+  drawn wide.
+- The market prices it. Today's races: won 1.06x and 1.07x the open, 1.02x and 1.09x BSP, 1.05x and 1.07x our price (every
+  range across 1.00). Backing them lost: -25.2% and -6.8% a bet at the open, -19.0% and -8.5% at BSP. The 1,633 past pairs:
+  1.04x BSP, -10.5% a bet. Live month: 8 won from 86 against 7.0 expected at the open (too few to read).
+- The controls (still wide; went back from an inside draw; a natural backmarker) sit in the same 0.94x-1.18x band, so
+  nothing marks this group out. No angle, no model change.
