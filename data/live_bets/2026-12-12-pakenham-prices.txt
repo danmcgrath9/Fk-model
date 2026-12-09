@@ -1,0 +1,118 @@
+# Pakenham Park Sat 12 Dec, official going, final fields; market open in R9; PROVISIONAL: 1 runners without a rider
+1, Alcaston, 0, 0
+1, Causeway Kid, 0, 0
+1, Nugget Hunter, 0, 0
+1, The Ecstacy, 0, 0
+1, In Eutopia, 0, 0
+1, Dark Sister, 0, 0
+1, Midnight In Milan, 0, 0
+1, Moncur, 0, 0
+1, Venetian Belle, 0, 0
+1, Victory Point, 0, 0
+2, Valaroso, 0, 0
+2, Gin Twist, 0, 0
+2, Running Rich, 0, 0
+2, Resonant, 0, 0
+2, Mr Natural, 0, 0
+2, Assunta, 0, 0
+2, Heat Map, 0, 0
+3, Oceana Dream, 0, 0
+3, Regal Lion, 0, 0
+3, Houdini, 0, 0
+3, Brave Danza, 0, 0
+3, My Brothers Keeper, 0, 0
+3, Jareth, 0, 0
+3, Pariah Pearl, 0, 0
+3, Bold Strike, 0, 0
+3, Ruakaka Raider, 0, 0
+3, Pressurised, 0, 0
+3, Revolver, 0, 0
+4, Black Peppermint, 0, 0
+4, Cable Dancer, 0, 0
+4, Johnich, 0, 0
+4, Breathless Spirit, 0, 0
+4, Silvasista, 0, 0
+4, Unseen Ruler, 0, 0
+4, Wealdstone, 0, 0
+4, Bur Dubai, 0, 0
+4, Inevitable Award, 0, 0
+4, Dad And Dave, 0, 0
+4, Ichnusa, 0, 0
+4, Yahoo Bar, 0, 0
+4, Mickidabeel, 0, 0
+4, So Brave, 0, 0
+5, Katsu, 0, 0
+5, Gracie's Rain, 0, 0
+5, Hello Romeo, 0, 0
+5, Mathematician, 0, 0
+5, Fieldelo, 0, 0
+5, Landmark, 0, 0
+5, Wintery, 0, 0
+5, Southern Crescent, 0, 0
+5, Magnabelle Royale, 0, 0
+5, Ravenclaw, 0, 0
+5, Royal Flare, 0, 0
+5, Fluent, 0, 0
+5, Prestige Lucky, 0, 0
+5, Spirit Of Wealth, 0, 0
+6, Oh Too Good, 0, 0
+6, Immortal Star, 0, 0
+6, Laa De Sha, 0, 0
+6, Alero, 0, 0
+6, Brave Miss, 0, 0
+6, Arcandam, 0, 0
+6, Royal Sway, 0, 0
+6, Befuddle, 0, 0
+6, Obvious, 0, 0
+6, Untapped, 0, 0
+7, Highlights, 0, 0
+7, Mcgaw, 0, 0
+7, Stoli Bolli, 0, 0
+7, Celsius Star, 0, 0
+7, Piastri, 0, 0
+7, Sweethearted, 0, 0
+7, Ka Ying Cheer, 0, 0
+7, Mytemptation, 0, 0
+7, Ferivia, 0, 0
+7, Mainmankash, 0, 0
+7, Quiseen, 0, 0
+7, Everain, 0, 0
+7, Kokako, 0, 0
+8, Warnie, 0, 0
+8, General Salute, 0, 0
+8, Ndola, 0, 0
+8, Scheelite, 0, 0
+8, Recon, 0, 0
+8, Space Rider, 0, 0
+8, Here To Shock, 0, 0
+8, Zou Sensation, 0, 0
+8, Run Harry Run, 0, 0
+8, Meridius, 0, 0
+8, Amenable, 0, 0
+8, Enxuto, 0, 0
+8, Jenni The Fox, 0, 0
+8, Merrigold, 0, 0
+9, Torranzino, 7.00, 7.00, fk_open 5.50
+9, Smokin' Romans, 9.00, 9.00, fk_open 9.50
+9, Highland Bling, 3.80, 3.80, fk_open 3.90
+9, Saganti, 6.50, 6.50, fk_open 6.50
+9, Goldenstatewarrior, 8.50, 8.50, fk_open 8.75
+9, Single Choice, 5.50, 5.50, fk_open 6.75
+9, Bring Forth, 17.00, 17.00, fk_open 30.00
+9, Grand Pierro, 13.00, 13.00, fk_open 12.50
+9, House Of Lords, 7.00, 7.00, fk_open 5.00
+9, Samuel Langhorne, 151.00, 151.00, fk_open 51.00
+10, Sulek, 0, 0
+10, Presser, 0, 0
+10, Tuff Tu Mus, 0, 0
+10, Roadcone, 0, 0
+10, Grecian Destiny, 0, 0
+10, Test Of Love, 0, 0
+10, Kisses From Kelly, 0, 0
+10, Charisse, 0, 0
+10, Politely Dun, 0, 0
+10, Haaracaine, 0, 0
+10, Zain Blue, 0, 0
+10, Bon Mistress, 0, 0
+10, Cat Noir, 0, 0
+10, Lario, 0, 0

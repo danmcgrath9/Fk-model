@@ -1,0 +1,10 @@
+race,race_id,horse,plan,price,price_now,open,fk_open,tab_open,model_price,value,angles,stake,hurdle,result,returned
+2,PAKM_121226_2,Assunta,top_pick,0.0,0.0,0.0,,,4.39,-1.0,Above the field in all three sections; EARLY ONLY: bet near the open,1.0,no,,
+3,PAKM_121226_3,Bold Strike,top_pick,0.0,0.0,0.0,,,4.84,-1.0,,1.0,no,,
+4,PAKM_121226_4,Ichnusa,top_pick,0.0,0.0,0.0,,,2.45,-1.0,,1.0,no,,
+5,PAKM_121226_5,Mathematician,top_pick,0.0,0.0,0.0,,,2.39,-1.0,Already run to today's class; EARLY ONLY: bet near the open,1.0,no,,
+6,PAKM_121226_6,Royal Sway,top_pick,0.0,0.0,0.0,,,3.99,-1.0,Already run to today's class; EARLY ONLY: bet near the open,1.0,no,,
+7,PAKM_121226_7,Kokako,top_pick,0.0,0.0,0.0,,,5.34,-1.0,; EARLY ONLY: bet near the open,1.0,no,,
+8,PAKM_121226_8,General Salute,top_pick,0.0,0.0,0.0,,,4.02,-1.0,Beaten by the pace last start; Already run to today's class,1.0,no,,
+9,PAKM_121226_9,Single Choice,top_pick,5.5,5.5,6.75,6.75,,5.46,0.236,,1.0,no,,
+10,PAKM_121226_10,Sulek,top_pick,0.0,0.0,0.0,,,3.2,-1.0,Beaten by the pace last start,1.0,no,,

@@ -1,0 +1,111 @@
+race,horse,ours,lay_if_bsp_at_least,lay_if_bsp_at_most,price_now,note,band
+1,Victory Point,4.80,8.00,12,0,first starter: excluded,8-12
+1,Victory Point,4.80,15.00,40,0,first starter: excluded,15-40
+1,Causeway Kid,5.51,8.82,12,0,first starter: excluded,8-12
+1,Causeway Kid,5.51,15.00,40,0,first starter: excluded,15-40
+1,The Ecstacy,6.96,11.14,12,0,first starter: excluded,8-12
+1,The Ecstacy,6.96,15.00,40,0,first starter: excluded,15-40
+1,Alcaston,7.08,11.33,12,0,first starter: excluded,8-12
+1,Alcaston,7.08,15.00,40,0,first starter: excluded,15-40
+1,Midnight In Milan,13.01,19.52,40,0,first starter: excluded,15-40
+1,Venetian Belle,15.63,23.44,40,0,first starter: excluded,15-40
+1,Moncur,18.85,28.28,40,0,first starter: excluded,15-40
+1,Dark Sister,19.53,29.29,40,0,first starter: excluded,15-40
+1,In Eutopia,20.78,31.16,40,0,,15-40
+2,Assunta,4.39,8.00,12,0,,8-12
+2,Assunta,4.39,15.00,40,0,,15-40
+2,Valaroso,5.30,8.47,12,0,,8-12
+2,Valaroso,5.30,15.00,40,0,,15-40
+2,Heat Map,5.82,9.30,12,0,,8-12
+2,Heat Map,5.82,15.00,40,0,,15-40
+2,Running Rich,7.23,11.57,12,0,,8-12
+2,Running Rich,7.23,15.00,40,0,,15-40
+2,Gin Twist,7.85,15.00,40,0,,15-40
+2,Mr Natural,9.63,15.00,40,0,,15-40
+2,Resonant,23.74,35.62,40,0,,15-40
+3,Bold Strike,4.84,8.00,12,0,,8-12
+3,Bold Strike,4.84,15.00,40,0,,15-40
+3,Jareth,5.30,8.49,12,0,,8-12
+3,Jareth,5.30,15.00,40,0,,15-40
+3,Houdini,7.45,11.92,12,0,,8-12
+3,Houdini,7.45,15.00,40,0,,15-40
+3,Oceana Dream,8.91,15.00,40,0,,15-40
+3,Brave Danza,9.12,15.00,40,0,,15-40
+3,Revolver,13.03,19.55,40,0,,15-40
+3,Pariah Pearl,14.47,21.71,40,0,,15-40
+3,My Brothers Keeper,26.63,39.94,40,0,,15-40
+4,Ichnusa,2.45,8.00,12,0,,8-12
+4,Ichnusa,2.45,15.00,40,0,,15-40
+4,Silvasista,11.34,17.01,40,0,,15-40
+4,Breathless Spirit,13.56,20.34,40,0,,15-40
+4,Inevitable Award,14.04,21.05,40,0,,15-40
+4,Yahoo Bar,14.35,21.52,40,0,,15-40
+4,Dad And Dave,16.75,25.13,40,0,,15-40
+4,Black Peppermint,19.53,29.30,40,0,,15-40
+4,Mickidabeel,25.09,37.63,40,0,,15-40
+5,Mathematician,2.39,8.00,12,0,,8-12
+5,Mathematician,2.39,15.00,40,0,,15-40
+5,Fieldelo,6.30,10.08,12,0,,8-12
+5,Fieldelo,6.30,15.00,40,0,,15-40
+5,Prestige Lucky,10.99,16.48,40,0,,15-40
+5,Wintery,15.84,23.77,40,0,,15-40
+5,Hello Romeo,19.80,29.69,40,0,,15-40
+5,Gracie's Rain,22.62,33.93,40,0,,15-40
+5,Landmark,26.33,39.49,40,0,,15-40
+6,Royal Sway,3.99,8.00,12,0,,8-12
+6,Royal Sway,3.99,15.00,40,0,,15-40
+6,Alero,6.52,10.43,12,0,,8-12
+6,Alero,6.52,15.00,40,0,,15-40
+6,Laa De Sha,6.68,10.69,12,0,,8-12
+6,Laa De Sha,6.68,15.00,40,0,,15-40
+6,Befuddle,8.26,15.00,40,0,,15-40
+6,Arcandam,10.62,15.93,40,0,,15-40
+6,Obvious,12.47,18.71,40,0,,15-40
+6,Brave Miss,20.77,31.16,40,0,,15-40
+6,Untapped,23.91,35.86,40,0,,15-40
+7,Kokako,5.34,8.55,12,0,,8-12
+7,Kokako,5.34,15.00,40,0,,15-40
+7,Stoli Bolli,8.12,15.00,40,0,,15-40
+7,Sweethearted,8.42,15.00,40,0,,15-40
+7,Ferivia,11.04,16.56,40,0,,15-40
+7,Everain,11.41,17.11,40,0,,15-40
+7,Mainmankash,12.70,19.05,40,0,,15-40
+7,Ka Ying Cheer,15.30,22.95,40,0,,15-40
+7,Celsius Star,15.34,23.01,40,0,,15-40
+7,Mcgaw,20.87,31.31,40,0,,15-40
+7,Quiseen,22.61,33.92,40,0,,15-40
+7,Mytemptation,24.49,36.74,40,0,,15-40
+7,Piastri,25.67,38.51,40,0,,15-40
+8,General Salute,4.02,8.00,12,0,,8-12
+8,General Salute,4.02,15.00,40,0,,15-40
+8,Warnie,6.42,10.28,12,0,,8-12
+8,Warnie,6.42,15.00,40,0,,15-40
+8,Recon,9.69,15.00,40,0,,15-40
+8,Run Harry Run,10.35,15.53,40,0,,15-40
+8,Ndola,13.58,20.38,40,0,,15-40
+8,Zou Sensation,13.60,20.41,40,0,,15-40
+8,Meridius,17.81,26.72,40,0,,15-40
+8,Here To Shock,18.52,27.78,40,0,,15-40
+8,Amenable,22.21,33.31,40,0,,15-40
+9,Single Choice,5.07,8.11,12,5.50,,8-12
+9,Single Choice,5.07,15.00,40,5.50,,15-40
+9,Saganti,5.84,9.34,12,6.50,,8-12
+9,Saganti,5.84,15.00,40,6.50,,15-40
+9,Goldenstatewarrior,8.49,15.00,40,8.50,,15-40
+9,House Of Lords,9.08,15.00,40,7.00,,15-40
+9,Smokin' Romans,11.51,17.27,40,9.00,,15-40
+9,Highland Bling,11.68,17.52,40,3.80,,15-40
+9,Torranzino,12.42,18.62,40,7.00,,15-40
+9,Grand Pierro,13.93,20.90,40,13.00,,15-40
+9,Bring Forth,14.58,21.87,40,17.00,,15-40
+10,Sulek,3.20,8.00,12,0,,8-12
+10,Sulek,3.20,15.00,40,0,,15-40
+10,Test Of Love,4.98,8.00,12,0,,8-12
+10,Test Of Love,4.98,15.00,40,0,,15-40
+10,Roadcone,11.54,17.32,40,0,,15-40
+10,Lario,16.11,24.17,40,0,,15-40
+10,Presser,19.56,29.35,40,0,,15-40
+10,Haaracaine,20.03,30.05,40,0,,15-40
+10,Politely Dun,20.85,31.28,40,0,,15-40
+10,Cat Noir,24.23,36.34,40,0,,15-40
+10,Kisses From Kelly,24.24,36.35,40,0,,15-40
