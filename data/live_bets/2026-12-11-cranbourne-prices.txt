@@ -1,0 +1,92 @@
+# Cranbourne Fri 11 Dec, official going, final fields; no market yet; PROVISIONAL: 22 runners without a rider
+1, Station Road, 0, 0
+1, Brandon Bay, 0, 0
+1, Isitmeoryou, 0, 0
+1, Kadesh, 0, 0
+1, Reliability, 0, 0
+1, Sweet Champagne, 0, 0
+1, Torzannie, 0, 0
+1, Vespers, 0, 0
+1, Bo Loco, 0, 0
+1, Frewdamoss, 0, 0
+2, See Me No More, 0, 0
+2, Cardinal, 0, 0
+2, Hoi Village, 0, 0
+2, Howcoulditbeworse, 0, 0
+2, Lavancher, 0, 0
+2, Levrier, 0, 0
+2, Mr Sapphire, 0, 0
+2, Heavenly, 0, 0
+2, Kensington, 0, 0
+2, Takasago, 0, 0
+3, Boridi, 0, 0
+3, Capital Storm, 0, 0
+3, Seven Day Rebels, 0, 0
+3, Tiz The Tycoon, 0, 0
+3, Assuringly, 0, 0
+3, Blue Jeans Talk, 0, 0
+3, Ivy, 0, 0
+3, Renecca, 0, 0
+3, Swiss Impact, 0, 0
+3, Yes It's Time, 0, 0
+4, Bemm River, 0, 0
+4, Big Fin, 0, 0
+4, Dark Galaxy, 0, 0
+4, Mag Max, 0, 0
+4, On My Own, 0, 0
+4, Remillik, 0, 0
+4, Theycallmethunder, 0, 0
+4, Highland Diva, 0, 0
+4, Kincumber, 0, 0
+4, Something White, 0, 0
+5, Leantothemoon, 0, 0
+5, Mafee, 0, 0
+5, Regal Secret, 0, 0
+5, Salaria, 0, 0
+5, Defarzio, 0, 0
+5, Maya's Ace, 0, 0
+5, No Limitation, 0, 0
+5, Bel Lupa, 0, 0
+5, Majesticity, 0, 0
+5, Sealand, 0, 0
+5, Hey Kleine Maus, 0, 0
+5, Invincible Lover, 0, 0
+6, Just Remember It, 0, 0
+6, Radical Dude, 0, 0
+6, Roussillon, 0, 0
+6, Shares, 0, 0
+6, Empressive Enuff, 0, 0
+6, Yeah Right, 0, 0
+6, Hotspur Reale, 0, 0
+6, Valedictorian, 0, 0
+6, Zourosa, 0, 0
+6, Girls Night, 0, 0
+6, Catch It Kiss It, 0, 0
+6, Celestra, 0, 0
+7, Bit Of Shoosh, 0, 0
+7, Garnacho, 0, 0
+7, Seaborn, 0, 0
+7, Interrogate, 0, 0
+7, Crystal Jade, 0, 0
+7, Fullboardsupport, 0, 0
+7, Mongolian Hero, 0, 0
+7, Our Brud, 0, 0
+7, The Englishman, 0, 0
+7, Jenni Poppins, 0, 0
+7, I Believe I Belong, 0, 0
+7, Chaussette, 0, 0
+8, Pearl King, 0, 0
+8, Sub Gauge, 0, 0
+8, Yum, 0, 0
+8, Hustle In Heels, 0, 0
+8, Jetsetter Jack, 0, 0
+8, Russian Front, 0, 0
+8, Ole Daze, 0, 0
+8, Queen Of Tuscany, 0, 0
+8, Aubaine, 0, 0
+8, Butterfly Babe, 0, 0
+8, Lady Of Lubeck, 0, 0
+8, Gracious Diva, SCR
+8, Fatty Finn, SCR
+8, Titan's Spirit, SCR
+8, Shahin, SCR
