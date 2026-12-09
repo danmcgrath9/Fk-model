@@ -1,0 +1,90 @@
+race,horse,ours,lay_if_bsp_at_least,lay_if_bsp_at_most,price_now,note,band
+1,Soaring Legend,2.20,8.00,12,0,,8-12
+1,Soaring Legend,2.20,15.00,40,0,,15-40
+1,Te Taniwha,6.71,10.73,12,0,,8-12
+1,Te Taniwha,6.71,15.00,40,0,,15-40
+1,Bling Baby,7.76,15.00,40,0,,15-40
+1,Grinding Away,9.87,15.00,40,0,,15-40
+1,Lord Timo,10.48,15.72,40,0,,15-40
+2,Brutal Tempo,4.82,8.00,12,0,,8-12
+2,Brutal Tempo,4.82,15.00,40,0,,15-40
+2,Tennesseetwopiece,6.71,10.74,12,0,,8-12
+2,Tennesseetwopiece,6.71,15.00,40,0,,15-40
+2,Bjorson,7.09,11.34,12,0,,8-12
+2,Bjorson,7.09,15.00,40,0,,15-40
+2,Barthaven,7.41,11.85,12,0,first starter: excluded,8-12
+2,Barthaven,7.41,15.00,40,0,first starter: excluded,15-40
+2,Enzo Charley,8.74,15.00,40,0,,15-40
+2,The Contender,11.36,17.05,40,0,,15-40
+2,Rei Ayanami,13.38,20.06,40,0,,15-40
+2,The Secret,21.48,32.21,40,0,,15-40
+3,Flying White Robe,2.94,8.00,12,0,,8-12
+3,Flying White Robe,2.94,15.00,40,0,,15-40
+3,Alpine Point,6.55,10.48,12,0,,8-12
+3,Alpine Point,6.55,15.00,40,0,,15-40
+3,Action Point,6.58,10.52,12,0,,8-12
+3,Action Point,6.58,15.00,40,0,,15-40
+3,Cosmic Awe,7.81,15.00,40,0,first starter: excluded,15-40
+3,Mr Flourescent,11.88,17.82,40,0,first starter: excluded,15-40
+3,El Dudar,16.72,25.09,40,0,,15-40
+4,Insolence,3.70,8.00,12,0,,8-12
+4,Insolence,3.70,15.00,40,0,,15-40
+4,Joking,4.35,8.00,12,0,first starter: excluded,8-12
+4,Joking,4.35,15.00,40,0,first starter: excluded,15-40
+4,Courvet,5.49,8.78,12,0,first starter: excluded,8-12
+4,Courvet,5.49,15.00,40,0,first starter: excluded,15-40
+4,Flyaway,6.30,10.08,12,0,,8-12
+4,Flyaway,6.30,15.00,40,0,,15-40
+4,Iftihar,12.23,18.34,40,0,,15-40
+5,Regal Surge,3.08,8.00,12,0,,8-12
+5,Regal Surge,3.08,15.00,40,0,,15-40
+5,Shaalute,4.47,8.00,12,0,,8-12
+5,Shaalute,4.47,15.00,40,0,,15-40
+5,She's A Jett,6.66,10.65,12,0,,8-12
+5,She's A Jett,6.66,15.00,40,0,,15-40
+5,Bow Ribbon,11.56,17.34,40,0,,15-40
+5,Epoch,18.06,27.09,40,0,,15-40
+5,Move It,19.01,28.52,40,0,,15-40
+5,Tolpuddle,23.44,35.16,40,0,,15-40
+6,Catch The Moon,5.05,8.08,12,0,,8-12
+6,Catch The Moon,5.05,15.00,40,0,,15-40
+6,Twilight Elegance,5.92,9.46,12,0,,8-12
+6,Twilight Elegance,5.92,15.00,40,0,,15-40
+6,Lady Thinkabell,8.07,15.00,40,0,,15-40
+6,Royal Emblem,8.25,15.00,40,0,,15-40
+6,Chihuly,9.64,15.00,40,0,,15-40
+6,My Uncle Did It,11.70,17.55,40,0,,15-40
+6,Durban Harbour,15.27,22.91,40,0,,15-40
+6,Interjection,21.56,32.34,40,0,,15-40
+7,Albanian I Am,5.38,8.60,12,0,,8-12
+7,Albanian I Am,5.38,15.00,40,0,,15-40
+7,Winston,5.41,8.66,12,0,,8-12
+7,Winston,5.41,15.00,40,0,,15-40
+7,Savvie Blanc,5.99,9.59,12,0,,8-12
+7,Savvie Blanc,5.99,15.00,40,0,,15-40
+7,Male Model,6.19,9.91,12,0,,8-12
+7,Male Model,6.19,15.00,40,0,,15-40
+7,So Long Ago,10.01,15.01,40,0,,15-40
+7,Olney,10.78,16.16,40,0,,15-40
+7,Scottish Pearl,21.96,32.94,40,0,,15-40
+8,It's A Yes,4.72,8.00,12,0,,8-12
+8,It's A Yes,4.72,15.00,40,0,,15-40
+8,Crank,6.11,9.78,12,0,,8-12
+8,Crank,6.11,15.00,40,0,,15-40
+8,Restless Wind,7.74,15.00,40,0,,15-40
+8,Jewel Bandit,9.03,15.00,40,0,,15-40
+8,Crickwood,9.33,15.00,40,0,,15-40
+8,Spirit Of Wealth,10.59,15.89,40,0,,15-40
+8,Pravaha,15.50,23.25,40,0,,15-40
+8,My Zephyr,18.78,28.17,40,0,,15-40
+8,Bold Bordeaux,21.69,32.54,40,0,,15-40
+9,Join The Que,5.07,8.12,12,0,,8-12
+9,Join The Que,5.07,15.00,40,0,,15-40
+9,Ultra Blue,8.39,15.00,40,0,,15-40
+9,Brave Mission,8.44,15.00,40,0,,15-40
+9,Star Of Omaha,8.44,15.00,40,0,,15-40
+9,Celtic Spy,8.51,15.00,40,0,,15-40
+9,Recycle King,9.75,15.00,40,0,,15-40
+9,Lantana,11.52,17.28,40,0,,15-40
+9,Emanating,17.37,26.05,40,0,,15-40
+9,Move The Torana,21.44,32.15,40,0,,15-40

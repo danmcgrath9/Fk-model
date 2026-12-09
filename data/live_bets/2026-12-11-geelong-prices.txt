@@ -1,106 +1,106 @@
 # Geelong Fri 11 Dec, official going, final fields; no market yet; PROVISIONAL: 1 runners without a rider
 1, Grinding Away, 0, 0
-1, Lord Timo, 0, 0
+1, No Need For Tears, 0, 0
+1, Spin Class, 0, 0
+1, Roll With It, 0, 0
+1, Bling Baby, 0, 0
+1, Iskadeel, 0, 0
+1, Startin'sumthin', SCR
+1, Tennessee Link, 0, 0
 1, Te Taniwha, 0, 0
+1, Lord Timo, 0, 0
+1, Ideas Galore, 0, 0
+1, Princess Chic, SCR
 1, Amsterdam Nights, 0, 0
 1, Soaring Legend, 0, 0
-1, Bling Baby, 0, 0
-1, Ideas Galore, 0, 0
-1, Iskadeel, 0, 0
-1, No Need For Tears, 0, 0
-1, Roll With It, 0, 0
-1, Spin Class, 0, 0
-1, Tennessee Link, 0, 0
-1, Startin'sumthin', SCR
-1, Princess Chic, SCR
-2, Barthaven, 0, 0
-2, Bjorson, 0, 0
+2, Miss Xtravaganza, 0, 0
+2, The Secret, 0, 0
+2, The Contender, 0, 0
 2, Brutal Tempo, 0, 0
+2, Rei Ayanami, 0, 0
+2, Bjorson, 0, 0
 2, Enzo Charley, 0, 0
 2, Evasive Ruler, 0, 0
+2, Barthaven, 0, 0
 2, Tennesseetwopiece, 0, 0
-2, The Contender, 0, 0
 2, Briar Island, 0, 0
-2, Miss Xtravaganza, 0, 0
-2, Rei Ayanami, 0, 0
-2, The Secret, 0, 0
-3, Action Point, 0, 0
 3, Alpine Point, 0, 0
+3, Action Point, 0, 0
 3, El Dudar, 0, 0
-3, Flying White Robe, 0, 0
-3, Gordacious, 0, 0
-3, King Campania, 0, 0
 3, Mr Flourescent, 0, 0
-3, Cosmic Awe, 0, 0
 3, Malastrana, 0, 0
-4, Mercer Island, 0, 0
-4, Courvet, 0, 0
-4, Flyaway, 0, 0
-4, Insolence, 0, 0
-4, Joking, 0, 0
-4, Quarters, 0, 0
+3, King Campania, 0, 0
+3, Gordacious, 0, 0
+3, Flying White Robe, 0, 0
+3, Cosmic Awe, 0, 0
 4, Eastwick, 0, 0
 4, Half Scotch, 0, 0
 4, Iftihar, 0, 0
+4, Mercer Island, 0, 0
+4, Quarters, 0, 0
+4, Flyaway, 0, 0
 4, Imamagnus, 0, 0
-5, Shaalute, 0, 0
-5, Regal Surge, 0, 0
-5, Il Cielo, 0, 0
-5, Epoch, 0, 0
-5, Tolpuddle, 0, 0
-5, Move It, 0, 0
+4, Courvet, 0, 0
+4, Insolence, 0, 0
+4, Joking, 0, 0
 5, Bow Ribbon, 0, 0
-5, She's A Jett, 0, 0
+5, Tolpuddle, 0, 0
+5, Regal Surge, 0, 0
+5, Shaalute, 0, 0
+5, Epoch, 0, 0
+5, Il Cielo, 0, 0
 5, Bertrand, 0, 0
-6, Interjection, 0, 0
-6, Catani Gardens, 0, 0
-6, Catch The Moon, 0, 0
+5, She's A Jett, 0, 0
+5, Move It, 0, 0
 6, Chihuly, 0, 0
-6, Royal Emblem, 0, 0
-6, Mistressofillusion, 0, 0
+6, Catani Gardens, 0, 0
 6, Durban Harbour, 0, 0
+6, Mistressofillusion, 0, 0
 6, Twilight Elegance, 0, 0
 6, My Uncle Did It, 0, 0
-6, Itsagiven, 0, 0
-6, Lady Thinkabell, 0, 0
-6, Mossquillo, 0, 0
-6, Blindato, SCR
 6, Earl Of Gloucester, SCR
-6, Shades Of Stardom, SCR
+6, Lady Thinkabell, 0, 0
+6, Interjection, 0, 0
+6, Itsagiven, 0, 0
+6, Blindato, SCR
 6, Lunar Force, SCR
-7, Amizetta, 0, 0
-7, Male Model, 0, 0
+6, Catch The Moon, 0, 0
+6, Shades Of Stardom, SCR
+6, Royal Emblem, 0, 0
+6, Mossquillo, 0, 0
 7, Confrontational, 0, 0
-7, Savvie Blanc, 0, 0
 7, Albanian I Am, 0, 0
+7, Male Model, 0, 0
+7, Savvie Blanc, 0, 0
+7, Amizetta, 0, 0
 7, Winston, 0, 0
-7, Olney, 0, 0
 7, Scottish Pearl, 0, 0
 7, So Long Ago, 0, 0
-8, It's A Yes, 0, 0
-8, Bold Bordeaux, 0, 0
-8, Jewel Bandit, 0, 0
+7, Olney, 0, 0
+8, Egerton, SCR
+8, Spirit Of Wealth, 0, 0
+8, Smarticon, SCR
 8, My Zephyr, 0, 0
 8, Mystic Reign, 0, 0
-8, Restless Wind, 0, 0
-8, Spirit Of Wealth, 0, 0
-8, Crank, 0, 0
-8, Pravaha, 0, 0
-8, Crickwood, 0, 0
+8, It's A Yes, 0, 0
+8, Bold Bordeaux, 0, 0
 8, Superliv, SCR
+8, Jewel Bandit, 0, 0
+8, Pravaha, 0, 0
 8, Tatakai Uta, SCR
-8, Smarticon, SCR
-8, Egerton, SCR
-9, Ultra Blue, 0, 0
-9, Join The Que, 0, 0
-9, Lantana, 0, 0
+8, Restless Wind, 0, 0
+8, Crickwood, 0, 0
+8, Crank, 0, 0
 9, Blondeau, 0, 0
-9, Celtic Spy, 0, 0
-9, Recycle King, 0, 0
-9, Star Of Omaha, 0, 0
-9, Emanating, 0, 0
-9, Brave Carol, SCR
 9, Shahin, SCR
-9, Colt Forty Five, SCR
-9, Brave Mission, 0, 0
+9, Ultra Blue, 0, 0
+9, Brave Carol, SCR
 9, Move The Torana, 0, 0
+9, Join The Que, 0, 0
+9, Recycle King, 0, 0
+9, Colt Forty Five, SCR
+9, Emanating, 0, 0
+9, Brave Mission, 0, 0
+9, Star Of Omaha, 0, 0
+9, Lantana, 0, 0
+9, Celtic Spy, 0, 0
