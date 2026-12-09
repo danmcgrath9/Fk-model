@@ -22,3 +22,14 @@ A result is "holds" only if it passes all three in both halves. Results go in do
   90% range +1% to +31%); $10-$20 +5.9% and +25.2% (ranges cross zero); $5-$10 and $20+ lose. The price band was picked
   after seeing the table, so it is a candidate, not a rule: re-test on the all-states archive (about 5x the races), and
   check whether our model (which has a distance-change input) already prices it.
+
+## Step-up, taken to a retrain (9 Dec 2026, t_stepup_ab.py): does not sharpen the model
+- Our own out-of-fold price under-rated 300m+ step-ups too (won 1.09x and 1.13x our expectation in the two halves), and
+  the model's dist_change input does not carry it (correlation -0.1 with the race-to-race change), so six step-up inputs
+  were added and the stage-1 trees retrained on races before 3 Jun 2026 (3 seeds), scored on 3 Jun - 9 Nov.
+- Result: log loss 1.9053 -> 1.9039 and profit +1,237.8u -> +1,340.6u over the whole holdout, but the gain on winners is
+  inside the noise (90% range -0.0019 to +0.0047 in log p; 75% of resamples above zero), the live weeks went the other way
+  on profit (+347.1u -> +317.3u), and the under-rating itself was not fixed (step-ups 1.16 -> 1.15 of expectation in
+  Jun-Oct). In the newest month (9 Oct - 9 Nov) step-ups won 0.81 of expectation: 27 from 417, against 33 expected.
+- Verdict: not promoted, live model unchanged. The effect is too small for 4,000 pre-June races to teach the trees.
+  Re-test on the all-states archive.
