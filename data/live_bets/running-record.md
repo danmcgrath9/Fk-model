@@ -245,18 +245,18 @@ The price is the open after TAB's reported deduction.
 
 From data/live_bets/rule-tracker.csv (research/form_gbm/track_rules.py; run it before this file). A rule's P/L is per 1 unit at Betfair SP, 8% commission on winnings. The rules overlap, so the rows do not add up.
 
-| Rule | 12-08 | Since 9 Oct |
+| Rule | 12-09 | Since 9 Oct |
 |---|---|---|
-| Lay $15-$40, BSP >= 1.5x ours (current, failing live) | -12.48u (7 bets, 1 won) | -47.82u (554 bets, 25 won) |
-| Lay $8-$12, BSP >= 1.6x ours (current) | +0.92u (1 bets, 0 won) | -17.35u (100 bets, 11 won) |
-| Back $3-$5, firmed 1.5x from open | -3.00u (3 bets, 0 won) | +13.54u (178 bets, 52 won) |
-| Back $4-$7, firmed 1.5x from open | -2.00u (2 bets, 0 won) | +57.54u (204 bets, 52 won) |
-| Back $4-$7, ours >= 1.6x BSP (any runner) | +4.51u (5 bets, 2 won) | +32.24u (149 bets, 37 won) |
-| Lay $25-$40, drifted 2x from open | +1.84u (2 bets, 0 won) | +132.35u (278 bets, 4 won) |
-| Lay $12-$15, drifted 1.25x from open | +2.76u (3 bets, 0 won) | +55.08u (249 bets, 13 won) |
-| Lay $8-$12, firmed 1.5x from open | - | +48.03u (116 bets, 6 won) |
-| Back BSP fav $4-$7, ours >= 1.6x BSP (current) | +3.13u (1 bets, 1 won) | +16.38u (31 bets, 11 won) |
-| Lay $25-$40, BSP <= ours/1.6 | +0.92u (1 bets, 0 won) | +34.80u (66 bets, 1 won) |
+| Lay $15-$40, BSP >= 1.5x ours (current, failing live) | +5.52u (6 bets, 0 won) | -42.30u (560 bets, 25 won) |
+| Lay $8-$12, BSP >= 1.6x ours (current) | +1.84u (2 bets, 0 won) | -15.51u (102 bets, 11 won) |
+| Back $3-$5, firmed 1.5x from open | +5.26u (2 bets, 2 won) | +18.80u (180 bets, 54 won) |
+| Back $4-$7, firmed 1.5x from open | +5.57u (4 bets, 2 won) | +63.11u (208 bets, 54 won) |
+| Back $4-$7, ours >= 1.6x BSP (any runner) | +2.63u (3 bets, 1 won) | +34.86u (152 bets, 38 won) |
+| Lay $25-$40, drifted 2x from open | -21.32u (5 bets, 1 won) | +111.03u (283 bets, 5 won) |
+| Lay $12-$15, drifted 1.25x from open | +4.60u (5 bets, 0 won) | +59.68u (254 bets, 13 won) |
+| Lay $8-$12, firmed 1.5x from open | +1.84u (2 bets, 0 won) | +49.87u (118 bets, 6 won) |
+| Back BSP fav $4-$7, ours >= 1.6x BSP (current) | - | +16.38u (31 bets, 11 won) |
+| Lay $25-$40, BSP <= ours/1.6 | - | +34.80u (66 bets, 1 won) |
 
 ## The 9am list (the founder's bets, per bookie)
 

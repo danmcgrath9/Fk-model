@@ -1576,3 +1576,10 @@ Sat 14 Nov is priced by the model with no hand shade for the leader bias.
 - Rules (paper at Betfair SP) on the day: held-on-backtest rules +2.43u, the rest -5.83u, all rules -3.40u.
 - Running record: since live (9 Oct) +481.55u (268 bets, 58 won, +$24,077 at $50); the model +263.88u since 2 Nov
   (156 bets, 33 won), price against Betfair SP 1.49x (121 of 153 beat it).
+## Wednesday 9 Dec Sandown settled (Form King results, Thu 5:30am)
+- Open book (paper only): no bets. The sheet of record had no orders (every race was already open when it was written).
+- Cards (card_wed09_plain_open, card_wed09_mercer_now): no bets on either.
+- The 9am bets: none. Old rule: none. Back book (paper, back-if-favourite): no backs. BetMatic: nothing sent (send hold).
+- Rules (paper at Betfair SP) on the day: held-on-backtest rules +7.89u, the rest -1.95u, all rules +5.94u.
+- Running record: unchanged. Since live (9 Oct) +481.55u (268 bets, 58 won, +$24,077 at $50); the model +263.88u since
+  2 Nov (156 bets, 33 won), price against Betfair SP 1.49x (121 of 153 beat it).

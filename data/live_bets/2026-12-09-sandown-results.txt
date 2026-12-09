@@ -1,0 +1,72 @@
+## sandown-lakeside-20261209: 71 entries
+R1 Blue Ivy                 finish 1  SP 4.4  BSP 4.2
+R1 Monumentum               finish 2  SP 6.5  BSP 10.0
+R1 On A Journey             finish 3  SP 2.2  BSP 2.44
+R1 Silent Protest           finish 4  SP 61.0  BSP 197.18
+R1 Just Jean                finish 5  SP 11.0  BSP 14.0
+R1 Nautique                 finish 6  SP 5.0  BSP 5.4
+R1 Vixen Vibes              finish 7  SP 21.0  BSP 48.0
+R1 Briagolong               finish 8  SP 101.0  BSP 420.39
+R1 Pretend                  finish 9  SP 101.0  BSP 378.96
+R2 Honshu Hero              finish 1  SP 5.5  BSP 6.4
+R2 Percipient               finish 2  SP 2.6  BSP 3.02
+R2 Sondera                  finish 3  SP 2.45  BSP 3.02
+R2 Diamond Virtue           finish 4  SP 21.0  BSP 34.3
+R2 Shields                  finish 5  SP 11.0  BSP 14.5
+R2 On Fire Zachariah        finish 6  SP 15.0  BSP 16.5
+R2 Dear Heart               finish 7  SP 71.0  BSP 120.0
+R3 Imponderable             finish 1  SP 3.1  BSP 3.52
+R3 Dame Of Dubai            finish 2  SP 3.8  BSP 4.1
+R3 Hidden Witness           finish 3  SP 31.0  BSP 48.0
+R3 Mahmudah                 finish 4  SP 8.0  BSP 10.5
+R3 Farakta                  finish 5  SP 6.0  BSP 7.87
+R3 Crimson Miss             finish 6  SP 20.0  BSP 29.0
+R3 Fenestella               finish 7  SP 14.0  BSP 19.79
+R3 Shipstern Bluff          finish 8  SP 26.0  BSP 39.26
+R3 En Flique                finish 9  SP 19.0  BSP 23.0
+R3 Flash Of Dallas          finish 10  SP 101.0  BSP 178.27
+R3 Angling Angel            finish 11  SP 15.0  BSP 21.0
+R4 Ardashir                 finish 1  SP 3.1  BSP 3.48
+R4 No Rumours               finish 2  SP 16.0  BSP 20.0
+R4 My Rosalie               finish 3  SP 6.0  BSP 6.1
+R4 Callawadda               finish 4  SP 17.0  BSP 23.69
+R4 Samuel Langhorne         finish 5  SP 19.0  BSP 24.7
+R4 Gymkhana                 finish 6  SP 26.0  BSP 33.77
+R4 Off'n'gawn               finish 7  SP 14.0  BSP 15.5
+R4 Kilna                    finish 8  SP 41.0  BSP 60.0
+R4 Spirit Angel             finish 9  SP 20.0  BSP 22.0
+R4 Sixty Grand              finish 10  SP 7.0  BSP 9.45
+R4 Diggers Aim              finish 11  SP 31.0  BSP 55.0
+R4 Chocolate Royal          finish 12  SP 5.5  BSP 7.52
+R5 Harbour Town             finish 1  SP 3.6  BSP 3.97
+R5 Overactive               finish 2  SP 6.5  BSP 7.4
+R5 Solar Army               finish 3  SP 21.0  BSP 27.73
+R5 Waco Kid                 finish 4  SP 9.5  BSP 10.5
+R5 Second Fix               finish 5  SP 61.0  BSP 130.0
+R5 Vim Vitae                finish 6  SP 3.7  BSP 4.26
+R5 King's Coronation        finish 7  SP 4.6  BSP 5.8
+R5 Prince Magnetite         finish 8  SP 41.0  BSP 66.78
+R5 Warish                   finish 9  SP 151.0  BSP 429.63
+R5 Feeling Dusty            finish 10  SP 17.0  BSP 26.75
+R5 Macy Moon                finish 11  SP 41.0  BSP 69.93
+R6 Delivering               finish 1  SP 6.5  BSP 6.03
+R6 Seethru                  finish 2  SP 9.0  BSP 11.72
+R6 Silver Bullet            finish 3  SP 11.0  BSP 12.5
+R6 Naraghi                  finish 4  SP 8.0  BSP 8.11
+R6 Curse It                 finish 5  SP 13.0  BSP 15.15
+R6 Ten Warriors             finish 6  SP 9.5  BSP 12.08
+R6 Chicago Blues            finish 7  SP 12.0  BSP 14.0
+R6 Rohesia                  finish 8  SP 2.35  BSP 2.9
+R6 Russian Meteor           finish 9  SP 41.0  BSP 81.39
+R6 Matahga                  finish 10  SP 41.0  BSP 75.0
+R7 Beyond Mysti             finish 1  SP 18.0  BSP 26.0
+R7 Pray Tell                finish 2  SP 6.5  BSP 8.4
+R7 Nation State             finish 3  SP 8.5  BSP 10.24
+R7 Yes Yoshi                finish 4  SP 3.3  BSP 3.45
+R7 Sea Poem                 finish 5  SP 19.0  BSP 24.0
+R7 Blue Light Disco         finish 6  SP 4.4  BSP 5.65
+R7 Jundah                   finish 7  SP 19.0  BSP 24.67
+R7 Jackpot Park             finish 8  SP 5.0  BSP 6.69
+R7 Fire Tribe               finish 9  SP 101.0  BSP 250.0
+R7 Senza Nome               finish 10  SP 31.0  BSP 55.0
+R7 Cameron Falls            finish 11  SP 151.0  BSP 420.0
