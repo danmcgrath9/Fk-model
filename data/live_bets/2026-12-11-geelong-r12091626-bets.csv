@@ -1,0 +1,10 @@
+race,race_id,horse,plan,price,price_now,open,fk_open,tab_open,model_price,value,angles,stake,hurdle,result,returned
+1,GEEL_111226_1,Soaring Legend,top_pick,0.0,0.0,0.0,,,2.18,-1.0,,1.0,no,,
+2,GEEL_111226_2,Brutal Tempo,top_pick,0.0,0.0,0.0,,,4.63,-1.0,,1.0,no,,
+3,GEEL_111226_3,Flying White Robe,top_pick,0.0,0.0,0.0,,,2.89,-1.0,Class drop (rating); Blinkers first time; EARLY ONLY: bet near the open,1.0,no,,
+4,GEEL_111226_4,Insolence,top_pick,0.0,0.0,0.0,,,3.71,-1.0,Already run to today's class,1.0,no,,
+5,GEEL_111226_5,Regal Surge,top_pick,0.0,0.0,0.0,,,3.06,-1.0,; EARLY ONLY: bet near the open,1.0,no,,
+6,GEEL_111226_6,Catch The Moon,top_pick,0.0,0.0,0.0,,,4.81,-1.0,,1.0,no,,
+7,GEEL_111226_7,Albanian I Am,top_pick,0.0,0.0,0.0,,,5.39,-1.0,Above the field in all three sections,1.0,no,,
+8,GEEL_111226_8,It's A Yes,top_pick,0.0,0.0,0.0,,,4.71,-1.0,,1.0,no,,
+9,GEEL_111226_9,Join The Que,top_pick,0.0,0.0,0.0,,,5.07,-1.0,Already run to today's class,1.0,no,,
