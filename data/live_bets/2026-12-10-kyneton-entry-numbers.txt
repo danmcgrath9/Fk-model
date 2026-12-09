@@ -3,120 +3,123 @@
 1|15|Dubai Legend|True|False
 1|12|Real Alliance|False|False
 1|13|Tarakash|False|False
-1|1|Our Smokeshow|False|False
+1|1|Our Smokeshow|False|True
 1|5|Vizie|False|False
 1|11|Eight Under|False|False
 1|7|Lika Wreckin' Ball|False|False
 1|16|Battle Point|True|False
-1|9|So Long Ago|False|False
+1|9|So Long Ago|False|True
 1|10|Donegal Soul|False|False
 1|8|Gold Gladiator|False|False
 1|14|African Grey|False|False
 1|3|Mike's Hope|False|False
 1|6|Hurco|False|False
-2|6|Tycoonette|False|False
+2|6|Tycoonette|False|True
 2|2|Bambu Babe|False|False
-2|5|The Secret|False|False
+2|5|The Secret|False|True
 2|3|Makeshift|False|False
 2|1|Aloof|False|False
 2|4|Some Chance|False|False
 2|13|Sweet Champagne|True|False
 2|10|Cirque|True|False
 2|12|Reliability|True|False
-2|11|Charming Chords|True|False
-2|8|Frewdamoss|False|False
+2|11|Charming Chords|True|True
+2|8|Frewdamoss|False|True
 2|9|Masbah|False|False
 2|7|Bo Loco|False|False
-3|10|Tolpuddle|True|False
+3|10|Tolpuddle|True|True
 3|4|Lygon Street Luigi|False|False
 3|5|Jewel Bay|False|False
 3|7|Sacro Catino|False|False
 3|1|Ryanman|False|False
 3|9|Darn Hot Miss|False|False
-3|13|Emanating|True|False
+3|13|Emanating|True|True
 3|6|Meleys|False|False
 3|3|Contours|False|False
-3|12|Royal Heritage|True|False
-3|11|Salt Spray|True|False
+3|12|Royal Heritage|True|True
+3|11|Salt Spray|True|True
 3|2|Camelot Time|False|False
 3|8|Exploit|False|False
 4|17|It's Justa Guess|True|False
-4|3|Frosted Amber|False|False
-4|4|Lethal Lass|False|False
+4|3|Frosted Amber|False|True
+4|4|Lethal Lass|False|True
 4|5|Luminaza|False|False
-4|1|Bellitsy|False|False
+4|1|Bellitsy|False|True
 4|15|Pretty Stylish|True|False
 4|6|Red Rabbit|False|False
-4|16|Toy Maker|True|False
+4|16|Toy Maker|True|True
 4|7|Savannah Queen|False|False
-4|2|Bidu|False|False
-4|8|Torzannie|False|False
-4|13|Noblesse Bleu|False|False
+4|2|Bidu|False|True
+4|8|Torzannie|False|True
+4|13|Noblesse Bleu|False|True
 4|14|Real Tears|False|False
 4|12|Mrs Wynn|False|False
-4|11|Heavenly|False|False
+4|11|Heavenly|False|True
 4|10|Diamond Chain|False|False
-4|18|Moore Hart|True|False
-4|9|Bossy Babe|False|False
+4|18|Moore Hart|True|True
+4|9|Bossy Babe|False|True
 5|5|Mywifeisnothere|False|False
 5|15|Release The Fox|True|False
-5|10|Magnoliah|False|False
+5|10|Magnoliah|False|True
 5|7|Alodie|False|False
 5|1|Dagger One|False|False
 5|8|Crystallise|False|False
 5|9|Faith In Zadar|False|False
-5|4|Incontestable|False|False
+5|2|Epic Fury|False|True
+5|4|Incontestable|False|True
 5|14|Call Me Charlie|True|False
 5|17|Western Edge|True|False
-5|6|See Me No More|False|False
+5|6|See Me No More|False|True
 5|16|I Can Do|True|False
-5|3|Five Landings|False|False
+5|3|Five Landings|False|True
 5|13|Sparks Win|False|False
 5|12|Proud Witness|False|False
 5|11|Opora|False|False
 6|10|Andshelovesyou|False|False
 6|11|Flash Inquiry|False|False
-6|8|Sound System|False|False
+6|8|Sound System|False|True
 6|13|Spirited Dee|False|False
 6|3|Celestial Magnate|False|False
-6|9|Sunday Zoomies|False|False
+6|9|Sunday Zoomies|False|True
 6|5|Indigo Smile|False|False
 6|12|Spirit Of Nicconi|False|False
 6|1|Bohemian Rhapsody|False|False
-6|2|Boridi|False|False
+6|2|Boridi|False|True
 6|6|Mount Atlas|False|False
+6|7|Shouldacouldawooda|False|True
 6|4|Hurricane Ram|False|False
-6|14|Assuringly|True|False
+6|14|Assuringly|True|True
 7|6|Cumboogle|False|False
-7|12|Turnaquid|False|False
+7|12|Turnaquid|False|True
 7|17|Hillbily Kynection|True|False
 7|14|Lady Maestro|True|False
-7|15|Flux|True|False
-7|4|Three Musketeers|False|False
+7|15|Flux|True|True
+7|4|Three Musketeers|False|True
 7|16|Montrock|True|False
-7|3|Al Prancer|False|False
+7|3|Al Prancer|False|True
 7|13|Flying Straz|False|False
 7|5|Stormbourg|False|False
 7|11|Please Me Do|False|False
 7|7|Done Leavy|False|False
-7|9|True Spirit|False|False
-7|1|Twister|False|False
+7|9|True Spirit|False|True
+7|1|Twister|False|True
 7|10|Pacific Glamour|False|False
-7|8|Lange Nelle|False|False
+7|8|Lange Nelle|False|True
 7|2|Extreme Turbo|False|False
 8|1|Helluva Barty|False|False
 8|9|Divine Vicky|False|False
 8|17|Squagaga|True|False
-8|10|Soju|False|False
-8|16|Flying D'amore|True|False
-8|11|Showtime Kistena|False|False
-8|15|Diamond Mila|True|False
-8|3|Justa Cowboy|False|False
+8|10|Soju|False|True
+8|16|Flying D'amore|True|True
+8|11|Showtime Kistena|False|True
+8|15|Diamond Mila|True|True
+8|3|Justa Cowboy|False|True
 8|14|Dame I Am|True|False
 8|5|Affirmative Lad|False|False
-8|4|Regal Reggie|False|False
+8|4|Regal Reggie|False|True
 8|7|Unobscured|False|False
 8|2|Eton Affair|False|False
+8|12|Hegely|False|True
 8|13|Gamadale Possum|False|False
 8|8|Stein|False|False
 8|6|Satoshi|False|False
@@ -125,14 +128,16 @@
 9|17|Turn Up The Night|True|False
 9|9|Tango Jewel|False|False
 9|1|Maximillius|False|False
-9|14|Illuminance|False|False
+9|14|Illuminance|False|True
 9|18|Edges Diamond|True|False
 9|12|Packers Journey|False|False
+9|2|Angling For Info|False|True
+9|4|Colt Forty Five|False|True
 9|6|Outer Banks|False|False
-9|3|Gunz|False|False
+9|3|Gunz|False|True
 9|7|Dream For Free|False|False
-9|8|Sir Loyne|False|False
+9|8|Sir Loyne|False|True
 9|5|Lil Orlov|False|False
-9|13|Eeteedee|False|False
+9|13|Eeteedee|False|True
 9|16|Vegas Missile|True|False
 9|11|Nitro Sonic|False|False
