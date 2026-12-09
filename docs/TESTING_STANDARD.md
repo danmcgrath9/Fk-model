@@ -58,3 +58,14 @@ A result is "holds" only if it passes all three in both halves. Results go in do
   1.04x BSP, -10.5% a bet. Live month: 8 won from 86 against 7.0 expected at the open (too few to read).
 - The controls (still wide; went back from an inside draw; a natural backmarker) sit in the same 0.94x-1.18x band, so
   nothing marks this group out. No angle, no model change.
+
+## Trainers and barriers (10 Dec 2026, t_trainer_barrier.py; at the open AND at BSP)
+- Ciaron Maher (1,891 runners): from barrier 1-4, won 1.08x the open and 1.02x BSP over the whole period (ranges across
+  1.00); backing them returned +0.7% at the open, -6.1% at BSP. From 9+: 0.98x the open, -21.4% a bet. Priced right.
+- Does he use the draw more than others? No: from barrier 1-4 his horses settled 0.053 of the field closer than their own
+  average; every other stable's horses settled 0.054 closer. The same.
+- Every stable (59 with enough runners from both draws in both halves): a stable's inside-against-wide edge in the first
+  half does carry a little into the second (correlation +0.25, p = 0.031 against 2,000 shuffles), but it is not a bet: the
+  20 stables with the biggest first-half edge, backed from barrier 1-4 in the second half, won 1.08x the open and 1.06x BSP
+  and returned -1.5% at the open and -13.4% at BSP; live month 20 won from 165 against 22.8 expected. The 20 with the
+  weakest edge returned -25.9% at the open. Worth keeping an eye on as the record grows; no angle and no model change now.
