@@ -1,0 +1,120 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2026-12-11,Geelong,1,,6,Bling Baby,WIN,10.34,46.53,1.12,56,1 of 3,1.12u,7.76,
+2026-12-11,Geelong,1,,6,Bling Baby,WIN,12.93,46.53,0.27,14,2 of 3,1.39u,7.76,
+2026-12-11,Geelong,1,,6,Bling Baby,WIN,17.07,46.53,1.39,70,3 of 3,2.78u,7.76,opens $17.07+ (2.2x ours): stake doubled
+2026-12-11,Geelong,1,,1,Grinding Away,WIN,13.32,59.20,0.86,43,1 of 2,0.86u,9.87,
+2026-12-11,Geelong,1,,1,Grinding Away,WIN,16.65,59.20,0.20,10,2 of 2,1.06u,9.87,
+2026-12-11,Geelong,1,,2,Lord Timo,WIN,14.18,62.86,0.80,40,1 of 2,0.80u,10.48,
+2026-12-11,Geelong,1,,2,Lord Timo,WIN,17.73,62.86,0.19,10,2 of 2,0.99u,10.48,
+2026-12-11,Geelong,1,,5,Soaring Legend,WIN,2.60,3.99,5.11,256,1 of 2,5.11u,2.20,opens under $4: edge 1.15
+2026-12-11,Geelong,1,,5,Soaring Legend,WIN,3.25,3.99,1.13,56,2 of 2,6.24u,2.20,opens under $4: edge 1.15
+2026-12-11,Geelong,1,,5,Soaring Legend,WIN,4.00,13.17,5.52,276,1 of 3,5.52u,2.20,
+2026-12-11,Geelong,1,,5,Soaring Legend,WIN,4.00,13.17,0.94,47,2 of 3,6.46u,2.20,
+2026-12-11,Geelong,1,,5,Soaring Legend,WIN,4.83,13.17,3.54,177,3 of 3,10.00u,2.20,opens $4.83+ (2.2x ours): stake doubled
+2026-12-11,Geelong,1,,3,Te Taniwha,WIN,8.88,40.25,1.33,66,1 of 3,1.33u,6.71,
+2026-12-11,Geelong,1,,3,Te Taniwha,WIN,11.10,40.25,0.31,16,2 of 3,1.64u,6.71,
+2026-12-11,Geelong,1,,3,Te Taniwha,WIN,14.76,40.25,1.64,82,3 of 3,3.28u,6.71,opens $14.76+ (2.2x ours): stake doubled
+2026-12-11,Geelong,2,,2,Bjorson,WIN,9.40,42.52,1.24,62,1 of 3,1.24u,7.09,
+2026-12-11,Geelong,2,,2,Bjorson,WIN,11.75,42.52,0.30,15,2 of 3,1.54u,7.09,
+2026-12-11,Geelong,2,,2,Bjorson,WIN,15.60,42.52,1.54,77,3 of 3,3.08u,7.09,opens $15.60+ (2.2x ours): stake doubled
+2026-12-11,Geelong,2,,3,Brutal Tempo,WIN,6.26,28.89,1.96,98,1 of 3,1.96u,4.82,
+2026-12-11,Geelong,2,,3,Brutal Tempo,WIN,7.82,28.89,0.44,22,2 of 3,2.40u,4.82,
+2026-12-11,Geelong,2,,3,Brutal Tempo,WIN,10.60,28.89,2.40,120,3 of 3,4.80u,4.82,opens $10.60+ (2.2x ours): stake doubled
+2026-12-11,Geelong,2,,4,Enzo Charley,WIN,11.72,52.43,0.98,49,1 of 2,0.98u,8.74,
+2026-12-11,Geelong,2,,4,Enzo Charley,WIN,14.65,52.43,0.23,12,2 of 2,1.21u,8.74,
+2026-12-11,Geelong,2,,10,Rei Ayanami,WIN,18.34,80.26,0.61,30,1 of 2,0.61u,13.38,
+2026-12-11,Geelong,2,,10,Rei Ayanami,WIN,22.93,80.26,0.15,8,2 of 2,0.76u,13.38,
+2026-12-11,Geelong,2,,6,Tennesseetwopiece,WIN,8.88,40.28,1.32,66,1 of 3,1.32u,6.71,
+2026-12-11,Geelong,2,,6,Tennesseetwopiece,WIN,11.10,40.28,0.31,16,2 of 3,1.63u,6.71,
+2026-12-11,Geelong,2,,6,Tennesseetwopiece,WIN,14.77,40.28,1.63,82,3 of 3,3.26u,6.71,opens $14.77+ (2.2x ours): stake doubled
+2026-12-11,Geelong,2,,7,The Contender,WIN,15.45,68.19,0.73,36,1 of 2,0.73u,11.36,
+2026-12-11,Geelong,2,,7,The Contender,WIN,19.31,68.19,0.18,9,2 of 2,0.91u,11.36,
+2026-12-11,Geelong,3,,1,Action Point,WIN,8.69,39.45,1.36,68,1 of 3,1.36u,6.58,
+2026-12-11,Geelong,3,,1,Action Point,WIN,10.86,39.45,0.31,16,2 of 3,1.67u,6.58,
+2026-12-11,Geelong,3,,1,Action Point,WIN,14.47,39.45,1.67,84,3 of 3,3.34u,6.58,opens $14.47+ (2.2x ours): stake doubled
+2026-12-11,Geelong,3,,2,Alpine Point,WIN,8.66,39.31,1.36,68,1 of 3,1.36u,6.55,
+2026-12-11,Geelong,3,,2,Alpine Point,WIN,10.82,39.31,0.32,16,2 of 3,1.68u,6.55,
+2026-12-11,Geelong,3,,2,Alpine Point,WIN,14.42,39.31,1.68,84,3 of 3,3.36u,6.55,opens $14.42+ (2.2x ours): stake doubled
+2026-12-11,Geelong,3,,4,Flying White Robe,WIN,3.53,3.99,3.36,168,1 of 1,3.36u,2.94,EARLY: $15 or shorter only; opens under $4: edge 1.15
+2026-12-11,Geelong,3,,4,Flying White Robe,WIN,4.00,15.01,3.66,183,1 of 3,3.66u,2.94,EARLY: $15 or shorter only
+2026-12-11,Geelong,3,,4,Flying White Robe,WIN,4.66,15.01,0.72,36,2 of 3,4.38u,2.94,EARLY: $15 or shorter only
+2026-12-11,Geelong,3,,4,Flying White Robe,WIN,6.47,15.01,4.38,219,3 of 3,8.76u,2.94,EARLY: $15 or shorter only; opens $6.47+ (2.2x ours): stake doubled
+2026-12-11,Geelong,4,,3,Flyaway,WIN,8.31,37.80,1.43,72,1 of 3,1.43u,6.30,
+2026-12-11,Geelong,4,,3,Flyaway,WIN,10.39,37.80,0.33,16,2 of 3,1.76u,6.30,
+2026-12-11,Geelong,4,,3,Flyaway,WIN,13.87,37.80,1.76,88,3 of 3,3.52u,6.30,opens $13.87+ (2.2x ours): stake doubled
+2026-12-11,Geelong,4,,9,Iftihar,WIN,16.68,73.36,0.67,34,1 of 2,0.67u,12.23,
+2026-12-11,Geelong,4,,9,Iftihar,WIN,20.85,73.36,0.17,8,2 of 2,0.84u,12.23,
+2026-12-11,Geelong,4,,4,Insolence,WIN,4.75,22.22,2.71,136,1 of 3,2.71u,3.70,
+2026-12-11,Geelong,4,,4,Insolence,WIN,5.94,22.22,0.57,28,2 of 3,3.28u,3.70,
+2026-12-11,Geelong,4,,4,Insolence,WIN,8.15,22.22,3.28,164,3 of 3,6.56u,3.70,opens $8.15+ (2.2x ours): stake doubled
+2026-12-11,Geelong,5,,7,Bow Ribbon,WIN,15.73,69.34,0.72,36,1 of 2,0.72u,11.56,
+2026-12-11,Geelong,5,,7,Bow Ribbon,WIN,19.66,69.34,0.17,8,2 of 2,0.89u,11.56,
+2026-12-11,Geelong,5,,2,Regal Surge,WIN,3.71,3.99,3.16,158,1 of 1,3.16u,3.08,EARLY: $15 or shorter only; opens under $4: edge 1.15
+2026-12-11,Geelong,5,,2,Regal Surge,WIN,4.00,15.01,3.44,172,1 of 3,3.44u,3.08,EARLY: $15 or shorter only
+2026-12-11,Geelong,5,,2,Regal Surge,WIN,4.89,15.01,0.69,34,2 of 3,4.13u,3.08,EARLY: $15 or shorter only
+2026-12-11,Geelong,5,,2,Regal Surge,WIN,6.78,15.01,4.13,206,3 of 3,8.26u,3.08,EARLY: $15 or shorter only; opens $6.78+ (2.2x ours): stake doubled
+2026-12-11,Geelong,5,,1,Shaalute,WIN,5.79,26.81,2.15,108,1 of 3,2.15u,4.47,
+2026-12-11,Geelong,5,,1,Shaalute,WIN,7.24,26.81,0.47,24,2 of 3,2.62u,4.47,
+2026-12-11,Geelong,5,,1,Shaalute,WIN,9.84,26.81,2.62,131,3 of 3,5.24u,4.47,opens $9.84+ (2.2x ours): stake doubled
+2026-12-11,Geelong,5,,8,She's A Jett,WIN,8.80,39.94,1.34,67,1 of 3,1.34u,6.66,
+2026-12-11,Geelong,5,,8,She's A Jett,WIN,11.00,39.94,0.31,16,2 of 3,1.65u,6.66,
+2026-12-11,Geelong,5,,8,She's A Jett,WIN,14.65,39.94,1.65,82,3 of 3,3.30u,6.66,opens $14.65+ (2.2x ours): stake doubled
+2026-12-11,Geelong,6,,3,Catch The Moon,WIN,6.59,30.30,1.85,92,1 of 3,1.85u,5.05,
+2026-12-11,Geelong,6,,3,Catch The Moon,WIN,8.24,30.30,0.42,21,2 of 3,2.27u,5.05,
+2026-12-11,Geelong,6,,3,Catch The Moon,WIN,11.11,30.30,2.27,114,3 of 3,4.54u,5.05,opens $11.11+ (2.2x ours): stake doubled
+2026-12-11,Geelong,6,,4,Chihuly,WIN,13.00,57.85,0.88,44,1 of 2,0.88u,9.64,
+2026-12-11,Geelong,6,,4,Chihuly,WIN,16.25,57.85,0.21,10,2 of 2,1.09u,9.64,
+2026-12-11,Geelong,6,,11,Lady Thinkabell,WIN,10.78,48.43,1.07,54,1 of 2,1.07u,8.07,
+2026-12-11,Geelong,6,,11,Lady Thinkabell,WIN,13.47,48.43,0.26,13,2 of 2,1.33u,8.07,
+2026-12-11,Geelong,6,,9,My Uncle Did It,WIN,15.93,70.22,0.71,36,1 of 2,0.71u,11.70,
+2026-12-11,Geelong,6,,9,My Uncle Did It,WIN,19.91,70.22,0.17,8,2 of 2,0.88u,11.70,
+2026-12-11,Geelong,6,,5,Royal Emblem,WIN,11.04,49.53,1.05,52,1 of 2,1.05u,8.25,
+2026-12-11,Geelong,6,,5,Royal Emblem,WIN,13.80,49.53,0.24,12,2 of 2,1.29u,8.25,
+2026-12-11,Geelong,6,,8,Twilight Elegance,WIN,7.78,35.49,1.53,76,1 of 3,1.53u,5.92,
+2026-12-11,Geelong,6,,8,Twilight Elegance,WIN,9.72,35.49,0.36,18,2 of 3,1.89u,5.92,
+2026-12-11,Geelong,6,,8,Twilight Elegance,WIN,13.02,35.49,1.89,94,3 of 3,3.78u,5.92,opens $13.02+ (2.2x ours): stake doubled
+2026-12-11,Geelong,7,,5,Albanian I Am,WIN,7.04,32.27,1.72,86,1 of 3,1.72u,5.38,
+2026-12-11,Geelong,7,,5,Albanian I Am,WIN,8.80,32.27,0.39,20,2 of 3,2.11u,5.38,
+2026-12-11,Geelong,7,,5,Albanian I Am,WIN,11.84,32.27,2.11,106,3 of 3,4.22u,5.38,opens $11.84+ (2.2x ours): stake doubled
+2026-12-11,Geelong,7,,2,Male Model,WIN,8.16,37.16,1.45,72,1 of 3,1.45u,6.19,
+2026-12-11,Geelong,7,,2,Male Model,WIN,10.20,37.16,0.34,17,2 of 3,1.79u,6.19,
+2026-12-11,Geelong,7,,2,Male Model,WIN,13.63,37.16,1.79,90,3 of 3,3.58u,6.19,opens $13.63+ (2.2x ours): stake doubled
+2026-12-11,Geelong,7,,7,Olney,WIN,14.61,64.66,0.78,39,1 of 2,0.78u,10.78,
+2026-12-11,Geelong,7,,7,Olney,WIN,18.26,64.66,0.18,9,2 of 2,0.96u,10.78,
+2026-12-11,Geelong,7,,4,Savvie Blanc,WIN,7.89,35.96,1.51,76,1 of 3,1.51u,5.99,
+2026-12-11,Geelong,7,,4,Savvie Blanc,WIN,9.86,35.96,0.35,18,2 of 3,1.86u,5.99,
+2026-12-11,Geelong,7,,4,Savvie Blanc,WIN,13.19,35.96,1.86,93,3 of 3,3.72u,5.99,opens $13.19+ (2.2x ours): stake doubled
+2026-12-11,Geelong,7,,9,So Long Ago,WIN,13.52,60.04,0.84,42,1 of 2,0.84u,10.01,
+2026-12-11,Geelong,7,,9,So Long Ago,WIN,16.90,60.04,0.20,10,2 of 2,1.04u,10.01,
+2026-12-11,Geelong,7,,6,Winston,WIN,7.09,15.01,1.70,85,1 of 3,1.70u,5.41,EARLY: $15 or shorter only
+2026-12-11,Geelong,7,,6,Winston,WIN,8.86,15.01,0.39,20,2 of 3,2.09u,5.41,EARLY: $15 or shorter only
+2026-12-11,Geelong,7,,6,Winston,WIN,11.92,15.01,2.09,104,3 of 3,4.18u,5.41,EARLY: $15 or shorter only; opens $11.92+ (2.2x ours): stake doubled
+2026-12-11,Geelong,8,,9,Crank,WIN,8.05,36.68,1.48,74,1 of 3,1.48u,6.11,
+2026-12-11,Geelong,8,,9,Crank,WIN,10.06,36.68,0.34,17,2 of 3,1.82u,6.11,
+2026-12-11,Geelong,8,,9,Crank,WIN,13.45,36.68,1.82,91,3 of 3,3.64u,6.11,opens $13.45+ (2.2x ours): stake doubled
+2026-12-11,Geelong,8,,11,Crickwood,WIN,12.56,56.00,0.91,46,1 of 2,0.91u,9.33,
+2026-12-11,Geelong,8,,11,Crickwood,WIN,15.70,56.00,0.22,11,2 of 2,1.13u,9.33,
+2026-12-11,Geelong,8,,2,It's A Yes,WIN,6.14,28.34,2.00,100,1 of 3,2.00u,4.72,
+2026-12-11,Geelong,8,,2,It's A Yes,WIN,7.67,28.34,0.45,22,2 of 3,2.45u,4.72,
+2026-12-11,Geelong,8,,2,It's A Yes,WIN,10.40,28.34,2.45,123,3 of 3,4.90u,4.72,opens $10.40+ (2.2x ours): stake doubled
+2026-12-11,Geelong,8,,4,Jewel Bandit,WIN,12.14,54.20,0.95,48,1 of 2,0.95u,9.03,
+2026-12-11,Geelong,8,,4,Jewel Bandit,WIN,15.18,54.20,0.22,11,2 of 2,1.17u,9.03,
+2026-12-11,Geelong,8,,7,Restless Wind,WIN,10.32,46.46,1.12,56,1 of 3,1.12u,7.74,
+2026-12-11,Geelong,8,,7,Restless Wind,WIN,12.90,46.46,0.27,14,2 of 3,1.39u,7.74,
+2026-12-11,Geelong,8,,7,Restless Wind,WIN,17.04,46.46,1.39,70,3 of 3,2.78u,7.74,opens $17.04+ (2.2x ours): stake doubled
+2026-12-11,Geelong,8,,8,Spirit Of Wealth,WIN,14.35,63.55,0.79,40,1 of 2,0.79u,10.59,
+2026-12-11,Geelong,8,,8,Spirit Of Wealth,WIN,17.94,63.55,0.19,10,2 of 2,0.98u,10.59,
+2026-12-11,Geelong,9,,3,Brave Mission,WIN,11.30,50.63,1.02,51,1 of 2,1.02u,8.44,
+2026-12-11,Geelong,9,,3,Brave Mission,WIN,14.12,50.63,0.24,12,2 of 2,1.26u,8.44,
+2026-12-11,Geelong,9,,8,Celtic Spy,WIN,11.40,51.06,1.01,50,1 of 2,1.01u,8.51,
+2026-12-11,Geelong,9,,8,Celtic Spy,WIN,14.25,51.06,0.24,12,2 of 2,1.25u,8.51,
+2026-12-11,Geelong,9,,2,Join The Que,WIN,6.62,30.43,1.84,92,1 of 3,1.84u,5.07,
+2026-12-11,Geelong,9,,2,Join The Que,WIN,8.28,30.43,0.42,21,2 of 3,2.26u,5.07,
+2026-12-11,Geelong,9,,2,Join The Que,WIN,11.16,30.43,2.26,113,3 of 3,4.52u,5.07,opens $11.16+ (2.2x ours): stake doubled
+2026-12-11,Geelong,9,,6,Lantana,WIN,15.68,69.13,0.72,36,1 of 2,0.72u,11.52,
+2026-12-11,Geelong,9,,6,Lantana,WIN,19.60,69.13,0.17,8,2 of 2,0.89u,11.52,
+2026-12-11,Geelong,9,,9,Recycle King,WIN,13.15,15.01,0.47,24,1 of 1,0.47u,9.75,EARLY: $15 or shorter only
+2026-12-11,Geelong,9,,10,Star Of Omaha,WIN,11.31,50.66,1.02,51,1 of 2,1.02u,8.44,
+2026-12-11,Geelong,9,,10,Star Of Omaha,WIN,14.14,50.66,0.24,12,2 of 2,1.26u,8.44,
+2026-12-11,Geelong,9,,1,Ultra Blue,WIN,11.23,50.35,1.03,52,1 of 2,1.03u,8.39,
+2026-12-11,Geelong,9,,1,Ultra Blue,WIN,14.04,50.35,0.24,12,2 of 2,1.27u,8.39,
