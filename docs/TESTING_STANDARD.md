@@ -39,3 +39,11 @@ A result is "holds" only if it passes all three in both halves. Results go in do
    meeting's live price file, inputs and results). The history tests use the stage-1 price; the live price adds stage 2
    and the market shading, so a gap in the history may already be closed live. On 10 Dec this check turned down five
    multipliers that had passed everything else (docs/FACTOR_SCAN_2026-12-10.md).
+
+## Went back last start, normally top 6 (10 Dec 2026, t_goback.py)
+- Settled 8th+ last start, usually settles in the first 6 (4,741 runners): won 1.05x and 1.07x BSP in the two halves, 1.05x
+  and 1.05x our price, every range across 1.00; live month 29 won vs 28.2 our price. A small lean, not proven, and backing
+  them at BSP lost (-16.2% and -1.5% a bet). The ones that still finished top 6 after getting back: 1.09x and 1.04x BSP.
+- Finished 7th+ last start, usually finishes top 6 (8,547): 0.96x and 0.93x BSP. If anything punters forgive these too
+  much; our price has them right (0.97x, 0.95x; live month 42 won vs 42.9).
+- Verdict: no angle, no model change. The market and our price already allow for a bad last run.
