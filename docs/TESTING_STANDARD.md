@@ -33,3 +33,9 @@ A result is "holds" only if it passes all three in both halves. Results go in do
   Jun-Oct). In the newest month (9 Oct - 9 Nov) step-ups won 0.81 of expectation: 27 from 417, against 33 expected.
 - Verdict: not promoted, live model unchanged. The effect is too small for 4,000 pre-June races to teach the trees.
   Re-test on the all-states archive.
+
+## A fourth check (10 Dec 2026): the live month
+4. Against our LIVE prices on races run since the idea was chosen (research/form_gbm/t_gap_live.py reads every settled
+   meeting's live price file, inputs and results). The history tests use the stage-1 price; the live price adds stage 2
+   and the market shading, so a gap in the history may already be closed live. On 10 Dec this check turned down five
+   multipliers that had passed everything else (docs/FACTOR_SCAN_2026-12-10.md).
