@@ -1,0 +1,77 @@
+{
+ "day": "Saturday",
+ "date": "12 December",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "Pakenham",
+   "note": "",
+   "bets": [
+    {
+     "race": 2,
+     "time": "12:45PM",
+     "horse": "Heat Map",
+     "price": "$8.50",
+     "units": "1.57u",
+     "rated": "$5.82"
+    },
+    {
+     "race": 3,
+     "time": "1:20PM",
+     "horse": "Bold Strike",
+     "price": "$7",
+     "units": "1.95u",
+     "rated": "$4.84"
+    },
+    {
+     "race": 3,
+     "time": "1:20PM",
+     "horse": "Jareth",
+     "price": "$8",
+     "units": "1.74u",
+     "rated": "$5.30"
+    },
+    {
+     "race": 4,
+     "time": "1:55PM",
+     "horse": "Ichnusa",
+     "price": "$3",
+     "units": "4.35u",
+     "rated": "$2.45"
+    },
+    {
+     "race": 4,
+     "time": "1:55PM",
+     "horse": "Yahoo Bar",
+     "price": "$41",
+     "units": "0.70u",
+     "rated": "$14.35"
+    },
+    {
+     "race": 5,
+     "time": "2:30PM",
+     "horse": "Mathematician",
+     "price": "$3.20",
+     "units": "4.49u",
+     "rated": "$2.39"
+    },
+    {
+     "race": 6,
+     "time": "3:05PM",
+     "horse": "Royal Sway",
+     "price": "$6.50",
+     "units": "3.00u",
+     "rated": "$3.99"
+    },
+    {
+     "race": 7,
+     "time": "3:45PM",
+     "horse": "Mainmankash",
+     "price": "$18",
+     "units": "0.65u",
+     "rated": "$12.70"
+    }
+   ]
+  }
+ ]
+}
