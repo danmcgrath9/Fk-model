@@ -77,9 +77,6 @@
 7|7|Olney|False|False
 7|8|Scottish Pearl|False|False
 7|9|So Long Ago|False|False
-8|13|Tatakai Uta|True|False
-8|14|Smarticon|True|False
-8|15|Egerton|True|False
 8|1|Insain Harry|False|False
 8|2|It's A Yes|False|False
 8|3|Bold Bordeaux|False|False
@@ -92,11 +89,11 @@
 8|10|Pravaha|False|False
 8|11|Crickwood|False|False
 8|12|Superliv|True|False
+8|13|Tatakai Uta|True|False
+8|14|Smarticon|True|False
+8|15|Egerton|True|False
 9|1|Ultra Blue|False|False
 9|2|Join The Que|False|False
-9|3|Brave Mission|False|False
-9|4|Adenauer|False|False
-9|5|Move The Torana|False|False
 9|6|Lantana|False|False
 9|7|Blondeau|False|False
 9|8|Celtic Spy|False|False
@@ -106,3 +103,6 @@
 9|12|Brave Carol|True|False
 9|13|Shahin|True|False
 9|14|Colt Forty Five|True|False
+9|3|Brave Mission|False|False
+9|4|Adenauer|False|False
+9|5|Move The Torana|False|False

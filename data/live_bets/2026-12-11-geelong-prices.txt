@@ -78,9 +78,6 @@
 7, Olney, 0, 0
 7, Scottish Pearl, 0, 0
 7, So Long Ago, 0, 0
-8, Tatakai Uta, SCR
-8, Smarticon, SCR
-8, Egerton, SCR
 8, Insain Harry, 0, 0
 8, It's A Yes, 0, 0
 8, Bold Bordeaux, 0, 0
@@ -93,11 +90,11 @@
 8, Pravaha, 0, 0
 8, Crickwood, 0, 0
 8, Superliv, SCR
+8, Tatakai Uta, SCR
+8, Smarticon, SCR
+8, Egerton, SCR
 9, Ultra Blue, 0, 0
 9, Join The Que, 0, 0
-9, Brave Mission, 0, 0
-9, Adenauer, 0, 0
-9, Move The Torana, 0, 0
 9, Lantana, 0, 0
 9, Blondeau, 0, 0
 9, Celtic Spy, 0, 0
@@ -107,3 +104,6 @@
 9, Brave Carol, SCR
 9, Shahin, SCR
 9, Colt Forty Five, SCR
+9, Brave Mission, 0, 0
+9, Adenauer, 0, 0
+9, Move The Torana, 0, 0
