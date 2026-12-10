@@ -1,0 +1,199 @@
+{
+ "day": "Thu to Sat",
+ "date": "10 - 12 December",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "Kyneton \u00b7 Thu",
+   "note": "",
+   "bets": [
+    {
+     "race": 7,
+     "time": "6:00PM",
+     "horse": "Stormbourg",
+     "price": "$14",
+     "units": "1.34u",
+     "rated": "$8.02"
+    },
+    {
+     "race": 7,
+     "time": "6:00PM",
+     "horse": "Please Me Do",
+     "price": "$12",
+     "units": "1.02u",
+     "rated": "$8.44"
+    },
+    {
+     "race": 7,
+     "time": "6:00PM",
+     "horse": "Pacific Glamour",
+     "price": "$26",
+     "units": "0.90u",
+     "rated": "$11.45"
+    },
+    {
+     "race": 9,
+     "time": "7:00PM",
+     "horse": "Nitro Sonic",
+     "price": "$7.50",
+     "units": "2.73u",
+     "rated": "$4.32"
+    }
+   ]
+  },
+  {
+   "name": "Cranbourne \u00b7 Fri",
+   "note": "",
+   "bets": [
+    {
+     "race": 6,
+     "time": "8:45PM",
+     "horse": "Hotspur Reale",
+     "price": "$6.50",
+     "units": "3.55u",
+     "rated": "$3.48"
+    },
+    {
+     "race": 8,
+     "time": "9:45PM",
+     "horse": "Yum",
+     "price": "$16",
+     "units": "1.18u",
+     "rated": "$8.94"
+    }
+   ]
+  },
+  {
+   "name": "Geelong \u00b7 Fri",
+   "note": "",
+   "bets": [
+    {
+     "race": 2,
+     "time": "1:10PM",
+     "horse": "Bjorson",
+     "price": "$12",
+     "units": "1.54u",
+     "rated": "$7.09"
+    },
+    {
+     "race": 2,
+     "time": "1:10PM",
+     "horse": "Rei Ayanami",
+     "price": "$34",
+     "units": "0.74u",
+     "rated": "$13.73"
+    },
+    {
+     "race": 3,
+     "time": "1:45PM",
+     "horse": "Flying White Robe",
+     "price": "$5",
+     "units": "4.47u",
+     "rated": "$2.89"
+    },
+    {
+     "race": 5,
+     "time": "2:55PM",
+     "horse": "Regal Surge",
+     "price": "$4",
+     "units": "3.47u",
+     "rated": "$3.06"
+    },
+    {
+     "race": 6,
+     "time": "3:30PM",
+     "horse": "My Uncle Did It",
+     "price": "$17",
+     "units": "0.74u",
+     "rated": "$11.22"
+    },
+    {
+     "race": 7,
+     "time": "4:10PM",
+     "horse": "Male Model",
+     "price": "$9",
+     "units": "1.47u",
+     "rated": "$6.16"
+    },
+    {
+     "race": 8,
+     "time": "4:50PM",
+     "horse": "It's A Yes",
+     "price": "$7.50",
+     "units": "2.01u",
+     "rated": "$4.71"
+    }
+   ]
+  },
+  {
+   "name": "Pakenham \u00b7 Sat",
+   "note": "",
+   "bets": [
+    {
+     "race": 2,
+     "time": "12:45PM",
+     "horse": "Heat Map",
+     "price": "$8.50",
+     "units": "1.57u",
+     "rated": "$5.82"
+    },
+    {
+     "race": 3,
+     "time": "1:20PM",
+     "horse": "Bold Strike",
+     "price": "$7",
+     "units": "1.95u",
+     "rated": "$4.84"
+    },
+    {
+     "race": 3,
+     "time": "1:20PM",
+     "horse": "Jareth",
+     "price": "$8",
+     "units": "1.74u",
+     "rated": "$5.30"
+    },
+    {
+     "race": 4,
+     "time": "1:55PM",
+     "horse": "Ichnusa",
+     "price": "$3",
+     "units": "4.35u",
+     "rated": "$2.45"
+    },
+    {
+     "race": 4,
+     "time": "1:55PM",
+     "horse": "Yahoo Bar",
+     "price": "$41",
+     "units": "0.70u",
+     "rated": "$14.35"
+    },
+    {
+     "race": 5,
+     "time": "2:30PM",
+     "horse": "Mathematician",
+     "price": "$3.20",
+     "units": "4.49u",
+     "rated": "$2.39"
+    },
+    {
+     "race": 6,
+     "time": "3:05PM",
+     "horse": "Royal Sway",
+     "price": "$6.50",
+     "units": "3.00u",
+     "rated": "$3.99"
+    },
+    {
+     "race": 7,
+     "time": "3:45PM",
+     "horse": "Mainmankash",
+     "price": "$18",
+     "units": "0.65u",
+     "rated": "$12.70"
+    }
+   ]
+  }
+ ]
+}
