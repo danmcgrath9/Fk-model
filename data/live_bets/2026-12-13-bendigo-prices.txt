@@ -1,0 +1,111 @@
+# Bendigo Sun 13 Dec, official going, final fields; no market yet; PROVISIONAL: 24 runners without a rider
+1, Mathletes, 0, 0
+1, Epic Fury, 0, 0
+1, Buchan Outkast, 0, 0
+1, Big Boy Bowie, 0, 0
+1, Thundering Shadow, 0, 0
+1, Red Mink, 0, 0
+1, Stylish Beau, 0, 0
+1, Sodapop, 0, 0
+1, Mongolian Vulture, 0, 0
+1, Rockin Roller Nola, 0, 0
+2, Tandarra, 0, 0
+2, All About Adam, 0, 0
+2, Sound System, 0, 0
+2, Sunshine Boy, 0, 0
+2, The Holy Grail, 0, 0
+2, Media Darling, 0, 0
+2, Temple Of Venus, 0, 0
+2, Dame Of Romance, 0, 0
+2, Isitmeoryou, 0, 0
+2, Hightailoutahere, 0, 0
+2, Cosmic Awe, 0, 0
+2, Joking, 0, 0
+2, Seagoe, 0, 0
+3, He's Our Boy, 0, 0
+3, Charlotte's Web, 0, 0
+3, Diesel Desmond, 0, 0
+3, Vanvitelli, SCR
+3, Carry Trade, 0, 0
+3, Bellitsy, 0, 0
+3, Iron Stupa, 0, 0
+3, Sibun, 0, 0
+3, Scusies, 0, 0
+3, Ole Dansker, 0, 0
+3, Kokeshi, 0, 0
+3, Rebel's Legacy, 0, 0
+3, Lady Courrege, 0, 0
+3, Kyalite Kid, SCR
+3, Lady Of Bronte, 0, 0
+3, Thatswotitzalabout, SCR
+3, Mongolian Eagle, 0, 0
+4, Table Twentyeight, 0, 0
+4, All Too Swift, 0, 0
+4, Chicky Wa Wa, 0, 0
+4, Gas Pocket, 0, 0
+4, Flight Du Jour, 0, 0
+4, Brilliant Bull Ant, 0, 0
+4, Russian Firebird, 0, 0
+4, Honeysuckle Hill, 0, 0
+4, Exceed Sonic, 0, 0
+4, La Dupeur, 0, 0
+4, Another Pothole, 0, 0
+4, Noir Velocity, 0, 0
+5, Commands Success, 0, 0
+5, Leantothemoon, 0, 0
+5, Masked Marauder, 0, 0
+5, Majesticity, SCR
+5, Buvelot, 0, 0
+5, Kid Dynamite, 0, 0
+5, Vain Champagne, 0, 0
+5, Du Clisson, 0, 0
+5, Bold Bordeaux, 0, 0
+5, Killiana, 0, 0
+5, Gunz, 0, 0
+5, Yolo, 0, 0
+5, Gwen's Girl, 0, 0
+5, Cannyworth, 0, 0
+5, Vega Vixen, 0, 0
+6, Our Lone Star, 0, 0
+6, Lim's Ida, 0, 0
+6, He's Beset, 0, 0
+6, Annotate, 0, 0
+6, Drunken Sailor, SCR
+6, Seeyou Raider, 0, 0
+6, Choux Shoe, SCR
+6, Habitual, 0, 0
+6, Singles Moment, 0, 0
+6, Olatunde, SCR
+6, Salt Spray, SCR
+6, Incoherent, 0, 0
+6, Share The Music, 0, 0
+6, Sir Loyne, 0, 0
+6, Magic Royale, 0, 0
+6, Eeteedee, 0, 0
+6, Gold Bijoux, 0, 0
+6, Don'tpushsend, 0, 0
+7, Yongtai, 0, 0
+7, Larza City, 0, 0
+7, Mickidamuzz, 0, 0
+7, Knock Of Beers, 0, 0
+7, Titan's Spirit, 0, 0
+7, Glisk, 0, 0
+7, Regal Reggie, 0, 0
+7, Brass In Pocket, 0, 0
+7, Mighty Mystic, 0, 0
+7, One Bound, 0, 0
+7, Tremont, 0, 0
+7, Mauna Loa, 0, 0
+7, Russian Moonlite, 0, 0
+8, Master Copy, 0, 0
+8, Mercurial Boy, 0, 0
+8, Switch Hit, 0, 0
+8, Nothin' Wong Here, 0, 0
+8, Torn, 0, 0
+8, Happiness, 0, 0
+8, She's Stargazing, 0, 0
+8, Corro, 0, 0
+8, Mr Independent, 0, 0
+8, Panda's Spectrum, 0, 0
+8, Till Queen, 0, 0
+8, Caelius, 0, 0

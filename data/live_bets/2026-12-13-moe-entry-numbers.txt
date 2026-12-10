@@ -1,0 +1,109 @@
+1|1|Question Time|False|False
+1|8|Xuxa Kiss|False|False
+1|3|Son Of Magnus|False|False
+1|6|Jirranara|False|False
+1|5|Imperial Meeting|False|False
+1|7|Leelamon|False|False
+1|2|Sinful Simon|False|False
+1|9|Blue Jeans Talk|False|False
+1|4|Hunting Magnate|False|False
+1|10|Spirit Of Nicconi|False|False
+2|1|Golden Zou|False|False
+2|8|Graceful Mist|False|False
+2|12|Miss Lil|False|False
+2|15|Mission Miss|True|False
+2|5|Cheeky Doll|False|False
+2|3|San Pueblo|False|False
+2|6|Frosted Amber|False|False
+2|4|Assertive Sway|False|False
+2|2|Native Spirit|False|False
+2|13|Silver Maid|False|False
+2|7|Gold Nugget|False|False
+2|11|Inner Thoughts|False|False
+2|14|Zouie|False|False
+2|10|Immortal Truth|False|False
+2|18|Prestige Erick|True|False
+2|17|Prestige Maddy|True|False
+2|16|The Dorkstar|True|False
+2|9|Heavy Is The Head|False|False
+3|14|Shout Out Girl|False|False
+3|10|Blanche Bass|False|False
+3|9|Hard To Go Wrong|False|False
+3|2|Great Prosperity|False|False
+3|13|Brookers Turbo|False|False
+3|6|Devine Grunt|False|False
+3|12|Aberlutely|False|False
+3|11|Ruscello|False|False
+3|3|Riozino|False|False
+3|4|Ballistic Romeo|False|False
+3|15|King Of Savoy|True|False
+3|7|King Kauffo|False|False
+3|1|Lunar Force|False|False
+3|8|Epeiric|False|False
+3|5|Birdie Time|False|False
+4|5|Golden Mask|False|False
+4|8|Zwasp|False|False
+4|6|Maurie's Pride|False|False
+4|1|Always Shining|False|False
+4|12|Faro Lady|False|False
+4|4|Foxalation|False|False
+4|7|Pierrobid|False|False
+4|2|Anvil Point|False|False
+4|13|Latassa|False|False
+4|3|Barossa Bourbon|False|False
+4|11|Evening Tycoon|False|False
+4|9|Tequila's Bro|False|False
+4|14|Crimson Flame|False|False
+4|10|The Underquoter|False|False
+5|16|Satin Image|True|False
+5|13|Aria Electra|False|False
+5|7|Sinhalese|False|False
+5|10|Preservator|False|False
+5|15|Grand Sage|True|False
+5|17|Littlebirdie|True|False
+5|11|Mash And Gravy|False|False
+5|4|Clarapatra|False|False
+5|12|She Nailed It|False|False
+5|8|All Torque|False|False
+5|2|Rose Velvet|False|False
+5|6|Flying Jude|False|False
+5|3|Sexy Warrior|False|False
+5|9|Tassadar|False|False
+5|5|Monte Cassino|False|False
+5|1|Dance Lady|False|False
+5|14|Regal Visions|False|False
+6|15|The Cruiser|True|False
+6|4|Elly Dee|False|False
+6|13|Aquilion Girl|False|False
+6|12|Mr Time|False|False
+6|1|Bangholme|False|False
+6|17|Powershare|True|False
+6|9|Sleeping Tiger|False|False
+6|6|Soju|False|False
+6|14|Heartattack Jack|True|False
+6|16|Overtoux|True|False
+6|3|Elena Montero|False|False
+6|11|Diamond Mila|False|False
+6|7|Tillya Tepe|False|False
+6|10|Beau Strada|False|False
+6|5|Pacific Chill|False|False
+6|8|Divine Empress|False|False
+6|2|My China Plate|False|False
+7|4|Magic Drum|False|False
+7|14|Turnaquid|False|False
+7|18|Ze Bee Nine|True|False
+7|17|Mont Saint Michel|True|False
+7|12|Capital Grace|False|False
+7|16|Ponte Arcobaleno|True|False
+7|13|Every Little Thing|False|False
+7|6|Alpine Fox|False|False
+7|15|Tipping Rain|True|False
+7|1|Les Braves|False|False
+7|10|Hustle|False|False
+7|3|Al Prancer|False|False
+7|8|Bee Admired|False|False
+7|11|True Spirit|False|False
+7|5|Triple Salute|False|False
+7|9|Bella Pietra|False|False
+7|2|Barossa Baron|False|False
+7|7|Bourne Legacy|False|False

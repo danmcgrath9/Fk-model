@@ -1,0 +1,98 @@
+# Stawell Sat 12 Dec, official going, final fields; no market yet; PROVISIONAL: 4 runners without a rider; PAPER ONLY (the model has 40 races at this venue, 0 since the 3 Jun holdout)
+1, Whata Stretch, 0, 0
+1, See What Happens, 0, 0
+1, Victory Blues, 0, 0
+1, She's Loaded, 0, 0
+1, Chichi Shindig, 0, 0
+1, Five Landings, 0, 0
+1, Bidu, 0, 0
+1, Enzo Charley, SCR
+1, Baltic Emperor, 0, 0
+1, Everrose, 0, 0
+1, The Mad King, 0, 0
+1, Luna Doro, 0, 0
+1, Essence Of Irish, 0, 0
+2, Glowing Command, 0, 0
+2, Malbec, SCR
+2, Madame Makwela, 0, 0
+2, Lady Colonist, 0, 0
+2, Engineering Marvel, 0, 0
+2, Helichrysum, 0, 0
+2, Hopkins Star, SCR
+2, Charming Chords, 0, 0
+2, Lakes Entrance, 0, 0
+2, Hot Spirit, 0, 0
+2, Lucindra, 0, 0
+2, Miss Fine, 0, 0
+2, Mistadeel, 0, 0
+2, Vivid Legend, 0, 0
+3, All Moonlite, 0, 0
+3, Conjurer, 0, 0
+3, Wizardess, 0, 0
+3, Lord Lonny, 0, 0
+3, Path To Victory, 0, 0
+3, He's On Song, 0, 0
+3, Aitana, 0, 0
+3, Maggie Moo, 0, 0
+3, Intervened, 0, 0
+3, Reward Drawer, 0, 0
+3, Classical Power, 0, 0
+3, Ardad Ned, 0, 0
+3, King Leonidas, 0, 0
+3, Volestain, 0, 0
+4, Duhlata, 0, 0
+4, Final Impact, 0, 0
+4, Semper Fortis, 0, 0
+4, Amphactor, 0, 0
+4, Bellakai, 0, 0
+4, Circa, 0, 0
+4, Kawhia, 0, 0
+4, Monsun's Pride, 0, 0
+4, Paltinian, 0, 0
+4, Idling Behind, 0, 0
+4, Eminent Ella, 0, 0
+4, Tulchan, 0, 0
+4, Littlebitcheeky, 0, 0
+5, They Call Me Dusty, SCR
+5, Bell's Bighouse, 0, 0
+5, Geegees Hisword, 0, 0
+5, Savethebesttillast, 0, 0
+5, King Alla, 0, 0
+5, Flying Shelby, 0, 0
+5, Ring The Sheriff, 0, 0
+5, Steely Hustler, 0, 0
+5, Serin, SCR
+5, First Return, 0, 0
+5, Triomphe, 0, 0
+5, Tudaya, 0, 0
+5, Blue Typhoon, 0, 0
+5, Hellish Lee, 0, 0
+6, Galaxy Turf, SCR
+6, El Salto, 0, 0
+6, Imacreedytwo, 0, 0
+6, Asawin, 0, 0
+6, Dazzling Sky, 0, 0
+6, Snappy Beau, 0, 0
+6, Immortal One, 0, 0
+6, Ville De Lumiere, 0, 0
+6, Minato, 0, 0
+6, Grumpyoldcol, 0, 0
+6, Positive Image, 0, 0
+6, Fox Phire, 0, 0
+7, Adki, SCR
+7, Sugar And Sweet, 0, 0
+7, Full Of Dash, SCR
+7, Hay Joe, 0, 0
+7, Ambello, 0, 0
+7, Take The Prize, 0, 0
+7, Spinhof, 0, 0
+7, Imminent Storm, 0, 0
+7, French Love, SCR
+7, Whiskey And Beer, 0, 0
+7, Snappy Pierro, 0, 0
+7, Hidden Comfort, 0, 0
+7, Misty Emotions, 0, 0
+7, Sweet City Dancer, SCR
+7, Foxiet, 0, 0
+7, Krasnoludek, 0, 0
+7, Sweet But Sassy, 0, 0

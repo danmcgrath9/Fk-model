@@ -1,0 +1,110 @@
+# Moe Sun 13 Dec, official going, final fields; no market yet; PROVISIONAL: 19 runners without a rider
+1, Question Time, 0, 0
+1, Xuxa Kiss, 0, 0
+1, Son Of Magnus, 0, 0
+1, Jirranara, 0, 0
+1, Imperial Meeting, 0, 0
+1, Leelamon, 0, 0
+1, Sinful Simon, 0, 0
+1, Blue Jeans Talk, 0, 0
+1, Hunting Magnate, 0, 0
+1, Spirit Of Nicconi, 0, 0
+2, Golden Zou, 0, 0
+2, Graceful Mist, 0, 0
+2, Miss Lil, 0, 0
+2, Mission Miss, SCR
+2, Cheeky Doll, 0, 0
+2, San Pueblo, 0, 0
+2, Frosted Amber, 0, 0
+2, Assertive Sway, 0, 0
+2, Native Spirit, 0, 0
+2, Silver Maid, 0, 0
+2, Gold Nugget, 0, 0
+2, Inner Thoughts, 0, 0
+2, Zouie, 0, 0
+2, Immortal Truth, 0, 0
+2, Prestige Erick, SCR
+2, Prestige Maddy, SCR
+2, The Dorkstar, SCR
+2, Heavy Is The Head, 0, 0
+3, Shout Out Girl, 0, 0
+3, Blanche Bass, 0, 0
+3, Hard To Go Wrong, 0, 0
+3, Great Prosperity, 0, 0
+3, Brookers Turbo, 0, 0
+3, Devine Grunt, 0, 0
+3, Aberlutely, 0, 0
+3, Ruscello, 0, 0
+3, Riozino, 0, 0
+3, Ballistic Romeo, 0, 0
+3, King Of Savoy, SCR
+3, King Kauffo, 0, 0
+3, Lunar Force, 0, 0
+3, Epeiric, 0, 0
+3, Birdie Time, 0, 0
+4, Golden Mask, 0, 0
+4, Zwasp, 0, 0
+4, Maurie's Pride, 0, 0
+4, Always Shining, 0, 0
+4, Faro Lady, 0, 0
+4, Foxalation, 0, 0
+4, Pierrobid, 0, 0
+4, Anvil Point, 0, 0
+4, Latassa, 0, 0
+4, Barossa Bourbon, 0, 0
+4, Evening Tycoon, 0, 0
+4, Tequila's Bro, 0, 0
+4, Crimson Flame, 0, 0
+4, The Underquoter, 0, 0
+5, Satin Image, SCR
+5, Aria Electra, 0, 0
+5, Sinhalese, 0, 0
+5, Preservator, 0, 0
+5, Grand Sage, SCR
+5, Littlebirdie, SCR
+5, Mash And Gravy, 0, 0
+5, Clarapatra, 0, 0
+5, She Nailed It, 0, 0
+5, All Torque, 0, 0
+5, Rose Velvet, 0, 0
+5, Flying Jude, 0, 0
+5, Sexy Warrior, 0, 0
+5, Tassadar, 0, 0
+5, Monte Cassino, 0, 0
+5, Dance Lady, 0, 0
+5, Regal Visions, 0, 0
+6, The Cruiser, SCR
+6, Elly Dee, 0, 0
+6, Aquilion Girl, 0, 0
+6, Mr Time, 0, 0
+6, Bangholme, 0, 0
+6, Powershare, SCR
+6, Sleeping Tiger, 0, 0
+6, Soju, 0, 0
+6, Heartattack Jack, SCR
+6, Overtoux, SCR
+6, Elena Montero, 0, 0
+6, Diamond Mila, 0, 0
+6, Tillya Tepe, 0, 0
+6, Beau Strada, 0, 0
+6, Pacific Chill, 0, 0
+6, Divine Empress, 0, 0
+6, My China Plate, 0, 0
+7, Magic Drum, 0, 0
+7, Turnaquid, 0, 0
+7, Ze Bee Nine, SCR
+7, Mont Saint Michel, SCR
+7, Capital Grace, 0, 0
+7, Ponte Arcobaleno, SCR
+7, Every Little Thing, 0, 0
+7, Alpine Fox, 0, 0
+7, Tipping Rain, SCR
+7, Les Braves, 0, 0
+7, Hustle, 0, 0
+7, Al Prancer, 0, 0
+7, Bee Admired, 0, 0
+7, True Spirit, 0, 0
+7, Triple Salute, 0, 0
+7, Bella Pietra, 0, 0
+7, Barossa Baron, 0, 0
+7, Bourne Legacy, 0, 0

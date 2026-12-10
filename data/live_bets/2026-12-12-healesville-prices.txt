@@ -1,0 +1,52 @@
+# Healesville Sat 12 Dec, official going, final fields; no market yet; PROVISIONAL: 1 runners without a rider; PAPER ONLY (the model has 0 races at this venue, 0 since the 3 Jun holdout)
+1, Sierra Sun, 0, 0
+1, Downtown Man, 0, 0
+1, Librarchy's Dancer, 0, 0
+1, Enough War, 0, 0
+1, Stormyfriendship, 0, 0
+1, Shintaro Samurai, 0, 0
+1, Pubsmiriclescript, 0, 0
+2, Couldbetracy, 0, 0
+2, Ghazi, 0, 0
+2, Knight Wink, 0, 0
+2, Ares Flight, 0, 0
+2, Ashen Glow, 0, 0
+2, Helter Peltzer, 0, 0
+2, Opinion Leader, 0, 0
+3, It Sure Does, 0, 0
+3, So Beautiful Story, 0, 0
+3, Triple Match, 0, 0
+3, Excelaot, 0, 0
+3, Doumo, 0, 0
+3, Highlight Reel, 0, 0
+3, Ricky Stanicky, 0, 0
+4, Kahungunu, 0, 0
+4, Some Eclipse, 0, 0
+4, Here's To Jane, 0, 0
+4, Persuasive Star, 0, 0
+4, Flower Gallery, 0, 0
+4, Doubt I'm Rich, 0, 0
+4, Strum, 0, 0
+4, Duel Missile, 0, 0
+5, Understated, 0, 0
+5, Warrandyte Road, 0, 0
+5, Testing The Cugat, 0, 0
+5, Dente's Inferno, 0, 0
+5, Eight Shout's, 0, 0
+5, In Your Hands, 0, 0
+5, First Tosen, 0, 0
+5, Discobay, 0, 0
+5, Mwamba, 0, 0
+5, Iron Legacy, 0, 0
+6, Jenni Of Avalon, 0, 0
+6, Red Stiletto, 0, 0
+6, Monsoon Reins, 0, 0
+6, Sheila, 0, 0
+6, Mexican Fiddler, SCR
+6, Disclevaboy, SCR
+6, Rebillyous, 0, 0
+6, Bokeem, 0, 0
+6, Foggy Bottom, 0, 0
+6, Distant Dream, SCR
+6, Flying D'amore, 0, 0
+6, Smart Asset, SCR

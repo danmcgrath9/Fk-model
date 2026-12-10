@@ -1,0 +1,110 @@
+1|7|Mathletes|False|False
+1|2|Epic Fury|False|False
+1|6|Buchan Outkast|False|False
+1|1|Big Boy Bowie|False|False
+1|8|Thundering Shadow|False|False
+1|9|Red Mink|False|False
+1|5|Stylish Beau|False|False
+1|4|Sodapop|False|False
+1|3|Mongolian Vulture|False|False
+1|10|Rockin Roller Nola|False|False
+2|7|Tandarra|False|False
+2|1|All About Adam|False|False
+2|5|Sound System|False|False
+2|6|Sunshine Boy|False|False
+2|8|The Holy Grail|False|False
+2|11|Media Darling|False|False
+2|13|Temple Of Venus|False|False
+2|10|Dame Of Romance|False|False
+2|3|Isitmeoryou|False|False
+2|2|Hightailoutahere|False|False
+2|9|Cosmic Awe|False|False
+2|4|Joking|False|False
+2|12|Seagoe|False|False
+3|2|He's Our Boy|False|False
+3|9|Charlotte's Web|False|False
+3|1|Diesel Desmond|False|False
+3|17|Vanvitelli|True|False
+3|8|Carry Trade|False|False
+3|7|Bellitsy|False|False
+3|3|Iron Stupa|False|False
+3|6|Sibun|False|False
+3|14|Scusies|False|False
+3|13|Ole Dansker|False|False
+3|10|Kokeshi|False|False
+3|5|Rebel's Legacy|False|False
+3|11|Lady Courrege|False|False
+3|15|Kyalite Kid|True|False
+3|12|Lady Of Bronte|False|False
+3|16|Thatswotitzalabout|True|False
+3|4|Mongolian Eagle|False|False
+4|5|Table Twentyeight|False|False
+4|1|All Too Swift|False|False
+4|9|Chicky Wa Wa|False|False
+4|3|Gas Pocket|False|False
+4|10|Flight Du Jour|False|False
+4|2|Brilliant Bull Ant|False|False
+4|4|Russian Firebird|False|False
+4|11|Honeysuckle Hill|False|False
+4|7|Exceed Sonic|False|False
+4|12|La Dupeur|False|False
+4|6|Another Pothole|False|False
+4|8|Noir Velocity|False|False
+5|6|Commands Success|False|False
+5|11|Leantothemoon|False|False
+5|8|Masked Marauder|False|False
+5|15|Majesticity|True|False
+5|1|Buvelot|False|False
+5|2|Kid Dynamite|False|False
+5|10|Vain Champagne|False|False
+5|13|Du Clisson|False|False
+5|4|Bold Bordeaux|False|False
+5|7|Killiana|False|False
+5|9|Gunz|False|False
+5|3|Yolo|False|False
+5|12|Gwen's Girl|False|False
+5|5|Cannyworth|False|False
+5|14|Vega Vixen|False|False
+6|5|Our Lone Star|False|False
+6|3|Lim's Ida|False|False
+6|2|He's Beset|False|False
+6|1|Annotate|False|False
+6|18|Drunken Sailor|True|False
+6|4|Seeyou Raider|False|False
+6|15|Choux Shoe|True|False
+6|7|Habitual|False|False
+6|10|Singles Moment|False|False
+6|17|Olatunde|True|False
+6|16|Salt Spray|True|False
+6|13|Incoherent|False|False
+6|8|Share The Music|False|False
+6|6|Sir Loyne|False|False
+6|9|Magic Royale|False|False
+6|12|Eeteedee|False|False
+6|14|Gold Bijoux|False|False
+6|11|Don'tpushsend|False|False
+7|13|Yongtai|False|False
+7|10|Larza City|False|False
+7|11|Mickidamuzz|False|False
+7|12|Knock Of Beers|False|False
+7|6|Titan's Spirit|False|False
+7|8|Glisk|False|False
+7|5|Regal Reggie|False|False
+7|7|Brass In Pocket|False|False
+7|2|Mighty Mystic|False|False
+7|3|One Bound|False|False
+7|1|Tremont|False|False
+7|9|Mauna Loa|False|False
+7|4|Russian Moonlite|False|False
+8|2|Master Copy|False|False
+8|4|Mercurial Boy|False|False
+8|3|Switch Hit|False|False
+8|10|Nothin' Wong Here|False|False
+8|7|Torn|False|False
+8|1|Happiness|False|False
+8|12|She's Stargazing|False|False
+8|11|Corro|False|False
+8|5|Mr Independent|False|False
+8|9|Panda's Spectrum|False|False
+8|6|Till Queen|False|False
+8|8|Caelius|False|False
