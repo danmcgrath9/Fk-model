@@ -53,7 +53,6 @@
 5|6|Commands Success|False|False
 5|11|Leantothemoon|False|False
 5|8|Masked Marauder|False|False
-5|15|Majesticity|True|False
 5|1|Buvelot|False|False
 5|2|Kid Dynamite|False|False
 5|10|Vain Champagne|False|False

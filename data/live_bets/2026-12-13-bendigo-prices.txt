@@ -1,4 +1,4 @@
-# Bendigo Sun 13 Dec, official going, final fields; no market yet; PROVISIONAL: 24 runners without a rider
+# Bendigo Sun 13 Dec, official going, final fields; no market yet; PROVISIONAL: 3 runners without a rider
 1, Mathletes, 0, 0
 1, Epic Fury, 0, 0
 1, Buchan Outkast, 0, 0
@@ -54,7 +54,6 @@
 5, Commands Success, 0, 0
 5, Leantothemoon, 0, 0
 5, Masked Marauder, 0, 0
-5, Majesticity, SCR
 5, Buvelot, 0, 0
 5, Kid Dynamite, 0, 0
 5, Vain Champagne, 0, 0

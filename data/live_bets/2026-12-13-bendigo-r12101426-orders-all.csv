@@ -1,0 +1,84 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2026-12-13,Bendigo,1,,1,Big Boy Bowie,WIN,17.42,76.45,0.64,32,1 of 2,0.64u,12.74,
+2026-12-13,Bendigo,1,,1,Big Boy Bowie,WIN,21.78,76.45,0.16,8,2 of 2,0.80u,12.74,
+2026-12-13,Bendigo,1,,9,Red Mink,WIN,7.98,36.36,1.50,75,1 of 3,1.50u,6.06,
+2026-12-13,Bendigo,1,,9,Red Mink,WIN,9.98,36.36,0.34,17,2 of 3,1.84u,6.06,
+2026-12-13,Bendigo,1,,9,Red Mink,WIN,13.34,36.36,1.84,92,3 of 3,3.68u,6.06,opens $13.34+ (2.2x ours): stake doubled
+2026-12-13,Bendigo,2,,11,Media Darling,WIN,8.40,15.01,1.41,70,1 of 3,1.41u,6.36,EARLY: $15 or shorter only
+2026-12-13,Bendigo,2,,11,Media Darling,WIN,10.50,15.01,0.33,16,2 of 3,1.74u,6.36,EARLY: $15 or shorter only
+2026-12-13,Bendigo,2,,11,Media Darling,WIN,14.01,15.01,1.74,87,3 of 3,3.48u,6.36,EARLY: $15 or shorter only; opens $14.01+ (2.2x ours): stake doubled
+2026-12-13,Bendigo,2,,12,Seagoe,WIN,4.77,22.31,2.69,134,1 of 3,2.69u,3.72,
+2026-12-13,Bendigo,2,,12,Seagoe,WIN,5.96,22.31,0.57,28,2 of 3,3.26u,3.72,
+2026-12-13,Bendigo,2,,12,Seagoe,WIN,8.19,22.31,3.26,163,3 of 3,6.52u,3.72,opens $8.19+ (2.2x ours): stake doubled
+2026-12-13,Bendigo,2,,5,Sound System,WIN,19.03,83.15,0.59,30,1 of 2,0.59u,13.86,
+2026-12-13,Bendigo,2,,5,Sound System,WIN,23.79,83.15,0.14,7,2 of 2,0.73u,13.86,
+2026-12-13,Bendigo,3,,9,Charlotte's Web,WIN,12.67,56.47,0.90,45,1 of 2,0.90u,9.41,
+2026-12-13,Bendigo,3,,9,Charlotte's Web,WIN,15.84,56.47,0.22,11,2 of 2,1.12u,9.41,
+2026-12-13,Bendigo,3,,1,Diesel Desmond,WIN,17.13,75.23,0.66,33,1 of 2,0.66u,12.54,
+2026-12-13,Bendigo,3,,1,Diesel Desmond,WIN,21.41,75.23,0.16,8,2 of 2,0.82u,12.54,
+2026-12-13,Bendigo,3,,10,Kokeshi,WIN,3.81,3.99,3.06,153,1 of 1,3.06u,3.16,opens under $4: edge 1.15
+2026-12-13,Bendigo,3,,10,Kokeshi,WIN,4.02,18.94,3.32,166,1 of 3,3.32u,3.16,
+2026-12-13,Bendigo,3,,10,Kokeshi,WIN,5.02,18.94,0.69,34,2 of 3,4.01u,3.16,
+2026-12-13,Bendigo,3,,10,Kokeshi,WIN,6.95,18.94,4.01,200,3 of 3,8.02u,3.16,opens $6.95+ (2.2x ours): stake doubled
+2026-12-13,Bendigo,4,,2,Brilliant Bull Ant,WIN,14.72,65.12,0.77,38,1 of 2,0.77u,10.85,
+2026-12-13,Bendigo,4,,2,Brilliant Bull Ant,WIN,18.40,65.12,0.19,10,2 of 2,0.96u,10.85,
+2026-12-13,Bendigo,4,,7,Exceed Sonic,WIN,16.19,71.29,0.70,35,1 of 2,0.70u,11.88,
+2026-12-13,Bendigo,4,,7,Exceed Sonic,WIN,20.24,71.29,0.16,8,2 of 2,0.86u,11.88,
+2026-12-13,Bendigo,4,,10,Flight Du Jour,WIN,7.53,34.41,1.59,80,1 of 3,1.59u,5.73,
+2026-12-13,Bendigo,4,,10,Flight Du Jour,WIN,9.41,34.41,0.37,18,2 of 3,1.96u,5.73,
+2026-12-13,Bendigo,4,,10,Flight Du Jour,WIN,12.62,34.41,1.96,98,3 of 3,3.92u,5.73,opens $12.62+ (2.2x ours): stake doubled
+2026-12-13,Bendigo,4,,12,La Dupeur,WIN,7.77,35.44,1.54,77,1 of 3,1.54u,5.91,
+2026-12-13,Bendigo,4,,12,La Dupeur,WIN,9.71,35.44,0.35,18,2 of 3,1.89u,5.91,
+2026-12-13,Bendigo,4,,12,La Dupeur,WIN,13.00,35.44,1.89,94,3 of 3,3.78u,5.91,opens $13.00+ (2.2x ours): stake doubled
+2026-12-13,Bendigo,4,,4,Russian Firebird,WIN,9.74,15.01,1.20,60,1 of 2,1.20u,7.33,EARLY: $15 or shorter only
+2026-12-13,Bendigo,4,,4,Russian Firebird,WIN,12.18,15.01,0.28,14,2 of 2,1.48u,7.33,EARLY: $15 or shorter only
+2026-12-13,Bendigo,5,,5,Cannyworth,WIN,16.14,71.10,0.70,35,1 of 2,0.70u,11.85,
+2026-12-13,Bendigo,5,,5,Cannyworth,WIN,20.18,71.10,0.17,8,2 of 2,0.87u,11.85,
+2026-12-13,Bendigo,5,,13,Du Clisson,WIN,19.93,86.88,0.56,28,1 of 2,0.56u,14.48,
+2026-12-13,Bendigo,5,,13,Du Clisson,WIN,24.91,86.88,0.14,7,2 of 2,0.70u,14.48,
+2026-12-13,Bendigo,5,,9,Gunz,WIN,13.24,58.89,0.86,43,1 of 2,0.86u,9.81,
+2026-12-13,Bendigo,5,,9,Gunz,WIN,16.55,58.89,0.21,10,2 of 2,1.07u,9.81,
+2026-12-13,Bendigo,5,,12,Gwen's Girl,WIN,6.71,15.01,1.81,90,1 of 3,1.81u,5.14,EARLY: $15 or shorter only
+2026-12-13,Bendigo,5,,12,Gwen's Girl,WIN,8.39,15.01,0.41,20,2 of 3,2.22u,5.14,EARLY: $15 or shorter only
+2026-12-13,Bendigo,5,,12,Gwen's Girl,WIN,11.31,15.01,2.22,111,3 of 3,4.44u,5.14,EARLY: $15 or shorter only; opens $11.31+ (2.2x ours): stake doubled
+2026-12-13,Bendigo,5,,7,Killiana,WIN,19.18,83.74,0.58,29,1 of 2,0.58u,13.96,
+2026-12-13,Bendigo,5,,7,Killiana,WIN,23.98,83.74,0.15,8,2 of 2,0.73u,13.96,
+2026-12-13,Bendigo,5,,3,Yolo,WIN,13.31,59.17,0.86,43,1 of 2,0.86u,9.86,
+2026-12-13,Bendigo,5,,3,Yolo,WIN,16.64,59.17,0.20,10,2 of 2,1.06u,9.86,
+2026-12-13,Bendigo,6,,1,Annotate,WIN,20.25,88.19,0.55,28,1 of 2,0.55u,14.70,
+2026-12-13,Bendigo,6,,1,Annotate,WIN,25.31,88.19,0.14,7,2 of 2,0.69u,14.70,
+2026-12-13,Bendigo,6,,14,Gold Bijoux,WIN,15.18,67.05,0.75,38,1 of 2,0.75u,11.17,
+2026-12-13,Bendigo,6,,14,Gold Bijoux,WIN,18.98,67.05,0.17,8,2 of 2,0.92u,11.17,
+2026-12-13,Bendigo,6,,7,Habitual,WIN,7.91,36.08,1.51,76,1 of 3,1.51u,6.01,
+2026-12-13,Bendigo,6,,7,Habitual,WIN,9.89,36.08,0.34,17,2 of 3,1.85u,6.01,
+2026-12-13,Bendigo,6,,7,Habitual,WIN,13.23,36.08,1.85,92,3 of 3,3.70u,6.01,opens $13.23+ (2.2x ours): stake doubled
+2026-12-13,Bendigo,6,,13,Incoherent,WIN,16.67,73.30,0.68,34,1 of 2,0.68u,12.22,
+2026-12-13,Bendigo,6,,13,Incoherent,WIN,20.84,73.30,0.16,8,2 of 2,0.84u,12.22,
+2026-12-13,Bendigo,6,,8,Share The Music,WIN,11.13,49.92,1.04,52,1 of 2,1.04u,8.32,
+2026-12-13,Bendigo,6,,8,Share The Music,WIN,13.91,49.92,0.24,12,2 of 2,1.28u,8.32,
+2026-12-13,Bendigo,6,,10,Singles Moment,WIN,12.75,56.79,0.90,45,1 of 2,0.90u,9.47,
+2026-12-13,Bendigo,6,,10,Singles Moment,WIN,15.94,56.79,0.21,10,2 of 2,1.11u,9.47,
+2026-12-13,Bendigo,7,,7,Brass In Pocket,WIN,11.22,50.31,1.03,52,1 of 2,1.03u,8.39,
+2026-12-13,Bendigo,7,,7,Brass In Pocket,WIN,14.03,50.31,0.24,12,2 of 2,1.27u,8.39,
+2026-12-13,Bendigo,7,,4,Russian Moonlite,WIN,2.92,3.99,4.31,215,1 of 2,4.31u,2.46,EARLY: $15 or shorter only; opens under $4: edge 1.15
+2026-12-13,Bendigo,7,,4,Russian Moonlite,WIN,3.65,3.99,1.02,51,2 of 2,5.33u,2.46,EARLY: $15 or shorter only; opens under $4: edge 1.15
+2026-12-13,Bendigo,7,,4,Russian Moonlite,WIN,4.00,14.74,4.68,234,1 of 3,4.68u,2.46,EARLY: $15 or shorter only
+2026-12-13,Bendigo,7,,4,Russian Moonlite,WIN,4.00,14.74,0.86,43,2 of 3,5.54u,2.46,EARLY: $15 or shorter only
+2026-12-13,Bendigo,7,,4,Russian Moonlite,WIN,5.41,14.74,4.46,223,3 of 3,10.00u,2.46,EARLY: $15 or shorter only; opens $5.41+ (2.2x ours): stake doubled
+2026-12-13,Bendigo,7,,6,Titan's Spirit,WIN,20.52,89.31,0.54,27,1 of 2,0.54u,14.88,
+2026-12-13,Bendigo,7,,6,Titan's Spirit,WIN,25.65,89.31,0.14,7,2 of 2,0.68u,14.88,
+2026-12-13,Bendigo,7,,1,Tremont,WIN,5.95,15.01,2.08,104,1 of 3,2.08u,4.59,EARLY: $15 or shorter only
+2026-12-13,Bendigo,7,,1,Tremont,WIN,7.44,15.01,0.46,23,2 of 3,2.54u,4.59,EARLY: $15 or shorter only
+2026-12-13,Bendigo,7,,1,Tremont,WIN,10.09,15.01,2.54,127,3 of 3,5.08u,4.59,EARLY: $15 or shorter only; opens $10.09+ (2.2x ours): stake doubled
+2026-12-13,Bendigo,8,,8,Caelius,WIN,14.17,62.79,0.80,40,1 of 2,0.80u,10.46,
+2026-12-13,Bendigo,8,,8,Caelius,WIN,17.71,62.79,0.19,10,2 of 2,0.99u,10.46,
+2026-12-13,Bendigo,8,,11,Corro,WIN,12.50,55.75,0.91,46,1 of 2,0.91u,9.29,
+2026-12-13,Bendigo,8,,11,Corro,WIN,15.62,55.75,0.22,11,2 of 2,1.13u,9.29,
+2026-12-13,Bendigo,8,,10,Nothin' Wong Here,WIN,5.64,15.01,2.21,110,1 of 3,2.21u,4.36,EARLY: $15 or shorter only
+2026-12-13,Bendigo,8,,10,Nothin' Wong Here,WIN,7.05,15.01,0.49,24,2 of 3,2.70u,4.36,EARLY: $15 or shorter only
+2026-12-13,Bendigo,8,,10,Nothin' Wong Here,WIN,9.59,15.01,2.70,135,3 of 3,5.40u,4.36,EARLY: $15 or shorter only; opens $9.59+ (2.2x ours): stake doubled
+2026-12-13,Bendigo,8,,3,Switch Hit,WIN,12.84,57.16,0.89,44,1 of 2,0.89u,9.53,
+2026-12-13,Bendigo,8,,3,Switch Hit,WIN,16.05,57.16,0.21,10,2 of 2,1.10u,9.53,
+2026-12-13,Bendigo,8,,6,Till Queen,WIN,7.26,33.26,1.65,82,1 of 3,1.65u,5.54,
+2026-12-13,Bendigo,8,,6,Till Queen,WIN,9.07,33.26,0.38,19,2 of 3,2.03u,5.54,
+2026-12-13,Bendigo,8,,6,Till Queen,WIN,12.20,33.26,2.03,101,3 of 3,4.06u,5.54,opens $12.20+ (2.2x ours): stake doubled
