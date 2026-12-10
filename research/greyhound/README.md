@@ -10004,6 +10004,7 @@ published November, so there is no BSP yet.
 | 6 Dec | 47812575395 | 24 | 24 | 18 | 7 | 7 | 1 | 2.21 | 13.52 | -7.85 | 0 | 0 | 3, 1, +1.40 (+46.7%) | 0 |
 | 7 Dec | 48052108797 | 47 | 47 | 42 | 10 | 10 | 2 | 3.95 | 18.45 | -9.74 | 0 | 0 | 2, 0, -2.00 (-100.0%) | 1, 0, -1.00 (-100.0%) |
 | 8 Dec | 48293840984 | 34 | 35 | 12 | 5 | 5 | 1 | 2.35 | 13.82 | -7.22 | 0 | 0 | 0 | 0 |
+| 9 Dec | 48537828818 | 48 | 48 | 47 | 14 | 14 | 5 | 5.05 | 25.23 | +5.36 | 0 | 0 | 2, 0, -2.00 (-100.0%) | 1, 0, -1.00 (-100.0%) |
 
 All four 15 Nov bets opened shorter on TAB than GRV's evening price (TAB at 24% to 49% of it) and below the card's own
 blended price, the same pattern as the first nine nights. Two won, at TAB's first price less the deduction: +5.77
@@ -10240,10 +10241,21 @@ after the card (made at about 11:00pm on 7 Dec), so every bet could have been ta
 blended price at TAB's first price, the rule at TAB's open made no bet, and the corrected blend took no bet at 1.1x or
 1.2x.
 
-The card as sent so far, 6 Nov to 8 Dec: 232 bets, 230 settled (one refund, one void), 85 winners against 92.87
-expected at the prices taken (A/E 0.92), 533.07 units staked, -39.93 units won (-7.5% at the card's units, -8.5% flat),
--26.61 at the best first price of three. The rule at TAB's open has made no bet yet. The corrected blend so far: 49
-bets at 1.1x (14 won, +42.40 units) and 19 at 1.2x (6 won, +17.70), each day as first scored; Blue Storm's +5.00 at
+Fourteen 9 Dec bets on the card as sent, five won: +5.36 units on 25.23 staked (+21.2% at the card's units, +12.9%
+flat), +6.70 at the best first price of three. Simply Friends (Traralgon R8) won at TAB's first $2.70, +6.80 at 4.00
+units, Bees Hive (Bendigo R5) at $3.50, +4.78, Yellow Sapphire (Traralgon R3) at $3.30, +3.29, Implicit Mikado
+(Traralgon R2) at $2.70, +2.99, and Sustainable (Bendigo R7) at $3.60, +2.63. Rothwell Bonnie, Paw Zillie, Smooth
+Beauty, Night Ralf and Kiah's Rufus (all Traralgon), Little Dumpling and Coolabah Station (both Bendigo), and White
+Mocha and Spring Henry (both Ballarat) lost. TAB's first prices came between 7:24am (Traralgon) and 8:59am (Bendigo) on
+race morning, after the card (made at about 11:00pm on 8 Dec), so every bet could have been taken. None was still 1.3x
+the card's blended price at TAB's first price, and the rule at TAB's open made no bet. The corrected blend took two
+bets at 1.1x and both lost, -2.00 units: Zug (The Meadows R2) at $8.50 and White Mocha (Ballarat R5) at $3.40. At 1.2x
+it took White Mocha, -1.00.
+
+The card as sent so far, 6 Nov to 9 Dec: 246 bets, 244 settled (one refund, one void), 90 winners against 97.92
+expected at the prices taken (A/E 0.92), 558.30 units staked, -34.57 units won (-6.2% at the card's units, -7.2% flat),
+-19.91 at the best first price of three. The rule at TAB's open has made no bet yet. The corrected blend so far: 51
+bets at 1.1x (14 won, +40.40 units) and 20 at 1.2x (6 won, +16.70), each day as first scored; Blue Storm's +5.00 at
 both is in those totals and came from a market TAB opened before the card.
 
 Results go here as they come in.
