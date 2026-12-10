@@ -78,7 +78,6 @@
 6|5|Grumpyoldcol|False|False
 6|2|Positive Image|False|False
 6|11|Fox Phire|False|False
-7|17|Adki|True|False
 7|9|Sugar And Sweet|False|False
 7|14|Full Of Dash|True|False
 7|1|Hay Joe|False|False

@@ -97,7 +97,6 @@
 7, Capital Grace, 0, 0
 7, Ponte Arcobaleno, SCR
 7, Every Little Thing, 0, 0
-7, Alpine Fox, 0, 0
 7, Tipping Rain, SCR
 7, Les Braves, 0, 0
 7, Hustle, 0, 0

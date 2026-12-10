@@ -79,7 +79,6 @@
 6, Grumpyoldcol, 0, 0
 6, Positive Image, 0, 0
 6, Fox Phire, 0, 0
-7, Adki, SCR
 7, Sugar And Sweet, 0, 0
 7, Full Of Dash, SCR
 7, Hay Joe, 0, 0

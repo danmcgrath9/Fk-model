@@ -1,0 +1,84 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2026-12-13,Moe,1,,8,Xuxa Kiss,WIN,8.78,39.85,1.34,67,1 of 3,1.34u,6.64,
+2026-12-13,Moe,1,,8,Xuxa Kiss,WIN,10.97,39.85,0.31,16,2 of 3,1.65u,6.64,
+2026-12-13,Moe,1,,8,Xuxa Kiss,WIN,14.62,39.85,1.65,82,3 of 3,3.30u,6.64,opens $14.62+ (2.2x ours): stake doubled
+2026-12-13,Moe,2,,6,Frosted Amber,WIN,11.20,50.22,1.03,52,1 of 2,1.03u,8.37,
+2026-12-13,Moe,2,,6,Frosted Amber,WIN,14.00,50.22,0.24,12,2 of 2,1.27u,8.37,
+2026-12-13,Moe,2,,9,Heavy Is The Head,WIN,6.99,32.05,1.73,86,1 of 3,1.73u,5.34,
+2026-12-13,Moe,2,,9,Heavy Is The Head,WIN,8.74,32.05,0.39,20,2 of 3,2.12u,5.34,
+2026-12-13,Moe,2,,9,Heavy Is The Head,WIN,11.76,32.05,2.12,106,3 of 3,4.24u,5.34,opens $11.76+ (2.2x ours): stake doubled
+2026-12-13,Moe,2,,10,Immortal Truth,WIN,11.87,53.06,0.97,48,1 of 2,0.97u,8.84,
+2026-12-13,Moe,2,,10,Immortal Truth,WIN,14.84,53.06,0.23,12,2 of 2,1.20u,8.84,
+2026-12-13,Moe,2,,11,Inner Thoughts,WIN,11.23,50.34,1.03,52,1 of 2,1.03u,8.39,
+2026-12-13,Moe,2,,11,Inner Thoughts,WIN,14.04,50.34,0.24,12,2 of 2,1.27u,8.39,
+2026-12-13,Moe,2,,3,San Pueblo,WIN,10.84,48.69,1.07,54,1 of 2,1.07u,8.11,
+2026-12-13,Moe,2,,3,San Pueblo,WIN,13.55,48.69,0.25,12,2 of 2,1.32u,8.11,
+2026-12-13,Moe,2,,14,Zouie,WIN,8.02,36.56,1.48,74,1 of 3,1.48u,6.09,
+2026-12-13,Moe,2,,14,Zouie,WIN,10.02,36.56,0.34,17,2 of 3,1.82u,6.09,
+2026-12-13,Moe,2,,14,Zouie,WIN,13.41,36.56,1.82,91,3 of 3,3.64u,6.09,opens $13.41+ (2.2x ours): stake doubled
+2026-12-13,Moe,3,,12,Aberlutely,WIN,19.16,83.69,0.58,29,1 of 2,0.58u,13.95,
+2026-12-13,Moe,3,,12,Aberlutely,WIN,23.95,83.69,0.15,8,2 of 2,0.73u,13.95,
+2026-12-13,Moe,3,,4,Ballistic Romeo,WIN,10.47,47.09,1.11,56,1 of 3,1.11u,7.85,
+2026-12-13,Moe,3,,4,Ballistic Romeo,WIN,13.09,47.09,0.26,13,2 of 3,1.37u,7.85,
+2026-12-13,Moe,3,,4,Ballistic Romeo,WIN,17.27,47.09,1.37,68,3 of 3,2.74u,7.85,opens $17.27+ (2.2x ours): stake doubled
+2026-12-13,Moe,3,,6,Devine Grunt,WIN,19.49,85.07,0.57,28,1 of 2,0.57u,14.18,
+2026-12-13,Moe,3,,6,Devine Grunt,WIN,24.36,85.07,0.14,7,2 of 2,0.71u,14.18,
+2026-12-13,Moe,3,,8,Epeiric,WIN,8.93,40.49,1.32,66,1 of 3,1.32u,6.75,
+2026-12-13,Moe,3,,8,Epeiric,WIN,11.16,40.49,0.30,15,2 of 3,1.62u,6.75,
+2026-12-13,Moe,3,,8,Epeiric,WIN,14.85,40.49,1.62,81,3 of 3,3.24u,6.75,opens $14.85+ (2.2x ours): stake doubled
+2026-12-13,Moe,3,,2,Great Prosperity,WIN,9.23,41.76,1.27,64,1 of 3,1.27u,6.96,
+2026-12-13,Moe,3,,2,Great Prosperity,WIN,11.54,41.76,0.30,15,2 of 3,1.57u,6.96,
+2026-12-13,Moe,3,,2,Great Prosperity,WIN,15.32,41.76,1.57,78,3 of 3,3.14u,6.96,opens $15.32+ (2.2x ours): stake doubled
+2026-12-13,Moe,3,,9,Hard To Go Wrong,WIN,14.75,65.25,0.77,38,1 of 2,0.77u,10.88,
+2026-12-13,Moe,3,,9,Hard To Go Wrong,WIN,18.44,65.25,0.18,9,2 of 2,0.95u,10.88,
+2026-12-13,Moe,3,,1,Lunar Force,WIN,7.25,33.19,1.66,83,1 of 3,1.66u,5.53,
+2026-12-13,Moe,3,,1,Lunar Force,WIN,9.06,33.19,0.38,19,2 of 3,2.04u,5.53,
+2026-12-13,Moe,3,,1,Lunar Force,WIN,12.17,33.19,2.04,102,3 of 3,4.08u,5.53,opens $12.17+ (2.2x ours): stake doubled
+2026-12-13,Moe,4,,14,Crimson Flame,WIN,10.54,47.40,1.10,55,1 of 3,1.10u,7.90,
+2026-12-13,Moe,4,,14,Crimson Flame,WIN,13.17,47.40,0.26,13,2 of 3,1.36u,7.90,
+2026-12-13,Moe,4,,14,Crimson Flame,WIN,17.38,47.40,1.36,68,3 of 3,2.72u,7.90,opens $17.38+ (2.2x ours): stake doubled
+2026-12-13,Moe,4,,5,Golden Mask,WIN,15.24,67.31,0.74,37,1 of 2,0.74u,11.22,
+2026-12-13,Moe,4,,5,Golden Mask,WIN,19.05,67.31,0.18,9,2 of 2,0.92u,11.22,
+2026-12-13,Moe,4,,13,Latassa,WIN,7.79,35.54,1.53,76,1 of 3,1.53u,5.92,
+2026-12-13,Moe,4,,13,Latassa,WIN,9.74,35.54,0.36,18,2 of 3,1.89u,5.92,
+2026-12-13,Moe,4,,13,Latassa,WIN,13.04,35.54,1.89,94,3 of 3,3.78u,5.92,opens $13.04+ (2.2x ours): stake doubled
+2026-12-13,Moe,4,,7,Pierrobid,WIN,15.76,69.50,0.72,36,1 of 2,0.72u,11.58,
+2026-12-13,Moe,4,,7,Pierrobid,WIN,19.70,69.50,0.17,8,2 of 2,0.89u,11.58,
+2026-12-13,Moe,4,,10,The Underquoter,WIN,3.82,3.99,3.04,152,1 of 1,3.04u,3.16,opens under $4: edge 1.15
+2026-12-13,Moe,4,,10,The Underquoter,WIN,4.03,18.99,3.32,166,1 of 3,3.32u,3.16,
+2026-12-13,Moe,4,,10,The Underquoter,WIN,5.04,18.99,0.67,34,2 of 3,3.99u,3.16,
+2026-12-13,Moe,4,,10,The Underquoter,WIN,6.97,18.99,3.99,200,3 of 3,7.98u,3.16,opens $6.97+ (2.2x ours): stake doubled
+2026-12-13,Moe,5,,4,Clarapatra,WIN,6.38,29.40,1.92,96,1 of 3,1.92u,4.90,
+2026-12-13,Moe,5,,4,Clarapatra,WIN,7.97,29.40,0.43,22,2 of 3,2.35u,4.90,
+2026-12-13,Moe,5,,4,Clarapatra,WIN,10.79,29.40,2.35,118,3 of 3,4.70u,4.90,opens $10.79+ (2.2x ours): stake doubled
+2026-12-13,Moe,5,,6,Flying Jude,WIN,5.40,25.11,2.32,116,1 of 3,2.32u,4.18,
+2026-12-13,Moe,5,,6,Flying Jude,WIN,6.75,25.11,0.51,26,2 of 3,2.83u,4.18,
+2026-12-13,Moe,5,,6,Flying Jude,WIN,9.21,25.11,2.83,142,3 of 3,5.66u,4.18,opens $9.21+ (2.2x ours): stake doubled
+2026-12-13,Moe,5,,10,Preservator,WIN,18.91,82.62,0.59,30,1 of 2,0.59u,13.77,
+2026-12-13,Moe,5,,10,Preservator,WIN,23.64,82.62,0.15,8,2 of 2,0.74u,13.77,
+2026-12-13,Moe,5,,12,She Nailed It,WIN,10.51,47.25,1.10,55,1 of 3,1.10u,7.88,
+2026-12-13,Moe,5,,12,She Nailed It,WIN,13.14,47.25,0.26,13,2 of 3,1.36u,7.88,
+2026-12-13,Moe,5,,12,She Nailed It,WIN,17.33,47.25,1.36,68,3 of 3,2.72u,7.88,opens $17.33+ (2.2x ours): stake doubled
+2026-12-13,Moe,5,,9,Tassadar,WIN,16.98,74.59,0.66,33,1 of 2,0.66u,12.43,
+2026-12-13,Moe,5,,9,Tassadar,WIN,21.23,74.59,0.16,8,2 of 2,0.82u,12.43,
+2026-12-13,Moe,6,,8,Divine Empress,WIN,16.85,74.07,0.67,34,1 of 2,0.67u,12.34,
+2026-12-13,Moe,6,,8,Divine Empress,WIN,21.06,74.07,0.16,8,2 of 2,0.83u,12.34,
+2026-12-13,Moe,6,,2,My China Plate,WIN,3.21,3.99,3.79,190,1 of 1,3.79u,2.69,opens under $4: edge 1.15
+2026-12-13,Moe,6,,2,My China Plate,WIN,4.00,16.12,4.13,206,1 of 3,4.13u,2.69,
+2026-12-13,Moe,6,,2,My China Plate,WIN,4.24,16.12,0.79,40,2 of 3,4.92u,2.69,
+2026-12-13,Moe,6,,2,My China Plate,WIN,5.92,16.12,4.92,246,3 of 3,9.84u,2.69,opens $5.92+ (2.2x ours): stake doubled
+2026-12-13,Moe,6,,5,Pacific Chill,WIN,11.99,53.56,0.96,48,1 of 2,0.96u,8.93,
+2026-12-13,Moe,6,,5,Pacific Chill,WIN,14.99,53.56,0.23,12,2 of 2,1.19u,8.93,
+2026-12-13,Moe,6,,6,Soju,WIN,13.13,58.40,0.87,44,1 of 2,0.87u,9.73,
+2026-12-13,Moe,6,,6,Soju,WIN,16.41,58.40,0.21,10,2 of 2,1.08u,9.73,
+2026-12-13,Moe,6,,7,Tillya Tepe,WIN,15.11,66.77,0.75,38,1 of 2,0.75u,11.13,
+2026-12-13,Moe,6,,7,Tillya Tepe,WIN,18.89,66.77,0.18,9,2 of 2,0.93u,11.13,
+2026-12-13,Moe,7,,7,Bourne Legacy,WIN,3.70,3.99,3.15,158,1 of 1,3.15u,3.07,opens under $4: edge 1.15
+2026-12-13,Moe,7,,7,Bourne Legacy,WIN,4.00,18.44,3.45,172,1 of 3,3.45u,3.07,
+2026-12-13,Moe,7,,7,Bourne Legacy,WIN,4.89,18.44,0.69,34,2 of 3,4.14u,3.07,
+2026-12-13,Moe,7,,7,Bourne Legacy,WIN,6.77,18.44,4.14,207,3 of 3,8.28u,3.07,opens $6.77+ (2.2x ours): stake doubled
+2026-12-13,Moe,7,,13,Every Little Thing,WIN,12.00,53.63,0.96,48,1 of 2,0.96u,8.94,
+2026-12-13,Moe,7,,13,Every Little Thing,WIN,15.00,53.63,0.22,11,2 of 2,1.18u,8.94,
+2026-12-13,Moe,7,,1,Les Braves,WIN,7.97,36.32,1.49,74,1 of 3,1.49u,6.05,
+2026-12-13,Moe,7,,1,Les Braves,WIN,9.96,36.32,0.35,18,2 of 3,1.84u,6.05,
+2026-12-13,Moe,7,,1,Les Braves,WIN,13.32,36.32,1.84,92,3 of 3,3.68u,6.05,opens $13.32+ (2.2x ours): stake doubled
