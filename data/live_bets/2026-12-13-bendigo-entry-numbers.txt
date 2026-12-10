@@ -36,7 +36,6 @@
 3|11|Lady Courrege|False|False
 3|15|Kyalite Kid|True|False
 3|12|Lady Of Bronte|False|False
-3|16|Thatswotitzalabout|True|False
 3|4|Mongolian Eagle|False|False
 4|5|Table Twentyeight|False|False
 4|1|All Too Swift|False|False

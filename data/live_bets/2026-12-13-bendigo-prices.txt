@@ -37,7 +37,6 @@
 3, Lady Courrege, 0, 0
 3, Kyalite Kid, SCR
 3, Lady Of Bronte, 0, 0
-3, Thatswotitzalabout, SCR
 3, Mongolian Eagle, 0, 0
 4, Table Twentyeight, 0, 0
 4, All Too Swift, 0, 0

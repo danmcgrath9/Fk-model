@@ -1,0 +1,85 @@
+race,horse,ours,lay_if_bsp_at_least,lay_if_bsp_at_most,price_now,note,band
+1,Mongolian Vulture,3.03,8.00,12,0,first starter: excluded,8-12
+1,Mongolian Vulture,3.03,15.00,40,0,first starter: excluded,15-40
+1,Sodapop,5.72,9.14,12,0,first starter: excluded,8-12
+1,Sodapop,5.72,15.00,40,0,first starter: excluded,15-40
+1,Rockin Roller Nola,6.03,9.64,12,0,,8-12
+1,Rockin Roller Nola,6.03,15.00,40,0,,15-40
+1,Red Mink,6.06,9.69,12,0,,8-12
+1,Red Mink,6.06,15.00,40,0,,15-40
+1,Big Boy Bowie,12.74,19.11,40,0,,15-40
+1,Thundering Shadow,25.60,38.40,40,0,,15-40
+2,Seagoe,3.72,8.00,12,0,,8-12
+2,Seagoe,3.72,15.00,40,0,,15-40
+2,Joking,4.70,8.00,12,0,first starter: excluded,8-12
+2,Joking,4.70,15.00,40,0,first starter: excluded,15-40
+2,Media Darling,6.36,10.18,12,0,,8-12
+2,Media Darling,6.36,15.00,40,0,,15-40
+2,Sound System,13.86,20.79,40,0,,15-40
+2,Hightailoutahere,16.61,24.91,40,0,first starter: excluded,15-40
+2,All About Adam,16.76,25.14,40,0,first starter: excluded,15-40
+2,The Holy Grail,26.60,39.90,40,0,first starter: excluded,15-40
+3,Kokeshi,3.19,8.00,12,0,,8-12
+3,Kokeshi,3.19,15.00,40,0,,15-40
+3,Carry Trade,5.12,8.19,12,0,,8-12
+3,Carry Trade,5.12,15.00,40,0,,15-40
+3,Charlotte's Web,9.65,15.00,40,0,,15-40
+3,Mongolian Eagle,11.42,17.13,40,0,first starter: excluded,15-40
+3,Diesel Desmond,12.18,18.27,40,0,,15-40
+3,Rebel's Legacy,14.22,21.33,40,0,,15-40
+4,Flight Du Jour,5.73,9.17,12,0,,8-12
+4,Flight Du Jour,5.73,15.00,40,0,,15-40
+4,La Dupeur,5.91,9.45,12,0,,8-12
+4,La Dupeur,5.91,15.00,40,0,,15-40
+4,Russian Firebird,7.33,11.72,12,0,,8-12
+4,Russian Firebird,7.33,15.00,40,0,,15-40
+4,Another Pothole,10.00,15.00,40,0,first starter: excluded,15-40
+4,Chicky Wa Wa,10.63,15.95,40,0,,15-40
+4,Brilliant Bull Ant,10.85,16.28,40,0,,15-40
+4,Exceed Sonic,11.88,17.82,40,0,,15-40
+4,Noir Velocity,21.85,32.78,40,0,,15-40
+4,Gas Pocket,25.62,38.43,40,0,first starter: excluded,15-40
+5,Gwen's Girl,5.14,8.23,12,0,,8-12
+5,Gwen's Girl,5.14,15.00,40,0,,15-40
+5,Vega Vixen,7.59,15.00,40,0,,15-40
+5,Gunz,9.81,15.00,40,0,,15-40
+5,Yolo,9.86,15.00,40,0,,15-40
+5,Cannyworth,11.85,17.77,40,0,,15-40
+5,Killiana,13.96,20.94,40,0,,15-40
+5,Du Clisson,14.48,21.72,40,0,,15-40
+5,Vain Champagne,15.01,22.52,40,0,,15-40
+5,Kid Dynamite,16.86,25.29,40,0,,15-40
+5,Bold Bordeaux,25.81,38.71,40,0,,15-40
+6,Habitual,6.01,9.62,12,0,,8-12
+6,Habitual,6.01,15.00,40,0,,15-40
+6,Share The Music,8.32,15.00,40,0,,15-40
+6,Singles Moment,9.47,15.00,40,0,,15-40
+6,Gold Bijoux,11.17,16.76,40,0,,15-40
+6,Incoherent,12.22,18.32,40,0,,15-40
+6,Annotate,14.70,22.05,40,0,,15-40
+6,Sir Loyne,16.59,24.88,40,0,,15-40
+6,Don'tpushsend,17.17,25.76,40,0,,15-40
+6,Seeyou Raider,18.79,28.19,40,0,,15-40
+6,He's Beset,19.14,28.71,40,0,,15-40
+6,Eeteedee,23.68,35.52,40,0,,15-40
+6,Our Lone Star,25.74,38.61,40,0,,15-40
+6,Magic Royale,26.30,39.45,40,0,,15-40
+7,Russian Moonlite,2.46,8.00,12,0,,8-12
+7,Russian Moonlite,2.46,15.00,40,0,,15-40
+7,Tremont,4.59,8.00,12,0,,8-12
+7,Tremont,4.59,15.00,40,0,,15-40
+7,Brass In Pocket,8.39,15.00,40,0,,15-40
+7,One Bound,11.35,17.03,40,0,,15-40
+7,Titan's Spirit,14.88,22.33,40,0,,15-40
+7,Mighty Mystic,15.85,23.78,40,0,,15-40
+8,Nothin' Wong Here,4.36,8.00,12,0,,8-12
+8,Nothin' Wong Here,4.36,15.00,40,0,,15-40
+8,Till Queen,5.54,8.87,12,0,,8-12
+8,Till Queen,5.54,15.00,40,0,,15-40
+8,Corro,9.29,15.00,40,0,,15-40
+8,Switch Hit,9.53,15.00,40,0,,15-40
+8,Caelius,10.46,15.70,40,0,,15-40
+8,She's Stargazing,15.74,23.61,40,0,,15-40
+8,Panda's Spectrum,15.93,23.90,40,0,,15-40
+8,Mr Independent,16.45,24.68,40,0,,15-40
+8,Torn,17.65,26.48,40,0,,15-40
