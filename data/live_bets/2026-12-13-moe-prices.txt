@@ -102,7 +102,6 @@
 7, Les Braves, 0, 0
 7, Hustle, 0, 0
 7, Al Prancer, 0, 0
-7, Bee Admired, 0, 0
 7, True Spirit, 0, 0
 7, Triple Salute, 0, 0
 7, Bella Pietra, 0, 0

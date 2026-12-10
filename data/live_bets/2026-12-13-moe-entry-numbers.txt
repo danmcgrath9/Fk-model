@@ -101,7 +101,6 @@
 7|1|Les Braves|False|False
 7|10|Hustle|False|False
 7|3|Al Prancer|False|False
-7|8|Bee Admired|False|False
 7|11|True Spirit|False|False
 7|5|Triple Salute|False|False
 7|9|Bella Pietra|False|False

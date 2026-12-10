@@ -1,0 +1,7 @@
+race,race_id,horse,plan,price,price_now,open,fk_open,tab_open,model_price,value,angles,stake,hurdle,result,returned
+2,MOE_131226_2,Heavy Is The Head,top_pick,0.0,0.0,0.0,,,5.41,-1.0,,1.0,no,,
+3,MOE_131226_3,Lunar Force,top_pick,0.0,0.0,0.0,,,5.6,-1.0,,1.0,no,,
+4,MOE_131226_4,The Underquoter,top_pick,0.0,0.0,0.0,,,3.13,-1.0,Already run to today's class,1.0,no,,
+5,MOE_131226_5,Flying Jude,top_pick,0.0,0.0,0.0,,,3.9,-1.0,Above the field in all three sections,1.0,no,,
+6,MOE_131226_6,My China Plate,top_pick,0.0,0.0,0.0,,,2.63,-1.0,,1.0,no,,
+7,MOE_131226_7,Bourne Legacy,top_pick,0.0,0.0,0.0,,,3.09,-1.0,Already run to today's class; New career-best last start,1.0,no,,
