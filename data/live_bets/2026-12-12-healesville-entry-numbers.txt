@@ -44,7 +44,6 @@
 6|11|Mexican Fiddler|True|False
 6|10|Disclevaboy|True|False
 6|3|Rebillyous|False|False
-6|2|Bokeem|False|False
 6|5|Foggy Bottom|False|False
 6|12|Distant Dream|True|False
 6|7|Flying D'amore|False|False

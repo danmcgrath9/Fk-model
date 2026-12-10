@@ -45,7 +45,6 @@
 6, Mexican Fiddler, SCR
 6, Disclevaboy, SCR
 6, Rebillyous, 0, 0
-6, Bokeem, 0, 0
 6, Foggy Bottom, 0, 0
 6, Distant Dream, SCR
 6, Flying D'amore, 0, 0
