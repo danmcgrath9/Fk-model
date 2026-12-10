@@ -1,106 +1,109 @@
-# Geelong Fri 11 Dec, official going, final fields; no market yet; PROVISIONAL: 1 runners without a rider
-1, Grinding Away, 0, 0, tab_open 9
-1, No Need For Tears, 0, 0, tab_open 81
-1, Spin Class, 0, 0, tab_open 21
-1, Roll With It, 0, 0, tab_open 41
-1, Bling Baby, 0, 0, tab_open 7
-1, Iskadeel, 0, 0, tab_open 41
-1, Startin'sumthin', SCR
-1, Tennessee Link, 0, 0, tab_open 1.01
-1, Te Taniwha, 0, 0, tab_open 3.2
-1, Lord Timo, 0, 0, tab_open 13
-1, Ideas Galore, 0, 0, tab_open 26
-1, Princess Chic, SCR
-1, Amsterdam Nights, 0, 0, tab_open 26
-1, Soaring Legend, 0, 0, tab_open 2.1
-2, Miss Xtravaganza, 0, 0, tab_open 61
-2, The Secret, 0, 0, tab_open 21
-2, The Contender, 0, 0, tab_open 7.5
-2, Brutal Tempo, 0, 0, tab_open 4.6
-2, Rei Ayanami, 0, 0, tab_open 34
-2, Bjorson, 0, 0, tab_open 12
-2, Enzo Charley, 0, 0, tab_open 3.1
-2, Evasive Ruler, 0, 0, tab_open 12
-2, Barthaven, 0, 0, tab_open 8.5
-2, Tennesseetwopiece, 0, 0, tab_open 4.2
-2, Briar Island, 0, 0, tab_open 21
-3, Alpine Point, 0, 0, tab_open 4
-3, Action Point, 0, 0, tab_open 2.9
-3, El Dudar, 0, 0, tab_open 21
-3, Mr Flourescent, 0, 0, tab_open 6.5
-3, Malastrana, 0, 0, tab_open 12
-3, King Campania, 0, 0, tab_open 31
-3, Gordacious, 0, 0, tab_open 26
-3, Flying White Robe, 0, 0, tab_open 5
-3, Cosmic Awe, 0, 0, tab_open 5
-4, Eastwick, 0, 0, tab_open 26
-4, Half Scotch, 0, 0, tab_open 16
-4, Iftihar, 0, 0, tab_open 12
-4, Mercer Island, 0, 0, tab_open 26
-4, Quarters, 0, 0, tab_open 34
-4, Flyaway, 0, 0, tab_open 4
-4, Imamagnus, 0, 0, tab_open 16
-4, Courvet, 0, 0, tab_open 6
-4, Insolence, 0, 0, tab_open 3.1
-4, Joking, 0, 0, tab_open 3.5
-5, Bow Ribbon, 0, 0, tab_open 6.5
-5, Tolpuddle, 0, 0, tab_open 18
-5, Regal Surge, 0, 0, tab_open 4
-5, Shaalute, 0, 0, tab_open 3.8
-5, Epoch, 0, 0, tab_open 9.5
-5, Il Cielo, 0, 0, tab_open 12
-5, Bertrand, 0, 0, tab_open 26
-5, She's A Jett, 0, 0, tab_open 5.5
-5, Move It, 0, 0, tab_open 5
-6, Chihuly, 0, 0, tab_open 4.8
-6, Catani Gardens, 0, 0, tab_open 21
-6, Durban Harbour, 0, 0, tab_open 14
-6, Mistressofillusion, 0, 0, tab_open 71
-6, Twilight Elegance, 0, 0, tab_open 4.2
-6, My Uncle Did It, 0, 0, tab_open 17
-6, Earl Of Gloucester, SCR
-6, Lady Thinkabell, 0, 0, tab_open 9
-6, Interjection, 0, 0, tab_open 8
-6, Itsagiven, 0, 0, tab_open 34
-6, Blindato, SCR
-6, Lunar Force, SCR
-6, Catch The Moon, 0, 0, tab_open 4.8
-6, Shades Of Stardom, SCR
-6, Royal Emblem, 0, 0, tab_open 6.5
-6, Mossquillo, 0, 0, tab_open 17
-7, Confrontational, 0, 0, tab_open 15
-7, Albanian I Am, 0, 0, tab_open 4.8
-7, Male Model, 0, 0, tab_open 9
-7, Savvie Blanc, 0, 0, tab_open 6.5
-7, Amizetta, 0, 0, tab_open 6.5
-7, Winston, 0, 0, tab_open 4.8
-7, Scottish Pearl, 0, 0, tab_open 14
-7, So Long Ago, 0, 0, tab_open 5.5
-7, Olney, 0, 0, tab_open 6.5
-8, Egerton, SCR
-8, Spirit Of Wealth, 0, 0, tab_open 9
-8, Smarticon, SCR
-8, My Zephyr, 0, 0, tab_open 14
-8, Mystic Reign, 0, 0, tab_open 21
-8, It's A Yes, 0, 0, tab_open 7.5
-8, Bold Bordeaux, 0, 0, tab_open 7.5
-8, Superliv, SCR
-8, Jewel Bandit, 0, 0, tab_open 7.5
-8, Pravaha, 0, 0, tab_open 14
-8, Tatakai Uta, SCR
-8, Restless Wind, 0, 0, tab_open 4
-8, Crickwood, 0, 0, tab_open 7.5
-8, Crank, 0, 0, tab_open 5
-9, Blondeau, 0, 0, tab_open 17
-9, Shahin, SCR
-9, Ultra Blue, 0, 0, tab_open 4.2
-9, Brave Carol, SCR
-9, Move The Torana, 0, 0, tab_open 14
-9, Join The Que, 0, 0, tab_open 3.9
-9, Recycle King, 0, 0, tab_open 12
-9, Colt Forty Five, SCR
-9, Emanating, 0, 0, tab_open 14
-9, Brave Mission, 0, 0, tab_open 7.5
-9, Star Of Omaha, 0, 0, tab_open 6.5
-9, Lantana, 0, 0, tab_open 8.5
-9, Celtic Spy, 0, 0, tab_open 8.5
+# Geelong Fri 11 Dec, official going, final fields; market open in R1,2,3,4,5,6,7,8,9
+1, Grinding Away, 15.00, 15.00, fk_open 9.00 tab_open 9
+1, No Need For Tears, 151.00, 151.00, fk_open 81.00 tab_open 81
+1, Spin Class, 81.00, 81.00, fk_open 21.00 tab_open 21
+1, Roll With It, SCR
+1, Bling Baby, 4.50, 4.50, fk_open 7.00 tab_open 7
+1, Iskadeel, 101.00, 101.00, fk_open 41.00 tab_open 41
+1, Startin'sumthin', 126.00, 126.00, fk_open 51.00 tab_open 51
+1, Tennessee Link, SCR
+1, Te Taniwha, 5.00, 5.00, fk_open 3.20 tab_open 3.2
+1, Lord Timo, 11.00, 11.00, fk_open 13.00 tab_open 13
+1, Ideas Galore, 41.00, 41.00, fk_open 26.00 tab_open 26
+1, Princess Chic, 151.00, 151.00, fk_open 81.00 tab_open 81
+1, Amsterdam Nights, 101.00, 101.00, fk_open 26.00 tab_open 26
+1, Soaring Legend, 2.10, 2.10, fk_open 2.10 tab_open 2.1
+2, Miss Xtravaganza, 151.00, 151.00, fk_open 61.00 tab_open 61
+2, The Secret, 20.00, 20.00, fk_open 19.50 tab_open 21
+2, The Contender, 9.50, 9.50, fk_open 8.25 tab_open 7.5
+2, Brutal Tempo, 3.80, 3.80, fk_open 4.06 tab_open 4.6
+2, Rei Ayanami, 21.00, 21.00, fk_open 26.75 tab_open 34
+2, Bjorson, 6.50, 6.50, fk_open 11.82 tab_open 12
+2, Enzo Charley, 8.00, 8.00, fk_open 3.61 tab_open 3.1
+2, Evasive Ruler, 41.00, 41.00, fk_open 13.18 tab_open 12
+2, Barthaven, 4.80, 4.80, fk_open 8.05 tab_open 8.5
+2, Tennesseetwopiece, 4.80, 4.80, fk_open 4.43 tab_open 4.2
+2, Briar Island, 51.00, 51.00, fk_open 21.73 tab_open 21
+3, Alpine Point, 4.60, 4.60, fk_open 4.40 tab_open 4
+3, Action Point, 3.60, 3.60, fk_open 3.00 tab_open 2.9
+3, El Dudar, 20.00, 20.00, fk_open 26.00 tab_open 21
+3, Mr Flourescent, 9.00, 9.00, fk_open 7.00 tab_open 6.5
+3, Malastrana, 19.00, 19.00, fk_open 14.00 tab_open 12
+3, King Campania, 41.00, 41.00, fk_open 34.00 tab_open 31
+3, Gordacious, 20.00, 20.00, fk_open 27.00 tab_open 26
+3, Flying White Robe, 4.40, 4.40, fk_open 4.50 tab_open 5
+3, Cosmic Awe, 5.50, 5.50, fk_open 6.50 tab_open 5
+4, Eastwick, 71.00, 71.00, fk_open 32.73 tab_open 26
+4, Half Scotch, 15.00, 15.00, fk_open 18.00 tab_open 16
+4, Iftihar, 10.00, 10.00, fk_open 12.30 tab_open 12
+4, Mercer Island, 35.00, 35.00, fk_open 30.55 tab_open 26
+4, She Got Me Again, SCR
+4, Quarters, 126.00, 126.00, fk_open 41.73 tab_open 34
+4, Flyaway, 3.10, 3.10, fk_open 3.43 tab_open 4
+4, Imamagnus, SCR
+4, Courvet, 4.40, 4.40, fk_open 6.59 tab_open 6
+4, Insolence, 3.90, 3.90, fk_open 3.19 tab_open 3.1
+4, Joking, SCR, fk_open 3.66
+5, Bow Ribbon, 9.00, 9.00, fk_open 6.50 tab_open 6.5
+5, Tolpuddle, 26.00, 26.00, fk_open 18.00 tab_open 18
+5, Regal Surge, 3.10, 3.10, fk_open 4.00 tab_open 4
+5, Shaalute, 5.00, 5.00, fk_open 3.80 tab_open 3.8
+5, Epoch, 16.00, 16.00, fk_open 9.50 tab_open 9.5
+5, Il Cielo, 23.00, 23.00, fk_open 12.00 tab_open 12
+5, Bertrand, 26.00, 26.00, fk_open 26.00 tab_open 26
+5, She's A Jett, 4.40, 4.40, fk_open 5.50 tab_open 5.5
+5, Move It, 7.00, 7.00, fk_open 5.00 tab_open 5
+6, Chihuly, 12.00, 12.00, fk_open 5.00 tab_open 4.8
+6, Catani Gardens, 41.00, 41.00, fk_open 23.00 tab_open 21
+6, Durban Harbour, 11.00, 11.00, fk_open 12.00 tab_open 14
+6, Mistressofillusion, 151.00, 151.00, fk_open 61.00 tab_open 71
+6, Twilight Elegance, 4.40, 4.40, fk_open 4.50 tab_open 4.2
+6, My Uncle Did It, 18.00, 18.00, fk_open 13.00 tab_open 17
+6, Earl Of Gloucester, SCR, fk_open 27.00
+6, Lady Thinkabell, 8.50, 8.50, fk_open 9.00 tab_open 9
+6, Interjection, 21.00, 21.00, fk_open 8.50 tab_open 8
+6, Itsagiven, 41.00, 41.00, fk_open 27.00 tab_open 34
+6, Blindato, SCR, fk_open 9.50
+6, Lunar Force, SCR, fk_open 12.00
+6, Catch The Moon, 3.70, 3.70, fk_open 4.80 tab_open 4.8
+6, Shades Of Stardom, SCR, fk_open 8.00
+6, Royal Emblem, 7.00, 7.00, fk_open 7.00 tab_open 6.5
+6, Mossquillo, 31.00, 31.00, fk_open 17.00 tab_open 17
+7, Confrontational, 41.00, 41.00, fk_open 16.50 tab_open 15
+7, Albanian I Am, 4.00, 4.00, fk_open 4.40 tab_open 4.8
+7, Male Model, 10.00, 10.00, fk_open 9.50 tab_open 9
+7, Savvie Blanc, 6.50, 6.50, fk_open 5.75 tab_open 6.5
+7, Amizetta, 16.00, 16.00, fk_open 6.75 tab_open 6.5
+7, Winston, 2.75, 2.75, fk_open 4.50 tab_open 4.8
+7, Scottish Pearl, 34.00, 34.00, fk_open 15.50 tab_open 14
+7, So Long Ago, 8.00, 8.00, fk_open 5.75 tab_open 5.5
+7, Olney, 16.00, 16.00, fk_open 6.75 tab_open 6.5
+8, Egerton, SCR, last 21.00, fk_open 26.00
+8, Spirit Of Wealth, 6.50, 6.50, fk_open 9.50 tab_open 9
+8, Smarticon, 34.00, 34.00, fk_open 17.00 tab_open 17
+8, My Zephyr, 17.00, 17.00, fk_open 15.00 tab_open 14
+8, Mystic Reign, SCR, last 35.00, fk_open 22.00
+8, It's A Yes, 7.00, 7.00, fk_open 7.00 tab_open 7.5
+8, Insain Harry, SCR
+8, Bold Bordeaux, SCR, fk_open 7.75
+8, Superliv, 8.00, 8.00, fk_open 19.50 tab_open 21
+8, Jewel Bandit, 10.00, 10.00, fk_open 7.75 tab_open 7.5
+8, Pravaha, 16.00, 16.00, fk_open 15.00 tab_open 14
+8, Tatakai Uta, 11.00, 11.00, fk_open 7.50 tab_open 7.5
+8, Restless Wind, 7.00, 7.00, fk_open 4.10 tab_open 4
+8, Crickwood, 11.00, 11.00, fk_open 7.75 tab_open 7.5
+8, Crank, 6.00, 6.00, fk_open 4.70 tab_open 5
+9, Blondeau, 16.00, 16.00, fk_open 16.50 tab_open 17
+9, Shahin, SCR, fk_open 86.00
+9, Ultra Blue, 5.50, 5.50, fk_open 4.60 tab_open 4.2
+9, Brave Carol, 51.00, 51.00, fk_open 30.50 tab_open 34
+9, Move The Torana, 13.00, 13.00, fk_open 13.50 tab_open 14
+9, Join The Que, SCR, fk_open 3.95
+9, Recycle King, 7.50, 7.50, fk_open 11.00 tab_open 12
+9, Colt Forty Five, 26.00, 26.00, fk_open 12.00 tab_open 11
+9, Adenauer, SCR
+9, Emanating, SCR, fk_open 13.00
+9, Brave Mission, 7.00, 7.00, fk_open 7.75 tab_open 7.5
+9, Star Of Omaha, 3.60, 3.60, fk_open 6.25 tab_open 6.5
+9, Lantana, 11.00, 11.00, fk_open 9.00 tab_open 8.5
+9, Celtic Spy, 6.75, 6.75, fk_open 8.25 tab_open 8.5

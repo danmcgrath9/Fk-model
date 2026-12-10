@@ -1,0 +1,13 @@
+race,race_id,horse,plan,price,price_now,open,fk_open,tab_open,model_price,value,angles,stake,hurdle,result,returned
+1,CRAN_111226_1,Brandon Bay,top_pick,1.36,1.36,2.2,2.2,2.2,1.51,0.458,Class drop (rating); EARLY ONLY: bet near the open,1.0,no,,
+2,CRAN_111226_2,Takasago,top_pick,3.0,3.0,3.4,3.4,3.4,3.07,0.107,Already run to today's class; Class drop (rating),1.0,no,,
+3,CRAN_111226_3,Swiss Impact,top_pick,3.4,3.4,2.3,2.3,2.3,2.46,-0.064,Beaten by the pace last start; Already run to today's class; Class drop (rating),1.0,no,,
+4,CRAN_111226_4,Bemm River,top_pick,1.8,1.8,2.18,2.18,2.25,2.71,-0.195,Already run to today's class; EARLY ONLY: bet near the open,1.0,no,,
+5,CRAN_111226_5,Defarzio,top_pick,4.8,4.8,3.95,3.95,3.9,3.49,0.133,Late 600 beyond the tempo; EARLY ONLY: bet near the open,1.0,no,,
+6,CRAN_111226_6,Valedictorian,EDGE,23.0,23.0,18.0,18.0,18.0,14.73,0.222,Declining deep in prep,0.89,no,,
+6,CRAN_111226_6,Valedictorian,value_20c,23.0,23.0,18.0,18.0,18.0,14.73,0.222,Declining deep in prep,0.89,no,,
+6,CRAN_111226_6,Hotspur Reale,top_pick,3.4,3.4,6.0,6.0,6.5,3.64,0.646,Above the field in all three sections,1.0,no,,
+7,CRAN_111226_7,Mongolian Hero,top_pick,2.35,2.35,3.05,3.05,3.0,2.58,0.182,New career-best last start; Class drop (rating),1.0,no,,
+8,CRAN_111226_8,Hustle In Heels,EDGE,16.0,16.0,16.5,16.5,16.0,11.17,0.477,Above the field in all three sections,1.02,no,,
+8,CRAN_111226_8,Hustle In Heels,value_20c,16.0,16.0,16.5,16.5,16.0,11.17,0.477,Above the field in all three sections,1.02,no,,
+8,CRAN_111226_8,Jetsetter Jack,top_pick,2.9,2.9,2.75,2.75,2.7,2.56,0.074,"Already run to today's class; New career-best last start; Third-up, improving; Late 600 beyond the tempo; Above the field in all three sections",1.0,no,,
