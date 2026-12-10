@@ -1583,3 +1583,14 @@ Sat 14 Nov is priced by the model with no hand shade for the leader bias.
 - Rules (paper at Betfair SP) on the day: held-on-backtest rules +7.89u, the rest -1.95u, all rules +5.94u.
 - Running record: unchanged. Since live (9 Oct) +481.55u (268 bets, 58 won, +$24,077 at $50); the model +263.88u since
   2 Nov (156 bets, 33 won), price against Betfair SP 1.49x (121 of 153 beat it).
+
+## Thursday 10 Dec Kyneton settled (Form King results, Fri 5:30am)
+- Open book (paper only): 4 bets, 0 won, -5.99u (-$300 at $50). R7 Pacific Glamour 0.90u at $26 (2nd), R7 Please Me Do
+  1.02u at $12 (3rd), R7 Stormbourg 1.34u at $14 (5th), R9 Nitro Sonic 2.73u at $7.50 (7th).
+- Cards (card_thu10_plain_open, card_thu10_mercer_now): the same 4 bets, all lost, -5.99u.
+- The 9am bets (v2): R3 Camelot Time 3.71u at $14 (8th), R5 Call Me Charlie 1.40u at $9 (5th): -5.11u (-$256). Both
+  beat Betfair SP ($12.50, $3.90). Since 19 Nov: 13 bets, 0 won, -29.85u, 8 of 13 beat Betfair SP. Old rule: none.
+  Back book (paper, back-if-favourite): no backs. BetMatic: nothing sent (send hold).
+- Rules (paper at Betfair SP) on the day: held-on-backtest rules +4.38u, the rest +14.12u, all rules +18.50u.
+- Running record: since live (9 Oct) +475.56u (272 bets, 58 won, +$23,778 at $50); the model +257.89u since 2 Nov
+  (160 bets, 33 won), price against Betfair SP 1.50x (125 of 157 beat it).
