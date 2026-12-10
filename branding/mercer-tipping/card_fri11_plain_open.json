@@ -1,0 +1,91 @@
+{
+ "day": "Friday",
+ "date": "11 December",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "Cranbourne",
+   "note": "",
+   "bets": [
+    {
+     "race": 6,
+     "time": "8:45PM",
+     "horse": "Hotspur Reale",
+     "price": "$6.50",
+     "units": "3.55u",
+     "rated": "$3.48"
+    },
+    {
+     "race": 8,
+     "time": "9:45PM",
+     "horse": "Yum",
+     "price": "$16",
+     "units": "1.18u",
+     "rated": "$8.94"
+    }
+   ]
+  },
+  {
+   "name": "Geelong",
+   "note": "",
+   "bets": [
+    {
+     "race": 2,
+     "time": "1:10PM",
+     "horse": "Bjorson",
+     "price": "$12",
+     "units": "1.54u",
+     "rated": "$7.09"
+    },
+    {
+     "race": 2,
+     "time": "1:10PM",
+     "horse": "Rei Ayanami",
+     "price": "$34",
+     "units": "0.74u",
+     "rated": "$13.73"
+    },
+    {
+     "race": 3,
+     "time": "1:45PM",
+     "horse": "Flying White Robe",
+     "price": "$5",
+     "units": "4.47u",
+     "rated": "$2.89"
+    },
+    {
+     "race": 5,
+     "time": "2:55PM",
+     "horse": "Regal Surge",
+     "price": "$4",
+     "units": "3.47u",
+     "rated": "$3.06"
+    },
+    {
+     "race": 6,
+     "time": "3:30PM",
+     "horse": "My Uncle Did It",
+     "price": "$17",
+     "units": "0.74u",
+     "rated": "$11.22"
+    },
+    {
+     "race": 7,
+     "time": "4:10PM",
+     "horse": "Male Model",
+     "price": "$9",
+     "units": "1.47u",
+     "rated": "$6.16"
+    },
+    {
+     "race": 8,
+     "time": "4:50PM",
+     "horse": "It's A Yes",
+     "price": "$7.50",
+     "units": "2.01u",
+     "rated": "$4.71"
+    }
+   ]
+  }
+ ]
+}

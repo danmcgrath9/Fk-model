@@ -1,0 +1,84 @@
+{
+ "day": "Friday",
+ "date": "11 December",
+ "footer": "Win bets.",
+ "brand": true,
+ "prices_as_at": "2026-12-10T14:26",
+ "meetings": [
+  {
+   "name": "Cranbourne",
+   "note": "",
+   "bets": [
+    {
+     "race": 6,
+     "time": "8:45PM",
+     "horse": "Hotspur Reale",
+     "price": "$3.50",
+     "units": "3.55u"
+    },
+    {
+     "race": 8,
+     "time": "9:45PM",
+     "horse": "Yum",
+     "price": "$8",
+     "units": "1.18u"
+    }
+   ]
+  },
+  {
+   "name": "Geelong",
+   "note": "",
+   "bets": [
+    {
+     "race": 2,
+     "time": "1:10PM",
+     "horse": "Bjorson",
+     "price": "$10",
+     "units": "1.54u"
+    },
+    {
+     "race": 2,
+     "time": "1:10PM",
+     "horse": "Rei Ayanami",
+     "price": "$19",
+     "units": "0.74u"
+    },
+    {
+     "race": 3,
+     "time": "1:45PM",
+     "horse": "Flying White Robe",
+     "price": "$4",
+     "units": "4.47u"
+    },
+    {
+     "race": 5,
+     "time": "2:55PM",
+     "horse": "Regal Surge",
+     "price": "$2.80",
+     "units": "3.47u"
+    },
+    {
+     "race": 6,
+     "time": "3:30PM",
+     "horse": "My Uncle Did It",
+     "price": "$18",
+     "units": "0.74u"
+    },
+    {
+     "race": 7,
+     "time": "4:10PM",
+     "horse": "Male Model",
+     "price": "$9.50",
+     "units": "1.47u"
+    },
+    {
+     "race": 8,
+     "time": "4:50PM",
+     "horse": "It's A Yes",
+     "price": "$6.50",
+     "units": "2.01u"
+    }
+   ]
+  }
+ ]
+}

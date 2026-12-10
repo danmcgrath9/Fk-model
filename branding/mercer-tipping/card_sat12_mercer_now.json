@@ -3,7 +3,7 @@
  "date": "12 December",
  "footer": "Win bets.",
  "brand": true,
- "prices_as_at": "2026-12-09T15:28",
+ "prices_as_at": "2026-12-10T14:26",
  "meetings": [
   {
    "name": "Pakenham",
@@ -13,42 +13,42 @@
      "race": 2,
      "time": "12:45PM",
      "horse": "Heat Map",
-     "price": "$9",
+     "price": "$5",
      "units": "1.57u"
     },
     {
      "race": 3,
      "time": "1:20PM",
      "horse": "Bold Strike",
-     "price": "$4.80",
+     "price": "$5.50",
      "units": "1.95u"
     },
     {
      "race": 3,
      "time": "1:20PM",
      "horse": "Jareth",
-     "price": "$7.50",
+     "price": "$4.80",
      "units": "1.74u"
     },
     {
      "race": 4,
      "time": "1:55PM",
      "horse": "Ichnusa",
-     "price": "$2.40",
+     "price": "$1.90",
      "units": "4.35u"
     },
     {
      "race": 4,
      "time": "1:55PM",
      "horse": "Yahoo Bar",
-     "price": "$21",
+     "price": "$26",
      "units": "0.70u"
     },
     {
      "race": 5,
      "time": "2:30PM",
      "horse": "Mathematician",
-     "price": "$2.80",
+     "price": "$3",
      "units": "4.49u"
     },
     {
@@ -62,7 +62,7 @@
      "race": 7,
      "time": "3:45PM",
      "horse": "Mainmankash",
-     "price": "$14",
+     "price": "$13",
      "units": "0.65u"
     }
    ]
