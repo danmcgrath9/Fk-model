@@ -1,84 +1,84 @@
 date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
-2026-12-15,Terang,1,,10,Catch A Princess,WIN,8.78,39.85,1.34,67,1 of 3,1.34u,6.64,
-2026-12-15,Terang,1,,10,Catch A Princess,WIN,10.97,39.85,0.31,16,2 of 3,1.65u,6.64,
-2026-12-15,Terang,1,,10,Catch A Princess,WIN,14.62,39.85,1.65,82,3 of 3,3.30u,6.64,opens $14.62+ (2.2x ours): stake doubled
-2026-12-15,Terang,1,,1,Fire Type,WIN,13.30,59.14,0.86,43,1 of 2,0.86u,9.86,
-2026-12-15,Terang,1,,1,Fire Type,WIN,16.62,59.14,0.20,10,2 of 2,1.06u,9.86,
-2026-12-15,Terang,1,,7,Gun City,WIN,8.17,37.18,1.46,73,1 of 3,1.46u,6.20,
-2026-12-15,Terang,1,,7,Gun City,WIN,10.21,37.18,0.33,16,2 of 3,1.79u,6.20,
-2026-12-15,Terang,1,,7,Gun City,WIN,13.64,37.18,1.79,90,3 of 3,3.58u,6.20,opens $13.64+ (2.2x ours): stake doubled
-2026-12-15,Terang,1,,8,Victorious Dream,WIN,3.84,3.99,3.01,150,1 of 1,3.01u,3.19,opens under $4: edge 1.15
-2026-12-15,Terang,1,,8,Victorious Dream,WIN,4.06,19.12,3.28,164,1 of 3,3.28u,3.19,
-2026-12-15,Terang,1,,8,Victorious Dream,WIN,5.07,19.12,0.68,34,2 of 3,3.96u,3.19,
-2026-12-15,Terang,1,,8,Victorious Dream,WIN,7.02,19.12,3.96,198,3 of 3,7.92u,3.19,opens $7.02+ (2.2x ours): stake doubled
-2026-12-15,Terang,2,,8,Cracked It,WIN,12.04,53.79,0.95,48,1 of 2,0.95u,8.97,
-2026-12-15,Terang,2,,8,Cracked It,WIN,15.05,53.79,0.23,12,2 of 2,1.18u,8.97,
-2026-12-15,Terang,2,,11,Orchid Sky,WIN,6.53,30.04,1.87,94,1 of 3,1.87u,5.01,
-2026-12-15,Terang,2,,11,Orchid Sky,WIN,8.16,30.04,0.42,21,2 of 3,2.29u,5.01,
-2026-12-15,Terang,2,,11,Orchid Sky,WIN,11.02,30.04,2.29,114,3 of 3,4.58u,5.01,opens $11.02+ (2.2x ours): stake doubled
-2026-12-15,Terang,2,,7,Seven Day Rebels,WIN,11.38,15.01,1.01,50,1 of 1,1.01u,8.49,EARLY: $15 or shorter only
-2026-12-15,Terang,3,,1,Berardo,WIN,10.57,47.51,1.10,55,1 of 3,1.10u,7.92,
-2026-12-15,Terang,3,,1,Berardo,WIN,13.21,47.51,0.26,13,2 of 3,1.36u,7.92,
-2026-12-15,Terang,3,,1,Berardo,WIN,17.43,47.51,1.36,68,3 of 3,2.72u,7.92,opens $17.43+ (2.2x ours): stake doubled
-2026-12-15,Terang,3,,3,Magnusaurus Rex,WIN,7.00,32.09,1.73,86,1 of 3,1.73u,5.35,
-2026-12-15,Terang,3,,3,Magnusaurus Rex,WIN,8.75,32.09,0.39,20,2 of 3,2.12u,5.35,
-2026-12-15,Terang,3,,3,Magnusaurus Rex,WIN,11.77,32.09,2.12,106,3 of 3,4.24u,5.35,opens $11.77+ (2.2x ours): stake doubled
-2026-12-15,Terang,3,,14,Victimised,WIN,10.38,46.69,1.12,56,1 of 3,1.12u,7.78,
-2026-12-15,Terang,3,,14,Victimised,WIN,12.98,46.69,0.26,13,2 of 3,1.38u,7.78,
-2026-12-15,Terang,3,,14,Victimised,WIN,17.12,46.69,1.38,69,3 of 3,2.76u,7.78,opens $17.12+ (2.2x ours): stake doubled
-2026-12-15,Terang,4,,8,Chancellor,WIN,14.88,65.81,0.76,38,1 of 2,0.76u,10.97,
-2026-12-15,Terang,4,,8,Chancellor,WIN,18.60,65.81,0.18,9,2 of 2,0.94u,10.97,
-2026-12-15,Terang,4,,10,Crafty Queen,WIN,9.67,43.69,1.21,60,1 of 3,1.21u,7.28,
-2026-12-15,Terang,4,,10,Crafty Queen,WIN,12.09,43.69,0.28,14,2 of 3,1.49u,7.28,
-2026-12-15,Terang,4,,10,Crafty Queen,WIN,16.02,43.69,1.49,74,3 of 3,2.98u,7.28,opens $16.02+ (2.2x ours): stake doubled
-2026-12-15,Terang,4,,14,Runaway Rose,WIN,14.05,62.30,0.81,40,1 of 2,0.81u,10.38,
-2026-12-15,Terang,4,,14,Runaway Rose,WIN,17.56,62.30,0.19,10,2 of 2,1.00u,10.38,
-2026-12-15,Terang,5,,2,French Navy,WIN,11.69,52.28,0.98,49,1 of 2,0.98u,8.71,
-2026-12-15,Terang,5,,2,French Navy,WIN,14.61,52.28,0.24,12,2 of 2,1.22u,8.71,
-2026-12-15,Terang,5,,7,Hey Jessie,WIN,12.31,54.94,0.93,46,1 of 2,0.93u,9.16,
-2026-12-15,Terang,5,,7,Hey Jessie,WIN,15.39,54.94,0.22,11,2 of 2,1.15u,9.16,
-2026-12-15,Terang,5,,4,Ole Daze,WIN,8.41,38.22,1.41,70,1 of 3,1.41u,6.37,
-2026-12-15,Terang,5,,4,Ole Daze,WIN,10.51,38.22,0.33,16,2 of 3,1.74u,6.37,
-2026-12-15,Terang,5,,4,Ole Daze,WIN,14.02,38.22,1.74,87,3 of 3,3.48u,6.37,opens $14.02+ (2.2x ours): stake doubled
-2026-12-15,Terang,5,,1,Tempt The Gods,WIN,12.30,54.88,0.93,46,1 of 2,0.93u,9.15,
-2026-12-15,Terang,5,,1,Tempt The Gods,WIN,15.38,54.88,0.22,11,2 of 2,1.15u,9.15,
-2026-12-15,Terang,5,,8,Two To Tango,WIN,5.78,26.76,2.15,108,1 of 3,2.15u,4.46,
-2026-12-15,Terang,5,,8,Two To Tango,WIN,7.23,26.76,0.48,24,2 of 3,2.63u,4.46,
-2026-12-15,Terang,5,,8,Two To Tango,WIN,9.82,26.76,2.63,132,3 of 3,5.26u,4.46,opens $9.82+ (2.2x ours): stake doubled
-2026-12-15,Terang,6,,1,Accuser,WIN,18.68,81.68,0.60,30,1 of 2,0.60u,13.61,
-2026-12-15,Terang,6,,1,Accuser,WIN,23.35,81.68,0.15,8,2 of 2,0.75u,13.61,
-2026-12-15,Terang,6,,7,Dobkins,WIN,13.00,57.87,0.88,44,1 of 2,0.88u,9.64,
-2026-12-15,Terang,6,,7,Dobkins,WIN,16.25,57.87,0.21,10,2 of 2,1.09u,9.64,
-2026-12-15,Terang,6,,6,Girt By Sea,WIN,13.41,59.58,0.85,42,1 of 2,0.85u,9.93,
-2026-12-15,Terang,6,,6,Girt By Sea,WIN,16.76,59.58,0.20,10,2 of 2,1.05u,9.93,
-2026-12-15,Terang,6,,4,Romuald,WIN,18.58,81.26,0.60,30,1 of 2,0.60u,13.54,
-2026-12-15,Terang,6,,4,Romuald,WIN,23.22,81.26,0.15,8,2 of 2,0.75u,13.54,
-2026-12-15,Terang,6,,10,Skydream,WIN,4.34,20.38,3.02,151,1 of 3,3.02u,3.40,
-2026-12-15,Terang,6,,10,Skydream,WIN,5.42,20.38,0.64,32,2 of 3,3.66u,3.40,
-2026-12-15,Terang,6,,10,Skydream,WIN,7.48,20.38,3.66,183,3 of 3,7.32u,3.40,opens $7.48+ (2.2x ours): stake doubled
-2026-12-15,Terang,6,,11,Sotomayor,WIN,11.87,53.08,0.97,48,1 of 2,0.97u,8.85,
-2026-12-15,Terang,6,,11,Sotomayor,WIN,14.84,53.08,0.23,12,2 of 2,1.20u,8.85,
-2026-12-15,Terang,6,,5,Surfy Pete,WIN,18.63,81.46,0.60,30,1 of 2,0.60u,13.58,
-2026-12-15,Terang,6,,5,Surfy Pete,WIN,23.29,81.46,0.15,8,2 of 2,0.75u,13.58,
-2026-12-15,Terang,7,,7,Bee Admired,WIN,20.05,87.38,0.56,28,1 of 2,0.56u,14.56,
-2026-12-15,Terang,7,,7,Bee Admired,WIN,25.06,87.38,0.13,6,2 of 2,0.69u,14.56,
-2026-12-15,Terang,7,,11,Perfectly Fine,WIN,10.55,15.01,1.10,55,1 of 1,1.10u,7.91,EARLY: $15 or shorter only
-2026-12-15,Terang,7,,9,Racey Casey,WIN,8.04,36.65,1.48,74,1 of 3,1.48u,6.11,
-2026-12-15,Terang,7,,9,Racey Casey,WIN,10.05,36.65,0.34,17,2 of 3,1.82u,6.11,
-2026-12-15,Terang,7,,9,Racey Casey,WIN,13.44,36.65,1.82,91,3 of 3,3.64u,6.11,opens $13.44+ (2.2x ours): stake doubled
-2026-12-15,Terang,7,,10,Swoboda,WIN,6.39,15.01,1.92,96,1 of 3,1.92u,4.91,EARLY: $15 or shorter only
-2026-12-15,Terang,7,,10,Swoboda,WIN,7.99,15.01,0.42,21,2 of 3,2.34u,4.91,EARLY: $15 or shorter only
-2026-12-15,Terang,7,,10,Swoboda,WIN,10.80,15.01,2.34,117,3 of 3,4.68u,4.91,EARLY: $15 or shorter only; opens $10.80+ (2.2x ours): stake doubled
-2026-12-15,Terang,7,,6,Tennessee Song,WIN,5.36,24.93,2.34,117,1 of 3,2.34u,4.15,
-2026-12-15,Terang,7,,6,Tennessee Song,WIN,6.70,24.93,0.52,26,2 of 3,2.86u,4.15,
-2026-12-15,Terang,7,,6,Tennessee Song,WIN,9.14,24.93,2.86,143,3 of 3,5.72u,4.15,opens $9.14+ (2.2x ours): stake doubled
-2026-12-15,Terang,8,,3,Close To Midnight,WIN,16.67,73.30,0.68,34,1 of 2,0.68u,12.22,
-2026-12-15,Terang,8,,3,Close To Midnight,WIN,20.84,73.30,0.16,8,2 of 2,0.84u,12.22,
-2026-12-15,Terang,8,,5,Gaylord,WIN,19.89,86.73,0.56,28,1 of 2,0.56u,14.45,
-2026-12-15,Terang,8,,5,Gaylord,WIN,24.86,86.73,0.14,7,2 of 2,0.70u,14.45,
-2026-12-15,Terang,8,,4,Maya's Ace,WIN,9.76,15.01,1.20,60,1 of 2,1.20u,7.34,EARLY: $15 or shorter only
-2026-12-15,Terang,8,,4,Maya's Ace,WIN,12.20,15.01,0.28,14,2 of 2,1.48u,7.34,EARLY: $15 or shorter only
-2026-12-15,Terang,8,,10,Real Heir,WIN,9.69,43.76,1.20,60,1 of 3,1.20u,7.29,
-2026-12-15,Terang,8,,10,Real Heir,WIN,12.11,43.76,0.29,14,2 of 3,1.49u,7.29,
-2026-12-15,Terang,8,,10,Real Heir,WIN,16.05,43.76,1.49,74,3 of 3,2.98u,7.29,opens $16.05+ (2.2x ours): stake doubled
-2026-12-15,Terang,8,,12,Ride Like Michelle,WIN,13.49,15.01,0.46,23,1 of 1,0.46u,9.99,EARLY: $15 or shorter only
+2026-12-15,Terang,1,,10,Catch A Princess,WIN,8.69,39.45,1.36,68,1 of 3,1.36u,6.58,
+2026-12-15,Terang,1,,10,Catch A Princess,WIN,10.86,39.45,0.31,16,2 of 3,1.67u,6.58,
+2026-12-15,Terang,1,,10,Catch A Princess,WIN,14.47,39.45,1.67,84,3 of 3,3.34u,6.58,opens $14.47+ (2.2x ours): stake doubled
+2026-12-15,Terang,1,,1,Fire Type,WIN,13.00,57.86,0.88,44,1 of 2,0.88u,9.64,
+2026-12-15,Terang,1,,1,Fire Type,WIN,16.25,57.86,0.21,10,2 of 2,1.09u,9.64,
+2026-12-15,Terang,1,,7,Gun City,WIN,8.27,37.65,1.43,72,1 of 3,1.43u,6.27,
+2026-12-15,Terang,1,,7,Gun City,WIN,10.34,37.65,0.33,16,2 of 3,1.76u,6.27,
+2026-12-15,Terang,1,,7,Gun City,WIN,13.81,37.65,1.76,88,3 of 3,3.52u,6.27,opens $13.81+ (2.2x ours): stake doubled
+2026-12-15,Terang,1,,8,Victorious Dream,WIN,3.82,3.99,3.04,152,1 of 1,3.04u,3.17,opens under $4: edge 1.15
+2026-12-15,Terang,1,,8,Victorious Dream,WIN,4.03,19.00,3.31,166,1 of 3,3.31u,3.17,
+2026-12-15,Terang,1,,8,Victorious Dream,WIN,5.04,19.00,0.67,34,2 of 3,3.98u,3.17,
+2026-12-15,Terang,1,,8,Victorious Dream,WIN,6.97,19.00,3.98,199,3 of 3,7.96u,3.17,opens $6.97+ (2.2x ours): stake doubled
+2026-12-15,Terang,2,,8,Cracked It,WIN,10.72,48.14,1.08,54,1 of 2,1.08u,8.02,
+2026-12-15,Terang,2,,8,Cracked It,WIN,13.40,48.14,0.26,13,2 of 2,1.34u,8.02,
+2026-12-15,Terang,2,,11,Orchid Sky,WIN,6.70,30.79,1.82,91,1 of 3,1.82u,5.13,
+2026-12-15,Terang,2,,11,Orchid Sky,WIN,8.38,30.79,0.41,20,2 of 3,2.23u,5.13,
+2026-12-15,Terang,2,,11,Orchid Sky,WIN,11.29,30.79,2.23,112,3 of 3,4.46u,5.13,opens $11.29+ (2.2x ours): stake doubled
+2026-12-15,Terang,2,,7,Seven Day Rebels,WIN,11.40,15.01,1.01,50,1 of 1,1.01u,8.51,EARLY: $15 or shorter only
+2026-12-15,Terang,3,,1,Berardo,WIN,10.31,46.40,1.13,56,1 of 3,1.13u,7.73,
+2026-12-15,Terang,3,,1,Berardo,WIN,12.89,46.40,0.26,13,2 of 3,1.39u,7.73,
+2026-12-15,Terang,3,,1,Berardo,WIN,17.02,46.40,1.39,70,3 of 3,2.78u,7.73,opens $17.02+ (2.2x ours): stake doubled
+2026-12-15,Terang,3,,3,Magnusaurus Rex,WIN,7.31,33.45,1.65,82,1 of 3,1.65u,5.58,
+2026-12-15,Terang,3,,3,Magnusaurus Rex,WIN,9.14,33.45,0.37,18,2 of 3,2.02u,5.58,
+2026-12-15,Terang,3,,3,Magnusaurus Rex,WIN,12.27,33.45,2.02,101,3 of 3,4.04u,5.58,opens $12.27+ (2.2x ours): stake doubled
+2026-12-15,Terang,3,,14,Victimised,WIN,10.30,46.36,1.13,56,1 of 3,1.13u,7.73,
+2026-12-15,Terang,3,,14,Victimised,WIN,12.88,46.36,0.26,13,2 of 3,1.39u,7.73,
+2026-12-15,Terang,3,,14,Victimised,WIN,17.00,46.36,1.39,70,3 of 3,2.78u,7.73,opens $17.00+ (2.2x ours): stake doubled
+2026-12-15,Terang,4,,8,Chancellor,WIN,15.06,66.54,0.75,38,1 of 2,0.75u,11.09,
+2026-12-15,Terang,4,,8,Chancellor,WIN,18.82,66.54,0.18,9,2 of 2,0.93u,11.09,
+2026-12-15,Terang,4,,10,Crafty Queen,WIN,9.92,44.73,1.17,58,1 of 3,1.17u,7.46,
+2026-12-15,Terang,4,,10,Crafty Queen,WIN,12.40,44.73,0.28,14,2 of 3,1.45u,7.46,
+2026-12-15,Terang,4,,10,Crafty Queen,WIN,16.41,44.73,1.45,72,3 of 3,2.90u,7.46,opens $16.41+ (2.2x ours): stake doubled
+2026-12-15,Terang,4,,14,Runaway Rose,WIN,14.23,63.05,0.80,40,1 of 2,0.80u,10.51,
+2026-12-15,Terang,4,,14,Runaway Rose,WIN,17.79,63.05,0.19,10,2 of 2,0.99u,10.51,
+2026-12-15,Terang,5,,2,French Navy,WIN,11.51,51.53,1.00,50,1 of 2,1.00u,8.59,
+2026-12-15,Terang,5,,2,French Navy,WIN,14.39,51.53,0.24,12,2 of 2,1.24u,8.59,
+2026-12-15,Terang,5,,7,Hey Jessie,WIN,12.27,54.78,0.93,46,1 of 2,0.93u,9.13,
+2026-12-15,Terang,5,,7,Hey Jessie,WIN,15.34,54.78,0.23,12,2 of 2,1.16u,9.13,
+2026-12-15,Terang,5,,4,Ole Daze,WIN,8.26,37.58,1.44,72,1 of 3,1.44u,6.26,
+2026-12-15,Terang,5,,4,Ole Daze,WIN,10.32,37.58,0.33,16,2 of 3,1.77u,6.26,
+2026-12-15,Terang,5,,4,Ole Daze,WIN,13.78,37.58,1.77,88,3 of 3,3.54u,6.26,opens $13.78+ (2.2x ours): stake doubled
+2026-12-15,Terang,5,,1,Tempt The Gods,WIN,12.19,54.42,0.94,47,1 of 2,0.94u,9.07,
+2026-12-15,Terang,5,,1,Tempt The Gods,WIN,15.24,54.42,0.23,12,2 of 2,1.17u,9.07,
+2026-12-15,Terang,5,,8,Two To Tango,WIN,5.80,26.87,2.14,107,1 of 3,2.14u,4.48,
+2026-12-15,Terang,5,,8,Two To Tango,WIN,7.25,26.87,0.47,24,2 of 3,2.61u,4.48,
+2026-12-15,Terang,5,,8,Two To Tango,WIN,9.86,26.87,2.61,130,3 of 3,5.22u,4.48,opens $9.86+ (2.2x ours): stake doubled
+2026-12-15,Terang,6,,1,Accuser,WIN,18.48,80.86,0.61,30,1 of 2,0.61u,13.48,
+2026-12-15,Terang,6,,1,Accuser,WIN,23.10,80.86,0.14,7,2 of 2,0.75u,13.48,
+2026-12-15,Terang,6,,7,Dobkins,WIN,13.00,57.86,0.88,44,1 of 2,0.88u,9.64,
+2026-12-15,Terang,6,,7,Dobkins,WIN,16.25,57.86,0.21,10,2 of 2,1.09u,9.64,
+2026-12-15,Terang,6,,6,Girt By Sea,WIN,13.26,58.98,0.86,43,1 of 2,0.86u,9.83,
+2026-12-15,Terang,6,,6,Girt By Sea,WIN,16.57,58.98,0.21,10,2 of 2,1.07u,9.83,
+2026-12-15,Terang,6,,4,Romuald,WIN,18.83,82.31,0.59,30,1 of 2,0.59u,13.72,
+2026-12-15,Terang,6,,4,Romuald,WIN,23.54,82.31,0.15,8,2 of 2,0.74u,13.72,
+2026-12-15,Terang,6,,10,Skydream,WIN,4.38,20.58,2.98,149,1 of 3,2.98u,3.43,
+2026-12-15,Terang,6,,10,Skydream,WIN,5.47,20.58,0.63,32,2 of 3,3.61u,3.43,
+2026-12-15,Terang,6,,10,Skydream,WIN,7.55,20.58,3.61,180,3 of 3,7.22u,3.43,opens $7.55+ (2.2x ours): stake doubled
+2026-12-15,Terang,6,,11,Sotomayor,WIN,11.71,52.38,0.98,49,1 of 2,0.98u,8.73,
+2026-12-15,Terang,6,,11,Sotomayor,WIN,14.64,52.38,0.24,12,2 of 2,1.22u,8.73,
+2026-12-15,Terang,6,,5,Surfy Pete,WIN,18.43,80.65,0.61,30,1 of 2,0.61u,13.44,
+2026-12-15,Terang,6,,5,Surfy Pete,WIN,23.04,80.65,0.15,8,2 of 2,0.76u,13.44,
+2026-12-15,Terang,7,,7,Bee Admired,WIN,19.69,85.86,0.57,28,1 of 2,0.57u,14.31,
+2026-12-15,Terang,7,,7,Bee Admired,WIN,24.61,85.86,0.14,7,2 of 2,0.71u,14.31,
+2026-12-15,Terang,7,,11,Perfectly Fine,WIN,10.61,15.01,1.09,55,1 of 1,1.09u,7.95,EARLY: $15 or shorter only
+2026-12-15,Terang,7,,9,Racey Casey,WIN,7.78,35.51,1.53,76,1 of 3,1.53u,5.92,
+2026-12-15,Terang,7,,9,Racey Casey,WIN,9.72,35.51,0.36,18,2 of 3,1.89u,5.92,
+2026-12-15,Terang,7,,9,Racey Casey,WIN,13.03,35.51,1.89,94,3 of 3,3.78u,5.92,opens $13.03+ (2.2x ours): stake doubled
+2026-12-15,Terang,7,,10,Swoboda,WIN,6.65,15.01,1.83,92,1 of 3,1.83u,5.10,EARLY: $15 or shorter only
+2026-12-15,Terang,7,,10,Swoboda,WIN,8.31,15.01,0.41,20,2 of 3,2.24u,5.10,EARLY: $15 or shorter only
+2026-12-15,Terang,7,,10,Swoboda,WIN,11.22,15.01,2.24,112,3 of 3,4.48u,5.10,EARLY: $15 or shorter only; opens $11.22+ (2.2x ours): stake doubled
+2026-12-15,Terang,7,,6,Tennessee Song,WIN,5.51,25.59,2.27,114,1 of 3,2.27u,4.26,
+2026-12-15,Terang,7,,6,Tennessee Song,WIN,6.89,25.59,0.50,25,2 of 3,2.77u,4.26,
+2026-12-15,Terang,7,,6,Tennessee Song,WIN,9.39,25.59,2.77,138,3 of 3,5.54u,4.26,opens $9.39+ (2.2x ours): stake doubled
+2026-12-15,Terang,8,,3,Close To Midnight,WIN,16.64,73.16,0.68,34,1 of 2,0.68u,12.19,
+2026-12-15,Terang,8,,3,Close To Midnight,WIN,20.80,73.16,0.16,8,2 of 2,0.84u,12.19,
+2026-12-15,Terang,8,,5,Gaylord,WIN,19.74,86.09,0.57,28,1 of 2,0.57u,14.35,
+2026-12-15,Terang,8,,5,Gaylord,WIN,24.67,86.09,0.13,6,2 of 2,0.70u,14.35,
+2026-12-15,Terang,8,,4,Maya's Ace,WIN,9.37,15.01,1.25,62,1 of 2,1.25u,7.07,EARLY: $15 or shorter only
+2026-12-15,Terang,8,,4,Maya's Ace,WIN,11.71,15.01,0.29,14,2 of 2,1.54u,7.07,EARLY: $15 or shorter only
+2026-12-15,Terang,8,,10,Real Heir,WIN,9.43,42.64,1.24,62,1 of 3,1.24u,7.11,
+2026-12-15,Terang,8,,10,Real Heir,WIN,11.79,42.64,0.29,14,2 of 3,1.53u,7.11,
+2026-12-15,Terang,8,,10,Real Heir,WIN,15.64,42.64,1.53,76,3 of 3,3.06u,7.11,opens $15.64+ (2.2x ours): stake doubled
+2026-12-15,Terang,8,,12,Ride Like Michelle,WIN,13.56,15.01,0.46,23,1 of 1,0.46u,10.04,EARLY: $15 or shorter only
