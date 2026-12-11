@@ -40,7 +40,6 @@
 6|8|Jenni Of Avalon|False|False
 6|1|Red Stiletto|False|False
 6|4|Monsoon Reins|False|False
-6|6|Sheila|False|False
 6|11|Mexican Fiddler|True|False
 6|10|Disclevaboy|True|False
 6|3|Rebillyous|False|False

@@ -1,0 +1,125 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2026-12-12,Pakenham,2,,6,Assunta,WIN,5.72,15.01,2.18,109,1 of 3,2.18u,4.41,EARLY: $15 or shorter only
+2026-12-12,Pakenham,2,,6,Assunta,WIN,7.15,15.01,0.48,24,2 of 3,2.66u,4.41,EARLY: $15 or shorter only
+2026-12-12,Pakenham,2,,6,Assunta,WIN,9.72,15.01,2.66,133,3 of 3,5.32u,4.41,EARLY: $15 or shorter only; opens $9.72+ (2.2x ours): stake doubled
+2026-12-12,Pakenham,2,,2,Gin Twist,WIN,10.41,46.85,1.11,56,1 of 3,1.11u,7.81,
+2026-12-12,Pakenham,2,,2,Gin Twist,WIN,13.01,46.85,0.27,14,2 of 3,1.38u,7.81,
+2026-12-12,Pakenham,2,,2,Gin Twist,WIN,17.18,46.85,1.38,69,3 of 3,2.76u,7.81,opens $17.18+ (2.2x ours): stake doubled
+2026-12-12,Pakenham,2,,7,Heat Map,WIN,7.58,15.01,1.58,79,1 of 3,1.58u,5.78,EARLY: $15 or shorter only
+2026-12-12,Pakenham,2,,7,Heat Map,WIN,9.47,15.01,0.36,18,2 of 3,1.94u,5.78,EARLY: $15 or shorter only
+2026-12-12,Pakenham,2,,7,Heat Map,WIN,12.71,15.01,1.94,97,3 of 3,3.88u,5.78,EARLY: $15 or shorter only; opens $12.71+ (2.2x ours): stake doubled
+2026-12-12,Pakenham,2,,5,Mr Natural,WIN,12.99,57.80,0.88,44,1 of 2,0.88u,9.63,
+2026-12-12,Pakenham,2,,5,Mr Natural,WIN,16.24,57.80,0.21,10,2 of 2,1.09u,9.63,
+2026-12-12,Pakenham,2,,3,Running Rich,WIN,9.66,43.60,1.21,60,1 of 3,1.21u,7.27,
+2026-12-12,Pakenham,2,,3,Running Rich,WIN,12.07,43.60,0.28,14,2 of 3,1.49u,7.27,
+2026-12-12,Pakenham,2,,3,Running Rich,WIN,15.99,43.60,1.49,74,3 of 3,2.98u,7.27,opens $15.99+ (2.2x ours): stake doubled
+2026-12-12,Pakenham,2,,1,Valaroso,WIN,6.94,31.83,1.75,88,1 of 3,1.75u,5.30,
+2026-12-12,Pakenham,2,,1,Valaroso,WIN,8.68,31.83,0.39,20,2 of 3,2.14u,5.30,
+2026-12-12,Pakenham,2,,1,Valaroso,WIN,11.68,31.83,2.14,107,3 of 3,4.28u,5.30,opens $11.68+ (2.2x ours): stake doubled
+2026-12-12,Pakenham,3,,8,Bold Strike,WIN,5.56,25.77,2.25,112,1 of 3,2.25u,4.30,
+2026-12-12,Pakenham,3,,8,Bold Strike,WIN,6.95,25.77,0.50,25,2 of 3,2.75u,4.30,
+2026-12-12,Pakenham,3,,8,Bold Strike,WIN,9.46,25.77,2.75,138,3 of 3,5.50u,4.30,opens $9.46+ (2.2x ours): stake doubled
+2026-12-12,Pakenham,3,,4,Brave Danza,WIN,11.68,52.26,0.98,49,1 of 2,0.98u,8.71,
+2026-12-12,Pakenham,3,,4,Brave Danza,WIN,14.60,52.26,0.24,12,2 of 2,1.22u,8.71,
+2026-12-12,Pakenham,3,,3,Houdini,WIN,9.36,42.35,1.25,62,1 of 3,1.25u,7.06,
+2026-12-12,Pakenham,3,,3,Houdini,WIN,11.70,42.35,0.29,14,2 of 3,1.54u,7.06,
+2026-12-12,Pakenham,3,,3,Houdini,WIN,15.53,42.35,1.54,77,3 of 3,3.08u,7.06,opens $15.53+ (2.2x ours): stake doubled
+2026-12-12,Pakenham,3,,6,Jareth,WIN,6.33,29.17,1.94,97,1 of 3,1.94u,4.86,
+2026-12-12,Pakenham,3,,6,Jareth,WIN,7.91,29.17,0.43,22,2 of 3,2.37u,4.86,
+2026-12-12,Pakenham,3,,6,Jareth,WIN,10.70,29.17,2.37,118,3 of 3,4.74u,4.86,opens $10.70+ (2.2x ours): stake doubled
+2026-12-12,Pakenham,3,,1,Oceana Dream,WIN,10.80,48.49,1.07,54,1 of 2,1.07u,8.08,
+2026-12-12,Pakenham,3,,1,Oceana Dream,WIN,13.50,48.49,0.26,13,2 of 2,1.33u,8.08,
+2026-12-12,Pakenham,3,,7,Pariah Pearl,WIN,17.60,77.20,0.64,32,1 of 2,0.64u,12.87,
+2026-12-12,Pakenham,3,,7,Pariah Pearl,WIN,22.00,77.20,0.15,8,2 of 2,0.79u,12.87,
+2026-12-12,Pakenham,4,,4,Breathless Spirit,WIN,19.02,83.10,0.59,30,1 of 2,0.59u,13.85,
+2026-12-12,Pakenham,4,,4,Breathless Spirit,WIN,23.77,83.10,0.14,7,2 of 2,0.73u,13.85,
+2026-12-12,Pakenham,4,,11,Ichnusa,WIN,2.91,3.99,4.35,217,1 of 2,4.35u,2.45,opens under $4: edge 1.15
+2026-12-12,Pakenham,4,,11,Ichnusa,WIN,3.64,3.99,1.03,52,2 of 2,5.38u,2.45,opens under $4: edge 1.15
+2026-12-12,Pakenham,4,,11,Ichnusa,WIN,4.00,14.67,4.71,236,1 of 3,4.71u,2.45,
+2026-12-12,Pakenham,4,,11,Ichnusa,WIN,4.00,14.67,0.86,43,2 of 3,5.57u,2.45,
+2026-12-12,Pakenham,4,,11,Ichnusa,WIN,5.38,14.67,4.43,222,3 of 3,10.00u,2.45,opens $5.38+ (2.2x ours): stake doubled
+2026-12-12,Pakenham,4,,9,Inevitable Award,WIN,19.33,84.38,0.58,29,1 of 2,0.58u,14.06,
+2026-12-12,Pakenham,4,,9,Inevitable Award,WIN,24.16,84.38,0.14,7,2 of 2,0.72u,14.06,
+2026-12-12,Pakenham,4,,5,Silvasista,WIN,15.26,67.38,0.74,37,1 of 2,0.74u,11.23,
+2026-12-12,Pakenham,4,,5,Silvasista,WIN,19.07,67.38,0.18,9,2 of 2,0.92u,11.23,
+2026-12-12,Pakenham,4,,12,Yahoo Bar,WIN,19.77,86.20,0.56,28,1 of 2,0.56u,14.37,
+2026-12-12,Pakenham,4,,12,Yahoo Bar,WIN,24.71,86.20,0.14,7,2 of 2,0.70u,14.37,
+2026-12-12,Pakenham,5,,5,Fieldelo,WIN,7.84,15.01,1.52,76,1 of 3,1.52u,5.96,EARLY: $15 or shorter only
+2026-12-12,Pakenham,5,,5,Fieldelo,WIN,9.80,15.01,0.35,18,2 of 3,1.87u,5.96,EARLY: $15 or shorter only
+2026-12-12,Pakenham,5,,5,Fieldelo,WIN,13.12,15.01,1.87,94,3 of 3,3.74u,5.96,EARLY: $15 or shorter only; opens $13.12+ (2.2x ours): stake doubled
+2026-12-12,Pakenham,5,,4,Mathematician,WIN,2.65,3.99,4.94,247,1 of 2,4.94u,2.24,EARLY: $15 or shorter only; opens under $4: edge 1.15
+2026-12-12,Pakenham,5,,4,Mathematician,WIN,3.31,3.99,1.12,56,2 of 2,6.06u,2.24,EARLY: $15 or shorter only; opens under $4: edge 1.15
+2026-12-12,Pakenham,5,,4,Mathematician,WIN,4.00,13.43,5.35,268,1 of 3,5.35u,2.24,EARLY: $15 or shorter only
+2026-12-12,Pakenham,5,,4,Mathematician,WIN,4.00,13.43,0.94,47,2 of 3,6.29u,2.24,EARLY: $15 or shorter only
+2026-12-12,Pakenham,5,,4,Mathematician,WIN,4.93,13.43,3.71,186,3 of 3,10.00u,2.24,EARLY: $15 or shorter only; opens $4.93+ (2.2x ours): stake doubled
+2026-12-12,Pakenham,5,,13,Prestige Lucky,WIN,13.56,60.25,0.84,42,1 of 2,0.84u,10.04,
+2026-12-12,Pakenham,5,,13,Prestige Lucky,WIN,16.95,60.25,0.20,10,2 of 2,1.04u,10.04,
+2026-12-12,Pakenham,5,,7,Wintery,WIN,19.84,86.51,0.56,28,1 of 2,0.56u,14.42,
+2026-12-12,Pakenham,5,,7,Wintery,WIN,24.80,86.51,0.14,7,2 of 2,0.70u,14.42,
+2026-12-12,Pakenham,6,,4,Alero,WIN,8.65,39.28,1.36,68,1 of 3,1.36u,6.55,
+2026-12-12,Pakenham,6,,4,Alero,WIN,10.81,39.28,0.32,16,2 of 3,1.68u,6.55,
+2026-12-12,Pakenham,6,,4,Alero,WIN,14.41,39.28,1.68,84,3 of 3,3.36u,6.55,opens $14.41+ (2.2x ours): stake doubled
+2026-12-12,Pakenham,6,,6,Arcandam,WIN,12.30,15.01,0.51,26,1 of 1,0.51u,9.15,EARLY: $15 or shorter only
+2026-12-12,Pakenham,6,,8,Befuddle,WIN,11.14,49.97,1.04,52,1 of 2,1.04u,8.33,
+2026-12-12,Pakenham,6,,8,Befuddle,WIN,13.93,49.97,0.24,12,2 of 2,1.28u,8.33,
+2026-12-12,Pakenham,6,,3,Laa De Sha,WIN,8.97,40.66,1.31,66,1 of 3,1.31u,6.78,
+2026-12-12,Pakenham,6,,3,Laa De Sha,WIN,11.21,40.66,0.31,16,2 of 3,1.62u,6.78,
+2026-12-12,Pakenham,6,,3,Laa De Sha,WIN,14.91,40.66,1.62,81,3 of 3,3.24u,6.78,opens $14.91+ (2.2x ours): stake doubled
+2026-12-12,Pakenham,6,,7,Royal Sway,WIN,5.44,15.01,2.31,116,1 of 3,2.31u,4.21,EARLY: $15 or shorter only
+2026-12-12,Pakenham,6,,7,Royal Sway,WIN,6.80,15.01,0.50,25,2 of 3,2.81u,4.21,EARLY: $15 or shorter only
+2026-12-12,Pakenham,6,,7,Royal Sway,WIN,9.27,15.01,2.81,140,3 of 3,5.62u,4.21,EARLY: $15 or shorter only; opens $9.27+ (2.2x ours): stake doubled
+2026-12-12,Pakenham,7,,12,Everain,WIN,15.11,66.78,0.75,38,1 of 2,0.75u,11.13,
+2026-12-12,Pakenham,7,,12,Everain,WIN,18.89,66.78,0.18,9,2 of 2,0.93u,11.13,
+2026-12-12,Pakenham,7,,9,Ferivia,WIN,14.95,66.10,0.76,38,1 of 2,0.76u,11.02,
+2026-12-12,Pakenham,7,,9,Ferivia,WIN,18.69,66.10,0.18,9,2 of 2,0.94u,11.02,
+2026-12-12,Pakenham,7,,13,Kokako,WIN,7.11,15.01,1.70,85,1 of 3,1.70u,5.43,EARLY: $15 or shorter only
+2026-12-12,Pakenham,7,,13,Kokako,WIN,8.89,15.01,0.38,19,2 of 3,2.08u,5.43,EARLY: $15 or shorter only
+2026-12-12,Pakenham,7,,13,Kokako,WIN,11.96,15.01,2.08,104,3 of 3,4.16u,5.43,EARLY: $15 or shorter only; opens $11.96+ (2.2x ours): stake doubled
+2026-12-12,Pakenham,7,,10,Mainmankash,WIN,17.22,75.58,0.65,32,1 of 2,0.65u,12.60,
+2026-12-12,Pakenham,7,,10,Mainmankash,WIN,21.52,75.58,0.16,8,2 of 2,0.81u,12.60,
+2026-12-12,Pakenham,7,,3,Stoli Bolli,WIN,10.69,15.01,1.08,54,1 of 1,1.08u,8.00,EARLY: $15 or shorter only
+2026-12-12,Pakenham,7,,6,Sweethearted,WIN,11.68,52.26,0.98,49,1 of 2,0.98u,8.71,
+2026-12-12,Pakenham,7,,6,Sweethearted,WIN,14.60,52.26,0.24,12,2 of 2,1.22u,8.71,
+2026-12-12,Pakenham,8,,2,General Salute,WIN,4.98,23.23,2.56,128,1 of 3,2.56u,3.87,
+2026-12-12,Pakenham,8,,2,General Salute,WIN,6.23,23.23,0.55,28,2 of 3,3.11u,3.87,
+2026-12-12,Pakenham,8,,2,General Salute,WIN,8.52,23.23,3.11,156,3 of 3,6.22u,3.87,opens $8.52+ (2.2x ours): stake doubled
+2026-12-12,Pakenham,8,,3,Ndola,WIN,18.85,82.38,0.59,30,1 of 2,0.59u,13.73,
+2026-12-12,Pakenham,8,,3,Ndola,WIN,23.56,82.38,0.15,8,2 of 2,0.74u,13.73,
+2026-12-12,Pakenham,8,,5,Recon,WIN,13.25,58.90,0.86,43,1 of 2,0.86u,9.82,
+2026-12-12,Pakenham,8,,5,Recon,WIN,16.56,58.90,0.21,10,2 of 2,1.07u,9.82,
+2026-12-12,Pakenham,8,,9,Run Harry Run,WIN,14.20,62.94,0.80,40,1 of 2,0.80u,10.49,
+2026-12-12,Pakenham,8,,9,Run Harry Run,WIN,17.75,62.94,0.19,10,2 of 2,0.99u,10.49,
+2026-12-12,Pakenham,8,,1,Warnie,WIN,8.66,39.33,1.36,68,1 of 3,1.36u,6.55,
+2026-12-12,Pakenham,8,,1,Warnie,WIN,10.82,39.33,0.32,16,2 of 3,1.68u,6.55,
+2026-12-12,Pakenham,8,,1,Warnie,WIN,14.43,39.33,1.68,84,3 of 3,3.36u,6.55,opens $14.43+ (2.2x ours): stake doubled
+2026-12-12,Pakenham,8,,8,Zou Sensation,WIN,19.78,86.26,0.56,28,1 of 2,0.56u,14.38,
+2026-12-12,Pakenham,8,,8,Zou Sensation,WIN,24.73,86.26,0.14,7,2 of 2,0.70u,14.38,
+2026-12-12,Pakenham,9,,7,Bring Forth,WIN,19.41,84.72,0.58,29,1 of 2,0.58u,14.12,
+2026-12-12,Pakenham,9,,7,Bring Forth,WIN,24.26,84.72,0.14,7,2 of 2,0.72u,14.12,
+2026-12-12,Pakenham,9,,5,Goldenstatewarrior,WIN,11.61,51.98,0.99,50,1 of 2,0.99u,8.66,
+2026-12-12,Pakenham,9,,5,Goldenstatewarrior,WIN,14.51,51.98,0.24,12,2 of 2,1.23u,8.66,
+2026-12-12,Pakenham,9,,8,Grand Pierro,WIN,17.13,75.22,0.66,33,1 of 2,0.66u,12.54,
+2026-12-12,Pakenham,9,,8,Grand Pierro,WIN,21.41,75.22,0.16,8,2 of 2,0.82u,12.54,
+2026-12-12,Pakenham,9,,3,Highland Bling,WIN,16.26,71.57,0.69,34,1 of 2,0.69u,11.93,
+2026-12-12,Pakenham,9,,3,Highland Bling,WIN,20.33,71.57,0.17,8,2 of 2,0.86u,11.93,
+2026-12-12,Pakenham,9,,9,House Of Lords,WIN,12.97,57.73,0.88,44,1 of 2,0.88u,9.62,
+2026-12-12,Pakenham,9,,9,House Of Lords,WIN,16.21,57.73,0.21,10,2 of 2,1.09u,9.62,
+2026-12-12,Pakenham,9,,4,Saganti,WIN,7.76,35.44,1.54,77,1 of 3,1.54u,5.91,
+2026-12-12,Pakenham,9,,4,Saganti,WIN,9.70,35.44,0.35,18,2 of 3,1.89u,5.91,
+2026-12-12,Pakenham,9,,4,Saganti,WIN,13.00,35.44,1.89,94,3 of 3,3.78u,5.91,opens $13.00+ (2.2x ours): stake doubled
+2026-12-12,Pakenham,9,,6,Single Choice,WIN,6.71,30.83,1.82,91,1 of 3,1.82u,5.14,
+2026-12-12,Pakenham,9,,6,Single Choice,WIN,8.39,30.83,0.40,20,2 of 3,2.22u,5.14,
+2026-12-12,Pakenham,9,,6,Single Choice,WIN,11.31,30.83,2.22,111,3 of 3,4.44u,5.14,opens $11.31+ (2.2x ours): stake doubled
+2026-12-12,Pakenham,9,,2,Smokin' Romans,WIN,14.99,66.27,0.75,38,1 of 2,0.75u,11.04,
+2026-12-12,Pakenham,9,,2,Smokin' Romans,WIN,18.74,66.27,0.19,10,2 of 2,0.94u,11.04,
+2026-12-12,Pakenham,9,,1,Torranzino,WIN,16.83,73.95,0.67,34,1 of 2,0.67u,12.33,
+2026-12-12,Pakenham,9,,1,Torranzino,WIN,21.04,73.95,0.16,8,2 of 2,0.83u,12.33,
+2026-12-12,Pakenham,10,,10,Haaracaine,WIN,11.35,50.87,1.01,50,1 of 2,1.01u,8.48,
+2026-12-12,Pakenham,10,,10,Haaracaine,WIN,14.19,50.87,0.25,12,2 of 2,1.26u,8.48,
+2026-12-12,Pakenham,10,,14,Lario,WIN,16.24,71.51,0.69,34,1 of 2,0.69u,11.92,
+2026-12-12,Pakenham,10,,14,Lario,WIN,20.30,71.51,0.17,8,2 of 2,0.86u,11.92,
+2026-12-12,Pakenham,10,,3,Roadcone,WIN,11.01,49.39,1.05,52,1 of 2,1.05u,8.23,
+2026-12-12,Pakenham,10,,3,Roadcone,WIN,13.76,49.39,0.25,12,2 of 2,1.30u,8.23,
+2026-12-12,Pakenham,10,,6,Test Of Love,WIN,4.71,22.01,2.75,138,1 of 3,2.75u,3.67,
+2026-12-12,Pakenham,10,,6,Test Of Love,WIN,5.89,22.01,0.57,28,2 of 3,3.32u,3.67,
+2026-12-12,Pakenham,10,,6,Test Of Love,WIN,8.08,22.01,3.32,166,3 of 3,6.64u,3.67,opens $8.08+ (2.2x ours): stake doubled

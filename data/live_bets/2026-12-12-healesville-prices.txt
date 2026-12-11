@@ -41,11 +41,10 @@
 6, Jenni Of Avalon, 0, 0
 6, Red Stiletto, 0, 0
 6, Monsoon Reins, 0, 0
-6, Sheila, 0, 0
-6, Mexican Fiddler, SCR
-6, Disclevaboy, SCR
+6, Mexican Fiddler, 0, 0
+6, Disclevaboy, 0, 0
 6, Rebillyous, 0, 0
 6, Foggy Bottom, 0, 0
-6, Distant Dream, SCR
+6, Distant Dream, 0, 0
 6, Flying D'amore, 0, 0
-6, Smart Asset, SCR
+6, Smart Asset, 0, 0

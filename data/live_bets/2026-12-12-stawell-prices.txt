@@ -1,93 +1,91 @@
 # Stawell Sat 12 Dec, official going, final fields; market open in R1,2,3,4,5,6,7; PROVISIONAL: 1 runners without a rider; PAPER ONLY (the model has 40 races at this venue, 0 since the 3 Jun holdout)
-1, Whata Stretch, 31.00, 31.00, fk_open 101.00
-1, See What Happens, 151.00, 151.00, fk_open 151.00
-1, Victory Blues, 151.00, 151.00, fk_open 151.00
-1, She's Loaded, 1.80, 1.80, fk_open 1.80
-1, Chichi Shindig, 9.00, 9.00, fk_open 6.50
-1, Five Landings, 151.00, 151.00, fk_open 151.00
-1, Bidu, 14.00, 14.00, fk_open 21.00
+1, Whata Stretch, 31.00, 31.00, fk_open 101.00 tab_open 101
+1, See What Happens, 151.00, 151.00, fk_open 151.00 tab_open 151
+1, Victory Blues, 151.00, 151.00, fk_open 151.00 tab_open 151
+1, She's Loaded, 1.80, 1.80, fk_open 1.80 tab_open 1.8
+1, Chichi Shindig, 9.00, 9.00, fk_open 6.50 tab_open 6.5
+1, Five Landings, 151.00, 151.00, fk_open 151.00 tab_open 151
+1, Bidu, 14.00, 14.00, fk_open 21.00 tab_open 21
 1, Enzo Charley, SCR, fk_open 5.50
-1, Baltic Emperor, 4.20, 4.20, fk_open 3.20
-1, Everrose, 19.00, 19.00, fk_open 16.00
-1, The Mad King, 81.00, 81.00, fk_open 126.00
-1, Luna Doro, 9.50, 9.50, fk_open 13.00
-1, Essence Of Irish, 20.00, 20.00, fk_open 15.00
-2, Glowing Command, 61.00, 61.00, fk_open 41.00
-2, Malbec, SCR, fk_open 126.00
-2, Madame Makwela, 101.00, 101.00, fk_open 61.00
-2, Lady Colonist, 3.10, 3.10, fk_open 4.20
-2, Engineering Marvel, 7.50, 7.50, fk_open 5.50
-2, Helichrysum, 21.00, 21.00, fk_open 12.00
-2, Hopkins Star, SCR, fk_open 10.00
-2, Charming Chords, 41.00, 41.00, fk_open 51.00
-2, Lakes Entrance, 8.50, 8.50, fk_open 4.80
-2, Hot Spirit, 7.00, 7.00, fk_open 10.00
-2, Lucindra, 6.50, 6.50, fk_open 4.80
-2, Miss Fine, 34.00, 34.00, fk_open 26.00
-2, Mistadeel, 4.20, 4.20, fk_open 4.60
-3, All Moonlite, 6.50, 6.50, fk_open 8.75
-3, Conjurer, 51.00, 51.00, fk_open 26.00
-3, Wizardess, 41.00, 41.00, fk_open 32.50
-3, Lord Lonny, 26.00, 26.00, fk_open 21.00
-3, Path To Victory, 14.00, 14.00, fk_open 21.00
-3, He's On Song, 18.00, 18.00, fk_open 8.75
-3, Aitana, 34.00, 34.00, fk_open 32.50
-3, Maggie Moo, 14.00, 14.00, fk_open 18.50
-3, Intervened, 5.00, 5.00, fk_open 4.30
-3, Reward Drawer, 101.00, 101.00, fk_open 56.00
-3, Classical Power, 14.00, 14.00, fk_open 15.00
-3, Ardad Ned, 2.05, 2.05, fk_open 2.15
-3, King Leonidas, 23.00, 23.00, fk_open 17.00
-4, Duhlata, 51.00, 51.00, fk_open 34.00
-4, Final Impact, 126.00, 126.00, fk_open 81.00
-4, Semper Fortis, 13.00, 13.00, fk_open 14.00
-4, Amphactor, 10.00, 10.00, fk_open 12.00
-4, Bellakai, 34.00, 34.00, fk_open 26.00
-4, Circa, 31.00, 31.00, fk_open 26.00
-4, Kawhia, 26.00, 26.00, fk_open 26.00
-4, Monsun's Pride, 2.60, 2.60, fk_open 3.70
-4, Paltinian, 5.00, 5.00, fk_open 4.00
-4, Idling Behind, 5.50, 5.50, fk_open 4.40
-4, Eminent Ella, 18.00, 18.00, fk_open 9.00
-4, Tulchan, 35.00, 35.00, fk_open 21.00
-4, Littlebitcheeky, 13.00, 13.00, fk_open 10.00
+1, Baltic Emperor, SCR, fk_open 3.20
+1, Everrose, SCR, fk_open 16.00
+1, The Mad King, 81.00, 81.00, fk_open 126.00 tab_open 126
+1, Luna Doro, 9.50, 9.50, fk_open 13.00 tab_open 13
+1, Essence Of Irish, 20.00, 20.00, fk_open 15.00 tab_open 15
+2, Glowing Command, 41.00, 41.00, fk_open 41.00 tab_open 41
+2, Malbec, 151.00, 151.00, fk_open 126.00 tab_open 126
+2, Madame Makwela, 61.00, 61.00, fk_open 61.00 tab_open 61
+2, Lady Colonist, 3.10, 3.10, fk_open 4.20 tab_open 4.2
+2, Engineering Marvel, 7.00, 7.00, fk_open 5.50 tab_open 5.5
+2, Helichrysum, 20.00, 20.00, fk_open 12.00 tab_open 12
+2, Hopkins Star, 15.00, 15.00, fk_open 10.00 tab_open 10
+2, Charming Chords, 34.00, 34.00, fk_open 51.00 tab_open 51
+2, Hot Spirit, 6.50, 6.50, fk_open 10.00 tab_open 10
+2, Lucindra, 6.00, 6.00, fk_open 4.80 tab_open 4.8
+2, Miss Fine, 31.00, 31.00, fk_open 26.00 tab_open 26
+2, Mistadeel, 4.00, 4.00, fk_open 4.60 tab_open 4.6
+3, All Moonlite, 6.50, 6.50, fk_open 8.75 tab_open 8.5
+3, Conjurer, 61.00, 61.00, fk_open 26.00 tab_open 26
+3, Wizardess, 41.00, 41.00, fk_open 32.50 tab_open 31
+3, Lord Lonny, 26.00, 26.00, fk_open 21.00 tab_open 21
+3, Path To Victory, 17.00, 17.00, fk_open 21.00 tab_open 21
+3, He's On Song, 20.00, 20.00, fk_open 8.75 tab_open 8.5
+3, Aitana, 26.00, 26.00, fk_open 32.50 tab_open 31
+3, Maggie Moo, 14.00, 14.00, fk_open 18.50 tab_open 23
+3, Intervened, 5.00, 5.00, fk_open 4.30 tab_open 4.2
+3, Reward Drawer, 101.00, 101.00, fk_open 56.00 tab_open 51
+3, Classical Power, 14.00, 14.00, fk_open 15.00 tab_open 15
+3, Ardad Ned, 2.00, 2.00, fk_open 2.15 tab_open 2.15
+3, King Leonidas, 26.00, 26.00, fk_open 17.00 tab_open 17
+4, Duhlata, 71.00, 71.00, fk_open 34.00 tab_open 34
+4, Final Impact, 151.00, 151.00, fk_open 81.00 tab_open 81
+4, Semper Fortis, 9.50, 9.50, fk_open 14.00 tab_open 14
+4, Amphactor, 9.50, 9.50, fk_open 12.00 tab_open 12
+4, Bellakai, 34.00, 34.00, fk_open 26.00 tab_open 26
+4, Circa, 31.00, 31.00, fk_open 26.00 tab_open 26
+4, Kawhia, 26.00, 26.00, fk_open 26.00 tab_open 26
+4, Monsun's Pride, 2.60, 2.60, fk_open 3.70 tab_open 3.7
+4, Paltinian, 5.00, 5.00, fk_open 4.00 tab_open 4
+4, Idling Behind, 5.50, 5.50, fk_open 4.40 tab_open 4.4
+4, Eminent Ella, 21.00, 21.00, fk_open 9.00 tab_open 9
+4, Tulchan, 35.00, 35.00, fk_open 21.00 tab_open 21
+4, Littlebitcheeky, 11.00, 11.00, fk_open 10.00 tab_open 10
 5, They Call Me Dusty, SCR, fk_open 24.91
-5, Bell's Bighouse, 23.00, 23.00, fk_open 21.18
-5, Geegees Hisword, 26.00, 26.00, fk_open 15.64
-5, Savethebesttillast, 6.50, 6.50, fk_open 6.59
-5, King Alla, 11.00, 11.00, fk_open 9.59
-5, Flying Shelby, 34.00, 34.00, fk_open 31.25
-5, Ring The Sheriff, 16.00, 16.00, fk_open 13.09
-5, Steely Hustler, 3.50, 3.50, fk_open 3.82
+5, Bell's Bighouse, 23.00, 23.00, fk_open 21.18 tab_open 23
+5, Geegees Hisword, 31.00, 31.00, fk_open 15.64 tab_open 13
+5, Savethebesttillast, 6.50, 6.50, fk_open 6.59 tab_open 6.5
+5, King Alla, 11.00, 11.00, fk_open 9.59 tab_open 9
+5, Flying Shelby, 31.00, 31.00, fk_open 31.25 tab_open 31
+5, Ring The Sheriff, 17.00, 17.00, fk_open 13.09 tab_open 12
+5, Steely Hustler, 3.50, 3.50, fk_open 3.82 tab_open 3.6
 5, Serin, SCR, fk_open 37.27
-5, First Return, 51.00, 51.00, fk_open 48.08
-5, Triomphe, 23.00, 23.00, fk_open 26.42
-5, Tudaya, 3.60, 3.60, fk_open 3.40
-5, Blue Typhoon, 7.50, 7.50, fk_open 7.13
-5, Hellish Lee, 13.00, 13.00, fk_open 11.09
-6, Galaxy Turf, SCR, fk_open 61.00
-6, Imacreedytwo, 13.00, 13.00, fk_open 12.00
-6, Asawin, 5.00, 5.00, fk_open 6.50
-6, Dazzling Sky, 46.00, 46.00, fk_open 26.00
-6, Snappy Beau, 9.00, 9.00, fk_open 8.50
-6, Ville De Lumiere, 7.50, 7.50, fk_open 6.00
-6, Minato, 12.00, 12.00, fk_open 8.50
-6, Grumpyoldcol, 6.00, 6.00, fk_open 4.60
-6, Positive Image, 5.00, 5.00, fk_open 5.50
-6, Fox Phire, 4.80, 4.80, fk_open 4.20
-7, Sugar And Sweet, 9.00, 9.00, fk_open 8.50
-7, Full Of Dash, SCR, fk_open 51.00
-7, Hay Joe, 13.00, 13.00, fk_open 11.00
-7, Ambello, 14.00, 14.00, fk_open 12.00
-7, Take The Prize, 61.00, 61.00, fk_open 51.00
-7, Spinhof, 34.00, 34.00, fk_open 23.00
-7, Imminent Storm, 6.50, 6.50, fk_open 4.00
-7, French Love, SCR, fk_open 51.00
-7, Whiskey And Beer, 19.00, 19.00, fk_open 16.00
-7, Snappy Pierro, 4.20, 4.20, fk_open 5.00
-7, Hidden Comfort, 34.00, 34.00, fk_open 31.00
-7, Misty Emotions, 5.00, 5.00, fk_open 4.40
-7, Sweet City Dancer, SCR, fk_open 15.00
-7, Foxiet, 46.00, 46.00, fk_open 31.00
-7, Krasnoludek, 9.50, 9.50, fk_open 8.50
-7, Sweet But Sassy, 11.00, 11.00, fk_open 16.00
+5, First Return, 51.00, 51.00, fk_open 48.08 tab_open 41
+5, Triomphe, 23.00, 23.00, fk_open 26.42 tab_open 26
+5, Tudaya, 3.40, 3.40, fk_open 3.40 tab_open 4
+5, Blue Typhoon, 7.50, 7.50, fk_open 7.13 tab_open 6.5
+5, Hellish Lee, 13.00, 13.00, fk_open 11.09 tab_open 11
+6, Galaxy Turf, 81.00, 81.00, fk_open 61.00 tab_open 61
+6, Imacreedytwo, 12.00, 12.00, fk_open 12.00 tab_open 12
+6, Asawin, 5.00, 5.00, fk_open 6.50 tab_open 6.5
+6, Dazzling Sky, 61.00, 61.00, fk_open 26.00 tab_open 26
+6, Snappy Beau, 8.50, 8.50, fk_open 8.50 tab_open 8.5
+6, Ville De Lumiere, 6.00, 6.00, fk_open 6.00 tab_open 6
+6, Minato, 15.00, 15.00, fk_open 8.50 tab_open 8.5
+6, Grumpyoldcol, 6.50, 6.50, fk_open 4.60 tab_open 4.6
+6, Positive Image, 4.80, 4.80, fk_open 5.50 tab_open 5.5
+6, Fox Phire, 4.80, 4.80, fk_open 4.20 tab_open 4.2
+7, Sugar And Sweet, 10.00, 10.00, fk_open 8.50 tab_open 8.5
+7, Full Of Dash, 67.00, 67.00, fk_open 51.00 tab_open 51
+7, Hay Joe, 10.00, 10.00, fk_open 11.00 tab_open 11
+7, Ambello, SCR, fk_open 12.00
+7, Take The Prize, 81.00, 81.00, fk_open 51.00 tab_open 51
+7, Spinhof, SCR, fk_open 23.00
+7, Imminent Storm, 7.50, 7.50, fk_open 4.00 tab_open 4
+7, French Love, 46.00, 46.00, fk_open 51.00 tab_open 51
+7, Whiskey And Beer, 19.00, 19.00, fk_open 16.00 tab_open 16
+7, Snappy Pierro, 3.40, 3.40, fk_open 5.00 tab_open 5
+7, Hidden Comfort, 34.00, 34.00, fk_open 31.00 tab_open 31
+7, Misty Emotions, 4.20, 4.20, fk_open 4.40 tab_open 4.4
+7, Foxiet, 61.00, 61.00, fk_open 31.00 tab_open 31
+7, Krasnoludek, 11.00, 11.00, fk_open 8.50 tab_open 8.5
+7, Sweet But Sassy, 11.00, 11.00, fk_open 16.00 tab_open 16

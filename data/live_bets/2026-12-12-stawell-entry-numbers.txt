@@ -5,9 +5,9 @@
 1|1|Chichi Shindig|False|False
 1|2|Five Landings|False|False
 1|8|Bidu|False|False
-1|13|Enzo Charley|True|False
-1|4|Baltic Emperor|False|False
-1|12|Everrose|False|False
+1|13|Enzo Charley|True|True
+1|4|Baltic Emperor|False|True
+1|12|Everrose|False|True
 1|7|The Mad King|False|False
 1|6|Luna Doro|False|False
 1|5|Essence Of Irish|False|False
@@ -19,7 +19,6 @@
 2|7|Helichrysum|False|False
 2|14|Hopkins Star|True|False
 2|6|Charming Chords|False|False
-2|3|Lakes Entrance|False|False
 2|8|Hot Spirit|False|False
 2|10|Lucindra|False|False
 2|12|Miss Fine|False|False
@@ -50,7 +49,7 @@
 4|6|Eminent Ella|False|False
 4|8|Tulchan|False|False
 4|5|Littlebitcheeky|False|False
-5|14|They Call Me Dusty|True|False
+5|14|They Call Me Dusty|True|True
 5|7|Bell's Bighouse|False|False
 5|8|Geegees Hisword|False|False
 5|6|Savethebesttillast|False|False
@@ -58,7 +57,7 @@
 5|9|Flying Shelby|False|False
 5|5|Ring The Sheriff|False|False
 5|11|Steely Hustler|False|False
-5|15|Serin|True|False
+5|15|Serin|True|True
 5|12|First Return|False|False
 5|10|Triomphe|False|False
 5|3|Tudaya|False|False
@@ -77,16 +76,15 @@
 7|9|Sugar And Sweet|False|False
 7|14|Full Of Dash|True|False
 7|1|Hay Joe|False|False
-7|7|Ambello|False|False
+7|7|Ambello|False|True
 7|10|Take The Prize|False|False
-7|5|Spinhof|False|False
+7|5|Spinhof|False|True
 7|2|Imminent Storm|False|False
 7|16|French Love|True|False
 7|12|Whiskey And Beer|False|False
 7|11|Snappy Pierro|False|False
 7|8|Hidden Comfort|False|False
 7|4|Misty Emotions|False|False
-7|15|Sweet City Dancer|True|False
 7|13|Foxiet|False|False
 7|3|Krasnoludek|False|False
 7|6|Sweet But Sassy|False|False

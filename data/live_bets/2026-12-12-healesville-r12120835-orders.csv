@@ -1,0 +1,76 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2026-12-12,Healesville,1,,1,Downtown Man,WIN,6.44,29.68,1.90,95,1 of 3,1.90u,4.95,
+2026-12-12,Healesville,1,,1,Downtown Man,WIN,8.05,29.68,0.42,21,2 of 3,2.32u,4.95,
+2026-12-12,Healesville,1,,1,Downtown Man,WIN,10.89,29.68,2.32,116,3 of 3,4.64u,4.95,opens $10.89+ (2.2x ours): stake doubled
+2026-12-12,Healesville,1,,4,Enough War,WIN,13.39,59.51,0.85,42,1 of 2,0.85u,9.92,
+2026-12-12,Healesville,1,,4,Enough War,WIN,16.74,59.51,0.21,10,2 of 2,1.06u,9.92,
+2026-12-12,Healesville,1,,3,Librarchy's Dancer,WIN,5.29,24.60,2.38,119,1 of 3,2.38u,4.10,
+2026-12-12,Healesville,1,,3,Librarchy's Dancer,WIN,6.61,24.60,0.52,26,2 of 3,2.90u,4.10,
+2026-12-12,Healesville,1,,3,Librarchy's Dancer,WIN,9.03,24.60,2.90,145,3 of 3,5.80u,4.10,opens $9.03+ (2.2x ours): stake doubled
+2026-12-12,Healesville,1,,6,Shintaro Samurai,WIN,7.81,35.62,1.53,76,1 of 3,1.53u,5.94,
+2026-12-12,Healesville,1,,6,Shintaro Samurai,WIN,9.76,35.62,0.35,18,2 of 3,1.88u,5.94,
+2026-12-12,Healesville,1,,6,Shintaro Samurai,WIN,13.07,35.62,1.88,94,3 of 3,3.76u,5.94,opens $13.07+ (2.2x ours): stake doubled
+2026-12-12,Healesville,1,,2,Sierra Sun,WIN,17.68,77.51,0.63,32,1 of 2,0.63u,12.92,
+2026-12-12,Healesville,1,,2,Sierra Sun,WIN,22.10,77.51,0.16,8,2 of 2,0.79u,12.92,
+2026-12-12,Healesville,1,,5,Stormyfriendship,WIN,8.30,37.74,1.43,72,1 of 3,1.43u,6.29,
+2026-12-12,Healesville,1,,5,Stormyfriendship,WIN,10.38,37.74,0.33,16,2 of 3,1.76u,6.29,
+2026-12-12,Healesville,1,,5,Stormyfriendship,WIN,13.84,37.74,1.76,88,3 of 3,3.52u,6.29,opens $13.84+ (2.2x ours): stake doubled
+2026-12-12,Healesville,2,,2,Ashen Glow,WIN,3.51,3.99,3.39,170,1 of 1,3.39u,2.92,opens under $4: edge 1.15
+2026-12-12,Healesville,2,,2,Ashen Glow,WIN,4.00,17.54,3.69,184,1 of 3,3.69u,2.92,
+2026-12-12,Healesville,2,,2,Ashen Glow,WIN,4.64,17.54,0.72,36,2 of 3,4.41u,2.92,
+2026-12-12,Healesville,2,,2,Ashen Glow,WIN,6.44,17.54,4.41,220,3 of 3,8.82u,2.92,opens $6.44+ (2.2x ours): stake doubled
+2026-12-12,Healesville,2,,3,Ghazi,WIN,13.05,58.06,0.87,44,1 of 2,0.87u,9.68,
+2026-12-12,Healesville,2,,3,Ghazi,WIN,16.31,58.06,0.21,10,2 of 2,1.08u,9.68,
+2026-12-12,Healesville,2,,4,Helter Peltzer,WIN,8.97,40.65,1.31,66,1 of 3,1.31u,6.77,
+2026-12-12,Healesville,2,,4,Helter Peltzer,WIN,11.21,40.65,0.31,16,2 of 3,1.62u,6.77,
+2026-12-12,Healesville,2,,4,Helter Peltzer,WIN,14.91,40.65,1.62,81,3 of 3,3.24u,6.77,opens $14.91+ (2.2x ours): stake doubled
+2026-12-12,Healesville,2,,6,Opinion Leader,WIN,11.35,50.85,1.02,51,1 of 2,1.02u,8.47,
+2026-12-12,Healesville,2,,6,Opinion Leader,WIN,14.19,50.85,0.24,12,2 of 2,1.26u,8.47,
+2026-12-12,Healesville,3,,2,Excelaot,WIN,7.05,32.31,1.72,86,1 of 3,1.72u,5.39,
+2026-12-12,Healesville,3,,2,Excelaot,WIN,8.81,32.31,0.38,19,2 of 3,2.10u,5.39,
+2026-12-12,Healesville,3,,2,Excelaot,WIN,11.85,32.31,2.10,105,3 of 3,4.20u,5.39,opens $11.85+ (2.2x ours): stake doubled
+2026-12-12,Healesville,3,,3,Highlight Reel,WIN,2.62,3.99,5.07,254,1 of 2,5.07u,2.21,opens under $4: edge 1.15
+2026-12-12,Healesville,3,,3,Highlight Reel,WIN,3.28,3.99,1.11,56,2 of 2,6.18u,2.21,opens under $4: edge 1.15
+2026-12-12,Healesville,3,,3,Highlight Reel,WIN,4.00,13.27,5.45,272,1 of 3,5.45u,2.21,
+2026-12-12,Healesville,3,,3,Highlight Reel,WIN,4.00,13.27,0.95,48,2 of 3,6.40u,2.21,
+2026-12-12,Healesville,3,,3,Highlight Reel,WIN,4.87,13.27,3.60,180,3 of 3,10.00u,2.21,opens $4.87+ (2.2x ours): stake doubled
+2026-12-12,Healesville,3,,5,Ricky Stanicky,WIN,9.35,42.31,1.25,62,1 of 3,1.25u,7.05,
+2026-12-12,Healesville,3,,5,Ricky Stanicky,WIN,11.69,42.31,0.29,14,2 of 3,1.54u,7.05,
+2026-12-12,Healesville,3,,5,Ricky Stanicky,WIN,15.52,42.31,1.54,77,3 of 3,3.08u,7.05,opens $15.52+ (2.2x ours): stake doubled
+2026-12-12,Healesville,3,,8,Triple Match,WIN,15.67,69.13,0.72,36,1 of 2,0.72u,11.52,
+2026-12-12,Healesville,3,,8,Triple Match,WIN,19.59,69.13,0.17,8,2 of 2,0.89u,11.52,
+2026-12-12,Healesville,4,,2,Doubt I'm Rich,WIN,10.68,47.98,1.09,55,1 of 3,1.09u,8.00,
+2026-12-12,Healesville,4,,2,Doubt I'm Rich,WIN,13.35,47.98,0.25,12,2 of 3,1.34u,8.00,
+2026-12-12,Healesville,4,,2,Doubt I'm Rich,WIN,17.60,47.98,1.34,67,3 of 3,2.68u,8.00,opens $17.60+ (2.2x ours): stake doubled
+2026-12-12,Healesville,4,,3,Duel Missile,WIN,9.09,41.15,1.29,64,1 of 3,1.29u,6.86,
+2026-12-12,Healesville,4,,3,Duel Missile,WIN,11.36,41.15,0.30,15,2 of 3,1.59u,6.86,
+2026-12-12,Healesville,4,,3,Duel Missile,WIN,15.09,41.15,1.59,80,3 of 3,3.18u,6.86,opens $15.09+ (2.2x ours): stake doubled
+2026-12-12,Healesville,4,,7,Here's To Jane,WIN,5.57,25.84,2.24,112,1 of 3,2.24u,4.31,
+2026-12-12,Healesville,4,,7,Here's To Jane,WIN,6.96,25.84,0.50,25,2 of 3,2.74u,4.31,
+2026-12-12,Healesville,4,,7,Here's To Jane,WIN,9.48,25.84,2.74,137,3 of 3,5.48u,4.31,opens $9.48+ (2.2x ours): stake doubled
+2026-12-12,Healesville,4,,6,Strum,WIN,4.64,15.01,2.78,139,1 of 3,2.78u,3.62,EARLY: $15 or shorter only
+2026-12-12,Healesville,4,,6,Strum,WIN,5.80,15.01,0.59,30,2 of 3,3.37u,3.62,EARLY: $15 or shorter only
+2026-12-12,Healesville,4,,6,Strum,WIN,7.97,15.01,3.37,168,3 of 3,6.74u,3.62,EARLY: $15 or shorter only; opens $7.97+ (2.2x ours): stake doubled
+2026-12-12,Healesville,5,,4,Discobay,WIN,6.02,27.82,2.05,102,1 of 3,2.05u,4.64,
+2026-12-12,Healesville,5,,4,Discobay,WIN,7.52,27.82,0.46,23,2 of 3,2.51u,4.64,
+2026-12-12,Healesville,5,,4,Discobay,WIN,10.21,27.82,2.51,125,3 of 3,5.02u,4.64,opens $10.21+ (2.2x ours): stake doubled
+2026-12-12,Healesville,5,,1,Iron Legacy,WIN,7.07,32.43,1.71,86,1 of 3,1.71u,5.40,
+2026-12-12,Healesville,5,,1,Iron Legacy,WIN,8.84,32.43,0.39,20,2 of 3,2.10u,5.40,
+2026-12-12,Healesville,5,,1,Iron Legacy,WIN,11.89,32.43,2.10,105,3 of 3,4.20u,5.40,opens $11.89+ (2.2x ours): stake doubled
+2026-12-12,Healesville,5,,6,Testing The Cugat,WIN,10.39,46.74,1.12,56,1 of 3,1.12u,7.79,
+2026-12-12,Healesville,5,,6,Testing The Cugat,WIN,12.99,46.74,0.26,13,2 of 3,1.38u,7.79,
+2026-12-12,Healesville,5,,6,Testing The Cugat,WIN,17.14,46.74,1.38,69,3 of 3,2.76u,7.79,opens $17.14+ (2.2x ours): stake doubled
+2026-12-12,Healesville,5,,2,Warrandyte Road,WIN,4.73,22.11,2.73,136,1 of 3,2.73u,3.68,
+2026-12-12,Healesville,5,,2,Warrandyte Road,WIN,5.91,22.11,0.58,29,2 of 3,3.31u,3.68,
+2026-12-12,Healesville,5,,2,Warrandyte Road,WIN,8.11,22.11,3.31,166,3 of 3,6.62u,3.68,opens $8.11+ (2.2x ours): stake doubled
+2026-12-12,Healesville,6,,7,Flying D'amore,WIN,3.97,3.99,2.89,144,1 of 1,2.89u,3.29,opens under $4: edge 1.15
+2026-12-12,Healesville,6,,7,Flying D'amore,WIN,4.19,19.72,3.16,158,1 of 3,3.16u,3.29,
+2026-12-12,Healesville,6,,7,Flying D'amore,WIN,5.24,19.72,0.65,32,2 of 3,3.81u,3.29,
+2026-12-12,Healesville,6,,7,Flying D'amore,WIN,7.24,19.72,3.81,190,3 of 3,7.62u,3.29,opens $7.24+ (2.2x ours): stake doubled
+2026-12-12,Healesville,6,,8,Jenni Of Avalon,WIN,19.05,83.24,0.59,30,1 of 2,0.59u,13.87,
+2026-12-12,Healesville,6,,8,Jenni Of Avalon,WIN,23.81,83.24,0.14,7,2 of 2,0.73u,13.87,
+2026-12-12,Healesville,6,,4,Monsoon Reins,WIN,5.28,24.56,2.39,120,1 of 3,2.39u,4.09,
+2026-12-12,Healesville,6,,4,Monsoon Reins,WIN,6.60,24.56,0.52,26,2 of 3,2.91u,4.09,
+2026-12-12,Healesville,6,,4,Monsoon Reins,WIN,9.01,24.56,2.91,146,3 of 3,5.82u,4.09,opens $9.01+ (2.2x ours): stake doubled
+2026-12-12,Healesville,6,,3,Rebillyous,WIN,17.32,76.02,0.65,32,1 of 2,0.65u,12.67,
+2026-12-12,Healesville,6,,3,Rebillyous,WIN,21.65,76.02,0.16,8,2 of 2,0.81u,12.67,
