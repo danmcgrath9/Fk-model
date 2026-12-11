@@ -4,7 +4,7 @@
  "brand": false,
  "meetings": [
   {
-   "name": "Kyneton \u00b7 Thu",
+   "name": "Kyneton · Thu",
    "note": "",
    "bets": [
     {
@@ -42,7 +42,7 @@
    ]
   },
   {
-   "name": "Cranbourne \u00b7 Fri",
+   "name": "Cranbourne · Fri",
    "note": "",
    "bets": [
     {
@@ -64,7 +64,7 @@
    ]
   },
   {
-   "name": "Geelong \u00b7 Fri",
+   "name": "Geelong · Fri",
    "note": "",
    "bets": [
     {
@@ -111,7 +111,7 @@
      "race": 7,
      "time": "4:10PM",
      "horse": "Male Model",
-     "price": "$9",
+     "price": "$9.50",
      "units": "1.47u",
      "rated": "$6.16"
     },
@@ -126,7 +126,7 @@
    ]
   },
   {
-   "name": "Pakenham \u00b7 Sat",
+   "name": "Pakenham · Sat",
    "note": "",
    "bets": [
     {
