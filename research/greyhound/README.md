@@ -10005,6 +10005,7 @@ published November, so there is no BSP yet.
 | 7 Dec | 48052108797 | 47 | 47 | 42 | 10 | 10 | 2 | 3.95 | 18.45 | -9.74 | 0 | 0 | 2, 0, -2.00 (-100.0%) | 1, 0, -1.00 (-100.0%) |
 | 8 Dec | 48293840984 | 34 | 35 | 12 | 5 | 5 | 1 | 2.35 | 13.82 | -7.22 | 0 | 0 | 0 | 0 |
 | 9 Dec | 48537828818 | 48 | 48 | 47 | 14 | 14 | 5 | 5.05 | 25.23 | +5.36 | 0 | 0 | 2, 0, -2.00 (-100.0%) | 1, 0, -1.00 (-100.0%) |
+| 10 Dec | 48775347864 | 50 | 50 | 37 | 5 | 5 | 2 | 2.01 | 9.15 | +5.23 | 0 | 0 | 6 (one refunded), 2, +0.60 (+12.0%) | 3 (one refunded), 0, -2.00 (-100.0%) |
 
 All four 15 Nov bets opened shorter on TAB than GRV's evening price (TAB at 24% to 49% of it) and below the card's own
 blended price, the same pattern as the first nine nights. Two won, at TAB's first price less the deduction: +5.77
@@ -10252,10 +10253,20 @@ the card's blended price at TAB's first price, and the rule at TAB's open made n
 bets at 1.1x and both lost, -2.00 units: Zug (The Meadows R2) at $8.50 and White Mocha (Ballarat R5) at $3.40. At 1.2x
 it took White Mocha, -1.00.
 
-The card as sent so far, 6 Nov to 9 Dec: 246 bets, 244 settled (one refund, one void), 90 winners against 97.92
-expected at the prices taken (A/E 0.92), 558.30 units staked, -34.57 units won (-6.2% at the card's units, -7.2% flat),
--19.91 at the best first price of three. The rule at TAB's open has made no bet yet. The corrected blend so far: 51
-bets at 1.1x (14 won, +40.40 units) and 20 at 1.2x (6 won, +16.70), each day as first scored; Blue Storm's +5.00 at
+Five 10 Dec bets on the card as sent, two won: +5.23 units on 9.15 staked (+57.2% at the card's units, +14.0% flat),
++5.23 at the best first price of three. Bernardo Blue (Shepparton R8) won at TAB's first $2.40, +5.60 at 4.00 units,
+and Delightful Rain (Warragul R12) at $3.30, +3.33. Paw Cornelius (Sandown Park R11), Incinerate and Sweet Peach (both
+Warragul) lost. TAB's first prices came between 7:53am (Shepparton) and 8:42am (Warragul) on race morning, after the
+card (made at about 11:00pm on 9 Dec), so every bet could have been taken. None was still 1.3x the card's blended price
+at TAB's first price, and the rule at TAB's open made no bet. The corrected blend took six bets at 1.1x: Scott Matrix
+(Shepparton R4) won at $3.20 and Reliable Motor (Warragul R6) at $2.40, Miss Annabelle, Miss Bobbie and Sixteen Sins
+lost, and Dr. Autumn (Warragul R8) was scratched after the bet and refunded, +0.60 units on five settled. At 1.2x it
+took Miss Annabelle and Miss Bobbie, both lost, -2.00, and Dr. Autumn, refunded.
+
+The card as sent so far, 6 Nov to 10 Dec: 251 bets, 249 settled (one refund, one void), 92 winners against 99.93
+expected at the prices taken (A/E 0.92), 567.45 units staked, -29.34 units won (-5.2% at the card's units, -6.8% flat),
+-14.68 at the best first price of three. The rule at TAB's open has made no bet yet. The corrected blend so far: 57
+bets at 1.1x (16 won, +41.00 units) and 23 at 1.2x (6 won, +14.70), each day as first scored; Blue Storm's +5.00 at
 both is in those totals and came from a market TAB opened before the card.
 
 Results go here as they come in.
