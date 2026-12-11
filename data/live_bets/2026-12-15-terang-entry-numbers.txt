@@ -33,7 +33,6 @@
 3|13|Vaguely Discreet|False|False
 3|11|Lunar Enigma|False|False
 3|14|Victimised|False|False
-3|12|Spellbinding|False|False
 3|17|Media Darling|True|False
 3|5|Yahweh Rapha|False|False
 3|8|East Indies|False|False
@@ -107,7 +106,6 @@
 8|5|Gaylord|False|False
 8|16|Crackle 'n' Burn|True|False
 8|1|Tommyess|False|False
-8|6|Motorbike|False|False
 8|3|Close To Midnight|False|False
 8|18|Ville De Lumiere|True|False
 8|17|Fox Man|True|False

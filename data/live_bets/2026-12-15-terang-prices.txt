@@ -34,7 +34,6 @@
 3, Vaguely Discreet, 0, 0
 3, Lunar Enigma, 0, 0
 3, Victimised, 0, 0
-3, Spellbinding, 0, 0
 3, Media Darling, SCR
 3, Yahweh Rapha, 0, 0
 3, East Indies, 0, 0
@@ -108,7 +107,6 @@
 8, Gaylord, 0, 0
 8, Crackle 'n' Burn, SCR
 8, Tommyess, 0, 0
-8, Motorbike, 0, 0
 8, Close To Midnight, 0, 0
 8, Ville De Lumiere, SCR
 8, Fox Man, SCR

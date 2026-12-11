@@ -1,0 +1,80 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2026-12-12,Stawell,1,,10,She's Loaded,WIN,3.02,3.99,4.13,206,1 of 2,4.13u,2.53,opens under $4: edge 1.15
+2026-12-12,Stawell,1,,10,She's Loaded,WIN,3.77,3.99,0.99,50,2 of 2,5.12u,2.53,opens under $4: edge 1.15
+2026-12-12,Stawell,1,,10,She's Loaded,WIN,4.00,15.20,4.49,224,1 of 3,4.49u,2.53,
+2026-12-12,Stawell,1,,10,She's Loaded,WIN,4.00,15.20,0.84,42,2 of 3,5.33u,2.53,
+2026-12-12,Stawell,1,,10,She's Loaded,WIN,5.58,15.20,4.67,234,3 of 3,10.00u,2.53,opens $5.58+ (2.2x ours): stake doubled
+2026-12-12,Stawell,2,,1,Engineering Marvel,WIN,12.35,55.09,0.93,46,1 of 2,0.93u,9.18,
+2026-12-12,Stawell,2,,1,Engineering Marvel,WIN,15.44,55.09,0.22,11,2 of 2,1.15u,9.18,
+2026-12-12,Stawell,2,,8,Hot Spirit,WIN,11.30,50.65,1.02,51,1 of 2,1.02u,8.44,
+2026-12-12,Stawell,2,,8,Hot Spirit,WIN,14.12,50.65,0.24,12,2 of 2,1.26u,8.44,
+2026-12-12,Stawell,2,,9,Lady Colonist,WIN,4.62,21.64,2.80,140,1 of 3,2.80u,3.61,
+2026-12-12,Stawell,2,,9,Lady Colonist,WIN,5.78,21.64,0.59,30,2 of 3,3.39u,3.61,
+2026-12-12,Stawell,2,,9,Lady Colonist,WIN,7.94,21.64,3.39,170,3 of 3,6.78u,3.61,opens $7.94+ (2.2x ours): stake doubled
+2026-12-12,Stawell,2,,10,Lucindra,WIN,18.88,82.53,0.59,30,1 of 2,0.59u,13.75,
+2026-12-12,Stawell,2,,10,Lucindra,WIN,23.60,82.53,0.15,8,2 of 2,0.74u,13.75,
+2026-12-12,Stawell,3,,11,All Moonlite,WIN,7.42,33.93,1.62,81,1 of 3,1.62u,5.66,
+2026-12-12,Stawell,3,,11,All Moonlite,WIN,9.28,33.93,0.37,18,2 of 3,1.99u,5.66,
+2026-12-12,Stawell,3,,11,All Moonlite,WIN,12.45,33.93,1.99,100,3 of 3,3.98u,5.66,opens $12.45+ (2.2x ours): stake doubled
+2026-12-12,Stawell,3,,1,Ardad Ned,WIN,5.45,15.01,2.30,115,1 of 3,2.30u,4.22,EARLY: $15 or shorter only
+2026-12-12,Stawell,3,,1,Ardad Ned,WIN,6.81,15.01,0.51,26,2 of 3,2.81u,4.22,EARLY: $15 or shorter only
+2026-12-12,Stawell,3,,1,Ardad Ned,WIN,9.29,15.01,2.81,140,3 of 3,5.62u,4.22,EARLY: $15 or shorter only; opens $9.29+ (2.2x ours): stake doubled
+2026-12-12,Stawell,3,,5,Intervened,WIN,5.86,27.12,2.12,106,1 of 3,2.12u,4.52,
+2026-12-12,Stawell,3,,5,Intervened,WIN,7.33,27.12,0.46,23,2 of 3,2.58u,4.52,
+2026-12-12,Stawell,3,,5,Intervened,WIN,9.95,27.12,2.58,129,3 of 3,5.16u,4.52,opens $9.95+ (2.2x ours): stake doubled
+2026-12-12,Stawell,3,,12,Maggie Moo,WIN,14.70,65.06,0.77,38,1 of 2,0.77u,10.84,
+2026-12-12,Stawell,3,,12,Maggie Moo,WIN,18.38,65.06,0.19,10,2 of 2,0.96u,10.84,
+2026-12-12,Stawell,4,,4,Amphactor,WIN,14.21,62.98,0.80,40,1 of 2,0.80u,10.50,
+2026-12-12,Stawell,4,,4,Amphactor,WIN,17.76,62.98,0.19,10,2 of 2,0.99u,10.50,
+2026-12-12,Stawell,4,,7,Idling Behind,WIN,9.61,43.41,1.22,61,1 of 3,1.22u,7.23,
+2026-12-12,Stawell,4,,7,Idling Behind,WIN,12.01,43.41,0.28,14,2 of 3,1.50u,7.23,
+2026-12-12,Stawell,4,,7,Idling Behind,WIN,15.92,43.41,1.50,75,3 of 3,3.00u,7.23,opens $15.92+ (2.2x ours): stake doubled
+2026-12-12,Stawell,4,,1,Monsun's Pride,WIN,4.71,22.03,2.74,137,1 of 3,2.74u,3.67,
+2026-12-12,Stawell,4,,1,Monsun's Pride,WIN,5.89,22.03,0.58,29,2 of 3,3.32u,3.67,
+2026-12-12,Stawell,4,,1,Monsun's Pride,WIN,8.08,22.03,3.32,166,3 of 3,6.64u,3.67,opens $8.08+ (2.2x ours): stake doubled
+2026-12-12,Stawell,4,,2,Paltinian,WIN,9.51,43.00,1.23,62,1 of 3,1.23u,7.17,
+2026-12-12,Stawell,4,,2,Paltinian,WIN,11.89,43.00,0.29,14,2 of 3,1.52u,7.17,
+2026-12-12,Stawell,4,,2,Paltinian,WIN,15.77,43.00,1.52,76,3 of 3,3.04u,7.17,opens $15.77+ (2.2x ours): stake doubled
+2026-12-12,Stawell,4,,3,Semper Fortis,WIN,11.55,51.72,1.00,50,1 of 2,1.00u,8.62,
+2026-12-12,Stawell,4,,3,Semper Fortis,WIN,14.44,51.72,0.23,12,2 of 2,1.23u,8.62,
+2026-12-12,Stawell,5,,1,Blue Typhoon,WIN,12.19,54.44,0.94,47,1 of 2,0.94u,9.07,
+2026-12-12,Stawell,5,,1,Blue Typhoon,WIN,15.24,54.44,0.22,11,2 of 2,1.16u,9.07,
+2026-12-12,Stawell,5,,6,Savethebesttillast,WIN,14.83,65.57,0.76,38,1 of 2,0.76u,10.93,
+2026-12-12,Stawell,5,,6,Savethebesttillast,WIN,18.54,65.57,0.19,10,2 of 2,0.95u,10.93,
+2026-12-12,Stawell,5,,11,Steely Hustler,WIN,5.12,23.85,2.48,124,1 of 3,2.48u,3.98,
+2026-12-12,Stawell,5,,11,Steely Hustler,WIN,6.40,23.85,0.53,26,2 of 3,3.01u,3.98,
+2026-12-12,Stawell,5,,11,Steely Hustler,WIN,8.75,23.85,3.01,150,3 of 3,6.02u,3.98,opens $8.75+ (2.2x ours): stake doubled
+2026-12-12,Stawell,5,,3,Tudaya,WIN,5.58,25.88,2.24,112,1 of 3,2.24u,4.31,
+2026-12-12,Stawell,5,,3,Tudaya,WIN,6.97,25.88,0.49,24,2 of 3,2.73u,4.31,
+2026-12-12,Stawell,5,,3,Tudaya,WIN,9.49,25.88,2.73,136,3 of 3,5.46u,4.31,opens $9.49+ (2.2x ours): stake doubled
+2026-12-12,Stawell,6,,1,Asawin,WIN,10.27,46.22,1.13,56,1 of 3,1.13u,7.70,
+2026-12-12,Stawell,6,,1,Asawin,WIN,12.84,46.22,0.27,14,2 of 3,1.40u,7.70,
+2026-12-12,Stawell,6,,1,Asawin,WIN,16.95,46.22,1.40,70,3 of 3,2.80u,7.70,opens $16.95+ (2.2x ours): stake doubled
+2026-12-12,Stawell,6,,11,Fox Phire,WIN,8.43,38.32,1.40,70,1 of 3,1.40u,6.39,
+2026-12-12,Stawell,6,,11,Fox Phire,WIN,10.54,38.32,0.33,16,2 of 3,1.73u,6.39,
+2026-12-12,Stawell,6,,11,Fox Phire,WIN,14.05,38.32,1.73,86,3 of 3,3.46u,6.39,opens $14.05+ (2.2x ours): stake doubled
+2026-12-12,Stawell,6,,5,Grumpyoldcol,WIN,10.22,46.04,1.14,57,1 of 3,1.14u,7.67,
+2026-12-12,Stawell,6,,5,Grumpyoldcol,WIN,12.78,46.04,0.26,13,2 of 3,1.40u,7.67,
+2026-12-12,Stawell,6,,5,Grumpyoldcol,WIN,16.89,46.04,1.40,70,3 of 3,2.80u,7.67,opens $16.89+ (2.2x ours): stake doubled
+2026-12-12,Stawell,6,,4,Imacreedytwo,WIN,16.14,71.08,0.70,35,1 of 2,0.70u,11.85,
+2026-12-12,Stawell,6,,4,Imacreedytwo,WIN,20.18,71.08,0.17,8,2 of 2,0.87u,11.85,
+2026-12-12,Stawell,6,,2,Positive Image,WIN,6.90,31.66,1.76,88,1 of 3,1.76u,5.28,
+2026-12-12,Stawell,6,,2,Positive Image,WIN,8.62,31.66,0.40,20,2 of 3,2.16u,5.28,
+2026-12-12,Stawell,6,,2,Positive Image,WIN,11.61,31.66,2.16,108,3 of 3,4.32u,5.28,opens $11.61+ (2.2x ours): stake doubled
+2026-12-12,Stawell,6,,7,Snappy Beau,WIN,12.36,55.15,0.93,46,1 of 2,0.93u,9.19,
+2026-12-12,Stawell,6,,7,Snappy Beau,WIN,15.45,55.15,0.22,11,2 of 2,1.15u,9.19,
+2026-12-12,Stawell,6,,8,Ville De Lumiere,WIN,11.14,49.96,1.04,52,1 of 2,1.04u,8.33,
+2026-12-12,Stawell,6,,8,Ville De Lumiere,WIN,13.93,49.96,0.24,12,2 of 2,1.28u,8.33,
+2026-12-12,Stawell,7,,7,Ambello,WIN,9.46,42.75,1.24,62,1 of 3,1.24u,7.13,
+2026-12-12,Stawell,7,,7,Ambello,WIN,11.83,42.75,0.29,14,2 of 3,1.53u,7.13,
+2026-12-12,Stawell,7,,7,Ambello,WIN,15.68,42.75,1.53,76,3 of 3,3.06u,7.13,opens $15.68+ (2.2x ours): stake doubled
+2026-12-12,Stawell,7,,2,Imminent Storm,WIN,11.55,51.72,1.00,50,1 of 2,1.00u,8.62,
+2026-12-12,Stawell,7,,2,Imminent Storm,WIN,14.44,51.72,0.23,12,2 of 2,1.23u,8.62,
+2026-12-12,Stawell,7,,4,Misty Emotions,WIN,9.17,41.50,1.28,64,1 of 3,1.28u,6.92,
+2026-12-12,Stawell,7,,4,Misty Emotions,WIN,11.46,41.50,0.30,15,2 of 3,1.58u,6.92,
+2026-12-12,Stawell,7,,4,Misty Emotions,WIN,15.22,41.50,1.58,79,3 of 3,3.16u,6.92,opens $15.22+ (2.2x ours): stake doubled
+2026-12-12,Stawell,7,,11,Snappy Pierro,WIN,6.91,15.01,1.75,88,1 of 3,1.75u,5.29,EARLY: $15 or shorter only
+2026-12-12,Stawell,7,,11,Snappy Pierro,WIN,8.64,15.01,0.40,20,2 of 3,2.15u,5.29,EARLY: $15 or shorter only
+2026-12-12,Stawell,7,,11,Snappy Pierro,WIN,11.64,15.01,2.15,108,3 of 3,4.30u,5.29,EARLY: $15 or shorter only; opens $11.64+ (2.2x ours): stake doubled
+2026-12-12,Stawell,7,,6,Sweet But Sassy,WIN,11.50,51.49,1.00,50,1 of 2,1.00u,8.58,
+2026-12-12,Stawell,7,,6,Sweet But Sassy,WIN,14.38,51.49,0.24,12,2 of 2,1.24u,8.58,
