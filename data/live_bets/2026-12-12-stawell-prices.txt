@@ -25,7 +25,6 @@
 2, Lucindra, 0, 0
 2, Miss Fine, 0, 0
 2, Mistadeel, 0, 0
-2, Vivid Legend, 0, 0
 3, All Moonlite, 0, 0
 3, Conjurer, 0, 0
 3, Wizardess, 0, 0
@@ -39,7 +38,6 @@
 3, Classical Power, 0, 0
 3, Ardad Ned, 0, 0
 3, King Leonidas, 0, 0
-3, Volestain, 0, 0
 4, Duhlata, 0, 0
 4, Final Impact, 0, 0
 4, Semper Fortis, 0, 0
@@ -68,7 +66,6 @@
 5, Blue Typhoon, 0, 0
 5, Hellish Lee, 0, 0
 6, Galaxy Turf, SCR
-6, El Salto, 0, 0
 6, Imacreedytwo, 0, 0
 6, Asawin, 0, 0
 6, Dazzling Sky, 0, 0

@@ -7,7 +7,6 @@
 1|2|Sinful Simon|False|False
 1|9|Blue Jeans Talk|False|False
 1|4|Hunting Magnate|False|False
-1|10|Spirit Of Nicconi|False|False
 2|1|Golden Zou|False|False
 2|8|Graceful Mist|False|False
 2|12|Miss Lil|False|False
@@ -86,7 +85,6 @@
 6|11|Diamond Mila|False|False
 6|7|Tillya Tepe|False|False
 6|10|Beau Strada|False|False
-6|5|Pacific Chill|False|False
 6|8|Divine Empress|False|False
 6|2|My China Plate|False|False
 7|4|Magic Drum|False|False

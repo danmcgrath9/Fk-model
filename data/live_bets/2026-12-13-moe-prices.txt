@@ -8,7 +8,6 @@
 1, Sinful Simon, 0, 0
 1, Blue Jeans Talk, 0, 0
 1, Hunting Magnate, 0, 0
-1, Spirit Of Nicconi, 0, 0
 2, Golden Zou, 0, 0
 2, Graceful Mist, 0, 0
 2, Miss Lil, 0, 0
@@ -87,7 +86,6 @@
 6, Diamond Mila, 0, 0
 6, Tillya Tepe, 0, 0
 6, Beau Strada, 0, 0
-6, Pacific Chill, 0, 0
 6, Divine Empress, 0, 0
 6, My China Plate, 0, 0
 7, Magic Drum, 0, 0
