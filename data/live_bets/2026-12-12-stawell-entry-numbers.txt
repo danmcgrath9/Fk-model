@@ -69,7 +69,6 @@
 6|1|Asawin|False|False
 6|3|Dazzling Sky|False|False
 6|7|Snappy Beau|False|False
-6|6|Immortal One|False|False
 6|8|Ville De Lumiere|False|False
 6|10|Minato|False|False
 6|5|Grumpyoldcol|False|False
