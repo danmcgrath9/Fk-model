@@ -175,11 +175,46 @@ def tab_final(race: dict, number) -> float | None:
     return None
 
 
+def scratched(race: dict, number) -> bool:
+    """Whether the runner was scratched. A bet is struck only in a full field of dogs not scratched (full_fields), so a
+    scratching of the bet's own dog came after the bet: TAB refunds it (11 Dec 2026: Dr. Autumn, Warragul R8 on
+    10 Dec, was settled as a loss before this; the tracker, topaz_track.settle, always refunded it)."""
+    for ru in race.get("runners", []):
+        if str(ru.get("number")) == str(number):
+            return bool(ru.get("scratched"))
+    return False
+
+
+def refund_scratched(rows: list, races: list) -> list:
+    """Settled losers re-checked once against the day's races: a bet whose own dog was scratched becomes a refund
+    (profit 0). Each row checked against its race is marked, so the ledger is fetched for this only once."""
+    byid = {r.get("id"): r for r in races}
+    out = []
+    for b in rows:
+        r = byid.get(b.get("bw_race"))
+        if not b.get("settled") or b.get("scratch_checked") or not r:
+            out.append(b)
+            continue
+        if not b.get("won") and scratched(r, b.get("number")):
+            out.append({**b, "refund": True, "profit": 0.0, "scratch_checked": True})
+        else:
+            out.append({**b, "scratch_checked": True})
+    return out
+
+
+def to_recheck(ledger: list, day: str) -> list:
+    """Days before `day` holding a settled loser not yet checked for its own dog's scratching. A scratching makes a
+    deduction in the race, so only losers with one are looked at."""
+    return sorted({b["day"] for b in ledger if b.get("settled") and not b.get("won") and not b.get("refund")
+                   and not b.get("scratch_checked") and float(b.get("ded") or 0) > 0 and b["day"] < day})
+
+
 def settle(rows: list, races: list) -> list:
     """Each placed paper bet settled on Betwatch's result: one unit at TAB's price when it was seen, less TAB's deduction
-    for the dogs scratched after its first price. A race with no result yet stays unsettled. Each also carries TAB's
-    final price (20 Nov 2026, founder: "I need to see this profitable before it's live"): a price taken above TAB's
-    final price is the edge showing itself in weeks, where the wins and losses need months."""
+    for the dogs scratched after its first price; a bet whose own dog was scratched is refunded (scratched). A race
+    with no result yet stays unsettled. Each also carries TAB's final price (20 Nov 2026, founder: "I need to see this
+    profitable before it's live"): a price taken above TAB's final price is the edge showing itself in weeks, where the
+    wins and losses need months."""
     byid = {r.get("id"): r for r in races}
     out = []
     for b in rows:
@@ -197,8 +232,10 @@ def settle(rows: list, races: list) -> list:
         ded = float(fr[0]["ded"]) if fr else 0.0
         paid = 1 + (float(b["tab_at_detect"]) - 1) * (1 - ded)
         fin = tab_final(r, b.get("number"))
-        out.append({**b, "settled": True, "won": won, "ded": ded, "paid": round(paid, 4),
-                    "profit": round(paid - 1, 4) if won else -1.0, "tab_final": fin})
+        gone = scratched(r, b.get("number"))
+        out.append({**b, "settled": True, "won": won and not gone, "ded": ded, "paid": round(paid, 4),
+                    "profit": 0.0 if gone else round(paid - 1, 4) if won else -1.0, "tab_final": fin,
+                    "scratch_checked": True, **({"refund": True} if gone else {})})
     return out
 
 
@@ -212,7 +249,8 @@ def summary(rows: list) -> str:
     """Counts and units only (the log is public). A unit is the backtest's average quarter-Kelly bet (topaz_best.UNIT_SHARE,
     1.87% of the bank); a flat row is one unit."""
     placed = [b for b in rows if b.get("placed")]
-    st = [b for b in placed if b.get("settled")]
+    refunded = sum(1 for b in placed if b.get("settled") and b.get("refund"))
+    st = [b for b in placed if b.get("settled") and not b.get("refund")]
     # quarter-Kelly rows (the best model, the band sheet) count their stake in units of the backtest's average bet;
     # the corrected blend is flat, one unit a bet (Test 80)
     stake = [topaz_best.units_of(b["kelly"]) if b.get("kelly") is not None else 1.0 for b in st]
@@ -227,7 +265,9 @@ def summary(rows: list) -> str:
     why_cut, why_early = "TAB had cut the price below the price it needed by then", "TAB opened the market before the card was made"
     missed = (f"{cut} because {why_cut}, {early} because {why_early}" if cut and early else why_early if early
               else why_cut)
-    return (f"{len(rows)} bets seen, {len(placed)} placed ({len(rows) - len(placed)} missed: {missed}), {len(st)} settled, {sum(b['won'] for b in st)} won, {units:+.2f} units on "
+    return (f"{len(rows)} bets seen, {len(placed)} placed ({len(rows) - len(placed)} missed: {missed}), {len(st)} settled"
+            + (f" ({refunded} refunded: the dog was scratched after the bet)" if refunded else "")
+            + f", {sum(b['won'] for b in st)} won, {units:+.2f} units on "
             f"{staked:.2f} staked ({units / staked if staked else 0:+.1%}){beat}" if st else
             f"{len(rows)} bets seen, {len(placed)} placed" + (f" ({early} missed: {why_early})" if early else "")
             + ", none settled yet")
@@ -367,6 +407,11 @@ def run_watch(day: str, cards, bst, meta) -> int:
         mine = [b for b in ledger if b["day"] == d]
         rest = [b for b in ledger if b["day"] != d]
         ledger = rest + settle(mine, races)
+    for d in to_recheck(ledger, day):
+        races = [B.compact(r) for r in B.fetch_day(session, d)]
+        mine = [b for b in ledger if b["day"] == d]
+        rest = [b for b in ledger if b["day"] != d]
+        ledger = rest + refund_scratched(mine, races)
     for d in sorted({b["day"] for b in ledger})[-14:]:
         print(f"{d}: " + by_model([b for b in ledger if b["day"] == d]))
     if ledger:

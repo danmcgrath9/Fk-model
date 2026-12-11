@@ -239,3 +239,31 @@ def test_watch_leaves_a_race_tab_opened_days_early_out_of_the_delay(monkeypatch)
     _, _, _, h = M.watch("2026-11-21", None, None, None, datetime(2026, 11, 21, 6, 46, tzinfo=M.MEL), 30,
                          lambda: [r], clock=lambda: next(t), sleep=lambda s: None, timer=lambda: 0.0)
     assert h["lags"] == []
+
+
+def test_settle_refunds_a_dog_scratched_after_the_bet():
+    # dog 1 taken at $6.00 at TAB's open (20:16), then scratched (22:00): TAB refunds it, profit 0, whatever the result
+    r = race("a", [[[6.0, "2026-11-17T20:16:00Z"]], [[2.0, "2026-11-17T20:16:00Z"]], [[3.0, "2026-11-17T20:16:00Z"]]],
+             scratched=(0,), results=[[2], [3]])
+    rows = [{"placed": True, "bw_race": "a", "number": 1, "tab_at_detect": 6.0, "day": "2026-11-18"},
+            {"placed": True, "bw_race": "a", "number": 3, "tab_at_detect": 3.0, "day": "2026-11-18"}]
+    got = M.settle(rows, [r])
+    assert got[0]["refund"] and got[0]["profit"] == 0.0 and not got[0]["won"]
+    assert got[1]["profit"] == -1.0 and "refund" not in got[1]
+    # the refund is out of the settled count and the stake: one loser, -1 on 1 staked
+    assert M.summary(got).startswith("2 bets seen, 2 placed (0 missed: TAB had cut the price below the price it needed "
+                                     "by then), 1 settled (1 refunded: the dog was scratched after the bet), 0 won, "
+                                     "-1.00 units on 1.00 staked (-100.0%)")
+
+
+def test_refund_scratched_rechecks_an_old_loser_once():
+    # a loser settled before the fix, with the deduction its own scratching made: re-checked, it becomes a refund
+    r = race("a", [[[6.0, "2026-11-17T20:16:00Z"]], [[2.0, "2026-11-17T20:16:00Z"]]], scratched=(0,), results=[[2]])
+    old = [{"placed": True, "settled": True, "won": False, "ded": 0.16, "profit": -1.0, "bw_race": "a", "number": 1,
+            "day": "2026-11-18"},
+           {"placed": True, "settled": True, "won": True, "ded": 0.16, "profit": 0.84, "bw_race": "a", "number": 2,
+            "day": "2026-11-18"}]
+    assert M.to_recheck(old, "2026-11-19") == ["2026-11-18"]
+    got = M.refund_scratched(old, [r])
+    assert got[0]["refund"] and got[0]["profit"] == 0.0 and got[1]["profit"] == 0.84
+    assert M.to_recheck(got, "2026-11-19") == []
