@@ -1,0 +1,123 @@
+1|9|All Moonlite|False|False
+1|4|Money Wheel|False|False
+1|6|Star Of Tennyson|False|False
+1|14|Bologna Baby|True|False
+1|3|Lord Lonny|False|False
+1|11|Cee Rose|False|False
+1|2|Khan Capital|False|False
+1|10|Catch A Princess|False|False
+1|5|Russian Monarch|False|False
+1|1|Fire Type|False|False
+1|8|Victorious Dream|False|False
+1|7|Gun City|False|False
+1|12|Five Roses|False|False
+1|13|Ruby From Zadar|True|False
+2|9|Rebel Storm|False|False
+2|1|A Little Reward|False|False
+2|8|Cracked It|False|False
+2|2|Detective Gus|False|False
+2|3|Rayyan|False|False
+2|10|Locard|False|False
+2|4|Aurora Mink|False|False
+2|6|Metallurgy|False|False
+2|11|Orchid Sky|False|False
+2|7|Seven Day Rebels|False|False
+2|5|Larkfield|False|False
+2|12|Roar Talent|False|False
+3|15|She Got Me Again|True|False
+3|7|Doubt Defied|False|False
+3|10|Lots Of Drama|False|False
+3|1|Berardo|False|False
+3|3|Magnusaurus Rex|False|False
+3|9|Jenni's Lady|False|False
+3|13|Vaguely Discreet|False|False
+3|11|Lunar Enigma|False|False
+3|14|Victimised|False|False
+3|12|Spellbinding|False|False
+3|17|Media Darling|True|False
+3|5|Yahweh Rapha|False|False
+3|8|East Indies|False|False
+3|16|Hightailoutahere|True|False
+3|6|Bossy Babe|False|False
+3|4|Shouldacouldawooda|False|False
+3|2|Caxton Street|False|False
+4|2|Don't Say No Mikki|False|False
+4|3|Master Fox|False|False
+4|10|Crafty Queen|False|False
+4|5|Tear Apart|False|False
+4|1|Challenging|False|False
+4|4|Presno|False|False
+4|11|Just Curious|False|False
+4|12|Xtra Stylish|False|False
+4|8|Chancellor|False|False
+4|17|Doolin|True|False
+4|9|Slivi Heaven|False|False
+4|13|Balgownie Miss|False|False
+4|16|Take Cover|True|False
+4|14|Runaway Rose|False|False
+4|18|Roses For Rita|True|False
+4|15|Istvan|True|False
+4|7|Alabama Flame|False|False
+5|5|Williamstown|False|False
+5|10|Tauri|False|False
+5|15|Knock Of Beers|True|False
+5|2|French Navy|False|False
+5|9|Choux Shoe|False|False
+5|14|Kilmer|True|False
+5|11|Belgian Chocolate|False|False
+5|13|Queen Of The Surf|True|False
+5|1|Tempt The Gods|False|False
+5|3|French Reign|False|False
+5|6|Hard Liner|False|False
+5|4|Ole Daze|False|False
+5|8|Two To Tango|False|False
+5|7|Hey Jessie|False|False
+5|12|Regal Banter|False|False
+6|15|Spanish Snitzel|True|False
+6|5|Surfy Pete|False|False
+6|9|Billie Bronx|False|False
+6|2|Diamond War|False|False
+6|13|High Altitude|False|False
+6|14|Tarshin|False|False
+6|11|Sotomayor|False|False
+6|8|Winning Toast|False|False
+6|7|Dobkins|False|False
+6|18|Rose Velvet|True|False
+6|4|Romuald|False|False
+6|17|She's Stargazing|True|False
+6|10|Skydream|False|False
+6|16|Mr Independent|True|False
+6|1|Accuser|False|False
+6|6|Girt By Sea|False|False
+6|3|Cashemcowboy|False|False
+7|14|Coldenkim|False|False
+7|1|Flying Capital|False|False
+7|13|Frosty Night|False|False
+7|3|Justa Cowboy|False|False
+7|9|Racey Casey|False|False
+7|7|Bee Admired|False|False
+7|6|Tennessee Song|False|False
+7|12|Heidi Dancer|False|False
+7|4|Nostro Roccia|False|False
+7|10|Swoboda|False|False
+7|2|Hiney's Bar|False|False
+7|11|Perfectly Fine|False|False
+7|8|Daynes Dahwun|False|False
+8|11|The Kill Club|False|False
+8|5|Gaylord|False|False
+8|16|Crackle 'n' Burn|True|False
+8|1|Tommyess|False|False
+8|6|Motorbike|False|False
+8|3|Close To Midnight|False|False
+8|18|Ville De Lumiere|True|False
+8|17|Fox Man|True|False
+8|15|Pentonville Road|True|False
+8|9|Makarim|False|False
+8|8|Strong Box|False|False
+8|13|Gisella|False|False
+8|10|Real Heir|False|False
+8|2|Twister|False|False
+8|4|Maya's Ace|False|False
+8|7|Meisho|False|False
+8|14|Starseatic|False|False
+8|12|Ride Like Michelle|False|False

@@ -1,0 +1,124 @@
+# Terang Tue 15 Dec, official going, final fields; no market yet; PROVISIONAL: 5 runners without a rider; PAPER ONLY (the model has 48 races at this venue, 0 since the 3 Jun holdout)
+1, All Moonlite, 0, 0
+1, Money Wheel, 0, 0
+1, Star Of Tennyson, 0, 0
+1, Bologna Baby, SCR
+1, Lord Lonny, 0, 0
+1, Cee Rose, 0, 0
+1, Khan Capital, 0, 0
+1, Catch A Princess, 0, 0
+1, Russian Monarch, 0, 0
+1, Fire Type, 0, 0
+1, Victorious Dream, 0, 0
+1, Gun City, 0, 0
+1, Five Roses, 0, 0
+1, Ruby From Zadar, SCR
+2, Rebel Storm, 0, 0
+2, A Little Reward, 0, 0
+2, Cracked It, 0, 0
+2, Detective Gus, 0, 0
+2, Rayyan, 0, 0
+2, Locard, 0, 0
+2, Aurora Mink, 0, 0
+2, Metallurgy, 0, 0
+2, Orchid Sky, 0, 0
+2, Seven Day Rebels, 0, 0
+2, Larkfield, 0, 0
+2, Roar Talent, 0, 0
+3, She Got Me Again, SCR
+3, Doubt Defied, 0, 0
+3, Lots Of Drama, 0, 0
+3, Berardo, 0, 0
+3, Magnusaurus Rex, 0, 0
+3, Jenni's Lady, 0, 0
+3, Vaguely Discreet, 0, 0
+3, Lunar Enigma, 0, 0
+3, Victimised, 0, 0
+3, Spellbinding, 0, 0
+3, Media Darling, SCR
+3, Yahweh Rapha, 0, 0
+3, East Indies, 0, 0
+3, Hightailoutahere, SCR
+3, Bossy Babe, 0, 0
+3, Shouldacouldawooda, 0, 0
+3, Caxton Street, 0, 0
+4, Don't Say No Mikki, 0, 0
+4, Master Fox, 0, 0
+4, Crafty Queen, 0, 0
+4, Tear Apart, 0, 0
+4, Challenging, 0, 0
+4, Presno, 0, 0
+4, Just Curious, 0, 0
+4, Xtra Stylish, 0, 0
+4, Chancellor, 0, 0
+4, Doolin, SCR
+4, Slivi Heaven, 0, 0
+4, Balgownie Miss, 0, 0
+4, Take Cover, SCR
+4, Runaway Rose, 0, 0
+4, Roses For Rita, SCR
+4, Istvan, SCR
+4, Alabama Flame, 0, 0
+5, Williamstown, 0, 0
+5, Tauri, 0, 0
+5, Knock Of Beers, SCR
+5, French Navy, 0, 0
+5, Choux Shoe, 0, 0
+5, Kilmer, SCR
+5, Belgian Chocolate, 0, 0
+5, Queen Of The Surf, SCR
+5, Tempt The Gods, 0, 0
+5, French Reign, 0, 0
+5, Hard Liner, 0, 0
+5, Ole Daze, 0, 0
+5, Two To Tango, 0, 0
+5, Hey Jessie, 0, 0
+5, Regal Banter, 0, 0
+6, Spanish Snitzel, SCR
+6, Surfy Pete, 0, 0
+6, Billie Bronx, 0, 0
+6, Diamond War, 0, 0
+6, High Altitude, 0, 0
+6, Tarshin, 0, 0
+6, Sotomayor, 0, 0
+6, Winning Toast, 0, 0
+6, Dobkins, 0, 0
+6, Rose Velvet, SCR
+6, Romuald, 0, 0
+6, She's Stargazing, SCR
+6, Skydream, 0, 0
+6, Mr Independent, SCR
+6, Accuser, 0, 0
+6, Girt By Sea, 0, 0
+6, Cashemcowboy, 0, 0
+7, Coldenkim, 0, 0
+7, Flying Capital, 0, 0
+7, Frosty Night, 0, 0
+7, Justa Cowboy, 0, 0
+7, Racey Casey, 0, 0
+7, Bee Admired, 0, 0
+7, Tennessee Song, 0, 0
+7, Heidi Dancer, 0, 0
+7, Nostro Roccia, 0, 0
+7, Swoboda, 0, 0
+7, Hiney's Bar, 0, 0
+7, Perfectly Fine, 0, 0
+7, Daynes Dahwun, 0, 0
+8, The Kill Club, 0, 0
+8, Gaylord, 0, 0
+8, Crackle 'n' Burn, SCR
+8, Tommyess, 0, 0
+8, Motorbike, 0, 0
+8, Close To Midnight, 0, 0
+8, Ville De Lumiere, SCR
+8, Fox Man, SCR
+8, Pentonville Road, SCR
+8, Makarim, 0, 0
+8, Strong Box, 0, 0
+8, Gisella, 0, 0
+8, Real Heir, 0, 0
+8, Twister, 0, 0
+8, Maya's Ace, 0, 0
+8, Meisho, 0, 0
+8, Starseatic, 0, 0
+8, Ride Like Michelle, 0, 0
