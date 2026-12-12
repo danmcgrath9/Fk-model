@@ -10225,6 +10225,7 @@ published November, so there is no BSP yet.
 | 8 Dec | 48293840984 | 34 | 35 | 12 | 5 | 5 | 1 | 2.35 | 13.82 | -7.22 | 0 | 0 | 0 | 0 |
 | 9 Dec | 48537828818 | 48 | 48 | 47 | 14 | 14 | 5 | 5.05 | 25.23 | +5.36 | 0 | 0 | 2, 0, -2.00 (-100.0%) | 1, 0, -1.00 (-100.0%) |
 | 10 Dec | 48775347864 | 50 | 50 | 37 | 5 | 5 | 2 | 2.01 | 9.15 | +5.23 | 0 | 0 | 6 (one refunded), 2, +0.60 (+12.0%) | 3 (one refunded), 0, -2.00 (-100.0%) |
+| 11 and 12 Dec | 49012840588 | 71 | 72 | 50 | 10 | 10 | 3 | 4.39 | 14.95 | +0.11 | 0 | 0 | 3, 2, +6.00 (+200.0%) | 1, 1, +3.80 (+380.0%) |
 
 All four 15 Nov bets opened shorter on TAB than GRV's evening price (TAB at 24% to 49% of it) and below the card's own
 blended price, the same pattern as the first nine nights. Two won, at TAB's first price less the deduction: +5.77
@@ -10482,10 +10483,21 @@ at TAB's first price, and the rule at TAB's open made no bet. The corrected blen
 lost, and Dr. Autumn (Warragul R8) was scratched after the bet and refunded, +0.60 units on five settled. At 1.2x it
 took Miss Annabelle and Miss Bobbie, both lost, -2.00, and Dr. Autumn, refunded.
 
-The card as sent so far, 6 Nov to 10 Dec: 251 bets, 249 settled (one refund, one void), 92 winners against 99.93
-expected at the prices taken (A/E 0.92), 567.45 units staked, -29.34 units won (-5.2% at the card's units, -6.8% flat),
--14.68 at the best first price of three. The rule at TAB's open has made no bet yet. The corrected blend so far: 57
-bets at 1.1x (16 won, +41.00 units) and 23 at 1.2x (6 won, +14.70), each day as first scored; Blue Storm's +5.00 at
+Ten 11 Dec bets on the card as sent, three won: +0.11 units on 14.95 staked (+0.7% at the card's units, -33.1% flat),
++0.11 at the best first price of three. White Nile (Bendigo R11) won at TAB's first $2.60, +5.57 at 4.00 units less a
+13c deduction, Mumma Easy (Geelong R3) at $2.60, +2.27, and Cartman (Healesville R7) at $1.70, +0.74; Rothwell Jack
+(Geelong R11) lost 3.23 and six smaller bets lost. TAB's first prices came between 7:08am (Healesville) and 8:13am
+(Bendigo) on race morning, after the card (made at about 10:58pm on 10 Dec), so every bet could have been taken. None
+was still 1.3x the card's blended price at TAB's first price, and the rule at TAB's open made no bet. The corrected
+blend took three bets at 1.1x: Miss Karis (Healesville R5) won at $4.80 and Twisted Fantasy (Bendigo R8) at $4.20,
+Paw Nelly (Geelong R12) lost, +6.00 units. At 1.2x it took Miss Karis, +3.80. The 12 Dec card (Cranbourne and The
+Meadows) made no rule bet and the corrected blend none, so this one run, at about 5:54am on 13 Dec, covers both days
+and the row's race counts are the two cards together.
+
+The card as sent so far, 6 Nov to 12 Dec: 261 bets, 259 settled (one refund, one void), 95 winners against 104.32
+expected at the prices taken (A/E 0.91), 582.40 units staked, -29.23 units won (-5.0% at the card's units, -7.8% flat),
+-14.57 at the best first price of three. The rule at TAB's open has made no bet yet. The corrected blend so far: 60
+bets at 1.1x (18 won, +47.00 units) and 24 at 1.2x (7 won, +18.50), each day as first scored; Blue Storm's +5.00 at
 both is in those totals and came from a market TAB opened before the card.
 
 Results go here as they come in.
