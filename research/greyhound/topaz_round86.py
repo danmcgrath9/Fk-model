@@ -54,6 +54,8 @@ import topaz_round68 as R68       # noqa: E402
 import topaz_round70 as R70       # noqa: E402
 import topaz_round73 as R73       # noqa: E402
 import topaz_round79 as R79       # noqa: E402
+import topaz_round32 as R32       # noqa: E402
+import topaz_round89 as R89       # noqa: E402
 import topaz_v1 as V1             # noqa: E402
 
 TAG = "r79"                       # Test 98's fit, saved as corr_r79 (c_v) as round 79 saved it
@@ -62,6 +64,47 @@ MAP = ["lm_speed_rank", "lm_box_rank", "lm_contention", "lm_crossers_in", "lm_sq
 COLS = LINE + MAP                 # read for the groups only: never inputs to the fit
 TEST98_INPUTS = 244               # Test 102's run: 250 inputs less its 6 crossing inputs
 MIN_GROUP = 300                   # runners: a group smaller than this is not printed
+LATER = (30, 5, 1)                # minutes before the start: the same bet struck later (founder's task list, 12 Dec)
+
+
+def later_prices(bdir: str) -> pd.DataFrame:
+    """TAB's price 30, 5 and 1 minute before the start for every dog that ran in a race with no dog scratched after
+    TAB's first price, February 2025 on (NaN before TAB's first price)."""
+    rows = []
+    for f in sorted(Path(bdir).glob("betwatch_VIC_G_*.json.gz")):
+        with gzip.open(f, "rt", encoding="utf-8") as fh:
+            races = json.load(fh).get("races", [])
+        for r in races:
+            if str(r.get("date") or "") < R63.SINCE:
+                continue
+            start = R32.ts(r.get("start"))
+            if not np.isfinite(start):
+                continue
+            rr = []
+            for ru in r.get("runners", []):
+                fl = R89.flucs((ru.get("books") or {}).get("Tab"), start)
+                st = R32.ts(ru.get("scratched")) if ru.get("scratched") else np.inf
+                rr.append((ru.get("name"), fl, np.inf if np.isnan(st) else st))
+            firsts = [fl[1][0] for _, fl, _ in rr if fl[1]]
+            if not firsts:
+                continue
+            opened = min(firsts)
+            if any(np.isfinite(st) and st > opened for _, _, st in rr):
+                continue
+            for name, fl, st in rr:
+                if np.isfinite(st):
+                    continue
+                row = {"date": r.get("date"), "dog_raw": name}
+                for m in LATER:
+                    tau = start - 60 * m
+                    row[f"tab@{m}"] = R89.at(fl, tau) if fl[1] and tau >= opened else np.nan
+                rows.append(row)
+    bw = pd.DataFrame(rows)
+    if bw.empty:
+        return pd.DataFrame(columns=["date", "_dn"] + [f"tab@{m}" for m in LATER])
+    bw["date"] = pd.to_datetime(bw.date, errors="coerce").dt.normalize()
+    bw["_dn"] = gbm_v0.norm_name(bw.dog_raw.fillna(""))
+    return bw.drop(columns="dog_raw").drop_duplicates(["date", "_dn"], keep=False)
 
 
 def conditions(bdir: str) -> pd.DataFrame:
@@ -296,6 +339,40 @@ def main(d, label):
         s = staked(bets & m)
         b = f"{s['units']:+,.1f} / {s['real']:+,.1f}" if s["n"] else "no bets"
         print(f"| {title}: {nm} | {int(m.sum()):,} | {ae:.3f} ({se:.3f}) | " + " | ".join(halves) + f" | {b} |")
+
+    # Struck later: the open model's bets, the same dogs at TAB's price nearer the start (Test 102: crossed dogs drift
+    # from TAB's first price more often than the rest, so a bet on one may be worth more struck later)
+    lp = later_prices(bdir)
+    lj = k.merge(lp, on=["date", "_dn"], how="left")
+    assert len(lj) == len(t), "Betwatch duplicated runners"
+    prices = [("TAB's first price", t.price.values.astype(float))] + \
+             [(f"{m} minute{'s' if m > 1 else ''} before", lj[f"tab@{m}"].values.astype(float)) for m in LATER]
+    allp = np.all([np.isfinite(pr) & (pr > 1) for _, pr in prices], axis=0)
+    clean_t = t.ded.fillna(0).values == 0
+    sb = fb & since & clean_t & allp & np.isfinite(pbsp)
+    print(f"## {len(groups) + 5}. Struck later: the open model's bets (the 2-point margin, flat), the same dogs at TAB's "
+          f"price nearer the start\n")
+    print(f"Races with no dog scratched after TAB's first price, February 2025 on; {int(sb.sum()):,} of the open model's "
+          f"{int((fb & since & clean_t).sum()):,} bets in them have a TAB price at every moment. Each cell: realised flat "
+          f"ROI / the corrected BSP's return a bet.\n")
+    print("| bets on | bets | lengthened by 1 minute before | " + " | ".join(n for n, _ in prices) + " |\n|"
+          + "---|" * (3 + len(prices)))
+    late_groups = [("every bet", np.ones(len(t), bool)), ("a quicker dog drawn inside runs wider", np.nan_to_num(ci) >= 1),
+                   ("two or more quicker dogs want its lane", np.nan_to_num(ct) >= 2),
+                   ("squeezed: the top tenth", sq >= sq_top), ("a slow beginner with a clash: the top tenth", sc >= sc_top),
+                   ("runs the rail (closest three tenths)", rail), ("runs wide (widest three tenths)", wide),
+                   ("no running line", ~has_line)]
+    first_p, last_p = prices[0][1], prices[-1][1]
+    for nm, gm in late_groups:
+        m = sb & gm
+        if m.sum() < 30:
+            continue
+        cells = []
+        for _, pr in prices:
+            real = np.where(won[m] == 1, pr[m] - 1, -1.0).mean()
+            evb = (pbsp[m] * pr[m] - 1).mean()
+            cells.append(f"{real:+.1%} / {evb:+.1%}")
+        print(f"| {nm} | {int(m.sum()):,} | {np.mean(last_p[m] > first_p[m]):.0%} | " + " | ".join(cells) + " |")
     print(f"\n{(time.monotonic() - t0) / 60:.0f} minutes")
     return 0
 
