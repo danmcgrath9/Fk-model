@@ -28,6 +28,9 @@ on:
       locations:
         description: 'the state, e.g. VIC or NSW (each state has its own cache: betwatch-<STATE>-G-)'
         default: 'VIC'
+      place:
+        description: "mode=pull: yes = each bookmaker's fixed PLACE price and the opening prices beside the win price, into their own files and cache (betwatch-place-<STATE>-G-); the win history is untouched"
+        default: 'no'
 
 concurrency:
   group: gh-betwatch-${{ github.event.inputs.mode }}
@@ -70,21 +73,22 @@ jobs:
         if: github.event.inputs.mode == 'pull'
         uses: actions/cache/restore@v4
         with:
-          path: greyhound/cache/betwatch
-          key: betwatch-${{ github.event.inputs.locations || 'VIC' }}-G-${{ github.run_id }}
-          restore-keys: betwatch-${{ github.event.inputs.locations || 'VIC' }}-G-
+          path: ${{ github.event.inputs.place == 'yes' && 'greyhound/cache/betwatch_place' || 'greyhound/cache/betwatch' }}
+          key: ${{ github.event.inputs.place == 'yes' && 'betwatch-place' || 'betwatch' }}-${{ github.event.inputs.locations || 'VIC' }}-G-${{ github.run_id }}
+          restore-keys: ${{ github.event.inputs.place == 'yes' && 'betwatch-place' || 'betwatch' }}-${{ github.event.inputs.locations || 'VIC' }}-G-
 
       - name: Pull (counts only)
         if: github.event.inputs.mode == 'pull'
         run: |
           T="${{ github.event.inputs.to }}"
-          python -m greyhound.betwatch pull --from "${{ github.event.inputs.from }}" ${T:+--to "$T"} \
-            --dir greyhound/cache/betwatch --max-minutes "${{ github.event.inputs.max_minutes }}" \
+          if [ "${{ github.event.inputs.place }}" = "yes" ]; then P="--place"; DIR=greyhound/cache/betwatch_place; else P=""; DIR=greyhound/cache/betwatch; fi
+          python -m greyhound.betwatch pull --from "${{ github.event.inputs.from }}" ${T:+--to "$T"} $P \
+            --dir "$DIR" --max-minutes "${{ github.event.inputs.max_minutes }}" \
             --locations "${{ github.event.inputs.locations || 'VIC' }}" | tee -a "$GITHUB_STEP_SUMMARY"
 
       - name: Save the pulled months (Actions cache)
         if: always() && github.event.inputs.mode == 'pull'
         uses: actions/cache/save@v4
         with:
-          path: greyhound/cache/betwatch
-          key: betwatch-${{ github.event.inputs.locations || 'VIC' }}-G-${{ github.run_id }}
+          path: ${{ github.event.inputs.place == 'yes' && 'greyhound/cache/betwatch_place' || 'greyhound/cache/betwatch' }}
+          key: ${{ github.event.inputs.place == 'yes' && 'betwatch-place' || 'betwatch' }}-${{ github.event.inputs.locations || 'VIC' }}-G-${{ github.run_id }}

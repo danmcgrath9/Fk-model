@@ -12,6 +12,8 @@ Betwatch (Jamie Watts, founder, email of 13 Nov 2026):
         counts only, for five sample days from Nov 2022 to now: what the API holds and when TAB's first price lands
     python -m greyhound.betwatch pull --from 2022-11 --to 2026-11 --dir greyhound/cache/betwatch [--max-minutes N]
         a month file at a time (betwatch_VIC_G_YYYY-MM.json.gz), resumable; a month is redone only if not complete
+    python -m greyhound.betwatch pull --place --dir greyhound/cache/betwatch_place ...
+        the same with each bookmaker's fixed place price and the opening prices (betwatch_VIC_GP_YYYY-MM.json.gz)
 
 Harness and thoroughbreds (13 Nov 2026, founder: harness first; Betwatch covers all three codes on one key):
     python -m greyhound.betwatch probe --type Harness --locations Australia
@@ -59,6 +61,16 @@ query GetRaces($limit: Int, $offset: Int, $types: [RaceType!], $locations: [Stri
 }
 """ % json.dumps(list(FLUC_BOOKIES))
 
+# The same races with each bookmaker's fixed PLACE price beside the win price, and the opening price Betwatch records
+# for both (12 Dec 2026, field names read from Betwatch's own schema by `schema`: BookmakerMarket.fixedPlace and
+# Price.openingPrice). Pulled into their own files (betwatch_VIC_GP_...) so the win files the card and every test read
+# are never touched.
+QUERY_PLACE = QUERY.replace(
+    "bookmaker fixedWin { price lastUpdated flucs { price lastUpdated } }",
+    "bookmaker fixedWin { price lastUpdated openingPrice flucs { price lastUpdated } }\n"
+    "        fixedPlace { price lastUpdated openingPrice flucs { price lastUpdated } }")
+assert QUERY_PLACE != QUERY
+
 
 AU_STATES = ["ACT", "NSW", "NT", "QLD", "SA", "TAS", "VIC", "WA"]
 
@@ -78,13 +90,13 @@ class BetwatchError(RuntimeError):
     pass
 
 
-def _post(session: requests.Session, variables: dict, tries: int = 6) -> list:
+def _post(session: requests.Session, variables: dict, tries: int = 6, query: str = QUERY) -> list:
     """One page of races; retries a 429, a 5xx or a dropped connection with backoff, and stops loudly on anything
     else (an empty page from an error must never be filed as a day with no races)."""
     wait = 5.0
     for attempt in range(tries):
         try:
-            r = session.post(URL, json={"query": QUERY, "variables": variables}, timeout=120)
+            r = session.post(URL, json={"query": query, "variables": variables}, timeout=120)
         except requests.RequestException as e:
             err = f"connection: {type(e).__name__}"
         else:
@@ -111,12 +123,13 @@ def _post(session: requests.Session, variables: dict, tries: int = 6) -> list:
     raise BetwatchError(f"gave up after {tries} tries: {err}")
 
 
-def fetch_day(session: requests.Session, day: str, types=("Greyhound",), locations=("VIC",)) -> list[dict]:
+def fetch_day(session: requests.Session, day: str, types=("Greyhound",), locations=("VIC",),
+              query: str = QUERY) -> list[dict]:
     """Every race of these types in these states on `day` (YYYY-MM-DD), paged. Default: Victorian greyhounds."""
     races, offset = [], 0
     while True:
         page = _post(session, {"limit": PAGE, "offset": offset, "types": list(types), "locations": list(locations),
-                               "dateFrom": day, "dateTo": day})
+                               "dateFrom": day, "dateTo": day}, query=query)
         races.extend(page)
         if len(page) < PAGE:
             return races
@@ -157,6 +170,27 @@ def compact(race: dict) -> dict:
                                "betfair_id": ru.get("betfairId"), "trainer": ru.get("trainerName"),
                                "rider": ru.get("riderName"),
                                "emergency": ru.get("emergency"), "books": books})
+    return out
+
+
+def _market(m: dict) -> dict:
+    """One fixed market (win or place) as kept: the last price, Betwatch's opening price, and the flucs in time order."""
+    m = m or {}
+    fl = sorted(([f.get("price"), f.get("lastUpdated")] for f in (m.get("flucs") or [])
+                 if f.get("price") and f.get("lastUpdated")), key=lambda x: x[1])
+    return {"last": [m.get("price"), m.get("lastUpdated")], "open": m.get("openingPrice"), "flucs": fl}
+
+
+def compact_place(race: dict) -> dict:
+    """compact(), with each bookmaker's win AND place market (last, opening price, flucs) under books[b]["win"] and
+    books[b]["place"]. The race's finishing order (results) settles a place bet: the number of places paid is not
+    in the feed and is decided by the reader from the field size."""
+    out = compact(race)
+    by_id = {ru.get("id"): ru for ru in race.get("runners") or []}
+    for ru in out["runners"]:
+        raw = by_id.get(ru["id"]) or {}
+        ru["books"] = {bm.get("bookmaker"): {"win": _market(bm.get("fixedWin")), "place": _market(bm.get("fixedPlace"))}
+                       for bm in raw.get("bookmakerMarkets") or []}
     return out
 
 
@@ -260,13 +294,22 @@ def probe(days: list[str], types=("Greyhound",), locations=("VIC",)) -> int:
     return 0
 
 
-def pull(a: str, b: str, out_dir: Path, max_minutes: float, types=("Greyhound",), locations=("VIC",)) -> int:
+def _has_place(ru: dict) -> bool:
+    return bool((((ru.get("books") or {}).get("Tab") or {}).get("place") or {}).get("flucs"))
+
+
+def pull(a: str, b: str, out_dir: Path, max_minutes: float, types=("Greyhound",), locations=("VIC",),
+         place: bool = False) -> int:
+    """place=True pulls the win and place markets (QUERY_PLACE, compact_place) into betwatch_<tag>P_ files; the
+    'with TAB flucs' column then counts runners with TAB place flucs."""
     s = _session()
     out_dir.mkdir(parents=True, exist_ok=True)
     t0 = time.monotonic()
     today = datetime.now(ZoneInfo("Australia/Melbourne")).date()
-    tg = tag(list(types), list(locations))
-    print(f"# Betwatch pull {a} to {b}: {', '.join(types)} in {tg}, counts only\n")
+    tg = tag(list(types), list(locations)) + ("P" if place else "")
+    query, shape, has = (QUERY_PLACE, compact_place, _has_place) if place else (QUERY, compact, first_price)
+    print(f"# Betwatch pull {a} to {b}: {', '.join(types)} in {tg}{' (win and place)' if place else ''}, "
+          f"counts only\n")
     print("| month | days | races | runners | with TAB flucs | status |\n|---|---|---|---|---|---|")
     for mo in months(a, b):
         f = out_dir / f"betwatch_{tg}_{mo}.json.gz"
@@ -285,7 +328,7 @@ def pull(a: str, b: str, out_dir: Path, max_minutes: float, types=("Greyhound",)
                 status = "partial: time budget"
                 break
             try:
-                races.extend(compact(r) for r in fetch_day(s, d, types, locations))
+                races.extend(shape(r) for r in fetch_day(s, d, types, locations, query))
             except BetwatchError as e:
                 status = f"partial: {str(e)[:120]}"
                 break
@@ -295,7 +338,7 @@ def pull(a: str, b: str, out_dir: Path, max_minutes: float, types=("Greyhound",)
             json.dump({"month": mo, "days": sorted(done), "complete": status == "complete", "races": races}, fh)
         runners = [ru for r in races for ru in r["runners"] if not ru.get("scratched")]
         print(f"| {mo} | {len(done)} of {len(days)} | {len(races):,} | {len(runners):,} | "
-              f"{sum(1 for ru in runners if first_price(ru)):,} | {status} |")
+              f"{sum(1 for ru in runners if has(ru)):,} | {status} |")
         if status != "complete":
             break
     print(f"\n{(time.monotonic() - t0) / 60:.0f} minutes")
@@ -409,6 +452,7 @@ def main(argv=None) -> int:
     p.add_argument("--max-minutes", type=float, default=300)
     p.add_argument("--type", default="Greyhound", help="Greyhound, Harness or Thoroughbred (comma separated for more)")
     p.add_argument("--locations", default="VIC", help="'Australia' for every state, or e.g. VIC,NSW")
+    p.add_argument("--place", action="store_true", help="mode=pull: the win and place markets, into betwatch_<tag>P_ files")
     a = p.parse_args(argv)
     types, locs = [t.strip() for t in a.type.split(",") if t.strip()], locations_arg(a.locations)
     if a.mode == "probe":
@@ -417,7 +461,7 @@ def main(argv=None) -> int:
         return now(a.day, types, locs)
     if a.mode == "schema":
         return schema()
-    return pull(a.a, a.b, Path(a.dir), a.max_minutes, types, locs)
+    return pull(a.a, a.b, Path(a.dir), a.max_minutes, types, locs, a.place)
 
 
 if __name__ == "__main__":

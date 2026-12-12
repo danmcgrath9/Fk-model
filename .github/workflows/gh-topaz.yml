@@ -31,7 +31,7 @@ on:
         description: "mode=run: yes = restore the Isolynx pull beside the runs (ISOLYNX_DIR for the scripts)"
         default: 'no'
       betwatch:
-        description: "mode=run: yes = restore the Betwatch price history (gh betwatch pull) as BETWATCH_DIR for the scripts"
+        description: "mode=run: yes = restore the Betwatch price history (gh betwatch pull) as BETWATCH_DIR for the scripts; place = that and the place prices (pull with place=yes) as BETWATCH_PLACE_DIR"
         default: 'no'
       trials:
         description: 'mode=run: yes = also pull trial results (trials_<STATE>_<YYYY-MM>), cached beside the runs'
@@ -131,12 +131,20 @@ jobs:
           key: topaz-preview-${{ github.run_id }}
 
       - name: Restore the Betwatch price history (Actions cache, this repository only)
-        if: github.event.inputs.mode == 'run' && github.event.inputs.betwatch == 'yes'
+        if: github.event.inputs.mode == 'run' && (github.event.inputs.betwatch == 'yes' || github.event.inputs.betwatch == 'place')
         uses: actions/cache/restore@v4
         with:
           path: greyhound/cache/betwatch
           key: betwatch-VIC-G-${{ github.run_id }}
           restore-keys: betwatch-VIC-G-
+
+      - name: Restore the Betwatch place prices (Actions cache, this repository only)
+        if: github.event.inputs.mode == 'run' && github.event.inputs.betwatch == 'place'
+        uses: actions/cache/restore@v4
+        with:
+          path: greyhound/cache/betwatch_place
+          key: betwatch-place-VIC-G-${{ github.run_id }}
+          restore-keys: betwatch-place-VIC-G-
 
       - name: Restore the Isolynx pull (Actions cache, this repository only)
         if: github.event.inputs.mode == 'isolynx' || (github.event.inputs.mode == 'run' && github.event.inputs.isolynx == 'yes')
@@ -292,6 +300,7 @@ jobs:
           [ -d bf ] && export BETFAIR_DIR="$PWD/bf"
           [ -d greyhound/cache/isolynx ] && export ISOLYNX_DIR="$PWD/greyhound/cache/isolynx"
           [ -d greyhound/cache/betwatch ] && export BETWATCH_DIR="$PWD/greyhound/cache/betwatch"
+          [ -d greyhound/cache/betwatch_place ] && export BETWATCH_PLACE_DIR="$PWD/greyhound/cache/betwatch_place"
           export WALK_CACHE_DIR="$PWD/greyhound/cache/walk"
           ls greyhound/cache/topaz/races_*.json.gz >/dev/null 2>&1 && export RACES_DIR="$PWD/greyhound/cache/topaz"
           for kv in ${{ github.event.inputs.env }}; do
