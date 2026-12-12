@@ -338,9 +338,69 @@ def now(day: str, types=("Greyhound",), locations=("VIC",)) -> int:
     return 0
 
 
+SCHEMA_QUERY = """
+query { __schema { queryType { name } types { name kind fields { name type { name kind ofType { name kind ofType {
+  name kind ofType { name kind } } } } } } } }
+"""
+SCHEMA_WORDS = ("place", "div", "exotic", "tote", "quinella", "exacta", "trifecta", "first4", "result", "pool")
+
+
+def _type_name(t: dict) -> str:
+    """A field's type as GraphQL writes it ([Price!]! and so on)."""
+    if not t:
+        return "?"
+    if t.get("kind") == "NON_NULL":
+        return _type_name(t.get("ofType")) + "!"
+    if t.get("kind") == "LIST":
+        return "[" + _type_name(t.get("ofType")) + "]"
+    return t.get("name") or "?"
+
+
+def _base(t: dict) -> str:
+    while t and t.get("kind") in ("NON_NULL", "LIST"):
+        t = t.get("ofType")
+    return (t or {}).get("name") or ""
+
+
+def schema() -> int:
+    """Betwatch's own description of its API (GraphQL introspection): every type the races query reaches, with its
+    field names and types, and any field anywhere whose name says place, dividend, pool or the like. Field names only:
+    no race, runner or price is fetched (12 Dec 2026, before re-pulling with TAB's fixed place price, so the field is
+    read from the API rather than guessed)."""
+    s = _session()
+    r = s.post(URL, json={"query": SCHEMA_QUERY}, timeout=120)
+    print(f"# Betwatch schema, field names only\n\nHTTP {r.status_code}")
+    if r.status_code != 200:
+        return 1
+    body = r.json()
+    if body.get("errors"):
+        print("refused: " + "; ".join(str(e.get("message", ""))[:200] for e in body["errors"]))
+        return 1
+    sch = (body.get("data") or {}).get("__schema") or {}
+    types = {t["name"]: t for t in sch.get("types") or [] if t.get("name") and not t["name"].startswith("__")}
+    root = types.get((sch.get("queryType") or {}).get("name") or "Query", {})
+    start = [_base(f["type"]) for f in root.get("fields") or [] if f["name"] == "races"]
+    seen, todo = [], list(start)
+    while todo:
+        n = todo.pop(0)
+        if n in seen or n not in types or types[n].get("kind") != "OBJECT":
+            continue
+        seen.append(n)
+        todo += [_base(f["type"]) for f in types[n].get("fields") or []]
+    print(f"\nThe query's fields: {', '.join(f['name'] for f in root.get('fields') or [])}\n")
+    for n in seen:
+        fs = types[n].get("fields") or []
+        print(f"- **{n}**: " + ", ".join(f"{f['name']} {_type_name(f['type'])}" for f in fs))
+    hits = [(n, f["name"], _type_name(f["type"])) for n, t in types.items() for f in t.get("fields") or []
+            if any(w in f["name"].lower() for w in SCHEMA_WORDS)]
+    print("\nFields anywhere named for place, dividends, pools or results: "
+          + ("; ".join(f"{n}.{f} {ty}" for n, f, ty in hits) if hits else "none"))
+    return 0
+
+
 def main(argv=None) -> int:
     p = argparse.ArgumentParser()
-    p.add_argument("mode", choices=["probe", "pull", "now"])
+    p.add_argument("mode", choices=["probe", "pull", "now", "schema"])
     p.add_argument("--day", default=datetime.now().strftime("%Y-%m-%d"), help="mode=now: the day, YYYY-MM-DD")
     p.add_argument("--days", default="2022-11-15,2023-11-14,2024-11-12,2025-11-11,2026-11-10")
     p.add_argument("--from", dest="a", default="2022-11")
@@ -355,6 +415,8 @@ def main(argv=None) -> int:
         return probe(a.days.split(","), types, locs)
     if a.mode == "now":
         return now(a.day, types, locs)
+    if a.mode == "schema":
+        return schema()
     return pull(a.a, a.b, Path(a.dir), a.max_minutes, types, locs)
 
 
