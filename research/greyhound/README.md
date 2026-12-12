@@ -9842,6 +9842,225 @@ meeting from 2pm, and betting within about ten seconds of Ladbrokes moving. Whet
 slow, or only recorded that slowly, cannot be told from Betwatch's history. A live paper watcher, or a handful of real
 bets, would tell. Even if it is real, it is worth about $100 a month at the minimum bet. Nothing changes the card.
 
+## Test 105: rail-huggers, wide runners and the speed map against the open model (12 Dec 2026, gh topaz run 48948471742, `topaz_round86.py`)
+
+The founder, 12 Dec: "I want to check this distance and speed maps. I feel like we miss those dogs that stay wide or
+hammer rails etc". Test 96 had cut the draw against ours with Isolynx, never against the open model (Test 98's fit),
+which the paper bets are priced by, and never by track, distance or the track's condition.
+
+**The rebuild first.** GitHub dropped the saved walks (unread for seven days), so they were rebuilt (`topaz_walks_rebuild.py`,
+runs 48940457070 and 48940458806; signatures 75f5234ed6a4c8d9 without Isolynx and d457b6c8af08fa3b with it) and
+Test 98's fit walked again and saved as corr_r79. Against Test 98, Feb 2025 on: 51.98 thousandths from BSP (51.82),
+winners' log loss 1.5588 (1.5568); the 2-point margin flat 2,557 bets (2,621), A/E 0.981 (0.982), +11.7% (0.8%) a bet
+at the corrected BSP, +298.9 corrected BSP units (+298.0), +237.9 realised (+302.2). A quarter of Kelly: +373.5 and
++257.0. The same model to within the walk's noise.
+
+**The test, stated before the run** (round 86's docstring): no input added and nothing refitted for the groups; wins
+against the open model, TAB's first book and the corrected BSP (A/E), with the open model's standard error and its bets
+in each group. The running line is each dog's distance off the rail against dogs drawn in its box at that track and
+distance, from its last five tracked runs, cut at the tenths.
+
+**The running line**, Feb 2025 on:
+
+| group | runners | A/E: open model (SE) | A/E: TAB's first book | A/E: corrected BSP | the open model's bets | corrected BSP units | realised units |
+|---|---|---|---|---|---|---|---|
+| hugs the rail hardest (the closest tenth) | 11,530 | 1.015 (0.020) | 1.027 | 1.012 | 227 | +27.3 | +23.0 |
+| runs the rail (closest three tenths) | 34,579 | 0.992 (0.012) | 1.008 | 0.991 | 728 | +83.8 | +69.5 |
+| the middle four tenths | 46,090 | 0.997 (0.010) | 0.997 | 1.003 | 1,000 | +139.2 | +70.7 |
+| runs wide (widest three tenths) | 34,593 | 1.016 (0.013) | 0.995 | 1.012 | 587 | +82.2 | +100.8 |
+| widest of all (the widest tenth) | 11,529 | 1.011 (0.023) | 0.972 | 1.005 | 182 | +24.0 | +19.3 |
+| runs wide, drawn 1 or 2 | 9,379 | 0.972 (0.023) | 0.916 | 1.004 | 102 | +8.1 | +36.3 |
+| runs wide, drawn 7 or 8 | 9,302 | 1.039 (0.024) | 1.061 | 1.015 | 241 | +41.8 | +36.4 |
+| runs the rail, drawn 7 or 8 | 9,217 | 0.962 (0.023) | 0.973 | 0.987 | 216 | +25.8 | +34.9 |
+
+**Early speed**, the one lean:
+
+| group | runners | A/E: open model (SE) | Feb 2025 to Jan 2026 | Feb 2026 on | A/E: TAB's first book | A/E: corrected BSP | bets | corrected BSP units | realised units |
+|---|---|---|---|---|---|---|---|---|---|
+| runs the rail, the fastest beginner in the field | 5,292 | 0.953 (0.023) | 0.979 | 0.924 | 1.021 | 0.963 | 179 | +19.3 | +1.4 |
+| runs wide, the fastest beginner in the field | 4,391 | 0.954 (0.028) | | | 1.000 | 0.958 | 153 | +13.7 | +1.9 |
+| the fastest beginner, drawn 1 | 2,314 | 0.968 (0.032) | | | 0.968 | 1.000 | 37 | +3.2 | -7.4 |
+| the fastest beginner, drawn 7 or 8 | 4,660 | 0.964 (0.026) | | | 1.047 | 0.986 | 231 | +25.2 | +4.7 |
+
+Track by line (39 groups), race distance by line (9), Test 96's speed map (8): nothing two standard errors from the
+open model except Warrnambool's rail-runners (1.098, SE 0.048; 1.149 and 1.041 by half; 1,836 runners, 57 bets), which
+is what about 83 groups throw up by chance. The track's condition could not be tested: Betwatch's `trackCondition` is
+blank for 99.3% of runners.
+
+**Struck later** (round 86's last section): the open model's 2-point bets in races with no late scratching, 1,765 with a
+TAB price at every moment, realised flat ROI / the corrected BSP's return a bet at that price:
+
+| bets on | bets | lengthened by 1 minute before | TAB's first price | 30 minutes before | 5 minutes before | 1 minute before |
+|---|---|---|---|---|---|---|
+| every bet | 1,765 | 18% | +9.4% / +11.5% | -8.6% / -8.4% | -8.8% / -8.4% | -12.7% / -12.9% |
+| a quicker dog drawn inside runs wider | 200 | 18% | -20.2% / +7.6% | -30.1% / -9.9% | -29.9% / -9.2% | -33.3% / -13.6% |
+| two or more quicker dogs want its lane | 803 | 16% | +11.1% / +12.4% | -11.4% / -9.0% | -11.3% / -8.9% | -14.6% / -13.2% |
+| runs the rail | 523 | 16% | +8.2% / +9.0% | -10.5% / -8.6% | -10.4% / -8.3% | -15.4% / -13.9% |
+| runs wide | 411 | 19% | +22.0% / +11.6% | -1.2% / -8.5% | -0.8% / -8.4% | -3.2% / -12.8% |
+
+What it shows:
+
+- **The open model does not miss the rail-huggers or the wide runners.** Every line group sits within 1.6% of the
+  open model and within 1.3 standard errors. TAB's first book is the one that misreads the line: it rates the widest
+  tenth 3% too high and wide runners drawn in 1 or 2 8% too high, and the open model already prices both right. Its
+  bets on wide runners were its best group (587 bets, +100.8 realised).
+- **The open model over-rates the fastest beginner by about 5%**, on the rail and out wide alike, in both halves.
+  Betfair's corrected BSP makes the same mistake (0.963, 0.958); TAB's first book does not (1.021, 1.000). Its bets on
+  those dogs still beat the corrected BSP (+33 units on 332) but realised about +1% against +9% overall. Round 90
+  tests a shade, judged on the second half at the first half's shade.
+- **Waiting never pays.** The same bets at TAB's price 30 minutes, 5 minutes or 1 minute before the start lose, for
+  crossed dogs and wide runners as much as the rest. Bet at the open.
+
+## Test 106: the open model's bets doubled up (12 Dec 2026, gh topaz run 48948471742, `topaz_round87.py`)
+
+The open model's 2-point bets, Feb 2025 on (2,557 on 610 days), paired into doubles and trebles across different races
+on the same day, a leg used once:
+
+| tickets | legs (1 / 2 / 3) | corrected BSP a unit staked (SE) | corrected BSP units | realised units | tickets that won | longest losing run | deepest fall, flat | losing months | a bank of 100 at a quarter Kelly, at the end | its deepest fall |
+|---|---|---|---|---|---|---|---|---|---|---|
+| singles: 2,557 | 2,557 / 0 / 0 | +11.7% (0.8%) | +298.9 | +237.9 | 36.5% | 11 | 41.9 | 5 of 22 | 3,868 | 57% |
+| doubles: 1,445 | 333 / 1,112 / 0 | +22.1% (1.7%) | +318.1 | +285.7 | 18.2% | 31 | 104.9 | 7 of 22 | 670 | 59% |
+| trebles: 1,085 | 236 / 226 / 623 | +31.9% (2.6%) | +345.0 | +80.9 | 12.8% | 35 | 167.6 | 12 of 22 | 82 | 67% |
+
+By half, doubles realised +295.6 then -9.9 (singles +145.7 then +92.2).
+
+What it shows: a double compounds two edges, so it makes more a unit staked, but it stakes fewer units on far wilder
+results. The deepest fall more than doubles, the second half lost, and a bank grown at a quarter of Kelly ends a
+sixth as big. Singles stay.
+
+## Test 107: after a late scratching, TAB's field priced again (12 Dec 2026, gh topaz run 48948471742, `topaz_round89.py`)
+
+A dog scratched after TAB's first price leaves TAB's book to be framed again. Bets struck after that carry no deduction.
+Does TAB frame the field worse than the open model?
+
+**The races**, Feb 2025 on: 5,326 with a dog scratched after TAB's first price (31% of races). 99% of them carry a
+deduction in our own data, against 0.1% of the rest. The last late scratching comes a median 575 minutes before the
+start (tenth 192, ninetieth 780): the morning, not the track. One late scratching in 71%.
+
+**The 2-point rule at TAB's price after the last late scratching** (fair price under $15, realised at that price):
+
+| moment | TAB changed a price | period | bets | a month | A/E | realised flat ROI | corrected BSP per bet (SE) | corrected BSP units |
+|---|---|---|---|---|---|---|---|---|
+| 2 minutes after | either | all | 2,546 | 115.7 | 1.001 | +12.6% | +16.4% (0.8%) | +416.4 |
+| 2 minutes after | yes | all | 433 | 19.7 | 0.984 | +3.3% | +4.7% (1.6%) | +20.3 |
+| 2 minutes after | no | all | 2,113 | 96.0 | 1.005 | +14.5% | +18.7% (0.9%) | +396.2 |
+| 10 minutes after | either | all | 1,476 | 67.1 | 1.024 | +9.6% | +7.7% (0.9%) | +113.0 |
+| 10 minutes after | either | Feb 2025 to Jan 2026 | 817 | 68.1 | 1.014 | +6.1% | +4.3% (1.1%) | +35.2 |
+| 10 minutes after | either | Feb 2026 on | 659 | 65.9 | 1.036 | +14.1% | +11.8% (1.4%) | +77.9 |
+| 10 minutes after | yes | all | 1,035 | 47.0 | 1.051 | +11.6% | +5.4% (1.0%) | +55.9 |
+| 10 minutes after | no | all | 441 | 20.0 | 0.952 | +5.1% | +12.9% (1.8%) | +57.1 |
+
+TAB had changed a price in 31% of races two minutes after the scratching and 77% ten minutes after. TAB's raw book
+then: median 1.273 and 1.314. The open model's own bets in these races, at TAB's first price less the deduction: 779,
++9.8% realised, +12.4% (1.4%) at the corrected BSP. Of the 1,476 bets at ten minutes, 513 were already backed at the
+open. (Round 89's A/E table over every runner is 1.000 for every chance by construction, since each race's chances add
+to one, and says nothing.)
+
+What it shows: the two-minute figures are mostly prices TAB had not yet touched (2,113 of 2,546), which on TAB's
+screen were very likely suspended while the field was framed again, so they are not a price anyone could take. Ten
+minutes after, with TAB's new prices up in 77% of races, the rule still finds about 67 bets a month at +7.7% a bet
+against the corrected BSP, positive in both halves. Test 109 shows it is the scratching (TAB's price at the same hour
+in other races loses), and Test 111 that most of it is dogs already backed or prices not yet framed again: the new bets
+make about +3.5% for twenty minutes.
+
+## Test 108: TAB's fixed place price at the open, and each way (12 Dec 2026, gh topaz run 48963738992, `topaz_round88.py`)
+
+Betwatch carries TAB's fixed place price (`fixedPlace`), pulled from November 2022 (`gh betwatch`, place=yes, run
+48941305436). Our place chance is the open model's win chance through Harville, with the second and third places
+discounted by a power fitted on races before February 2025.
+
+**The data.** TAB's rule (3 places from 8 runners, 2 from 5 to 7) agrees with Betfair's place market in 96.8% of 32,150
+races; placed from the finishing order agrees with Betfair's place result for 99.5% of runners. The fitted discount: 2nd
+to the power 0.65, 3rd to 0.55. Scored: 11,912 races with TAB's place price on every runner at the open and no late
+scratching, Feb 2025 to 13 Nov 2026. TAB's place book at its first prices: median 1.342 a place (its win book: 1.343).
+TAB's first place price is a curve of its first win price for 95% (2 places) and 97% (3 places) of its variation.
+
+| place chance | binary log loss | Feb 2025 to Jan 2026 | Feb 2026 on |
+|---|---|---|---|
+| ours, Harville | 0.5564 | 0.5564 | 0.5564 |
+| ours, discounted 0.65 / 0.55 | 0.5447 | 0.5440 | 0.5455 |
+| TAB's first place prices, rescaled | 0.5566 | 0.5556 | 0.5577 |
+| place BSP, rescaled | 0.5295 | 0.5307 | 0.5283 |
+
+**Place bets at TAB's first place price**, our place chance times the price at least 1 + the margin, flat:
+
+| our fair place price | margin | bets | A/E vs ours | realised flat ROI | place BSP's return a bet (SE) | by half (place BSP) |
+|---|---|---|---|---|---|---|
+| under $5 | 0% | 1,665 | 0.928 | -1.6% | -1.6% (0.5%) | -1.9% / -1.3% |
+| under $5 | 5% | 477 | 0.957 | +12.5% | +2.3% (1.2%) | +1.4% / +3.6% |
+| under $5 | 10% | 209 | 0.968 | +18.9% | +6.6% (2.2%) | +4.3% / +10.5% |
+| under $5 | 20% | 61 | 0.933 | +27.5% | +9.3% (5.0%) | +3.4% / +16.1% |
+| under $10 | 10% | 248 | 0.953 | +13.9% | +6.9% (2.3%) | +3.7% / +12.0% |
+
+**Each way**: the open model's 1,777 win bets in these races (realised +166.3, +9.4%) with a place leg at TAB's first
+place price: the place legs realised -2.7% (-47.5 units), -3.8% (0.4%) a bet at the place BSP. Only where the place leg
+is value too: 1,142, -0.9%.
+
+What it shows: TAB prices its place market as a fixed curve of its win price with a 34% margin. Our place chance beats
+it (log loss 0.5447 against 0.5566) and Betfair's place BSP beats both (0.5295). Each way gives back part of the win
+bet's edge: no. A place bet with a 10% margin makes +6.6% a bet against the place BSP, positive in both halves, on
+about ten bets a month. It is real enough to note and small enough to leave: about one unit a month.
+
+## Test 109: a second window at TAB's price on race day (12 Dec 2026, gh topaz run 48963733274, `topaz_round90.py`)
+
+The control for Test 107: in races with no late scratching, the 2-point rule chosen afresh at TAB's price 600, 300,
+120, 60 and 30 minutes before the start, split into dogs the open model already backed at the open and new ones.
+
+| minutes before | races | TAB's book then | every bet: bets, realised, corrected BSP per bet (SE) | new bets: bets, realised, corrected BSP per bet (SE) |
+|---|---|---|---|---|
+| 600 | 5,963 | 1.341 | 832, -10.6%, -3.2% (1.1%) | 316, -7.7%, -10.5% (2.0%) |
+| 300 | 10,439 | 1.342 | 1,601, -8.0%, -7.8% (0.8%) | 838, -19.2%, -13.3% (1.2%) |
+| 120 | 11,828 | 1.342 | 2,116, -15.1%, -10.7% (0.7%) | 1,354, -20.9%, -13.1% (1.0%) |
+| 60 | 11,836 | 1.342 | 2,218, -16.4%, -11.0% (0.7%) | 1,489, -21.8%, -12.7% (1.0%) |
+| 30 | 11,836 | 1.342 | 2,257, -12.9%, -10.5% (0.8%) | 1,544, -15.6%, -11.8% (1.2%) |
+
+The A/E against the open model runs 0.90 to 0.94 at every moment: where TAB's price on the day disagrees with the open
+model, TAB is right more often than the open model allows. There is no second window. Test 107's edge after a late
+scratching, +7.7% a bet at ten minutes, sits against -3% to -11% here: it belongs to the scratching, not the hour.
+
+## Test 110: the fastest beginner shaded (12 Dec 2026, gh topaz run 48963733274, `topaz_round90.py`)
+
+Test 105's one lean. The fastest beginner, Feb 2025 on: 17,139 runners, A/E 0.965 against the open model; 0.979 in the
+first half, so the first half's shade is 2.1%. Its chance cut by the shade, the rest of the field scaled up to match:
+
+| shade | period | fastest beginners' A/E | winners' log loss | bets | realised units | corrected BSP per bet (SE) | corrected BSP units |
+|---|---|---|---|---|---|---|---|
+| none | all | 0.965 | 1.5224 | 2,557 | +237.9 | +11.7% (0.8%) | +298.9 |
+| 3% | all | 0.985 | 1.5222 | 2,532 | +219.5 | +11.8% (0.8%) | +297.0 |
+| 5% | all | 0.998 | 1.5222 | 2,532 | +205.9 | +11.7% (0.8%) | +294.4 |
+| 8% | all | 1.020 | 1.5222 | 2,551 | +250.9 | +11.3% (0.8%) | +287.1 |
+| none | Feb 2026 on | 0.949 | 1.5187 | 1,150 | +92.2 | +13.9% (1.2%) | +160.2 |
+| 2.1% (the first half's) | Feb 2026 on | 0.963 | 1.5185 | 1,136 | +95.4 | +14.0% (1.2%) | +159.4 |
+
+What it shows: the lean is real but too small to matter. Every shade moves a few dozen bets either way and leaves the
+bets' edge where it was; the first half's own shade, judged on the second half, changes nothing. The open model stays
+as it is.
+
+## Test 111: after a late scratching, once TAB has priced the field again (12 Dec 2026, gh topaz run 48966173376, `topaz_round89.py`, ROUND89_DELAYS=10,20,30,60)
+
+Test 109 showed Test 107's edge belongs to the scratching. Test 107's figures mixed three things: prices TAB had not
+yet touched (likely suspended on TAB's screen), dogs the open model already backed at the open, and new bets. This
+keeps only races where TAB had changed a price since the scratching and splits the rest.
+
+The 2-point rule at TAB's price then, where TAB has changed a price since the last late scratching:
+
+| minutes after | TAB had changed a price (races) | already backed: bets, corrected BSP per bet (SE) | new: bets | a month | A/E | realised flat ROI | corrected BSP per bet (SE) | by half |
+|---|---|---|---|---|---|---|---|---|
+| 10 | 77% | 391, +8.5% (1.4%) | 644 | 29.3 | 1.110 | +14.5% | +3.5% (1.3%) | +1.5% / +6.4% |
+| 20 | 84% | 416, +7.9% (1.4%) | 681 | 31.0 | 1.103 | +15.0% | +3.6% (1.4%) | +1.1% / +7.0% |
+| 30 | 86% | 412, +7.3% (1.3%) | 666 | 30.3 | 1.110 | +11.6% | +1.9% (1.2%) | +0.3% / +4.0% |
+| 60 | 91% | 378, +4.6% (1.4%) | 657 | 29.9 | 1.089 | +6.2% | -1.5% (1.2%) | -3.4% / +1.4% |
+
+The new bets by TAB's price then, ten minutes after (corrected BSP per bet): under $3, 265 bets, +4.2% (1.3%); $3 to
+$6, 264, +3.0% (1.8%); $6 and over, 115, +3.0% (5.0%). The open model's own bets in the same races, at TAB's first price
+less the deduction: 775, +12.5% (1.4%).
+
+What it shows: once TAB has framed the field again, the new bets beat the corrected BSP by about 3.5% for twenty minutes,
+then the edge goes: under 2% at half an hour, nothing at an hour. About 30 bets a month at +3.5% is about one unit a
+month, and taking it needs a watcher on GRV's scratchings every morning, betting within twenty minutes. The realised
++14.5% is luck on top (A/E 1.110). The dogs already backed at the open do better at the new price (+8.5%) but are the
+same dogs; the open bet at TAB's first price less the deduction is still better (+12.5%). Not worth building for now.
+
 ## The band sheet, live: BetMatic orders for TAB's open, set the night before (20 Nov 2026, `topaz_sheet.py`, `gh-betmatic-sheet.yml`)
 
 Founder, on 20 Nov: "We need to create like a betmatic sheet to bet before open". This puts Test 101's sheet on the
