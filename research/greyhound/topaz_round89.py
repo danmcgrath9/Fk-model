@@ -45,7 +45,8 @@ import topaz_round68 as R68       # noqa: E402
 TAG = "r79"
 TAB = "Tab"
 END = "2026-11-14"
-DELAYS = (2, 10)                  # minutes after the last late scratching
+DELAYS = tuple(int(v) for v in os.environ.get("ROUND89_DELAYS", "2,10").split(","))  # minutes after the last late
+#                                 scratching (12 Dec follow-up: ROUND89_DELAYS=10,20,30,60)
 MARGIN, BAND = 0.02, (0.0, 15.0)
 
 
@@ -200,6 +201,21 @@ def main(d, label):
         both = bets & open_bets
         print(f"\nOf the {int(bets.sum()):,} bets after the scratching, {int(both.sum()):,} are dogs the open model had "
               f"already backed at the open.\n")
+        # 12 Dec follow-up: only where TAB has priced the field again, split by whether the open model had already
+        # backed the dog at the open, and the new bets by TAB's price then
+        print(f"Where TAB has changed a price since the scratching, {dl} minutes after:\n")
+        print("| bets | period | bets | a month | A/E | realised flat ROI | realised units | corrected BSP per bet (SE) | "
+              "corrected BSP units |\n|---|---|---|---|---|---|---|---|---|")
+        with np.errstate(invalid="ignore"):
+            bands = (("new, TAB's price then under $3", p < 3), ("new, $3 to $6", (p >= 3) & (p < 6)),
+                     ("new, $6 and over", p >= 6))
+        for bname, bm in (("already backed at the open", open_bets), ("new", ~open_bets)) + bands:
+            sel = bets & chg & bm if bname.startswith("already") else bets & chg & ~open_bets & bm
+            pers = (("all", period),) if "$" in bname else \
+                (("all", period), (R63.HALVES[0][0], period & h1), (R63.HALVES[1][0], period & ~h1))
+            for pname, pm in pers:
+                print(f"| {bname} | {pname} | {R67.cells(t, tq, sel & pm, p, R67.months_in(t, pm))} |")
+        print()
     print(f"{(time.monotonic() - t0) / 60:.0f} minutes")
     return 0
 
