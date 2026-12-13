@@ -4,9 +4,18 @@ name: fk db entries rebuild
 # back up every row to the private draft release fk-db-backup, download it fresh, prove it is the
 # table, then TRUNCATE and reload (scripts/db_entries_rebuild.py). No Form King calls, no credits,
 # no change to any row. Shares the pull's concurrency group so nothing writes while it runs.
+#
+# keep_days (14 Dec 2026, when the weekly DELETE itself died on the full disk; founder: "Go ahead"): first
+# copy every resulted race older than keep_days into the private history release exactly as fk-db-weekly
+# does (copy, upload, download fresh, verify), then reload every row EXCEPT those races' (--drop-moved).
+# Blank keeps every row, as on 7 Dec.
 
 on:
   workflow_dispatch:
+    inputs:
+      keep_days:
+        description: 'blank = reload every row; a number = first move races older than this many days to the history release, and leave them out of the reload'
+        default: ''
 
 concurrency:
   group: fk-daily-pull
@@ -26,6 +35,7 @@ jobs:
       DATABASE_URL: ${{ secrets.FK_DATABASE_URL }}
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
+      KEEP_DAYS: ${{ github.event.inputs.keep_days }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -42,6 +52,49 @@ jobs:
           [ -n "$ID" ] || { echo "no fk-db-backup release"; exit 1; }
           [ "$(gh api "repos/$GH_REPO/releases/$ID" --jq .draft)" = "true" ] || { echo "fk-db-backup is not a draft: refusing, racing data must not be public"; exit 1; }
           echo "REL_ID=$ID" >> "$GITHUB_ENV"
+
+      - name: Is the history release private?
+        if: env.KEEP_DAYS != ''
+        run: |
+          D=$(gh api "repos/$GH_REPO/releases?per_page=100" --jq '.[] | select(.tag_name=="history") | .draft' | head -1)
+          [ "$D" = "true" ] || { echo "the history release is not a draft: refusing, racing data must not be public"; exit 1; }
+
+      - name: Fetch the history files
+        if: env.KEEP_DAYS != ''
+        run: scripts/fetch_history.sh | tee -a "$GITHUB_STEP_SUMMARY"; test "${PIPESTATUS[0]}" -eq 0
+
+      - name: Copy old races into the day files
+        if: env.KEEP_DAYS != ''
+        run: |
+          set -o pipefail
+          python scripts/db_to_history.py copy --keep-days "$KEEP_DAYS" --history history | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload the changed days and moved.json
+        if: env.KEEP_DAYS != ''
+        run: |
+          set -u
+          mapfile -t DAYS < <(sed 's|^|history/|' history/changed_days.txt)
+          echo "uploading ${#DAYS[@]} day files"
+          for i in $(seq 0 25 $(( ${#DAYS[@]} - 1 ))); do
+            for attempt in 1 2 3 4 5; do
+              timeout 600 gh release upload history "${DAYS[@]:$i:25}" --clobber && break
+              echo "upload batch $i attempt $attempt failed"; sleep $((attempt * 15))
+              [ "$attempt" -eq 5 ] && exit 1
+            done
+          done
+          gh release upload history history/moved.json --clobber
+
+      - name: Download the history release fresh, and verify it
+        if: env.KEEP_DAYS != ''
+        run: |
+          set -o pipefail
+          mkdir -p hfresh
+          for attempt in 1 2 3 4 5; do
+            timeout 900 gh release download history --dir hfresh --pattern '*.jsonl.gz' --pattern 'moved.json' --skip-existing && break
+            echo "download attempt $attempt failed"; sleep $((attempt * 15))
+          done
+          echo "fresh history download: $(ls hfresh/*.jsonl.gz | wc -l) day files, $(du -sh hfresh | cut -f1)" | tee -a "$GITHUB_STEP_SUMMARY"
+          python scripts/db_to_history.py verify --check hfresh | tee -a "$GITHUB_STEP_SUMMARY"
 
       - name: Back up every row of fk.entries
         run: |
@@ -81,6 +134,7 @@ jobs:
       - name: Empty and reload fk.entries
         run: |
           set -o pipefail
-          python scripts/db_entries_rebuild.py apply --check fresh --yes | tee -a "$GITHUB_STEP_SUMMARY"
+          DROP=(); [ -n "$KEEP_DAYS" ] && DROP=(--drop-moved hfresh)
+          python scripts/db_entries_rebuild.py apply --check fresh "${DROP[@]}" --yes | tee -a "$GITHUB_STEP_SUMMARY"
           python scripts/db_size.py | tee -a "$GITHUB_STEP_SUMMARY"
           python scripts/db_health.py | tee -a "$GITHUB_STEP_SUMMARY"

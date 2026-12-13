@@ -24,7 +24,7 @@ on:
         default: 'weekly'
       keep_days:
         description: 'keep this many recent days of runners in the database'
-        default: '21'
+        default: '7'     # founder, 14 Dec 2026: keep 7 days (was 21; the disk filled at 1,262 MB)
       full:
         description: 'yes = VACUUM FULL after the delete (needs free disk the size of what stays)'
         default: 'no'
@@ -37,7 +37,7 @@ permissions:
   contents: write
 
 env:
-  WARN_MB: '1350'
+  WARN_MB: '1150'   # 14 Dec 2026: the disk filled at 1,262 MB, under the old 1,350 line, so it never warned
 
 jobs:
   weekly:
@@ -51,7 +51,7 @@ jobs:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       GH_REPO: ${{ github.repository }}
       STEP: ${{ github.event.inputs.step || 'weekly' }}
-      KEEP_DAYS: ${{ github.event.inputs.keep_days || '21' }}
+      KEEP_DAYS: ${{ github.event.inputs.keep_days || '7' }}
       FULL: ${{ github.event.inputs.full || 'no' }}
     steps:
       - uses: actions/checkout@v4
