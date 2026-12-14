@@ -154,6 +154,28 @@ def races_to_drop(conn, man: dict, hist: Path) -> set[str]:
     return drop
 
 
+def resulted_in_file(d: Path) -> set[str]:
+    """Races whose runners carry a result in the backup file itself (a race pulled after it ran)."""
+    return {line_race(line) for line in file_lines(d) if b'"horseResult"' in line}
+
+
+def unresulted_to_drop(conn, man: dict, d: Path, before: str) -> set[str]:
+    """Races before `before` that Db.resulted_races can never return, so no fit, export or trial reads
+    them (14 Dec 2026, founder: "Move those old races out too if it doesn't affect the model"): no
+    finish in fk.results and no horseResult in any runner. Worked out from fk.results and the backup
+    FILE rather than the table, so a rerun on an emptied table drops the same races."""
+    rows = conn.execute("""select r.race_id::text from fk.races r join fk.meetings m using (meeting_id)
+                           where m.meeting_date < %s::date
+                             and not exists (select 1 from fk.results x
+                                             where x.race_id = r.race_id and x.finish_position is not null)""",
+                        (before,)).fetchall()
+    drop = ({r[0] for r in rows} & set(man["by_race"])) - resulted_in_file(d)
+    runners = sum(len(man["by_race"][rid]) for rid in drop)
+    print(f"leaving out {len(drop)} races before {before} with no result anywhere ({runners} runner rows); "
+          f"they stay in the dated backup on the private release")
+    return drop
+
+
 def backup(a) -> None:
     out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
     with connect(load_settings().database_url, autocommit=True) as conn:
@@ -190,7 +212,8 @@ def apply(a) -> None:
         sys.exit("apply empties and reloads a table: pass --yes")
     d = Path(a.check)
     man = check_file(d)
-    if a.drop_moved and "by_race" not in man:
+    dropping = bool(a.drop_moved or a.drop_unresulted_before)
+    if dropping and "by_race" not in man:
         sys.exit("REFUSED: this backup has no per-race md5s (taken before 14 Dec 2026); take a fresh one")
     with connect(load_settings().database_url, autocommit=True) as conn:
         print("before: " + sizes(conn))
@@ -199,7 +222,9 @@ def apply(a) -> None:
             sys.exit(f"REFUSED: the table holds {n} rows digest {h[:12]} and the backup {man['rows']} rows "
                      f"{man['row_digest'][:12]}; the table changed since the backup, take a fresh one")
         drop = races_to_drop(conn, man, Path(a.drop_moved)) if a.drop_moved else set()
-        want = kept(man, drop) if a.drop_moved else (man["rows"], man["row_digest"])
+        if a.drop_unresulted_before:
+            drop |= unresulted_to_drop(conn, man, d, a.drop_unresulted_before)
+        want = kept(man, drop) if dropping else (man["rows"], man["row_digest"])
         conn.execute("set session characteristics as transaction read write")
         if n:
             conn.execute(f"truncate {TABLE}")      # its own transaction: the disk is freed at this commit
@@ -231,6 +256,7 @@ def main() -> None:
     p.add_argument("step", choices=["backup", "verify", "apply"])
     p.add_argument("--out"); p.add_argument("--check"); p.add_argument("--yes", action="store_true")
     p.add_argument("--drop-moved", help="a FRESH download of the history release, with moved.json")
+    p.add_argument("--drop-unresulted-before", help="YYYY-MM-DD: leave out races before this day that have no result")
     a = p.parse_args()
     {"backup": backup, "verify": verify, "apply": apply}[a.step](a)
 

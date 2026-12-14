@@ -16,6 +16,9 @@ on:
       keep_days:
         description: 'blank = reload every row; a number = first move races older than this many days to the history release, and leave them out of the reload'
         default: ''
+      drop_unresulted_before:
+        description: 'blank = keep them; YYYY-MM-DD = also leave out races before this day that have no result anywhere (the model never reads them); the backup is kept under a dated name'
+        default: ''
 
 concurrency:
   group: fk-daily-pull
@@ -36,6 +39,7 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
       KEEP_DAYS: ${{ github.event.inputs.keep_days }}
+      UNRESULTED_BEFORE: ${{ github.event.inputs.drop_unresulted_before }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -131,10 +135,31 @@ jobs:
           set -o pipefail
           python scripts/db_entries_rebuild.py verify --check fresh | tee -a "$GITHUB_STEP_SUMMARY"
 
+      - name: Keep a dated copy of the verified backup (rows left out stay restorable)
+        if: env.UNRESULTED_BEFORE != ''
+        run: |
+          set -euo pipefail
+          D=$(date -u +%Y-%m-%d); mkdir -p dated dated_check
+          cp fresh/entries.copy.gz "dated/entries-$D.copy.gz"; cp fresh/entries-manifest.json "dated/entries-manifest-$D.json"
+          for f in dated/*; do
+            n=$(basename "$f")
+            for aid in $(gh api "repos/$GH_REPO/releases/$REL_ID/assets" --jq ".[] | select(.name==\"$n\") | .id"); do
+              gh api -X DELETE "repos/$GH_REPO/releases/assets/$aid"
+            done
+            curl -sSf -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Content-Type: application/octet-stream" \
+                 --data-binary @"$f" "https://uploads.github.com/repos/$GH_REPO/releases/$REL_ID/assets?name=$n" -o /dev/null
+            aid=$(gh api "repos/$GH_REPO/releases/$REL_ID/assets" --jq ".[] | select(.name==\"$n\") | .id")
+            curl -sSfL -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/octet-stream" \
+                 "https://api.github.com/repos/$GH_REPO/releases/assets/$aid" -o "dated_check/$n"
+            cmp "$f" "dated_check/$n" || { echo "the dated copy $n does not read back identically"; exit 1; }
+            echo "kept $n ($(du -h "$f" | cut -f1)), read back identical" | tee -a "$GITHUB_STEP_SUMMARY"
+          done
+
       - name: Empty and reload fk.entries
         run: |
           set -o pipefail
           DROP=(); [ -n "$KEEP_DAYS" ] && DROP=(--drop-moved hfresh)
+          [ -n "$UNRESULTED_BEFORE" ] && DROP+=(--drop-unresulted-before "$UNRESULTED_BEFORE")
           python scripts/db_entries_rebuild.py apply --check fresh "${DROP[@]}" --yes | tee -a "$GITHUB_STEP_SUMMARY"
           python scripts/db_size.py | tee -a "$GITHUB_STEP_SUMMARY"
           python scripts/db_health.py | tee -a "$GITHUB_STEP_SUMMARY"

@@ -80,3 +80,16 @@ def test_a_file_whose_rows_per_race_disagree_with_the_manifest_is_refused(tmp_pa
     (bk / R.MANIFEST).write_text(json.dumps(man))
     with pytest.raises(SystemExit, match="rows per race"):
         R.check_file(bk)
+
+
+def test_only_races_with_no_result_anywhere_are_left_out(tmp_path):
+    lines = [b"OLD_NORESULT\tH1\t3\t{}", b"OLD_RESULT_IN_RAW\tH2\t5\t{\"horseResult\": {\"finishPosition\": 1}}",
+             b"OLD_RESULT_IN_TABLE\tH3\t1\t{}", b"NEW_NORESULT\tH4\t2\t{}"]
+    bk = _backup(tmp_path, lines)
+    man = R.check_file(bk)
+
+    class Conn:   # fk.results says: before the day, these races have no finish recorded
+        def execute(self, sql, params):
+            return type("C", (), {"fetchall": lambda s: [("OLD_NORESULT",), ("OLD_RESULT_IN_RAW",)]})()
+
+    assert R.unresulted_to_drop(Conn(), man, bk, "2026-11-23") == {"OLD_NORESULT"}
