@@ -13,7 +13,7 @@ Today's races (and any day after the cached months) are fetched from Betwatch wi
 horses and carry Betwatch prices, so they are SEALED to the given public key (greyhound/sealed.py): the public log
 carries counts, scores and ciphertext only. Paper picks: nothing is bet.
 """
-import argparse, base64, json, os, sys, tempfile
+import argparse, base64, json, math, os, sys, tempfile
 from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -28,6 +28,7 @@ from bw_data import (load_betwatch, runner_rows, add_bw_history, prior_totals, w
 SYD = ZoneInfo("Australia/Sydney")
 TRAIN_END, VALID_END, TEST_START = "2025-07-01", "2026-01-01", "2026-01-01"
 EDGE = 0.10
+MAX_DRIFT = 1.25    # BetMatic max odds = just under 1.25 x TAB first (15 Dec 2026, Test 14)
 CATS = ["TRACK", "class_cat", "cond", "state"]
 REL = ["driver_win_rate", "trainer_win_rate", "driver60_rate", "trainer60_rate", "bwh_pos_ewm", "bwh_win_rate",
        "bwh_place_rate", "horse_track_rate", "draw_win_rate"]
@@ -240,7 +241,8 @@ def main():
                  "no": int(r.number), "horse": r.horse_name, "driver": r.driver, "trainer": r.trainer,
                  "tab_first": r.tab_open, "tab_first_hours_before": round(r.tab_open_hours, 1),
                  "tab_latest": r.tab_last, "form_chance": round(r.p_model, 4), "stage2_chance": round(r.p_s2, 4),
-                 "fair_price": round(1 / r.p_s2, 2), "edge": round(r.edge, 3), "sectionals": bool(r.qld)}
+                 "fair_price": round(1 / r.p_s2, 2), "edge": round(r.edge, 3), "sectionals": bool(r.qld),
+                 "max_price": math.floor(MAX_DRIFT * r.tab_open * 100 - 1e-6) / 100}
                 for r in picks.itertuples()]
         near_rows = [{"start_sydney": r.start.tz_localize("UTC").tz_convert(SYD).strftime("%H:%M"), "track": r.TRACK,
                       "race": r.race_number, "no": int(r.number), "horse": r.horse_name, "tab_first": r.tab_open,
@@ -259,8 +261,12 @@ def main():
                 wr = csv.writer(fh)
                 wr.writerow(["date", "venue", "race", "number", "horse", "min_odds", "max_odds", "stake_units", "bet"])
                 for r in picks.itertuples():
+                    # maximum odds (15 Dec 2026, founder: "Yep add the 1.25x cap"): a pick TAB has drifted 25% or more
+                    # past its first price is skipped (Test 14: on real-book races those drifters won 0 of 7 to 10 at
+                    # 15, 30 and 60 minutes). Just under 1.25 x TAB first, so a drift of exactly 25% is skipped too.
                     wr.writerow([str(today), r.TRACK, int(r.race_number), int(r.number), r.horse_name,
-                                 f"{math.ceil((1 + EDGE) / r.p_s2 * 100) / 100:.2f}", "", 1, "WIN"])
+                                 f"{math.ceil((1 + EDGE) / r.p_s2 * 100) / 100:.2f}",
+                                 f"{math.floor(MAX_DRIFT * r.tab_open * 100 - 1e-6) / 100:.2f}", 1, "WIN"])
         lines, sha = sealed.seal(json.dumps({"day": str(today), "picks": rows, "closest_not_bets": near_rows}).encode(), Path(pk))
         print(f"sha256 {sha}")
         print("\n".join(lines))

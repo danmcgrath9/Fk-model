@@ -585,3 +585,26 @@ market being right.
 can, the edge is +9% at the first price and +7% to +9% with a minimum price inside the first hour, on 240 to 349 bets.
 At those sizes one standard error is about 8 to 9 points, so none of these is distinguishable from zero yet. The picks
 now run at 6:10 to 9:40am every half hour (within about 30 minutes of the open) and Betmatic is wired in dry run.
+
+## Test 14: do the picks that drift after TAB's open lose? (15 Dec 2026, bw_bettime.py, run 49412691576)
+
+Founder, 15 Dec, on the first live $1 bet (Emerging Deal, TAB $2.00 at the open, $2.50 an hour later): "Its drifted
+massively? is that not a problem". The 2026 first-price picks split by TAB's move from its first price to 15, 30 and 60
+minutes later, each scored at the price then.
+
+Races with a real TAB first book (what the live picks bet), at 30 minutes:
+
+| TAB's move since its first price | bets | winners | ROI at the price then |
+|---|---|---|---|
+| shortened 10%+ | 78 | 36 | +2.7% |
+| shortened under 10% | 28 | 14 | +12.9% |
+| held | 167 | 57 | -9.3% |
+| drifted under 10% | 53 | 22 | +33.1% |
+| drifted 10-25% | 25 | 5 | +25.6% |
+| drifted 25%+ | 7 | 0 | -100.0% |
+
+At 15 and 60 minutes the 25%+ drifters on real books are 0 of 7 and 0 of 10; across all races (placeholder books
+included) they win 2 of 26 at 30 minutes and 4 of 41 at 60, about one in ten, far below the model's chances for them.
+Small and middling drifts did not lose. **Rule from 15 Dec**: every BetMatic bet carries a maximum price just under
+1.25 x TAB's first price (bw_live.py MAX_DRIFT), so a pick that has drifted 25% or more is not placed. It removes 7 to
+10 of 349 real-book bets in the replay. The samples are small: this is a cheap guard, not a proven edge.
