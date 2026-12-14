@@ -267,3 +267,5 @@ def test_betmatic_probe_cannot_bet():
                       {"code": "Basketball", "name": "NBA", "event_number": 3, "sports": "BASKETBALL"}],
                      [{"id": 1, "title": "TAB", "sports": ["RACING"], "enabled": True}])
     assert s["basketball_rows"] == 1 and s["non_racing_rows"] == 1 and s["codes"] == {"Galloping": 1, "Basketball": 1}
+    # a racing row whose runner is called "Unbanned" is not basketball (14 Dec probe false positive)
+    assert not bp.is_basketball({"code": "Harness", "name": "PINJARRA", "runner_names": ["UNBANNED"]})

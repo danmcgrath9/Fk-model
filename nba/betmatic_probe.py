@@ -65,8 +65,13 @@ class ReadOnly:
 
 
 def is_basketball(row: dict) -> bool:
-    text = json.dumps(row).lower()
-    return any(w in text for w in ("basketball", "nba", "\"bball\""))
+    """Basketball by the row's own code / sport / competition name, as whole words. Runner names are left out:
+    the first probe (14 Dec) matched "nba" inside five racing rows and sent three racing odds requests."""
+    import re
+    if row.get("code") in RACING:
+        return False
+    text = " ".join(str(row.get(k, "")) for k in ("code", "sports", "sport", "name")).lower()
+    return bool(re.search(r"\b(basketball|nba)\b", text))
 
 
 def summarise(sched: list, books: list) -> dict:
