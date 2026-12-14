@@ -286,3 +286,19 @@ same data have stopped paying; the next answers need more lines.
 | **Live pipeline ghosts (fixed)** | Replay of 2025/26 days (`live/replay.py`): stale rosters and healthy sitters made minutes 2 low. Now: latest game sheet only once a team has played, players the report lists as likely to play added back, others weighted by recent appearances. Minutes miss 5.11 -> 4.68 (naive 5.14), bias -2.03 -> +0.18. Opening night stays weak (no free preseason rosters) |
 | **Tuned settings (adopted)** | Picked on 2023/24 only; every stat slightly better in both test seasons; fewer trees. Against the lines at 7pm: 2.840 -> 2.836 (line 2.779) |
 | Direct-stat model blended in | +0.005 on points only; not adopted |
+
+
+## Threes-under lead, out of sample (14 Dec 2026, `threes_test.py`): DEAD
+
+The October lead (threes under after a night 2.5+ threes above his usual rate; +8.3% / +16.3% on 105
+lines, 12 players) was tested, rules unchanged, on 44 new high-volume shooters pulled from DunkAPI
+(440 free credits, 16 left this month). The rebuild reproduced the original 12's figures exactly first.
+
+| Rule (44 new shooters, 2024/25 + 2025/26) | Bets | Won | Needed | ROI | 95% range |
+|---|---|---|---|---|---|
+| Hot night -> under | 483 | 45.8% | 53.7% | -14.7% | -22.4% to -6.9% |
+| Every under | 6,065 | 51.2% | 54.1% | -5.4% | -7.4% to -3.1% |
+| Low line (0.5/1.5) -> under | 1,321 | 43.1% | 49.1% | -11.9% | -16.9% to -6.4% |
+
+All three lose in both seasons. The original 12 were a lucky sample. Not flipped to overs: that would be
+a rule chosen after seeing the answer, and the overs pay the same margin.
