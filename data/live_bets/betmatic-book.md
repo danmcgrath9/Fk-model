@@ -1641,3 +1641,8 @@ Sat 14 Nov is priced by the model with no hand shade for the leader bias.
   history) and TAB's first prices (Betwatch) are now in both prices files: 6 bets, 0 won, -7.26u.
 - Running record: since live (9 Oct) +544.74u (315 bets, 67 won, 649.38u staked, ROI +84%, +$27,237 at $50); the model
   +327.07u since 2 Nov (203 bets, 42 won).
+
+## Send hold lifted from Thursday 17 Dec (founder, Tue 15 Dec 2026)
+- Founder: "we are so back, TAB account loaded", then "Lift the hold for Thursday". Every meeting on or after Thu 17 Dec that is not paper only is sent to BetMatic at $50 a unit; meetings before Thu 17 Dec stay paper. The three routines (11:15 pricing, 5:14 settle, 8:30 re-price) were updated the same morning.
+- BetMatic check (read only, run 49415362758, 10:04am): 0 problems, the bot connected (heartbeat again this morning after 28 days), the TAB session running, balance $930.27.
+- Wed 16 Dec Mornington (priced after its open), checked at 10:03am: R2 Winner Dragon best $2.50 (take $2.72+), R6 Avenues best $13 (take $14.21+), neither a bet; R5 Luna Vega shows scratched on TAB ($1.01, from about 5:10am).
