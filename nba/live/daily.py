@@ -202,7 +202,12 @@ def pregame_rows() -> pd.DataFrame:
         p = pd.read_csv(f)
         if p.empty:
             continue
-        made = pd.Timestamp(f"{f.stem[:10]} {f.stem[11:13]}:{f.stem[13:15]}", tz=ET)
+        try:
+            made = pd.Timestamp(f"{f.stem[:10]} {f.stem[11:13]}:{f.stem[13:15]}", tz=ET)
+        except ValueError:
+            # one bad name (2026-10-30_noneET.csv) crashed every run for six weeks: skip, say so
+            print(f"skipping {f.name}: name is not <date>_<HHMM>ET")
+            continue
         p = p[pd.to_datetime(p.tip, utc=True) > made]
         rows.append(p.assign(made=made))
     if not rows:
@@ -272,6 +277,11 @@ def main(argv: list[str]) -> int:
         return 0
     box = box[box.date < day]
     when, rep = latest_report(now) if not argv else (None, None)
+    if not argv and rep is None:
+        # refuse rather than guess: without the report every player reads as available
+        # (30 Oct 2026: 236 projections, all "not listed")
+        print(f"{day}: no official injury report found in the last 3 hours; nothing projected.")
+        return 1
     tonight = placeholders(box, games, day, raw, rep)
     df = F.build(pd.concat([box, tonight.drop(columns=["tip"])], ignore_index=True))
     label = when.strftime("%H:%M") if when else "none"
