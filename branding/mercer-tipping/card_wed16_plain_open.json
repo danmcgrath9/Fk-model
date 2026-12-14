@@ -1,0 +1,37 @@
+{
+ "day": "Wednesday",
+ "date": "16 Dec",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "Mornington",
+   "note": "",
+   "bets": [
+    {
+     "race": 2,
+     "time": "3:40PM",
+     "horse": "Winner Dragon",
+     "price": "$3.40",
+     "units": "5.87u",
+     "rated": "$2.29"
+    },
+    {
+     "race": 5,
+     "time": "5:25PM",
+     "horse": "Luna Vega",
+     "price": "$4.60",
+     "units": "4.96u",
+     "rated": "$2.67"
+    },
+    {
+     "race": 6,
+     "time": "6:00PM",
+     "horse": "Avenues",
+     "price": "$15",
+     "units": "0.80u",
+     "rated": "$10.49"
+    }
+   ]
+  }
+ ]
+}
