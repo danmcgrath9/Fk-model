@@ -150,10 +150,10 @@ def main():
     for h, n in clk[same_day].dt.hour.value_counts().sort_index().items():
         print(f"| {h:02d}:00 | {n} |")
 
-    def moment(label, tfun):
+    def moment(label, tfun, only=None):
         t = tfun(te_)
         px = pd.Series([price_at(p, x) for p, x in zip(te_.pts, t)], index=te_.index)
-        ok = px.notna() & (t < te_.start_utc)
+        ok = px.notna() & (t < te_.start_utc) & (True if only is None else only)
         f = picks0 & ok
         mn = f & (te_.p_s2 * px >= 1 + EDGE)
         rc = ok & (te_.p_s2 * px >= 1 + EDGE)
@@ -164,22 +164,32 @@ def main():
             cells.append(f"{len(x):,} | {roi(x.won, px[s]):+.1%}")
         print(f"| {label} | {' | '.join(cells)} | {missed} |")
 
+    te_["book_first"] = (1 / te_.tab_open).groupby(te_.race).transform("sum")
+    real = te_.book_first >= 1
+    print(f"\nof those, in races with a real TAB first book (100% and over, what the live picks bet): "
+          f"{int((picks0 & real).sum()):,} bets, {int(te_[picks0 & real].won.sum())} winners, "
+          f"ROI {roi(te_[picks0 & real].won, te_[picks0 & real].tab_open):+.1%}")
     print("\n## Paper bets at the price TAB showed at each moment\n")
     print("follow = every first-price pick at the price then; min price = only those still at a 10% edge then; "
           "re-check = every runner at a 10% edge then. No price yet, or the race already run = no bet (last column, "
           "first-price picks lost that way).\n")
     print("| moment | follow bets | follow ROI | min price bets | min price ROI | re-check bets | re-check ROI | "
           "picks with no price yet |\n|---|---|---|---|---|---|---|---|")
-    for mins in MINS_AFTER:
-        moment(f"{mins} min after TAB's first price", lambda d, mins=mins: d.t_first + pd.Timedelta(minutes=mins))
-    for h, mi in CLOCK:
-        def at(d, h=h, mi=mi):
-            day = d.start_utc.dt.tz_convert(L.SYD).dt.normalize()
-            return (day + pd.Timedelta(hours=h, minutes=mi)).dt.tz_convert("UTC")
-        moment(f"{h}:{mi:02d} Sydney on race day", at)
-    for mins in BEFORE_START:
-        moment(f"{mins} min before the start", lambda d, mins=mins: d.start_utc - pd.Timedelta(minutes=mins))
-
+    def table(only):
+        for mins in MINS_AFTER:
+            moment(f"{mins} min after TAB's first price", lambda d, mins=mins: d.t_first + pd.Timedelta(minutes=mins), only)
+        for h, mi in CLOCK:
+            def at(d, h=h, mi=mi):
+                day = d.start_utc.dt.tz_convert(L.SYD).dt.normalize()
+                return (day + pd.Timedelta(hours=h, minutes=mi)).dt.tz_convert("UTC")
+            moment(f"{h}:{mi:02d} Sydney on race day", at, only)
+        for mins in BEFORE_START:
+            moment(f"{mins} min before the start", lambda d, mins=mins: d.start_utc - pd.Timedelta(minutes=mins), only)
+    table(None)
+    print("\n### The same, races with a real TAB first book only (100% and over; the live picks leave the rest out)\n")
+    print("| moment | follow bets | follow ROI | min price bets | min price ROI | re-check bets | re-check ROI | "
+          "picks with no price yet or left out |\n|---|---|---|---|---|---|---|---|")
+    table(real)
 
 if __name__ == "__main__":
     main()
