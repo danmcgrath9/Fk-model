@@ -41,14 +41,15 @@ jobs:
         run: |
           FIRST=$(python -c "import json;print(json.load(open('nba/live/replay_request.json'))['first'])")
           LAST=$(python -c "import json;print(json.load(open('nba/live/replay_request.json'))['last'])")
-          python nba/live/daily.py --replay "$FIRST" "$LAST"
+          python -W ignore::DeprecationWarning nba/live/daily.py --replay "$FIRST" "$LAST"
       - name: Commit
         if: always()
         run: |
           git config user.name "nba replay"
           git config user.email "actions@users.noreply.github.com"
-          git add nba/live/projections/replay || true
-          git add nba/live/scorecard.csv nba/live/calibration.json 2>/dev/null || true
+          # projections only: the scorecard and calibration are rebuilt from every file by the
+          # live bot, and committing them here clashed with its runs (14 Dec: the whole replay lost)
+          git add nba/live/projections/replay
           git diff --cached --quiet && { echo "nothing new"; exit 0; }
           git commit -m "NBA: replayed missed days (workflow run ${{ github.run_id }})"
           for i in 1 2 3; do git pull --rebase -q origin claude/nba-props && git push -q origin HEAD:claude/nba-props && exit 0; sleep 5; done

@@ -1,2 +1,3 @@
 {"first": "2026-10-30", "last": "2026-12-13",
- "why": "the live bot crashed on every run from 30 Oct to 13 Dec 2026 (a badly named file); rebuild those days as replays"}
+ "why": "the live bot crashed on every run from 30 Oct to 13 Dec 2026 (a badly named file); rebuild those days as replays",
+ "attempt": 2}

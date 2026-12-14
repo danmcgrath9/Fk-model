@@ -334,9 +334,9 @@ def replay(first: str, last: str) -> int:
     dest_dir.mkdir(parents=True, exist_ok=True)
     refused = []
     for day in days:
-        tips = sorted(pd.to_datetime(slate(sched, day).start_date, utc=True).unique())
+        tips = pd.to_datetime(slate(sched, day).start_date, utc=True).drop_duplicates().sort_values()
         for tip in tips:
-            now = (pd.Timestamp(tip).tz_convert(ET) - pd.Timedelta(minutes=30)).to_pydatetime()
+            now = (tip.tz_convert(ET) - pd.Timedelta(minutes=30)).to_pydatetime()
             try:
                 got = project_slate(now, day, raw, sched, box_all)
             except NoReport as e:
