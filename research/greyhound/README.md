@@ -10226,6 +10226,7 @@ published November, so there is no BSP yet.
 | 9 Dec | 48537828818 | 48 | 48 | 47 | 14 | 14 | 5 | 5.05 | 25.23 | +5.36 | 0 | 0 | 2, 0, -2.00 (-100.0%) | 1, 0, -1.00 (-100.0%) |
 | 10 Dec | 48775347864 | 50 | 50 | 37 | 5 | 5 | 2 | 2.01 | 9.15 | +5.23 | 0 | 0 | 6 (one refunded), 2, +0.60 (+12.0%) | 3 (one refunded), 0, -2.00 (-100.0%) |
 | 11 and 12 Dec | 49012840588 | 71 | 72 | 50 | 10 | 10 | 3 | 4.39 | 14.95 | +0.11 | 0 | 0 | 3, 2, +6.00 (+200.0%) | 1, 1, +3.80 (+380.0%) |
+| 13 Dec | 49278020905 | 24 | 24 | 17 | 5 | 5 | 2 | 1.85 | 7.25 | -0.56 | 1 | 1 | 3, 1, -0.20 (-6.7%) | 1, 0, -1.00 (-100.0%) |
 
 All four 15 Nov bets opened shorter on TAB than GRV's evening price (TAB at 24% to 49% of it) and below the card's own
 blended price, the same pattern as the first nine nights. Two won, at TAB's first price less the deduction: +5.77
@@ -10494,10 +10495,23 @@ Paw Nelly (Geelong R12) lost, +6.00 units. At 1.2x it took Miss Karis, +3.80. Th
 Meadows) made no rule bet and the corrected blend none, so this one run, at about 5:54am on 13 Dec, covers both days
 and the row's race counts are the two cards together.
 
-The card as sent so far, 6 Nov to 12 Dec: 261 bets, 259 settled (one refund, one void), 95 winners against 104.32
-expected at the prices taken (A/E 0.91), 582.40 units staked, -29.23 units won (-5.0% at the card's units, -7.8% flat),
--14.57 at the best first price of three. The rule at TAB's open has made no bet yet. The corrected blend so far: 60
-bets at 1.1x (18 won, +47.00 units) and 24 at 1.2x (7 won, +18.50), each day as first scored; Blue Storm's +5.00 at
-both is in those totals and came from a market TAB opened before the card.
+Five 13 Dec bets on the card as sent, two won: -0.56 units on 7.25 staked (-7.8% at the card's units, -28.6% flat),
+-0.48 at the best first price of three. Aston Bugsy (Sale R6) won at TAB's first $1.85, +1.56 at 1.83 units, and Dr.
+Freddy (Sale R7) at $1.80, +1.38 less a 10c deduction; Black Boss (Healesville R1) lost 1.61, Be My Tiger (Sale R3)
+1.35 and No Iron Team (Healesville R3) 0.54. Saturday night's run never fired, so this card was made at about 8:00am ON
+RACE MORNING, and TAB had already opened Healesville: Black Boss's first price came at 7:40am and No Iron Team's at
+7:55am, before the card, so neither could have been taken; the three Sale bets opened between 8:26am and 8:29am, after
+it. Black Boss was still 1.3x the card's blended price at TAB's first price, and it was the first bet the rule at TAB's
+open has made, lost 1.59 units, from a market TAB opened before the card. The corrected blend took three bets at 1.1x:
+Magic Mania (Healesville R7) won at $2.80, Black Boss and Chevy The Beast (Healesville R12) lost, -0.20 units. At 1.2x
+it took Black Boss, -1.00. Black Boss's -1.61, -1.59 and both -1.00s came from a market nobody could have bet at its
+first price.
+
+The card as sent so far, 6 Nov to 13 Dec: 266 bets, 264 settled (one refund, one void), 97 winners against 106.17
+expected at the prices taken (A/E 0.91), 589.65 units staked, -29.79 units won (-5.1% at the card's units, -8.2% flat),
+-15.05 at the best first price of three. The rule at TAB's open has made one bet, Black Boss on 13 Dec, lost 1.59 units,
+from a market TAB opened before the card. The corrected blend so far: 63 bets at 1.1x (19 won, +46.80 units) and 25 at
+1.2x (7 won, +17.50), each day as first scored; Blue Storm's +5.00 at both and Black Boss's -1.00 at both are in those
+totals and came from markets TAB opened before the card.
 
 Results go here as they come in.
