@@ -1,0 +1,1562 @@
+{
+ "schedule_rows": 1128,
+ "codes": {
+  "Harness": 263,
+  "Galloping": 400,
+  "Greyhounds": 465
+ },
+ "sports_field": {
+  "None": 1128
+ },
+ "keys_seen": [
+  "code",
+  "country",
+  "event_number",
+  "name",
+  "runner_names",
+  "runners",
+  "scrape_date",
+  "startTime"
+ ],
+ "non_racing_rows": 0,
+ "non_racing_examples": [],
+ "basketball_rows": 5,
+ "basketball_examples": [
+  {
+   "code": "Harness",
+   "name": "PINJARRA",
+   "event_number": 8,
+   "startTime": "2026-12-14T19:36:00+11:00",
+   "runners": "1,2,3,4,5,6,7,8,9,10,11,12",
+   "runner_names": "CHEKKER#&#SUPREMEDREAM#&#TAXI IT IS#&#BEAT THE BANK#&#CANDY APPLE NZ#&#FLOAT MY BOAT#&#LORD TITANIUM#&#HALFMOONBAY#&#IDEAL MUSCLE#&#ICE COLD SAPPORO#&#BEYOND THE SEA#&#VINITA ROSE NZ",
+   "country": "AU",
+   "scrape_date": "2026-12-14"
+  },
+  {
+   "code": "Greyhounds",
+   "name": "YOUGHAL",
+   "event_number": 3,
+   "startTime": "2026-12-14T22:45:00+11:00",
+   "runners": "1,2,3,4,5,6",
+   "runner_names": "HOLLYHILL SIENNA#&#SHANBALLY GEM#&#SLANEYSIDE WINX#&#LAVISH LADY#&#SALVATOR#&#HANGOVER GIRL",
+   "country": "IE",
+   "scrape_date": "2026-12-14"
+  },
+  {
+   "code": "Harness",
+   "name": "MENANGLE",
+   "event_number": 3,
+   "startTime": "2026-12-15T14:03:00+11:00",
+   "runners": "1,2,3,4,5,6,7,8,9,10",
+   "runner_names": "RED KERMIT#&#ISLAND FRANKIE#&#PRINCE KENNY#&#TUNBRIDGE#&#EWING#&#ALDEBARAN DENBAY#&#ONE PINEVALE HILL#&#GUNNER#&#AFFAIRE DE COVER#&#MAJORETTE NZ",
+   "country": "AU",
+   "scrape_date": "2026-12-15"
+  },
+  {
+   "code": "Harness",
+   "name": "BORDEAUX LE BOUSCAT",
+   "event_number": 1,
+   "startTime": "2026-12-15T21:12:00+11:00",
+   "runners": "1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18",
+   "runner_names": "MIRA D'HAVAROCHE#&#MILORD MARANDAIS#&#MONBAZILLAC#&#MANON DU LUPIN#&#MA LEA DU GUESCLIN#&#MALVERN DE GUEZ#&#MASH POOK#&#MOISSON DE LA COTE#&#MUTINE DE FRECA#&#MENTHE A L'EAU#&#MARMOTTAN#&#MIYA DE JOUDES#&#MANGO PAULO#&#MY NAME IS CHENU#&#MARAVILLA DU METZ#&#MINOU D'ECHAL#&#MISTER JENILOU#&#MARIEVA DE LOU",
+   "country": "FR",
+   "scrape_date": "2026-12-15"
+  },
+  {
+   "code": "Galloping",
+   "name": "PAU",
+   "event_number": 7,
+   "startTime": "2026-12-16T02:15:00+11:00",
+   "runners": "1,2,3,4,5,6,7,8,9,10,11,12",
+   "runner_names": "NALON RIVER#&#NEW RUN#&#LE LEGIONNAIRE#&#BLEU NUIT#&#FINEPAL FAL#&#MICOCOULIER#&#LIGHTNING GIRL#&#SPIRIT GIRL#&#ENBAKIRUN#&#MERLE#&#ESPRONCEDA#&#MOONZIKNUIT",
+   "country": "FR",
+   "scrape_date": "2026-12-15"
+  }
+ ],
+ "bookmakers": [
+  {
+   "id": 1,
+   "title": "BetDeluxe",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 2,
+   "title": "RobWaterhouse",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 4,
+   "title": "RealBookie",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 5,
+   "title": "CrossBet",
+   "enabled": false,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 6,
+   "title": "PicnicBet",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 7,
+   "title": "ZBet",
+   "enabled": false,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 8,
+   "title": "WishBet",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 9,
+   "title": "Dave Dwyer",
+   "enabled": false,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 12,
+   "title": "Warren Barrington",
+   "enabled": false,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 13,
+   "title": "Beazabet",
+   "enabled": false,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 18,
+   "title": "Woodcock Racing",
+   "enabled": false,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 23,
+   "title": "Neds",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 25,
+   "title": "Ladbrokes",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 27,
+   "title": "PlayUp",
+   "enabled": false,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 30,
+   "title": "EliteBet",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 31,
+   "title": "TopSport",
+   "enabled": false,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 32,
+   "title": "Tabtouch",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BT3SP,BOB,MT,MTP,TF,BTP,SRM,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 33,
+   "title": "Southern Cross Bet",
+   "enabled": false,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 34,
+   "title": "JimmyBet",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 35,
+   "title": "BetDogs",
+   "enabled": false,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 36,
+   "title": "WinnersBet",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 37,
+   "title": "WeBetNet",
+   "enabled": false,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 39,
+   "title": "BetRight",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BOB,TF,BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 41,
+   "title": "TAB",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BT3SP,BOB,MT,MTP,TF,BTP,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 42,
+   "title": "Sportsbet",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BOB,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 43,
+   "title": "PointsBet",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BOB,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 44,
+   "title": "Colossalbet",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 45,
+   "title": "Palmerbet",
+   "enabled": false,
+   "maintain": true,
+   "sports": true,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 46,
+   "title": "Unibet",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 47,
+   "title": "BoomBet",
+   "enabled": false,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 49,
+   "title": "Betfair",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BT3SP,BOB,MT,MTP,TF,BTP,SRM,TWIN,TPLC"
+  },
+  {
+   "id": 50,
+   "title": "VicBet",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 51,
+   "title": "Punt123",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 52,
+   "title": "GetSetBet",
+   "enabled": false,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 53,
+   "title": "MarantelliBet",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 54,
+   "title": "OkeBet",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 60,
+   "title": "ReadyBet",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 61,
+   "title": "SwiftBet",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 62,
+   "title": "BetGold",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 63,
+   "title": "GoldBet",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 64,
+   "title": "BossBet",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 65,
+   "title": "BetNation",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 67,
+   "title": "Upcoz",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 69,
+   "title": "MidasBet",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 71,
+   "title": "MintBet",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 72,
+   "title": "BaggyBet",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 73,
+   "title": "Betbetbet",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 75,
+   "title": "BudgetBet",
+   "enabled": false,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,MTP,MT,TF,BT3SP,SRM,TWIN,TPLC,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 77,
+   "title": "Betr",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "TWIN,TPLC,BFSP,LWIN,LPLC,BOB,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 81,
+   "title": "Diamondbet",
+   "enabled": false,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 82,
+   "title": "Ultrabet",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 84,
+   "title": "Betgalaxy",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 85,
+   "title": "Wellbet",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 86,
+   "title": "BetM",
+   "enabled": false,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 88,
+   "title": "Eskanderbet",
+   "enabled": false,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 89,
+   "title": "Puntnow",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 90,
+   "title": "Questbet",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 91,
+   "title": "BetEstate",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 92,
+   "title": "PuntGenie",
+   "enabled": false,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 93,
+   "title": "VolcanoBet",
+   "enabled": false,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 94,
+   "title": "BetProfessor",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 95,
+   "title": "LetsBet",
+   "enabled": false,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 96,
+   "title": "HavaBet",
+   "enabled": false,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 97,
+   "title": "ChaseBet",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 98,
+   "title": "Bet66",
+   "enabled": false,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 99,
+   "title": "PremiumBet",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 100,
+   "title": "SterlingParker",
+   "enabled": false,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 101,
+   "title": "Goldenrush",
+   "enabled": false,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 102,
+   "title": "Juicybet",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 103,
+   "title": "BetRoyale",
+   "enabled": false,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 106,
+   "title": "TradieBet",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 107,
+   "title": "VinBet",
+   "enabled": false,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 108,
+   "title": "LightningBet",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 109,
+   "title": "BetKings",
+   "enabled": false,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 111,
+   "title": "RazooBet",
+   "enabled": false,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 112,
+   "title": "PuntCity",
+   "enabled": false,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 113,
+   "title": "JungleBet",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 114,
+   "title": "FiestaBet",
+   "enabled": false,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 115,
+   "title": "Justbet",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 116,
+   "title": "Vikingbet",
+   "enabled": false,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 117,
+   "title": "MyBet",
+   "enabled": false,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 118,
+   "title": "Betlocal",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 119,
+   "title": "Betfocus",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 120,
+   "title": "Playwest",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 121,
+   "title": "Blondebet",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 122,
+   "title": "Hotbet",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 123,
+   "title": "Noisy",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 124,
+   "title": "Surge",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 125,
+   "title": "Pulsebet",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 126,
+   "title": "Betmax",
+   "enabled": false,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 127,
+   "title": "Betchamps",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 128,
+   "title": "TopBet",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 129,
+   "title": "OldGill",
+   "enabled": false,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 130,
+   "title": "Starsports",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 131,
+   "title": "Sugarcastle",
+   "enabled": false,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 132,
+   "title": "Bigbet",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 133,
+   "title": "Betblitz",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 134,
+   "title": "Buffalobet",
+   "enabled": false,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 135,
+   "title": "Terrybet",
+   "enabled": false,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 136,
+   "title": "Bet777",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 137,
+   "title": "Puntzone",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 138,
+   "title": "Truebet",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 139,
+   "title": "Titanbet",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 140,
+   "title": "Chromabet",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 141,
+   "title": "Templebet",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 143,
+   "title": "Dowbet",
+   "enabled": false,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 144,
+   "title": "PonyBet",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 145,
+   "title": "Betyoucan",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 146,
+   "title": "Wizbet",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 147,
+   "title": "Gigabet",
+   "enabled": false,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 148,
+   "title": "Slambet",
+   "enabled": false,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 149,
+   "title": "Betplay",
+   "enabled": false,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 150,
+   "title": "Betalpha",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 151,
+   "title": "123Bet",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 153,
+   "title": "GoldenBet888",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 154,
+   "title": "GRSBet",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 155,
+   "title": "Betaus",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 156,
+   "title": "Bet575",
+   "enabled": false,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 157,
+   "title": "Betbuzz",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 158,
+   "title": "Next2go",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 159,
+   "title": "Yesbet",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 160,
+   "title": "Mightybet",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 161,
+   "title": "Boostbet",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 162,
+   "title": "Betjet",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 163,
+   "title": "Betreal",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 164,
+   "title": "Betexpress",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 165,
+   "title": "Allbets",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 167,
+   "title": "Bearbet",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 168,
+   "title": "Cashcage",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 169,
+   "title": "Favbet",
+   "enabled": false,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 170,
+   "title": "Pandabet",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 171,
+   "title": "Betzooka",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 172,
+   "title": "Dashbet",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 173,
+   "title": "Ninjabet",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 174,
+   "title": "Betsupreme",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 175,
+   "title": "Betstride",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 176,
+   "title": "Betdash",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 177,
+   "title": "Betlegends",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 178,
+   "title": "Puntx",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 179,
+   "title": "Betvista",
+   "enabled": false,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 180,
+   "title": "Teambet",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 181,
+   "title": "Millennialbet",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 182,
+   "title": "Betnova",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 183,
+   "title": "Stablebet",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 184,
+   "title": "Earlycrow",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 186,
+   "title": "Crownbet",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 187,
+   "title": "Epicodds",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 188,
+   "title": "Nextbet",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 189,
+   "title": "Betit",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 190,
+   "title": "Fatbet",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 191,
+   "title": "Ripperbet",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 192,
+   "title": "Xbet",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 193,
+   "title": "Betdragon",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 194,
+   "title": "Betnow",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 195,
+   "title": "Xcelbet",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 196,
+   "title": "Betshop",
+   "enabled": false,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 197,
+   "title": "Upyago",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 198,
+   "title": "Ballrbet",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 199,
+   "title": "Dafabet",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 200,
+   "title": "Knucklebet",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 201,
+   "title": "Onlybets",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 202,
+   "title": "Betbox",
+   "enabled": false,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 203,
+   "title": "Puntsport",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 204,
+   "title": "Riverbet",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 206,
+   "title": "Laserbet",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 207,
+   "title": "Gembet",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 208,
+   "title": "Clubbet",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 209,
+   "title": "Donniebet",
+   "enabled": true,
+   "maintain": false,
+   "sports": true,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 210,
+   "title": "Betbunker",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 211,
+   "title": "Betraven",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 212,
+   "title": "Businessbet",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 213,
+   "title": "Redbet",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 214,
+   "title": "Roosterbet",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 215,
+   "title": "Betfans",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 216,
+   "title": "Betaces",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BOB,BTP,SRM,TWIN,TPLC,BFSP,LWIN,LPLC,TF,BT3SP,MT,MTP,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 217,
+   "title": "Capitalbet",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 218,
+   "title": "Mcbet",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 219,
+   "title": "Steakbet",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 220,
+   "title": "Betstation",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 221,
+   "title": "Betjoey",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  },
+  {
+   "id": 222,
+   "title": "Sprintbet",
+   "enabled": true,
+   "maintain": false,
+   "sports": false,
+   "markets_unavailable": "BTP,TWIN,TPLC,BFSP,LWIN,LPLC,BFSBW,BFSBP,BFSLW,BFSLP"
+  }
+ ],
+ "odds_request": {
+  "asked": 3,
+  "replies": [
+   {
+    "request": {
+     "code": "Harness",
+     "competition": "PINJARRA",
+     "event_number": 8
+    },
+    "status": 200,
+    "reply": "\"OK\""
+   },
+   {
+    "request": {
+     "code": "Greyhounds",
+     "competition": "YOUGHAL",
+     "event_number": 3
+    },
+    "status": 200,
+    "reply": "\"OK\""
+   },
+   {
+    "request": {
+     "code": "Harness",
+     "competition": "MENANGLE",
+     "event_number": 3
+    },
+    "status": 200,
+    "reply": "\"OK\""
+   }
+  ],
+  "websocket_messages": {
+   "request_odds": 3
+  },
+  "log": "probe_20261214T0250Z_ws.jsonl"
+ }
+}
