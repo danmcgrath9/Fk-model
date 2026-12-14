@@ -59,3 +59,91 @@ utc,call,credits_used,credits_remaining
 2026-10-20T23:39:09+00:00,get_prop_history Josh Hart player_rebounds,10,28
 2026-10-20T23:39:14+00:00,get_prop_history Josh Hart player_assists,10,18
 2026-10-20T23:39:18+00:00,get_prop_history Josh Hart player_threes,10,8
+2026-12-14T23:21:14+00:00,search_players Stephen Curry,1,499
+2026-12-14T23:21:19+00:00,get_prop_history Stephen Curry player_threes,10,489
+2026-12-14T23:21:22+00:00,search_players LaMelo Ball,1,488
+2026-12-14T23:21:26+00:00,get_prop_history LaMelo Ball player_threes,10,478
+2026-12-14T23:21:30+00:00,search_players Luka Doncic,1,477
+2026-12-14T23:21:34+00:00,get_prop_history Luka Doncic player_threes,10,467
+2026-12-14T23:21:38+00:00,search_players Anthony Edwards,1,466
+2026-12-14T23:21:42+00:00,get_prop_history Anthony Edwards player_threes,10,456
+2026-12-14T23:21:46+00:00,search_players Donovan Mitchell,1,455
+2026-12-14T23:21:50+00:00,get_prop_history Donovan Mitchell player_threes,10,445
+2026-12-14T23:21:54+00:00,search_players Derrick White,1,444
+2026-12-14T23:21:58+00:00,get_prop_history Derrick White player_threes,10,434
+2026-12-14T23:22:01+00:00,search_players Trey Murphy III,1,433
+2026-12-14T23:22:05+00:00,get_prop_history Trey Murphy III player_threes,10,423
+2026-12-14T23:22:09+00:00,search_players Tyler Herro,1,422
+2026-12-14T23:22:13+00:00,get_prop_history Tyler Herro player_threes,10,412
+2026-12-14T23:22:17+00:00,search_players Jalen Green,1,411
+2026-12-14T23:22:21+00:00,get_prop_history Jalen Green player_threes,10,401
+2026-12-14T23:22:24+00:00,search_players Anfernee Simons,1,400
+2026-12-14T23:22:28+00:00,get_prop_history Anfernee Simons player_threes,10,390
+2026-12-14T23:22:31+00:00,search_players Klay Thompson,1,389
+2026-12-14T23:22:36+00:00,get_prop_history Klay Thompson player_threes,10,379
+2026-12-14T23:22:39+00:00,search_players Michael Porter Jr.,1,378
+2026-12-14T23:22:43+00:00,get_prop_history Michael Porter Jr. player_threes,10,368
+2026-12-14T23:22:47+00:00,search_players Donte DiVincenzo,1,367
+2026-12-14T23:22:51+00:00,get_prop_history Donte DiVincenzo player_threes,10,357
+2026-12-14T23:22:54+00:00,search_players Payton Pritchard,1,356
+2026-12-14T23:22:58+00:00,get_prop_history Payton Pritchard player_threes,10,346
+2026-12-14T23:23:01+00:00,search_players CJ McCollum,1,345
+2026-12-14T23:23:05+00:00,get_prop_history CJ McCollum player_threes,10,335
+2026-12-14T23:23:09+00:00,search_players Coby White,1,334
+2026-12-14T23:23:13+00:00,get_prop_history Coby White player_threes,10,324
+2026-12-14T23:23:16+00:00,search_players Keyonte George,1,323
+2026-12-14T23:23:20+00:00,get_prop_history Keyonte George player_threes,10,313
+2026-12-14T23:23:24+00:00,search_players Norman Powell,1,312
+2026-12-14T23:23:28+00:00,get_prop_history Norman Powell player_threes,10,302
+2026-12-14T23:23:31+00:00,search_players Grayson Allen,1,301
+2026-12-14T23:23:35+00:00,get_prop_history Grayson Allen player_threes,10,291
+2026-12-14T23:23:38+00:00,search_players Zach LaVine,1,290
+2026-12-14T23:23:42+00:00,get_prop_history Zach LaVine player_threes,10,280
+2026-12-14T23:23:46+00:00,search_players Darius Garland,1,279
+2026-12-14T23:23:50+00:00,get_prop_history Darius Garland player_threes,10,269
+2026-12-14T23:23:53+00:00,search_players Austin Reaves,1,268
+2026-12-14T23:23:57+00:00,get_prop_history Austin Reaves player_threes,10,258
+2026-12-14T23:24:01+00:00,search_players Victor Wembanyama,1,257
+2026-12-14T23:24:05+00:00,get_prop_history Victor Wembanyama player_threes,10,247
+2026-12-14T23:24:08+00:00,search_players Jamal Murray,1,246
+2026-12-14T23:24:12+00:00,get_prop_history Jamal Murray player_threes,10,236
+2026-12-14T23:24:15+00:00,search_players Duncan Robinson,1,235
+2026-12-14T23:24:19+00:00,get_prop_history Duncan Robinson player_threes,10,225
+2026-12-14T23:24:23+00:00,search_players Devin Booker,1,224
+2026-12-14T23:24:27+00:00,get_prop_history Devin Booker player_threes,10,214
+2026-12-14T23:24:30+00:00,search_players Devin Vassell,1,213
+2026-12-14T23:24:34+00:00,get_prop_history Devin Vassell player_threes,10,203
+2026-12-14T23:24:38+00:00,search_players Tim Hardaway Jr.,1,202
+2026-12-14T23:24:42+00:00,get_prop_history Tim Hardaway Jr. player_threes,10,192
+2026-12-14T23:24:45+00:00,search_players Dillon Brooks,1,191
+2026-12-14T23:24:49+00:00,get_prop_history Dillon Brooks player_threes,10,181
+2026-12-14T23:24:53+00:00,search_players Shaedon Sharpe,1,180
+2026-12-14T23:24:56+00:00,get_prop_history Shaedon Sharpe player_threes,10,170
+2026-12-14T23:25:00+00:00,search_players Miles Bridges,1,169
+2026-12-14T23:25:04+00:00,get_prop_history Miles Bridges player_threes,10,159
+2026-12-14T23:25:07+00:00,search_players Royce O'Neale,1,158
+2026-12-14T23:25:11+00:00,get_prop_history Royce O'Neale player_threes,10,148
+2026-12-14T23:25:15+00:00,search_players Nickeil Alexander-Walker,1,147
+2026-12-14T23:25:19+00:00,get_prop_history Nickeil Alexander-Walker player_threes,10,137
+2026-12-14T23:25:22+00:00,search_players OG Anunoby,1,136
+2026-12-14T23:25:27+00:00,get_prop_history OG Anunoby player_threes,10,126
+2026-12-14T23:25:30+00:00,search_players AJ Green,1,125
+2026-12-14T23:25:34+00:00,get_prop_history AJ Green player_threes,10,115
+2026-12-14T23:25:37+00:00,search_players Julian Champagnie,1,114
+2026-12-14T23:25:42+00:00,get_prop_history Julian Champagnie player_threes,10,104
+2026-12-14T23:25:45+00:00,search_players Cameron Johnson,1,103
+2026-12-14T23:25:52+00:00,get_prop_history Cameron Johnson player_threes,10,93
+2026-12-14T23:25:55+00:00,search_players Toumani Camara,1,92
+2026-12-14T23:25:59+00:00,get_prop_history Toumani Camara player_threes,10,82
+2026-12-14T23:26:02+00:00,search_players Collin Gillespie,1,81
+2026-12-14T23:26:27+00:00,get_prop_history Collin Gillespie player_threes,10,71
+2026-12-14T23:26:30+00:00,search_players Cade Cunningham,1,70
+2026-12-14T23:26:34+00:00,get_prop_history Cade Cunningham player_threes,10,60
+2026-12-14T23:26:38+00:00,search_players Malik Monk,1,59
+2026-12-14T23:26:42+00:00,get_prop_history Malik Monk player_threes,10,49
+2026-12-14T23:26:45+00:00,search_players Noah Clowney,1,48
+2026-12-14T23:26:49+00:00,get_prop_history Noah Clowney player_threes,10,38
+2026-12-14T23:26:52+00:00,search_players Jrue Holiday,1,37
+2026-12-14T23:26:56+00:00,get_prop_history Jrue Holiday player_threes,10,27
+2026-12-14T23:26:59+00:00,search_players De'Aaron Fox,1,26
+2026-12-14T23:27:28+00:00,get_prop_history De'Aaron Fox player_threes,10,16
