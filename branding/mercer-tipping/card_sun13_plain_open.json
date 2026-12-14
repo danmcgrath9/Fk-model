@@ -1,0 +1,67 @@
+{
+ "day": "Sunday",
+ "date": "13 Dec",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "Moe",
+   "note": "",
+   "bets": [
+    {
+     "race": 2,
+     "time": "2:15PM",
+     "horse": "Heavy Is The Head",
+     "price": "$7.50",
+     "units": "1.73u",
+     "rated": "$5.33"
+    }
+   ]
+  },
+  {
+   "name": "Bendigo",
+   "note": "",
+   "bets": [
+    {
+     "race": 4,
+     "time": "3:05PM",
+     "horse": "Exceed Sonic",
+     "price": "$19",
+     "units": "0.70u",
+     "rated": "$11.85"
+    },
+    {
+     "race": 5,
+     "time": "3:40PM",
+     "horse": "Yolo",
+     "price": "$15",
+     "units": "0.86u",
+     "rated": "$9.80"
+    },
+    {
+     "race": 6,
+     "time": "4:15PM",
+     "horse": "Annotate",
+     "price": "$34",
+     "units": "0.67u",
+     "rated": "$14.95"
+    },
+    {
+     "race": 7,
+     "time": "4:50PM",
+     "horse": "Tremont",
+     "price": "$6.50",
+     "units": "2.03u",
+     "rated": "$4.67"
+    },
+    {
+     "race": 7,
+     "time": "4:50PM",
+     "horse": "Brass In Pocket",
+     "price": "$19",
+     "units": "1.27u",
+     "rated": "$8.42"
+    }
+   ]
+  }
+ ]
+}

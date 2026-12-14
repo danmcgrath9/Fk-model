@@ -1,0 +1,85 @@
+{
+ "day": "Tuesday",
+ "date": "15 Dec",
+ "footer": "Win bets.",
+ "brand": true,
+ "prices_as_at": "7:56am Sun 13 Dec",
+ "meetings": [
+  {
+   "name": "Terang",
+   "note": "",
+   "bets": [
+    {
+     "race": 1,
+     "time": "1:30PM",
+     "horse": "Fire Type",
+     "price": "$8",
+     "units": "1.09u"
+    },
+    {
+     "race": 2,
+     "time": "2:00PM",
+     "horse": "Cracked It",
+     "price": "$14",
+     "units": "1.08u"
+    },
+    {
+     "race": 4,
+     "time": "3:00PM",
+     "horse": "Crafty Queen",
+     "price": "$5.50",
+     "units": "1.45u"
+    },
+    {
+     "race": 4,
+     "time": "3:00PM",
+     "horse": "Runaway Rose",
+     "price": "$11",
+     "units": "0.99u"
+    },
+    {
+     "race": 5,
+     "time": "3:30PM",
+     "horse": "Hey Jessie",
+     "price": "$8",
+     "units": "1.16u"
+    },
+    {
+     "race": 6,
+     "time": "4:00PM",
+     "horse": "Skydream",
+     "price": "$3.80",
+     "units": "2.98u"
+    },
+    {
+     "race": 6,
+     "time": "4:00PM",
+     "horse": "Dobkins",
+     "price": "$10",
+     "units": "1.09u"
+    },
+    {
+     "race": 6,
+     "time": "4:00PM",
+     "horse": "Romuald",
+     "price": "$11",
+     "units": "0.74u"
+    },
+    {
+     "race": 7,
+     "time": "4:30PM",
+     "horse": "Swoboda",
+     "price": "$8.50",
+     "units": "1.83u"
+    },
+    {
+     "race": 8,
+     "time": "5:00PM",
+     "horse": "Close To Midnight",
+     "price": "$16",
+     "units": "0.68u"
+    }
+   ]
+  }
+ ]
+}
