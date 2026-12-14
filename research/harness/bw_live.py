@@ -127,6 +127,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("cache"); ap.add_argument("--pub", required=True); ap.add_argument("--day", default="")
     ap.add_argument("--rq", default="", help="Racing Queensland sectional files (rq_sectionals.py pull); blank = none")
+    ap.add_argument("--orders", default="", help="also write today's picks as a BetMatic order file (betmatic/betmatic_send.py "
+                    "send): one Fixed Win row per pick, minimum odds = a 10% edge. Never printed; blank = none")
     a = ap.parse_args()
     today = date.fromisoformat(a.day) if a.day else datetime.now(SYD).date()
     bw = load_betwatch(a.cache)
@@ -248,6 +250,17 @@ def main():
         from greyhound import sealed
         with tempfile.NamedTemporaryFile("wb", suffix=".pem", delete=False) as fh:
             fh.write(base64.b64decode(a.pub)); pk = fh.name
+        if a.orders:
+            # BetMatic order file (14 Dec 2026, founder: "Set up Betmatic"): one row per pick, minimum odds the price that
+            # still gives a 10% edge (1.1 x fair, rounded UP to the cent), so BetMatic refuses the bet once TAB has cut
+            # the horse past it. Written to the runner only: the Actions log is public, so nothing here is printed.
+            import csv, math
+            with open(a.orders, "w", newline="") as fh:
+                wr = csv.writer(fh)
+                wr.writerow(["date", "venue", "race", "number", "horse", "min_odds", "max_odds", "stake_units", "bet"])
+                for r in picks.itertuples():
+                    wr.writerow([str(today), r.TRACK, int(r.race_number), int(r.number), r.horse_name,
+                                 f"{math.ceil((1 + EDGE) / r.p_s2 * 100) / 100:.2f}", "", 1, "WIN"])
         lines, sha = sealed.seal(json.dumps({"day": str(today), "picks": rows, "closest_not_bets": near_rows}).encode(), Path(pk))
         print(f"sha256 {sha}")
         print("\n".join(lines))

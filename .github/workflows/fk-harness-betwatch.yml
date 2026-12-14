@@ -36,6 +36,14 @@ on:
       max_minutes:
         description: 'mode=pull: minutes of pulling before the cache is saved (the rest resumes next run)'
         default: '300'
+      bet:
+        description: "mode=live: off = picks only; dry = check today's picks against BetMatic, send nothing; send = place them at TAB through BetMatic (the betmatic environment asks the founder to approve first)"
+        type: choice
+        options: [off, dry, send]
+        default: 'off'
+      unit:
+        description: 'mode=live with bet: dollars a bet (one unit a pick)'
+        default: '1'
 
 concurrency:
   group: fk-betwatch-${{ github.event.inputs.type }}-${{ github.event.inputs.mode }}
@@ -48,6 +56,9 @@ jobs:
   betwatch:
     runs-on: ubuntu-latest
     timeout-minutes: 350
+    outputs:
+      orders: ${{ steps.picks.outputs.orders }}
+      n_orders: ${{ steps.picks.outputs.n_orders }}
     env:
       PYTHONUNBUFFERED: '1'
       BETWATCH_API_KEY: ${{ secrets.BETWATCH_API_KEY }}
@@ -119,13 +130,22 @@ jobs:
           key: rq-sectionals-${{ github.run_id }}
 
       - name: Today's paper picks (counts and scores in the clear; the picks sealed)
+        id: picks
         if: github.event.inputs.mode == 'live'
         env:
           PUB: ${{ github.event.inputs.pub }}
           DAY: ${{ github.event.inputs.day }}
+          BET: ${{ github.event.inputs.bet }}
         run: |
           set -o pipefail
-          python research/harness/bw_live.py "betwatch-cache/$TYPE" --pub "$PUB" ${DAY:+--day "$DAY"} --rq rq-cache
+          ORD=""; [ "${BET:-off}" != "off" ] && ORD="$RUNNER_TEMP/orders.csv"
+          python research/harness/bw_live.py "betwatch-cache/$TYPE" --pub "$PUB" ${DAY:+--day "$DAY"} --rq rq-cache ${ORD:+--orders "$ORD"}
+          # the order file goes to the betmatic job as a job output, never into the log or an artifact (public repo)
+          if [ -n "$ORD" ] && [ -f "$ORD" ]; then
+            echo "n_orders=$(( $(wc -l < "$ORD") - 1 ))" >> "$GITHUB_OUTPUT"
+            echo "orders=$(base64 -w0 "$ORD")" >> "$GITHUB_OUTPUT"
+            echo "BetMatic order rows: $(( $(wc -l < "$ORD") - 1 ))"
+          fi
 
       - name: Settle a day (results and TAB prices sealed; counts in the clear)
         if: github.event.inputs.mode == 'settle'
@@ -140,3 +160,36 @@ jobs:
         with:
           path: betwatch-cache/${{ github.event.inputs.type }}
           key: betwatch-AU-v2-${{ github.event.inputs.type }}-${{ github.run_id }}
+
+  # Today's picks to TAB through BetMatic (14 Dec 2026, founder: "Set up Betmatic"). Runs in the "betmatic" environment,
+  # which holds the BetMatic login and asks the founder to approve in GitHub before the job starts: no bet goes without
+  # that approval. Placed straight away (--now: TAB's market is already up when the picks are made) with each pick's
+  # minimum odds, so a horse TAB has cut past a 10% edge is refused. Labels stop a pick being sent twice across the
+  # morning's runs. --quiet: counts only, because the log is public.
+  betmatic:
+    needs: betwatch
+    if: github.event.inputs.mode == 'live' && github.event.inputs.bet != 'off' && needs.betwatch.outputs.n_orders != '' && needs.betwatch.outputs.n_orders != '0'
+    runs-on: ubuntu-latest
+    environment: betmatic
+    timeout-minutes: 15
+    env:
+      BETMATIC_EMAIL: ${{ secrets.BETMATIC_EMAIL }}
+      BETMATIC_PASSWORD: ${{ secrets.BETMATIC_PASSWORD }}
+      SESSION: ${{ secrets.BETMATIC_TAB_SESSION }}
+      ORDERS: ${{ needs.betwatch.outputs.orders }}
+      BET: ${{ github.event.inputs.bet }}
+      UNIT: ${{ github.event.inputs.unit }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - name: Send today's picks (counts only)
+        run: |
+          set -e
+          [ -n "$BETMATIC_EMAIL" ] && [ -n "$BETMATIC_PASSWORD" ] && [ -n "$SESSION" ] || { echo "BetMatic secrets are empty in the betmatic environment"; exit 1; }
+          f="$RUNNER_TEMP/harness-$(TZ=Australia/Sydney date +%F)-betmatic.csv"
+          echo "$ORDERS" | base64 -d > "$f"
+          SEND=""; [ "$BET" = "send" ] && SEND="--send"
+          python betmatic/betmatic_send.py send "$f" --unit "$UNIT" --session "$SESSION" --bookie TAB --now --code Harness --quiet $SEND
