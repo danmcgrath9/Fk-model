@@ -1,0 +1,79 @@
+date,track,race,horse,our_price,open,bsp,won,stake_u,pl_u
+2026-12-07,Hamilton,0,The Silver Diamond,8.02,15.0,9.29,0,0.67,-0.67
+2026-12-07,Hamilton,0,Vellure,2.65,3.55,1.72,0,1.94,-1.94
+2026-12-07,Hamilton,0,Catch A Princess,5.57,8.0,3.3,0,0.82,-0.82
+2026-12-07,Hamilton,0,Surfy Pete,5.91,8.0,4.5,0,1.54,-1.54
+2026-12-07,Hamilton,0,Hellberg,4.73,6.25,5.8,0,2.0,-2.0
+2026-12-07,Hamilton,0,I'm Da Boss,6.2,9.25,6.04,0,2.9,-2.9
+2026-12-08,Stony Creek,0,Peiriant,4.38,7.5,3.79,0,5.36,-5.36
+2026-12-08,Stony Creek,0,Pen To Paper,3.22,5.5,3.89,1,7.82,29.56
+2026-12-08,Stony Creek,0,Welkin Star,5.11,8.5,3.55,0,4.48,-4.48
+2026-12-08,Stony Creek,0,Zeffirelli,1.94,2.78,2.33,1,10.0,14.95
+2026-12-08,Stony Creek,0,Intimeofneed,4.02,7.0,2.76,0,5.96,-5.96
+2026-12-09,Sandown Lakeside,0,Blue Ivy,7.62,11.0,4.2,1,0.57,4.83
+2026-12-09,Sandown Lakeside,0,Nautique,5.75,9.0,5.4,0,1.59,-1.59
+2026-12-09,Sandown Lakeside,0,Percipient,2.95,3.6,3.02,0,1.67,-1.67
+2026-12-09,Sandown Lakeside,0,Sondera,2.99,4.4,3.02,0,1.79,-1.79
+2026-12-09,Sandown Lakeside,0,No Rumours,11.1,17.0,20.0,0,1.5,-1.5
+2026-12-09,Sandown Lakeside,0,King's Coronation,6.87,13.5,5.8,0,3.18,-3.18
+2026-12-09,Sandown Lakeside,0,Vim Vitae,4.21,6.25,4.26,0,2.31,-2.31
+2026-12-09,Sandown Lakeside,0,Waco Kid,14.72,22.0,10.5,0,0.55,-0.55
+2026-12-09,Sandown Lakeside,0,Delivering,13.23,19.0,6.03,1,1.24,18.75
+2026-12-10,Kyneton,0,African Grey,9.86,15.5,15.5,0,0.86,-0.86
+2026-12-10,Kyneton,0,Reliability,3.13,4.4,2.53,0,1.68,-1.68
+2026-12-10,Kyneton,0,Exploit,6.57,8.75,19.5,0,1.36,-1.36
+2026-12-10,Kyneton,0,Camelot Time,8.09,17.0,12.5,0,2.64,-2.64
+2026-12-10,Kyneton,0,Diamond Chain,3.56,7.0,2.8,0,6.9,-6.9
+2026-12-10,Kyneton,0,Faith In Zadar,3.65,8.5,5.2,0,6.68,-6.68
+2026-12-10,Kyneton,0,Crystallise,8.57,17.0,12.26,0,2.48,-2.48
+2026-12-10,Kyneton,0,Call Me Charlie,8.86,26.0,3.9,0,2.4,-2.4
+2026-12-10,Kyneton,0,Alodie,7.04,17.0,14.35,0,3.1,-3.1
+2026-12-10,Kyneton,0,Spirited Dee,12.22,26.0,29.71,0,1.68,-1.68
+2026-12-10,Kyneton,0,Bohemian Rhapsody,2.48,3.8,2.75,1,10.0,23.52
+2026-12-10,Kyneton,0,Lady Maestro,6.66,13.0,7.29,0,3.3,-3.3
+2026-12-10,Kyneton,0,Stormbourg,5.97,14.0,7.0,0,3.74,-3.74
+2026-12-10,Kyneton,0,Cumboogle,10.77,26.0,14.0,0,1.92,-1.92
+2026-12-10,Kyneton,0,Please Me Do,5.47,12.0,4.8,0,4.12,-4.12
+2026-12-10,Kyneton,0,Pacific Glamour,12.29,26.0,25.09,0,1.66,-1.66
+2026-12-10,Kyneton,0,Eton Affair,3.65,5.0,6.8,1,1.38,4.64
+2026-12-10,Kyneton,0,Edges Diamond,11.7,22.5,28.58,0,1.76,-1.76
+2026-12-10,Kyneton,0,Nitro Sonic,4.39,7.5,3.69,0,5.34,-5.34
+2026-12-10,Kyneton,0,Lil Orlov,10.59,14.5,11.0,0,0.79,-0.79
+2026-12-10,Kyneton,0,Snappy Secret,13.8,26.0,10.16,0,1.46,-1.46
+2026-12-11,Cranbourne,0,Frewdamoss,3.7,11.0,4.58,1,6.58,55.27
+2026-12-11,Cranbourne,0,Vespers,2.68,8.0,3.26,0,9.86,-9.86
+2026-12-11,Cranbourne,0,Hoi Village,8.94,15.0,21.11,0,0.48,-0.48
+2026-12-11,Cranbourne,0,Takasago,2.51,3.4,2.28,1,4.2,8.47
+2026-12-11,Cranbourne,0,Renecca,3.25,4.6,3.01,0,1.6,-1.6
+2026-12-11,Cranbourne,0,Remillik,2.65,3.2,5.9,0,1.94,-1.94
+2026-12-11,Cranbourne,0,Defarzio,2.78,3.95,4.86,0,1.81,-1.81
+2026-12-11,Cranbourne,0,Hotspur Reale,3.95,6.0,2.7,1,5.0,21.0
+2026-12-11,Cranbourne,0,Mongolian Hero,2.28,3.05,2.12,1,2.41,4.15
+2026-12-11,Cranbourne,0,Yum,8.48,12.33,12.0,0,2.04,-2.04
+2026-12-11,Cranbourne,0,Hustle In Heels,9.21,16.5,13.0,0,2.3,-2.3
+2026-12-11,Geelong,0,Rei Ayanami,14.11,26.75,25.0,0,1.44,-1.44
+2026-12-11,Geelong,0,Bjorson,8.79,11.82,9.0,0,1.94,-1.94
+2026-12-11,Geelong,0,Flying White Robe,2.84,4.5,3.1,0,9.18,-9.18
+2026-12-11,Geelong,0,Iftihar,7.14,12.3,14.54,0,3.04,-3.04
+2026-12-11,Geelong,0,Regal Surge,2.93,4.0,3.24,0,3.68,-3.68
+2026-12-11,Geelong,0,Superliv,9.57,19.5,5.6,0,2.2,-2.2
+2026-12-12,Pakenham Park,0,The Ecstacy,5.66,8.0,5.5,0,0.81,-0.81
+2026-12-12,Pakenham Park,0,Test Of Love,3.21,5.5,2.46,0,7.84,-7.84
+2026-12-12,Pakenham Park,0,Haaracaine,7.79,17.5,12.5,0,2.76,-2.76
+2026-12-12,Pakenham Park,0,Jareth,4.34,8.25,3.81,0,5.42,-5.42
+2026-12-12,Pakenham Park,0,Bold Strike,4.88,7.25,4.1,0,1.93,-1.93
+2026-12-12,Pakenham Park,0,Dad And Dave,12.98,19.33,27.68,0,0.63,-0.63
+2026-12-12,Pakenham Park,0,Mathematician,2.51,3.2,3.34,1,2.1,3.87
+2026-12-12,Pakenham Park,0,Royal Sway,4.15,6.5,4.9,1,1.18,5.43
+2026-12-12,Pakenham Park,0,Mainmankash,10.72,18.0,12.5,0,0.39,-0.39
+2026-12-12,Pakenham Park,0,Run Harry Run,9.55,13.0,36.0,0,0.89,-0.89
+2026-12-12,Stawell,0,Bidu,13.6,21.0,13.26,0,0.3,-0.3
+2026-12-12,Stawell,0,All Moonlite,5.59,8.75,11.5,0,0.82,-0.82
+2026-12-12,Stawell,0,Maggie Moo,11.98,18.5,6.6,0,0.34,-0.34
+2026-12-12,Stawell,0,Sweet But Sassy,7.44,16.0,11.0,0,2.9,-2.9
+2026-12-13,Bendigo,0,Mongolian Vulture,3.27,4.4,4.74,0,6.36,-6.36
+2026-12-13,Bendigo,0,Kokeshi,2.78,3.4,1.76,0,3.63,-3.63
+2026-12-13,Bendigo,0,Exceed Sonic,10.04,20.0,8.02,0,2.08,-2.08
+2026-12-13,Bendigo,0,Vain Champagne,11.58,20.0,27.65,0,1.78,-1.78
+2026-12-13,Bendigo,0,Annotate,14.14,26.5,15.2,0,1.42,-1.42
+2026-12-13,Bendigo,0,Brass In Pocket,11.57,17.0,13.77,0,1.44,-1.44
