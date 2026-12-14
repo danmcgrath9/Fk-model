@@ -6,14 +6,15 @@ Rebuilt by research/form_gbm/running_record.py after every settle (founder, 16 N
 
 | Period | Bets | Won | Staked | P/L | ROI | At $50 | Beat BSP | Price / BSP |
 |---|---|---|---|---|---|---|---|---|
-| All settled (2026-11-02 on) | 182 | 37 | 373.87u | +284.74u | +76% | $+14,237 | 142 of 179 | 1.49x |
-| Since 12 Nov (full units) | 146 | 25 | 296.47u | +171.06u | +58% | $+8,553 | 119 of 144 | 1.55x |
-| Last 7 race days | 44 | 8 | 95.39u | +59.33u | +62% | $+2,967 | 34 of 43 | 1.56x |
+| All settled (2026-11-02 on) | 203 | 42 | 410.55u | +327.07u | +80% | $+16,354 | 160 of 200 | 1.51x |
+| Since 12 Nov (full units) | 162 | 29 | 326.83u | +199.38u | +61% | $+9,969 | 134 of 160 | 1.59x |
+| Last 7 race days | 41 | 7 | 86.28u | +44.94u | +52% | $+2,247 | 34 of 40 | 1.57x |
 
 Beat BSP and Price / BSP: the price taken (the open after TAB's reported deduction) against Betfair SP, the ratio weighted by stake.
 
 | Day | Bets | Won | Staked | P/L | ROI | At $50 | Beat BSP | Price / BSP |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-13 | 6 | 0 | 7.26u | -7.26u | -100% | $-363 | 6 of 6 | 1.89x |
 | 2026-12-12 | 12 | 3 | 23.27u | +23.65u | +102% | $+1,182 | 9 of 12 | 1.37x |
 | 2026-12-11 | 10 | 1 | 19.87u | +3.21u | +16% | $+160 | 8 of 10 | 1.43x |
 | 2026-12-10 | 4 | 0 | 5.99u | -5.99u | -100% | $-300 | 4 of 4 | 1.90x |
@@ -31,6 +32,8 @@ Beat BSP and Price / BSP: the price taken (the open after TAB's reported deducti
 | 2026-11-27 | 3 | 0 | 7.19u | -7.19u | -100% | $-360 | 2 of 3 | 1.50x |
 | 2026-11-26 | 4 | 2 | 8.98u | +25.26u | +281% | $+1,263 | 4 of 4 | 1.60x |
 | 2026-11-25 | 5 | 1 | 6.22u | +18.29u | +294% | $+914 | 5 of 5 | 2.35x |
+| 2026-11-24 | 4 | 1 | 9.76u | +2.84u | +29% | $+142 | 4 of 4 | 1.94x |
+| 2026-11-22 | 6 | 3 | 13.34u | +32.74u | +245% | $+1,637 | 5 of 6 | 1.98x |
 | 2026-11-21 | 15 | 1 | 29.27u | -9.53u | -33% | $-477 | 14 of 15 | 1.60x |
 | 2026-11-20 | 4 | 1 | 8.99u | +6.37u | +71% | $+318 | 4 of 4 | 1.51x |
 | 2026-11-19 | 2 | 2 | 6.14u | +64.40u | +1049% | $+3,220 | 1 of 2 | 0.94x |
@@ -42,6 +45,7 @@ Beat BSP and Price / BSP: the price taken (the open after TAB's reported deducti
 | 2026-11-13 | 5 | 2 | 15.04u | +13.88u | +92% | $+694 | 2 of 5 | 1.25x |
 | 2026-11-12 | 6 | 1 | 10.84u | +3.13u | +29% | $+156 | 4 of 6 | 1.60x |
 | 2026-11-11 | 3 | 1 | 8.02u | +2.84u | +35% | $+142 | 1 of 2 | 0.95x |
+| 2026-11-10 | 5 | 1 | 6.32u | +14.01u | +222% | $+701 | 3 of 5 | 1.25x |
 | 2026-11-09 | 2 | 0 | 1.50u | -1.50u | -100% | $-75 | 0 of 2 | 0.80x |
 | 2026-11-08 | 2 | 1 | 6.52u | +14.56u | +223% | $+728 | 0 of 2 | 0.74x |
 | 2026-11-07 | 5 | 1 | 6.60u | +4.84u | +73% | $+242 | 3 of 5 | 1.53x |
@@ -61,17 +65,24 @@ The weeks to Sun 1 Nov are the book's own settled entries (betmatic-book.md, 3 N
 | Mon 19 - Sun 25 Oct (from the book) | 22 | 10 | 61.46u | +135.57u | +221% | $+6,778 |
 | Mon 26 Oct - Sun 1 Nov (from the book) | 41 | 6 | 127.84u | +32.95u | +26% | $+1,648 |
 | Mon 2 Nov - Sun 8 Nov | 31 | 11 | 67.88u | +112.34u | +165% | $+5,617 |
-| Mon 9 Nov - Sun 15 Nov | 26 | 4 | 61.98u | -8.23u | -13% | $-411 |
-| Mon 16 Nov - Sat 21 Nov (week not finished) | 32 | 5 | 70.90u | +52.26u | +74% | $+2,613 |
-| Mon 23 Nov - Sun 29 Nov | 24 | 5 | 37.41u | +57.06u | +153% | $+2,853 |
+| Mon 9 Nov - Sun 15 Nov | 31 | 5 | 68.30u | +5.78u | +8% | $+289 |
+| Mon 16 Nov - Sun 22 Nov | 38 | 8 | 84.24u | +85.00u | +101% | $+4,250 |
+| Mon 23 Nov - Sun 29 Nov | 28 | 6 | 47.17u | +59.90u | +127% | $+2,995 |
 | Mon 30 Nov - Sun 6 Dec | 36 | 6 | 63.30u | +34.05u | +54% | $+1,702 |
-| Mon 7 Dec - Sat 12 Dec (week not finished) | 33 | 6 | 72.40u | +37.26u | +51% | $+1,863 |
-| **Since Fri 9 Oct** | **294** | **62** | **612.70u** | **+502.41u** | **+82%** | **$+25,121** |
+| Mon 7 Dec - Sun 13 Dec | 39 | 6 | 79.66u | +30.00u | +38% | $+1,500 |
+| **Since Fri 9 Oct** | **315** | **67** | **649.38u** | **+544.74u** | **+84%** | **$+27,237** |
 
-Running total by day: 11-02 +32.2u, 11-03 +70.3u, 11-04 +96.5u, 11-05 +87.4u, 11-06 +92.9u, 11-07 +97.8u, 11-08 +112.3u, 11-09 +110.8u, 11-11 +113.7u, 11-12 +116.8u, 11-13 +130.7u, 11-14 +119.4u, 11-15 +104.1u, 11-16 +93.0u, 11-17 +80.5u, 11-18 +95.1u, 11-19 +159.5u, 11-20 +165.9u, 11-21 +156.4u, 11-25 +174.7u, 11-26 +199.9u, 11-27 +192.7u, 11-28 +209.2u, 11-29 +213.4u, 11-30 +218.4u, 12-01 +233.7u, 12-02 +230.5u, 12-03 +229.8u, 12-04 +225.4u, 12-05 +232.5u, 12-06 +247.5u, 12-07 +252.3u, 12-08 +263.9u, 12-10 +257.9u, 12-11 +261.1u, 12-12 +284.7u
+Running total by day: 11-02 +32.2u, 11-03 +70.3u, 11-04 +96.5u, 11-05 +87.4u, 11-06 +92.9u, 11-07 +97.8u, 11-08 +112.3u, 11-09 +110.8u, 11-10 +124.8u, 11-11 +127.7u, 11-12 +130.8u, 11-13 +144.7u, 11-14 +133.4u, 11-15 +118.1u, 11-16 +107.0u, 11-17 +94.5u, 11-18 +109.1u, 11-19 +173.5u, 11-20 +179.9u, 11-21 +170.4u, 11-22 +203.1u, 11-24 +206.0u, 11-25 +224.3u, 11-26 +249.5u, 11-27 +242.3u, 11-28 +258.8u, 11-29 +263.0u, 11-30 +268.0u, 12-01 +283.3u, 12-02 +280.1u, 12-03 +279.4u, 12-04 +275.0u, 12-05 +282.1u, 12-06 +297.1u, 12-07 +301.9u, 12-08 +313.5u, 12-10 +307.5u, 12-11 +310.7u, 12-12 +334.3u, 12-13 +327.1u
 
 | Date | Meeting | Race | Horse | Units | Open | TAB deduction | Paid at | Result | P/L |
 |---|---|---|---|---|---|---|---|---|---|
+| 2026-12-13 | moe | R2 | Heavy Is The Head | 1.73u | $7.5 | - | $7.50 | 4th | -1.73u |
+| 2026-12-13 | bendigo | R7 | Tremont | 2.03u | $6.75 | - | $6.75 | 2nd | -2.03u |
+| 2026-12-13 | bendigo | R7 | Brass In Pocket | 1.27u | $19 | - | $19.00 | 3rd | -1.27u |
+| 2026-12-13 | bendigo | R6 | Annotate | 0.67u | $34 | - | $34.00 | 10th | -0.67u |
+| 2026-12-13 | bendigo | R5 | Yolo | 0.86u | $15 | - | $15.00 | 3rd | -0.86u |
+| 2026-12-13 | bendigo | R4 | Exceed Sonic | 0.70u | $20 | - | $20.00 | 2nd | -0.70u |
+| 2026-12-13 | bendigo | R2 | Media Darling | 1.41u | $10 | - | $10.00 | void | +0.00u |
 | 2026-12-12 | stawell | R7 | Sweet But Sassy | 1.24u | $16 | - | $16.00 | 2nd | -1.24u |
 | 2026-12-12 | stawell | R4 | Semper Fortis | 1.00u | $14 | - | $14.00 | 2nd | -1.00u |
 | 2026-12-12 | stawell | R3 | Maggie Moo | 0.96u | $23 | - | $23.00 | 9th | -0.96u |
@@ -166,6 +177,17 @@ Running total by day: 11-02 +32.2u, 11-03 +70.3u, 11-04 +96.5u, 11-05 +87.4u, 11
 | 2026-11-25 | geelong | R4 | Gypsy Storm | 2.07u | $11 | - | $11.00 | 2nd | -2.07u |
 | 2026-11-25 | geelong | R3 | Perfect Dismount | 0.63u | $19 | - | $19.00 | 8th | -0.63u |
 | 2026-11-25 | geelong | R1 | Subscription | 1.29u | $19 | - | $19.00 | WON | +23.22u |
+| 2026-11-24 | ararat | R7 | Tempt The Gods | 1.08u | $11 | - | $11.00 | 3rd | -1.08u |
+| 2026-11-24 | ararat | R7 | Hidden Witness | 3.96u | $14 | - | $14.00 | 2nd | -3.96u |
+| 2026-11-24 | ararat | R6 | Fenestella | 2.10u | $6 | - | $6.00 | WON | +10.50u |
+| 2026-11-24 | ararat | R3 | Bourne Legacy | 0.69u | $26 | - | $26.00 | void | +0.00u |
+| 2026-11-24 | ararat | R1 | Rockin' Dee Fox | 2.62u | $7.5 | - | $7.50 | 6th | -2.62u |
+| 2026-11-22 | kilmore | R9 | Jenni You Think | 3.62u | $3.8 | - | $3.80 | 2nd | -3.62u |
+| 2026-11-22 | kilmore | R8 | Jenni's Meadow | 1.11u | $13 | - | $13.00 | WON | +13.32u |
+| 2026-11-22 | kilmore | R7 | Catch The Moon | 2.22u | $8.5 | - | $8.50 | WON | +16.65u |
+| 2026-11-22 | kilmore | R6 | Lathlain | 0.94u | $13 | - | $13.00 | 3rd | -0.94u |
+| 2026-11-22 | kilmore | R4 | Heat Map | 1.42u | $9 | - | $9.00 | WON | +11.36u |
+| 2026-11-22 | kilmore | R1 | Terracotta Warrior | 4.03u | $6 | - | $6.00 | 5th | -4.03u |
 | 2026-11-21 | tatura | R8 | It's Gnarly | 3.66u | $14 | - | $14.00 | 3rd | -3.66u |
 | 2026-11-21 | tatura | R6 | Trinity's D'oro | 1.42u | $8.5 | - | $8.50 | 5th | -1.42u |
 | 2026-11-21 | tatura | R6 | Too Big | 0.92u | $23 | - | $23.00 | 4th | -0.92u |
@@ -225,6 +247,11 @@ Running total by day: 11-02 +32.2u, 11-03 +70.3u, 11-04 +96.5u, 11-05 +87.4u, 11
 | 2026-11-11 | ballarat | R7 | Tempt The Gods | 1.01u | $13 | - | $13.00 | 9th | -1.01u |
 | 2026-11-11 | ballarat | R4 | Ladhar | 3.32u | $4.6 | - | $4.60 | 4th | -3.32u |
 | 2026-11-11 | ballarat | R1 | Goodness | 3.69u | $3.9 | 33c | $2.94 | WON | +7.17u |
+| 2026-11-10 | mornington | R8 | It's Gnarly | 1.08u | $19 | - | $19.00 | 9th | -1.08u |
+| 2026-11-10 | mornington | R8 | Express Guard | 0.97u | $19 | - | $19.00 | 12th | -0.97u |
+| 2026-11-10 | mornington | R5 | Tassadar | 0.67u | $34 | 16c | $28.72 | 12th | -0.67u |
+| 2026-11-10 | mornington | R5 | Nightowl | 1.46u | $8.5 | 16c | $7.30 | 8th | -1.46u |
+| 2026-11-10 | mornington | R4 | Marilyn's Edge | 2.14u | $11 | 15c | $9.50 | WON | +18.19u |
 | 2026-11-09 | hamilton | R7 | Sweet City Dancer | 0.69u | $17.5 | - | $17.50 | 6th | -0.69u |
 | 2026-11-09 | hamilton | R2 | Al's Diemen | 0.81u | $17 | - | $17.00 | 7th | -0.81u |
 | 2026-11-08 | ararat | R5 | Selita's Fury | 1.73u | $7.5 | - | $7.50 | 8th | -1.73u |
@@ -266,9 +293,9 @@ The price is the open after TAB's reported deduction.
 
 | Period | Bets with a BSP | Price beat BSP | Price / BSP (stake-weighted) | Winners |
 |---|---|---|---|---|
-| All settled | 179 | 142 | 1.49x | 36 won, 35.0 expected at BSP |
-| Since 12 Nov | 144 | 119 | 1.55x | 24 won, 27.8 expected at BSP |
-| Last 7 race days | 43 | 34 | 1.56x | 7 won, 7.9 expected at BSP |
+| All settled | 200 | 160 | 1.51x | 41 won, 39.1 expected at BSP |
+| Since 12 Nov | 160 | 134 | 1.59x | 28 won, 31.3 expected at BSP |
+| Last 7 race days | 40 | 34 | 1.57x | 6 won, 7.5 expected at BSP |
 
 ## The rules (paper, at Betfair SP)
 

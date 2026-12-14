@@ -1629,3 +1629,15 @@ Sat 14 Nov is priced by the model with no hand shade for the leader bias.
 - Rules (paper at Betfair SP) on the day: held-on-backtest rules -1.08u, the rest -18.40u, all rules -19.48u.
 - Running record: since live (9 Oct) +502.41u (294 bets, 62 won, +$25,121 at $50); the model +284.74u since 2 Nov
   (182 bets, 37 won), price against Betfair SP 1.49x (142 of 179 beat it). Rules since 9 Oct +339.47u.
+
+## Meetings priced after their open, added to the open book (founder, Mon 14 Dec: "lol add them in")
+- Counted at the open like every other meeting (the same call as Cranbourne 21 Nov, 23 Nov: "KEEP IT FOR ALL OF THEM"),
+  from each meeting's first pricing run's full order list (running_record.py SHEET_OF_RECORD): Mornington Tue 10 Nov 5
+  bets +14.01u (Marilyn's Edge WON at $11, TAB's open, the longer under the 2 Dec rule; the book had $9.50); Kilmore Sun
+  22 Nov 6 bets 3 won +32.74u; Ararat Tue 24 Nov 4 bets 1 won +2.84u; Sandown Wed 9 Dec no fills at the open; Mornington
+  Wed 16 Dec will count the same way when it settles.
+- Sunday 13 Dec Bendigo and Moe: the sheet of record was written Thu 10 Dec, before both markets opened (Bendigo Fri
+  10:27am, Moe Sat 10:10am), but pricing was paused so the prices files never got the opens. Form King's opens (its price
+  history) and TAB's first prices (Betwatch) are now in both prices files: 6 bets, 0 won, -7.26u.
+- Running record: since live (9 Oct) +544.74u (315 bets, 67 won, 649.38u staked, ROI +84%, +$27,237 at $50); the model
+  +327.07u since 2 Nov (203 bets, 42 won).

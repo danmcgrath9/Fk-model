@@ -33,6 +33,17 @@ norm = lambda s: re.sub(r"[^a-z0-9]", "", s.lower())
 # Tue 3 Nov under the $12 metro cap"): Yauson 2.71u, Star Of Macedon 1.87u, Ranarsson 3.25u. The first cut of this file
 # read the older uncapped sheet and was 7.17u short of the book for that day.
 SHEET_OF_RECORD = {"2026-11-03-flemington": "2026-11-03-flemington-s6-cap12-orders-all.csv"}
+# Meetings priced AFTER their market opened, so the pre-open sheet was written empty. Counted at the open like every other
+# meeting (founder, 14 Dec 2026, on Kilmore 22 Nov and Ararat 24 Nov: "lol add them in"; the same as Cranbourne 21 Nov,
+# 23 Nov: "KEEP IT FOR ALL OF THEM"): the sheet is the first pricing run's full order list, filled at the open as usual.
+# Mornington 10 Nov had no run file kept, so its sheet is the book's five would-be fills (2026-11-10-mornington-missed.csv).
+SHEET_OF_RECORD.update({
+    "2026-11-10-mornington": "2026-11-10-mornington-sheet-at-open.csv",
+    "2026-11-22-kilmore": "2026-11-22-kilmore-r11201124-orders-all.csv",
+    "2026-11-24-ararat": "2026-11-24-ararat-r11211120-orders-all.csv",
+    "2026-12-09-sandown": "2026-12-09-sandown-r12080900-orders-all.csv",
+    "2026-12-16-mornington": "2026-12-16-mornington-r12142202-orders-all.csv",
+})
 # The weeks before the results files this script reads (they start Mon 2 Nov), from the book's own settled entries
 # (betmatic-book.md, "The book since 9 Oct, as it happened", 3 Nov 2026): open book, model stakes at Form King's open,
 # TAB's deductions where reported, abandoned meetings void. NOT rebuilt here: label, bets, won, staked, P/L.
