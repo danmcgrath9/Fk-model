@@ -191,5 +191,28 @@ def main():
           "picks with no price yet or left out |\n|---|---|---|---|---|---|---|---|")
     table(real)
 
+
+    # --- Drift split (15 Dec 2026, founder: "Its drifted massively? is that not a problem"): the first-price picks,
+    # grouped by how TAB's price moved from its first price to the moment of the bet, each scored at the price then.
+    # If drifters lose, each bet gets a maximum price (BetMatic's check_max_odds) so a horse that has drifted too far
+    # is skipped.
+    groups = [("shortened 10%+", 0, 0.90), ("shortened under 10%", 0.90, 0.995), ("held", 0.995, 1.005),
+              ("drifted under 10%", 1.005, 1.10), ("drifted 10-25%", 1.10, 1.25), ("drifted 25%+", 1.25, 99)]
+    for scope, only in (("all races", None), ("races with a real TAB first book", real)):
+        print(f"\n## Drift split, {scope}: first-price picks by TAB's move from its first price, at the price then\n")
+        print("| moment | move | bets | winners | ROI at the price then | ROI at TAB first | min price bets | min price ROI |"
+              "\n|---|---|---|---|---|---|---|---|")
+        for mins in (15, 30, 60):
+            t = te_.t_first + pd.Timedelta(minutes=mins)
+            px = pd.Series([price_at(p, x) for p, x in zip(te_.pts, t)], index=te_.index)
+            base = picks0 & px.notna() & (t < te_.start_utc) & (True if only is None else only)
+            ratio = px / te_.tab_open
+            for name, lo, hi in groups:
+                k = base & (ratio >= lo) & (ratio < hi)
+                x = te_[k]
+                mn = k & (te_.p_s2 * px >= 1 + EDGE)
+                print(f"| {mins} min | {name} | {len(x):,} | {int(x.won.sum())} | {roi(x.won, px[k]):+.1%} | "
+                      f"{roi(x.won, x.tab_open):+.1%} | {int(mn.sum()):,} | {roi(te_[mn].won, px[mn]):+.1%} |")
+
 if __name__ == "__main__":
     main()
