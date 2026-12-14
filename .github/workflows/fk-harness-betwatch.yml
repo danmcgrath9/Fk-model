@@ -39,7 +39,7 @@ on:
       bet:
         description: "mode=live: off = picks only; dry = check today's picks against BetMatic, send nothing; send = place them at TAB through BetMatic (the betmatic environment asks the founder to approve first)"
         type: choice
-        options: [off, dry, send]
+        options: ['off', 'dry', 'send']
         default: 'off'
       unit:
         description: 'mode=live with bet: dollars a bet (one unit a pick)'
