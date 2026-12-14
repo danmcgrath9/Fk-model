@@ -351,13 +351,8 @@ def replay(first: str, last: str) -> int:
 
 def main(argv: list[str]) -> int:
     if argv[:1] == ["--replay"]:
-        replay(argv[1], argv[2])
-        current = int(argv[2][:4]) + (1 if int(argv[2][5:7]) >= 8 else 0)
-        raw, _ = load(current)
-        scored = score_past(to_box(raw))
-        if len(scored):
-            calibrate(scored, argv[2])
-        return 0
+        # projections only: the live bot rebuilds the scorecard and calibration from every file on its next run
+        return replay(argv[1], argv[2])
     now = datetime.now(ET)
     day = now.strftime("%Y-%m-%d")
     current = int(day[:4]) + (1 if int(day[5:7]) >= 8 else 0)

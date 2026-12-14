@@ -42,6 +42,13 @@ jobs:
           FIRST=$(python -c "import json;print(json.load(open('nba/live/replay_request.json'))['first'])")
           LAST=$(python -c "import json;print(json.load(open('nba/live/replay_request.json'))['last'])")
           python -W ignore::DeprecationWarning nba/live/daily.py --replay "$FIRST" "$LAST"
+      - name: Keep a copy on the run (a failed push must never lose 45 minutes of work again)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: nba-replay-projections
+          path: nba/live/projections/replay/
+          if-no-files-found: warn
       - name: Commit
         if: always()
         run: |
@@ -52,5 +59,6 @@ jobs:
           git add nba/live/projections/replay
           git diff --cached --quiet && { echo "nothing new"; exit 0; }
           git commit -m "NBA: replayed missed days (workflow run ${{ github.run_id }})"
-          for i in 1 2 3; do git pull --rebase -q origin claude/nba-props && git push -q origin HEAD:claude/nba-props && exit 0; sleep 5; done
+          git checkout -- . 2>/dev/null || true   # nothing but the staged replay files goes up
+          for i in 1 2 3; do git pull --rebase --autostash -q origin claude/nba-props && git push -q origin HEAD:claude/nba-props && exit 0; sleep 5; done
           exit 1
