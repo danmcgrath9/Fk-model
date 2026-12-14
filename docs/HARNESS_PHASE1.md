@@ -550,3 +550,38 @@ markets.** In races with a real book (100% and over): 260 bets, about +$51, **+1
 first and **+2.7% at TAB's last**, the first slice of any test that does not lose at TAB's closing price. Small, but
 it is the honest number. From today the daily picks leave out any race whose TAB first book is under 100% and report
 it separately; every earlier TAB-first-price figure in this document should be read as including those markets.
+
+## Test 13: when can the picks actually be bet? (14 Dec 2026, bw_bettime.py, runs 49192995540 and 49193835919)
+
+Founder, 14 Dec: "you can check open? Then run the model and then bet?" The live record is scored at TAB's first
+price, but the picks went out at 10:38am, after most of the move. This replays the 2026 paper bets (the live model,
+stage 2, 10% edge) at the last TAB price change before a given moment, from Betwatch's timed TAB prices. Three rules:
+follow (every first-price pick at the price then), min price (only those still at a 10% edge then) and re-check (every
+runner at a 10% edge then).
+
+**When TAB opens**: 85% of the picks' markets open on race day, mostly 6am to 9am Sydney (7am the busiest hour);
+median 12.1 hours before the start.
+
+**All races (includes the placeholder books Test 12 found, which the live picks leave out)**: 877 bets, +30.3% at TAB
+first; min price +31.3% at 15 minutes, +24.0% at 30, +23.4% at 60, +8.5% at 10:40am.
+
+**Races with a real TAB first book (100% and over), what the live picks actually bet: 349 bets, 133 winners, +9.0% at
+TAB's first price.**
+
+| moment | follow bets | follow ROI | min price bets | min price ROI |
+|---|---|---|---|---|
+| TAB's first price | 349 | +9.0% | 349 | +9.0% |
+| 15 min after | 349 | +6.7% | 283 | +8.8% |
+| 30 min after | 349 | +4.7% | 256 | +7.6% |
+| 60 min after | 349 | +4.1% | 240 | +6.9% |
+| 2 hours after | 349 | -0.7% | 186 | +0.1% |
+| 10:40am race day | 347 | -6.3% | 128 | +0.8% |
+| 10 min before the start | 349 | -13.8% | 91 | -6.5% |
+
+Re-check (adding runners that drift out to a 10% edge later) loses 21% to 41% at every moment: the drift is the
+market being right.
+
+**Reading**: about two thirds of the +30% backtest came from placeholder markets that cannot be bet. On the races that
+can, the edge is +9% at the first price and +7% to +9% with a minimum price inside the first hour, on 240 to 349 bets.
+At those sizes one standard error is about 8 to 9 points, so none of these is distinguishable from zero yet. The picks
+now run at 6:10 to 9:40am every half hour (within about 30 minutes of the open) and Betmatic is wired in dry run.
