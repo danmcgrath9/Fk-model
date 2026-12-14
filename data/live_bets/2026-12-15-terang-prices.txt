@@ -1,122 +1,127 @@
-# Terang Tue 15 Dec, official going, final fields; no market yet; PROVISIONAL: 2 runners without a rider; PAPER ONLY (the model has 48 races at this venue, 0 since the 3 Jun holdout)
-1, All Moonlite, 0, 0
-1, Money Wheel, 0, 0
-1, Star Of Tennyson, 0, 0
-1, Bologna Baby, SCR
-1, Lord Lonny, 0, 0
-1, Cee Rose, 0, 0
-1, Khan Capital, 0, 0
-1, Catch A Princess, 0, 0
-1, Russian Monarch, 0, 0
-1, Fire Type, 0, 0
-1, Victorious Dream, 0, 0
-1, Gun City, 0, 0
-1, Five Roses, 0, 0
-1, Ruby From Zadar, SCR
-2, Rebel Storm, 0, 0
-2, A Little Reward, 0, 0
-2, Cracked It, 0, 0
-2, Detective Gus, 0, 0
-2, Rayyan, 0, 0
-2, Locard, 0, 0
-2, Aurora Mink, 0, 0
-2, Metallurgy, 0, 0
-2, Orchid Sky, 0, 0
-2, Seven Day Rebels, 0, 0
-2, Larkfield, 0, 0
-2, Roar Talent, 0, 0
-3, She Got Me Again, SCR
-3, Doubt Defied, 0, 0
-3, Lots Of Drama, 0, 0
-3, Berardo, 0, 0
-3, Magnusaurus Rex, 0, 0
-3, Jenni's Lady, 0, 0
-3, Vaguely Discreet, 0, 0
-3, Lunar Enigma, 0, 0
-3, Victimised, 0, 0
-3, Media Darling, SCR
-3, Yahweh Rapha, 0, 0
-3, East Indies, 0, 0
+# Terang Tue 15 Dec, official going, final fields; market open in R1,2,3,4,5,6,7,8; PROVISIONAL: 3 runners without a rider; PAPER ONLY (the model has 48 races at this venue, 0 since the 3 Jun holdout)
+1, All Moonlite, SCR
+1, Money Wheel, 61.00, 61.00, fk_open 51.00 tab_open 51
+1, Star Of Tennyson, 61.00, 61.00, fk_open 51.00 tab_open 51
+1, Bologna Baby, 151.00, 151.00, fk_open 81.00 tab_open 81
+1, Lord Lonny, SCR
+1, Cee Rose, 26.00, 26.00, fk_open 19.00 tab_open 19
+1, Khan Capital, 14.00, 14.00, fk_open 11.00 tab_open 11
+1, Catch A Princess, 7.00, 7.00, fk_open 7.00 tab_open 7
+1, Russian Monarch, 151.00, 151.00, fk_open 101.00 tab_open 101
+1, Fire Type, 8.00, 8.00, fk_open 19.00 tab_open 19
+1, Victorious Dream, 2.60, 2.60, fk_open 2.70 tab_open 2.7
+1, Gun City, 4.40, 4.40, fk_open 3.60 tab_open 3.6
+1, Five Roses, 12.00, 12.00, fk_open 8.00 tab_open 8
+1, Ruby From Zadar, 10.00, 10.00, fk_open 15.00 tab_open 15
+2, Rebel Storm, 151.00, 151.00, fk_open 61.00 tab_open 61
+2, A Little Reward, 201.00, 201.00, fk_open 151.00 tab_open 151
+2, Cracked It, 8.50, 8.50, fk_open 13.00 tab_open 13
+2, Detective Gus, 8.50, 8.50, fk_open 19.00 tab_open 19
+2, Rayyan, 9.50, 9.50, fk_open 11.00 tab_open 11
+2, Locard, SCR, fk_open 9.50
+2, Aurora Mink, 51.00, 51.00, fk_open 126.00 tab_open 126
+2, Metallurgy, 3.90, 3.90, fk_open 4.40 tab_open 4.4
+2, Orchid Sky, 2.90, 2.90, fk_open 2.70 tab_open 2.7
+2, Seven Day Rebels, 5.50, 5.50, fk_open 5.00 tab_open 5
+2, Larkfield, 151.00, 151.00, fk_open 9.50 tab_open 9.5
+2, Roar Talent, 12.00, 12.00, fk_open 16.00 tab_open 16
+3, She Got Me Again, SCR, last 51.00, fk_open 101.00
+3, Doubt Defied, 31.00, 31.00, fk_open 16.00 tab_open 16
+3, Lots Of Drama, SCR
+3, Berardo, SCR, last 7.50, fk_open 4.20
+3, Magnusaurus Rex, 4.40, 4.40, fk_open 6.00 tab_open 6
+3, Jenni's Lady, 4.20, 4.20, fk_open 7.50 tab_open 7.5
+3, Vaguely Discreet, 23.00, 23.00, fk_open 16.00 tab_open 16
+3, Lunar Enigma, 29.00, 29.00, fk_open 16.00 tab_open 16
+3, Victimised, 6.50, 6.50, fk_open 3.10 tab_open 3.1
+3, Spellbinding, SCR
+3, Media Darling, 2.50, 2.50, fk_open 6.00 tab_open 6
+3, Yahweh Rapha, 151.00, 151.00, fk_open 101.00 tab_open 101
+3, East Indies, 16.00, 16.00, fk_open 23.00 tab_open 23
 3, Hightailoutahere, SCR
-3, Bossy Babe, 0, 0
-3, Shouldacouldawooda, 0, 0
-3, Caxton Street, 0, 0
-4, Don't Say No Mikki, 0, 0
-4, Master Fox, 0, 0
-4, Crafty Queen, 0, 0
-4, Tear Apart, 0, 0
-4, Challenging, 0, 0
-4, Presno, 0, 0
-4, Just Curious, 0, 0
-4, Xtra Stylish, 0, 0
-4, Chancellor, 0, 0
+3, Bossy Babe, 35.00, 35.00, fk_open 34.00 tab_open 34
+3, Shouldacouldawooda, 151.00, 151.00, fk_open 51.00 tab_open 51
+3, Caxton Street, SCR, last 8.00, fk_open 12.00
+4, Don't Say No Mikki, 16.00, 16.00, fk_open 51.00 tab_open 51
+4, Master Fox, 34.00, 34.00, fk_open 23.00 tab_open 23
+4, Crafty Queen, 4.00, 4.00, fk_open 16.00 tab_open 16
+4, Tear Apart, 29.00, 29.00, fk_open 16.00 tab_open 16
+4, Challenging, 71.00, 71.00, fk_open 101.00 tab_open 101
+4, Zephyr's Reward, SCR
+4, Presno, 31.00, 31.00, fk_open 23.00 tab_open 23
+4, Just Curious, 17.00, 17.00, fk_open 12.00 tab_open 12
+4, Xtra Stylish, SCR, fk_open 3.70
+4, Chancellor, 7.50, 7.50, fk_open 5.00 tab_open 5
 4, Doolin, SCR
-4, Slivi Heaven, 0, 0
-4, Balgownie Miss, 0, 0
-4, Take Cover, SCR
-4, Runaway Rose, 0, 0
-4, Roses For Rita, SCR
-4, Istvan, SCR
-4, Alabama Flame, 0, 0
-5, Williamstown, 0, 0
-5, Tauri, 0, 0
+4, Slivi Heaven, 23.00, 23.00, fk_open 16.00 tab_open 16
+4, Balgownie Miss, 8.50, 8.50, fk_open 19.00 tab_open 19
+4, Take Cover, 34.00, 34.00, fk_open 51.00 tab_open 51
+4, Runaway Rose, 13.00, 13.00, fk_open 41.00 tab_open 41
+4, Roses For Rita, SCR, fk_open 66.00
+4, Istvan, 8.50, 8.50, fk_open 8.50 tab_open 8.5
+4, Alabama Flame, 4.80, 4.80, fk_open 3.70 tab_open 3.7
+5, Williamstown, 41.00, 41.00, fk_open 51.00 tab_open 51
+5, Tauri, 20.00, 20.00, fk_open 19.00 tab_open 19
 5, Knock Of Beers, SCR
-5, French Navy, 0, 0
-5, Choux Shoe, 0, 0
+5, French Navy, 5.50, 5.50, fk_open 7.00 tab_open 7
+5, Choux Shoe, SCR
 5, Kilmer, SCR
-5, Belgian Chocolate, 0, 0
-5, Queen Of The Surf, SCR
-5, Tempt The Gods, 0, 0
-5, French Reign, 0, 0
-5, Hard Liner, 0, 0
-5, Ole Daze, 0, 0
-5, Two To Tango, 0, 0
-5, Hey Jessie, 0, 0
-5, Regal Banter, 0, 0
-6, Spanish Snitzel, SCR
-6, Surfy Pete, 0, 0
-6, Billie Bronx, 0, 0
-6, Diamond War, 0, 0
-6, High Altitude, 0, 0
-6, Tarshin, 0, 0
-6, Sotomayor, 0, 0
-6, Winning Toast, 0, 0
-6, Dobkins, 0, 0
-6, Rose Velvet, SCR
-6, Romuald, 0, 0
-6, She's Stargazing, SCR
-6, Skydream, 0, 0
-6, Mr Independent, SCR
-6, Accuser, 0, 0
-6, Girt By Sea, 0, 0
-6, Cashemcowboy, 0, 0
-7, Coldenkim, 0, 0
-7, Flying Capital, 0, 0
-7, Frosty Night, 0, 0
-7, Justa Cowboy, 0, 0
-7, Racey Casey, 0, 0
-7, Bee Admired, 0, 0
-7, Tennessee Song, 0, 0
-7, Heidi Dancer, 0, 0
-7, Nostro Roccia, 0, 0
-7, Swoboda, 0, 0
-7, Hiney's Bar, 0, 0
-7, Perfectly Fine, 0, 0
-7, Daynes Dahwun, 0, 0
-8, The Kill Club, 0, 0
-8, Gaylord, 0, 0
-8, Crackle 'n' Burn, SCR
-8, Tommyess, 0, 0
-8, Close To Midnight, 0, 0
-8, Ville De Lumiere, SCR
-8, Fox Man, SCR
-8, Pentonville Road, SCR
-8, Makarim, 0, 0
-8, Strong Box, 0, 0
-8, Gisella, 0, 0
-8, Real Heir, 0, 0
-8, Twister, 0, 0
-8, Maya's Ace, 0, 0
-8, Meisho, 0, 0
-8, Starseatic, 0, 0
-8, Ride Like Michelle, 0, 0
+5, Belgian Chocolate, 29.00, 29.00, fk_open 26.00 tab_open 26
+5, Queen Of The Surf, 9.00, 9.00, fk_open 11.00 tab_open 11
+5, Tempt The Gods, 10.00, 10.00, fk_open 7.00 tab_open 7
+5, French Reign, 8.50, 8.50, fk_open 15.50 tab_open 15
+5, Hard Liner, 10.00, 10.00, fk_open 8.00 tab_open 8
+5, Ole Daze, SCR, fk_open 3.50
+5, Two To Tango, 2.70, 2.70, fk_open 3.50 tab_open 3.5
+5, Hey Jessie, 8.00, 8.00, fk_open 18.50 tab_open 21
+5, Regal Banter, SCR, fk_open 15.50
+6, Spanish Snitzel, 101.00, 101.00, fk_open 81.00 tab_open 81
+6, Surfy Pete, 9.00, 9.00, fk_open 10.00 tab_open 10
+6, Billie Bronx, 31.00, 31.00, fk_open 23.00 tab_open 23
+6, Diamond War, 31.00, 31.00, fk_open 23.00 tab_open 23
+6, High Altitude, 151.00, 151.00, fk_open 81.00 tab_open 81
+6, Tarshin, 51.00, 51.00, fk_open 81.00 tab_open 81
+6, Sotomayor, SCR
+6, Winning Toast, 41.00, 41.00, fk_open 41.00 tab_open 41
+6, Dobkins, 12.00, 12.00, fk_open 21.00 tab_open 21
+6, Rose Velvet, SCR, fk_open 15.00
+6, Sweater Girl, SCR
+6, Romuald, 12.00, 12.00, fk_open 41.00 tab_open 41
+6, She's Stargazing, 10.00, 10.00, fk_open 11.00 tab_open 11
+6, Skydream, 2.80, 2.80, fk_open 4.80 tab_open 4.8
+6, Mr Independent, SCR, fk_open 11.00
+6, Accuser, 12.00, 12.00, fk_open 5.50 tab_open 5.5
+6, Girt By Sea, 4.20, 4.20, fk_open 2.30 tab_open 2.3
+6, Cashemcowboy, 26.00, 26.00, fk_open 34.00 tab_open 34
+7, Coldenkim, SCR
+7, Flying Capital, 13.00, 13.00, fk_open 8.00 tab_open 8
+7, Frosty Night, 23.00, 23.00, fk_open 61.00 tab_open 61
+7, Justa Cowboy, 46.00, 46.00, fk_open 34.00 tab_open 34
+7, Racey Casey, 5.00, 5.00, fk_open 5.00 tab_open 5
+7, Bee Admired, 8.50, 8.50, fk_open 13.00 tab_open 13
+7, Tennessee Song, 2.90, 2.90, fk_open 3.70 tab_open 3.7
+7, Heidi Dancer, 9.00, 9.00, fk_open 15.00 tab_open 15
+7, Nostro Roccia, 151.00, 151.00, fk_open 61.00 tab_open 61
+7, Onlooker, SCR
+7, Swoboda, SCR
+7, Hiney's Bar, 10.00, 10.00, fk_open 61.00 tab_open 61
+7, Perfectly Fine, 5.00, 5.00, fk_open 3.10 tab_open 3.1
+7, Daynes Dahwun, SCR
+8, The Kill Club, 16.00, 16.00, fk_open 22.00 tab_open 21
+8, Gaylord, 26.00, 26.00, fk_open 12.50 tab_open 12
+8, Crackle 'n' Burn, 101.00, 101.00, fk_open 71.00 tab_open 71
+8, Tommyess, 9.50, 9.50, fk_open 5.00 tab_open 5
+8, Motorbike, SCR
+8, Close To Midnight, 5.75, 5.75, fk_open 17.50 tab_open 17
+8, Ville De Lumiere, SCR, fk_open 51.00
+8, Fox Man, SCR, fk_open 81.00
+8, Pentonville Road, 5.50, 5.50, fk_open 20.00 tab_open 23
+8, Makarim, 16.00, 16.00, fk_open 22.00 tab_open 21
+8, Strong Box, 10.00, 10.00, fk_open 28.50 tab_open 34
+8, Gisella, 26.00, 26.00, fk_open 20.00 tab_open 19
+8, Real Heir, 11.00, 11.00, fk_open 6.50 tab_open 6.5
+8, Twister, 17.00, 17.00, fk_open 22.00 tab_open 21
+8, Maya's Ace, 6.00, 6.00, fk_open 3.35 tab_open 3.3
+8, Meisho, 12.00, 12.00, fk_open 28.50 tab_open 34
+8, Starseatic, 51.00, 51.00, fk_open 26.00 tab_open 26
+8, Ride Like Michelle, SCR, last 6.00, fk_open 5.00
