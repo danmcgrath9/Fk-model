@@ -1,0 +1,50 @@
+name: nba betmatic probe
+
+# NBA only, read-only. Step 1 of the OddsMatic line recorder: what BetMatic's documented lists hold for basketball
+# (nba/betmatic_probe.py). Reads the schedule and bookmaker list, and only asks for odds (never bets: the client
+# cannot create, trigger or cancel a bet). Runs when nba/lines/betmatic/probe_request.json changes on claude/nba-props.
+# Uses the "betmatic" environment's login secrets (the founder approves the run in GitHub).
+# Own concurrency group: never queues behind or blocks the fk-* racing workflows.
+
+on:
+  push:
+    branches: [claude/nba-props]
+    paths: ['nba/lines/betmatic/probe_request.json']
+  workflow_dispatch:
+
+concurrency:
+  group: nba-betmatic
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    environment: betmatic
+    timeout-minutes: 15
+    env:
+      BETMATIC_EMAIL: ${{ secrets.BETMATIC_EMAIL }}
+      BETMATIC_PASSWORD: ${{ secrets.BETMATIC_PASSWORD }}
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: claude/nba-props
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests websocket-client
+      - name: Probe
+        run: python nba/betmatic_probe.py --ask-odds --listen 60 | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Keep the result
+        if: always()
+        run: |
+          git config user.name "nba betmatic probe"
+          git config user.email "actions@users.noreply.github.com"
+          git add nba/lines/betmatic/probe_*.json* || true
+          git diff --cached --quiet && { echo "nothing new"; exit 0; }
+          git commit -m "NBA: BetMatic probe (workflow run ${{ github.run_id }})"
+          for i in 1 2 3; do git pull --rebase -q origin claude/nba-props && git push -q origin HEAD:claude/nba-props && exit 0; sleep 5; done
+          exit 1

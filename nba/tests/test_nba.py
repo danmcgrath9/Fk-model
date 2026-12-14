@@ -252,3 +252,18 @@ def test_live_and_replay_projections_kept_apart(tmp_path, monkeypatch):
     assert p.loc[1, "source"] == "live" and p.loc[1, "min_proj"] == 30
     assert p.loc[2, "source"] == "replay" and p.loc[2, "min_proj"] == 22
     assert len(p) == 2
+
+
+def test_betmatic_probe_cannot_bet():
+    """The probe client refuses every POST except login and the odds request, before any network call."""
+    import betmatic_probe as bp
+    c = object.__new__(bp.ReadOnly)
+    c.h = {}
+    for path in ["/notification/create/", "/notification/1/trigger/", "/notification/1/cancel/",
+                 "/account/logout/", "/bookieaccount/control/1/"]:
+        with pytest.raises(PermissionError):
+            c.post(path, {})
+    s = bp.summarise([{"code": "Galloping", "name": "KYNETON", "event_number": 1},
+                      {"code": "Basketball", "name": "NBA", "event_number": 3, "sports": "BASKETBALL"}],
+                     [{"id": 1, "title": "TAB", "sports": ["RACING"], "enabled": True}])
+    assert s["basketball_rows"] == 1 and s["non_racing_rows"] == 1 and s["codes"] == {"Galloping": 1, "Basketball": 1}
