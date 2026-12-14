@@ -1,0 +1,55 @@
+name: nba replay missed days
+
+# NBA only, paper only. Rebuilds days the live bot missed, as they would have run live: for each
+# tip-off time, the projection made 30 minutes before, with the official injury report filed by
+# then. Saved apart in nba/live/projections/replay/ and scored as "replay", never mixed with live.
+# Runs when nba/live/replay_request.json changes on claude/nba-props. Nothing is bet or sent.
+# Own concurrency group: never queues behind or blocks the fk-* racing workflows. No secrets.
+
+on:
+  push:
+    branches: [claude/nba-props]
+    paths: ['nba/live/replay_request.json']
+  workflow_dispatch:
+
+concurrency:
+  group: nba-replay
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: claude/nba-props
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install nbainjuries==1.1.1 lightgbm scikit-learn pyarrow scipy
+      - name: Replay
+        run: |
+          FIRST=$(python -c "import json;print(json.load(open('nba/live/replay_request.json'))['first'])")
+          LAST=$(python -c "import json;print(json.load(open('nba/live/replay_request.json'))['last'])")
+          python nba/live/daily.py --replay "$FIRST" "$LAST"
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "nba replay"
+          git config user.email "actions@users.noreply.github.com"
+          git add nba/live/projections/replay || true
+          git add nba/live/scorecard.csv nba/live/calibration.json 2>/dev/null || true
+          git diff --cached --quiet && { echo "nothing new"; exit 0; }
+          git commit -m "NBA: replayed missed days (workflow run ${{ github.run_id }})"
+          for i in 1 2 3; do git pull --rebase -q origin claude/nba-props && git push -q origin HEAD:claude/nba-props && exit 0; sleep 5; done
+          exit 1

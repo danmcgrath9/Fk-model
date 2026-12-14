@@ -14,8 +14,8 @@ fitted on 2023/24 out-of-sample misses (probability.py).
 Writes nba/live/projections/<date>_<HHMM>ET.csv, and scores earlier days against what
 happened in nba/live/scorecard.csv. Paper only: nothing is bet, nothing is sent. (Needs lightgbm with scikit-learn, nbainjuries with Java.)
 
-    python nba/live/daily.py            # today, US Eastern
-    python nba/live/daily.py 2026-10-22
+    python nba/live/daily.py                                   # today, US Eastern
+    python nba/live/daily.py --replay 2026-10-30 2026-12-13    # rebuild missed days, saved apart
 """
 from __future__ import annotations
 
@@ -195,10 +195,10 @@ def report_status(rep: pd.DataFrame, tonight: pd.DataFrame, day: str, label: str
                          "Current Status": s["Current Status"].astype(str)}).astype({"date": str, "report_time": str})
 
 
-def pregame_rows() -> pd.DataFrame:
+def pregame_rows(folder: Path | None = None) -> pd.DataFrame:
     """One row per player-game: from the LAST projection file made before that game's tip."""
     rows = []
-    for f in sorted((HERE / "projections").glob("*.csv")):
+    for f in sorted((folder or HERE / "projections").glob("*.csv")):
         p = pd.read_csv(f)
         if p.empty:
             continue
@@ -215,19 +215,31 @@ def pregame_rows() -> pd.DataFrame:
     return pd.concat(rows).sort_values("made").groupby(["gameId", "personId"]).tail(1)
 
 
+def all_pregame_rows() -> pd.DataFrame:
+    """Live projections, plus REPLAYED ones (projections/replay/, made afterwards with the
+    injury report as filed 30 minutes before tip) only for games no live file covers.
+    Every row says which it is in `source`; the two are never blended for one game."""
+    live = pregame_rows().assign(source="live")
+    rep = pregame_rows(HERE / "projections" / "replay").assign(source="replay")
+    if len(live) and len(rep):
+        rep = rep[~rep.gameId.isin(live.gameId)]
+    return pd.concat([x for x in (live, rep) if len(x)], ignore_index=True) if len(live) + len(rep) else live
+
+
 def score_past(box: pd.DataFrame) -> pd.DataFrame:
     """scorecard.csv: per game day, the average miss of the last pre-game projection, for all
     projected players and for those averaging 20+ minutes, beside a naive baseline (his
     recent minutes average) for minutes."""
-    p = pregame_rows()
+    p = all_pregame_rows()
     if p.empty:
         return p
     a = p.merge(box[["date", "personId", "min", "pts", "reb", "ast", "fg3m"]], on=["date", "personId"])
     if a.empty:
         return a
     out = []
-    for (day, grp), g in a.assign(grp=np.where(a.min_ewm5 >= 20, "20+ min", "10-20 min")).groupby(["date", "grp"]):
-        out.append({"date": day, "players": grp, "n": len(g),
+    for (day, src, grp), g in a.assign(grp=np.where(a.min_ewm5 >= 20, "20+ min", "10-20 min")).groupby(
+            ["date", "source", "grp"]):
+        out.append({"date": day, "source": src, "players": grp, "n": len(g),
                     "miss_min": (g.min_proj - g["min"]).abs().mean(),
                     "miss_min_naive": (g.min_ewm5 - g["min"]).abs().mean(),
                     **{f"miss_{s}": (g[f"{s}_proj"] - g[s]).abs().mean() for s in ["pts", "reb", "ast", "fg3m"]}})
@@ -260,53 +272,113 @@ def calibrate(a: pd.DataFrame, today: str) -> None:
     (HERE / "calibration.json").write_text(json.dumps(out, indent=1))
 
 
+def project_slate(now: datetime, day: str, raw: pd.DataFrame, sched: pd.DataFrame,
+                  box_all: pd.DataFrame) -> tuple[str, pd.DataFrame] | None:
+    """Project the games on `day` that tip off more than 5 minutes after `now`, using only box
+    scores from before `day` and the latest official injury report filed by `now`. None when
+    there is nothing to project; raises NoReport when no report can be found (we refuse
+    rather than treat every player as available: 30 Oct 2026, 236 rows all "not listed")."""
+    games = slate(sched, day)
+    games = games[pd.to_datetime(games.start_date, utc=True) > pd.Timestamp(now) + pd.Timedelta(minutes=5)]
+    if games.empty:
+        return None
+    box = box_all[box_all.date < day]
+    when, rep = latest_report(now)
+    if rep is None:
+        raise NoReport(f"{day} {now:%H:%M} ET: no official injury report found in the 3 hours before")
+    tonight = placeholders(box, games, day, raw, rep)
+    df = F.build(pd.concat([box, tonight.drop(columns=["tip"])], ignore_index=True))
+    label = when.strftime("%H:%M")
+    status = report_status(rep, tonight, day, label)
+    train = df[(df.date < pd.Timestamp(day)) & df.min_ewm5.notna() & df["min"].notna()]
+    test = df[df.date == pd.Timestamp(day)].copy()
+    av = ar.availability_at(test, status, label, 0, prior=appear_rate(box, tonight))
+    x = test.drop(columns=ar.AVAIL).merge(av, on=["gameId", "teamId", "personId"], how="left")
+    if day not in _MODELS:   # training rows are all before `day`, so one fit serves every slot that day
+        tr = train[train["min"] >= 1]
+        _MODELS[day] = (lgb.LGBMRegressor(**pr.PARAMS, random_state=1).fit(train[F.FEATURES_MIN], train["min"]),
+                        {st: lgb.LGBMRegressor(**pr.PARAMS, random_state=2).fit(
+                            tr[F.FEATURES_RATE], tr[st] / tr["min"], sample_weight=tr["min"]) for st in pr.TARGETS})
+    m_min, m_rate = _MODELS[day]
+    x["min_proj"] = np.clip(m_min.predict(x[F.FEATURES_MIN]), 0, 48)
+    for st in pr.TARGETS:
+        x[f"{st}_proj"] = x.min_proj * np.clip(m_rate[st].predict(x[F.FEATURES_RATE]), 0, None)
+    x = x.merge(tonight[["gameId", "personId", "tip"]], on=["gameId", "personId"])
+    out = x[(x.min_ewm5 >= 10) & ~x.own_status.isin(["Out", "Doubtful"])]
+    cols = ["date", "tip", "gameId", "team", "personId", "name", "own_status", "min_ewm5", "min_proj",
+            *[f"{s}_proj" for s in pr.TARGETS]]
+    out = out[cols].sort_values(["tip", "gameId", "team", "min_proj"], ascending=[True, True, True, False])
+    print(f"{day}: {len(games)} games, {len(out)} players projected, injury report {label} ET "
+          f"({len(status)} players matched to it)")
+    num = out.select_dtypes("number").columns.drop(["gameId", "personId"])
+    return label, out.assign(**out[num].round(2), report=f"{day} {label}")
+
+
+class NoReport(Exception):
+    pass
+
+
+_MODELS: dict = {}
+
+
+def replay(first: str, last: str) -> int:
+    """Rebuild missed days as they would have run live: for each distinct tip-off time, the
+    projection made 30 minutes before it, with the report filed by then. Saved apart, in
+    projections/replay/<date>_<HHMM>ET.csv (HHMM = the moment it stands in for), and scored
+    under source "replay", never mixed with live rows."""
+    days = pd.date_range(first, last).strftime("%Y-%m-%d")
+    current = int(last[:4]) + (1 if int(last[5:7]) >= 8 else 0)
+    raw, sched = load(current)
+    box_all = to_box(raw)
+    dest_dir = HERE / "projections" / "replay"
+    dest_dir.mkdir(parents=True, exist_ok=True)
+    refused = []
+    for day in days:
+        tips = sorted(pd.to_datetime(slate(sched, day).start_date, utc=True).unique())
+        for tip in tips:
+            now = (pd.Timestamp(tip).tz_convert(ET) - pd.Timedelta(minutes=30)).to_pydatetime()
+            try:
+                got = project_slate(now, day, raw, sched, box_all)
+            except NoReport as e:
+                print(f"REFUSED {e}")
+                refused.append(f"{day} {now:%H:%M}")
+                continue
+            if got is not None:
+                got[1].to_csv(dest_dir / f"{day}_{now:%H%M}ET.csv", index=False)
+    print(f"replay {first} to {last}: {len(days)} days, {len(refused)} tip slots refused (no report): {refused}")
+    return 0
+
+
 def main(argv: list[str]) -> int:
+    if argv[:1] == ["--replay"]:
+        replay(argv[1], argv[2])
+        current = int(argv[2][:4]) + (1 if int(argv[2][5:7]) >= 8 else 0)
+        raw, _ = load(current)
+        scored = score_past(to_box(raw))
+        if len(scored):
+            calibrate(scored, argv[2])
+        return 0
     now = datetime.now(ET)
-    day = argv[0] if argv else now.strftime("%Y-%m-%d")
+    day = now.strftime("%Y-%m-%d")
     current = int(day[:4]) + (1 if int(day[5:7]) >= 8 else 0)
     raw, sched = load(current)
     box = to_box(raw)
     scored = score_past(box)
     if len(scored):
         calibrate(scored, day)
-    games = slate(sched, day)
-    if not argv:   # live: only games that have not started, so every saved row is pre-game
-        games = games[pd.to_datetime(games.start_date, utc=True) > pd.Timestamp(now) + pd.Timedelta(minutes=5)]
-    if games.empty:
+    try:
+        got = project_slate(now, day, raw, sched, box)
+    except NoReport as e:
+        print(f"{e}; nothing projected.")
+        return 1
+    if got is None:
         print(f"{day}: no NBA games left to tip off.")
         return 0
-    box = box[box.date < day]
-    when, rep = latest_report(now) if not argv else (None, None)
-    if not argv and rep is None:
-        # refuse rather than guess: without the report every player reads as available
-        # (30 Oct 2026: 236 projections, all "not listed")
-        print(f"{day}: no official injury report found in the last 3 hours; nothing projected.")
-        return 1
-    tonight = placeholders(box, games, day, raw, rep)
-    df = F.build(pd.concat([box, tonight.drop(columns=["tip"])], ignore_index=True))
-    label = when.strftime("%H:%M") if when else "none"
-    status = report_status(rep, tonight, day, label)
-    train = df[(df.date < pd.Timestamp(day)) & df.min_ewm5.notna() & df["min"].notna()]
-    test = df[df.date == pd.Timestamp(day)].copy()
-    av = ar.availability_at(test, status, label, 0, prior=appear_rate(box, tonight))
-    x = test.drop(columns=ar.AVAIL).merge(av, on=["gameId", "teamId", "personId"], how="left")
-    m_min = lgb.LGBMRegressor(**pr.PARAMS, random_state=1).fit(train[F.FEATURES_MIN], train["min"])
-    tr = train[train["min"] >= 1]
-    x["min_proj"] = np.clip(m_min.predict(x[F.FEATURES_MIN]), 0, 48)
-    for st in pr.TARGETS:
-        m = lgb.LGBMRegressor(**pr.PARAMS, random_state=2).fit(tr[F.FEATURES_RATE], tr[st] / tr["min"],
-                                                                sample_weight=tr["min"])
-        x[f"{st}_proj"] = x.min_proj * np.clip(m.predict(x[F.FEATURES_RATE]), 0, None)
-    x = x.merge(tonight[["gameId", "personId", "tip"]], on=["gameId", "personId"])
-    out = x[(x.min_ewm5 >= 10) & ~x.own_status.isin(["Out", "Doubtful"])]
-    cols = ["date", "tip", "gameId", "team", "personId", "name", "own_status", "min_ewm5", "min_proj",
-            *[f"{s}_proj" for s in pr.TARGETS]]
-    out = out[cols].sort_values(["tip", "gameId", "team", "min_proj"], ascending=[True, True, True, False])
+    label, out = got
     dest = HERE / "projections" / f"{day}_{label.replace(':', '')}ET.csv"
     dest.parent.mkdir(exist_ok=True)
-    out.round(2).to_csv(dest, index=False)
-    print(f"{day}: {len(games)} games, {len(out)} players projected, injury report {label} ET "
-          f"({len(status)} players matched to it) -> {dest.name}")
+    out.to_csv(dest, index=False)
+    print(f"-> {dest.name}")
     return 0
 
 

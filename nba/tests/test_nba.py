@@ -232,3 +232,23 @@ def test_oddsapi_puller_with_a_fake_api(tmp_path, monkeypatch):
     n = len(calls)
     oa.pull_month(client, req, "2024-01")                           # done: only the 1-credit event list
     assert len(calls) == n + 1
+
+
+def test_live_and_replay_projections_kept_apart(tmp_path, monkeypatch):
+    """Replayed rows score only games no live file covers; a bad file name is skipped, not fatal."""
+    pytest.importorskip("lightgbm")
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "live"))
+    import daily as d
+    (tmp_path / "projections" / "replay").mkdir(parents=True)
+    row = "date,tip,gameId,personId,min_proj\n2026-11-01,{tip},{g},7,{m}\n"
+    (tmp_path / "projections" / "2026-11-01_1730ET.csv").write_text(row.format(tip="2026-11-01T23:30Z", g=1, m=30))
+    (tmp_path / "projections" / "2026-11-01_noneET.csv").write_text(row.format(tip="2026-11-01T23:30Z", g=1, m=99))
+    (tmp_path / "projections" / "replay" / "2026-11-01_1800ET.csv").write_text(
+        row.format(tip="2026-11-01T23:30Z", g=1, m=11) + "2026-11-01,2026-11-02T00:30Z,2,8,22\n")
+    # made after tip: must not count as pre-game
+    (tmp_path / "projections" / "replay" / "2026-11-01_2045ET.csv").write_text(row.format(tip="2026-11-02T00:30Z", g=2, m=55))
+    monkeypatch.setattr(d, "HERE", tmp_path)
+    p = d.all_pregame_rows().set_index("gameId")
+    assert p.loc[1, "source"] == "live" and p.loc[1, "min_proj"] == 30
+    assert p.loc[2, "source"] == "replay" and p.loc[2, "min_proj"] == 22
+    assert len(p) == 2
