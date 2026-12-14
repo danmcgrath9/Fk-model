@@ -1594,3 +1594,38 @@ Sat 14 Nov is priced by the model with no hand shade for the leader bias.
 - Rules (paper at Betfair SP) on the day: held-on-backtest rules +4.38u, the rest +14.12u, all rules +18.50u.
 - Running record: since live (9 Oct) +475.56u (272 bets, 58 won, +$23,778 at $50); the model +257.89u since 2 Nov
   (160 bets, 33 won), price against Betfair SP 1.50x (125 of 157 beat it).
+
+## Friday 11 Dec Cranbourne and Geelong settled (Form King results, Mon 14 Dec, catch-up after the pause)
+- Open book (paper only): 10 bets, 1 won, +3.21u (+$160 at $50). Cranbourne R6 Hotspur Reale 3.55u at $6.50 WON
+  (+19.53u, TAB's deduction for the R6 scratching not reported yet), R8 Hustle In Heels 0.70u at $16.50 (12th), R8 Yum
+  1.18u at $16 (6th); Geelong R2 Bjorson 1.54u at $12 (2nd), R2 Rei Ayanami 0.74u at $34 (10th), R3 Flying White Robe
+  4.47u at $5 (5th), R5 Regal Surge 3.47u at $4 (8th), R6 My Uncle Did It 0.74u at $17 (10th), R7 Male Model 1.47u at
+  $9.50 (5th), R8 It's A Yes 2.01u at $7.50 (3rd). Beat Betfair SP 8 of 10, 1.43x.
+- Cards (card_fri11_plain_open, card_fri11_mercer_now): 9 bets (no Hustle In Heels), 1 won: no-Mercer +3.91u at the
+  open, Mercer -6.74u at its prices (Hotspur Reale $3.50).
+- The 9am bets (v2): none listed. Old rule: Swiss Impact (2nd), Jetsetter Jack (2nd), Insolence (4th): -$1,288 a bookie.
+  Back book (paper, back-if-favourite): Geelong R8 Crank (2nd) -1.00u. BetMatic: nothing sent (send hold).
+- Rules (paper at Betfair SP) on the day: held-on-backtest rules -2.79u, the rest +3.55u, all rules +0.76u.
+
+## Saturday 12 Dec Healesville, Pakenham Park and Stawell settled (Form King results, Mon 14 Dec, catch-up)
+- Open book (paper only): 12 bets, 3 won, +23.65u (+$1,182 at $50). Pakenham R2 Heat Map 1.57u at $8.50 (7th), R3 Bold
+  Strike 1.95u at $7.25 (3rd), R3 Jareth 1.74u at $8.25 (6th), R4 Ichnusa 4.35u at $3 WON (+8.70u), R4 Yahoo Bar 0.70u
+  at $41 (5th), R5 Mathematician 4.49u at $3.20 WON (+9.88u, TAB's deduction for the R5 scratching not reported yet), R6
+  Royal Sway 3.00u at $6.50 WON (+16.50u), R7 Mainmankash 0.65u at $18 (8th); Stawell (paper) R3 All Moonlite 1.62u at
+  $8.75 (3rd), R3 Maggie Moo 0.96u at $23 (9th), R4 Semper Fortis 1.00u at $14 (2nd), R7 Sweet But Sassy 1.24u at $16
+  (2nd). Healesville (paper): nothing at the open, no Betfair SP. Beat Betfair SP 9 of 12, 1.37x.
+- Cards (card_sat12_plain_open, card_sat12_mercer_now, Pakenham only): 8 bets, 3 won: no-Mercer +28.47u at the open,
+  Mercer +22.79u at its prices.
+- The 9am bets (v2): none listed. Old rule: Mathematician WON +$1,000, Bold Strike (3rd) and the five R10 runners lost:
+  +$97 a bookie. Back book: no backs. BetMatic: nothing sent (send hold).
+- Rules (paper at Betfair SP) on the day: held-on-backtest rules -0.32u, the rest +9.28u, all rules +8.96u.
+
+## Sunday 13 Dec Bendigo and Moe settled (Form King results, Mon 14 Dec, catch-up)
+- Open book: no bets. The prices files never got the market (pricing paused from 12 Dec), so nothing is recorded at the
+  open and the running record has no Sunday bets.
+- Cards (card_sun13_plain_open, card_sun13_mercer_now): 6 bets, 0 won, -7.26u on both (Moe R2 Heavy Is The Head 4th;
+  Bendigo R4 Exceed Sonic 2nd, R5 Yolo 3rd, R6 Annotate 10th, R7 Tremont 2nd, R7 Brass In Pocket 3rd).
+- The 9am bets: none (no 9am lists). Back book: Moe R3 Ballistic Romeo (13th) -1.00u. BetMatic: nothing sent.
+- Rules (paper at Betfair SP) on the day: held-on-backtest rules -1.08u, the rest -18.40u, all rules -19.48u.
+- Running record: since live (9 Oct) +502.41u (294 bets, 62 won, +$25,121 at $50); the model +284.74u since 2 Nov
+  (182 bets, 37 won), price against Betfair SP 1.49x (142 of 179 beat it). Rules since 9 Oct +339.47u.

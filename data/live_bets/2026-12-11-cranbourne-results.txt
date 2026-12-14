@@ -1,0 +1,72 @@
+## cranbourne-20261211: 71 entries
+R1 Frewdamoss               finish 1  SP 3.9  BSP 4.58
+R1 Vespers                  finish 2  SP 2.45  BSP 3.26
+R1 Torzannie                finish 3  SP 9  BSP 13.0
+R1 Kadesh                   finish 4  SP 2.6  BSP 2.8
+R1 Station Road             finish 5  SP 51  BSP 170.0
+R2 Takasago                 finish 1  SP 2.1  BSP 2.28
+R2 Howcoulditbeworse        finish 2  SP 6  BSP 6.0
+R2 Hoi Village              finish 3  SP 13  BSP 21.11
+R2 Lavancher                finish 4  SP 13  BSP 15.0
+R2 Cardinal                 finish 5  SP 5  BSP 7.2
+R2 Mr Sapphire              finish 6  SP 11  BSP 11.5
+R2 See Me No More           finish 7  SP 31  BSP 70.0
+R2 Levrier                  finish 8  SP 26  BSP 60.0
+R2 Kensington               finish 9  SP 26  BSP 45.69
+R2 Heavenly                 finish 10  SP 71  BSP 134.38
+R3 Capital Storm            finish 1  SP 9  BSP 12.5
+R3 Swiss Impact             finish 2  SP 2.6  BSP 3.77
+R3 Renecca                  finish 3  SP 2.5  BSP 3.01
+R3 Assuringly               finish 4  SP 7  BSP 8.4
+R3 Ivy                      finish 5  SP 11  BSP 15.37
+R3 Boridi                   finish 6  SP 17  BSP 12.87
+R3 Yes It's Time            finish 7  SP 151  BSP 460.0
+R4 Bemm River               finish 1  SP 1.7  BSP 2.03
+R4 Remillik                 finish 2  SP 4  BSP 5.9
+R4 Theycallmethunder        finish 3  SP 18  BSP 26.95
+R4 On My Own                finish 4  SP 16  BSP 21.0
+R4 Big Fin                  finish 5  SP 21  BSP 39.29
+R4 Highland Diva            finish 6  SP 26  BSP 12.89
+R4 Kincumber                finish 7  SP 15  BSP 12.94
+R4 Dark Galaxy              finish 8  SP 17  BSP 32.0
+R4 Mag Max                  finish 9  SP 61  BSP 97.45
+R4 Something White          finish 10  SP 41  BSP 68.7
+R5 Mafee                    finish 1  SP 21  BSP 20.95
+R5 Bel Lupa                 finish 2  SP 6  BSP 7.44
+R5 Defarzio                 finish 3  SP 3.7  BSP 4.86
+R5 Salaria                  finish 4  SP 3.1  BSP 3.41
+R5 Hey Kleine Maus          finish 5  SP 3.6  BSP 4.63
+R5 Regal Secret             finish 6  SP 26  BSP 40.71
+R5 Majesticity              finish 7  SP 51  BSP 65.0
+R6 Hotspur Reale            finish 1  SP 3  BSP 2.7
+R6 Roussillon               finish 2  SP 4  BSP 6.0
+R6 Radical Dude             finish 3  SP 12  BSP 17.79
+R6 Girls Night              finish 4  SP 41  BSP 53.74
+R6 Shares                   finish 5  SP 10  BSP 14.0
+R6 Valedictorian            finish 6  SP 26  BSP 32.91
+R6 Celestra                 finish 7  SP 7  BSP 7.0
+R6 Yeah Right               finish 8  SP 7.5  BSP 10.0
+R6 Catch It Kiss It         finish 9  SP 71  BSP 131.97
+R6 Zourosa                  finish 10  SP 41  BSP 65.06
+R6 Just Remember It         finish 11  SP 15  BSP 22.0
+R7 Mongolian Hero           finish 1  SP 1.9  BSP 2.12
+R7 Jenni Poppins            finish 2  SP 3.1  BSP 3.18
+R7 Interrogate              finish 3  SP 11  BSP 17.0
+R7 Bit Of Shoosh            finish 4  SP 15  BSP 26.98
+R7 Seaborn                  finish 5  SP 16  BSP 22.0
+R7 Garnacho                 finish 6  SP 12  BSP 19.5
+R7 I Believe I Belong       finish 7  SP 31  BSP 65.0
+R7 Chaussette               finish 8  SP 151  BSP 470.0
+R7 The Englishman           finish 9  SP 26  BSP 50.18
+R8 Titan's Spirit           finish 1  SP 19  BSP 25.43
+R8 Jetsetter Jack           finish 2  SP 2.3  BSP 3.1
+R8 Queen Of Tuscany         finish 3  SP 41  BSP 40.13
+R8 Fatty Finn               finish 4  SP 8  BSP 8.8
+R8 Pearl King               finish 5  SP 14  BSP 20.0
+R8 Yum                      finish 6  SP 9.5  BSP 12.0
+R8 Lady Of Lubeck           finish 7  SP 5.5  BSP 5.78
+R8 Butterfly Babe           finish 8  SP 20  BSP 23.84
+R8 Russian Front            finish 9  SP 21  BSP 21.0
+R8 Gracious Diva            finish 10  SP 41  BSP 80.0
+R8 Shahin                   finish 11  SP 151  BSP 680.0
+R8 Hustle In Heels          finish 12  SP 10  BSP 13.0

@@ -1,0 +1,91 @@
+## geelong-20261211: 90 entries
+R1 Te Taniwha               finish 1  SP 5.5  BSP 7.0
+R1 Soaring Legend           finish 2  SP 2.6  BSP 2.95
+R1 Iskadeel                 finish 3  SP 81  BSP 130.0
+R1 Lord Timo                finish 4  SP 10  BSP 14.89
+R1 No Need For Tears        finish 5  SP 101  BSP 316.2
+R1 Ideas Galore             finish 6  SP 31  BSP 75.0
+R1 Spin Class               finish 7  SP 91  BSP 210.0
+R1 Startin'sumthin'         finish 8  SP 61  BSP 130.0
+R1 Bling Baby               finish 9  SP 2.6  BSP 2.64
+R1 Princess Chic            finish 10  SP 151  BSP 957.11
+R1 Grinding Away            finish 11  SP 15  BSP 19.5
+R1 Amsterdam Nights         finish 12  SP 101  BSP 448.68
+R2 Briar Island             finish 1  SP 31  BSP 55.64
+R2 Bjorson                  finish 2  SP 7.5  BSP 9.0
+R2 Barthaven                finish 3  SP 4.6  BSP 5.0
+R2 Enzo Charley             finish 4  SP 12  BSP 11.0
+R2 The Secret               finish 5  SP 19  BSP 27.0
+R2 Tennesseetwopiece        finish 6  SP 5.5  BSP 7.2
+R2 Brutal Tempo             finish 7  SP 3  BSP 3.8
+R2 The Contender            finish 8  SP 9  BSP 11.0
+R2 Miss Xtravaganza         finish 9  SP 151  BSP 952.32
+R2 Rei Ayanami              finish 10  SP 18  BSP 25.0
+R2 Evasive Ruler            finish 11  SP 81  BSP 150.0
+R3 Alpine Point             finish 1  SP 4  BSP 5.52
+R3 Cosmic Awe               finish 2  SP 8.5  BSP 10.39
+R3 Action Point             finish 3  SP 4.4  BSP 4.25
+R3 King Campania            finish 4  SP 71  BSP 150.34
+R3 Flying White Robe        finish 5  SP 2.9  BSP 3.1
+R3 El Dudar                 finish 6  SP 21  BSP 29.12
+R3 Malastrana               finish 7  SP 51  BSP 110.0
+R3 Mr Flourescent           finish 8  SP 10  BSP 15.5
+R3 Gordacious               finish 9  SP 12  BSP 16.68
+R4 Courvet                  finish 1  SP 2.35  BSP 2.19
+R4 Flyaway                  finish 2  SP 4.4  BSP 6.02
+R4 Half Scotch              finish 3  SP 11  BSP 16.5
+R4 Insolence                finish 4  SP 4  BSP 5.4
+R4 Iftihar                  finish 5  SP 13  BSP 14.54
+R4 Eastwick                 finish 6  SP 20  BSP 21.0
+R4 Mercer Island            finish 7  SP 17  BSP 26.27
+R4 Quarters                 finish 8  SP 41  BSP 73.02
+R5 She's A Jett             finish 1  SP 4.4  BSP 5.33
+R5 Epoch                    finish 2  SP 41  BSP 50.0
+R5 Bow Ribbon               finish 3  SP 9.5  BSP 12.42
+R5 Move It                  finish 4  SP 14  BSP 17.28
+R5 Il Cielo                 finish 5  SP 19  BSP 30.0
+R5 Shaalute                 finish 6  SP 3.5  BSP 3.85
+R5 Bertrand                 finish 7  SP 26  BSP 30.48
+R5 Regal Surge              finish 8  SP 2.7  BSP 3.24
+R5 Tolpuddle                finish 9  SP 41  BSP 85.0
+R6 Catch The Moon           finish 1  SP 3.3  BSP 3.5
+R6 Royal Emblem             finish 2  SP 8  BSP 11.0
+R6 Durban Harbour           finish 3  SP 8.5  BSP 11.0
+R6 Twilight Elegance        finish 4  SP 3.9  BSP 5.17
+R6 Catani Gardens           finish 5  SP 81  BSP 139.92
+R6 Lady Thinkabell          finish 6  SP 7  BSP 10.1
+R6 Chihuly                  finish 7  SP 13  BSP 13.91
+R6 Itsagiven                finish 8  SP 21  BSP 23.0
+R6 Interjection             finish 9  SP 31  BSP 58.21
+R6 My Uncle Did It          finish 10  SP 12  BSP 13.5
+R6 Mossquillo               finish 11  SP 61  BSP 100.0
+R6 Mistressofillusion       finish 12  SP 101  BSP 213.58
+R7 Albanian I Am            finish 1  SP 3.5  BSP 3.65
+R7 Winston                  finish 2  SP 2.6  BSP 3.2
+R7 Olney                    finish 3  SP 21  BSP 35.41
+R7 Savvie Blanc             finish 4  SP 6  BSP 7.2
+R7 Male Model               finish 5  SP 7.5  BSP 9.8
+R7 Scottish Pearl           finish 6  SP 51  BSP 90.0
+R7 So Long Ago              finish 7  SP 9.5  BSP 13.0
+R7 Amizetta                 finish 8  SP 21  BSP 37.92
+R7 Confrontational          finish 9  SP 41  BSP 57.07
+R8 Restless Wind            finish 1  SP 8.5  BSP 10.5
+R8 Crank                    finish 2  SP 4.2  BSP 4.32
+R8 It's A Yes               finish 3  SP 5.5  BSP 8.2
+R8 Superliv                 finish 4  SP 6  BSP 5.6
+R8 Tatakai Uta              finish 5  SP 8.5  BSP 11.86
+R8 Spirit Of Wealth         finish 6  SP 7  BSP 9.0
+R8 My Zephyr                finish 7  SP 12  BSP 19.0
+R8 Crickwood                finish 8  SP 11  BSP 17.0
+R8 Jewel Bandit             finish 9  SP 12  BSP 14.0
+R8 Smarticon                finish 10  SP 81  BSP 209.18
+R9 Recycle King             finish 1  SP 6.5  BSP 7.86
+R9 Ultra Blue               finish 2  SP 4.2  BSP 3.81
+R9 Brave Mission            finish 3  SP 8  BSP 12.0
+R9 Colt Forty Five          finish 4  SP 41  BSP 56.22
+R9 Star Of Omaha            finish 5  SP 3.1  BSP 3.7
+R9 Move The Torana          finish 6  SP 21  BSP 29.21
+R9 Lantana                  finish 7  SP 10  BSP 11.5
+R9 Blondeau                 finish 8  SP 21  BSP 25.69
+R9 Celtic Spy               finish 9  SP 8  BSP 8.0
+R9 Brave Carol              finish 10  SP 101  BSP 206.23
