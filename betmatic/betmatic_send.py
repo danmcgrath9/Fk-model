@@ -88,7 +88,7 @@ def readiness(bm):
 def check(a):
     bm = BM()
     for s in sessions(bm):
-        print(f"session {s.get('id')}: {s.get('display_name')} bookie={s.get('bookie')} bot_running={s.get('bot_running')} "
+        print(f"session {s.get('id')}: bookie={s.get('bookie')} bot_running={s.get('bot_running')} "
               f"balance ${float(s.get('balance') or 0):,.2f} (bonus ${float(s.get('bonus_balance') or 0):,.2f}) as at {s.get('update_time')}")
     r = readiness(bm)
     print(f"readiness: {r.get('problems')} problem(s), {r.get('bot_session_running')} bot machine(s) connected, "
@@ -352,9 +352,11 @@ def bot_logs(bm, nid):
 
 
 def redact_account(line):
-    """The bot names the bookmaker account holder ("TAB, <full name> : Skipped ..."); Actions logs on this repo are
-    public, so the name is replaced before printing (27 Oct 2026: a diagnose run printed it)."""
-    return re.sub(r"\b([A-Za-z0-9 ]{2,20}), [^:|]{2,60} :", r"\1, [account holder] :", str(line))
+    """The bot names the account behind every session ("TAB, <full name> : Skipped ...", "<Bookie>, <session name>:
+    ..."); Actions logs on this repo are public, so every name is replaced before printing (27 Oct 2026: a diagnose
+    run printed the TAB holder; 15 Dec 2026: status printed the other sessions' names, which had no space before the
+    colon and slipped past the first pattern)."""
+    return re.sub(r"\b([A-Za-z0-9 ]{2,20}), [^:|]{2,60}? ?:", r"\1, [account holder] :", str(line))
 
 
 def summary(a):
