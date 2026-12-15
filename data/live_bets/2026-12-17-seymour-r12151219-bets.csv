@@ -1,0 +1,8 @@
+race,race_id,horse,plan,price,price_now,open,fk_open,tab_open,model_price,value,angles,stake,hurdle,result,returned
+1,SEYM_171226_1,Majestic Son,top_pick,0.0,0.0,0.0,,,2.58,-1.0,; EARLY ONLY: bet near the open,1.0,no,,
+3,SEYM_171226_3,Ottolenghi,top_pick,0.0,0.0,0.0,,,2.69,-1.0,Already run to today's class; Class drop (rating); EARLY ONLY: bet near the open,1.0,no,,
+4,SEYM_171226_4,Seinfeld,top_pick,0.0,0.0,0.0,,,3.51,-1.0,"Already run to today's class; Third-up, improving",1.0,no,,
+5,SEYM_171226_5,There Were Roses,top_pick,0.0,0.0,0.0,,,5.3,-1.0,Well backed before a bad last run,1.0,no,,
+6,SEYM_171226_6,Perfect Night,top_pick,0.0,0.0,0.0,,,4.34,-1.0,,1.0,no,,
+7,SEYM_171226_7,Eeny Meeny,top_pick,0.0,0.0,0.0,,,4.66,-1.0,Already run to today's class; Well backed before a bad last run; Class drop (rating),1.0,no,,
+8,SEYM_171226_8,Layla,top_pick,0.0,0.0,0.0,,,3.79,-1.0,Already run to today's class,1.0,no,,
