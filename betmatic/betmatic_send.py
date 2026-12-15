@@ -443,7 +443,7 @@ def scheduled(a):
     groups = {}
     for n in live:
         lab = str(n.get("label") or "")
-        m = re.match(r"^(.*?)-r\d+-n\d+-s\d+", lab)
+        m = re.match(r"^(.*?)-r\d+-n\d*-s\d+", lab)   # early labels (Nov) had no number: -n-s1
         key = m.group(1) if m else (f"{lab.split('-')[0]}-... (label not ours)" if lab else "(no label: made in BetMatic by hand)")
         tip = n.get("tip") or {}
         comp = tip.get("competition"); comp = comp.get("name") if isinstance(comp, dict) else comp
