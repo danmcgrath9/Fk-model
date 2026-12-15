@@ -1,0 +1,72 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-17-seymour-r1-n7-s1,1,7,Big Lap,9.30,42.05,63,14216640,Notification has been scheduled.
+fk-2026-12-17-seymour-r1-n7-s2,1,7,Big Lap,11.62,42.05,15,14216641,Notification has been scheduled.
+fk-2026-12-17-seymour-r1-n7-s3,1,7,Big Lap,15.42,42.05,78,14216642,Notification has been scheduled.
+fk-2026-12-17-seymour-r1-n1-s1,1,1,Code,9.63,15.01,60,14216643,Notification has been scheduled.
+fk-2026-12-17-seymour-r1-n1-s2,1,1,Code,12.04,15.01,14,14216644,Notification has been scheduled.
+fk-2026-12-17-seymour-r1-n9-s1,1,9,Majestic Son,3.12,3.99,196,14216645,Notification has been scheduled.
+fk-2026-12-17-seymour-r1-n9-s2,1,9,Majestic Son,3.90,3.99,48,14216646,Notification has been scheduled.
+fk-2026-12-17-seymour-r1-n9-s3,1,9,Majestic Son,4.00,15.01,214,14216647,Notification has been scheduled.
+fk-2026-12-17-seymour-r1-n9-s4,1,9,Majestic Son,4.12,15.01,41,14216648,Notification has been scheduled.
+fk-2026-12-17-seymour-r1-n9-s5,1,9,Majestic Son,5.76,15.01,245,14216649,Notification has been scheduled.
+fk-2026-12-17-seymour-r2-n4-s1,2,4,Magna Peak,19.35,84.45,29,14216650,Notification has been scheduled.
+fk-2026-12-17-seymour-r2-n4-s2,2,4,Magna Peak,24.19,84.45,7,14216651,Notification has been scheduled.
+fk-2026-12-17-seymour-r2-n6-s1,2,6,Miss Sherlock,6.15,28.39,100,14216652,Notification has been scheduled.
+fk-2026-12-17-seymour-r2-n6-s2,2,6,Miss Sherlock,7.69,28.39,22,14216653,Notification has been scheduled.
+fk-2026-12-17-seymour-r2-n6-s3,2,6,Miss Sherlock,10.41,28.39,123,14216654,Notification has been scheduled.
+fk-2026-12-17-seymour-r3-n12-s1,3,12,Ottolenghi,3.05,3.99,204,14216655,Notification has been scheduled.
+fk-2026-12-17-seymour-r3-n12-s2,3,12,Ottolenghi,3.81,3.99,49,14216656,Notification has been scheduled.
+fk-2026-12-17-seymour-r3-n12-s3,3,12,Ottolenghi,4.00,15.01,222,14216657,Notification has been scheduled.
+fk-2026-12-17-seymour-r3-n12-s4,3,12,Ottolenghi,4.03,15.01,41,14216658,Notification has been scheduled.
+fk-2026-12-17-seymour-r3-n12-s5,3,12,Ottolenghi,5.63,15.01,238,14216659,Notification has been scheduled.
+fk-2026-12-17-seymour-r3-n7-s1,3,7,Slugger,14.96,66.14,38,14216660,Notification has been scheduled.
+fk-2026-12-17-seymour-r3-n7-s2,3,7,Slugger,18.70,66.14,9,14216661,Notification has been scheduled.
+fk-2026-12-17-seymour-r3-n9-s1,3,9,Tufflee,8.53,15.01,69,14216662,Notification has been scheduled.
+fk-2026-12-17-seymour-r3-n9-s2,3,9,Tufflee,10.66,15.01,16,14216663,Notification has been scheduled.
+fk-2026-12-17-seymour-r3-n9-s3,3,9,Tufflee,14.22,15.01,86,14216664,Notification has been scheduled.
+fk-2026-12-17-seymour-r4-n5-s1,4,5,Dissident Woods,11.07,49.65,52,14216665,Notification has been scheduled.
+fk-2026-12-17-seymour-r4-n5-s2,4,5,Dissident Woods,13.84,49.65,12,14216666,Notification has been scheduled.
+fk-2026-12-17-seymour-r4-n4-s1,4,4,Seinfeld,4.45,20.87,146,14216667,Notification has been scheduled.
+fk-2026-12-17-seymour-r4-n4-s2,4,4,Seinfeld,5.56,20.87,31,14216668,Notification has been scheduled.
+fk-2026-12-17-seymour-r4-n4-s3,4,4,Seinfeld,7.66,20.87,178,14216669,Notification has been scheduled.
+fk-2026-12-17-seymour-r5-n6-s1,5,6,Fullboardsupport,7.68,35.06,78,14216670,Notification has been scheduled.
+fk-2026-12-17-seymour-r5-n6-s2,5,6,Fullboardsupport,9.60,35.06,18,14216671,Notification has been scheduled.
+fk-2026-12-17-seymour-r5-n6-s3,5,6,Fullboardsupport,12.86,35.06,96,14216672,Notification has been scheduled.
+fk-2026-12-17-seymour-r5-n1-s1,5,1,Montesquieu,9.27,15.01,64,14216673,Notification has been scheduled.
+fk-2026-12-17-seymour-r5-n1-s2,5,1,Montesquieu,11.59,15.01,14,14216674,Notification has been scheduled.
+fk-2026-12-17-seymour-r5-n7-s1,5,7,Subscription,15.55,68.61,36,14216675,Notification has been scheduled.
+fk-2026-12-17-seymour-r5-n7-s2,5,7,Subscription,19.44,68.61,8,14216676,Notification has been scheduled.
+fk-2026-12-17-seymour-r5-n10-s1,5,10,There Were Roses,7.17,32.87,84,14216677,Notification has been scheduled.
+fk-2026-12-17-seymour-r5-n10-s2,5,10,There Were Roses,8.96,32.87,19,14216678,Notification has been scheduled.
+fk-2026-12-17-seymour-r5-n10-s3,5,10,There Were Roses,12.06,32.87,103,14216679,Notification has been scheduled.
+fk-2026-12-17-seymour-r6-n7-s1,6,7,Circus Lights,13.66,15.01,23,14216680,Notification has been scheduled.
+fk-2026-12-17-seymour-r6-n1-s1,6,1,Heiwana Tamashi,9.58,43.29,61,14216681,Notification has been scheduled.
+fk-2026-12-17-seymour-r6-n1-s2,6,1,Heiwana Tamashi,11.97,43.29,14,14216682,Notification has been scheduled.
+fk-2026-12-17-seymour-r6-n1-s3,6,1,Heiwana Tamashi,15.88,43.29,76,14216683,Notification has been scheduled.
+fk-2026-12-17-seymour-r6-n11-s1,6,11,Perfect Night,5.72,26.48,109,14216684,Notification has been scheduled.
+fk-2026-12-17-seymour-r6-n11-s2,6,11,Perfect Night,7.15,26.48,24,14216685,Notification has been scheduled.
+fk-2026-12-17-seymour-r6-n11-s3,6,11,Perfect Night,9.71,26.48,133,14216686,Notification has been scheduled.
+fk-2026-12-17-seymour-r7-n1-s1,7,1,Eeny Meeny,6.18,28.54,100,14216687,Notification has been scheduled.
+fk-2026-12-17-seymour-r7-n1-s2,7,1,Eeny Meeny,7.72,28.54,22,14216688,Notification has been scheduled.
+fk-2026-12-17-seymour-r7-n1-s3,7,1,Eeny Meeny,10.47,28.54,122,14216689,Notification has been scheduled.
+fk-2026-12-17-seymour-r7-n5-s1,7,5,Flying Awasita,14.33,63.49,40,14216690,Notification has been scheduled.
+fk-2026-12-17-seymour-r7-n5-s2,7,5,Flying Awasita,17.91,63.49,10,14216691,Notification has been scheduled.
+fk-2026-12-17-seymour-r7-n8-s1,7,8,Invincible Lover,9.98,44.99,58,14216692,Notification has been scheduled.
+fk-2026-12-17-seymour-r7-n8-s2,7,8,Invincible Lover,12.48,44.99,14,14216693,Notification has been scheduled.
+fk-2026-12-17-seymour-r7-n8-s3,7,8,Invincible Lover,16.50,44.99,72,14216694,Notification has been scheduled.
+fk-2026-12-17-seymour-r7-n4-s1,7,4,Long Island Oyster,7.97,36.34,74,14216695,Notification has been scheduled.
+fk-2026-12-17-seymour-r7-n4-s2,7,4,Long Island Oyster,9.96,36.34,18,14216696,Notification has been scheduled.
+fk-2026-12-17-seymour-r7-n4-s3,7,4,Long Island Oyster,13.33,36.34,92,14216697,Notification has been scheduled.
+fk-2026-12-17-seymour-r7-n3-s1,7,3,Up The Front,17.77,77.88,32,14216698,Notification has been scheduled.
+fk-2026-12-17-seymour-r7-n3-s2,7,3,Up The Front,22.21,77.88,8,14216699,Notification has been scheduled.
+fk-2026-12-17-seymour-r8-n8-s1,8,8,Layla,4.48,20.99,146,14216700,Notification has been scheduled.
+fk-2026-12-17-seymour-r8-n8-s2,8,8,Layla,5.60,20.99,30,14216701,Notification has been scheduled.
+fk-2026-12-17-seymour-r8-n8-s3,8,8,Layla,7.70,20.99,176,14216702,Notification has been scheduled.
+fk-2026-12-17-seymour-r8-n5-s1,8,5,Whiskey Joe,7.81,35.62,76,14216703,Notification has been scheduled.
+fk-2026-12-17-seymour-r8-n5-s2,8,5,Whiskey Joe,9.76,35.62,18,14216704,Notification has been scheduled.
+fk-2026-12-17-seymour-r8-n5-s3,8,5,Whiskey Joe,13.07,35.62,94,14216705,Notification has been scheduled.
+fk-2026-12-17-seymour-r8-n2-s1,8,2,Yukaina,14.38,63.69,40,14216706,Notification has been scheduled.
+fk-2026-12-17-seymour-r8-n2-s2,8,2,Yukaina,17.98,63.69,10,14216707,Notification has been scheduled.
+fk-2026-12-17-seymour-r8-n6-s1,8,6,Yuki,5.54,25.69,113,14216708,Notification has been scheduled.
+fk-2026-12-17-seymour-r8-n6-s2,8,6,Yuki,6.92,25.69,25,14216709,Notification has been scheduled.
+fk-2026-12-17-seymour-r8-n6-s3,8,6,Yuki,9.42,25.69,138,14216710,Notification has been scheduled.
