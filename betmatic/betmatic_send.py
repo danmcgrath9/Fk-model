@@ -433,6 +433,39 @@ def status(a):
             print(f"deductions filed in {fn}: " + ", ".join(f"R{rc} {c}c" for rc, c, h in new))
 
 
+def scheduled(a):
+    """Read-only: every order BetMatic has waiting on the account (GET /notification/scheduled/, not cancelled),
+    grouped by what sent it. Counts, stakes, tracks and times only, never selections: Actions logs on this repo are
+    public and a greyhound sheet's selections are personal-use (15 Dec 2026, founder: "Can you check what the other
+    active orders are?" after a pending check counted 53 orders on the account that were not Seymour's)."""
+    bm = BM(); got = bm.get("/notification/scheduled/"); got = got if isinstance(got, list) else results(got)
+    live = [n for n in got if isinstance(n, dict) and not n.get("is_canceled")]
+    groups = {}
+    for n in live:
+        lab = str(n.get("label") or "")
+        m = re.match(r"^(.*?)-r\d+-n\d+-s\d+", lab)
+        key = m.group(1) if m else (f"{lab.split('-')[0]}-... (label not ours)" if lab else "(no label: made in BetMatic by hand)")
+        tip = n.get("tip") or {}
+        comp = tip.get("competition"); comp = comp.get("name") if isinstance(comp, dict) else comp
+        g = groups.setdefault(key, {"n": 0, "stake": 0.0, "made": [], "comps": set(), "start": [], "open": 0, "fired": 0})
+        g["n"] += 1
+        try:
+            g["stake"] += float(n.get("stake") or 0)
+        except (TypeError, ValueError):
+            pass
+        if n.get("created_at"): g["made"].append(str(n["created_at"])[:16])
+        st = tip.get("start_time") or tip.get("event_time")
+        if st: g["start"].append(str(st)[:16])
+        if comp: g["comps"].add(str(comp))
+        g["open"] += bool(n.get("is_market_open")); g["fired"] += bool(n.get("is_triggered") or n.get("triggered_at"))
+    print(f"{len(live)} orders waiting on BetMatic ({len(got)} listed, cancelled ones left out)")
+    for k, g in sorted(groups.items(), key=lambda kv: -kv[1]["n"]):
+        made = f"made {min(g['made'])} to {max(g['made'])}" if g["made"] else "made ?"
+        start = f"races {min(g['start'])} to {max(g['start'])}" if g["start"] else "races ?"
+        print(f"{k}: {g['n']} orders, stakes ${g['stake']:,.2f}, {made}, {start}, "
+              f"tracks {', '.join(sorted(g['comps'])) or '?'}, market-open orders {g['open']}, fired {g['fired']}")
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(); sp = ap.add_subparsers(dest="cmd", required=True)
     sp.add_parser("check")
@@ -451,6 +484,7 @@ if __name__ == "__main__":
     t = sp.add_parser("status"); t.add_argument("ledger")
     pn = sp.add_parser("pending"); pn.add_argument("ledger")
     ins = sp.add_parser("inspect"); ins.add_argument("ledger"); ins.add_argument("--race")
+    sp.add_parser("scheduled")
     sm = sp.add_parser("summary"); sm.add_argument("date", help="Sydney day, YYYY-MM-DD"); sm.add_argument("--ledger")
     a = ap.parse_args(); {"check": check, "send": send, "cancel": cancel, "status": status, "pending": pending,
-                          "summary": summary, "inspect": inspect}[a.cmd](a)
+                          "summary": summary, "inspect": inspect, "scheduled": scheduled}[a.cmd](a)

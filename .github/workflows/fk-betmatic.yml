@@ -12,7 +12,7 @@ on:
       action:
         description: 'what to do (check = read the account only, never bets)'
         type: choice
-        options: [check, send, pending, status, summary, cancel, inspect]
+        options: [check, send, pending, status, summary, cancel, inspect, scheduled]
         default: 'check'
       file:
         description: 'send: the order file (data/live_bets/DAYPREFIX-betmatic-preopen.csv); cancel/status/pending/summary: its -ledger.csv (summary also takes a bare YYYY-MM-DD)'
@@ -74,10 +74,11 @@ jobs:
           # The secrets must live in the "betmatic" environment of this repo. An empty value means they are somewhere
           # else (another environment name, Codespaces or Dependabot secrets): stop with a plain message, never a traceback.
           [ -n "$BETMATIC_EMAIL" ] && [ -n "$BETMATIC_PASSWORD" ] || { echo "BETMATIC_EMAIL / BETMATIC_PASSWORD are empty: add them under Settings > Environments > betmatic > Environment secrets"; exit 1; }
-          case "$A" in check|summary) ;; *) [ -n "$FILE" ] || { echo "action $A needs a file"; exit 1; } ;; esac
+          case "$A" in check|summary|scheduled) ;; *) [ -n "$FILE" ] || { echo "action $A needs a file"; exit 1; } ;; esac
           SEND=""; [ "$DRY" = "yes" ] || SEND="--send"
           case "$A" in
             check)  python betmatic/betmatic_send.py check ;;
+            scheduled) python betmatic/betmatic_send.py scheduled ;;
             send)   NOW=""; [ "$WHEN" = "now" ] && NOW="--now"; [ "$WHEN" = "best" ] && NOW="--now --best-price"
                     python betmatic/betmatic_send.py send "$FILE" --unit "$UNIT" --session "$SESSION" ${TAG:+--tag "$TAG"} ${RACE:+--race "$RACE"} ${NUM:+--number "$NUM"} $NOW $SEND ;;
             cancel) python betmatic/betmatic_send.py cancel "$FILE" ${RACE:+--race "$RACE"} ${NUM:+--number "$NUM"} $SEND ;;
