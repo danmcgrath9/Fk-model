@@ -10227,6 +10227,7 @@ published November, so there is no BSP yet.
 | 10 Dec | 48775347864 | 50 | 50 | 37 | 5 | 5 | 2 | 2.01 | 9.15 | +5.23 | 0 | 0 | 6 (one refunded), 2, +0.60 (+12.0%) | 3 (one refunded), 0, -2.00 (-100.0%) |
 | 11 and 12 Dec | 49012840588 | 71 | 72 | 50 | 10 | 10 | 3 | 4.39 | 14.95 | +0.11 | 0 | 0 | 3, 2, +6.00 (+200.0%) | 1, 1, +3.80 (+380.0%) |
 | 13 Dec | 49278020905 | 24 | 24 | 17 | 5 | 5 | 2 | 1.85 | 7.25 | -0.56 | 1 | 1 | 3, 1, -0.20 (-6.7%) | 1, 0, -1.00 (-100.0%) |
+| 14 Dec | 49531748908 | 52 | 52 | 37 | 16 | 16 | 5 | 6.41 | 48.33 | -10.33 | 2 | 0 | 0 | 0 |
 
 All four 15 Nov bets opened shorter on TAB than GRV's evening price (TAB at 24% to 49% of it) and below the card's own
 blended price, the same pattern as the first nine nights. Two won, at TAB's first price less the deduction: +5.77
@@ -10507,9 +10508,21 @@ Magic Mania (Healesville R7) won at $2.80, Black Boss and Chevy The Beast (Heale
 it took Black Boss, -1.00. Black Boss's -1.61, -1.59 and both -1.00s came from a market nobody could have bet at its
 first price.
 
-The card as sent so far, 6 Nov to 13 Dec: 266 bets, 264 settled (one refund, one void), 97 winners against 106.17
-expected at the prices taken (A/E 0.91), 589.65 units staked, -29.79 units won (-5.1% at the card's units, -8.2% flat),
--15.05 at the best first price of three. The rule at TAB's open has made one bet, Black Boss on 13 Dec, lost 1.59 units,
+Sixteen 14 Dec bets on the card as sent, five won: -10.33 units on 48.33 staked (-21.4% at the card's units, -31.0%
+flat), -8.88 at the best first price of three. Say My Grace (Sandown Park R12) won at TAB's first $3.80, +8.40 at 3.00
+units, Zipping Columbus (Shepparton R8) at $2.15, +4.60, Rebekah Joy (Warrnambool R3) at $4.00, +4.56 after a 62c
+deduction, Spring Victoria (Shepparton R5) at $1.45, +1.80, and Paw Zillie (Warrnambool R7) at $1.50, +1.22; eleven
+lost, the biggest Paw Treacle, Brindle Road and Georgie Sunshine (all Shepparton R5) and Ace Chaser (Warrnambool R3)
+at 4.00 units each. The card as sent was made at about midnight on 13 Dec, and TAB had opened Shepparton at 5:37pm
+that Sunday, before it, so Shepparton's five bets (R5's four and R8's one, -5.60 units together) could not have been
+taken at their first price; the other eleven opened between 7:28am (Sandown Park) and 8:21am (Warrnambool) on race morning, after it.
+Shepparton R5, where GRV's book summed to 53.3% on six dogs, held four of the card's bets: one won at $1.45, three
+lost, -10.20 units. Georgie Sunshine and Ace Chaser were still 1.3x the card's blended price at TAB's first price and
+both lost. The rule at TAB's open made no bet, and the corrected blend made none.
+
+The card as sent so far, 6 Nov to 14 Dec: 282 bets, 280 settled (one refund, one void), 102 winners against 112.58
+expected at the prices taken (A/E 0.91), 637.98 units staked, -40.12 units won (-6.3% at the card's units, -9.5% flat),
+-23.93 at the best first price of three. The rule at TAB's open has made one bet, Black Boss on 13 Dec, lost 1.59 units,
 from a market TAB opened before the card. The corrected blend so far: 63 bets at 1.1x (19 won, +46.80 units) and 25 at
 1.2x (7 won, +17.50), each day as first scored; Blue Storm's +5.00 at both and Black Boss's -1.00 at both are in those
 totals and came from markets TAB opened before the card.
