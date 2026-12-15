@@ -1,0 +1,88 @@
+race,horse,ours,lay_if_bsp_at_least,lay_if_bsp_at_most,price_now,note,band
+1,Majestic Son,2.58,8.00,12,0,,8-12
+1,Majestic Son,2.58,15.00,40,0,,15-40
+1,Big Lap,7.29,11.67,12,0,,8-12
+1,Big Lap,7.29,15.00,40,0,,15-40
+1,Code,7.38,11.81,12,0,,8-12
+1,Code,7.38,15.00,40,0,,15-40
+1,Disorganised,14.64,21.95,40,0,first starter: excluded,15-40
+1,Betterbehomesoon,15.04,22.56,40,0,first starter: excluded,15-40
+1,Empire Belle,19.05,28.58,40,0,first starter: excluded,15-40
+1,Caxton Street,19.91,29.87,40,0,,15-40
+1,Altadena,24.75,37.12,40,0,first starter: excluded,15-40
+2,Aerial Wonder,1.71,8.00,12,0,first starter: excluded,8-12
+2,Aerial Wonder,1.71,15.00,40,0,first starter: excluded,15-40
+2,Miss Sherlock,4.94,8.00,12,0,,8-12
+2,Miss Sherlock,4.94,15.00,40,0,,15-40
+2,Magna Peak,14.53,21.80,40,0,,15-40
+2,Mareenya,20.00,30.00,40,0,first starter: excluded,15-40
+3,Ottolenghi,2.69,8.00,12,0,,8-12
+3,Ottolenghi,2.69,15.00,40,0,,15-40
+3,Tufflee,6.36,10.17,12,0,,8-12
+3,Tufflee,6.36,15.00,40,0,,15-40
+3,Slugger,10.81,16.22,40,0,,15-40
+3,Big Hero,15.29,22.94,40,0,first starter: excluded,15-40
+3,Ardrossi,16.40,24.60,40,0,first starter: excluded,15-40
+3,Ariki,17.97,26.96,40,0,first starter: excluded,15-40
+3,Gallantry,20.17,30.26,40,0,,15-40
+3,Achy Breaky Heart,21.95,32.93,40,0,,15-40
+3,Carry Trade,24.36,36.54,40,0,,15-40
+4,Seinfeld,3.51,8.00,12,0,,8-12
+4,Seinfeld,3.51,15.00,40,0,,15-40
+4,Jenni Valentina,6.09,9.75,12,0,first starter: excluded,8-12
+4,Jenni Valentina,6.09,15.00,40,0,first starter: excluded,15-40
+4,Snowpro,7.22,11.55,12,0,first starter: excluded,8-12
+4,Snowpro,7.22,15.00,40,0,first starter: excluded,15-40
+4,Dissident Woods,8.26,15.00,40,0,,15-40
+4,Frankel's Word,11.62,17.43,40,0,,15-40
+4,Scorpion,16.94,25.41,40,0,,15-40
+4,Street Smart Boy,19.59,29.39,40,0,,15-40
+4,Erupt,24.64,36.95,40,0,,15-40
+5,There Were Roses,5.30,8.48,12,0,,8-12
+5,There Were Roses,5.30,15.00,40,0,,15-40
+5,Fullboardsupport,5.88,9.41,12,0,,8-12
+5,Fullboardsupport,5.88,15.00,40,0,,15-40
+5,Montesquieu,6.63,10.61,12,0,,8-12
+5,Montesquieu,6.63,15.00,40,0,,15-40
+5,Subscription,11.47,17.21,40,0,,15-40
+5,Luvya Mumma,14.21,21.32,40,0,,15-40
+5,Fisherman's Beach,15.45,23.17,40,0,,15-40
+5,French Gift,16.44,24.65,40,0,,15-40
+5,San Marco,17.74,26.61,40,0,,15-40
+5,Watt On Earth,18.11,27.16,40,0,,15-40
+5,Late Harvest,21.37,32.06,40,0,,15-40
+5,No Overtaking,25.12,37.68,40,0,,15-40
+6,Perfect Night,4.34,8.00,12,0,,8-12
+6,Perfect Night,4.34,15.00,40,0,,15-40
+6,Heiwana Tamashi,7.14,11.43,12,0,,8-12
+6,Heiwana Tamashi,7.14,15.00,40,0,,15-40
+6,Fyreline,8.45,15.00,40,0,,15-40
+6,Circus Lights,10.17,15.25,40,0,,15-40
+6,Just Jenni,12.77,19.16,40,0,,15-40
+6,Swing Your Magic,14.12,21.17,40,0,,15-40
+6,Lots Of Time,16.22,24.34,40,0,,15-40
+6,Doubtfree,16.50,24.75,40,0,,15-40
+6,I'm Confused,19.03,28.55,40,0,,15-40
+6,Jazz Affair,22.12,33.18,40,0,,15-40
+7,Eeny Meeny,4.66,8.00,12,0,,8-12
+7,Eeny Meeny,4.66,15.00,40,0,,15-40
+7,Long Island Oyster,5.88,9.40,12,0,,8-12
+7,Long Island Oyster,5.88,15.00,40,0,,15-40
+7,Invincible Lover,7.44,11.91,12,0,,8-12
+7,Invincible Lover,7.44,15.00,40,0,,15-40
+7,Flying Awasita,10.37,15.55,40,0,,15-40
+7,Over Shady,11.72,17.58,40,0,,15-40
+7,Works Dirty,14.85,22.27,40,0,,15-40
+7,Bronco Revolution,15.80,23.70,40,0,,15-40
+7,Up The Front,17.28,25.93,40,0,,15-40
+7,Prandium Tempus,21.40,32.10,40,0,,15-40
+7,Jumpin' Jewellette,25.18,37.76,40,0,,15-40
+8,Layla,3.79,8.00,12,0,,8-12
+8,Layla,3.79,15.00,40,0,,15-40
+8,Yuki,4.14,8.00,12,0,,8-12
+8,Yuki,4.14,15.00,40,0,,15-40
+8,Whiskey Joe,5.74,9.18,12,0,,8-12
+8,Whiskey Joe,5.74,15.00,40,0,,15-40
+8,Yukaina,10.25,15.38,40,0,,15-40
+8,Bonus Season,13.58,20.38,40,0,,15-40
+8,Mystic Reign,23.66,35.49,40,0,,15-40
