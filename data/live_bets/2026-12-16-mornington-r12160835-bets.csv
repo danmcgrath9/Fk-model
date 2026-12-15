@@ -1,0 +1,10 @@
+race,race_id,horse,plan,price,price_now,open,fk_open,tab_open,model_price,value,angles,stake,hurdle,result,returned
+2,MORN_161226_2,Winner Dragon,top_pick,1.9,1.9,3.4,3.4,3.4,2.46,0.381,Beaten by the pace last start; Already run to today's class; Class drop (rating); EARLY ONLY: bet near the open,1.0,no,,
+3,MORN_161226_3,Ruptured,top_pick,1.36,1.36,2.47,2.47,2.6,1.53,0.617,Already run to today's class; Class drop (rating); EARLY ONLY: bet near the open,1.0,no,,
+4,MORN_161226_4,Rough Enuff,top_pick,5.25,5.25,4.3,4.3,4.0,3.89,0.104,Already run to today's class; Above the field in all three sections,1.0,no,,
+5,MORN_161226_5,Master Taj,top_pick,1.8,1.8,4.6,4.6,4.6,2.31,0.995,Already run to today's class; Late 600 beyond the tempo,1.0,no,,
+6,MORN_161226_6,Chillies,top_pick,2.6,2.6,2.9,2.9,2.9,3.31,-0.123,; EARLY ONLY: bet near the open,1.0,no,,
+7,MORN_161226_7,Dragon Scroll,top_pick,4.0,4.0,3.55,3.55,3.5,3.75,-0.053,"Beaten by the pace last start; Third-up, improving",1.0,no,,
+8,MORN_161226_8,Skadoodle,top_pick,2.45,2.45,2.5,2.5,2.5,2.82,-0.114,; EARLY ONLY: bet near the open,1.0,no,,
+8,MORN_161226_8,Ilovediamonds,EDGE,10.0,10.0,11.0,11.0,11.0,6.74,0.633,Already run to today's class,1.9,no,,
+8,MORN_161226_8,Ilovediamonds,value_20c,10.0,10.0,11.0,11.0,11.0,6.74,0.633,Already run to today's class,1.9,no,,

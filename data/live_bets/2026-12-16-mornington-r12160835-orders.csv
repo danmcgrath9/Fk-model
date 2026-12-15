@@ -1,0 +1,82 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2026-12-16,Mornington,1,,5,Kincumber,WIN,19.23,83.98,0.58,29,1 of 2,0.58u,14.00,
+2026-12-16,Mornington,1,,5,Kincumber,WIN,24.04,83.98,0.14,7,2 of 2,0.72u,14.00,
+2026-12-16,Mornington,1,,6,La Velocita,WIN,13.76,61.06,0.83,42,1 of 2,0.83u,10.18,
+2026-12-16,Mornington,1,,6,La Velocita,WIN,17.20,61.06,0.20,10,2 of 2,1.03u,10.18,
+2026-12-16,Mornington,2,,5,Bettylou Who,WIN,8.51,38.67,1.39,70,1 of 3,1.39u,6.44,
+2026-12-16,Mornington,2,,5,Bettylou Who,WIN,10.64,38.67,0.32,16,2 of 3,1.71u,6.44,
+2026-12-16,Mornington,2,,5,Bettylou Who,WIN,14.18,38.67,1.71,86,3 of 3,3.42u,6.44,opens $14.18+ (2.2x ours): stake doubled
+2026-12-16,Mornington,2,,2,Pinasette,WIN,12.19,54.43,0.94,47,1 of 2,0.94u,9.07,
+2026-12-16,Mornington,2,,2,Pinasette,WIN,15.24,54.43,0.23,12,2 of 2,1.17u,9.07,
+2026-12-16,Mornington,2,,4,Winner Dragon,WIN,2.72,3.99,4.77,238,1 of 2,4.77u,2.29,EARLY: $15 or shorter only; opens under $4: edge 1.15
+2026-12-16,Mornington,2,,4,Winner Dragon,WIN,3.40,3.99,1.09,55,2 of 2,5.86u,2.29,EARLY: $15 or shorter only; opens under $4: edge 1.15
+2026-12-16,Mornington,2,,4,Winner Dragon,WIN,4.00,13.77,5.16,258,1 of 3,5.16u,2.29,EARLY: $15 or shorter only
+2026-12-16,Mornington,2,,4,Winner Dragon,WIN,4.00,13.77,0.91,46,2 of 3,6.07u,2.29,EARLY: $15 or shorter only
+2026-12-16,Mornington,2,,4,Winner Dragon,WIN,5.05,13.77,3.93,196,3 of 3,10.00u,2.29,EARLY: $15 or shorter only; opens $5.05+ (2.2x ours): stake doubled
+2026-12-16,Mornington,3,,3,Pray For Elegance,WIN,16.91,74.29,0.67,34,1 of 2,0.67u,12.38,
+2026-12-16,Mornington,3,,3,Pray For Elegance,WIN,21.14,74.29,0.16,8,2 of 2,0.83u,12.38,
+2026-12-16,Mornington,3,,5,Verismo,WIN,12.75,56.80,0.90,45,1 of 2,0.90u,9.47,
+2026-12-16,Mornington,3,,5,Verismo,WIN,15.94,56.80,0.21,10,2 of 2,1.11u,9.47,
+2026-12-16,Mornington,4,,4,Colizzi,WIN,9.76,15.01,1.20,60,1 of 2,1.20u,7.34,EARLY: $15 or shorter only
+2026-12-16,Mornington,4,,4,Colizzi,WIN,12.20,15.01,0.28,14,2 of 2,1.48u,7.34,EARLY: $15 or shorter only
+2026-12-16,Mornington,4,,7,Hook 'n' Spur,WIN,6.32,29.14,1.94,97,1 of 3,1.94u,4.86,
+2026-12-16,Mornington,4,,7,Hook 'n' Spur,WIN,7.90,29.14,0.43,22,2 of 3,2.37u,4.86,
+2026-12-16,Mornington,4,,7,Hook 'n' Spur,WIN,10.69,29.14,2.37,118,3 of 3,4.74u,4.86,opens $10.69+ (2.2x ours): stake doubled
+2026-12-16,Mornington,4,,5,Rough Enuff,WIN,4.86,22.69,2.64,132,1 of 3,2.64u,3.78,
+2026-12-16,Mornington,4,,5,Rough Enuff,WIN,6.08,22.69,0.56,28,2 of 3,3.20u,3.78,
+2026-12-16,Mornington,4,,5,Rough Enuff,WIN,8.32,22.69,3.20,160,3 of 3,6.40u,3.78,opens $8.32+ (2.2x ours): stake doubled
+2026-12-16,Mornington,4,,3,Sumo Sandy,WIN,5.27,24.50,2.40,120,1 of 3,2.40u,4.08,
+2026-12-16,Mornington,4,,3,Sumo Sandy,WIN,6.59,24.50,0.52,26,2 of 3,2.92u,4.08,
+2026-12-16,Mornington,4,,3,Sumo Sandy,WIN,8.99,24.50,2.92,146,3 of 3,5.84u,4.08,opens $8.99+ (2.2x ours): stake doubled
+2026-12-16,Mornington,4,,1,Tanganyika,WIN,11.56,51.73,1.00,50,1 of 2,1.00u,8.62,
+2026-12-16,Mornington,4,,1,Tanganyika,WIN,14.45,51.73,0.23,12,2 of 2,1.23u,8.62,
+2026-12-16,Mornington,5,,7,Anyways,WIN,6.31,15.01,1.95,98,1 of 3,1.95u,4.85,EARLY: $15 or shorter only
+2026-12-16,Mornington,5,,7,Anyways,WIN,7.89,15.01,0.43,22,2 of 3,2.38u,4.85,EARLY: $15 or shorter only
+2026-12-16,Mornington,5,,7,Anyways,WIN,10.67,15.01,2.38,119,3 of 3,4.76u,4.85,EARLY: $15 or shorter only; opens $10.67+ (2.2x ours): stake doubled
+2026-12-16,Mornington,5,,2,Master Taj,WIN,2.86,3.99,4.42,221,1 of 2,4.42u,2.41,opens under $4: edge 1.15
+2026-12-16,Mornington,5,,2,Master Taj,WIN,3.57,3.99,1.06,53,2 of 2,5.48u,2.41,opens under $4: edge 1.15
+2026-12-16,Mornington,5,,2,Master Taj,WIN,4.00,14.45,4.80,240,1 of 3,4.80u,2.41,
+2026-12-16,Mornington,5,,2,Master Taj,WIN,4.00,14.45,0.89,44,2 of 3,5.69u,2.41,
+2026-12-16,Mornington,5,,2,Master Taj,WIN,5.30,14.45,4.31,215,3 of 3,10.00u,2.41,opens $5.30+ (2.2x ours): stake doubled
+2026-12-16,Mornington,5,,8,Relinquishing,WIN,6.54,30.12,1.86,93,1 of 3,1.86u,5.02,
+2026-12-16,Mornington,5,,8,Relinquishing,WIN,8.18,30.12,0.42,21,2 of 3,2.28u,5.02,
+2026-12-16,Mornington,5,,8,Relinquishing,WIN,11.05,30.12,2.28,114,3 of 3,4.56u,5.02,opens $11.05+ (2.2x ours): stake doubled
+2026-12-16,Mornington,5,,6,Sealand,WIN,8.22,37.40,1.45,72,1 of 3,1.45u,6.23,
+2026-12-16,Mornington,5,,6,Sealand,WIN,10.28,37.40,0.33,16,2 of 3,1.78u,6.23,
+2026-12-16,Mornington,5,,6,Sealand,WIN,13.72,37.40,1.78,89,3 of 3,3.56u,6.23,opens $13.72+ (2.2x ours): stake doubled
+2026-12-16,Mornington,6,,10,Chillies,WIN,3.45,3.99,3.47,174,1 of 1,3.47u,2.87,EARLY: $15 or shorter only; opens under $4: edge 1.15
+2026-12-16,Mornington,6,,10,Chillies,WIN,4.00,15.01,3.78,189,1 of 3,3.78u,2.87,EARLY: $15 or shorter only
+2026-12-16,Mornington,6,,10,Chillies,WIN,4.55,15.01,0.74,37,2 of 3,4.52u,2.87,EARLY: $15 or shorter only
+2026-12-16,Mornington,6,,10,Chillies,WIN,6.32,15.01,4.52,226,3 of 3,9.04u,2.87,EARLY: $15 or shorter only; opens $6.32+ (2.2x ours): stake doubled
+2026-12-16,Mornington,6,,12,Cushioned,WIN,4.43,20.80,2.95,148,1 of 3,2.95u,3.47,
+2026-12-16,Mornington,6,,12,Cushioned,WIN,5.54,20.80,0.61,30,2 of 3,3.56u,3.47,
+2026-12-16,Mornington,6,,12,Cushioned,WIN,7.63,20.80,3.56,178,3 of 3,7.12u,3.47,opens $7.63+ (2.2x ours): stake doubled
+2026-12-16,Mornington,6,,1,Expeetee,WIN,10.81,48.55,1.07,54,1 of 2,1.07u,8.09,
+2026-12-16,Mornington,6,,1,Expeetee,WIN,13.51,48.55,0.25,12,2 of 2,1.32u,8.09,
+2026-12-16,Mornington,6,,8,Nicoffhome,WIN,17.94,78.59,0.63,32,1 of 2,0.63u,13.10,
+2026-12-16,Mornington,6,,8,Nicoffhome,WIN,22.43,78.59,0.15,8,2 of 2,0.78u,13.10,
+2026-12-16,Mornington,7,,6,Blankfield,WIN,8.51,38.68,1.39,70,1 of 3,1.39u,6.45,
+2026-12-16,Mornington,7,,6,Blankfield,WIN,10.64,38.68,0.32,16,2 of 3,1.71u,6.45,
+2026-12-16,Mornington,7,,6,Blankfield,WIN,14.19,38.68,1.71,86,3 of 3,3.42u,6.45,opens $14.19+ (2.2x ours): stake doubled
+2026-12-16,Mornington,7,,9,Dragon Scroll,WIN,4.78,22.33,2.70,135,1 of 3,2.70u,3.72,
+2026-12-16,Mornington,7,,9,Dragon Scroll,WIN,5.98,22.33,0.57,28,2 of 3,3.27u,3.72,
+2026-12-16,Mornington,7,,9,Dragon Scroll,WIN,8.19,22.33,3.27,164,3 of 3,6.54u,3.72,opens $8.19+ (2.2x ours): stake doubled
+2026-12-16,Mornington,7,,4,Mongolian Gobi,WIN,8.39,15.01,1.41,70,1 of 3,1.41u,6.36,EARLY: $15 or shorter only
+2026-12-16,Mornington,7,,4,Mongolian Gobi,WIN,10.49,15.01,0.33,16,2 of 3,1.74u,6.36,EARLY: $15 or shorter only
+2026-12-16,Mornington,7,,4,Mongolian Gobi,WIN,14.00,15.01,1.74,87,3 of 3,3.48u,6.36,EARLY: $15 or shorter only; opens $14.00+ (2.2x ours): stake doubled
+2026-12-16,Mornington,7,,2,Pano's Pride,WIN,19.57,85.38,0.57,28,1 of 2,0.57u,14.23,
+2026-12-16,Mornington,7,,2,Pano's Pride,WIN,24.46,85.38,0.14,7,2 of 2,0.71u,14.23,
+2026-12-16,Mornington,7,,5,Wolf Twenty One,WIN,17.44,76.52,0.64,32,1 of 2,0.64u,12.75,
+2026-12-16,Mornington,7,,5,Wolf Twenty One,WIN,21.80,76.52,0.16,8,2 of 2,0.80u,12.75,
+2026-12-16,Mornington,8,,4,Cannyworth,WIN,6.83,31.35,1.78,89,1 of 3,1.78u,5.23,
+2026-12-16,Mornington,8,,4,Cannyworth,WIN,8.54,31.35,0.40,20,2 of 3,2.18u,5.23,
+2026-12-16,Mornington,8,,4,Cannyworth,WIN,11.50,31.35,2.18,109,3 of 3,4.36u,5.23,opens $11.50+ (2.2x ours): stake doubled
+2026-12-16,Mornington,8,,11,Egerton,WIN,17.61,77.21,0.64,32,1 of 2,0.64u,12.87,
+2026-12-16,Mornington,8,,11,Egerton,WIN,22.01,77.21,0.15,8,2 of 2,0.79u,12.87,
+2026-12-16,Mornington,8,,8,Ilovediamonds,WIN,7.92,36.13,1.50,75,1 of 3,1.50u,6.02,
+2026-12-16,Mornington,8,,8,Ilovediamonds,WIN,9.90,36.13,0.35,18,2 of 3,1.85u,6.02,
+2026-12-16,Mornington,8,,8,Ilovediamonds,WIN,13.25,36.13,1.85,92,3 of 3,3.70u,6.02,opens $13.25+ (2.2x ours): stake doubled
+2026-12-16,Mornington,8,,10,Skadoodle,WIN,3.73,3.99,3.11,156,1 of 1,3.11u,3.10,EARLY: $15 or shorter only; opens under $4: edge 1.15
+2026-12-16,Mornington,8,,10,Skadoodle,WIN,4.00,15.01,3.40,170,1 of 3,3.40u,3.10,EARLY: $15 or shorter only
+2026-12-16,Mornington,8,,10,Skadoodle,WIN,4.92,15.01,0.69,34,2 of 3,4.09u,3.10,EARLY: $15 or shorter only
+2026-12-16,Mornington,8,,10,Skadoodle,WIN,6.83,15.01,4.09,204,3 of 3,8.18u,3.10,EARLY: $15 or shorter only; opens $6.83+ (2.2x ours): stake doubled

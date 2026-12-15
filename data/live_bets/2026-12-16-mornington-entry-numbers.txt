@@ -1,6 +1,6 @@
 1|3|Highland Diva|False|False
 1|1|Ireland's Tears|False|False
-1|4|Imperial Meeting|False|False
+1|4|Imperial Meeting|False|True
 1|2|Stottydoesn'tknow|False|False
 1|6|La Velocita|False|False
 1|5|Kincumber|False|False
@@ -8,7 +8,7 @@
 2|7|Lucy's Lightning|False|False
 2|2|Pinasette|False|False
 2|4|Winner Dragon|False|False
-2|8|Spellbinding|False|False
+2|8|Spellbinding|False|True
 2|3|Tiz The Tycoon|False|False
 2|6|Galaxy Grace|False|False
 2|5|Bettylou Who|False|False
@@ -22,32 +22,33 @@
 4|3|Sumo Sandy|False|False
 4|4|Colizzi|False|False
 4|7|Hook 'n' Spur|False|False
-4|2|Shoma|False|False
+4|2|Shoma|False|True
 4|6|Ngongotaha|False|False
 4|5|Rough Enuff|False|False
 5|9|Peintre's Pride|False|False
 5|3|Motorbike|False|False
-5|1|Big Big Knight|False|False
+5|1|Big Big Knight|False|True
 5|2|Master Taj|False|False
 5|7|Anyways|False|False
 5|6|Sealand|False|False
-5|4|Vega Vixen|False|False
-5|5|Luna Vega|False|False
+5|4|Vega Vixen|False|True
+5|5|Luna Vega|False|True
 5|8|Relinquishing|False|False
 6|5|Flying Basil|False|False
 6|7|Port Philip|False|False
-6|6|Haaland|False|False
+6|6|Haaland|False|True
 6|11|Warchime|False|False
-6|3|Avenues|False|False
+6|3|Avenues|False|True
+6|9|Saveadateforme|False|True
 6|1|Expeetee|False|False
 6|4|Razzo Rosso|False|False
 6|8|Nicoffhome|False|False
 6|13|Bon Fete|True|False
 6|14|Parera|True|False
 6|12|Cushioned|False|False
-6|2|Winter Nights|False|False
+6|2|Winter Nights|False|True
 6|10|Chillies|False|False
-7|8|Superset|False|False
+7|8|Superset|False|True
 7|10|Unriddle|False|False
 7|11|Dominant Miss|False|False
 7|2|Pano's Pride|False|False
@@ -58,11 +59,14 @@
 7|6|Blankfield|False|False
 7|4|Mongolian Gobi|False|False
 7|9|Dragon Scroll|False|False
+8|1|Unflinching|False|True
 8|6|Fileeta|False|False
 8|11|Egerton|False|False
+8|2|Speir|False|True
 8|8|Ilovediamonds|False|False
-8|5|Toronado Boom|False|False
-8|3|Royal Flare|False|False
+8|5|Toronado Boom|False|True
+8|3|Royal Flare|False|True
 8|9|Satin Diva|False|False
 8|4|Cannyworth|False|False
+8|7|Sun Devil|False|True
 8|10|Skadoodle|False|False

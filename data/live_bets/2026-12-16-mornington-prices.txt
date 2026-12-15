@@ -1,69 +1,73 @@
 # Mornington Wed 16 Dec, official going, final fields; market open in R1,2,3,4,5,6,7,8; PROVISIONAL: 1 runners without a rider
-1, Highland Diva, 14.00, 14.00, fk_open 8.00
-1, Ireland's Tears, 9.00, 9.00, fk_open 4.60
-1, Imperial Meeting, 23.00, 23.00, fk_open 26.00
-1, Stottydoesn'tknow, 1.85, 1.85, fk_open 3.00
-1, La Velocita, 3.70, 3.70, fk_open 2.50
-1, Kincumber, 5.50, 5.50, fk_open 6.00
-2, Little Boy Blue, 18.00, 18.00, fk_open 8.00
-2, Lucy's Lightning, 7.00, 7.00, fk_open 8.00
-2, Pinasette, 9.00, 9.00, fk_open 4.40
-2, Winner Dragon, 2.50, 2.50, fk_open 3.40
-2, Spellbinding, 101.00, 101.00, fk_open 51.00
-2, Tiz The Tycoon, 10.00, 10.00, fk_open 6.00
-2, Galaxy Grace, 13.00, 13.00, fk_open 15.00
-2, Bettylou Who, 2.90, 2.90, fk_open 3.40
-3, Amber Smile, 6.00, 6.00, fk_open 3.80
-3, Verismo, 4.40, 4.40, fk_open 6.25
-3, Pray For Elegance, 8.00, 8.00, fk_open 4.90
-3, Ruptured, 1.70, 1.70, fk_open 2.47
-3, Gozaimasu, 16.00, 16.00, fk_open 6.25
-3, Single Throne, 23.00, 23.00, fk_open 11.50
-4, Tanganyika, 5.00, 5.00, fk_open 3.50
-4, Sumo Sandy, 3.60, 3.60, fk_open 6.00
-4, Colizzi, 8.50, 8.50, fk_open 6.50
-4, Hook 'n' Spur, 4.20, 4.20, fk_open 4.60
-4, Shoma, 10.00, 10.00, fk_open 8.00
-4, Ngongotaha, 13.00, 13.00, fk_open 8.00
-4, Rough Enuff, 5.50, 5.50, fk_open 4.30
-5, Peintre's Pride, 151.00, 151.00, fk_open 101.00
-5, Motorbike, 71.00, 71.00, fk_open 11.00
-5, Big Big Knight, 5.00, 5.00, fk_open 2.50
-5, Master Taj, 4.00, 4.00, fk_open 4.60
-5, Anyways, 9.00, 9.00, fk_open 15.00
-5, Sealand, 11.00, 11.00, fk_open 15.00
-5, Vega Vixen, 6.00, 6.00, fk_open 6.00
-5, Luna Vega, 3.50, 3.50, fk_open 4.60
-5, Relinquishing, 8.00, 8.00, fk_open 11.00
-6, Flying Basil, 61.00, 61.00, fk_open 26.00
-6, Port Philip, 20.00, 20.00, fk_open 26.00
-6, Haaland, 23.00, 23.00, fk_open 26.00
-6, Warchime, 34.00, 34.00, fk_open 26.00
-6, Avenues, 12.00, 12.00, fk_open 15.00
-6, Expeetee, 12.00, 12.00, fk_open 8.00
-6, Razzo Rosso, 21.00, 21.00, fk_open 15.00
-6, Nicoffhome, 23.00, 23.00, fk_open 15.00
-6, Bon Fete, SCR, fk_open 11.00
-6, Parera, SCR, fk_open 26.00
-6, Cushioned, 5.00, 5.00, fk_open 4.40
-6, Winter Nights, 8.00, 8.00, fk_open 5.50
-6, Chillies, 2.80, 2.80, fk_open 2.90
-7, Superset, 41.00, 41.00, fk_open 26.00
-7, Unriddle, 9.00, 9.00, fk_open 15.50
-7, Dominant Miss, 201.00, 201.00, fk_open 101.00
-7, Pano's Pride, 26.00, 26.00, fk_open 15.50
-7, Shooter Mcgavin, 61.00, 61.00, fk_open 26.00
-7, Marilyn's Edge, 21.00, 21.00, fk_open 15.50
-7, Join The Que, 5.50, 5.50, fk_open 3.55
-7, Wolf Twenty One, 10.00, 10.00, fk_open 15.50
-7, Blankfield, 4.20, 4.20, fk_open 3.55
-7, Mongolian Gobi, 4.20, 4.20, fk_open 7.25
-7, Dragon Scroll, 4.20, 4.20, fk_open 3.55
-8, Fileeta, 31.00, 31.00, fk_open 26.00
-8, Egerton, 18.00, 18.00, fk_open 17.00
-8, Ilovediamonds, 11.00, 11.00, fk_open 11.00
-8, Toronado Boom, 12.00, 12.00, fk_open 6.00
-8, Royal Flare, 3.00, 3.00, fk_open 4.60
-8, Satin Diva, 5.50, 5.50, fk_open 11.00
-8, Cannyworth, 5.00, 5.00, fk_open 3.70
-8, Skadoodle, 4.00, 4.00, fk_open 2.50
+1, Highland Diva, 17.00, 17.00, fk_open 8.00 tab_open 8
+1, Ireland's Tears, 9.50, 9.50, fk_open 4.60 tab_open 4.6
+1, Imperial Meeting, SCR, fk_open 26.00
+1, Stottydoesn'tknow, 1.70, 1.70, fk_open 3.00 tab_open 3
+1, La Velocita, 4.00, 4.00, fk_open 2.50 tab_open 2.5
+1, Kincumber, 6.50, 6.50, fk_open 6.00 tab_open 6
+2, Little Boy Blue, 27.00, 27.00, fk_open 8.00 tab_open 8
+2, Lucy's Lightning, 7.50, 7.50, fk_open 8.00 tab_open 8
+2, Pinasette, 8.50, 8.50, fk_open 4.40 tab_open 4.4
+2, Winner Dragon, 1.90, 1.90, fk_open 3.40 tab_open 3.4
+2, Spellbinding, SCR, fk_open 51.00
+2, Tiz The Tycoon, 19.00, 19.00, fk_open 6.00 tab_open 6
+2, Galaxy Grace, 26.00, 26.00, fk_open 15.00 tab_open 15
+2, Bettylou Who, 3.10, 3.10, fk_open 3.40 tab_open 3.4
+3, Amber Smile, 9.50, 9.50, fk_open 3.80 tab_open 3.7
+3, Verismo, 5.00, 5.00, fk_open 6.25 tab_open 6
+3, Pray For Elegance, 11.00, 11.00, fk_open 4.90 tab_open 4.8
+3, Ruptured, 1.36, 1.36, fk_open 2.47 tab_open 2.6
+3, Gozaimasu, 21.00, 21.00, fk_open 6.25 tab_open 6
+3, Single Throne, 34.00, 34.00, fk_open 11.50 tab_open 11
+4, Tanganyika, 4.60, 4.60, fk_open 3.50 tab_open 3.5
+4, Sumo Sandy, 3.60, 3.60, fk_open 6.00 tab_open 6
+4, Colizzi, 6.50, 6.50, fk_open 6.50 tab_open 6
+4, Hook 'n' Spur, 4.00, 4.00, fk_open 4.60 tab_open 5
+4, Shoma, SCR, last 12.00, fk_open 8.00
+4, Ngongotaha, 13.00, 13.00, fk_open 8.00 tab_open 8
+4, Rough Enuff, 5.25, 5.25, fk_open 4.30 tab_open 4
+5, Peintre's Pride, 71.00, 71.00, fk_open 101.00 tab_open 101
+5, Motorbike, 46.00, 46.00, fk_open 11.00 tab_open 11
+5, Big Big Knight, SCR, fk_open 2.50
+5, Master Taj, 1.80, 1.80, fk_open 4.60 tab_open 4.6
+5, Anyways, 6.00, 6.00, fk_open 15.00 tab_open 15
+5, Sealand, 6.50, 6.50, fk_open 15.00 tab_open 15
+5, Vega Vixen, SCR
+5, Luna Vega, SCR
+5, Relinquishing, 3.60, 3.60, fk_open 11.00 tab_open 11
+6, Flying Basil, 71.00, 71.00, fk_open 26.00 tab_open 26
+6, Port Philip, 11.00, 11.00, fk_open 26.00 tab_open 26
+6, Haaland, SCR
+6, Warchime, 31.00, 31.00, fk_open 26.00 tab_open 26
+6, Avenues, SCR, fk_open 15.00
+6, Saveadateforme, SCR
+6, Expeetee, 6.50, 6.50, fk_open 8.00 tab_open 8
+6, Razzo Rosso, 21.00, 21.00, fk_open 15.00 tab_open 15
+6, Nicoffhome, 13.00, 13.00, fk_open 15.00 tab_open 15
+6, Bon Fete, 4.60, 4.60, fk_open 11.00 tab_open 11
+6, Parera, 51.00, 51.00, fk_open 26.00 tab_open 26
+6, Cushioned, 5.00, 5.00, fk_open 4.40 tab_open 4.4
+6, Winter Nights, SCR, fk_open 5.50
+6, Chillies, 2.60, 2.60, fk_open 2.90 tab_open 2.9
+7, Superset, SCR, last 41.00, fk_open 26.00
+7, Unriddle, 9.50, 9.50, fk_open 15.50 tab_open 15
+7, Dominant Miss, 201.00, 201.00, fk_open 101.00 tab_open 101
+7, Pano's Pride, 21.00, 21.00, fk_open 15.50 tab_open 15
+7, Shooter Mcgavin, 51.00, 51.00, fk_open 26.00 tab_open 26
+7, Marilyn's Edge, 17.00, 17.00, fk_open 15.50 tab_open 15
+7, Join The Que, 4.80, 4.80, fk_open 3.55 tab_open 3.5
+7, Wolf Twenty One, 10.00, 10.00, fk_open 15.50 tab_open 15
+7, Blankfield, 4.40, 4.40, fk_open 3.55 tab_open 3.5
+7, Mongolian Gobi, 4.60, 4.60, fk_open 7.25 tab_open 8
+7, Dragon Scroll, 4.00, 4.00, fk_open 3.55 tab_open 3.5
+8, Unflinching, SCR
+8, Fileeta, 27.00, 27.00, fk_open 26.00 tab_open 26
+8, Egerton, 12.00, 12.00, fk_open 17.00 tab_open 17
+8, Speir, SCR
+8, Ilovediamonds, 10.00, 10.00, fk_open 11.00 tab_open 11
+8, Toronado Boom, SCR, last 8.00, fk_open 6.00
+8, Royal Flare, SCR
+8, Satin Diva, 4.60, 4.60, fk_open 11.00 tab_open 11
+8, Cannyworth, 2.90, 2.90, fk_open 3.70 tab_open 3.7
+8, Sun Devil, SCR
+8, Skadoodle, 2.45, 2.45, fk_open 2.50 tab_open 2.5
