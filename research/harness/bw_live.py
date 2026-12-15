@@ -256,7 +256,7 @@ def main():
             # BetMatic order file (14 Dec 2026, founder: "Set up Betmatic"): one row per pick, minimum odds the price that
             # still gives a 10% edge (1.1 x fair, rounded UP to the cent), so BetMatic refuses the bet once TAB has cut
             # the horse past it. Written to the runner only: the Actions log is public, so nothing here is printed.
-            import csv, math
+            import csv
             with open(a.orders, "w", newline="") as fh:
                 wr = csv.writer(fh)
                 wr.writerow(["date", "venue", "race", "number", "horse", "min_odds", "max_odds", "stake_units", "bet"])
