@@ -1,0 +1,37 @@
+{
+ "day": "Thursday",
+ "date": "17 Dec",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "Seymour",
+   "note": "",
+   "bets": [
+    {
+     "race": 5,
+     "time": "5:30PM",
+     "horse": "There Were Roses",
+     "price": "$8",
+     "units": "1.68u",
+     "rated": "$5.48"
+    },
+    {
+     "race": 7,
+     "time": "6:30PM",
+     "horse": "Flying Awasita",
+     "price": "$23",
+     "units": "0.98u",
+     "rated": "$10.58"
+    },
+    {
+     "race": 8,
+     "time": "7:00PM",
+     "horse": "Yuki",
+     "price": "$6",
+     "units": "2.26u",
+     "rated": "$4.28"
+    }
+   ]
+  }
+ ]
+}

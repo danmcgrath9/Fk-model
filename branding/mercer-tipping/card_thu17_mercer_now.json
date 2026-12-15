@@ -1,0 +1,36 @@
+{
+ "day": "Thursday",
+ "date": "17 Dec",
+ "footer": "Win bets.",
+ "brand": true,
+ "prices_as_at": "4:35pm Tue 15 Dec",
+ "meetings": [
+  {
+   "name": "Seymour",
+   "note": "",
+   "bets": [
+    {
+     "race": 5,
+     "time": "5:30PM",
+     "horse": "There Were Roses",
+     "price": "$8",
+     "units": "1.68u"
+    },
+    {
+     "race": 7,
+     "time": "6:30PM",
+     "horse": "Flying Awasita",
+     "price": "$12",
+     "units": "0.98u"
+    },
+    {
+     "race": 8,
+     "time": "7:00PM",
+     "horse": "Yuki",
+     "price": "$4",
+     "units": "2.26u"
+    }
+   ]
+  }
+ ]
+}
