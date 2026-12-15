@@ -1648,3 +1648,20 @@ Sat 14 Nov is priced by the model with no hand shade for the leader bias.
 - Wed 16 Dec Mornington (priced after its open), checked at 10:03am: R2 Winner Dragon best $2.50 (take $2.72+), R6 Avenues best $13 (take $14.21+), neither a bet; R5 Luna Vega shows scratched on TAB ($1.01, from about 5:10am).
 - Actual bets on Wed 16 Dec Mornington, placed by the founder himself (reported Tue 15 Dec: "$40 $12.1 and $293.50 @ $2.64"): R2 Winner Dragon $293.50 at $2.64 (5.87u) and R6 Avenues $40 at $12.10 (0.80u), the open book's stakes on the two horses still running. Real money, not BetMatic. Filed in 2026-12-16-mornington-actual-bets.csv; settle at those prices (won = stake x (price - 1), after TAB's deduction if he reports one; lost = minus the stake).
 - Stale orders cleared (Tue 15 Dec, founder: "Obviously get rid of Mildura haha"): a new read-only fk-betmatic action, scheduled, found 126 orders waiting on the account, 73 Seymour's and 53 from Mildura 3 Nov (the v2-all sheet, $3,284 asked, made 1 Nov, never fired). All 53 cancelled (53 of 53 accepted); the account then held Seymour's 73 only. The 3 Nov preopen ledger's 54 were already spent ("already triggered"), so the cancel was refused for those and nothing else changed.
+
+## Tuesday 15 Dec Terang settled (Form King results, Wed 16 Dec 5:14am)
+- Open book (paper, before the hold lift): 9 bets, 1 won, 11.26u staked, +3.04u (+$152 at $50), 9 of 9 beat Betfair SP
+  (price/BSP 2.01x). R6 Skydream WON at $4.80 (2.98u, +11.32u, BSP $2.64); the rest lost: R1 Fire Type 4th, R2 Cracked It
+  7th, R4 Crafty Queen 4th, R4 Runaway Rose 10th, R5 Hey Jessie 9th, R6 Dobkins 9th, R6 Romuald 3rd, R8 Close To Midnight
+  4th. R7 Swoboda scratched (void).
+- Cards (card_tue15_plain_open, card_tue15_mercer_now): no-Mercer 9 bets, 1 won, +3.04u; Mercer +0.06u (Skydream at $3.80).
+- The 9am bets: none (an empty 9am-v2 list). Old rule's list: none. Back book: R8 Close To Midnight 4th, -1.00u. BetMatic:
+  nothing sent (paper).
+- Rules (paper at Betfair SP) on the day: held-on-backtest rules -2.08u (4 bets, 0 won), the rest +3.74u (27 bets, 1 won),
+  all rules +1.66u.
+- Running record: since live (9 Oct) +547.79u (324 bets, 68 won, 660.64u staked, ROI +83%, +$27,389 at $50); the model
+  +330.12u since 2 Nov (212 bets, 43 won).
+- Thu 17 Dec Seymour (the first meeting sent after the hold lift): all 71 orders FAILED at the open (from 4:10pm Tue 15 Dec):
+  the TAB balance was $0.35 ("Account balance is below Min Stake"), down from $862.85 at 1:25pm. TAB took $0. Three were in
+  range at TAB's first price (R5 There Were Roses $8, $84; R7 Flying Awasita $23, $50; R8 Yuki $6, $113). Founder told at
+  4:41pm Tue.

@@ -2,16 +2,28 @@
 
 research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop the send or the message once the gate enforces; CHECK = read it; INFO = a note.
 
+## 2026-12-16 05:36 (observe), from 2026-12-16: 0 would block, 6 to check, 1 notes
+- CHECK sheet 2026-12-16-mornington: the sheet has no orders
+- CHECK settle card card_fri11_plain_open.json: cranbourne R8 Hustle In Heels 0.70u: in the running record, not on the card
+- CHECK settle card card_sat12_plain_open.json: stawell R3 All Moonlite 1.62u: in the running record, not on the card
+- CHECK settle card card_sat12_plain_open.json: stawell R3 Maggie Moo 0.96u: in the running record, not on the card
+- CHECK settle card card_sat12_plain_open.json: stawell R4 Semper Fortis 1.00u: in the running record, not on the card
+- CHECK settle card card_sat12_plain_open.json: stawell R7 Sweet But Sassy 1.24u: in the running record, not on the card
+- INFO betmatic 2026-12-17-seymour-betmatic-preopen: 71 orders sent, status read for 144, 0 confirmed placed ($0)
+
 ## 2026-12-15 13:32 (observe), from 2026-12-15: 0 would block, 1 to check, 1 notes
 - CHECK sheet 2026-12-16-mornington: the sheet has no orders
 - INFO betmatic 2026-12-17-seymour-betmatic-preopen: 71 orders sent, status read for 73, 0 confirmed placed ($0)
+
 
 ## 2026-12-15 11:24 (observe), from 2026-12-15: 0 would block, 1 to check, 0 notes
 - CHECK sheet 2026-12-16-mornington: the sheet has no orders
 
 
+
 ## 2026-12-15 08:38 (observe), from 2026-12-15: 0 would block, 1 to check, 0 notes
 - CHECK sheet 2026-12-16-mornington: the sheet has no orders
+
 
 
 
@@ -26,8 +38,10 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-14 22:07 (observe), from 2026-12-14: 0 would block, 1 to check, 0 notes
 - CHECK sheet 2026-12-16-mornington: the sheet has no orders
+
 
 
 
@@ -45,10 +59,12 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-12 08:40 (observe), from 2026-12-12: 0 would block, 3 to check, 0 notes
 - CHECK card card_sat12_mercer_now.json: prices are 2535 minutes old: pull again before it is posted
 - CHECK 9am 2026-12-12-pakenham: R3: the prices add to 1.04 of a book (usual 1.23 or more): they may pre-date a scratching, and a bet at them would carry the deduction
 - CHECK 9am 2026-12-12-pakenham: R10: the prices add to 0.76 of a book (usual 1.23 or more): they may pre-date a scratching, and a bet at them would carry the deduction
+
 
 
 
@@ -62,6 +78,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 - CHECK card card_sat12_mercer_now.json: prices are 2534 minutes old: pull again before it is posted
 - CHECK 9am 2026-12-12-pakenham: R3: the prices add to 1.04 of a book (usual 1.23 or more): they may pre-date a scratching, and a bet at them would carry the deduction
 - CHECK 9am 2026-12-12-pakenham: R10: the prices add to 0.76 of a book (usual 1.23 or more): they may pre-date a scratching, and a bet at them would carry the deduction
+
 
 
 
@@ -87,6 +104,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-11 12:30 (observe), from 2026-12-11: 0 would block, 7 to check, 0 notes
 - CHECK card card_fri11_mercer_now.json: prices are 1324 minutes old: pull again before it is posted
 - CHECK card card_fri11_mercer_now.json: Cranbourne R8 Hustle In Heels 0.70u is an open-book bet and is not on the card
@@ -95,6 +113,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 - CHECK card card_sat12_mercer_now.json: prices are 1324 minutes old: pull again before it is posted
 - CHECK 9am 2026-12-11-cranbourne: R3: the prices add to 1.05 of a book (usual 1.23 or more): they may pre-date a scratching, and a bet at them would carry the deduction
 - CHECK 9am 2026-12-11-geelong: R4: the prices add to 1.02 of a book (usual 1.23 or more): they may pre-date a scratching, and a bet at them would carry the deduction
+
 
 
 
@@ -124,6 +143,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-11 11:35 (observe), from 2026-12-11: 1 would block, 7 to check, 0 notes
 - BLOCK card card_fri11_plain_open.json: Geelong R7 Male Model: card $9, Form King's open $9.5
 - CHECK card card_fri11_mercer_now.json: prices are 1269 minutes old: pull again before it is posted
@@ -133,6 +153,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 - CHECK card card_sat12_mercer_now.json: prices are 1269 minutes old: pull again before it is posted
 - CHECK 9am 2026-12-11-cranbourne: R3: the prices add to 1.05 of a book (usual 1.23 or more): they may pre-date a scratching, and a bet at them would carry the deduction
 - CHECK 9am 2026-12-11-geelong: R4: the prices add to 1.02 of a book (usual 1.23 or more): they may pre-date a scratching, and a bet at them would carry the deduction
+
 
 
 
@@ -167,9 +188,11 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-11 05:26 (observe), from 2026-12-11: 0 would block, 2 to check, 0 notes
 - CHECK card card_fri11_mercer_now.json: prices are 900 minutes old: pull again before it is posted
 - CHECK card card_sat12_mercer_now.json: prices are 900 minutes old: pull again before it is posted
+
 
 
 
@@ -189,6 +212,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 - CHECK card card_sat12_mercer_now.json: prices are 127 minutes old: pull again before it is posted
 - CHECK card card_thu10_mercer_now.json: prices are 127 minutes old: pull again before it is posted
 - CHECK card card_thu10_mercer_now.json: Kyneton R7 Pacific Glamour: card $19 against $17 at the last pull
+
 
 
 
@@ -225,8 +249,10 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-10 14:28 (observe), from 2026-12-10: 0 would block, 1 to check, 0 notes
 - CHECK card card_thu10_mercer_now.json: Kyneton R7 Pacific Glamour: card $19 against $17 at the last pull
+
 
 
 
@@ -250,6 +276,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 - CHECK card card_thu10_mercer_now.json: Kyneton R7 Stormbourg: card $9 against $6.5 at the last pull
 - CHECK card card_thu10_mercer_now.json: Kyneton R7 Please Me Do: card $8.5 against $5.5 at the last pull
 - CHECK card card_thu10_mercer_now.json: Kyneton R7 Pacific Glamour: card $21 against $17 at the last pull
+
 
 
 
@@ -293,12 +320,14 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-10 11:32 (observe), from 2026-12-10: 0 would block, 5 to check, 0 notes
 - CHECK card card_sat12_mercer_now.json: prices are 1205 minutes old: pull again before it is posted
 - CHECK card card_thu10_mercer_now.json: prices are 2428 minutes old: pull again before it is posted
 - CHECK card card_thu10_mercer_now.json: Kyneton R7 Stormbourg: card $9 against $6.5 at the last pull
 - CHECK card card_thu10_mercer_now.json: Kyneton R7 Please Me Do: card $8.5 against $5.5 at the last pull
 - CHECK card card_thu10_mercer_now.json: Kyneton R7 Pacific Glamour: card $21 against $17 at the last pull
+
 
 
 
@@ -346,9 +375,11 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-10 05:26 (observe), from 2026-12-10: 0 would block, 2 to check, 0 notes
 - CHECK card card_sat12_mercer_now.json: prices are 838 minutes old: pull again before it is posted
 - CHECK card card_thu10_mercer_now.json: prices are 2061 minutes old: pull again before it is posted
+
 
 
 
@@ -399,10 +430,12 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-09 15:31 (observe), from 2026-12-09: 0 would block, 3 to check, 0 notes
 - CHECK sheet 2026-12-09-sandown: the sheet has no orders
 - CHECK card card_thu10_mercer_now.json: prices are 1227 minutes old: pull again before it is posted
 - CHECK card card_wed09_mercer_now.json: prices are 1758 minutes old: pull again before it is posted
+
 
 
 
@@ -456,10 +489,12 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-09 13:34 (observe), from 2026-12-09: 0 would block, 3 to check, 0 notes
 - CHECK sheet 2026-12-09-sandown: the sheet has no orders
 - CHECK card card_thu10_mercer_now.json: prices are 1110 minutes old: pull again before it is posted
 - CHECK card card_wed09_mercer_now.json: prices are 1641 minutes old: pull again before it is posted
+
 
 
 
@@ -517,10 +552,12 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-09 11:27 (observe), from 2026-12-09: 0 would block, 3 to check, 0 notes
 - CHECK sheet 2026-12-09-sandown: the sheet has no orders
 - CHECK card card_thu10_mercer_now.json: prices are 982 minutes old: pull again before it is posted
 - CHECK card card_wed09_mercer_now.json: prices are 1513 minutes old: pull again before it is posted
+
 
 
 
@@ -582,10 +619,12 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-09 05:23 (observe), from 2026-12-09: 0 would block, 3 to check, 0 notes
 - CHECK sheet 2026-12-09-sandown: the sheet has no orders
 - CHECK card card_thu10_mercer_now.json: prices are 619 minutes old: pull again before it is posted
 - CHECK card card_wed09_mercer_now.json: prices are 1150 minutes old: pull again before it is posted
+
 
 
 
@@ -654,6 +693,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-08 14:27 (observe), from 2026-12-08: 0 would block, 6 to check, 0 notes
 - CHECK sheet 2026-12-09-sandown: the sheet has no orders
 - CHECK card card_tue08_mercer_now.json: prices are 254 minutes old: pull again before it is posted
@@ -661,6 +701,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 - CHECK card card_wed09_mercer_now.json: prices are 254 minutes old: pull again before it is posted
 - CHECK 9am 2026-12-08-stony-creek: R1: the prices add to 0.97 of a book (usual 1.23 or more): they may pre-date a scratching, and a bet at them would carry the deduction
 - CHECK 9am 2026-12-08-stony-creek: R2: the prices add to 0.93 of a book (usual 1.23 or more): they may pre-date a scratching, and a bet at them would carry the deduction
+
 
 
 
@@ -733,11 +774,13 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-08 10:14 (observe), from 2026-12-08: 0 would block, 4 to check, 0 notes
 - CHECK sheet 2026-12-09-sandown: the sheet has no orders
 - CHECK card card_tue08_mercer_now.json: Stony Creek R7 Tassadar: card $12 against $10 at the last pull
 - CHECK 9am 2026-12-08-stony-creek: R1: the prices add to 0.97 of a book (usual 1.23 or more): they may pre-date a scratching, and a bet at them would carry the deduction
 - CHECK 9am 2026-12-08-stony-creek: R2: the prices add to 0.93 of a book (usual 1.23 or more): they may pre-date a scratching, and a bet at them would carry the deduction
+
 
 
 
@@ -809,9 +852,11 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-08 08:41 (observe), from 2026-12-08: 0 would block, 2 to check, 0 notes
 - CHECK 9am 2026-12-08-stony-creek: R1: the prices add to 0.97 of a book (usual 1.23 or more): they may pre-date a scratching, and a bet at them would carry the deduction
 - CHECK 9am 2026-12-08-stony-creek: R2: the prices add to 0.93 of a book (usual 1.23 or more): they may pre-date a scratching, and a bet at them would carry the deduction
+
 
 
 
@@ -887,8 +932,10 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-07 08:39 (observe), from 2026-12-07: 0 would block, 0 to check, 0 notes
 - clean
+
 
 
 
@@ -968,8 +1015,10 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-06 12:38 (observe), from 2026-12-06: 0 would block, 1 to check, 0 notes
 - CHECK card card_sun06_mercer_now.json: Werribee R1 Long Island Oyster: card $4.8 against $4.2 at the last pull
+
 
 
 
@@ -1053,8 +1102,10 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-06 05:31 (observe), from 2026-12-06: 0 would block, 0 to check, 0 notes
 - clean
+
 
 
 
@@ -1142,11 +1193,13 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-05 08:39 (observe), from 2026-12-05: 0 would block, 4 to check, 0 notes
 - CHECK card card_sat05_mercer_now.json: prices are 3848 minutes old: pull again before it is posted
 - CHECK card card_sat05_mercer_now.json: Ballarat R1 Aston: card $8.5 against $6 at the last pull
 - CHECK card card_sat05_mercer_now.json: Ballarat R5 Didn't Miss Many: card $11 against $9 at the last pull
 - CHECK card card_sat05_mercer_now.json: Ballarat R10 Bustling: card $7.5 against $5.5 at the last pull
+
 
 
 
@@ -1245,6 +1298,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-05 05:27 (observe), from 2026-12-05: 0 would block, 4 to check, 0 notes
 - CHECK card card_sat05_mercer_now.json: prices are 3655 minutes old: pull again before it is posted
 - CHECK card card_sat05_mercer_now.json: Ballarat R5 Didn't Miss Many: card $11 against $9 at the last pull
@@ -1296,10 +1350,12 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-04 12:23 (observe), from 2026-12-04: 0 would block, 3 to check, 0 notes
 - CHECK card card_fri04_mercer_now.json: prices are 223 minutes old: pull again before it is posted
 - CHECK card card_sat05_mercer_now.json: prices are 2631 minutes old: pull again before it is posted
 - CHECK card card_sat05_mercer_now.json: Ballarat R5 Didn't Miss Many: card $11 against $9 at the last pull
+
 
 
 
@@ -1399,9 +1455,11 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-04 08:40 (observe), from 2026-12-04: 0 would block, 2 to check, 0 notes
 - CHECK card card_sat05_mercer_now.json: prices are 2409 minutes old: pull again before it is posted
 - CHECK card card_sat05_mercer_now.json: Ballarat R5 Didn't Miss Many: card $11 against $9 at the last pull
+
 
 
 
@@ -1509,11 +1567,13 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-03 12:41 (observe), from 2026-12-03: 0 would block, 4 to check, 0 notes
 - CHECK card card_fri04_mercer_now.json: Cranbourne R8 Can't Be Reel: card $15 against $13 at the last pull
 - CHECK card card_sat05_mercer_now.json: prices are 1210 minutes old: pull again before it is posted
 - CHECK card card_sat05_mercer_now.json: Ballarat R5 Didn't Miss Many: card $11 against $9 at the last pull
 - CHECK card card_thu03_mercer_now.json: prices are 242 minutes old: pull again before it is posted
+
 
 
 
@@ -1621,9 +1681,11 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-03 08:40 (observe), from 2026-12-03: 0 would block, 2 to check, 0 notes
 - CHECK card card_sat05_mercer_now.json: prices are 968 minutes old: pull again before it is posted
 - CHECK card card_sat05_mercer_now.json: Ballarat R5 Didn't Miss Many: card $11 against $9 at the last pull
+
 
 
 
@@ -1738,10 +1800,12 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-02 16:33 (observe), from 2026-12-02: 0 would block, 3 to check, 0 notes
 - CHECK card card_sat05_mercer_now.json: Ballarat R5 Didn't Miss Many: card $11 against $9 at the last pull
 - CHECK card card_thu03_mercer_now.json: prices are 168 minutes old: pull again before it is posted
 - CHECK card card_wed02_mercer_now.json: prices are 168 minutes old: pull again before it is posted
+
 
 
 
@@ -1856,9 +1920,11 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-02 14:35 (observe), from 2026-12-02: 0 would block, 2 to check, 0 notes
 - CHECK card card_thu03_mercer_now.json: prices are 50 minutes old: pull again before it is posted
 - CHECK card card_wed02_mercer_now.json: prices are 50 minutes old: pull again before it is posted
+
 
 
 
@@ -1977,6 +2043,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-02 13:44 (observe), from 2026-12-02: 0 would block, 15 to check, 0 notes
 - CHECK card card_wed02_mercer_now.json: prices are 86 minutes old: pull again before it is posted
 - CHECK card card_wed02_mercer_now.json: Sandown R6 She's Got The Cash 2.53u is an open-book bet and is not on the card
@@ -1993,67 +2060,6 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 - CHECK settle card card_tue01_plain_open.json: Bendigo R5 Till Queen: card 1.50u at $8.83, record 1.84u at $11
 - CHECK settle card card_wed25_plain_open.json: Geelong R1 Subscription: card 1.29u at $17, record 1.29u at $19
 - CHECK settle card card_wed25_plain_open.json: Geelong R5 Chocolate Royal: card 1.37u at $15.33, record 1.37u at $17
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-## 2026-12-02 13:34 (observe), from 2026-12-02: 0 would block, 1 to check, 0 notes
-- CHECK card card_wed02_mercer_now.json: prices are 77 minutes old: pull again before it is posted
 
 
 
