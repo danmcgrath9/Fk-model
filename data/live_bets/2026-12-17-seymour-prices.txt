@@ -1,4 +1,4 @@
-# Seymour Thu 17 Dec, official going, final fields; no market yet; PROVISIONAL: 10 runners without a rider
+# Seymour Thu 17 Dec, official going, final fields; no market yet; PROVISIONAL: 3 runners without a rider
 1, Code, 0, 0
 1, The Old Man, 0, 0
 1, Spirit Of Omaha, 0, 0
@@ -48,7 +48,6 @@
 4, Street Smart Boy, 0, 0
 4, Lake Moraine, SCR
 4, Stunning Kitty, 0, 0
-4, Vivid Legend, SCR
 5, San Marco, 0, 0
 5, Under The Hat, 0, 0
 5, Fisherman's Beach, 0, 0

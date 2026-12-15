@@ -47,7 +47,6 @@
 4|8|Street Smart Boy|False|False
 4|14|Lake Moraine|True|False
 4|9|Stunning Kitty|False|False
-4|13|Vivid Legend|True|False
 5|5|San Marco|False|False
 5|9|Under The Hat|False|False
 5|2|Fisherman's Beach|False|False
