@@ -1,0 +1,114 @@
+# Seymour Thu 17 Dec, official going, final fields; no market yet; PROVISIONAL: 3 runners without a rider
+1, Code, 0, 0
+1, The Old Man, 0, 0
+1, Spirit Of Omaha, 0, 0
+1, Full Of Knowledge, 0, 0
+1, Disorganised, 0, 0
+1, Altadena, 0, 0
+1, Toronado Prince, 0, 0
+1, Big Lap, 0, 0
+1, Betterbehomesoon, 0, 0
+1, Majestic Son, 0, 0
+1, Caxton Street, 0, 0
+1, Empire Belle, 0, 0
+2, Cindy Lou, 0, 0
+2, Artemis Too, 0, 0
+2, The Cleaning Maid, 0, 0
+2, Mareenya, 0, 0
+2, Magna Peak, 0, 0
+2, Spellbinding, 0, 0
+2, Miss Sherlock, 0, 0
+2, Aerial Wonder, 0, 0
+3, All Chips In, SCR
+3, Jezebel Jenni, 0, 0
+3, Carry Trade, 0, 0
+3, Ottolenghi, 0, 0
+3, Tufflee, 0, 0
+3, Ardrossi, 0, 0
+3, Gallantry, 0, 0
+3, Another Pothole, 0, 0
+3, Big Hero, 0, 0
+3, Achy Breaky Heart, 0, 0
+3, Ariki, 0, 0
+3, Slugger, 0, 0
+3, Roses For Rita, SCR
+3, Superwill, 0, 0
+4, Scorpion, 0, 0
+4, Angel Don't Cry, 0, 0
+4, Asami, 0, 0
+4, Irish Master, SCR
+4, Just Stay, 0, 0
+4, Erupt, 0, 0
+4, Seinfeld, 0, 0
+4, Grey Flyer, SCR
+4, Jenni Valentina, 0, 0
+4, Dissident Woods, 0, 0
+4, Frankel's Word, 0, 0
+4, Snowpro, 0, 0
+4, Street Smart Boy, 0, 0
+4, Lake Moraine, SCR
+4, Stunning Kitty, 0, 0
+5, San Marco, 0, 0
+5, Under The Hat, 0, 0
+5, Fisherman's Beach, 0, 0
+5, Late Harvest, 0, 0
+5, Forrest Gump, SCR
+5, Fearless Monarch, SCR
+5, No Overtaking, 0, 0
+5, Luvya Mumma, 0, 0
+5, There Were Roses, 0, 0
+5, Watt On Earth, 0, 0
+5, French Gift, 0, 0
+5, Posh Diamante, SCR
+5, King Maywin, SCR
+5, Montesquieu, 0, 0
+5, Fullboardsupport, 0, 0
+5, Subscription, 0, 0
+6, Jazz Affair, 0, 0
+6, Delta Sky, 0, 0
+6, Short Reply, 0, 0
+6, Lots Of Time, 0, 0
+6, Doubtfree, 0, 0
+6, Just Jenni, 0, 0
+6, Swing Your Magic, 0, 0
+6, Coronation Turbo, SCR
+6, Ole Daze, SCR
+6, Share The Music, SCR
+6, Heiwana Tamashi, 0, 0
+6, Perfect Night, 0, 0
+6, Circus Lights, 0, 0
+6, Goodness, SCR
+6, I'm Confused, 0, 0
+6, Fyreline, 0, 0
+7, Raging Monkey, SCR
+7, El Salto, SCR
+7, Over Shady, 0, 0
+7, Upinthecity, 0, 0
+7, Jumpin' Jewellette, 0, 0
+7, Boudica Warrior, SCR
+7, Prandium Tempus, 0, 0
+7, Up The Front, 0, 0
+7, Just Think Twice, 0, 0
+7, Bronco Revolution, 0, 0
+7, Master Taj, SCR
+7, Works Dirty, 0, 0
+7, Eeny Meeny, 0, 0
+7, Flying Awasita, 0, 0
+7, Invincible Lover, 0, 0
+7, Long Island Oyster, 0, 0
+8, Snappy Secret, SCR
+8, Lim's Ida, 0, 0
+8, Shalailed, 0, 0
+8, Loving Mandy, 0, 0
+8, Deadly Force, SCR
+8, Spirit Of Jo, 0, 0
+8, Oceanella, SCR
+8, Mystic Reign, 0, 0
+8, Shapenapit, 0, 0
+8, Yuki, 0, 0
+8, Hyper Ballad, 0, 0
+8, Layla, 0, 0
+8, Yukaina, 0, 0
+8, Whiskey Joe, 0, 0
+8, Bonus Season, 0, 0
+8, Lift Net, SCR

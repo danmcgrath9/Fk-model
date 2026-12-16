@@ -3,13 +3,13 @@
 1|11|Spirit Of Omaha|False|False
 1|3|Full Of Knowledge|False|False
 1|2|Disorganised|False|False
-1|10|Altadena|False|False
+1|10|Altadena|False|True
 1|5|Toronado Prince|False|False
 1|7|Big Lap|False|False
-1|6|Betterbehomesoon|False|False
+1|6|Betterbehomesoon|False|True
 1|9|Majestic Son|False|False
 1|8|Caxton Street|False|False
-1|12|Empire Belle|False|False
+1|12|Empire Belle|False|True
 2|3|Cindy Lou|False|False
 2|2|Artemis Too|False|False
 2|8|The Cleaning Maid|False|False
@@ -18,96 +18,97 @@
 2|7|Spellbinding|False|False
 2|6|Miss Sherlock|False|False
 2|1|Aerial Wonder|False|False
-3|14|All Chips In|True|False
+3|14|All Chips In|True|True
 3|11|Jezebel Jenni|False|False
 3|10|Carry Trade|False|False
 3|12|Ottolenghi|False|False
 3|9|Tufflee|False|False
 3|3|Ardrossi|False|False
-3|6|Gallantry|False|False
+3|6|Gallantry|False|True
 3|2|Another Pothole|False|False
-3|5|Big Hero|False|False
+3|5|Big Hero|False|True
 3|1|Achy Breaky Heart|False|False
 3|4|Ariki|False|False
 3|7|Slugger|False|False
-3|13|Roses For Rita|True|False
+3|13|Roses For Rita|True|True
 3|8|Superwill|False|False
 4|3|Scorpion|False|False
 4|10|Angel Don't Cry|False|False
 4|11|Asami|False|False
 4|16|Irish Master|True|False
 4|2|Just Stay|False|False
-4|1|Erupt|False|False
+4|1|Erupt|False|True
 4|4|Seinfeld|False|False
-4|15|Grey Flyer|True|False
+4|15|Grey Flyer|True|True
 4|12|Jenni Valentina|False|False
-4|5|Dissident Woods|False|False
+4|5|Dissident Woods|False|True
 4|6|Frankel's Word|False|False
 4|7|Snowpro|False|False
 4|8|Street Smart Boy|False|False
 4|14|Lake Moraine|True|False
 4|9|Stunning Kitty|False|False
+4|13|Vivid Legend|True|True
 5|5|San Marco|False|False
 5|9|Under The Hat|False|False
 5|2|Fisherman's Beach|False|False
 5|3|Late Harvest|False|False
-5|14|Forrest Gump|True|False
+5|14|Forrest Gump|True|True
 5|13|Fearless Monarch|True|False
-5|11|No Overtaking|False|False
-5|12|Luvya Mumma|False|False
+5|11|No Overtaking|False|True
+5|12|Luvya Mumma|False|True
 5|10|There Were Roses|False|False
 5|8|Watt On Earth|False|False
 5|4|French Gift|False|False
 5|15|Posh Diamante|True|False
-5|16|King Maywin|True|False
+5|16|King Maywin|True|True
 5|1|Montesquieu|False|False
 5|6|Fullboardsupport|False|False
 5|7|Subscription|False|False
 6|5|Jazz Affair|False|False
 6|9|Delta Sky|False|False
 6|8|Short Reply|False|False
-6|10|Lots Of Time|False|False
+6|10|Lots Of Time|False|True
 6|2|Doubtfree|False|False
 6|6|Just Jenni|False|False
-6|3|Swing Your Magic|False|False
-6|15|Coronation Turbo|True|False
+6|3|Swing Your Magic|False|True
+6|15|Coronation Turbo|True|True
 6|14|Ole Daze|True|False
-6|16|Share The Music|True|False
+6|16|Share The Music|True|True
 6|1|Heiwana Tamashi|False|False
-6|11|Perfect Night|False|False
+6|11|Perfect Night|False|True
 6|7|Circus Lights|False|False
-6|13|Goodness|True|False
-6|12|I'm Confused|False|False
+6|13|Goodness|True|True
+6|12|I'm Confused|False|True
 6|4|Fyreline|False|False
-7|15|Raging Monkey|True|False
+7|15|Raging Monkey|True|True
 7|13|El Salto|True|False
 7|9|Over Shady|False|False
 7|11|Upinthecity|False|False
-7|12|Jumpin' Jewellette|False|False
+7|12|Jumpin' Jewellette|False|True
 7|14|Boudica Warrior|True|False
 7|6|Prandium Tempus|False|False
 7|3|Up The Front|False|False
 7|2|Just Think Twice|False|False
 7|10|Bronco Revolution|False|False
-7|16|Master Taj|True|False
+7|16|Master Taj|True|True
 7|7|Works Dirty|False|False
 7|1|Eeny Meeny|False|False
 7|5|Flying Awasita|False|False
 7|8|Invincible Lover|False|False
-7|4|Long Island Oyster|False|False
+7|4|Long Island Oyster|False|True
 8|16|Snappy Secret|True|False
-8|1|Lim's Ida|False|False
+8|1|Lim's Ida|False|True
 8|4|Shalailed|False|False
 8|7|Loving Mandy|False|False
-8|13|Deadly Force|True|False
+8|13|Deadly Force|True|True
 8|9|Spirit Of Jo|False|False
 8|15|Oceanella|True|False
 8|3|Mystic Reign|False|False
 8|12|Shapenapit|False|False
 8|6|Yuki|False|False
-8|11|Hyper Ballad|False|False
+8|11|Hyper Ballad|False|True
 8|8|Layla|False|False
 8|2|Yukaina|False|False
 8|5|Whiskey Joe|False|False
 8|10|Bonus Season|False|False
-8|14|Lift Net|True|False
+8|14|Lift Net|True|True

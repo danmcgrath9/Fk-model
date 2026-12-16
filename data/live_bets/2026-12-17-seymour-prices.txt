@@ -1,114 +1,115 @@
-# Seymour Thu 17 Dec, official going, final fields; no market yet; PROVISIONAL: 3 runners without a rider
-1, Code, 0, 0
-1, The Old Man, 0, 0
-1, Spirit Of Omaha, 0, 0
-1, Full Of Knowledge, 0, 0
-1, Disorganised, 0, 0
-1, Altadena, 0, 0
-1, Toronado Prince, 0, 0
-1, Big Lap, 0, 0
-1, Betterbehomesoon, 0, 0
-1, Majestic Son, 0, 0
-1, Caxton Street, 0, 0
-1, Empire Belle, 0, 0
-2, Cindy Lou, 0, 0
-2, Artemis Too, 0, 0
-2, The Cleaning Maid, 0, 0
-2, Mareenya, 0, 0
-2, Magna Peak, 0, 0
-2, Spellbinding, 0, 0
-2, Miss Sherlock, 0, 0
-2, Aerial Wonder, 0, 0
-3, All Chips In, SCR
-3, Jezebel Jenni, 0, 0
-3, Carry Trade, 0, 0
-3, Ottolenghi, 0, 0
-3, Tufflee, 0, 0
-3, Ardrossi, 0, 0
-3, Gallantry, 0, 0
-3, Another Pothole, 0, 0
-3, Big Hero, 0, 0
-3, Achy Breaky Heart, 0, 0
-3, Ariki, 0, 0
-3, Slugger, 0, 0
+# Seymour Thu 17 Dec, official going, final fields; market open in R1,2,3,4,5,6,7,8; PROVISIONAL: 1 runners without a rider
+1, Code, 6.50, 6.50, fk_open 6.00 tab_open 6
+1, The Old Man, 14.00, 14.00, fk_open 11.00 tab_open 11
+1, Spirit Of Omaha, 91.00, 91.00, fk_open 51.00 tab_open 51
+1, Full Of Knowledge, 101.00, 101.00, fk_open 101.00 tab_open 101
+1, Disorganised, 9.00, 9.00, fk_open 14.33 tab_open 16
+1, Altadena, SCR, fk_open 11.00
+1, Toronado Prince, 35.00, 35.00, fk_open 26.00 tab_open 26
+1, Big Lap, 3.10, 3.10, fk_open 5.00 tab_open 5
+1, Betterbehomesoon, SCR
+1, Majestic Son, 2.30, 2.30, fk_open 3.10 tab_open 3.1
+1, Caxton Street, 14.00, 14.00, fk_open 8.75 tab_open 8.5
+1, Empire Belle, SCR, last 10.00, fk_open 11.00
+2, Cindy Lou, 31.00, 31.00, fk_open 51.00 tab_open 51
+2, Artemis Too, 71.00, 71.00, fk_open 26.00 tab_open 26
+2, The Cleaning Maid, 29.00, 29.00, fk_open 34.00 tab_open 34
+2, Mareenya, 9.50, 9.50, fk_open 4.60 tab_open 4.6
+2, Magna Peak, 9.00, 9.00, fk_open 6.00 tab_open 6
+2, Spellbinding, 41.00, 41.00, fk_open 34.00 tab_open 34
+2, Miss Sherlock, 2.90, 2.90, fk_open 2.00 tab_open 2
+2, Aerial Wonder, 1.80, 1.80, fk_open 3.20 tab_open 3.2
+3, All Chips In, SCR, last 126.00, fk_open 126.00
+3, Jezebel Jenni, 151.00, 151.00, fk_open 71.00 tab_open 71
+3, Carry Trade, 7.50, 7.50, fk_open 7.00 tab_open 7
+3, Ottolenghi, 2.60, 2.60, fk_open 2.50 tab_open 2.5
+3, Tufflee, 7.50, 7.50, fk_open 5.00 tab_open 5
+3, Ardrossi, 4.80, 4.80, fk_open 11.00 tab_open 11
+3, Gallantry, SCR, last 13.00, fk_open 19.00
+3, Another Pothole, 81.00, 81.00, fk_open 51.00 tab_open 51
+3, Big Hero, SCR, fk_open 19.00
+3, Achy Breaky Heart, 17.00, 17.00, fk_open 8.00 tab_open 8
+3, Ariki, 11.00, 11.00, fk_open 19.00 tab_open 19
+3, Slugger, 7.00, 7.00, fk_open 8.00 tab_open 8
 3, Roses For Rita, SCR
-3, Superwill, 0, 0
-4, Scorpion, 0, 0
-4, Angel Don't Cry, 0, 0
-4, Asami, 0, 0
-4, Irish Master, SCR
-4, Just Stay, 0, 0
-4, Erupt, 0, 0
-4, Seinfeld, 0, 0
-4, Grey Flyer, SCR
-4, Jenni Valentina, 0, 0
-4, Dissident Woods, 0, 0
-4, Frankel's Word, 0, 0
-4, Snowpro, 0, 0
-4, Street Smart Boy, 0, 0
-4, Lake Moraine, SCR
-4, Stunning Kitty, 0, 0
-5, San Marco, 0, 0
-5, Under The Hat, 0, 0
-5, Fisherman's Beach, 0, 0
-5, Late Harvest, 0, 0
-5, Forrest Gump, SCR
-5, Fearless Monarch, SCR
-5, No Overtaking, 0, 0
-5, Luvya Mumma, 0, 0
-5, There Were Roses, 0, 0
-5, Watt On Earth, 0, 0
-5, French Gift, 0, 0
-5, Posh Diamante, SCR
-5, King Maywin, SCR
-5, Montesquieu, 0, 0
-5, Fullboardsupport, 0, 0
-5, Subscription, 0, 0
-6, Jazz Affair, 0, 0
-6, Delta Sky, 0, 0
-6, Short Reply, 0, 0
-6, Lots Of Time, 0, 0
-6, Doubtfree, 0, 0
-6, Just Jenni, 0, 0
-6, Swing Your Magic, 0, 0
-6, Coronation Turbo, SCR
-6, Ole Daze, SCR
-6, Share The Music, SCR
-6, Heiwana Tamashi, 0, 0
-6, Perfect Night, 0, 0
-6, Circus Lights, 0, 0
-6, Goodness, SCR
-6, I'm Confused, 0, 0
-6, Fyreline, 0, 0
-7, Raging Monkey, SCR
-7, El Salto, SCR
-7, Over Shady, 0, 0
-7, Upinthecity, 0, 0
-7, Jumpin' Jewellette, 0, 0
-7, Boudica Warrior, SCR
-7, Prandium Tempus, 0, 0
-7, Up The Front, 0, 0
-7, Just Think Twice, 0, 0
-7, Bronco Revolution, 0, 0
-7, Master Taj, SCR
-7, Works Dirty, 0, 0
-7, Eeny Meeny, 0, 0
-7, Flying Awasita, 0, 0
-7, Invincible Lover, 0, 0
-7, Long Island Oyster, 0, 0
-8, Snappy Secret, SCR
-8, Lim's Ida, 0, 0
-8, Shalailed, 0, 0
-8, Loving Mandy, 0, 0
-8, Deadly Force, SCR
-8, Spirit Of Jo, 0, 0
-8, Oceanella, SCR
-8, Mystic Reign, 0, 0
-8, Shapenapit, 0, 0
-8, Yuki, 0, 0
-8, Hyper Ballad, 0, 0
-8, Layla, 0, 0
-8, Yukaina, 0, 0
-8, Whiskey Joe, 0, 0
-8, Bonus Season, 0, 0
-8, Lift Net, SCR
+3, Superwill, 13.00, 13.00, fk_open 19.00 tab_open 19
+4, Scorpion, 15.00, 15.00, fk_open 11.00 tab_open 11
+4, Angel Don't Cry, 151.00, 151.00, fk_open 51.00 tab_open 51
+4, Asami, 15.00, 15.00, fk_open 7.50 tab_open 7.5
+4, Irish Master, 51.00, 51.00, fk_open 126.00 tab_open 126
+4, Just Stay, 71.00, 71.00, fk_open 51.00 tab_open 51
+4, Erupt, SCR, fk_open 15.00
+4, Seinfeld, 2.45, 2.45, fk_open 2.30 tab_open 2.3
+4, Grey Flyer, SCR, fk_open 11.00
+4, Jenni Valentina, 3.40, 3.40, fk_open 11.00 tab_open 11
+4, Dissident Woods, SCR, last 8.00, fk_open 7.50
+4, Frankel's Word, 7.00, 7.00, fk_open 5.50 tab_open 5.5
+4, Snowpro, 8.50, 8.50, fk_open 15.00 tab_open 15
+4, Street Smart Boy, 17.00, 17.00, fk_open 11.00 tab_open 11
+4, Lake Moraine, 31.00, 31.00, fk_open 15.00 tab_open 15
+4, Stunning Kitty, 81.00, 81.00, fk_open 81.00 tab_open 81
+4, Vivid Legend, SCR
+5, San Marco, 15.00, 15.00, fk_open 17.00 tab_open 17
+5, Under The Hat, 67.00, 67.00, fk_open 23.00 tab_open 23
+5, Fisherman's Beach, 8.50, 8.50, fk_open 10.00 tab_open 10
+5, Late Harvest, 21.00, 21.00, fk_open 13.00 tab_open 13
+5, Forrest Gump, SCR, fk_open 34.00
+5, Fearless Monarch, 8.00, 8.00, fk_open 11.00 tab_open 11
+5, No Overtaking, SCR, last 7.50, fk_open 10.00
+5, Luvya Mumma, SCR, fk_open 13.00
+5, There Were Roses, 8.50, 8.50, fk_open 8.00 tab_open 8
+5, Watt On Earth, 31.00, 31.00, fk_open 26.00 tab_open 26
+5, French Gift, 11.00, 11.00, fk_open 7.00 tab_open 7
+5, Posh Diamante, 11.00, 11.00, fk_open 8.00 tab_open 8
+5, King Maywin, SCR, fk_open 6.00
+5, Montesquieu, 4.00, 4.00, fk_open 3.50 tab_open 3.5
+5, Fullboardsupport, 5.50, 5.50, fk_open 7.00 tab_open 7
+5, Subscription, 13.00, 13.00, fk_open 7.00 tab_open 7
+6, Jazz Affair, 20.00, 20.00, fk_open 26.00 tab_open 26
+6, Delta Sky, 18.00, 18.00, fk_open 41.00 tab_open 41
+6, Short Reply, 41.00, 41.00, fk_open 41.00 tab_open 41
+6, Lots Of Time, SCR, last 8.50, fk_open 7.50
+6, Doubtfree, 10.00, 10.00, fk_open 7.50 tab_open 7.5
+6, Just Jenni, 6.00, 6.00, fk_open 11.00 tab_open 11
+6, Swing Your Magic, SCR, last 26.00, fk_open 26.00
+6, Coronation Turbo, SCR, fk_open 26.00
+6, Ole Daze, 5.50, 5.50, fk_open 11.00 tab_open 11
+6, Share The Music, SCR, fk_open 11.00
+6, Heiwana Tamashi, 4.00, 4.00, fk_open 4.40 tab_open 4.4
+6, Perfect Night, SCR, fk_open 5.50
+6, Circus Lights, 3.20, 3.20, fk_open 3.90 tab_open 3.9
+6, Goodness, SCR, last 8.50, fk_open 11.00
+6, I'm Confused, SCR, fk_open 8.50
+6, Fyreline, 10.00, 10.00, fk_open 15.00 tab_open 15
+7, Raging Monkey, SCR, fk_open 59.33
+7, El Salto, 81.00, 81.00, fk_open 49.00 tab_open 71
+7, Over Shady, 14.00, 14.00, fk_open 7.50 tab_open 7.5
+7, Upinthecity, 151.00, 151.00, fk_open 101.00 tab_open 101
+7, Jumpin' Jewellette, SCR
+7, Boudica Warrior, 151.00, 151.00, fk_open 106.00 tab_open 126
+7, Prandium Tempus, 21.00, 21.00, fk_open 37.50 tab_open 41
+7, Up The Front, 12.00, 12.00, fk_open 10.00 tab_open 10
+7, Just Think Twice, 51.00, 51.00, fk_open 23.00 tab_open 23
+7, Bronco Revolution, 10.00, 10.00, fk_open 10.00 tab_open 10
+7, Master Taj, SCR, fk_open 3.53
+7, Works Dirty, 13.00, 13.00, fk_open 14.00 tab_open 14
+7, Eeny Meeny, 2.30, 2.30, fk_open 3.30 tab_open 3.3
+7, Flying Awasita, 7.50, 7.50, fk_open 23.00 tab_open 23
+7, Invincible Lover, 4.80, 4.80, fk_open 3.70 tab_open 3.7
+7, Long Island Oyster, SCR, fk_open 5.50
+8, Snappy Secret, 81.00, 81.00, fk_open 51.00 tab_open 51
+8, Lim's Ida, SCR
+8, Shalailed, 126.00, 126.00, fk_open 23.00 tab_open 23
+8, Loving Mandy, 101.00, 101.00, fk_open 41.00 tab_open 41
+8, Deadly Force, SCR, last 13.00, fk_open 15.00
+8, Spirit Of Jo, 91.00, 91.00, fk_open 41.00 tab_open 41
+8, Oceanella, 26.00, 26.00, fk_open 13.50 tab_open 13
+8, Mystic Reign, 91.00, 91.00, fk_open 23.00 tab_open 23
+8, Shapenapit, 71.00, 71.00, fk_open 21.00 tab_open 21
+8, Yuki, 2.70, 2.70, fk_open 5.40 tab_open 6
+8, Hyper Ballad, SCR, fk_open 24.50
+8, Layla, 2.80, 2.80, fk_open 3.15 tab_open 3.1
+8, Yukaina, 8.00, 8.00, fk_open 7.00 tab_open 7
+8, Whiskey Joe, 4.80, 4.80, fk_open 4.10 tab_open 4
+8, Bonus Season, 17.00, 17.00, fk_open 5.00 tab_open 5
+8, Lift Net, SCR, last 21.00, fk_open 15.00
