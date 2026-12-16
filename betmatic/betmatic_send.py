@@ -109,6 +109,11 @@ def vnorm(s) -> str:
     return re.sub(r"[^a-z]", "", re.sub(r"^\s*the\s+", "", str(s).lower()))
 
 
+# Form King's name for a venue -> the name TAB and BetMatic use (17 Dec 2026: Yarra Valley Fri 18 Dec, the first time the
+# venue was sent, skipped all 108 orders as "YARRA GLEN ... not in BetMatic's race schedule").
+VENUE_ALIASES = {"yarraglen": "yarravalley"}
+
+
 def skip_reason(prob: str) -> str:
     """A skip's kind, naming no runner (for --quiet's counts)."""
     for key, kind in (("not in BetMatic's race schedule", "race not in BetMatic's schedule"),
@@ -214,13 +219,20 @@ def send(a):
             by_norm.setdefault((vnorm(c.get("name", "")), *k), []).append(c)
     norm = lambda s: re.sub(r"[^a-z0-9]", "", str(s).lower())
 
+    venues_said = set()
+
     def race_problem(o, body):
         c = on_day.get((body["competition"], body["event_number"], o["date"]))
-        alias = by_norm.get((vnorm(body["competition"]), body["event_number"], o["date"]), [])
+        vn = vnorm(body["competition"])
+        alias = (by_norm.get((vn, body["event_number"], o["date"]), [])
+                 or by_norm.get((VENUE_ALIASES.get(vn, vn), body["event_number"], o["date"]), []))
         if c is None and len(alias) == 1:            # the same venue under BetMatic's own name (one match only)
             c = alias[0]
             body["competition"] = str(c.get("name", "")).upper()
         if c is None:
+            if o["date"] not in venues_said:   # once a day: the venues BetMatic does hold that day, to fix a name
+                venues_said.add(o["date"])
+                say(f"BetMatic's schedule on {o['date']}: " + ", ".join(sorted({n for n, _, d_ in on_day if d_ == o['date']})))
             return f"{body['competition']} R{body['event_number']} on {o['date']} is not in BetMatic's race schedule"
         nums = [x.strip() for x in str(c.get("runners", "")).split(",")]
         names = str(c.get("runner_names", "")).split("#&#")
