@@ -94,7 +94,7 @@ def check(a):
     print(f"readiness: {r.get('problems')} problem(s), {r.get('bot_session_running')} bot machine(s) connected, "
           f"{r.get('accounts_running')} session(s) running. {r.get('bot_session_note', '')} {r.get('bot_version_note', '')}".rstrip())
     for x in bm.get("/account/connect_activity/", page_size=5).get("results", [])[:5]:
-        print(f"  bot {x.get('session_nickname')}: {x.get('note')} at {x.get('created_at')}")
+        print(f"  bot: {x.get('note')} at {x.get('created_at')}")   # the nickname names the account holder: never printed
     want = getattr(a, "bookie", "TAB")
     tab = [b for b in bm.get_all("/bookie/names/") if str(b.get("title", "")).strip().lower() == want.lower()]
     print("bookmaker:", tab[0] if tab else f"{want!r} not found by title")
