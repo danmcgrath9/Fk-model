@@ -94,7 +94,6 @@
 9|10|Glisk|False|False
 9|8|Astiquer|False|False
 9|14|Emanating|True|False
-9|15|Blaze Away|True|False
 9|5|Wonboyn|False|False
 9|9|Incoherent|False|False
 9|6|Brickendon|False|False
