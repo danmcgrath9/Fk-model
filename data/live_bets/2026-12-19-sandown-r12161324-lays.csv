@@ -1,0 +1,104 @@
+race,horse,ours,lay_if_bsp_at_least,lay_if_bsp_at_most,price_now,note,band
+1,Options,7.22,11.55,12,0,,8-12
+1,Options,7.22,15.00,40,0,,15-40
+1,Overactive,7.88,15.00,40,0,,15-40
+1,Cooly,8.11,15.00,40,0,,15-40
+1,Skippers Canyon,8.75,15.00,40,0,,15-40
+1,Oak Beach,9.23,15.00,40,0,,15-40
+1,Revolver,10.28,15.42,40,0,,15-40
+1,Alexander Thegreat,15.67,23.51,40,0,,15-40
+1,Make It Sweet,16.24,24.37,40,0,,15-40
+1,Rogan,18.93,28.40,40,0,,15-40
+1,Coco Jen,22.99,34.49,40,0,,15-40
+1,First Encounter,23.03,34.54,40,0,,15-40
+2,Gazerati,3.09,8.00,12,0,,8-12
+2,Gazerati,3.09,15.00,40,0,,15-40
+2,Loft Vega,4.22,8.00,12,0,,8-12
+2,Loft Vega,4.22,15.00,40,0,,15-40
+2,Kings Reflection,9.36,15.00,40,0,,15-40
+2,Till Queen,15.39,23.08,40,0,,15-40
+2,Santa Ana Moon,22.58,33.87,40,0,,15-40
+2,Buthelezi,23.96,35.94,40,0,,15-40
+3,Somewhere,2.94,8.00,12,0,,8-12
+3,Somewhere,2.94,15.00,40,0,,15-40
+3,No Fuss,3.78,8.00,12,0,,8-12
+3,No Fuss,3.78,15.00,40,0,,15-40
+3,Placo,11.07,16.61,40,0,,15-40
+3,Two Wolves,11.73,17.59,40,0,,15-40
+3,Nearing Liberty,18.85,28.28,40,0,,15-40
+3,Impulsive Reaction,20.71,31.06,40,0,,15-40
+3,Chase Your Dreams,24.92,37.38,40,0,,15-40
+4,Darn Spicy,2.09,8.00,12,0,,8-12
+4,Darn Spicy,2.09,15.00,40,0,,15-40
+4,Silk'n'deal,6.33,10.13,12,0,first starter: excluded,8-12
+4,Silk'n'deal,6.33,15.00,40,0,first starter: excluded,15-40
+4,Bronco,8.59,15.00,40,0,first starter: excluded,15-40
+4,Blingaling,12.07,18.10,40,0,,15-40
+4,Opalite Dancer,16.07,24.10,40,0,first starter: excluded,15-40
+4,Duke Of Sutherland,23.15,34.73,40,0,first starter: excluded,15-40
+4,Pickup,26.57,39.86,40,0,first starter: excluded,15-40
+5,Give It A Year,3.90,8.00,12,0,,8-12
+5,Give It A Year,3.90,15.00,40,0,,15-40
+5,Sunbliss,6.44,10.31,12,0,,8-12
+5,Sunbliss,6.44,15.00,40,0,,15-40
+5,Oceans Blue,6.51,10.42,12,0,,8-12
+5,Oceans Blue,6.51,15.00,40,0,,15-40
+5,Tale Of Genji,9.24,15.00,40,0,,15-40
+5,Mistressof Mayfair,11.66,17.48,40,0,,15-40
+5,Mountjoy,14.65,21.98,40,0,,15-40
+5,Stakes,15.44,23.17,40,0,,15-40
+5,Pinamilloy,18.31,27.47,40,0,,15-40
+6,Our Justify,4.36,8.00,12,0,,8-12
+6,Our Justify,4.36,15.00,40,0,,15-40
+6,Carriedo,5.46,8.73,12,0,,8-12
+6,Carriedo,5.46,15.00,40,0,,15-40
+6,Davida,6.28,10.06,12,0,,8-12
+6,Davida,6.28,15.00,40,0,,15-40
+6,Regal Tycoon,10.21,15.31,40,0,,15-40
+6,Legacy Bay,11.61,17.42,40,0,,15-40
+6,La Belle Grande,13.38,20.07,40,0,,15-40
+6,Russian Choice,13.87,20.81,40,0,,15-40
+6,Escarpa,23.25,34.87,40,0,,15-40
+7,Desert Whisper,5.97,9.55,12,0,,8-12
+7,Desert Whisper,5.97,15.00,40,0,,15-40
+7,Behaviour,7.31,11.70,12,0,,8-12
+7,Behaviour,7.31,15.00,40,0,,15-40
+7,You're Two Vain,7.50,15.00,40,0,,15-40
+7,Tennessee Spirit,7.55,15.00,40,0,,15-40
+7,Samangu,9.90,15.00,40,0,,15-40
+7,Salsa Fellow,10.63,15.95,40,0,,15-40
+7,Chinqui,11.29,16.94,40,0,,15-40
+7,Major Share,11.64,17.46,40,0,,15-40
+7,Philosopher,23.48,35.22,40,0,,15-40
+8,Tornado Valley,2.97,8.00,12,0,,8-12
+8,Tornado Valley,2.97,15.00,40,0,,15-40
+8,Jimmy Recard,4.84,8.00,12,0,,8-12
+8,Jimmy Recard,4.84,15.00,40,0,,15-40
+8,Aston,10.21,15.31,40,0,,15-40
+8,Farcited,11.21,16.81,40,0,,15-40
+8,Catwalk Icon,14.61,21.91,40,0,,15-40
+8,Front Page Edition,16.69,25.03,40,0,,15-40
+8,Lucky Lucky Boom,19.93,29.90,40,0,,15-40
+8,Celestial Blue,26.09,39.14,40,0,,15-40
+9,Sulek,3.49,8.00,12,0,,8-12
+9,Sulek,3.49,15.00,40,0,,15-40
+9,Bel Mezyaan,4.43,8.00,12,0,,8-12
+9,Bel Mezyaan,4.43,15.00,40,0,,15-40
+9,King Tut,6.56,10.50,12,0,,8-12
+9,King Tut,6.56,15.00,40,0,,15-40
+9,Rosa Aotearoa,7.33,11.73,12,0,,8-12
+9,Rosa Aotearoa,7.33,15.00,40,0,,15-40
+9,Grid Girl,13.46,20.19,40,0,,15-40
+9,Until Valhalla,21.33,32.00,40,0,,15-40
+9,Currawood,21.64,32.47,40,0,,15-40
+10,Yes Yoshi,4.19,8.00,12,0,,8-12
+10,Yes Yoshi,4.19,15.00,40,0,,15-40
+10,Esmahli,4.26,8.00,12,0,,8-12
+10,Esmahli,4.26,15.00,40,0,,15-40
+10,Danzsin,9.63,15.00,40,0,,15-40
+10,Highland Harley,16.77,25.16,40,0,,15-40
+10,Miewa,18.92,28.38,40,0,,15-40
+10,Big Sexy,20.24,30.35,40,0,,15-40
+10,Sussex Duchess,22.91,34.37,40,0,,15-40
+10,Hot Statement,24.04,36.06,40,0,,15-40
+10,Some People Callme,24.18,36.28,40,0,,15-40

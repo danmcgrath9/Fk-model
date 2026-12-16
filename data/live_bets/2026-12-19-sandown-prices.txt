@@ -1,4 +1,4 @@
-# Sandown Hillside Sat 19 Dec, official going, final fields; no market yet; PROVISIONAL: 9 runners without a rider
+# Sandown Hillside Sat 19 Dec, official going, final fields; no market yet; PROVISIONAL: 5 runners without a rider
 1, First Encounter, 0, 0
 1, Overactive, 0, 0
 1, Flag Flyer, 0, 0
@@ -43,7 +43,6 @@
 4, Duke Of Sutherland, 0, 0
 4, In Eutopia, 0, 0
 4, Opalite Dancer, 0, 0
-4, Volume, 0, 0
 4, Blingaling, 0, 0
 4, Darn Spicy, 0, 0
 4, Bronco, 0, 0
@@ -102,7 +101,6 @@
 10, Husk, 0, 0
 10, Sussex Duchess, 0, 0
 10, Sergeant Major, 0, 0
-10, Wingsandpropellers, 0, 0
 10, Big Sexy, 0, 0
 10, Sought After, 0, 0
 10, Hot Statement, 0, 0

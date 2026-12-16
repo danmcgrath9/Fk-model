@@ -32,7 +32,6 @@
 3|13|Hana Woo|True|False
 3|3|Mumbai Maharani|False|False
 3|8|Yakapna|False|False
-3|2|Lei|False|False
 3|1|Katie On The Edge|False|False
 3|7|Xtra Stylish|False|False
 3|11|Prestige Magic|False|False

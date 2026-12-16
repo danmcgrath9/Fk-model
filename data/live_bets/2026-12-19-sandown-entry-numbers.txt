@@ -42,7 +42,6 @@
 4|3|Duke Of Sutherland|False|False
 4|1|In Eutopia|False|False
 4|6|Opalite Dancer|False|False
-4|9|Volume|False|False
 4|5|Blingaling|False|False
 4|4|Darn Spicy|False|False
 4|2|Bronco|False|False
@@ -101,7 +100,6 @@
 10|8|Husk|False|False
 10|15|Sussex Duchess|False|False
 10|3|Sergeant Major|False|False
-10|10|Wingsandpropellers|False|False
 10|11|Big Sexy|False|False
 10|5|Sought After|False|False
 10|7|Hot Statement|False|False

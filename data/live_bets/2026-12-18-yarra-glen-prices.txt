@@ -1,4 +1,4 @@
-# Yarra Valley Fri 18 Dec, official going, final fields; no market yet; PROVISIONAL: 28 runners without a rider; PAPER ONLY (the model has 62 races at this venue, 0 since the 3 Jun holdout)
+# Yarra Valley Fri 18 Dec, official going, final fields; no market yet; PROVISIONAL: 3 runners without a rider; PAPER ONLY (the model has 62 races at this venue, 0 since the 3 Jun holdout)
 1, Unstirred, 0, 0
 1, Berardo, 0, 0
 1, Hattitude, 0, 0
@@ -33,7 +33,6 @@
 3, Hana Woo, SCR
 3, Mumbai Maharani, 0, 0
 3, Yakapna, 0, 0
-3, Lei, 0, 0
 3, Katie On The Edge, 0, 0
 3, Xtra Stylish, 0, 0
 3, Prestige Magic, 0, 0
