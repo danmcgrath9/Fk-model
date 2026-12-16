@@ -1,8 +1,8 @@
 {
  "role": "challenger",
  "holdout_kl": 0.0824,
- "races": "5671 2026-12-15",
- "trained_through": "2026-12-15",
- "trained_utc": "2026-12-15T17:45Z",
+ "races": "5676 2026-12-16",
+ "trained_through": "2026-12-16",
+ "trained_utc": "2026-12-16T11:35Z",
  "note": "holdout KL is a did-anything-break check, not a comparison with the live model"
 }
