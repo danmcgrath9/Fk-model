@@ -1,0 +1,103 @@
+# Cranbourne Fri 18 Dec, official going, final fields; no market yet; PROVISIONAL: 20 runners without a rider
+1, Somnio, 0, 0
+1, Volume, 0, 0
+1, Causeway Kid, 0, 0
+1, Lewashaa, 0, 0
+1, Chifley Road, 0, 0
+1, Bronco, 0, 0
+2, No Qualms, 0, 0
+2, Little Impact, 0, 0
+2, Epponnee Rae, 0, 0
+2, Berry Smooth, 0, 0
+2, Idmiston, 0, 0
+2, Chalamet, 0, 0
+2, Hanna's List, 0, 0
+2, Slipp Inn, 0, 0
+2, Duchess Xenia, 0, 0
+2, Lifetime Ban, 0, 0
+2, Please Please Me, 0, 0
+3, Vino's Belle, 0, 0
+3, Fear The Impact, 0, 0
+3, Upcoming, 0, 0
+3, Russian Nights, 0, 0
+3, Torzannie, 0, 0
+3, Transmitting, 0, 0
+3, Blazing Ace, 0, 0
+3, Edge Of Wonder, 0, 0
+3, Dissident Woods, 0, 0
+3, Aquafy, 0, 0
+3, Transience, 0, 0
+3, Lake Moraine, 0, 0
+4, Pari Moi, 0, 0
+4, He's Our Boy, 0, 0
+4, All Chips In, 0, 0
+4, Alodie, 0, 0
+4, Chauhan, 0, 0
+4, Thinkyahot, 0, 0
+4, Shipping Steel, 0, 0
+4, Gallantry, 0, 0
+4, Just Say Thanks, 0, 0
+4, Fort Rock, 0, 0
+4, Lovers In Lights, 0, 0
+5, Magnoliah, 0, 0
+5, Mr Jameson, 0, 0
+5, What About Junior, 0, 0
+5, Stormblessed, 0, 0
+5, Toy Maker, SCR
+5, Excelamidas, 0, 0
+5, Optimus, 0, 0
+5, Lord Elrond, 0, 0
+5, Lumination, 0, 0
+5, Jenni The Scribe, 0, 0
+5, Seed Capital, 0, 0
+5, Iron Tycoon, 0, 0
+5, Zoushock, 0, 0
+6, Laura's Gold, 0, 0
+6, Magnolia Jewel, 0, 0
+6, Stahnado, 0, 0
+6, Vanlee, 0, 0
+6, Gattino Veloce, 0, 0
+6, Neotropical, 0, 0
+6, Angelic Rise, 0, 0
+6, Luna Vega, 0, 0
+7, Rick's Cafe, 0, 0
+7, Slane, 0, 0
+7, Avenues, 0, 0
+7, Maputo, 0, 0
+7, So Brave, 0, 0
+7, Chateau Dancer, SCR
+7, Pee Bee Noir, 0, 0
+7, High Heeled, 0, 0
+7, Soul Mistress, SCR
+7, Navy Heart, 0, 0
+7, Churchill Lane, 0, 0
+7, Iron Legacy, 0, 0
+7, Kurakka, 0, 0
+7, Helioson, 0, 0
+8, Shahin, 0, 0
+8, Deadly Force, 0, 0
+8, Alpine Fox, 0, 0
+8, Lightwatch, 0, 0
+8, Gabor, 0, 0
+8, Can't Be Reel, 0, 0
+8, Layla, 0, 0
+8, Very Torquee, 0, 0
+8, Cherry Hills, 0, 0
+8, Whiskey Joe, 0, 0
+8, Mistressof Mayfair, 0, 0
+8, All Wong Road, 0, 0
+9, Shubael, SCR
+9, Claymore Mine, 0, 0
+9, Queensbury, 0, 0
+9, Jamesjohno, 0, 0
+9, Princess Toro, 0, 0
+9, Salarae, 0, 0
+9, Glisk, 0, 0
+9, Astiquer, 0, 0
+9, Emanating, SCR
+9, Blaze Away, SCR
+9, Wonboyn, 0, 0
+9, Incoherent, 0, 0
+9, Brickendon, 0, 0
+9, Lathlain, 0, 0
+9, Cirque De Coco, 0, 0

@@ -1,0 +1,134 @@
+1|5|Unstirred|False|False
+1|1|Berardo|False|False
+1|8|Hattitude|False|False
+1|10|Lucky Leoni|False|False
+1|9|Li'l Tugs|False|False
+1|6|Actual|False|False
+1|2|El Pasaje|False|False
+1|7|Explosive Magic|False|False
+1|4|Supikaze|False|False
+1|3|Starshot|False|False
+2|7|Rockbourg|False|False
+2|5|Ravens Glow|False|False
+2|16|Doubt It's Love|True|False
+2|14|Help Her Wedgey|True|False
+2|15|Just Dusty|True|False
+2|8|Typhoon Chilli|False|False
+2|4|Prestige Maddy|False|False
+2|3|Hair Toss|False|False
+2|1|Chasing Atlantis|False|False
+2|6|Rhineglow|False|False
+2|2|Divine Bellini|False|False
+2|9|Brookelinda|False|False
+2|12|Thunder Dragon|False|False
+2|13|Ruska Belle|True|False
+2|10|Marbles|False|False
+2|11|Moore Hart|False|False
+3|16|Miss Lil|True|False
+3|4|Saraya|False|False
+3|5|Source Of Delight|False|False
+3|6|The Secret|False|False
+3|15|Think Sassy|True|False
+3|13|Hana Woo|True|False
+3|3|Mumbai Maharani|False|False
+3|8|Yakapna|False|False
+3|2|Lei|False|False
+3|1|Katie On The Edge|False|False
+3|7|Xtra Stylish|False|False
+3|11|Prestige Magic|False|False
+3|14|Chilly Sav|True|False
+3|12|Setfortakeoff|False|False
+3|10|Melbourne Miss|False|False
+3|9|Huntrix|False|False
+4|6|Shades Of Sheriff|False|False
+4|14|Ashoka Tano|True|False
+4|12|Ranselot|False|False
+4|3|Exceed And Believe|False|False
+4|7|Vadar|False|False
+4|1|Awaywiththepixies|False|False
+4|2|Brighthill|False|False
+4|5|Royal Business|False|False
+4|10|Crush Puppy|False|False
+4|4|Full Zoom|False|False
+4|15|Katiya|True|False
+4|11|Princess Of Sol|False|False
+4|13|Luminized|True|False
+4|9|Wollemi|False|False
+4|8|Volestain|False|False
+5|14|Satin Image|True|False
+5|6|Frank Express|False|False
+5|4|Our Smokeshow|False|False
+5|3|Gypsy Cove|False|False
+5|1|Patsy's Star|False|False
+5|10|Lika Wreckin' Ball|False|False
+5|15|Brassi Road|True|False
+5|12|Kaddari|False|False
+5|9|Reel Latino|False|False
+5|13|Sasterion|True|False
+5|11|African Grey|False|False
+5|8|Stole Him|False|False
+5|7|Sir Basil|False|False
+5|5|Prestige Geoffrey|False|False
+5|2|Our Pierro|False|False
+6|2|Diamanda|False|False
+6|15|Moose Jaw|True|False
+6|7|Lottaroc|False|False
+6|6|Cudmore Street|False|False
+6|10|Power Cable|False|False
+6|8|Elle Mcfearsome|False|False
+6|11|Swycho|False|False
+6|14|Sacred Ingot|True|False
+6|13|The Bantam|True|False
+6|16|Springer Time|True|False
+6|4|Morthan Efficient|False|False
+6|12|So You Excel|False|False
+6|3|Royal Heritage|False|False
+6|1|Aubaine|False|False
+6|5|Valedictorian|False|False
+6|9|Tiger Fox|False|False
+7|15|I'm Dynamite|True|False
+7|1|Captain Cat|False|False
+7|6|Count Of Toulouse|False|False
+7|9|Mutsuhito|False|False
+7|12|Mystic Rapture|False|False
+7|16|Littlebirdie|True|False
+7|13|Pensatore|True|False
+7|14|She Nailed It|True|False
+7|8|Clinger|False|False
+7|11|Sweater Girl|False|False
+7|4|Forest Jim|False|False
+7|2|Osaka Castle|False|False
+7|10|Posh Diamante|False|False
+7|7|Lotta City|False|False
+7|5|Weasel Sea|False|False
+8|8|Marlion's Dream|False|False
+8|2|Empressive Enuff|False|False
+8|14|Sunset Beauty|True|False
+8|9|White Bear|False|False
+8|3|Tango Jewel|False|False
+8|5|Written Royalty|False|False
+8|12|Bridgeitall|False|False
+8|4|Illuminance|False|False
+8|7|Strike Gold|False|False
+8|15|Amore Lunare|True|False
+8|16|Flux|True|False
+8|10|Vaafee|False|False
+8|13|Mordialloc Beach|True|False
+8|1|Big Big Knight|False|False
+8|11|Angelos|False|False
+8|6|Eternal Darkness|False|False
+9|2|Barnage|False|False
+9|14|Free To Play|True|False
+9|1|Ravenclaw|False|False
+9|15|Jumpin' Jewellette|True|False
+9|9|Time Bandit|False|False
+9|7|Simply Luscious|False|False
+9|8|Three Point Turn|False|False
+9|13|Flying Straz|True|False
+9|4|Miss Toronado|False|False
+9|3|Ottalaus|False|False
+9|5|Regal Vanguard|False|False
+9|6|Triple Salute|False|False
+9|10|Pacific Chill|False|False
+9|11|Divine Empress|False|False
+9|12|Valentina Girl|False|False

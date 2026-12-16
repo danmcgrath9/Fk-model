@@ -1,0 +1,102 @@
+1|4|Somnio|False|False
+1|6|Volume|False|False
+1|2|Causeway Kid|False|False
+1|3|Lewashaa|False|False
+1|5|Chifley Road|False|False
+1|1|Bronco|False|False
+2|9|No Qualms|False|False
+2|8|Little Impact|False|False
+2|4|Epponnee Rae|False|False
+2|1|Berry Smooth|False|False
+2|6|Idmiston|False|False
+2|2|Chalamet|False|False
+2|5|Hanna's List|False|False
+2|11|Slipp Inn|False|False
+2|3|Duchess Xenia|False|False
+2|7|Lifetime Ban|False|False
+2|10|Please Please Me|False|False
+3|9|Vino's Belle|False|False
+3|1|Fear The Impact|False|False
+3|3|Upcoming|False|False
+3|2|Russian Nights|False|False
+3|7|Torzannie|False|False
+3|8|Transmitting|False|False
+3|10|Blazing Ace|False|False
+3|6|Edge Of Wonder|False|False
+3|5|Dissident Woods|False|False
+3|4|Aquafy|False|False
+3|12|Transience|False|False
+3|11|Lake Moraine|False|False
+4|10|Pari Moi|False|False
+4|3|He's Our Boy|False|False
+4|1|All Chips In|False|False
+4|9|Alodie|False|False
+4|2|Chauhan|False|False
+4|5|Thinkyahot|False|False
+4|4|Shipping Steel|False|False
+4|7|Gallantry|False|False
+4|8|Just Say Thanks|False|False
+4|6|Fort Rock|False|False
+4|11|Lovers In Lights|False|False
+5|9|Magnoliah|False|False
+5|1|Mr Jameson|False|False
+5|3|What About Junior|False|False
+5|2|Stormblessed|False|False
+5|13|Toy Maker|True|False
+5|4|Excelamidas|False|False
+5|7|Optimus|False|False
+5|6|Lord Elrond|False|False
+5|11|Lumination|False|False
+5|10|Jenni The Scribe|False|False
+5|12|Seed Capital|False|False
+5|5|Iron Tycoon|False|False
+5|8|Zoushock|False|False
+6|8|Laura's Gold|False|False
+6|7|Magnolia Jewel|False|False
+6|3|Stahnado|False|False
+6|6|Vanlee|False|False
+6|2|Gattino Veloce|False|False
+6|5|Neotropical|False|False
+6|4|Angelic Rise|False|False
+6|1|Luna Vega|False|False
+7|6|Rick's Cafe|False|False
+7|1|Slane|False|False
+7|3|Avenues|False|False
+7|8|Maputo|False|False
+7|4|So Brave|False|False
+7|14|Chateau Dancer|True|False
+7|11|Pee Bee Noir|False|False
+7|12|High Heeled|False|False
+7|13|Soul Mistress|True|False
+7|5|Navy Heart|False|False
+7|9|Churchill Lane|False|False
+7|7|Iron Legacy|False|False
+7|2|Kurakka|False|False
+7|10|Helioson|False|False
+8|12|Shahin|False|False
+8|3|Deadly Force|False|False
+8|7|Alpine Fox|False|False
+8|4|Lightwatch|False|False
+8|5|Gabor|False|False
+8|2|Can't Be Reel|False|False
+8|6|Layla|False|False
+8|8|Very Torquee|False|False
+8|9|Cherry Hills|False|False
+8|1|Whiskey Joe|False|False
+8|11|Mistressof Mayfair|False|False
+8|10|All Wong Road|False|False
+9|13|Shubael|True|False
+9|3|Claymore Mine|False|False
+9|4|Queensbury|False|False
+9|7|Jamesjohno|False|False
+9|2|Princess Toro|False|False
+9|11|Salarae|False|False
+9|10|Glisk|False|False
+9|8|Astiquer|False|False
+9|14|Emanating|True|False
+9|15|Blaze Away|True|False
+9|5|Wonboyn|False|False
+9|9|Incoherent|False|False
+9|6|Brickendon|False|False
+9|1|Lathlain|False|False
+9|12|Cirque De Coco|False|False

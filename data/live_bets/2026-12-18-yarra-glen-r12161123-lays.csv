@@ -1,0 +1,89 @@
+race,horse,ours,lay_if_bsp_at_least,lay_if_bsp_at_most,price_now,note,band
+1,Explosive Magic,4.34,8.00,12,0,,8-12
+1,Explosive Magic,4.34,15.00,40,0,,15-40
+1,Berardo,5.30,8.47,12,0,,8-12
+1,Berardo,5.30,15.00,40,0,,15-40
+1,Hattitude,6.43,10.28,12,0,,8-12
+1,Hattitude,6.43,15.00,40,0,,15-40
+1,Starshot,8.20,15.00,40,0,first starter: excluded,15-40
+1,El Pasaje,10.12,15.18,40,0,first starter: excluded,15-40
+1,Actual,14.10,21.15,40,0,first starter: excluded,15-40
+1,Unstirred,16.62,24.93,40,0,,15-40
+1,Lucky Leoni,23.37,35.05,40,0,,15-40
+2,Marbles,2.58,8.00,12,0,,8-12
+2,Marbles,2.58,15.00,40,0,,15-40
+2,Divine Bellini,4.71,8.00,12,0,,8-12
+2,Divine Bellini,4.71,15.00,40,0,,15-40
+2,Brookelinda,8.46,15.00,40,0,,15-40
+2,Ravens Glow,9.54,15.00,40,0,,15-40
+3,Source Of Delight,3.30,8.00,12,0,,8-12
+3,Source Of Delight,3.30,15.00,40,0,,15-40
+3,Lei,4.43,8.00,12,0,,8-12
+3,Lei,4.43,15.00,40,0,,15-40
+3,Mumbai Maharani,4.68,8.00,12,0,,8-12
+3,Mumbai Maharani,4.68,15.00,40,0,,15-40
+3,Xtra Stylish,8.92,15.00,40,0,,15-40
+3,The Secret,18.03,27.04,40,0,,15-40
+4,Volestain,2.14,8.00,12,0,,8-12
+4,Volestain,2.14,15.00,40,0,,15-40
+4,Princess Of Sol,6.78,10.85,12,0,,8-12
+4,Princess Of Sol,6.78,15.00,40,0,,15-40
+4,Crush Puppy,11.58,17.38,40,0,,15-40
+4,Royal Business,15.73,23.60,40,0,,15-40
+4,Wollemi,16.42,24.63,40,0,,15-40
+4,Exceed And Believe,17.86,26.79,40,0,,15-40
+5,Our Pierro,3.45,8.00,12,0,,8-12
+5,Our Pierro,3.45,15.00,40,0,,15-40
+5,Stole Him,5.31,8.49,12,0,,8-12
+5,Stole Him,5.31,15.00,40,0,,15-40
+5,African Grey,9.18,15.00,40,0,,15-40
+5,Prestige Geoffrey,10.70,16.06,40,0,,15-40
+5,Our Smokeshow,12.66,19.00,40,0,,15-40
+5,Reel Latino,15.43,23.15,40,0,,15-40
+5,Frank Express,15.49,23.24,40,0,,15-40
+6,Aubaine,3.84,8.00,12,0,,8-12
+6,Aubaine,3.84,15.00,40,0,,15-40
+6,Royal Heritage,5.78,9.24,12,0,,8-12
+6,Royal Heritage,5.78,15.00,40,0,,15-40
+6,Valedictorian,6.14,9.82,12,0,,8-12
+6,Valedictorian,6.14,15.00,40,0,,15-40
+6,Lottaroc,12.10,18.16,40,0,,15-40
+6,Morthan Efficient,14.07,21.10,40,0,,15-40
+6,Swycho,18.14,27.21,40,0,,15-40
+6,Diamanda,20.63,30.95,40,0,,15-40
+7,Lotta City,5.75,9.20,12,0,,8-12
+7,Lotta City,5.75,15.00,40,0,,15-40
+7,Posh Diamante,6.01,9.62,12,0,,8-12
+7,Posh Diamante,6.01,15.00,40,0,,15-40
+7,Weasel Sea,8.26,15.00,40,0,,15-40
+7,Captain Cat,8.92,15.00,40,0,,15-40
+7,Forest Jim,11.50,17.25,40,0,,15-40
+7,Mystic Rapture,11.94,17.91,40,0,,15-40
+7,Sweater Girl,12.80,19.20,40,0,,15-40
+7,Clinger,12.82,19.23,40,0,,15-40
+7,Count Of Toulouse,23.06,34.59,40,0,,15-40
+7,Mutsuhito,24.22,36.33,40,0,,15-40
+8,Big Big Knight,5.89,9.42,12,0,,8-12
+8,Big Big Knight,5.89,15.00,40,0,,15-40
+8,Empressive Enuff,6.02,9.63,12,0,,8-12
+8,Empressive Enuff,6.02,15.00,40,0,,15-40
+8,Illuminance,7.24,11.58,12,0,,8-12
+8,Illuminance,7.24,15.00,40,0,,15-40
+8,Tango Jewel,7.48,11.96,12,0,,8-12
+8,Tango Jewel,7.48,15.00,40,0,,15-40
+8,Eternal Darkness,11.58,17.37,40,0,,15-40
+8,Written Royalty,12.53,18.80,40,0,,15-40
+8,Angelos,17.99,26.99,40,0,,15-40
+8,Vaafee,22.24,33.37,40,0,,15-40
+8,Bridgeitall,26.48,39.72,40,0,,15-40
+9,Miss Toronado,4.00,8.00,12,0,,8-12
+9,Miss Toronado,4.00,15.00,40,0,,15-40
+9,Regal Vanguard,5.48,8.76,12,0,,8-12
+9,Regal Vanguard,5.48,15.00,40,0,,15-40
+9,Valentina Girl,7.81,15.00,40,0,,15-40
+9,Pacific Chill,11.05,16.57,40,0,,15-40
+9,Barnage,13.31,19.97,40,0,,15-40
+9,Ottalaus,14.70,22.05,40,0,,15-40
+9,Three Point Turn,20.03,30.04,40,0,,15-40
+9,Divine Empress,22.47,33.71,40,0,,15-40
+9,Time Bandit,25.59,38.39,40,0,,15-40
