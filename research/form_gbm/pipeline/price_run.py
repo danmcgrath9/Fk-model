@@ -159,6 +159,9 @@ def rain_before(path: Path, race_day: str):
     return (round(tot, 1), round(day, 1)) if seen else (None, None)
 
 
+PAPER_OVERRIDE = {"yarra"}   # venue() names bet for real money despite no holdout race (founder, 17 Dec 2026)
+
+
 def venue(track: str) -> str:
     """The venue a track belongs to: 'Pakenham Park' and 'Pakenham Synthetic' are both Pakenham (12 Nov 2026: the turf had
     no race after 3 Jun because winter racing was on the synthetic, and the meeting was wrongly marked paper only)."""
@@ -265,7 +268,9 @@ def main():
         # PAPER ONLY: a meeting type the model has no holdout for (picnic clubs, a one-a-year cup meeting): its venue has
         # fewer than 20 races in the model's history, or none since the 3 Jun holdout began
         vs = {venue(t) for t in tracks}; hist_n = sum(hist[0][v] for v in vs); all_n = sum(hist[1][v] for v in vs)
-        paper = hist_n == 0 or all_n < 20
+        # FOUNDER OVERRIDE (17 Dec 2026, on Yarra Valley, 62 races in the model, 0 since the holdout: "Surely the model
+        # works there, go"): these venues are bet for real money although the holdout has no race there.
+        paper = (hist_n == 0 or all_n < 20) and not (vs & PAPER_OVERRIDE)
         going_word = (f"{a.going} (set by hand for the rain: {rain}mm in the 3 days before, {rday}mm on the day)" if given_going
                       else "Soft (15mm+ rain)" if (rain or 0) >= 15 else "official going"
                       + (" (RAIN UNKNOWN: every weather source failed)" if rain is None else ""))

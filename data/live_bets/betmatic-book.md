@@ -1681,3 +1681,8 @@ Sat 14 Nov is priced by the model with no hand shade for the leader bias.
   won), all rules +9.47u. R6 not counted (no Betfair SP).
 - Running record: since live (9 Oct) +561.87u (325 bets, 69 won, 666.51u staked, ROI +84%, +$28,094 at $50); the model
   +344.20u since 2 Nov (213 bets, 44 won).
+
+## Yarra Valley bet for real money (founder, Thu 17 Dec 2026, 9am)
+- Founder, asked whether Yarra Valley Fri 18 Dec (paper: 62 model races there, 0 since the 3 Jun holdout) should go to
+  BetMatic: "Surely the model works there, go". The venue is now bet like any other (PAPER_OVERRIDE in price_run.py), and
+  Fri 18 Dec's sheet (r12161525, 108 orders on 40 horses, $7,523 if every one fills) is sent to BetMatic.
