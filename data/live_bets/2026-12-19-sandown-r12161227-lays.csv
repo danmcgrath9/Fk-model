@@ -1,0 +1,106 @@
+race,horse,ours,lay_if_bsp_at_least,lay_if_bsp_at_most,price_now,note,band
+1,Options,7.07,11.31,12,0,,8-12
+1,Options,7.07,15.00,40,0,,15-40
+1,Overactive,7.86,15.00,40,0,,15-40
+1,Cooly,8.07,15.00,40,0,,15-40
+1,Skippers Canyon,8.77,15.00,40,0,,15-40
+1,Oak Beach,9.33,15.00,40,0,,15-40
+1,Revolver,10.46,15.69,40,0,,15-40
+1,Alexander Thegreat,15.78,23.68,40,0,,15-40
+1,Make It Sweet,16.26,24.39,40,0,,15-40
+1,Rogan,18.89,28.34,40,0,,15-40
+1,First Encounter,22.95,34.43,40,0,,15-40
+1,Coco Jen,23.23,34.84,40,0,,15-40
+2,Gazerati,3.10,8.00,12,0,,8-12
+2,Gazerati,3.10,15.00,40,0,,15-40
+2,Loft Vega,4.20,8.00,12,0,,8-12
+2,Loft Vega,4.20,15.00,40,0,,15-40
+2,Kings Reflection,9.32,15.00,40,0,,15-40
+2,Till Queen,15.34,23.01,40,0,,15-40
+2,Santa Ana Moon,22.72,34.08,40,0,,15-40
+2,Buthelezi,24.06,36.09,40,0,,15-40
+3,Somewhere,2.96,8.00,12,0,,8-12
+3,Somewhere,2.96,15.00,40,0,,15-40
+3,No Fuss,3.82,8.00,12,0,,8-12
+3,No Fuss,3.82,15.00,40,0,,15-40
+3,Placo,10.98,16.47,40,0,,15-40
+3,Two Wolves,11.61,17.42,40,0,,15-40
+3,Nearing Liberty,18.45,27.68,40,0,,15-40
+3,Impulsive Reaction,20.48,30.72,40,0,,15-40
+3,Chase Your Dreams,24.75,37.13,40,0,,15-40
+4,Darn Spicy,2.23,8.00,12,0,,8-12
+4,Darn Spicy,2.23,15.00,40,0,,15-40
+4,Silk'n'deal,6.55,10.48,12,0,first starter: excluded,8-12
+4,Silk'n'deal,6.55,15.00,40,0,first starter: excluded,15-40
+4,Bronco,8.48,15.00,40,0,first starter: excluded,15-40
+4,Blingaling,12.62,18.94,40,0,,15-40
+4,Opalite Dancer,17.01,25.52,40,0,first starter: excluded,15-40
+4,Duke Of Sutherland,23.02,34.53,40,0,first starter: excluded,15-40
+4,Pickup,24.94,37.42,40,0,first starter: excluded,15-40
+4,Volume,26.41,39.62,40,0,first starter: excluded,15-40
+5,Give It A Year,3.94,8.00,12,0,,8-12
+5,Give It A Year,3.94,15.00,40,0,,15-40
+5,Sunbliss,6.44,10.31,12,0,,8-12
+5,Sunbliss,6.44,15.00,40,0,,15-40
+5,Oceans Blue,6.45,10.33,12,0,,8-12
+5,Oceans Blue,6.45,15.00,40,0,,15-40
+5,Tale Of Genji,9.27,15.00,40,0,,15-40
+5,Mistressof Mayfair,11.58,17.37,40,0,,15-40
+5,Mountjoy,14.87,22.31,40,0,,15-40
+5,Stakes,15.47,23.20,40,0,,15-40
+5,Pinamilloy,17.92,26.89,40,0,,15-40
+6,Our Justify,4.33,8.00,12,0,,8-12
+6,Our Justify,4.33,15.00,40,0,,15-40
+6,Carriedo,5.43,8.69,12,0,,8-12
+6,Carriedo,5.43,15.00,40,0,,15-40
+6,Davida,6.22,9.95,12,0,,8-12
+6,Davida,6.22,15.00,40,0,,15-40
+6,Regal Tycoon,10.06,15.08,40,0,,15-40
+6,Legacy Bay,12.68,19.02,40,0,,15-40
+6,La Belle Grande,13.14,19.71,40,0,,15-40
+6,Russian Choice,13.86,20.79,40,0,,15-40
+6,Escarpa,22.29,33.44,40,0,,15-40
+7,Desert Whisper,5.93,9.48,12,0,,8-12
+7,Desert Whisper,5.93,15.00,40,0,,15-40
+7,Behaviour,7.32,11.72,12,0,,8-12
+7,Behaviour,7.32,15.00,40,0,,15-40
+7,You're Two Vain,7.42,11.87,12,0,,8-12
+7,You're Two Vain,7.42,15.00,40,0,,15-40
+7,Tennessee Spirit,7.53,15.00,40,0,,15-40
+7,Samangu,9.97,15.00,40,0,,15-40
+7,Salsa Fellow,10.60,15.90,40,0,,15-40
+7,Chinqui,11.54,17.31,40,0,,15-40
+7,Major Share,11.63,17.44,40,0,,15-40
+7,Philosopher,23.87,35.80,40,0,,15-40
+8,Tornado Valley,3.30,8.00,12,0,,8-12
+8,Tornado Valley,3.30,15.00,40,0,,15-40
+8,Jimmy Recard,4.60,8.00,12,0,,8-12
+8,Jimmy Recard,4.60,15.00,40,0,,15-40
+8,Aston,9.55,15.00,40,0,,15-40
+8,Farcited,10.70,16.05,40,0,,15-40
+8,Catwalk Icon,13.95,20.92,40,0,,15-40
+8,Front Page Edition,16.03,24.05,40,0,,15-40
+8,Lucky Lucky Boom,18.97,28.45,40,0,,15-40
+8,Celestial Blue,25.01,37.51,40,0,,15-40
+9,Sulek,3.48,8.00,12,0,,8-12
+9,Sulek,3.48,15.00,40,0,,15-40
+9,Bel Mezyaan,4.45,8.00,12,0,,8-12
+9,Bel Mezyaan,4.45,15.00,40,0,,15-40
+9,King Tut,6.54,10.47,12,0,,8-12
+9,King Tut,6.54,15.00,40,0,,15-40
+9,Rosa Aotearoa,7.45,11.91,12,0,,8-12
+9,Rosa Aotearoa,7.45,15.00,40,0,,15-40
+9,Grid Girl,13.36,20.05,40,0,,15-40
+9,Until Valhalla,21.18,31.77,40,0,,15-40
+9,Currawood,21.56,32.35,40,0,,15-40
+10,Yes Yoshi,4.16,8.00,12,0,,8-12
+10,Yes Yoshi,4.16,15.00,40,0,,15-40
+10,Esmahli,4.48,8.00,12,0,,8-12
+10,Esmahli,4.48,15.00,40,0,,15-40
+10,Danzsin,9.82,15.00,40,0,,15-40
+10,Highland Harley,17.72,26.58,40,0,,15-40
+10,Miewa,19.62,29.43,40,0,,15-40
+10,Big Sexy,21.78,32.66,40,0,,15-40
+10,Sussex Duchess,22.94,34.41,40,0,,15-40
+10,Some People Callme,24.16,36.24,40,0,,15-40
+10,Hot Statement,24.31,36.47,40,0,,15-40

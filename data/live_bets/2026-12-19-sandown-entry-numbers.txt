@@ -1,0 +1,112 @@
+1|2|First Encounter|False|False
+1|9|Overactive|False|False
+1|10|Flag Flyer|False|False
+1|8|Make It Sweet|False|False
+1|12|Revolver|False|False
+1|6|Coco Jen|False|False
+1|3|Skippers Canyon|False|False
+1|4|Bergasun|False|False
+1|5|Oak Beach|False|False
+1|13|Rogan|False|False
+1|7|Cooly|False|False
+1|1|Options|False|False
+1|11|Alexander Thegreat|False|False
+2|1|Itsukushima|False|False
+2|9|Maisy|False|False
+2|12|Ten Warriors|False|False
+2|2|Zain Blue|False|False
+2|3|Mometz|False|False
+2|4|Santa Ana Moon|False|False
+2|14|No Overtaking|False|False
+2|7|Chicago Blues|False|False
+2|13|Mr Independent|False|False
+2|8|Gazerati|False|False
+2|6|Till Queen|False|False
+2|11|Loft Vega|False|False
+2|10|Kings Reflection|False|False
+2|5|Buthelezi|False|False
+3|2|Charterhouse|False|False
+3|10|Gregolimo|False|False
+3|1|Alder|False|False
+3|12|Nearing Liberty|False|False
+3|7|No Fuss|False|False
+3|4|The Pendragon|False|False
+3|3|The Western Front|False|False
+3|11|Two Wolves|False|False
+3|5|Chase Your Dreams|False|False
+3|6|Somewhere|False|False
+3|9|Placo|False|False
+3|8|Impulsive Reaction|False|False
+4|7|Pickup|False|False
+4|8|Silk'n'deal|False|False
+4|3|Duke Of Sutherland|False|False
+4|1|In Eutopia|False|False
+4|6|Opalite Dancer|False|False
+4|9|Volume|False|False
+4|5|Blingaling|False|False
+4|4|Darn Spicy|False|False
+4|2|Bronco|False|False
+5|3|Give It A Year|False|False
+5|8|Oceans Blue|False|False
+5|2|Stakes|False|False
+5|7|Mistressof Mayfair|False|False
+5|5|Pinamilloy|False|False
+5|10|Tale Of Genji|False|False
+5|9|Takasago|False|False
+5|1|Fontein Jewel|False|False
+5|4|Mountjoy|False|False
+5|6|Sunbliss|False|False
+6|7|Star Sirius|False|False
+6|8|Escarpa|False|False
+6|9|La Belle Grande|False|False
+6|1|Princess Que|False|False
+6|2|Regal Tycoon|False|False
+6|10|Legacy Bay|False|False
+6|3|Davida|False|False
+6|5|Our Justify|False|False
+6|4|Carriedo|False|False
+6|6|Russian Choice|False|False
+7|4|Philosopher|False|False
+7|8|Chinqui|False|False
+7|1|Title Fighter|False|False
+7|2|Major Share|False|False
+7|3|Samangu|False|False
+7|9|Salsa Fellow|False|False
+7|5|Behaviour|False|False
+7|10|You're Two Vain|False|False
+7|6|Desert Whisper|False|False
+7|7|Tennessee Spirit|False|False
+8|3|Farcited|False|False
+8|1|Jimmy Recard|False|False
+8|4|Catwalk Icon|False|False
+8|2|Lucky Lucky Boom|False|False
+8|5|Swoboda|False|False
+8|10|Front Page Edition|False|False
+8|9|Celestial Blue|False|False
+8|7|Aston|False|False
+8|8|Nitro Sonic|False|False
+8|6|Tornado Valley|False|False
+9|1|El Rocko|False|False
+9|5|Until Valhalla|False|False
+9|2|Grid Girl|False|False
+9|6|King Tut|False|False
+9|9|Rosa Aotearoa|False|False
+9|3|Miss Playlounge|False|False
+9|8|Currawood|False|False
+9|7|Bel Mezyaan|False|False
+9|4|Sulek|False|False
+10|9|Highland Harley|False|False
+10|6|Some People Callme|False|False
+10|12|Dantooine|False|False
+10|8|Husk|False|False
+10|15|Sussex Duchess|False|False
+10|3|Sergeant Major|False|False
+10|10|Wingsandpropellers|False|False
+10|11|Big Sexy|False|False
+10|5|Sought After|False|False
+10|7|Hot Statement|False|False
+10|1|Esmahli|False|False
+10|2|Kaleo|False|False
+10|4|Miewa|False|False
+10|14|Yes Yoshi|False|False
+10|13|Danzsin|False|False

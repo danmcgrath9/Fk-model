@@ -1,0 +1,113 @@
+# Sandown Hillside Sat 19 Dec, official going, final fields; no market yet; PROVISIONAL: 9 runners without a rider
+1, First Encounter, 0, 0
+1, Overactive, 0, 0
+1, Flag Flyer, 0, 0
+1, Make It Sweet, 0, 0
+1, Revolver, 0, 0
+1, Coco Jen, 0, 0
+1, Skippers Canyon, 0, 0
+1, Bergasun, 0, 0
+1, Oak Beach, 0, 0
+1, Rogan, 0, 0
+1, Cooly, 0, 0
+1, Options, 0, 0
+1, Alexander Thegreat, 0, 0
+2, Itsukushima, 0, 0
+2, Maisy, 0, 0
+2, Ten Warriors, 0, 0
+2, Zain Blue, 0, 0
+2, Mometz, 0, 0
+2, Santa Ana Moon, 0, 0
+2, No Overtaking, 0, 0
+2, Chicago Blues, 0, 0
+2, Mr Independent, 0, 0
+2, Gazerati, 0, 0
+2, Till Queen, 0, 0
+2, Loft Vega, 0, 0
+2, Kings Reflection, 0, 0
+2, Buthelezi, 0, 0
+3, Charterhouse, 0, 0
+3, Gregolimo, 0, 0
+3, Alder, 0, 0
+3, Nearing Liberty, 0, 0
+3, No Fuss, 0, 0
+3, The Pendragon, 0, 0
+3, The Western Front, 0, 0
+3, Two Wolves, 0, 0
+3, Chase Your Dreams, 0, 0
+3, Somewhere, 0, 0
+3, Placo, 0, 0
+3, Impulsive Reaction, 0, 0
+4, Pickup, 0, 0
+4, Silk'n'deal, 0, 0
+4, Duke Of Sutherland, 0, 0
+4, In Eutopia, 0, 0
+4, Opalite Dancer, 0, 0
+4, Volume, 0, 0
+4, Blingaling, 0, 0
+4, Darn Spicy, 0, 0
+4, Bronco, 0, 0
+5, Give It A Year, 0, 0
+5, Oceans Blue, 0, 0
+5, Stakes, 0, 0
+5, Mistressof Mayfair, 0, 0
+5, Pinamilloy, 0, 0
+5, Tale Of Genji, 0, 0
+5, Takasago, 0, 0
+5, Fontein Jewel, 0, 0
+5, Mountjoy, 0, 0
+5, Sunbliss, 0, 0
+6, Star Sirius, 0, 0
+6, Escarpa, 0, 0
+6, La Belle Grande, 0, 0
+6, Princess Que, 0, 0
+6, Regal Tycoon, 0, 0
+6, Legacy Bay, 0, 0
+6, Davida, 0, 0
+6, Our Justify, 0, 0
+6, Carriedo, 0, 0
+6, Russian Choice, 0, 0
+7, Philosopher, 0, 0
+7, Chinqui, 0, 0
+7, Title Fighter, 0, 0
+7, Major Share, 0, 0
+7, Samangu, 0, 0
+7, Salsa Fellow, 0, 0
+7, Behaviour, 0, 0
+7, You're Two Vain, 0, 0
+7, Desert Whisper, 0, 0
+7, Tennessee Spirit, 0, 0
+8, Farcited, 0, 0
+8, Jimmy Recard, 0, 0
+8, Catwalk Icon, 0, 0
+8, Lucky Lucky Boom, 0, 0
+8, Swoboda, 0, 0
+8, Front Page Edition, 0, 0
+8, Celestial Blue, 0, 0
+8, Aston, 0, 0
+8, Nitro Sonic, 0, 0
+8, Tornado Valley, 0, 0
+9, El Rocko, 0, 0
+9, Until Valhalla, 0, 0
+9, Grid Girl, 0, 0
+9, King Tut, 0, 0
+9, Rosa Aotearoa, 0, 0
+9, Miss Playlounge, 0, 0
+9, Currawood, 0, 0
+9, Bel Mezyaan, 0, 0
+9, Sulek, 0, 0
+10, Highland Harley, 0, 0
+10, Some People Callme, 0, 0
+10, Dantooine, 0, 0
+10, Husk, 0, 0
+10, Sussex Duchess, 0, 0
+10, Sergeant Major, 0, 0
+10, Wingsandpropellers, 0, 0
+10, Big Sexy, 0, 0
+10, Sought After, 0, 0
+10, Hot Statement, 0, 0
+10, Esmahli, 0, 0
+10, Kaleo, 0, 0
+10, Miewa, 0, 0
+10, Yes Yoshi, 0, 0
+10, Danzsin, 0, 0
