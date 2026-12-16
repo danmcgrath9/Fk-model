@@ -110,7 +110,6 @@
 8|7|Strike Gold|False|False
 8|15|Amore Lunare|True|False
 8|16|Flux|True|False
-8|10|Vaafee|False|False
 8|13|Mordialloc Beach|True|False
 8|1|Big Big Knight|False|False
 8|11|Angelos|False|False

@@ -111,7 +111,6 @@
 8, Strike Gold, 0, 0
 8, Amore Lunare, SCR
 8, Flux, SCR
-8, Vaafee, 0, 0
 8, Mordialloc Beach, SCR
 8, Big Big Knight, 0, 0
 8, Angelos, 0, 0
