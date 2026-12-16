@@ -1,0 +1,29 @@
+{
+ "day": "Saturday",
+ "date": "19 Dec",
+ "footer": "Win bets.",
+ "brand": true,
+ "prices_as_at": "4:56pm Wed 16 Dec",
+ "meetings": [
+  {
+   "name": "Sandown",
+   "note": "",
+   "bets": [
+    {
+     "race": 6,
+     "time": "3:10PM",
+     "horse": "Our Justify",
+     "price": "$4.80",
+     "units": "1.80u"
+    },
+    {
+     "race": 9,
+     "time": "5:05PM",
+     "horse": "Bel Mezyaan",
+     "price": "$5.50",
+     "units": "1.73u"
+    }
+   ]
+  }
+ ]
+}

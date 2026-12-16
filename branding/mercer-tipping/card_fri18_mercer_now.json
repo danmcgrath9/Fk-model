@@ -1,0 +1,50 @@
+{
+ "day": "Friday",
+ "date": "18 Dec",
+ "footer": "Win bets.",
+ "brand": true,
+ "prices_as_at": "4:56pm Wed 16 Dec",
+ "meetings": [
+  {
+   "name": "Cranbourne",
+   "note": "",
+   "bets": [
+    {
+     "race": 1,
+     "time": "5:45PM",
+     "horse": "Causeway Kid",
+     "price": "$3.10",
+     "units": "5.98u"
+    },
+    {
+     "race": 5,
+     "time": "7:45PM",
+     "horse": "Excelamidas",
+     "price": "$6.50",
+     "units": "1.61u"
+    },
+    {
+     "race": 6,
+     "time": "8:15PM",
+     "horse": "Vanlee",
+     "price": "$14",
+     "units": "0.74u"
+    },
+    {
+     "race": 9,
+     "time": "9:45PM",
+     "horse": "Brickendon",
+     "price": "$18",
+     "units": "0.68u"
+    },
+    {
+     "race": 9,
+     "time": "9:45PM",
+     "horse": "Jamesjohno",
+     "price": "$11",
+     "units": "0.62u"
+    }
+   ]
+  }
+ ]
+}
