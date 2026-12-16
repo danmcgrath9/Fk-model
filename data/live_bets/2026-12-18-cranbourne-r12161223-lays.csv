@@ -1,0 +1,92 @@
+race,horse,ours,lay_if_bsp_at_least,lay_if_bsp_at_most,price_now,note,band
+1,Causeway Kid,3.92,8.00,12,0,,8-12
+1,Causeway Kid,3.92,15.00,40,0,,15-40
+1,Chifley Road,4.46,8.00,12,0,first starter: excluded,8-12
+1,Chifley Road,4.46,15.00,40,0,first starter: excluded,15-40
+1,Somnio,4.83,8.00,12,0,first starter: excluded,8-12
+1,Somnio,4.83,15.00,40,0,first starter: excluded,15-40
+1,Bronco,5.47,8.76,12,0,first starter: excluded,8-12
+1,Bronco,5.47,15.00,40,0,first starter: excluded,15-40
+1,Volume,10.22,15.33,40,0,first starter: excluded,15-40
+2,Hanna's List,3.11,8.00,12,0,,8-12
+2,Hanna's List,3.11,15.00,40,0,,15-40
+2,Idmiston,6.73,10.76,12,0,,8-12
+2,Idmiston,6.73,15.00,40,0,,15-40
+2,Lifetime Ban,7.94,15.00,40,0,first starter: excluded,15-40
+2,Please Please Me,9.45,15.00,40,0,,15-40
+2,Duchess Xenia,13.91,20.86,40,0,,15-40
+2,Slipp Inn,19.12,28.68,40,0,first starter: excluded,15-40
+2,Chalamet,20.11,30.16,40,0,first starter: excluded,15-40
+2,Epponnee Rae,23.97,35.95,40,0,,15-40
+2,Berry Smooth,24.85,37.28,40,0,first starter: excluded,15-40
+3,Fear The Impact,3.04,8.00,12,0,,8-12
+3,Fear The Impact,3.04,15.00,40,0,,15-40
+3,Transience,5.77,9.24,12,0,,8-12
+3,Transience,5.77,15.00,40,0,,15-40
+3,Blazing Ace,6.48,10.36,12,0,first starter: excluded,8-12
+3,Blazing Ace,6.48,15.00,40,0,first starter: excluded,15-40
+3,Dissident Woods,9.94,15.00,40,0,,15-40
+3,Lake Moraine,19.48,29.22,40,0,,15-40
+3,Torzannie,20.50,30.75,40,0,,15-40
+3,Upcoming,20.52,30.77,40,0,,15-40
+4,Thinkyahot,3.44,8.00,12,0,,8-12
+4,Thinkyahot,3.44,15.00,40,0,,15-40
+4,Fort Rock,4.43,8.00,12,0,,8-12
+4,Fort Rock,4.43,15.00,40,0,,15-40
+4,Gallantry,5.89,9.42,12,0,,8-12
+4,Gallantry,5.89,15.00,40,0,,15-40
+4,Just Say Thanks,8.21,15.00,40,0,,15-40
+4,Lovers In Lights,15.85,23.78,40,0,first starter: excluded,15-40
+4,Pari Moi,17.79,26.68,40,0,,15-40
+5,Iron Tycoon,4.37,8.00,12,0,first starter: excluded,8-12
+5,Iron Tycoon,4.37,15.00,40,0,first starter: excluded,15-40
+5,Lumination,4.73,8.00,12,0,first starter: excluded,8-12
+5,Lumination,4.73,15.00,40,0,first starter: excluded,15-40
+5,Excelamidas,6.00,9.61,12,0,,8-12
+5,Excelamidas,6.00,15.00,40,0,,15-40
+5,Optimus,8.32,15.00,40,0,,15-40
+5,Seed Capital,10.96,16.45,40,0,first starter: excluded,15-40
+5,Zoushock,22.94,34.42,40,0,first starter: excluded,15-40
+5,Mr Jameson,25.66,38.49,40,0,,15-40
+6,Luna Vega,2.14,8.00,12,0,,8-12
+6,Luna Vega,2.14,15.00,40,0,,15-40
+6,Gattino Veloce,4.46,8.00,12,0,,8-12
+6,Gattino Veloce,4.46,15.00,40,0,,15-40
+6,Angelic Rise,10.06,15.09,40,0,,15-40
+6,Neotropical,11.78,17.67,40,0,,15-40
+6,Stahnado,20.42,30.63,40,0,,15-40
+6,Vanlee,21.36,32.03,40,0,,15-40
+7,Navy Heart,4.64,8.00,12,0,,8-12
+7,Navy Heart,4.64,15.00,40,0,,15-40
+7,Slane,5.56,8.89,12,0,,8-12
+7,Slane,5.56,15.00,40,0,,15-40
+7,Avenues,6.14,9.83,12,0,,8-12
+7,Avenues,6.14,15.00,40,0,,15-40
+7,Maputo,9.28,15.00,40,0,,15-40
+7,Kurakka,11.52,17.29,40,0,,15-40
+7,Rick's Cafe,18.19,27.29,40,0,,15-40
+7,Helioson,20.20,30.30,40,0,,15-40
+7,So Brave,20.34,30.51,40,0,,15-40
+8,All Wong Road,4.03,8.00,12,0,,8-12
+8,All Wong Road,4.03,15.00,40,0,,15-40
+8,Layla,5.57,8.91,12,0,,8-12
+8,Layla,5.57,15.00,40,0,,15-40
+8,Whiskey Joe,7.16,11.45,12,0,,8-12
+8,Whiskey Joe,7.16,15.00,40,0,,15-40
+8,Mistressof Mayfair,7.49,11.99,12,0,,8-12
+8,Mistressof Mayfair,7.49,15.00,40,0,,15-40
+8,Deadly Force,10.85,16.28,40,0,,15-40
+8,Can't Be Reel,12.02,18.03,40,0,,15-40
+8,Gabor,20.35,30.52,40,0,,15-40
+9,Astiquer,5.87,9.40,12,0,,8-12
+9,Astiquer,5.87,15.00,40,0,,15-40
+9,Claymore Mine,6.36,10.17,12,0,,8-12
+9,Claymore Mine,6.36,15.00,40,0,,15-40
+9,Cirque De Coco,7.20,11.52,12,0,,8-12
+9,Cirque De Coco,7.20,15.00,40,0,,15-40
+9,Lathlain,8.21,15.00,40,0,,15-40
+9,Brickendon,11.33,17.00,40,0,,15-40
+9,Jamesjohno,12.69,19.03,40,0,,15-40
+9,Princess Toro,14.39,21.59,40,0,,15-40
+9,Wonboyn,16.31,24.46,40,0,,15-40
+9,Incoherent,17.90,26.85,40,0,,15-40

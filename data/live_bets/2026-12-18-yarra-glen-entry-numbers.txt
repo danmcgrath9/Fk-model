@@ -98,7 +98,6 @@
 7|11|Sweater Girl|False|False
 7|4|Forest Jim|False|False
 7|2|Osaka Castle|False|False
-7|10|Posh Diamante|False|False
 7|7|Lotta City|False|False
 7|5|Weasel Sea|False|False
 8|8|Marlion's Dream|False|False
@@ -121,7 +120,6 @@
 9|14|Free To Play|True|False
 9|1|Ravenclaw|False|False
 9|15|Jumpin' Jewellette|True|False
-9|9|Time Bandit|False|False
 9|7|Simply Luscious|False|False
 9|8|Three Point Turn|False|False
 9|13|Flying Straz|True|False
