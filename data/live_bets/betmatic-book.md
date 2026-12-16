@@ -1665,3 +1665,19 @@ Sat 14 Nov is priced by the model with no hand shade for the leader bias.
   the TAB balance was $0.35 ("Account balance is below Min Stake"), down from $862.85 at 1:25pm. TAB took $0. Three were in
   range at TAB's first price (R5 There Were Roses $8, $84; R7 Flying Awasita $23, $50; R8 Yuki $6, $113). Founder told at
   4:41pm Tue.
+
+## Wednesday 16 Dec Mornington settled (Form King results, Thu 17 Dec 5:14am)
+- Open book (paper, priced after its open, sheet of record r12142202): 1 bet, 1 won, 5.87u staked, +14.09u (+$704 at
+  $50), 1 of 1 beat Betfair SP (price/BSP 1.97x). R2 Winner Dragon WON at $3.40 (BSP $1.73); TAB's deduction for the late
+  R2 scratching (Spellbinding, $51 at the open) not reported yet, so settled at the price taken. R5 Luna Vega and R6
+  Avenues scratched (void).
+- Actual bets (the founder's own, real money, not BetMatic): R2 Winner Dragon $293.50 at $2.64 WON, +$481.34 (BSP $1.73);
+  R6 Avenues $40 at $12.10 scratched, refunded, $0. Total +$481.34 before any TAB deduction for the R2 scratching.
+- Cards (card_wed16_plain_open, card_wed16_mercer_now): no-Mercer 1 bet, 1 won, +14.09u (Winner Dragon $3.40; Luna Vega
+  and Avenues scratched); Mercer +8.81u (Winner Dragon at $2.50).
+- The 9am bets: none (an empty 9am-v2 list). Old rule's list: none. Back book: none (R6 has no Betfair SP, not settled).
+  BetMatic: nothing sent (paper).
+- Rules (paper at Betfair SP) on the day: held-on-backtest rules -3.00u (3 bets, 0 won), the rest +12.47u (11 bets, 1
+  won), all rules +9.47u. R6 not counted (no Betfair SP).
+- Running record: since live (9 Oct) +561.87u (325 bets, 69 won, 666.51u staked, ROI +84%, +$28,094 at $50); the model
+  +344.20u since 2 Nov (213 bets, 44 won).
