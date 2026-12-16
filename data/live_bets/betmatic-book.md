@@ -1686,3 +1686,7 @@ Sat 14 Nov is priced by the model with no hand shade for the leader bias.
 - Founder, asked whether Yarra Valley Fri 18 Dec (paper: 62 model races there, 0 since the 3 Jun holdout) should go to
   BetMatic: "Surely the model works there, go". The venue is now bet like any other (PAPER_OVERRIDE in price_run.py), and
   Fri 18 Dec's sheet (r12161525, 108 orders on 40 horses, $7,523 if every one fills) is sent to BetMatic.
+- Sent 9:28am Thu: all 108 skipped, "YARRA GLEN ... not in BetMatic's race schedule" (Form King's name; TAB and BetMatic
+  call it Yarra Valley). betmatic_send.py now maps Yarra Glen to Yarra Valley; the all-skipped ledger is kept as
+  -ledger-skipped-0928.csv. Resent 9:45am: 108 sent, 108 of 108 pending. BetMatic's TAB balance read $0.01 (as at 7:47pm
+  Wed), so TAB will refuse every order at the open unless the account is loaded first.
