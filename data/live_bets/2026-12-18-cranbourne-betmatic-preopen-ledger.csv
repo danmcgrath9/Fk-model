@@ -1,0 +1,95 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-18-cranbourne-r1-n2-s1,1,2,Causeway Kid,5.05,15.01,126,14219051,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r1-n2-s2,1,2,Causeway Kid,6.31,15.01,27,14219052,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r1-n2-s3,1,2,Causeway Kid,8.64,15.01,153,14219053,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r2-n3-s1,2,3,Duchess Xenia,19.25,84.04,29,14219054,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r2-n3-s2,2,3,Duchess Xenia,24.06,84.04,7,14219055,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r2-n5-s1,2,5,Hanna's List,3.79,3.99,154,14219056,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r2-n5-s2,2,5,Hanna's List,4.00,15.01,167,14219057,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r2-n5-s3,2,5,Hanna's List,5.00,15.01,34,14219058,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r2-n5-s4,2,5,Hanna's List,6.92,15.01,201,14219059,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r2-n6-s1,2,6,Idmiston,8.75,39.69,68,14219060,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r2-n6-s2,2,6,Idmiston,10.94,39.69,16,14219061,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r2-n6-s3,2,6,Idmiston,14.56,39.69,83,14219062,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r2-n10-s1,2,10,Please Please Me,12.75,56.82,45,14219063,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r2-n10-s2,2,10,Please Please Me,15.94,56.82,10,14219064,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r3-n5-s1,3,5,Dissident Woods,13.40,59.55,42,14219065,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r3-n5-s2,3,5,Dissident Woods,16.75,59.55,10,14219066,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r3-n1-s1,3,1,Fear The Impact,3.59,3.99,165,14219067,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r3-n1-s2,3,1,Fear The Impact,4.00,17.90,180,14219068,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r3-n1-s3,3,1,Fear The Impact,4.74,17.90,36,14219069,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r3-n1-s4,3,1,Fear The Impact,6.57,17.90,215,14219070,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r3-n12-s1,3,12,Transience,7.79,15.01,76,14219071,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r3-n12-s2,3,12,Transience,9.74,15.01,18,14219072,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r3-n12-s3,3,12,Transience,13.03,15.01,94,14219073,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r4-n6-s1,4,6,Fort Rock,5.78,15.01,108,14219074,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r4-n6-s2,4,6,Fort Rock,7.23,15.01,24,14219078,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r4-n6-s3,4,6,Fort Rock,9.83,15.01,131,14219091,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r4-n7-s1,4,7,Gallantry,7.78,35.51,76,14219092,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r4-n7-s2,4,7,Gallantry,9.72,35.51,18,14219093,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r4-n7-s3,4,7,Gallantry,13.02,35.51,94,14219094,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r4-n8-s1,4,8,Just Say Thanks,10.88,15.01,53,14219095,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r4-n5-s1,4,5,Thinkyahot,4.41,20.70,148,14219096,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r4-n5-s2,4,5,Thinkyahot,5.51,20.70,31,14219097,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r4-n5-s3,4,5,Thinkyahot,7.60,20.70,179,14219098,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r5-n4-s1,5,4,Excelamidas,7.87,15.01,76,14219099,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r5-n4-s2,5,4,Excelamidas,9.84,15.01,17,14219100,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r5-n4-s3,5,4,Excelamidas,13.17,15.01,93,14219101,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r5-n7-s1,5,7,Optimus,10.96,49.19,52,14219102,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r5-n7-s2,5,7,Optimus,13.70,49.19,12,14219103,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r6-n4-s1,6,4,Angelic Rise,13.57,60.26,42,14219104,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r6-n4-s2,6,4,Angelic Rise,16.96,60.26,10,14219105,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r6-n2-s1,6,2,Gattino Veloce,5.80,15.01,107,14219106,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r6-n2-s2,6,2,Gattino Veloce,7.25,15.01,24,14219107,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r6-n2-s3,6,2,Gattino Veloce,9.85,15.01,130,14219108,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r6-n1-s1,6,1,Luna Vega,2.51,3.99,268,14219109,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r6-n1-s2,6,1,Luna Vega,3.14,3.99,58,14219110,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r6-n1-s3,6,1,Luna Vega,4.00,12.76,288,14219111,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r6-n1-s4,6,1,Luna Vega,4.00,12.76,49,14219112,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r6-n1-s5,6,1,Luna Vega,4.68,12.76,162,14219113,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r6-n5-s1,6,5,Neotropical,16.32,71.83,34,14219114,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r6-n5-s2,6,5,Neotropical,20.40,71.83,8,14219115,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r7-n3-s1,7,3,Avenues,8.10,36.87,74,14219116,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r7-n3-s2,7,3,Avenues,10.12,36.87,17,14219117,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r7-n3-s3,7,3,Avenues,13.53,36.87,90,14219118,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r7-n2-s1,7,2,Kurakka,15.80,69.65,36,14219119,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r7-n2-s2,7,2,Kurakka,19.75,69.65,9,14219120,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r7-n8-s1,7,8,Maputo,12.38,55.23,46,14219121,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r7-n8-s2,7,8,Maputo,15.48,55.23,11,14219122,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r7-n5-s1,7,5,Navy Heart,5.98,27.66,103,14219123,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r7-n5-s2,7,5,Navy Heart,7.48,27.66,22,14219124,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r7-n5-s3,7,5,Navy Heart,10.15,27.66,126,14219125,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r7-n1-s1,7,1,Slane,7.36,33.66,82,14219126,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r7-n1-s2,7,1,Slane,9.20,33.66,18,14219127,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r7-n1-s3,7,1,Slane,12.35,33.66,100,14219128,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r8-n10-s1,8,10,All Wong Road,5.11,15.01,124,14219129,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r8-n10-s2,8,10,All Wong Road,6.39,15.01,27,14219130,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r8-n10-s3,8,10,All Wong Road,8.74,15.01,151,14219131,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r8-n3-s1,8,3,Deadly Force,14.99,66.27,38,14219132,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r8-n3-s2,8,3,Deadly Force,18.74,66.27,10,14219133,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r8-n6-s1,8,6,Layla,7.35,33.62,82,14219134,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r8-n6-s2,8,6,Layla,9.19,33.62,18,14219135,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r8-n6-s3,8,6,Layla,12.33,33.62,100,14219136,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r8-n11-s1,8,11,Mistressof Mayfair,10.13,45.65,57,14219137,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r8-n11-s2,8,11,Mistressof Mayfair,12.66,45.65,14,14219138,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r8-n11-s3,8,11,Mistressof Mayfair,16.74,45.65,71,14219139,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r8-n1-s1,8,1,Whiskey Joe,9.47,42.81,62,14219140,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r8-n1-s2,8,1,Whiskey Joe,11.84,42.81,14,14219141,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r8-n1-s3,8,1,Whiskey Joe,15.70,42.81,76,14219142,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r9-n8-s1,9,8,Astiquer,7.60,15.01,79,14219143,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r9-n8-s2,9,8,Astiquer,9.50,15.01,18,14219144,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r9-n8-s3,9,8,Astiquer,12.73,15.01,97,14219145,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r9-n6-s1,9,6,Brickendon,15.44,68.15,36,14219146,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r9-n6-s2,9,6,Brickendon,19.30,68.15,9,14219147,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r9-n12-s1,9,12,Cirque De Coco,9.72,43.89,60,14219148,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r9-n12-s2,9,12,Cirque De Coco,12.15,43.89,14,14219149,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r9-n12-s3,9,12,Cirque De Coco,16.10,43.89,74,14219150,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r9-n3-s1,9,3,Claymore Mine,8.37,38.06,71,14219151,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r9-n3-s2,9,3,Claymore Mine,10.46,38.06,16,14219152,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r9-n3-s3,9,3,Claymore Mine,13.96,38.06,87,14219153,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r9-n7-s1,9,7,Jamesjohno,17.23,75.63,32,14219154,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r9-n7-s2,9,7,Jamesjohno,21.54,75.63,8,14219155,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r9-n1-s1,9,1,Lathlain,10.90,48.94,53,14219156,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r9-n1-s2,9,1,Lathlain,13.62,48.94,12,14219157,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r9-n2-s1,9,2,Princess Toro,19.92,86.83,28,14219158,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r9-n2-s2,9,2,Princess Toro,24.90,86.83,7,14219159,Notification has been scheduled.
