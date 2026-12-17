@@ -1,0 +1,127 @@
+# Yarra Valley Fri 18 Dec, official going, final fields; no market yet; PROVISIONAL: 1 runners without a rider
+1, Berardo, 0, 0
+1, El Pasaje, 0, 0
+1, Starshot, 0, 0
+1, Supikaze, 0, 0
+1, Unstirred, 0, 0
+1, Actual, 0, 0
+1, Explosive Magic, 0, 0
+1, Hattitude, 0, 0
+1, Li'l Tugs, 0, 0
+1, Lucky Leoni, 0, 0
+2, Chasing Atlantis, 0, 0
+2, Divine Bellini, 0, 0
+2, Prestige Maddy, 0, 0
+2, Ravens Glow, 0, 0
+2, Rhineglow, 0, 0
+2, Rockbourg, 0, 0
+2, Typhoon Chilli, 0, 0
+2, Marbles, 0, 0
+2, Moore Hart, 0, 0
+2, Thunder Dragon, 0, 0
+2, Ruska Belle, SCR
+2, Help Her Wedgey, SCR
+2, Just Dusty, SCR
+2, Doubt It's Love, SCR
+3, Katie On The Edge, 0, 0
+3, Mumbai Maharani, 0, 0
+3, Saraya, 0, 0
+3, Source Of Delight, 0, 0
+3, The Secret, 0, 0
+3, Xtra Stylish, 0, 0
+3, Yakapna, 0, 0
+3, Huntrix, 0, 0
+3, Melbourne Miss, 0, 0
+3, Prestige Magic, 0, 0
+3, Setfortakeoff, 0, 0
+3, Hana Woo, SCR
+3, Chilly Sav, SCR
+3, Think Sassy, SCR
+3, Miss Lil, SCR
+4, Awaywiththepixies, 0, 0
+4, Brighthill, 0, 0
+4, Exceed And Believe, 0, 0
+4, Full Zoom, 0, 0
+4, Shades Of Sheriff, 0, 0
+4, Vadar, 0, 0
+4, Volestain, 0, 0
+4, Wollemi, 0, 0
+4, Crush Puppy, 0, 0
+4, Princess Of Sol, 0, 0
+4, Ranselot, 0, 0
+4, Luminized, SCR
+4, Ashoka Tano, SCR
+4, Katiya, SCR
+5, Patsy's Star, 0, 0
+5, Our Pierro, 0, 0
+5, Gypsy Cove, 0, 0
+5, Our Smokeshow, 0, 0
+5, Prestige Geoffrey, 0, 0
+5, Frank Express, 0, 0
+5, Sir Basil, 0, 0
+5, Stole Him, 0, 0
+5, Reel Latino, 0, 0
+5, Lika Wreckin' Ball, 0, 0
+5, African Grey, 0, 0
+5, Kaddari, 0, 0
+5, Sasterion, SCR
+5, Satin Image, SCR
+5, Brassi Road, SCR
+6, Aubaine, 0, 0
+6, Diamanda, 0, 0
+6, Royal Heritage, 0, 0
+6, Morthan Efficient, 0, 0
+6, Valedictorian, 0, 0
+6, Cudmore Street, 0, 0
+6, Lottaroc, 0, 0
+6, Elle Mcfearsome, 0, 0
+6, Tiger Fox, 0, 0
+6, Power Cable, 0, 0
+6, Swycho, 0, 0
+6, So You Excel, 0, 0
+6, The Bantam, SCR
+6, Sacred Ingot, SCR
+6, Springer Time, SCR
+6, Moose Jaw, SCR
+7, Captain Cat, 0, 0
+7, Osaka Castle, 0, 0
+7, Forest Jim, 0, 0
+7, Weasel Sea, 0, 0
+7, Count Of Toulouse, 0, 0
+7, Lotta City, 0, 0
+7, Clinger, 0, 0
+7, Mutsuhito, 0, 0
+7, Sweater Girl, 0, 0
+7, Mystic Rapture, 0, 0
+7, Pensatore, SCR
+7, She Nailed It, SCR
+7, I'm Dynamite, SCR
+7, Littlebirdie, SCR
+8, Big Big Knight, 0, 0
+8, Empressive Enuff, 0, 0
+8, Tango Jewel, 0, 0
+8, Illuminance, 0, 0
+8, Written Royalty, 0, 0
+8, Eternal Darkness, 0, 0
+8, Strike Gold, 0, 0
+8, Marlion's Dream, 0, 0
+8, White Bear, 0, 0
+8, Angelos, 0, 0
+8, Bridgeitall, 0, 0
+8, Mordialloc Beach, SCR
+8, Sunset Beauty, SCR
+8, Amore Lunare, SCR
+8, Flux, SCR
+9, Ravenclaw, 0, 0
+9, Barnage, 0, 0
+9, Ottalaus, 0, 0
+9, Miss Toronado, 0, 0
+9, Regal Vanguard, 0, 0
+9, Triple Salute, 0, 0
+9, Simply Luscious, 0, 0
+9, Three Point Turn, 0, 0
+9, Pacific Chill, 0, 0
+9, Divine Empress, 0, 0
+9, Flying Straz, SCR
+9, Free To Play, SCR
+9, Jumpin' Jewellette, SCR
