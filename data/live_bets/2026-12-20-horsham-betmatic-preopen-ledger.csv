@@ -1,0 +1,85 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-20-horsham-r1-n6-s1,1,6,Belle Flamme,6.87,31.55,88,14239961,Notification has been scheduled.
+fk-2026-12-20-horsham-r1-n6-s2,1,6,Belle Flamme,8.59,31.55,20,14239962,Notification has been scheduled.
+fk-2026-12-20-horsham-r1-n6-s3,1,6,Belle Flamme,11.57,31.55,108,14239963,Notification has been scheduled.
+fk-2026-12-20-horsham-r1-n11-s1,1,11,Moab,11.66,52.19,49,14239964,Notification has been scheduled.
+fk-2026-12-20-horsham-r1-n11-s2,1,11,Moab,14.57,52.19,12,14239965,Notification has been scheduled.
+fk-2026-12-20-horsham-r1-n4-s1,1,4,The Pallet Man,2.84,3.99,225,14239966,Notification has been scheduled.
+fk-2026-12-20-horsham-r1-n4-s2,1,4,The Pallet Man,3.55,3.99,52,14239967,Notification has been scheduled.
+fk-2026-12-20-horsham-r1-n4-s3,1,4,The Pallet Man,4.00,14.33,244,14239968,Notification has been scheduled.
+fk-2026-12-20-horsham-r1-n4-s4,1,4,The Pallet Man,4.00,14.33,44,14239969,Notification has been scheduled.
+fk-2026-12-20-horsham-r1-n4-s5,1,4,The Pallet Man,5.26,14.33,212,14239970,Notification has been scheduled.
+fk-2026-12-20-horsham-r1-n5-s1,1,5,Vivid Legend,15.67,69.09,36,14239971,Notification has been scheduled.
+fk-2026-12-20-horsham-r1-n5-s2,1,5,Vivid Legend,19.59,69.09,8,14239972,Notification has been scheduled.
+fk-2026-12-20-horsham-r2-n6-s1,2,6,Bertrand,17.04,74.83,33,14239973,Notification has been scheduled.
+fk-2026-12-20-horsham-r2-n6-s2,2,6,Bertrand,21.30,74.83,8,14239974,Notification has been scheduled.
+fk-2026-12-20-horsham-r2-n7-s1,2,7,Blue Typhoon,12.23,54.59,47,14239975,Notification has been scheduled.
+fk-2026-12-20-horsham-r2-n7-s2,2,7,Blue Typhoon,15.29,54.59,11,14239976,Notification has been scheduled.
+fk-2026-12-20-horsham-r2-n1-s1,2,1,Boggy Creek Boys,11.50,51.51,50,14239977,Notification has been scheduled.
+fk-2026-12-20-horsham-r2-n1-s2,2,1,Boggy Creek Boys,14.38,51.51,12,14239978,Notification has been scheduled.
+fk-2026-12-20-horsham-r2-n8-s1,2,8,King Alla,6.89,15.01,88,14239979,Notification has been scheduled.
+fk-2026-12-20-horsham-r2-n8-s2,2,8,King Alla,8.61,15.01,20,14239980,Notification has been scheduled.
+fk-2026-12-20-horsham-r2-n8-s3,2,8,King Alla,11.61,15.01,108,14239981,Notification has been scheduled.
+fk-2026-12-20-horsham-r2-n3-s1,2,3,The Cellist,3.42,3.99,176,14239982,Notification has been scheduled.
+fk-2026-12-20-horsham-r2-n3-s2,2,3,The Cellist,4.00,17.09,191,14239983,Notification has been scheduled.
+fk-2026-12-20-horsham-r2-n3-s3,2,3,The Cellist,4.51,17.09,38,14239984,Notification has been scheduled.
+fk-2026-12-20-horsham-r2-n3-s4,2,3,The Cellist,6.27,17.09,228,14239985,Notification has been scheduled.
+fk-2026-12-20-horsham-r3-n1-s1,3,1,Hard Hitter,11.83,52.91,48,14239986,Notification has been scheduled.
+fk-2026-12-20-horsham-r3-n1-s2,3,1,Hard Hitter,14.79,52.91,12,14239987,Notification has been scheduled.
+fk-2026-12-20-horsham-r3-n10-s1,3,10,Locard,7.91,36.06,76,14239988,Notification has been scheduled.
+fk-2026-12-20-horsham-r3-n10-s2,3,10,Locard,9.89,36.06,17,14239989,Notification has been scheduled.
+fk-2026-12-20-horsham-r3-n10-s3,3,10,Locard,13.23,36.06,92,14239990,Notification has been scheduled.
+fk-2026-12-20-horsham-r3-n12-s1,3,12,She Excels,5.68,26.34,110,14239991,Notification has been scheduled.
+fk-2026-12-20-horsham-r3-n12-s2,3,12,She Excels,7.10,26.34,24,14239992,Notification has been scheduled.
+fk-2026-12-20-horsham-r3-n12-s3,3,12,She Excels,9.66,26.34,134,14239993,Notification has been scheduled.
+fk-2026-12-20-horsham-r4-n1-s1,4,1,Diesel Desmond,6.68,30.71,91,14239994,Notification has been scheduled.
+fk-2026-12-20-horsham-r4-n1-s2,4,1,Diesel Desmond,8.35,30.71,20,14239995,Notification has been scheduled.
+fk-2026-12-20-horsham-r4-n1-s3,4,1,Diesel Desmond,11.27,30.71,112,14239996,Notification has been scheduled.
+fk-2026-12-20-horsham-r4-n2-s1,4,2,Enzo Charley,13.81,61.27,41,14239997,Notification has been scheduled.
+fk-2026-12-20-horsham-r4-n2-s2,4,2,Enzo Charley,17.26,61.27,10,14239998,Notification has been scheduled.
+fk-2026-12-20-horsham-r4-n7-s1,4,7,Silver Tsar,4.51,15.01,145,14239999,Notification has been scheduled.
+fk-2026-12-20-horsham-r4-n7-s2,4,7,Silver Tsar,5.64,15.01,30,14240000,Notification has been scheduled.
+fk-2026-12-20-horsham-r4-n7-s3,4,7,Silver Tsar,7.75,15.01,175,14240001,Notification has been scheduled.
+fk-2026-12-20-horsham-r4-n8-s1,4,8,Unclaimed,6.35,29.25,96,14240002,Notification has been scheduled.
+fk-2026-12-20-horsham-r4-n8-s2,4,8,Unclaimed,7.94,29.25,22,14240003,Notification has been scheduled.
+fk-2026-12-20-horsham-r4-n8-s3,4,8,Unclaimed,10.73,29.25,118,14240004,Notification has been scheduled.
+fk-2026-12-20-horsham-r5-n6-s1,5,6,Foxiet,7.48,34.19,80,14240005,Notification has been scheduled.
+fk-2026-12-20-horsham-r5-n6-s2,5,6,Foxiet,9.35,34.19,18,14240006,Notification has been scheduled.
+fk-2026-12-20-horsham-r5-n6-s3,5,6,Foxiet,12.54,34.19,98,14240007,Notification has been scheduled.
+fk-2026-12-20-horsham-r5-n2-s1,5,2,Hellish Lee,7.94,36.21,75,14240008,Notification has been scheduled.
+fk-2026-12-20-horsham-r5-n2-s2,5,2,Hellish Lee,9.93,36.21,17,14240009,Notification has been scheduled.
+fk-2026-12-20-horsham-r5-n2-s3,5,2,Hellish Lee,13.28,36.21,92,14240010,Notification has been scheduled.
+fk-2026-12-20-horsham-r5-n7-s1,5,7,Hide Your Assets,13.53,60.10,42,14240011,Notification has been scheduled.
+fk-2026-12-20-horsham-r5-n7-s2,5,7,Hide Your Assets,16.91,60.10,10,14240012,Notification has been scheduled.
+fk-2026-12-20-horsham-r5-n1-s1,5,1,The Bantam,3.44,3.99,174,14240013,Notification has been scheduled.
+fk-2026-12-20-horsham-r5-n1-s2,5,1,The Bantam,4.00,17.19,190,14240014,Notification has been scheduled.
+fk-2026-12-20-horsham-r5-n1-s3,5,1,The Bantam,4.54,17.19,37,14240015,Notification has been scheduled.
+fk-2026-12-20-horsham-r5-n1-s4,5,1,The Bantam,6.31,17.19,226,14240016,Notification has been scheduled.
+fk-2026-12-20-horsham-r5-n4-s1,5,4,Tyndrum Gold,16.68,73.36,34,14240017,Notification has been scheduled.
+fk-2026-12-20-horsham-r5-n4-s2,5,4,Tyndrum Gold,20.85,73.36,8,14240018,Notification has been scheduled.
+fk-2026-12-20-horsham-r6-n3-s1,6,3,Caribbean Villa,8.49,38.59,70,14240019,Notification has been scheduled.
+fk-2026-12-20-horsham-r6-n3-s2,6,3,Caribbean Villa,10.61,38.59,16,14240020,Notification has been scheduled.
+fk-2026-12-20-horsham-r6-n3-s3,6,3,Caribbean Villa,14.15,38.59,86,14240021,Notification has been scheduled.
+fk-2026-12-20-horsham-r6-n4-s1,6,4,I'm Da Boss,11.64,52.08,50,14240022,Notification has been scheduled.
+fk-2026-12-20-horsham-r6-n4-s2,6,4,I'm Da Boss,14.55,52.08,12,14240023,Notification has been scheduled.
+fk-2026-12-20-horsham-r6-n1-s1,6,1,Pare Brise,12.15,54.24,47,14240024,Notification has been scheduled.
+fk-2026-12-20-horsham-r6-n1-s2,6,1,Pare Brise,15.19,54.24,12,14240025,Notification has been scheduled.
+fk-2026-12-20-horsham-r6-n6-s1,6,6,Sparks Win,13.98,15.01,22,14240026,Notification has been scheduled.
+fk-2026-12-20-horsham-r6-n2-s1,6,2,Turn Up The Night,15.66,69.07,36,14240027,Notification has been scheduled.
+fk-2026-12-20-horsham-r6-n2-s2,6,2,Turn Up The Night,19.57,69.07,9,14240028,Notification has been scheduled.
+fk-2026-12-20-horsham-r6-n5-s1,6,5,Villa Capitalista,10.15,45.71,57,14240029,Notification has been scheduled.
+fk-2026-12-20-horsham-r6-n5-s2,6,5,Villa Capitalista,12.69,45.71,14,14240030,Notification has been scheduled.
+fk-2026-12-20-horsham-r6-n5-s3,6,5,Villa Capitalista,16.76,45.71,71,14240031,Notification has been scheduled.
+fk-2026-12-20-horsham-r7-n10-s1,7,10,Ambello,13.09,58.25,44,14240032,Notification has been scheduled.
+fk-2026-12-20-horsham-r7-n10-s2,7,10,Ambello,16.36,58.25,10,14240033,Notification has been scheduled.
+fk-2026-12-20-horsham-r7-n1-s1,7,1,Asawin,7.37,33.70,82,14240034,Notification has been scheduled.
+fk-2026-12-20-horsham-r7-n1-s2,7,1,Asawin,9.21,33.70,18,14240035,Notification has been scheduled.
+fk-2026-12-20-horsham-r7-n1-s3,7,1,Asawin,12.36,33.70,100,14240036,Notification has been scheduled.
+fk-2026-12-20-horsham-r7-n9-s1,7,9,Sweet But Sassy,9.36,42.34,62,14240037,Notification has been scheduled.
+fk-2026-12-20-horsham-r7-n9-s2,7,9,Sweet But Sassy,11.70,42.34,14,14240038,Notification has been scheduled.
+fk-2026-12-20-horsham-r7-n9-s3,7,9,Sweet But Sassy,15.53,42.34,77,14240039,Notification has been scheduled.
+fk-2026-12-20-horsham-r7-n4-s1,7,4,Thunder Park,18.01,78.89,31,14240040,Notification has been scheduled.
+fk-2026-12-20-horsham-r7-n4-s2,7,4,Thunder Park,22.51,78.89,8,14240041,Notification has been scheduled.
+fk-2026-12-20-horsham-r7-n3-s1,7,3,Youarenotalone,4.39,20.61,149,14240042,Notification has been scheduled.
+fk-2026-12-20-horsham-r7-n3-s2,7,3,Youarenotalone,5.49,20.61,31,14240043,Notification has been scheduled.
+fk-2026-12-20-horsham-r7-n3-s3,7,3,Youarenotalone,7.56,20.61,180,14240044,Notification has been scheduled.
