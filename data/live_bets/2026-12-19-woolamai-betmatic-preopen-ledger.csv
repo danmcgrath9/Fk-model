@@ -1,0 +1,78 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-19-woolamai-r1-n3-s1,1,3,Guthrie,2.44,3.99,279,,SKIPPED: WOOLAMAI R1 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r1-n3-s2,1,3,Guthrie,3.05,3.99,60,,SKIPPED: WOOLAMAI R1 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r1-n3-s3,1,3,Guthrie,4.00,12.42,302,,SKIPPED: WOOLAMAI R1 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r1-n3-s4,1,3,Guthrie,4.00,12.42,50,,SKIPPED: WOOLAMAI R1 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r1-n3-s5,1,3,Guthrie,4.56,12.42,148,,SKIPPED: WOOLAMAI R1 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r1-n4-s1,1,4,Maristela,18.88,82.51,30,,SKIPPED: WOOLAMAI R1 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r1-n4-s2,1,4,Maristela,23.60,82.51,8,,SKIPPED: WOOLAMAI R1 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r1-n1-s1,1,1,Nic Says No,6.25,28.81,98,,SKIPPED: WOOLAMAI R1 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r1-n1-s2,1,1,Nic Says No,7.81,28.81,22,,SKIPPED: WOOLAMAI R1 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r1-n1-s3,1,1,Nic Says No,10.57,28.81,120,,SKIPPED: WOOLAMAI R1 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r1-n2-s1,1,2,Sierra Sun,5.48,25.45,114,,SKIPPED: WOOLAMAI R1 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r1-n2-s2,1,2,Sierra Sun,6.85,25.45,25,,SKIPPED: WOOLAMAI R1 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r1-n2-s3,1,2,Sierra Sun,9.34,25.45,140,,SKIPPED: WOOLAMAI R1 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r2-n1-s1,2,1,Ghazi,6.96,31.92,87,,SKIPPED: WOOLAMAI R2 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r2-n1-s2,2,1,Ghazi,8.70,31.92,20,,SKIPPED: WOOLAMAI R2 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r2-n1-s3,2,1,Ghazi,11.71,31.92,106,,SKIPPED: WOOLAMAI R2 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r2-n2-s1,2,2,Hansard,7.65,34.94,78,,SKIPPED: WOOLAMAI R2 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r2-n2-s2,2,2,Hansard,9.56,34.94,18,,SKIPPED: WOOLAMAI R2 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r2-n2-s3,2,2,Hansard,12.82,34.94,96,,SKIPPED: WOOLAMAI R2 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r2-n3-s1,2,3,Zwasp,2.14,3.99,344,,SKIPPED: WOOLAMAI R2 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r2-n3-s2,2,3,Zwasp,2.68,3.99,66,,SKIPPED: WOOLAMAI R2 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r2-n3-s3,2,3,Zwasp,4.00,10.94,368,,SKIPPED: WOOLAMAI R2 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r2-n3-s4,2,3,Zwasp,4.00,10.94,55,,SKIPPED: WOOLAMAI R2 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r2-n3-s5,2,3,Zwasp,4.02,10.94,78,,SKIPPED: WOOLAMAI R2 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r3-n3-s1,3,3,Blanche Bass,7.89,36.00,76,,SKIPPED: WOOLAMAI R3 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r3-n3-s2,3,3,Blanche Bass,9.86,36.00,18,,SKIPPED: WOOLAMAI R3 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r3-n3-s3,3,3,Blanche Bass,13.20,36.00,93,,SKIPPED: WOOLAMAI R3 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r3-n2-s1,3,2,Grand Sage,11.90,53.20,48,,SKIPPED: WOOLAMAI R3 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r3-n2-s2,3,2,Grand Sage,14.88,53.20,11,,SKIPPED: WOOLAMAI R3 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r3-n8-s1,3,8,Juniors Queen,15.62,68.92,36,,SKIPPED: WOOLAMAI R3 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r3-n8-s2,3,8,Juniors Queen,19.52,68.92,9,,SKIPPED: WOOLAMAI R3 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r3-n4-s1,3,4,Mac Kalhoun,19.74,86.07,28,,SKIPPED: WOOLAMAI R3 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r3-n4-s2,3,4,Mac Kalhoun,24.67,86.07,6,,SKIPPED: WOOLAMAI R3 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r3-n6-s1,3,6,Preservator,8.03,36.57,74,,SKIPPED: WOOLAMAI R3 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r3-n6-s2,3,6,Preservator,10.04,36.57,17,,SKIPPED: WOOLAMAI R3 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r3-n6-s3,3,6,Preservator,13.41,36.57,91,,SKIPPED: WOOLAMAI R3 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r3-n1-s1,3,1,Rule Of Salex,7.11,32.58,85,,SKIPPED: WOOLAMAI R3 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r3-n1-s2,3,1,Rule Of Salex,8.89,32.58,20,,SKIPPED: WOOLAMAI R3 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r3-n1-s3,3,1,Rule Of Salex,11.95,32.58,104,,SKIPPED: WOOLAMAI R3 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r3-n9-s1,3,9,Tussock,10.83,48.65,54,,SKIPPED: WOOLAMAI R3 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r3-n9-s2,3,9,Tussock,13.54,48.65,12,,SKIPPED: WOOLAMAI R3 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r4-n3-s1,4,3,Fantasy Crowned,7.82,35.69,76,,SKIPPED: WOOLAMAI R4 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r4-n3-s2,4,3,Fantasy Crowned,9.78,35.69,18,,SKIPPED: WOOLAMAI R4 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r4-n3-s3,4,3,Fantasy Crowned,13.09,35.69,94,,SKIPPED: WOOLAMAI R4 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r4-n6-s1,4,6,Reelness,16.10,70.92,35,,SKIPPED: WOOLAMAI R4 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r4-n6-s2,4,6,Reelness,20.12,70.92,8,,SKIPPED: WOOLAMAI R4 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r4-n7-s1,4,7,Reisner,8.18,37.23,72,,SKIPPED: WOOLAMAI R4 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r4-n7-s2,4,7,Reisner,10.22,37.23,17,,SKIPPED: WOOLAMAI R4 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r4-n7-s3,4,7,Reisner,13.66,37.23,90,,SKIPPED: WOOLAMAI R4 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r5-n2-s1,5,2,Annoy'en One,12.04,53.77,48,,SKIPPED: WOOLAMAI R5 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r5-n2-s2,5,2,Annoy'en One,15.05,53.77,12,,SKIPPED: WOOLAMAI R5 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r5-n8-s1,5,8,Citaleon,14.80,65.45,38,,SKIPPED: WOOLAMAI R5 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r5-n8-s2,5,8,Citaleon,18.50,65.45,9,,SKIPPED: WOOLAMAI R5 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r5-n1-s1,5,1,Irresistible Sir,2.60,3.99,254,,SKIPPED: WOOLAMAI R5 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r5-n1-s2,5,1,Irresistible Sir,3.25,3.99,57,,SKIPPED: WOOLAMAI R5 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r5-n1-s3,5,1,Irresistible Sir,4.00,13.20,276,,SKIPPED: WOOLAMAI R5 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r5-n1-s4,5,1,Irresistible Sir,4.00,13.20,46,,SKIPPED: WOOLAMAI R5 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r5-n1-s5,5,1,Irresistible Sir,4.84,13.20,178,,SKIPPED: WOOLAMAI R5 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r5-n10-s1,5,10,Stellar Madame,13.76,61.08,42,,SKIPPED: WOOLAMAI R5 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r5-n10-s2,5,10,Stellar Madame,17.20,61.08,10,,SKIPPED: WOOLAMAI R5 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r6-n3-s1,6,3,Everett,11.36,50.89,50,,SKIPPED: WOOLAMAI R6 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r6-n3-s2,6,3,Everett,14.20,50.89,12,,SKIPPED: WOOLAMAI R6 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r6-n6-s1,6,6,Librarchy's Dancer,13.41,59.60,42,,SKIPPED: WOOLAMAI R6 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r6-n6-s2,6,6,Librarchy's Dancer,16.76,59.60,10,,SKIPPED: WOOLAMAI R6 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r6-n4-s1,6,4,Littlebirdie,9.58,43.29,61,,SKIPPED: WOOLAMAI R6 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r6-n4-s2,6,4,Littlebirdie,11.97,43.29,14,,SKIPPED: WOOLAMAI R6 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r6-n4-s3,6,4,Littlebirdie,15.88,43.29,76,,SKIPPED: WOOLAMAI R6 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r6-n5-s1,6,5,Moonlight Romance,5.46,25.36,115,,SKIPPED: WOOLAMAI R6 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r6-n5-s2,6,5,Moonlight Romance,6.83,25.36,25,,SKIPPED: WOOLAMAI R6 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r6-n5-s3,6,5,Moonlight Romance,9.30,25.36,140,,SKIPPED: WOOLAMAI R6 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r6-n7-s1,6,7,Mrs Gossip,18.97,82.90,30,,SKIPPED: WOOLAMAI R6 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r6-n7-s2,6,7,Mrs Gossip,23.71,82.90,7,,SKIPPED: WOOLAMAI R6 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r6-n8-s1,6,8,Nasrin,18.97,82.87,30,,SKIPPED: WOOLAMAI R6 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r6-n8-s2,6,8,Nasrin,23.71,82.87,7,,SKIPPED: WOOLAMAI R6 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r6-n2-s1,6,2,Slippery Thinker,5.81,26.91,106,,SKIPPED: WOOLAMAI R6 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r6-n2-s2,6,2,Slippery Thinker,7.26,26.91,24,,SKIPPED: WOOLAMAI R6 on 2026-12-19 is not in BetMatic's race schedule
+fk-2026-12-19-woolamai-r6-n2-s3,6,2,Slippery Thinker,9.87,26.91,130,,SKIPPED: WOOLAMAI R6 on 2026-12-19 is not in BetMatic's race schedule
