@@ -1,19 +1,19 @@
-# Moe Sun 20 Dec, official going, final fields; no market yet; PROVISIONAL: 2 runners without a rider
-1, Brighthill, 0, 0
-1, Chiquitipapa, 0, 0
-1, Chronic, 0, 0
-1, Full Zoom, 0, 0
-1, Jakbe Nimble, 0, 0
-1, Marquisard, 0, 0
-1, Mr Myrtlevale, 0, 0
-1, Rough Act, 0, 0
-1, Typhoon Bassett, 0, 0
-1, Wollemi, 0, 0
-1, Ashoka Tano, 0, 0
-1, Fulham Fox, 0, 0
-1, Maharani Miss, 0, 0
-1, Oda Mae, 0, 0
-1, Hansard, SCR
+# Moe Sun 20 Dec, official going, final fields; market open in R1; PROVISIONAL: 2 runners without a rider
+1, Brighthill, 7.50, 7.50, fk_open 7.50
+1, Chiquitipapa, 11.00, 11.00, fk_open 11.00
+1, Chronic, 7.50, 7.50, fk_open 7.50
+1, Full Zoom, 9.00, 9.00, fk_open 9.00
+1, Jakbe Nimble, 7.50, 7.50, fk_open 7.50
+1, Marquisard, 13.00, 13.00, fk_open 13.00
+1, Mr Myrtlevale, 26.00, 26.00, fk_open 26.00
+1, Rough Act, 26.00, 26.00, fk_open 26.00
+1, Typhoon Bassett, 13.00, 13.00, fk_open 13.00
+1, Wollemi, 4.40, 4.40, fk_open 4.40
+1, Ashoka Tano, 26.00, 26.00, fk_open 26.00
+1, Fulham Fox, 5.50, 5.50, fk_open 5.50
+1, Maharani Miss, 101.00, 101.00, fk_open 101.00
+1, Oda Mae, 26.00, 26.00, fk_open 26.00
+1, Hansard, SCR, fk_open 81.00
 2, Aquafy, 0, 0
 2, Deekaysgift, 0, 0
 2, Edge Of Wonder, 0, 0

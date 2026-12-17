@@ -14,60 +14,58 @@ date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollar
 2026-12-20,Moe,1,,10,Wollemi,WIN,7.55,34.49,1.59,80,1 of 3,1.59u,5.75,
 2026-12-20,Moe,1,,10,Wollemi,WIN,9.44,34.49,0.36,18,2 of 3,1.95u,5.75,
 2026-12-20,Moe,1,,10,Wollemi,WIN,12.65,34.49,1.95,98,3 of 3,3.90u,5.75,opens $12.65+ (2.2x ours): stake doubled
-2026-12-20,Moe,2,,2,Deekaysgift,WIN,9.23,15.01,1.27,64,1 of 2,1.27u,6.96,EARLY: $15 or shorter only
-2026-12-20,Moe,2,,2,Deekaysgift,WIN,11.54,15.01,0.30,15,2 of 2,1.57u,6.96,EARLY: $15 or shorter only
-2026-12-20,Moe,2,,4,Exceed Sonic,WIN,4.66,21.82,2.77,138,1 of 3,2.77u,3.64,
-2026-12-20,Moe,2,,4,Exceed Sonic,WIN,5.83,21.82,0.59,30,2 of 3,3.36u,3.64,
-2026-12-20,Moe,2,,4,Exceed Sonic,WIN,8.01,21.82,3.36,168,3 of 3,6.72u,3.64,opens $8.01+ (2.2x ours): stake doubled
+2026-12-20,Moe,2,,2,Deekaysgift,WIN,10.03,15.01,1.16,58,1 of 1,1.16u,7.53,EARLY: $15 or shorter only
+2026-12-20,Moe,2,,4,Exceed Sonic,WIN,4.51,21.12,2.90,145,1 of 3,2.90u,3.52,
+2026-12-20,Moe,2,,4,Exceed Sonic,WIN,5.64,21.12,0.60,30,2 of 3,3.50u,3.52,
+2026-12-20,Moe,2,,4,Exceed Sonic,WIN,7.75,21.12,3.50,175,3 of 3,7.00u,3.52,opens $7.75+ (2.2x ours): stake doubled
 2026-12-20,Moe,2,,5,Gordacious,WIN,11.55,51.71,1.00,50,1 of 2,1.00u,8.62,
 2026-12-20,Moe,2,,5,Gordacious,WIN,14.44,51.71,0.23,12,2 of 2,1.23u,8.62,
-2026-12-20,Moe,2,,10,Transience,WIN,6.58,15.01,1.85,92,1 of 3,1.85u,5.05,EARLY: $15 or shorter only
-2026-12-20,Moe,2,,10,Transience,WIN,8.22,15.01,0.42,21,2 of 3,2.27u,5.05,EARLY: $15 or shorter only
-2026-12-20,Moe,2,,10,Transience,WIN,11.11,15.01,2.27,114,3 of 3,4.54u,5.05,EARLY: $15 or shorter only; opens $11.11+ (2.2x ours): stake doubled
-2026-12-20,Moe,3,,3,Erupt,WIN,19.40,84.67,0.58,29,1 of 2,0.58u,14.11,
-2026-12-20,Moe,3,,3,Erupt,WIN,24.25,84.67,0.14,7,2 of 2,0.72u,14.11,
-2026-12-20,Moe,3,,5,Grey Flyer,WIN,9.80,44.22,1.19,60,1 of 3,1.19u,7.37,
-2026-12-20,Moe,3,,5,Grey Flyer,WIN,12.25,44.22,0.28,14,2 of 3,1.47u,7.37,
-2026-12-20,Moe,3,,5,Grey Flyer,WIN,16.22,44.22,1.47,74,3 of 3,2.94u,7.37,opens $16.22+ (2.2x ours): stake doubled
-2026-12-20,Moe,3,,11,Scentrique,WIN,5.06,23.57,2.52,126,1 of 3,2.52u,3.93,
-2026-12-20,Moe,3,,11,Scentrique,WIN,6.32,23.57,0.54,27,2 of 3,3.06u,3.93,
-2026-12-20,Moe,3,,11,Scentrique,WIN,8.65,23.57,3.06,153,3 of 3,6.12u,3.93,opens $8.65+ (2.2x ours): stake doubled
-2026-12-20,Moe,3,,8,Soundwave,WIN,8.58,38.98,1.38,69,1 of 3,1.38u,6.50,
-2026-12-20,Moe,3,,8,Soundwave,WIN,10.72,38.98,0.32,16,2 of 3,1.70u,6.50,
-2026-12-20,Moe,3,,8,Soundwave,WIN,14.30,38.98,1.70,85,3 of 3,3.40u,6.50,opens $14.30+ (2.2x ours): stake doubled
-2026-12-20,Moe,3,,9,Stoneage Romeo,WIN,6.03,27.88,2.05,102,1 of 3,2.05u,4.65,
-2026-12-20,Moe,3,,9,Stoneage Romeo,WIN,7.54,27.88,0.45,22,2 of 3,2.50u,4.65,
-2026-12-20,Moe,3,,9,Stoneage Romeo,WIN,10.23,27.88,2.50,125,3 of 3,5.00u,4.65,opens $10.23+ (2.2x ours): stake doubled
-2026-12-20,Moe,3,,10,Upcoming,WIN,18.92,82.69,0.59,30,1 of 2,0.59u,13.78,
-2026-12-20,Moe,3,,10,Upcoming,WIN,23.65,82.69,0.15,8,2 of 2,0.74u,13.78,
-2026-12-20,Moe,4,,2,Doc's Nipper,WIN,10.64,15.01,1.09,55,1 of 1,1.09u,7.97,EARLY: $15 or shorter only
-2026-12-20,Moe,4,,1,Don't Russia,WIN,7.84,15.01,1.52,76,1 of 3,1.52u,5.96,EARLY: $15 or shorter only
-2026-12-20,Moe,4,,1,Don't Russia,WIN,9.80,15.01,0.35,18,2 of 3,1.87u,5.96,EARLY: $15 or shorter only
-2026-12-20,Moe,4,,1,Don't Russia,WIN,13.13,15.01,1.87,94,3 of 3,3.74u,5.96,EARLY: $15 or shorter only; opens $13.13+ (2.2x ours): stake doubled
-2026-12-20,Moe,4,,4,Profumo,WIN,2.30,3.99,6.11,306,1 of 2,6.11u,1.96,opens under $4: edge 1.15
-2026-12-20,Moe,4,,4,Profumo,WIN,2.88,3.99,1.24,62,2 of 2,7.35u,1.96,opens under $4: edge 1.15
-2026-12-20,Moe,4,,4,Profumo,WIN,4.00,11.75,6.56,328,1 of 3,6.56u,1.96,
-2026-12-20,Moe,4,,4,Profumo,WIN,4.00,11.75,1.04,52,2 of 3,7.60u,1.96,
-2026-12-20,Moe,4,,4,Profumo,WIN,4.31,11.75,2.40,120,3 of 3,10.00u,1.96,opens $4.31+ (2.2x ours): stake doubled
-2026-12-20,Moe,4,,5,She Daresthe Devil,WIN,13.43,15.01,0.46,23,1 of 1,0.46u,9.95,EARLY: $15 or shorter only
-2026-12-20,Moe,5,,6,Minello,WIN,4.63,15.01,2.80,140,1 of 3,2.80u,3.61,EARLY: $15 or shorter only
-2026-12-20,Moe,5,,6,Minello,WIN,5.79,15.01,0.59,30,2 of 3,3.39u,3.61,EARLY: $15 or shorter only
-2026-12-20,Moe,5,,6,Minello,WIN,7.94,15.01,3.39,170,3 of 3,6.78u,3.61,EARLY: $15 or shorter only; opens $7.94+ (2.2x ours): stake doubled
-2026-12-20,Moe,5,,10,Zouie,WIN,12.94,57.60,0.88,44,1 of 2,0.88u,9.60,
-2026-12-20,Moe,5,,10,Zouie,WIN,16.18,57.60,0.21,10,2 of 2,1.09u,9.60,
-2026-12-20,Moe,6,,8,Hey Bella,WIN,19.35,84.48,0.58,29,1 of 2,0.58u,14.08,
-2026-12-20,Moe,6,,8,Hey Bella,WIN,24.19,84.48,0.14,7,2 of 2,0.72u,14.08,
-2026-12-20,Moe,6,,3,King's Coronation,WIN,5.91,27.32,2.10,105,1 of 3,2.10u,4.55,
-2026-12-20,Moe,6,,3,King's Coronation,WIN,7.39,27.32,0.46,23,2 of 3,2.56u,4.55,
-2026-12-20,Moe,6,,3,King's Coronation,WIN,10.02,27.32,2.56,128,3 of 3,5.12u,4.55,opens $10.02+ (2.2x ours): stake doubled
-2026-12-20,Moe,6,,10,Sabeeria,WIN,14.55,64.40,0.78,39,1 of 2,0.78u,10.73,
-2026-12-20,Moe,6,,10,Sabeeria,WIN,18.19,64.40,0.19,10,2 of 2,0.97u,10.73,
-2026-12-20,Moe,6,,5,Shoma,WIN,8.99,40.76,1.31,66,1 of 3,1.31u,6.79,
-2026-12-20,Moe,6,,5,Shoma,WIN,11.24,40.76,0.30,15,2 of 3,1.61u,6.79,
-2026-12-20,Moe,6,,5,Shoma,WIN,14.95,40.76,1.61,80,3 of 3,3.22u,6.79,opens $14.95+ (2.2x ours): stake doubled
-2026-12-20,Moe,6,,7,Shotaro,WIN,6.71,15.01,1.81,90,1 of 3,1.81u,5.14,EARLY: $15 or shorter only
-2026-12-20,Moe,6,,7,Shotaro,WIN,8.39,15.01,0.41,20,2 of 3,2.22u,5.14,EARLY: $15 or shorter only
-2026-12-20,Moe,6,,7,Shotaro,WIN,11.32,15.01,2.22,111,3 of 3,4.44u,5.14,EARLY: $15 or shorter only; opens $11.32+ (2.2x ours): stake doubled
+2026-12-20,Moe,2,,10,Transience,WIN,6.84,15.01,1.77,88,1 of 3,1.77u,5.24,EARLY: $15 or shorter only
+2026-12-20,Moe,2,,10,Transience,WIN,8.55,15.01,0.40,20,2 of 3,2.17u,5.24,EARLY: $15 or shorter only
+2026-12-20,Moe,2,,10,Transience,WIN,11.52,15.01,2.17,108,3 of 3,4.34u,5.24,EARLY: $15 or shorter only; opens $11.52+ (2.2x ours): stake doubled
+2026-12-20,Moe,3,,3,Erupt,WIN,19.40,84.66,0.58,29,1 of 2,0.58u,14.11,
+2026-12-20,Moe,3,,3,Erupt,WIN,24.25,84.66,0.14,7,2 of 2,0.72u,14.11,
+2026-12-20,Moe,3,,5,Grey Flyer,WIN,9.79,44.17,1.19,60,1 of 3,1.19u,7.36,
+2026-12-20,Moe,3,,5,Grey Flyer,WIN,12.24,44.17,0.28,14,2 of 3,1.47u,7.36,
+2026-12-20,Moe,3,,5,Grey Flyer,WIN,16.20,44.17,1.47,74,3 of 3,2.94u,7.36,opens $16.20+ (2.2x ours): stake doubled
+2026-12-20,Moe,3,,11,Scentrique,WIN,5.05,23.56,2.51,125,1 of 3,2.51u,3.93,
+2026-12-20,Moe,3,,11,Scentrique,WIN,6.31,23.56,0.55,28,2 of 3,3.06u,3.93,
+2026-12-20,Moe,3,,11,Scentrique,WIN,8.64,23.56,3.06,153,3 of 3,6.12u,3.93,opens $8.64+ (2.2x ours): stake doubled
+2026-12-20,Moe,3,,8,Soundwave,WIN,8.57,38.93,1.38,69,1 of 3,1.38u,6.49,
+2026-12-20,Moe,3,,8,Soundwave,WIN,10.71,38.93,0.32,16,2 of 3,1.70u,6.49,
+2026-12-20,Moe,3,,8,Soundwave,WIN,14.28,38.93,1.70,85,3 of 3,3.40u,6.49,opens $14.28+ (2.2x ours): stake doubled
+2026-12-20,Moe,3,,9,Stoneage Romeo,WIN,6.03,27.85,2.05,102,1 of 3,2.05u,4.64,
+2026-12-20,Moe,3,,9,Stoneage Romeo,WIN,7.54,27.85,0.45,22,2 of 3,2.50u,4.64,
+2026-12-20,Moe,3,,9,Stoneage Romeo,WIN,10.22,27.85,2.50,125,3 of 3,5.00u,4.64,opens $10.22+ (2.2x ours): stake doubled
+2026-12-20,Moe,3,,10,Upcoming,WIN,19.09,83.39,0.59,30,1 of 2,0.59u,13.90,
+2026-12-20,Moe,3,,10,Upcoming,WIN,23.86,83.39,0.14,7,2 of 2,0.73u,13.90,
+2026-12-20,Moe,4,,2,Doc's Nipper,WIN,10.38,15.01,1.12,56,1 of 1,1.12u,7.78,EARLY: $15 or shorter only
+2026-12-20,Moe,4,,1,Don't Russia,WIN,7.94,15.01,1.50,75,1 of 3,1.50u,6.04,EARLY: $15 or shorter only
+2026-12-20,Moe,4,,1,Don't Russia,WIN,9.93,15.01,0.34,17,2 of 3,1.84u,6.04,EARLY: $15 or shorter only
+2026-12-20,Moe,4,,1,Don't Russia,WIN,13.28,15.01,1.84,92,3 of 3,3.68u,6.04,EARLY: $15 or shorter only; opens $13.28+ (2.2x ours): stake doubled
+2026-12-20,Moe,4,,4,Profumo,WIN,2.27,3.99,6.21,310,1 of 2,6.21u,1.93,opens under $4: edge 1.15
+2026-12-20,Moe,4,,4,Profumo,WIN,2.84,3.99,1.28,64,2 of 2,7.49u,1.93,opens under $4: edge 1.15
+2026-12-20,Moe,4,,4,Profumo,WIN,4.00,11.61,6.68,334,1 of 3,6.68u,1.93,
+2026-12-20,Moe,4,,4,Profumo,WIN,4.00,11.61,1.05,52,2 of 3,7.73u,1.93,
+2026-12-20,Moe,4,,4,Profumo,WIN,4.26,11.61,2.27,114,3 of 3,10.00u,1.93,opens $4.26+ (2.2x ours): stake doubled
+2026-12-20,Moe,5,,6,Minello,WIN,4.68,15.01,2.75,138,1 of 3,2.75u,3.65,EARLY: $15 or shorter only
+2026-12-20,Moe,5,,6,Minello,WIN,5.85,15.01,0.59,30,2 of 3,3.34u,3.65,EARLY: $15 or shorter only
+2026-12-20,Moe,5,,6,Minello,WIN,8.04,15.01,3.34,167,3 of 3,6.68u,3.65,EARLY: $15 or shorter only; opens $8.04+ (2.2x ours): stake doubled
+2026-12-20,Moe,5,,10,Zouie,WIN,12.70,56.61,0.90,45,1 of 2,0.90u,9.43,
+2026-12-20,Moe,5,,10,Zouie,WIN,15.88,56.61,0.21,10,2 of 2,1.11u,9.43,
+2026-12-20,Moe,6,,8,Hey Bella,WIN,19.55,85.29,0.57,28,1 of 2,0.57u,14.21,
+2026-12-20,Moe,6,,8,Hey Bella,WIN,24.44,85.29,0.14,7,2 of 2,0.71u,14.21,
+2026-12-20,Moe,6,,3,King's Coronation,WIN,5.91,27.33,2.10,105,1 of 3,2.10u,4.56,
+2026-12-20,Moe,6,,3,King's Coronation,WIN,7.39,27.33,0.46,23,2 of 3,2.56u,4.56,
+2026-12-20,Moe,6,,3,King's Coronation,WIN,10.03,27.33,2.56,128,3 of 3,5.12u,4.56,opens $10.03+ (2.2x ours): stake doubled
+2026-12-20,Moe,6,,10,Sabeeria,WIN,14.63,64.73,0.77,38,1 of 2,0.77u,10.79,
+2026-12-20,Moe,6,,10,Sabeeria,WIN,18.29,64.73,0.19,10,2 of 2,0.96u,10.79,
+2026-12-20,Moe,6,,5,Shoma,WIN,8.97,40.63,1.31,66,1 of 3,1.31u,6.77,
+2026-12-20,Moe,6,,5,Shoma,WIN,11.21,40.63,0.31,16,2 of 3,1.62u,6.77,
+2026-12-20,Moe,6,,5,Shoma,WIN,14.90,40.63,1.62,81,3 of 3,3.24u,6.77,opens $14.90+ (2.2x ours): stake doubled
+2026-12-20,Moe,6,,7,Shotaro,WIN,6.68,15.01,1.82,91,1 of 3,1.82u,5.12,EARLY: $15 or shorter only
+2026-12-20,Moe,6,,7,Shotaro,WIN,8.35,15.01,0.41,20,2 of 3,2.23u,5.12,EARLY: $15 or shorter only
+2026-12-20,Moe,6,,7,Shotaro,WIN,11.27,15.01,2.23,112,3 of 3,4.46u,5.12,EARLY: $15 or shorter only; opens $11.27+ (2.2x ours): stake doubled
 2026-12-20,Moe,7,,10,Bon Fete,WIN,9.14,41.37,1.29,64,1 of 3,1.29u,6.90,
 2026-12-20,Moe,7,,10,Bon Fete,WIN,11.43,41.37,0.29,14,2 of 3,1.58u,6.90,
 2026-12-20,Moe,7,,10,Bon Fete,WIN,15.18,41.37,1.58,79,3 of 3,3.16u,6.90,opens $15.18+ (2.2x ours): stake doubled

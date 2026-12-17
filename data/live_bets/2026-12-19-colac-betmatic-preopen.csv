@@ -1,82 +1,78 @@
 date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
-2026-12-19,Colac,1,,10,Hansa Danca,WIN,12.15,15.01,0.52,26,1 of 1,0.52u,9.05,EARLY: $15 or shorter only
-2026-12-19,Colac,1,,6,Prestige Erick,WIN,15.45,68.18,0.73,36,1 of 2,0.73u,11.36,
-2026-12-19,Colac,1,,6,Prestige Erick,WIN,19.31,68.18,0.18,9,2 of 2,0.91u,11.36,
-2026-12-19,Colac,1,,8,Top Speed,WIN,4.83,15.01,2.65,132,1 of 3,2.65u,3.76,EARLY: $15 or shorter only
-2026-12-19,Colac,1,,8,Top Speed,WIN,6.04,15.01,0.57,28,2 of 3,3.22u,3.76,EARLY: $15 or shorter only
-2026-12-19,Colac,1,,8,Top Speed,WIN,8.28,15.01,3.22,161,3 of 3,6.44u,3.76,EARLY: $15 or shorter only; opens $8.28+ (2.2x ours): stake doubled
-2026-12-19,Colac,1,,9,Trojan King,WIN,9.28,42.00,1.26,63,1 of 3,1.26u,7.00,
-2026-12-19,Colac,1,,9,Trojan King,WIN,11.60,42.00,0.30,15,2 of 3,1.56u,7.00,
-2026-12-19,Colac,1,,9,Trojan King,WIN,15.40,42.00,1.56,78,3 of 3,3.12u,7.00,opens $15.40+ (2.2x ours): stake doubled
-2026-12-19,Colac,2,,8,Chestnut Teal,WIN,5.25,15.01,2.41,120,1 of 3,2.41u,4.07,EARLY: $15 or shorter only
-2026-12-19,Colac,2,,8,Chestnut Teal,WIN,6.56,15.01,0.52,26,2 of 3,2.93u,4.07,EARLY: $15 or shorter only
-2026-12-19,Colac,2,,8,Chestnut Teal,WIN,8.96,15.01,2.93,146,3 of 3,5.86u,4.07,EARLY: $15 or shorter only; opens $8.96+ (2.2x ours): stake doubled
-2026-12-19,Colac,2,,10,Flaming Phoenix,WIN,3.91,3.99,2.95,148,1 of 1,2.95u,3.24,EARLY: $15 or shorter only; opens under $4: edge 1.15
-2026-12-19,Colac,2,,10,Flaming Phoenix,WIN,4.13,15.01,3.21,160,1 of 3,3.21u,3.24,EARLY: $15 or shorter only
-2026-12-19,Colac,2,,10,Flaming Phoenix,WIN,5.16,15.01,0.67,34,2 of 3,3.88u,3.24,EARLY: $15 or shorter only
-2026-12-19,Colac,2,,10,Flaming Phoenix,WIN,7.13,15.01,3.88,194,3 of 3,7.76u,3.24,EARLY: $15 or shorter only; opens $7.13+ (2.2x ours): stake doubled
-2026-12-19,Colac,2,,2,Iftihar,WIN,7.27,33.30,1.65,82,1 of 3,1.65u,5.55,
-2026-12-19,Colac,2,,2,Iftihar,WIN,9.09,33.30,0.38,19,2 of 3,2.03u,5.55,
-2026-12-19,Colac,2,,2,Iftihar,WIN,12.21,33.30,2.03,101,3 of 3,4.06u,5.55,opens $12.21+ (2.2x ours): stake doubled
-2026-12-19,Colac,2,,7,Wanted Enuff,WIN,19.07,83.31,0.59,30,1 of 2,0.59u,13.88,
-2026-12-19,Colac,2,,7,Wanted Enuff,WIN,23.84,83.31,0.14,7,2 of 2,0.73u,13.88,
-2026-12-19,Colac,3,,7,Ambisaam,WIN,15.36,67.81,0.74,37,1 of 2,0.74u,11.30,
-2026-12-19,Colac,3,,7,Ambisaam,WIN,19.20,67.81,0.17,8,2 of 2,0.91u,11.30,
-2026-12-19,Colac,3,,3,Mo Mo's Choise,WIN,18.59,81.30,0.60,30,1 of 2,0.60u,13.55,
-2026-12-19,Colac,3,,3,Mo Mo's Choise,WIN,23.24,81.30,0.15,8,2 of 2,0.75u,13.55,
-2026-12-19,Colac,3,,10,Sophia's Legacy,WIN,5.23,24.32,2.42,121,1 of 3,2.42u,4.05,
-2026-12-19,Colac,3,,10,Sophia's Legacy,WIN,6.54,24.32,0.53,26,2 of 3,2.95u,4.05,
-2026-12-19,Colac,3,,10,Sophia's Legacy,WIN,8.92,24.32,2.95,148,3 of 3,5.90u,4.05,opens $8.92+ (2.2x ours): stake doubled
-2026-12-19,Colac,3,,6,Trigger Warning,WIN,18.38,80.43,0.61,30,1 of 2,0.61u,13.41,
-2026-12-19,Colac,3,,6,Trigger Warning,WIN,22.97,80.43,0.15,8,2 of 2,0.76u,13.41,
-2026-12-19,Colac,3,,9,Wavelets,WIN,3.11,3.99,3.97,198,1 of 2,3.97u,2.61,opens under $4: edge 1.15
-2026-12-19,Colac,3,,9,Wavelets,WIN,3.89,3.99,0.96,48,2 of 2,4.93u,2.61,opens under $4: edge 1.15
-2026-12-19,Colac,3,,9,Wavelets,WIN,4.00,15.64,4.31,215,1 of 3,4.31u,2.61,
-2026-12-19,Colac,3,,9,Wavelets,WIN,4.11,15.64,0.82,41,2 of 3,5.13u,2.61,
-2026-12-19,Colac,3,,9,Wavelets,WIN,5.74,15.64,4.87,244,3 of 3,10.00u,2.61,opens $5.74+ (2.2x ours): stake doubled
-2026-12-19,Colac,4,,1,Bakersbend,WIN,6.44,29.66,1.90,95,1 of 3,1.90u,4.94,
-2026-12-19,Colac,4,,1,Bakersbend,WIN,8.05,29.66,0.43,22,2 of 3,2.33u,4.94,
-2026-12-19,Colac,4,,1,Bakersbend,WIN,10.88,29.66,2.33,116,3 of 3,4.66u,4.94,opens $10.88+ (2.2x ours): stake doubled
-2026-12-19,Colac,4,,4,Bertrand,WIN,8.54,38.81,1.38,69,1 of 3,1.38u,6.47,
-2026-12-19,Colac,4,,4,Bertrand,WIN,10.67,38.81,0.32,16,2 of 3,1.70u,6.47,
-2026-12-19,Colac,4,,4,Bertrand,WIN,14.23,38.81,1.70,85,3 of 3,3.40u,6.47,opens $14.23+ (2.2x ours): stake doubled
-2026-12-19,Colac,4,,8,Dane On Tour,WIN,17.83,78.16,0.63,32,1 of 2,0.63u,13.03,
-2026-12-19,Colac,4,,8,Dane On Tour,WIN,22.29,78.16,0.15,8,2 of 2,0.78u,13.03,
-2026-12-19,Colac,4,,6,Real Alliance,WIN,15.85,69.86,0.71,36,1 of 2,0.71u,11.64,
-2026-12-19,Colac,4,,6,Real Alliance,WIN,19.81,69.86,0.17,8,2 of 2,0.88u,11.64,
-2026-12-19,Colac,4,,7,Tipsy Gypsy,WIN,7.35,33.65,1.63,82,1 of 3,1.63u,5.61,
-2026-12-19,Colac,4,,7,Tipsy Gypsy,WIN,9.19,33.65,0.38,19,2 of 3,2.01u,5.61,
-2026-12-19,Colac,4,,7,Tipsy Gypsy,WIN,12.35,33.65,2.01,100,3 of 3,4.02u,5.61,opens $12.35+ (2.2x ours): stake doubled
-2026-12-19,Colac,4,,9,Trinity's D'oro,WIN,8.96,40.59,1.31,66,1 of 3,1.31u,6.76,
-2026-12-19,Colac,4,,9,Trinity's D'oro,WIN,11.20,40.59,0.31,16,2 of 3,1.62u,6.76,
-2026-12-19,Colac,4,,9,Trinity's D'oro,WIN,14.89,40.59,1.62,81,3 of 3,3.24u,6.76,opens $14.89+ (2.2x ours): stake doubled
-2026-12-19,Colac,5,,2,Al's Diemen,WIN,6.42,29.57,1.91,96,1 of 3,1.91u,4.93,
-2026-12-19,Colac,5,,2,Al's Diemen,WIN,8.03,29.57,0.42,21,2 of 3,2.33u,4.93,
-2026-12-19,Colac,5,,2,Al's Diemen,WIN,10.85,29.57,2.33,116,3 of 3,4.66u,4.93,opens $10.85+ (2.2x ours): stake doubled
-2026-12-19,Colac,5,,4,Aseventy Seven,WIN,13.00,57.87,0.88,44,1 of 2,0.88u,9.65,
-2026-12-19,Colac,5,,4,Aseventy Seven,WIN,16.25,57.87,0.21,10,2 of 2,1.09u,9.65,
-2026-12-19,Colac,5,,7,Cachink,WIN,14.24,63.10,0.80,40,1 of 2,0.80u,10.52,
-2026-12-19,Colac,5,,7,Cachink,WIN,17.80,63.10,0.19,10,2 of 2,0.99u,10.52,
-2026-12-19,Colac,5,,8,Chantra,WIN,13.07,58.16,0.87,44,1 of 2,0.87u,9.69,
-2026-12-19,Colac,5,,8,Chantra,WIN,16.34,58.16,0.21,10,2 of 2,1.08u,9.69,
-2026-12-19,Colac,5,,1,Haaland,WIN,14.45,63.97,0.79,40,1 of 2,0.79u,10.66,
-2026-12-19,Colac,5,,1,Haaland,WIN,18.06,63.97,0.18,9,2 of 2,0.97u,10.66,
-2026-12-19,Colac,5,,11,Nightynight,WIN,20.06,87.40,0.56,28,1 of 2,0.56u,14.57,
-2026-12-19,Colac,5,,11,Nightynight,WIN,25.07,87.40,0.13,6,2 of 2,0.69u,14.57,
-2026-12-19,Colac,5,,12,Phoenician,WIN,18.36,80.37,0.61,30,1 of 2,0.61u,13.40,
-2026-12-19,Colac,5,,12,Phoenician,WIN,22.95,80.37,0.15,8,2 of 2,0.76u,13.40,
-2026-12-19,Colac,5,,3,Wolves' Den,WIN,20.28,88.34,0.55,28,1 of 2,0.55u,14.72,
-2026-12-19,Colac,5,,3,Wolves' Den,WIN,25.35,88.34,0.13,6,2 of 2,0.68u,14.72,
-2026-12-19,Colac,6,,1,Altruist,WIN,5.31,24.70,2.37,118,1 of 3,2.37u,4.12,
-2026-12-19,Colac,6,,1,Altruist,WIN,6.64,24.70,0.52,26,2 of 3,2.89u,4.12,
-2026-12-19,Colac,6,,1,Altruist,WIN,9.06,24.70,2.89,144,3 of 3,5.78u,4.12,opens $9.06+ (2.2x ours): stake doubled
-2026-12-19,Colac,6,,7,Emerald Court,WIN,17.55,76.97,0.64,32,1 of 2,0.64u,12.83,
-2026-12-19,Colac,6,,7,Emerald Court,WIN,21.94,76.97,0.16,8,2 of 2,0.80u,12.83,
-2026-12-19,Colac,6,,3,Flying Straz,WIN,14.02,62.16,0.81,40,1 of 2,0.81u,10.36,
-2026-12-19,Colac,6,,3,Flying Straz,WIN,17.52,62.16,0.20,10,2 of 2,1.01u,10.36,
-2026-12-19,Colac,6,,4,Francine,WIN,10.09,45.46,1.15,57,1 of 3,1.15u,7.58,
-2026-12-19,Colac,6,,4,Francine,WIN,12.61,45.46,0.27,14,2 of 3,1.42u,7.58,
-2026-12-19,Colac,6,,4,Francine,WIN,16.67,45.46,1.42,71,3 of 3,2.84u,7.58,opens $16.67+ (2.2x ours): stake doubled
+2026-12-19,Colac,1,,10,Hansa Danca,WIN,10.85,15.01,1.07,54,1 of 1,1.07u,8.12,EARLY: $15 or shorter only
+2026-12-19,Colac,1,,6,Prestige Erick,WIN,15.89,70.05,0.71,36,1 of 2,0.71u,11.67,
+2026-12-19,Colac,1,,6,Prestige Erick,WIN,19.86,70.05,0.17,8,2 of 2,0.88u,11.67,
+2026-12-19,Colac,1,,8,Top Speed,WIN,4.98,15.01,2.56,128,1 of 3,2.56u,3.87,EARLY: $15 or shorter only
+2026-12-19,Colac,1,,8,Top Speed,WIN,6.23,15.01,0.55,28,2 of 3,3.11u,3.87,EARLY: $15 or shorter only
+2026-12-19,Colac,1,,8,Top Speed,WIN,8.53,15.01,3.11,156,3 of 3,6.22u,3.87,EARLY: $15 or shorter only; opens $8.53+ (2.2x ours): stake doubled
+2026-12-19,Colac,1,,9,Trojan King,WIN,9.42,42.57,1.24,62,1 of 3,1.24u,7.10,
+2026-12-19,Colac,1,,9,Trojan King,WIN,11.78,42.57,0.29,14,2 of 3,1.53u,7.10,
+2026-12-19,Colac,1,,9,Trojan King,WIN,15.61,42.57,1.53,76,3 of 3,3.06u,7.10,opens $15.61+ (2.2x ours): stake doubled
+2026-12-19,Colac,2,,8,Chestnut Teal,WIN,5.19,15.01,2.44,122,1 of 3,2.44u,4.03,EARLY: $15 or shorter only
+2026-12-19,Colac,2,,8,Chestnut Teal,WIN,6.49,15.01,0.53,26,2 of 3,2.97u,4.03,EARLY: $15 or shorter only
+2026-12-19,Colac,2,,8,Chestnut Teal,WIN,8.86,15.01,2.97,148,3 of 3,5.94u,4.03,EARLY: $15 or shorter only; opens $8.86+ (2.2x ours): stake doubled
+2026-12-19,Colac,2,,10,Flaming Phoenix,WIN,3.94,3.99,2.91,146,1 of 1,2.91u,3.27,EARLY: $15 or shorter only; opens under $4: edge 1.15
+2026-12-19,Colac,2,,10,Flaming Phoenix,WIN,4.16,15.01,3.18,159,1 of 3,3.18u,3.27,EARLY: $15 or shorter only
+2026-12-19,Colac,2,,10,Flaming Phoenix,WIN,5.20,15.01,0.65,32,2 of 3,3.83u,3.27,EARLY: $15 or shorter only
+2026-12-19,Colac,2,,10,Flaming Phoenix,WIN,7.19,15.01,3.83,192,3 of 3,7.66u,3.27,EARLY: $15 or shorter only; opens $7.19+ (2.2x ours): stake doubled
+2026-12-19,Colac,2,,2,Iftihar,WIN,7.11,32.59,1.70,85,1 of 3,1.70u,5.43,
+2026-12-19,Colac,2,,2,Iftihar,WIN,8.89,32.59,0.38,19,2 of 3,2.08u,5.43,
+2026-12-19,Colac,2,,2,Iftihar,WIN,11.95,32.59,2.08,104,3 of 3,4.16u,5.43,opens $11.95+ (2.2x ours): stake doubled
+2026-12-19,Colac,2,,7,Wanted Enuff,WIN,19.43,84.78,0.58,29,1 of 2,0.58u,14.13,
+2026-12-19,Colac,2,,7,Wanted Enuff,WIN,24.29,84.78,0.14,7,2 of 2,0.72u,14.13,
+2026-12-19,Colac,3,,7,Ambisaam,WIN,15.24,67.32,0.74,37,1 of 2,0.74u,11.22,
+2026-12-19,Colac,3,,7,Ambisaam,WIN,19.05,67.32,0.18,9,2 of 2,0.92u,11.22,
+2026-12-19,Colac,3,,3,Mo Mo's Choise,WIN,18.40,80.54,0.61,30,1 of 2,0.61u,13.42,
+2026-12-19,Colac,3,,3,Mo Mo's Choise,WIN,23.00,80.54,0.15,8,2 of 2,0.76u,13.42,
+2026-12-19,Colac,3,,10,Sophia's Legacy,WIN,5.15,23.97,2.47,124,1 of 3,2.47u,3.99,
+2026-12-19,Colac,3,,10,Sophia's Legacy,WIN,6.44,23.97,0.53,26,2 of 3,3.00u,3.99,
+2026-12-19,Colac,3,,10,Sophia's Legacy,WIN,8.79,23.97,3.00,150,3 of 3,6.00u,3.99,opens $8.79+ (2.2x ours): stake doubled
+2026-12-19,Colac,3,,9,Wavelets,WIN,3.08,3.99,4.04,202,1 of 2,4.04u,2.58,opens under $4: edge 1.15
+2026-12-19,Colac,3,,9,Wavelets,WIN,3.85,3.99,0.97,48,2 of 2,5.01u,2.58,opens under $4: edge 1.15
+2026-12-19,Colac,3,,9,Wavelets,WIN,4.00,15.47,4.38,219,1 of 3,4.38u,2.58,
+2026-12-19,Colac,3,,9,Wavelets,WIN,4.06,15.47,0.83,42,2 of 3,5.21u,2.58,
+2026-12-19,Colac,3,,9,Wavelets,WIN,5.68,15.47,4.79,240,3 of 3,10.00u,2.58,opens $5.68+ (2.2x ours): stake doubled
+2026-12-19,Colac,4,,1,Bakersbend,WIN,6.37,29.34,1.93,96,1 of 3,1.93u,4.89,
+2026-12-19,Colac,4,,1,Bakersbend,WIN,7.96,29.34,0.43,22,2 of 3,2.36u,4.89,
+2026-12-19,Colac,4,,1,Bakersbend,WIN,10.76,29.34,2.36,118,3 of 3,4.72u,4.89,opens $10.76+ (2.2x ours): stake doubled
+2026-12-19,Colac,4,,4,Bertrand,WIN,8.71,39.54,1.35,68,1 of 3,1.35u,6.59,
+2026-12-19,Colac,4,,4,Bertrand,WIN,10.89,39.54,0.32,16,2 of 3,1.67u,6.59,
+2026-12-19,Colac,4,,4,Bertrand,WIN,14.50,39.54,1.67,84,3 of 3,3.34u,6.59,opens $14.50+ (2.2x ours): stake doubled
+2026-12-19,Colac,4,,8,Dane On Tour,WIN,18.50,80.95,0.60,30,1 of 2,0.60u,13.49,
+2026-12-19,Colac,4,,8,Dane On Tour,WIN,23.12,80.95,0.15,8,2 of 2,0.75u,13.49,
+2026-12-19,Colac,4,,6,Real Alliance,WIN,16.06,70.74,0.70,35,1 of 2,0.70u,11.79,
+2026-12-19,Colac,4,,6,Real Alliance,WIN,20.07,70.74,0.17,8,2 of 2,0.87u,11.79,
+2026-12-19,Colac,4,,7,Tipsy Gypsy,WIN,7.36,33.67,1.63,82,1 of 3,1.63u,5.61,
+2026-12-19,Colac,4,,7,Tipsy Gypsy,WIN,9.20,33.67,0.38,19,2 of 3,2.01u,5.61,
+2026-12-19,Colac,4,,7,Tipsy Gypsy,WIN,12.35,33.67,2.01,100,3 of 3,4.02u,5.61,opens $12.35+ (2.2x ours): stake doubled
+2026-12-19,Colac,4,,9,Trinity's D'oro,WIN,8.82,40.00,1.34,67,1 of 3,1.34u,6.67,
+2026-12-19,Colac,4,,9,Trinity's D'oro,WIN,11.03,40.00,0.31,16,2 of 3,1.65u,6.67,
+2026-12-19,Colac,4,,9,Trinity's D'oro,WIN,14.67,40.00,1.65,82,3 of 3,3.30u,6.67,opens $14.67+ (2.2x ours): stake doubled
+2026-12-19,Colac,5,,2,Al's Diemen,WIN,6.54,30.09,1.87,94,1 of 3,1.87u,5.01,
+2026-12-19,Colac,5,,2,Al's Diemen,WIN,8.18,30.09,0.42,21,2 of 3,2.29u,5.01,
+2026-12-19,Colac,5,,2,Al's Diemen,WIN,11.04,30.09,2.29,114,3 of 3,4.58u,5.01,opens $11.04+ (2.2x ours): stake doubled
+2026-12-19,Colac,5,,4,Aseventy Seven,WIN,12.91,57.49,0.88,44,1 of 2,0.88u,9.58,
+2026-12-19,Colac,5,,4,Aseventy Seven,WIN,16.14,57.49,0.22,11,2 of 2,1.10u,9.58,
+2026-12-19,Colac,5,,7,Cachink,WIN,14.23,63.04,0.80,40,1 of 2,0.80u,10.51,
+2026-12-19,Colac,5,,7,Cachink,WIN,17.79,63.04,0.19,10,2 of 2,0.99u,10.51,
+2026-12-19,Colac,5,,8,Chantra,WIN,13.03,57.99,0.88,44,1 of 2,0.88u,9.66,
+2026-12-19,Colac,5,,8,Chantra,WIN,16.29,57.99,0.21,10,2 of 2,1.09u,9.66,
+2026-12-19,Colac,5,,1,Haaland,WIN,14.41,63.82,0.79,40,1 of 2,0.79u,10.64,
+2026-12-19,Colac,5,,1,Haaland,WIN,18.01,63.82,0.19,10,2 of 2,0.98u,10.64,
+2026-12-19,Colac,5,,11,Nightynight,WIN,19.86,86.58,0.56,28,1 of 2,0.56u,14.43,
+2026-12-19,Colac,5,,11,Nightynight,WIN,24.82,86.58,0.14,7,2 of 2,0.70u,14.43,
+2026-12-19,Colac,5,,12,Phoenician,WIN,18.31,80.13,0.61,30,1 of 2,0.61u,13.35,
+2026-12-19,Colac,5,,12,Phoenician,WIN,22.89,80.13,0.15,8,2 of 2,0.76u,13.35,
+2026-12-19,Colac,5,,3,Wolves' Den,WIN,20.16,87.83,0.55,28,1 of 2,0.55u,14.64,
+2026-12-19,Colac,5,,3,Wolves' Den,WIN,25.20,87.83,0.14,7,2 of 2,0.69u,14.64,
+2026-12-19,Colac,6,,1,Altruist,WIN,5.27,24.52,2.40,120,1 of 3,2.40u,4.09,
+2026-12-19,Colac,6,,1,Altruist,WIN,6.59,24.52,0.51,26,2 of 3,2.91u,4.09,
+2026-12-19,Colac,6,,1,Altruist,WIN,8.99,24.52,2.91,146,3 of 3,5.82u,4.09,opens $8.99+ (2.2x ours): stake doubled
+2026-12-19,Colac,6,,3,Flying Straz,WIN,14.20,62.93,0.80,40,1 of 2,0.80u,10.49,
+2026-12-19,Colac,6,,3,Flying Straz,WIN,17.75,62.93,0.19,10,2 of 2,0.99u,10.49,
+2026-12-19,Colac,6,,4,Francine,WIN,8.72,39.58,1.35,68,1 of 3,1.35u,6.60,
+2026-12-19,Colac,6,,4,Francine,WIN,10.90,39.58,0.32,16,2 of 3,1.67u,6.60,
+2026-12-19,Colac,6,,4,Francine,WIN,14.52,39.58,1.67,84,3 of 3,3.34u,6.60,opens $14.52+ (2.2x ours): stake doubled
 2026-12-19,Colac,7,,1,Becauseyou're Mine,WIN,2.66,3.99,4.96,248,1 of 2,4.96u,2.24,opens under $4: edge 1.15
 2026-12-19,Colac,7,,1,Becauseyou're Mine,WIN,3.33,3.99,1.09,55,2 of 2,6.05u,2.24,opens under $4: edge 1.15
 2026-12-19,Colac,7,,1,Becauseyou're Mine,WIN,4.00,13.46,5.34,267,1 of 3,5.34u,2.24,
