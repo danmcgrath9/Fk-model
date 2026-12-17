@@ -1,0 +1,83 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-19-colac-r1-n10-s1,1,10,Hansa Danca,10.85,15.01,54,14239879,Notification has been scheduled.
+fk-2026-12-19-colac-r1-n6-s1,1,6,Prestige Erick,15.89,70.05,36,14239880,Notification has been scheduled.
+fk-2026-12-19-colac-r1-n6-s2,1,6,Prestige Erick,19.86,70.05,8,14239881,Notification has been scheduled.
+fk-2026-12-19-colac-r1-n8-s1,1,8,Top Speed,4.98,15.01,128,14239882,Notification has been scheduled.
+fk-2026-12-19-colac-r1-n8-s2,1,8,Top Speed,6.23,15.01,28,14239883,Notification has been scheduled.
+fk-2026-12-19-colac-r1-n8-s3,1,8,Top Speed,8.53,15.01,156,14239884,Notification has been scheduled.
+fk-2026-12-19-colac-r1-n9-s1,1,9,Trojan King,9.42,42.57,62,14239885,Notification has been scheduled.
+fk-2026-12-19-colac-r1-n9-s2,1,9,Trojan King,11.78,42.57,14,14239886,Notification has been scheduled.
+fk-2026-12-19-colac-r1-n9-s3,1,9,Trojan King,15.61,42.57,76,14239887,Notification has been scheduled.
+fk-2026-12-19-colac-r2-n8-s1,2,8,Chestnut Teal,5.19,15.01,122,14239888,Notification has been scheduled.
+fk-2026-12-19-colac-r2-n8-s2,2,8,Chestnut Teal,6.49,15.01,26,14239889,Notification has been scheduled.
+fk-2026-12-19-colac-r2-n8-s3,2,8,Chestnut Teal,8.86,15.01,148,14239890,Notification has been scheduled.
+fk-2026-12-19-colac-r2-n10-s1,2,10,Flaming Phoenix,3.94,3.99,146,14239891,Notification has been scheduled.
+fk-2026-12-19-colac-r2-n10-s2,2,10,Flaming Phoenix,4.16,15.01,159,14239892,Notification has been scheduled.
+fk-2026-12-19-colac-r2-n10-s3,2,10,Flaming Phoenix,5.20,15.01,32,14239893,Notification has been scheduled.
+fk-2026-12-19-colac-r2-n10-s4,2,10,Flaming Phoenix,7.19,15.01,192,14239894,Notification has been scheduled.
+fk-2026-12-19-colac-r2-n2-s1,2,2,Iftihar,7.11,32.59,85,14239895,Notification has been scheduled.
+fk-2026-12-19-colac-r2-n2-s2,2,2,Iftihar,8.89,32.59,19,14239896,Notification has been scheduled.
+fk-2026-12-19-colac-r2-n2-s3,2,2,Iftihar,11.95,32.59,104,14239897,Notification has been scheduled.
+fk-2026-12-19-colac-r2-n7-s1,2,7,Wanted Enuff,19.43,84.78,29,14239898,Notification has been scheduled.
+fk-2026-12-19-colac-r2-n7-s2,2,7,Wanted Enuff,24.29,84.78,7,14239899,Notification has been scheduled.
+fk-2026-12-19-colac-r3-n7-s1,3,7,Ambisaam,15.24,67.32,37,14239900,Notification has been scheduled.
+fk-2026-12-19-colac-r3-n7-s2,3,7,Ambisaam,19.05,67.32,9,14239901,Notification has been scheduled.
+fk-2026-12-19-colac-r3-n3-s1,3,3,Mo Mo's Choise,18.40,80.54,30,14239902,Notification has been scheduled.
+fk-2026-12-19-colac-r3-n3-s2,3,3,Mo Mo's Choise,23.00,80.54,8,14239903,Notification has been scheduled.
+fk-2026-12-19-colac-r3-n10-s1,3,10,Sophia's Legacy,5.15,23.97,124,14239904,Notification has been scheduled.
+fk-2026-12-19-colac-r3-n10-s2,3,10,Sophia's Legacy,6.44,23.97,26,14239905,Notification has been scheduled.
+fk-2026-12-19-colac-r3-n10-s3,3,10,Sophia's Legacy,8.79,23.97,150,14239906,Notification has been scheduled.
+fk-2026-12-19-colac-r3-n9-s1,3,9,Wavelets,3.08,3.99,202,14239907,Notification has been scheduled.
+fk-2026-12-19-colac-r3-n9-s2,3,9,Wavelets,3.85,3.99,48,14239908,Notification has been scheduled.
+fk-2026-12-19-colac-r3-n9-s3,3,9,Wavelets,4.00,15.47,219,14239909,Notification has been scheduled.
+fk-2026-12-19-colac-r3-n9-s4,3,9,Wavelets,4.06,15.47,42,14239910,Notification has been scheduled.
+fk-2026-12-19-colac-r3-n9-s5,3,9,Wavelets,5.68,15.47,240,14239911,Notification has been scheduled.
+fk-2026-12-19-colac-r4-n1-s1,4,1,Bakersbend,6.37,29.34,96,14239912,Notification has been scheduled.
+fk-2026-12-19-colac-r4-n1-s2,4,1,Bakersbend,7.96,29.34,22,14239913,Notification has been scheduled.
+fk-2026-12-19-colac-r4-n1-s3,4,1,Bakersbend,10.76,29.34,118,14239914,Notification has been scheduled.
+fk-2026-12-19-colac-r4-n4-s1,4,4,Bertrand,8.71,39.54,68,14239915,Notification has been scheduled.
+fk-2026-12-19-colac-r4-n4-s2,4,4,Bertrand,10.89,39.54,16,14239916,Notification has been scheduled.
+fk-2026-12-19-colac-r4-n4-s3,4,4,Bertrand,14.50,39.54,84,14239917,Notification has been scheduled.
+fk-2026-12-19-colac-r4-n8-s1,4,8,Dane On Tour,18.50,80.95,30,14239918,Notification has been scheduled.
+fk-2026-12-19-colac-r4-n8-s2,4,8,Dane On Tour,23.12,80.95,8,14239919,Notification has been scheduled.
+fk-2026-12-19-colac-r4-n6-s1,4,6,Real Alliance,16.06,70.74,35,14239920,Notification has been scheduled.
+fk-2026-12-19-colac-r4-n6-s2,4,6,Real Alliance,20.07,70.74,8,14239921,Notification has been scheduled.
+fk-2026-12-19-colac-r4-n7-s1,4,7,Tipsy Gypsy,7.36,33.67,82,14239922,Notification has been scheduled.
+fk-2026-12-19-colac-r4-n7-s2,4,7,Tipsy Gypsy,9.20,33.67,19,14239923,Notification has been scheduled.
+fk-2026-12-19-colac-r4-n7-s3,4,7,Tipsy Gypsy,12.35,33.67,100,14239924,Notification has been scheduled.
+fk-2026-12-19-colac-r4-n9-s1,4,9,Trinity's D'oro,8.82,40.00,67,14239925,Notification has been scheduled.
+fk-2026-12-19-colac-r4-n9-s2,4,9,Trinity's D'oro,11.03,40.00,16,14239926,Notification has been scheduled.
+fk-2026-12-19-colac-r4-n9-s3,4,9,Trinity's D'oro,14.67,40.00,82,14239927,Notification has been scheduled.
+fk-2026-12-19-colac-r5-n2-s1,5,2,Al's Diemen,6.54,30.09,94,14239928,Notification has been scheduled.
+fk-2026-12-19-colac-r5-n2-s2,5,2,Al's Diemen,8.18,30.09,21,14239929,Notification has been scheduled.
+fk-2026-12-19-colac-r5-n2-s3,5,2,Al's Diemen,11.04,30.09,114,14239930,Notification has been scheduled.
+fk-2026-12-19-colac-r5-n4-s1,5,4,Aseventy Seven,12.91,57.49,44,14239931,Notification has been scheduled.
+fk-2026-12-19-colac-r5-n4-s2,5,4,Aseventy Seven,16.14,57.49,11,14239932,Notification has been scheduled.
+fk-2026-12-19-colac-r5-n7-s1,5,7,Cachink,14.23,63.04,40,14239933,Notification has been scheduled.
+fk-2026-12-19-colac-r5-n7-s2,5,7,Cachink,17.79,63.04,10,14239934,Notification has been scheduled.
+fk-2026-12-19-colac-r5-n8-s1,5,8,Chantra,13.03,57.99,44,14239935,Notification has been scheduled.
+fk-2026-12-19-colac-r5-n8-s2,5,8,Chantra,16.29,57.99,10,14239936,Notification has been scheduled.
+fk-2026-12-19-colac-r5-n1-s1,5,1,Haaland,14.41,63.82,40,14239937,Notification has been scheduled.
+fk-2026-12-19-colac-r5-n1-s2,5,1,Haaland,18.01,63.82,10,14239938,Notification has been scheduled.
+fk-2026-12-19-colac-r5-n11-s1,5,11,Nightynight,19.86,86.58,28,14239939,Notification has been scheduled.
+fk-2026-12-19-colac-r5-n11-s2,5,11,Nightynight,24.82,86.58,7,14239940,Notification has been scheduled.
+fk-2026-12-19-colac-r5-n12-s1,5,12,Phoenician,18.31,80.13,30,14239941,Notification has been scheduled.
+fk-2026-12-19-colac-r5-n12-s2,5,12,Phoenician,22.89,80.13,8,14239942,Notification has been scheduled.
+fk-2026-12-19-colac-r5-n3-s1,5,3,Wolves' Den,20.16,87.83,28,14239943,Notification has been scheduled.
+fk-2026-12-19-colac-r5-n3-s2,5,3,Wolves' Den,25.20,87.83,7,14239944,Notification has been scheduled.
+fk-2026-12-19-colac-r6-n1-s1,6,1,Altruist,5.27,24.52,120,14239945,Notification has been scheduled.
+fk-2026-12-19-colac-r6-n1-s2,6,1,Altruist,6.59,24.52,26,14239946,Notification has been scheduled.
+fk-2026-12-19-colac-r6-n1-s3,6,1,Altruist,8.99,24.52,146,14239947,Notification has been scheduled.
+fk-2026-12-19-colac-r6-n3-s1,6,3,Flying Straz,14.20,62.93,40,14239948,Notification has been scheduled.
+fk-2026-12-19-colac-r6-n3-s2,6,3,Flying Straz,17.75,62.93,10,14239949,Notification has been scheduled.
+fk-2026-12-19-colac-r6-n4-s1,6,4,Francine,8.72,39.58,68,14239950,Notification has been scheduled.
+fk-2026-12-19-colac-r6-n4-s2,6,4,Francine,10.90,39.58,16,14239951,Notification has been scheduled.
+fk-2026-12-19-colac-r6-n4-s3,6,4,Francine,14.52,39.58,84,14239952,Notification has been scheduled.
+fk-2026-12-19-colac-r7-n1-s1,7,1,Becauseyou're Mine,2.66,3.99,248,14239953,Notification has been scheduled.
+fk-2026-12-19-colac-r7-n1-s2,7,1,Becauseyou're Mine,3.33,3.99,55,14239954,Notification has been scheduled.
+fk-2026-12-19-colac-r7-n1-s3,7,1,Becauseyou're Mine,4.00,13.46,267,14239955,Notification has been scheduled.
+fk-2026-12-19-colac-r7-n1-s4,7,1,Becauseyou're Mine,4.00,13.46,46,14239956,Notification has been scheduled.
+fk-2026-12-19-colac-r7-n1-s5,7,1,Becauseyou're Mine,4.94,13.46,186,14239957,Notification has been scheduled.
+fk-2026-12-19-colac-r7-n3-s1,7,3,Ravens Bay,8.91,40.41,66,14239958,Notification has been scheduled.
+fk-2026-12-19-colac-r7-n3-s2,7,3,Ravens Bay,11.14,40.41,16,14239959,Notification has been scheduled.
+fk-2026-12-19-colac-r7-n3-s3,7,3,Ravens Bay,14.82,40.41,82,14239960,Notification has been scheduled.
