@@ -1,20 +1,20 @@
 name: fk harness auto
 
 # The harness picks and their BetMatic bets, on GitHub's own clock (17 Dec 2026, founder: "Go and make it 5
-# minutes"): every 5 minutes from 6:00 to 9:55am Sydney, so a pick reaches BetMatic within minutes of TAB's first
+# minutes"): every 5 minutes from 6:00 to 10:55am Sydney (TAB opened as late as 9:30 on 18 Dec), so a pick reaches BetMatic within minutes of TAB's first
 # price instead of waiting for the next half-hourly session run. Same code as fk-harness-betwatch.yml's live mode:
 # bw_live.py picks (sealed to research/harness/live_pub.b64, a PUBLIC key; the private key never leaves the reader),
 # then betmatic_send.py places each pick at TAB, STAKE dollars a bet, with its minimum price (a 10% edge) and its
 # maximum price (just under 1.25 x TAB's first price). Labels stop a pick being bet twice across runs. Counts only
 # in the log (public repository): the order file passes between the jobs AES-encrypted.
 #
-# The cron is UTC: 19:00-22:55 UTC is 6:00-9:55am in Sydney summer time (AEDT, UTC+11). When Sydney goes back to
-# AEST (UTC+10) in April, move it to 20-23. GitHub may start a scheduled run several minutes late at busy times.
+# The cron is UTC: 19:00-23:55 UTC is 6:00-10:55am in Sydney summer time (AEDT, UTC+11). When Sydney goes back to
+# AEST (UTC+10) in April, move it to 20-00 (two lines: 20-23 and 0). GitHub may start a scheduled run several minutes late at busy times.
 # Stake: founder, 17 Dec 2026, "$50 units in betmatic". To stop betting, set BET below to 'off' (picks only).
 
 on:
   schedule:
-    - cron: '*/5 19-22 * * *'
+    - cron: '*/5 19-23 * * *'
   workflow_dispatch: {}
 
 concurrency:
