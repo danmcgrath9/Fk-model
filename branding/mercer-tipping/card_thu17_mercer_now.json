@@ -1,9 +1,9 @@
 {
  "day": "Thursday",
- "date": "17 Dec",
+ "date": "17 Dec 2026",
  "footer": "Win bets.",
  "brand": true,
- "prices_as_at": "4:35pm Tue 15 Dec",
+ "prices_as_at": "2026-12-17T17:45",
  "meetings": [
   {
    "name": "Seymour",
@@ -13,21 +13,21 @@
      "race": 5,
      "time": "5:30PM",
      "horse": "There Were Roses",
-     "price": "$8",
+     "price": "$8.50",
      "units": "1.68u"
     },
     {
      "race": 7,
      "time": "6:30PM",
      "horse": "Flying Awasita",
-     "price": "$12",
+     "price": "$6.50",
      "units": "0.98u"
     },
     {
      "race": 8,
      "time": "7:00PM",
      "horse": "Yuki",
-     "price": "$4",
+     "price": "$2.60",
      "units": "2.26u"
     }
    ]
