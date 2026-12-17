@@ -11,7 +11,7 @@ on:
         description: 'the race day, YYYY-MM-DD in Melbourne (blank = today)'
         default: ''
       tag:
-        description: 'the send tag whose orders to cancel (blank = the untagged first send)'
+        description: 'the send tag whose orders to cancel: b, or none for the untagged first send (blank is refused)'
         default: 'b'
       dry_run:
         description: 'yes = count only, cancel nothing'

@@ -22,7 +22,13 @@ import topaz_morning as M      # noqa: E402
 
 def main() -> int:
     day = os.environ.get("DAY", "").strip() or datetime.now(M.MEL).strftime("%Y-%m-%d")
+    # "none" names the untagged first send: a blank workflow input falls back to its default ("b"), which on 18 Dec
+    # 2026 turned a dry run meant for the dead-session set into one that matched the live Bendigo orders
     tag = os.environ.get("TAG", "").strip()
+    if tag.lower() == "none":
+        tag = ""
+    elif not tag:
+        sys.exit("TAG is blank: name the send (b) or the untagged first send (none)")
     send = os.environ.get("DRY", "yes").strip() != "yes"
     races = [M.B.compact(r) for r in M.B.fetch_day(M.B._session(), day)]
     full = M.full_fields(races)
