@@ -1,0 +1,47 @@
+name: gh betmatic cancel open
+
+# Cancels the band-sheet orders still waiting on BetMatic for races TAB has already opened (betmatic/cancel_open.py),
+# so an order made after its market opened cannot place later at a price the sheet never meant. Its own concurrency
+# group, so it can run while a send is still going. Counts only in the log. DRY RUN by default.
+
+on:
+  workflow_dispatch:
+    inputs:
+      day:
+        description: 'the race day, YYYY-MM-DD in Melbourne (blank = today)'
+        default: ''
+      tag:
+        description: 'the send tag whose orders to cancel (blank = the untagged first send)'
+        default: 'b'
+      dry_run:
+        description: 'yes = count only, cancel nothing'
+        default: 'yes'
+
+concurrency:
+  group: gh-betmatic-cancel-open
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    environment: betmatic
+    timeout-minutes: 20
+    env:
+      PYTHONUNBUFFERED: '1'
+      BETMATIC_EMAIL: ${{ secrets.BETMATIC_EMAIL }}
+      BETMATIC_PASSWORD: ${{ secrets.BETMATIC_PASSWORD }}
+      BETWATCH_API_KEY: ${{ secrets.BETWATCH_API_KEY }}
+      DAY: ${{ github.event.inputs.day }}
+      TAG: ${{ github.event.inputs.tag }}
+      DRY: ${{ github.event.inputs.dry_run }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'requests>=2.31' pandas numpy lightgbm scikit-learn scipy
+      - name: Cancel the orders in races TAB has opened (counts only)
+        run: python betmatic/cancel_open.py
