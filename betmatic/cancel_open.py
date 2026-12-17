@@ -50,6 +50,28 @@ def main() -> int:
     print(f"{len(got)} orders waiting on BetMatic; {len(hit)} are this sheet's"
           + (f" (tag {tag})" if tag else " (untagged)") + " in races TAB has opened: "
           + (", ".join(f"{v} R{r} {c}" for (v, r), c in sorted(by.items(), key=lambda x: (x[0][0], int(x[0][1])))) or "none"))
+    # what became of this day's orders in the opened races (18 Dec 2026: none were waiting a minute after a send made
+    # them, so say whether they fired, placed or were dropped): counts by venue and state, newest notifications first
+    if os.environ.get("AUDIT", "").strip() == "yes":
+        allp = bm.get_all("/notification/")
+        mine = [n for n in allp if isinstance(n, dict) and pat.match(str(n.get("label") or ""))]
+        st = {}
+        for n in mine:
+            m = pat.match(str(n.get("label")))
+            v, r = m.group(1), m.group(2)
+            key = (v, "open" if (S.vnorm(v), r) in opened else "not open",
+                   "cancelled" if n.get("is_canceled") else "fired" if (n.get("is_triggered") or n.get("triggered_at")) else "waiting")
+            st[key] = st.get(key, 0) + 1
+        print(f"{len(allp)} notifications listed; this sheet's: " + "; ".join(f"{v} ({o}) {k}: {c}" for (v, o, k), c in sorted(st.items())))
+        fired = [n for n in mine if (n.get("is_triggered") or n.get("triggered_at")) and not n.get("is_canceled")]
+        took = 0.0; placed = 0
+        for n in fired:
+            got = bm.get(f"/bet/notification/{n.get('id')}/")
+            recs = got.get("bets", S.results(got)) if isinstance(got, dict) else got
+            recs = [x for x in (recs if isinstance(recs, list) else [recs]) if isinstance(x, dict)]
+            amt = sum(float(x.get("amount") or 0) for x in recs if not x.get("submit_error"))
+            placed += amt > 0; took += amt
+        print(f"fired: {len(fired)}; placed at TAB: {placed}, ${took:,.2f} in all")
     if not send:
         print("DRY RUN: nothing cancelled")
         return 0

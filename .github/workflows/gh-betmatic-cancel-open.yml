@@ -16,6 +16,9 @@ on:
       dry_run:
         description: 'yes = count only, cancel nothing'
         default: 'yes'
+      audit:
+        description: 'yes = also count what became of the orders (waiting, fired, placed), from every notification'
+        default: 'no'
 
 concurrency:
   group: gh-betmatic-cancel-open
@@ -37,6 +40,7 @@ jobs:
       DAY: ${{ github.event.inputs.day }}
       TAG: ${{ github.event.inputs.tag }}
       DRY: ${{ github.event.inputs.dry_run }}
+      AUDIT: ${{ github.event.inputs.audit }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
