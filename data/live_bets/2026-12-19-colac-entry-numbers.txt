@@ -8,12 +8,12 @@
 1|8|Top Speed|False|False
 1|9|Trojan King|False|False
 1|10|Hansa Danca|False|False
-1|11|Sorting Hat|False|False
-1|12|Volting In|False|False
-1|13|Stomping Ground|True|False
 1|14|Set Boom|True|False
 1|15|Bold Amore|True|False
 1|16|Kyalite Kid|True|False
+1|11|Sorting Hat|False|False
+1|12|Volting In|False|False
+1|13|Stomping Ground|True|False
 2|1|Fanfire|False|False
 2|2|Iftihar|False|False
 2|3|Miracle Margie|False|False

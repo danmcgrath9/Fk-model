@@ -35,7 +35,7 @@ date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollar
 2026-12-20,Horsham,3,,12,She Excels,WIN,9.86,26.89,2.61,130,3 of 3,5.22u,4.48,opens $9.86+ (2.2x ours): stake doubled
 2026-12-20,Horsham,4,,1,Diesel Desmond,WIN,6.61,30.41,1.84,92,1 of 3,1.84u,5.07,
 2026-12-20,Horsham,4,,1,Diesel Desmond,WIN,8.26,30.41,0.42,21,2 of 3,2.26u,5.07,
-2026-12-20,Horsham,4,,1,Diesel Desmond,WIN,11.16,30.41,2.26,113,3 of 3,4.52u,5.07,opens $11.16+ (2.2x ours): stake doubled
+2026-12-20,Horsham,4,,1,Diesel Desmond,WIN,11.15,30.41,2.26,113,3 of 3,4.52u,5.07,opens $11.15+ (2.2x ours): stake doubled
 2026-12-20,Horsham,4,,2,Enzo Charley,WIN,13.68,60.74,0.83,42,1 of 2,0.83u,10.12,
 2026-12-20,Horsham,4,,2,Enzo Charley,WIN,17.10,60.74,0.20,10,2 of 2,1.03u,10.12,
 2026-12-20,Horsham,4,,7,Silver Tsar,WIN,4.47,15.01,2.93,146,1 of 3,2.93u,3.49,EARLY: $15 or shorter only
@@ -58,20 +58,19 @@ date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollar
 2026-12-20,Horsham,5,,1,The Bantam,WIN,6.30,17.17,4.53,226,3 of 3,9.06u,2.86,opens $6.30+ (2.2x ours): stake doubled
 2026-12-20,Horsham,5,,4,Tyndrum Gold,WIN,16.92,74.34,0.66,33,1 of 2,0.66u,12.39,
 2026-12-20,Horsham,5,,4,Tyndrum Gold,WIN,21.15,74.34,0.17,8,2 of 2,0.83u,12.39,
-2026-12-20,Horsham,6,,3,Caribbean Villa,WIN,11.37,50.93,1.01,50,1 of 2,1.01u,8.49,
-2026-12-20,Horsham,6,,3,Caribbean Villa,WIN,14.21,50.93,0.24,12,2 of 2,1.25u,8.49,
-2026-12-20,Horsham,6,,7,Daynes Dahwun,WIN,20.62,89.72,0.54,27,1 of 2,0.54u,14.95,
-2026-12-20,Horsham,6,,7,Daynes Dahwun,WIN,25.78,89.72,0.13,6,2 of 2,0.67u,14.95,
-2026-12-20,Horsham,6,,4,I'm Da Boss,WIN,11.44,51.24,1.01,50,1 of 2,1.01u,8.54,
-2026-12-20,Horsham,6,,4,I'm Da Boss,WIN,14.30,51.24,0.24,12,2 of 2,1.25u,8.54,
-2026-12-20,Horsham,6,,1,Pare Brise,WIN,11.59,51.88,0.99,50,1 of 2,0.99u,8.65,
-2026-12-20,Horsham,6,,1,Pare Brise,WIN,14.49,51.88,0.24,12,2 of 2,1.23u,8.65,
-2026-12-20,Horsham,6,,6,Sparks Win,WIN,13.63,15.01,0.46,23,1 of 1,0.46u,10.09,EARLY: $15 or shorter only
-2026-12-20,Horsham,6,,2,Turn Up The Night,WIN,15.17,67.02,0.75,38,1 of 2,0.75u,11.17,
-2026-12-20,Horsham,6,,2,Turn Up The Night,WIN,18.96,67.02,0.18,9,2 of 2,0.93u,11.17,
-2026-12-20,Horsham,6,,5,Villa Capitalista,WIN,9.77,44.10,1.19,60,1 of 3,1.19u,7.35,
-2026-12-20,Horsham,6,,5,Villa Capitalista,WIN,12.21,44.10,0.28,14,2 of 3,1.47u,7.35,
-2026-12-20,Horsham,6,,5,Villa Capitalista,WIN,16.17,44.10,1.47,74,3 of 3,2.94u,7.35,opens $16.17+ (2.2x ours): stake doubled
+2026-12-20,Horsham,6,,3,Caribbean Villa,WIN,8.61,39.08,1.37,68,1 of 3,1.37u,6.51,
+2026-12-20,Horsham,6,,3,Caribbean Villa,WIN,10.76,39.08,0.32,16,2 of 3,1.69u,6.51,
+2026-12-20,Horsham,6,,3,Caribbean Villa,WIN,14.33,39.08,1.69,84,3 of 3,3.38u,6.51,opens $14.33+ (2.2x ours): stake doubled
+2026-12-20,Horsham,6,,4,I'm Da Boss,WIN,11.89,53.16,0.97,48,1 of 2,0.97u,8.86,
+2026-12-20,Horsham,6,,4,I'm Da Boss,WIN,14.86,53.16,0.23,12,2 of 2,1.20u,8.86,
+2026-12-20,Horsham,6,,1,Pare Brise,WIN,12.06,53.89,0.95,48,1 of 2,0.95u,8.98,
+2026-12-20,Horsham,6,,1,Pare Brise,WIN,15.08,53.89,0.23,12,2 of 2,1.18u,8.98,
+2026-12-20,Horsham,6,,6,Sparks Win,WIN,14.10,15.01,0.44,22,1 of 1,0.44u,10.42,EARLY: $15 or shorter only
+2026-12-20,Horsham,6,,2,Turn Up The Night,WIN,15.72,69.33,0.72,36,1 of 2,0.72u,11.55,
+2026-12-20,Horsham,6,,2,Turn Up The Night,WIN,19.65,69.33,0.17,8,2 of 2,0.89u,11.55,
+2026-12-20,Horsham,6,,5,Villa Capitalista,WIN,10.26,46.19,1.13,56,1 of 3,1.13u,7.70,
+2026-12-20,Horsham,6,,5,Villa Capitalista,WIN,12.82,46.19,0.27,14,2 of 3,1.40u,7.70,
+2026-12-20,Horsham,6,,5,Villa Capitalista,WIN,16.94,46.19,1.40,70,3 of 3,2.80u,7.70,opens $16.94+ (2.2x ours): stake doubled
 2026-12-20,Horsham,7,,10,Ambello,WIN,13.33,59.27,0.85,42,1 of 2,0.85u,9.88,
 2026-12-20,Horsham,7,,10,Ambello,WIN,16.66,59.27,0.21,10,2 of 2,1.06u,9.88,
 2026-12-20,Horsham,7,,1,Asawin,WIN,7.35,33.63,1.64,82,1 of 3,1.64u,5.60,

@@ -9,12 +9,12 @@
 1, Top Speed, 0, 0
 1, Trojan King, 0, 0
 1, Hansa Danca, 0, 0
-1, Sorting Hat, 0, 0
-1, Volting In, 0, 0
-1, Stomping Ground, SCR
 1, Set Boom, SCR
 1, Bold Amore, SCR
 1, Kyalite Kid, SCR
+1, Sorting Hat, 0, 0
+1, Volting In, 0, 0
+1, Stomping Ground, SCR
 2, Fanfire, 0, 0
 2, Iftihar, 0, 0
 2, Miracle Margie, 0, 0
