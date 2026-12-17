@@ -1690,3 +1690,16 @@ Sat 14 Nov is priced by the model with no hand shade for the leader bias.
   call it Yarra Valley). betmatic_send.py now maps Yarra Glen to Yarra Valley; the all-skipped ledger is kept as
   -ledger-skipped-0928.csv. Resent 9:45am: 108 sent, 108 of 108 pending. BetMatic's TAB balance read $0.01 (as at 7:47pm
   Wed), so TAB will refuse every order at the open unless the account is loaded first.
+
+## Thursday 17 Dec Seymour settled (Form King results, Fri 18 Dec 5:14am)
+- Open book (sheet of record r12151519, the first meeting sent since the hold lifted): 3 bets, 1 won, 4.92u staked,
+  +8.52u (+$426 at $50), 2 of 3 beat Betfair SP (price/BSP 2.20x). R5 There Were Roses WON at $8 (BSP $9.51), +11.76u;
+  R5 had four scratchings after the open (King Maywin $6, No Overtaking $10, Luvya Mumma $13, Forrest Gump $34) and no
+  TAB deduction can be reported (nothing was placed), so settled at the price taken. R7 Flying Awasita $23 (BSP $5.60)
+  6th, -0.98u; R8 Yuki $6 (BSP $2.52) 4th, -2.26u.
+- BetMatic: 71 orders sent; at Tuesday's open TAB took $0 (every order refused, the TAB balance too low). Nothing real.
+- Cards: no-Mercer (card_thu17_plain_open) 3 bets, 1 won, +8.52u. No Mercer card was made for Thursday (a Mercer json
+  built at 5:45pm Thu, after R5 had run, was never sent and is removed).
+- The 9am bets: none (an empty 9am-v2 list). Old rule's list: none. Back book: none.
+- Rules (paper at Betfair SP) on the day: held-on-backtest rules none; the rest -69.47u (19 bets, 3 won); all rules -69.47u.
+- Running record: since live (9 Oct) +570.39u (328 bets, 70 won, 671.43u staked, ROI +85%, +$28,520 at $50).

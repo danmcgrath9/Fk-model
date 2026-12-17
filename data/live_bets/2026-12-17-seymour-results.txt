@@ -1,0 +1,85 @@
+## seymour-20261217: 84 entries
+R1 Caxton Street            finish 1  SP 26.0  BSP 35.25
+R1 Majestic Son             finish 2  SP 1.65  BSP 1.83
+R1 Big Lap                  finish 3  SP 3.4  BSP 4.18
+R1 Code                     finish 4  SP 8.0  BSP 9.28
+R1 Toronado Prince          finish 5  SP 41.0  BSP 83.54
+R1 Spirit Of Omaha          finish 6  SP 151.0  BSP 1000.0
+R1 Full Of Knowledge        finish 7  SP 91.0  BSP 412.25
+R1 Disorganised             finish 8  SP 14.0  BSP 27.17
+R1 The Old Man              finish 9  SP 21.0  BSP 37.18
+R2 Mareenya                 finish 1  SP 9.0  BSP 13.0
+R2 Miss Sherlock            finish 2  SP 4.8  BSP 5.8
+R2 Magna Peak               finish 3  SP 18.0  BSP 36.0
+R2 The Cleaning Maid        finish 4  SP 31.0  BSP 65.0
+R2 Spellbinding             finish 5  SP 26.0  BSP 50.0
+R2 Cindy Lou                finish 6  SP 21.0  BSP 36.0
+R2 Artemis Too              finish 7  SP 61.0  BSP 170.0
+R2 Aerial Wonder            finish 8  SP 1.4  BSP 1.46
+R3 Ottolenghi               finish 1  SP 2.0  BSP 2.01
+R3 Slugger                  finish 2  SP 7.8  BSP 9.6
+R3 Carry Trade              finish 3  SP 7.5  BSP 8.6
+R3 Tufflee                  finish 4  SP 10.0  BSP 18.0
+R3 Superwill                finish 5  SP 19.0  BSP 22.0
+R3 Ardrossi                 finish 6  SP 7.1  BSP 7.4
+R3 Jezebel Jenni            finish 7  SP 110.0  BSP 670.0
+R3 Achy Breaky Heart        finish 8  SP 23.0  BSP 46.78
+R3 Another Pothole          finish 9  SP 63.0  BSP 106.06
+R3 Ariki                    finish 10  SP 18.0  BSP 34.0
+R4 Asami                    finish 1  SP 23.0  BSP 50.0
+R4 Snowpro                  finish 2  SP 6.8  BSP 7.37
+R4 Jenni Valentina          finish 3  SP 3.3  BSP 3.75
+R4 Seinfeld                 finish 4  SP 2.4  BSP 2.69
+R4 Stunning Kitty           finish 5  SP 65.0  BSP 68.52
+R4 Street Smart Boy         finish 6  SP 30.0  BSP 55.0
+R4 Irish Master             finish 7  SP 81.0  BSP 120.0
+R4 Scorpion                 finish 8  SP 19.0  BSP 22.0
+R4 Frankel's Word           finish 9  SP 9.0  BSP 10.05
+R4 Just Stay                finish 10  SP 108.0  BSP 250.0
+R4 Angel Don't Cry          finish 11  SP 130.0  BSP 460.32
+R4 Lake Moraine             finish 12  SP 32.0  BSP 65.0
+R5 There Were Roses         finish 1  SP 9.1  BSP 9.51
+R5 Fisherman's Beach        finish 2  SP 11.0  BSP 15.0
+R5 Fearless Monarch         finish 3  SP 6.9  BSP 7.85
+R5 Montesquieu              finish 4  SP 4.2  BSP 4.85
+R5 Subscription             finish 5  SP 8.8  BSP 9.09
+R5 Posh Diamante            finish 6  SP 8.1  BSP 8.1
+R5 Under The Hat            finish 7  SP 61.0  BSP 130.0
+R5 French Gift              finish 8  SP 16.0  BSP 17.0
+R5 Watt On Earth            finish 9  SP 33.0  BSP 40.0
+R5 San Marco                finish 10  SP 13.0  BSP 17.5
+R5 Fullboardsupport         finish 11  SP 7.5  BSP 8.4
+R5 Late Harvest             finish 12  SP 26.0  BSP 38.0
+R6 Heiwana Tamashi          finish 1  SP 3.8  BSP 3.45
+R6 Just Jenni               finish 2  SP 6.5  BSP 8.19
+R6 Ole Daze                 finish 3  SP 5.8  BSP 9.51
+R6 Delta Sky                finish 4  SP 24.0  BSP 38.0
+R6 Circus Lights            finish 5  SP 2.9  BSP 3.1
+R6 Jazz Affair              finish 6  SP 26.0  BSP 32.0
+R6 Doubtfree                finish 7  SP 16.5  BSP 26.42
+R6 Fyreline                 finish 8  SP 11.0  BSP 14.5
+R6 Short Reply              finish 9  SP 76.0  BSP 130.0
+R7 Eeny Meeny               finish 1  SP 2.7  BSP 3.35
+R7 Invincible Lover         finish 2  SP 6.6  BSP 7.99
+R7 Prandium Tempus          finish 3  SP 21.0  BSP 25.0
+R7 El Salto                 finish 4  SP 29.0  BSP 98.91
+R7 Up The Front             finish 5  SP 12.0  BSP 14.0
+R7 Flying Awasita           finish 6  SP 5.6  BSP 5.6
+R7 Works Dirty              finish 7  SP 11.0  BSP 13.09
+R7 Over Shady               finish 7  SP 11.0  BSP 13.0
+R7 Upinthecity              finish 9  SP 72.0  BSP 410.0
+R7 Bronco Revolution        finish 10  SP 10.0  BSP 12.09
+R7 Just Think Twice         finish 11  SP 72.0  BSP 170.0
+R7 Boudica Warrior          finish 12  SP 183.0  BSP 420.37
+R8 Whiskey Joe              finish 1  SP 7.5  BSP 14.77
+R8 Bonus Season             finish 2  SP 11.0  BSP 14.34
+R8 Loving Mandy             finish 3  SP 69.0  BSP 84.67
+R8 Yuki                     finish 4  SP 2.6  BSP 2.52
+R8 Snappy Secret            finish 5  SP 85.0  BSP 120.0
+R8 Layla                    finish 6  SP 3.0  BSP 3.52
+R8 Oceanella                finish 7  SP 22.0  BSP 66.78
+R8 Mystic Reign             finish 8  SP 99.0  BSP 130.0
+R8 Spirit Of Jo             finish 9  SP 39.0  BSP 75.0
+R8 Shalailed                finish 10  SP 124.0  BSP 190.0
+R8 Shapenapit               finish 11  SP 73.0  BSP 140.0
+R8 Yukaina                  finish 12  SP 8.8  BSP 9.6
