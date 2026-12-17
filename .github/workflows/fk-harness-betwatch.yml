@@ -178,7 +178,9 @@ jobs:
     env:
       BETMATIC_EMAIL: ${{ secrets.BETMATIC_EMAIL }}
       BETMATIC_PASSWORD: ${{ secrets.BETMATIC_PASSWORD }}
-      SESSION: ${{ secrets.BETMATIC_TAB_SESSION }}
+      # The TAB session the harness bets go to (founder, 18 Dec 2026: "Yes" to K Tab, ID 638379, the running
+      # session with the money; the BETMATIC_TAB_SESSION secret still pointed at the stopped one, 636816)
+      SESSION: '638379'
       ORDERS_ENC: ${{ needs.betwatch.outputs.orders }}
       BETWATCH_API_KEY: ${{ secrets.BETWATCH_API_KEY }}
       BET: ${{ github.event.inputs.bet }}
