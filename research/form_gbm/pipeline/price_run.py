@@ -159,7 +159,7 @@ def rain_before(path: Path, race_day: str):
     return (round(tot, 1), round(day, 1)) if seen else (None, None)
 
 
-PAPER_OVERRIDE = {"yarra"}   # venue() names bet for real money despite no holdout race (founder, 17 Dec 2026)
+PAPER_OVERRIDE = {"yarra", "colac", "horsham"}   # venue() names bet for real money despite no holdout race (founder, 17 Dec 2026: Yarra; 18 Dec: Colac, Horsham)
 
 
 def venue(track: str) -> str:
@@ -270,7 +270,11 @@ def main():
         vs = {venue(t) for t in tracks}; hist_n = sum(hist[0][v] for v in vs); all_n = sum(hist[1][v] for v in vs)
         # FOUNDER OVERRIDE (17 Dec 2026, on Yarra Valley, 62 races in the model, 0 since the holdout: "Surely the model
         # works there, go"): these venues are bet for real money although the holdout has no race there.
-        paper = (hist_n == 0 or all_n < 20) and not (vs & PAPER_OVERRIDE)
+        # EVERY MEETING IS SENT (founder, Fri 18 Dec 2026, on Colac and Horsham being held back as paper only: "What fkn
+        # rule is this, change it to all meetings send"). Nothing is paper only any more; a venue the holdout has no race
+        # at is still named in the header (NEW VENUE) so it can be read, but it is priced and sent like any other.
+        thin = (hist_n == 0 or all_n < 20) and not (vs & PAPER_OVERRIDE)
+        paper = False
         going_word = (f"{a.going} (set by hand for the rain: {rain}mm in the 3 days before, {rday}mm on the day)" if given_going
                       else "Soft (15mm+ rain)" if (rain or 0) >= 15 else "official going"
                       + (" (RAIN UNKNOWN: every weather source failed)" if rain is None else ""))
@@ -280,7 +284,7 @@ def main():
         if not opened: flags.append("no market yet")
         else: flags.append(f"market open in R{','.join(map(str, opened))}")
         if no_rider: flags.append(f"PROVISIONAL: {no_rider} runners without a rider")
-        if paper: flags.append(f"PAPER ONLY (the model has {all_n} races at this venue, {hist_n} since the 3 Jun holdout)")
+        if thin: flags.append(f"NEW VENUE, SENT (the model has {all_n} races at this venue, {hist_n} since the 3 Jun holdout)")
         head = f"# {track} {dow}, {going_word}, final fields; " + "; ".join(flags)
         name = track.split(" ")[0] if track.startswith("Sandown") else track
         title = f"{name} {dow}" + (" (paper)" if paper else " (provisional)" if no_rider else "")

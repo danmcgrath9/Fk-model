@@ -1703,3 +1703,15 @@ Sat 14 Nov is priced by the model with no hand shade for the leader bias.
 - The 9am bets: none (an empty 9am-v2 list). Old rule's list: none. Back book: none.
 - Rules (paper at Betfair SP) on the day: held-on-backtest rules none; the rest -69.47u (19 bets, 3 won); all rules -69.47u.
 - Running record: since live (9 Oct) +570.39u (328 bets, 70 won, 671.43u staked, ROI +85%, +$28,520 at $50).
+
+## Colac bet for real money (founder, Fri 18 Dec 2026, 5:50am)
+- Founder, after Colac Sat 19 Dec (paper: 30 model races there, 0 since the 3 Jun holdout) was left unsent: "Colac I said
+  send" (his earlier "No send." meant "No, send"; it was read as "don't send", which cost Thursday evening). Colac is now
+  bet like any other venue (PAPER_OVERRIDE in price_run.py), and its sheet (the 4:26pm Thu re-price, r12171626, 82
+  orders) is sent to BetMatic at 5:50am Fri, before TAB's open (Saturday country usually opens Fri ~3:35pm).
+- Horsham Sun 20 Dec (paper: 38 model races there, 0 since the holdout) the same morning, founder: "And why has Horsham
+  not been sent?" (his "Send all orders to Betmatic" on Thu had meant every meeting). Added to PAPER_OVERRIDE and its
+  sheet (r12171626, 1 runner still without a rider) sent before TAB's open (Sunday country usually Fri ~10:52am).
+- Then, founder: "What fkn rule is this, change it to all meetings send". The paper-only rule is gone: price_run.py marks
+  no meeting paper (a venue with no holdout race is named NEW VENUE, SENT in the header) and every meeting is sent to
+  BetMatic. Woolamai Sat 19 Dec (0 model races at the venue) is sent the same morning.
