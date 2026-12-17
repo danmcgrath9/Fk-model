@@ -1715,3 +1715,8 @@ Sat 14 Nov is priced by the model with no hand shade for the leader bias.
 - Then, founder: "What fkn rule is this, change it to all meetings send". The paper-only rule is gone: price_run.py marks
   no meeting paper (a venue with no holdout race is named NEW VENUE, SENT in the header) and every meeting is sent to
   BetMatic. Woolamai Sat 19 Dec (0 model races at the venue) is sent the same morning.
+
+## Orders now go to the running TAB session (founder, Fri 18 Dec 2026, 8:00am)
+- The stored target session had its bot off with $0.01, so TAB skipped every order ("not in target sessions") while a second session on the same TAB account ran with the money. A $1 test at 7:55 to the stored session never placed; the same test at 8:03 to the running session placed (founder: "It went").
+- Founder said YES to switching. GitHub secrets cannot be edited from this session, so the workflow now passes `--session running`: each send targets the TAB session whose bot is running (the bigger balance if two).
+- Colac moved: old 82 cancelled, 82 resent, 82 pending (8:06 ledger retired). Horsham moved: 84 cancelled, 84 resent, 84 pending (8:17 ledger retired). Woolamai still waits for BetMatic's schedule.
