@@ -21,7 +21,6 @@
 2|10|Final Quarter|False|False
 3|1|Hard Hitter|False|False
 3|2|Inthepink|False|False
-3|3|Kokomos|False|False
 3|4|Mysterious Master|False|False
 3|5|Norenson|False|False
 3|6|Tony's Pony|False|False
@@ -40,7 +39,6 @@
 4|3|Gainsmont|False|False
 4|4|Sammie Ellen Boy|False|False
 4|5|Big Hero|False|False
-4|6|Fierce Passion|False|False
 4|7|Silver Tsar|False|False
 4|8|Unclaimed|False|False
 4|9|Veneto Street|False|False

@@ -41,7 +41,7 @@
 6, Slippery Thinker, 0, 0
 6, Everett, 0, 0
 6, Littlebirdie, 0, 0
-6, Moonlight Romance, 0, 0
 6, Librarchy's Dancer, 0, 0
 6, Mrs Gossip, 0, 0
 6, Nasrin, 0, 0
+6, Moonlight Romance, 0, 0

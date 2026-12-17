@@ -30,8 +30,8 @@
 3|5|Grey Flyer|False|False
 3|6|Knight Wink|False|False
 3|7|Russian Nights|False|False
-3|8|Soundwave|False|False
 3|9|Stoneage Romeo|False|False
+3|8|Soundwave|False|False
 3|10|Upcoming|False|False
 3|11|Scentrique|False|False
 3|12|Sweet Champagne|False|False

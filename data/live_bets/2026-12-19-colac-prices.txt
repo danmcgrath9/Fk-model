@@ -1,10 +1,10 @@
 # Colac Sat 19 Dec, official going, final fields; no market yet; PROVISIONAL: 12 runners without a rider; PAPER ONLY (the model has 30 races at this venue, 0 since the 3 Jun holdout)
+1, Prestige Erick, 0, 0
 1, Fram Strait, 0, 0
 1, Hughie's Spirit, 0, 0
 1, Menzies Creek, 0, 0
 1, Now Hear This, 0, 0
 1, Parak, 0, 0
-1, Prestige Erick, 0, 0
 1, Tagalong Withus, 0, 0
 1, Top Speed, 0, 0
 1, Trojan King, 0, 0

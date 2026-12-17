@@ -31,8 +31,8 @@
 3, Grey Flyer, 0, 0
 3, Knight Wink, 0, 0
 3, Russian Nights, 0, 0
-3, Soundwave, 0, 0
 3, Stoneage Romeo, 0, 0
+3, Soundwave, 0, 0
 3, Upcoming, 0, 0
 3, Scentrique, 0, 0
 3, Sweet Champagne, 0, 0

@@ -1,0 +1,88 @@
+race,horse,ours,lay_if_bsp_at_least,lay_if_bsp_at_most,price_now,note,band
+1,Wollemi,5.60,8.95,12,0,,8-12
+1,Wollemi,5.60,15.00,40,0,,15-40
+1,Fulham Fox,6.24,9.98,12,0,,8-12
+1,Fulham Fox,6.24,15.00,40,0,,15-40
+1,Brighthill,7.71,15.00,40,0,,15-40
+1,Full Zoom,8.54,15.00,40,0,,15-40
+1,Jakbe Nimble,10.48,15.72,40,0,,15-40
+1,Chiquitipapa,12.85,19.27,40,0,,15-40
+1,Typhoon Bassett,14.96,22.44,40,0,,15-40
+1,Chronic,18.17,27.26,40,0,,15-40
+1,Rough Act,22.86,34.29,40,0,,15-40
+2,Exceed Sonic,3.57,8.00,12,0,,8-12
+2,Exceed Sonic,3.57,15.00,40,0,,15-40
+2,Transience,5.09,8.15,12,0,,8-12
+2,Transience,5.09,15.00,40,0,,15-40
+2,Deekaysgift,6.86,10.98,12,0,,8-12
+2,Deekaysgift,6.86,15.00,40,0,,15-40
+2,Of Course You Do,7.29,11.66,12,0,first starter: excluded,8-12
+2,Of Course You Do,7.29,15.00,40,0,first starter: excluded,15-40
+2,Gordacious,8.27,15.00,40,0,,15-40
+2,Stormin' Angel,17.03,25.55,40,0,,15-40
+3,Stoneage Romeo,4.01,8.00,12,0,,8-12
+3,Stoneage Romeo,4.01,15.00,40,0,,15-40
+3,Soundwave,6.09,9.74,12,0,,8-12
+3,Soundwave,6.09,15.00,40,0,,15-40
+3,Grey Flyer,6.52,10.44,12,0,,8-12
+3,Grey Flyer,6.52,15.00,40,0,,15-40
+3,Scentrique,6.67,10.67,12,0,,8-12
+3,Scentrique,6.67,15.00,40,0,,15-40
+3,Upcoming,12.13,18.20,40,0,,15-40
+3,Erupt,12.20,18.29,40,0,,15-40
+3,Sweet Champagne,14.33,21.50,40,0,,15-40
+4,Profumo,1.94,8.00,12,0,,8-12
+4,Profumo,1.94,15.00,40,0,,15-40
+4,Don't Russia,6.60,10.55,12,0,,8-12
+4,Don't Russia,6.60,15.00,40,0,,15-40
+4,Doc's Nipper,7.27,11.64,12,0,,8-12
+4,Doc's Nipper,7.27,15.00,40,0,,15-40
+4,She Daresthe Devil,9.98,15.00,40,0,,15-40
+4,Divine Empress,20.41,30.62,40,0,,15-40
+4,Helluva Barty,23.18,34.77,40,0,,15-40
+5,Minello,3.64,8.00,12,0,,8-12
+5,Minello,3.64,15.00,40,0,,15-40
+5,Lumination,4.54,8.00,12,0,first starter: excluded,8-12
+5,Lumination,4.54,15.00,40,0,first starter: excluded,15-40
+5,Full Freight,7.04,11.27,12,0,first starter: excluded,8-12
+5,Full Freight,7.04,15.00,40,0,first starter: excluded,15-40
+5,Zouie,9.86,15.00,40,0,,15-40
+5,Zoushock,16.05,24.08,40,0,first starter: excluded,15-40
+5,Next Year,17.60,26.41,40,0,first starter: excluded,15-40
+5,Lochend Princess,18.55,27.83,40,0,,15-40
+6,King's Coronation,4.42,8.00,12,0,,8-12
+6,King's Coronation,4.42,15.00,40,0,,15-40
+6,Shotaro,5.42,8.67,12,0,,8-12
+6,Shotaro,5.42,15.00,40,0,,15-40
+6,Shoma,6.39,10.23,12,0,,8-12
+6,Shoma,6.39,15.00,40,0,,15-40
+6,Aristonous,8.63,15.00,40,0,,15-40
+6,Sabeeria,10.09,15.14,40,0,,15-40
+6,Ryanman,15.47,23.21,40,0,,15-40
+6,Red On Red,16.51,24.76,40,0,,15-40
+6,Hey Bella,21.54,32.32,40,0,,15-40
+7,Bon Fete,6.98,11.18,12,0,,8-12
+7,Bon Fete,6.98,15.00,40,0,,15-40
+7,Which Floor,7.18,11.49,12,0,,8-12
+7,Which Floor,7.18,15.00,40,0,,15-40
+7,Share The Stars,9.09,15.00,40,0,,15-40
+7,Saveadateforme,10.63,15.94,40,0,,15-40
+7,Tell Me Why,11.20,16.80,40,0,,15-40
+7,Dundonald,13.36,20.04,40,0,,15-40
+7,Madesian,13.39,20.08,40,0,,15-40
+7,Manhattan Empire,18.94,28.41,40,0,,15-40
+7,Devine Grunt,20.06,30.09,40,0,,15-40
+7,Our Brud,25.41,38.12,40,0,,15-40
+8,Redders,5.45,8.72,12,0,,8-12
+8,Redders,5.45,15.00,40,0,,15-40
+8,Pinot For Mike,6.21,9.93,12,0,,8-12
+8,Pinot For Mike,6.21,15.00,40,0,,15-40
+8,Cherry Hills,8.78,15.00,40,0,,15-40
+8,Tower Bridge,9.45,15.00,40,0,,15-40
+8,Love Rustler,11.46,17.18,40,0,,15-40
+8,The Sheriff,16.35,24.53,40,0,,15-40
+8,Hyper Ballad,18.50,27.75,40,0,,15-40
+8,Stolen Art,20.15,30.22,40,0,,15-40
+8,Emanating,21.27,31.91,40,0,,15-40
+8,Empressive Enuff,21.45,32.17,40,0,,15-40
+8,Freshen,22.04,33.06,40,0,,15-40
