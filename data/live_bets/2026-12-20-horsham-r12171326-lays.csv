@@ -1,0 +1,67 @@
+race,horse,ours,lay_if_bsp_at_least,lay_if_bsp_at_most,price_now,note,band
+1,The Pallet Man,2.38,8.00,12,0,,8-12
+1,The Pallet Man,2.38,15.00,40,0,,15-40
+1,Belle Flamme,5.22,8.35,12,0,,8-12
+1,Belle Flamme,5.22,15.00,40,0,,15-40
+1,Moab,8.73,15.00,40,0,,15-40
+1,Vivid Legend,11.64,17.45,40,0,,15-40
+1,Montoya Mak,13.95,20.93,40,0,,15-40
+1,Crush Puppy,20.08,30.12,40,0,,15-40
+1,Freshwater Fox,23.51,35.27,40,0,,15-40
+2,The Cellist,2.90,8.00,12,0,,8-12
+2,The Cellist,2.90,15.00,40,0,,15-40
+2,King Alla,5.26,8.42,12,0,,8-12
+2,King Alla,5.26,15.00,40,0,,15-40
+2,Boggy Creek Boys,8.53,15.00,40,0,,15-40
+2,Blue Typhoon,9.15,15.00,40,0,,15-40
+2,Bertrand,12.18,18.26,40,0,,15-40
+2,Prince Iadora,20.17,30.26,40,0,,15-40
+2,Tiger Fox,23.35,35.02,40,0,,15-40
+3,Sidi Bou Said,3.31,8.00,12,0,first starter: excluded,8-12
+3,Sidi Bou Said,3.31,15.00,40,0,first starter: excluded,15-40
+3,She Excels,4.48,8.00,12,0,,8-12
+3,She Excels,4.48,15.00,40,0,,15-40
+3,Locard,6.10,9.76,12,0,,8-12
+3,Locard,6.10,15.00,40,0,,15-40
+3,Hard Hitter,7.56,15.00,40,0,,15-40
+3,Mysterious Master,18.38,27.56,40,0,,15-40
+4,Silver Tsar,3.49,8.00,12,0,,8-12
+4,Silver Tsar,3.49,15.00,40,0,,15-40
+4,Unclaimed,4.81,8.00,12,0,,8-12
+4,Unclaimed,4.81,15.00,40,0,,15-40
+4,Diesel Desmond,5.07,8.11,12,0,,8-12
+4,Diesel Desmond,5.07,15.00,40,0,,15-40
+4,Enzo Charley,10.12,15.18,40,0,,15-40
+4,Loyalty,21.08,31.63,40,0,,15-40
+4,Big Hero,22.89,34.34,40,0,first starter: excluded,15-40
+4,Gainsmont,26.38,39.57,40,0,,15-40
+4,Overthinker,26.48,39.72,40,0,,15-40
+5,The Bantam,2.86,8.00,12,0,,8-12
+5,The Bantam,2.86,15.00,40,0,,15-40
+5,Foxiet,5.70,9.12,12,0,,8-12
+5,Foxiet,5.70,15.00,40,0,,15-40
+5,Hellish Lee,6.01,9.61,12,0,,8-12
+5,Hellish Lee,6.01,15.00,40,0,,15-40
+5,Hide Your Assets,10.04,15.06,40,0,,15-40
+5,Tyndrum Gold,12.39,18.58,40,0,,15-40
+5,Mickidamuzz,20.80,31.20,40,0,,15-40
+5,Take The Prize,23.09,34.64,40,0,,15-40
+6,Villa Capitalista,7.35,11.76,12,0,,8-12
+6,Villa Capitalista,7.35,15.00,40,0,,15-40
+6,Caribbean Villa,8.49,15.00,40,0,,15-40
+6,Kilcarn,8.50,15.00,40,0,,15-40
+6,I'm Da Boss,8.54,15.00,40,0,,15-40
+6,Pare Brise,8.65,15.00,40,0,,15-40
+6,Sparks Win,10.09,15.13,40,0,,15-40
+6,Turn Up The Night,11.17,16.75,40,0,,15-40
+6,Daynes Dahwun,14.95,22.43,40,0,,15-40
+6,Showtime Kistena,24.27,36.40,40,0,,15-40
+7,Youarenotalone,3.51,8.00,12,0,,8-12
+7,Youarenotalone,3.51,15.00,40,0,,15-40
+7,Asawin,5.60,8.97,12,0,,8-12
+7,Asawin,5.60,15.00,40,0,,15-40
+7,Sweet But Sassy,7.19,11.50,12,0,,8-12
+7,Sweet But Sassy,7.19,15.00,40,0,,15-40
+7,Ambello,9.88,15.00,40,0,,15-40
+7,Thunder Park,13.28,19.91,40,0,,15-40
+7,Succaforyou,13.89,20.83,40,0,,15-40

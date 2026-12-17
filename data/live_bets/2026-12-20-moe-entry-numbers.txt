@@ -56,7 +56,6 @@
 5|12|Lumination|False|False
 5|13|Next Year|False|False
 5|14|Nyad|True|False
-5|15|Jirranara|True|False
 5|16|Brazen Bold|True|False
 6|1|Red On Red|False|False
 6|2|Aristonous|False|False
@@ -85,7 +84,6 @@
 7|15|Stole Him|True|False
 7|16|Shout Out Girl|True|False
 8|1|Zondee|False|False
-8|2|Redders|False|False
 8|3|Moonbolt|False|False
 8|4|Stolen Art|False|False
 8|5|Pinot For Mike|False|False

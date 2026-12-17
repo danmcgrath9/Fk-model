@@ -1,4 +1,4 @@
-# Moe Sun 20 Dec, official going, final fields; no market yet; PROVISIONAL: 15 runners without a rider
+# Moe Sun 20 Dec, official going, final fields; no market yet; PROVISIONAL: 3 runners without a rider
 1, Brighthill, 0, 0
 1, Chiquitipapa, 0, 0
 1, Chronic, 0, 0
@@ -57,7 +57,6 @@
 5, Lumination, 0, 0
 5, Next Year, 0, 0
 5, Nyad, SCR
-5, Jirranara, SCR
 5, Brazen Bold, SCR
 6, Red On Red, 0, 0
 6, Aristonous, 0, 0
@@ -86,7 +85,6 @@
 7, Stole Him, SCR
 7, Shout Out Girl, SCR
 8, Zondee, 0, 0
-8, Redders, 0, 0
 8, Moonbolt, 0, 0
 8, Stolen Art, 0, 0
 8, Pinot For Mike, 0, 0
