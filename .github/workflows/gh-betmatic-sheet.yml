@@ -27,6 +27,9 @@ on:
       dry_run:
         description: 'yes = check every order against BetMatic, send nothing'
         default: 'yes'
+      tag:
+        description: 'a resend of a day already on BetMatic (eg b): its labels carry the tag and it keeps its own ledger, so cancel with the same tag touches only it'
+        default: ''
 
 permissions:
   contents: read
@@ -47,6 +50,7 @@ jobs:
       A: ${{ github.event.inputs.action }}
       UNIT: ${{ github.event.inputs.unit }}
       DRY: ${{ github.event.inputs.dry_run }}
+      TAG: ${{ github.event.inputs.tag }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -81,11 +85,16 @@ jobs:
             send)
               [ -f "$F" ] || { echo "No sheet for $DAY in the kept cards: the nightly card makes it (gh topaz nightly, price)"; exit 1; }
               echo "The sheet for $DAY: $(($(wc -l < "$F") - 1)) orders"
-              cp "$F" "$L/"        # the sender writes its ledger beside the order file it reads
-              python betmatic/betmatic_send.py send "$L/$(basename "$F")" --code Greyhounds --quiet --unit "$UNIT" \
-                --session "$SESSION" $SEND ;;
+              # the sender writes its ledger beside the order file it reads; a tagged resend gets its own file and ledger
+              O="$L/sheet_${DAY}-betmatic${TAG:+-$TAG}.csv"
+              cp "$F" "$O"
+              # --session running (18 Dec 2026): the stored BETMATIC_TAB_SESSION is a TAB session with its bot off and
+              # $0.01, while the money and the running bot are on a second session of the same TAB account, so TAB
+              # skipped every order aimed at the stored one. The target is the TAB session whose bot is running.
+              python betmatic/betmatic_send.py send "$O" --code Greyhounds --quiet --unit "$UNIT" \
+                --session running ${TAG:+--tag "$TAG"} $SEND ;;
             cancel)
-              G="$L/sheet_${DAY}-betmatic-ledger.csv"
+              G="$L/sheet_${DAY}-betmatic${TAG:+-$TAG}-ledger.csv"
               [ -f "$G" ] || { echo "No ledger for $DAY: nothing this job sent to cancel"; exit 1; }
               python betmatic/betmatic_send.py cancel "$G" $SEND ;;
             *) echo "unknown action $A"; exit 1 ;;
