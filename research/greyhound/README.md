@@ -10229,6 +10229,7 @@ published November, so there is no BSP yet.
 | 13 Dec | 49278020905 | 24 | 24 | 17 | 5 | 5 | 2 | 1.85 | 7.25 | -0.56 | 1 | 1 | 3, 1, -0.20 (-6.7%) | 1, 0, -1.00 (-100.0%) |
 | 14 Dec | 49531748908 | 52 | 52 | 37 | 16 | 16 | 5 | 6.41 | 48.33 | -10.33 | 2 | 0 | 0 | 0 |
 | 15 Dec | 49788262424 | 36 | 36 | 29 | 6 | 6 | 1 | 2.53 | 8.60 | -4.34 | 0 | 0 | 0 | 0 |
+| 16 Dec | 50032173155 | 50 | 50 | 29 | 5 | 5 | 2 | 2.18 | 8.67 | -0.42 | 0 | 0 | 2, 0, -2.00 (-100.0%) | 0 |
 
 All four 15 Nov bets opened shorter on TAB than GRV's evening price (TAB at 24% to 49% of it) and below the card's own
 blended price, the same pattern as the first nine nights. Two won, at TAB's first price less the deduction: +5.77
@@ -10528,10 +10529,18 @@ after a 13c deduction; five lost, the biggest Vaporize (Warragul R7) at $1.80 an
 after it, so all six could have been taken at their first price. None was still 1.3x the card's blended price at TAB's
 first price, the rule at TAB's open made no bet, and the corrected blend made none.
 
-The card as sent so far, 6 Nov to 15 Dec: 288 bets, 286 settled (one refund, one void), 103 winners against 115.11
-expected at the prices taken (A/E 0.89), 646.58 units staked, -44.46 units won (-6.9% at the card's units, -10.6% flat),
--28.27 at the best first price of three. The rule at TAB's open has made one bet, Black Boss on 13 Dec, lost 1.59 units,
-from a market TAB opened before the card. The corrected blend so far: 63 bets at 1.1x (19 won, +46.80 units) and 25 at
+Five 16 Dec bets on the card as sent, two won: -0.42 units on 8.67 staked (-4.9% at the card's units, +21.3% flat),
+-0.26 at the best first price of three. Flying Boo (Ballarat R4) won at TAB's first $3.80, +4.31 at 1.75 units after a
+12c deduction, and Hara's Max (Bendigo R3) at $2.60, +1.34 at 0.84 units; three lost, the biggest Decisively (The
+Meadows R3) at $2.00 and 3.50 units. The card was made at 10:58pm on 15 Dec, and TAB opened the meetings on race
+morning, between 7:18am (The Meadows) and 7:53am (Traralgon), after it, so all five could have been taken at their
+first price. None was still 1.3x the card's blended price at TAB's first price and the rule at TAB's open made no bet.
+The corrected blend made two bets at 1.1x, Storm Goddess and Ice Maiden (both Traralgon), and both lost, -2.00.
+
+The card as sent so far, 6 Nov to 16 Dec: 293 bets, 291 settled (one refund, one void), 105 winners against 117.29
+expected at the prices taken (A/E 0.90), 655.25 units staked, -44.88 units won (-6.8% at the card's units, -10.1% flat),
+-28.53 at the best first price of three. The rule at TAB's open has made one bet, Black Boss on 13 Dec, lost 1.59 units,
+from a market TAB opened before the card. The corrected blend so far: 65 bets at 1.1x (19 won, +44.80 units) and 25 at
 1.2x (7 won, +17.50), each day as first scored; Blue Storm's +5.00 at both and Black Boss's -1.00 at both are in those
 totals and came from markets TAB opened before the card.
 
