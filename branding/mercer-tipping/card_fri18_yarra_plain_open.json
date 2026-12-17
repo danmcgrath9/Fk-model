@@ -1,0 +1,45 @@
+{
+ "day": "Friday",
+ "date": "18 Dec",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "Yarra Valley",
+   "note": "",
+   "bets": [
+    {
+     "race": 1,
+     "time": "12:40PM",
+     "horse": "Hattitude",
+     "price": "$8",
+     "units": "1.49u",
+     "rated": "$6.07"
+    },
+    {
+     "race": 2,
+     "time": "1:10PM",
+     "horse": "Marbles",
+     "price": "$4",
+     "units": "3.80u",
+     "rated": "$2.85"
+    },
+    {
+     "race": 6,
+     "time": "3:30PM",
+     "horse": "Valedictorian",
+     "price": "$7.50",
+     "units": "1.61u",
+     "rated": "$5.68"
+    },
+    {
+     "race": 8,
+     "time": "4:50PM",
+     "horse": "Tango Jewel",
+     "price": "$13",
+     "units": "1.43u",
+     "rated": "$7.53"
+    }
+   ]
+  }
+ ]
+}

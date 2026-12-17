@@ -1,0 +1,43 @@
+{
+ "day": "Friday",
+ "date": "18 Dec",
+ "footer": "Win bets.",
+ "brand": true,
+ "prices_as_at": "2026-12-17T12:07",
+ "meetings": [
+  {
+   "name": "Yarra Valley",
+   "note": "",
+   "bets": [
+    {
+     "race": 1,
+     "time": "12:40PM",
+     "horse": "Hattitude",
+     "price": "$7.50",
+     "units": "1.49u"
+    },
+    {
+     "race": 2,
+     "time": "1:10PM",
+     "horse": "Marbles",
+     "price": "$2.50",
+     "units": "3.80u"
+    },
+    {
+     "race": 6,
+     "time": "3:30PM",
+     "horse": "Valedictorian",
+     "price": "$7.50",
+     "units": "1.61u"
+    },
+    {
+     "race": 8,
+     "time": "4:50PM",
+     "horse": "Tango Jewel",
+     "price": "$8.50",
+     "units": "1.43u"
+    }
+   ]
+  }
+ ]
+}
