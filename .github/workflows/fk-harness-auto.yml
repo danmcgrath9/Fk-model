@@ -1,0 +1,130 @@
+name: fk harness auto
+
+# The harness picks and their BetMatic bets, on GitHub's own clock (17 Dec 2026, founder: "Go and make it 5
+# minutes"): every 5 minutes from 6:00 to 9:55am Sydney, so a pick reaches BetMatic within minutes of TAB's first
+# price instead of waiting for the next half-hourly session run. Same code as fk-harness-betwatch.yml's live mode:
+# bw_live.py picks (sealed to research/harness/live_pub.b64, a PUBLIC key; the private key never leaves the reader),
+# then betmatic_send.py places each pick at TAB, STAKE dollars a bet, with its minimum price (a 10% edge) and its
+# maximum price (just under 1.25 x TAB's first price). Labels stop a pick being bet twice across runs. Counts only
+# in the log (public repository): the order file passes between the jobs AES-encrypted.
+#
+# The cron is UTC: 19:00-22:55 UTC is 6:00-9:55am in Sydney summer time (AEDT, UTC+11). When Sydney goes back to
+# AEST (UTC+10) in April, move it to 20-23. GitHub may start a scheduled run several minutes late at busy times.
+# Stake: founder, 17 Dec 2026, "$50 units in betmatic". To stop betting, set BET below to 'off' (picks only).
+
+on:
+  schedule:
+    - cron: '*/5 19-22 * * *'
+  workflow_dispatch: {}
+
+concurrency:
+  group: fk-harness-auto
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+env:
+  BET: send
+  STAKE: '50'
+
+jobs:
+  picks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      orders: ${{ steps.picks.outputs.orders }}
+      n_orders: ${{ steps.picks.outputs.n_orders }}
+    env:
+      PYTHONUNBUFFERED: '1'
+      BETWATCH_API_KEY: ${{ secrets.BETWATCH_API_KEY }}
+      TYPE: Harness
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'requests>=2.31' pandas pyarrow lightgbm scikit-learn
+
+      - name: Restore the pulled months (Actions cache)
+        uses: actions/cache/restore@v4
+        with:
+          path: betwatch-cache/Harness
+          key: betwatch-AU-v2-Harness-none
+          restore-keys: betwatch-AU-v2-Harness-
+
+      # Finished days only (betwatch.py pull never takes today), so today's prices still come live from the API
+      - name: Bring the pulled months up to yesterday (counts only)
+        run: |
+          FROM=$(TZ=Australia/Sydney date -d yesterday +%Y-%m); TO=$(TZ=Australia/Sydney date +%Y-%m)
+          python -m greyhound.betwatch pull --type Harness --locations Australia --from "$FROM" --to "$TO" \
+            --dir betwatch-cache/Harness --max-minutes 3
+
+      - name: Today's Sydney date (for the once-a-day cache keys)
+        id: day
+        run: echo "d=$(TZ=Australia/Sydney date +%Y%m%d)" >> "$GITHUB_OUTPUT"
+
+      # one saved copy a day: the first run saves, later runs find the key taken and carry on (no cache flood)
+      - name: Save the pulled months (once a day)
+        uses: actions/cache/save@v4
+        continue-on-error: true
+        with:
+          path: betwatch-cache/Harness
+          key: betwatch-AU-v2-Harness-day-${{ steps.day.outputs.d }}
+
+      - name: Restore Racing Queensland's sectionals (Actions cache, personal use)
+        uses: actions/cache/restore@v4
+        with:
+          path: rq-cache
+          key: rq-sectionals-none
+          restore-keys: rq-sectionals-
+
+      - name: Racing Queensland's new sectional files (counts only)
+        run: python research/harness/rq_sectionals.py pull rq-cache --max-minutes 3
+
+      - name: Save Racing Queensland's sectionals (once a day)
+        uses: actions/cache/save@v4
+        continue-on-error: true
+        with:
+          path: rq-cache
+          key: rq-sectionals-day-${{ steps.day.outputs.d }}
+
+      - name: Today's picks (counts in the clear; the picks sealed)
+        id: picks
+        run: |
+          set -o pipefail
+          ORD=""; [ "$BET" != "off" ] && ORD="$RUNNER_TEMP/orders.csv"
+          python research/harness/bw_live.py betwatch-cache/Harness --pub "$(cat research/harness/live_pub.b64)" \
+            --rq rq-cache ${ORD:+--orders "$ORD"}
+          if [ -n "$ORD" ] && [ -f "$ORD" ]; then
+            echo "n_orders=$(( $(wc -l < "$ORD") - 1 ))" >> "$GITHUB_OUTPUT"
+            echo "orders=$(openssl enc -aes-256-cbc -pbkdf2 -salt -pass env:BETWATCH_API_KEY -in "$ORD" | base64 -w0)" >> "$GITHUB_OUTPUT"
+            echo "BetMatic order rows: $(( $(wc -l < "$ORD") - 1 ))"
+          fi
+
+  betmatic:
+    needs: picks
+    if: needs.picks.outputs.n_orders != '' && needs.picks.outputs.n_orders != '0'
+    runs-on: ubuntu-latest
+    environment: betmatic
+    timeout-minutes: 10
+    env:
+      BETMATIC_EMAIL: ${{ secrets.BETMATIC_EMAIL }}
+      BETMATIC_PASSWORD: ${{ secrets.BETMATIC_PASSWORD }}
+      SESSION: ${{ secrets.BETMATIC_TAB_SESSION }}
+      ORDERS_ENC: ${{ needs.picks.outputs.orders }}
+      BETWATCH_API_KEY: ${{ secrets.BETWATCH_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - name: Send today's picks (counts only)
+        run: |
+          set -e
+          [ -n "$BETMATIC_EMAIL" ] && [ -n "$BETMATIC_PASSWORD" ] && [ -n "$SESSION" ] || { echo "BetMatic secrets are empty in the betmatic environment"; exit 1; }
+          f="$RUNNER_TEMP/harness-$(TZ=Australia/Sydney date +%F)-betmatic.csv"
+          echo "$ORDERS_ENC" | base64 -d | openssl enc -d -aes-256-cbc -pbkdf2 -pass env:BETWATCH_API_KEY -out "$f"
+          SEND=""; [ "$BET" = "send" ] && SEND="--send"
+          python betmatic/betmatic_send.py send "$f" --unit "$STAKE" --session "$SESSION" --bookie TAB --now --code Harness --quiet $SEND
