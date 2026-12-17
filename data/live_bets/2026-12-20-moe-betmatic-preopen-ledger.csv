@@ -1,0 +1,97 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-20-moe-r1-n1-s1,1,1,Brighthill,7.13,32.66,84,14235002,Notification has been scheduled.
+fk-2026-12-20-moe-r1-n1-s2,1,1,Brighthill,8.91,32.66,20,14235004,Notification has been scheduled.
+fk-2026-12-20-moe-r1-n1-s3,1,1,Brighthill,11.98,32.66,104,14235005,Notification has been scheduled.
+fk-2026-12-20-moe-r1-n2-s1,1,2,Chiquitipapa,19.04,83.20,30,14235007,Notification has been scheduled.
+fk-2026-12-20-moe-r1-n2-s2,1,2,Chiquitipapa,23.80,83.20,7,14235008,Notification has been scheduled.
+fk-2026-12-20-moe-r1-n12-s1,1,12,Fulham Fox,8.73,39.60,68,14235011,Notification has been scheduled.
+fk-2026-12-20-moe-r1-n12-s2,1,12,Fulham Fox,10.91,39.60,16,14235012,Notification has been scheduled.
+fk-2026-12-20-moe-r1-n12-s3,1,12,Fulham Fox,14.53,39.60,84,14235013,Notification has been scheduled.
+fk-2026-12-20-moe-r1-n4-s1,1,4,Full Zoom,12.84,57.19,44,14235016,Notification has been scheduled.
+fk-2026-12-20-moe-r1-n4-s2,1,4,Full Zoom,16.05,57.19,10,14235018,Notification has been scheduled.
+fk-2026-12-20-moe-r1-n5-s1,1,5,Jakbe Nimble,16.10,70.92,35,14235019,Notification has been scheduled.
+fk-2026-12-20-moe-r1-n5-s2,1,5,Jakbe Nimble,20.12,70.92,8,14235023,Notification has been scheduled.
+fk-2026-12-20-moe-r1-n10-s1,1,10,Wollemi,7.55,34.49,80,14235024,Notification has been scheduled.
+fk-2026-12-20-moe-r1-n10-s2,1,10,Wollemi,9.44,34.49,18,14235025,Notification has been scheduled.
+fk-2026-12-20-moe-r1-n10-s3,1,10,Wollemi,12.65,34.49,98,14235026,Notification has been scheduled.
+fk-2026-12-20-moe-r2-n2-s1,2,2,Deekaysgift,9.23,15.01,64,14235027,Notification has been scheduled.
+fk-2026-12-20-moe-r2-n2-s2,2,2,Deekaysgift,11.54,15.01,15,14235028,Notification has been scheduled.
+fk-2026-12-20-moe-r2-n4-s1,2,4,Exceed Sonic,4.66,21.82,138,14235029,Notification has been scheduled.
+fk-2026-12-20-moe-r2-n4-s2,2,4,Exceed Sonic,5.83,21.82,30,14235031,Notification has been scheduled.
+fk-2026-12-20-moe-r2-n4-s3,2,4,Exceed Sonic,8.01,21.82,168,14235032,Notification has been scheduled.
+fk-2026-12-20-moe-r2-n5-s1,2,5,Gordacious,11.55,51.71,50,14235033,Notification has been scheduled.
+fk-2026-12-20-moe-r2-n5-s2,2,5,Gordacious,14.44,51.71,12,14235034,Notification has been scheduled.
+fk-2026-12-20-moe-r2-n10-s1,2,10,Transience,6.58,15.01,92,14235035,Notification has been scheduled.
+fk-2026-12-20-moe-r2-n10-s2,2,10,Transience,8.22,15.01,21,14235036,Notification has been scheduled.
+fk-2026-12-20-moe-r2-n10-s3,2,10,Transience,11.11,15.01,114,14235037,Notification has been scheduled.
+fk-2026-12-20-moe-r3-n3-s1,3,3,Erupt,19.40,84.67,29,14235039,Notification has been scheduled.
+fk-2026-12-20-moe-r3-n3-s2,3,3,Erupt,24.25,84.67,7,14235040,Notification has been scheduled.
+fk-2026-12-20-moe-r3-n5-s1,3,5,Grey Flyer,9.80,44.22,60,14235042,Notification has been scheduled.
+fk-2026-12-20-moe-r3-n5-s2,3,5,Grey Flyer,12.25,44.22,14,14235044,Notification has been scheduled.
+fk-2026-12-20-moe-r3-n5-s3,3,5,Grey Flyer,16.22,44.22,74,14235045,Notification has been scheduled.
+fk-2026-12-20-moe-r3-n11-s1,3,11,Scentrique,5.06,23.57,126,14235046,Notification has been scheduled.
+fk-2026-12-20-moe-r3-n11-s2,3,11,Scentrique,6.32,23.57,27,14235047,Notification has been scheduled.
+fk-2026-12-20-moe-r3-n11-s3,3,11,Scentrique,8.65,23.57,153,14235048,Notification has been scheduled.
+fk-2026-12-20-moe-r3-n8-s1,3,8,Soundwave,8.58,38.98,69,14235049,Notification has been scheduled.
+fk-2026-12-20-moe-r3-n8-s2,3,8,Soundwave,10.72,38.98,16,14235050,Notification has been scheduled.
+fk-2026-12-20-moe-r3-n8-s3,3,8,Soundwave,14.30,38.98,85,14235051,Notification has been scheduled.
+fk-2026-12-20-moe-r3-n9-s1,3,9,Stoneage Romeo,6.03,27.88,102,14235052,Notification has been scheduled.
+fk-2026-12-20-moe-r3-n9-s2,3,9,Stoneage Romeo,7.54,27.88,22,14235053,Notification has been scheduled.
+fk-2026-12-20-moe-r3-n9-s3,3,9,Stoneage Romeo,10.23,27.88,125,14235054,Notification has been scheduled.
+fk-2026-12-20-moe-r3-n10-s1,3,10,Upcoming,18.92,82.69,30,14235056,Notification has been scheduled.
+fk-2026-12-20-moe-r3-n10-s2,3,10,Upcoming,23.65,82.69,8,14235057,Notification has been scheduled.
+fk-2026-12-20-moe-r4-n2-s1,4,2,Doc's Nipper,10.64,15.01,55,14235058,Notification has been scheduled.
+fk-2026-12-20-moe-r4-n1-s1,4,1,Don't Russia,7.84,15.01,76,14235060,Notification has been scheduled.
+fk-2026-12-20-moe-r4-n1-s2,4,1,Don't Russia,9.80,15.01,18,14235061,Notification has been scheduled.
+fk-2026-12-20-moe-r4-n1-s3,4,1,Don't Russia,13.13,15.01,94,14235063,Notification has been scheduled.
+fk-2026-12-20-moe-r4-n4-s1,4,4,Profumo,2.30,3.99,306,14235065,Notification has been scheduled.
+fk-2026-12-20-moe-r4-n4-s2,4,4,Profumo,2.88,3.99,62,14235066,Notification has been scheduled.
+fk-2026-12-20-moe-r4-n4-s3,4,4,Profumo,4.00,11.75,328,14235067,Notification has been scheduled.
+fk-2026-12-20-moe-r4-n4-s4,4,4,Profumo,4.00,11.75,52,14235068,Notification has been scheduled.
+fk-2026-12-20-moe-r4-n4-s5,4,4,Profumo,4.31,11.75,120,14235069,Notification has been scheduled.
+fk-2026-12-20-moe-r4-n5-s1,4,5,She Daresthe Devil,13.43,15.01,23,14235070,Notification has been scheduled.
+fk-2026-12-20-moe-r5-n6-s1,5,6,Minello,4.63,15.01,140,14235071,Notification has been scheduled.
+fk-2026-12-20-moe-r5-n6-s2,5,6,Minello,5.79,15.01,30,14235072,Notification has been scheduled.
+fk-2026-12-20-moe-r5-n6-s3,5,6,Minello,7.94,15.01,170,14235073,Notification has been scheduled.
+fk-2026-12-20-moe-r5-n10-s1,5,10,Zouie,12.94,57.60,44,14235074,Notification has been scheduled.
+fk-2026-12-20-moe-r5-n10-s2,5,10,Zouie,16.18,57.60,10,14235075,Notification has been scheduled.
+fk-2026-12-20-moe-r6-n8-s1,6,8,Hey Bella,19.35,84.48,29,14235077,Notification has been scheduled.
+fk-2026-12-20-moe-r6-n8-s2,6,8,Hey Bella,24.19,84.48,7,14235078,Notification has been scheduled.
+fk-2026-12-20-moe-r6-n3-s1,6,3,King's Coronation,5.91,27.32,105,14235079,Notification has been scheduled.
+fk-2026-12-20-moe-r6-n3-s2,6,3,King's Coronation,7.39,27.32,23,14235080,Notification has been scheduled.
+fk-2026-12-20-moe-r6-n3-s3,6,3,King's Coronation,10.02,27.32,128,14235081,Notification has been scheduled.
+fk-2026-12-20-moe-r6-n10-s1,6,10,Sabeeria,14.55,64.40,39,14235082,Notification has been scheduled.
+fk-2026-12-20-moe-r6-n10-s2,6,10,Sabeeria,18.19,64.40,10,14235083,Notification has been scheduled.
+fk-2026-12-20-moe-r6-n5-s1,6,5,Shoma,8.99,40.76,66,14235084,Notification has been scheduled.
+fk-2026-12-20-moe-r6-n5-s2,6,5,Shoma,11.24,40.76,15,14235085,Notification has been scheduled.
+fk-2026-12-20-moe-r6-n5-s3,6,5,Shoma,14.95,40.76,80,14235086,Notification has been scheduled.
+fk-2026-12-20-moe-r6-n7-s1,6,7,Shotaro,6.71,15.01,90,14235087,Notification has been scheduled.
+fk-2026-12-20-moe-r6-n7-s2,6,7,Shotaro,8.39,15.01,20,14235088,Notification has been scheduled.
+fk-2026-12-20-moe-r6-n7-s3,6,7,Shotaro,11.32,15.01,111,14235089,Notification has been scheduled.
+fk-2026-12-20-moe-r7-n10-s1,7,10,Bon Fete,9.14,41.37,64,14235090,Notification has been scheduled.
+fk-2026-12-20-moe-r7-n10-s2,7,10,Bon Fete,11.43,41.37,14,14235091,Notification has been scheduled.
+fk-2026-12-20-moe-r7-n10-s3,7,10,Bon Fete,15.18,41.37,79,14235092,Notification has been scheduled.
+fk-2026-12-20-moe-r7-n3-s1,7,3,Dundonald,18.35,80.31,30,14235093,Notification has been scheduled.
+fk-2026-12-20-moe-r7-n3-s2,7,3,Dundonald,22.94,80.31,8,14235094,Notification has been scheduled.
+fk-2026-12-20-moe-r7-n5-s1,7,5,Madesian,18.10,79.27,31,14235095,Notification has been scheduled.
+fk-2026-12-20-moe-r7-n5-s2,7,5,Madesian,22.62,79.27,8,14235096,Notification has been scheduled.
+fk-2026-12-20-moe-r7-n1-s1,7,1,Saveadateforme,14.60,64.60,39,14235097,Notification has been scheduled.
+fk-2026-12-20-moe-r7-n1-s2,7,1,Saveadateforme,18.25,64.60,9,14235098,Notification has been scheduled.
+fk-2026-12-20-moe-r7-n9-s1,7,9,Share The Stars,11.94,53.34,48,14235099,Notification has been scheduled.
+fk-2026-12-20-moe-r7-n9-s2,7,9,Share The Stars,14.92,53.34,12,14235100,Notification has been scheduled.
+fk-2026-12-20-moe-r7-n13-s1,7,13,Tell Me Why,15.91,70.10,36,14235101,Notification has been scheduled.
+fk-2026-12-20-moe-r7-n13-s2,7,13,Tell Me Why,19.89,70.10,8,14235102,Notification has been scheduled.
+fk-2026-12-20-moe-r7-n6-s1,7,6,Which Floor,9.68,43.72,60,14235103,Notification has been scheduled.
+fk-2026-12-20-moe-r7-n6-s2,7,6,Which Floor,12.10,43.72,14,14235104,Notification has been scheduled.
+fk-2026-12-20-moe-r7-n6-s3,7,6,Which Floor,16.03,43.72,74,14235105,Notification has been scheduled.
+fk-2026-12-20-moe-r8-n11-s1,8,11,Cherry Hills,9.92,44.75,58,14235106,Notification has been scheduled.
+fk-2026-12-20-moe-r8-n11-s2,8,11,Cherry Hills,12.40,44.75,14,14235107,Notification has been scheduled.
+fk-2026-12-20-moe-r8-n11-s3,8,11,Cherry Hills,16.41,44.75,72,14235108,Notification has been scheduled.
+fk-2026-12-20-moe-r8-n12-s1,8,12,Love Rustler,12.63,15.01,25,14235109,Notification has been scheduled.
+fk-2026-12-20-moe-r8-n5-s1,8,5,Pinot For Mike,6.66,15.01,92,14235110,Notification has been scheduled.
+fk-2026-12-20-moe-r8-n5-s2,8,5,Pinot For Mike,8.32,15.01,20,14235111,Notification has been scheduled.
+fk-2026-12-20-moe-r8-n5-s3,8,5,Pinot For Mike,11.24,15.01,112,14235112,Notification has been scheduled.
+fk-2026-12-20-moe-r8-n7-s1,8,7,The Sheriff,17.05,74.90,33,14235113,Notification has been scheduled.
+fk-2026-12-20-moe-r8-n7-s2,8,7,The Sheriff,21.31,74.90,8,14235114,Notification has been scheduled.
+fk-2026-12-20-moe-r8-n9-s1,8,9,Tower Bridge,10.74,48.25,54,14235115,Notification has been scheduled.
+fk-2026-12-20-moe-r8-n9-s2,8,9,Tower Bridge,13.43,48.25,12,14235116,Notification has been scheduled.
