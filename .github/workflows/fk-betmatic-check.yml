@@ -1,0 +1,53 @@
+name: fk betmatic check (sealed)
+
+# Reads the BetMatic account and never bets (17 Dec 2026, founder: "confirming we are sending it to the right betmatic
+# session? And confirm there's over $600 in there"). Checks that BETMATIC_TAB_SESSION, the session the harness bets go
+# to, is a TAB session on this account, whether its bot is running, and its balance. The answer is sealed to
+# research/harness/live_pub.b64 (public key): the log is public, so it shows ciphertext only.
+
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    environment: betmatic
+    timeout-minutes: 5
+    env:
+      BETMATIC_EMAIL: ${{ secrets.BETMATIC_EMAIL }}
+      BETMATIC_PASSWORD: ${{ secrets.BETMATIC_PASSWORD }}
+      SESSION: ${{ secrets.BETMATIC_TAB_SESSION }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests cryptography
+      - name: Read the account (sealed)
+        run: |
+          python - <<'PY'
+          import base64, json, os, sys, tempfile
+          from pathlib import Path
+          sys.path.insert(0, "betmatic"); sys.path.insert(0, ".")
+          import betmatic_send as B
+          from greyhound import sealed
+          bm = B.BM()
+          sess = B.sessions(bm)
+          target = os.environ.get("SESSION", "")
+          out = {"target_set": bool(target), "target_matches": False, "sessions": [], "readiness": {}}
+          for s in sess:
+              row = {k: s.get(k) for k in ("id", "display_name", "bookie", "bot_running", "balance", "bonus_balance", "update_time")}
+              row["is_target"] = str(s.get("id")) == str(target)
+              out["target_matches"] |= row["is_target"]
+              out["sessions"].append(row)
+          r = B.readiness(bm)
+          out["readiness"] = {k: r.get(k) for k in ("problems", "bot_session_running", "accounts_running", "bot_session_note")}
+          with tempfile.NamedTemporaryFile("wb", suffix=".pem", delete=False) as fh:
+              fh.write(base64.b64decode(open("research/harness/live_pub.b64").read())); pk = fh.name
+          lines, sha = sealed.seal(json.dumps(out, default=str).encode(), Path(pk))
+          print(f"sessions: {len(sess)}; target set: {bool(target)}; sha256 {sha}")
+          print("\n".join(lines))
+          PY
