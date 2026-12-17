@@ -42,13 +42,15 @@ def main() -> int:
         if not isinstance(n, dict) or n.get("is_canceled") or n.get("is_triggered") or n.get("triggered_at"):
             continue
         m = pat.match(str(n.get("label") or ""))
-        if m and (S.vnorm(m.group(1)), m.group(2)) in opened:
+        # SCOPE=all (18 Dec 2026, founder: "Cancel the old orders on the dead session"): every waiting order of this
+        # day and tag, open race or not
+        if m and (os.environ.get("SCOPE", "").strip() == "all" or (S.vnorm(m.group(1)), m.group(2)) in opened):
             hit.append((m.group(1), m.group(2), n.get("id")))
     by = {}
     for v, r, _ in hit:
         by[(v, r)] = by.get((v, r), 0) + 1
     print(f"{len(got)} orders waiting on BetMatic; {len(hit)} are this sheet's"
-          + (f" (tag {tag})" if tag else " (untagged)") + " in races TAB has opened: "
+          + (f" (tag {tag})" if tag else " (untagged)") + (" waiting, all races: " if os.environ.get("SCOPE", "").strip() == "all" else " in races TAB has opened: ")
           + (", ".join(f"{v} R{r} {c}" for (v, r), c in sorted(by.items(), key=lambda x: (x[0][0], int(x[0][1])))) or "none"))
     # what became of this day's orders in the opened races (18 Dec 2026: none were waiting a minute after a send made
     # them, so say whether they fired, placed or were dropped): counts by venue and state, newest notifications first

@@ -16,6 +16,9 @@ on:
       dry_run:
         description: 'yes = count only, cancel nothing'
         default: 'yes'
+      scope:
+        description: 'open = only races TAB has opened; all = every waiting order of the day and tag'
+        default: 'open'
       audit:
         description: 'yes = also count what became of the orders (waiting, fired, placed), from every notification'
         default: 'no'
@@ -31,7 +34,7 @@ jobs:
   run:
     runs-on: ubuntu-latest
     environment: betmatic
-    timeout-minutes: 20
+    timeout-minutes: 45
     env:
       PYTHONUNBUFFERED: '1'
       BETMATIC_EMAIL: ${{ secrets.BETMATIC_EMAIL }}
@@ -41,6 +44,7 @@ jobs:
       TAG: ${{ github.event.inputs.tag }}
       DRY: ${{ github.event.inputs.dry_run }}
       AUDIT: ${{ github.event.inputs.audit }}
+      SCOPE: ${{ github.event.inputs.scope }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
