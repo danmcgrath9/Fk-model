@@ -1,0 +1,99 @@
+1|1|Fram Strait|False|False
+1|2|Hughie's Spirit|False|False
+1|3|Menzies Creek|False|False
+1|4|Now Hear This|False|False
+1|5|Parak|False|False
+1|6|Prestige Erick|False|False
+1|7|Tagalong Withus|False|False
+1|8|Top Speed|False|False
+1|9|Trojan King|False|False
+1|10|Hansa Danca|False|False
+1|11|Sorting Hat|False|False
+1|12|Volting In|False|False
+1|13|Stomping Ground|True|False
+1|14|Set Boom|True|False
+1|15|Bold Amore|True|False
+1|16|Kyalite Kid|True|False
+2|1|Fanfire|False|False
+2|2|Iftihar|False|False
+2|3|Miracle Margie|False|False
+2|4|Philly Idol|False|False
+2|5|Slightly Salty|False|False
+2|6|Tikiela|False|False
+2|7|Wanted Enuff|False|False
+2|8|Chestnut Teal|False|False
+2|9|Extreme Thoughts|False|False
+2|10|Flaming Phoenix|False|False
+2|11|Imamagnus|False|False
+2|12|Spirit Of Nicconi|False|False
+2|13|Ravens Glow|True|False
+2|14|Prestige Maddy|True|False
+3|1|Anvil Point|False|False
+3|2|Lakes Entrance|False|False
+3|3|Mo Mo's Choise|False|False
+3|4|Gunnatippatinnie|False|False
+3|5|Market Warrior|False|False
+3|6|Trigger Warning|False|False
+3|7|Ambisaam|False|False
+3|8|Sloane Raider|False|False
+3|9|Wavelets|False|False
+3|10|Sophia's Legacy|False|False
+3|11|Tycoon Iggy|True|False
+3|12|Lei|True|False
+4|1|Bakersbend|False|False
+4|2|Shrewsbury Road|False|False
+4|3|Fashion Fighter|False|False
+4|4|Bertrand|False|False
+4|5|Darating|False|False
+4|6|Real Alliance|False|False
+4|7|Tipsy Gypsy|False|False
+4|8|Dane On Tour|False|False
+4|9|Trinity's D'oro|False|False
+4|10|Immortal Justice|False|False
+4|11|Runway Ruler|True|False
+4|12|Knuckle|True|False
+4|13|King Alla|True|False
+4|14|Rippa Buddy|True|False
+5|1|Haaland|False|False
+5|2|Al's Diemen|False|False
+5|3|Wolves' Den|False|False
+5|4|Aseventy Seven|False|False
+5|5|Up And Under|False|False
+5|6|Parkrun|False|False
+5|7|Cachink|False|False
+5|8|Chantra|False|False
+5|9|Dirty Robber|False|False
+5|10|Hoodys Horse|False|False
+5|11|Nightynight|False|False
+5|12|Phoenician|False|False
+5|13|Tulchan|True|False
+5|14|Phoenix Flyer|True|False
+5|15|Reel Latino|True|False
+6|1|Altruist|False|False
+6|2|World Action|False|False
+6|3|Flying Straz|False|False
+6|4|Francine|False|False
+6|5|Immortal One|False|False
+6|6|American Russ|False|False
+6|7|Emerald Court|False|False
+6|8|Frose|False|False
+6|9|Kamchatka|False|False
+6|10|The Crusader|False|False
+6|11|Alpinova|False|False
+6|12|Here's To Jane|False|False
+6|13|Just Wai|True|False
+7|1|Becauseyou're Mine|False|False
+7|2|Bruzani|False|False
+7|3|Ravens Bay|False|False
+7|4|Turnaquid|False|False
+7|5|Brazen Fling|False|False
+7|6|Flux|False|False
+7|7|Liberty Rae|False|False
+7|8|Derelict|False|False
+7|9|Dissalto|False|False
+7|10|Wild Roses Grow|False|False
+7|11|Count Of Anjou|False|False
+7|12|Sweet City Dancer|False|False
+7|13|Kilmister|True|False
+7|14|Vaafee|True|False
+7|15|Shahin|True|False

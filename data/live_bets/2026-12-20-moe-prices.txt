@@ -1,0 +1,104 @@
+# Moe Sun 20 Dec, official going, final fields; no market yet; PROVISIONAL: 15 runners without a rider
+1, Brighthill, 0, 0
+1, Chiquitipapa, 0, 0
+1, Chronic, 0, 0
+1, Full Zoom, 0, 0
+1, Jakbe Nimble, 0, 0
+1, Marquisard, 0, 0
+1, Mr Myrtlevale, 0, 0
+1, Rough Act, 0, 0
+1, Typhoon Bassett, 0, 0
+1, Wollemi, 0, 0
+1, Ashoka Tano, 0, 0
+1, Fulham Fox, 0, 0
+1, Maharani Miss, 0, 0
+1, Oda Mae, 0, 0
+1, Hansard, SCR
+2, Aquafy, 0, 0
+2, Deekaysgift, 0, 0
+2, Edge Of Wonder, 0, 0
+2, Exceed Sonic, 0, 0
+2, Gordacious, 0, 0
+2, Of Course You Do, 0, 0
+2, Tequila's Bro, 0, 0
+2, Briagolong, 0, 0
+2, Stormin' Angel, 0, 0
+2, Transience, 0, 0
+3, Always Shining, 0, 0
+3, Dexter, 0, 0
+3, Erupt, 0, 0
+3, Fulhamzedge, 0, 0
+3, Grey Flyer, 0, 0
+3, Knight Wink, 0, 0
+3, Russian Nights, 0, 0
+3, Soundwave, 0, 0
+3, Stoneage Romeo, 0, 0
+3, Upcoming, 0, 0
+3, Scentrique, 0, 0
+3, Sweet Champagne, 0, 0
+4, Don't Russia, 0, 0
+4, Doc's Nipper, 0, 0
+4, Helluva Barty, 0, 0
+4, Profumo, 0, 0
+4, She Daresthe Devil, 0, 0
+4, Divine Empress, 0, 0
+4, The Cruiser, 0, 0
+5, Admire Mercury, 0, 0
+5, Estate Agent, 0, 0
+5, Givemeyourhandlove, 0, 0
+5, Gostumpygo, 0, 0
+5, Full Freight, 0, 0
+5, Minello, 0, 0
+5, Zoushock, 0, 0
+5, Lochend Princess, 0, 0
+5, Miss Bethannie, 0, 0
+5, Zouie, 0, 0
+5, Berry Smooth, 0, 0
+5, Lumination, 0, 0
+5, Next Year, 0, 0
+5, Nyad, SCR
+5, Jirranara, SCR
+5, Brazen Bold, SCR
+6, Red On Red, 0, 0
+6, Aristonous, 0, 0
+6, King's Coronation, 0, 0
+6, Ryanman, 0, 0
+6, Shoma, 0, 0
+6, Star Buyer, 0, 0
+6, Shotaro, 0, 0
+6, Hey Bella, 0, 0
+6, Cheron Finale, 0, 0
+6, Sabeeria, 0, 0
+7, Saveadateforme, 0, 0
+7, Pure Grunt, 0, 0
+7, Dundonald, 0, 0
+7, Devine Grunt, 0, 0
+7, Madesian, 0, 0
+7, Which Floor, 0, 0
+7, Winter Grace, 0, 0
+7, Our Brud, 0, 0
+7, Share The Stars, 0, 0
+7, Bon Fete, 0, 0
+7, Great Prosperity, 0, 0
+7, Manhattan Empire, 0, 0
+7, Tell Me Why, 0, 0
+7, Fiery Deal, 0, 0
+7, Stole Him, SCR
+7, Shout Out Girl, SCR
+8, Zondee, 0, 0
+8, Redders, 0, 0
+8, Moonbolt, 0, 0
+8, Stolen Art, 0, 0
+8, Pinot For Mike, 0, 0
+8, Empressive Enuff, 0, 0
+8, The Sheriff, 0, 0
+8, Freshen, 0, 0
+8, Tower Bridge, 0, 0
+8, Hyper Ballad, 0, 0
+8, Cherry Hills, 0, 0
+8, Love Rustler, 0, 0
+8, Mislight, 0, 0
+8, Emanating, 0, 0
+8, Ulfberht, SCR
+8, Bleak Mid Winter, SCR
+8, Moose Jaw, SCR

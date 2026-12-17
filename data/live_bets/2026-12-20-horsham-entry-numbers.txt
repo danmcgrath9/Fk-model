@@ -1,0 +1,92 @@
+1|1|Crackerofanight|False|False
+1|2|Montoya Mak|False|False
+1|3|Xiguous Equus|False|False
+1|4|The Pallet Man|False|False
+1|5|Vivid Legend|False|False
+1|6|Belle Flamme|False|False
+1|7|Crush Puppy|False|False
+1|8|Freshwater Fox|False|False
+1|9|Helichrysum|False|False
+1|10|Hopkins Star|False|False
+1|11|Moab|False|False
+2|1|Boggy Creek Boys|False|False
+2|2|Caledonian Summer|False|False
+2|3|The Cellist|False|False
+2|4|Prince Iadora|False|False
+2|5|Tiger Fox|False|False
+2|6|Bertrand|False|False
+2|7|Blue Typhoon|False|False
+2|8|King Alla|False|False
+2|9|Tulchan|False|False
+2|10|Final Quarter|False|False
+3|1|Hard Hitter|False|False
+3|2|Inthepink|False|False
+3|3|Kokomos|False|False
+3|4|Mysterious Master|False|False
+3|5|Norenson|False|False
+3|6|Tony's Pony|False|False
+3|7|Chasing Atlantis|False|False
+3|8|Heiress To A Dream|False|False
+3|9|Te Awam Utu|False|False
+3|10|Locard|False|False
+3|11|Lots Of Drama|False|False
+3|12|She Excels|False|False
+3|13|Sidi Bou Said|False|False
+3|14|Precious Alicia|True|False
+3|15|Singapore Splash|True|False
+3|16|Iftihar|True|False
+4|1|Diesel Desmond|False|False
+4|2|Enzo Charley|False|False
+4|3|Gainsmont|False|False
+4|4|Sammie Ellen Boy|False|False
+4|5|Big Hero|False|False
+4|6|Fierce Passion|False|False
+4|7|Silver Tsar|False|False
+4|8|Unclaimed|False|False
+4|9|Veneto Street|False|False
+4|10|In For Fun|False|False
+4|11|Saraya|False|False
+4|12|Loyalty|False|False
+4|13|Overthinker|False|False
+4|14|Vosstaniya|True|False
+4|15|Luna Doro|True|False
+4|16|I Can Do|True|False
+4|17|Malawi Man|True|False
+5|1|The Bantam|False|False
+5|2|Hellish Lee|False|False
+5|3|Mickidamuzz|False|False
+5|4|Tyndrum Gold|False|False
+5|5|Take The Prize|False|False
+5|6|Foxiet|False|False
+5|7|Hide Your Assets|False|False
+5|8|Night Colours|False|False
+5|9|Kilmister|False|False
+5|10|Ask For More|False|False
+6|1|Pare Brise|False|False
+6|2|Turn Up The Night|False|False
+6|3|Caribbean Villa|False|False
+6|4|I'm Da Boss|False|False
+6|5|Villa Capitalista|False|False
+6|6|Sparks Win|False|False
+6|7|Daynes Dahwun|False|False
+6|8|Lange Nelle|False|False
+6|9|Titus Augustus|False|False
+6|10|Lots Of Torque|False|False
+6|11|Showtime Kistena|False|False
+6|12|Hegely|False|False
+6|13|Kilcarn|False|False
+6|14|Drumlargen|True|False
+7|1|Asawin|False|False
+7|2|Giddy Up Bankcheck|False|False
+7|3|Youarenotalone|False|False
+7|4|Thunder Park|False|False
+7|5|Owl Witness|False|False
+7|6|Gamadale Possum|False|False
+7|7|Spinhof|False|False
+7|8|Succaforyou|False|False
+7|9|Sweet But Sassy|False|False
+7|10|Ambello|False|False
+7|11|Alvin|False|False
+7|12|Finnish Girl|False|False
+7|13|Deep Core|False|False
+7|14|Count Of Anjou|True|False

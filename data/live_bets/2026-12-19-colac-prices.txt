@@ -1,0 +1,100 @@
+# Colac Sat 19 Dec, official going, final fields; no market yet; PROVISIONAL: 12 runners without a rider; PAPER ONLY (the model has 30 races at this venue, 0 since the 3 Jun holdout)
+1, Fram Strait, 0, 0
+1, Hughie's Spirit, 0, 0
+1, Menzies Creek, 0, 0
+1, Now Hear This, 0, 0
+1, Parak, 0, 0
+1, Prestige Erick, 0, 0
+1, Tagalong Withus, 0, 0
+1, Top Speed, 0, 0
+1, Trojan King, 0, 0
+1, Hansa Danca, 0, 0
+1, Sorting Hat, 0, 0
+1, Volting In, 0, 0
+1, Stomping Ground, SCR
+1, Set Boom, SCR
+1, Bold Amore, SCR
+1, Kyalite Kid, SCR
+2, Fanfire, 0, 0
+2, Iftihar, 0, 0
+2, Miracle Margie, 0, 0
+2, Philly Idol, 0, 0
+2, Slightly Salty, 0, 0
+2, Tikiela, 0, 0
+2, Wanted Enuff, 0, 0
+2, Chestnut Teal, 0, 0
+2, Extreme Thoughts, 0, 0
+2, Flaming Phoenix, 0, 0
+2, Imamagnus, 0, 0
+2, Spirit Of Nicconi, 0, 0
+2, Ravens Glow, SCR
+2, Prestige Maddy, SCR
+3, Anvil Point, 0, 0
+3, Lakes Entrance, 0, 0
+3, Mo Mo's Choise, 0, 0
+3, Gunnatippatinnie, 0, 0
+3, Market Warrior, 0, 0
+3, Trigger Warning, 0, 0
+3, Ambisaam, 0, 0
+3, Sloane Raider, 0, 0
+3, Wavelets, 0, 0
+3, Sophia's Legacy, 0, 0
+3, Tycoon Iggy, SCR
+3, Lei, SCR
+4, Bakersbend, 0, 0
+4, Shrewsbury Road, 0, 0
+4, Fashion Fighter, 0, 0
+4, Bertrand, 0, 0
+4, Darating, 0, 0
+4, Real Alliance, 0, 0
+4, Tipsy Gypsy, 0, 0
+4, Dane On Tour, 0, 0
+4, Trinity's D'oro, 0, 0
+4, Immortal Justice, 0, 0
+4, Runway Ruler, SCR
+4, Knuckle, SCR
+4, King Alla, SCR
+4, Rippa Buddy, SCR
+5, Haaland, 0, 0
+5, Al's Diemen, 0, 0
+5, Wolves' Den, 0, 0
+5, Aseventy Seven, 0, 0
+5, Up And Under, 0, 0
+5, Parkrun, 0, 0
+5, Cachink, 0, 0
+5, Chantra, 0, 0
+5, Dirty Robber, 0, 0
+5, Hoodys Horse, 0, 0
+5, Nightynight, 0, 0
+5, Phoenician, 0, 0
+5, Tulchan, SCR
+5, Phoenix Flyer, SCR
+5, Reel Latino, SCR
+6, Altruist, 0, 0
+6, World Action, 0, 0
+6, Flying Straz, 0, 0
+6, Francine, 0, 0
+6, Immortal One, 0, 0
+6, American Russ, 0, 0
+6, Emerald Court, 0, 0
+6, Frose, 0, 0
+6, Kamchatka, 0, 0
+6, The Crusader, 0, 0
+6, Alpinova, 0, 0
+6, Here's To Jane, 0, 0
+6, Just Wai, SCR
+7, Becauseyou're Mine, 0, 0
+7, Bruzani, 0, 0
+7, Ravens Bay, 0, 0
+7, Turnaquid, 0, 0
+7, Brazen Fling, 0, 0
+7, Flux, 0, 0
+7, Liberty Rae, 0, 0
+7, Derelict, 0, 0
+7, Dissalto, 0, 0
+7, Wild Roses Grow, 0, 0
+7, Count Of Anjou, 0, 0
+7, Sweet City Dancer, 0, 0
+7, Kilmister, SCR
+7, Vaafee, SCR
+7, Shahin, SCR

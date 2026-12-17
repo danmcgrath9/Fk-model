@@ -1,0 +1,46 @@
+1|1|Nic Says No|False|False
+1|2|Sierra Sun|False|False
+1|3|Guthrie|False|False
+1|4|Maristela|False|False
+2|1|Ghazi|False|False
+2|2|Hansard|False|False
+2|3|Zwasp|False|False
+2|4|Bay Of Joy|False|False
+2|5|Couldbetracy|False|False
+3|1|Rule Of Salex|False|False
+3|2|Grand Sage|False|False
+3|3|Blanche Bass|False|False
+3|4|Mac Kalhoun|False|False
+3|5|Broadfield|False|False
+3|6|Preservator|False|False
+3|7|Scandoval|False|False
+3|8|Juniors Queen|False|False
+3|9|Tussock|False|False
+4|1|Sparkingly|False|False
+4|2|Passio|False|False
+4|3|Fantasy Crowned|False|False
+4|4|Miss Belajo|False|False
+4|5|Powershare|False|False
+4|6|Reelness|False|False
+4|7|Reisner|False|False
+4|8|Mogao|False|False
+5|1|Irresistible Sir|False|False
+5|2|Annoy'en One|False|False
+5|3|Italian Informant|False|False
+5|4|Zartamay|False|False
+5|5|Midivani|False|False
+5|6|Incantata|False|False
+5|7|Belriah|False|False
+5|8|Citaleon|False|False
+5|9|Distant Dream|False|False
+5|10|Stellar Madame|False|False
+5|11|Up To Me|True|False
+5|12|Anything But|True|False
+6|1|King Ben|False|False
+6|2|Slippery Thinker|False|False
+6|3|Everett|False|False
+6|4|Littlebirdie|False|False
+6|5|Moonlight Romance|False|False
+6|6|Librarchy's Dancer|False|False
+6|7|Mrs Gossip|False|False
+6|8|Nasrin|False|False

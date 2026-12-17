@@ -1,0 +1,93 @@
+# Horsham Sun 20 Dec, official going, final fields; no market yet; PROVISIONAL: 22 runners without a rider; PAPER ONLY (the model has 38 races at this venue, 0 since the 3 Jun holdout)
+1, Crackerofanight, 0, 0
+1, Montoya Mak, 0, 0
+1, Xiguous Equus, 0, 0
+1, The Pallet Man, 0, 0
+1, Vivid Legend, 0, 0
+1, Belle Flamme, 0, 0
+1, Crush Puppy, 0, 0
+1, Freshwater Fox, 0, 0
+1, Helichrysum, 0, 0
+1, Hopkins Star, 0, 0
+1, Moab, 0, 0
+2, Boggy Creek Boys, 0, 0
+2, Caledonian Summer, 0, 0
+2, The Cellist, 0, 0
+2, Prince Iadora, 0, 0
+2, Tiger Fox, 0, 0
+2, Bertrand, 0, 0
+2, Blue Typhoon, 0, 0
+2, King Alla, 0, 0
+2, Tulchan, 0, 0
+2, Final Quarter, 0, 0
+3, Hard Hitter, 0, 0
+3, Inthepink, 0, 0
+3, Kokomos, 0, 0
+3, Mysterious Master, 0, 0
+3, Norenson, 0, 0
+3, Tony's Pony, 0, 0
+3, Chasing Atlantis, 0, 0
+3, Heiress To A Dream, 0, 0
+3, Te Awam Utu, 0, 0
+3, Locard, 0, 0
+3, Lots Of Drama, 0, 0
+3, She Excels, 0, 0
+3, Sidi Bou Said, 0, 0
+3, Precious Alicia, SCR
+3, Singapore Splash, SCR
+3, Iftihar, SCR
+4, Diesel Desmond, 0, 0
+4, Enzo Charley, 0, 0
+4, Gainsmont, 0, 0
+4, Sammie Ellen Boy, 0, 0
+4, Big Hero, 0, 0
+4, Fierce Passion, 0, 0
+4, Silver Tsar, 0, 0
+4, Unclaimed, 0, 0
+4, Veneto Street, 0, 0
+4, In For Fun, 0, 0
+4, Saraya, 0, 0
+4, Loyalty, 0, 0
+4, Overthinker, 0, 0
+4, Vosstaniya, SCR
+4, Luna Doro, SCR
+4, I Can Do, SCR
+4, Malawi Man, SCR
+5, The Bantam, 0, 0
+5, Hellish Lee, 0, 0
+5, Mickidamuzz, 0, 0
+5, Tyndrum Gold, 0, 0
+5, Take The Prize, 0, 0
+5, Foxiet, 0, 0
+5, Hide Your Assets, 0, 0
+5, Night Colours, 0, 0
+5, Kilmister, 0, 0
+5, Ask For More, 0, 0
+6, Pare Brise, 0, 0
+6, Turn Up The Night, 0, 0
+6, Caribbean Villa, 0, 0
+6, I'm Da Boss, 0, 0
+6, Villa Capitalista, 0, 0
+6, Sparks Win, 0, 0
+6, Daynes Dahwun, 0, 0
+6, Lange Nelle, 0, 0
+6, Titus Augustus, 0, 0
+6, Lots Of Torque, 0, 0
+6, Showtime Kistena, 0, 0
+6, Hegely, 0, 0
+6, Kilcarn, 0, 0
+6, Drumlargen, SCR
+7, Asawin, 0, 0
+7, Giddy Up Bankcheck, 0, 0
+7, Youarenotalone, 0, 0
+7, Thunder Park, 0, 0
+7, Owl Witness, 0, 0
+7, Gamadale Possum, 0, 0
+7, Spinhof, 0, 0
+7, Succaforyou, 0, 0
+7, Sweet But Sassy, 0, 0
+7, Ambello, 0, 0
+7, Alvin, 0, 0
+7, Finnish Girl, 0, 0
+7, Deep Core, 0, 0
+7, Count Of Anjou, SCR
