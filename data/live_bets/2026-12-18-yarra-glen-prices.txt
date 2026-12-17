@@ -1,131 +1,136 @@
-# Yarra Valley Fri 18 Dec, official going, final fields; no market yet; PROVISIONAL: 2 runners without a rider; PAPER ONLY (the model has 62 races at this venue, 0 since the 3 Jun holdout)
-1, Unstirred, 0, 0
-1, Berardo, 0, 0
-1, Hattitude, 0, 0
-1, Lucky Leoni, 0, 0
-1, Li'l Tugs, 0, 0
-1, Actual, 0, 0
-1, El Pasaje, 0, 0
-1, Explosive Magic, 0, 0
-1, Supikaze, 0, 0
-1, Starshot, 0, 0
-2, Rockbourg, 0, 0
-2, Ravens Glow, 0, 0
-2, Doubt It's Love, SCR
+# Yarra Valley Fri 18 Dec, official going, final fields; market open in R1,2,3,4,5,6,7,8,9
+1, Unstirred, 9.50, 9.50, fk_open 6.83 tab_open 6
+1, Berardo, 4.20, 4.20, fk_open 3.00 tab_open 2.9
+1, Hattitude, 7.50, 7.50, fk_open 8.38 tab_open 8
+1, Lucky Leoni, 26.00, 26.00, fk_open 18.80 tab_open 17
+1, Li'l Tugs, SCR
+1, Actual, 7.00, 7.00, fk_open 11.25 tab_open 11
+1, El Pasaje, 7.00, 7.00, fk_open 8.63 tab_open 8
+1, Explosive Magic, 3.40, 3.40, fk_open 4.70 tab_open 5
+1, Supikaze, SCR, fk_open 19.50
+1, Starshot, 6.00, 6.00, fk_open 6.00 tab_open 6.5
+2, Rockbourg, SCR, fk_open 18.50
+2, Ravens Glow, 4.50, 4.50, fk_open 4.50 tab_open 4.2
+2, Doubt It's Love, SCR, fk_open 53.50
 2, Help Her Wedgey, SCR
-2, Just Dusty, SCR
-2, Typhoon Chilli, 0, 0
-2, Prestige Maddy, 0, 0
-2, Hair Toss, 0, 0
-2, Chasing Atlantis, 0, 0
-2, Rhineglow, 0, 0
-2, Divine Bellini, 0, 0
-2, Brookelinda, 0, 0
-2, Thunder Dragon, 0, 0
-2, Ruska Belle, SCR
-2, Marbles, 0, 0
-2, Moore Hart, 0, 0
-3, Miss Lil, SCR
-3, Saraya, 0, 0
-3, Source Of Delight, 0, 0
-3, The Secret, 0, 0
-3, Think Sassy, SCR
-3, Hana Woo, SCR
-3, Mumbai Maharani, 0, 0
-3, Yakapna, 0, 0
-3, Katie On The Edge, 0, 0
-3, Xtra Stylish, 0, 0
-3, Prestige Magic, 0, 0
-3, Chilly Sav, SCR
-3, Setfortakeoff, 0, 0
-3, Melbourne Miss, 0, 0
-3, Huntrix, 0, 0
-4, Shades Of Sheriff, 0, 0
-4, Ashoka Tano, SCR
-4, Ranselot, 0, 0
-4, Exceed And Believe, 0, 0
-4, Vadar, 0, 0
-4, Awaywiththepixies, 0, 0
-4, Brighthill, 0, 0
-4, Royal Business, 0, 0
-4, Crush Puppy, 0, 0
-4, Full Zoom, 0, 0
-4, Katiya, SCR
-4, Princess Of Sol, 0, 0
-4, Luminized, SCR
-4, Wollemi, 0, 0
-4, Volestain, 0, 0
-5, Satin Image, SCR
-5, Frank Express, 0, 0
-5, Our Smokeshow, 0, 0
-5, Gypsy Cove, 0, 0
-5, Patsy's Star, 0, 0
-5, Lika Wreckin' Ball, 0, 0
-5, Brassi Road, SCR
-5, Kaddari, 0, 0
-5, Reel Latino, 0, 0
-5, Sasterion, SCR
-5, African Grey, 0, 0
-5, Stole Him, 0, 0
-5, Sir Basil, 0, 0
-5, Prestige Geoffrey, 0, 0
-5, Our Pierro, 0, 0
-6, Diamanda, 0, 0
-6, Moose Jaw, SCR
-6, Lottaroc, 0, 0
-6, Cudmore Street, 0, 0
-6, Power Cable, 0, 0
-6, Elle Mcfearsome, 0, 0
-6, Swycho, 0, 0
-6, Sacred Ingot, SCR
-6, The Bantam, SCR
-6, Springer Time, SCR
-6, Morthan Efficient, 0, 0
-6, So You Excel, 0, 0
-6, Royal Heritage, 0, 0
-6, Aubaine, 0, 0
-6, Valedictorian, 0, 0
-6, Tiger Fox, 0, 0
-7, I'm Dynamite, SCR
-7, Captain Cat, 0, 0
-7, Count Of Toulouse, 0, 0
-7, Mutsuhito, 0, 0
-7, Mystic Rapture, 0, 0
-7, Littlebirdie, SCR
-7, Pensatore, SCR
-7, She Nailed It, SCR
-7, Clinger, 0, 0
-7, Sweater Girl, 0, 0
-7, Forest Jim, 0, 0
-7, Osaka Castle, 0, 0
-7, Lotta City, 0, 0
-7, Weasel Sea, 0, 0
-8, Marlion's Dream, 0, 0
-8, Empressive Enuff, 0, 0
-8, Sunset Beauty, SCR
-8, White Bear, 0, 0
-8, Tango Jewel, 0, 0
-8, Written Royalty, 0, 0
-8, Bridgeitall, 0, 0
-8, Illuminance, 0, 0
-8, Strike Gold, 0, 0
-8, Amore Lunare, SCR
-8, Flux, SCR
-8, Mordialloc Beach, SCR
-8, Big Big Knight, 0, 0
-8, Angelos, 0, 0
-8, Eternal Darkness, 0, 0
-9, Barnage, 0, 0
-9, Free To Play, SCR
-9, Ravenclaw, 0, 0
-9, Jumpin' Jewellette, SCR
-9, Simply Luscious, 0, 0
-9, Three Point Turn, 0, 0
-9, Flying Straz, SCR
-9, Miss Toronado, 0, 0
-9, Ottalaus, 0, 0
-9, Regal Vanguard, 0, 0
-9, Triple Salute, 0, 0
-9, Pacific Chill, 0, 0
-9, Divine Empress, 0, 0
-9, Valentina Girl, 0, 0
+2, Just Dusty, 201.00, 201.00, fk_open 81.00 tab_open 81
+2, Typhoon Chilli, 151.00, 151.00, fk_open 46.00 tab_open 51
+2, Prestige Maddy, 17.00, 17.00, fk_open 6.25 tab_open 6
+2, Hair Toss, SCR
+2, Chasing Atlantis, SCR, last 126.00, fk_open 34.00
+2, Rhineglow, 101.00, 101.00, fk_open 24.50 tab_open 23
+2, Divine Bellini, 2.90, 2.90, fk_open 2.50 tab_open 2.4
+2, Brookelinda, SCR
+2, Thunder Dragon, 26.00, 26.00, fk_open 28.50 tab_open 34
+2, Ruska Belle, 81.00, 81.00, fk_open 34.50 tab_open 34
+2, Marbles, 1.85, 1.85, fk_open 3.65 tab_open 4
+2, Moore Hart, 101.00, 101.00, fk_open 26.00 tab_open 26
+3, Miss Lil, SCR, fk_open 18.00
+3, Saraya, SCR
+3, Source Of Delight, 2.20, 2.20, fk_open 2.25 tab_open 2.25
+3, The Secret, 10.00, 10.00, fk_open 6.00 tab_open 6
+3, Think Sassy, 151.00, 151.00, fk_open 126.00 tab_open 126
+3, Hana Woo, 31.00, 31.00, fk_open 23.00 tab_open 23
+3, Mumbai Maharani, 2.70, 2.70, fk_open 3.60 tab_open 3.6
+3, Yakapna, 31.00, 31.00, fk_open 19.00 tab_open 19
+3, Lei, SCR
+3, Katie On The Edge, 51.00, 51.00, fk_open 26.00 tab_open 26
+3, Xtra Stylish, 8.50, 8.50, fk_open 6.00 tab_open 6
+3, Prestige Magic, 71.00, 71.00, fk_open 41.00 tab_open 41
+3, Chilly Sav, SCR, fk_open 151.00
+3, Setfortakeoff, 18.00, 18.00, fk_open 21.00 tab_open 21
+3, Melbourne Miss, 151.00, 151.00, fk_open 71.00 tab_open 71
+3, Huntrix, 23.00, 23.00, fk_open 26.00 tab_open 26
+4, Shades Of Sheriff, 61.00, 61.00, fk_open 43.50 tab_open 41
+4, Ashoka Tano, SCR, fk_open 48.50
+4, Ranselot, 61.00, 61.00, fk_open 38.67 tab_open 34
+4, Exceed And Believe, 9.00, 9.00, fk_open 16.67 tab_open 19
+4, Vadar, 13.00, 13.00, fk_open 10.50 tab_open 10
+4, Awaywiththepixies, 151.00, 151.00, fk_open 151.00 tab_open 151
+4, Brighthill, SCR
+4, Royal Business, SCR
+4, Crush Puppy, 6.00, 6.00, fk_open 14.67 tab_open 15
+4, Full Zoom, SCR, fk_open 11.50
+4, Katiya, 51.00, 51.00, fk_open 61.00 tab_open 71
+4, Princess Of Sol, 3.20, 3.20, fk_open 4.00 tab_open 4
+4, Luminized, 61.00, 61.00, fk_open 44.33 tab_open 41
+4, Wollemi, SCR, last 10.00, fk_open 8.50
+4, Volestain, 1.95, 1.95, fk_open 1.93 tab_open 1.9
+5, Satin Image, SCR, fk_open 74.00
+5, Frank Express, 19.00, 19.00, fk_open 11.50 tab_open 12
+5, Our Smokeshow, 4.80, 4.80, fk_open 10.50 tab_open 12
+5, Gypsy Cove, 51.00, 51.00, fk_open 20.00 tab_open 19
+5, Patsy's Star, 34.00, 34.00, fk_open 16.50 tab_open 16
+5, Lika Wreckin' Ball, 101.00, 101.00, fk_open 58.50 tab_open 71
+5, Brassi Road, SCR, fk_open 26.00
+5, Kaddari, 23.00, 23.00, fk_open 23.00 tab_open 26
+5, Reel Latino, 7.00, 7.00, fk_open 13.00 tab_open 10
+5, Sasterion, SCR, last 35.00, fk_open 38.00
+5, African Grey, 8.50, 8.50, fk_open 11.75 tab_open 9.5
+5, Stole Him, 7.00, 7.00, fk_open 4.80 tab_open 4.8
+5, Sir Basil, 41.00, 41.00, fk_open 23.00 tab_open 23
+5, Prestige Geoffrey, 11.00, 11.00, fk_open 7.50 tab_open 7.5
+5, Our Pierro, 2.70, 2.70, fk_open 2.48 tab_open 2.5
+6, Diamanda, 16.00, 16.00, fk_open 15.00 tab_open 15
+6, Moose Jaw, SCR, fk_open 51.00
+6, Lottaroc, 5.00, 5.00, fk_open 9.00 tab_open 9
+6, Cudmore Street, 26.00, 26.00, fk_open 19.00 tab_open 17
+6, Power Cable, 19.00, 19.00, fk_open 31.00 tab_open 34
+6, Elle Mcfearsome, 23.00, 23.00, fk_open 23.00 tab_open 26
+6, Swycho, 10.00, 10.00, fk_open 11.00 tab_open 11
+6, Sacred Ingot, 35.00, 35.00, fk_open 27.00 tab_open 31
+6, The Bantam, SCR, fk_open 12.00
+6, Springer Time, 71.00, 71.00, fk_open 61.00 tab_open 81
+6, Morthan Efficient, SCR, fk_open 8.50
+6, So You Excel, 16.00, 16.00, fk_open 12.00 tab_open 11
+6, Royal Heritage, 7.50, 7.50, fk_open 6.50 tab_open 6
+6, Aubaine, 2.80, 2.80, fk_open 3.20 tab_open 2.9
+6, Valedictorian, 5.50, 5.50, fk_open 6.50 tab_open 7.5
+6, Tiger Fox, SCR, fk_open 12.00
+7, I'm Dynamite, 151.00, 151.00, fk_open 71.00 tab_open 81
+7, Captain Cat, 7.50, 7.50, fk_open 5.50 tab_open 5.5
+7, Count Of Toulouse, 10.00, 10.00, fk_open 8.75 tab_open 8
+7, Mutsuhito, 46.00, 46.00, fk_open 21.00 tab_open 21
+7, Mystic Rapture, 15.00, 15.00, fk_open 14.00 tab_open 14
+7, Littlebirdie, SCR, fk_open 48.50
+7, Pensatore, 41.00, 41.00, fk_open 31.00 tab_open 31
+7, She Nailed It, SCR, fk_open 12.00
+7, Clinger, 16.00, 16.00, fk_open 16.00 tab_open 16
+7, Sweater Girl, 5.00, 5.00, fk_open 8.75 tab_open 9
+7, Forest Jim, 6.00, 6.00, fk_open 7.25 tab_open 7.5
+7, Olatunde, SCR
+7, Osaka Castle, SCR, fk_open 24.50
+7, Posh Diamante, SCR
+7, Lotta City, 2.80, 2.80, fk_open 3.20 tab_open 3.1
+7, Weasel Sea, 8.50, 8.50, fk_open 8.75 tab_open 9
+8, Marlion's Dream, 29.00, 29.00, fk_open 17.00 tab_open 19
+8, Empressive Enuff, 4.40, 4.40, fk_open 5.50 tab_open 5.5
+8, Sunset Beauty, 15.00, 15.00, fk_open 19.00 tab_open 26
+8, White Bear, SCR, fk_open 27.00
+8, Tango Jewel, 8.00, 8.00, fk_open 12.00 tab_open 13
+8, Written Royalty, 14.00, 14.00, fk_open 9.00 tab_open 9.5
+8, Bridgeitall, 151.00, 151.00, fk_open 31.00 tab_open 41
+8, Illuminance, 4.20, 4.20, fk_open 6.00 tab_open 5
+8, Strike Gold, SCR, last 46.00, fk_open 16.00
+8, Amore Lunare, 301.00, 301.00, fk_open 67.00 tab_open 81
+8, Flux, SCR, fk_open 41.00
+8, Vaafee, SCR
+8, Mordialloc Beach, 151.00, 151.00, fk_open 41.00 tab_open 51
+8, Big Big Knight, 3.60, 3.60, fk_open 2.70 tab_open 2.3
+8, Angelos, 17.00, 17.00, fk_open 13.00 tab_open 13
+8, Eternal Darkness, 7.50, 7.50, fk_open 9.50 tab_open 12
+9, Barnage, 5.00, 5.00, fk_open 8.75 tab_open 9.5
+9, Free To Play, 20.00, 20.00, fk_open 51.00 tab_open 61
+9, Ravenclaw, 11.00, 11.00, fk_open 6.25 tab_open 6
+9, Jumpin' Jewellette, 23.00, 23.00, fk_open 18.00 tab_open 18
+9, Time Bandit, SCR
+9, Simply Luscious, 35.00, 35.00, fk_open 30.50 tab_open 34
+9, Three Point Turn, 8.50, 8.50, fk_open 7.75 tab_open 8
+9, Flying Straz, SCR, fk_open 36.00
+9, Miss Toronado, 2.60, 2.60, fk_open 3.35 tab_open 3.3
+9, Ottalaus, SCR, fk_open 8.00
+9, Regal Vanguard, 4.80, 4.80, fk_open 5.75 tab_open 5.5
+9, Triple Salute, SCR, fk_open 21.50
+9, Pacific Chill, 7.50, 7.50, fk_open 8.25 tab_open 8
+9, Divine Empress, SCR
+9, Valentina Girl, SCR

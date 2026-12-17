@@ -1,102 +1,103 @@
-# Cranbourne Fri 18 Dec, official going, final fields; no market yet; PROVISIONAL: 1 runners without a rider
-1, Somnio, 0, 0
-1, Volume, 0, 0
-1, Causeway Kid, 0, 0
-1, Lewashaa, 0, 0
-1, Chifley Road, 0, 0
-1, Bronco, 0, 0
-2, No Qualms, 0, 0
-2, Little Impact, 0, 0
-2, Epponnee Rae, 0, 0
-2, Berry Smooth, 0, 0
-2, Idmiston, 0, 0
-2, Chalamet, 0, 0
-2, Hanna's List, 0, 0
-2, Slipp Inn, 0, 0
-2, Duchess Xenia, 0, 0
-2, Lifetime Ban, 0, 0
-2, Please Please Me, 0, 0
-3, Vino's Belle, 0, 0
-3, Fear The Impact, 0, 0
-3, Upcoming, 0, 0
-3, Russian Nights, 0, 0
-3, Torzannie, 0, 0
-3, Transmitting, 0, 0
-3, Blazing Ace, 0, 0
-3, Edge Of Wonder, 0, 0
-3, Dissident Woods, 0, 0
-3, Aquafy, 0, 0
-3, Transience, 0, 0
-3, Lake Moraine, 0, 0
-4, Pari Moi, 0, 0
-4, He's Our Boy, 0, 0
-4, All Chips In, 0, 0
-4, Alodie, 0, 0
-4, Chauhan, 0, 0
-4, Thinkyahot, 0, 0
-4, Shipping Steel, 0, 0
-4, Gallantry, 0, 0
-4, Just Say Thanks, 0, 0
-4, Fort Rock, 0, 0
-4, Lovers In Lights, 0, 0
-5, Magnoliah, 0, 0
-5, Mr Jameson, 0, 0
-5, What About Junior, 0, 0
-5, Stormblessed, 0, 0
-5, Toy Maker, SCR
-5, Excelamidas, 0, 0
-5, Optimus, 0, 0
-5, Lord Elrond, 0, 0
-5, Lumination, 0, 0
-5, Jenni The Scribe, 0, 0
-5, Seed Capital, 0, 0
-5, Iron Tycoon, 0, 0
-5, Zoushock, 0, 0
-6, Laura's Gold, 0, 0
-6, Magnolia Jewel, 0, 0
-6, Stahnado, 0, 0
-6, Vanlee, 0, 0
-6, Gattino Veloce, 0, 0
-6, Neotropical, 0, 0
-6, Angelic Rise, 0, 0
-6, Luna Vega, 0, 0
-7, Rick's Cafe, 0, 0
-7, Slane, 0, 0
-7, Avenues, 0, 0
-7, Maputo, 0, 0
-7, So Brave, 0, 0
-7, Chateau Dancer, SCR
-7, Pee Bee Noir, 0, 0
-7, High Heeled, 0, 0
-7, Soul Mistress, SCR
-7, Navy Heart, 0, 0
-7, Churchill Lane, 0, 0
-7, Iron Legacy, 0, 0
-7, Kurakka, 0, 0
-7, Helioson, 0, 0
-8, Shahin, 0, 0
-8, Deadly Force, 0, 0
-8, Alpine Fox, 0, 0
-8, Lightwatch, 0, 0
-8, Gabor, 0, 0
-8, Can't Be Reel, 0, 0
-8, Layla, 0, 0
-8, Very Torquee, 0, 0
-8, Cherry Hills, 0, 0
-8, Whiskey Joe, 0, 0
-8, Mistressof Mayfair, 0, 0
-8, All Wong Road, 0, 0
-9, Shubael, SCR
-9, Claymore Mine, 0, 0
-9, Queensbury, 0, 0
-9, Jamesjohno, 0, 0
-9, Princess Toro, 0, 0
-9, Salarae, 0, 0
-9, Glisk, 0, 0
-9, Astiquer, 0, 0
-9, Emanating, SCR
-9, Wonboyn, 0, 0
-9, Incoherent, 0, 0
-9, Brickendon, 0, 0
-9, Lathlain, 0, 0
-9, Cirque De Coco, 0, 0
+# Cranbourne Fri 18 Dec, official going, final fields; market open in R1,2,3,4,5,6,7,8,9
+1, Somnio, 4.40, 4.40, fk_open 7.00 tab_open 7
+1, Volume, 15.00, 15.00, fk_open 21.00 tab_open 21
+1, Causeway Kid, 2.30, 2.30, fk_open 3.80 tab_open 3.8
+1, Lewashaa, SCR, fk_open 10.00
+1, Chifley Road, 2.40, 2.40, fk_open 2.30 tab_open 2.3
+1, Bronco, SCR
+2, No Qualms, 41.00, 41.00, fk_open 51.00 tab_open 51
+2, Little Impact, 41.00, 41.00, fk_open 51.00 tab_open 51
+2, Epponnee Rae, 13.00, 13.00, fk_open 21.00 tab_open 21
+2, Berry Smooth, 81.00, 81.00, fk_open 81.00 tab_open 81
+2, Idmiston, 2.70, 2.70, fk_open 2.90 tab_open 2.9
+2, Chalamet, 41.00, 41.00, fk_open 41.00 tab_open 41
+2, Hanna's List, 2.50, 2.50, fk_open 3.40 tab_open 3.4
+2, Slipp Inn, 16.00, 16.00, fk_open 18.00 tab_open 18
+2, Duchess Xenia, 10.00, 10.00, fk_open 9.00 tab_open 9
+2, Lifetime Ban, SCR
+2, Please Please Me, 6.00, 6.00, fk_open 7.50 tab_open 7.5
+3, Vino's Belle, 151.00, 151.00, fk_open 113.50 tab_open 101
+3, Fear The Impact, 1.90, 1.90, fk_open 3.25 tab_open 3.4
+3, Upcoming, SCR
+3, Russian Nights, SCR
+3, Torzannie, 17.00, 17.00, fk_open 13.00 tab_open 13
+3, Transmitting, 81.00, 81.00, fk_open 31.00 tab_open 31
+3, Blazing Ace, 6.00, 6.00, fk_open 8.00 tab_open 8
+3, Edge Of Wonder, SCR, fk_open 66.00
+3, Dissident Woods, 5.50, 5.50, fk_open 4.50 tab_open 4.4
+3, Aquafy, 21.00, 21.00, fk_open 11.50 tab_open 11
+3, Transience, 5.00, 5.00, fk_open 3.70 tab_open 3.7
+3, Lake Moraine, SCR, fk_open 13.00
+4, Pari Moi, 9.00, 9.00, fk_open 5.75 tab_open 5.5
+4, He's Our Boy, 41.00, 41.00, fk_open 23.33 tab_open 21
+4, All Chips In, 151.00, 151.00, fk_open 126.00 tab_open 101
+4, Alodie, 67.00, 67.00, fk_open 34.00 tab_open 34
+4, Chauhan, 51.00, 51.00, fk_open 46.00 tab_open 41
+4, Thinkyahot, 3.10, 3.10, fk_open 3.15 tab_open 3.1
+4, Shipping Steel, 34.00, 34.00, fk_open 18.50 tab_open 18
+4, Gallantry, 4.40, 4.40, fk_open 5.75 tab_open 5.5
+4, Just Say Thanks, 9.00, 9.00, fk_open 8.00 tab_open 7.5
+4, Fort Rock, 2.70, 2.70, fk_open 3.25 tab_open 3.5
+4, Lovers In Lights, SCR, fk_open 16.00
+5, Magnoliah, 7.50, 7.50, fk_open 9.25 tab_open 9
+5, Mr Jameson, SCR, fk_open 10.00
+5, What About Junior, 15.00, 15.00, fk_open 11.00 tab_open 11
+5, Stormblessed, 61.00, 61.00, fk_open 56.00 tab_open 51
+5, Toy Maker, SCR, fk_open 26.00
+5, Excelamidas, 5.00, 5.00, fk_open 7.00 tab_open 7.5
+5, Optimus, 4.40, 4.40, fk_open 4.90 tab_open 4.8
+5, Lord Elrond, 11.00, 11.00, fk_open 13.50 tab_open 15
+5, Lumination, SCR, fk_open 7.00
+5, Jenni The Scribe, 21.00, 21.00, fk_open 27.00 tab_open 31
+5, Seed Capital, SCR
+5, Iron Tycoon, 2.10, 2.10, fk_open 4.40 tab_open 4.4
+5, Zoushock, SCR, fk_open 9.25
+6, Laura's Gold, 17.00, 17.00, fk_open 10.00 tab_open 10
+6, Magnolia Jewel, 201.00, 201.00, fk_open 81.00 tab_open 81
+6, Stahnado, 11.00, 11.00, fk_open 6.50 tab_open 6.5
+6, Vanlee, 13.00, 13.00, fk_open 41.00 tab_open 41
+6, Gattino Veloce, 3.00, 3.00, fk_open 5.00 tab_open 5
+6, Neotropical, 9.50, 9.50, fk_open 7.50 tab_open 7.5
+6, Angelic Rise, 6.50, 6.50, fk_open 3.60 tab_open 3.6
+6, Luna Vega, 2.45, 2.45, fk_open 2.30 tab_open 2.3
+7, Rick's Cafe, 17.00, 17.00, fk_open 9.75 tab_open 9.5
+7, Slane, 5.75, 5.75, fk_open 4.50 tab_open 4.4
+7, Avenues, 8.50, 8.50, fk_open 6.75 tab_open 6.5
+7, Maputo, 5.25, 5.25, fk_open 8.00 tab_open 8.5
+7, So Brave, 8.00, 8.00, fk_open 8.50 tab_open 10
+7, Chateau Dancer, SCR, fk_open 34.00
+7, Pee Bee Noir, 67.00, 67.00, fk_open 17.00 tab_open 16
+7, High Heeled, 81.00, 81.00, fk_open 37.50 tab_open 34
+7, Soul Mistress, SCR, fk_open 61.00
+7, Navy Heart, 3.60, 3.60, fk_open 4.70 tab_open 4.6
+7, Churchill Lane, 51.00, 51.00, fk_open 20.00 tab_open 19
+7, Iron Legacy, 21.00, 21.00, fk_open 19.67 tab_open 19
+7, Kurakka, 7.00, 7.00, fk_open 10.50 tab_open 10
+7, Helioson, 21.00, 21.00, fk_open 9.75 tab_open 9.5
+8, Shahin, SCR
+8, Deadly Force, 4.80, 4.80, fk_open 10.00 tab_open 10
+8, Alpine Fox, 41.00, 41.00, fk_open 81.00 tab_open 81
+8, Lightwatch, 10.00, 10.00, fk_open 21.00 tab_open 21
+8, Gabor, 9.50, 9.50, fk_open 11.00 tab_open 11
+8, Can't Be Reel, 3.40, 3.40, fk_open 14.00 tab_open 14
+8, Layla, SCR, last 3.50, fk_open 3.50
+8, Very Torquee, 13.00, 13.00, fk_open 34.00 tab_open 34
+8, Cherry Hills, SCR, fk_open 14.00
+8, Whiskey Joe, SCR, last 6.00, fk_open 6.00
+8, Mistressof Mayfair, SCR, fk_open 5.00
+8, All Wong Road, 2.45, 2.45, fk_open 3.90 tab_open 3.9
+9, Shubael, 21.00, 21.00, fk_open 21.00 tab_open 21
+9, Claymore Mine, 4.80, 4.80, fk_open 3.90 tab_open 3.9
+9, Queensbury, 19.00, 19.00, fk_open 21.00 tab_open 21
+9, Jamesjohno, SCR, fk_open 21.00
+9, Princess Toro, SCR, fk_open 9.00
+9, Salarae, SCR, last 26.00, fk_open 16.00
+9, Glisk, 51.00, 51.00, fk_open 61.00 tab_open 61
+9, Astiquer, 2.90, 2.90, fk_open 6.50 tab_open 6.5
+9, Emanating, 7.00, 7.00, fk_open 11.00 tab_open 11
+9, Blaze Away, SCR
+9, Wonboyn, SCR, last 6.50, fk_open 11.00
+9, Incoherent, 6.25, 6.25, fk_open 11.00 tab_open 11
+9, Brickendon, 11.00, 11.00, fk_open 18.00 tab_open 18
+9, Lathlain, 6.00, 6.00, fk_open 3.60 tab_open 3.6
+9, Cirque De Coco, SCR, fk_open 9.00

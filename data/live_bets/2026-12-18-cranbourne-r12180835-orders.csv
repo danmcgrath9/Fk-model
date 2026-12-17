@@ -1,0 +1,101 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2026-12-18,Cranbourne,1,,2,Causeway Kid,WIN,2.47,3.99,5.50,275,1 of 2,5.50u,2.09,EARLY: $15 or shorter only; opens under $4: edge 1.15
+2026-12-18,Cranbourne,1,,2,Causeway Kid,WIN,3.09,3.99,1.19,60,2 of 2,6.69u,2.09,EARLY: $15 or shorter only; opens under $4: edge 1.15
+2026-12-18,Cranbourne,1,,2,Causeway Kid,WIN,4.00,12.55,5.92,296,1 of 3,5.92u,2.09,EARLY: $15 or shorter only
+2026-12-18,Cranbourne,1,,2,Causeway Kid,WIN,4.00,12.55,1.00,50,2 of 3,6.92u,2.09,EARLY: $15 or shorter only
+2026-12-18,Cranbourne,1,,2,Causeway Kid,WIN,4.61,12.55,3.08,154,3 of 3,10.00u,2.09,EARLY: $15 or shorter only; opens $4.61+ (2.2x ours): stake doubled
+2026-12-18,Cranbourne,2,,3,Duchess Xenia,WIN,17.59,77.12,0.64,32,1 of 2,0.64u,12.85,
+2026-12-18,Cranbourne,2,,3,Duchess Xenia,WIN,21.99,77.12,0.15,8,2 of 2,0.79u,12.85,
+2026-12-18,Cranbourne,2,,5,Hanna's List,WIN,3.40,3.99,3.53,176,1 of 1,3.53u,2.84,EARLY: $15 or shorter only; opens under $4: edge 1.15
+2026-12-18,Cranbourne,2,,5,Hanna's List,WIN,4.00,15.01,3.84,192,1 of 3,3.84u,2.84,EARLY: $15 or shorter only
+2026-12-18,Cranbourne,2,,5,Hanna's List,WIN,4.49,15.01,0.75,38,2 of 3,4.59u,2.84,EARLY: $15 or shorter only
+2026-12-18,Cranbourne,2,,5,Hanna's List,WIN,6.24,15.01,4.59,230,3 of 3,9.18u,2.84,EARLY: $15 or shorter only; opens $6.24+ (2.2x ours): stake doubled
+2026-12-18,Cranbourne,2,,6,Idmiston,WIN,7.49,34.23,1.60,80,1 of 3,1.60u,5.71,
+2026-12-18,Cranbourne,2,,6,Idmiston,WIN,9.36,34.23,0.37,18,2 of 3,1.97u,5.71,
+2026-12-18,Cranbourne,2,,6,Idmiston,WIN,12.56,34.23,1.97,98,3 of 3,3.94u,5.71,opens $12.56+ (2.2x ours): stake doubled
+2026-12-18,Cranbourne,2,,10,Please Please Me,WIN,11.25,50.41,1.03,52,1 of 2,1.03u,8.40,
+2026-12-18,Cranbourne,2,,10,Please Please Me,WIN,14.06,50.41,0.24,12,2 of 2,1.27u,8.40,
+2026-12-18,Cranbourne,3,,5,Dissident Woods,WIN,7.02,32.21,1.72,86,1 of 3,1.72u,5.37,
+2026-12-18,Cranbourne,3,,5,Dissident Woods,WIN,8.77,32.21,0.39,20,2 of 3,2.11u,5.37,
+2026-12-18,Cranbourne,3,,5,Dissident Woods,WIN,11.82,32.21,2.11,106,3 of 3,4.22u,5.37,opens $11.82+ (2.2x ours): stake doubled
+2026-12-18,Cranbourne,3,,1,Fear The Impact,WIN,3.84,3.99,3.02,151,1 of 1,3.02u,3.18,opens under $4: edge 1.15
+2026-12-18,Cranbourne,3,,1,Fear The Impact,WIN,4.05,19.10,3.28,164,1 of 3,3.28u,3.18,
+2026-12-18,Cranbourne,3,,1,Fear The Impact,WIN,5.06,19.10,0.68,34,2 of 3,3.96u,3.18,
+2026-12-18,Cranbourne,3,,1,Fear The Impact,WIN,7.01,19.10,3.96,198,3 of 3,7.92u,3.18,opens $7.01+ (2.2x ours): stake doubled
+2026-12-18,Cranbourne,3,,12,Transience,WIN,9.03,15.01,1.30,65,1 of 3,1.30u,6.82,EARLY: $15 or shorter only
+2026-12-18,Cranbourne,3,,12,Transience,WIN,11.29,15.01,0.31,16,2 of 3,1.61u,6.82,EARLY: $15 or shorter only
+2026-12-18,Cranbourne,3,,12,Transience,WIN,15.00,15.01,1.61,80,3 of 3,3.22u,6.82,EARLY: $15 or shorter only; opens $15.00+ (2.2x ours): stake doubled
+2026-12-18,Cranbourne,4,,6,Fort Rock,WIN,5.46,15.01,2.30,115,1 of 3,2.30u,4.23,EARLY: $15 or shorter only
+2026-12-18,Cranbourne,4,,6,Fort Rock,WIN,6.83,15.01,0.50,25,2 of 3,2.80u,4.23,EARLY: $15 or shorter only
+2026-12-18,Cranbourne,4,,6,Fort Rock,WIN,9.30,15.01,2.80,140,3 of 3,5.60u,4.23,EARLY: $15 or shorter only; opens $9.30+ (2.2x ours): stake doubled
+2026-12-18,Cranbourne,4,,7,Gallantry,WIN,8.45,38.43,1.40,70,1 of 3,1.40u,6.40,
+2026-12-18,Cranbourne,4,,7,Gallantry,WIN,10.56,38.43,0.32,16,2 of 3,1.72u,6.40,
+2026-12-18,Cranbourne,4,,7,Gallantry,WIN,14.09,38.43,1.72,86,3 of 3,3.44u,6.40,opens $14.09+ (2.2x ours): stake doubled
+2026-12-18,Cranbourne,4,,8,Just Say Thanks,WIN,9.22,15.01,1.27,64,1 of 2,1.27u,6.95,EARLY: $15 or shorter only
+2026-12-18,Cranbourne,4,,8,Just Say Thanks,WIN,11.53,15.01,0.30,15,2 of 2,1.57u,6.95,EARLY: $15 or shorter only
+2026-12-18,Cranbourne,4,,5,Thinkyahot,WIN,3.84,3.99,3.01,150,1 of 1,3.01u,3.19,opens under $4: edge 1.15
+2026-12-18,Cranbourne,4,,5,Thinkyahot,WIN,4.06,19.12,3.28,164,1 of 3,3.28u,3.19,
+2026-12-18,Cranbourne,4,,5,Thinkyahot,WIN,5.07,19.12,0.68,34,2 of 3,3.96u,3.19,
+2026-12-18,Cranbourne,4,,5,Thinkyahot,WIN,7.02,19.12,3.96,198,3 of 3,7.92u,3.19,opens $7.02+ (2.2x ours): stake doubled
+2026-12-18,Cranbourne,5,,4,Excelamidas,WIN,5.11,15.01,2.48,124,1 of 3,2.48u,3.97,EARLY: $15 or shorter only
+2026-12-18,Cranbourne,5,,4,Excelamidas,WIN,6.39,15.01,0.54,27,2 of 3,3.02u,3.97,EARLY: $15 or shorter only
+2026-12-18,Cranbourne,5,,4,Excelamidas,WIN,8.74,15.01,3.02,151,3 of 3,6.04u,3.97,EARLY: $15 or shorter only; opens $8.74+ (2.2x ours): stake doubled
+2026-12-18,Cranbourne,5,,6,Lord Elrond,WIN,17.84,78.20,0.63,32,1 of 2,0.63u,13.03,
+2026-12-18,Cranbourne,5,,6,Lord Elrond,WIN,22.30,78.20,0.15,8,2 of 2,0.78u,13.03,
+2026-12-18,Cranbourne,5,,7,Optimus,WIN,6.97,31.99,1.73,86,1 of 3,1.73u,5.33,
+2026-12-18,Cranbourne,5,,7,Optimus,WIN,8.71,31.99,0.40,20,2 of 3,2.13u,5.33,
+2026-12-18,Cranbourne,5,,7,Optimus,WIN,11.73,31.99,2.13,106,3 of 3,4.26u,5.33,opens $11.73+ (2.2x ours): stake doubled
+2026-12-18,Cranbourne,6,,4,Angelic Rise,WIN,14.31,63.37,0.79,40,1 of 2,0.79u,10.56,
+2026-12-18,Cranbourne,6,,4,Angelic Rise,WIN,17.89,63.37,0.19,10,2 of 2,0.98u,10.56,
+2026-12-18,Cranbourne,6,,2,Gattino Veloce,WIN,6.17,15.01,2.00,100,1 of 3,2.00u,4.74,EARLY: $15 or shorter only
+2026-12-18,Cranbourne,6,,2,Gattino Veloce,WIN,7.71,15.01,0.44,22,2 of 3,2.44u,4.74,EARLY: $15 or shorter only
+2026-12-18,Cranbourne,6,,2,Gattino Veloce,WIN,10.44,15.01,2.44,122,3 of 3,4.88u,4.74,EARLY: $15 or shorter only; opens $10.44+ (2.2x ours): stake doubled
+2026-12-18,Cranbourne,6,,1,Luna Vega,WIN,2.53,3.99,5.29,264,1 of 2,5.29u,2.14,opens under $4: edge 1.15
+2026-12-18,Cranbourne,6,,1,Luna Vega,WIN,3.16,3.99,1.17,58,2 of 2,6.46u,2.14,opens under $4: edge 1.15
+2026-12-18,Cranbourne,6,,1,Luna Vega,WIN,4.00,12.85,5.72,286,1 of 3,5.72u,2.14,
+2026-12-18,Cranbourne,6,,1,Luna Vega,WIN,4.00,12.85,0.97,48,2 of 3,6.69u,2.14,
+2026-12-18,Cranbourne,6,,1,Luna Vega,WIN,4.72,12.85,3.31,166,3 of 3,10.00u,2.14,opens $4.72+ (2.2x ours): stake doubled
+2026-12-18,Cranbourne,6,,5,Neotropical,WIN,16.51,72.62,0.68,34,1 of 2,0.68u,12.10,
+2026-12-18,Cranbourne,6,,5,Neotropical,WIN,20.64,72.62,0.17,8,2 of 2,0.85u,12.10,
+2026-12-18,Cranbourne,6,,6,Vanlee,WIN,19.40,84.67,0.58,29,1 of 2,0.58u,14.11,
+2026-12-18,Cranbourne,6,,6,Vanlee,WIN,24.25,84.67,0.14,7,2 of 2,0.72u,14.11,
+2026-12-18,Cranbourne,7,,3,Avenues,WIN,8.44,38.35,1.40,70,1 of 3,1.40u,6.39,
+2026-12-18,Cranbourne,7,,3,Avenues,WIN,10.55,38.35,0.33,16,2 of 3,1.73u,6.39,
+2026-12-18,Cranbourne,7,,3,Avenues,WIN,14.07,38.35,1.73,86,3 of 3,3.46u,6.39,opens $14.07+ (2.2x ours): stake doubled
+2026-12-18,Cranbourne,7,,2,Kurakka,WIN,14.38,63.68,0.79,40,1 of 2,0.79u,10.61,
+2026-12-18,Cranbourne,7,,2,Kurakka,WIN,17.98,63.68,0.19,10,2 of 2,0.98u,10.61,
+2026-12-18,Cranbourne,7,,8,Maputo,WIN,13.10,58.27,0.87,44,1 of 2,0.87u,9.71,
+2026-12-18,Cranbourne,7,,8,Maputo,WIN,16.38,58.27,0.21,10,2 of 2,1.08u,9.71,
+2026-12-18,Cranbourne,7,,5,Navy Heart,WIN,6.34,29.23,1.93,96,1 of 3,1.93u,4.87,
+2026-12-18,Cranbourne,7,,5,Navy Heart,WIN,7.92,29.23,0.43,22,2 of 3,2.36u,4.87,
+2026-12-18,Cranbourne,7,,5,Navy Heart,WIN,10.72,29.23,2.36,118,3 of 3,4.72u,4.87,opens $10.72+ (2.2x ours): stake doubled
+2026-12-18,Cranbourne,7,,1,Slane,WIN,7.45,34.06,1.61,80,1 of 3,1.61u,5.68,
+2026-12-18,Cranbourne,7,,1,Slane,WIN,9.31,34.06,0.37,18,2 of 3,1.98u,5.68,
+2026-12-18,Cranbourne,7,,1,Slane,WIN,12.49,34.06,1.98,99,3 of 3,3.96u,5.68,opens $12.49+ (2.2x ours): stake doubled
+2026-12-18,Cranbourne,7,,4,So Brave,WIN,18.26,79.94,0.61,30,1 of 2,0.61u,13.32,
+2026-12-18,Cranbourne,7,,4,So Brave,WIN,22.83,79.94,0.15,8,2 of 2,0.76u,13.32,
+2026-12-18,Cranbourne,8,,10,All Wong Road,WIN,2.67,3.99,4.91,246,1 of 2,4.91u,2.25,EARLY: $15 or shorter only; opens under $4: edge 1.15
+2026-12-18,Cranbourne,8,,10,All Wong Road,WIN,3.34,3.99,1.09,55,2 of 2,6.00u,2.25,EARLY: $15 or shorter only; opens under $4: edge 1.15
+2026-12-18,Cranbourne,8,,10,All Wong Road,WIN,4.00,13.52,5.29,264,1 of 3,5.29u,2.25,EARLY: $15 or shorter only
+2026-12-18,Cranbourne,8,,10,All Wong Road,WIN,4.00,13.52,0.94,47,2 of 3,6.23u,2.25,EARLY: $15 or shorter only
+2026-12-18,Cranbourne,8,,10,All Wong Road,WIN,4.96,13.52,3.77,188,3 of 3,10.00u,2.25,EARLY: $15 or shorter only; opens $4.96+ (2.2x ours): stake doubled
+2026-12-18,Cranbourne,8,,2,Can't Be Reel,WIN,7.58,15.01,1.58,79,1 of 3,1.58u,5.77,EARLY: $15 or shorter only
+2026-12-18,Cranbourne,8,,2,Can't Be Reel,WIN,9.47,15.01,0.36,18,2 of 3,1.94u,5.77,EARLY: $15 or shorter only
+2026-12-18,Cranbourne,8,,2,Can't Be Reel,WIN,12.70,15.01,1.94,97,3 of 3,3.88u,5.77,EARLY: $15 or shorter only; opens $12.70+ (2.2x ours): stake doubled
+2026-12-18,Cranbourne,8,,3,Deadly Force,WIN,6.77,31.10,1.80,90,1 of 3,1.80u,5.18,
+2026-12-18,Cranbourne,8,,3,Deadly Force,WIN,8.46,31.10,0.40,20,2 of 3,2.20u,5.18,
+2026-12-18,Cranbourne,8,,3,Deadly Force,WIN,11.41,31.10,2.20,110,3 of 3,4.40u,5.18,opens $11.41+ (2.2x ours): stake doubled
+2026-12-18,Cranbourne,9,,8,Astiquer,WIN,4.66,15.01,2.77,138,1 of 3,2.77u,3.64,EARLY: $15 or shorter only
+2026-12-18,Cranbourne,9,,8,Astiquer,WIN,5.83,15.01,0.59,30,2 of 3,3.36u,3.64,EARLY: $15 or shorter only
+2026-12-18,Cranbourne,9,,8,Astiquer,WIN,8.01,15.01,3.36,168,3 of 3,6.72u,3.64,EARLY: $15 or shorter only; opens $8.01+ (2.2x ours): stake doubled
+2026-12-18,Cranbourne,9,,6,Brickendon,WIN,9.40,42.52,1.24,62,1 of 3,1.24u,7.09,
+2026-12-18,Cranbourne,9,,6,Brickendon,WIN,11.75,42.52,0.30,15,2 of 3,1.54u,7.09,
+2026-12-18,Cranbourne,9,,6,Brickendon,WIN,15.59,42.52,1.54,77,3 of 3,3.08u,7.09,opens $15.59+ (2.2x ours): stake doubled
+2026-12-18,Cranbourne,9,,3,Claymore Mine,WIN,5.05,23.56,2.51,125,1 of 3,2.51u,3.93,
+2026-12-18,Cranbourne,9,,3,Claymore Mine,WIN,6.31,23.56,0.55,28,2 of 3,3.06u,3.93,
+2026-12-18,Cranbourne,9,,3,Claymore Mine,WIN,8.64,23.56,3.06,153,3 of 3,6.12u,3.93,opens $8.64+ (2.2x ours): stake doubled
+2026-12-18,Cranbourne,9,,9,Incoherent,WIN,13.77,61.13,0.82,41,1 of 2,0.82u,10.19,
+2026-12-18,Cranbourne,9,,9,Incoherent,WIN,17.21,61.13,0.20,10,2 of 2,1.02u,10.19,
+2026-12-18,Cranbourne,9,,1,Lathlain,WIN,7.81,35.65,1.53,76,1 of 3,1.53u,5.94,
+2026-12-18,Cranbourne,9,,1,Lathlain,WIN,9.76,35.65,0.35,18,2 of 3,1.88u,5.94,
+2026-12-18,Cranbourne,9,,1,Lathlain,WIN,13.08,35.65,1.88,94,3 of 3,3.76u,5.94,opens $13.08+ (2.2x ours): stake doubled

@@ -1,0 +1,82 @@
+race,horse,ours,lay_if_bsp_at_least,lay_if_bsp_at_most,price_now,note,band
+1,Causeway Kid,2.09,8.00,12,2.30,,8-12
+1,Causeway Kid,2.09,15.00,40,2.30,,15-40
+1,Chifley Road,4.56,8.00,12,2.40,first starter: excluded,8-12
+1,Chifley Road,4.56,15.00,40,2.40,first starter: excluded,15-40
+1,Somnio,5.33,8.53,12,4.40,first starter: excluded,8-12
+1,Somnio,5.33,15.00,40,4.40,first starter: excluded,15-40
+1,Volume,8.68,15.00,40,15.00,first starter: excluded,15-40
+2,Hanna's List,2.84,8.00,12,2.50,,8-12
+2,Hanna's List,2.84,15.00,40,2.50,,15-40
+2,Idmiston,5.71,9.13,12,2.70,,8-12
+2,Idmiston,5.71,15.00,40,2.70,,15-40
+2,Please Please Me,8.40,15.00,40,6.00,,15-40
+2,Duchess Xenia,12.85,19.28,40,10.00,,15-40
+2,Slipp Inn,13.94,20.92,40,16.00,first starter: excluded,15-40
+2,Chalamet,16.02,24.04,40,41.00,first starter: excluded,15-40
+2,Epponnee Rae,21.38,32.07,40,13.00,,15-40
+2,No Qualms,23.74,35.61,40,41.00,first starter: excluded,15-40
+3,Fear The Impact,3.18,8.00,12,1.90,,8-12
+3,Fear The Impact,3.18,15.00,40,1.90,,15-40
+3,Blazing Ace,4.37,8.00,12,6.00,first starter: excluded,8-12
+3,Blazing Ace,4.37,15.00,40,6.00,first starter: excluded,15-40
+3,Dissident Woods,5.37,8.59,12,5.50,,8-12
+3,Dissident Woods,5.37,15.00,40,5.50,,15-40
+3,Transience,6.82,10.91,12,5.00,,8-12
+3,Transience,6.82,15.00,40,5.00,,15-40
+3,Torzannie,20.83,31.24,40,17.00,,15-40
+3,Aquafy,21.69,32.54,40,21.00,,15-40
+4,Thinkyahot,3.19,8.00,12,3.10,,8-12
+4,Thinkyahot,3.19,15.00,40,3.10,,15-40
+4,Fort Rock,4.23,8.00,12,2.70,,8-12
+4,Fort Rock,4.23,15.00,40,2.70,,15-40
+4,Gallantry,6.40,10.25,12,4.40,,8-12
+4,Gallantry,6.40,15.00,40,4.40,,15-40
+4,Just Say Thanks,6.95,11.12,12,9.00,,8-12
+4,Just Say Thanks,6.95,15.00,40,9.00,,15-40
+4,Pari Moi,16.98,25.47,40,9.00,,15-40
+5,Iron Tycoon,2.70,8.00,12,2.10,first starter: excluded,8-12
+5,Iron Tycoon,2.70,15.00,40,2.10,first starter: excluded,15-40
+5,Excelamidas,3.97,8.00,12,5.00,,8-12
+5,Excelamidas,3.97,15.00,40,5.00,,15-40
+5,Optimus,5.33,8.53,12,4.40,,8-12
+5,Optimus,5.33,15.00,40,4.40,,15-40
+5,Lord Elrond,13.03,19.55,40,11.00,,15-40
+5,Magnoliah,16.90,25.35,40,7.50,first starter: excluded,15-40
+6,Luna Vega,2.14,8.00,12,2.45,,8-12
+6,Luna Vega,2.14,15.00,40,2.45,,15-40
+6,Gattino Veloce,4.74,8.00,12,3.00,,8-12
+6,Gattino Veloce,4.74,15.00,40,3.00,,15-40
+6,Angelic Rise,10.56,15.84,40,6.50,,15-40
+6,Neotropical,12.10,18.16,40,9.50,,15-40
+6,Vanlee,14.11,21.17,40,13.00,,15-40
+6,Stahnado,24.09,36.13,40,11.00,,15-40
+7,Navy Heart,4.87,8.00,12,3.60,,8-12
+7,Navy Heart,4.87,15.00,40,3.60,,15-40
+7,Slane,5.68,9.08,12,5.75,,8-12
+7,Slane,5.68,15.00,40,5.75,,15-40
+7,Avenues,6.39,10.23,12,8.50,,8-12
+7,Avenues,6.39,15.00,40,8.50,,15-40
+7,Maputo,9.71,15.00,40,5.25,,15-40
+7,Kurakka,10.61,15.92,40,7.00,,15-40
+7,So Brave,13.32,19.99,40,8.00,,15-40
+7,Rick's Cafe,19.59,29.38,40,17.00,,15-40
+7,Helioson,21.73,32.60,40,21.00,,15-40
+8,All Wong Road,2.25,8.00,12,2.45,,8-12
+8,All Wong Road,2.25,15.00,40,2.45,,15-40
+8,Deadly Force,5.18,8.29,12,4.80,,8-12
+8,Deadly Force,5.18,15.00,40,4.80,,15-40
+8,Can't Be Reel,5.77,9.23,12,3.40,,8-12
+8,Can't Be Reel,5.77,15.00,40,3.40,,15-40
+8,Gabor,9.57,15.00,40,9.50,,15-40
+8,Very Torquee,22.44,33.66,40,13.00,,15-40
+9,Astiquer,4.09,8.00,12,2.90,,8-12
+9,Astiquer,4.09,15.00,40,2.90,,15-40
+9,Claymore Mine,4.41,8.00,12,4.80,,8-12
+9,Claymore Mine,4.41,15.00,40,4.80,,15-40
+9,Lathlain,6.68,10.68,12,6.00,,8-12
+9,Lathlain,6.68,15.00,40,6.00,,15-40
+9,Brickendon,7.96,15.00,40,11.00,,15-40
+9,Incoherent,11.45,17.17,40,6.25,,15-40
+9,Emanating,11.86,17.80,40,7.00,,15-40
+9,Queensbury,24.22,36.33,40,19.00,,15-40
