@@ -80,7 +80,7 @@ jobs:
             check)  python betmatic/betmatic_send.py check ;;
             scheduled) python betmatic/betmatic_send.py scheduled ;;
             send)   NOW=""; [ "$WHEN" = "now" ] && NOW="--now"; [ "$WHEN" = "best" ] && NOW="--now --best-price"
-                    python betmatic/betmatic_send.py send "$FILE" --unit "$UNIT" --session "$SESSION" ${TAG:+--tag "$TAG"} ${RACE:+--race "$RACE"} ${NUM:+--number "$NUM"} $NOW $SEND ;;
+                    python betmatic/betmatic_send.py send "$FILE" --unit "$UNIT" --session running ${TAG:+--tag "$TAG"} ${RACE:+--race "$RACE"} ${NUM:+--number "$NUM"} $NOW $SEND ;;
             cancel) python betmatic/betmatic_send.py cancel "$FILE" ${RACE:+--race "$RACE"} ${NUM:+--number "$NUM"} $SEND ;;
             status) python betmatic/betmatic_send.py status "$FILE" ;;
             pending) python betmatic/betmatic_send.py pending "$FILE" ;;

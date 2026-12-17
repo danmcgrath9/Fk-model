@@ -171,10 +171,21 @@ def send(a):
     print(f"{len(bets)} bets, ${total:,} if every one fired, unit ${a.unit}")
     # dry run (21 Oct 2026): logs in and checks every bet against BetMatic's race schedule too (venue, race, the
     # number at that name), so a dry run proves the order would land on the right horse; it only stops short of posting
+    bm = BM()
+    # --session running (founder, Fri 18 Dec 2026, "YES" to pointing the orders at the TAB session whose bot is on):
+    # the stored session had its bot off and $0.01 in it while a second session on the same TAB account was running
+    # with the money, so TAB skipped every order ("not in target sessions"). This route cannot edit GitHub secrets, so
+    # the workflow passes "running" and the target is the TAB session whose bot is running (the bigger balance if two).
+    if str(a.session) == "running":
+        tab = [x for x in sessions(bm) if str(x.get("bookie", "")).strip().lower() == "tab" and x.get("bot_running")]
+        if not tab:
+            sys.exit("no TAB session has its bot running: start it in BetMatic first")
+        tab.sort(key=lambda x: float(x.get("balance") or 0), reverse=True)
+        a.session = str(tab[0]["id"])
+        print(f"target: the TAB session with its bot running, balance ${float(tab[0].get('balance') or 0):,.2f}", flush=True)
     if not str(a.session).isdigit():
         sys.exit("--session must be the numeric session ID from 'check': BetMatic ignores a non-numeric target_session "
                  "and sends the bet to EVERY session (API reference, Create a Bet)")
-    bm = BM()
     mine = [s for s in sessions(bm) if str(s.get("id")) == str(a.session)]
     if not mine:
         sys.exit(f"session {a.session} not found on this account (run 'check')")
