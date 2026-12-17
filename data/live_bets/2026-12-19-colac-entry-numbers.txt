@@ -49,8 +49,8 @@
 4|7|Tipsy Gypsy|False|False
 4|8|Dane On Tour|False|False
 4|9|Trinity's D'oro|False|False
-4|10|Immortal Justice|False|False
 4|11|Runway Ruler|True|False
+4|10|Immortal Justice|False|False
 4|12|Knuckle|True|False
 4|13|King Alla|True|False
 4|14|Rippa Buddy|True|False

@@ -50,8 +50,8 @@
 4, Tipsy Gypsy, 0, 0
 4, Dane On Tour, 0, 0
 4, Trinity's D'oro, 0, 0
-4, Immortal Justice, 0, 0
 4, Runway Ruler, SCR
+4, Immortal Justice, 0, 0
 4, Knuckle, SCR
 4, King Alla, SCR
 4, Rippa Buddy, SCR
