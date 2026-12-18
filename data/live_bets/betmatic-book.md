@@ -1720,3 +1720,21 @@ Sat 14 Nov is priced by the model with no hand shade for the leader bias.
 - The stored target session had its bot off with $0.01, so TAB skipped every order ("not in target sessions") while a second session on the same TAB account ran with the money. A $1 test at 7:55 to the stored session never placed; the same test at 8:03 to the running session placed (founder: "It went").
 - Founder said YES to switching. GitHub secrets cannot be edited from this session, so the workflow now passes `--session running`: each send targets the TAB session whose bot is running (the bigger balance if two).
 - Colac moved: old 82 cancelled, 82 resent, 82 pending (8:06 ledger retired). Horsham moved: 84 cancelled, 84 resent, 84 pending (8:17 ledger retired). Woolamai still waits for BetMatic's schedule.
+
+## Friday 18 Dec Cranbourne and Yarra Valley settled (Form King results, Sat 19 Dec 5:14am)
+- Open book (sheet of record r12161525 for both): 10 bets, 1 won, 19.35u staked, +3.34u (+$167 at $50), 7 of 10 beat
+  Betfair SP (price/BSP 1.34x). Cranbourne +13.69u: R1 Causeway Kid WON at $3.80 (BSP $2.70), +16.72u, settled at the
+  open (R1 had a scratching, no TAB deduction reportable: nothing was placed); R5 Excelamidas $7.50 (BSP $4.80) 2nd,
+  -1.61u; R6 Vanlee $41 (BSP $27.83) 7th, -0.74u; R9 Brickendon $18 (BSP $22) 6th, -0.68u. Yarra Valley -10.35u: R1
+  Hattitude $8.38 (BSP $9.47) 5th, R2 Marbles $4 (BSP $2.30) 6th, R5 African Grey $11.75 (BSP $10.50) 4th, R5 Reel
+  Latino $13 (BSP $7.20) 7th, R6 Valedictorian $7.50 (BSP $11) 9th, R8 Tango Jewel $13 (BSP $7.40) 9th.
+- BetMatic, Cranbourne (its own status): asked $7,016, TAB took $114: R5 Excelamidas $80 at $7.50, lost; R9 Brickendon
+  $34 at $18, lost. Real money -$114. Causeway Kid's five orders show no placement. Yarra Valley: see the status line in
+  the message.
+- Cards: no-Mercer (card_fri18all_plain_open) 10 bets, 1 won, +3.34u. Mercer as tipped (card_fri18all_mercer_tipped)
+  8 bets, 1 won, +1.20u (Causeway Kid at $3.10).
+- The 9am bets: none. Old rule's list: none. Back book: Yarra Valley R5 Our Smokeshow (BSP fav $5.20, ours $11.97) WON,
+  +3.86u at BSP.
+- Rules (paper at Betfair SP) on the day: held-on-backtest rules +15.27u (15 bets, 6 won); the rest +19.82u (45 bets,
+  7 won); all rules +35.09u.
+- Running record: since live (9 Oct) +573.73u (338 bets, 71 won, 690.78u staked, ROI +83%, +$28,686 at $50).

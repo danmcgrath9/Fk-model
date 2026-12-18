@@ -1,0 +1,74 @@
+## cranbourne-20261218: 73 entries
+R1 Causeway Kid             finish 1  SP 2.35  BSP 2.7
+R1 Chifley Road             finish 2  SP 3.1  BSP 3.88
+R1 Somnio                   finish 3  SP 3.4  BSP 3.5
+R1 Volume                   finish 4  SP 9.0  BSP 14.0
+R2 Idmiston                 finish 1  SP 3.1  BSP 2.84
+R2 Little Impact            finish 2  SP 71.0  BSP 150.0
+R2 Slipp Inn                finish 3  SP 21.0  BSP 42.0
+R2 Hanna's List             finish 4  SP 2.7  BSP 3.45
+R2 Chalamet                 finish 5  SP 61.0  BSP 150.0
+R2 Please Please Me         finish 6  SP 4.6  BSP 4.85
+R2 Duchess Xenia            finish 7  SP 9.0  BSP 12.0
+R2 No Qualms                finish 8  SP 51.0  BSP 85.0
+R3 Dissident Woods          finish 1  SP 9.0  BSP 10.0
+R3 Fear The Impact          finish 2  SP 1.7  BSP 1.91
+R3 Blazing Ace              finish 3  SP 3.7  BSP 3.95
+R3 Transience               finish 4  SP 9.0  BSP 13.5
+R3 Aquafy                   finish 5  SP 21.0  BSP 40.46
+R3 Transmitting             finish 6  SP 41.0  BSP 91.79
+R3 Torzannie                finish 7  SP 17.0  BSP 32.0
+R3 Vino's Belle             finish 8  SP 101.0  BSP 580.0
+R4 Alodie                   finish 1  SP 71.0  BSP 174.63
+R4 Just Say Thanks          finish 2  SP 13.0  BSP 16.0
+R4 Fort Rock                finish 3  SP 2.3  BSP 2.3
+R4 Thinkyahot               finish 4  SP 2.6  BSP 2.6
+R4 Gallantry                finish 5  SP 6.5  BSP 10.2
+R4 He's Our Boy             finish 6  SP 31.0  BSP 59.75
+R4 Chauhan                  finish 7  SP 31.0  BSP 31.36
+R4 Pari Moi                 finish 8  SP 21.0  BSP 30.67
+R4 All Chips In             finish 9  SP 201.0  BSP 849.7
+R4 Shipping Steel           finish 10  SP 41.0  BSP 76.09
+R5 Iron Tycoon              finish 1  SP 2.1  BSP 2.08
+R5 Excelamidas              finish 2  SP 4.2  BSP 4.8
+R5 Lord Elrond              finish 3  SP 12.0  BSP 16.14
+R5 Magnoliah                finish 4  SP 13.0  BSP 15.5
+R5 Optimus                  finish 5  SP 4.8  BSP 6.0
+R5 What About Junior        finish 6  SP 26.0  BSP 44.0
+R5 Stormblessed             finish 7  SP 51.0  BSP 120.0
+R5 Jenni The Scribe         finish 8  SP 21.0  BSP 34.0
+R6 Luna Vega                finish 1  SP 2.25  BSP 2.36
+R6 Stahnado                 finish 2  SP 15.0  BSP 14.95
+R6 Gattino Veloce           finish 3  SP 2.6  BSP 3.22
+R6 Neotropical              finish 4  SP 12.0  BSP 13.76
+R6 Laura's Gold             finish 5  SP 31.0  BSP 46.0
+R6 Angelic Rise             finish 6  SP 8.0  BSP 10.8
+R6 Vanlee                   finish 7  SP 18.0  BSP 27.83
+R6 Magnolia Jewel           finish 8  SP 151.0  BSP 604.99
+R7 Kurakka                  finish 1  SP 4.8  BSP 4.86
+R7 Maputo                   finish 2  SP 6.0  BSP 8.4
+R7 So Brave                 finish 3  SP 8.5  BSP 10.16
+R7 Slane                    finish 4  SP 8.0  BSP 8.74
+R7 Avenues                  finish 5  SP 12.0  BSP 15.11
+R7 Navy Heart               finish 6  SP 3.0  BSP 3.38
+R7 Churchill Lane           finish 7  SP 26.0  BSP 46.0
+R7 High Heeled              finish 8  SP 101.0  BSP 178.78
+R7 Helioson                 finish 9  SP 21.0  BSP 32.0
+R7 Pee Bee Noir             finish 10  SP 31.0  BSP 50.0
+R7 Iron Legacy              finish 11  SP 20.0  BSP 24.0
+R8 Gabor                    finish 1  SP 14.0  BSP 18.71
+R8 All Wong Road            finish 2  SP 2.1  BSP 2.73
+R8 Lightwatch               finish 3  SP 11.0  BSP 14.61
+R8 Can't Be Reel            finish 4  SP 3.7  BSP 3.15
+R8 Very Torquee             finish 5  SP 21.0  BSP 34.0
+R8 Alpine Fox               finish 6  SP 81.0  BSP 220.0
+R8 Deadly Force             finish 7  SP 4.2  BSP 4.99
+R9 Claymore Mine            finish 1  SP 4.4  BSP 3.8
+R9 Lathlain                 finish 2  SP 7.0  BSP 7.6
+R9 Incoherent               finish 3  SP 7.0  BSP 8.2
+R9 Astiquer                 finish 4  SP 2.8  BSP 3.74
+R9 Emanating                finish 5  SP 7.0  BSP 8.23
+R9 Brickendon               finish 6  SP 12.0  BSP 22.0
+R9 Queensbury               finish 7  SP 21.0  BSP 30.0
+R9 Shubael                  finish 8  SP 26.0  BSP 49.69
+R9 Glisk                    finish 9  SP 21.0  BSP 42.0
