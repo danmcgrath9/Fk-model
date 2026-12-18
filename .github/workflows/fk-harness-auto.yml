@@ -10,7 +10,7 @@ name: fk harness auto
 #
 # The cron is UTC: 19:00-23:55 UTC is 6:00-10:55am in Sydney summer time (AEDT, UTC+11). When Sydney goes back to
 # AEST (UTC+10) in April, move it to 20-00 (two lines: 20-23 and 0). GitHub may start a scheduled run several minutes late at busy times.
-# Stake: founder, 17 Dec 2026, "$50 units in betmatic". To stop betting, set BET below to 'off' (picks only).
+# Stake: founder, 18 Dec 2026, "$100 a unit now" (was $50 from 17 Dec). To stop betting, set BET below to 'off' (picks only).
 
 on:
   schedule:
@@ -26,7 +26,7 @@ permissions:
 
 env:
   BET: send
-  STAKE: '50'
+  STAKE: '100'
 
 jobs:
   picks:
