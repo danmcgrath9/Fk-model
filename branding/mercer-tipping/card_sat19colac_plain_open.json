@@ -1,0 +1,53 @@
+{
+ "day": "Saturday",
+ "date": "19 Dec",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "Colac",
+   "note": "",
+   "bets": [
+    {
+     "race": 2,
+     "time": "2:16PM",
+     "horse": "Iftihar",
+     "price": "$7.50",
+     "units": "1.70u",
+     "rated": "$5.43"
+    },
+    {
+     "race": 3,
+     "time": "2:51PM",
+     "horse": "Wavelets",
+     "price": "$3.10",
+     "units": "4.04u",
+     "rated": "$2.58"
+    },
+    {
+     "race": 5,
+     "time": "4:01PM",
+     "horse": "Al's Diemen",
+     "price": "$7",
+     "units": "1.87u",
+     "rated": "$5.01"
+    },
+    {
+     "race": 5,
+     "time": "4:01PM",
+     "horse": "Phoenician",
+     "price": "$19",
+     "units": "0.61u",
+     "rated": "$13.35"
+    },
+    {
+     "race": 7,
+     "time": "5:24PM",
+     "horse": "Becauseyou're Mine",
+     "price": "$3",
+     "units": "4.96u",
+     "rated": "$2.24"
+    }
+   ]
+  }
+ ]
+}

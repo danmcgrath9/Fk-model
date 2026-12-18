@@ -1,0 +1,50 @@
+{
+ "day": "Saturday",
+ "date": "19 Dec",
+ "footer": "Win bets.",
+ "brand": true,
+ "prices_as_at": "2026-12-18T12:16",
+ "meetings": [
+  {
+   "name": "Colac",
+   "note": "",
+   "bets": [
+    {
+     "race": 2,
+     "time": "2:16PM",
+     "horse": "Iftihar",
+     "price": "$4.40",
+     "units": "1.70u"
+    },
+    {
+     "race": 3,
+     "time": "2:51PM",
+     "horse": "Wavelets",
+     "price": "$3",
+     "units": "4.04u"
+    },
+    {
+     "race": 5,
+     "time": "4:01PM",
+     "horse": "Al's Diemen",
+     "price": "$3.40",
+     "units": "1.87u"
+    },
+    {
+     "race": 5,
+     "time": "4:01PM",
+     "horse": "Phoenician",
+     "price": "$17",
+     "units": "0.61u"
+    },
+    {
+     "race": 7,
+     "time": "5:24PM",
+     "horse": "Becauseyou're Mine",
+     "price": "$2.35",
+     "units": "4.96u"
+    }
+   ]
+  }
+ ]
+}
