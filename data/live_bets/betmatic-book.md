@@ -1729,8 +1729,8 @@ Sat 14 Nov is priced by the model with no hand shade for the leader bias.
   Hattitude $8.38 (BSP $9.47) 5th, R2 Marbles $4 (BSP $2.30) 6th, R5 African Grey $11.75 (BSP $10.50) 4th, R5 Reel
   Latino $13 (BSP $7.20) 7th, R6 Valedictorian $7.50 (BSP $11) 9th, R8 Tango Jewel $13 (BSP $7.40) 9th.
 - BetMatic, Cranbourne (its own status): asked $7,016, TAB took $114: R5 Excelamidas $80 at $7.50, lost; R9 Brickendon
-  $34 at $18, lost. Real money -$114. Causeway Kid's five orders show no placement. Yarra Valley: see the status line in
-  the message.
+  $34 at $18, lost. Real money -$114. Causeway Kid's five orders show no placement. Yarra Valley (its own status): asked
+  $7,523, TAB took $0, 0 failed (no order reached a running bot).
 - Cards: no-Mercer (card_fri18all_plain_open) 10 bets, 1 won, +3.34u. Mercer as tipped (card_fri18all_mercer_tipped)
   8 bets, 1 won, +1.20u (Causeway Kid at $3.10).
 - The 9am bets: none. Old rule's list: none. Back book: Yarra Valley R5 Our Smokeshow (BSP fav $5.20, ours $11.97) WON,
