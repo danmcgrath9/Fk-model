@@ -1,0 +1,10 @@
+race,race_id,horse,plan,price,price_now,open,fk_open,tab_open,model_price,value,angles,stake,hurdle,result,returned
+1,CLAC_191226_1,Top Speed,top_pick,2.0,2.0,3.6,3.6,4.0,2.35,0.532,Already run to today's class; EARLY ONLY: bet near the open,1.0,no,,
+2,CLAC_191226_2,Flaming Phoenix,top_pick,3.5,3.5,3.6,3.6,3.6,3.28,0.097,; EARLY ONLY: bet near the open,1.0,no,,
+3,CLAC_191226_3,Wavelets,EDGE,3.6,3.6,3.4,3.4,3.1,2.74,0.243,Already run to today's class,4.42,no,,
+3,CLAC_191226_3,Wavelets,value_20c,3.6,3.6,3.4,3.4,3.1,2.74,0.243,Already run to today's class,4.42,no,,
+3,CLAC_191226_3,Wavelets,top_pick,3.6,3.6,3.4,3.4,3.1,2.74,0.243,Already run to today's class,1.0,no,,
+4,CLAC_191226_4,Bakersbend,top_pick,5.0,5.0,4.2,4.2,4.2,4.99,-0.157,Declining deep in prep,1.0,no,,
+5,CLAC_191226_5,Al's Diemen,top_pick,3.5,3.5,6.25,6.25,7.0,4.66,0.341,,1.0,no,,
+6,CLAC_191226_6,Altruist,top_pick,3.9,3.9,3.6,3.6,3.4,4.05,-0.111,,1.0,no,,
+7,CLAC_191226_7,Becauseyou're Mine,top_pick,2.3,2.3,3.0,3.0,3.0,2.41,0.245,Beaten by the pace last start; Declining deep in prep,1.0,no,,

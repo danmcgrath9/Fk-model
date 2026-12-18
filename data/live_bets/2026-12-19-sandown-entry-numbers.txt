@@ -23,7 +23,7 @@
 2|8|Gazerati|False|False
 2|6|Till Queen|False|False
 2|11|Loft Vega|False|False
-2|10|Kings Reflection|False|False
+2|10|Kings Reflection|False|True
 2|5|Buthelezi|False|False
 3|2|Charterhouse|False|False
 3|10|Gregolimo|False|False
@@ -40,11 +40,12 @@
 4|7|Pickup|False|False
 4|8|Silk'n'deal|False|False
 4|3|Duke Of Sutherland|False|False
-4|1|In Eutopia|False|False
+4|1|In Eutopia|False|True
 4|6|Opalite Dancer|False|False
+4|9|Volume|False|True
 4|5|Blingaling|False|False
 4|4|Darn Spicy|False|False
-4|2|Bronco|False|False
+4|2|Bronco|False|True
 5|3|Give It A Year|False|False
 5|8|Oceans Blue|False|False
 5|2|Stakes|False|False
@@ -81,7 +82,7 @@
 8|2|Lucky Lucky Boom|False|False
 8|5|Swoboda|False|False
 8|10|Front Page Edition|False|False
-8|9|Celestial Blue|False|False
+8|9|Celestial Blue|False|True
 8|7|Aston|False|False
 8|8|Nitro Sonic|False|False
 8|6|Tornado Valley|False|False
@@ -100,6 +101,7 @@
 10|8|Husk|False|False
 10|15|Sussex Duchess|False|False
 10|3|Sergeant Major|False|False
+10|10|Wingsandpropellers|False|True
 10|11|Big Sexy|False|False
 10|5|Sought After|False|False
 10|7|Hot Statement|False|False

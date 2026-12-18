@@ -25,12 +25,12 @@
 4, Mogao, 0, 0
 4, Miss Belajo, 0, 0
 4, Passio, 0, 0
-5, Anything But, SCR
+5, Anything But, 0, 0
 5, Citaleon, 0, 0
 5, Annoy'en One, 0, 0
 5, Incantata, 0, 0
 5, Midivani, 0, 0
-5, Up To Me, SCR
+5, Up To Me, 0, 0
 5, Italian Informant, 0, 0
 5, Belriah, 0, 0
 5, Irresistible Sir, 0, 0
