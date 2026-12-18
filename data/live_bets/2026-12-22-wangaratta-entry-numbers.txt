@@ -9,7 +9,6 @@
 1|10|Nic The Treasure|False|False
 1|11|Our Last Award|False|False
 1|8|Kurah|False|False
-1|2|Just Released|False|False
 1|13|Tiffany|False|False
 2|10|Red Goshawk|False|False
 2|1|Admire France|False|False
@@ -112,7 +111,6 @@
 8|9|Moonbird|False|False
 8|16|Ginger Sweet|True|False
 8|17|Enigmatise|True|False
-8|13|Strummer|False|False
 8|3|Forrest Gump|False|False
 8|2|En Flique|False|False
 8|4|Lots To Love|False|False

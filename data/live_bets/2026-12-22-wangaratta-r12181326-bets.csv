@@ -1,0 +1,10 @@
+race,race_id,horse,plan,price,price_now,open,fk_open,tab_open,model_price,value,angles,stake,hurdle,result,returned
+1,WANG_221226_1,Snow Surge,top_pick,0.0,0.0,0.0,,,5.05,-1.0,Blinkers first time; EARLY ONLY: bet near the open,1.0,no,,
+2,WANG_221226_2,Locard,top_pick,0.0,0.0,0.0,,,3.47,-1.0,Already run to today's class; Above the field in all three sections,1.0,no,,
+3,WANG_221226_3,Lady Of Power,top_pick,0.0,0.0,0.0,,,2.27,-1.0,Already run to today's class; Class drop (rating),1.0,no,,
+4,WANG_221226_4,Deal Done Fast,top_pick,0.0,0.0,0.0,,,1.75,-1.0,,1.0,no,,
+5,WANG_221226_5,Set Me Free,top_pick,0.0,0.0,0.0,,,5.62,-1.0,Already run to today's class,1.0,no,,
+6,WANG_221226_6,Perfect Night,top_pick,0.0,0.0,0.0,,,3.8,-1.0,Class drop (rating),1.0,no,,
+7,WANG_221226_7,Blaze Away,top_pick,0.0,0.0,0.0,,,5.52,-1.0,,1.0,no,,
+8,WANG_221226_8,Olatunde,top_pick,0.0,0.0,0.0,,,5.86,-1.0,Already run to today's class,1.0,no,,
+9,WANG_221226_9,Unobscured,top_pick,0.0,0.0,0.0,,,3.47,-1.0,,1.0,no,,

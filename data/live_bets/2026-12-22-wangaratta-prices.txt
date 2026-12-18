@@ -1,4 +1,4 @@
-# Wangaratta Tue 22 Dec, official going, final fields; no market yet; PROVISIONAL: 34 runners without a rider
+# Wangaratta Tue 22 Dec, official going, final fields; no market yet; PROVISIONAL: 32 runners without a rider
 1, Celestial Honor, 0, 0
 1, Brazen Bold, 0, 0
 1, My Lumenessa, 0, 0
@@ -10,7 +10,6 @@
 1, Nic The Treasure, 0, 0
 1, Our Last Award, 0, 0
 1, Kurah, 0, 0
-1, Just Released, 0, 0
 1, Tiffany, 0, 0
 2, Red Goshawk, 0, 0
 2, Admire France, 0, 0
@@ -113,7 +112,6 @@
 8, Moonbird, 0, 0
 8, Ginger Sweet, SCR
 8, Enigmatise, SCR
-8, Strummer, 0, 0
 8, Forrest Gump, 0, 0
 8, En Flique, 0, 0
 8, Lots To Love, 0, 0
