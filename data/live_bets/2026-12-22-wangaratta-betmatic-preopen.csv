@@ -23,13 +23,13 @@ date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollar
 2026-12-22,Wangaratta,3,,13,Lady Of Power,WIN,4.00,13.58,5.27,264,1 of 3,5.27u,2.26,
 2026-12-22,Wangaratta,3,,13,Lady Of Power,WIN,4.00,13.58,0.93,46,2 of 3,6.20u,2.26,
 2026-12-22,Wangaratta,3,,13,Lady Of Power,WIN,4.98,13.58,3.80,190,3 of 3,10.00u,2.26,opens $4.98+ (2.2x ours): stake doubled
-2026-12-22,Wangaratta,4,,1,Deal Done Fast,WIN,2.04,3.99,7.39,370,1 of 3,7.39u,1.75,opens under $4: edge 1.15
-2026-12-22,Wangaratta,4,,1,Deal Done Fast,WIN,2.55,3.99,1.37,68,2 of 3,8.76u,1.75,opens under $4: edge 1.15
-2026-12-22,Wangaratta,4,,1,Deal Done Fast,WIN,3.84,3.99,1.24,62,3 of 3,10.00u,1.75,opens under $4: edge 1.15; opens $3.84+ (2.2x ours): stake doubled
-2026-12-22,Wangaratta,4,,1,Deal Done Fast,WIN,4.00,10.47,10.00,500,1 of 1,10.00u,1.75,opens $4.00+ (2.2x ours): stake doubled
-2026-12-22,Wangaratta,4,,6,Fiorente Charm,WIN,7.81,35.64,1.53,76,1 of 3,1.53u,5.94,
-2026-12-22,Wangaratta,4,,6,Fiorente Charm,WIN,9.76,35.64,0.35,18,2 of 3,1.88u,5.94,
-2026-12-22,Wangaratta,4,,6,Fiorente Charm,WIN,13.07,35.64,1.88,94,3 of 3,3.76u,5.94,opens $13.07+ (2.2x ours): stake doubled
+2026-12-22,Wangaratta,4,,1,Deal Done Fast,WIN,2.04,3.99,7.44,372,1 of 3,7.44u,1.74,opens under $4: edge 1.15
+2026-12-22,Wangaratta,4,,1,Deal Done Fast,WIN,2.55,3.99,1.36,68,2 of 3,8.80u,1.74,opens under $4: edge 1.15
+2026-12-22,Wangaratta,4,,1,Deal Done Fast,WIN,3.84,3.99,1.20,60,3 of 3,10.00u,1.74,opens under $4: edge 1.15; opens $3.84+ (2.2x ours): stake doubled
+2026-12-22,Wangaratta,4,,1,Deal Done Fast,WIN,4.00,10.45,10.00,500,1 of 1,10.00u,1.74,opens $4.00+ (2.2x ours): stake doubled
+2026-12-22,Wangaratta,4,,6,Fiorente Charm,WIN,7.80,35.58,1.53,76,1 of 3,1.53u,5.93,
+2026-12-22,Wangaratta,4,,6,Fiorente Charm,WIN,9.75,35.58,0.35,18,2 of 3,1.88u,5.93,
+2026-12-22,Wangaratta,4,,6,Fiorente Charm,WIN,13.05,35.58,1.88,94,3 of 3,3.76u,5.93,opens $13.05+ (2.2x ours): stake doubled
 2026-12-22,Wangaratta,5,,12,Creusa,WIN,12.60,56.18,0.91,46,1 of 2,0.91u,9.36,
 2026-12-22,Wangaratta,5,,12,Creusa,WIN,15.75,56.18,0.21,10,2 of 2,1.12u,9.36,
 2026-12-22,Wangaratta,5,,8,Julep,WIN,13.58,60.32,0.84,42,1 of 2,0.84u,10.05,
@@ -42,8 +42,8 @@ date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollar
 2026-12-22,Wangaratta,5,,10,Snakeinthegrass,WIN,9.37,42.37,1.25,62,1 of 3,1.25u,7.06,
 2026-12-22,Wangaratta,5,,10,Snakeinthegrass,WIN,11.71,42.37,0.29,14,2 of 3,1.54u,7.06,
 2026-12-22,Wangaratta,5,,10,Snakeinthegrass,WIN,15.54,42.37,1.54,77,3 of 3,3.08u,7.06,opens $15.54+ (2.2x ours): stake doubled
-2026-12-22,Wangaratta,5,,7,Vizie,WIN,12.61,56.22,0.91,46,1 of 2,0.91u,9.37,
-2026-12-22,Wangaratta,5,,7,Vizie,WIN,15.76,56.22,0.21,10,2 of 2,1.12u,9.37,
+2026-12-22,Wangaratta,5,,7,Vizie,WIN,12.61,56.21,0.91,46,1 of 2,0.91u,9.37,
+2026-12-22,Wangaratta,5,,7,Vizie,WIN,15.76,56.21,0.21,10,2 of 2,1.12u,9.37,
 2026-12-22,Wangaratta,6,,10,Gold Bijoux,WIN,7.83,35.72,1.52,76,1 of 3,1.52u,5.95,
 2026-12-22,Wangaratta,6,,10,Gold Bijoux,WIN,9.79,35.72,0.35,18,2 of 3,1.87u,5.95,
 2026-12-22,Wangaratta,6,,10,Gold Bijoux,WIN,13.10,35.72,1.87,94,3 of 3,3.74u,5.95,opens $13.10+ (2.2x ours): stake doubled
@@ -63,14 +63,14 @@ date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollar
 2026-12-22,Wangaratta,7,,4,Brazenga,WIN,9.29,42.04,1.26,63,1 of 3,1.26u,7.01,
 2026-12-22,Wangaratta,7,,4,Brazenga,WIN,11.61,42.04,0.30,15,2 of 3,1.56u,7.01,
 2026-12-22,Wangaratta,7,,4,Brazenga,WIN,15.42,42.04,1.56,78,3 of 3,3.12u,7.01,opens $15.42+ (2.2x ours): stake doubled
-2026-12-22,Wangaratta,7,,12,More Highs On Me,WIN,16.10,70.91,0.70,35,1 of 2,0.70u,11.82,
-2026-12-22,Wangaratta,7,,12,More Highs On Me,WIN,20.12,70.91,0.17,8,2 of 2,0.87u,11.82,
-2026-12-22,Wangaratta,7,,2,Pee Plater,WIN,18.27,79.97,0.61,30,1 of 2,0.61u,13.33,
-2026-12-22,Wangaratta,7,,2,Pee Plater,WIN,22.84,79.97,0.15,8,2 of 2,0.76u,13.33,
-2026-12-22,Wangaratta,7,,1,Share The Music,WIN,12.56,55.99,0.91,46,1 of 2,0.91u,9.33,
-2026-12-22,Wangaratta,7,,1,Share The Music,WIN,15.70,55.99,0.22,11,2 of 2,1.13u,9.33,
-2026-12-22,Wangaratta,7,,8,Super Scholar,WIN,13.23,58.83,0.86,43,1 of 2,0.86u,9.80,
-2026-12-22,Wangaratta,7,,8,Super Scholar,WIN,16.54,58.83,0.21,10,2 of 2,1.07u,9.80,
+2026-12-22,Wangaratta,7,,12,More Highs On Me,WIN,16.10,70.90,0.70,35,1 of 2,0.70u,11.82,
+2026-12-22,Wangaratta,7,,12,More Highs On Me,WIN,20.12,70.90,0.17,8,2 of 2,0.87u,11.82,
+2026-12-22,Wangaratta,7,,2,Pee Plater,WIN,18.27,79.96,0.61,30,1 of 2,0.61u,13.33,
+2026-12-22,Wangaratta,7,,2,Pee Plater,WIN,22.84,79.96,0.15,8,2 of 2,0.76u,13.33,
+2026-12-22,Wangaratta,7,,1,Share The Music,WIN,12.56,55.98,0.91,46,1 of 2,0.91u,9.33,
+2026-12-22,Wangaratta,7,,1,Share The Music,WIN,15.70,55.98,0.22,11,2 of 2,1.13u,9.33,
+2026-12-22,Wangaratta,7,,8,Super Scholar,WIN,13.24,58.88,0.86,43,1 of 2,0.86u,9.81,
+2026-12-22,Wangaratta,7,,8,Super Scholar,WIN,16.55,58.88,0.21,10,2 of 2,1.07u,9.81,
 2026-12-22,Wangaratta,8,,2,En Flique,WIN,15.21,67.19,0.74,37,1 of 2,0.74u,11.20,
 2026-12-22,Wangaratta,8,,2,En Flique,WIN,19.01,67.19,0.18,9,2 of 2,0.92u,11.20,
 2026-12-22,Wangaratta,8,,3,Forrest Gump,WIN,19.26,84.08,0.58,29,1 of 2,0.58u,14.01,
@@ -88,8 +88,8 @@ date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollar
 2026-12-22,Wangaratta,8,,5,Olatunde,WIN,9.24,41.83,1.27,64,1 of 3,1.27u,6.97,
 2026-12-22,Wangaratta,8,,5,Olatunde,WIN,11.55,41.83,0.29,14,2 of 3,1.56u,6.97,
 2026-12-22,Wangaratta,8,,5,Olatunde,WIN,15.34,41.83,1.56,78,3 of 3,3.12u,6.97,opens $15.34+ (2.2x ours): stake doubled
-2026-12-22,Wangaratta,9,,10,Brilliant Beagle,WIN,19.40,84.68,0.58,29,1 of 2,0.58u,14.11,
-2026-12-22,Wangaratta,9,,10,Brilliant Beagle,WIN,24.25,84.68,0.14,7,2 of 2,0.72u,14.11,
+2026-12-22,Wangaratta,9,,10,Brilliant Beagle,WIN,19.40,84.69,0.58,29,1 of 2,0.58u,14.11,
+2026-12-22,Wangaratta,9,,10,Brilliant Beagle,WIN,24.25,84.69,0.14,7,2 of 2,0.72u,14.11,
 2026-12-22,Wangaratta,9,,6,Cumboogle,WIN,15.62,68.89,0.72,36,1 of 2,0.72u,11.48,
 2026-12-22,Wangaratta,9,,6,Cumboogle,WIN,19.52,68.89,0.18,9,2 of 2,0.90u,11.48,
 2026-12-22,Wangaratta,9,,8,Queue Jumper,WIN,20.09,87.55,0.56,28,1 of 2,0.56u,14.59,
