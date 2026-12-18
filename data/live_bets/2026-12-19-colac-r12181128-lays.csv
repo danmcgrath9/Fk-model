@@ -1,0 +1,75 @@
+race,horse,ours,lay_if_bsp_at_least,lay_if_bsp_at_most,price_now,note,band
+1,Top Speed,3.85,8.00,12,0,,8-12
+1,Top Speed,3.85,15.00,40,0,,15-40
+1,Trojan King,7.07,11.32,12,0,,8-12
+1,Trojan King,7.07,15.00,40,0,,15-40
+1,Menzies Creek,7.28,11.64,12,0,,8-12
+1,Menzies Creek,7.28,15.00,40,0,,15-40
+1,Hansa Danca,8.10,15.00,40,0,,15-40
+1,Sorting Hat,9.54,15.00,40,0,first starter: excluded,15-40
+1,Prestige Erick,11.86,17.79,40,0,,15-40
+1,Tagalong Withus,17.96,26.94,40,0,first starter: excluded,15-40
+2,Flaming Phoenix,3.17,8.00,12,0,,8-12
+2,Flaming Phoenix,3.17,15.00,40,0,,15-40
+2,Chestnut Teal,4.03,8.00,12,0,,8-12
+2,Chestnut Teal,4.03,15.00,40,0,,15-40
+2,Iftihar,5.66,9.06,12,0,,8-12
+2,Iftihar,5.66,15.00,40,0,,15-40
+2,Wanted Enuff,14.26,21.39,40,0,,15-40
+2,Miracle Margie,17.16,25.74,40,0,first starter: excluded,15-40
+2,Imamagnus,17.25,25.87,40,0,,15-40
+3,Wavelets,2.59,8.00,12,0,,8-12
+3,Wavelets,2.59,15.00,40,0,,15-40
+3,Sophia's Legacy,3.96,8.00,12,0,,8-12
+3,Sophia's Legacy,3.96,15.00,40,0,,15-40
+3,Ambisaam,11.36,17.04,40,0,,15-40
+3,Mo Mo's Choise,13.62,20.44,40,0,,15-40
+3,Trigger Warning,15.62,23.43,40,0,,15-40
+3,Market Warrior,22.29,33.44,40,0,,15-40
+4,Bakersbend,4.97,8.00,12,0,,8-12
+4,Bakersbend,4.97,15.00,40,0,,15-40
+4,Tipsy Gypsy,5.66,9.05,12,0,,8-12
+4,Tipsy Gypsy,5.66,15.00,40,0,,15-40
+4,Bertrand,6.46,10.34,12,0,,8-12
+4,Bertrand,6.46,15.00,40,0,,15-40
+4,Trinity's D'oro,6.69,10.70,12,0,,8-12
+4,Trinity's D'oro,6.69,15.00,40,0,,15-40
+4,Real Alliance,11.71,17.57,40,0,,15-40
+4,Dane On Tour,13.36,20.04,40,0,,15-40
+4,Shrewsbury Road,17.12,25.67,40,0,,15-40
+4,Fashion Fighter,20.34,30.51,40,0,,15-40
+5,Al's Diemen,4.94,8.00,12,0,,8-12
+5,Al's Diemen,4.94,15.00,40,0,,15-40
+5,Chantra,9.65,15.00,40,0,,15-40
+5,Aseventy Seven,9.73,15.00,40,0,,15-40
+5,Cachink,10.50,15.75,40,0,,15-40
+5,Haaland,10.79,16.18,40,0,,15-40
+5,Phoenician,13.25,19.88,40,0,,15-40
+5,Nightynight,14.63,21.95,40,0,,15-40
+5,Wolves' Den,14.66,21.98,40,0,,15-40
+5,Up And Under,19.07,28.60,40,0,,15-40
+5,Hoodys Horse,19.55,29.32,40,0,,15-40
+5,Dirty Robber,20.02,30.03,40,0,,15-40
+5,Parkrun,26.65,39.98,40,0,,15-40
+6,Altruist,4.11,8.00,12,0,,8-12
+6,Altruist,4.11,15.00,40,0,,15-40
+6,Francine,6.59,10.54,12,0,,8-12
+6,Francine,6.59,15.00,40,0,,15-40
+6,World Action,7.86,15.00,40,0,,15-40
+6,Flying Straz,10.54,15.80,40,0,,15-40
+6,Frose,15.34,23.01,40,0,,15-40
+6,Emerald Court,16.43,24.64,40,0,,15-40
+6,Kamchatka,18.84,28.25,40,0,,15-40
+6,American Russ,19.47,29.20,40,0,,15-40
+6,Alpinova,20.07,30.11,40,0,,15-40
+6,Here's To Jane,20.81,31.22,40,0,,15-40
+6,The Crusader,23.47,35.21,40,0,,15-40
+7,Becauseyou're Mine,2.26,8.00,12,0,,8-12
+7,Becauseyou're Mine,2.26,15.00,40,0,,15-40
+7,Ravens Bay,6.66,10.65,12,0,,8-12
+7,Ravens Bay,6.66,15.00,40,0,,15-40
+7,Brazen Fling,13.28,19.92,40,0,,15-40
+7,Bruzani,14.34,21.51,40,0,,15-40
+7,Flux,16.01,24.01,40,0,,15-40
+7,Sweet City Dancer,21.41,32.11,40,0,,15-40
+7,Turnaquid,26.14,39.21,40,0,,15-40
