@@ -11,7 +11,6 @@
 1|5|Vivid Legend|False|False
 2|8|King Alla|False|False
 2|10|Final Quarter|False|False
-2|9|Tulchan|False|False
 2|7|Blue Typhoon|False|False
 2|6|Bertrand|False|False
 2|1|Boggy Creek Boys|False|False
@@ -24,7 +23,6 @@
 3|1|Hard Hitter|False|False
 3|14|Precious Alicia|True|False
 3|15|Singapore Splash|True|False
-3|7|Chasing Atlantis|False|False
 3|8|Heiress To A Dream|False|False
 3|2|Inthepink|False|False
 3|4|Mysterious Master|False|False
