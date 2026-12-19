@@ -30,6 +30,9 @@ on:
       tag:
         description: 'a resend of a day already on BetMatic (eg b): its labels carry the tag and it keeps its own ledger, so cancel with the same tag touches only it'
         default: ''
+      round:
+        description: 'round every stake to the nearest multiple of this many dollars (eg 5; blank = whole dollars)'
+        default: ''
 
 permissions:
   contents: read
@@ -51,6 +54,7 @@ jobs:
       UNIT: ${{ github.event.inputs.unit }}
       DRY: ${{ github.event.inputs.dry_run }}
       TAG: ${{ github.event.inputs.tag }}
+      ROUND: ${{ github.event.inputs.round }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -92,7 +96,7 @@ jobs:
               # $0.01, while the money and the running bot are on a second session of the same TAB account, so TAB
               # skipped every order aimed at the stored one. The target is the TAB session whose bot is running.
               python betmatic/betmatic_send.py send "$O" --code Greyhounds --quiet --unit "$UNIT" \
-                --session running ${TAG:+--tag "$TAG"} $SEND ;;
+                --session running ${TAG:+--tag "$TAG"} ${ROUND:+--round "$ROUND"} $SEND ;;
             cancel)
               G="$L/sheet_${DAY}-betmatic${TAG:+-$TAG}-ledger.csv"
               [ -f "$G" ] || { echo "No ledger for $DAY: nothing this job sent to cancel"; exit 1; }

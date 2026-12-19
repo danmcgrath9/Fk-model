@@ -144,7 +144,7 @@ def send(a):
     bets, step = [], {}
     for o in rows:
         k = (o["race"], o["number"]); step[k] = step.get(k, 0) + 1
-        stake = round(float(o["stake_units"]) * a.unit)
+        stake = whole_stake(float(o["stake_units"]) * a.unit, getattr(a, "round_to", 0))
         if stake < 1:
             continue
         bets.append((label(o, step[k], getattr(a, "tag", ""), a.code), o, {
@@ -168,7 +168,8 @@ def send(a):
 
     def count(kind):
         tally[kind] = tally.get(kind, 0) + 1
-    print(f"{len(bets)} bets, ${total:,} if every one fired, unit ${a.unit}")
+    print(f"{len(bets)} bets, ${total:,} if every one fired, unit ${a.unit}"
+          + (f", stakes rounded to ${a.round_to:g}" if getattr(a, "round_to", 0) else ""))
     # dry run (21 Oct 2026): logs in and checks every bet against BetMatic's race schedule too (venue, race, the
     # number at that name), so a dry run proves the order would land on the right horse; it only stops short of posting
     bm = BM()
@@ -491,6 +492,15 @@ def scheduled(a):
               f"tracks {', '.join(sorted(g['comps'])) or '?'}, market-open orders {g['open']}, fired {g['fired']}")
 
 
+def whole_stake(dollars: float, step: float = 0) -> int:
+    """The stake in whole dollars; with a step (20 Dec 2026, greyhound band sheets: the founder asked how to keep a
+    winning account open, and odd Kelly amounts like $57, $34 and $47 read as a staking plan), rounded to the nearest
+    multiple of the step instead. Half-way rounds to the even multiple, as Python's round does."""
+    if step and step > 0:
+        return int(step * round(dollars / step))
+    return round(dollars)
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(); sp = ap.add_subparsers(dest="cmd", required=True)
     sp.add_parser("check")
@@ -505,6 +515,7 @@ if __name__ == "__main__":
     s.add_argument("--send", action="store_true")
     s.add_argument("--code", default="Galloping", choices=["Galloping", "Greyhounds", "Harness"], help="BetMatic's race code")
     s.add_argument("--quiet", action="store_true", help="counts only in the output (greyhound sheets: the logs are public)")
+    s.add_argument("--round", dest="round_to", type=float, default=0, help="round every stake to the nearest multiple of this many dollars (eg 5); 0 = whole dollars")
     c = sp.add_parser("cancel"); c.add_argument("ledger"); c.add_argument("--race"); c.add_argument("--number"); c.add_argument("--send", action="store_true")
     t = sp.add_parser("status"); t.add_argument("ledger")
     pn = sp.add_parser("pending"); pn.add_argument("ledger")
