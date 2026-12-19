@@ -1738,3 +1738,19 @@ Sat 14 Nov is priced by the model with no hand shade for the leader bias.
 - Rules (paper at Betfair SP) on the day: held-on-backtest rules +15.27u (15 bets, 6 won); the rest +19.82u (45 bets,
   7 won); all rules +35.09u.
 - Running record: since live (9 Oct) +573.73u (338 bets, 71 won, 690.78u staked, ROI +83%, +$28,686 at $50).
+
+## Saturday 19 Dec Colac, Sandown and Woolamai settled (Form King results, Sun 20 Dec 5:14am)
+- Open book: 6 bets (and one void), 2 won, 15.01u staked, +12.96u (+$648 at $50), 4 of 6 beat Betfair SP (price/BSP
+  1.21x). Colac (sheet r12171626) +16.49u: R2 Iftihar 1.70u at $7.50 late scratching, void; R3 Wavelets $3.40 (BSP
+  $4.44) 3rd, -4.04u; R5 Al's Diemen $7 (BSP $4.10) WON, +11.22u; R5 Phoenician $19 (BSP $12.06) 6th, -0.61u; R7
+  Becauseyou're Mine $3 (BSP $2.00) WON, +9.92u. Sandown (sent sheet r12161227, restored in fec49f52) -3.53u: R6 Our
+  Justify $7 (BSP $4.28) 6th, -1.80u; R9 Bel Mezyaan $6.50 (BSP $7.26) 2nd, -1.73u. Woolamai: no bets at the open.
+- BetMatic (its own status): Colac asked $5,639, TAB took $0 (no placement on any order). Sandown asked $4,066, TAB
+  took $0 (the orders failed on the TAB balance being below the minimum stake). Woolamai: nothing sent (not in
+  BetMatic's schedule). Real money $0.
+- Cards: no-Mercer (card_sat19_plain_open + card_sat19colac_plain_open) 7 bets, 2 won, Iftihar void, +12.96u. Mercer
+  (card_sat19_mercer_now + card_sat19colac_mercer_now) +3.00u (Al's Diemen at $3.40, Becauseyou're Mine at $2.35).
+- The 9am bets: none. Old rule's list: Colac R7 Becauseyou're Mine at $2.30, $769 to win $1,000, WON, +$1,000 a bookie.
+  Back book: Sandown R9 Rosa Aotearoa (BSP fav $4.20, ours $7.52) 4th, -1.00u; Woolamai has no Betfair SP, not settled.
+- Rules (paper at Betfair SP) on the day: held-on-backtest rules -0.31u (8 bets, 1 won); the rest -48.42u (47 bets,
+  5 won). Since live (9 Oct) the open book is 344 bets, 73 won, 705.79u staked, +586.69u (+$29,334), ROI +83%.

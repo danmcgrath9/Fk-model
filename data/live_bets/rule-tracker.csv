@@ -2236,3 +2236,58 @@ date,meeting,rule,side,race,horse,ours,open,bsp,won,units,late_scr
 2026-12-18,yarra-glen,B35firm,BACK,9,Barnage,9.58,8.75,4.7,1,3.404,0
 2026-12-18,yarra-glen,B47firm,BACK,9,Barnage,9.58,8.75,4.7,1,3.404,0
 2026-12-18,yarra-glen,B47x16,BACK,9,Barnage,9.58,8.75,4.7,1,3.404,0
+2026-12-19,colac,L812firm,LAY,1,Parak,17.42,17.0,11.26,0,0.92,0
+2026-12-19,colac,L812x16,LAY,1,Hansa Danca,4.38,5.75,9.2,0,0.92,0
+2026-12-19,colac,L1215drift,LAY,2,Wanted Enuff,11.67,6.5,12.79,0,0.92,1
+2026-12-19,colac,L2540drift2,LAY,4,Shrewsbury Road,17.11,13.0,32.0,1,-31.0,0
+2026-12-19,colac,L1540x15,LAY,4,Shrewsbury Road,17.11,13.0,32.0,1,-31.0,0
+2026-12-19,colac,B35firm,BACK,4,Bertrand,6.83,6.5,3.6,0,-1.0,0
+2026-12-19,colac,L1215drift,LAY,4,Trinity's D'oro,6.9,6.0,12.5,0,0.92,0
+2026-12-19,colac,L2540drift2,LAY,5,Parkrun,22.38,15.0,36.06,0,0.92,0
+2026-12-19,colac,L1540x15,LAY,5,Parkrun,22.38,15.0,36.06,0,0.92,0
+2026-12-19,colac,L1215drift,LAY,5,Wolves' Den,11.97,6.5,13.0,0,0.92,0
+2026-12-19,colac,L812firm,LAY,5,Dirty Robber,16.12,20.0,11.44,0,0.92,0
+2026-12-19,colac,L1540x15,LAY,5,Haaland,9.04,5.5,18.0,0,0.92,0
+2026-12-19,colac,L1540x15,LAY,5,Cachink,8.97,9.5,20.42,0,0.92,0
+2026-12-19,colac,B35firm,BACK,5,Al's Diemen,4.38,6.25,4.1,1,2.852,0
+2026-12-19,colac,B47firm,BACK,5,Al's Diemen,4.38,6.25,4.1,1,2.852,0
+2026-12-19,colac,L1215drift,LAY,6,Francine,6.54,8.25,12.72,0,0.92,0
+2026-12-19,colac,L1540x15,LAY,7,Flux,15.99,16.0,31.18,0,0.92,1
+2026-12-19,colac,L2540drift2,LAY,7,Bruzani,14.01,5.0,34.0,0,0.92,1
+2026-12-19,colac,L1540x15,LAY,7,Bruzani,14.01,5.0,34.0,0,0.92,1
+2026-12-19,colac,L2540drift2,LAY,7,Brazen Fling,12.91,10.0,32.0,0,0.92,1
+2026-12-19,colac,L1540x15,LAY,7,Brazen Fling,12.91,10.0,32.0,0,0.92,1
+2026-12-19,colac,L2540drift2,LAY,7,Turnaquid,24.81,10.0,29.0,0,0.92,1
+2026-12-19,sandown,L1215drift,LAY,1,Skippers Canyon,9.05,7.0,12.43,0,0.92,0
+2026-12-19,sandown,L1215drift,LAY,1,Make It Sweet,14.31,9.25,12.05,0,0.92,0
+2026-12-19,sandown,L1540x15,LAY,1,Alexander Thegreat,15.62,41.0,29.0,0,0.92,0
+2026-12-19,sandown,L2540drift2,LAY,1,Coco Jen,23.86,10.0,31.16,0,0.92,0
+2026-12-19,sandown,L812firm,LAY,1,Revolver,10.32,13.0,8.0,0,0.92,0
+2026-12-19,sandown,L2540worse,LAY,1,Flag Flyer,54.74,41.0,32.0,0,0.92,0
+2026-12-19,sandown,L1540x15,LAY,10,Highland Harley,16.61,24.5,31.99,0,0.92,0
+2026-12-19,sandown,L2540drift2,LAY,2,Chicago Blues,30.5,15.0,34.82,0,0.92,0
+2026-12-19,sandown,L2540drift2,LAY,2,Mometz,26.1,9.0,31.09,0,0.92,0
+2026-12-19,sandown,L2540drift2,LAY,2,Buthelezi,21.03,8.5,27.07,0,0.92,0
+2026-12-19,sandown,L1540x15,LAY,2,Till Queen,14.23,18.0,22.2,0,0.92,0
+2026-12-19,sandown,L2540worse,LAY,2,Itsukushima,60.72,21.0,32.0,0,0.92,0
+2026-12-19,sandown,L1215drift,LAY,3,Two Wolves,12.19,8.5,12.49,0,0.92,0
+2026-12-19,sandown,L1215drift,LAY,5,Stakes,14.37,4.4,12.76,1,-11.76,0
+2026-12-19,sandown,L812x16,LAY,5,Oceans Blue,6.56,5.75,11.96,0,0.92,0
+2026-12-19,sandown,L1540x15,LAY,5,Sunbliss,6.58,8.5,17.5,0,0.92,0
+2026-12-19,sandown,B35firm,BACK,6,Our Justify,4.32,7.0,4.28,0,-1.0,0
+2026-12-19,sandown,B47firm,BACK,6,Our Justify,4.32,7.0,4.28,0,-1.0,0
+2026-12-19,sandown,L1215drift,LAY,6,Davida,6.21,7.0,13.5,0,0.92,0
+2026-12-19,sandown,L1540x15,LAY,6,Regal Tycoon,10.56,9.5,19.32,0,0.92,0
+2026-12-19,sandown,L1540x15,LAY,6,La Belle Grande,13.39,17.0,27.0,0,0.92,0
+2026-12-19,sandown,L2540drift2,LAY,7,Salsa Fellow,10.79,9.5,25.0,0,0.92,0
+2026-12-19,sandown,L1540x15,LAY,7,Salsa Fellow,10.79,9.5,25.0,0,0.92,0
+2026-12-19,sandown,L1215drift,LAY,7,Desert Whisper,6.06,7.25,14.0,0,0.92,0
+2026-12-19,sandown,L1215drift,LAY,7,Major Share,11.47,8.75,13.31,1,-12.31,0
+2026-12-19,sandown,L812x16,LAY,7,Behaviour,7.26,6.75,11.96,0,0.92,0
+2026-12-19,sandown,B47x16,BACK,7,Tennessee Spirit,7.33,3.7,4.27,0,-1.0,0
+2026-12-19,sandown,L1540x15,LAY,7,Chinqui,11.36,22.0,27.66,0,0.92,0
+2026-12-19,sandown,L1215drift,LAY,8,Front Page Edition,17.74,10.0,13.75,0,0.92,0
+2026-12-19,sandown,B47x16,BACK,8,Aston,11.38,5.5,6.8,0,-1.0,0
+2026-12-19,sandown,L1540x15,LAY,8,Farcited,11.58,14.0,22.52,0,0.92,0
+2026-12-19,sandown,BfavX16,BACK,9,Rosa Aotearoa,7.52,4.3,4.2,0,-1.0,0
+2026-12-19,sandown,B47x16,BACK,9,Rosa Aotearoa,7.52,4.3,4.2,0,-1.0,0
