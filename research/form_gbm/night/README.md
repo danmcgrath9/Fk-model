@@ -610,3 +610,22 @@ More liquidity multiplies an edge; it does not make one.
 - We hold no Betfair volumes, so the BSP pools for a Victorian country race are not measured here. A large SP back
   order shortens the BSP it is settled at and a large SP lay lengthens it, so the stakes above would also eat into
   their own edge. Betfair's own data (the planned API key) is the way to measure it.
+
+### 3.19 The four price-only rules flip at January 2026, when Form King's open changed (20 Dec 2026; bsp_rules_saturday.py)
+Founder, 20 Dec: "I think these rules are working long term", then "we have proof, I'm fine with it". The same "open"
+field fills every runner in every month, but its character steps in January 2026: the opening book's median goes from
+1.13-1.19 (Jul-Dec 2025) to 1.17-1.24 (Dec 1.163, Jan 1.211, Feb 1.244), the median open/BSP from 0.73-0.79 to
+0.68-0.73, runners drifting 2x+ from 24-32% to 29-35%, and the open's winner log loss behind BSP from +0.08-0.13 to
++0.12-0.19: a wider, earlier or different book. The four rules that read only the open and BSP flip at the same month
+(winners against BSP's expected):
+| rule | Jul-Dec 25 | Jan-2 Jun 26 (untouched) | 3 Jun-9 Nov 26 |
+|---|---|---|---|
+| Lay $25-$40, drifted 2x | 24 v 19.6 | 15 v 19.3 | 11 v 20.1 |
+| Lay $8-$12, firmed 1.5x | 45 v 34.6 | 21 v 27.8 | 24 v 31.9 |
+| Lay $12-$15, drifted 1.25x | 60 v 52.5 | 36 v 44.6 | 35 v 40.0 |
+| Back $4-$7, firmed 1.5x | 87 v 104.1 | 90 v 82.7 | 112 v 92.4 |
+On 2026-style opens all four have held in both 2026 periods and live (2026 leaving out the chosen months: +181.5u,
++117.8u, +108.4u, +63.7u). They join the "Held" table in the settle message from 20 Dec. Cutting Saturdays helps none
+of them (bsp_rules_saturday.py). The cause of the step is inferred from the numbers, not confirmed by Form King; the
+live open since 2 Dec is the longer of Form King's open and TAB's first price. The three model-price rules (the $15-$40
+and $8-$12 lays against ours, the BSP-favourite back) stay "Didn't hold".
