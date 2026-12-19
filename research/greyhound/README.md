@@ -10231,6 +10231,7 @@ published November, so there is no BSP yet.
 | 15 Dec | 49788262424 | 36 | 36 | 29 | 6 | 6 | 1 | 2.53 | 8.60 | -4.34 | 0 | 0 | 0 | 0 |
 | 16 Dec | 50032173155 | 50 | 50 | 29 | 5 | 5 | 2 | 2.18 | 8.67 | -0.42 | 0 | 0 | 2, 0, -2.00 (-100.0%) | 0 |
 | 17 Dec | 50271854558 | 49 | 49 | 36 | 7 | 7 | 2 | 2.36 | 9.28 | +6.06 | 0 | 1 | 2, 0, -2.00 (-100.0%) | 1, 0, -1.00 (-100.0%) |
+| 18 Dec | 50471706532 | 48 | 48 | 37 | 5 | 5 | 3 | 1.79 | 6.56 | +0.87 | 0 | 1 | 6, 0, -6.00 (-100.0%) | 3, 0, -3.00 (-100.0%) |
 
 All four 15 Nov bets opened shorter on TAB than GRV's evening price (TAB at 24% to 49% of it) and below the card's own
 blended price, the same pattern as the first nine nights. Two won, at TAB's first price less the deduction: +5.77
@@ -10549,12 +10550,22 @@ R3), which won at $4.40, +4.18 units at 1.23, from a market TAB opened at 5:54pm
 corrected blend made two bets at 1.1x, Mepunga Power (Sandown Park R3) and Scott Salish (Shepparton R1, from a market
 opened before the card), and one at 1.2x, Mepunga Power; all lost, -2.00 and -1.00.
 
-The card as sent so far, 6 Nov to 17 Dec: 300 bets, 298 settled (one refund, one void), 107 winners against 119.65
-expected at the prices taken (A/E 0.89), 664.53 units staked, -38.82 units won (-5.8% at the card's units, -9.6% flat),
--22.47 at the best first price of three. The rule at TAB's open has made two bets, Black Boss on 13 Dec, lost 1.59 units,
-and Scott Enigma on 17 Dec, won 4.18, +2.59 together, both from markets TAB opened before the card. The corrected blend
-so far: 67 bets at 1.1x (19 won, +42.80 units) and 26 at 1.2x (7 won, +16.50), each day as first scored; Blue Storm's
-+5.00 at both, Black Boss's -1.00 at both and Scott Salish's -1.00 at 1.1x are in those totals and came from markets
-TAB opened before the card.
+Five 18 Dec bets on the card as sent, three won: +0.87 units on 6.56 staked (+13.3% at the card's units, +92.6% flat),
++0.96 at the best first price of three. Stojanovic (Geelong R3) won at TAB's first $2.00, +1.80 at 1.89 units after a 5c
+deduction, Mumma Easy (Geelong R6) at $3.50, +1.20 at 0.51 units after a 6c deduction, and Paw Unity (Geelong R12) at
+$4.40, +1.57 at 0.47 units after a 2c deduction; two lost, Demi Devere (Bendigo R7) at $2.50 and 2.89 units, and Mini
+Easy (Healesville R10) at $2.90 and 0.80 units. The card was made at about 10:52pm on 17 Dec, and TAB opened the
+meetings on race morning, between 6:41am (Healesville) and 8:46am (Sale), after it, so all five could have been taken
+at their first price. None was still 1.3x the card's blended price at TAB's first price. The rule at TAB's open made
+its third bet, Big Darryl (Healesville R5), which lost at $4.80, -0.74 units, from a market TAB opened at 6:47am, after
+the card. The corrected blend made six bets at 1.1x and three at 1.2x, and all lost, -6.00 and -3.00.
+
+The card as sent so far, 6 Nov to 18 Dec: 305 bets, 303 settled (one refund, one void), 110 winners against 121.44
+expected at the prices taken (A/E 0.91), 671.09 units staked, -37.95 units won (-5.7% at the card's units, -7.9% flat),
+-21.51 at the best first price of three. The rule at TAB's open has made three bets, Black Boss 13 Dec -1.59, Scott
+Enigma 17 Dec +4.18 and Big Darryl 18 Dec -0.74, +1.85 together; the first two came from markets TAB opened before the
+card. The corrected blend so far: 73 bets at 1.1x (19 won, +36.80 units) and 29 at 1.2x (7 won, +13.50), each day as
+first scored; Blue Storm's +5.00 and Black Boss's -1.00 at both and Scott Salish's -1.00 at 1.1x are in those totals
+and came from markets TAB opened before the card.
 
 Results go here as they come in.
