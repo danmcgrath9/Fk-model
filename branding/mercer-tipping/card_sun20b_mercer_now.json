@@ -1,0 +1,63 @@
+{
+ "day": "Sunday",
+ "date": "20 Dec",
+ "footer": "Win bets.",
+ "brand": true,
+ "prices_as_at": "2026-12-20T07:43",
+ "meetings": [
+  {
+   "name": "Horsham",
+   "note": "",
+   "bets": [
+    {
+     "race": 6,
+     "time": "4:35PM",
+     "horse": "Turn Up The Night",
+     "price": "$5",
+     "units": "0.72u"
+    }
+   ]
+  },
+  {
+   "name": "Moe",
+   "note": "",
+   "bets": [
+    {
+     "race": 1,
+     "time": "1:20PM",
+     "horse": "Brighthill",
+     "price": "$5",
+     "units": "1.69u"
+    },
+    {
+     "race": 3,
+     "time": "2:30PM",
+     "horse": "Scentrique",
+     "price": "$4.40",
+     "units": "2.52u"
+    },
+    {
+     "race": 3,
+     "time": "2:30PM",
+     "horse": "Grey Flyer",
+     "price": "$7",
+     "units": "1.19u"
+    },
+    {
+     "race": 7,
+     "time": "4:50PM",
+     "horse": "Madesian",
+     "price": "$17",
+     "units": "0.77u"
+    },
+    {
+     "race": 8,
+     "time": "5:25PM",
+     "horse": "Tower Bridge",
+     "price": "$7",
+     "units": "1.33u"
+    }
+   ]
+  }
+ ]
+}

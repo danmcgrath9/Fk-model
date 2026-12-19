@@ -1,0 +1,64 @@
+{
+ "day": "Tuesday",
+ "date": "22 Dec",
+ "footer": "Win bets.",
+ "brand": true,
+ "prices_as_at": "2026-12-20T07:45",
+ "meetings": [
+  {
+   "name": "Wangaratta",
+   "note": "",
+   "bets": [
+    {
+     "race": 1,
+     "time": "1:00PM",
+     "horse": "Tiffany",
+     "price": "$5",
+     "units": "4.08u"
+    },
+    {
+     "race": 3,
+     "time": "2:00PM",
+     "horse": "Lady Of Power",
+     "price": "$2",
+     "units": "4.82u"
+    },
+    {
+     "race": 6,
+     "time": "3:30PM",
+     "horse": "Vaderlee",
+     "price": "$6.50",
+     "units": "3.20u"
+    },
+    {
+     "race": 7,
+     "time": "4:00PM",
+     "horse": "Blaze Away",
+     "price": "$6",
+     "units": "4.32u"
+    },
+    {
+     "race": 7,
+     "time": "4:00PM",
+     "horse": "Super Scholar",
+     "price": "$13",
+     "units": "0.89u"
+    },
+    {
+     "race": 8,
+     "time": "4:30PM",
+     "horse": "Olatunde",
+     "price": "$5",
+     "units": "1.27u"
+    },
+    {
+     "race": 9,
+     "time": "5:00PM",
+     "horse": "Queue Jumper",
+     "price": "$26",
+     "units": "0.69u"
+    }
+   ]
+  }
+ ]
+}
