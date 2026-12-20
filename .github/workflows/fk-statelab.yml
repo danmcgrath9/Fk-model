@@ -63,6 +63,16 @@ jobs:
           bash -c "$LAB_RUN" > "$GITHUB_WORKSPACE/out.md" 2>&1
           echo "status=$?" >> "$GITHUB_OUTPUT"
           cat "$GITHUB_WORKSPACE/out.md" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Keep the model's prices
+        # the walk-forward chances only (one number a runner, no names, no market prices), so a rule can be re-scored
+        # without training again
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: statelab-prices-${{ github.run_id }}
+          path: research/form_gbm/out/wf_*.npy
+          if-no-files-found: ignore
+          retention-days: 14
       - name: Keep the output
         if: always()
         env:
