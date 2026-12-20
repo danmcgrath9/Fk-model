@@ -9033,8 +9033,9 @@ most a few units a month by the corrected BSP, nothing realised, and it is fadin
 would need. The card's best stays Test 88's fit at TAB's first price, 2-point margin, under $15, a quarter of Kelly.
 Nothing changes the card.
 
-More money now needs more races. The same Topaz key covers every state and Betfair's ANZ files carry their BSPs;
-Betwatch would need a pull for each state. Whether to backtest NSW is the founder's call.
+More money now needs more races. Topaz holds every state and Betfair's ANZ files carry their BSPs, but GRV approved
+our Topaz key for Victoria only: no other state's Topaz data is pulled until GRV says yes (founder, 20 Dec 2026: "we
+don't have permission yet"). Test 112 measured the other states' TAB opens with Betwatch and Betfair alone.
 
 ## Test 92: the edge TAB cannot limit, at midday (18 Nov 2026, gh topaz run 44201947355, `topaz_round74.py`)
 
@@ -10096,7 +10097,8 @@ What it means: in total the other states' ceiling is 2.02 times Victoria's. Vict
 17.4 corrected BSP units a month (Test 98), so a model as good elsewhere would make about 35 more units a month:
 NSW 14.9, QLD 9.3, SA 5.1, WA 3.7, TAS 1.6, NT 0.5. That assumes the form is as informative outside Victoria. Building it
 needs the other states' Topaz form, and GRV approved our key for Victoria only, so that is the founder's call. The
-model is not tested on any other state, and nothing changes the card.
+model is not tested on any other state, and nothing changes the card. The founder confirmed on 20 Dec 2026 that we do
+not have GRV's permission for the other states yet: no other state's Topaz data is pulled until we do.
 
 ## The band sheet, live: BetMatic orders for TAB's open, set the night before (20 Nov 2026, `topaz_sheet.py`, `gh-betmatic-sheet.yml`)
 
