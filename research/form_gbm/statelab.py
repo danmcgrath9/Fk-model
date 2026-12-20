@@ -107,3 +107,20 @@ def table(D, p, B=None, title=""):
         if not hm.any(): continue
         m = (bd >= lo) & (bd < hi); st = B[m, 1].sum(); pl = B[m, 3].sum()
         print(f"| {nmw} | {len(np.unique(D['race_idx'][hm]))} | {kl(D, p, hm):.4f} | {logloss(D, p, hm):.4f} | {m.sum()} | {st:.1f}u | {pl:+.1f}u | {pl/max(st,1e-9):+.1%} |", flush=True)
+
+
+def month_cuts(first="2026-01-01", last="2026-12-01"):
+    y, m = int(first[:4]), int(first[5:7]); out = []
+    while f"{y}-{m:02d}-01" <= last:
+        out.append(f"{y}-{m:02d}-01"); m += 1
+        if m == 13: y, m = y + 1, 1
+    return out
+
+def month_table(D, p, B=None, title=""):
+    """One row per calendar month, plus the running total, so a trend (or the lack of one) can be seen."""
+    date = np.asarray(D["date"]).astype(str)[D["race_idx"]]; B = bets(D, p) if B is None else B
+    bd = date[B[:, 0].astype(int)]; won = (np.asarray(D["finish"], float) == 1)[B[:, 0].astype(int)]; run = 0.0
+    print(f"\n{title}\n| month | races | KL to BSP | bets | winners | staked | profit | ROI | running profit |\n|---|---|---|---|---|---|---|---|---|")
+    for mo in sorted(set(d[:7] for d in date[np.isfinite(p)])):
+        hm = np.char.startswith(date, mo) & np.isfinite(p); m = np.char.startswith(bd, mo); st = B[m, 1].sum(); pl = B[m, 3].sum(); run += pl
+        print(f"| {mo} | {len(np.unique(D['race_idx'][hm]))} | {kl(D, p, hm):.4f} | {m.sum()} | {int(won[m].sum())} | {st:.1f}u | {pl:+.1f}u | {pl/max(st,1e-9):+.1%} | {run:+.1f}u |", flush=True)
