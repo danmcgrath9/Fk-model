@@ -24,7 +24,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'watch (poll until 8:20am Melbourne, keep the paper ledger) or once (price the day as it stands)'
+        description: 'watch (poll until 8:20am Melbourne, keep the paper ledger), settle (settle the days before `day` and keep the ledger, no watch: for a night run after midnight) or once (price the day as it stands)'
         default: 'watch'
       day:
         description: 'YYYY-MM-DD in Melbourne (blank = today)'
