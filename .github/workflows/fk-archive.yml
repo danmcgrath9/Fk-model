@@ -13,8 +13,8 @@ on:
         description: 'Google Drive file id of the zip (the file must be shared as anyone-with-the-link)'
         required: true
       password:
-        description: 'zip password (masked in the log)'
-        required: true
+        description: 'zip password (masked in the log); leave blank to use the FK_ARCHIVE_PASSWORD secret'
+        required: false
       script:
         description: 'script under scripts/ to run with the unzipped folder as its first argument'
         default: 'archive_inspect.py'
@@ -36,7 +36,9 @@ jobs:
       DATABASE_URL: ${{ secrets.FK_DATABASE_URL }}
     steps:
       - name: Mask the password
-        run: echo "::add-mask::${{ github.event.inputs.password }}"
+        env:
+          ZIPPW: ${{ github.event.inputs.password || secrets.FK_ARCHIVE_PASSWORD }}
+        run: echo "::add-mask::$ZIPPW"
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
@@ -46,7 +48,7 @@ jobs:
       - run: pip install -r requirements.txt gdown
       - name: Download and unzip
         env:
-          ZIPPW: ${{ github.event.inputs.password }}
+          ZIPPW: ${{ github.event.inputs.password || secrets.FK_ARCHIVE_PASSWORD }}
         run: |
           # every line of this step goes into out.md too, so a failure is readable from the experiments branch
           set -o pipefail
