@@ -1,0 +1,73 @@
+name: fk state lab
+
+# Read-only: runs the per-state test scripts (research/form_gbm/t_state_*.py, t_ownstate.py) on a dataset branch written
+# by fk export, so a state's model can be tested and tuned on a runner instead of one machine (21 Dec 2026). No Form King
+# calls, no database, nothing committed to main. Only totals are printed (never a runner's price); the output is kept on
+# the "experiments" branch.
+
+on:
+  workflow_dispatch:
+    inputs:
+      branch:
+        description: 'dataset branch from fk export (e.g. datasets-qld)'
+        default: 'datasets-qld'
+      tag:
+        description: 'short name the scripts use for the dataset (ds/TAG.npz)'
+        default: 'qld'
+      run:
+        description: 'command line(s) run in research/form_gbm'
+        default: 'python t_state_walk.py qld && python t_state_break.py qld'
+
+permissions:
+  contents: write
+
+jobs:
+  lab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      PYTHONUNBUFFERED: '1'
+      DS_BRANCH: ${{ github.event.inputs.branch }}
+      DS_TAG: ${{ github.event.inputs.tag }}
+      LAB_RUN: ${{ github.event.inputs.run }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - run: |
+          pip install -r requirements.txt
+          pip install lightgbm
+      - name: Fetch the dataset
+        run: |
+          git fetch -q --depth 1 origin "+$DS_BRANCH:refs/remotes/origin/$DS_BRANCH"
+          mkdir -p research/form_gbm/ds research/form_gbm/out
+          git show "origin/$DS_BRANCH:model_ds.npz" > "research/form_gbm/ds/$DS_TAG.npz"
+          # lab.py reads ds/model_ds.npz when it is imported; the state's own file stands in, nothing else is read from it
+          cp "research/form_gbm/ds/$DS_TAG.npz" research/form_gbm/ds/model_ds.npz
+          ls -la research/form_gbm/ds
+      - name: Run
+        id: run
+        working-directory: research/form_gbm
+        run: |
+          set +e
+          bash -c "$LAB_RUN" > "$GITHUB_WORKSPACE/out.md" 2>&1
+          echo "status=$?" >> "$GITHUB_OUTPUT"
+          cat "$GITHUB_WORKSPACE/out.md" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Keep the output
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          NAME="$(date -u +%Y-%m-%dT%H%MZ)-statelab-$DS_TAG-${{ github.run_id }}.md"
+          REMOTE="https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          for try in 1 2 3; do
+            rm -rf /tmp/exp && { git clone -q --depth 1 --branch experiments "$REMOTE" /tmp/exp 2>/dev/null || { mkdir /tmp/exp && cd /tmp/exp && git init -q -b experiments; }; }
+            cd /tmp/exp && git config user.name "fk state lab" && git config user.email "actions@users.noreply.github.com"
+            { echo "run: $LAB_RUN"; echo; cat "$GITHUB_WORKSPACE/out.md"; } > "$NAME" && git add -A && git commit -q -m "$NAME" && git push -q "$REMOTE" experiments && break
+            sleep $((RANDOM % 20 + 5))
+          done
+          echo "kept as $NAME"
+          test "${{ steps.run.outputs.status }}" = "0"
