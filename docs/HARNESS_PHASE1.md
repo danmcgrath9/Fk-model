@@ -625,5 +625,5 @@ was downloaded**: no other state's terms allow it the way Racing Queensland's pe
 | SA | None official found. harness.org.au/sa is RISE's site (no copying without approval); trotsguide.com.au did not resolve; Racing and Sports (rsn.net.au) prints only a leader's last 600m | - | **No source** |
 
 So Racing Queensland remains the only state whose sectionals can be held under its own terms. The route to the rest is
-the one already open: RISE (emailed 25 Oct and 4 Dec, no reply yet), or a written request to HRNSW, RWWA and Tasracing
+the one already open: RISE (emailed 25 Oct and followed up since; no reply yet), or a written request to HRNSW, RWWA and Tasracing
 for personal-use access.
