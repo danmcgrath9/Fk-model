@@ -10061,6 +10061,43 @@ month, and taking it needs a watcher on GRV's scratchings every morning, betting
 +14.5% is luck on top (A/E 1.110). The dogs already backed at the open do better at the new price (+8.5%) but are the
 same dogs; the open bet at TAB's first price less the deduction is still better (+12.5%). Not worth building for now.
 
+## Test 112: TAB's first price in every state, against BSP, no model (20 Dec 2026, gh betwatch runs 50558644995 and 50562683136, `states_open.py`)
+
+Founder: "What would our theoretical edge be with other states", then "Yep do it". The open model's edge is TAB's first
+price. Before asking GRV for the other states' form, this checks with no model whether TAB's first price outside
+Victoria is as far from the final price. Betwatch pulled every state's greyhound races, December 2025 to November
+2026 (`gh betwatch` mode=pull, locations=Australia, 43 minutes; cache `betwatch-Australia-G-`). They were joined to
+Betfair's free ANZ files by date and name: 318,809 runners, no state disagreements. A race counts when every runner
+that ran has a TAB first price and a BSP, it has 4+ runners and it has one winner.
+
+| state | races | TAB's first price: median Melbourne time / hours before the jump | TAB's opening book | log loss: TAB first / BSP / gap | ceiling at 1.3x: bets a month, by BSP per bet, units a month (realised) | units a month per 100 races |
+|---|---|---|---|---|---|---|
+| VIC | 14,399 | 7:25 / 10.5 | 1.341 | 1.5916 / 1.5022 / +0.0894 | 338, +57.7%, +194.9 (+182.6) | 16.2 |
+| NSW | 13,182 | 7:24 / 12.1 | 1.337 | 1.5549 / 1.4771 / +0.0778 | 277, +60.4%, +167.1 (+176.8) | 15.2 |
+| QLD | 7,937 | 7:29 / 10.7 | 1.355 | 1.5325 / 1.4374 / +0.0951 | 168, +61.7%, +104.0 (+112.9) | 15.7 |
+| SA | 4,271 | 7:25 / 7.9 | 1.290 | 1.3342 / 1.2445 / +0.0896 | 95, +60.7%, +57.6 (+50.1) | 16.2 |
+| WA | 3,215 | 7:22 / 14.9 | 1.338 | 1.5458 / 1.4437 / +0.1021 | 73, +55.9%, +40.9 (+42.8) | 15.3 |
+| TAS | 1,433 | 7:24 / 12.5 | 1.352 | 1.4687 / 1.3896 / +0.0791 | 29, +60.2%, +17.7 (+21.2) | 14.8 |
+| NT | 563 | 7:34 / 13.1 | 1.298 | 1.4190 / 1.3497 / +0.0693 | 10, +62.5%, +6.1 (+5.2) | 13.0 |
+
+The ceiling backs every runner under $15 whose TAB first price is at least 1.3 times its fair BSP (BSP's chance
+normalised to 100% a race), 1 unit flat. It knows the BSP at the open, so it is a scale, not a strategy. At 1.1x the
+other states' ceilings sum to 1.98 times Victoria's (560.4 units a month against 283.2). Every state is positive in
+every one of the twelve months.
+
+What it shows:
+- **TAB opens every state the same way.** The first price lands about 7:25am Melbourne in all seven states, with a
+  book of about 134%, and only 1% to 6% of races open the day before.
+- **The softness is about the same everywhere.** Per race, the ceiling is 91% to 100% of Victoria's in NSW, QLD, SA,
+  WA and TAS. NSW's open is a little sharper (log-loss gap 0.078 against 0.089); QLD's and WA's are a little softer.
+- **Realised matches BSP's verdict in every state.** BSP is a fair judge outside Victoria too.
+
+What it means: in total the other states' ceiling is 2.02 times Victoria's. Victoria's open model makes about
+17.4 corrected BSP units a month (Test 98), so a model as good elsewhere would make about 35 more units a month:
+NSW 14.9, QLD 9.3, SA 5.1, WA 3.7, TAS 1.6, NT 0.5. That assumes the form is as informative outside Victoria. Building it
+needs the other states' Topaz form, and GRV approved our key for Victoria only, so that is the founder's call. The
+model is not tested on any other state, and nothing changes the card.
+
 ## The band sheet, live: BetMatic orders for TAB's open, set the night before (20 Nov 2026, `topaz_sheet.py`, `gh-betmatic-sheet.yml`)
 
 Founder, on 20 Nov: "We need to create like a betmatic sheet to bet before open". This puts Test 101's sheet on the
