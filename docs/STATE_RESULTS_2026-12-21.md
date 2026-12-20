@@ -30,15 +30,24 @@ How to rerun any of it is at the bottom.
 
 Under the 3x ceiling the same table totalled +9,666u at +27.8%.
 
-## Full recipe so far (6x ceiling, 2026)
+## Full recipe (6x ceiling, 2026)
 
-| state | test model | full recipe | months up | holdout KL |
-|---|---|---|---|---|
-| QLD | +1,466u (+19.0%) | +1,689u (+23.1%) | 12/12 | 0.0843 |
-| NT | +210u (+78.1%, 8 months) | +198u (+49.5%, 12 months) | 10/12 | 0.0688 |
-| TAS | -17u (-3.9%) | +67u (+13.7%) | 7/12 | 0.0862 |
+| state | test model | full recipe, yardstick | full recipe, its own rule | months up | holdout KL |
+|---|---|---|---|---|---|
+| QLD | +1,466u (+19.0%) | +1,689u (+23.1%) | edge x1.0: +1,730u (+26.8%), 3,094 bets | 12/12 | 0.0843 |
+| WA | +930u (+28.1%) | +1,048u (+33.0%) | edge x1.0: +1,068u (+39.9%), 1,198 bets | 12/12 | 0.0784 |
+| SA | +84u (+4.6%) | +111u (+6.4%) | no Morphettville, rated to $10: +250u (+24.8%), 495 bets | 8/12 | 0.0891 |
+| NT | +210u (+78.1%, 8 months) | +198u (+49.5%) | edge x1.1: +243u (+112%), 100 bets | 9/12 | 0.0688 |
+| TAS | -17u (-3.9%) | +67u (+13.7%) | nothing held | 7/12 | 0.0862 |
 
-TAS is not proven: February alone made +107u and the second half lost 27u. NSW, SA and WA were still training.
+- QLD and WA: in the half-against-half check the yardstick did as well as the picked rule, so edge x1.0 is a trim, not
+  a discovery.
+- SA: the no-Morphettville rule was found on the test versions and held on the full recipe, a different model on the
+  same races: up in all four windows (+53 / +90 / +105 / +2), lost in 1.9% of race-day resamples against 21% for
+  every track. October lost 68u across all SA tracks.
+- TAS is not proven: February alone made +107u, the second half lost 27u, and it loses in about a quarter of
+  resamples.
+- NSW's full recipe was still training when this was written.
 
 ## Each state's own rule (test models)
 
@@ -62,6 +71,7 @@ TAS is not proven: February alone made +107u and the second half lost 27u. NSW, 
   still trained on the one state): no gain in VIC, NSW, QLD, WA, SA, NT or TAS.
 - **Model settings**: ten or eleven settings screened in QLD, SA, TAS and NT; none beat the standard one beyond noise.
 - **Retraining every month** instead of four times a year: no gain in QLD.
+- **Training SA longer with more seeds** (5 seeds, 8000 rounds against 3 and 4000): KL 0.0971 to 0.0966, nothing.
 
 ## Betfair SP rules (the ten in track_rules.py), 2026, 1u at BSP, 8% commission
 
