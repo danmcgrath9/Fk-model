@@ -60,3 +60,23 @@ and froze the data from 1 Jul 2025 for point-in-time use (lws and exp pre-race s
   faster). Measure it on each state's first price run.
 - Gap: the archive ends the day before it is produced, so the sooner the daily pull starts after it, the smaller the
   gap. A gap is filled with fk backtest (state input) at about 2 credits a race.
+
+## Dry run of another state's pricer (21 Dec 2026)
+Cairns, Sun 20 Dec, priced end to end on `challenger-QLD` in under 3 minutes: 50 runners, every race's chances sum to
+1, top picks in line with the market. Plumbing only: the meeting was inside the model's training set, no bets, nothing
+committed. How:
+1. `fk state inputs` (state, dates): `price_inputs.py --state` from the database only, no credits, to the
+   `pricing-states` branch (never the live `pricing` branch).
+2. A model folder built the way `pipeline/rebuild_model.sh` builds Victoria's, from `origin/models:challenger-QLD/`
+   (gunzip, dataset to `ds/`, `late_feats.py`). The QLD trees take the same 809 inputs as the live name list.
+3. `mkfields.py` on the meeting's `entry_numbers.md`, then
+   `FK_MODEL_DIR=<folder> LOUT=<test dir> run_meeting.sh PREFIX g1 day.npz` (stops before the order sheet).
+
+Still to do before a state can be priced for bets (each needs the founder's word):
+- A pull the day before. The other states are pulled at 11:45am on race day, after their markets have opened; the
+  rule bets the open. About 22 credits a meeting (1 list + 5 speedmaps + 2 a race).
+- The state's own rule in the order sheet. `betmatic_orders.py` holds Victoria's (its metro set, its edge). The tested
+  rules are in docs/STATE_RESULTS_2026-12-21.md.
+- `price_run.py`, `meeting.sh` and `pricemtg.sh` read one model folder (`$S/model`); they need the folder as a setting.
+- A retrain schedule per state (the nightly one is Victoria only), from a refreshed dataset branch.
+- Rain: `track_forecast.py` has Victorian coordinates only, so the Soft rule never fires elsewhere.
