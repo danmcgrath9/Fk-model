@@ -3,14 +3,15 @@ you fucking kidding, the run takes an hour? Thats way to fkn long"). The hour wa
 twelve fk-experiment runs one at a time (about a minute and a half each, almost all of it the runner starting), then
 four exports one after another. This does the reading part of all of that inside one runner.
 
-    python scripts/price_inputs.py OUTDIR DATE[,DATE...] [--all]
+    python scripts/price_inputs.py OUTDIR DATE[,DATE...] [--all] [--state QLD]
 
 For each date: meeting_status.py once, then for every Victorian meeting that has no order sheet yet
 (data/live_bets/<date>-<track>-betmatic-preopen.csv; --all takes them all): scratchings.py, entry_numbers.py,
 race_times.py, fluc_meeting.py and track_forecast.py, each into OUTDIR/<meeting id>/<name>.md, the scripts run side by
 side. Then the day's races exported once (export_dataset.py --date, the official going) into
 OUTDIR/upcoming-<date>.npz; the pricer cuts each meeting out of it by track. OUTDIR/index.tsv lists the meetings:
-date, meeting id, track, sheet prefix, new (1) or already on a sheet (0). DB and history files only: no credits."""
+date, meeting id, track, sheet prefix, new (1) or already on a sheet (0). DB and history files only: no credits.
+--state (21 Dec 2026) reads ONE other state's meetings instead; without it this is Victoria, exactly as before."""
 from __future__ import annotations
 
 import concurrent.futures as cf
@@ -57,12 +58,15 @@ def run(args: list[str], out: Path, timeout: int = 600) -> str:
 
 def main() -> None:
     outdir = Path(sys.argv[1]); dates = sys.argv[2].split(","); take_all = "--all" in sys.argv[3:]
+    state = sys.argv[sys.argv.index("--state") + 1].upper() if "--state" in sys.argv[3:] else "VIC"
+    if not re.fullmatch(r"[A-Z]{2,3}", state):
+        sys.exit(f"one state per run, never a list: '{state}'")
     outdir.mkdir(parents=True, exist_ok=True)
     with psycopg.connect(os.environ["DATABASE_URL"].strip()) as c:
         meets = c.execute("""select m.meeting_date::text, m.meeting_id, m.track, count(r.race_id)
                              from fk.meetings m left join fk.races r using (meeting_id)
-                             where m.state = 'VIC' and m.meeting_date = any(%s::date[])
-                             group by 1, 2, 3 order by 1, 2""", (dates,)).fetchall()
+                             where m.state = %s and m.meeting_date = any(%s::date[])
+                             group by 1, 2, 3 order by 1, 2""", (state, dates)).fetchall()
     rows, jobs = [], []
     for d, mid, track, nr in meets:
         p = prefix(d, mid)
@@ -83,7 +87,7 @@ def main() -> None:
     new_dates = sorted({r[0] for r in rows if r[4] and r[5]})
     for d in new_dates:
         jobs.append((["scripts/meeting_status.py", d], outdir / f"meeting_status-{d}.md"))
-        jobs.append((["scripts/export_dataset.py", "--date", d, "--state", "VIC", "--out", str(outdir / f"upcoming-{d}.npz")],
+        jobs.append((["scripts/export_dataset.py", "--date", d, "--state", state, "--out", str(outdir / f"upcoming-{d}.npz")],
                      outdir / f"export-{d}.md"))
     with open(outdir / "index.tsv", "w") as fh:
         fh.write("date\tmeeting_id\ttrack\tprefix\tnew\traces\n")
