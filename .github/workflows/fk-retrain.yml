@@ -25,7 +25,9 @@ on:
         default: 'VIC'
 
 concurrency:
-  group: fk-retrain
+  # one run per state at a time; different states train side by side (21 Dec 2026). They all save to the models
+  # branch, so the save step re-clones and retries when another state pushed first.
+  group: fk-retrain-${{ github.event.inputs.state || 'VIC' }}
   cancel-in-progress: false
 
 permissions:
@@ -90,9 +92,10 @@ jobs:
           set -euo pipefail
           NEW=$(cat holdout.txt)
           REMOTE="https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
-          rm -rf /tmp/models && git clone -q --depth 1 --branch models "$REMOTE" /tmp/models
           RACES=$(python3 -c "import numpy as np; z=np.load('ds/model_ds.npz',allow_pickle=True); print(len(z['race_id']), max(z['date']))")
           LAST=$(python3 -c "import numpy as np; z=np.load('ds/model_ds.npz',allow_pickle=True); print(max(z['date']))")
+          for try in 1 2 3 4 5; do
+          rm -rf /tmp/models && git clone -q --depth 1 --branch models "$REMOTE" /tmp/models
           if [ "${PROMOTE:-no}" = "yes" ]; then DEST=/tmp/models; ROLE=live; else DEST=/tmp/models/challenger; ROLE=challenger; fi
           # 11 Nov 2026: another state's model is a challenger of its own, kept apart, and never promoted from here
           ST="${{ github.event.inputs.state || 'VIC' }}"
@@ -104,4 +107,8 @@ jobs:
           python3 -c "import json; json.dump({'role': '$ROLE', 'holdout_kl': $NEW, 'races': '$RACES', 'trained_through': '$LAST', 'trained_utc': '$(date -u +%Y-%m-%dT%H:%MZ)', 'note': 'holdout KL is a did-anything-break check, not a comparison with the live model'}, open('$DEST/metrics.json','w'), indent=1)"
           { echo "## Retrain"; echo "races (count, last date): $RACES"; echo "holdout KL to BSP: $NEW (a did-anything-break check; not comparable with the live model's figure)"; echo "saved as: $ROLE"; } | tee -a "$GITHUB_STEP_SUMMARY"
           cd /tmp/models && git config user.name "fk retrain" && git config user.email "actions@users.noreply.github.com"
-          git add -A && git commit -q -m "Model v5 retrained $(date -u +%Y-%m-%d) as $ROLE: trained through $LAST, holdout KL $NEW" && git push -q "$REMOTE" models
+          git add -A && git commit -q -m "Model v5 retrained $(date -u +%Y-%m-%d) as $ROLE: trained through $LAST, holdout KL $NEW"
+          if git push -q "$REMOTE" models; then cd "$GITHUB_WORKSPACE/research/form_gbm"; break; fi
+          echo "push refused (another state saved first), try $try"; cd "$GITHUB_WORKSPACE/research/form_gbm"; sleep $((RANDOM % 30 + 10))
+          if [ "$try" = 5 ]; then exit 1; fi
+          done
