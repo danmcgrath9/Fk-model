@@ -9,7 +9,7 @@ args = [a for a in sys.argv[2:] if a != "monthly"]; monthly = "monthly" in sys.a
 tag = sys.argv[1]; state = args[0].upper() if args else None
 D, F, nm, tag = L.build(f"ds/{sys.argv[1]}.npz", tag, state)
 rd = np.asarray(D["date"]).astype(str)
-print(f"{tag}: {D['n_races']} races {rd.min()} to {rd.max()}, {len(D['race_idx'])} runners, {F.shape[1]} inputs", flush=True)
+print(f"{tag}: {D['n_races']} races {min(rd)} to {max(rd)}, {len(D['race_idx'])} runners, {F.shape[1]} inputs", flush=True)
 allc = L.month_cuts() if monthly else L.CUTS4; name = "monthly" if monthly else "base"
 cuts = [c for c in allc if (rd < c).sum() >= 300]
 if not cuts: sys.exit(f"{tag}: under 300 races before every cut, too few for a model of its own")

@@ -48,6 +48,7 @@ def build(path, tag, state=None):
 
 def walk(D, F, nm, cuts, params=BASE, seeds=3, rounds=4000, evals=(4000,), label="", keep=None):
     """Each window (cut -> next cut) priced by a model trained on every race before the cut. Returns {rounds: p}."""
+    if os.environ.get("QUICK"): seeds, rounds = 1, 150      # smoke test of the plumbing only
     ri = D["race_idx"]; rdate = np.asarray(D["date"]).astype(str); date = rdate[ri]
     out = {r: np.full(len(ri), np.nan) for r in evals}
     for k, cut in enumerate(cuts):
@@ -58,7 +59,7 @@ def walk(D, F, nm, cuts, params=BASE, seeds=3, rounds=4000, evals=(4000,), label
         for s in range(seeds):
             t1 = time.time()
             bst, _ = lab.train(F, nm, train, D["q"], params=params, seed=s, fixed_rounds=rounds)
-            for r in evals: acc[r].append(np.log(b.softmax_races(bst.predict(F, num_iteration=r))))
+            for r in evals: acc[r].append(np.log(b.softmax_races(bst.predict(F, num_iteration=min(r, rounds)))))
             if keep is not None: keep.append((cut, s, bst))
             print(f"{label} cut {cut} ({len(train)} races) seed {s} {time.time()-t1:.0f}s", flush=True)
         for r in evals: out[r][win] = b.softmax_races(np.mean(acc[r], 0))[win]
