@@ -10271,6 +10271,7 @@ published November, so there is no BSP yet.
 | 16 Dec | 50032173155 | 50 | 50 | 29 | 5 | 5 | 2 | 2.18 | 8.67 | -0.42 | 0 | 0 | 2, 0, -2.00 (-100.0%) | 0 |
 | 17 Dec | 50271854558 | 49 | 49 | 36 | 7 | 7 | 2 | 2.36 | 9.28 | +6.06 | 0 | 1 | 2, 0, -2.00 (-100.0%) | 1, 0, -1.00 (-100.0%) |
 | 18 Dec | 50471706532 | 48 | 48 | 37 | 5 | 5 | 3 | 1.79 | 6.56 | +0.87 | 0 | 1 | 6, 0, -6.00 (-100.0%) | 3, 0, -3.00 (-100.0%) |
+| 19 Dec | 50609129724 | 24 | 24 | 5 | 7 | 7 | 3 | 2.28 | 19.53 | -4.31 | 2 | 0 | 0 | 0 |
 
 All four 15 Nov bets opened shorter on TAB than GRV's evening price (TAB at 24% to 49% of it) and below the card's own
 blended price, the same pattern as the first nine nights. Two won, at TAB's first price less the deduction: +5.77
@@ -10599,9 +10600,19 @@ at their first price. None was still 1.3x the card's blended price at TAB's firs
 its third bet, Big Darryl (Healesville R5), which lost at $4.80, -0.74 units, from a market TAB opened at 6:47am, after
 the card. The corrected blend made six bets at 1.1x and three at 1.2x, and all lost, -6.00 and -3.00.
 
-The card as sent so far, 6 Nov to 18 Dec: 305 bets, 303 settled (one refund, one void), 110 winners against 121.44
-expected at the prices taken (A/E 0.91), 671.09 units staked, -37.95 units won (-5.7% at the card's units, -7.9% flat),
--21.51 at the best first price of three. The rule at TAB's open has made three bets, Black Boss 13 Dec -1.59, Scott
+Seven 19 Dec bets on the card as sent, all at The Meadows, three won: -4.31 units on 19.53 staked (-22.1% at the
+card's units, +19.1% flat), -3.05 at the best first price of three. Paw Damon (R5) won at TAB's first $4.50, +2.20 at
+0.73 units after a 14c deduction, Paw Urla (R11) at $2.70, +2.99 at 4.00 units after a 56c deduction, and Kiwi Fred
+(R12) at $2.80, +3.25 at 2.05 units after a 12c deduction; four lost, Tarbhach (R10) at $2.50 and 1.71 units, and three
+more in R11: Lucky Spin at $31.00 and 3.04 units, Lakeview Rowdy at $9.00 and 4.00 units, and Oklahoma Bale at $4.80 and
+4.00 units. Four of the seven bets were in that one race, which carried a 56c deduction after a scratching. The card
+was made at about 10:41pm on 18 Dec, and TAB opened The Meadows from 7:22am on 19 Dec, after it, so all seven could
+have been taken at their first price. Lucky Spin and Lakeview Rowdy were still 1.3x the card's blended price at TAB's
+first price; both lost. The rule at TAB's open made no bet, and the corrected blend none.
+
+The card as sent so far, 6 Nov to 19 Dec: 312 bets, 310 settled (one refund, one void), 113 winners against 123.72
+expected at the prices taken (A/E 0.91), 690.62 units staked, -42.26 units won (-6.1% at the card's units, -7.3% flat),
+-24.56 at the best first price of three. The rule at TAB's open has made three bets, Black Boss 13 Dec -1.59, Scott
 Enigma 17 Dec +4.18 and Big Darryl 18 Dec -0.74, +1.85 together; the first two came from markets TAB opened before the
 card. The corrected blend so far: 73 bets at 1.1x (19 won, +36.80 units) and 29 at 1.2x (7 won, +13.50), each day as
 first scored; Blue Storm's +5.00 and Black Boss's -1.00 at both and Scott Salish's -1.00 at 1.1x are in those totals
