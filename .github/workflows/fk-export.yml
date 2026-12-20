@@ -69,12 +69,22 @@ jobs:
           # the other states (history-states release, from the archive) only when asked for: Victoria alone never
           # downloads them, so the Victorian export is exactly what it was
           if [ "${{ github.event.inputs.state || 'VIC' }}" != "VIC" ]; then scripts/fetch_history.sh history-states history_states; fi
+      - name: Swap space
+        # 21 Dec 2026: a state's export holds every race's form in memory at once; the all-states run and a
+        # five-state run both lost their runner (16 GB). Swap on the runner's disk lets a big state finish.
+        if: github.event.inputs.date == '' && (github.event.inputs.state || 'VIC') != 'VIC'
+        run: |
+          sudo fallocate -l 40G /swap_export && sudo chmod 600 /swap_export && sudo mkswap /swap_export >/dev/null && sudo swapon /swap_export
+          free -g | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Export
         if: github.event.inputs.date == ''
         run: |
           HIST=history
           [ -d history_states ] && HIST=history,history_states
+          ( while sleep 60; do echo "memory: $(free -m | awk 'NR==2{print "used "$3" MB"} NR==3{print "swap "$3" MB"}' | tr '\n' ' ')"; done ) &
+          MON=$!
           python scripts/export_dataset.py --state "${{ github.event.inputs.state || 'VIC' }}" --history "$HIST" --out /tmp/ds/model_ds.npz | tee -a "$GITHUB_STEP_SUMMARY"
+          kill $MON 2>/dev/null || true
       - name: Export a day's races
         if: github.event.inputs.date != ''
         run: |
