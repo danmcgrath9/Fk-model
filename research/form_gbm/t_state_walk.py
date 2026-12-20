@@ -17,4 +17,5 @@ out = L.walk(D, F, nm, cuts, seeds=3, rounds=4000, evals=(2000, 4000) if monthly
 for r, p in out.items():
     np.save(f"out/wf_{tag}_{name}_{r}.npy", p)
     if monthly: L.month_table(D, p, title=f"## {tag}: retrained every month, {r} rounds")
+    elif r == 4000: L.month_table(D, p, title=f"## {tag}: by month ({name} walk-forward, {r} rounds)")
     L.table(D, p, title=f"## {tag} walk-forward ({name}), {r} rounds")
