@@ -4,7 +4,7 @@ name: fk archive
 # input that is masked in the log), and run a script against it. The archive is kept as a private run artifact for
 # 7 days so later runs can reuse it without downloading again. Nothing from the archive is committed except the
 # script's own output on the `experiments` branch, and (scripts/archive_to_history.py) the other states' day files on
-# the history-states release.
+# the history-states release, which is a DRAFT release (racing data is never on a public release).
 
 on:
   workflow_dispatch:
@@ -21,6 +21,9 @@ on:
       args:
         description: 'extra arguments'
         default: ''
+      unzip:
+        description: 'yes = unzip the whole archive before the script; no = download only, for a zip too big for the runner (archive_to_history.py with args "--zip archive.zip" unzips it 20 days at a time)'
+        default: 'yes'
 
 permissions:
   contents: write
@@ -28,7 +31,7 @@ permissions:
 jobs:
   archive:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 240
     env:
       FK_SPEC_PATH: b2c-openapi.yaml
       FK_LEDGER: postgres
@@ -57,12 +60,18 @@ jobs:
             gdown "https://drive.google.com/uc?id=${{ github.event.inputs.drive_id }}" -O archive.zip 2>&1 | tail -5
             ls -la archive.zip
             sudo apt-get install -y p7zip-full >/dev/null 2>&1
-            7z x -y -p"$ZIPPW" -oarchive archive.zip 2>&1 | tail -5
-            du -sh archive; find archive -maxdepth 2 | grep -v "/meetings/" | head -40 || true; echo "meetings: $(ls archive/meetings | wc -l)"
+            if [ "${{ github.event.inputs.unzip || 'yes' }}" = "yes" ]; then
+              7z x -y -p"$ZIPPW" -oarchive archive.zip 2>&1 | tail -5
+              du -sh archive; find archive -maxdepth 2 | grep -v "/meetings/" | head -40 || true; echo "meetings: $(ls archive/meetings | wc -l)"
+            else
+              echo "not unzipped here: the script unzips it in parts"; df -h . | tail -1
+            fi
             echo '```'
           } 2>&1 | tee out.md
       - name: Run the script
         id: run
+        env:
+          ZIPPW: ${{ github.event.inputs.password || secrets.FK_ARCHIVE_PASSWORD }}
         run: |
           set +e
           python "scripts/${{ github.event.inputs.script }}" archive ${{ github.event.inputs.args }} >> out.md 2>&1
@@ -77,7 +86,7 @@ jobs:
           GH_REPO: ${{ github.repository }}
         run: |
           [ -d history_states ] || { echo "no history_states folder; nothing to upload"; exit 0; }
-          gh release view history-states >/dev/null 2>&1 || gh release create history-states --target main --latest=false \
+          gh release view history-states >/dev/null 2>&1 || gh release create history-states --draft --target main --latest=false \
             --title "Race history, other states" --notes "Other states' past days from Form King's archive, one compressed file per day (scripts/archive_to_history.py). Victoria stays on the history release. Do not delete."
           n=0
           for f in history_states/*.jsonl.gz; do
