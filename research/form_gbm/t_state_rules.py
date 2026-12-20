@@ -26,7 +26,7 @@ def stats(B):
 
 rules = {}
 for m in (0.95, 1.0, 1.1, 1.2, 1.3):
-    for c in (3.0, 5.0):
+    for c in (3.0, 5.0, 6.0):       # 6x is the live Victorian ceiling (12 Nov 2026); the yardstick rule here still has the older 3x
         B = L.bets(D, p, mult=m, cap=c); t = track[B[:, 0].astype(int)]
         for tn, ts in TR.items():
             rules[(m, c, tn)] = B if ts is None else B[np.isin(t, list(ts))]
