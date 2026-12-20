@@ -29,7 +29,7 @@ permissions:
 jobs:
   export:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 180
     env:
       FK_SPEC_PATH: b2c-openapi.yaml
       FK_LEDGER: postgres
