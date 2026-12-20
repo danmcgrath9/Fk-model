@@ -1754,3 +1754,18 @@ Sat 14 Nov is priced by the model with no hand shade for the leader bias.
   Back book: Sandown R9 Rosa Aotearoa (BSP fav $4.20, ours $7.52) 4th, -1.00u; Woolamai has no Betfair SP, not settled.
 - Rules (paper at Betfair SP) on the day: held-on-backtest rules -0.31u (8 bets, 1 won); the rest -48.42u (47 bets,
   5 won). Since live (9 Oct) the open book is 344 bets, 73 won, 705.79u staked, +586.69u (+$29,334), ROI +83%.
+
+## Sunday 20 Dec Horsham and Moe settled (Form King results, Mon 21 Dec 5:14am)
+- Open book: 6 bets, 1 won, 8.22u staked, +4.45u (+$223 at $50), 5 of 6 beat Betfair SP (price/BSP 1.62x). Horsham
+  (sheet r12182225) -0.72u: R6 Turn Up The Night $16 (BSP $4.88) 4th. Moe (sheet r12171525, the 3:25pm Thu sheet) +5.18u:
+  R1 Brighthill $7.50 (BSP $3.17) WON, +10.98u (a scratching in the race, TAB's deduction not in yet); R3 Scentrique
+  $5.50 (BSP $4.80) 3rd, -2.52u; R3 Grey Flyer $11 (BSP $11.51) 7th, -1.19u; R7 Madesian $26 (BSP $21) 2nd, -0.77u; R8
+  Tower Bridge $17 (BSP $7) 4th, -1.33u.
+- BetMatic (its own status): Horsham asked $5,977, TAB took $0 (orders failed on the TAB balance being below the
+  minimum stake). Moe asked $5,642, TAB took $0 (TAB skipped all 96 orders, "not in target sessions": sent Thu 17 Dec
+  to the session whose bot was off, before orders moved to the running session). Real money $0.
+- Cards: no-Mercer (card_sun20_plain_open) 6 bets, 1 won, +4.46u. Mercer (card_sun20b_mercer_now, prices at 7:43am)
+  +0.23u (Brighthill at $5).
+- The 9am bets: none. Back book: no backs on the newest sheet (r12200835).
+- Rules (paper at Betfair SP) on the day, in the 20 Dec split: held +8.88u (21 bets, 1 won); didn't hold +1.59u (11
+  bets, 1 won). Since live (9 Oct) the open book is 350 bets, 74 won, 714.01u staked, +591.14u (+$29,557), ROI +83%.

@@ -1,0 +1,72 @@
+## horsham-20261220: 71 entries
+R1 Belle Flamme             finish 1  SP 5.5  BSP 8.61
+R1 The Pallet Man           finish 2  SP 1.6  BSP 1.75
+R1 Moab                     finish 3  SP 3.6  BSP 4.1
+R1 Vivid Legend             finish 4  SP 17.0  BSP 28.0
+R1 Hopkins Star             finish 5  SP 101.0  BSP 352.84
+R1 Helichrysum              finish 6  SP 101.0  BSP 630.0
+R1 Freshwater Fox           finish 7  SP 21.0  BSP 40.0
+R1 Crackerofanight          finish 8  SP 81.0  BSP 225.35
+R1 Xiguous Equus            finish 9  SP 151.0  BSP 1000.0
+R2 Blue Typhoon             finish 1  SP 5.5  BSP 6.33
+R2 King Alla                finish 2  SP 2.9  BSP 3.08
+R2 The Cellist              finish 3  SP 2.45  BSP 3.12
+R2 Prince Iadora            finish 4  SP 21.0  BSP 32.3
+R2 Final Quarter            finish 5  SP 41.0  BSP 74.15
+R2 Boggy Creek Boys         finish 6  SP 7.5  BSP 9.55
+R2 Caledonian Summer        finish 7  SP 51.0  BSP 130.0
+R2 Tiger Fox                finish 8  SP 19.0  BSP 24.0
+R3 Hard Hitter              finish 1  SP 2.5  BSP 2.9
+R3 Mysterious Master        finish 2  SP 6.0  BSP 7.51
+R3 Tony's Pony              finish 3  SP 21.0  BSP 36.0
+R3 Lots Of Drama            finish 4  SP 21.0  BSP 35.8
+R3 Sidi Bou Said            finish 5  SP 2.5  BSP 3.07
+R3 Inthepink                finish 6  SP 14.0  BSP 15.5
+R3 Te Awam Utu              finish 7  SP 31.0  BSP 55.0
+R3 Heiress To A Dream       finish 8  SP 21.0  BSP 38.0
+R3 Norenson                 finish 9  SP 101.0  BSP 1000.0
+R4 Unclaimed                finish 1  SP 3.9  BSP 5.87
+R4 Enzo Charley             finish 2  SP 5.5  BSP 6.8
+R4 Overthinker              finish 3  SP 11.0  BSP 13.95
+R4 Saraya                   finish 4  SP 81.0  BSP 200.0
+R4 Gainsmont                finish 5  SP 41.0  BSP 83.57
+R4 Silver Tsar              finish 6  SP 2.7  BSP 2.72
+R4 Big Hero                 finish 7  SP 17.0  BSP 22.0
+R4 Malawi Man               finish 8  SP 101.0  BSP 275.45
+R4 Loyalty                  finish 9  SP 14.0  BSP 18.24
+R4 Veneto Street            finish 10  SP 21.0  BSP 35.48
+R4 Luna Doro                finish 11  SP 13.0  BSP 13.23
+R4 In For Fun               finish 12  SP 101.0  BSP 270.0
+R4 Sammie Ellen Boy         finish 13  SP 101.0  BSP 480.0
+R5 The Bantam               finish 1  SP 2.5  BSP 2.57
+R5 Hellish Lee              finish 2  SP 3.3  BSP 4.26
+R5 Foxiet                   finish 3  SP 8.5  BSP 11.5
+R5 Night Colours            finish 4  SP 51.0  BSP 76.93
+R5 Tyndrum Gold             finish 5  SP 18.0  BSP 21.12
+R5 Mickidamuzz              finish 6  SP 15.0  BSP 22.0
+R5 Hide Your Assets         finish 7  SP 5.0  BSP 5.62
+R5 Take The Prize           finish 8  SP 20.0  BSP 30.0
+R5 Ask For More             finish 9  SP 151.0  BSP 710.0
+R5 Kilmister                finish 10  SP 81.0  BSP 130.0
+R6 Daynes Dahwun            finish 1  SP 9.0  BSP 12.11
+R6 Caribbean Villa          finish 2  SP 3.7  BSP 4.31
+R6 Showtime Kistena         finish 3  SP 5.5  BSP 6.75
+R6 Turn Up The Night        finish 4  SP 4.4  BSP 4.88
+R6 I'm Da Boss              finish 5  SP 7.0  BSP 8.52
+R6 Hegely                   finish 6  SP 10.0  BSP 11.9
+R6 Drumlargen               finish 7  SP 51.0  BSP 100.09
+R6 Lots Of Torque           finish 8  SP 21.0  BSP 42.92
+R6 Sparks Win               finish 9  SP 8.0  BSP 10.5
+R6 Titus Augustus           finish 10  SP 101.0  BSP 310.0
+R7 Asawin                   finish 1  SP 3.2  BSP 3.32
+R7 Thunder Park             finish 2  SP 8.5  BSP 9.6
+R7 Sweet But Sassy          finish 3  SP 7.5  BSP 7.82
+R7 Alvin                    finish 4  SP 26.0  BSP 33.29
+R7 Owl Witness              finish 5  SP 21.0  BSP 32.95
+R7 Succaforyou              finish 6  SP 15.0  BSP 18.39
+R7 Finnish Girl             finish 7  SP 31.0  BSP 36.0
+R7 Giddy Up Bankcheck       finish 8  SP 31.0  BSP 50.0
+R7 Gamadale Possum          finish 9  SP 21.0  BSP 29.35
+R7 Youarenotalone           finish 10  SP 2.6  BSP 3.68
+R7 Deep Core                finish 11  SP 61.0  BSP 85.0
+R7 Spinhof                  finish 12  SP 81.0  BSP 160.0
