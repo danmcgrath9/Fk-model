@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'schema (field names only), probe (counts only, sample days), pull (month files into the Actions cache, resumable) or now (the day as it stands, sealed)'
+        description: 'schema (field names only), probe (counts only, sample days), pull (month files into the Actions cache, resumable), now (the day as it stands, sealed) or states (TAB first price against BSP by state, from a locations=Australia pull; from/to are the months)'
         default: 'probe'
       day:
         description: 'mode=now: the day, YYYY-MM-DD (blank = today on the runner, UTC)'
@@ -52,6 +52,8 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install 'requests>=2.31'
+      - if: github.event.inputs.mode == 'states'
+        run: pip install 'pandas>=2.2' 'numpy>=1.26'
 
       - name: Schema (Betwatch's field names only, no data)
         if: github.event.inputs.mode == 'schema'
@@ -92,3 +94,31 @@ jobs:
         with:
           path: ${{ github.event.inputs.place == 'yes' && 'greyhound/cache/betwatch_place' || 'greyhound/cache/betwatch' }}
           key: ${{ github.event.inputs.place == 'yes' && 'betwatch-place' || 'betwatch' }}-${{ github.event.inputs.locations || 'VIC' }}-G-${{ github.run_id }}
+
+      # mode=states (20 Dec 2026, founder: "What would our theoretical edge be with other states", then "Yep do it"):
+      # every state's TAB first price against Betfair's BSP, no model. Reads the locations=Australia pull and Betfair's
+      # free ANZ files (terms read 25 Oct 2026); prints counts, rates and sums only.
+      - name: Restore every state's pulled months (Actions cache, this repository only)
+        if: github.event.inputs.mode == 'states'
+        uses: actions/cache/restore@v4
+        with:
+          path: greyhound/cache/betwatch
+          key: betwatch-Australia-G-${{ github.run_id }}
+          restore-keys: betwatch-Australia-G-
+
+      - name: Betfair's free ANZ greyhound files (BSP; terms read 25 Oct 2026, research/greyhound/README.md)
+        if: github.event.inputs.mode == 'states'
+        run: |
+          mkdir -p bf
+          for f in ANZ_Greyhounds_2025.zip $(for m in 01 02 03 04 05 06 07 08 09 10 11 12; do echo ANZ_Greyhounds_2026_$m.csv; done); do
+            curl -fsSL --retry 3 -o "bf/$f" "https://betfair-datascientists.github.io/data/assets/$f" 2>/dev/null \
+              && echo "$f $(stat -c %s "bf/$f") bytes" || { rm -f "bf/$f"; echo "not published: $f"; }
+          done
+
+      - name: TAB's first price against BSP, by state (counts and rates only)
+        if: github.event.inputs.mode == 'states'
+        run: |
+          set -o pipefail
+          T="${{ github.event.inputs.to }}"
+          python research/greyhound/states_open.py greyhound/cache/betwatch bf --from "${{ github.event.inputs.from }}" \
+            ${T:+--to "$T"} | tee -a "$GITHUB_STEP_SUMMARY"
