@@ -23,6 +23,9 @@ on:
       state:
         description: 'ONE state: VIC (the live model) or another state, trained on its own races only and saved to challenger-STATE (never live). States are never mixed'
         default: 'VIC'
+      dataset:
+        description: 'Optional: a dataset branch already exported for this state (datasets-qld, datasets-nsw, datasets-small). The state is cut from it, and the history download and export are skipped'
+        default: ''
 
 concurrency:
   # one run per state at a time; different states train side by side (21 Dec 2026). They all save to the models
@@ -53,7 +56,20 @@ jobs:
           pip install -r requirements.txt
           pip install lightgbm catboost
           pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - name: Use an exported dataset
+        # 21 Dec 2026: five states retraining at once ran the history download into GitHub's hourly API limit, and the
+        # export needs 30 GB. A state already exported to a dataset branch is read from there instead.
+        if: github.event.inputs.dataset != ''
+        run: |
+          ST="${{ github.event.inputs.state || 'VIC' }}"
+          case "$ST" in *,*|ALL|all) echo "one state per model: '$ST' would mix states"; exit 1;; esac
+          B="${{ github.event.inputs.dataset }}"
+          mkdir -p research/form_gbm/ds
+          git fetch -q --depth 1 origin "+$B:refs/remotes/origin/$B"
+          git show "origin/$B:model_ds.npz" > /tmp/ds_in.npz
+          python scripts/cut_state.py /tmp/ds_in.npz "$ST" research/form_gbm/ds/model_ds.npz | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Fetch the history files
+        if: github.event.inputs.dataset == ''
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_REPO: ${{ github.repository }}
@@ -66,11 +82,12 @@ jobs:
       - name: Swap space
         # 21 Dec 2026: another state's export holds every state's history in memory while it reads (about 30 GB at the
         # peak, measured on the NSW export); the runner has 16 GB. Victoria never needs it.
-        if: (github.event.inputs.state || 'VIC') != 'VIC'
+        if: (github.event.inputs.state || 'VIC') != 'VIC' && github.event.inputs.dataset == ''
         run: |
           sudo fallocate -l 40G /swap_export && sudo chmod 600 /swap_export && sudo mkswap /swap_export >/dev/null && sudo swapon /swap_export
           free -g | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Export the training set
+        if: github.event.inputs.dataset == ''
         run: |
           mkdir -p research/form_gbm/ds
           HIST=history
