@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       branch:
-        description: 'dataset branch from fk export (e.g. datasets-qld)'
+        description: 'dataset branch from fk export (e.g. datasets-qld); several, comma separated, are each saved as ds/<name>.npz'
         default: 'datasets-qld'
       tag:
         description: 'short name the scripts use for the dataset (ds/TAG.npz)'
@@ -42,11 +42,18 @@ jobs:
           pip install lightgbm
       - name: Fetch the dataset
         run: |
-          git fetch -q --depth 1 origin "+$DS_BRANCH:refs/remotes/origin/$DS_BRANCH"
           mkdir -p research/form_gbm/ds research/form_gbm/out
-          git show "origin/$DS_BRANCH:model_ds.npz" > "research/form_gbm/ds/$DS_TAG.npz"
-          # lab.py reads ds/model_ds.npz when it is imported; the state's own file stands in, nothing else is read from it
-          cp "research/form_gbm/ds/$DS_TAG.npz" research/form_gbm/ds/model_ds.npz
+          # one branch -> ds/TAG.npz; several (comma separated) -> each as ds/<branch without "datasets-">.npz, for
+          # merge_states.py (a state's inputs built over every state's races)
+          FIRST=""
+          for B in ${DS_BRANCH//,/ }; do
+            git fetch -q --depth 1 origin "+$B:refs/remotes/origin/$B"
+            case "$DS_BRANCH" in *,*) OUT="research/form_gbm/ds/${B#datasets-}.npz";; *) OUT="research/form_gbm/ds/$DS_TAG.npz";; esac
+            git show "origin/$B:model_ds.npz" > "$OUT"
+            [ -z "$FIRST" ] && FIRST="$OUT"
+          done
+          # lab.py reads ds/model_ds.npz when it is imported; a state's own file stands in, nothing else is read from it
+          cp "$FIRST" research/form_gbm/ds/model_ds.npz
           ls -la research/form_gbm/ds
       - name: Run
         id: run

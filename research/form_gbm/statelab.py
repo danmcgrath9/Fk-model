@@ -25,26 +25,44 @@ def cut_state(RAW, s):
     return sub
 
 
-def build(path, tag, state=None):
-    """Dataset, inputs and their names for one state. tag names the cache; state cuts a several-state file first."""
+def _inputs(D):
+    ri = D["race_idx"]; nR = D["n_races"]
+    F, nm = pdm.inputs()
+    TR = stage2.trials(D["P"], D["past_fields"], ri); SEC = stage2.sections(D["S"], D["sec_fields"], D["P"], D["past_fields"], ri, nR)
+    F = np.hstack([F, TR, SEC]).astype(np.float32); F[~np.isfinite(F)] = np.nan
+    return F, list(nm) + [f"tr_{i}" for i in range(TR.shape[1])] + [f"sec_{i}" for i in range(SEC.shape[1])]
+
+
+def build(path, tag, state=None, wide=False):
+    """Dataset, inputs and their names for one state. tag names the cache; state cuts a several-state file first.
+    wide: the inputs are built over every race in the file (all states), so the rolling records of a horse, jockey,
+    trainer and sire follow them across borders, then cut to the state. The dataset returned is the state's own races
+    only either way, so the model trains and is scored on that state alone."""
     os.makedirs("out", exist_ok=True)
+    rows = None
+    if wide:
+        assert state, "wide inputs need the state to cut out"
+        cf = f"out/F_{tag}_wide.npy"
+        if not os.path.exists(cf):
+            DA = b.load(path); pdm.install(DA); FA, nmA = _inputs(DA)
+            np.save(cf, FA); open(f"out/F_{tag}_wide.txt", "w").write("\n".join(nmA)); del FA, DA
+        z = np.load(path); rows = (z["state"].astype(str) == state)[z["race_idx"]]
     if state:
-        tag = f"{tag}_{state}"; tmp = f"out/_ds_{tag}.npz"
+        base = tag; tag = f"{tag}_{state}"; tmp = f"out/_ds_{tag}.npz"
         if not os.path.exists(tmp): np.savez(tmp, **cut_state(dict(np.load(path)), state))
         path = tmp
-    D = b.load(path); ri = D["race_idx"]
-    pdm.install(D); nR = D["n_races"]
-    cf = f"out/F_{tag}.npy"
-    if os.path.exists(cf):
-        F = np.load(cf); nm = open(f"out/F_{tag}.txt").read().split("\n")
+    D = b.load(path); pdm.install(D)
+    if wide:
+        F = np.load(f"out/F_{base}_wide.npy", mmap_mode="r")[rows]; nm = open(f"out/F_{base}_wide.txt").read().split("\n"); tag += "_wide"
+        assert len(F) == len(D["race_idx"])
     else:
-        F, nm = pdm.inputs()
-        TR = stage2.trials(D["P"], D["past_fields"], ri); SEC = stage2.sections(D["S"], D["sec_fields"], D["P"], D["past_fields"], ri, nR)
-        F = np.hstack([F, TR, SEC]).astype(np.float32); F[~np.isfinite(F)] = np.nan
-        nm = list(nm) + [f"tr_{i}" for i in range(TR.shape[1])] + [f"sec_{i}" for i in range(SEC.shape[1])]
-        np.save(cf, F); open(f"out/F_{tag}.txt", "w").write("\n".join(nm))
+        cf = f"out/F_{tag}.npy"
+        if os.path.exists(cf):
+            F = np.load(cf); nm = open(f"out/F_{tag}.txt").read().split("\n")
+        else:
+            F, nm = _inputs(D); np.save(cf, F); open(f"out/F_{tag}.txt", "w").write("\n".join(nm))
     lab.D = D; lab.ri0 = D["race_idx"]
-    return D, F, nm, tag
+    return D, np.asarray(F), nm, tag
 
 def walk(D, F, nm, cuts, params=BASE, seeds=3, rounds=4000, evals=(4000,), label="", keep=None):
     """Each window (cut -> next cut) priced by a model trained on every race before the cut. Returns {rounds: p}."""

@@ -2,11 +2,11 @@
 much of it is luck (race days resampled), and what the rule's dials do in each half of the year. Totals only, never a
 runner's price. Run t_state_walk.py first.
 
-    python3.13 t_state_break.py TAG [ROUNDS] [NAME] [STATE]"""
+    python3.13 t_state_break.py TAG [ROUNDS] [NAME] [STATE] [wide]"""
 import sys, datetime, numpy as np, statelab as qlab
 tag = sys.argv[1]; rounds = sys.argv[2] if len(sys.argv) > 2 else "4000"; name = sys.argv[3] if len(sys.argv) > 3 else "base"
 state = sys.argv[4].upper() if len(sys.argv) > 4 else None
-D, F, nm, tag = qlab.build(f"ds/{tag}.npz", tag, state)
+D, F, nm, tag = qlab.build(f"ds/{tag}.npz", tag, state, wide="wide" in sys.argv)
 p = np.load(f"out/wf_{tag}_{name}_{rounds}.npy")
 ri = D["race_idx"]; rdate = np.asarray(D["date"]).astype(str); date = rdate[ri]
 track = np.asarray(D["track"]).astype(str)[ri]; field = np.bincount(ri, minlength=D["n_races"])[ri]
