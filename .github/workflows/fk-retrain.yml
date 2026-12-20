@@ -61,6 +61,13 @@ jobs:
           case "$ST" in *,*|ALL|all) echo "one state per model: '$ST' would mix states"; exit 1;; esac
           scripts/fetch_history.sh
           if [ "$ST" != "VIC" ]; then scripts/fetch_history.sh history-states history_states; fi
+      - name: Swap space
+        # 21 Dec 2026: another state's export holds every state's history in memory while it reads (about 30 GB at the
+        # peak, measured on the NSW export); the runner has 16 GB. Victoria never needs it.
+        if: (github.event.inputs.state || 'VIC') != 'VIC'
+        run: |
+          sudo fallocate -l 40G /swap_export && sudo chmod 600 /swap_export && sudo mkswap /swap_export >/dev/null && sudo swapon /swap_export
+          free -g | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Export the training set
         run: |
           mkdir -p research/form_gbm/ds
