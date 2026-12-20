@@ -1,0 +1,8 @@
+{
+ "role": "challenger-TAS",
+ "holdout_kl": 0.0862,
+ "races": "751 2026-12-18",
+ "trained_through": "2026-12-18",
+ "trained_utc": "2026-12-20T22:57Z",
+ "note": "holdout KL is a did-anything-break check, not a comparison with the live model"
+}
