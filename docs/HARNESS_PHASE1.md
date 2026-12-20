@@ -608,3 +608,22 @@ included) they win 2 of 26 at 30 minutes and 4 of 41 at 60, about one in ten, fa
 Small and middling drifts did not lose. **Rule from 15 Dec**: every BetMatic bet carries a maximum price just under
 1.25 x TAB's first price (bw_live.py MAX_DRIFT), so a pick that has drifted 25% or more is not placed. It removes 7 to
 10 of 349 real-book bets in the replay. The samples are small: this is a cheap guard, not a proven edge.
+
+## Sectionals for the other states: sources and terms (20 Dec 2026, fk read terms runs)
+
+Founder, 20 Dec: download the other states' harness sectionals the same way as Queensland's, and note any state with
+no source. Each source's terms were read from the page itself (fk read terms) before anything was downloaded. **Nothing
+was downloaded**: no other state's terms allow it the way Racing Queensland's personal-use terms do.
+
+| State | Source found | Terms (read 20 Dec 2026) | Downloadable? |
+|---|---|---|---|
+| QLD | Racing Queensland sectional CSVs | Personal, non-commercial use | Yes (already pulled) |
+| NSW | HRNSW per-meeting PDFs, hrnsw.com.au/Uploads/files/Sectional Times/ (data credited to RISE and HRA) | Website Terms and Conditions: personal, non-commercial use, and "You are not entitled to download all or any part of such files. You are only entitled to view such files on screen or print relevant information for your own personal use." | **No**, without HRNSW's written permission |
+| VIC | HRV Sectionals Hub (thetrots.com.au) | Refuses every request from GitHub's runners, robots.txt included (19 Nov); not worked around | **No** |
+| WA | RWWA Harness Hub PDFs (rwwa.com.au) | The site and its terms page answered 429 Too Many Requests to the runner's first request; terms unread; not worked around | **Unknown** until the terms can be read |
+| TAS | Tasracing calculated sectionals (PJ Data PDFs) and FORMPLUS | Website terms of use: view, "download for caching purposes only", and print for personal use; no modifying digital copies. No current listing of sectional files found | **No** for a bulk download as written; ask Tasracing |
+| SA | None official found. harness.org.au/sa is RISE's site (no copying without approval); trotsguide.com.au did not resolve; Racing and Sports (rsn.net.au) prints only a leader's last 600m | - | **No source** |
+
+So Racing Queensland remains the only state whose sectionals can be held under its own terms. The route to the rest is
+the one already open: RISE (emailed 25 Oct and 4 Dec, no reply yet), or a written request to HRNSW, RWWA and Tasracing
+for personal-use access.
