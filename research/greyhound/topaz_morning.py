@@ -391,9 +391,12 @@ def ledger_path() -> Path:
     return Path(os.environ.get("MORNING_DIR", "greyhound/cache/morning")) / "ledger.json"
 
 
-def run_watch(day: str, cards, bst, meta) -> int:
+def run_watch(day: str, cards, bst, meta, watch_today: bool = True) -> int:
     """Settle the earlier days, watch today until MORNING_UNTIL (Melbourne, default 08:20), or later when TAB opens
-    late (MORNING_LATE, default 09:50; see watch), keep the ledger, seal it."""
+    late (MORNING_LATE, default 09:50; see watch), keep the ledger, seal it. watch_today=False (mode=settle) settles,
+    keeps and seals without waiting for or watching the day: the night's results when the night run passes midnight
+    (20 Dec 2026: a long weekly train put the settle at 12:50am, and a watch run slept toward 6:45am and would have hit
+    its time limit before keeping anything)."""
     from greyhound import sealed
     lp = ledger_path()
     ledger = json.loads(lp.read_text()) if lp.exists() else []
@@ -439,9 +442,11 @@ def run_watch(day: str, cards, bst, meta) -> int:
     today = []
     fh, fm = (int(v) for v in os.environ.get("MORNING_FROM", "06:45").split(":"))
     start = datetime.now(MEL).replace(hour=fh, minute=fm, second=0, microsecond=0)
-    if datetime.now(MEL) < start and not any(b["day"] == day for b in ledger):
+    if not watch_today:
+        print(f"\nSettle only: {day} is not watched (mode=settle)")
+    elif datetime.now(MEL) < start and not any(b["day"] == day for b in ledger):
         time.sleep((start - datetime.now(MEL)).total_seconds())     # a start in standard time comes an hour early
-    if datetime.now(MEL) < until and not any(b["day"] == day for b in ledger):
+    if watch_today and datetime.now(MEL) < until and not any(b["day"] == day for b in ledger):
         print(f"\nWatching {day} until {until:%H:%M} Melbourne, every {every:.0f} seconds, and every {fast:.0f} "
               "while TAB is opening races")
         lh, lm = (int(v) for v in os.environ.get("MORNING_LATE", "09:50").split(":"))
@@ -483,6 +488,8 @@ def main(label):
         return 1
     if os.environ.get("MORNING_MODE", "").strip() == "watch":
         return run_watch(day, cards, bst, meta)
+    if os.environ.get("MORNING_MODE", "").strip() == "settle":
+        return run_watch(day, cards, bst, meta, watch_today=False)
     races = [B.compact(r) for r in B.fetch_day(B._session(), day)]
     facts = T.open_field(races)
     x = topaz_iso.at_open(facts, cards, bst, meta) if len(facts) else pd.DataFrame()
