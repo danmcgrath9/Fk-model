@@ -9,8 +9,12 @@ D, F, nm, tag = qlab.build(f"ds/{tag}.npz", tag, state)
 date = np.asarray(D["date"]).astype(str)[D["race_idx"]]
 CFG = {"base": {}, "ff10": dict(feature_fraction=0.1), "ff35": dict(feature_fraction=0.35), "leaves7": dict(num_leaves=7),
        "leaves31": dict(num_leaves=31), "leaf50": dict(min_data_in_leaf=50), "leaf200": dict(min_data_in_leaf=200),
-       "lr03": dict(learning_rate=0.03), "noextra": dict(extra_trees=False), "l2_30": dict(lambda_l2=30.0), "bag6": dict(bagging_fraction=0.6)}
-EV = (1000, 2000, 3000, 4000)
+       "lr03": dict(learning_rate=0.03), "noextra": dict(extra_trees=False), "l2_30": dict(lambda_l2=30.0), "bag6": dict(bagging_fraction=0.6),
+       # a small state (a few hundred races to learn from): simpler trees, smaller leaves, slower learning, fewer inputs a tree
+       "leaves4": dict(num_leaves=4), "leaf30": dict(min_data_in_leaf=30), "leaves4leaf30": dict(num_leaves=4, min_data_in_leaf=30),
+       "lr02": dict(learning_rate=0.02), "l2_100": dict(lambda_l2=100.0), "ff05": dict(feature_fraction=0.05),
+       "small": dict(num_leaves=4, min_data_in_leaf=30, learning_rate=0.02, lambda_l2=30.0)}
+EV = (250, 500, 1000, 2000, 3000, 4000)
 print("| settings | rounds | KL H1 | KL H2 | KL all | profit H1 | profit H2 | ROI all | bets |\n|---|---|---|---|---|---|---|---|---|", flush=True)
 for c, extra in CFG.items():
     if which and c not in which: continue
