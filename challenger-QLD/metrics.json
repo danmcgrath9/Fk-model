@@ -1,0 +1,8 @@
+{
+ "role": "challenger-QLD",
+ "holdout_kl": 0.0843,
+ "races": "5313 2026-12-20",
+ "trained_through": "2026-12-20",
+ "trained_utc": "2026-12-20T23:24Z",
+ "note": "holdout KL is a did-anything-break check, not a comparison with the live model"
+}
