@@ -9,9 +9,9 @@ Written 21 Dec 2026. Updated the same night: TABtouch dropped (WA only, no Victo
 
 ## Totals (2026 backtest, $50 units, uncapped)
 - **28 accounts** (TAB plus 27)
-- **$6.32M a year**: TAB $695k, the other 28 $5.63M. The real figure is probably nearer $5.9M, because this list keeps only bookies that tested well.
-- With the MBL cap on (VIC/NSW/QLD): **$4.35M**
-- **$253,000** to fund every account at $50 units. Double these figures at $100 units.
+- **$5.95M a year**: TAB $695k, the other 27 $5.25M. The real figure is probably nearer $5.5M, because this list keeps only bookies that tested well.
+- With the MBL cap on (VIC/NSW/QLD): **$4.08M**
+- **$241,000** to fund every account at $50 units. Double these figures at $100 units.
 - TAS and NT: TAB only.
 
 Tick off each account as it moves from **Opened** to **In BetMatic** to **Funded**.
