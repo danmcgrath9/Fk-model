@@ -88,4 +88,5 @@ Tick off each account as it moves from **Opened** to **In BetMatic** to **Funded
 ## Skip
 - **TABtouch**: WA's tote, no accounts for Victorians.
 - **Dabble and Picklebet**: BetMatic doesn't support them.
+- **Bet365**: not on BetMatic (none of its 187 bookies), and Betwatch carries no Bet365 prices, so there is no backtest. By hand only.
 - **23 bookies lost money** on the TAB-filled horses, including ReadyBet, BetEstate, VicBet, BaggyBet and RobWaterhouse.
