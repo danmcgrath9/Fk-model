@@ -1,0 +1,79 @@
+1|8|Litlfela|False|False
+1|3|Castro|False|False
+1|9|Majestic Roca|False|False
+1|5|Highland Lad|False|False
+1|11|Rubyregis|False|False
+1|1|Calippo|False|False
+1|10|Miss Leeway|False|False
+1|6|True Love|False|False
+1|4|Savvy Prince|False|False
+1|13|Wichipu|False|False
+1|7|Circus Queen|False|False
+2|1|Mayweather|False|False
+2|12|Vidacii|False|False
+2|4|Jet's Gift|False|False
+2|10|Miss Strategic|False|False
+2|6|Skeldale House|False|False
+2|2|The Diplomat|False|False
+2|3|Blackstone Plaza|False|False
+2|7|Lady Jennie|False|False
+2|9|Gekido|False|False
+2|8|Ravaged|False|False
+3|8|La Chaparron|False|False
+3|11|Call Me Terry|False|False
+3|5|Asmita|False|False
+3|9|Spring Prospect|False|False
+3|7|Irrefutably|False|False
+3|10|Andale|False|False
+3|13|Jolly Good Fellow|True|False
+3|3|Demarcate|False|False
+3|1|Comongin|False|False
+3|6|Midnight Revolt|False|False
+3|4|Pauline's Dream|False|False
+4|1|Entirely Oak|False|False
+4|6|Forgotten Goddess|False|False
+4|9|The Fire Inside|False|False
+4|2|Gidgea Tree|False|False
+4|3|Long Live|False|False
+4|10|Winning Pleasure|False|False
+4|8|Sort It|False|False
+4|7|Jenni Moo Moo|False|False
+4|11|Amy's Crown|False|False
+4|4|Cool Warrior|False|False
+4|5|Red Wing|False|False
+5|7|Can Do It|False|False
+5|8|Adviser|False|False
+5|1|Brief Statement|False|False
+5|2|Cumnock|False|False
+5|5|Honey Slider|False|False
+5|11|Media Coverage|False|False
+5|6|Wellspring|False|False
+5|9|There She Goes|False|False
+5|3|Denman Force|False|False
+5|10|French Harp|False|False
+5|4|Travelon Dory|False|False
+6|8|Geostorm|False|False
+6|10|Tillman|False|False
+6|2|Shipshape|False|False
+6|9|Bon Batan|False|False
+6|13|Commando Jack|True|False
+6|6|Rufus Winright|False|False
+6|3|Sidenay|False|False
+6|4|Naval Officer|False|False
+6|1|Talakai|False|False
+6|5|Written Story|False|False
+6|7|Allusive Intent|False|False
+6|11|Termeilian|False|False
+7|14|Commando Jack|False|False
+7|12|Lang Park|False|False
+7|7|Twin Gift|False|False
+7|4|Green Pineapple|False|False
+7|2|Metallic Ruler|False|False
+7|11|Onyspeed|False|False
+7|9|Maid In Dubai|False|False
+7|10|Moon Zone|False|False
+7|13|Vinari|False|False
+7|6|Tulipwood|False|False
+7|5|Meltdown|False|False
+7|8|Jolly Good Fellow|False|False
+7|3|Lamassu|False|False

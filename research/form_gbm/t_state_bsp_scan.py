@@ -7,7 +7,7 @@ it, firmed from the open, drifted from the open). 1u at BSP, 8% commission, a la
 starters out. With a few hundred candidates some pass by luck, so the search is checked honestly: the rules that looked
 good on the first part alone are scored together on the second part, and the other way round. Totals only.
 """
-import sys, numpy as np
+import os, sys, numpy as np
 
 path, pf = sys.argv[1], sys.argv[2]; state = sys.argv[3].upper() if len(sys.argv) > 3 else None
 z = dict(np.load(path, allow_pickle=True))
@@ -17,7 +17,9 @@ if state:
     z = {k: (new[v[keep_u]] if k == "race_idx" else v[keep_u] if getattr(v, "ndim", 0) and v.shape[0] == nRun
              else v[keep_r] if getattr(v, "ndim", 0) and v.shape[0] == nRace else v) for k, v in z.items()}
 p = np.load(pf); ri = z["race_idx"]; nR = len(z["race_id"]); assert len(p) == len(ri)
-date = np.asarray(z["date"]).astype(str)[ri]; bsp = np.asarray(z["bsp"], float); op = np.asarray(z["open"], float)
+date = np.asarray(z["date"]).astype(str)[ri]
+if os.environ.get("FK_FROM"): p = np.where(date >= os.environ["FK_FROM"], p, np.nan)   # e.g. 2026-01-01: only since Form King's open changed
+bsp = np.asarray(z["bsp"], float); op = np.asarray(z["open"], float)
 won = np.asarray(z["finish"], float) == 1
 fs = np.asarray(z["X"][:, list(z["cols"]).index("firstStarter")], float) == 1
 okb = np.isfinite(bsp) & (bsp > 1); has_w = np.bincount(ri, weights=won & okb, minlength=nR) > 0

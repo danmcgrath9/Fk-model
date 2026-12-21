@@ -10,6 +10,8 @@ How a meeting is priced (FK_SCRATCH = a scratch folder):
 3. `research/form_gbm/pipeline/build_state_model.sh STATE` builds the state's model folder.
 4. `price_state.sh STATE MEETING_ID PREFIX "# header"` prices it and writes the order sheet (the open-price rule the
    backtest was measured on: `betmatic_orders.py --no-blend`, 6x ceiling).
+A whole day in one command: `FK_SCRATCH=<scratch> python3.13 research/form_gbm/pipeline/states_day.py DATE [--pull]`
+(steps 1 to 4 for every state, and the row in `meetings.csv`).
 5. `state_page.sh STATE MEETING_ID PREFIX "title" "note"` builds the page.
 
 Betfair rules on paper: `research/form_gbm/track_rules_states.py` scores Victoria's ten Betfair SP rules on each
@@ -25,6 +27,8 @@ State rules on top of the sheet: SA is rated $10 or under and never Morphettvill
 | Wed 23 Dec 2026 | QLD | Ipswich | 86 | 34 | 89.3u | https://claude.ai/artifact/1Zv9mhzC5vcGumnEJ2gyDQ |
 | Wed 23 Dec 2026 | SA | Strathalbyn | 63 | 22 | 88.0u | https://claude.ai/artifact/LA43qX1Qq7Q2F6kRSUaveW |
 | Wed 23 Dec 2026 | TAS | Hobart | 118 | 44 | 148.4u | https://claude.ai/artifact/Mdmuq6qoYSU7q4s79ZgU6W |
+| Tue 22 Dec 2026 | QLD | Mackay | 100 | 37 | 133.3u | - |
+| Tue 22 Dec 2026 | NSW | Orange | 91 | 34 | 115.5u | - |
 | Mon 21 Dec 2026 | NSW | Tamworth | 105 | 40 | priced after the open: 9 bets, 18.31u, would have filled at the open | - |
 
 Not priced: Ascot (WA) Wed 23 Dec, still at weights at 11:40am Mon 21 Dec.

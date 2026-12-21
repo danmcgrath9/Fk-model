@@ -137,3 +137,37 @@ Each state's own search (t_state_bsp_scan.py), with the honest check (rules pick
   bets, 17/18 months.
 - NSW, QLD, WA: nothing holds. Fewer rules were up in both parts than luck alone would give.
 - The ten tracked rules, all ten together: VIC +195u, SA +1u, TAS -100u, NT -196u, WA -605u, QLD -1,039u, NSW -962u.
+
+## Betfair SP rules, 2026 only (corrected 21 Dec, founder: "I just don't think this is right")
+
+The table above ran from Jul 2025, and the five rules that use the opening price are only comparable from Jan 2026,
+when Form King's open changed. The data itself checks out in every state: every runner has an open and a BSP, the
+open's book is 113% to 131%, and our prices sum to 1 in each race. `FK_FROM=2026-01-01` on `t_state_bsp.py` and
+`t_state_bsp_scan.py` gives the 2026-only view.
+
+The ten Victorian rules, 2026 only (Jan to 2 Jun / 3 Jun to Dec / total):
+
+| State | Bets | Jan to 2 Jun | 3 Jun to Dec | 2026 | At $50 |
+|---|---|---|---|---|---|
+| VIC | 10,070 | +94u | +725u | +818u | +$40,900 |
+| SA | 3,874 | -41u | +275u | +234u | +$11,700 |
+| NT | 901 | -24u | -107u | -131u | -$6,550 |
+| TAS | 1,125 | -53u | -145u | -198u | -$9,900 |
+| WA | 4,941 | +146u | -415u | -268u | -$13,400 |
+| NSW | 12,245 | +335u | -715u | -380u | -$19,000 |
+| QLD | 8,333 | -516u | +48u | -468u | -$23,400 |
+
+Why Victoria's ten do not carry: they were found on Victorian races, and Betfair prices those moves in properly
+elsewhere. Back $4-$7 firmers won 248 against 210 Betfair expected in Victoria, 272 against 269 in NSW. $25-$40
+drifters won 33 against 47 expected in Victoria, 52 against 54 in NSW.
+
+Each state's own search, 2026 only (rules picked on one part, scored on the other):
+- SA passes both ways (+313u and +250u on the other part). Best: back $12-$15 when our price is 1.5x BSP or more,
+  +143u on 142 bets, 10/12 months; lay $12-$15 when BSP is 1.25x our price or more, +96u on 382 bets.
+- NT passes both ways (+52u, +28u). Best: lay $15-$25 when BSP is 1.25x our price or more, +115u on 225 bets, 9/12.
+- TAS passes one way (+72u, +4u). Best: lay $15-$25 drifted 1.5x from the open, +115u on 358 bets.
+- WA fails the check as a whole; stand-outs: lay $25-$40 when our price is 1.25x BSP or more, +171u on 341 bets,
+  10/12 months; back $8-$12 when our price is 1.5x BSP or more, +102u on 367 bets, 10/12.
+- QLD fails as a whole; stand-out: lay $8-$12 when BSP is 1.5x our price or more, +128u on 632 bets, 9/12.
+- NSW fails; nothing stands out (lay $12-$15 drifted 1.25x from the open, +126u on 1,474 bets, 8/12).
+- VIC passes one way; lay $25-$40 drifted 2x from the open +375u on 1,459 bets.

@@ -1,0 +1,80 @@
+# Orange (NSW) Tue 22 Dec, Dead, final fields; NSW's own model; PAPER ONLY
+1, Litlfela, 12.00, 12.00, fk_open 8.75
+1, Castro, 6.00, 6.00, fk_open 4.40
+1, Majestic Roca, 71.00, 71.00, fk_open 51.00
+1, Highland Lad, 21.00, 21.00, fk_open 12.00
+1, Rubyregis, 81.00, 81.00, fk_open 51.00
+1, Calippo, 2.60, 2.60, fk_open 3.20
+1, Miss Leeway, 21.00, 21.00, fk_open 51.00
+1, True Love, 21.00, 21.00, fk_open 19.00
+1, Savvy Prince, 7.50, 7.50, fk_open 8.75
+1, Wichipu, 151.00, 151.00, fk_open 101.00
+1, Circus Queen, 3.10, 3.10, fk_open 6.00
+2, Mayweather, 4.00, 4.00, fk_open 8.50
+2, Vidacii, 151.00, 151.00, fk_open 61.00
+2, Jet's Gift, 34.00, 34.00, fk_open 21.00
+2, Miss Strategic, 51.00, 51.00, fk_open 21.00
+2, Skeldale House, 151.00, 151.00, fk_open 61.00
+2, The Diplomat, 3.30, 3.30, fk_open 4.00
+2, Blackstone Plaza, 5.00, 5.00, fk_open 2.90
+2, Lady Jennie, 51.00, 51.00, fk_open 19.00
+2, Gekido, 34.00, 34.00, fk_open 34.00
+2, Ravaged, 2.50, 2.50, fk_open 2.90
+3, La Chaparron, 23.00, 23.00, fk_open 19.00
+3, Call Me Terry, 34.00, 34.00, fk_open 51.00
+3, Asmita, 5.50, 5.50, fk_open 5.50
+3, Spring Prospect, 20.00, 20.00, fk_open 31.00
+3, Irrefutably, 31.00, 31.00, fk_open 51.00
+3, Andale, 61.00, 61.00, fk_open 101.00
+3, Jolly Good Fellow, SCR, fk_open 17.00
+3, Demarcate, 4.60, 4.60, fk_open 3.30
+3, Comongin, 4.00, 4.00, fk_open 5.50
+3, Midnight Revolt, 8.00, 8.00, fk_open 4.20
+3, Pauline's Dream, 5.50, 5.50, fk_open 6.50
+4, Entirely Oak, 11.00, 11.00, fk_open 19.00
+4, Forgotten Goddess, 3.20, 3.20, fk_open 4.40
+4, The Fire Inside, 151.00, 151.00, fk_open 61.00
+4, Gidgea Tree, 3.80, 3.80, fk_open 2.80
+4, Long Live, 18.00, 18.00, fk_open 19.00
+4, Winning Pleasure, 23.00, 23.00, fk_open 14.00
+4, Sort It, 3.60, 3.60, fk_open 4.40
+4, Jenni Moo Moo, 12.00, 12.00, fk_open 10.00
+4, Amy's Crown, 61.00, 61.00, fk_open 61.00
+4, Cool Warrior, 13.00, 13.00, fk_open 7.50
+4, Red Wing, 31.00, 31.00, fk_open 14.00
+5, Can Do It, 6.00, 6.00, fk_open 11.00
+5, Adviser, 34.00, 34.00, fk_open 31.00
+5, Brief Statement, 6.00, 6.00, fk_open 3.50
+5, Cumnock, 16.00, 16.00, fk_open 13.00
+5, Honey Slider, 11.00, 11.00, fk_open 8.00
+5, Media Coverage, 26.00, 26.00, fk_open 51.00
+5, Wellspring, 4.20, 4.20, fk_open 3.50
+5, There She Goes, 51.00, 51.00, fk_open 51.00
+5, Denman Force, 4.20, 4.20, fk_open 7.00
+5, French Harp, 101.00, 101.00, fk_open 101.00
+5, Travelon Dory, 5.00, 5.00, fk_open 4.40
+6, Geostorm, 34.00, 34.00, fk_open 56.00
+6, Tillman, 34.00, 34.00, fk_open 56.00
+6, Shipshape, 10.00, 10.00, fk_open 18.50
+6, Bon Batan, 101.00, 101.00, fk_open 113.50
+6, Commando Jack, SCR, fk_open 21.00
+6, Rufus Winright, 26.00, 26.00, fk_open 38.50
+6, Sidenay, 7.00, 7.00, fk_open 4.50
+6, Naval Officer, 5.00, 5.00, fk_open 11.88
+6, Talakai, 6.00, 6.00, fk_open 3.80
+6, Written Story, 3.50, 3.50, fk_open 2.75
+6, Allusive Intent, 7.00, 7.00, fk_open 8.25
+6, Termeilian, 21.00, 21.00, fk_open 11.50
+7, Commando Jack, 81.00, 81.00, fk_open 61.00
+7, Lang Park, 41.00, 41.00, fk_open 42.50
+7, Twin Gift, 9.50, 9.50, fk_open 13.50
+7, Green Pineapple, 19.00, 19.00, fk_open 14.50
+7, Metallic Ruler, 19.00, 19.00, fk_open 29.25
+7, Onyspeed, 9.50, 9.50, fk_open 16.67
+7, Maid In Dubai, 21.00, 21.00, fk_open 35.33
+7, Moon Zone, 13.00, 13.00, fk_open 7.50
+7, Vinari, 7.50, 7.50, fk_open 8.38
+7, Tulipwood, 7.00, 7.00, fk_open 8.75
+7, Meltdown, 5.50, 5.50, fk_open 3.70
+7, Jolly Good Fellow, 10.00, 10.00, fk_open 11.88
+7, Lamassu, 5.00, 5.00, fk_open 4.70
