@@ -10186,8 +10186,40 @@ What it shows:
   Together, +30.1 units (+$1,503). State by state each difference is within the luck; winners' log loss is flat for
   SA and WA and better for Tasmania.
 - **The 2-point margin stays.** No state needs a bigger edge to make more.
-- One model for three states is one nightly train, not three. Victoria pooled in with them (gh topaz run 50724049849)
-  follows below.
+- One model for three states is one nightly train, not three.
+
+### All four states in one model, and Victoria with SA (gh topaz runs 50724049849 and 50721930185)
+
+The same again with Victoria in the pool: one walk of ours (35fdaa421a2ac933, no Isolynx, 471,791 runners) and one
+open model on all four states' races together (56,769 races at TAB's first price, 260 minutes), scored for each state
+on its own. Victoria and SA alone together came first (run 50721930185). Feb 2025 on, a quarter of Kelly at the
+2-point margin, bets, corrected BSP per unit staked (SE), corrected BSP units:
+
+| state | its own model | SA, WA and Tasmania | Victoria and SA | all four | realised units, own / all four | winners' log loss, own / all four |
+|---|---|---|---|---|---|---|
+| VIC | 2,341, +14.2% (0.9%), +333.5 | | 2,307, +16.1% (1.0%), +361.2 | 2,281, +16.2% (1.0%), +373.3 | +218.3 / +226.0 | 1.5604 / 1.5608 |
+| SA | 1,396, +12.6% (0.9%), +219.0 | 1,452, +13.3% (0.9%), +247.4 | 1,385, +14.8% (1.0%), +265.7 | 1,412, +15.2% (1.0%), +281.4 | +303.2 / +306.3 | 1.3246 / 1.3270 |
+| WA | 353, +7.7% (1.5%), +29.6 | 376, +9.3% (2.0%), +39.8 | | 365, +10.6% (2.9%), +44.4 | +52.6 / +59.4 | 1.5201 / 1.5181 |
+| TAS | 216, +10.8% (1.9%), +32.5 | 114, +15.0% (3.0%), +24.0 | | 117, +14.4% (3.2%), +22.8 | +8.6 / +39.3 | 1.3967 / 1.3868 |
+| all four | 4,306, +614.6 | | | 4,175, +721.9 | +582.7 / +631.0 | |
+
+Dogs that had run in another state before: in SA the pooled model made +16.6% (1.3%) on 774 bets against +14.1%
+(1.3%) on 738 for SA's own model; on SA's dogs that had only ever run in SA, +13.5% against +13.0%. In Victoria the
+dogs from another state made +7.5% (2.6%) on 206 bets, those that had only run in Victoria +17.1% (1.1%) on 2,075.
+
+What it shows:
+- **Every state that pools with more states makes more**, at a better rate, as each state is added: SA +219.0 alone,
+  +247.4 with WA and Tasmania, +265.7 with Victoria, +281.4 with all four. Victoria +333.5 alone, +373.3 pooled.
+  Tasmania is the exception again: fewer bets at a better rate, -9.7 units.
+- **Together +107.3 units over 22 months** by the corrected BSP, +$5,365 at $50 a unit (about $245 a month), and
+  realised +48.3. State by state each gain is inside the luck; that it comes in three states of four, step by step as
+  states are added, is the evidence.
+- **The forecast is no sharper; the bets are better.** The winners' log loss barely moves (Victoria 1.5604 to 1.5608,
+  SA 1.3246 to 1.3270), so the pooled model is not closer to the result on every dog. It is better on the dogs it bets
+  most, and in SA most on the dogs that came from another state.
+- **For Victoria it buys what the tracking buys.** Pooled with no Isolynx, Victoria is +373.3; the live model with
+  Isolynx on its own is +381.9 (Test 115). The two together is Test 121.
+
 
 ## Test 115: the tracking data used harder (21 Dec 2026, gh topaz runs 50733229689 and 50733244527, `topaz_round91.py`, `topaz_iso_plus.py`)
 
