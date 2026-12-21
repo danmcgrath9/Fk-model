@@ -2,7 +2,7 @@
 1|4|Montezulu|False|False
 1|2|Sir Jag|False|False
 1|6|Alpine Honey|False|False
-1|3|Stollaway Ned|False|False
+1|3|Stollaway Ned|False|True
 1|5|Star Performer|False|False
 2|5|Specimen|False|False
 2|1|Cool As You|False|False
@@ -15,10 +15,10 @@
 2|11|One More Rozeay|False|False
 2|12|Steel Spaniel|False|False
 2|6|Kildavin|False|False
-2|10|Taglow|False|False
+2|10|Taglow|False|True
 3|5|Windara Rock It|False|False
 3|3|Raider's Own|False|False
-3|1|Courting Emily|False|False
+3|1|Courting Emily|False|True
 3|9|Royal Scene|False|False
 3|11|The Orrriginal|False|False
 3|4|Sorell Eagles|False|False
@@ -64,13 +64,13 @@
 7|5|Northern Child|False|False
 7|6|Wounded Eagle|False|False
 7|3|Mr Tod|False|False
-7|10|The Pirate Queen|False|False
+7|10|The Pirate Queen|False|True
 7|1|Fantazy Man|False|False
 7|2|Who I Think I Am|False|False
 7|4|Walking Street|False|False
 8|1|Geegees Gemstone|False|False
 8|6|Furneaux|False|False
-8|2|Alpine Thunder|False|False
+8|2|Alpine Thunder|False|True
 8|7|Thespian Waters|False|False
 8|4|Perola|False|False
 8|5|Crack The Shutters|False|False

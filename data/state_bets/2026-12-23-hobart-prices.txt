@@ -1,4 +1,4 @@
-# Hobart (TAS) Wed 23 Dec, official going, final fields; Tasmania's own model; PAPER ONLY
+# Hobart (TAS) Wed 23 Dec, Dead, final fields; TAS's own model; PAPER ONLY
 1, Zurich, 0, 0
 1, Montezulu, 0, 0
 1, Sir Jag, 0, 0
