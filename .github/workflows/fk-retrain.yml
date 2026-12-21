@@ -138,6 +138,11 @@ jobs:
           for f in all9_sm*.txt all9_rg*.txt S_hist.npy; do gzip -c "$f" > "$DEST/$f.gz"; done
           cp cb_all9.cbm p_oof_blend9.npy S_fields.npy stage2e_*.txt stage2f_*.txt "$DEST/"
           gzip -c ds/model_ds.npz > "$DEST/model_ds.npz.gz"   # the training set p_oof_blend9 is aligned to; the day pricer (apply_stage2f) needs both
+          # 21 Dec 2026: a pooled training set gzips past GitHub's 100 MB file limit (TAS 113 MB, NT 111 MB, WA 137 MB) and the
+          # push was refused after two hours of training; a file over 95 MB is stored in 90 MB parts, joined again by
+          # pipeline/build_state_model.sh (cat model_ds.npz.gz.part-* > model_ds.npz.gz)
+          rm -f "$DEST"/model_ds.npz.gz.part-*
+          if [ "$(stat -c %s "$DEST/model_ds.npz.gz")" -gt 95000000 ]; then split -b 90m -d "$DEST/model_ds.npz.gz" "$DEST/model_ds.npz.gz.part-" && rm "$DEST/model_ds.npz.gz"; fi
           python3 -c "import json; json.dump({'role': '$ROLE', 'holdout_kl': $NEW, 'races': '$RACES', 'trained_through': '$LAST', 'trained_utc': '$(date -u +%Y-%m-%dT%H:%MZ)', 'note': 'holdout KL is a did-anything-break check, not a comparison with the live model'}, open('$DEST/metrics.json','w'), indent=1)"
           { echo "## Retrain"; echo "races (count, last date): $RACES"; echo "holdout KL to BSP: $NEW (a did-anything-break check; not comparable with the live model's figure)"; echo "saved as: $ROLE"; } | tee -a "$GITHUB_STEP_SUMMARY"
           cd /tmp/models && git config user.name "fk retrain" && git config user.email "actions@users.noreply.github.com"

@@ -6,7 +6,8 @@ mkdir -p $M/ds; cd /home/user/fk-model
 cp $R/*.py $R/*_names.txt $M/; cp $R/models/drift_* $M/ 2>/dev/null || true
 cp $R/pipeline/F9_names_live.txt $M/F9_names.txt; cp $R/pipeline/late_feats.py $M/
 for f in $(git ls-tree -r --name-only origin/models challenger-$ST/); do git show origin/models:$f > $M/${f#challenger-$ST/}; done
-cd $M; gunzip -f all9_*.txt.gz S_hist.npy.gz model_ds.npz.gz; mv -f model_ds.npz ds/model_ds.npz
+cd $M; if ls model_ds.npz.gz.part-* >/dev/null 2>&1; then cat model_ds.npz.gz.part-* > model_ds.npz.gz && rm model_ds.npz.gz.part-*; fi
+gunzip -f all9_*.txt.gz S_hist.npy.gz model_ds.npz.gz; mv -f model_ds.npz ds/model_ds.npz
 python3.13 late_feats.py 2>&1 | tail -2
 python3.13 -c "
 import numpy as np, lightgbm as lgb, json
