@@ -34,6 +34,9 @@ on:
       day:
         description: 'mode=price: YYYY-MM-DD to price (blank = tomorrow in Melbourne); mode=watch/settle: the day (blank = today)'
         default: ''
+      until:
+        description: 'mode=watch: watch until HH:MM Melbourne (blank = 08:20). A later time runs the watch after TAB has opened: every race is read at its TAB first price, and a bet counts as placed only if the price is still there'
+        default: ''
       walk_key:
         description: "mode=train: the walk cache holding the state's research walk of ours"
         default: 'walk-50706757890'
@@ -210,6 +213,8 @@ jobs:
                  MORNING_DIR="$PWD/greyhound/cache/morning" BETWATCH_DIR="$PWD/greyhound/cache/betwatch" \
                  BETWATCH_GLOB="betwatch_AU_G_*.json.gz" MORNING_LOCATIONS="$STATE"
           export MORNING_DAY="${{ github.event.inputs.day }}" MORNING_MODE="$MODE"
+          UNTIL="${{ github.event.inputs.until }}"
+          if [[ "$UNTIL" =~ ^[0-2][0-9]:[0-5][0-9]$ ]]; then export MORNING_UNTIL="$UNTIL"; fi
           python research/greyhound/topaz_morning.py "topaz $STATE morning" | tee morning.out
           grep -v '^SEALED' morning.out >> "$GITHUB_STEP_SUMMARY"
 

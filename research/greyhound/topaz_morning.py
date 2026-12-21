@@ -395,6 +395,7 @@ def watch(day: str, cards, bst, meta, until: datetime, every: float, fetch, cloc
         if first_open is None and h["races"] and 2 * h["tab_races"] >= h["races"]:
             first_open = now                  # TAB's open: half the day's races priced (19 Nov: 3 stray runners at 6:25)
         full = full_fields(races)
+        h["full_races"] = len(full)
         if (h["tab_races"], len(full)) != shown:
             if shown is not None or h["tab_races"]:
                 moved = now                   # a race newly priced by TAB, or newly full: TAB is opening races
@@ -432,6 +433,17 @@ def watch(day: str, cards, bst, meta, until: datetime, every: float, fetch, cloc
                  and len(seen) < h.get("races", 0))
         sleep(max(1.0, (fast if quick else every) - (timer() - t_start)))
     return bets, polls, seen, {**h, "first_open": first_open, "lags": lags, "fetch_s": fetch_s, "price_s": price_s}
+
+
+def missed_card(h: dict, seen: set) -> str:
+    """A line when TAB priced races that were never priced here (blank when every one was): the day's bets are then
+    incomplete, not none (22 Dec 2026: SA's card held each race twice, so 11 races opened, none was priced, and the
+    morning said "no bets")."""
+    gap = h.get("full_races", 0) - len(seen)
+    if gap <= 0:
+        return ""
+    return (f"NOT PRICED: TAB opened {gap} of {h.get('races', 0)} races we could not match to last night's card. Read "
+            "the bets as incomplete, not as a day with no bet.")
 
 
 def ledger_path() -> Path:
@@ -505,6 +517,8 @@ def run_watch(day: str, cards, bst, meta, watch_today: bool = True) -> int:
                                       lambda: [B.compact(r) for r in B.fetch_day(session, day, locations=locations())], best=best, late=late,
                                       fast=fast, sheet=sheet)
         print(f"{polls} polls, {len(seen)} races priced. {day}: " + by_model(today))
+        if missed_card(h, seen):
+            print(missed_card(h, seen))
         fo = h.get("first_open")
         print(f"At the last poll: {health_line(h)}. TAB open (half the races priced) first seen: "
               + (f"{fo:%H:%M}" if fo else "never") + ".")

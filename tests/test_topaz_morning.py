@@ -281,3 +281,9 @@ def test_settle_runs_without_a_card_for_the_day(monkeypatch):
     assert M.main("t") == 0 and seen == {"day": "2026-12-22", "n": 0, "watch": False}
     monkeypatch.setenv("MORNING_MODE", "watch")
     assert M.main("t") == 1                                   # watching a day with no card still stops
+
+
+def test_races_tab_opened_and_we_never_priced_are_said_out_loud():
+    assert M.missed_card({"races": 11, "full_races": 11}, set()).startswith("NOT PRICED: TAB opened 11 of 11")
+    assert M.missed_card({"races": 11, "full_races": 11}, set(range(11))) == ""
+    assert M.missed_card({"races": 11}, set()) == ""

@@ -206,9 +206,36 @@ def _on_day(races: list, day: str) -> list:
     return [r for r in races if str(pick(r, RACE_ALIASES["meetingDate"]) or day)[:10] == day]
 
 
+def once_each(races: list, dogs: dict) -> tuple:
+    """(the races with one record each, how many second copies were left out). Topaz listed every Angle Park race of
+    22 Dec 2026 twice, under two raceIds with the same dogs: the card held each dog twice, the morning's join drops a
+    dog listed twice in a day, and all 11 races TAB opened went unpriced. The race record names no track, so a copy is
+    told by its dogs: the same race number and at least half the smaller field in common (a dog runs once a day). The
+    copy with the most runners is kept, the newer raceId on a tie, in the first copy's place.
+    `dogs`: raceId -> the set of dogs it will put on the card."""
+    def rank(r):
+        rid = r.get("raceId")
+        return len(dogs.get(rid, ())), int(rid) if str(rid or "").isdigit() else 0
+    keep = []
+    for r in races:
+        mine = dogs.get(r.get("raceId"), set())
+        for i, k in enumerate(keep):
+            theirs = dogs.get(k.get("raceId"), set())
+            small = min(len(mine), len(theirs))
+            if small and str(pick(r, RACE_ALIASES["raceNumber"])) == str(pick(k, RACE_ALIASES["raceNumber"])) \
+                    and 2 * len(mine & theirs) >= small:
+                if rank(r) > rank(k):
+                    keep[i] = r
+                break
+        else:
+            keep.append(r)
+    return keep, len(races) - len(keep)
+
+
 def fetch_day(client: TopazClient, day: str, workers: int = 8):
     """Tonight's runs in the bulk feed's shape, plus the race records, plus the field names seen; the state's races
-    only (PRICE_STATE). The races dropped as another state's are counted in names["other_states"]."""
+    only (PRICE_STATE), one record a race. The races dropped as another state's are counted in names["other_states"],
+    the extra copies of a race listed twice in names["copies"]."""
     names = {"race": set(), "run": set(), "form": set(), "endpoint": "/race by authority"}
     if price_state() == "VIC":
         races = [r for r in (client._get("race/upcoming", params={"from": f"{day} 00:00"}) or []) if isinstance(r, dict)]
@@ -232,6 +259,13 @@ def fetch_day(client: TopazClient, day: str, workers: int = 8):
     paths = [p for r in races for p in (f"race/{r.get('raceId')}/runs", f"race/{r.get('raceId')}/runs/form")]
     with ThreadPoolExecutor(max_workers=workers) as ex:
         got = dict(zip(paths, ex.map(lambda p: client._get(p) or [], paths)))
+    dogs = {}
+    for r in races:
+        rid = r.get("raceId")
+        dogs[rid] = {u.get("dogId") for u in (got[f"race/{rid}/runs"] or got[f"race/{rid}/runs/form"])
+                     if isinstance(u, dict) and u.get("dogId") is not None
+                     and u.get("boxNumber") not in (None, "") and u.get("scratched") is not True}
+    races, copies = once_each(races, dogs)
     for r in races:
         rid = r.get("raceId")
         names["race"].update(r.keys())
@@ -263,7 +297,7 @@ def fetch_day(client: TopazClient, day: str, workers: int = 8):
             row.setdefault("scratched", False)
             rows.append(row)
     out = {k: (sorted(v) if isinstance(v, set) else v) for k, v in names.items()}
-    out["other_states"] = other
+    out["other_states"], out["copies"] = other, copies
     return rows, races, out
 
 
@@ -412,7 +446,8 @@ def main(d, label):
     rows, races, names = fetch_day(client, day)
     print(f"# {label}: the model's prices for {day}\n")
     print(f"{len(races)} {price_state()} races on {day}, {len(rows)} runners, {client.calls} calls "
-          f"in {time.time() - t_fetch:,.0f}s; {names['other_states']} other states' races left off "
+          f"in {time.time() - t_fetch:,.0f}s; {names['other_states']} other states' races left off, {names['copies']} "
+          f"second copies of a race left off "
           f"({names['endpoint']})")
     for k in ("race", "run", "form"):
         print(f"  {k} fields: {', '.join(names[k])}")
