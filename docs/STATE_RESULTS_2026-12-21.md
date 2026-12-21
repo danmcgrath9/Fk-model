@@ -423,3 +423,5 @@ Among those picks, winners per BSP-expected winner by input (bottom 20% / top 20
 | days since run (log) | 0.80 | 0.82 | 1.21 | 0.91 |
 
 The model has learned to forgive poor speed figures, weak trainers and low class, and in Victoria that is where its edge is. In QLD those horses are as bad as they look. The pooled model learns that habit from the other states' races (and Victoria's style of race); the tuned model (more trees on QLD's own races) is the fix to test first.
+
+Founder's read (22 Dec): QLD's talent pool is spread wider, so a 65 rater is further from an 85 than in Victoria. Checked against Form King's benchmark and peak ratings: across every runner, both the model and BSP price the gap to the race's top-rated horse correctly in QLD (winners per expected 0.95 to 1.08 in every gap band), and wins fall off with the gap at about the same rate as in Victoria and NSW. Among the overrated dry-track picks, QLD falls short in every gap band (0.82 to 0.99, top-rated horses included) where Victoria is 0.94 to 1.10. So the shortfall is not the rating gap itself; it follows the speed figures, trainer strike rate and market class above.
