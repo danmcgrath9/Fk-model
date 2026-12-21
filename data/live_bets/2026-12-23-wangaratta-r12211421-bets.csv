@@ -1,0 +1,12 @@
+race,race_id,horse,plan,price,price_now,open,fk_open,tab_open,model_price,value,angles,stake,hurdle,result,returned
+1,WANG_231226_1,Tiffany,top_pick,3.3,3.3,3.9,3.9,,5.23,-0.255,Already run to today's class; Class drop (rating); Blinkers first time,1.0,no,,
+2,WANG_231226_2,Locard,top_pick,3.0,3.0,2.45,2.45,,3.83,-0.36,Already run to today's class; Above the field in all three sections,1.0,no,,
+3,WANG_231226_3,Lady Of Power,top_pick,2.2,2.2,1.9,1.9,,2.2,-0.137,Already run to today's class; Class drop (rating),1.0,no,,
+4,WANG_231226_4,Deal Done Fast,top_pick,1.5,1.5,1.4,1.4,,1.72,-0.186,,1.0,no,,
+5,WANG_231226_5,Set Me Free,top_pick,3.2,3.2,2.6,2.6,,4.39,-0.407,Already run to today's class,1.0,no,,
+6,WANG_231226_6,Perfect Night,top_pick,4.0,4.0,3.4,3.4,,4.05,-0.161,Class drop (rating),1.0,no,,
+7,WANG_231226_7,Brazenga,top_pick,6.5,6.5,4.9,4.9,,6.81,-0.28,Class drop (rating),1.0,no,,
+7,WANG_231226_7,Hey Jessie,EDGE,21.0,21.0,19.0,19.0,,14.73,0.29,Class drop (rating),0.76,no,,
+7,WANG_231226_7,Hey Jessie,value_20c,21.0,21.0,19.0,19.0,,14.73,0.29,Class drop (rating),0.76,no,,
+8,WANG_231226_8,Lots To Love,top_pick,6.0,6.0,5.5,5.5,,5.51,-0.001,New career-best last start; Late 600 beyond the tempo; EARLY ONLY: bet near the open,1.0,no,,
+9,WANG_231226_9,Unobscured,top_pick,2.75,2.75,2.45,2.45,,3.36,-0.27,,1.0,no,,
