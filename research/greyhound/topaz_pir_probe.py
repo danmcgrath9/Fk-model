@@ -55,6 +55,16 @@ def main(d, label):
         print(f"| {int(y)} | {r.nunique():,} | {filled(pir[m]).mean():.0%} | {first[m].notna().mean():.0%} | "
               f"{sp[m].notna().mean():.0%} | {filled(st[m]).mean():.0%} | {one_leader(first[m], r.values).sum():,} | "
               f"{one_leader(sp[m], r.values).sum():,} |")
+    # what a one-number pir is: agreement with the finish and with the first-split position, on runs carrying both
+    one = pir.fillna("").astype(str).str.strip().str.fullmatch(r"\d")
+    fin = pd.to_numeric(runs.get("finish", pd.Series(np.nan, index=runs.index)), errors="coerce")
+    a, b = one & fin.notna(), one & sp.notna()
+    print(f"\nOne-number pir on {one.mean():.0%} of runs: equals the finish on {(first[a] == fin[a]).mean():.0%} of "
+          f"{a.sum():,}, equals the first-split position on {(first[b] == sp[b]).mean():.0%} of {b.sum():,}")
+    k = (first == 1).groupby(runs.race_id).sum()
+    print("Races by how many runners carry pir 1: " + ", ".join(f"{int(n)}: {c:,}" for n, c in k.value_counts().sort_index().head(6).items()))
+    fullp = filled(pir).groupby(runs.race_id).all()
+    print(f"Races where every runner carries a pir: {fullp.mean():.0%}")
     return 0
 
 
