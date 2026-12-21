@@ -48,6 +48,17 @@ def main(d, label):
     _summary(f"/race/upcoming from {day} 00:00", up)
     _summary("/race/upcoming with no 'from'", client._get("race/upcoming"))
     nxt = (pd.Timestamp(day) + pd.Timedelta(days=1)).strftime("%Y-%m-%d")
+    prv = (pd.Timestamp(day) - pd.Timedelta(days=1)).strftime("%Y-%m-%d")
+    seen = False
+    for frm, to in ((day, day), (prv, day), (day, nxt), (nxt, nxt), (f"{day}T00:00:00", f"{day}T23:59:59")):
+        rs = [r for r in (client.races("VIC", frm, to) or []) if isinstance(r, dict)]
+        starts = sorted(str(r.get("raceStart") or r.get("startTime") or "") for r in rs)
+        tracks = collections.Counter(str(r.get("trackName") or r.get("trackCode") or "?") for r in rs)
+        print(f"/race VIC from {frm} to {to}: {len(rs)} races; starts {starts[0] if starts else '-'} to "
+              f"{starts[-1] if starts else '-'}; " + ", ".join(f"{t} ({n})" for t, n in sorted(tracks.items())))
+        if rs and not seen:
+            print("    race fields: " + ", ".join(sorted(rs[0].keys())))
+            seen = True
     for st in ("VIC", "SA", "WA", "TAS"):
         rs = client.races(st, day, nxt)
         _summary(f"/race by authority {st}, {day} to {nxt}", rs)
