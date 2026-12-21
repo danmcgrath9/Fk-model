@@ -384,3 +384,25 @@ QLD-pool model, 2026, 6x cap. "Edge" is how far TAB's open must sit above the pr
 - On the same rule Victoria returns 48.8% (BSP 42.5%) and NSW 42.8% (42.7%): the rest of QLD's gap is the model, not the rule. Raising the edge lifts every state's ROI (VIC x1.1: 66%), so comparing QLD at x1.2 with VIC at x0.95 is not like for like.
 - $15 to $30 adds nothing in QLD: horses we rate over $15 expect +6% to +16% at BSP.
 - Wet tracks (going 3-4) expect +46% at BSP against +24% on good: a lead for the model, small sample.
+
+### QLD set to edge x1.05 (founder, 22 Dec: "I want more profit so the 1.05x makes sense"), and the wet tracks
+
+From 22 Dec, QLD's sheets need 1.05x at the open (FK_SHADE in betmatic_orders.py, set by price_state.sh); Wednesday's Ipswich sheet was rebuilt at 1.05 before TAB opened. Every other state stays at 0.95.
+
+Wet tracks, 2026 (going 3 soft, 4 heavy):
+
+| state | going | bets | ROI | BSP-expected ROI | our bets: wins the model expected / won / BSP expected |
+|---|---|---|---|---|---|
+| QLD | 1 | 1373 | +20.7% | +34.3% | 248 / 186 / 201 |
+| QLD | 2 | 944 | +23.5% | +34.6% | 173 / 133 / 140 |
+| QLD | 3 | 231 | +95.8% | +57.3% | 44 / 46 / 38 |
+| QLD | 4 | 79 | +54.1% | +39.0% | 14 / 14 / 12 |
+| VIC | 1-2 | 3771 | +48.6% | +38.5% | 637 / 596 / 575 |
+| VIC | 3-4 | 1335 | +49.3% | +54.0% | 219 / 204 / 202 |
+| NSW | 1-2 | 5816 | +40.8% | +40.7% | 1054 / 950 / 955 |
+| NSW | 3 | 1013 | +55.0% | +54.2% | 178 / 163 / 164 |
+
+- Wet tracks are better in every state, not just QLD: the market prices wet races worse.
+- QLD's real problem is the good and soft tracks: on our bets there the model expected 421 winners, 319 won and BSP expected 341. It overrates its QLD dry-track picks by about a quarter; Victoria's overrating there is about 7%.
+- Tried and not adopted: leaning QLD's chance toward the price (the metro-fix shape, weight 0.9/0.8/0.7) lifts ROI to 33%/37%/42% but lowers BSP-expected profit (+1,972u/+1,845u/+1,640u against +2,077u), the same trade as raising the edge. Betting more on wet tracks (edge x0.95 or x0.85 there, or to $30) adds nothing (+2,054u to +2,065u).
+- So more QLD profit has to come from the model itself (the tuned QLD run is training), not from a rule.
