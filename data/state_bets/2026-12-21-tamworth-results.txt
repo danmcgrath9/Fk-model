@@ -1,0 +1,102 @@
+## tamworth-20261221: 101 entries
+R1 Ring Ahoy                finish 1  SP 3.5  BSP 3.74
+R1 Taipan Legend            finish 2  SP 4.4  BSP 4.7
+R1 Disco Prince             finish 3  SP 3.4  BSP 4.05
+R1 Fulmen Filou             finish 4  SP 7  BSP 10.0
+R1 Grandini                 finish 5  SP 8  BSP 10.01
+R1 Godwits                  finish 6  SP 11  BSP 16.0
+R1 Royal Optimism           finish 7  SP 31  BSP 52.96
+R1 Uno Fred                 finish 8  SP 61  BSP 130.0
+R2 Pete The Prophet         finish 1  SP 9  BSP 13.08
+R2 Toke                     finish 2  SP 15  BSP 23.0
+R2 Vaguely Red              finish 3  SP 1.85  BSP 2.26
+R2 Imperial Spirit          finish 3  SP 31  BSP 44.0
+R2 Oakfield Kansas          finish 5  SP 26  BSP 54.65
+R2 Mazemblard               finish 6  SP 101  BSP 318.7
+R2 Opulent Legacy           finish 7  SP 16  BSP 21.32
+R2 Tibetan Power            finish 8  SP 81  BSP 260.44
+R2 Diacceto                 finish 9  SP 6  BSP 6.4
+R2 Babyfaced Assassin       finish 10  SP 8.5  BSP 8.8
+R2 Sogni D'oro              finish 11  SP 151  BSP 391.44
+R2 Dekka's Latest           finish 12  SP 21  BSP 37.9
+R2 Kojak                    finish 13  SP 71  BSP 140.0
+R2 Ruairi                   finish 14  SP 101  BSP 610.0
+R3 Master Gee               finish 1  SP 13  BSP 16.0
+R3 Orsum                    finish 2  SP 5  BSP 5.2
+R3 Tricia's Rainbow         finish 3  SP 2.7  BSP 2.82
+R3 Mossrocket               finish 4  SP 3.2  BSP 3.68
+R3 Jeunetos                 finish 5  SP 19  BSP 28.0
+R3 Soobooco                 finish 6  SP 19  BSP 36.0
+R3 Desert Cougar            finish 7  SP 91  BSP 188.35
+R3 Tomoe Gozen              finish 8  SP 16  BSP 21.37
+R3 Winged                   finish 9  SP 12  BSP 14.27
+R4 Apollo Lad               finish 1  SP 1.6  BSP 1.6
+R4 Frog Rock                finish 2  SP 8.5  BSP 11.0
+R4 Danny's Ocean            finish 3  SP 15  BSP 25.0
+R4 She's Ourvalentine       finish 4  SP 51  BSP 110.73
+R4 Heligan                  finish 5  SP 31  BSP 48.0
+R4 Spellecast               finish 6  SP 26  BSP 37.22
+R4 Kiss The King            finish 7  SP 8  BSP 10.09
+R4 Milly's Image            finish 8  SP 101  BSP 240.0
+R4 Stelletta                finish 9  SP 41  BSP 82.29
+R4 Stainless Steel          finish 10  SP 151  BSP 1000.0
+R4 Fort Lauderdale          finish 11  SP 151  BSP 564.25
+R4 Get Litt                 finish None  SP None  BSP None
+R5 Mongolian Master         finish 1  SP 3  BSP 4.1
+R5 Quick Dip                finish 2  SP 6  BSP 6.4
+R5 Gidgea Tree              finish 3  SP 3.9  BSP 4.16
+R5 Expanding Power          finish 4  SP 9.5  BSP 13.5
+R5 Oakfield Colorado        finish 5  SP 101  BSP 256.75
+R5 Reign 'em In             finish 6  SP 5  BSP 6.6
+R5 Idol Bye                 finish 7  SP 15  BSP 19.46
+R5 Tigris Power             finish 8  SP 41  BSP 45.32
+R5 Yasuna                   finish 9  SP 21  BSP 30.79
+R5 Slater's Boy             finish 10  SP 81  BSP 140.24
+R5 Ten From Ten             finish 11  SP 101  BSP 150.08
+R6 Saintly Sands            finish 1  SP 2.8  BSP 3.51
+R6 Zou Big Boy              finish 2  SP 12  BSP 16.5
+R6 Burning Ambition         finish 3  SP 3.6  BSP 3.75
+R6 Audit                    finish 4  SP 41  BSP 81.57
+R6 The Great Armada         finish 5  SP 26  BSP 39.74
+R6 Age Of Aquarius          finish 6  SP 11  BSP 11.5
+R6 Gemtiki                  finish 7  SP 9  BSP 11.0
+R6 Red Beryl                finish 8  SP 31  BSP 70.0
+R6 Need A Miracle           finish 9  SP 26  BSP 32.0
+R6 Jason Darren             finish 10  SP 6  BSP 6.53
+R6 Mammoth Mountain         finish 11  SP 151  BSP 695.08
+R7 Arctic Legend            finish 1  SP 2.6  BSP 2.85
+R7 Prince Of Sepang         finish 2  SP 17  BSP 18.64
+R7 Castlebar Road           finish 3  SP 14  BSP 19.5
+R7 Halo Phenomena           finish 4  SP 4  BSP 4.1
+R7 News Bound               finish 5  SP 20  BSP 26.36
+R7 Iron Hat                 finish 6  SP 31  BSP 32.52
+R7 Enniroc                  finish 7  SP 21  BSP 27.07
+R7 Lyon                     finish 8  SP 5.5  BSP 7.8
+R7 Great Point              finish 9  SP 26  BSP 38.0
+R7 Night Fighter            finish 10  SP 26  BSP 32.0
+R7 Bingi                    finish 11  SP 15  BSP 25.46
+R8 Graphic Image            finish 1  SP 2.25  BSP 2.39
+R8 Beyond The Sky           finish 2  SP 13  BSP 14.0
+R8 Bally Isle               finish 3  SP 9  BSP 13.0
+R8 He'sthechief             finish 4  SP 14  BSP 21.0
+R8 Little Surprise          finish 5  SP 17  BSP 26.0
+R8 Exoflow                  finish 6  SP 8.5  BSP 9.4
+R8 Our Boy Tom              finish 7  SP 151  BSP 300.0
+R8 Luke Skywalker           finish 8  SP 41  BSP 70.0
+R8 Graffanna                finish 9  SP 3.9  BSP 4.89
+R8 Gay Tarantella           finish 10  SP 31  BSP 60.0
+R8 Go Russian               finish 11  SP 101  BSP 154.59
+R9 Midnight Rhythm          finish 1  SP 2.25  BSP 2.2
+R9 Lamassu                  finish 2  SP 4.6  BSP 7.2
+R9 Cerano Magic             finish 3  SP 8.5  BSP 9.67
+R9 Spicy Wings              finish 4  SP 101  BSP 259.5
+R9 Hidden Detail            finish 5  SP 19  BSP 25.44
+R9 Paper Doll               finish 6  SP 6  BSP 8.9
+R9 Ring My Bell             finish 7  SP 81  BSP 129.9
+R9 Blazed Prince            finish 8  SP 51  BSP 75.0
+R9 Sirleaf                  finish 9  SP 31  BSP 46.0
+R9 Zougo Boss               finish 10  SP 41  BSP 73.96
+R9 Honest Doll              finish 11  SP 51  BSP 111.43
+R9 African Diamond          finish 12  SP 14  BSP 21.0
+R9 Celestial Bell           finish 13  SP 81  BSP 111.07
+R9 Lady Of Malay            finish 14  SP 19  BSP 29.0
