@@ -12,4 +12,5 @@ cp $IN/$MID/entry_numbers.md $SL/$P-entry-numbers.txt
 python3.13 $R/pipeline/mkprices.py $IN/$MID/scratchings.md $SL/$P-entry-numbers.txt $SL/$P-prices.txt "$HEAD"
 cp $SL/$P-prices.txt $SL/$P-prices-fields.txt
 cd $S/model-$ST && FK_MODEL_DIR=$S/model-$ST LOUT=$SL bash $W/run_meeting.sh $P $G $U
-cd $SR && python3.13 betmatic_orders.py $P $G $SL/$P-betmatic-preopen.csv --no-blend | tail -4
+MX=15; [ "$ST" = NSW ] && MX=30   # the $15-$30 horses: VIC and NSW only (founder, 21 Dec 2026)
+cd $SR && FK_MAX_OURS=$MX python3.13 betmatic_orders.py $P $G $SL/$P-betmatic-preopen.csv --no-blend | tail -4

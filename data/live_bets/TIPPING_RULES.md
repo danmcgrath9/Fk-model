@@ -295,3 +295,11 @@ asking whether to increase them). Suggested review, the founder's call: after 50
 the price taken against Betfair SP, stake-weighted: 5% or more over BSP, double the units; 0-5%, keep them; under BSP,
 stop. Bookmakers must lay a 9am bet to win $1,000 ($2,000 metro) in VIC, NSW, QLD and WA, so doubled stakes mostly stay
 inside the minimum bet limit; the bets stay off the account BetMatic uses for the open book.
+
+## Our price up to $30 in Victoria and NSW (21 Dec 2026)
+Founder, 21 Dec 2026: "Yep add them to Vic and NSW". The open book bets horses we rate $1.60-$30 in Victoria (live) and
+NSW (paper), $1.60-$15 in every other state (betmatic_orders.py MAX_OURS; price_state.sh sets $15 outside NSW). Same
+staking, same 6x ceiling. Victorian metro meetings are unchanged in practice: an open over $12 is no bet there, so a
+horse we rate over $15 cannot fill. Evidence (2026, at TAB's first price, t_state_tabfirst_check.py): rated $15-$30, VIC
+country 799 bets, 358u staked, +98u made, +152u expected at Betfair SP; NSW 1,069 bets, 483u, +249u made, +207u expected.
+About half a unit a bet. EARLY runners still stop at $15. The 9am list is unchanged ($1.60-$15).

@@ -10,7 +10,7 @@ the edge (see BLEND_W below). The 13 Oct rule, kept behind --no-blend, was
 formula misses without letting weak ones in) and a stake in up to eight price steps (the minimum x1 to x2), so the stake grows with the
 price the market opens at: each step its own order carrying the extra stake the live stake rule (stake_rule.py)
 gives at the next step's price, with our chance at that open taken from the same blend.
-Filters: our price $1.60-$15, no first starters, no first-up/bounce blocks, EARLY-only runners only at $15 or shorter,
+Filters: our price $1.60-$30 ($15 outside VIC and NSW, MAX_OURS), no first starters, no first-up/bounce blocks, EARLY-only runners only at $15 or shorter,
 and nothing at 3x our price or more. BIG OVERLAYS (2 Nov 2026, t_stake_edge.py): an open at 2.2x our price or more
 on a horse we rate under $8 carries double the stake (10u cap), one extra order from 2.2x our price to the ceiling. The race-level first-starter rule is SCRAPPED
 (1 Nov 2026, founder: "switch it, lets go"; t_fs_half.py): races holding first starters are bet like any other.
@@ -58,6 +58,11 @@ METRO = {"flemington", "caulfield", "moonee valley", "sandown"}
 # provincial (196 v 197). Capped at $12 and back to full stakes: holdout +86u at +35.6% (halves +32% / +42%), worst
 # drawdown 31u, against +62u at +19.6% uncapped.
 METRO_MAX_OPEN = 12.0
+# The longest price we bet at (founder, 21 Dec 2026: "Yep add them to Vic and NSW"): $30 in Victoria and NSW, $15 in
+# every other state. The $15-$30 horses re-run at TAB's first price, 2026 (t_state_tabfirst_check.py): VIC country +98u
+# made / +152u expected at Betfair SP on 358u, NSW +249u / +207u on 483u; thin or negative elsewhere. Metro meetings
+# never reach it (an open over $12 is no bet there). pipeline/price_state.sh sets FK_MAX_OURS=15 for every state but NSW.
+MAX_OURS = float(os.environ.get("FK_MAX_OURS", "30"))
 METRO_W, METRO_C, METRO_STAKE = 0.8, 0.986, 1.0
 # BIG OVERLAYS (founder, 2 Nov 2026: "NIce fucking love it"; t_stake_edge.py). The live stake does not grow with the
 # overlay at the open (about 2u in every edge band), yet bets that OPEN at 2.2x our price or more made +99% on the
@@ -122,8 +127,8 @@ def live_minimum(pm, blk, first_starter, is_metro):
         return dict(skip="first starter: never bet")
     if blk and not blk.startswith("EARLY"):
         return dict(skip=f"first-up rule: {blk}")
-    if not 1.6 <= ours <= 15:
-        return dict(skip=f"our price ${ours:.2f} is {'under $1.60' if ours < 1.6 else 'over $15'}")
+    if not 1.6 <= ours <= MAX_OURS:
+        return dict(skip=f"our price ${ours:.2f} is {'under $1.60' if ours < 1.6 else f'over ${MAX_OURS:g}'}")
     # Flemington straight forward runners: no ban; their chance is x0.7 in shade_back.py (1 Nov 2026, founder: ROI, not a ban)
     cap = min(CEILING * ours, 15.01 if blk.startswith("EARLY") else 1e9)   # EARLY cap $8 -> $15 (1 Nov 2026, founder; t_secup_cap.py: $8-12 +89%, $12-15 +42%, $15+ -24%)
     note = "EARLY: $15 or shorter only" if blk else ""
