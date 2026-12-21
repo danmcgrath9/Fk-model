@@ -31,6 +31,12 @@ Since Test 14 the model also carries the ratings upgrades (Test 16) and this rac
                       the first-split position (topaz_pir_probe, 21 Dec 2026), so every input read from in-running
                       positions (the lead label, style, prev_led, track character) was noise there. Set for TAS only;
                       Victoria's, SA's and WA's pir names a leader, and a race that does is never touched
+  WALK_WEIGHT=lagged  weight and weight_change as known the night before (Test 124): each dog's weight at its last
+                      weighed start on an earlier day, and that start's change. Topaz fills weightInKg at kennelling, so
+                      the night-before card carries none (topaz_weight_probe, SA 22 Dec 2026: 0 of 128 runners) and the
+                      live models price every runner with both blank, while the walks trained and priced on race-day
+                      weight. The race-day pair stays on the frame as weight_day and weight_change_day for the BSP
+                      label's weight term (topaz_round57.term_columns), which may read the race's own facts
   BETWATCH_DIR        when set, the 1.3x rule also at TAB's first price of the day and at TAB's last price before the
                       jump, from Betwatch's month files (topaz_round30.py), each with its own blend refitted monthly
 
@@ -98,11 +104,42 @@ def pir_from_split(df):
     return df, int(df.race_id[fix].nunique())
 
 
+def weight_before_race(df):
+    """WALK_WEIGHT=lagged (see the docstring): weight and weight_change from each dog's last weighed start on an earlier
+    day; the race-day pair kept as weight_day and weight_change_day. Returns (df, runners whose weight was replaced by
+    an earlier start's, runners left with none)."""
+    df["weight_day"] = pd.to_numeric(df.weight, errors="coerce").astype(float)
+    df["weight_change_day"] = pd.to_numeric(df.weight_change, errors="coerce").astype(float)
+    order = df.sort_values(["date", "race_id"], kind="mergesort").index
+    s = df.loc[order, ["dog", "date", "weight_day", "weight_change_day"]].reset_index(drop=True)
+    dog = s.dog.values
+    pos = pd.Series(np.where(s.weight_day.notna().values, np.arange(len(s), dtype=float), np.nan))
+    before = pos.groupby(dog).shift().groupby(dog).ffill().values     # the last weighed row before this one
+    last, day = before.copy(), s.date.values
+    for _ in range(8):                  # a same-day row (a dog's second run that day) steps back to an earlier day
+        li = np.where(np.isnan(last), 0, last).astype(int)
+        same = ~np.isnan(last) & (day[li] >= day)
+        if not same.any():
+            break
+        last[same] = before[li[same]]
+    ok = ~np.isnan(last)
+    li = np.where(ok, last, 0).astype(int)
+    ok &= day[li] < day                                              # an earlier day only, never the same day
+    w = np.where(ok, s.weight_day.values[li], np.nan)
+    wc = np.where(ok, s.weight_change_day.values[li], np.nan)
+    df.loc[order, "weight"] = w
+    df.loc[order, "weight_change"] = wc
+    return df, int(ok.sum()), int((~ok).sum())
+
+
 def build(d, keep_unresulted=False):
     df = V1.build(d, keep_unresulted=keep_unresulted)
     n_fixed = None
     if os.environ.get("WALK_PIR_FROM_SPLIT", "").strip().lower() == "yes":
         df, n_fixed = pir_from_split(df)
+    n_weight = None
+    if os.environ.get("WALK_WEIGHT", "").strip().lower() == "lagged":
+        df, n_weight, n_none = weight_before_race(df)
     for src, dst in (("rating", "topaz_rating"), ("totalFormCount", "total_form"), ("careerPrizeMoney", "career_prize"),
                      ("prizeMoney", "prize"), ("last5", "last5")):
         if dst not in df and src in df:
@@ -125,6 +162,9 @@ def build(d, keep_unresulted=False):
                                 "class_step"] if f in num]
     if n_fixed is not None:
         bsp_note += f"\nfirst position from the first-split position in {n_fixed:,} races whose pir names no leader"
+    if n_weight is not None:
+        bsp_note += (f"\nweight as known the night before (Test 124): {n_weight:,} runners take their last weighed start's "
+                     f"weight and change, {n_none:,} have none on an earlier day")
     return df, num, rel, bsp_note
 
 
