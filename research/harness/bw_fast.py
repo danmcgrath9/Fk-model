@@ -155,6 +155,22 @@ def compare_live(m):
     a, b = out.values(); print(f"bets in both {int((a & b).sum())}, trees alone only {int((a & ~b).sum())}, blend only {int((b & ~a).sum())}")
 
 
+def betmatic_state(session):
+    """Is BetMatic ready for a bet? {"running", "machines", "balance", "note"}; never raises."""
+    try:
+        sys.path.insert(0, str(ROOT / "betmatic"))
+        import betmatic_send as S
+        bm = S.BM(); mine = [x for x in S.sessions(bm) if str(x.get("id")) == str(session)]; rd = S.readiness(bm)
+        if not mine:
+            return {"running": False, "note": "session not found"}
+        n, live = int(rd.get("bot_session_running") or 0), int(rd.get("accounts_running") or 0)
+        # the same rule betmatic_send.send applies: a machine connected, and the session (or, if its snapshot is stale, some session) running
+        return {"running": bool(n and (mine[0].get("bot_running") or live)), "machines": n, "sessions_running": live,
+                "balance": mine[0].get("balance"), "as_at": mine[0].get("update_time")}
+    except (Exception, SystemExit) as e:                      # noqa: BLE001
+        return {"running": False, "note": f"could not ask BetMatic: {type(e).__name__}"}
+
+
 def public(what):
     """What the public log may say about a send: its kind only. An error can carry a web address with the horse's label in it."""
     for key in ("sent:", "already on", "dry run", "is not running", "no bot machine", "skipped:", "failed", "did not answer"):
@@ -197,9 +213,13 @@ def main():
         fh.write(base64.b64decode(a.pub)); pk = Path(fh.name)
     folder = tempfile.mkdtemp(); s = B._session(); hh, mm = map(int, a.until.split(":"))
     form, sig, log, tested, last_pub, last_line, polls, errs = {}, {}, {}, False, 0, 0, 0, 0
-    lag, shown = [], None
+    lag, shown, bmst, bm_at = [], None, None, 0
     while (now().hour, now().minute) < (hh, mm):
         t = time.time()
+        if a.bet != "off" and t - bm_at > 600:
+            was, bmst, bm_at = bmst, betmatic_state(a.session), t
+            if not was or was["running"] != bmst["running"]:
+                print(f"{now():%H:%M:%S} BetMatic session running: {'yes' if bmst['running'] else 'NO, ' + bmst.get('note', 'no bets can be placed')}", flush=True)
         try:
             races = B.fetch_day(s, today.isoformat(), ("Harness",), B.AU_STATES)
             rows = pd.DataFrame([x for r in races for x in runner_rows(B.compact(r))])
@@ -246,11 +266,11 @@ def main():
                     print(f"{now():%H:%M:%S} BetMatic: {public(what)}", flush=True)
             for k, p in log.items():
                 p["still_a_pick"] = k in keys
-            priced = d.race.nunique(); state = json.dumps({k: (p["status"], p["still_a_pick"], p.get("betmatic")) for k, p in log.items()})
+            priced = d.race.nunique(); state = json.dumps([bool(bmst and bmst["running"]), new.keys() == sig.keys() and priced == len(new)]) + json.dumps({k: (p["status"], p["still_a_pick"], p.get("betmatic")) for k, p in log.items()})
             if state != shown or time.time() - last_pub > 600:
                 near = d[d.edge < EDGE].sort_values("edge", ascending=False).head(10)
                 body = {"day": str(today), "updated": f"{now():%H:%M:%S}", "bet": a.bet, "stake": a.stake, "polls": polls, "races": len(new),
-                        "priced": priced, "picks": [{k: v for k, v in p.items() if k != "next_try"} for p in log.values()],
+                        "priced": priced, "betmatic": bmst, "picks": [{k: v for k, v in p.items() if k != "next_try"} for p in log.values()],
                         "closest_not_bets": [pick_row(r) for r in near.itertuples()]}
                 lines, sha = sealed.seal(json.dumps(body, default=str).encode(), pk)
                 if state != shown:
