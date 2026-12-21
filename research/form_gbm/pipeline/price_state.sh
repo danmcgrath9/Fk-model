@@ -13,4 +13,5 @@ python3.13 $R/pipeline/mkprices.py $IN/$MID/scratchings.md $SL/$P-entry-numbers.
 cp $SL/$P-prices.txt $SL/$P-prices-fields.txt
 cd $S/model-$ST && FK_MODEL_DIR=$S/model-$ST LOUT=$SL bash $W/run_meeting.sh $P $G $U
 MX=15; [ "$ST" = NSW ] && MX=30   # the $15-$30 horses: VIC and NSW only (founder, 21 Dec 2026)
-cd $SR && FK_MAX_OURS=$MX python3.13 betmatic_orders.py $P $G $SL/$P-betmatic-preopen.csv --no-blend | tail -4
+SH=0.95; [ "$ST" = QLD ] && SH=1.05   # QLD needs a bigger edge at the open (founder, 22 Dec 2026)
+cd $SR && FK_SHADE=$SH FK_MAX_OURS=$MX python3.13 betmatic_orders.py $P $G $SL/$P-betmatic-preopen.csv --no-blend | tail -4

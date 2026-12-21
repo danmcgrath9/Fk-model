@@ -28,7 +28,10 @@ CEILING = 6.0
 here = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, here)
 import stake_rule
 L = os.path.join(here, "../../data/live_bets")
-SHADE, TIERS = 0.95, (1.0, 1.25, 1.5)
+# SHADE is the edge every bet needs at the open. 0.95 everywhere except QLD, which needs 1.05 (founder, 22 Dec 2026: "I want
+# more profit so the 1.05x makes sense"): QLD's thin-edge bets were worth about +2% at BSP; at 1.05 its 2026 ROI goes
+# 25.0% to 29.7% (BSP-expected 28.1% to 36.7%) and BSP-expected profit +2,019u to +2,077u. pipeline/price_state.sh sets it.
+SHADE, TIERS = float(os.environ.get("FK_SHADE", "0.95")), (1.0, 1.25, 1.5)
 UNIT_DOLLARS = 50     # founder, 14 Nov 2026: "$50 units" (was $37.50 for the 13 Nov evening: "Can you do units at 37.50"; was $50 from 3 Nov evening: "Do $50 a bet and $200 a lay" (was $100 for an hour the same evening; before that (was $50 from 31 Oct; 31 Oct: "Make it $50 units" (was $37.50 from 28 Oct, $50 from 21 Oct, $25 before); sized so a $3,000 bank covers the bets out at once (the send workflow's unit input is what BetMatic gets)
 # Short opens (founder, 16 Oct 2026: "do it for Moe and moving forward"; t_short_edge.py): when the TAB opens a runner
 # under $4 the edge is 1.15, not 1.2. On the holdout the extra bets this lets in still beat the open like our normal ones
