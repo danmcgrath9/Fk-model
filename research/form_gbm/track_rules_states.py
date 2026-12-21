@@ -19,7 +19,8 @@ tr.L, tr.ARCH = SB, os.path.join(SB, "results-archive")      # results() and ope
 TEN = list(tr.RULES)
 
 # Each state's own best rules from its 2026-only search (t_state_bsp_scan.py with FK_FROM=2026-01-01, 21 Dec 2026;
-# docs/STATE_RESULTS_2026-12-21.md). Tracked on paper beside the ten, for that state only.
+# docs/STATE_RESULTS_2026-12-21.md). Tracked on paper beside the ten in EVERY state
+# (founder, 21 Dec: "keep track of all betfair, or try other rules on other states, but keep tracking all of them").
 OWN = {
     "SA": [("SA_B1215x15", "BACK", "SA own: back $12-$15, ours >= 1.5x BSP", lambda r: 12 <= r["bsp"] < 15 and r["ours"] >= 1.5 * r["bsp"]),
            ("SA_L1215x125", "LAY", "SA own: lay $12-$15, BSP >= 1.25x ours", lambda r: 12 <= r["bsp"] < 15 and r["bsp"] >= 1.25 * r["ours"])],
@@ -30,6 +31,8 @@ OWN = {
     "QLD": [("QLD_L812x15", "LAY", "QLD own: lay $8-$12, BSP >= 1.5x ours", lambda r: 8 <= r["bsp"] < 12 and r["bsp"] >= 1.5 * r["ours"])],
 }
 
+ALL_OWN = [r for st in OWN for r in OWN[st]]
+
 
 def main():
     res = tr.results()
@@ -39,7 +42,7 @@ def main():
         pre = m["prefix"]; f = f"{SB}/{pre}-g1-v6.json"
         mid = f"{pre[11:]}-{pre[:10].replace('-', '')}"
         if not os.path.exists(f) or mid not in res: missing.append(pre); continue
-        tr.RULES = TEN + OWN.get(m["state"], [])
+        tr.RULES = TEN + ALL_OWN
         for b in tr.meeting_bets(pre, f, res[mid], tr.opens(pre)):
             bets.append(dict(state=m["state"], **b))
     with open(f"{SB}/rule-tracker.csv", "w", newline="") as fh:
@@ -56,13 +59,12 @@ def main():
     print(f"  {'ALL':4} {line(tb)}")
     print("\nBy rule, all states:")
     for key, side, desc, _ in TEN: print(f"  {desc:52} | {line([b for b in bets if b['rule'] == key])}")
-    print("\nEach state's own rules:")
-    for st in states:
-        for key, side, desc, _ in OWN.get(st, []): print(f"  {desc:52} | {line([b for b in bets if b['rule'] == key])}")
+    print("\nThe states' own rules, in every state (home state first in the name):")
+    for key, side, desc, _ in ALL_OWN: print(f"  {desc:52} | {line([b for b in bets if b['rule'] == key])}")
     print("\nBy state and rule (units):")
-    print("  " + f"{'rule':12}" + "".join(f"{s:>9}" for s in states))
-    for key, *_ in TEN:
-        print("  " + f"{key:12}" + "".join(f"{sum(b['units'] for b in bets if b['rule'] == key and b['state'] == s):+9.2f}" for s in states))
+    print("  " + f"{'rule':18}" + "".join(f"{s:>9}" for s in states))
+    for key, *_ in TEN + ALL_OWN:
+        print("  " + f"{key:18}" + "".join(f"{sum(b['units'] for b in bets if b['rule'] == key and b['state'] == s):+9.2f}" for s in states))
 
 
 if __name__ == "__main__":
