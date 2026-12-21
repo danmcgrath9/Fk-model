@@ -1,6 +1,6 @@
 # Bookie accounts to open
 
-Written 21 Dec 2026. Updated the same night: TABtouch dropped (WA only, no Victorian accounts); opened and logged in from TAB down to RealBookie (Betr included); Colossalbet under way; PonyBet down still to open. **Start with TAB only.** The rest are opened and funded as you go. Nothing is sent to them until you say to spread out.
+Written 21 Dec 2026. Updated the same night: TABtouch dropped (WA only, no Victorian accounts); opened and logged in from TAB down to RealBookie (Betr included); Colossalbet down still to open. **Start with TAB only.** The rest are opened and funded as you go. Nothing is sent to them until you say to spread out.
 
 ## How it works
 - TAB takes the open bet first, the same as now.
@@ -38,7 +38,7 @@ Tick off each account as it moves from **Opened** to **In BetMatic** to **Funded
 | 17 | PicnicBet | $123,259 | +17% | $8,000 | Probably under | Opened, logged in |  |
 | 18 | Crownbet | $94,859 | +16% | $6,000 | Probably under | Opened, logged in |  |
 | 19 | RealBookie | $92,552 | +14% | $7,000 | Probably under | Opened, logged in |  |
-| 20 | Colossalbet | $90,075 | +17% | $6,000 | Probably under | Opening |  |
+| 20 | Colossalbet | $90,075 | +17% | $6,000 | Probably under | To open |  |
 | 21 | PonyBet | $81,749 | +17% | $5,000 | Probably under | To open |  |
 | 22 | Upcoz | $50,286 | +11% | $5,000 | Probably under | To open |  |
 | 23 | PuntX | $43,173 | +9% | $5,000 | Probably under | To open |  |
