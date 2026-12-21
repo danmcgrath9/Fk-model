@@ -201,18 +201,31 @@ def state_races(races: list, state: str) -> tuple:
     return keep, len(races) - len(keep)
 
 
+def _on_day(races: list, day: str) -> list:
+    """The races of `day` (a race with no date is kept: /race by authority asks for the day already)."""
+    return [r for r in races if str(pick(r, RACE_ALIASES["meetingDate"]) or day)[:10] == day]
+
+
 def fetch_day(client: TopazClient, day: str, workers: int = 8):
     """Tonight's runs in the bulk feed's shape, plus the race records, plus the field names seen; the state's races
     only (PRICE_STATE). The races dropped as another state's are counted in names["other_states"]."""
+    names = {"race": set(), "run": set(), "form": set(), "endpoint": "/race by authority"}
     if price_state() == "VIC":
         races = [r for r in (client._get("race/upcoming", params={"from": f"{day} 00:00"}) or []) if isinstance(r, dict)]
+        names["endpoint"] = "/race/upcoming"
+        # On the night of 21 Dec 2026 /race/upcoming from the day's start answered with no races at all (and one race
+        # with no 'from') while /race by authority held Victoria's card, so the card is also asked for by authority
+        # and the fuller of the two is priced; a tie keeps /race/upcoming and its order
+        by_auth = [r for r in (client.races("VIC", day, day) or []) if isinstance(r, dict)]
+        if len(_on_day(by_auth, day)) > len(_on_day(races, day)):
+            races, names["endpoint"] = by_auth, f"/race by authority (/race/upcoming had {len(_on_day(races, day))})"
     else:
         # /race/upcoming answers with Victoria's races only, whatever authority is asked for (probe, 21 Dec 2026); the
         # race records by authority and date carry another state's card the day before (SA: 22 races for the 22nd)
         races = [r for r in (client.races(price_state(), day, day) or []) if isinstance(r, dict)]
-    races = [r for r in races if str(pick(r, RACE_ALIASES["meetingDate"]) or day)[:10] == day]
+    races = _on_day(races, day)
     races, other = state_races(races, price_state())
-    rows, names = [], {"race": set(), "run": set(), "form": set()}
+    rows = []
     # every race's two calls at once, under the client's shared per-minute cap (GRV allows about 80 a minute); the
     # rows are still assembled in /race/upcoming's order
     from concurrent.futures import ThreadPoolExecutor
@@ -249,7 +262,7 @@ def fetch_day(client: TopazClient, day: str, workers: int = 8):
                 row[k] = None                       # no result yet, whatever a stale field says
             row.setdefault("scratched", False)
             rows.append(row)
-    out = {k: sorted(v) for k, v in names.items()}
+    out = {k: (sorted(v) if isinstance(v, set) else v) for k, v in names.items()}
     out["other_states"] = other
     return rows, races, out
 
@@ -400,7 +413,7 @@ def main(d, label):
     print(f"# {label}: the model's prices for {day}\n")
     print(f"{len(races)} {price_state()} races on {day}, {len(rows)} runners, {client.calls} calls "
           f"in {time.time() - t_fetch:,.0f}s; {names['other_states']} other states' races left off "
-          f"({'/race/upcoming' if price_state() == 'VIC' else '/race by authority'})")
+          f"({names['endpoint']})")
     for k in ("race", "run", "form"):
         print(f"  {k} fields: {', '.join(names[k])}")
     missing = [c for c in NEED if rows and c not in rows[0]]
