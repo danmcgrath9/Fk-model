@@ -169,3 +169,38 @@ def test_the_iso_walk_is_held_copied_or_walked_once(tmp_path, monkeypatch):
     md3 = tmp_path / "m3"
     md3.mkdir()
     assert "not kept" in I.iso_walk(df, [], [], md3, 0.0) and not (md3 / "iso_walk.csv.gz").exists()
+
+
+def test_a_reserve_in_tabs_market_no_longer_leaves_the_race_unpriced(monkeypatch):
+    """19 Dec 2026: TAB priced reserves in most races and only 5 of 24 were priced."""
+    monkeypatch.setattr(I, "RESERVES_FROM", "2026-11-10")
+    r = pd.DataFrame([{**fact("Res R", 10.0), "emergency": True}])
+    f = pd.concat([facts().assign(emergency=False), r], ignore_index=True)
+    x, y = I.at_open(f, iso_card(), None, {"rounds": 0}), I.at_open(facts(), iso_card(), None, {"rounds": 0})
+    assert len(x) == 4 and np.allclose(x.p_corr, y.p_corr)              # the dogs on the card, over themselves
+    # the reserve stays in TAB's market: 1/4.5 + 3/3.6 + 1/10 = 1.15556 over five dogs
+    assert np.allclose(x.tab_book, 1.155556, atol=1e-5) and (x.n_bet == 5).all() and np.allclose(y.tab_book, 1.055556, atol=1e-5)
+    # its scratching takes 100 // 10 = 10c off the winnings: $4.50 pays 1 + 3.5 x 0.9 = $4.15
+    assert np.allclose(x.res_ded, 0.10) and I.paid_price(x)[0] == 4.15 and I.paid_price(y)[0] == 4.5
+
+
+def test_a_reserve_that_is_likely_to_run_leaves_the_race_unpriced(monkeypatch):
+    """A dog on our card is already out of TAB's field, so the reserve probably gets its box: we do not know that dog."""
+    monkeypatch.setattr(I, "RESERVES_FROM", "2026-11-10")
+    f = facts()[lambda d: d.dog_name != "Dog H"].assign(emergency=False)
+    r = pd.DataFrame([{**fact("Res R", 10.0), "emergency": True}])
+    assert I.at_open(pd.concat([f, r], ignore_index=True), iso_card(), None, {"rounds": 0}).empty
+    assert len(I.at_open(f, iso_card(), None, {"rounds": 0})) == 3      # with no reserve, as before
+
+
+def test_what_betwatch_calls_a_reserve():
+    assert TR.is_reserve({"number": 9}) and TR.is_reserve({"number": "10", "emergency": None})
+    assert TR.is_reserve({"number": 4, "emergency": True}) and not TR.is_reserve({"number": 4, "emergency": "false"})
+    assert not TR.is_reserve({"number": 8}) and not TR.is_reserve({})
+
+
+def test_days_before_the_change_keep_their_record():
+    """The tracker prices every kept day again: a race left unpriced at the time must not come back as a bet."""
+    r = pd.DataFrame([{**fact("Res R", 10.0), "emergency": True}])
+    f = pd.concat([facts().assign(emergency=False), r], ignore_index=True)
+    assert I.RESERVES_FROM == "2026-12-22" and I.at_open(f, iso_card(), None, {"rounds": 0}).empty

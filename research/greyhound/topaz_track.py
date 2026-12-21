@@ -121,6 +121,14 @@ def betwatch_races(bdir: str, days) -> list:
     return out
 
 
+def is_reserve(ru: dict) -> bool:
+    """A reserve in TAB's market: Betwatch flags it an emergency, or it carries a number over the eight boxes. One that
+    has already been given a box is on our card under its box and is read as any other dog."""
+    flag = str(ru.get("emergency") or "").strip().lower()
+    n = pd.to_numeric(ru.get("number"), errors="coerce")
+    return flag not in ("", "false", "0", "no", "none") or bool(pd.notna(n) and n > 8)
+
+
 def open_field(races: list) -> pd.DataFrame:
     """Each race as it stood at TAB's first price (topaz_round33.field_rows at 0 minutes), with the race's venue and
     number, each runner's raw name, when TAB's first price came, and Sportsbet's and Ladbrokes' first prices."""
@@ -130,7 +138,7 @@ def open_field(races: list) -> pd.DataFrame:
         for ru in r.get("runners", []):
             b = ru.get("books") or {}
             tab = sorted(((b.get("Tab") or {}).get("flucs") or []), key=lambda f: str(f[1]))
-            extra[ru.get("name")] = {"tab_first_t": tab[0][1] if tab else None,
+            extra[ru.get("name")] = {"tab_first_t": tab[0][1] if tab else None, "emergency": is_reserve(ru),
                                      **{f"{k.lower()}_first": (((b.get(k) or {}).get("flucs") or [[np.nan]])[0][0])
                                         for k in ("Sportsbet", "Ladbrokes")}}
         for x in R33.field_rows(r, times=(0,)):
