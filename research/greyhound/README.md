@@ -10605,6 +10605,52 @@ already say, and the placeholder `pir` was an input the boosted trees learned to
 as walked; the switch stays in the code, off. The weekly train now saves no lead model under the 1,500-race floor
 (Tasmania's had none to fit, and the train died on it) and the price run leaves the lead chance out, as the walk did.
 
+## Test 123: where the open model's remaining distance to BSP sits (21 Dec 2026, gh topaz runs 50775029242 and 50775038854, `topaz_round96.py`)
+
+Founder: "It's crazy we can't get closer to bsp with all this data", then "Go". The open model closes about 39% of
+TAB's first book's distance to the corrected BSP. Round 96 splits what is left (Feb 2025 on, every race with BSP on
+every runner; Victoria 17,145 races on fit r91_VIC, SA 7,207 on r91_SA). A runner's part of a race's distance is
+q log(q / p) - q + p, never negative, adding up to the race's distance.
+
+**The late money knows something.** Runners grouped by BSP's price against ours; winners against our count and BSP's:
+
+| BSP's price against ours | VIC runners | VIC: A/E against ours / against BSP | SA runners | SA: A/E against ours / against BSP |
+|---|---|---|---|---|
+| under 0.6x | 7,943 | 2.076 / 1.031 | 2,670 | 2.022 / 1.002 |
+| 0.6x to 0.8x | 17,566 | 1.387 / 0.992 | 6,003 | 1.366 / 0.979 |
+| 0.8x to 1.25x | 52,152 | 1.006 / 0.995 | 18,398 | 1.007 / 0.995 |
+| 1.25x to 1.67x | 21,915 | 0.718 / 1.008 | 7,352 | 0.717 / 1.007 |
+| over 1.67x | 19,764 | 0.487 / 1.030 | 6,631 | 0.543 / 1.159 |
+
+In both states, a dog BSP backs to under 0.6 of our price wins twice as often as we said and as often as BSP said; a
+dog BSP lets drift past 1.67 of our price wins half as often as we said. The same holds on the dogs we rate under $10.
+BSP's moves after TAB opens are information, not noise: someone knows something on the day that form at 7:25am does not
+carry. Test 109 found the same from the other side: TAB's own price later on race day is right more often than the open
+model allows, and there is no second window against it.
+
+**Where the rest sits:**
+
+- **The movers.** Runners BSP moved past 0.6x or 1.67x of our price are 23% of Victoria's runners and 57% of the
+  model's remaining distance (27% and 30%); runners BSP left within 0.8x to 1.25x are 44% of runners and 8% of it.
+- **Not late scratchings.** Races with one or more dogs scratched after the open sit at the same distance as the rest
+  (VIC 50.6 and 51.5 against 53.3; SA a little worse at 2 or more, 4% of races).
+- **Not thin Betfair markets.** The distance grows with Betfair's money on the race (VIC thinnest fifth 46.1, deepest
+  59.3; SA 41.0 to 57.8). BSP is not a noisy answer where little is matched; the races with the most money carry the
+  most late information.
+- **Open races, not hot favourites.** The model's distance is flat (VIC 50 to 55) whatever the favourite's strength;
+  TAB's first book is the one that swings (64 in open races, 126 where BSP's favourite is 60% or more), so the model
+  closes 60% of TAB's distance in hot-favourite races and 13% in open ones (SA 62% and 4%).
+- **The middle of the market.** By the runner's BSP price, the model closes 63 to 67% of TAB's part at under $2 and
+  over $20 and about none of it at $3 to $10 (VIC +1% and -19%; SA -13% and -4%). Grouping by BSP's price groups by
+  the answer, so this partly restates the movers above.
+- The hour-of-the-jump table is left out: the start times were read in the wrong time zone, so its bands are wrong.
+
+What it means: the distance left is mostly information that reaches the market after TAB opens, concentrated in the
+runners it moves a long way. Form at 7:25am cannot hold it. Getting closer to BSP needs a source of that information
+before the open, or a bet later in the day against a price that already carries it, and Test 109 found no edge there.
+The open model's edge is that TAB's first price is further from the truth than ours, and that is measured against BSP
+with the late information already in it.
+
 ## The band sheet, live: BetMatic orders for TAB's open, set the night before (20 Nov 2026, `topaz_sheet.py`, `gh-betmatic-sheet.yml`)
 
 Founder, on 20 Nov: "We need to create like a betmatic sheet to bet before open". This puts Test 101's sheet on the
