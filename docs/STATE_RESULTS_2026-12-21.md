@@ -462,3 +462,26 @@ Borrowed races, then 1,000 more trees on the state's own races, against the borr
 | NT | 0.0681 / 0.0661 | 3.7 | +170u / +256u | +103u / +118u | switched |
 
 QLD on real opens only (1,484 races, x1.05): BSP expects +1,692u before, +1,658u tuned. All paper. Meetings TAB had already opened keep the sheet they were priced on.
+
+## WA, SA, TAS, NT: raising ROI (22 Dec 2026, founder: "should be enough data to get ROI up")
+
+Tuned models, TAB's first price, three separate periods (Jul-Dec 2025, Jan-Jun 2026, Jul-Dec 2026), 6x cap, rated to $15. Tested: edge x0.85 to x1.4, rated-price bands, the ceiling, field size, distance, going, Saturday, track.
+
+The one thing that holds in every state and every period: bets where the open is under 1.1x the price we need are worth about nothing at BSP (WA +0%, SA +4%, TAS +4%, NT -2%). Edge x1.05 drops them.
+
+| state | edge | bets | profit (18 months) | ROI | BSP-expected profit | BSP-expected ROI |
+|---|---|---|---|---|---|---|
+| WA | x0.95 | 1617 | +508u | +15% | +547u | +16% |
+| WA | x1.05 | 1038 | +725u | +31% | +565u | +24% |
+| SA | x0.95 | 1454 | +543u | +21% | +643u | +25% |
+| SA | x1.05 | 953 | +506u | +27% | +632u | +34% |
+| TAS | x0.95 | 379 | +120u | +16% | +180u | +23% |
+| TAS | x1.05 | 243 | +69u | +13% | +179u | +33% |
+| NT | x0.95 | 333 | +284u | +42% | +172u | +26% |
+| NT | x1.05 | 223 | +275u | +55% | +188u | +38% |
+
+- 2026 only, the four together: +1,043u on 4,695u (22%) at x0.95; +1,114u on 3,246u (34%) at x1.05. BSP expects +902u and +927u.
+- Bigger edges lift ROI further but cost profit: WA at x1.2 is 47% but BSP-expected profit falls from +547u to +468u.
+- Nothing else held across the three periods: price bands, ceiling, field size, distance, going, day and track all move with luck.
+- WA: TAB opens about 90 minutes after TABtouch there, so its WA open is a follower's price (0.103 from BSP against 0.146 in NSW). That caps WA below Victoria and NSW.
+- Not applied yet: the four states stay at x0.95 until the founder says.
