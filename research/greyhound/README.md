@@ -10189,6 +10189,41 @@ What it shows:
 - One model for three states is one nightly train, not three. Victoria pooled in with them (gh topaz run 50724049849)
   follows below.
 
+## Test 115: the tracking data used harder (21 Dec 2026, gh topaz runs 50733229689 and 50733244527, `topaz_round91.py`, `topaz_iso_plus.py`)
+
+The founder, 21 Dec: "Criminal we don't use the tracking data better". Isolynx gives every tracked run's sectionals,
+and ours used them the way Test 35 built them: 19 inputs, 4 of them the checks. `topaz_iso_plus.py` (behind
+WALK_ISO_PLUS=yes) adds what a form analyst does with sectionals:
+- **clean time:** the run's time with the time lost to trouble taken back, rated against the track; its last, mean of
+  three and best of five
+- **trouble:** how often and how much a dog loses time
+- **the race itself:** each early-speed measure (100 m time, jump time, clean time, early position) ranked against
+  today's other tracked dogs, the gap to the best of them, and the dogs drawn inside with more early speed
+
+That is 17 inputs, 36 Isolynx inputs in all. Two runs, the same in every other way: ours walked with Isolynx (every 6
+months, from 2022-11) and the open model on top of it, on the same 32,548 Victorian races at TAB's first price. 24% of
+runners have a tracked run before the race.
+
+Feb 2025 on, a quarter of Kelly at the 2-point margin:
+
+| ours with | of TAB's distance to BSP closed | winners' log loss | bets | corrected BSP per unit staked (SE) | corrected BSP units | realised units | luck (SD) | losing months |
+|---|---|---|---|---|---|---|---|---|
+| the tracking inputs as live (19) | +40.2% (51.92) | 1.5581 | 2,610 | +14.8% (0.9%) | +381.9 | +280.3 | 84.5 | 6 of 22 |
+| the tracking plus inputs (36) | +40.5% (51.67) | 1.5581 | 2,641 | +14.4% (0.8%) | +381.5 | +336.5 | 84.9 | 3 of 22 |
+| no tracking (Test 113) | +38.7% (53.28) | | 2,341 | +14.2% (0.9%) | +333.5 | +218.3 | 79.0 | 5 of 22 |
+
+At wider margins the live inputs are as good or better: 4 points, +327.9 units against +319.8; 6 points, +260.5
+against +244.7.
+
+What it shows:
+- **The extra tracking inputs add nothing.** By BSP the two models are worth the same (+381.9 and +381.5 units), the
+  winners' log loss is the same to four places, and the plus model is 0.25 thousandths closer to BSP. Its realised
+  +56 units is luck: under one standard deviation.
+- **The tracking we already use is worth about 48 units** over 22 months (+$2,400 at $50 a unit) against none, which
+  is about one bet in ten more at the same rate (Test 113). The sectionals' value is in the first 19 inputs; cleaning
+  them and setting them against today's field does not find more.
+- Nothing changes in the live model.
+
 ## Test 117: the staking check, and what BSP says the bets should have won (21 Dec 2026, gh topaz run 50743755971, `topaz_round92.py`)
 
 The founder, 21 Dec: "a staking check, the higher the units, the higher the ROI should be, and what does Betfair SP
