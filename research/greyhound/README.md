@@ -10823,6 +10823,7 @@ published November, so there is no BSP yet.
 | 17 Dec | 50271854558 | 49 | 49 | 36 | 7 | 7 | 2 | 2.36 | 9.28 | +6.06 | 0 | 1 | 2, 0, -2.00 (-100.0%) | 1, 0, -1.00 (-100.0%) |
 | 18 Dec | 50471706532 | 48 | 48 | 37 | 5 | 5 | 3 | 1.79 | 6.56 | +0.87 | 0 | 1 | 6, 0, -6.00 (-100.0%) | 3, 0, -3.00 (-100.0%) |
 | 19 Dec | 50609129724 | 24 | 24 | 5 | 7 | 7 | 3 | 2.28 | 19.53 | -4.31 | 2 | 0 | 0 | 0 |
+| 20 Dec | 50482947208 | 24 | 24 | 19 | 2 | 1 | 0 | 0.57 | 4.00 | -4.00 | 0 | 0 | 2, 0, -2.00 (-100.0%) | 1, 0, -1.00 (-100.0%) |
 
 All four 15 Nov bets opened shorter on TAB than GRV's evening price (TAB at 24% to 49% of it) and below the card's own
 blended price, the same pattern as the first nine nights. Two won, at TAB's first price less the deduction: +5.77
@@ -11161,12 +11162,22 @@ was made at about 10:41pm on 18 Dec, and TAB opened The Meadows from 7:22am on 1
 have been taken at their first price. Lucky Spin and Lakeview Rowdy were still 1.3x the card's blended price at TAB's
 first price; both lost. The rule at TAB's open made no bet, and the corrected blend none.
 
-The card as sent so far, 6 Nov to 19 Dec: 312 bets, 310 settled (one refund, one void), 113 winners against 123.72
-expected at the prices taken (A/E 0.91), 690.62 units staked, -42.26 units won (-6.1% at the card's units, -7.3% flat),
--24.56 at the best first price of three. The rule at TAB's open has made three bets, Black Boss 13 Dec -1.59, Scott
+Two 20 Dec bets on the card as sent, both at Sale, neither won: -4.00 units on 4.00 staked. Dewana Lynette (R8) lost
+at TAB's first $2.00, -4.00 at 4.00 units after a 26c deduction, and Justice Matters (R2, TAB's first $3.90) was
+scratched after the bet and refunded. The card was made at about 10:57pm on 19 Dec, and TAB opened Sale from 8:24am on
+20 Dec, after it. Neither was still 1.3x the card's blended price at TAB's first price, and the rule at TAB's open made
+no bet. The corrected blend made two bets at 1.1x and one at 1.2x, all at Healesville from markets TAB opened at 8:00am
+and 8:09am: Aston Winslet (R2) lost at $5.00 at both, and Evil Eye (R11) at $2.60 at 1.1x, -2.00 and -1.00.
+
+The card as sent so far, 6 Nov to 20 Dec: 314 bets, 311 settled (two refunds, one void), 113 winners against 124.29
+expected at the prices taken (A/E 0.91), 694.62 units staked, -46.26 units won (-6.7% at the card's units, -7.6% flat),
+-28.56 at the best first price of three. The rule at TAB's open has made three bets, Black Boss 13 Dec -1.59, Scott
 Enigma 17 Dec +4.18 and Big Darryl 18 Dec -0.74, +1.85 together; the first two came from markets TAB opened before the
-card. The corrected blend so far: 73 bets at 1.1x (19 won, +36.80 units) and 29 at 1.2x (7 won, +13.50), each day as
+card. The corrected blend so far: 75 bets at 1.1x (19 won, +34.80 units) and 30 at 1.2x (7 won, +12.50), each day as
 first scored; Blue Storm's +5.00 and Black Boss's -1.00 at both and Scott Salish's -1.00 at 1.1x are in those totals
 and came from markets TAB opened before the card.
+
+There is no VIC card for Tuesday 22 Dec: Topaz holds no Victorian race that day (21 Dec's 48 and 23 Dec's 52 either
+side of it), so /race/upcoming answered with none and the nightly price stopped on 0 races, harmlessly.
 
 Results go here as they come in.

@@ -267,3 +267,17 @@ def test_refund_scratched_rechecks_an_old_loser_once():
     got = M.refund_scratched(old, [r])
     assert got[0]["refund"] and got[0]["profit"] == 0.0 and got[1]["profit"] == 0.84
     assert M.to_recheck(got, "2026-11-19") == []
+
+
+def test_settle_runs_without_a_card_for_the_day(monkeypatch):
+    # 21 Dec 2026: no Victorian racing on 22 Dec, so no card; the night's settle of the 21st must still run
+    import pandas as pd
+    monkeypatch.setenv("MORNING_MODE", "settle")
+    monkeypatch.setenv("MORNING_DAY", "2026-12-22")
+    monkeypatch.setattr(M.T, "load_iso", lambda d: (pd.DataFrame({"day": ["2026-12-21"]}), None, {}))
+    seen = {}
+    monkeypatch.setattr(M, "run_watch", lambda day, cards, bst, meta, watch_today=True:
+                        seen.update(day=day, n=len(cards), watch=watch_today) or 0)
+    assert M.main("t") == 0 and seen == {"day": "2026-12-22", "n": 0, "watch": False}
+    monkeypatch.setenv("MORNING_MODE", "watch")
+    assert M.main("t") == 1                                   # watching a day with no card still stops
