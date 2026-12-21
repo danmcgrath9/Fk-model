@@ -38,6 +38,36 @@ def main(d, label):
     for st in ("VIC", "SA", "WA", "TAS", "NSW", "QLD", "NT"):
         keep, other = P.state_races(today, st)
         print(f"- {st}: {len(keep)} kept, {other} left off")
+    # the other doors to a state's card: /race/upcoming with the authority, and /race by authority and date
+    nxt = (pd.Timestamp(day) + pd.Timedelta(days=1)).strftime("%Y-%m-%d")
+    print("\n| state | /race/upcoming with owningauthoritycode | /race today | /race tomorrow | runs in its first race "
+          "today (/runs, /runs/form) |\n|---|---|---|---|---|")
+    for st in ("SA", "WA", "TAS", "VIC"):
+        cells = []
+        try:
+            u = client._get("race/upcoming", params={"from": f"{day} 00:00", "owningauthoritycode": st}) or []
+            cells.append(f"{len(u)} ({', '.join(sorted({str(r.get('owningAuthorityCode')) for r in u}))})")
+        except Exception as e:                      # the kind only
+            cells.append(f"refused ({type(e).__name__})")
+        first = None
+        for dd in (day, nxt):
+            try:
+                rr = client.races(st, dd, dd)
+                cells.append(f"{len(rr)} ({', '.join(sorted({str(r.get('owningAuthorityCode')) for r in rr}))})")
+                if dd == day and rr:
+                    first = rr[0].get("raceId")
+            except Exception as e:
+                cells.append(f"refused ({type(e).__name__})")
+        if first is not None:
+            try:
+                a = client._get(f"race/{first}/runs") or []
+                b = client._get(f"race/{first}/runs/form") or []
+                cells.append(f"{len(a)}, {len(b)}")
+            except Exception as e:
+                cells.append(f"refused ({type(e).__name__})")
+        else:
+            cells.append("no race")
+        print(f"| {st} | " + " | ".join(cells) + " |")
     return 0
 
 

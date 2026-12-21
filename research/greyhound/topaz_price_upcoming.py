@@ -348,7 +348,8 @@ def compare_prices(a: pd.DataFrame, b: pd.DataFrame) -> dict:
 def iso_card(cache, rows, races, day, since, keep) -> None:
     """The corrected blend's card (research/greyhound/topaz_iso.py), paper only, after the card is kept. Anything that
     goes wrong here is reported by kind and place only and never touches the card."""
-    if not os.environ.get("ISO_DIR", "").strip():
+    if not os.environ.get("ISO_DIR", "").strip() and \
+            os.environ.get("ISO_NONE", "").strip().lower() not in ("yes", "1", "true"):
         return
     try:
         import topaz_iso
@@ -455,7 +456,8 @@ def main(d, label):
         f = save_card(card, day, payload["blend"], Path(keep))
         print(f"tonight's card kept for the live tracker (Actions cache only): {f.name}, {len(card)} runners")
         iso_card(cache, rows, races, day, since, keep)
-        payload["sheet"] = sheet_card(day, keep)
+        if price_state() == "VIC":                      # the band sheet is Victoria's, the one that goes to BetMatic
+            payload["sheet"] = sheet_card(day, keep)
     plain = json.dumps(payload, separators=(",", ":")).encode()
     lines, sha = seal(plain)
     print(f"tonight's card is sealed (GRV's values are personal use and this log is public): {len(payload['races'])} races "
