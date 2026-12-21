@@ -258,3 +258,5 @@ t_books_parse.py + t_books_mbl_check.py: the bet rule re-run at TAB, Sportsbet, 
 | TAS | +19u | +59u | -110u | -358u |
 | NT | +125u | +152u | +207u | -6u |
 | Total | +13,353u | +15,583u | +28,102u | -2,531u |
+
+Adding PointsBet, Unibet and Betr (seven bookies, one bet each, MBL cap; founder: Ladbrokes and Neds count as two under MBL): VIC +12,695u, NSW +21,718u, QLD +3,105u, SA +1,001u, WA +2,495u, TAS -319u, NT +193u; total +40,888u. Per bookie at its own first price, VIC/NSW: PointsBet +1,834u/+3,514u, Unibet +1,636u/+3,860u, Betr +1,497u/+2,660u.
