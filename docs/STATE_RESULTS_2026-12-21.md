@@ -223,3 +223,23 @@ Each state's current full-recipe out-of-fold prices, 2026, the open-price rule a
 - Horses we rate $15-$30, left out by the rule: expected VIC +146u on 382u, NSW +173u on 468u, QLD +35u on 391u,
   WA +23u, SA +31u, TAS +9u, NT +2u. A test of raising the $15 limit, not a change.
 - SA ran 16 winners short of what Betfair SP expected: +111u made against +360u expected.
+
+## The $15-$30 horses at TAB's first price (21 Dec 2026)
+
+The same bets re-run at TAB's first price from Betwatch instead of Form King's average open (2026, races where every
+runner has a TAB first price; research/form_gbm/t_state_tabfirst_check.py). In 2026 Form King's open and TAB's first
+price are the same price for most runners (median ratio 1.00 in every state; VIC 78% identical), so the 2026 opens are
+real TAB prices, not the soft back-filled opens that fooled the October test.
+
+| State | $15-$30 at TAB first: bets, staked | profit | expected at Betfair SP | winners / expected |
+|---|---|---|---|---|
+| VIC | 880, 393u | +128u (+33%) | +155u (+39%) | 34 / 37.0 |
+| NSW | 1,069, 483u | +249u (+52%) | +207u (+43%) | 44 / 45.4 |
+| QLD | 681, 303u | -51u | +41u | 17 / 23.9 |
+| WA | 202, 91u | +16u | +11u | 8 / 7.1 |
+| SA | 188, 85u | -25u | +19u | 5 / 7.5 |
+| TAS | 66, 28u | +28u | +11u | 3 / 2.8 |
+| NT | 47, 22u | -22u | +2u | 0 / 1.7 |
+
+Holds in VIC and NSW; thin elsewhere. Caveat: Betfair SP overrates long shots by about 5% in VIC at $20-$50, which
+flatters "expected" here by a few points.
