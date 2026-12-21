@@ -99,7 +99,9 @@ jobs:
               # not repeated either
               O="$L/sheet_${DAY}-betmatic${TAG:+-$TAG}-${{ github.run_id }}.csv"
               S="$L/sent_${DAY}.csv"
-              if ! python betmatic/sheet_once.py pick "$F" "$S" "$O" --venues "$VENUES"; then echo "Nothing left to send for $DAY"; exit 0; fi
+              rc=0; python betmatic/sheet_once.py pick "$F" "$S" "$O" --venues "$VENUES" || rc=$?
+              if [ "$rc" = 3 ]; then echo "Nothing left to send for $DAY"; exit 0; fi
+              [ "$rc" = 0 ] || exit "$rc"                       # 3 is "nothing left"; anything else is a fault, not a quiet day
               python betmatic/betmatic_send.py send "$O" --code Greyhounds --quiet --once --mark-sent "$S" --unit "$UNIT" \
                 --session running ${TAG:+--tag "$TAG"} ${ROUND:+--round "$ROUND"} $SEND ;;
             cancel)
