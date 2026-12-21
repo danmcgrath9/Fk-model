@@ -1,0 +1,51 @@
+{
+ "day": "Wednesday",
+ "date": "23 Dec",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "Wangaratta",
+   "note": "",
+   "bets": [
+    {
+     "race": 5,
+     "time": "2:15PM",
+     "horse": "Snakeinthegrass",
+     "price": "$9",
+     "units": "1.51u",
+     "rated": "$6.02"
+    },
+    {
+     "race": 7,
+     "time": "3:25PM",
+     "horse": "Hey Jessie",
+     "price": "$19",
+     "units": "0.63u",
+     "rated": "$13.00"
+    },
+    {
+     "race": 9,
+     "time": "4:35PM",
+     "horse": "Queue Jumper",
+     "price": "$24.50",
+     "units": "0.55u",
+     "rated": "$14.74"
+    }
+   ]
+  },
+  {
+   "name": "Sandown",
+   "note": "",
+   "bets": [
+    {
+     "race": 3,
+     "time": "4:15PM",
+     "horse": "Monumentum",
+     "price": "$11",
+     "units": "0.69u",
+     "rated": "$6.69"
+    }
+   ]
+  }
+ ]
+}
