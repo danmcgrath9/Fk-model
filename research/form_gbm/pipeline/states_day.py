@@ -21,7 +21,9 @@ S = Path(os.environ["FK_SCRATCH"])
 STATES = ["QLD", "NSW", "SA", "TAS", "WA", "NT"]
 # Which models-branch folder prices each state (founder, 21 Dec 2026: switch a state to the model trained with borrowed
 # races once it beats the current one on that state's own 2026 races). A state not listed uses challenger-<STATE>.
-MODEL = {"TAS": "TAS-pool", "SA": "SA-pool-tune", "NT": "NT-pool-tune", "QLD": "QLD-pool", "WA": "WA-pool", "NSW": "NSW-pool"}
+# 22 Dec 2026: SA, NT, TAS, WA and NSW moved to the tuned models (closer to BSP on 2026, BSP-expected profit no lower). QLD stays on
+# QLD-pool: tuned is closer to BSP but its bets expect 2-3% less.
+MODEL = {"TAS": "TAS-pool-tune", "SA": "SA-pool-tune", "NT": "NT-pool-tune", "QLD": "QLD-pool", "WA": "WA-pool-tune", "NSW": "NSW-pool-tune"}
 
 
 def run_workflow(wf, inputs):

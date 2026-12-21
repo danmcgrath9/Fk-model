@@ -447,3 +447,18 @@ A forecast of each runner's drift from the open to BSP, fitted month by month on
 About 5% at best, picked as the best of many settings, and next to nothing in the second half. Raw profit rises only because it stakes more. The first half used QLD's bad opens (above), so only the second half says much, and it shows almost no gain.
 
 Founder's read (22 Dec): QLD's talent pool is spread wider, so a 65 rater is further from an 85 than in Victoria. Checked against Form King's benchmark and peak ratings: the model and BSP both price the gap to the top-rated horse correctly in QLD (winners per expected 0.95 to 1.08 in every gap band), and wins fall off with the gap at about the same rate as in Victoria and NSW.
+
+## Tuned models, all six other states (22 Dec 2026)
+
+Borrowed races, then 1,000 more trees on the state's own races, against the borrowed-only model then in use. 2026, edge x0.95 (QLD x1.05), 6x cap, NSW to $30, others to $15.
+
+| state | KL to BSP: before / tuned | gain in standard errors | profit: before / tuned | BSP expects: before / tuned | decision |
+|---|---|---|---|---|---|
+| NSW | 0.0862 / 0.0860 | 1.5 | +5861u / +5966u | +5838u / +5853u | switched (tiny gain) |
+| QLD | 0.0878 / 0.0873 | 2.7 | +1681u / +1678u | +2077u / +2007u | kept as is |
+| SA | 0.0839 / 0.0829 | 3.6 | +396u / +353u | +434u / +439u | switched |
+| WA | 0.0788 / 0.0779 | 4.3 | +958u / +959u | +652u / +683u | switched |
+| TAS | 0.0731 / 0.0717 | 2.9 | +78u / +99u | +105u / +118u | switched |
+| NT | 0.0681 / 0.0661 | 3.7 | +170u / +256u | +103u / +118u | switched |
+
+QLD on real opens only (1,484 races, x1.05): BSP expects +1,692u before, +1,658u tuned. All paper. Meetings TAB had already opened keep the sheet they were priced on.
