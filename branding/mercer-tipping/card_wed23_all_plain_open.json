@@ -1,0 +1,75 @@
+{
+ "day": "Wednesday",
+ "date": "23 Dec",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "Canterbury (NSW)",
+   "note": "",
+   "bets": [
+    {
+     "race": 2,
+     "time": "2:55PM",
+     "horse": "Storm Seeker",
+     "price": "$6",
+     "units": "3.39u",
+     "rated": "$3.61"
+    },
+    {
+     "race": 2,
+     "time": "2:55PM",
+     "horse": "Claudel",
+     "price": "$8",
+     "units": "1.73u",
+     "rated": "$5.34"
+    },
+    {
+     "race": 5,
+     "time": "4:40PM",
+     "horse": "Ninette",
+     "price": "$6",
+     "units": "2.57u",
+     "rated": "$3.87"
+    },
+    {
+     "race": 7,
+     "time": "5:50PM",
+     "horse": "Five Of A Kind",
+     "price": "$11",
+     "units": "1.77u",
+     "rated": "$6.25"
+    }
+   ]
+  },
+  {
+   "name": "Wangaratta",
+   "note": "",
+   "bets": [
+    {
+     "race": 5,
+     "time": "",
+     "horse": "Snakeinthegrass",
+     "price": "$9",
+     "units": "1.51u",
+     "rated": "$6.02"
+    },
+    {
+     "race": 7,
+     "time": "",
+     "horse": "Hey Jessie",
+     "price": "$19",
+     "units": "0.63u",
+     "rated": "$13"
+    },
+    {
+     "race": 9,
+     "time": "",
+     "horse": "Queue Jumper",
+     "price": "$24.50",
+     "units": "0.55u",
+     "rated": "$14.74"
+    }
+   ]
+  }
+ ]
+}

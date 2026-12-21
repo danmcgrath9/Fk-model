@@ -1,0 +1,61 @@
+{
+ "day": "Tuesday",
+ "date": "22 Dec",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "Orange (NSW)",
+   "note": "",
+   "bets": [
+    {
+     "race": 2,
+     "time": "2:30PM",
+     "horse": "Mayweather",
+     "price": "$8.50",
+     "units": "2.89u",
+     "rated": "$4.11"
+    },
+    {
+     "race": 3,
+     "time": "3:05PM",
+     "horse": "Pauline's Dream",
+     "price": "$6.50",
+     "units": "3.37u",
+     "rated": "$3.63"
+    },
+    {
+     "race": 4,
+     "time": "3:40PM",
+     "horse": "Entirely Oak",
+     "price": "$19",
+     "units": "0.97u",
+     "rated": "$10.75"
+    },
+    {
+     "race": 6,
+     "time": "4:50PM",
+     "horse": "Naval Officer",
+     "price": "$11.88",
+     "units": "4.40u",
+     "rated": "$5.20"
+    },
+    {
+     "race": 6,
+     "time": "4:50PM",
+     "horse": "Shipshape",
+     "price": "$18.50",
+     "units": "0.73u",
+     "rated": "$11.38"
+    },
+    {
+     "race": 7,
+     "time": "5:30PM",
+     "horse": "Onyspeed",
+     "price": "$16.67",
+     "units": "1.17u",
+     "rated": "$9.04"
+    }
+   ]
+  }
+ ]
+}
