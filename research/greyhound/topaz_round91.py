@@ -285,7 +285,9 @@ def main(d, label):
     print(f"Betwatch files read: {os.environ.get('BETWATCH_GLOB', 'betwatch_VIC_G_*.json.gz')}, "
           f"{len(list(Path(bdir).glob(os.environ.get('BETWATCH_GLOB', 'betwatch_VIC_G_*.json.gz'))))} months\n")
 
-    print("## 1. Ours, walked forward on this state's races (no Isolynx)\n")
+    iso = "with Isolynx" if os.environ.get("ISOLYNX_DIR", "") else "no Isolynx"
+    plus = ", the tracking plus inputs" if os.environ.get("WALK_ISO_PLUS", "").lower() == "yes" else ""
+    print(f"## 1. Ours, walked forward on this state's races ({iso}{plus})\n")
     name = ours_walk(d, t0)
     if not name:
         return 1
