@@ -8,7 +8,7 @@ BSP, finish and opening price (fk_open in the meeting's -prices.txt). 1u per bet
 the backer's stake. First starters never count.
     python3.13 track_rules.py            -> data/live_bets/rule-tracker.csv and a totals table
 """
-import collections, csv, glob, json, os, re, subprocess
+import collections, csv, datetime, glob, json, os, re, subprocess
 import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.abspath(os.path.join(HERE, "../.."))
@@ -105,9 +105,13 @@ def meeting_bets(pre, f, rr, op):
         tot = sum(r.get("p_model", r["p"]) for r, _ in ents)
         if tot <= 0 or not any(fin == "1" for _, (fin, _) in ents): continue
         fav = min(b for _, (_, b) in ents)
+        bs = sorted(b for _, (_, b) in ents); ps = sorted((r.get("p_model", r["p"]) for r, _ in ents), reverse=True)
         for r, (fin, bsp) in ents:
             if f"{rc}|{r['horse']}" in fs: continue
-            x = dict(bsp=bsp, ours=tot / r.get("p_model", r["p"]), open=op.get((rc, nm(r["horse"]))), fav=abs(bsp - fav) < 1e-9)
+            x = dict(bsp=bsp, ours=tot / r.get("p_model", r["p"]), open=op.get((rc, nm(r["horse"]))), fav=abs(bsp - fav) < 1e-9,
+                     # for the other states' wider rules (track_rules_states.py); none of the ten reads these
+                     field=len(ents), mrank=bs.index(bsp) + 1, orank=ps.index(r.get("p_model", r["p"])) + 1,
+                     dist=float(r.get("distance") or 0), track=pre[11:], sat=datetime.date.fromisoformat(pre[:10]).weekday() == 5)
             for key, side, _, test in RULES:
                 if not test(x): continue
                 w = fin == "1"

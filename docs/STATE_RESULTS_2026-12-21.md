@@ -171,3 +171,32 @@ Each state's own search, 2026 only (rules picked on one part, scored on the othe
 - QLD fails as a whole; stand-out: lay $8-$12 when BSP is 1.5x our price or more, +128u on 632 bets, 9/12.
 - NSW fails; nothing stands out (lay $12-$15 drifted 1.25x from the open, +126u on 1,474 bets, 8/12).
 - VIC passes one way; lay $25-$40 drifted 2x from the open +375u on 1,459 bets.
+
+## Betfair SP rules, the wider search (21 Dec, founder: "keep trying rules for ALL states")
+
+`t_state_bsp_scan2.py`: about 2,000 candidates a state (a BSP band, a condition on our price or the market move or
+both together, and a second filter: market rank, our top pick, field size, distance, metro, Saturday). 2026 only, in
+three parts (Jan-Apr, May-Aug, Sep-Dec). Score = winners against what Betfair SP expects.
+
+The search as a whole (rules picked on two parts, scored on the third, all three ways): TAS +0.046u a bet, VIC
+-0.009u, WA -0.020u, SA -0.036u, NSW -0.082u, NT -0.092u, QLD -0.140u. Commission alone costs about 0.08u a bet, so
+only Tasmania's picks carried as a group. Single rules that were up in all three parts (bets, 2026 profit, winners
+against Betfair's expected):
+
+| State | Rule | Bets | 2026 | Won (expected) |
+|---|---|---|---|---|
+| NSW | Back $25-$40, drifted 1.25x and BSP 1.25x our price or more, metro | 397 | +370u | 26 (12.8) |
+| NSW | Back $8-$12, drifted 1.25x and BSP 1.25x our price or more, 4th or longer in the market | 731 | +133u | 93 (72.6) |
+| QLD | Lay $8-$12, BSP 1.5x our price or more, not Saturday (also +22u in Jul-Dec 2025) | 362 | +130u | 22 (37.3) |
+| QLD | Back $15-$25, drifted 1.25x and BSP 1.25x our price or more, fields of 8 or fewer | 408 | +177u | 35 (22.0) |
+| WA | Back $8-$12, our price 1.25x BSP or more, under 1200m (also +4u in Jul-Dec 2025) | 120 | +112u | 25 (12.4) |
+| WA | Lay $25-$40, drifted 1.25x and our price 1.25x BSP or more | 195 | +153u | 1 (6.2) |
+| SA | Back $12-$15, our price 1.5x BSP or more (also +5u in Jul-Dec 2025) | 142 | +143u | 23 (10.6) |
+| SA | Back $15-$25, firmed 1.25x and our price 1.25x BSP or more | 113 | +94u | 13 (6.2) |
+| TAS | Back $12-$15, drifted 1.25x and BSP 1.25x our price or more | 110 | +82u | 16 (8.3) |
+| TAS | Lay $8-$12, drifted 1.25x from the open, fields of 8 or fewer | 129 | +82u | 4 (13.6) |
+| NT | Lay $15-$25, drifted 1.25x and BSP 1.25x our price or more | 200 | +123u | 4 (10.7) |
+| NT | Lay $8-$12, drifted 1.25x from the open, fields of 9 to 11 | 80 | +53u | 2 (8.2) |
+
+These are the best of thousands, so some are luck. All of them are on the paper tracker (`track_rules_states.py`)
+in every state, beside Victoria's ten and each state's first own rules: 29 rules in all.

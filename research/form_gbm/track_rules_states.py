@@ -31,7 +31,27 @@ OWN = {
     "QLD": [("QLD_L812x15", "LAY", "QLD own: lay $8-$12, BSP >= 1.5x ours", lambda r: 8 <= r["bsp"] < 12 and r["bsp"] >= 1.5 * r["ours"])],
 }
 
-ALL_OWN = [r for st in OWN for r in OWN[st]]
+# The wider search (t_state_bsp_scan2.py, 21 Dec 2026, founder: "keep trying rules for ALL states"): the best two
+# per state that were up in all three parts of 2026. Also tracked in every state.
+METRO = {"flemington", "caulfield", "moonee-valley", "sandown", "randwick", "rosehill", "canterbury", "warwick-farm", "kensington",
+         "eagle-farm", "doomben", "ascot", "belmont", "morphettville", "morphettville-parks", "hobart", "launceston", "darwin"}
+dr = lambda r, x: r["open"] and r["bsp"] >= x * r["open"]          # drifted x from the open
+fm = lambda r, x: r["open"] and r["bsp"] * x <= r["open"]          # firmed x from the open
+WIDE = [
+    ("NSW_B2540dl_metro", "BACK", "NSW wide: back $25-$40, drifted 1.25x and BSP >= 1.25x ours, metro", lambda r: 25 <= r["bsp"] < 40 and dr(r, 1.25) and r["bsp"] >= 1.25 * r["ours"] and r["track"] in METRO),
+    ("NSW_B812dl_4th", "BACK", "NSW wide: back $8-$12, drifted 1.25x and BSP >= 1.25x ours, 4th+ in market", lambda r: 8 <= r["bsp"] < 12 and dr(r, 1.25) and r["bsp"] >= 1.25 * r["ours"] and r["mrank"] >= 4),
+    ("QLD_L812x15_notsat", "LAY", "QLD wide: lay $8-$12, BSP >= 1.5x ours, not Saturday", lambda r: 8 <= r["bsp"] < 12 and r["bsp"] >= 1.5 * r["ours"] and not r["sat"]),
+    ("QLD_B1525dl_f8", "BACK", "QLD wide: back $15-$25, drifted 1.25x and BSP >= 1.25x ours, fields <= 8", lambda r: 15 <= r["bsp"] < 25 and dr(r, 1.25) and r["bsp"] >= 1.25 * r["ours"] and r["field"] <= 8),
+    ("WA_B812x125_sprint", "BACK", "WA wide: back $8-$12, ours >= 1.25x BSP, under 1200m", lambda r: 8 <= r["bsp"] < 12 and r["ours"] >= 1.25 * r["bsp"] and 0 < r["dist"] < 1200),
+    ("WA_L2540dw", "LAY", "WA wide: lay $25-$40, drifted 1.25x and ours >= 1.25x BSP", lambda r: 25 <= r["bsp"] < 40 and dr(r, 1.25) and r["ours"] >= 1.25 * r["bsp"]),
+    ("SA_B1525fw", "BACK", "SA wide: back $15-$25, firmed 1.25x and ours >= 1.25x BSP", lambda r: 15 <= r["bsp"] < 25 and fm(r, 1.25) and r["ours"] >= 1.25 * r["bsp"]),
+    ("SA_L47drift2", "LAY", "SA wide: lay $4-$7, drifted 2x from the open", lambda r: 4 <= r["bsp"] < 7 and dr(r, 2.0)),
+    ("TAS_B1215dl", "BACK", "TAS wide: back $12-$15, drifted 1.25x and BSP >= 1.25x ours", lambda r: 12 <= r["bsp"] < 15 and dr(r, 1.25) and r["bsp"] >= 1.25 * r["ours"]),
+    ("TAS_L812d_f8", "LAY", "TAS wide: lay $8-$12, drifted 1.25x, fields <= 8", lambda r: 8 <= r["bsp"] < 12 and dr(r, 1.25) and r["field"] <= 8),
+    ("NT_L1525dl", "LAY", "NT wide: lay $15-$25, drifted 1.25x and BSP >= 1.25x ours", lambda r: 15 <= r["bsp"] < 25 and dr(r, 1.25) and r["bsp"] >= 1.25 * r["ours"]),
+    ("NT_L812d_f911", "LAY", "NT wide: lay $8-$12, drifted 1.25x, fields of 9 to 11", lambda r: 8 <= r["bsp"] < 12 and dr(r, 1.25) and 9 <= r["field"] <= 11),
+]
+ALL_OWN = [r for st in OWN for r in OWN[st]] + WIDE
 
 
 def main():
@@ -58,13 +78,13 @@ def main():
     for s in states: print(f"  {s:4} {line([b for b in tb if b['state'] == s])}")
     print(f"  {'ALL':4} {line(tb)}")
     print("\nBy rule, all states:")
-    for key, side, desc, _ in TEN: print(f"  {desc:52} | {line([b for b in bets if b['rule'] == key])}")
+    for key, side, desc, _ in TEN: print(f"  {desc:76} | {line([b for b in bets if b['rule'] == key])}")
     print("\nThe states' own rules, in every state (home state first in the name):")
-    for key, side, desc, _ in ALL_OWN: print(f"  {desc:52} | {line([b for b in bets if b['rule'] == key])}")
+    for key, side, desc, _ in ALL_OWN: print(f"  {desc:76} | {line([b for b in bets if b['rule'] == key])}")
     print("\nBy state and rule (units):")
-    print("  " + f"{'rule':18}" + "".join(f"{s:>9}" for s in states))
+    print("  " + f"{'rule':20}" + "".join(f"{s:>9}" for s in states))
     for key, *_ in TEN + ALL_OWN:
-        print("  " + f"{key:18}" + "".join(f"{sum(b['units'] for b in bets if b['rule'] == key and b['state'] == s):+9.2f}" for s in states))
+        print("  " + f"{key:20}" + "".join(f"{sum(b['units'] for b in bets if b['rule'] == key and b['state'] == s):+9.2f}" for s in states))
 
 
 if __name__ == "__main__":
