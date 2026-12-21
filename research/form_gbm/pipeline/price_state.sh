@@ -4,8 +4,8 @@
 set -euo pipefail
 ST=$1; MID=$2; P=$3; HEAD=$4; G=${5:-g1}
 S=${FK_SCRATCH:?set FK_SCRATCH to the scratch folder}; R=/home/user/fk-model/research/form_gbm
-W=$S/states; SL=$W/data/live_bets; SR=$W/research/form_gbm; IN=$S/st/$ST/in
-mkdir -p $SL $SR $S/pages/states; cp $R/*.py $SR/
+W=$S/states; SL=$W/data/live_bets; SR=$W/research/form_gbm; IN=${IN_ST:-$S/st/$ST/in}
+mkdir -p $SL $SR $S/pages/states $S/st/$ST; cp $R/*.py $SR/
 sed "s#LF=/home/user/fk-model/data/live_bets#LF=$SL#" $R/run_meeting.sh > $W/run_meeting.sh
 U=$S/st/$ST/$MID.npz; cp $IN/upcoming-*.npz $U
 cp $IN/$MID/entry_numbers.md $SL/$P-entry-numbers.txt

@@ -1,0 +1,113 @@
+"""Price one race day's meetings in the other states, on paper, each on its own state's model.
+
+    FK_SCRATCH=<scratch> python3.13 states_day.py 2026-12-23 [--pull] [--states QLD,NSW,SA,TAS,WA,NT]
+
+--pull first runs `fk all states` (mode pull) for the date: that is the only step that costs Form King credits.
+Then, one state at a time (fk state inputs force-pushes one branch): the state's pricing inputs from the database, the
+state's model folder (built once per scratch folder), and for every meeting at FINAL_FIELDS a paper sheet, the price
+files the Betfair paper tracker reads (track_rules_states.py) and a row in data/state_bets/meetings.csv.
+A meeting already in meetings.csv is left alone unless --again is given. PAPER ONLY: nothing is sent to BetMatic.
+SA's own rule is applied to its sheet: rated $10 or under, never Morphettville or Morphettville Parks.
+"""
+import csv, datetime as dt, json, os, re, shutil, subprocess, sys, time
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import price_run  # noqa: E402
+
+REPO = Path("/home/user/fk-model"); SB = REPO / "data/state_bets"; P = Path(__file__).resolve().parent
+S = Path(os.environ["FK_SCRATCH"])
+STATES = ["QLD", "NSW", "SA", "TAS", "WA", "NT"]
+
+
+def run_workflow(wf, inputs):
+    t0 = dt.datetime.now(dt.timezone.utc) - dt.timedelta(seconds=5)
+    price_run.gh(f"/actions/workflows/{wf}/dispatches", {"ref": "main", "inputs": inputs})
+    run = None
+    while run is None:
+        time.sleep(10)
+        for x in price_run.gh(f"/actions/workflows/{wf}/runs?per_page=5")["workflow_runs"]:
+            if dt.datetime.fromisoformat(x["created_at"].replace("Z", "+00:00")) >= t0: run = x["id"]
+    while True:
+        r = price_run.gh(f"/actions/runs/{run}")
+        if r["status"] == "completed": break
+        time.sleep(15)
+    price_run.log(f"{wf} {inputs} run {run}: {r['conclusion']}")
+    return r["conclusion"]
+
+
+def sh(cmd, **kw):
+    return subprocess.run(cmd, shell=True, text=True, capture_output=True, **kw)
+
+
+def main():
+    a = sys.argv[1:]
+    date = a[0]; dt.date.fromisoformat(date)
+    states = a[a.index("--states") + 1].split(",") if "--states" in a else STATES
+    day = dt.date.fromisoformat(date).strftime("%a %-d %b")
+    now = dt.datetime.now(price_run.MEL).strftime("%Y-%m-%d %H:%M")
+    if "--pull" in a and run_workflow("fk-allstates.yml", {"mode": "pull", "date": date}) != "success":
+        price_run.log("the pull failed; pricing what the database already holds")
+    mf = SB / "meetings.csv"
+    have = {r["prefix"] for r in csv.DictReader(open(mf))} if mf.exists() else set()
+    out = []
+    for st in states:
+        if run_workflow("fk-state-inputs.yml", {"state": st, "dates": date}) != "success":
+            out.append(f"{st}: inputs run failed"); continue
+        ind = S / "st" / f"{st}-{date}" / "in"
+        shutil.rmtree(ind, ignore_errors=True); ind.mkdir(parents=True)
+        sh("git fetch -q origin +pricing-states:refs/remotes/origin/pricing-states", cwd=REPO)
+        sh(f"git archive origin/pricing-states | tar -x -C {ind}", cwd=REPO)
+        if (ind / "STATE").read_text().strip() != st:
+            out.append(f"{st}: the inputs branch holds another state, skipped"); continue
+        idx = list(csv.DictReader(open(ind / "index.tsv"), delimiter="\t")) if (ind / "index.tsv").exists() else []
+        status = {}
+        for f in ind.glob("meeting_status-*.md"):
+            for m in re.finditer(r"^## \S+ .+? \(([\w-]+)\) (\{.*\})", f.read_text(), re.M):
+                status[m.group(1)] = json.loads(m.group(2))
+        if not idx: out.append(f"{st}: no meeting {day}"); continue
+        if not (S / f"model-{st}" / "metrics.json").exists():
+            r = sh(f"FK_SCRATCH={S} bash {P}/build_state_model.sh {st}")
+            price_run.log(r.stdout.strip().splitlines()[-1] if r.stdout.strip() else f"{st} model build: {r.stderr[-300:]}")
+        for m in idx:
+            mid, track, pre = m["meeting_id"], m["track"], m["prefix"]
+            stt = status.get(mid, {})
+            if stt.get("status") != "FINAL_FIELDS":
+                out.append(f"{st} {track}: {stt.get('status', 'no status')}, not priced"); continue
+            if pre in have and "--again" not in a:
+                out.append(f"{st} {track}: already priced"); continue
+            if st == "SA" and track.lower().startswith("morphettville"):
+                out.append(f"{st} {track}: SA's rule leaves Morphettville out"); continue
+            head = f"# {track} ({st}) {day}, {stt.get('going', 'going n/a')}, final fields; {st}'s own model; PAPER ONLY"
+            r = sh(f"FK_SCRATCH={S} IN_ST={ind} bash {P}/price_state.sh {st} {mid} {pre} \"{head}\"")
+            sl = S / "states/data/live_bets"; sheet = sl / f"{pre}-betmatic-preopen.csv"
+            if r.returncode or not sheet.exists():
+                out.append(f"{st} {track}: pricing failed: {(r.stderr or r.stdout)[-300:]}"); continue
+            rows = list(csv.DictReader(open(sheet)))
+            if st == "SA":
+                rows = [x for x in rows if float(x["our_price"]) <= 10]
+                with open(sheet, "w", newline="") as fh:
+                    w = csv.DictWriter(fh, fieldnames=list(csv.DictReader(open(sl / f"{pre}-g1-orders-all.csv")).fieldnames or rows[0].keys()) if rows else ["date"])
+                    w.writeheader(); w.writerows(rows)
+            for suf in ("-betmatic-preopen.csv", "-prices.txt", "-entry-numbers.txt", "-g1-v6.json", "-g1-first-starters.json"):
+                shutil.copy(sl / f"{pre}{suf}", SB / f"{pre}{suf}")
+            first = ""
+            rt = ind / mid / "race_times.md"
+            if rt.exists():
+                mm = re.search(r"R1 .*raw=(\S+)", rt.read_text()); first = mm.group(1) if mm else ""
+            new = not mf.exists()
+            with open(mf, "a", newline="") as fh:
+                if new: fh.write("prefix,state,priced,note\n")
+                if pre not in have: csv.writer(fh).writerow([pre, st, now, f"final fields; first race {first}".strip()])
+            have.add(pre)
+            horses = len({(x["race"], x["horse"]) for x in rows})
+            best = {}
+            for x in rows:
+                k = (x["race"], x["horse"]); best[k] = max(best.get(k, 0.0), float(x["total_if_all_fire"].rstrip("u")))
+            units = sum(best.values())
+            out.append(f"{st} {track}: {len(rows)} orders, {horses} horses, up to {units:.1f}u, first race {first}")
+    print("\n".join(out))
+
+
+if __name__ == "__main__":
+    main()
