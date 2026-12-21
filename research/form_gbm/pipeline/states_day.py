@@ -81,6 +81,11 @@ def main():
                 out.append(f"{st} {track}: {stt.get('status', 'no status')}, not priced"); continue
             if pre in have and "--again" not in a:
                 out.append(f"{st} {track}: already priced"); continue
+            pf = SB / f"{pre}-prices.txt"
+            if pre in have and pf.exists() and "fk_open" in pf.read_text():
+                # 21 Dec 2026: a re-price after the market opened replaced Canterbury's sheet of record (Claudel 1.73u
+                # lost from the card). Once a meeting has an open, its sheet stays the record, --again or not.
+                out.append(f"{st} {track}: market already open, the sheet of record stays"); continue
             if st == "SA" and track.lower().startswith("morphettville"):
                 out.append(f"{st} {track}: SA's rule leaves Morphettville out"); continue
             head = f"# {track} ({st}) {day}, {stt.get('going', 'going n/a')}, final fields; {st}'s own model; PAPER ONLY"

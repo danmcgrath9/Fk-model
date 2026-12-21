@@ -12,32 +12,32 @@
      "time": "2:55PM",
      "horse": "Storm Seeker",
      "price": "$6",
-     "units": "3.99u",
-     "rated": "$3.16"
+     "units": "3.39u",
+     "rated": "$3.61"
     },
     {
-     "race": 3,
-     "time": "3:30PM",
-     "horse": "Wildfire",
-     "price": "$26",
-     "units": "0.44u",
-     "rated": "$18.07"
+     "race": 2,
+     "time": "2:55PM",
+     "horse": "Claudel",
+     "price": "$8",
+     "units": "1.73u",
+     "rated": "$5.34"
     },
     {
      "race": 5,
      "time": "4:40PM",
      "horse": "Ninette",
      "price": "$6",
-     "units": "2.32u",
-     "rated": "$4.20"
+     "units": "2.57u",
+     "rated": "$3.87"
     },
     {
      "race": 7,
      "time": "5:50PM",
      "horse": "Five Of A Kind",
      "price": "$11",
-     "units": "1.72u",
-     "rated": "$6.42"
+     "units": "1.77u",
+     "rated": "$6.25"
     }
    ]
   }
