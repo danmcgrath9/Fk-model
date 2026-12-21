@@ -48,7 +48,7 @@ def betfair_extras(df: pd.DataFrame, bdir: str) -> pd.DataFrame:
     keep = [c for c in (LTP, WAP, PVOL) if c in bf]
     for c in keep:
         bf[c] = pd.to_numeric(bf[c], errors="coerce")
-    bf = bf[(bf.STATE_CODE == "VIC") & (pd.to_numeric(bf.WIN_BSP, errors="coerce") > 1)]
+    bf = bf[(bf.STATE_CODE == os.environ.get("BSP_STATE", "VIC")) & (pd.to_numeric(bf.WIN_BSP, errors="coerce") > 1)]
     bf = bf.assign(bf_hour=pd.to_datetime(bf.t.astype(str), format="%H:%M:%S", errors="coerce").dt.hour)
     bf = bf[["date", "dog", "bf_hour"] + keep].drop_duplicates(["date", "dog"], keep=False)
     df = df.assign(_dn=gbm_v0.norm_name(df.dog_name))
