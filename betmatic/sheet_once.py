@@ -1,0 +1,81 @@
+"""Each race on a greyhound band sheet is sent to BetMatic once, whatever happens to the sheet afterwards.
+
+22 Dec 2026, founder: "do it earliest that you can comfortably say all fields are out". The sheet now goes early in the
+afternoon the day before (Saturday's city meetings on the Wednesday), and a later run sends only what was not ready
+then. The sender's own check is by label, and a sheet priced again can give a dog more price bands, whose labels are
+new: that would put a second set of orders on a dog already bet (18 Dec 2026: a resend doubled Big Darryl). So a race is
+written down as sent BEFORE its first order goes, and is left out of every later send of that day.
+
+    python betmatic/sheet_once.py pick SHEET.csv SENT.csv OUT.csv [--venues "SANDOWN PARK,THE MEADOWS"]
+    python betmatic/sheet_once.py mark OUT.csv SENT.csv
+
+pick writes the sheet's rows for races not in SENT (and, with --venues, only those meetings) and prints counts; it exits
+3 when nothing is left. mark adds OUT's races to SENT. Counts only: no dog or price is printed.
+"""
+from __future__ import annotations
+
+import argparse
+import csv
+import os
+import sys
+from datetime import datetime, timezone
+
+FIELDS = ["date", "venue", "race", "sent_at"]
+
+
+def race(o: dict) -> tuple:
+    return o["date"], str(o["venue"]).strip().upper(), str(o["race"]).strip()
+
+
+def read(path: str) -> list:
+    if not os.path.exists(path):
+        return []
+    with open(path, newline="") as fh:
+        return list(csv.DictReader(fh))
+
+
+def pick(sheet: str, sent: str, out: str, venues: str = "") -> int:
+    rows, done = read(sheet), {race(o) for o in read(sent)}
+    want = {v.strip().upper() for v in venues.split(",") if v.strip()}
+    unknown = want - {race(o)[1] for o in rows}
+    if unknown:
+        print("not on the sheet: " + ", ".join(sorted(unknown)))
+    left = [o for o in rows if race(o) not in done and (not want or race(o)[1] in want)]
+    races = {race(o) for o in rows}
+    print(f"the sheet: {len(races)} races with orders, {len(races & done)} already sent and left out; "
+          f"{len({race(o) for o in left})} races and {len(left)} orders to send"
+          + (f" at {len(want)} named meeting(s)" if want else ""))
+    if not left:
+        return 3
+    with open(out, "w", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=list(rows[0]))
+        w.writeheader()
+        w.writerows(left)
+    return 0
+
+
+def mark(out: str, sent: str) -> int:
+    done = read(sent)
+    have = {race(o) for o in done}
+    now = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    new = sorted({race(o) for o in read(out)} - have)
+    with open(sent, "w", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=FIELDS)
+        w.writeheader()
+        w.writerows(done + [dict(zip(FIELDS, (*k, now))) for k in new])
+    print(f"{len(new)} races written down as sent, {len(done) + len(new)} for the day")
+    return 0
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser()
+    sp = ap.add_subparsers(dest="cmd", required=True)
+    p = sp.add_parser("pick")
+    for n in ("sheet", "sent", "out"):
+        p.add_argument(n)
+    p.add_argument("--venues", default="")
+    m = sp.add_parser("mark")
+    for n in ("out", "sent"):
+        m.add_argument(n)
+    a = ap.parse_args()
+    sys.exit(pick(a.sheet, a.sent, a.out, a.venues) if a.cmd == "pick" else mark(a.out, a.sent))

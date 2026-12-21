@@ -249,6 +249,28 @@ def sheet_path(cards_dir, day: str) -> Path:
     return Path(cards_dir) / f"sheet_{day}.csv.gz"
 
 
+def sent_races(day: str) -> set:
+    """(venue, race number) of the races already sent to BetMatic for the day: SHEET_SENT_DIR's sent_DAY.csv
+    (betmatic/sheet_once.py), empty when none."""
+    d = os.environ.get("SHEET_SENT_DIR", "")
+    f = Path(d) / f"sent_{day}.csv" if d else None
+    if f is None or not f.exists():
+        return set()
+    s = pd.read_csv(f, dtype=str)
+    return {(v.strip().upper(), r.strip()) for v, r in zip(s.venue, s.race)}
+
+
+def keep_sent(new: pd.DataFrame, old: pd.DataFrame, sent: set) -> pd.DataFrame:
+    """The day's sheet with every race already sent held as it was sent (22 Dec 2026): a later pricing of the day must
+    not change the orders the morning scores, nor when they were made."""
+    def out(o):
+        return pd.Series([(str(v).strip().upper(), str(r)) in sent for v, r in zip(o.venue, o.race_no)], index=o.index, dtype=bool)
+    if not sent or old is None or old.empty:
+        return new
+    parts = [old[out(old)], new[~out(new)] if len(new) else new]
+    return pd.concat([p for p in parts if len(p)], ignore_index=True) if any(len(p) for p in parts) else new
+
+
 def sheet_for_day(day: str, cards_dir: str) -> tuple:
     """The night's sheet from the kept card_iso and the saved best and TAB-open models, kept as sheet_DAY.csv.gz
     (Actions cache only). (payload rows [venue, race_no, box, dog, low, high, stake], a note for the log: counts)."""
@@ -272,6 +294,8 @@ def sheet_for_day(day: str, cards_dir: str) -> tuple:
     # when the sheet existed: a market TAB opened before this cannot fire one of its orders (topaz_morning.opened_early)
     o = o.assign(made_at=datetime.now(timezone.utc).isoformat(timespec="seconds"))
     f = sheet_path(cards_dir, day)
+    sent = sent_races(day)
+    o = keep_sent(o, load_sheet(cards_dir, day), sent)
     o.to_csv(f, index=False, compression="gzip")
     betmatic_orders(o).to_csv(betmatic_path(cards_dir, day), index=False)
     rows = [[r.venue, r.race_no, r.box, r.dog_name, float(r.low), float(r.high), float(r.stake)]
@@ -279,7 +303,7 @@ def sheet_for_day(day: str, cards_dir: str) -> tuple:
     per = o.groupby(["race_key", "dog"]).size() if len(o) else pd.Series(dtype=int)
     return rows, (f"the band sheet kept (Actions cache only): {f.name}; {n['races']} races priced, {n['dogs']} dogs "
                   f"given orders, {n['orders']} orders (a dog carries a median {int(per.median()) if len(per) else 0}, "
-                  f"at most {int(per.max()) if len(per) else 0}); TAB-open model trained {tmeta.get('trained', '?')}")
+                  f"at most {int(per.max()) if len(per) else 0}); {len(sent)} races held as already sent; TAB-open model trained {tmeta.get('trained', '?')}")
 
 
 def load_sheet(cards_dir: str, day: str) -> pd.DataFrame:

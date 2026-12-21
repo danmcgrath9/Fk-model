@@ -109,13 +109,14 @@ PREFIX = {"Galloping": "fk", "Greyhounds": "gh", "Harness": "hn"}   # labels per
 
 
 def vnorm(s) -> str:
-    """A venue as letters only, without a leading 'the' (Topaz's 'The Meadows' against BetMatic's own name)."""
-    return re.sub(r"[^a-z]", "", re.sub(r"^\s*the\s+", "", str(s).lower()))
+    """A venue as letters only, without a leading 'the' (Topaz's 'The Meadows' against BetMatic's own name) and without a
+    code in brackets (Topaz's 'Meadows (MEP)' and 'Sandown (SAP)', the same tracks' midweek meetings)."""
+    return re.sub(r"[^a-z]", "", re.sub(r"\([^)]*\)", "", re.sub(r"^\s*the\s+", "", str(s).lower())))
 
 
 # Form King's name for a venue -> the name TAB and BetMatic use (17 Dec 2026: Yarra Valley Fri 18 Dec, the first time the
 # venue was sent, skipped all 108 orders as "YARRA GLEN ... not in BetMatic's race schedule").
-VENUE_ALIASES = {"yarraglen": "yarravalley"}
+VENUE_ALIASES = {"yarraglen": "yarravalley", "sandown": "sandownpark"}
 
 
 def skip_reason(prob: str) -> str:
@@ -134,6 +135,25 @@ def label(o, step, tag="", code="Galloping"):
     return f"{PREFIX.get(code, 'fk')}-{o['date']}-{o['venue'].lower().replace(' ', '')}-r{o['race']}-n{o['number']}-s{step}" + (f"-{tag}" if tag else "")
 
 
+def race_of(o) -> tuple:
+    return o["date"], o["venue"], str(o["race"])
+
+
+def races_on_betmatic(bm, rows, code) -> set:
+    """The races in rows for which BetMatic already holds one of this job's orders that is not cancelled, on any box:
+    its first step's label is asked for box by box, because a sheet priced again can move the orders to other dogs and
+    other steps. The second lock on "each race once"; the first is betmatic/sheet_once.py's own record."""
+    out = set()
+    for d, v, r in sorted({race_of(o) for o in rows}):
+        for n in range(1, 9):
+            lab = label({"date": d, "venue": v, "race": r, "number": n}, 1, "", code)
+            if any(isinstance(x, dict) and x.get("label") == lab and not x.get("is_canceled")
+                   for x in results(bm.get("/notification/", label=lab, page_size=100))):
+                out.add((d, v, r))
+                break
+    return out
+
+
 def send(a):
     rows = list(csv.DictReader(open(a.orders)))
     # one race or one horse from the file (3 Nov 2026, the game-day back: the founder watches Betfair's projected SP and,
@@ -147,7 +167,9 @@ def send(a):
         sys.exit(f"{len(bad)} rows have no saddlecloth number and no horse (rebuild the order file with --numbers)")
     bets, step = [], {}
     for o in rows:
-        k = (o["race"], o["number"]); step[k] = step.get(k, 0) + 1
+        # the steps count within a dog's own race: a greyhound sheet holds several meetings, and a count shared by race and
+        # number across them gave a dog's bands labels that changed with whatever else was in the file (22 Dec 2026)
+        k = (o.get("date"), o["venue"], o["race"], o["number"]); step[k] = step.get(k, 0) + 1
         stake = whole_stake(float(o["stake_units"]) * a.unit, getattr(a, "round_to", 0))
         if stake < 1:
             continue
@@ -265,6 +287,17 @@ def send(a):
             return f"No. {body['selection']} is {names[nums.index(body['selection'])]!r} on BetMatic, not {o['horse']!r}"
         body["start_time"] = c["startTime"]
         return None
+    if getattr(a, "once", False):
+        there = races_on_betmatic(bm, [b[1] for b in bets], a.code)
+        if there:
+            print(f"{len(there)} race(s) already carry this job's orders on BetMatic: left out whole")
+            bets = [b for b in bets if race_of(b[1]) not in there]
+    if a.send and getattr(a, "mark_sent", ""):
+        # every check has passed and nothing has gone yet: written down now, so neither a failed check marks a race that
+        # was never sent, nor a send that dies half way leaves one that could go twice
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import sheet_once
+        sheet_once.mark(a.orders, a.mark_sent)
     ledger_fn = a.orders.replace(".csv", "-ledger.csv"); new = not os.path.exists(ledger_fn)
     skipped = []   # labels already on BetMatic (22 Oct 2026: 10 of 13 Flemington resends were skipped with one quiet line each)
     with open(ledger_fn if a.send else os.devnull, "a", newline="") as fh:
@@ -273,7 +306,8 @@ def send(a):
         for lab, o, body in bets:
             prob = race_problem(o, body)
             if prob:
-                say(f"SKIP {lab}: {prob}"); count("skipped: " + skip_reason(prob))
+                kind = skip_reason(prob)               # a meeting's name is no one's private value: say which was missing
+                say(f"SKIP {lab}: {prob}"); count(f"skipped: {kind}" + (f" ({o['venue']})" if "schedule" in kind else ""))
                 w.writerow([lab, o["race"], o["number"], o["horse"], o["min_odds"], o.get("max_odds", ""), body["stake"], "", "SKIPPED: " + prob]); continue
             if not a.send:
                 shown = dict(body, label=lab)
@@ -516,6 +550,8 @@ if __name__ == "__main__":
     s.add_argument("--allow-short", action="store_true", help="send even if the TAB balance is below the total stake")
     s.add_argument("--tag", default="", help="suffix for every label, for a resend after the first set already fired (e.g. b)")
     s.add_argument("--race", help="only this race's rows"); s.add_argument("--number", help="only this saddlecloth number (with --race)")
+    s.add_argument("--mark-sent", default="", help="write the races down in this file (betmatic/sheet_once.py) once every check has passed, before the first order")
+    s.add_argument("--once", action="store_true", help="leave out every race BetMatic already holds one of this job's orders for (greyhound sheets)")
     s.add_argument("--send", action="store_true")
     s.add_argument("--code", default="Galloping", choices=["Galloping", "Greyhounds", "Harness"], help="BetMatic's race code")
     s.add_argument("--quiet", action="store_true", help="counts only in the output (greyhound sheets: the logs are public)")

@@ -30,6 +30,9 @@ on:
       tag:
         description: 'a resend of a day already on BetMatic (eg b): its labels carry the tag and it keeps its own ledger, so cancel with the same tag touches only it'
         default: ''
+      venues:
+        description: 'only these meetings, comma separated as the sheet names them (blank = every meeting on the sheet)'
+        default: ''
       round:
         description: 'round every stake to the nearest multiple of this many dollars (eg 5; blank = whole dollars)'
         default: ''
@@ -55,6 +58,7 @@ jobs:
       DRY: ${{ github.event.inputs.dry_run }}
       TAG: ${{ github.event.inputs.tag }}
       ROUND: ${{ github.event.inputs.round }}
+      VENUES: ${{ github.event.inputs.venues }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -90,22 +94,27 @@ jobs:
               [ -f "$F" ] || { echo "No sheet for $DAY in the kept cards: the nightly card makes it (gh topaz nightly, price)"; exit 1; }
               echo "The sheet for $DAY: $(($(wc -l < "$F") - 1)) orders"
               # the sender writes its ledger beside the order file it reads; a tagged resend gets its own file and ledger
-              O="$L/sheet_${DAY}-betmatic${TAG:+-$TAG}.csv"
-              cp "$F" "$O"
-              # --session running (18 Dec 2026): the stored BETMATIC_TAB_SESSION is a TAB session with its bot off and
-              # $0.01, while the money and the running bot are on a second session of the same TAB account, so TAB
-              # skipped every order aimed at the stored one. The target is the TAB session whose bot is running.
-              python betmatic/betmatic_send.py send "$O" --code Greyhounds --quiet --unit "$UNIT" \
+              # each race once (22 Dec 2026): a race this job has sent is never sent again, whatever the sheet says now.
+              # It is written down once every check has passed, before its first order, so a send that dies half way is
+              # not repeated either
+              O="$L/sheet_${DAY}-betmatic${TAG:+-$TAG}-${{ github.run_id }}.csv"
+              S="$L/sent_${DAY}.csv"
+              if ! python betmatic/sheet_once.py pick "$F" "$S" "$O" --venues "$VENUES"; then echo "Nothing left to send for $DAY"; exit 0; fi
+              python betmatic/betmatic_send.py send "$O" --code Greyhounds --quiet --once --mark-sent "$S" --unit "$UNIT" \
                 --session running ${TAG:+--tag "$TAG"} ${ROUND:+--round "$ROUND"} $SEND ;;
             cancel)
-              G="$L/sheet_${DAY}-betmatic${TAG:+-$TAG}-ledger.csv"
-              [ -f "$G" ] || { echo "No ledger for $DAY: nothing this job sent to cancel"; exit 1; }
-              python betmatic/betmatic_send.py cancel "$G" $SEND ;;
+              found=""
+              for G in "$L"/sheet_"${DAY}"-betmatic*-ledger.csv; do
+                [ -f "$G" ] || continue
+                found=yes
+                python betmatic/betmatic_send.py cancel "$G" $SEND
+              done
+              [ -n "$found" ] || { echo "No ledger for $DAY: nothing this job sent to cancel"; exit 1; } ;;
             *) echo "unknown action $A"; exit 1 ;;
           esac
 
       - name: Keep the sheet ledger (Actions cache)
-        if: always() && github.event.inputs.dry_run != 'yes' && hashFiles('greyhound/cache/sheet-ledger/*-ledger.csv') != ''
+        if: always() && github.event.inputs.dry_run != 'yes' && (hashFiles('greyhound/cache/sheet-ledger/*-ledger.csv') != '' || hashFiles('greyhound/cache/sheet-ledger/sent_*.csv') != '')
         uses: actions/cache/save@v4
         with:
           path: greyhound/cache/sheet-ledger
