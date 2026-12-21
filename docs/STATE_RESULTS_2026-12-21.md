@@ -365,3 +365,22 @@ Borrowed races, then 1,000 more trees on Victoria's own races. Same test.
 | to $30 | tuned | 0.0853 | 5093 | +4425u | +48.3% | +1867u | +2558u | +4004u |
 
 Closest to BSP of the three, +66u (1.7%) on what BSP expects and up in the second half, but 102u behind the live model on actual profit. Better than plain borrowing, still too small a gain to change Victoria's live model. Pricing live on it would also need train_all_f9 and the day pricer to carry the tuning step, which they do not yet.
+
+## QLD: raising its ROI (22 Dec, founder: "get QLD ROI higher and up to vic / nsw")
+
+QLD-pool model, 2026, 6x cap. "Edge" is how far TAB's open must sit above the price we need (x0.95 is the rule every state uses now).
+
+| rule | bets | profit | ROI | BSP-expected ROI | BSP-expected profit | H1 ROI | H2 ROI |
+|---|---|---|---|---|---|---|---|
+| to $15, edge x0.95 (now) | 3617 | +1800u | +25.0% | +28.1% | +2019u | +16.3% | +34.5% |
+| to $15, edge x1.05 | 2627 | +1681u | +29.7% | +36.7% | +2077u | +18.1% | +42.3% |
+| to $15, edge x1.1 | 2218 | +1565u | +31.8% | +40.9% | +2013u | +21.9% | +42.7% |
+| to $15, edge x1.15 | 1928 | +1491u | +34.2% | +45.0% | +1961u | +27.1% | +42.1% |
+| to $15, edge x1.2 | 1655 | +1358u | +36.1% | +50.3% | +1888u | +29.2% | +43.7% |
+| to $15, edge x1.2, 10 busiest tracks | 1291 | +1271u | +42.0% | +53.8% | +1628u | +34.1% | +50.0% |
+| to $30, edge x0.95 | 4437 | +1707u | +22.6% | +27.3% | +2063u | +13.8% | +32.4% |
+
+- QLD's thin-edge bets (open under 1.1x the needed price) are worth about +2% at BSP: break-even work. Edge x1.05 drops them, lifts ROI 25% to 30% (BSP 28% to 37%) and keeps the expected profit.
+- On the same rule Victoria returns 48.8% (BSP 42.5%) and NSW 42.8% (42.7%): the rest of QLD's gap is the model, not the rule. Raising the edge lifts every state's ROI (VIC x1.1: 66%), so comparing QLD at x1.2 with VIC at x0.95 is not like for like.
+- $15 to $30 adds nothing in QLD: horses we rate over $15 expect +6% to +16% at BSP.
+- Wet tracks (going 3-4) expect +46% at BSP against +24% on good: a lead for the model, small sample.
