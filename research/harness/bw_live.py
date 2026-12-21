@@ -56,9 +56,20 @@ def fetch_recent(cache_bw, day):
     return pd.DataFrame(rows)
 
 
-def frame(bw, today):
-    """Betwatch runner rows -> one row per starter with pure-form inputs, earlier races only."""
-    bw = add_bw_history(bw)
+def class_top(bw):
+    """The 60 commonest race classes, which get their own category (the rest are "other")."""
+    return bw[~bw.scratched & bw.bw_start.notna()]["class"].astype("string").value_counts().head(60).index
+
+
+def frame(bw, today, top=None, horse_rows=None):
+    """Betwatch runner rows -> one row per starter with pure-form inputs, earlier races only.
+    For the fast loop (bw_fast.py), which passes only the rows today's runners need: `top` = the class list from the
+    full history, `horse_rows` = which rows to build each horse's own record from (whole races)."""
+    if horse_rows is None:
+        bw = add_bw_history(bw)
+    else:
+        h = add_bw_history(bw[horse_rows])
+        bw = bw.join(h[[c for c in h.columns if c not in bw.columns]])
     df = bw[~bw.scratched & bw.bw_start.notna()].copy()
     df["race"] = df.bw_race
     df["start"] = df.bw_start.dt.tz_convert(None)          # naive UTC: the window sums need plain datetimes
@@ -99,7 +110,7 @@ def frame(bw, today):
     df.loc[o.index, "driver_change"] = (o.driver != prev).astype(float).where(o.driver.notna() & prev.notna())
     cls = df["class"].astype("string")
     df["class_num"] = pd.to_numeric(cls.str.extract(r"(\d+)", expand=False), errors="coerce")
-    top = cls.value_counts().head(60).index
+    top = cls.value_counts().head(60).index if top is None else top
     df["class_cat"] = cls.where(cls.isin(top), "other").fillna("none")
     df["cond"] = df.track_condition.astype("string").str.split().str[0].str.upper().fillna("none")
     for c in REL:
@@ -122,6 +133,29 @@ def stage2_fit(v):
 
 def apply2(d, a, b):
     return renorm(np.exp(a * np.log(d.p_model) + b * np.log(d.p_tab_open)), d.race)
+
+
+ORDER_COLS = ["date", "venue", "race", "number", "horse", "min_odds", "max_odds", "stake_units", "bet"]
+
+
+def order_row(today, r):
+    """One pick as a BetMatic order (14 Dec 2026). Minimum odds: the price that still gives a 10% edge (1.1 x fair, rounded
+    UP to the cent), so BetMatic refuses the bet once TAB has cut the horse past it. Maximum odds (15 Dec 2026, founder:
+    "Yep add the 1.25x cap"): a pick TAB has drifted 25% or more past its first price is skipped (Test 14: on real-book
+    races those drifters won 0 of 7 to 10 at 15, 30 and 60 minutes); just under 1.25 x, so exactly 25% is skipped too."""
+    return [str(today), r.TRACK, int(r.race_number), int(r.number), r.horse_name,
+            f"{math.ceil((1 + EDGE) / r.p_s2 * 100) / 100:.2f}",
+            f"{math.floor(MAX_DRIFT * r.tab_open * 100 - 1e-6) / 100:.2f}", 1, "WIN"]
+
+
+def pick_row(r):
+    """One pick as it is sealed for the reader."""
+    return {"start_sydney": r.start.tz_localize("UTC").tz_convert(SYD).strftime("%H:%M"), "track": r.TRACK,
+            "race": r.race_number, "no": int(r.number), "horse": r.horse_name, "driver": r.driver, "trainer": r.trainer,
+            "tab_first": r.tab_open, "tab_first_hours_before": round(r.tab_open_hours, 1), "tab_latest": r.tab_last,
+            "form_chance": round(r.p_model, 4), "stage2_chance": round(r.p_s2, 4), "fair_price": round(1 / r.p_s2, 2),
+            "edge": round(r.edge, 3), "sectionals": bool(r.qld),
+            "max_price": math.floor(MAX_DRIFT * r.tab_open * 100 - 1e-6) / 100}
 
 
 def main():
@@ -243,13 +277,7 @@ def main():
         near = td[td.edge < EDGE].sort_values("edge", ascending=False).head(10)   # closest, NOT bets
         print(f"\ntoday: {len(picks)} paper picks at an edge of {EDGE:.0%} or more, in {picks.race.nunique()} races "
               f"(sealed below)")
-        rows = [{"start_sydney": r.start.tz_localize("UTC").tz_convert(SYD).strftime("%H:%M"), "track": r.TRACK, "race": r.race_number,
-                 "no": int(r.number), "horse": r.horse_name, "driver": r.driver, "trainer": r.trainer,
-                 "tab_first": r.tab_open, "tab_first_hours_before": round(r.tab_open_hours, 1),
-                 "tab_latest": r.tab_last, "form_chance": round(r.p_model, 4), "stage2_chance": round(r.p_s2, 4),
-                 "fair_price": round(1 / r.p_s2, 2), "edge": round(r.edge, 3), "sectionals": bool(r.qld),
-                 "max_price": math.floor(MAX_DRIFT * r.tab_open * 100 - 1e-6) / 100}
-                for r in picks.itertuples()]
+        rows = [pick_row(r) for r in picks.itertuples()]
         near_rows = [{"start_sydney": r.start.tz_localize("UTC").tz_convert(SYD).strftime("%H:%M"), "track": r.TRACK,
                       "race": r.race_number, "no": int(r.number), "horse": r.horse_name, "tab_first": r.tab_open,
                       "tab_latest": r.tab_last, "fair_price": round(1 / r.p_s2, 2), "edge": round(r.edge, 3),
@@ -259,20 +287,12 @@ def main():
         with tempfile.NamedTemporaryFile("wb", suffix=".pem", delete=False) as fh:
             fh.write(base64.b64decode(a.pub)); pk = fh.name
         if a.orders:
-            # BetMatic order file (14 Dec 2026, founder: "Set up Betmatic"): one row per pick, minimum odds the price that
-            # still gives a 10% edge (1.1 x fair, rounded UP to the cent), so BetMatic refuses the bet once TAB has cut
-            # the horse past it. Written to the runner only: the Actions log is public, so nothing here is printed.
+            # BetMatic order file (14 Dec 2026, founder: "Set up Betmatic"): one row per pick (order_row). Written to the
+            # runner only: the Actions log is public, so nothing here is printed.
             import csv
             with open(a.orders, "w", newline="") as fh:
-                wr = csv.writer(fh)
-                wr.writerow(["date", "venue", "race", "number", "horse", "min_odds", "max_odds", "stake_units", "bet"])
-                for r in picks.itertuples():
-                    # maximum odds (15 Dec 2026, founder: "Yep add the 1.25x cap"): a pick TAB has drifted 25% or more
-                    # past its first price is skipped (Test 14: on real-book races those drifters won 0 of 7 to 10 at
-                    # 15, 30 and 60 minutes). Just under 1.25 x TAB first, so a drift of exactly 25% is skipped too.
-                    wr.writerow([str(today), r.TRACK, int(r.race_number), int(r.number), r.horse_name,
-                                 f"{math.ceil((1 + EDGE) / r.p_s2 * 100) / 100:.2f}",
-                                 f"{math.floor(MAX_DRIFT * r.tab_open * 100 - 1e-6) / 100:.2f}", 1, "WIN"])
+                wr = csv.writer(fh); wr.writerow(ORDER_COLS)
+                wr.writerows(order_row(today, r) for r in picks.itertuples())
         lines, sha = sealed.seal(json.dumps({"day": str(today), "picks": rows, "closest_not_bets": near_rows}).encode(), Path(pk))
         print(f"sha256 {sha}")
         print("\n".join(lines))

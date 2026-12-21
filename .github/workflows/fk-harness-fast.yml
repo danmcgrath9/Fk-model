@@ -1,0 +1,132 @@
+name: fk harness fast
+
+# The harness picks as ONE long run (22 Dec 2026, founder: "Of course? I don't understand why we don't do that"). It
+# trains once before TAB opens, then reads TAB's prices from Betwatch every 20 seconds and sends each new pick to BetMatic
+# within seconds (research/harness/bw_fast.py). Same picks, prices and labels as fk-harness-auto.yml, which rebuilt
+# everything every 5 minutes and took 6 to 15 minutes to send. A label already on BetMatic is never bet again.
+# Public log: counts only. The sealed picks and their BetMatic result go to the harness-live branch (one file, replaced
+# each time), so they can be read while the run is going.
+# Stake: founder, 18 Dec 2026, "$100 a unit now". To stop betting: cancel the run and set the bet default to 'off'.
+
+on:
+  workflow_dispatch:
+    inputs:
+      bet:
+        description: 'send = real bets; dry = check picks against BetMatic, send nothing; off = picks only'
+        type: choice
+        options: ['send', 'dry', 'off']
+        default: 'send'
+      until:
+        description: 'stop at this Sydney time'
+        default: '10:55'
+      selftest:
+        description: 'a past day (YYYY-MM-DD): price it the fast and the full way, compare, stop. No bets'
+        default: ''
+
+# real runs share fk-harness-auto's group, so the two can never send at the same time
+concurrency:
+  group: ${{ (github.event.inputs.selftest != '' || (github.event.inputs.bet && github.event.inputs.bet != 'send')) && 'fk-harness-fast-test' || 'fk-harness-auto' }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write      # only to replace the sealed state file on the harness-live branch
+
+env:
+  BET: ${{ github.event.inputs.bet || 'send' }}
+  UNTIL: ${{ github.event.inputs.until || '10:55' }}
+  SELFTEST: ${{ github.event.inputs.selftest }}
+  STAKE: '100'
+  SESSION: '638379'    # K Tab (founder, 18 Dec 2026)
+
+jobs:
+  fast:
+    runs-on: ubuntu-latest
+    environment: betmatic
+    timeout-minutes: 350
+    env:
+      PYTHONUNBUFFERED: '1'
+      BETWATCH_API_KEY: ${{ secrets.BETWATCH_API_KEY }}
+      TYPE: Harness
+    steps:
+      - name: Is it still before the stop time in Sydney?
+        id: t
+        run: |
+          N=$(TZ=Australia/Sydney date +%H%M); go=yes
+          [ -z "$SELFTEST" ] && { [ "$N" -ge "${UNTIL/:/}" ] || [ "$N" -lt 0500 ]; } && go=no
+          echo "go=$go" >> "$GITHUB_OUTPUT"; echo "Sydney $N, until $UNTIL, bet $BET: go=$go"; echo "d=$(TZ=Australia/Sydney date +%Y%m%d)" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        if: steps.t.outputs.go == 'yes'
+      - uses: actions/setup-python@v5
+        if: steps.t.outputs.go == 'yes'
+        with:
+          python-version: '3.12'
+      - if: steps.t.outputs.go == 'yes'
+        run: pip install -q 'requests>=2.31' pandas pyarrow lightgbm scikit-learn
+      - name: Restore the pulled months (Actions cache)
+        if: steps.t.outputs.go == 'yes'
+        uses: actions/cache/restore@v4
+        with:
+          path: betwatch-cache/Harness
+          key: betwatch-AU-v2-Harness-none
+          restore-keys: betwatch-AU-v2-Harness-
+      - name: Bring the pulled months up to yesterday (counts only)
+        id: pull
+        if: steps.t.outputs.go == 'yes'
+        run: |
+          FROM=$(TZ=Australia/Sydney date -d yesterday +%Y-%m); TO=$(TZ=Australia/Sydney date +%Y-%m)
+          # the whole history if the stored copy is missing (22 Dec 2026: it vanished overnight and every run crashed)
+          [ "$(ls betwatch-cache/Harness 2>/dev/null | wc -l)" -lt 40 ] && FROM=2022-11
+          python -m greyhound.betwatch pull --type Harness --locations Australia --from "$FROM" --to "$TO" \
+            --dir betwatch-cache/Harness --max-minutes 150
+          echo "n=$(ls betwatch-cache/Harness | wc -l)" >> "$GITHUB_OUTPUT"
+      - name: Save the pulled months (once a day, never a partial copy)
+        if: steps.t.outputs.go == 'yes' && steps.pull.outputs.n >= 40
+        uses: actions/cache/save@v4
+        continue-on-error: true
+        with:
+          path: betwatch-cache/Harness
+          key: betwatch-AU-v2-Harness-day-${{ steps.t.outputs.d }}
+      - name: Restore Racing Queensland's sectionals (Actions cache, personal use)
+        if: steps.t.outputs.go == 'yes'
+        uses: actions/cache/restore@v4
+        with:
+          path: rq-cache
+          key: rq-sectionals-none
+          restore-keys: rq-sectionals-
+      - name: Racing Queensland's new sectional files (counts only)
+        if: steps.t.outputs.go == 'yes'
+        run: python research/harness/rq_sectionals.py pull rq-cache --max-minutes 30
+      - name: Save Racing Queensland's sectionals (once a day)
+        if: steps.t.outputs.go == 'yes'
+        uses: actions/cache/save@v4
+        continue-on-error: true
+        with:
+          path: rq-cache
+          key: rq-sectionals-day-${{ steps.t.outputs.d }}
+      - name: Tasracing's sectionals (private repository, personal use; without them Tasmania is priced as before)
+        if: steps.t.outputs.go == 'yes'
+        uses: actions/checkout@v4
+        continue-on-error: true
+        with:
+          repository: danmcgrath9/harness-data
+          token: ${{ secrets.HARNESS_DATA_TOKEN }}
+          path: tas-data
+          sparse-checkout: data
+          persist-credentials: false
+      - name: Train once, then watch TAB's prices (counts only; picks sealed)
+        if: steps.t.outputs.go == 'yes'
+        env:
+          BETMATIC_EMAIL: ${{ secrets.BETMATIC_EMAIL }}
+          BETMATIC_PASSWORD: ${{ secrets.BETMATIC_PASSWORD }}
+          PUSH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/live"
+          cat > "$RUNNER_TEMP/publish.sh" <<'SH'
+          set -e
+          cd "$RUNNER_TEMP/live"; rm -rf .git; git init -q; git add live.sealed
+          git -c user.name=harness -c user.email=noreply@github.com commit -qm "sealed state"
+          git push -qf "https://x-access-token:$PUSH_TOKEN@github.com/$GITHUB_REPOSITORY" HEAD:refs/heads/harness-live
+          SH
+          python -W ignore research/harness/bw_fast.py betwatch-cache/Harness --pub "$(cat research/harness/live_pub.b64)" --rq rq-cache \
+            $( [ -f tas-data/data/runners.csv ] && echo --tas tas-data ) --until "$UNTIL" --bet "$BET" --stake "$STAKE" --session "$SESSION" \
+            --state "$RUNNER_TEMP/live/live.sealed" --publish "bash $RUNNER_TEMP/publish.sh" ${SELFTEST:+--selftest "$SELFTEST"}
