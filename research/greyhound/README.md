@@ -10148,6 +10148,47 @@ What it means: SA comes first. `gh-topaz-state.yml` (21 Dec 2026) runs the state
 TAB's open on paper, with the state's own caches. Nothing reaches BetMatic. ROUND91_SHOW_DAY seals one day's bets from
 the walk, for "what would we have bet today".
 
+**Victoria without Isolynx** (run 50712173679, 176 minutes). Ours was walked again on Victoria with no Isolynx
+(757325cdb1056d6d) and the open model on top of it, on the same 32,548 races at TAB's first price. Feb 2025 on: 53.28
+thousandths from BSP against TAB's 86.87 (+38.7% of TAB's distance closed; Test 98 with Isolynx, 51.98); a quarter of
+Kelly at the 2-point margin made 2,341 bets (106 a month), **+14.2% (0.9%)** per unit staked by the corrected BSP,
++333.5 units, realised +218.3, 5 losing months of 22, positive by the corrected BSP in every three-month block. Test
+98 with Isolynx, to October 2026: 2,574 bets, +14.2% (0.9%), +364.3 units. Isolynx buys about one bet in ten at the
+same rate, so the states without it are not short of much on that count.
+
+## Test 114: one model on SA's, WA's and Tasmania's races together (21 Dec 2026, gh topaz run 50724039883, `topaz_round91.py`)
+
+The founder, 21 Dec: "We've gotta be better than Tasmania and WA". Test 113 walked each state on its own races: WA
+7,529 races at TAB's first price, Tasmania 3,032, and Tasmania's refits chose anything from 75 to 4,000 rounds, the
+look of a model short of data. Here one walk of ours (174679ac4e2cdd15) and one open model are walked on all three
+states' races together (24,222 races at TAB's first price), scored for each state on its own, with round 91's new
+section 9: the same staking at margins of 2 to 6 points. Everything else is Test 113's.
+
+Feb 2025 on, a quarter of Kelly at the 2-point margin, against each state's own model (Test 113):
+
+| state | own model: bets, corrected BSP per unit (SE), units | pooled: bets, corrected BSP per unit (SE), units | realised units, own / pooled | winners' log loss, own / pooled |
+|---|---|---|---|---|
+| SA | 1,396, +12.6% (0.9%), +219.0 | 1,452, +13.3% (0.9%), +247.4 | +303.2 / +299.1 | 1.3246 / 1.3250 |
+| WA | 353, +7.7% (1.5%), +29.6 | 376, +9.3% (2.0%), +39.8 | +52.6 / +70.5 | 1.5201 / 1.5200 |
+| TAS | 216, +10.8% (1.9%), +32.5 | 114, +15.0% (3.0%), +24.0 | +8.6 / +42.0 | 1.3967 / 1.3891 |
+| all three | 1,965, +281.1 | 1,942, +311.2 | +364.4 / +411.6 | |
+
+On the same runners, WA's dogs that had only ever run in WA: pooled +8.9% (2.0%), +37.2 units over 368 bets; WA alone
++6.8% (1.5%), +25.5 over 345. SA lost 1 month of 22 pooled (2 alone), WA 6 (8), TAS 7 (8).
+
+The margin (section 9): a wider margin raises the return per unit in every state and cuts the bets more, so the
+units fall or hold. SA 2 to 6 points: +13.3% to +21.5% per unit, +247.4 to +178.2 units; WA +9.3% to +16.5%, +39.8
+to +23.4 (3 points +40.7); TAS +15.0% to +20.4%, +24.0 to +18.8.
+
+What it shows:
+- **Pooling helps SA and WA** (+28.4 and +10.2 corrected BSP units, +$1,422 and +$506 at $50 a unit) and sharpens
+  Tasmania's forecast (log loss 1.3967 to 1.3891) while halving its bets: fewer units (-8.5, -$425), a better rate.
+  Together, +30.1 units (+$1,503). State by state each difference is within the luck; winners' log loss is flat for
+  SA and WA and better for Tasmania.
+- **The 2-point margin stays.** No state needs a bigger edge to make more.
+- One model for three states is one nightly train, not three. Victoria pooled in with them (gh topaz run 50724049849)
+  follows below.
+
 ## The band sheet, live: BetMatic orders for TAB's open, set the night before (20 Nov 2026, `topaz_sheet.py`, `gh-betmatic-sheet.yml`)
 
 Founder, on 20 Nov: "We need to create like a betmatic sheet to bet before open". This puts Test 101's sheet on the
