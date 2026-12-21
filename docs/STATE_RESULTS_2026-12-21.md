@@ -272,3 +272,44 @@ When TAB's open misses (t_books_tab_missed.py, VIC/NSW/QLD 2026, 8 other bookies
 t_books_parse_all.py (63 bookmakers from Betwatch --all) + t_books_follow_tab.py: TAB at its open as now; each other bookmaker BetMatic supports bets only the horses TAB's open filled, at its own first price, full stakes (no account restricted), $50 units, 2026. All 51 supported bookmakers, all states: TAB $694,988 + others $5,201,994 = $5,896,982 on $30.9M turnover. Keeping only the 28 bookmakers at +5% or better on VIC/NSW/QLD/SA/WA and none in TAS/NT: TAB $694,988 + others $5,625,357 = $6,320,345 on $24.0M turnover (VIC $1,927,499, NSW $3,147,023, QLD $639,868, SA $165,415, WA $433,470). The cut is chosen on the same year it is scored on, so it flatters. Noisy, Pulsebet, Surge, BetNation and BetDeluxe post identical prices (one platform). Backtest, not live. Founder, 21 Dec 2026: TAB only to start.
 
 Same spread with EVERY account restricted to the minimum bet limit (t_books_follow_mbl.py): only VIC, NSW, QLD (the states where the limit covers the open); a winner wins at most $1,000 country / $2,000 metro ($1,000 metro at the small operators). TAB $524,192 + 28 others $3,823,294 = $4,347,486 (VIC $1,548,357, NSW $2,422,065, QLD $377,064) on $19.9M turnover.
+
+## Overnight 21-22 Dec: each state's rule re-checked on its pooled model (2026, 6x ceiling)
+
+The pooled models went live on paper today, and every state rule was picked on the old ones, so each was re-checked.
+"BSP expects" is the profit the same bets make if every horse wins as often as its Betfair SP says.
+
+| state | rule | bets | profit | BSP expects | expects, 1st half / 2nd half |
+|---|---|---|---|---|---|
+| NSW | yardstick | 5,760 | +5,630u (+42.7%) | +5,669u | +2,624u / +3,045u |
+| NSW | rated to $30 | 6,829 | +5,861u (+42.8%) | +5,838u | +2,694u / +3,144u |
+| QLD | yardstick | 3,617 | +1,800u (+25.0%) | +2,019u | +667u / +1,352u |
+| QLD | edge x1.1, 15 busiest tracks | 2,033 | +1,596u (+35.1%) | +1,976u | +712u / +1,264u |
+| WA | yardstick | 1,461 | +958u (+30.9%) | +652u | +351u / +301u |
+| WA | edge x1.0 | 1,213 | +1,051u (+38.9%) | +664u | +354u / +310u |
+| SA | yardstick | 962 | +396u (+23.1%) | +434u | +234u / +199u |
+| SA | no Morphettville, rated to $10 (the rule on the sheet) | 471 | +420u (+41.2%) | +309u | +179u / +130u |
+| NT | yardstick | 195 | +170u (+43.0%) | +103u | +40u / +63u |
+| TAS | yardstick | 225 | +78u (+16.5%) | +105u | +52u / +53u |
+
+- **SA's Morphettville rule no longer earns its place.** On the pooled model the plain rule expects +434u against +309u
+  for the rule, lower in both halves. Pooling fixed what the rule was working around: the model is no longer worst at
+  Morphettville. Recommendation for the founder: drop it from SA's sheet (states_day.py).
+- Everywhere else the plain yardstick is as good as any filter on expected profit; the filters only raise the ROI.
+
+## Overnight: the old own-state model blended with the pooled one
+
+Blending the two (log-average, 80% pooled) moves KL to BSP by 0.0003 to 0.0028 and expected profit by -6u to +8u in
+every state. Not worth the extra moving part: the pooled model alone stays.
+
+## Overnight: how much to borrow (the lab runs of 21 Dec, walk-forward test models)
+
+"tune" = a model trained on every state's races, then more trees fitted on the state's own races on top of it.
+
+| state | own | pool 0.3 | tune 1 | BSP expects, own / pool 0.3 / tune 1 |
+|---|---|---|---|---|
+| NSW | KL 0.0955 | 0.0913 | 0.0902 | +5,284u / +5,401u / +5,481u |
+| QLD | KL 0.0986 | 0.0928 | 0.0917 | +1,842u / +1,925u / +1,953u |
+| WA | KL 0.0890 | 0.0823 | 0.0807 | +562u / +648u / +672u |
+
+Tune beats a plain pool share in all three, on both KL and expected profit. The full-recipe retrain only knows a pool
+share today; adding tune to it is the next model step for the other states if the founder wants it.
