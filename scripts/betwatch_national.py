@@ -15,6 +15,7 @@ One row per runner between CSV-BEGIN and CSV-END. Times are minutes relative to 
       <bk>_t240 _t60 _t10 _t1   last price at or before 240 / 60 / 10 / 1 minutes before the jump   <bk>_n  moves
   x9: the 9:00am price of seven smaller bookmakers ("bookie:price;...")     last_min: the last price move of any of them
   xf: the same seven smaller bookmakers' FIRST price and its minute ("bookie:price:minute;...", 21 Dec 2026)
+  xall (with --all): every other bookmaker Betwatch carries, "bookie:first:minute:9am;..."
 Key from BETWATCH_API_KEY, never printed. Our own use only, not shared or resold (Betwatch's terms, 13 Nov)."""
 import csv, datetime as dt, os, subprocess, sys, time
 from zoneinfo import ZoneInfo
@@ -29,10 +30,15 @@ TZ = {"VIC": "Australia/Melbourne", "NSW": "Australia/Sydney", "ACT": "Australia
       "QLD": "Australia/Brisbane", "SA": "Australia/Adelaide", "NT": "Australia/Darwin", "WA": "Australia/Perth"}
 MAJORS = ["tab", "sportsbet", "ladbrokes", "neds", "pointsbet", "unibet", "betr"]
 EXTRA = ["tabtouch", "dabble", "palmerbet", "swiftbet", "betright", "picnicbet", "betdeluxe"]
+ALL = "--all" in sys.argv          # 21 Dec 2026 (founder: "pull the data for all those"): every bookmaker Betwatch carries
+sys.argv = [x for x in sys.argv if x != "--all"]
 d0, d1 = dt.date.fromisoformat(sys.argv[1]), dt.date.fromisoformat(sys.argv[2])
 STATES = sys.argv[3].split(",") if len(sys.argv) > 3 else ["NSW", "QLD", "SA", "WA", "TAS", "ACT", "NT", "VIC"]
 client = betwatch.connect(api_key=KEY)
-proj = RaceProjection(markets=True, flucs=True, betfair=True, bookmakers=[b.capitalize() for b in MAJORS + EXTRA])
+from betwatch.types import Bookmaker
+BKS = [b.capitalize() for b in MAJORS + EXTRA]
+if ALL: BKS = sorted(set(BKS) | {b.value for b in Bookmaker if b.value not in ("BACK", "LAY", "Tab NZ")})
+proj = RaceProjection(markets=True, flucs=True, betfair=True, bookmakers=BKS)
 
 
 def ts(x):
@@ -55,7 +61,7 @@ print("CSV-BEGIN")
 head = ["date", "state", "track", "race", "number", "name", "barrier", "emergency", "scr_min", "nine_min", "jump_utc", "status", "pos",
         "dist", "cls", "cond", "bsp", "bf_matched", "bf_mkt"]
 for b in MAJORS: head += [f"{b}_first", f"{b}_0900", f"{b}_t240", f"{b}_t60", f"{b}_t10", f"{b}_t1", f"{b}_n"]
-w.writerow(head + ["x9", "last_min", "xf"])
+w.writerow(head + ["x9", "last_min", "xf"] + (["xall"] if ALL else []))
 days, races_n, rows_n, fails, t_start = 0, 0, 0, [], time.time()
 d = d0
 while d <= d1:
@@ -108,6 +114,8 @@ while d <= d1:
                     row += [f"{fl[0][1]:g}:{mn(fl[0][0])}", at(fl, nine) or "", g(240), g(60), g(10), g(1), len(fl)]
                 row += [";".join(f"{b}:{at(book[b], nine):g}" for b in EXTRA if b in book and at(book[b], nine)), mn(last)]
                 row += [";".join(f"{b}:{book[b][0][1]:g}:{mn(book[b][0][0])}" for b in EXTRA if b in book)]   # first price and minute
+                if ALL:   # every other bookmaker: first price, its minute, and the 9am price ("bookie:first:minute:nine;...")
+                    row += [";".join(f"{b}:{book[b][0][1]:g}:{mn(book[b][0][0])}:{at(book[b], nine) or ''}" for b in sorted(book) if b not in MAJORS and b not in EXTRA)]
                 w.writerow(row); rows_n += 1
         time.sleep(0.3)
     days += 1
