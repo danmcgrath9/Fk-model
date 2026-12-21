@@ -65,6 +65,10 @@ import topaz_walk as W            # noqa: E402
 
 UNIT_SHARE = 0.0187               # Test 98's average quarter-Kelly bet, the live tracker's unit
 DOLLARS = 50.0                    # founder, 20 Dec 2026: backtests at $50 a unit
+# How often the walk refits (founder, 21 Dec 2026: "6 months old is old as fuck... It should be weekly"; live refits
+# both every Sunday). Ours every six months and the open model every two were the research defaults.
+OURS_EVERY = int(os.environ.get("ROUND91_OURS_EVERY", "6") or 6)
+OPEN_EVERY = int(os.environ.get("ROUND91_OPEN_EVERY", "0") or 0)    # 0: round 41's two months
 
 
 def ours_walk(d: str, t0: float) -> str:
@@ -78,9 +82,9 @@ def ours_walk(d: str, t0: float) -> str:
     df, num, rel, note = R50.base(d)
     print(note)
     first = pd.Period(R50.FIRST, "M")
-    sig = W.walk_signature(df, num, rel, first, 6)
+    sig = W.walk_signature(df, num, rel, first, OURS_EVERY)
     print(f"\nRunners: {len(df):,}; inputs: {len(num)}; {(time.monotonic() - t0) / 60:.0f} minutes in.\n")
-    df, log = W.walk_cached(df, num, rel, first, t0, 6)
+    df, log = W.walk_cached(df, num, rel, first, t0, OURS_EVERY)
     for m, s in log:
         if "priced by" not in s:
             print(f"- {m}: {s}")
@@ -306,7 +310,10 @@ def main(d, label):
     print(f"Inputs: {len(inputs)}; known on the morning: {len(keep)}; dropped as BSP-based: {len(drop)}. "
           f"{(time.monotonic() - t0) / 60:.0f} minutes in.\n")
 
-    print("## 3. The open model, walked\n")
+    if OPEN_EVERY:
+        import topaz_round41 as R41
+        R41.EVERY = OPEN_EVERY
+    print(f"## 3. The open model, walked (refitted every {OPEN_EVERY or 2} months; ours every {OURS_EVERY})\n")
     p, log, share = R70.walk_faster(R.assign(off=off_tab), XR[keep], q, use)
     print("; ".join(log) + "\n")
     print("Its inputs by share of gain: " + ", ".join(f"{k} {v:.1%}" for k, v in share.head(20).items()) + "\n")
