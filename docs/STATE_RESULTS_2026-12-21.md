@@ -200,3 +200,26 @@ against Betfair's expected):
 
 These are the best of thousands, so some are luck. All of them are on the paper tracker (`track_rules_states.py`)
 in every state, beside Victoria's ten and each state's first own rules: 29 rules in all.
+
+## Staking and value check, every state (21 Dec 2026)
+
+Each state's current full-recipe out-of-fold prices, 2026, the open-price rule at the 6x ceiling
+(research/form_gbm/t_state_staking_check.py). "Expected" is profit Betfair SP expects at the prices taken.
+
+| State | Bets | Profit | Expected | Winners / BSP expected | Our prices vs results |
+|---|---|---|---|---|---|
+| VIC | 4,252 | +4,381u | +3,792u | 766 / 740 | within 3% from $2 to $20 |
+| NSW | 5,818 | +5,570u | +5,614u | 1,083 / 1,080 | within 3% from $2 to $50 |
+| QLD | 3,666 | +1,689u | +1,939u | 551 / 554 | within 2% except $5-$8 (+7%) |
+| WA | 1,477 | +1,048u | +620u | 261 / 241 | within 6% to $8, small sample above |
+| SA | 1,014 | +111u | +360u | 126 / 142 | within 3% from $3 to $20 |
+| TAS | 236 | +67u | +76u | 37 / 39 | small sample |
+| NT | 195 | +198u | +98u | 37 / 33 | small sample |
+
+- Every slice (by our price, by edge, by stake size) has positive expected profit in every state: the value is real.
+- Bigger stakes go on better bets: expected ROI rises with stake size (VIC 37%, 40%, 44%, 46% across under 1u, 1-2u,
+  2-4u, 4u+; QLD 12%, 22%, 29%, 34%).
+- The thinnest slice everywhere is an open only 1.0-1.6x our price (expected ROI 3-17%).
+- Horses we rate $15-$30, left out by the rule: expected VIC +146u on 382u, NSW +173u on 468u, QLD +35u on 391u,
+  WA +23u, SA +31u, TAS +9u, NT +2u. A test of raising the $15 limit, not a change.
+- SA ran 16 winners short of what Betfair SP expected: +111u made against +360u expected.
