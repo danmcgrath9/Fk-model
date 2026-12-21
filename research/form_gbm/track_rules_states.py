@@ -16,6 +16,19 @@ import track_rules as tr
 
 SB = os.path.join(tr.REPO, "data/state_bets")
 tr.L, tr.ARCH = SB, os.path.join(SB, "results-archive")      # results() and opens() read these
+TEN = list(tr.RULES)
+
+# Each state's own best rules from its 2026-only search (t_state_bsp_scan.py with FK_FROM=2026-01-01, 21 Dec 2026;
+# docs/STATE_RESULTS_2026-12-21.md). Tracked on paper beside the ten, for that state only.
+OWN = {
+    "SA": [("SA_B1215x15", "BACK", "SA own: back $12-$15, ours >= 1.5x BSP", lambda r: 12 <= r["bsp"] < 15 and r["ours"] >= 1.5 * r["bsp"]),
+           ("SA_L1215x125", "LAY", "SA own: lay $12-$15, BSP >= 1.25x ours", lambda r: 12 <= r["bsp"] < 15 and r["bsp"] >= 1.25 * r["ours"])],
+    "NT": [("NT_L1525x125", "LAY", "NT own: lay $15-$25, BSP >= 1.25x ours", lambda r: 15 <= r["bsp"] < 25 and r["bsp"] >= 1.25 * r["ours"])],
+    "TAS": [("TAS_L1525drift15", "LAY", "TAS own: lay $15-$25, drifted 1.5x from open", lambda r: 15 <= r["bsp"] < 25 and r["open"] and r["bsp"] >= 1.5 * r["open"])],
+    "WA": [("WA_L2540worse125", "LAY", "WA own: lay $25-$40, ours >= 1.25x BSP", lambda r: 25 <= r["bsp"] < 40 and r["ours"] >= 1.25 * r["bsp"]),
+           ("WA_B812x15", "BACK", "WA own: back $8-$12, ours >= 1.5x BSP", lambda r: 8 <= r["bsp"] < 12 and r["ours"] >= 1.5 * r["bsp"])],
+    "QLD": [("QLD_L812x15", "LAY", "QLD own: lay $8-$12, BSP >= 1.5x ours", lambda r: 8 <= r["bsp"] < 12 and r["bsp"] >= 1.5 * r["ours"])],
+}
 
 
 def main():
@@ -26,6 +39,7 @@ def main():
         pre = m["prefix"]; f = f"{SB}/{pre}-g1-v6.json"
         mid = f"{pre[11:]}-{pre[:10].replace('-', '')}"
         if not os.path.exists(f) or mid not in res: missing.append(pre); continue
+        tr.RULES = TEN + OWN.get(m["state"], [])
         for b in tr.meeting_bets(pre, f, res[mid], tr.opens(pre)):
             bets.append(dict(state=m["state"], **b))
     with open(f"{SB}/rule-tracker.csv", "w", newline="") as fh:
@@ -36,14 +50,18 @@ def main():
     if not bets: return
     states = sorted({b["state"] for b in bets})
     line = lambda g: f"{len(g):4d} {sum(b['won'] for b in g):3d} won ({sum(1 / b['bsp'] for b in g):5.1f}) {sum(b['units'] for b in g):+8.2f}u ${sum(b['units'] for b in g) * tr.UNIT:+8,.0f}"
-    print("\nBy state, all ten rules:")
-    for s in states: print(f"  {s:4} {line([b for b in bets if b['state'] == s])}")
-    print(f"  {'ALL':4} {line(bets)}")
+    ten = {k for k, *_ in TEN}; tb = [b for b in bets if b["rule"] in ten]
+    print("\nBy state, Victoria's ten rules:")
+    for s in states: print(f"  {s:4} {line([b for b in tb if b['state'] == s])}")
+    print(f"  {'ALL':4} {line(tb)}")
     print("\nBy rule, all states:")
-    for key, side, desc, _ in tr.RULES: print(f"  {desc:52} | {line([b for b in bets if b['rule'] == key])}")
+    for key, side, desc, _ in TEN: print(f"  {desc:52} | {line([b for b in bets if b['rule'] == key])}")
+    print("\nEach state's own rules:")
+    for st in states:
+        for key, side, desc, _ in OWN.get(st, []): print(f"  {desc:52} | {line([b for b in bets if b['rule'] == key])}")
     print("\nBy state and rule (units):")
     print("  " + f"{'rule':12}" + "".join(f"{s:>9}" for s in states))
-    for key, *_ in tr.RULES:
+    for key, *_ in TEN:
         print("  " + f"{key:12}" + "".join(f"{sum(b['units'] for b in bets if b['rule'] == key and b['state'] == s):+9.2f}" for s in states))
 
 
