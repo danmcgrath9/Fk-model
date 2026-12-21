@@ -1,4 +1,4 @@
-# Canterbury (NSW) Wed 23 Dec, official going, final fields; NSW's own model; PAPER ONLY
+# Canterbury (NSW) Wed 23 Dec, Dead, final fields; NSW's own model; PAPER ONLY
 1, Victor The Warrior, 6.50, 6.50, fk_open 6.00
 1, Epic Andy, 13.00, 13.00, fk_open 15.00
 1, Air Of Solace, 26.00, 26.00, fk_open 26.00
