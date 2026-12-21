@@ -1,0 +1,96 @@
+"""The open brief: the lock, the walk's blinds and the score, on hand-worked numbers."""
+import json
+import os
+import sys
+
+import numpy as np
+import pandas as pd
+import pytest
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "research", "greyhound"))
+import open_brief as OB          # noqa: E402
+
+
+def table(days, dogs=4, seed=0):
+    rng = np.random.default_rng(seed)
+    rows = []
+    for i, d in enumerate(days):
+        q = rng.dirichlet(np.ones(dogs) * 3)
+        w = rng.choice(dogs, p=q)
+        for j in range(dogs):
+            rows.append(dict(race_id=1000 + i, dog=f"{i}-{j}", date=pd.Timestamp(d), won=int(j == w), p_book=q[j],
+                             price=round(0.9 / q[j], 2), ded=0.0, n_later=0, q=q[j], full=True, tab=q[j], p_open=q[j],
+                             x_a=float(rng.normal())))
+    return pd.DataFrame(rows)
+
+
+def saved(tmp_path, t):
+    late = (t.date >= OB.HOLDOUT).values
+    for where, part in (("search", t[~late]), ("vault", t[late])):
+        (tmp_path / where).mkdir()
+        part.reset_index(drop=True).to_pickle(tmp_path / where / "races.pkl.gz", compression="gzip")
+        (tmp_path / where / "meta.json").write_text(json.dumps({"inputs": ["x_a"], "cats": []}))
+    return tmp_path
+
+
+def test_the_search_stops_if_it_ever_holds_a_locked_race(tmp_path):
+    d = saved(tmp_path, table(["2026-08-30", "2026-08-31", "2026-09-01"]))
+    assert OB.load(d / "search").t.race_id.nunique() == 2
+    assert OB.load(d / "search", final=True).t.race_id.nunique() == 3
+    t = table(["2026-08-31", "2026-09-01"])
+    t.to_pickle(d / "search" / "races.pkl.gz", compression="gzip")
+    with pytest.raises(RuntimeError, match="2026-09-01"):
+        OB.load(d / "search")
+
+
+def test_a_method_sees_only_the_races_before_and_no_result_of_the_races_it_prices():
+    b = OB.Brief(table(["2024-10-05", "2024-11-05", "2024-12-20", "2025-01-10"]), None, {"inputs": ["x_a"], "cats": []})
+    seen = []
+
+    def method(train, price, view, month):
+        seen.append((str(month), sorted(train.date.dt.strftime("%Y-%m").unique()),
+                     sorted(price.date.dt.strftime("%Y-%m").unique())))
+        assert price[OB.RESULTS].isna().all().all() and train.won.notna().all()
+        return np.full(len(price), 5.0)                     # any positive scale
+    p = OB.walk(method, b, say=lambda s: None)
+    assert seen == [("2024-11", ["2024-10"], ["2024-11", "2024-12"]),
+                    ("2025-01", ["2024-10", "2024-11", "2024-12"], ["2025-01"])]
+    assert np.isnan(p[:4]).all() and np.allclose(p[4:], 0.25)        # October is before the walk; the rest sum to one
+    assert b.t.won.notna().all()                                     # the blanks are on a copy
+
+
+def test_a_method_that_leaves_a_runner_unpriced_stops():
+    b = OB.Brief(table(["2024-11-05"]), None, {"inputs": [], "cats": []})
+    with pytest.raises(ValueError):
+        OB.walk(lambda tr, pr, v, m: np.r_[np.nan, np.ones(len(pr) - 1)], b, say=lambda s: None)
+
+
+def test_the_live_rule_by_hand():
+    # $4.00 with a 10% deduction pays 1 + 3 x 0.9 = 3.70, which needs 27.03%; our 35% is 7.97 points over
+    # a quarter of Kelly: 0.25 x (3.70 x 0.35 - 1) / 2.70 = 0.0273148, over 0.0187 = 1.46069 units
+    # BSP at 30% says 1.46069 x (3.70 x 0.30 - 1) = +0.160676; the dog lost, so realised is -1.46069
+    t = pd.DataFrame({"race_id": [1, 1], "date": pd.to_datetime(["2025-03-01"] * 2), "price": [4.0, 1.5],
+                      "ded": [0.1, 0.0], "q": [0.30, 0.70], "full": [True, True], "won": [0, 1], "n_later": [0, 0]})
+    p = np.array([0.35, 0.65])
+    m, paid, u = OB.bets(t, p)
+    assert m.tolist() == [True, False] and paid[0] == pytest.approx(3.7) and u[0] == pytest.approx(1.46069, abs=1e-4)
+    v, r, n, staked = OB.day_units(t, p, np.ones(2, bool))
+    assert n == 1 and v.sum() == pytest.approx(0.160676, abs=1e-5) and r.sum() == pytest.approx(-1.46069, abs=1e-4)
+    assert staked == pytest.approx(1.46069, abs=1e-4)
+
+
+def test_score_against_the_open_model_by_hand():
+    t = pd.DataFrame({"race_id": [1, 1], "date": pd.to_datetime(["2025-03-01"] * 2), "price": [2.0, 2.0],
+                      "ded": [0.0, 0.0], "q": [0.5, 0.5], "full": [True, True], "won": [1, 0], "n_later": [0, 0],
+                      "tab": [0.8, 0.2]})
+    s = OB.score(t, np.array([0.6, 0.4]), np.array([0.7, 0.3]), "2025-02-01", OB.HOLDOUT)
+    assert s["ll"] == pytest.approx(-np.log(0.6)) and s["ll_gain"] == pytest.approx(np.log(0.6 / 0.7))
+    # distance: 0.5 ln(0.5 / 0.6) + 0.5 ln(0.5 / 0.4) = 0.020411; TAB's 0.5 ln(0.5/0.8) + 0.5 ln(0.5/0.2) = 0.223144
+    assert s["dist"] == pytest.approx(20.411, abs=1e-2) and s["closed"] == pytest.approx(1 - 20.411 / 223.144, abs=1e-3)
+
+
+def test_mixing_a_model_with_itself_changes_nothing():
+    race = np.array([1, 1, 1])
+    p = np.array([0.5, 0.3, 0.2])
+    assert np.allclose(OB.mix([p, p], race), p)
+    assert np.allclose(OB.mix([p, np.array([0.2, 0.3, 0.5])], race, [1.0, 0.0]), p)
