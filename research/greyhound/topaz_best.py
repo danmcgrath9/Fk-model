@@ -194,11 +194,11 @@ def at_open(x: pd.DataFrame, bst, meta: dict, hist: pd.DataFrame) -> pd.DataFram
         elif col == "gap":
             XR[col] = np.log(x.p_i_open.clip(1e-12)) - np.log(x.p_tab_open.clip(1e-12))
         elif col == "tab_book":
-            XR[col] = (1 / x.price).groupby(x.bw_race).transform("sum")
+            XR[col] = x.tab_book if "tab_book" in x else (1 / x.price).groupby(x.bw_race).transform("sum")
         elif col == "s_later":
             XR[col] = 0.0
         elif col == "n_bet":
-            XR[col] = x.groupby("bw_race").bw_race.transform("size").astype(float)
+            XR[col] = x.n_bet if "n_bet" in x else x.groupby("bw_race").bw_race.transform("size").astype(float)
         else:
             XR[col] = x[f"x_{col}"] if f"x_{col}" in x else np.nan
     for col in V1.CAT:
@@ -207,7 +207,8 @@ def at_open(x: pd.DataFrame, bst, meta: dict, hist: pd.DataFrame) -> pd.DataFram
     off = np.log(x.p_tab_open.clip(1e-12).values)
     raw = off + (bst.predict(XR[meta["cols"]], raw_score=True) if bst is not None and meta.get("rounds", 0) > 0 else 0)
     x["p_best"] = V1.race_softmax(raw, x.bw_race.values)
-    price = x.price.values.astype(float)
+    # after the deduction for the reserves in TAB's market (topaz_iso.reserves_out), as the walks pay
+    price = 1 + (x.price.values.astype(float) - 1) * (1 - (x.res_ded.fillna(0).values if "res_ded" in x else 0.0))
     x["best_bet"] = bets(x.p_best.values, price)
     x["best_kelly"] = kelly(x.p_best.values, price)
     return x

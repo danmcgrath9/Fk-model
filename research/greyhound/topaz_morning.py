@@ -80,11 +80,11 @@ def morning_bets(x: pd.DataFrame, now: dict) -> list:
     out = []
     for i in np.where(m11)[0]:
         r = x.iloc[i]
-        fair = 1 / float(r.p_corr)
+        fair, cut = 1 / float(r.p_corr), 1 - float(getattr(r, "res_ded", 0) or 0)
         lp = now.get((r.venue, str(r.race_no), T.norm(pd.Series([r.dog_name or ""]))[0]), {})
         out.append({"venue": r.venue, "race_no": str(r.race_no), "start": r.start, "box": str(r.card_box),
-                    "dog": r.card_dog, "fair": round(fair, 3), "need_11": round(1.1 * fair, 2),
-                    "need_12": round(1.2 * fair, 2), "at_12": bool(m12[i]), "tab_open": float(r.price),
+                    "dog": r.card_dog, "fair": round(fair, 3), "need_11": round(1 + (1.1 * fair - 1) / cut, 2),
+                    "need_12": round(1 + (1.2 * fair - 1) / cut, 2), "at_12": bool(m12[i]), "tab_open": float(r.price),
                     "tab_open_at": r.tab_first_t, **lp})
     return sorted(out, key=lambda b: str(b["start"]))
 
@@ -123,7 +123,8 @@ def best_detect(xb: pd.DataFrame, races: list, now: datetime, day: str) -> list:
     out = []
     for _, r in xb[xb.best_bet.values].iterrows():
         p = float(r.p_best)
-        need = round(1 / (p - topaz_best.MARGIN), 2)
+        cut = 1 - float(getattr(r, "res_ded", 0) or 0)          # TAB's price that still clears it after the reserves
+        need = round(1 + (1 / (p - topaz_best.MARGIN) - 1) / cut, 2)
         now_p = lp.get((r.venue, str(r.race_no), T.norm(pd.Series([r.dog_name or ""]))[0]), {})
         tp = now_p.get("tab_now")
         out.append({"model": BEST, "venue": r.venue, "race_no": str(r.race_no), "start": r.start,
@@ -435,6 +436,14 @@ def watch(day: str, cards, bst, meta, until: datetime, every: float, fetch, cloc
     return bets, polls, seen, {**h, "first_open": first_open, "lags": lags, "fetch_s": fetch_s, "price_s": price_s}
 
 
+def new_bets(found: list, had: list) -> list:
+    """The bets not already on the day's ledger, told by model, race and dog."""
+    def key(b):
+        return b.get("model"), b.get("venue"), str(b.get("race_no")), b.get("dog"), b.get("low")
+    have = {key(b) for b in had}
+    return [b for b in found if key(b) not in have]
+
+
 def missed_card(h: dict, seen: set) -> str:
     """A line when TAB priced races that were never priced here (blank when every one was): the day's bets are then
     incomplete, not none (22 Dec 2026: SA's card held each race twice, so 11 races opened, none was priced, and the
@@ -506,7 +515,11 @@ def run_watch(day: str, cards, bst, meta, watch_today: bool = True) -> int:
         print(f"\nSettle only: {day} is not watched (mode=settle)")
     elif datetime.now(MEL) < start and not any(b["day"] == day for b in ledger):
         time.sleep((start - datetime.now(MEL)).total_seconds())     # a start in standard time comes an hour early
-    if watch_today and datetime.now(MEL) < until and not any(b["day"] == day for b in ledger):
+    # a second read of a morning (gh topaz state's `until`): the bets already on the ledger stay as they were made, and
+    # only bets on dogs not on it are added
+    had = [b for b in ledger if b["day"] == day]
+    reread = os.environ.get("MORNING_REREAD", "").strip().lower() == "yes"
+    if watch_today and datetime.now(MEL) < until and (reread or not had):
         print(f"\nWatching {day} until {until:%H:%M} Melbourne, every {every:.0f} seconds, and every {fast:.0f} "
               "while TAB is opening races")
         lh, lm = (int(v) for v in os.environ.get("MORNING_LATE", "09:50").split(":"))
@@ -528,7 +541,11 @@ def run_watch(day: str, cards, bst, meta, watch_today: bool = True) -> int:
         if not h.get("tab_runners"):
             print("NO TAB PRICE: Betwatch showed none for today's races all morning, so nothing could be priced. The "
                   "feed, or TAB, was late; this is not a day without a bet.")
+        today = new_bets(today, had)
+        if had:
+            print(f"Read again: {len(had)} bet(s) already on the ledger kept, {len(today)} added")
         ledger += today
+        today = had + today
     lp.parent.mkdir(parents=True, exist_ok=True)
     lp.write_text(json.dumps(ledger, default=str))
     lines, sha = sealed.seal(json.dumps({"day": day, "today": today, "ledger": ledger}, default=str).encode())

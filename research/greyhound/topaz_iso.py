@@ -35,6 +35,7 @@ import pandas as pd
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 import gbm_v0                     # noqa: E402
+import topaz_round32 as R32       # noqa: E402
 import topaz_theories as T        # noqa: E402
 import topaz_v1 as V1             # noqa: E402
 
@@ -299,6 +300,38 @@ def iso_cards(d: str) -> pd.DataFrame:
                      ignore_index=True)
 
 
+# Races with a reserve are priced from this day on. The tracker prices every kept day again with this week's correction,
+# so an earlier day's races, unpriced at the time, would come back as bets made with hindsight.
+RESERVES_FROM = "2026-12-22"
+
+
+def reserves_out(x: pd.DataFrame, on_card: pd.Series) -> pd.DataFrame:
+    """TAB's reserves taken out of the races they are the only strangers in, as the walks treat a dog scratched after the
+    open: its price stays in TAB's book (tab_book) and the field TAB priced (n_bet), and the deduction its scratching
+    takes off the winnings comes off the price we would be paid (res_ded, round 32's table). TAB prices reserves on many
+    cards (Saturday 19 Dec 2026: 224 runners in 24 races), and one dog not on our card left the whole race unpriced: 5
+    of 24 races that day, 36 of 49 on the 17th. A race with a card dog missing from TAB's field is left alone when it
+    has a reserve: the reserve is likely to get the box, and the race would be priced without a dog that runs.
+    on_card: race_key -> dogs on the kept card."""
+    x = x.copy()
+    x["_res"] = (x.p_iso.isna() & (x.date.astype(str) >= RESERVES_FROM)
+                 & (x.emergency.fillna(False).astype(bool) if "emergency" in x else False))
+    g = x.groupby("bw_race")
+    x["tab_book"], x["n_bet"] = (1 / x.price).groupby(x.bw_race).transform("sum"), g.price.transform("size").astype(float)
+    cents = x.price.where(x._res).map(lambda p: R32.table_cents(p) if pd.notna(p) else 0)
+    x["res_ded"] = cents.groupby(x.bw_race).transform("sum").clip(upper=R32.MAX_CENTS) / 100
+    x["_known"] = g.p_iso.transform("count")
+    key = x.race_key.where(x.p_iso.notna()).groupby(x.bw_race).transform("first")
+    short = g._res.transform("any") & (x._known < key.map(on_card).fillna(np.inf))
+    return x[~x._res & ~short].drop(columns=["_res", "_known"])
+
+
+def paid_price(x: pd.DataFrame) -> np.ndarray:
+    """TAB's first price after the deduction for the reserves in its market (the price itself where there are none)."""
+    price = x.price.values.astype(float)
+    return 1 + (price - 1) * (1 - (x.res_ded.fillna(0).values if "res_ded" in x else 0.0))
+
+
 def at_open(facts: pd.DataFrame, cards: pd.DataFrame, bst, meta: dict) -> pd.DataFrame:
     """Each race of the facts (TAB's field at its first price: date, bw_race, dog_name, price, p_book, ...) whose every
     dog is on one kept card_iso race: ours with Isolynx over that field, the blend held at 0.54 / 0.67, and the
@@ -311,6 +344,9 @@ def at_open(facts: pd.DataFrame, cards: pd.DataFrame, bst, meta: dict) -> pd.Dat
                                                                "race_no": "card_race_no", "box": "card_box"})
     c = c.drop_duplicates(["date", "_dn"], keep=False)
     x = f.merge(c, on=["date", "_dn"], how="left")
+    x = reserves_out(x, c.groupby("race_key").size())
+    if x.empty:
+        return x
     g = x.groupby("bw_race")
     whole = g.p_iso.transform(lambda s: s.notna().all()) & (g.race_key.transform("nunique") == 1)
     x = x[whole.values & (x.price > 1).values].copy()
@@ -333,9 +369,8 @@ def at_open(facts: pd.DataFrame, cards: pd.DataFrame, bst, meta: dict) -> pd.Dat
         XR["lp_ours"] = np.log(x.p_i_open.clip(1e-12))
         XR["lp_tab"] = np.log(x.p_tab_open.clip(1e-12))
         XR["gap"] = XR.lp_ours - XR.lp_tab
-        XR["tab_book"] = (1 / x.price).groupby(x.bw_race).transform("sum")
+        XR["tab_book"], XR["n_bet"] = x.tab_book, x.n_bet       # TAB's whole market, reserves in it too, as trained
         XR["s_later"] = 0.0
-        XR["n_bet"] = x.groupby("bw_race").bw_race.transform("size").astype(float)
         XR = XR[meta["cols"]]
         raw = np.log(x.p_blend.clip(1e-12).values) + bst.predict(XR, raw_score=True)
         x["p_corr"] = V1.race_softmax(raw, x.bw_race.values)
@@ -347,5 +382,5 @@ def bets(x: pd.DataFrame, ratio: float) -> np.ndarray:
     if x.empty:
         return np.zeros(0, bool)
     fair = 1 / x.p_corr.values
-    price = x.price.values.astype(float)
+    price = paid_price(x)
     return (fair >= BAND[0]) & (fair < BAND[1]) & (price > 1) & (price >= ratio * fair)

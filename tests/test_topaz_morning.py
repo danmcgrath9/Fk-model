@@ -287,3 +287,18 @@ def test_races_tab_opened_and_we_never_priced_are_said_out_loud():
     assert M.missed_card({"races": 11, "full_races": 11}, set()).startswith("NOT PRICED: TAB opened 11 of 11")
     assert M.missed_card({"races": 11, "full_races": 11}, set(range(11))) == ""
     assert M.missed_card({"races": 11}, set()) == ""
+
+
+def test_the_price_needed_allows_for_the_reserves_deduction():
+    # our 42% less 2 points needs 1 / 0.40 = $2.50 after a 10% deduction: 1 + 1.50 / 0.90 = $2.67 at TAB
+    xb = pd.DataFrame([{"best_bet": True, "p_best": 0.42, "best_kelly": 0.01, "venue": "V", "race_no": "1", "start": "s",
+                        "card_box": 1, "card_dog": "A", "dog_name": "A", "price": 3.0, "tab_first_t": "", "res_ded": 0.10}])
+    from datetime import datetime
+    b = M.best_detect(xb, [], datetime(2026, 12, 22, 7, 30, tzinfo=M.MEL), "2026-12-22")[0]
+    assert b["need"] == 2.67
+
+
+def test_a_second_read_keeps_the_bets_made_and_adds_only_new_dogs():
+    made = {"model": M.BEST, "venue": "Mandurah", "race_no": "1", "dog": "A", "placed": True, "tab_open": 2.8}
+    again = [{**made, "placed": False}, {**made, "dog": "B"}, {**made, "race_no": "4"}]
+    assert M.new_bets(again, [made]) == again[1:]
