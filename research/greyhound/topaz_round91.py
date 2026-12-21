@@ -22,7 +22,14 @@ Stated before the run: the walk, its distance to BSP and winners' log loss besid
 bets by the corrected BSP and realised, Feb 2025 on and by half, and by three months; the 2-point margin flat. The
 fit is saved in the walk cache as corr_r91_<STATE> (race, dog and our price only).
 
-    ROUND91_STATE=SA                (the label for the saved fit; the runs in DIR are the state's)
+Several states at once (21 Dec 2026, founder: "did you try and do an individual SA model?", then "What about Victoria
+greyhounds that go to SA"): with other states' pulls beside the state's (gh topaz env TOPAZ_ALSO=VIC, BSP_STATE=VIC,SA),
+one model is walked on all their races together and scored for each state on its own, and section 8 splits each
+state's runners by whether the dog had run in another state on an earlier day, beside the single-state run's fit
+(corr_r91_<STATE> in the walk cache, WALK_ALSO naming that run's walk) on the same runners. A single-state model never
+sees a travelling dog's form from the other state.
+
+    ROUND91_STATE=SA                (the label for the saved fit, e.g. VIC+SA for a combined run)
     ROUND91_WALK=<signature>        (optional: a saved walk of ours to read by name; else walked and saved under its
                                      signature, which is printed)
     python research/greyhound/topaz_round91.py DIR LABEL
@@ -84,6 +91,118 @@ def dollars(units: float) -> str:
     return f"{'+' if units >= 0 else '-'}${abs(units) * DOLLARS:,.0f}"
 
 
+def pull_states(d: str):
+    """(the states in the folder, race_id -> state, each dog's first run date in each state), from the pull's files
+    (runs_<STATE>_<YYYY-MM>.json.gz); the raw files are read only when the folder holds more than one state."""
+    import gzip
+    import json
+    files = sorted(Path(d).glob("runs_*_*.json.gz"))
+    states = sorted({f.name.split("_")[1] for f in files})
+    if len(states) < 2:
+        return states, {}, None
+    where, rows = {}, []
+    for f in files:
+        st = f.name.split("_")[1]
+        with gzip.open(f, "rt", encoding="utf-8") as fh:
+            for row in json.load(fh):
+                rid, dog, day = row.get("raceId"), row.get("dogId"), row.get("meetingDate")
+                if rid is None:
+                    continue
+                where[int(rid)] = st
+                if dog is not None and day and not row.get("scratched"):
+                    rows.append((str(int(dog)), str(day)[:10], st))
+    h = pd.DataFrame(rows, columns=["dog", "date", "state"])
+    h["date"] = pd.to_datetime(h.date, errors="coerce")
+    return states, where, h.groupby(["dog", "state"]).date.min().unstack()
+
+
+def ran_elsewhere(t: pd.DataFrame, t_state: np.ndarray, first: pd.DataFrame) -> np.ndarray:
+    """Runners whose dog ran in another state on an earlier day (from the pulls in this run)."""
+    f = first.reindex(t.dog.astype(str).values)
+    day = pd.to_datetime(t.date).values.astype("datetime64[ns]")
+    out = np.zeros(len(t), bool)
+    for col in f.columns:
+        v = f[col].values.astype("datetime64[ns]")
+        out |= (t_state != col) & ~np.isnat(v) & (v < day)
+    return out
+
+
+def single_state_model(t: pd.DataFrame, st: str):
+    """The single-state run's chances (corr_r91_<STATE> in the walk cache) over t's runners, or None."""
+    f = Path(os.environ.get("WALK_CACHE_DIR", "")) / f"corr_r91_{st}.csv.gz"
+    if not f.exists():
+        return None
+    c = pd.read_csv(f, dtype={"race_id": "int64", "dog": str}).drop_duplicates(["race_id", "dog"])
+    k = pd.DataFrame({"race_id": t.race_id.values.astype("int64"), "dog": t.dog.values.astype(str)})
+    return k.merge(c, on=["race_id", "dog"], how="left").c_v.values
+
+
+def travellers(st, t, tq, paid, sel, away, models) -> None:
+    """Section 8: the state's runners split by whether the dog ran in another state before, each model's live bets."""
+    since = R63.R36.in_period(t, R63.SINCE, None) & sel
+    print("## 8. Dogs that ran in another state before, against dogs that have only run here, Feb 2025 on\n")
+    print(f"Runners at TAB's first price: {int((since & away).sum()):,} had run in another state before, "
+          f"{int((since & ~away).sum()):,} had not.\n")
+    print("| runners | model | bets | units staked | corrected BSP per unit staked (SE) | corrected BSP units | "
+          "realised units |\n|" + "---|" * 7)
+    both = np.ones(len(t), bool)
+    for v in models.values():
+        both &= np.isfinite(v)
+    for gname, g in (("ran in another state before", away), ("only ever ran here", ~away)):
+        for mname, c in models.items():
+            pm = c / pd.Series(t.p_book.values.astype(float)).groupby(t.race_id.values).transform("sum").values
+            u = R73.raw_kelly(pm, paid) / UNIT_SHARE
+            mm = R68.margin_bets(t, pm, 0.02) & (u > 0) & since & g & both
+            s = R68.staked(tq, mm, paid, u)
+            cells = (f"{s['n']:,} | {s['staked']:,.0f} | {s['per']:+.1%} ({s['se']:.1%}) | {s['units']:+,.1f} | "
+                     f"{s['real']:+,.1f}") if s["n"] else "0 | | | |"
+            print(f"| {gname} | {mname} | {cells} |")
+    print()
+
+
+def score(st, t, tq, paid, bets, m, u, sel, R, p, q, tab, okr, race, dates) -> None:
+    """Sections 4 to 7 for one state's runners (sel over t, okr over R)."""
+    ok = okr & (dates >= np.datetime64(R64.SPLIT)) & np.isfinite(p)
+    print(f"# {st}\n")
+    if ok.any():
+        tab_d = R64.distance(tab[ok], q[ok], race[ok])
+        dd = R64.distance(p[ok], q[ok], race[ok])
+        print(f"## 4. Distance to BSP, Feb 2025 on, clean races ({int(ok.sum()):,} runners)\n\n| price | distance to "
+              "BSP (thousandths) | of TAB's distance closed | winners' log loss |\n|---|---|---|---|")
+        print(f"| TAB's first book | {tab_d:.2f} | | {V1.ll(tab[ok], R.won.values[ok]):.4f} |")
+        print(f"| the open model | {dd:.2f} | {1 - dd / tab_d:+.1%} | {V1.ll(p[ok], R.won.values[ok]):.4f} |\n")
+    periods = [("Feb 2025 on", R63.SINCE, None)] + R63.HALVES
+    print("## 5. The live rule: the 2-point margin, fair under $15, a quarter of Kelly in units of 1.87% of the "
+          "bank\n")
+    print("| period | bets | units staked | corrected BSP per unit staked (SE) | corrected BSP units | realised units | "
+          "luck in the realised units (SD) | deepest fall, realised | losing months |\n|" + "---|" * 9)
+    for pname, lo, hi in periods:
+        per = R63.R36.in_period(t, lo, hi) & sel
+        print(f"| {pname} | " + R73.kelly_row(t, tq, m & per, paid, u) + " |")
+    since = R63.R36.in_period(t, R63.SINCE, None) & sel
+    s = R68.staked(tq, m & since, paid, u)
+    if s["n"]:
+        months = R67.months_in(t, since)
+        print(f"\nFeb 2025 on, at ${DOLLARS:.0f} a unit: {s['n']:,} bets ({s['n'] / months:.0f} a month), "
+              f"{s['staked']:,.0f} units staked (${s['staked'] * DOLLARS:,.0f}); by the corrected BSP "
+              f"{s['units']:+,.1f} units ({dollars(s['units'])}, {s['units'] / months:+.1f} a month); realised "
+              f"{s['real']:+,.1f} units ({dollars(s['real'])}), {s['real'] / s['staked']:+.1%} on turnover.\n")
+    print("## 6. By three months: bets, corrected BSP units / realised units\n")
+    print("| three months | bets | corrected BSP / realised |\n|---|---|---|")
+    for bname, lo, hi in R68.blocks(R63.SINCE, None):
+        per = R63.R36.in_period(t, lo, hi) & sel
+        s = R68.staked(tq, m & per, paid, u)
+        print(f"| {bname} | {s['n'] if s['n'] else 0:,} | "
+              + (f"{s['units']:+,.1f} / {s['real']:+,.1f} |" if s["n"] else "no BSP yet |"))
+    print("\n## 7. The same bets flat, one unit each\n")
+    print("| period | bets | a month | A/E | realised flat ROI | realised units | corrected BSP per bet (SE) | "
+          "corrected BSP units |\n|" + "---|" * 8)
+    for pname, lo, hi in periods:
+        per = R63.R36.in_period(t, lo, hi) & sel
+        print(f"| {pname} | " + R67.cells(t, tq, bets & per, paid, R67.months_in(t, per)) + " |")
+    print()
+
+
 def main(d, label):
     os.environ.pop("WALK_LEAD_MODEL", None)
     t0 = time.monotonic()
@@ -124,17 +243,9 @@ def main(d, label):
     print("Its inputs by share of gain: " + ", ".join(f"{k} {v:.1%}" for k, v in share.head(20).items()) + "\n")
 
     clean = (R.n_later.fillna(0).values == 0)
-    ok = use & clean & (dates >= np.datetime64(R64.SPLIT)) & np.isfinite(p)
-    if not ok.any():
+    if not (use & clean & (dates >= np.datetime64(R64.SPLIT)) & np.isfinite(p)).any():
         print("No clean races with a BSP from February 2025: nothing to score")
         return 1
-    tab_d = R64.distance(tab[ok], q[ok], race[ok])
-    dd = R64.distance(p[ok], q[ok], race[ok])
-    print(f"## 4. Distance to BSP, Feb 2025 on, clean races ({int(ok.sum()):,} runners)\n\n| price | distance to BSP "
-          "(thousandths) | of TAB's distance closed | winners' log loss |\n|---|---|---|---|")
-    print(f"| TAB's first book | {tab_d:.2f} | | {V1.ll(tab[ok], R.won.values[ok]):.4f} |")
-    print(f"| the open model | {dd:.2f} | {1 - dd / tab_d:+.1%} | {V1.ll(p[ok], R.won.values[ok]):.4f} |\n")
-
     s_tab = pd.Series(R.p_book.values).groupby(race).transform("sum").values
     x["c_v"] = x.p_book
     x.loc[R["index"].values, "c_v"] = p * s_tab
@@ -151,37 +262,24 @@ def main(d, label):
     bets = R68.margin_bets(t, pm, 0.02)
     u = R73.raw_kelly(pm, paid) / UNIT_SHARE
     m = bets & (u > 0)
-    periods = [("Feb 2025 on", R63.SINCE, None)] + R63.HALVES
 
-    print("## 5. The live rule: the 2-point margin, fair under $15, a quarter of Kelly in units of 1.87% of the bank\n")
-    print("| period | bets | units staked | corrected BSP per unit staked (SE) | corrected BSP units | realised units | "
-          "luck in the realised units (SD) | deepest fall, realised | losing months |\n|" + "---|" * 9)
-    for pname, lo, hi in periods:
-        per = R63.R36.in_period(t, lo, hi)
-        print(f"| {pname} | " + R73.kelly_row(t, tq, m & per, paid, u) + " |")
-    since = R63.R36.in_period(t, R63.SINCE, None)
-    s = R68.staked(tq, m & since, paid, u)
-    if s["n"]:
-        months = R67.months_in(t, since)
-        print(f"\nFeb 2025 on, at ${DOLLARS:.0f} a unit: {s['n']:,} bets ({s['n'] / months:.0f} a month), "
-              f"{s['staked']:,.0f} units staked (${s['staked'] * DOLLARS:,.0f}); by the corrected BSP "
-              f"{s['units']:+,.1f} units ({dollars(s['units'])}, {s['units'] / months:+.1f} a month); realised "
-              f"{s['real']:+,.1f} units ({dollars(s['real'])}), {s['real'] / s['staked']:+.1%} on turnover.\n")
-
-    print("## 6. By three months: bets, corrected BSP units / realised units\n")
-    print("| three months | bets | corrected BSP / realised |\n|---|---|---|")
-    for bname, lo, hi in R68.blocks(R63.SINCE, None):
-        per = R63.R36.in_period(t, lo, hi)
-        s = R68.staked(tq, m & per, paid, u)
-        print(f"| {bname} | {s['n'] if s['n'] else 0:,} | "
-              + (f"{s['units']:+,.1f} / {s['real']:+,.1f} |" if s["n"] else "no BSP yet |"))
-
-    print("\n## 7. The same bets flat, one unit each\n")
-    print("| period | bets | a month | A/E | realised flat ROI | realised units | corrected BSP per bet (SE) | "
-          "corrected BSP units |\n|" + "---|" * 8)
-    for pname, lo, hi in periods:
-        per = R63.R36.in_period(t, lo, hi)
-        print(f"| {pname} | " + R67.cells(t, tq, bets & per, paid, R67.months_in(t, per)) + " |")
+    names, where, first = pull_states(d)
+    if len(names) < 2:
+        r_state = np.full(len(R), names[0] if names else state, dtype=object)
+        t_state = np.full(len(t), names[0] if names else state, dtype=object)
+    else:
+        r_state = pd.Series(race).map(where).fillna("?").values
+        t_state = t.race_id.map(where).fillna("?").values
+        print("One model walked on " + ", ".join(names) + "'s races together; scored for each state on its own.\n")
+    for st in names or [state]:
+        sel = t_state == st
+        score(st, t, tq, paid, bets, m, u, sel, R, p, q, tab, use & clean & (r_state == st), race, dates)
+        if first is not None:
+            models = {"walked on " + " + ".join(names): t.c_v.values.astype(float)}
+            single = single_state_model(t, st)
+            if single is not None:
+                models[f"walked on {st} alone"] = single
+            travellers(st, t, tq, paid, sel, ran_elsewhere(t, t_state, first), models)
     print(f"\n{(time.monotonic() - t0) / 60:.0f} minutes")
     return 0
 

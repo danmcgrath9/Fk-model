@@ -158,7 +158,7 @@ def add_bsp(df):
         return df, "no Betfair files given (BETFAIR_DIR): BSP comparison skipped"
     import gbm_v0
     bf = gbm_v0.load(bdir)
-    bf = bf[(bf.STATE_CODE == os.environ.get("BSP_STATE", "VIC")) & (bf.WIN_BSP > 1)][["date", "dog", "WIN_BSP"]]
+    bf = bf[(bf.STATE_CODE.isin(os.environ.get("BSP_STATE", "VIC").split(","))) & (bf.WIN_BSP > 1)][["date", "dog", "WIN_BSP"]]
     bf = bf.drop_duplicates(["date", "dog"], keep=False)
     df["_dn"] = gbm_v0.norm_name(df.dog_name)
     df = df.merge(bf.rename(columns={"dog": "_dn", "WIN_BSP": "bsp"}), on=["date", "_dn"], how="left").drop(columns="_dn")
