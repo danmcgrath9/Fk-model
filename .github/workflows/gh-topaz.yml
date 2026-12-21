@@ -420,6 +420,21 @@ jobs:
           path: greyhound/cache/walk
           key: walk-${{ github.run_id }}
 
+      # The open brief (22 Dec 2026): open_brief_build.py's table for the tries, and the locked races under a key only
+      # the final reading restores (gh open brief). Actions cache only, as all of GRV's data here.
+      - name: Save the open brief's search table (Actions cache)
+        if: github.event.inputs.mode == 'run' && hashFiles('greyhound/cache/open_brief/search/meta.json') != ''
+        uses: actions/cache/save@v4
+        with:
+          path: greyhound/cache/open_brief/search
+          key: open-brief-search-${{ github.run_id }}
+      - name: Save the open brief's locked races (Actions cache)
+        if: github.event.inputs.mode == 'run' && hashFiles('greyhound/cache/open_brief/vault/meta.json') != ''
+        uses: actions/cache/save@v4
+        with:
+          path: greyhound/cache/open_brief/vault
+          key: open-brief-vault-${{ github.run_id }}
+
       - uses: actions/upload-artifact@v4
         if: always() && github.event.inputs.mode == 'run'
         with:
