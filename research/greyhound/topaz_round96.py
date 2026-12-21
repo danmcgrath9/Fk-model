@@ -41,11 +41,25 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 
 import topaz_round12 as R12       # noqa: E402
+import topaz_round50 as R50       # noqa: E402
 import topaz_round64 as R64       # noqa: E402
 import topaz_round67 as R67       # noqa: E402
 import topaz_round93 as R93       # noqa: E402
 
 MEL = "Australia/Melbourne"
+HIST: dict = {}                    # section 5: every run's dog, date, finish, weight change and SP, from round 50's base
+_BASE = R50.base
+
+
+def _base_kept(d: str):
+    out = _BASE(d)
+    df = out[0]
+    HIST["df"] = df[[c for c in ("dog", "date", "race_id", "finish", "weight_change_day", "weight_change", "p_sp")
+                     if c in df]].copy()
+    return out
+
+
+R50.base = _base_kept
 
 
 def race_norm(v: np.ndarray, race: np.ndarray) -> np.ndarray:
@@ -202,6 +216,7 @@ def main(d, label):
         w, e_p, e_q = won[m].sum(), p[m].sum(), q[m].sum()
         print(f"| {k} | {int(m.sum()):,} | {int(w):,} | {e_p:,.0f} | {e_q:,.0f} | {w / e_p:.3f} | {w / e_q:.3f} |")
     weight_section(R, race, won, p, q, np.asarray(tab, dtype=float))
+    last_start_section(R, race, won, p, q, np.asarray(tab, dtype=float))
     print(f"\n{(time.monotonic() - t0) / 60:.0f} minutes")
     return 0
 
@@ -241,3 +256,63 @@ def weight_section(R: pd.DataFrame, race: np.ndarray, won: np.ndarray, p: np.nda
 
 if __name__ == "__main__":
     sys.exit(main(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else "round 96"))
+
+
+def last_start_section(R: pd.DataFrame, race: np.ndarray, won: np.ndarray, p: np.ndarray, q: np.ndarray,
+                       tab: np.ndarray) -> None:
+    """Section 5 (founder, 21 Dec 2026: "maybe if it's heavy and runs a bad race it's more likely to be good next
+    start?"): runners by their LAST start's weight change and whether that run was poor for its price, both known the
+    night before, against TAB's first price, ours, BSP and the corrected BSP at this start."""
+    print("\n## 5. Heavy at the last start and ran poorly: how they go next time, Feb 2025 on\n")
+    h = HIST.get("df")
+    if h is None or "finish" not in h or "p_sp" not in h or "p_bsp" not in R:
+        print("No run history (round 50's base) or BSP on the field: left out.\n")
+        return
+    wcc = "weight_change_day" if "weight_change_day" in h else "weight_change"
+    h = h.assign(dog=h.dog.astype(str), race_id=h.race_id.astype("int64"))
+    h = h.sort_values(["dog", "date", "race_id"], kind="mergesort")
+    g = h.groupby("dog", sort=False)
+    sp_rank = h.groupby("race_id").p_sp.rank(ascending=False, method="min")
+    h["prev_wc"] = g[wcc].shift()
+    h["prev_fin"] = g.finish.shift()
+    h["prev_p"] = g.p_sp.shift()
+    h["prev_rank"] = sp_rank.groupby(h.dog.values).shift()
+    h["prev_date"] = g.date.shift()
+    k = pd.DataFrame({"race_id": R.race_id.values.astype("int64"), "dog": R.dog.astype(str).values})
+    m = k.merge(h.drop_duplicates(["race_id", "dog"])[["race_id", "dog", "prev_wc", "prev_fin", "prev_p", "prev_rank",
+                                                        "prev_date", wcc]],
+                on=["race_id", "dog"], how="left")
+    if len(m) != len(R):
+        print("The history did not join one to one: left out.\n")
+        return
+    pwc, fin, pp = m.prev_wc.values.astype(float), m.prev_fin.values.astype(float), m.prev_p.values.astype(float)
+    prk = m.prev_rank.values.astype(float)
+    today_wc = pd.to_numeric(m[wcc], errors="coerce").values.astype(float)
+    recent = (pd.to_datetime(R.date).values - pd.to_datetime(m.prev_date).values) <= np.timedelta64(42, "D")
+    qb = race_norm(pd.to_numeric(R.p_bsp, errors="coerce").values.astype(float), race)
+    ok = np.isfinite(qb) & (qb > 0) & np.isfinite(tab) & (tab > 0) & np.isfinite(fin) & np.isfinite(pp) & recent
+    poor = (fin >= 4) & (pp >= 0.2)                     # a top chance (about $5 or shorter at GRV's SP) beaten out of the placings
+    well = fin <= prk                                   # finished at or better than its SP rank
+    run = np.where(poor, "ran poorly for its price", np.where(well, "ran to its price or better", "in between"))
+    wl = ["down 0.5kg or more", "within 0.4kg", "up 0.5 to 0.9kg", "up 1kg or more"]
+    wb = band(pwc, [-np.inf, -0.45, 0.45, 0.95, np.inf], wl)
+    wb = np.where(np.isnan(pwc), "no weight change", wb)
+    print(f"Runners whose last start was within 42 days and is in the history: {int(ok.sum()):,}. A poor run is a dog "
+          "GRV's SP made a 20%+ chance (about $5 or shorter) finishing 4th or worse; ran to its price is finishing at or "
+          "above its SP rank. Today's weight is not known at TAB's open; its change is shown only to see whether the "
+          "heavy dogs come back lighter.\n")
+    for title, sub in (("All runners", np.ones(len(R), bool)), ("Dogs we rate under $10 (where the bets are)", p > 0.1)):
+        print(f"### {title}\n\n| last start: weight change | last start: the run | runners | winners | A/E against TAB's "
+              "first | against ours | against BSP | against the corrected BSP | today's weight change (mean) |\n"
+              "|---|---|---|---|---|---|---|---|---|")
+        for wk in wl + ["no weight change"]:
+            for rk in ("ran poorly for its price", "in between", "ran to its price or better"):
+                mm = sub & ok & (wb == wk) & (run == rk)
+                if mm.sum() < 150:
+                    continue
+                w = won[mm].sum()
+                tw = today_wc[mm]
+                print(f"| {wk} | {rk} | {int(mm.sum()):,} | {int(w):,} | {w / tab[mm].sum():.3f} | {w / p[mm].sum():.3f} | "
+                      f"{w / qb[mm].sum():.3f} | {w / q[mm].sum():.3f} | "
+                      f"{np.nanmean(tw) if np.isfinite(tw).any() else float('nan'):+.2f}kg |")
+        print()
