@@ -26,6 +26,11 @@ Since Test 14 the model also carries the ratings upgrades (Test 16) and this rac
   WALK_RULE_ENSEMBLE=yes  the 1.3x rule at GRV's SP a second time, with the ensemble as ours (Test 31)
   WALK_SP_WEIGHT=w    the BSP-chance model's races without a BSP on every runner at weight w (Test 32; default 1)
   WALK_TRACK=yes      track character and each dog's form at the same kind of track (Test 33)
+  WALK_PIR_FROM_SPLIT=yes  a race whose `pir` never names a leader takes its first position from `split_pos` (Topaz's
+                      first-split position). Tasmania's `pir` is one digit that is never 1, never the finish and never
+                      the first-split position (topaz_pir_probe, 21 Dec 2026), so every input read from in-running
+                      positions (the lead label, style, prev_led, track character) was noise there. Set for TAS only;
+                      Victoria's, SA's and WA's pir names a leader, and a race that does is never touched
   BETWATCH_DIR        when set, the 1.3x rule also at TAB's first price of the day and at TAB's last price before the
                       jump, from Betwatch's month files (topaz_round30.py), each with its own blend refitted monthly
 
@@ -81,8 +86,23 @@ def fit_fixed(X, y, race, weight, rounds):
     return lgb.train(params, lgb.Dataset(X, y, categorical_feature=V1.CAT, free_raw_data=False), num_boost_round=rounds)
 
 
+def pir_from_split(df):
+    """WALK_PIR_FROM_SPLIT: in a race where no runner's pir reads as first at the first point, pir becomes the runner's
+    first-split position (blank where Topaz has none), so the in-running inputs read a real position there."""
+    first, _ = T.V2.pir_positions(df.get("pir", pd.Series(np.nan, index=df.index)))
+    names = (first == 1).groupby(df.race_id).transform("any")
+    sp = pd.to_numeric(df.get("split_pos", pd.Series(np.nan, index=df.index)), errors="coerce")
+    fix = ~names.values
+    df["pir"] = df.get("pir", pd.Series("", index=df.index)).astype(object)
+    df.loc[fix, "pir"] = sp[fix].map(lambda v: str(int(v)) if pd.notna(v) and v >= 1 else "")
+    return df, int(df.race_id[fix].nunique())
+
+
 def build(d, keep_unresulted=False):
     df = V1.build(d, keep_unresulted=keep_unresulted)
+    n_fixed = None
+    if os.environ.get("WALK_PIR_FROM_SPLIT", "").strip().lower() == "yes":
+        df, n_fixed = pir_from_split(df)
     for src, dst in (("rating", "topaz_rating"), ("totalFormCount", "total_form"), ("careerPrizeMoney", "career_prize"),
                      ("prizeMoney", "prize"), ("last5", "last5")):
         if dst not in df and src in df:
@@ -103,6 +123,8 @@ def build(d, keep_unresulted=False):
                                 "trainer_id_won_91D", "box_vacancy_ratio", "last5_mean", "mkt_lsp_mean5",
                                 "mkt_prev_lsp", "time_rating_mean5_trk", "time_rating_ewm", "split_rating_ewm",
                                 "class_step"] if f in num]
+    if n_fixed is not None:
+        bsp_note += f"\nfirst position from the first-split position in {n_fixed:,} races whose pir names no leader"
     return df, num, rel, bsp_note
 
 
