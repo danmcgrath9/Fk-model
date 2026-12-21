@@ -311,5 +311,10 @@ every state. Not worth the extra moving part: the pooled model alone stays.
 | QLD | KL 0.0986 | 0.0928 | 0.0917 | +1,842u / +1,925u / +1,953u |
 | WA | KL 0.0890 | 0.0823 | 0.0807 | +562u / +648u / +672u |
 
-Tune beats a plain pool share in all three, on both KL and expected profit. The full-recipe retrain only knows a pool
+| SA | KL 0.0994 | 0.0863 | 0.0856 (tune 0.3: 0.0851) | profit +103u / +451u / +335u (tune 0.3: +372u) |
+| TAS | KL 0.0901 | 0.0759 | 0.0729 (tune 0.3: 0.0723) | profit +1u / +14u / +23u |
+| NT | KL 0.0787 | 0.0771 | 0.0707 (tune 0.3: 0.0704) | BSP expects +61u / +46u / +65u |
+
+Tune is the closest to BSP of every version in all six states, and beats a plain pool share on expected profit in the
+three big ones. The full-recipe retrain only knows a pool
 share today; adding tune to it is the next model step for the other states if the founder wants it.
