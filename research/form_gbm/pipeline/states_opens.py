@@ -24,14 +24,16 @@ fmt = lambda x: f"${x:.2f}"[:-3] if f"{x:.2f}".endswith(".00") else f"${x:.2f}"
 
 
 def fills(folder, pre):
-    """(bets, runners with an open, runners) for one meeting: the sheet's orders that fill at Form King's open."""
+    """(bets, runners with an open, runners) for one meeting: the sheet's orders that fill at the open. TAB's first price
+    when the prices file holds one (tab_open, from scripts/tab_first_from_betwatch.py), else Form King's (founder: the cards
+    run on TAB's open; Form King's earlier opens for other states were averages, not TAB's)."""
     px = {}
     for l in open(folder / f"{pre}-prices.txt"):
         if l.startswith("#"): continue
         p = [x.strip() for x in l.split(",")]
         if len(p) < 3 or not p[0].isdigit(): continue
-        fk, _tab = parse_opens(", ".join(p[3:]))
-        px[(int(p[0]), norm(p[1]))] = (None if p[2].upper().startswith("SCR") else fk, p[2].upper().startswith("SCR"))
+        fk, tab = parse_opens(", ".join(p[3:]))
+        px[(int(p[0]), norm(p[1]))] = (None if p[2].upper().startswith("SCR") else (tab or fk), p[2].upper().startswith("SCR"))
     by = {}
     for o in csv.DictReader(open(folder / f"{pre}-betmatic-preopen.csv")):
         k = (int(o["race"]), norm(o["horse"])); op, scr = px.get(k, (None, True))

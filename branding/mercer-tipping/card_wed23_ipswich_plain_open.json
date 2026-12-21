@@ -1,0 +1,37 @@
+{
+ "day": "Wednesday",
+ "date": "23 Dec",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "Ipswich (QLD)",
+   "note": "",
+   "bets": [
+    {
+     "race": 3,
+     "time": "1:38PM",
+     "horse": "Bomb Perignon",
+     "price": "$11",
+     "units": "1.34u",
+     "rated": "$7.46"
+    },
+    {
+     "race": 5,
+     "time": "2:48PM",
+     "horse": "Kick On Command",
+     "price": "$31",
+     "units": "0.78u",
+     "rated": "$14"
+    },
+    {
+     "race": 5,
+     "time": "2:48PM",
+     "horse": "Shedrivesabentley",
+     "price": "$31",
+     "units": "0.73u",
+     "rated": "$14.84"
+    }
+   ]
+  }
+ ]
+}
