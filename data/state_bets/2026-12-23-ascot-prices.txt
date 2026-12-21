@@ -1,76 +1,76 @@
 # Ascot (WA) Wed 23 Dec, Unknown, final fields; WA's own model; PAPER ONLY
-1, Infrastructure, 0, 0
-1, Rock Silver, 0, 0
-1, Fulmine, 0, 0
-1, Lucifer's Lady, 0, 0
-1, Sweeter, 0, 0
-1, Zali's Gift, 0, 0
-1, Fabulous Maschino, 0, 0
-2, Whispering John, 0, 0
-2, Right Ripper, 0, 0
-2, Ole Sparkle, 0, 0
-2, Rolling Commander, 0, 0
-2, Juniper, 0, 0
-2, Secret Session, 0, 0
-2, Ace Queen Suited, 0, 0
-2, Eddietemple, 0, 0
-3, Optimal, 0, 0
-3, Ellovaman, 0, 0
-3, Smiling War Bandit, 0, 0
-3, Universal Talk, 0, 0
-3, Skyhigh Journey, 0, 0
-3, Time To Admire, 0, 0
-3, Quickonmyfeet, 0, 0
-3, Carrigane Boy, 0, 0
-4, Can't Catch Me, 0, 0
-4, Gingerbread Girl, 0, 0
-4, Admire Astra, 0, 0
-4, Maurice's Princess, 0, 0
-4, Acquired Taste, 0, 0
-4, Dominant Force, 0, 0
-4, Mystic Chaos, 0, 0
-4, Stern Player, 0, 0
-4, Chixfromthestix, 0, 0
+1, Infrastructure, 0, 0, tab_open 21
+1, Rock Silver, 0, 0, tab_open 7
+1, Fulmine, 0, 0, tab_open 2.8
+1, Lucifer's Lady, 0, 0, tab_open 15
+1, Sweeter, 0, 0, tab_open 2.8
+1, Zali's Gift, 0, 0, tab_open 3.8
+1, Fabulous Maschino, 0, 0, tab_open 17
+2, Whispering John, 0, 0, tab_open 3
+2, Right Ripper, 0, 0, tab_open 14
+2, Ole Sparkle, 0, 0, tab_open 34
+2, Rolling Commander, 0, 0, tab_open 3.5
+2, Juniper, 0, 0, tab_open 3.5
+2, Secret Session, 0, 0, tab_open 26
+2, Ace Queen Suited, 0, 0, tab_open 12
+2, Eddietemple, 0, 0, tab_open 6
+3, Optimal, 0, 0, tab_open 23
+3, Ellovaman, 0, 0, tab_open 17
+3, Smiling War Bandit, 0, 0, tab_open 7.5
+3, Universal Talk, 0, 0, tab_open 15
+3, Skyhigh Journey, 0, 0, tab_open 7.5
+3, Time To Admire, 0, 0, tab_open 3
+3, Quickonmyfeet, 0, 0, tab_open 8
+3, Carrigane Boy, 0, 0, tab_open 2.5
+4, Can't Catch Me, 0, 0, tab_open 13
+4, Gingerbread Girl, 0, 0, tab_open 21
+4, Admire Astra, 0, 0, tab_open 3.2
+4, Maurice's Princess, 0, 0, tab_open 17
+4, Acquired Taste, 0, 0, tab_open 23
+4, Dominant Force, 0, 0, tab_open 31
+4, Mystic Chaos, 0, 0, tab_open 17
+4, Stern Player, 0, 0, tab_open 4.4
+4, Chixfromthestix, 0, 0, tab_open 2.3
 5, Let's Go Jarpo, SCR
-5, Invincible Ruby, 0, 0
+5, Invincible Ruby, 0, 0, tab_open 19
 5, Cryptic Joy, SCR
-5, The King's Uncle, 0, 0
-5, God She's Sassy, 0, 0
-5, Soldier Of God, 0, 0
-5, Earth God, 0, 0
-5, Elite Beau, 0, 0
-5, Jolson Al, 0, 0
-5, Mandible Magic, 0, 0
-5, Sound Of Speed, 0, 0
-5, Rostislav, 0, 0
-5, Paint It Red, 0, 0
-5, Rockin' Serenity, 0, 0
+5, The King's Uncle, 0, 0, tab_open 101
+5, God She's Sassy, 0, 0, tab_open 9.5
+5, Soldier Of God, 0, 0, tab_open 16
+5, Earth God, 0, 0, tab_open 16
+5, Elite Beau, 0, 0, tab_open 5.5
+5, Jolson Al, 0, 0, tab_open 26
+5, Mandible Magic, 0, 0, tab_open 11
+5, Sound Of Speed, 0, 0, tab_open 11
+5, Rostislav, 0, 0, tab_open 4.6
+5, Paint It Red, 0, 0, tab_open 14
+5, Rockin' Serenity, 0, 0, tab_open 3.2
 6, Katona, SCR
-6, Enticing, 0, 0
-6, Halatorion, 0, 0
+6, Enticing, 0, 0, tab_open 31
+6, Halatorion, 0, 0, tab_open 151
 6, Let's Go Jarpo, SCR
-6, Prawns Eleven, 0, 0
-6, Ruler Rocket, 0, 0
-6, Scream, 0, 0
+6, Prawns Eleven, 0, 0, tab_open 13
+6, Ruler Rocket, 0, 0, tab_open 18
+6, Scream, 0, 0, tab_open 13
 6, Zouboltz, SCR
-6, Brave Spirit, 0, 0
-6, Excelindeed, 0, 0
-6, Shmoov Moova, 0, 0
-6, Sherpa Express, 0, 0
-6, Do I Feel Lucky, 0, 0
+6, Brave Spirit, 0, 0, tab_open 31
+6, Excelindeed, 0, 0, tab_open 3.4
+6, Shmoov Moova, 0, 0, tab_open 4
+6, Sherpa Express, 0, 0, tab_open 3.3
+6, Do I Feel Lucky, 0, 0, tab_open 18
 6, Belaura Star, 0, 0
-6, Bookends, 0, 0
+6, Bookends, 0, 0, tab_open 12
 6, Extronize, SCR
-7, Desert Edge, 0, 0
-7, Jackpot Bingo, 0, 0
-7, Bondi Express, 0, 0
-7, Spiritart, 0, 0
-7, You Can Call Me Al, 0, 0
-7, Pure Obsession, 0, 0
-7, Showlas, 0, 0
-7, Opal Tango, 0, 0
-7, Aurora Queen, 0, 0
-7, The Nun, 0, 0
-7, Arizona Sky, 0, 0
-7, Sister Mary, 0, 0
-7, Buster's Babe, 0, 0
+7, Desert Edge, 0, 0, tab_open 26
+7, Jackpot Bingo, 0, 0, tab_open 26
+7, Bondi Express, 0, 0, tab_open 14
+7, Spiritart, 0, 0, tab_open 34
+7, You Can Call Me Al, 0, 0, tab_open 12
+7, Pure Obsession, 0, 0, tab_open 11
+7, Showlas, 0, 0, tab_open 5.5
+7, Opal Tango, 0, 0, tab_open 71
+7, Aurora Queen, 0, 0, tab_open 21
+7, The Nun, 0, 0, tab_open 8
+7, Arizona Sky, 0, 0, tab_open 7
+7, Sister Mary, 0, 0, tab_open 11
+7, Buster's Babe, 0, 0, tab_open 2.9
