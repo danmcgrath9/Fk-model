@@ -3,7 +3,7 @@
 1, Montezulu, 0, 0
 1, Sir Jag, 0, 0
 1, Alpine Honey, 0, 0
-1, Stollaway Ned, 0, 0
+1, Stollaway Ned, SCR
 1, Star Performer, 0, 0
 2, Specimen, 0, 0
 2, Cool As You, 0, 0
@@ -16,10 +16,10 @@
 2, One More Rozeay, 0, 0
 2, Steel Spaniel, 0, 0
 2, Kildavin, 0, 0
-2, Taglow, 0, 0
+2, Taglow, SCR
 3, Windara Rock It, 0, 0
 3, Raider's Own, 0, 0
-3, Courting Emily, 0, 0
+3, Courting Emily, SCR
 3, Royal Scene, 0, 0
 3, The Orrriginal, 0, 0
 3, Sorell Eagles, 0, 0
@@ -65,13 +65,13 @@
 7, Northern Child, 0, 0
 7, Wounded Eagle, 0, 0
 7, Mr Tod, 0, 0
-7, The Pirate Queen, 0, 0
+7, The Pirate Queen, SCR
 7, Fantazy Man, 0, 0
 7, Who I Think I Am, 0, 0
 7, Walking Street, 0, 0
 8, Geegees Gemstone, 0, 0
 8, Furneaux, 0, 0
-8, Alpine Thunder, 0, 0
+8, Alpine Thunder, SCR
 8, Thespian Waters, 0, 0
 8, Perola, 0, 0
 8, Crack The Shutters, 0, 0

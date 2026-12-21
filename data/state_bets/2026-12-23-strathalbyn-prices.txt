@@ -53,7 +53,7 @@
 5, Night Cruiser, SCR
 5, Flyin' For Us, 0, 0
 5, Lysander, 0, 0
-5, My Truth, 0, 0
+5, My Truth, SCR
 5, Arc De Puissance, 0, 0
 5, Voltage Point, 0, 0
 5, Aramoso, 0, 0
