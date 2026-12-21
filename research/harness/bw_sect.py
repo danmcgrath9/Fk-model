@@ -100,7 +100,7 @@ def main(_bf, bw_dir, label):
         print(f"{name}: stage 2 on {reg} validation: {a:.2f} log(form) + {b:.2f} log(TAB first)")
     base, a0, b0, _, _ = out["form"]
     sec, a1, b1, m1, f1 = out["form + sectionals"]
-    h = base[["race", "horse_bw", "date", "won", "field", "tab_open", "tab_last", "p_tab_open", "p_model", "p_s2"]]
+    h = base[["race", "horse_bw", "date", "won", "field", "tab_open", "tab_last", "p_tab_open", "p_model", "p_s2", "k_track"]]
     h = h.rename(columns={"p_model": "p_form", "p_s2": "p_s2_form"}).reset_index(drop=True)
     h["p_sect"], h["p_s2_sect"] = sec.p_model.to_numpy(), sec.p_s2.to_numpy()
     h["p_equal"] = 1 / h.field
@@ -119,6 +119,16 @@ def main(_bf, bw_dir, label):
         beat = "" if c == "p_tab_open" else ("yes, both halves" if r[0] < tab[0] and r[1] < tab[1] else
                                             "one half" if r[0] < tab[0] or r[1] < tab[1] else "no")
         print(f"| {n} | {r[0]:.4f} | {r[1]:.4f} | {beat} |")
+    if len(src) > 1:                                  # each state on its own, scored by the pooled model
+        tas_tracks = {"BURNIE", "CARRICK", "DEVONPORT", "HOBART", "KINGISLAND", "LAUNCESTON", "SCOTTSDALE", "STMARYS"}
+        print("\n### By state (same pooled model and stage 2)\n")
+        print("| state | races | stage 2 without sectionals: LL 1st, 2nd | with sectionals: LL 1st, 2nd |\n|---|---|---|---|")
+        for st, mask in (("Queensland", ~h.k_track.isin(tas_tracks)), ("Tasmania", h.k_track.isin(tas_tracks))):
+            s_ = h[mask]
+            ll = lambda c: [winner_ll(s_[s_.half == x][c], s_[s_.half == x].won, s_[s_.half == x].race)
+                            for x in ("1st half", "2nd half")]
+            a_, b_ = ll("p_s2_form"), ll("p_s2_sect")
+            print(f"| {st} | {s_.race.nunique():,} | {a_[0]:.4f}, {a_[1]:.4f} | {b_[0]:.4f}, {b_[1]:.4f} |")
     imp = pd.Series(m1.booster_.feature_importance("gain"), index=f1 + CATS).sort_values(ascending=False)
     print("\n## form + sectionals: tree inputs by gain (top 20; sectional inputs start sec_)\n")
     for k, v in (imp / imp.sum()).head(20).items():
