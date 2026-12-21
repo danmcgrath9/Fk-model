@@ -119,16 +119,16 @@ def main(_bf, bw_dir, label):
         beat = "" if c == "p_tab_open" else ("yes, both halves" if r[0] < tab[0] and r[1] < tab[1] else
                                             "one half" if r[0] < tab[0] or r[1] < tab[1] else "no")
         print(f"| {n} | {r[0]:.4f} | {r[1]:.4f} | {beat} |")
-    if len(src) > 1:                                  # each state on its own, scored by the pooled model
-        tas_tracks = {"BURNIE", "CARRICK", "DEVONPORT", "HOBART", "KINGISLAND", "LAUNCESTON", "SCOTTSDALE", "STMARYS"}
-        print("\n### By state (same pooled model and stage 2)\n")
-        print("| state | races | stage 2 without sectionals: LL 1st, 2nd | with sectionals: LL 1st, 2nd |\n|---|---|---|---|")
-        for st, mask in (("Queensland", ~h.k_track.isin(tas_tracks)), ("Tasmania", h.k_track.isin(tas_tracks))):
-            s_ = h[mask]
-            ll = lambda c: [winner_ll(s_[s_.half == x][c], s_[s_.half == x].won, s_[s_.half == x].race)
-                            for x in ("1st half", "2nd half")]
-            a_, b_ = ll("p_s2_form"), ll("p_s2_sect")
-            print(f"| {st} | {s_.race.nunique():,} | {a_[0]:.4f}, {a_[1]:.4f} | {b_[0]:.4f}, {b_[1]:.4f} |")
+    # each state on its own over the whole of 2026 (one cut for every run, so runs with different sources compare)
+    tas_tracks = {"BURNIE", "CARRICK", "DEVONPORT", "HOBART", "KINGISLAND", "LAUNCESTON", "SCOTTSDALE", "STMARYS"}
+    print("\n### By state, whole of 2026 (log loss; lower is better)\n")
+    print("| state | races | TAB first | stage 2 without sectionals | stage 2 with sectionals |\n|---|---|---|---|---|")
+    for st, mask in (("Queensland", ~h.k_track.isin(tas_tracks)), ("Tasmania", h.k_track.isin(tas_tracks))):
+        s_ = h[mask]
+        if not len(s_):
+            continue
+        ll = lambda c: winner_ll(s_[c], s_.won, s_.race)
+        print(f"| {st} | {s_.race.nunique():,} | {ll('p_tab_open'):.4f} | {ll('p_s2_form'):.4f} | {ll('p_s2_sect'):.4f} |")
     imp = pd.Series(m1.booster_.feature_importance("gain"), index=f1 + CATS).sort_values(ascending=False)
     print("\n## form + sectionals: tree inputs by gain (top 20; sectional inputs start sec_)\n")
     for k, v in (imp / imp.sum()).head(20).items():
