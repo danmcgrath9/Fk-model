@@ -208,6 +208,32 @@ def score(st, t, tq, paid, bets, m, u, sel, R, p, q, tab, okr, race, dates) -> N
     print()
 
 
+MARGINS = (0.02, 0.03, 0.04, 0.05, 0.06)
+
+
+def margin_table(st, t, tq, paid, pm, u, sel) -> None:
+    """Section 8: the same quarter-Kelly staking at margins of 2 to 6 points, fair under $15, Feb 2025 on, with each
+    half's corrected BSP per unit staked, so a thinner state can be checked for needing a bigger edge."""
+    print(f"## 8. {st}: the margin, Feb 2025 on, fair under $15, a quarter of Kelly\n")
+    print("| margin | bets | a month | units staked | corrected BSP per unit staked (SE) | corrected BSP units | "
+          "realised units | " + " | ".join(f"{h} per unit (SE)" for h, _, _ in R63.HALVES) + " |\n|" + "---|" * 9)
+    since = R63.R36.in_period(t, R63.SINCE, None) & sel
+    months = R67.months_in(t, since)
+    for mg in MARGINS:
+        mm = R68.margin_bets(t, pm, mg) & (u > 0)
+        s = R68.staked(tq, mm & since, paid, u)
+        if not s["n"]:
+            print(f"| {mg * 100:.0f} points | 0 |" + " |" * 7)
+            continue
+        halves = []
+        for _, lo, hi in R63.HALVES:
+            h = R68.staked(tq, mm & R63.R36.in_period(t, lo, hi) & sel, paid, u)
+            halves.append(f"{h['per']:+.1%} ({h['se']:.1%})" if h["n"] else "none")
+        print(f"| {mg * 100:.0f} points | {s['n']:,} | {s['n'] / months:.0f} | {s['staked']:,.0f} | "
+              f"{s['per']:+.1%} ({s['se']:.1%}) | {s['units']:+,.1f} | {s['real']:+,.1f} | " + " | ".join(halves) + " |")
+    print()
+
+
 def show_day(day: str, state: str, t: pd.DataFrame, pm: np.ndarray, paid: np.ndarray, u: np.ndarray,
              m: np.ndarray) -> str:
     """The bets on one day, sealed: venue, race, box, dog, TAB's first price, the price paid after TAB's deduction, our
@@ -325,6 +351,7 @@ def main(d, label):
     for st in names or [state]:
         sel = t_state == st
         score(st, t, tq, paid, bets, m, u, sel, R, p, q, tab, use & clean & (r_state == st), race, dates)
+        margin_table(st, t, tq, paid, pm, u, sel)
         if first is not None:
             models = {"walked on " + " + ".join(names): t.c_v.values.astype(float)}
             single = single_state_model(t, st)
