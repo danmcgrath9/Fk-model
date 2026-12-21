@@ -171,3 +171,39 @@ def test_vic_card_falls_back_to_races_by_authority_when_upcoming_is_empty(monkey
     rows, got, names = PU.fetch_day(c, "2026-12-22", workers=2)
     assert [r["raceId"] for r in rows] == [1, 2]
     assert names["endpoint"].startswith("/race by authority") and names["other_states"] == 0
+
+
+def test_a_race_listed_twice_goes_on_the_card_once():
+    """22 Dec 2026: Topaz listed all 11 Angle Park races under two raceIds, 64 dogs as 128 runners. The race record
+    carries no track name, so the copies are told by their dogs, through the whole fetch."""
+    from greyhound.topaz import TopazClient
+    sys.path.insert(0, os.path.dirname(__file__))
+    from test_topaz import Resp
+    # race 1 twice (same dogs), race 2 twice (one copy a dog short), and race 1 at another track the same day
+    field = {10: [1, 2, 3], 11: [1, 2, 3], 20: [4, 5, 6], 21: [4, 5], 30: [7, 8, 9]}
+    number = {10: 1, 11: 1, 20: 2, 21: 2, 30: 1}
+    races = [{"raceId": r, "raceNumber": number[r], "owningAuthorityCode": "SA", "raceStart": "2026-12-22T08:05:00Z"}
+             for r in field]
+
+    class ByPath:
+        def get(self, url, headers=None, params=None, timeout=None):
+            if url.rstrip("/").endswith("/race"):
+                return Resp(200, races)
+            rid = int(url.rstrip("/").split("/race/")[1].split("/")[0])
+            return Resp(200, [{"runId": rid * 100 + d, "dogId": d, "boxNumber": i + 1, "dogName": f"D{d}"}
+                              for i, d in enumerate(field[rid])])
+
+    old = os.environ.get("PRICE_STATE")
+    os.environ["PRICE_STATE"] = "SA"
+    try:
+        c = TopazClient("k", session=ByPath(), sleep=lambda _: None, max_per_minute=100000)
+        rows, got, names = PU.fetch_day(c, "2026-12-22", workers=2)
+    finally:
+        os.environ.pop("PRICE_STATE") if old is None else os.environ.update(PRICE_STATE=old)
+    assert [r["raceId"] for r in got] == [11, 20, 30] and names["copies"] == 2     # the newer on a tie, else the fuller
+    assert sorted(r["dogId"] for r in rows) == [1, 2, 3, 4, 5, 6, 7, 8, 9]         # every dog once
+
+
+def test_races_with_no_dogs_known_are_never_taken_for_copies():
+    races = [{"raceId": 40, "raceNumber": 1}, {"raceId": 41, "raceNumber": 1}]
+    assert PU.once_each(races, {40: set(), 41: set()}) == (races, 0)
