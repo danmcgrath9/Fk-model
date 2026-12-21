@@ -1,0 +1,85 @@
+{
+ "day": "Monday",
+ "date": "21 Dec",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "Tamworth",
+   "note": "",
+   "bets": [
+    {
+     "race": 1,
+     "time": "12:45PM",
+     "horse": "Taipan Legend",
+     "price": "$7",
+     "units": "3.32u",
+     "rated": "$3.67"
+    },
+    {
+     "race": 2,
+     "time": "1:15PM",
+     "horse": "Diacceto",
+     "price": "$11",
+     "units": "1.24u",
+     "rated": "$7.11"
+    },
+    {
+     "race": 4,
+     "time": "2:25PM",
+     "horse": "Get Litt",
+     "price": "$6",
+     "units": "2.10u",
+     "rated": "$4.56"
+    },
+    {
+     "race": 5,
+     "time": "3:00PM",
+     "horse": "Gidgea Tree",
+     "price": "$3.60",
+     "units": "3.32u",
+     "rated": "$2.96"
+    },
+    {
+     "race": 6,
+     "time": "3:35PM",
+     "horse": "Burning Ambition",
+     "price": "$6",
+     "units": "2.56u",
+     "rated": "$3.88"
+    },
+    {
+     "race": 6,
+     "time": "3:35PM",
+     "horse": "Jason Darren",
+     "price": "$11",
+     "units": "1.18u",
+     "rated": "$7.45"
+    },
+    {
+     "race": 8,
+     "time": "4:50PM",
+     "horse": "Bally Isle",
+     "price": "$11",
+     "units": "1.15u",
+     "rated": "$7.58"
+    },
+    {
+     "race": 8,
+     "time": "4:50PM",
+     "horse": "Graffanna",
+     "price": "$6",
+     "units": "2.21u",
+     "rated": "$4.37"
+    },
+    {
+     "race": 9,
+     "time": "5:30PM",
+     "horse": "Cerano Magic",
+     "price": "$15.50",
+     "units": "1.23u",
+     "rated": "$8.64"
+    }
+   ]
+  }
+ ]
+}
