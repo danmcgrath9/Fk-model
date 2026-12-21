@@ -129,7 +129,7 @@ def add_betfair_extra(df: pd.DataFrame) -> tuple[pd.DataFrame, list]:
     have = [c for c in EXTRA if c in bf]
     for c in have:
         bf[c] = pd.to_numeric(bf[c], errors="coerce")
-    bf = bf[(bf.STATE_CODE == "VIC") & (bf.WIN_BSP > 1)][["date", "dog"] + have].drop_duplicates(["date", "dog"], keep=False)
+    bf = bf[(bf.STATE_CODE == os.environ.get("BSP_STATE", "VIC")) & (bf.WIN_BSP > 1)][["date", "dog"] + have].drop_duplicates(["date", "dog"], keep=False)
     df["_dn"] = gbm_v0.norm_name(df.dog_name)
     df = df.merge(bf.rename(columns={"dog": "_dn"}), on=["date", "_dn"], how="left").drop(columns="_dn")
     return df, have
