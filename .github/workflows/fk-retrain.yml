@@ -71,7 +71,9 @@ jobs:
           mkdir -p research/form_gbm/ds
           if [ -n "$POOL" ]; then
             # the borrowing test: every STATE race plus a share of the other states' races (scripts/pool_state.py)
-            [ "$ST" != "VIC" ] || { echo "the pool test is for the other states; Victoria's live model is not touched"; exit 1; }
+            # 21 Dec 2026 (overnight, founder: "test ... whatever gets us closer to BSP"): Victoria may run the pool test too,
+            # because a pooled run always saves to challenger-VIC-pool (the save step below), never live. Promote is refused.
+            [ "${{ github.event.inputs.promote }}" != "yes" ] || { echo "a pooled model is a test and is never promoted from here"; exit 1; }
             FILES=""; i=0
             for X in ${B//,/ }; do
               i=$((i+1)); git fetch -q --depth 1 origin "+$X:refs/remotes/origin/$X"
