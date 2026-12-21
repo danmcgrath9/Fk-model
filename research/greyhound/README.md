@@ -10240,6 +10240,101 @@ What it shows:
   1.5 to 2 unit bets made +19.6% where it says +15.9%), which is why BSP is the better judge of a staking plan.
 - Nothing changes on the card: the stakes stay a quarter of Kelly, capped.
 
+## Test 118: rules on Betfair, for an API key (21 Dec 2026, gh topaz run 50747098498, `topaz_round93.py`)
+
+The founder, 21 Dec: "I'd love to find some rules based on betfair SP like laying drifters etc that I could give you
+the API Key and we make a profit ... see if anything sticks like 1.6x drifting our price lay". Tests 1, 7, 25, 34, 39,
+40, 42 and 45 to 48 had tried angles, the drift, blends and rule searches at BSP with the older models and found
+nothing after 8% commission. This test puts the open model's price (Test 113's Victorian fit, r91_VIC, out of sample
+from February 2025) against Betfair, and adds orders resting on Betfair at our price.
+
+119,339 runners in 17,145 Victorian races from February 2025 with BSP, the corrected BSP and our price. Betfair
+matched a median $8,497 a race before the off (a quarter of races under $6,044) and $3,582 at BSP. Six families, each
+stated before the run, in four price bands, back and lay: 288 cells. A back wins (price - 1) less 8%, or loses 1; a
+lay wins 1 less 8%, or loses (price - 1); both are per unit of the backer's stake. A rule passes when it is positive
+after commission in both halves (Feb 2025 to Jan 2026, Feb 2026 on) on at least 200 bets a half.
+
+### Does our price say anything BSP does not?
+
+No. Blended with BSP, our price gets a weight of 0.026 fitted on the first half and -0.098 fitted on the second, and
+the blend scores worse than BSP alone on the other half (winner log loss 1.4625 against 1.4623, and 1.4822 against
+1.4814). Runners grouped by how far BSP is from our price win what BSP says, within the luck:
+
+| BSP over our price | runners | winners | A/E against raw BSP (1st / 2nd) | A/E against corrected BSP (1st / 2nd) |
+|---|---|---|---|---|
+| 0x to 0.5x | 3,761 | 469 | 1.022 / 1.075 | 1.016 / 1.068 |
+| 0.5x to 0.7x | 12,070 | 1,939 | 0.993 / 1.053 | 0.992 / 1.048 |
+| 0.7x to 0.85x | 17,130 | 3,344 | 0.986 / 0.973 | 0.986 / 0.970 |
+| 0.85x to 1x | 20,288 | 4,408 | 1.011 / 0.997 | 1.011 / 0.995 |
+| 1x to 1.2x | 22,357 | 3,763 | 1.000 / 1.006 | 0.998 / 1.007 |
+| 1.2x to 1.6x | 23,683 | 2,378 | 0.967 / 0.987 | 0.968 / 0.992 |
+| 1.6x to 2.5x | 15,146 | 743 | 1.113 / 0.942 | 1.129 / 0.960 |
+| 2.5x or more | 4,904 | 101 | 1.041 / 1.226 | 1.083 / 1.283 |
+
+### The founder's rule: BSP at least 1.6x our price
+
+| rule | side | bets (1st / 2nd half) | mean price | A/E against corrected BSP (1st / 2nd) | after 8% commission, per unit (1st / 2nd) | t | corrected BSP says, per unit (1st / 2nd) | on the money at risk (1st / 2nd) | both halves |
+|---|---|---|---|---|---|---|---|---|---|
+| A. BSP at least 1.6x our price, under $15 | back | 1,862 / 2,050 | $9.77 | 1.104 / 0.971 | +2.8% / -9.8% | -0.8 |  |  | no |
+| A. BSP at least 1.6x our price, under $6 | back | 265 / 278 | $4.87 | 1.157 / 1.005 | +5.6% / -6.1% | -0.1 |  |  | no |
+| A. BSP at least 1.6x our price, $6 to $15 | back | 1,597 / 1,772 | $10.56 | 1.086 / 0.960 | +2.4% / -10.3% | -0.8 |  |  | no |
+| A. BSP at least 1.6x our price, $15 to $40 | back | 2,913 / 3,009 | $25.76 | 1.085 / 1.054 | +0.1% / -6.3% | -0.5 |  |  | no |
+| A. BSP at least 1.6x our price, under $15 | lay | 1,862 / 2,050 | $9.77 | 1.104 / 0.971 | -17.6% / -4.2% | -2.2 |  | -2.01% / -0.48% | no |
+| A. BSP at least 1.6x our price, under $6 | lay | 265 / 278 | $4.87 | 1.157 / 1.005 | -18.6% / -6.5% | -1.5 |  | -4.80% / -1.68% | no |
+| A. BSP at least 1.6x our price, $6 to $15 | lay | 1,597 / 1,772 | $10.56 | 1.086 / 0.960 | -17.5% / -3.9% | -1.9 |  | -1.82% / -0.41% | no |
+| A. BSP at least 1.6x our price, $15 to $40 | lay | 2,913 / 3,009 | $25.76 | 1.085 / 1.054 | -16.1% / -9.1% | -1.9 |  | -0.66% / -0.36% | no |
+
+It loses in both halves in every band. These dogs win about what BSP says or a little more (A/E 1.10 and 0.97 under
+$15, 1.09 and 1.05 at $15 to $40), and a lay needs them to win well under it, about 0.92 to 0.95, to pay the 8%.
+Backing them does not pay either.
+
+### Orders resting at our price
+
+A back order at k x our price counts as filled when the highest price matched before the off reached it; a lay order
+at our price / k when the lowest price matched reached it. A back order at 1.1x our price fills on 69% of runners, at
+1.5x on 37%, at 2x on 18%; a lay order at our price / 1.1 on 62%, at / 2 on 11%.
+
+| rule | side | bets (1st / 2nd half) | mean price | A/E against corrected BSP (1st / 2nd) | after 8% commission, per unit (1st / 2nd) | t | corrected BSP says, per unit (1st / 2nd) | on the money at risk (1st / 2nd) | both halves |
+|---|---|---|---|---|---|---|---|---|---|
+| E. back order at 1.1x our price, under $15 | back | 24,220 / 22,777 | $6.96 | 1.002 / 0.996 | -12.2% / -12.9% | -12.4 | -12.9% / -12.4% |  | no |
+| E. back order at 1.5x our price, under $15 | back | 7,611 / 7,784 | $8.69 | 1.021 / 0.996 | +0.2% / -1.1% | -0.2 | -2.1% / -2.3% |  | no |
+| E. back order at 2x our price, under $15 | back | 1,625 / 1,645 | $10.23 | 0.952 / 0.978 | +9.0% / -0.2% | +0.8 | +11.4% / +3.3% |  | no |
+| E. lay order at our price / 1.1, under $15 | lay | 23,117 / 21,430 | $6.45 | 1.002 / 1.008 | -14.6% / -16.1% | -13.3 | -13.5% / -13.9% | -2.66% / -2.98% | no |
+| E. lay order at our price / 1.5, under $15 | lay | 8,389 / 7,905 | $7.26 | 1.003 / 1.027 | -7.9% / -9.7% | -4.4 | -4.9% / -5.0% | -1.25% / -1.57% | no |
+| E. lay order at our price / 2, under $15 | lay | 2,493 / 2,377 | $7.96 | 0.987 / 1.011 | -0.3% / +2.8% | +0.4 | +1.1% / +1.3% | -0.04% / +0.41% | no |
+
+An order close to our price is filled most of the time and loses 12 to 16% a bet: it is filled when the market has
+moved through our price, and the market is right. Further out the orders fill less often and lose less, and none is
+ahead in both halves by more than luck. This is also the most a resting order could have got, because the files do not
+say how much money traded at the extreme price.
+
+### What passed
+
+288 cells tried; 9 were positive after commission in both halves on at least 200 bets a half. The best t is +1.0. On
+made-up prices with no edge in them 4 of 288 pass by luck alone.
+
+| rule | side | bets | return per unit, mean of the halves | t |
+|---|---|---|---|---|
+| F. average matched price at least 1.4x our price, $15 to $40 | lay | 7,969 | +5.2% | +1.0 |
+| E. lay order at our price / 2, $6 to $15 | lay | 3,170 | +4.2% | +0.8 |
+| E. back order at 1.5x our price, under $6 | back | 3,991 | +2.3% | +0.8 |
+| B. BSP at most our price / 1.4, $15 to $40 | back | 3,600 | +6.9% | +0.8 |
+| D. BSP at most TAB's first price / 1.6, $6 to $15 | back | 487 | +8.8% | +0.7 |
+| B. BSP at most our price / 1.6, $15 to $40 | back | 2,289 | +7.4% | +0.6 |
+| B. BSP at most our price / 2, $15 to $40 | back | 998 | +7.1% | +0.4 |
+| F. average matched price at most our price / 1.4, $6 to $15 | back | 5,168 | +1.5% | +0.4 |
+| F. average matched price at least 1.6x our price, $15 to $40 | lay | 5,208 | +1.7% | +0.3 |
+
+What it shows:
+- **Nothing sticks on Victoria's win market.** Not the founder's lay, not its back, not TAB's drifters or firmers
+  taken at BSP, not orders resting at our price, not the going price against ours. BSP already holds what our price
+  knows, and 8% commission is more than any lean left in it.
+- **The nearest thing** is backing dogs BSP has at $15 to $40 that we rate much longer (BSP at most our price / 1.4):
+  they win 16% and 18% more often than BSP says in the two halves, +3.9% and +9.8% after commission on 3,600 bets,
+  t +0.8. That is a market-backed outsider, not our pick, and at that t it is not a rule.
+- **The model's edge is at TAB's first price**, hours before the off, where Test 117 has it at +14.2% a unit by BSP's
+  own measure. By the jump the exchange has it all.
+
 ## The band sheet, live: BetMatic orders for TAB's open, set the night before (20 Nov 2026, `topaz_sheet.py`, `gh-betmatic-sheet.yml`)
 
 Founder, on 20 Nov: "We need to create like a betmatic sheet to bet before open". This puts Test 101's sheet on the
