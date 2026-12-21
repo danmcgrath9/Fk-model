@@ -531,13 +531,15 @@ def main(label):
         return 1
     cards, bst, meta = iso
     cards = cards[cards.day.astype(str) == day] if len(cards) else cards
+    if os.environ.get("MORNING_MODE", "").strip() == "settle":
+        # settling the days before `day` needs no card for `day` (21 Dec 2026: no Victorian racing on 22 Dec, and the
+        # night's settle stopped here on the missing card before settling the 21st)
+        return run_watch(day, cards, bst, meta, watch_today=False)
     if cards.empty:
         print(f"No kept card_iso for {day} (CARDS_DIR): nothing to price")
         return 1
     if os.environ.get("MORNING_MODE", "").strip() == "watch":
         return run_watch(day, cards, bst, meta)
-    if os.environ.get("MORNING_MODE", "").strip() == "settle":
-        return run_watch(day, cards, bst, meta, watch_today=False)
     races = [B.compact(r) for r in B.fetch_day(B._session(), day, locations=locations())]
     facts = T.open_field(races)
     x = topaz_iso.at_open(facts, cards, bst, meta) if len(facts) else pd.DataFrame()
