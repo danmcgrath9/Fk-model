@@ -18,6 +18,9 @@ import price_run  # noqa: E402
 REPO = Path("/home/user/fk-model"); SB = REPO / "data/state_bets"; P = Path(__file__).resolve().parent
 S = Path(os.environ["FK_SCRATCH"])
 STATES = ["QLD", "NSW", "SA", "TAS", "WA", "NT"]
+# Which models-branch folder prices each state (founder, 21 Dec 2026: switch a state to the model trained with borrowed
+# races once it beats the current one on that state's own 2026 races). A state not listed uses challenger-<STATE>.
+MODEL = {"TAS": "TAS-pool"}
 
 
 def run_workflow(wf, inputs):
@@ -66,8 +69,10 @@ def main():
             for m in re.finditer(r"^## \S+ .+? \(([\w-]+)\) (\{.*\})", f.read_text(), re.M):
                 status[m.group(1)] = json.loads(m.group(2))
         if not idx: out.append(f"{st}: no meeting {day}"); continue
-        if not (S / f"model-{st}" / "metrics.json").exists():
-            r = sh(f"FK_SCRATCH={S} bash {P}/build_state_model.sh {st}")
+        src = MODEL.get(st, st); mf_ = S / f"model-{st}" / "metrics.json"
+        if not mf_.exists() or json.load(open(mf_)).get("role") != f"challenger-{src}":
+            shutil.rmtree(S / f"model-{st}", ignore_errors=True)
+            r = sh(f"FK_SCRATCH={S} bash {P}/build_state_model.sh {st} {src}")
             price_run.log(r.stdout.strip().splitlines()[-1] if r.stdout.strip() else f"{st} model build: {r.stderr[-300:]}")
         for m in idx:
             mid, track, pre = m["meeting_id"], m["track"], m["prefix"]
