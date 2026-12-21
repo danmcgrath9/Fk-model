@@ -41,6 +41,9 @@ on:
         type: choice
         options: ['off', 'dry', 'send']
         default: 'off'
+      sect:
+        description: "mode=model with bw_sect.py: sectionals to use: rq (Queensland), tas (Tasmania, needs the HARNESS_DATA_TOKEN secret) or rq,tas"
+        default: 'rq'
       unit:
         description: 'mode=live with bet: dollars a bet (one unit a pick)'
         default: '1'
@@ -102,6 +105,18 @@ jobs:
           key: rq-sectionals-none
           restore-keys: rq-sectionals-
 
+      # Tasracing's sectionals (22 Dec 2026): the private repository danmcgrath9/harness-data, used with Tasracing's written
+      # permission for personal modelling only. Checked out onto the runner only (never committed here or uploaded);
+      # needs the read-only HARNESS_DATA_TOKEN secret. The logs print counts only.
+      - name: Tasracing's sectionals (model with sect tas; private repository, personal use)
+        if: github.event.inputs.mode == 'model' && contains(github.event.inputs.sect, 'tas')
+        uses: actions/checkout@v4
+        with:
+          repository: danmcgrath9/harness-data
+          token: ${{ secrets.HARNESS_DATA_TOKEN }}
+          path: tas-data
+          sparse-checkout: data
+
       - name: Download Betfair's free harness files (model)
         if: github.event.inputs.mode == 'model'
         run: |
@@ -116,7 +131,8 @@ jobs:
         if: github.event.inputs.mode == 'model'
         run: |
           set -o pipefail
-          python "${{ github.event.inputs.script }}" bf "betwatch-cache/$TYPE" "Australian harness" | tee -a "$GITHUB_STEP_SUMMARY"
+          SECT_SOURCES="${{ github.event.inputs.sect }}" TAS_DIR=tas-data \
+            python "${{ github.event.inputs.script }}" bf "betwatch-cache/$TYPE" "Australian harness" | tee -a "$GITHUB_STEP_SUMMARY"
 
       - name: Racing Queensland's new sectional files (live; counts only)
         if: github.event.inputs.mode == 'live'

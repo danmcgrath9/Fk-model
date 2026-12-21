@@ -8,6 +8,9 @@ race, ground covered beyond the shortest route, position at the quarters; earlie
 (train to 30 Jun 2025, validation Jul-Dec 2025, holdout 2026), scored on the QUEENSLAND races of 2026 (the only ones
 RQ times). Stage 2 with TAB's first price is fitted on Queensland validation races for both, so they compare fairly.
 Counts and scores only: no horse, time or price is printed (RQ: personal use; Betwatch: own use).
+
+Test 15 (22 Dec 2026) runs the same comparison on Tasmania: SECT_SOURCES=tas reads Tasracing's runner sectionals from
+$TAS_DIR (tas_join.py; Tasracing's written permission, personal modelling only), SECT_SOURCES=rq,tas both states.
 """
 import os, sys
 from datetime import date
@@ -40,10 +43,20 @@ def bets(h, col, title):
 
 def main(_bf, bw_dir, label):
     df = frame(load_betwatch(bw_dir), date(2100, 1, 1))
-    runs = run_features(load_dir(os.environ.get("RQ_DIR", "rq-cache")))
+    src = os.environ.get("SECT_SOURCES", "rq").split(",")
+    parts = []
+    if "rq" in src:
+        parts.append(load_dir(os.environ.get("RQ_DIR", "rq-cache")))
+    if "tas" in src:
+        from tas_join import load_tas
+        parts.append(load_tas(os.environ.get("TAS_DIR", "tas-data")))
+    runs = run_features(pd.concat(parts, ignore_index=True))
     hist = horse_history(runs)
-    print(f"# {label}: Test 10, Racing Queensland sectionals in the form price\n")
-    print(f"RQ: {len(runs):,} runner rows in {runs.groupby(['date', 'track', 'race_number']).ngroups:,} races, "
+    reg = {"rq": "Queensland", "tas": "Tasmania"}
+    reg = " + ".join(reg[x] for x in src)
+    test = "Test 10" if src == ["rq"] else "Test 15"
+    print(f"# {label}: {test}, sectionals in the form price ({reg})\n")
+    print(f"sectionals: {len(runs):,} runner rows in {runs.groupby(['date', 'track', 'race_number']).ngroups:,} races, "
           f"{runs.date.min():%Y-%m-%d} to {runs.date.max():%Y-%m-%d}; speeds read on "
           f"{runs.v_last_half.notna().mean():.0%} (last half), {runs.v_lead.notna().mean():.0%} (lead time), "
           f"{runs.top_speed.notna().mean():.0%} (top speed) of rows")
@@ -56,9 +69,9 @@ def main(_bf, bw_dir, label):
     rq_tracks = set(hist.k_track)
     span = (df.date >= runs.date.min()) & (df.date <= runs.date.max()) & df.k_track.isin(rq_tracks)
     j = df[span]
-    print(f"- Betwatch runners at RQ's tracks inside RQ's dates: {len(j):,}; joined to an RQ row {j.sec_runs.notna().mean():.1%}; "
-          f"RQ winner = Betwatch winner on {((j['rank'] == 1) == (j.won == 1))[j['rank'].notna() & j.res].mean():.1%} "
-          f"of joined runners; RQ TAB number = Betwatch number on {(j.tab == j.TAB_NUMBER)[j.tab.notna()].mean():.1%}")
+    print(f"- Betwatch runners at the timed tracks inside the timed dates: {len(j):,}; joined to a sectional row {j.sec_runs.notna().mean():.1%}; "
+          f"sectional winner = Betwatch winner on {((j['rank'] == 1) == (j.won == 1))[j['rank'].notna() & j.res].mean():.1%} "
+          f"of joined runners; sectional TAB number = Betwatch number on {(j.tab == j.TAB_NUMBER)[j.tab.notna()].mean():.1%}")
     for c in VS:
         x = df[c].astype(float)
         df[f"{c}_vs_race"] = x - x.groupby(df.race).transform("mean")
@@ -72,9 +85,9 @@ def main(_bf, bw_dir, label):
     past["qld"] = past.groupby("race").sec_runs.transform(lambda s: s.notna().any()) & past.k_track.isin(rq_tracks)
     tr, va = past[past.date < TRAIN_END], past[(past.date >= TRAIN_END) & (past.date < VALID_END)]
     te = past[past.date >= TEST_START]
-    print(f"- races: train {tr.race.nunique():,} (Queensland with sectionals {tr[tr.qld].race.nunique():,}), "
+    print(f"- races: train {tr.race.nunique():,} ({reg} with sectionals {tr[tr.qld].race.nunique():,}), "
           f"validation {va.race.nunique():,} ({va[va.qld].race.nunique():,}), 2026 {te.race.nunique():,} "
-          f"({te[te.qld].race.nunique():,}); Queensland 2026 runners with at least one earlier sectional run "
+          f"({te[te.qld].race.nunique():,}); {reg} 2026 runners with at least one earlier sectional run "
           f"{(te[te.qld].sec_runs > 0).mean():.0%}\n")
     out = {}
     for name, feats in (("form", FEATS), ("form + sectionals", sect)):
@@ -84,7 +97,7 @@ def main(_bf, bw_dir, label):
         t_ = t_[t_.qld].copy()
         t_["p_s2"] = apply2(t_, a, b)
         out[name] = (t_, a, b, m, feats)
-        print(f"{name}: stage 2 on Queensland validation: {a:.2f} log(form) + {b:.2f} log(TAB first)")
+        print(f"{name}: stage 2 on {reg} validation: {a:.2f} log(form) + {b:.2f} log(TAB first)")
     base, a0, b0, _, _ = out["form"]
     sec, a1, b1, m1, f1 = out["form + sectionals"]
     h = base[["race", "horse_bw", "date", "won", "field", "tab_open", "tab_last", "p_tab_open", "p_model", "p_s2"]]
@@ -95,7 +108,7 @@ def main(_bf, bw_dir, label):
     h["p_tab_last"] = (inv / inv.groupby(h.race).transform("sum")).where(inv.notna().groupby(h.race).transform("all"))
     dates = np.sort(h.date.unique()); cut = dates[len(dates) // 2]
     h["half"] = np.where(h.date < cut, "1st half", "2nd half")
-    print(f"\n## Queensland 2026 ({h.race.nunique():,} races), split at {pd.Timestamp(cut):%Y-%m-%d}\n")
+    print(f"\n## {reg} 2026 ({h.race.nunique():,} races), split at {pd.Timestamp(cut):%Y-%m-%d}\n")
     print("| price | LL 1st half | LL 2nd half | beats TAB first? |\n|---|---|---|---|")
     tab = [winner_ll(h[h.half == x].p_tab_open, h[h.half == x].won, h[h.half == x].race) for x in ("1st half", "2nd half")]
     for n, c in (("equal chances", "p_equal"), ("form", "p_form"), ("form + sectionals", "p_sect"),
@@ -111,8 +124,8 @@ def main(_bf, bw_dir, label):
     for k, v in (imp / imp.sum()).head(20).items():
         print(f"- {k}: {v:.1%}")
     print(f"\nsectional inputs' share of all gain: {(imp[[i for i in imp.index if i.startswith('sec_')]].sum() / imp.sum()):.1%}")
-    bets(h, "p_s2_form", "Stage 2 without sectionals (Queensland 2026)")
-    bets(h, "p_s2_sect", "Stage 2 with sectionals (Queensland 2026)")
+    bets(h, "p_s2_form", f"Stage 2 without sectionals ({reg} 2026)")
+    bets(h, "p_s2_sect", f"Stage 2 with sectionals ({reg} 2026)")
 
 
 if __name__ == "__main__":
