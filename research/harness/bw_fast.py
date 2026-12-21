@@ -197,7 +197,8 @@ def main():
         rows, bw = fill_today(bw[d == today]), bw[d < today]
         rows = rows.assign(bw_pos=np.nan, bw_has_results=False)
     elif pd.Timestamp(bw.bw_date.max()).date() < today - timedelta(days=1):
-        bw = pd.concat([bw, fetch_recent(bw, today - timedelta(days=1))], ignore_index=True).drop_duplicates(["bw_race", "number"], keep="last")
+        bw = pd.concat([bw, fetch_recent(bw, today - timedelta(days=1))], ignore_index=True)
+    bw = bw.drop_duplicates(["bw_race", "number"], keep="last")              # as bw_live.py: a few runners are listed twice
     bw = bw[pd.to_datetime(bw.bw_date).dt.date < today]
     parts = [load_dir(a.rq)] if a.rq else []
     if a.tas:
