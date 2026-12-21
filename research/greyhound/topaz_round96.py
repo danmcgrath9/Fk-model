@@ -44,6 +44,7 @@ import topaz_round12 as R12       # noqa: E402
 import topaz_round50 as R50       # noqa: E402
 import topaz_round64 as R64       # noqa: E402
 import topaz_round67 as R67       # noqa: E402
+import topaz_round79 as R79       # noqa: E402
 import topaz_round93 as R93       # noqa: E402
 
 MEL = "Australia/Melbourne"
@@ -125,6 +126,7 @@ def main(d, label):
     dates = R.date.values.astype("datetime64[ns]")
     ok_r = (np.isfinite(p) & use & (q > 0))
     ok = pd.Series(ok_r).groupby(race).transform("all").values & (dates >= np.datetime64(R64.SPLIT))
+    XRo = XR[ok].reset_index(drop=True) if XR is not None else None
     R, q, p, tab, race = R[ok].reset_index(drop=True), q[ok], p[ok], np.asarray(tab)[ok], race[ok]
     won = R.won.values.astype(float)
     n_races = int(pd.Series(race).nunique())
@@ -217,6 +219,8 @@ def main(d, label):
         print(f"| {k} | {int(m.sum()):,} | {int(w):,} | {e_p:,.0f} | {e_q:,.0f} | {w / e_p:.3f} | {w / e_q:.3f} |")
     weight_section(R, race, won, p, q, np.asarray(tab, dtype=float))
     last_start_section(R, race, won, p, q, np.asarray(tab, dtype=float))
+    steam_section(R, XRo, R79.live_inputs(inputs)[0] if inputs is not None else [], race, won, p, q,
+                  np.asarray(tab, dtype=float))
     print(f"\n{(time.monotonic() - t0) / 60:.0f} minutes")
     return 0
 
@@ -313,6 +317,117 @@ def last_start_section(R: pd.DataFrame, race: np.ndarray, won: np.ndarray, p: np
                       f"{w / qb[mm].sum():.3f} | {w / q[mm].sum():.3f} | "
                       f"{np.nanmean(tw) if np.isfinite(tw).any() else float('nan'):+.2f}kg |")
         print()
+
+
+def auc(y: np.ndarray, s: np.ndarray) -> float:
+    """Area under the ROC curve by ranks (ties averaged)."""
+    r = pd.Series(s).rank().values
+    n1 = int(y.sum())
+    n0 = len(y) - n1
+    return float((r[y == 1].sum() - n1 * (n1 + 1) / 2) / max(n1 * n0, 1))
+
+
+def steam_section(R: pd.DataFrame, XR, keep: list, race: np.ndarray, won: np.ndarray, p: np.ndarray, q: np.ndarray,
+                  tab: np.ndarray) -> None:
+    """Section 6 (founder, 21 Dec 2026: "The steamers, what do they weigh more than us"): who steams (BSP under 0.6x
+    our price), and whether what we know at TAB's open can see it coming: a steam model fitted on Feb 2025 to Jan 2026
+    from the open model's own morning inputs, scored on Feb 2026 on, its inputs by share of gain, and the winners
+    against TAB's first, ours and BSP by its predicted chance of a steam."""
+    print("\n## 6. The steamers: who they are, and can we see them coming\n")
+    ratio = p / np.clip(q, 1e-12, None)
+    steam = ratio < 0.6
+    drift = ratio > 1.67
+    qb = race_norm(pd.to_numeric(R.p_bsp, errors="coerce").values.astype(float), race) if "p_bsp" in R else q
+
+    def col(name):
+        return pd.to_numeric(R[name], errors="coerce").values.astype(float) if name in R else np.full(len(R), np.nan)
+
+    runs, days, age = col("runs"), col("days_since"), col("age_days") / 365.25
+    tr_runs, tr_rate, tip, box = col("trainer_runs"), col("trainer_rate"), col("tip_rank"), col("box")
+    ours_price = 1 / np.clip(p, 1e-9, None)
+    groups = [
+        ("Our price", band(ours_price, [1, 3, 5, 10, 20, np.inf], ["$1-$3", "$3-$5", "$5-$10", "$10-$20", "$20+"])),
+        ("Career starts before this one", np.where(np.isnan(runs), "unknown", band(runs, [0, 1, 4, 11, 31, np.inf],
+                                                                                   ["debut", "1-3", "4-10", "11-30", "31+"]))),
+        ("Days since its last start", np.where(np.isnan(days), "first start", band(days, [0, 15, 29, 61, np.inf],
+                                                                                 ["14 or fewer", "15-28", "29-60", "61+ (back from a break)"]))),
+        ("Age", band(age, [0, 2, 3, 4, np.inf], ["under 2", "2", "3", "4+"])),
+        ("Trainer's earlier runs (stable size)", np.where(np.isnan(tr_runs), "unknown",
+                                                          band(tr_runs, [0, 200, 1000, 3000, np.inf],
+                                                               ["under 200", "200-999", "1,000-2,999", "3,000+"]))),
+        ("Trainer's win rate", np.where(np.isnan(tr_rate), "under 20 runs",
+                                        band(tr_rate, [0, 0.1, 0.15, 0.2, 1.01], ["under 10%", "10-15%", "15-20%", "20%+"]))),
+        ("GRV's tip", np.where(np.isnan(tip), "no tips record", np.where(tip == 1, "first tip", np.where(
+            (tip >= 2) & (tip <= 4), "second to fourth tip", "not tipped")))),
+        ("Box", pd.Series(box).map(lambda v: "unknown" if np.isnan(v) else str(int(v))).values),
+    ]
+    orders = {"Our price": ["$1-$3", "$3-$5", "$5-$10", "$10-$20", "$20+"],
+              "Career starts before this one": ["debut", "1-3", "4-10", "11-30", "31+", "unknown"],
+              "Days since its last start": ["14 or fewer", "15-28", "29-60", "61+ (back from a break)", "first start"],
+              "Age": ["under 2", "2", "3", "4+"],
+              "Trainer's earlier runs (stable size)": ["under 200", "200-999", "1,000-2,999", "3,000+", "unknown"],
+              "Trainer's win rate": ["under 10%", "10-15%", "15-20%", "20%+", "under 20 runs"],
+              "GRV's tip": ["first tip", "second to fourth tip", "not tipped", "no tips record"],
+              "Box": [str(i) for i in range(1, 11)] + ["unknown"]}
+    base = steam.mean()
+    print(f"Steamers: {int(steam.sum()):,} of {len(R):,} runners ({base:.1%}); big drifters (BSP over 1.67x ours) "
+          f"{drift.mean():.1%}. A group's steam rate against {base:.1%} says where the late money knows more than we "
+          "do; its steamers' A/E against ours says how much more.\n")
+    for title, key in groups:
+        print(f"### {title}\n\n| group | runners | steam rate | drift rate | steamers' winners | steamers' A/E against "
+              "ours | against BSP | everyone's A/E against ours |\n|---|---|---|---|---|---|---|---|")
+        for k in orders[title]:
+            m = key == k
+            if m.sum() < 300:
+                continue
+            ms = m & steam
+            w = won[ms].sum()
+            print(f"| {k} | {int(m.sum()):,} | {steam[m].mean():.1%} | {drift[m].mean():.1%} | {int(w):,} | "
+                  f"{w / max(p[ms].sum(), 1e-9):.2f} | {w / max(qb[ms].sum(), 1e-9):.2f} | "
+                  f"{won[m].sum() / p[m].sum():.3f} |")
+        print()
+    if XR is None or not keep:
+        print("No morning inputs on the field: the steam model is left out.\n")
+        return
+    import lightgbm as lgb
+    X = XR[[c for c in keep if c in XR]].copy()
+    dates = pd.to_datetime(R.date).values
+    tr = dates < np.datetime64("2026-02-01")
+    te = ~tr
+    if tr.sum() < 5000 or te.sum() < 5000:
+        print("Too few runners either side of Feb 2026 for the steam model.\n")
+        return
+    params = dict(objective="binary", learning_rate=0.05, num_leaves=31, min_data_in_leaf=200, feature_fraction=0.8,
+                  bagging_fraction=0.8, bagging_freq=1, verbose=-1, seed=7)
+    y = steam.astype(float)
+    price_only = [c for c in ("lp_ours", "lp_tab", "gap") if c in X]
+    out = {}
+    for name, cols in (("price only (ours, TAB's first, the gap)", price_only), ("every morning input", list(X.columns))):
+        bst = lgb.train(params, lgb.Dataset(X.loc[tr, cols], y[tr]), num_boost_round=400)
+        s_te = bst.predict(X.loc[te, cols])
+        out[name] = (bst, s_te)
+        print(f"- steam model on {name}: AUC {auc(steam[te].astype(int), s_te):.3f} on Feb 2026 on "
+              f"({int(te.sum()):,} runners, {steam[te].mean():.1%} steamed)")
+    bst, s_te = out["every morning input"]
+    gain = pd.Series(bst.feature_importance("gain"), index=bst.feature_name())
+    gain = gain / gain.sum()
+    print("\nIts inputs by share of gain: " + ", ".join(f"{k} {v:.1%}" for k, v in gain.sort_values(ascending=False)
+                                                       .head(20).items()) + "\n")
+    cuts = np.quantile(s_te, [0.5, 0.8, 0.9, 0.95])
+    lab = ["bottom half", "50-80%", "80-90%", "90-95%", "top 5%"]
+    sb = band(s_te, [-np.inf, *cuts, np.inf], lab)
+    pt, qt, tt, wt, st = p[te], qb[te], tab[te], won[te], steam[te]
+    print("Feb 2026 on, by the steam model's chance (every morning input), the runners' winners against each price:\n")
+    print("| predicted steam | runners | steamed | winners | A/E against TAB's first | against ours | against BSP |\n"
+          "|---|---|---|---|---|---|---|")
+    for k in lab:
+        m = sb == k
+        if m.sum() < 200:
+            continue
+        w = wt[m].sum()
+        print(f"| {k} | {int(m.sum()):,} | {st[m].mean():.1%} | {int(w):,} | {w / tt[m].sum():.3f} | "
+              f"{w / pt[m].sum():.3f} | {w / qt[m].sum():.3f} |")
+    print()
 
 
 if __name__ == "__main__":
