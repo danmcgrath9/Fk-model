@@ -1,76 +1,76 @@
 # Mackay (QLD) Tue 22 Dec, Slow, final fields; QLD's own model; PAPER ONLY
 1, Mad Fury, SCR
-1, Blister Sister, 8.00, 8.00, fk_open 10.00
+1, Blister Sister, 8.00, 8.00, fk_open 10.00 tab_open 7
 1, Nip On Dusk, SCR
-1, Bang Bang Mcgregor, 10.00, 10.00, fk_open 8.50
-1, Wings Of Fire, 10.00, 10.00, fk_open 8.50
-1, Mr Strong, 2.20, 2.20, fk_open 2.20
-1, Kings Ex, 2.10, 2.10, fk_open 2.15
-2, Mo Spirit, 3.40, 3.40, fk_open 3.40
-2, Menacing Kaiser, 3.50, 3.50, fk_open 3.50
-2, Royal Prophecy, 20.00, 20.00, fk_open 20.00
-2, Farnanheit, 4.20, 4.20, fk_open 4.20
-2, Queen's Barics, 6.00, 6.00, fk_open 6.00
-2, Flash Dream, 34.00, 34.00, fk_open 34.00
-2, Metal Thief, 6.00, 6.00, fk_open 6.00
-2, Long Tall James, 19.00, 19.00, fk_open 19.00
+1, Bang Bang Mcgregor, 10.00, 10.00, fk_open 8.50 tab_open 15
+1, Wings Of Fire, 10.00, 10.00, fk_open 8.50 tab_open 6.5
+1, Mr Strong, 2.20, 2.20, fk_open 2.20 tab_open 2.15
+1, Kings Ex, 2.10, 2.10, fk_open 2.15 tab_open 2.6
+2, Mo Spirit, 3.40, 3.40, fk_open 3.40 tab_open 3.3
+2, Menacing Kaiser, 3.50, 3.50, fk_open 3.50 tab_open 3.4
+2, Royal Prophecy, 20.00, 20.00, fk_open 20.00 tab_open 19
+2, Farnanheit, 4.20, 4.20, fk_open 4.20 tab_open 4
+2, Queen's Barics, 6.00, 6.00, fk_open 6.00 tab_open 6
+2, Flash Dream, 34.00, 34.00, fk_open 34.00 tab_open 34
+2, Metal Thief, 6.00, 6.00, fk_open 6.00 tab_open 6
+2, Long Tall James, 19.00, 19.00, fk_open 19.00 tab_open 19
 2, Wheeler Dealer, SCR
-3, Sir Rocket, 8.00, 8.00, fk_open 7.75
-3, Cash Artist, 6.50, 6.50, fk_open 6.50
-3, Rajnish, 4.00, 4.00, fk_open 3.95
-3, Johnny Dash, 7.00, 7.00, fk_open 7.00
-3, Pepperdine, 1.70, 1.70, fk_open 1.67
+3, Sir Rocket, 8.00, 8.00, fk_open 7.75 tab_open 8.5
+3, Cash Artist, 6.50, 6.50, fk_open 6.50 tab_open 7
+3, Rajnish, 4.00, 4.00, fk_open 3.95 tab_open 3.4
+3, Johnny Dash, 7.00, 7.00, fk_open 7.00 tab_open 7.5
+3, Pepperdine, 1.70, 1.70, fk_open 1.67 tab_open 1.85
 3, Better Than Words, SCR
 3, Diamond Gust, SCR
-4, Watch The Fort, 6.50, 6.50, fk_open 6.50
-4, Unega Wahy'a, 12.00, 12.00, fk_open 13.00
+4, Watch The Fort, 6.50, 6.50, fk_open 6.50 tab_open 5
+4, Unega Wahy'a, 12.00, 12.00, fk_open 13.00 tab_open 6
 4, Royal Prophecy, SCR
-4, Rum And Kirk, 9.50, 9.50, fk_open 9.50
-4, That's Sid, 71.00, 71.00, fk_open 71.00
-4, Mr Sheffield, 101.00, 101.00, fk_open 101.00
-4, Playmate Pamela, 61.00, 61.00, fk_open 61.00
+4, Rum And Kirk, 9.50, 9.50, fk_open 9.50 tab_open 5
+4, That's Sid, 71.00, 71.00, fk_open 71.00 tab_open 81
+4, Mr Sheffield, 101.00, 101.00, fk_open 101.00 tab_open 61
+4, Playmate Pamela, 61.00, 61.00, fk_open 61.00 tab_open 26
 4, Queen's Barics, SCR
-4, Big Barry, 71.00, 71.00, fk_open 71.00
+4, Big Barry, 71.00, 71.00, fk_open 71.00 tab_open 71
 4, Leopard Tank, 6.50, 6.50, fk_open 6.50
-4, Wheeler Dealer, 2.25, 2.25, fk_open 2.20
-4, Dixie Rayn, 3.20, 3.20, fk_open 3.20
-5, Brazen Breccia, 15.00, 15.00, fk_open 15.00
-5, She's Got Lyrics, 3.00, 3.00, fk_open 3.00
-5, Boom Crusher, 26.00, 26.00, fk_open 26.00
-5, Blue Allure, 5.00, 5.00, fk_open 5.00
-5, Willow Capri, 11.00, 11.00, fk_open 11.00
-5, Stellar Legend, 6.50, 6.50, fk_open 6.50
-5, Trapeze Legend, 10.00, 10.00, fk_open 10.00
-5, Ceretti, 3.50, 3.50, fk_open 3.50
-6, Native Bee, 15.00, 15.00, fk_open 15.00
+4, Wheeler Dealer, 2.25, 2.25, fk_open 2.20 tab_open 2.2
+4, Dixie Rayn, 3.20, 3.20, fk_open 3.20 tab_open 4.4
+5, Brazen Breccia, 15.00, 15.00, fk_open 15.00 tab_open 15
+5, She's Got Lyrics, 3.00, 3.00, fk_open 3.00 tab_open 2.9
+5, Boom Crusher, 26.00, 26.00, fk_open 26.00 tab_open 26
+5, Blue Allure, 5.00, 5.00, fk_open 5.00 tab_open 4.8
+5, Willow Capri, 11.00, 11.00, fk_open 11.00 tab_open 11
+5, Stellar Legend, 6.50, 6.50, fk_open 6.50 tab_open 6
+5, Trapeze Legend, 10.00, 10.00, fk_open 10.00 tab_open 10
+5, Ceretti, 3.50, 3.50, fk_open 3.50 tab_open 3.4
+6, Native Bee, 15.00, 15.00, fk_open 15.00 tab_open 15
 6, Brazen Breccia, SCR
 6, Decimus, SCR
-6, Tell Us Toll, 4.40, 4.40, fk_open 4.60
-6, Royal Armada, 3.40, 3.40, fk_open 3.50
-6, Gotcha Moment, 5.50, 5.50, fk_open 5.50
-6, Love That Girl, 19.00, 19.00, fk_open 20.00
-6, Betty's Impact, 5.50, 5.50, fk_open 5.50
-6, Trickemezi, 3.20, 3.20, fk_open 3.50
-7, Irish Rocket, 41.00, 41.00, fk_open 41.00
+6, Tell Us Toll, 4.40, 4.40, fk_open 4.60 tab_open 4.4
+6, Royal Armada, 3.40, 3.40, fk_open 3.50 tab_open 3.4
+6, Gotcha Moment, 5.50, 5.50, fk_open 5.50 tab_open 5.5
+6, Love That Girl, 19.00, 19.00, fk_open 20.00 tab_open 19
+6, Betty's Impact, 5.50, 5.50, fk_open 5.50 tab_open 5.5
+6, Trickemezi, 3.20, 3.20, fk_open 3.50 tab_open 3.2
+7, Irish Rocket, 41.00, 41.00, fk_open 41.00 tab_open 41
 7, Elegant Venus, SCR
-7, Carpaccio, 4.60, 4.60, fk_open 4.20
-7, Gathers No Stone, 4.80, 4.80, fk_open 4.40
-7, Maquisa, 6.50, 6.50, fk_open 6.00
-7, Hella Fast, 2.30, 2.30, fk_open 2.50
-7, Ravenite, 41.00, 41.00, fk_open 41.00
-7, Bubbles Time, 34.00, 34.00, fk_open 34.00
-7, Perfect Good Star, 13.00, 13.00, fk_open 17.00
-7, Zoodoo, 14.00, 14.00, fk_open 13.00
+7, Carpaccio, 4.60, 4.60, fk_open 4.20 tab_open 4.4
+7, Gathers No Stone, 4.80, 4.80, fk_open 4.40 tab_open 4.6
+7, Maquisa, 6.50, 6.50, fk_open 6.00 tab_open 6
+7, Hella Fast, 2.30, 2.30, fk_open 2.50 tab_open 2.15
+7, Ravenite, 41.00, 41.00, fk_open 41.00 tab_open 41
+7, Bubbles Time, 34.00, 34.00, fk_open 34.00 tab_open 34
+7, Perfect Good Star, 13.00, 13.00, fk_open 17.00 tab_open 12
+7, Zoodoo, 14.00, 14.00, fk_open 13.00 tab_open 13
 7, Dub Stepping, 14.00, 14.00, fk_open 13.00
-8, Cobbo, 6.00, 6.00, fk_open 6.00
-8, Heavenly Legend, 8.50, 8.50, fk_open 8.50
-8, Silver Hammer, 5.50, 5.50, fk_open 5.50
-8, Elegant Venus, 6.00, 6.00, fk_open 6.00
-8, Amberinger, 7.50, 7.50, fk_open 8.50
-8, Forcefilly, 8.50, 8.50, fk_open 8.50
-8, Jimmyinthejungle, 9.50, 9.50, fk_open 9.00
-8, Zaya, 5.50, 5.50, fk_open 5.50
+8, Cobbo, 6.00, 6.00, fk_open 6.00 tab_open 6
+8, Heavenly Legend, 8.50, 8.50, fk_open 8.50 tab_open 8.5
+8, Silver Hammer, 5.50, 5.50, fk_open 5.50 tab_open 5.5
+8, Elegant Venus, 6.00, 6.00, fk_open 6.00 tab_open 6
+8, Amberinger, 7.50, 7.50, fk_open 8.50 tab_open 7.5
+8, Forcefilly, 8.50, 8.50, fk_open 8.50 tab_open 8.5
+8, Jimmyinthejungle, 9.50, 9.50, fk_open 9.00 tab_open 10
+8, Zaya, 5.50, 5.50, fk_open 5.50 tab_open 5.5
 8, Perfect Good Star, SCR
 8, Lim's Teide, SCR
-8, Hot Torque Invegas, 21.00, 21.00, fk_open 21.00
-8, The Kobay Train, 9.50, 9.50, fk_open 9.00
+8, Hot Torque Invegas, 21.00, 21.00, fk_open 21.00 tab_open 21
+8, The Kobay Train, 9.50, 9.50, fk_open 9.00 tab_open 8
