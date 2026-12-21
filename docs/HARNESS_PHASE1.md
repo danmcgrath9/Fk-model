@@ -672,3 +672,21 @@ which is the sign the market agrees with them. The bet samples are small (4 or 5
 their own; the log loss is the evidence.
 
 **Conclusion:** the Tasmanian sectionals belong in the live model, the same as Queensland's.
+
+**Test 15, part 2: Queensland and Tasmania pooled (runs 50903935606 pooled, 50903949662 Queensland only).** One model
+and one stage 2 for both states' sectional races, scored on each state over the whole of 2026 (log loss, lower is better):
+
+| state | races | TAB first | stage 2 without sectionals | stage 2 with sectionals |
+|---|---|---|---|---|
+| Queensland, pooled model | 2,262 | 1.6413 | 1.6058 | 1.5995 |
+| Queensland, Queensland-only model | 2,262 | 1.6413 | 1.6025 | 1.5982 |
+| Tasmania, pooled model | 677 | 1.7560 | 1.7434 | 1.7363 |
+
+Pooled, sectionals lift both states (Queensland by 0.006, Tasmania by 0.007). Pooling costs Queensland 0.0013 against a
+Queensland-only model, which is smaller than the 0.003 the two runs differ by WITHOUT sectionals (the same inputs,
+fitted twice), so it is inside the run-to-run noise. Stage 2 for the pooled sectional races: 0.25 log form + 1.15 log
+TAB first. Pooled bets at a 10% edge, 2026: 272 (65 winners), +34.2% at TAB first, -18.9% at TAB last; without
+sectionals 223 bets, +33.2% and -26.5%.
+
+**Decision:** the live picks use both states' sectionals from 22 Dec 2026 (bw_live.py --tas; fk-harness-auto.yml checks
+the Tasmanian data out with the read-only HARNESS_DATA_TOKEN, and prices Tasmania as before if it cannot).
