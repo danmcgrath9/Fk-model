@@ -50,6 +50,12 @@ BLEND, BEST = "corrected blend", "open model"
 OLD_NAMES = {"best model": BEST}
 
 
+def locations() -> tuple:
+    """The states whose races are read from Betwatch: MORNING_LOCATIONS, comma separated, Victoria by default (21 Dec
+    2026: SA's paper morning reads SA's races with SA's cards and models, never Victoria's)."""
+    return tuple(s.strip().upper() for s in (os.environ.get("MORNING_LOCATIONS", "") or "VIC").split(",") if s.strip())
+
+
 def latest_prices(races: list) -> dict:
     """(venue, race number, normalised name) -> TAB's latest price and when, and Sportsbet's and Ladbrokes' latest."""
     out = {}
@@ -406,12 +412,12 @@ def run_watch(day: str, cards, bst, meta, watch_today: bool = True) -> int:
     session = B._session()
     open_days = sorted({b["day"] for b in ledger if b.get("placed") and not b.get("settled") and b["day"] < day})
     for d in open_days[-7:]:
-        races = [B.compact(r) for r in B.fetch_day(session, d)]
+        races = [B.compact(r) for r in B.fetch_day(session, d, locations=locations())]
         mine = [b for b in ledger if b["day"] == d]
         rest = [b for b in ledger if b["day"] != d]
         ledger = rest + settle(mine, races)
     for d in to_recheck(ledger, day):
-        races = [B.compact(r) for r in B.fetch_day(session, d)]
+        races = [B.compact(r) for r in B.fetch_day(session, d, locations=locations())]
         mine = [b for b in ledger if b["day"] == d]
         rest = [b for b in ledger if b["day"] != d]
         ledger = rest + refund_scratched(mine, races)
@@ -454,7 +460,7 @@ def run_watch(day: str, cards, bst, meta, watch_today: bool = True) -> int:
         if late > until:
             print(f"If TAB has not opened by then, watching on to {late:%H:%M} at the latest")
         today, polls, seen, h = watch(day, cards, bst, meta, until, every,
-                                      lambda: [B.compact(r) for r in B.fetch_day(session, day)], best=best, late=late,
+                                      lambda: [B.compact(r) for r in B.fetch_day(session, day, locations=locations())], best=best, late=late,
                                       fast=fast, sheet=sheet)
         print(f"{polls} polls, {len(seen)} races priced. {day}: " + by_model(today))
         fo = h.get("first_open")
@@ -490,7 +496,7 @@ def main(label):
         return run_watch(day, cards, bst, meta)
     if os.environ.get("MORNING_MODE", "").strip() == "settle":
         return run_watch(day, cards, bst, meta, watch_today=False)
-    races = [B.compact(r) for r in B.fetch_day(B._session(), day)]
+    races = [B.compact(r) for r in B.fetch_day(B._session(), day, locations=locations())]
     facts = T.open_field(races)
     x = topaz_iso.at_open(facts, cards, bst, meta) if len(facts) else pd.DataFrame()
     bets = morning_bets(x, latest_prices(races))

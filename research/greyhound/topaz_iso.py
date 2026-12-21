@@ -40,6 +40,24 @@ import topaz_v1 as V1             # noqa: E402
 
 ISO_ENV = "ISO_DIR"               # the Isolynx pull; never ISOLYNX_DIR, which would change the card's own build
 ISO_WALK = "3175ebcbfe9eb070"     # the research walk of ours with Isolynx (round 50), out of sample to 13 Nov 2026
+# Another state (21 Dec 2026, founder: "Just got approved for other states"): our Isolynx pull is Victoria's, so a state
+# without it runs ISO_NONE=yes, where ours stands in for ours with Isolynx (Test 113), and ISO_WALK_ID names that state's
+# research walk of ours (the run of topaz_round91 that walked it prints the signature).
+ISO_NONE = "ISO_NONE"
+
+
+def no_isolynx() -> bool:
+    """ISO_NONE=yes: no Isolynx pull for this state; ours stands in for ours with Isolynx."""
+    return os.environ.get(ISO_NONE, "").strip().lower() in ("yes", "1", "true")
+
+
+def iso_walk_id() -> str:
+    return os.environ.get("ISO_WALK_ID", "").strip() or ISO_WALK
+
+
+@contextmanager
+def no_env():
+    yield
 FIXED = (0.54, 0.67)              # Test 51's held weights
 LABEL_FIT = ("2023-05-01", "2025-02-01")   # Test 80's BSP correction for the label
 BW_FROM = "2023-04-01"
@@ -145,10 +163,10 @@ def iso_walk(df: pd.DataFrame, num: list, rel: list, mdir: Path, t0: float) -> s
     f = mdir / "iso_walk.csv.gz"
     if f.exists():
         return "held"
-    wf = Path(os.environ.get("WALK_CACHE_DIR", "")) / f"walk_{ISO_WALK}.csv.gz"
+    wf = Path(os.environ.get("WALK_CACHE_DIR", "")) / f"walk_{iso_walk_id()}.csv.gz"
     if wf.exists():
         shutil.copy(wf, f)
-        return f"copied from the research walk {ISO_WALK}"
+        return f"copied from the research walk {iso_walk_id()}"
     a, log = W.walk(df.copy(), num, rel, pd.Period("2022-11", "M"), t0, 6)
     if any("time guard" in s_ for _, s_ in log):
         return "walked, but stopped by the time guard: not kept"
@@ -163,15 +181,18 @@ def train(d, label) -> int:
     from greyhound.preview import SYDNEY
     t0 = time.monotonic()
     iso = os.environ.get(ISO_ENV, "")
-    if not iso or not os.path.isdir(iso):
+    if not no_isolynx() and (not iso or not os.path.isdir(iso)):
         print(f"# {label}\n\nNo Isolynx pull ({ISO_ENV}): nothing trained")
         return 1
     mdir = model_dir()
     mdir.mkdir(parents=True, exist_ok=True)
     os.environ.pop("WALK_LEAD_MODEL", None)             # the training rows' lead chance is forward-chained, as the card's
-    with isolynx_env(iso):
+    with (no_env() if no_isolynx() else isolynx_env(iso)):
         df, num, rel, note = W.build_full(d)
-    df, num = add_checks(df, num, iso)
+    if no_isolynx():
+        note += "\nNo Isolynx for this state (ISO_NONE): ours stands in for ours with Isolynx"
+    else:
+        df, num = add_checks(df, num, iso)
     X = T.features(df, num, rel)
     today = pd.Timestamp.now(tz=SYDNEY).normalize().tz_localize(None)
     rec = 0.5 ** ((((today - df.date).dt.days) / 365.25).values / 3.0)
@@ -236,14 +257,15 @@ def price(cache, rows, races, day: str, since: str, out_dir: Path, build_day, tx
     """Tomorrow's runners priced by ours with Isolynx, kept as card_iso_DAY.csv.gz (ids, our chance, every input) for
     the tracker. Returns a one-line note for the log (counts only)."""
     iso = os.environ.get(ISO_ENV, "")
-    if not iso or not os.path.isdir(iso):
+    if not no_isolynx() and (not iso or not os.path.isdir(iso)):
         return f"no Isolynx pull ({ISO_ENV}): no corrected-blend card"
     bst, meta = load_model()
     if bst is None:
         return "no model_iso.txt yet (PRICE_MODE=train_iso): no corrected-blend card"
-    with isolynx_env(iso):
+    with (no_env() if no_isolynx() else isolynx_env(iso)):
         df, num, rel, _, _ = build_day(cache, rows, races, day, since)
-    df, num = add_checks(df, num, iso)
+    if not no_isolynx():
+        df, num = add_checks(df, num, iso)
     today = (df.date == pd.Timestamp(day)).values
     t = df[today]
     if t.empty:
