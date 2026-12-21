@@ -1,0 +1,64 @@
+# Mackay (QLD) Tue 22 Dec, Slow, final fields; QLD's own model; PAPER ONLY
+1, Blister Sister, 0, 0
+1, Bang Bang Mcgregor, 0, 0
+1, Wings Of Fire, 0, 0
+1, Mr Strong, 0, 0
+1, Kings Ex, 0, 0
+2, Mo Spirit, 0, 0
+2, Menacing Kaiser, 0, 0
+2, Royal Prophecy, 0, 0
+2, Farnanheit, 0, 0
+2, Queen's Barics, 0, 0
+2, Flash Dream, 0, 0
+2, Metal Thief, 0, 0
+2, Long Tall James, 0, 0
+3, Sir Rocket, 0, 0
+3, Cash Artist, 0, 0
+3, Rajnish, 0, 0
+3, Johnny Dash, 0, 0
+3, Pepperdine, 0, 0
+4, Watch The Fort, 0, 0
+4, Unega Wahy'a, 0, 0
+4, Rum And Kirk, 0, 0
+4, That's Sid, 0, 0
+4, Mr Sheffield, 0, 0
+4, Playmate Pamela, 0, 0
+4, Big Barry, 0, 0
+4, Leopard Tank, 0, 0
+4, Wheeler Dealer, 0, 0
+4, Dixie Rayn, 0, 0
+5, Brazen Breccia, 0, 0
+5, She's Got Lyrics, 0, 0
+5, Boom Crusher, 0, 0
+5, Blue Allure, 0, 0
+5, Willow Capri, 0, 0
+5, Stellar Legend, 0, 0
+5, Trapeze Legend, 0, 0
+5, Ceretti, 0, 0
+6, Native Bee, 0, 0
+6, Tell Us Toll, 0, 0
+6, Royal Armada, 0, 0
+6, Gotcha Moment, 0, 0
+6, Love That Girl, 0, 0
+6, Betty's Impact, 0, 0
+6, Trickemezi, 0, 0
+7, Irish Rocket, 0, 0
+7, Carpaccio, 0, 0
+7, Gathers No Stone, 0, 0
+7, Maquisa, 0, 0
+7, Hella Fast, 0, 0
+7, Ravenite, 0, 0
+7, Bubbles Time, 0, 0
+7, Perfect Good Star, 0, 0
+7, Zoodoo, 0, 0
+7, Dub Stepping, 0, 0
+8, Cobbo, 0, 0
+8, Heavenly Legend, 0, 0
+8, Silver Hammer, 0, 0
+8, Elegant Venus, 0, 0
+8, Amberinger, 0, 0
+8, Forcefilly, 0, 0
+8, Jimmyinthejungle, 0, 0
+8, Zaya, 0, 0
+8, Hot Torque Invegas, 0, 0
+8, The Kobay Train, 0, 0

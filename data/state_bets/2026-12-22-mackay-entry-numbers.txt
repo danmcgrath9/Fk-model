@@ -1,0 +1,63 @@
+1|5|Blister Sister|False|False
+1|4|Bang Bang Mcgregor|False|False
+1|7|Wings Of Fire|False|False
+1|1|Mr Strong|False|False
+1|2|Kings Ex|False|False
+2|3|Mo Spirit|False|False
+2|2|Menacing Kaiser|False|False
+2|7|Royal Prophecy|False|False
+2|1|Farnanheit|False|False
+2|9|Queen's Barics|False|False
+2|8|Flash Dream|False|False
+2|5|Metal Thief|False|False
+2|4|Long Tall James|False|False
+3|4|Sir Rocket|False|False
+3|6|Cash Artist|False|False
+3|7|Rajnish|False|False
+3|3|Johnny Dash|False|False
+3|1|Pepperdine|False|False
+4|2|Watch The Fort|False|False
+4|12|Unega Wahy'a|False|False
+4|4|Rum And Kirk|False|False
+4|1|That's Sid|False|False
+4|10|Mr Sheffield|False|False
+4|8|Playmate Pamela|False|False
+4|6|Big Barry|False|False
+4|3|Leopard Tank|False|False
+4|5|Wheeler Dealer|False|False
+4|7|Dixie Rayn|False|False
+5|4|Brazen Breccia|False|False
+5|6|She's Got Lyrics|False|False
+5|8|Boom Crusher|False|False
+5|3|Blue Allure|False|False
+5|7|Willow Capri|False|False
+5|2|Stellar Legend|False|False
+5|1|Trapeze Legend|False|False
+5|5|Ceretti|False|False
+6|9|Native Bee|False|False
+6|8|Tell Us Toll|False|False
+6|2|Royal Armada|False|False
+6|4|Gotcha Moment|False|False
+6|7|Love That Girl|False|False
+6|5|Betty's Impact|False|False
+6|3|Trickemezi|False|False
+7|9|Irish Rocket|False|False
+7|1|Carpaccio|False|False
+7|2|Gathers No Stone|False|False
+7|11|Maquisa|False|False
+7|3|Hella Fast|False|False
+7|7|Ravenite|False|False
+7|10|Bubbles Time|False|False
+7|6|Perfect Good Star|False|False
+7|4|Zoodoo|False|False
+7|5|Dub Stepping|False|False
+8|1|Cobbo|False|False
+8|2|Heavenly Legend|False|False
+8|3|Silver Hammer|False|False
+8|8|Elegant Venus|False|False
+8|7|Amberinger|False|False
+8|9|Forcefilly|False|False
+8|5|Jimmyinthejungle|False|False
+8|10|Zaya|False|False
+8|12|Hot Torque Invegas|False|False
+8|11|The Kobay Train|False|False
