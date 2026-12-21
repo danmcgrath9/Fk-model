@@ -152,7 +152,7 @@ jobs:
           [ -d bf ] && export BETFAIR_DIR="$PWD/bf"
           export WALK_GRV_RATING=yes WALK_ROUNDS_A=4000 MODEL_DIR="$PWD/greyhound/cache/model"
           export WALK_RELIABLE=yes WALK_LEAD=yes WALK_SP_WEIGHT=0.5 WALK_TRACK=yes
-          export BSP_STATE="$STATE" PRICE_STATE="$STATE" ISO_NONE=yes
+          export BSP_STATE="$STATE" PRICE_STATE="$STATE" ISO_NONE=yes CARD_NO_PRICE=yes
           export BETWATCH_DIR="$PWD/greyhound/cache/betwatch" BETWATCH_GLOB="betwatch_AU_G_*.json.gz"
           export CARDS_DIR="$PWD/greyhound/cache/cards" WALK_CACHE_DIR="$PWD/greyhound/cache/walk"
           if [ "$MODE" = "train" ]; then
