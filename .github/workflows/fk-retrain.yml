@@ -147,6 +147,7 @@ jobs:
           fi
           mkdir -p "$DEST"
           for f in all9_sm*.txt all9_rg*.txt S_hist.npy; do gzip -c "$f" > "$DEST/$f.gz"; done
+          for f in all9_tn*.txt; do [ -e "$f" ] && gzip -c "$f" > "$DEST/$f.gz"; done   # tuned extra trees (tune=yes only)
           cp cb_all9.cbm p_oof_blend9.npy S_fields.npy stage2e_*.txt stage2f_*.txt "$DEST/"
           gzip -c ds/model_ds.npz > "$DEST/model_ds.npz.gz"   # the training set p_oof_blend9 is aligned to; the day pricer (apply_stage2f) needs both
           # 21 Dec 2026: a pooled training set gzips past GitHub's 100 MB file limit (TAS 113 MB, NT 111 MB, WA 137 MB) and the

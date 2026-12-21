@@ -20,7 +20,8 @@ if _miss > 0.10 and "--allow-gaps" not in sys.argv:
              "Re-pull with benchmarks (daily pull at numBenchmarks 5) before pricing, or pass --allow-gaps to price anyway.")
 import lab
 b.D = D; lab.D = D; lab.ri0 = D["race_idx"]
-sm = [np.log(b.softmax_races(lgb.Booster(model_file=f"all9_sm{s}.txt").predict(F))) for s in range(5)]
+import tune_state   # adds a tuned folder's extra trees (all9_tn*), none in an untuned folder
+sm = [np.log(b.softmax_races(tune_state.raw_sm(F, s))) for s in range(5)]
 rg = [np.log(b.softmax_races(lgb.Booster(model_file=f"all9_rg{s}.txt").predict(F))) for s in range(5)]
 pt = b.softmax_races(0.7 * np.log(b.softmax_races(np.mean(sm, 0))) + 0.3 * np.log(b.softmax_races(np.mean(rg, 0))))
 hist = np.arange(nR)

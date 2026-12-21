@@ -7,7 +7,8 @@ Then, one state at a time (fk state inputs force-pushes one branch): the state's
 state's model folder (built once per scratch folder), and for every meeting at FINAL_FIELDS a paper sheet, the price
 files the Betfair paper tracker reads (track_rules_states.py) and a row in data/state_bets/meetings.csv.
 A meeting already in meetings.csv is left alone unless --again is given. PAPER ONLY: nothing is sent to BetMatic.
-SA's own rule is applied to its sheet: rated $10 or under, never Morphettville or Morphettville Parks.
+SA uses the same rule as the other states, Morphettville included (founder, 22 Dec 2026: "Add morphetville"; the old
+SA rule, rated $10 or under and never Morphettville, stopped paying on the SA-pool model).
 """
 import csv, datetime as dt, json, os, re, shutil, subprocess, sys, time
 from pathlib import Path
@@ -86,19 +87,12 @@ def main():
                 # 21 Dec 2026: a re-price after the market opened replaced Canterbury's sheet of record (Claudel 1.73u
                 # lost from the card). Once a meeting has an open, its sheet stays the record, --again or not.
                 out.append(f"{st} {track}: market already open, the sheet of record stays"); continue
-            if st == "SA" and track.lower().startswith("morphettville"):
-                out.append(f"{st} {track}: SA's rule leaves Morphettville out"); continue
             head = f"# {track} ({st}) {day}, {stt.get('going', 'going n/a')}, final fields; {st}'s own model; PAPER ONLY"
             r = sh(f"FK_SCRATCH={S} IN_ST={ind} bash {P}/price_state.sh {st} {mid} {pre} \"{head}\"")
             sl = S / "states/data/live_bets"; sheet = sl / f"{pre}-betmatic-preopen.csv"
             if r.returncode or not sheet.exists():
                 out.append(f"{st} {track}: pricing failed: {(r.stderr or r.stdout)[-300:]}"); continue
             rows = list(csv.DictReader(open(sheet)))
-            if st == "SA":
-                rows = [x for x in rows if float(x["our_price"]) <= 10]
-                with open(sheet, "w", newline="") as fh:
-                    w = csv.DictWriter(fh, fieldnames=list(csv.DictReader(open(sl / f"{pre}-g1-orders-all.csv")).fieldnames or rows[0].keys()) if rows else ["date"])
-                    w.writeheader(); w.writerows(rows)
             for suf in ("-betmatic-preopen.csv", "-prices.txt", "-entry-numbers.txt", "-g1-v6.json", "-g1-first-starters.json"):
                 shutil.copy(sl / f"{pre}{suf}", SB / f"{pre}{suf}")
             first = ""
