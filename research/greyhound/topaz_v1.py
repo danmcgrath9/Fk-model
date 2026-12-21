@@ -94,7 +94,12 @@ def build(d, keep_unresulted=False):
     resulted = g.won.transform("sum") == 1
     if keep_unresulted:
         resulted = resulted | g.finish.transform(lambda s: s.isna().all())
-    ok = resulted & (g.dog.transform("size") >= 4) & g.start_price.transform(lambda s: (s > 1).all())
+    priced = g.start_price.transform(lambda s: (s > 1).all())
+    if keep_unresulted and os.environ.get("CARD_NO_PRICE", "").strip().lower() in ("yes", "1", "true"):
+        # another state's card (21 Dec 2026): GRV prices Victoria's races the evening before and not SA's, and the open
+        # model prices at TAB's open, not GRV's; a race not yet run is kept without a pre-race price (p_sp blank)
+        priced = priced | g.finish.transform(lambda s: s.isna().all())
+    ok = resulted & (g.dog.transform("size") >= 4) & priced
     df = df[ok].reset_index(drop=True)
     sp = 1 / df.start_price
     df["p_sp"] = sp / sp.groupby(df.race_id).transform("sum")
