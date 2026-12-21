@@ -1,0 +1,75 @@
+1|3|Infrastructure|False|False
+1|2|Rock Silver|False|False
+1|5|Fulmine|False|False
+1|6|Lucifer's Lady|False|False
+1|1|Sweeter|False|False
+1|4|Zali's Gift|False|False
+1|7|Fabulous Maschino|False|False
+2|4|Whispering John|False|False
+2|7|Right Ripper|False|False
+2|6|Ole Sparkle|False|False
+2|3|Rolling Commander|False|False
+2|1|Juniper|False|False
+2|8|Secret Session|False|False
+2|5|Ace Queen Suited|False|False
+2|2|Eddietemple|False|False
+3|6|Optimal|False|False
+3|8|Ellovaman|False|False
+3|3|Smiling War Bandit|False|False
+3|7|Universal Talk|False|False
+3|2|Skyhigh Journey|False|False
+3|4|Time To Admire|False|False
+3|1|Quickonmyfeet|False|False
+3|5|Carrigane Boy|False|False
+4|2|Can't Catch Me|False|False
+4|8|Gingerbread Girl|False|False
+4|1|Admire Astra|False|False
+4|4|Maurice's Princess|False|False
+4|7|Acquired Taste|False|False
+4|9|Dominant Force|False|False
+4|5|Mystic Chaos|False|False
+4|6|Stern Player|False|False
+4|3|Chixfromthestix|False|False
+5|14|Let's Go Jarpo|True|False
+5|11|Invincible Ruby|False|False
+5|13|Cryptic Joy|True|False
+5|8|The King's Uncle|False|False
+5|6|God She's Sassy|False|False
+5|10|Soldier Of God|False|False
+5|3|Earth God|False|False
+5|4|Elite Beau|False|False
+5|9|Jolson Al|False|False
+5|7|Mandible Magic|False|False
+5|2|Sound Of Speed|False|False
+5|1|Rostislav|False|False
+5|5|Paint It Red|False|False
+5|12|Rockin' Serenity|False|False
+6|15|Katona|True|False
+6|9|Enticing|False|False
+6|11|Halatorion|False|False
+6|16|Let's Go Jarpo|True|False
+6|1|Prawns Eleven|False|False
+6|8|Ruler Rocket|False|False
+6|5|Scream|False|False
+6|13|Zouboltz|True|False
+6|4|Brave Spirit|False|False
+6|10|Excelindeed|False|False
+6|2|Shmoov Moova|False|False
+6|3|Sherpa Express|False|False
+6|6|Do I Feel Lucky|False|False
+6|7|Belaura Star|False|False
+6|12|Bookends|False|False
+6|14|Extronize|True|False
+7|5|Desert Edge|False|False
+7|11|Jackpot Bingo|False|False
+7|4|Bondi Express|False|False
+7|9|Spiritart|False|False
+7|10|You Can Call Me Al|False|False
+7|6|Pure Obsession|False|False
+7|7|Showlas|False|False
+7|13|Opal Tango|False|False
+7|12|Aurora Queen|False|False
+7|8|The Nun|False|False
+7|2|Arizona Sky|False|False
+7|1|Sister Mary|False|False
+7|3|Buster's Babe|False|False
