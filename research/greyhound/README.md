@@ -10335,6 +10335,154 @@ What it shows:
 - **The model's edge is at TAB's first price**, hours before the off, where Test 117 has it at +14.2% a unit by BSP's
   own measure. By the jump the exchange has it all.
 
+### The same test on SA, WA and Tasmania (gh topaz runs 50748441639, 50748458550 and 50748477168)
+
+Each state's own fit from Test 113, the same 288 cells. Betfair matches about as much a race there as in Victoria (a
+median $7,555, $8,643 and $9,523 before the off).
+
+| state | runners | races | BSP blended with our price: our weight, fitted on each half | blend less BSP, winner log loss, each half scored | cells passed | best t |
+|---|---|---|---|---|---|---|
+| VIC | 119,339 | 17,145 | 0.026 / -0.098 | +0.0002 / +0.0008 | 9 | +1.0 |
+| SA | 41,053 | 7,207 | 0.080 / 0.053 | -0.0001 / -0.0001 | 15 | +1.9 |
+| WA | 24,641 | 3,549 | 0.172 / -0.082 | +0.0013 / +0.0011 | 24 | +2.5 |
+| TAS | 11,316 | 1,619 | 0.169 / 0.311 | -0.0023 / +0.0028 | 13 | +2.0 |
+
+The founder's lay (BSP at least 1.6x our price, under $15), per unit after commission in the two halves:
+
+- VIC -17.6% / -4.2% on 1,862 / 2,050 lays (A/E 1.104 / 0.971, t -2.2)
+- SA -10.6% / -26.4% on 892 / 727 lays (A/E 1.085 / 1.151, t -2.4)
+- WA -14.3% / +19.1% on 380 / 357 lays (A/E 1.054 / 0.745, t +0.2)
+- TAS +11.1% / -27.0% on 198 / 173 lays (A/E 0.849 / 1.263, t -0.5)
+
+- **No rule passes in more than one state by more than luck.** 57 cells passed somewhere; three passed in two states
+  or more, each at a t of 2.2 or less, and one of the three is the far back order below.
+- **WA's lay of TAB's drifters is one state's luck.** Laying a dog whose TAB price has drifted 1.2x or more, at BSP
+  under $15, made +12.4% and +6.8% in WA's halves (t +2.4, and more at 1.4x and 1.6x). The same lay loses in Victoria
+  on five times the bets (-7.0% and -5.2%), in SA and in Tasmania, and in WA itself it loses at $15 to $40.
+- **The one family ahead in all four states** is a back order resting well above our price on a dog we rate short
+  (the order at 1.5x or 2x our price, its price under $6). Test 120 takes it apart.
+
+## Test 119: everything known at the jump, fitted (21 Dec 2026, gh topaz runs 50749102463 and 50749119281, `topaz_round94.py`)
+
+The founder, on Test 118: "did you test everything". Test 118 tried hand rules one condition at a time. This hands one
+fitted model everything known at the jump at once (BSP, our price, TAB's first and last price, Betfair's average
+matched price, the highest and lowest price matched, and the money) and lets it find the rule. Two models: a blend (a
+conditional logit, the race softmax of weighted logs) and a boosted model that starts from BSP and learns what is left.
+Each is fitted on one half and bet on the other, both ways round, so every bet is out of sample. "Before the jump"
+leaves BSP out, decides on the average matched price and is paid at BSP. Then two-condition hand rules, and the open
+model's TAB bets laid off at BSP. 216 cells a state. Victoria and SA.
+
+| state, scored half | BSP | the blend at the jump | the boosted model at the jump | the average matched price | the blend before the jump |
+|---|---|---|---|---|---|
+| VIC, Feb 2026 on | 1.4619 | 1.4620 | 1.4619 (0 rounds) | 1.4664 | 1.4659 |
+| VIC, Feb 2025 to Jan 2026 | 1.4817 | 1.4819 | 1.4817 (0 rounds) | 1.4837 | 1.4837 |
+| SA, Feb 2026 on | 1.2376 | 1.2380 | 1.2373 (25 rounds) | 1.2393 | 1.2396 |
+| SA, Feb 2025 to Jan 2026 | 1.3058 | 1.3043 | 1.3058 (0 rounds) | 1.3076 | 1.3056 |
+
+(Winner log loss; lower is better.)
+
+- **In Victoria nothing beats BSP alone.** The blend is worse than BSP both ways round, and the boosted model, free to
+  use every ratio, the money, the box, the distance and the track, chose 0 rounds both times: the price alone. 7 of
+  216 cells passed, the best t +1.5.
+- **In SA there is a lean and it is not enough.** The blend puts weight on our price in both halves (+0.35 and +0.15)
+  and takes it off TAB's first price (-0.48 and -0.20), and it beats BSP one way round (1.3043 against 1.3058) and not
+  the other. Backing at BSP where it sees any edge made +19.6% in the first half and +1.8% in the second (3,356 bets
+  under $15, t +2.0): the half that was bet forward in time made nothing to speak of. 13 of 216 passed, the best t
+  +2.0.
+- **The two-condition rules add nothing.** The founder's lay with a TAB drift as well: -20.6% and -1.5% in Victoria
+  under $15. Our top pick when it is not the BSP favourite: -7.5% and -8.1% backed. Thin races are no softer: the 1.2x
+  back in the thin third of races by money lost 11.2% and 15.7%.
+
+### The open model's TAB bets laid off at BSP
+
+A lay at BSP sized so the profit is the same whether the dog wins or loses, 8% commission on the lay's winnings.
+Units are the card's (1.87% of the bank).
+
+Victoria:
+
+| which bets are laid off | bets | laid off | all run: realised units / corrected BSP says / luck SD | with the lay-off: realised / says / luck SD | says, 1st / 2nd half |
+|---|---|---|---|---|---|
+| none | 2,339 | 0 | +217.3 / +333.0 / 79.0 | +217.3 / +333.0 / 79.0 | +176.0 / +157.0 |
+| all of them | 2,339 | 2,339 | +217.3 / +333.0 / 79.0 | +233.4 / +233.4 / 0.0 | +119.5 / +113.9 |
+| price paid at least 1.1x BSP (firmed) | 2,339 | 1,035 | +217.3 / +333.0 / 79.0 | +312.9 / +280.1 / 47.3 | +148.3 / +131.8 |
+| price paid at least 1.2x BSP (firmed) | 2,339 | 738 | +217.3 / +333.0 / 79.0 | +302.5 / +291.9 / 53.2 | +154.4 / +137.5 |
+| price paid at least 1.3x BSP (firmed) | 2,339 | 527 | +217.3 / +333.0 / 79.0 | +301.7 / +300.9 / 57.8 | +159.0 / +141.9 |
+| price paid at least 1.5x BSP (firmed) | 2,339 | 259 | +217.3 / +333.0 / 79.0 | +329.3 / +314.1 / 64.9 | +166.3 / +147.7 |
+| BSP at least 1.1x the price paid (drifted) | 2,339 | 657 | +217.3 / +333.0 / 79.0 | +188.1 / +312.4 / 72.0 | +162.5 / +149.9 |
+| BSP at least 1.3x the price paid (drifted) | 2,339 | 298 | +217.3 / +333.0 / 79.0 | +182.7 / +325.1 / 76.0 | +170.2 / +154.9 |
+
+SA:
+
+| which bets are laid off | bets | laid off | all run: realised units / corrected BSP says / luck SD | with the lay-off: realised / says / luck SD | says, 1st / 2nd half |
+|---|---|---|---|---|---|
+| none | 1,389 | 0 | +300.8 / +216.5 / 56.2 | +300.8 / +216.5 / 56.2 | +74.4 / +142.1 |
+| all of them | 1,389 | 1,389 | +300.8 / +216.5 / 56.2 | +136.8 / +136.8 / 0.0 | +35.7 / +101.1 |
+| price paid at least 1.1x BSP (firmed) | 1,389 | 617 | +300.8 / +216.5 / 56.2 | +268.4 / +177.7 / 36.7 | +56.8 / +120.9 |
+| price paid at least 1.2x BSP (firmed) | 1,389 | 390 | +300.8 / +216.5 / 56.2 | +273.4 / +190.8 / 42.8 | +62.6 / +128.3 |
+| price paid at least 1.3x BSP (firmed) | 1,389 | 251 | +300.8 / +216.5 / 56.2 | +283.0 / +198.9 / 46.6 | +66.9 / +132.0 |
+| price paid at least 1.5x BSP (firmed) | 1,389 | 121 | +300.8 / +216.5 / 56.2 | +279.8 / +207.2 / 50.2 | +70.3 / +136.9 |
+| BSP at least 1.1x the price paid (drifted) | 1,389 | 324 | +300.8 / +216.5 / 56.2 | +256.1 / +201.6 / 51.5 | +66.2 / +135.4 |
+| BSP at least 1.3x the price paid (drifted) | 1,389 | 141 | +300.8 / +216.5 / 56.2 | +266.8 / +210.8 / 54.6 | +71.4 / +139.4 |
+
+- **Laying everything off locks +233.4 units in Victoria with no luck left in it**, against +333.0 that BSP says the
+  bets are worth run to the line: 70% of the edge, for certain. In SA +136.8 against +216.5 (63%).
+- It costs the commission, a third of the edge. Laying off only what has firmed 1.5x keeps +314.1 of the +333.0 and
+  takes the luck from 79.0 units to 64.9.
+- A lay that size has to fit in the BSP pool: Betfair matches a median $296 a runner at BSP in Victoria, so it holds
+  at $50 a unit and not far beyond.
+- **Decision:** none taken. Nothing is laid off without the founder's word.
+
+## Test 120: the back order far above our price on the dogs we rate short, sized (21 Dec 2026, gh topaz runs 50751049332, 50751067678, 50751085550 and 50751102796, `topaz_round95.py`)
+
+The one Test 118 family ahead in all four states. A back order rests on Betfair at k x our price and counts as filled
+when the highest price matched before the off reached it; it is paid at the order's price, less 8% on a win. This cuts
+it by our price. It is the same data as Test 118, cut finer after seeing it, so it sizes the rule and proves nothing
+new.
+
+The order at 1.5x our price, by state, the two halves:
+
+| our price | state | fills (1st / 2nd) | after 8% commission, per unit (1st / 2nd) | t | corrected BSP says, per unit (1st / 2nd) |
+|---|---|---|---|---|---|
+| under $2 | VIC | 126 / 169 | +39.3% / +21.7% | +4.0 | +15.6% / +18.3% |
+| under $2 | SA | 124 / 125 | +24.3% / +12.0% | +2.3 | +11.2% / +16.3% |
+| under $2 | WA | 49 / 51 | -11.7% / +15.5% | +0.2 | +5.6% / +16.1% |
+| under $2 | TAS | 54 / 57 | +38.3% / +17.6% | +2.5 | +11.8% / +26.7% |
+| $2 to $3 | VIC | 745 / 822 | +5.1% / +3.2% | +1.0 | +4.0% / +9.4% |
+| $2 to $3 | SA | 416 / 349 | +13.4% / +13.5% | +2.3 | +1.5% / +3.9% |
+| $2 to $3 | WA | 185 / 168 | +7.4% / -11.9% | -0.2 | +1.4% / +6.5% |
+| $2 to $3 | TAS | 95 / 84 | +0.7% / +8.7% | +0.4 | +3.1% / +4.7% |
+| $3 to $4 | VIC | 1,092 / 1,037 | -0.4% / -5.2% | -0.7 | +1.6% / -0.2% |
+| $3 to $4 | SA | 488 / 396 | +4.8% / -6.7% | -0.1 | -4.2% / -6.8% |
+| $3 to $4 | WA | 199 / 193 | +9.9% / +0.5% | +0.5 | -4.6% / -0.6% |
+| $3 to $4 | TAS | 118 / 84 | +15.7% / -15.0% | +0.2 | -2.8% / -4.3% |
+
+The order at 2x our price, our price under $3:
+
+| state | fills | a month | winners / BSP's count | after 8% commission, per unit | corrected BSP says, per unit | BSP ended at or over the order's price | ceiling on the money at the order's price, median |
+|---|---|---|---|---|---|---|---|
+| VIC | 327 | 15.3 | 86 / 88.8 | +16.7% | +22.4% | 28% | $915 |
+| SA | 168 | 7.9 | 54 / 41.9 | +43.6% | +10.7% | 38% | $863 |
+| WA | 73 | 3.4 | 19 / 19.1 | +15.6% | +13.8% | 30% | $934 |
+| TAS | 46 | 2.2 | 20 / 14.7 | +68.0% | +30.2% | 28% | $1,003 |
+
+What it shows:
+- **The shorter we rate the dog, the better the order does.** On dogs we rate under $2, the order at 1.5x our price
+  filled 755 times in the four states over 21 months (35 a month), made +21.7% a bet after commission, ahead in seven
+  of eight state-halves, and the corrected BSP says the price taken was worth +15.6% (ahead in all eight, 5.6% to
+  26.7%). At $2 to $3: 2,864 fills, +5.9% realised, +5.1% by BSP. At $3 to $4 it is gone.
+- **It is a price, not a pick.** At 2x, the filled dogs win about what BSP says in Victoria and WA (0.97 and 1.00 of
+  its count; SA and Tasmania ran above it on 168 and 46 fills). The money is in the price: when a dog the open model rates a short favourite trades on Betfair at half as
+  much again, the price mostly comes back in before the off. Where BSP ends at or over the order (about three fills in
+  ten) the order was wrong and BSP says it lost 19% to 27%.
+- **The files cannot say two things, and both decide it.** When the high price traded: our price exists only after
+  TAB opens, and a trade the night before could not have been ours. And how much: the ceiling on the money matched at
+  or over the order's price is a median of about $900 a fill, under $100 on 0 to 3% of fills, but a ceiling is the
+  most it can have been, not what it was.
+- **Size, at best:** at $50 a fill, every fill real and whole, BSP's measure is about +$276 a month on the dogs under
+  $2 and +$342 on the $2 to $3 dogs across the four states.
+- **Next, on the founder's word only:** record the live Betfair book for these dogs from TAB's open (a paper run), or
+  rest small real orders. Either needs an API key, added as an Actions secret. Nothing is placed without his OK.
+
 ## The band sheet, live: BetMatic orders for TAB's open, set the night before (20 Nov 2026, `topaz_sheet.py`, `gh-betmatic-sheet.yml`)
 
 Founder, on 20 Nov: "We need to create like a betmatic sheet to bet before open". This puts Test 101's sheet on the
