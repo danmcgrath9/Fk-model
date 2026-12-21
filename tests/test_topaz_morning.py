@@ -302,3 +302,16 @@ def test_a_second_read_keeps_the_bets_made_and_adds_only_new_dogs():
     made = {"model": M.BEST, "venue": "Mandurah", "race_no": "1", "dog": "A", "placed": True, "tab_open": 2.8}
     again = [{**made, "placed": False}, {**made, "dog": "B"}, {**made, "race_no": "4"}]
     assert M.new_bets(again, [made]) == again[1:]
+
+
+def test_a_missed_bet_is_followed_at_tabs_first_price_and_stays_out_of_the_record():
+    r = race("a", [[[4.2, "2026-12-21T20:12:00Z"]], [[2.0, "2026-12-21T20:12:00Z"]]])
+    r["results"] = [[r["runners"][0]["number"]]]
+    miss = {"model": M.BLEND, "day": "2026-12-22", "bw_race": "a", "number": r["runners"][0]["number"], "tab_open": 4.2,
+            "tab_at_detect": 3.9, "placed": False}
+    out = M.settle_missed([miss, {**miss, "placed": True}], [r])
+    # $4.20 with nothing scratched: a win makes 3.20 for the unit
+    assert out[0]["open_won"] is True and out[0]["open_profit"] == 3.2 and "settled" not in out[0]
+    assert "open_won" not in out[1]
+    assert M.missed_line(out).endswith("+3.20 units, 1 won") and "0 placed" in M.summary([out[0]])
+    assert M.settle_missed([miss], [{**r, "results": None}]) == [miss]           # no result yet: left for the next time
