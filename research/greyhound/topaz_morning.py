@@ -245,6 +245,47 @@ def settle(rows: list, races: list) -> list:
     return out
 
 
+def add_bsp(ledger: list, bf_dir: str) -> list:
+    """Betfair's starting price on each settled bet that has none yet (21 Dec 2026, founder: "add the Betfair SP
+    column to the tracker"), from Betfair's free monthly ANZ files in BETFAIR_DIR, matched on the day and the dog's
+    name within MORNING_LOCATIONS' states. A name twice in one day is left without a price, never guessed. Betfair
+    publishes a month's file early the next month, so a day carries its BSP from then on; once kept it stays."""
+    want = [b for b in ledger if b.get("placed") and b.get("settled") and not b.get("refund") and not b.get("bsp")]
+    if not want or not bf_dir or not os.path.isdir(bf_dir):
+        return ledger
+    try:
+        import gbm_v0
+        bf = gbm_v0.load(bf_dir)
+    except Exception as e:                               # no file published for these months yet
+        print(f"Betfair SP: no file read ({type(e).__name__})")
+        return ledger
+    bf = bf[bf.STATE_CODE.isin(locations()) & (bf.WIN_BSP > 1)]
+    bf = bf.assign(day=bf.date.dt.strftime("%Y-%m-%d"), dn=bf.dog)
+    bf = bf[bf.day.isin({b["day"] for b in want})].drop_duplicates(["day", "dn"], keep=False)
+    price = {(d, n): float(v) for d, n, v in zip(bf.day, bf.dn, bf.WIN_BSP)}
+    ids = {id(b) for b in want}
+    names = T.norm([b.get("dog") for b in ledger])
+    out = [{**b, "bsp": price[(b["day"], n)]} if id(b) in ids and (b["day"], n) in price else b
+           for b, n in zip(ledger, names)]
+    print(f"Betfair SP: {sum(1 for b in out if b.get('bsp')) - sum(1 for b in ledger if b.get('bsp'))} more bets "
+          f"carry it, {sum(1 for b in out if b.get('bsp'))} in all ({len(want)} settled bets were without one)")
+    return out
+
+
+def bsp_clause(st: list, stake: list) -> str:
+    """What Betfair's starting price says the settled bets were worth against what they made, in units: a bet taken at
+    paid against a BSP of s is worth paid / s - 1 a unit if the BSP is the dog's true chance. Wins and losses take
+    months to settle the edge; this settles it on the day."""
+    have = [(b, u) for b, u in zip(st, stake) if b.get("bsp")]
+    if not have:
+        return ""
+    says = sum((float(b["paid"]) / float(b["bsp"]) - 1) * u for b, u in have)
+    made = sum(b["profit"] * u for b, u in have)
+    longer = sum(float(b["paid"]) > float(b["bsp"]) for b, _ in have)
+    return (f"; Betfair SP on {len(have)}: it says {says:+.2f} units, made {made:+.2f}, {longer} of {len(have)} paid "
+            f"more than BSP")
+
+
 def by_model(rows: list) -> str:
     """Each model's summary on one line ('corrected blend' for rows from before the best model)."""
     models = sorted({b.get("model", BLEND) for b in rows}, key=lambda m: (m != BEST, m))
@@ -274,7 +315,7 @@ def summary(rows: list) -> str:
     return (f"{len(rows)} bets seen, {len(placed)} placed ({len(rows) - len(placed)} missed: {missed}), {len(st)} settled"
             + (f" ({refunded} refunded: the dog was scratched after the bet)" if refunded else "")
             + f", {sum(b['won'] for b in st)} won, {units:+.2f} units on "
-            f"{staked:.2f} staked ({units / staked if staked else 0:+.1%}){beat}" if st else
+            f"{staked:.2f} staked ({units / staked if staked else 0:+.1%}){beat}{bsp_clause(st, stake)}" if st else
             f"{len(rows)} bets seen, {len(placed)} placed" + (f" ({early} missed: {why_early})" if early else "")
             + ", none settled yet")
 
@@ -421,6 +462,7 @@ def run_watch(day: str, cards, bst, meta, watch_today: bool = True) -> int:
         mine = [b for b in ledger if b["day"] == d]
         rest = [b for b in ledger if b["day"] != d]
         ledger = rest + refund_scratched(mine, races)
+    ledger = add_bsp(ledger, os.environ.get("BETFAIR_DIR", ""))
     for d in sorted({b["day"] for b in ledger})[-14:]:
         print(f"{d}: " + by_model([b for b in ledger if b["day"] == d]))
     if ledger:

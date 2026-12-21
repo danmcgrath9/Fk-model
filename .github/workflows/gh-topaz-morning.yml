@@ -82,9 +82,22 @@ jobs:
           key: topaz-morning-${{ github.run_id }}
           restore-keys: topaz-morning-
 
+      # 21 Dec 2026, founder: "add the Betfair SP column to the tracker". Betfair's free monthly ANZ file (terms read
+      # 25 Oct 2026, research/greyhound/README.md) for this month and the last two, so each settled bet carries its
+      # BSP once Betfair publishes that month (early the next month). Used here only; the log prints file sizes.
+      - name: Betfair's free ANZ greyhound files (BSP for the settled bets)
+        run: |
+          mkdir -p bf
+          for k in 0 1 2; do
+            f="ANZ_Greyhounds_$(TZ=Australia/Melbourne date -d "$(TZ=Australia/Melbourne date +%Y-%m-15) -$k month" +%Y_%m).csv"
+            curl -fsSL --retry 3 -o "bf/$f" "https://betfair-datascientists.github.io/data/assets/$f" 2>/dev/null \
+              && echo "$f $(stat -c %s "bf/$f") bytes" || { rm -f "bf/$f"; echo "not published: $f"; }
+          done
+
       - name: The corrected blend at TAB's open (counts and units; the bets sealed)
         run: |
           set -o pipefail
+          if [ -n "$(ls bf 2>/dev/null)" ]; then export BETFAIR_DIR="$PWD/bf"; fi
           export CARDS_DIR="$PWD/greyhound/cache/cards" MODEL_DIR="$PWD/greyhound/cache/model" \
                  MORNING_DIR="$PWD/greyhound/cache/morning" BETWATCH_DIR="$PWD/greyhound/cache/betwatch"
           export MORNING_DAY="${{ github.event.inputs.day }}" MORNING_MODE="${{ github.event.inputs.mode || 'watch' }}"
