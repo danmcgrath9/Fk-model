@@ -42,6 +42,66 @@
    ]
   },
   {
+   "name": "Ipswich (QLD)",
+   "note": "",
+   "bets": [
+    {
+     "race": 3,
+     "time": "1:38PM",
+     "horse": "Bomb Perignon",
+     "price": "$11",
+     "units": "1.34u",
+     "rated": "$7.46"
+    },
+    {
+     "race": 5,
+     "time": "2:48PM",
+     "horse": "Kick On Command",
+     "price": "$31",
+     "units": "0.78u",
+     "rated": "$14"
+    },
+    {
+     "race": 5,
+     "time": "2:48PM",
+     "horse": "Shedrivesabentley",
+     "price": "$31",
+     "units": "0.73u",
+     "rated": "$14.84"
+    }
+   ]
+  },
+  {
+   "name": "Ascot (WA)",
+   "note": "",
+   "bets": [
+    {
+     "race": 3,
+     "time": "3:20PM",
+     "horse": "Skyhigh Journey",
+     "price": "$7.50",
+     "units": "1.76u",
+     "rated": "$5.26"
+    },
+    {
+     "race": 3,
+     "time": "3:20PM",
+     "horse": "Universal Talk",
+     "price": "$15",
+     "units": "0.89u",
+     "rated": "$9.56"
+    },
+    {
+     "race": 5,
+     "time": "4:20PM",
+     "horse": "Rostislav",
+     "price": "$4.60",
+     "units": "6.05u",
+     "rated": "$2.30"
+    }
+   ]
+  },
+  {
    "name": "Wangaratta",
    "note": "",
    "bets": [
@@ -65,9 +125,23 @@
      "race": 9,
      "time": "",
      "horse": "Queue Jumper",
-     "price": "$24.50",
+     "price": "$23",
      "units": "0.55u",
      "rated": "$14.74"
+    }
+   ]
+  },
+  {
+   "name": "Sandown",
+   "note": "",
+   "bets": [
+    {
+     "race": 3,
+     "time": "",
+     "horse": "Monumentum",
+     "price": "$11",
+     "units": "0.69u",
+     "rated": "$6.69"
     }
    ]
   }

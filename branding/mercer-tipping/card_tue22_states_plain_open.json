@@ -4,6 +4,20 @@
  "brand": false,
  "meetings": [
   {
+   "name": "Mackay (QLD)",
+   "note": "",
+   "bets": [
+    {
+     "race": 7,
+     "time": "4:45PM",
+     "horse": "Carpaccio",
+     "price": "$4.40",
+     "units": "3.00u",
+     "rated": "$3.42"
+    }
+   ]
+  },
+  {
    "name": "Orange (NSW)",
    "note": "",
    "bets": [
@@ -70,20 +84,6 @@
      "price": "$15",
      "units": "0.86u",
      "rated": "$9.80"
-    }
-   ]
-  },
-  {
-   "name": "Mackay (QLD)",
-   "note": "",
-   "bets": [
-    {
-     "race": 7,
-     "time": "5:45PM",
-     "horse": "Carpaccio",
-     "price": "$4.40",
-     "units": "3.00u",
-     "rated": "$3.42"
     }
    ]
   }
