@@ -89,13 +89,25 @@ jobs:
           path: rq-cache
           key: rq-sectionals-day-${{ steps.day.outputs.d }}
 
+      # Tasracing's sectionals (Test 15, 22 Dec 2026): the private repository danmcgrath9/harness-data, Tasracing's
+      # permission for personal modelling only. Onto the runner only, with the read-only HARNESS_DATA_TOKEN secret. If it
+      # cannot be read, the picks run without it (Tasmania priced as before) rather than not at all.
+      - name: Tasracing's sectionals (private repository, personal use)
+        uses: actions/checkout@v4
+        continue-on-error: true
+        with:
+          repository: danmcgrath9/harness-data
+          token: ${{ secrets.HARNESS_DATA_TOKEN }}
+          path: tas-data
+          sparse-checkout: data
+
       - name: Today's picks (counts in the clear; the picks sealed)
         id: picks
         run: |
           set -o pipefail
           ORD=""; [ "$BET" != "off" ] && ORD="$RUNNER_TEMP/orders.csv"
           python research/harness/bw_live.py betwatch-cache/Harness --pub "$(cat research/harness/live_pub.b64)" \
-            --rq rq-cache ${ORD:+--orders "$ORD"}
+            --rq rq-cache $( [ -f tas-data/data/runners.csv ] && echo --tas tas-data ) ${ORD:+--orders "$ORD"}
           if [ -n "$ORD" ] && [ -f "$ORD" ]; then
             echo "n_orders=$(( $(wc -l < "$ORD") - 1 ))" >> "$GITHUB_OUTPUT"
             echo "orders=$(openssl enc -aes-256-cbc -pbkdf2 -salt -pass env:BETWATCH_API_KEY -in "$ORD" | base64 -w0)" >> "$GITHUB_OUTPUT"

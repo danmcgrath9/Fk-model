@@ -128,6 +128,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("cache"); ap.add_argument("--pub", required=True); ap.add_argument("--day", default="")
     ap.add_argument("--rq", default="", help="Racing Queensland sectional files (rq_sectionals.py pull); blank = none")
+    ap.add_argument("--tas", default="", help="Tasracing's sectionals: a checkout of danmcgrath9/harness-data (tas_join.py; "
+                    "Tasracing's permission, personal modelling only); blank = none. Test 15")
     ap.add_argument("--orders", default="", help="also write today's picks as a BetMatic order file (betmatic/betmatic_send.py "
                     "send): one Fixed Win row per pick, minimum odds = a 10% edge. Never printed; blank = none")
     a = ap.parse_args()
@@ -146,14 +148,18 @@ def main():
     bw.loc[is_today, "tab_last"] = bw.loc[is_today, "tab_last"].fillna(now_px[is_today])
     df = frame(bw, today)
     feats = FEATS
-    if a.rq:
+    if a.rq or a.tas:
         from rq_join import load_dir, run_features, attach, add_vs, SECT_ALL
-        runs = run_features(load_dir(a.rq))
+        parts = [load_dir(a.rq)] if a.rq else []
+        if a.tas:
+            from tas_join import load_tas
+            parts.append(load_tas(a.tas))
+        runs = run_features(pd.concat(parts, ignore_index=True))
         df = add_vs(attach(df, runs, today))
         feats = FEATS + SECT_ALL
         # a race is priced "with sectionals" when it is at one of RQ's tracks (today) or RQ timed it (raced)
         df["qld"] = df.rq_track & (df.today | df.groupby("race").sec_runs.transform(lambda s: s.notna().any()))
-        print(f"sectionals: RQ to {runs.date.max():%Y-%m-%d}; today's runners at RQ tracks "
+        print(f"sectionals: to {runs.date.max():%Y-%m-%d}; today's runners at timed tracks (QLD, TAS) "
               f"{int((df.today & df.qld).sum())}, of them with an earlier sectional run "
               f"{int((df.today & df.qld & (df.sec_runs > 0)).sum())}")
     else:
