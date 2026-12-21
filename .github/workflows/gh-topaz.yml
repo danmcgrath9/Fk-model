@@ -323,40 +323,69 @@ jobs:
           done
           [ -n "$rest" ] && echo "only three other states are read; ignored: $rest" || true
           echo "other states: ${also:-none}"
+      # A cache restores only to the path it was saved from (the path is part of its version), so each other state's
+      # pull is restored at greyhound/cache/topaz and moved aside, with this run's own pull set aside meanwhile (21 Dec
+      # 2026: restored at topaz_also1, Victoria's was "not found" and the combined walk ran on SA alone).
+      - name: Set this run's pull aside while the other states' are restored
+        if: github.event.inputs.mode == 'run' && steps.topazalso.outputs.s1 != ''
+        run: mv greyhound/cache/topaz greyhound/cache/topaz_main
       - name: Restore another state's pull (1)
         if: github.event.inputs.mode == 'run' && steps.topazalso.outputs.s1 != ''
         uses: actions/cache/restore@v4
         with:
-          path: greyhound/cache/topaz_also1
+          path: greyhound/cache/topaz
           key: topaz-${{ steps.topazalso.outputs.s1 }}-${{ github.run_id }}
           restore-keys: topaz-${{ steps.topazalso.outputs.s1 }}-
+      - name: Set another state's pull aside (1)
+        if: github.event.inputs.mode == 'run' && steps.topazalso.outputs.s1 != ''
+        run: |
+          if [ -d greyhound/cache/topaz ]; then mv greyhound/cache/topaz greyhound/cache/topaz_also1; \
+            echo "${{ steps.topazalso.outputs.s1 }}: $(ls greyhound/cache/topaz_also1 | wc -l) files"; \
+          else echo "${{ steps.topazalso.outputs.s1 }}: no saved pull found"; fi
       - name: Restore another state's pull (2)
         if: github.event.inputs.mode == 'run' && steps.topazalso.outputs.s2 != ''
         uses: actions/cache/restore@v4
         with:
-          path: greyhound/cache/topaz_also2
+          path: greyhound/cache/topaz
           key: topaz-${{ steps.topazalso.outputs.s2 }}-${{ github.run_id }}
           restore-keys: topaz-${{ steps.topazalso.outputs.s2 }}-
+      - name: Set another state's pull aside (2)
+        if: github.event.inputs.mode == 'run' && steps.topazalso.outputs.s2 != ''
+        run: |
+          if [ -d greyhound/cache/topaz ]; then mv greyhound/cache/topaz greyhound/cache/topaz_also2; \
+            echo "${{ steps.topazalso.outputs.s2 }}: $(ls greyhound/cache/topaz_also2 | wc -l) files"; \
+          else echo "${{ steps.topazalso.outputs.s2 }}: no saved pull found"; fi
       - name: Restore another state's pull (3)
         if: github.event.inputs.mode == 'run' && steps.topazalso.outputs.s3 != ''
         uses: actions/cache/restore@v4
         with:
-          path: greyhound/cache/topaz_also3
+          path: greyhound/cache/topaz
           key: topaz-${{ steps.topazalso.outputs.s3 }}-${{ github.run_id }}
           restore-keys: topaz-${{ steps.topazalso.outputs.s3 }}-
+      - name: Set another state's pull aside (3)
+        if: github.event.inputs.mode == 'run' && steps.topazalso.outputs.s3 != ''
+        run: |
+          if [ -d greyhound/cache/topaz ]; then mv greyhound/cache/topaz greyhound/cache/topaz_also3; \
+            echo "${{ steps.topazalso.outputs.s3 }}: $(ls greyhound/cache/topaz_also3 | wc -l) files"; \
+          else echo "${{ steps.topazalso.outputs.s3 }}: no saved pull found"; fi
       - name: Add the other states' files beside this run's (for the scripts only)
         if: github.event.inputs.mode == 'run' && steps.topazalso.outputs.s1 != ''
         run: |
+          rm -rf greyhound/cache/topaz
+          mv greyhound/cache/topaz_main greyhound/cache/topaz
           for dd in greyhound/cache/topaz_also1 greyhound/cache/topaz_also2 greyhound/cache/topaz_also3; do
             [ -d "$dd" ] || continue
             n=0
             for f in "$dd"/*.json.gz; do
               [ -e "$f" ] || continue
               b=$(basename "$f")
+              # the same months as this run's own pull (the from input): Victoria's nightly cache goes back to 2013
+              m=$(echo "$b" | grep -oE '[0-9]{4}-[0-9]{2}' | head -1)
+              [ -n "$m" ] && [[ "$m" < "${{ github.event.inputs.from }}" ]] && continue
               [ -e "greyhound/cache/topaz/$b" ] || { mv "$f" "greyhound/cache/topaz/$b"; n=$((n + 1)); }
             done
             rm -rf "$dd"
-            echo "$dd: $n files added"
+            echo "$dd: $n files added (from ${{ github.event.inputs.from }})"
           done
       - name: Run the scripts (results only; the data is not kept)
         if: github.event.inputs.mode == 'run' && steps.pullrun.outputs.complete == 'yes' && (github.event.inputs.trials != 'yes' || steps.pulltrials.outputs.complete == 'yes') && (github.event.inputs.races != 'yes' || steps.pullraces.outputs.complete == 'yes')
