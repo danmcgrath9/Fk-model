@@ -1,0 +1,202 @@
+"""Round 96 (Test 123): where the open model's remaining distance to BSP sits (21 Dec 2026).
+
+Founder: "It's crazy we can't get closer to bsp with all this data", then "Go". The open model closes about 39% of TAB's
+first book's distance to the corrected BSP in Victoria (Test 115). This round does not try to close more; it splits
+what is left, so the next test aims at the part that can be closed. Stated before the run:
+
+  1. The distance is round 64's: the mean over races of sum q log(q / p), q the corrected BSP's chances, in
+     thousandths. It adds up over races, so each group of races gets its share of the whole, for TAB's first book and
+     for the open model, and how much of TAB's distance the model closes inside the group.
+  2. Race groups: dogs scratched after TAB opened (0, 1, 2 or more; the headline figure uses only the races with none),
+     field size, the hour of the jump in Melbourne (TAB opens about 7:25am in every state, Test 112, so the hour is
+     the time the market had after our price), Betfair's money on the race (fifths; BSP in a thin market is a noisy
+     answer, and that part of the distance is the answer's noise, not our error), and how strong BSP's favourite is.
+  3. Runner groups: the distance split over each runner's BSP price band, and over how far BSP moved from our price
+     (much shorter, near, much longer). A runner's part is q log(q / p) - q + p: never negative, and the parts of a
+     race add up to its distance.
+  4. The test of whether the late money knows something: runners grouped by BSP's price against ours. In each group,
+     winners against our chances' count and against BSP's. If the dogs BSP backed hard win as BSP says and more than we
+     say, the money carried information we did not have (and cannot have at 7:25am unless we find its source). If
+     they win as we say, BSP was noise there and the distance overstates our error.
+
+    ROUND96_FIT=r91_VIC  WALK_CACHE_USE / WALK_ISO_USE = the walk the fit was saved on
+    python research/greyhound/topaz_round96.py DIR LABEL
+
+Counts, sums and rates only: no race, dog or price is printed.
+"""
+from __future__ import annotations
+
+import os
+import sys
+import time
+
+import numpy as np
+import pandas as pd
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
+
+import topaz_round12 as R12       # noqa: E402
+import topaz_round64 as R64       # noqa: E402
+import topaz_round67 as R67       # noqa: E402
+import topaz_round93 as R93       # noqa: E402
+
+MEL = "Australia/Melbourne"
+
+
+def race_norm(v: np.ndarray, race: np.ndarray) -> np.ndarray:
+    s = pd.Series(v).groupby(race).transform("sum").values
+    with np.errstate(divide="ignore", invalid="ignore"):
+        return v / s
+
+
+def table(title: str, key: np.ndarray, race: np.ndarray, kt: np.ndarray, kp: np.ndarray, order=None,
+          min_races: int = 100) -> None:
+    """Race groups: key is constant within a race; kt and kp are the races' distances (TAB, model), indexed by race."""
+    df = pd.DataFrame({"race": race, "key": key}).drop_duplicates("race").set_index("race")
+    df["kt"], df["kp"] = kt.reindex(df.index).values, kp.reindex(df.index).values
+    n_all, tot_t, tot_p = len(df), df.kt.sum(), df.kp.sum()
+    print(f"### {title}\n\n| group | races | share of races | TAB's distance | the model's | of TAB's closed | share of "
+          f"the model's whole distance |\n|---|---|---|---|---|---|---|")
+    keys = order if order is not None else sorted(df.key.dropna().unique(), key=str)
+    for k in keys:
+        g = df[df.key == k]
+        if len(g) < min_races:
+            continue
+        print(f"| {k} | {len(g):,} | {len(g) / n_all:.0%} | {1000 * g.kt.mean():.1f} | {1000 * g.kp.mean():.1f} | "
+              f"{1 - g.kp.sum() / g.kt.sum():+.0%} | {g.kp.sum() / tot_p:.0%} |")
+    print(f"| all | {n_all:,} | 100% | {1000 * tot_t / n_all:.1f} | {1000 * tot_p / n_all:.1f} | "
+          f"{1 - tot_p / tot_t:+.0%} | 100% |\n")
+
+
+def runner_table(title: str, key: np.ndarray, ct: np.ndarray, cp: np.ndarray, n_races: int, order) -> None:
+    """Runner groups: each runner's part (q log(q / p) - q + p, never negative) summed in its group, per race."""
+    tot_p = cp.sum()
+    print(f"### {title}\n\n| group | runners | TAB's part (per race) | the model's part | of TAB's closed | share of the "
+          f"model's whole distance |\n|---|---|---|---|---|---|")
+    for k in order:
+        m = key == k
+        if m.sum() < 200:
+            continue
+        a, b = ct[m].sum(), cp[m].sum()
+        closed = f"{1 - b / a:+.0%}" if a > 0 else ""
+        print(f"| {k} | {int(m.sum()):,} | {1000 * a / n_races:.1f} | {1000 * b / n_races:.1f} | {closed} | "
+              f"{b / tot_p:.0%} |")
+    print()
+
+
+def band(x: np.ndarray, edges, labels) -> np.ndarray:
+    out = np.full(len(x), None, dtype=object)
+    for lo, hi, lab in zip(edges[:-1], edges[1:], labels):
+        out[(x >= lo) & (x < hi)] = lab
+    return out
+
+
+def main(d, label):
+    os.environ.pop("WALK_LEAD_MODEL", None)
+    t0 = time.monotonic()
+    tag = os.environ.get("ROUND96_FIT", "r91_VIC").strip()
+    print(f"# {label}: round 96, where the open model's distance to BSP sits (fit {tag})\n")
+    x, R, XR, q, use, off_tab, tab, inputs = R67.build(d, t0)
+    if not R67.read_saved(x, tag, "c_v"):
+        print(f"corr_{tag} is not in the walk cache: nothing to test")
+        return 1
+    race = R.race_id.values
+    cv = x.c_v.values[R["index"].values].astype(float)
+    p = race_norm(np.where(np.isfinite(cv) & (cv > 0), cv, np.nan), race)
+    dates = R.date.values.astype("datetime64[ns]")
+    ok_r = (np.isfinite(p) & use & (q > 0))
+    ok = pd.Series(ok_r).groupby(race).transform("all").values & (dates >= np.datetime64(R64.SPLIT))
+    R, q, p, tab, race = R[ok].reset_index(drop=True), q[ok], p[ok], np.asarray(tab)[ok], race[ok]
+    won = R.won.values.astype(float)
+    n_races = int(pd.Series(race).nunique())
+    # each runner's part, q log(q / p) - q + p: never negative, and over a race the -q + p terms cancel (both sum to
+    # one), so the parts add up to the race's distance exactly
+    lq = np.log(np.clip(q, 1e-12, None))
+    ct = q * (lq - np.log(np.clip(tab, 1e-12, None))) - q + tab
+    cp = q * (lq - np.log(np.clip(p, 1e-12, None))) - q + p
+    kt = pd.Series(ct).groupby(race).sum()
+    kp = pd.Series(cp).groupby(race).sum()
+    print(f"Races from {R64.SPLIT} with BSP on every runner that ran and the model's price on every one: {n_races:,} "
+          f"({len(R):,} runners). Over all of them TAB's first book is {1000 * kt.mean():.2f} from BSP and the model "
+          f"{1000 * kp.mean():.2f} ({1 - kp.sum() / kt.sum():+.1%} closed); over the races with no late scratching only "
+          f"(the headline figure), see the first table. {(time.monotonic() - t0) / 60:.0f} minutes in.\n")
+
+    print("## 1. Race groups\n")
+    nl = R.n_later.fillna(0).values if "n_later" in R else np.zeros(len(R))
+    table("Dogs scratched after TAB opened", np.where(nl >= 2, "2 or more", np.where(nl == 1, "1", "0")), race, kt, kp,
+          order=["0", "1", "2 or more"])
+    field = pd.Series(np.ones(len(R))).groupby(race).transform("sum").values
+    table("Runners that ran", np.where(field <= 5, "5 or fewer", field.astype(int).astype(str)), race, kt, kp,
+          order=["5 or fewer", "6", "7", "8"])
+    st = None
+    for c in ("start_time", "start", "race_start"):
+        if c in R:
+            st = pd.to_datetime(R[c], errors="coerce", utc=True)
+            break
+    if st is not None and st.notna().mean() > 0.5:
+        hr = st.dt.tz_convert(MEL).dt.hour.values.astype(float)
+        table("Hour of the jump, Melbourne (TAB opened about 7:25am)",
+              band(hr, [0, 12, 15, 18, 21, 25], ["before noon", "noon to 3pm", "3pm to 6pm", "6pm to 9pm", "9pm on"]),
+              race, kt, kp, order=["before noon", "noon to 3pm", "3pm to 6pm", "6pm to 9pm", "9pm on"])
+    else:
+        print("No start time on the field: the hour of the jump is left out.\n")
+    fav = pd.Series(q).groupby(race).transform("max").values
+    table("BSP's favourite's chance", band(fav, [0, 0.3, 0.4, 0.5, 0.6, 1.01],
+                                           ["under 30%", "30-40%", "40-50%", "50-60%", "60% or more"]), race, kt, kp,
+          order=["under 30%", "30-40%", "40-50%", "50-60%", "60% or more"])
+    halves = np.where(dates[ok] >= np.datetime64("2026-02-01"), "Feb 2026 on", "Feb 2025 to Jan 2026")
+    table("Period", halves, race, kt, kp, order=["Feb 2025 to Jan 2026", "Feb 2026 on"])
+
+    # Betfair's money on the race: the free files' pre-play and BSP volumes, joined by date and name as add_bsp is
+    t = x.loc[R["index"].values, [c for c in ("date", "dog_name", "race_id", "dog") if c in x]].reset_index(drop=True)
+    R12.EXTRA[:] = [R93.VOL, R93.BVOL]
+    n0 = len(t)
+    t, have = R12.add_betfair_extra(t)
+    if len(t) == n0 and len(have) == 2:
+        vol = (t[R93.VOL].fillna(0) + t[R93.BVOL].fillna(0)).values
+        rv = pd.Series(vol).groupby(race).transform("sum").values
+        has = rv > 0
+        cuts = np.quantile(pd.Series(rv[has]).groupby(race[has]).first().values, [0.2, 0.4, 0.6, 0.8])
+        lab = ["thinnest fifth", "second fifth", "middle fifth", "fourth fifth", "deepest fifth"]
+        vb = np.where(has, band(rv, [0, *cuts, np.inf], lab), "no volume in the file")
+        print(f"Betfair's money per race (pre-play and BSP), fifths cut at {', '.join(f'{c:,.0f}' for c in cuts)}.\n")
+        table("Betfair's money on the race", vb, race, kt, kp, order=lab + ["no volume in the file"])
+    else:
+        print("Betfair's volumes could not be joined one to one: the money table is left out.\n")
+
+    print("## 2. Runner groups\n")
+    bsp_price = 1 / np.clip(q, 1e-9, None)
+    runner_table("The runner's price at the corrected BSP",
+                 band(bsp_price, [1, 2, 3, 5, 10, 20, np.inf], ["$1-$2", "$2-$3", "$3-$5", "$5-$10", "$10-$20", "$20+"]),
+                 ct, cp, n_races, ["$1-$2", "$2-$3", "$3-$5", "$5-$10", "$10-$20", "$20+"])
+    ratio = p / np.clip(q, 1e-12, None)          # over 1: BSP's price is longer than ours
+    rl = ["BSP under 0.6x our price", "0.6x-0.8x", "0.8x-1.25x", "1.25x-1.67x", "BSP over 1.67x our price"]
+    rb = band(ratio, [0, 0.6, 0.8, 1.25, 1.67, np.inf], rl)
+    runner_table("BSP's price against ours", rb, ct, cp, n_races, rl)
+
+    print("## 3. Does the late money know something? Winners against our count and BSP's, Feb 2025 on\n")
+    print("| BSP's price against ours | runners | winners | our count | BSP's count | A/E against ours | A/E against "
+          "BSP |\n|---|---|---|---|---|---|---|")
+    for k in rl:
+        m = rb == k
+        if m.sum() < 200:
+            continue
+        w, e_p, e_q = won[m].sum(), p[m].sum(), q[m].sum()
+        print(f"| {k} | {int(m.sum()):,} | {int(w):,} | {e_p:,.0f} | {e_q:,.0f} | {w / e_p:.3f} | {w / e_q:.3f} |")
+    print("\nThe same, only dogs we rate under $10 (where the bets are):\n")
+    print("| BSP's price against ours | runners | winners | our count | BSP's count | A/E against ours | A/E against "
+          "BSP |\n|---|---|---|---|---|---|---|")
+    short = p > 0.1
+    for k in rl:
+        m = (rb == k) & short
+        if m.sum() < 200:
+            continue
+        w, e_p, e_q = won[m].sum(), p[m].sum(), q[m].sum()
+        print(f"| {k} | {int(m.sum()):,} | {int(w):,} | {e_p:,.0f} | {e_q:,.0f} | {w / e_p:.3f} | {w / e_q:.3f} |")
+    print(f"\n{(time.monotonic() - t0) / 60:.0f} minutes")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else "round 96"))
