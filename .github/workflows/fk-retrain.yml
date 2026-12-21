@@ -26,6 +26,9 @@ on:
       dataset:
         description: 'Optional: a dataset branch already exported for this state (datasets-qld, datasets-nsw, datasets-small). The state is cut from it, and the history download and export are skipped'
         default: ''
+      pool:
+        description: 'TEST of borrowing (21 Dec 2026): a share 0 to 1 of the OTHER states races added to this state training set, e.g. 0.3. Needs dataset = every dataset branch, comma separated. Saved apart as challenger-STATE-pool, never live'
+        default: ''
 
 concurrency:
   # one run per state at a time; different states train side by side (21 Dec 2026). They all save to the models
@@ -64,10 +67,23 @@ jobs:
           ST="${{ github.event.inputs.state || 'VIC' }}"
           case "$ST" in *,*|ALL|all) echo "one state per model: '$ST' would mix states"; exit 1;; esac
           B="${{ github.event.inputs.dataset }}"
+          POOL="${{ github.event.inputs.pool }}"
           mkdir -p research/form_gbm/ds
+          if [ -n "$POOL" ]; then
+            # the borrowing test: every STATE race plus a share of the other states' races (scripts/pool_state.py)
+            [ "$ST" != "VIC" ] || { echo "the pool test is for the other states; Victoria's live model is not touched"; exit 1; }
+            FILES=""; i=0
+            for X in ${B//,/ }; do
+              i=$((i+1)); git fetch -q --depth 1 origin "+$X:refs/remotes/origin/$X"
+              git show "origin/$X:model_ds.npz" > /tmp/ds_in_$i.npz; FILES="$FILES /tmp/ds_in_$i.npz"
+            done
+            python scripts/pool_state.py research/form_gbm/ds/model_ds.npz "$ST" "$POOL" $FILES | tee -a "$GITHUB_STEP_SUMMARY"
+            rm -f /tmp/ds_in_*.npz
+          else
           git fetch -q --depth 1 origin "+$B:refs/remotes/origin/$B"
           git show "origin/$B:model_ds.npz" > /tmp/ds_in.npz
           python scripts/cut_state.py /tmp/ds_in.npz "$ST" research/form_gbm/ds/model_ds.npz | tee -a "$GITHUB_STEP_SUMMARY"
+          fi
       - name: Fetch the history files
         if: github.event.inputs.dataset == ''
         env:
@@ -117,6 +133,7 @@ jobs:
           # 11 Nov 2026: another state's model is a challenger of its own, kept apart, and never promoted from here
           ST="${{ github.event.inputs.state || 'VIC' }}"
           if [ "$ST" != "VIC" ]; then DEST=/tmp/models/challenger-$ST; ROLE=challenger-$ST; fi
+          if [ -n "${{ github.event.inputs.pool }}" ]; then DEST=/tmp/models/challenger-$ST-pool; ROLE=challenger-$ST-pool; fi
           mkdir -p "$DEST"
           for f in all9_sm*.txt all9_rg*.txt S_hist.npy; do gzip -c "$f" > "$DEST/$f.gz"; done
           cp cb_all9.cbm p_oof_blend9.npy S_fields.npy stage2e_*.txt stage2f_*.txt "$DEST/"
