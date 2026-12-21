@@ -10550,6 +10550,32 @@ What it shows:
 - **Next, on the founder's word only:** record the live Betfair book for these dogs from TAB's open (a paper run), or
   rest small real orders. Either needs an API key, added as an Actions secret. Nothing is placed without his OK.
 
+## Test 122: Tasmania's first position from the first split (21 Dec 2026, gh topaz runs 50765586147, 50765589123, 50766019376 and 50766562504, `topaz_pir_probe.py`, `topaz_round91.py`)
+
+Founder, on Tasmania's weekly train dying for want of running positions: "Surely they do". They do, in another field.
+`topaz_pir_probe.py` (counts only) found Tasmania's `pir` filled on 92% of runs but as a single digit that is never 1
+in any of 10,654 races, never the finish and never the first-split position: a placeholder, not a position. WA's
+`pir` names one leader in about 2,000 to 2,400 races a year. Tasmania's `split_pos` (Topaz's first-split position) is
+the real thing: on 12% of runs to 2022, 38% in 2023 and 85 to 91% since 2024, naming one leader in about 800 races a
+year. So every input read from `pir` (the lead label and lead chance, style, prev_led, the track's leader-win rate)
+was noise in Tasmania.
+
+`WALK_PIR_FROM_SPLIT=yes` (topaz_walk.build) gives a race whose `pir` names no leader its first positions from
+`split_pos`; off by default, and a race whose `pir` does name a leader is never touched. Tasmania re-walked with it
+(walk 9cb6b85af9df011c; the lead model got 2 half-year fits, its 1,500-race floor first met in 2025):
+
+| Tasmania, Feb 2025 on | distance to BSP closed | winners' log loss | bets | corrected BSP per unit | corrected BSP units | realised units |
+|---|---|---|---|---|---|---|
+| as walked (Test 113, junk `pir`) | 38.2% | 1.3967 | 216 | +10.8% (1.9%) | +32.5 | +8.6 |
+| first position from the first split | 38.3% | 1.3968 | 198 | +10.0% (1.9%) | +28.0 | +34.0 |
+
+Nothing moves. On the same 5,144 clean runners the two price the field the same to the fourth decimal; the units are
+within one standard error (the realised +34.0 is luck, 20 units of SD). The model already reads early speed from
+Tasmania's first-split TIMES, which Topaz has on the same runs, so the position adds nothing those times do not
+already say, and the placeholder `pir` was an input the boosted trees learned to ignore. Tasmania's paper model stays
+as walked; the switch stays in the code, off. The weekly train now saves no lead model under the 1,500-race floor
+(Tasmania's had none to fit, and the train died on it) and the price run leaves the lead chance out, as the walk did.
+
 ## The band sheet, live: BetMatic orders for TAB's open, set the night before (20 Nov 2026, `topaz_sheet.py`, `gh-betmatic-sheet.yml`)
 
 Founder, on 20 Nov: "We need to create like a betmatic sheet to bet before open". This puts Test 101's sheet on the
