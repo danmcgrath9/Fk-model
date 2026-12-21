@@ -34,6 +34,11 @@ sees a travelling dog's form from the other state.
                                      signature, which is printed)
     python research/greyhound/topaz_round91.py DIR LABEL
 
+One day's bets (21 Dec 2026, founder: "What would we of bet today"): ROUND91_SHOW_DAY=YYYY-MM-DD lists the bets the
+walk made on that day, at TAB's first price, by the live rule, SEALED (greyhound/sealed.py), because the names are
+GRV's and the prices Betwatch's. Out of sample like every other bet here: the day's runners are priced by the refit
+before them. Run with WALK_TO past the day and the Betwatch month that holds it pulled.
+
 Counts, sums and rates only: no race, dog or price is printed.
 """
 import os
@@ -203,6 +208,42 @@ def score(st, t, tq, paid, bets, m, u, sel, R, p, q, tab, okr, race, dates) -> N
     print()
 
 
+def show_day(day: str, state: str, t: pd.DataFrame, pm: np.ndarray, paid: np.ndarray, u: np.ndarray,
+             m: np.ndarray) -> str:
+    """The bets on one day, sealed: venue, race, box, dog, TAB's first price, the price paid after TAB's deduction, our
+    fair price, the quarter-Kelly units and whether the dog won. The log gets counts and ciphertext only."""
+    import json
+    from greyhound.sealed import seal
+    on = (pd.to_datetime(t.date).dt.strftime("%Y-%m-%d") == day).values
+    if not on.any():
+        return f"{day}: no runners at TAB's first price on the day (is the Betwatch month pulled, and WALK_TO past it?)"
+
+    def col(*names):
+        for n in names:
+            if n in t:
+                return t[n].values
+        return np.full(len(t), "", dtype=object)
+
+    def txt(v):
+        return "" if v is None or (isinstance(v, float) and not np.isfinite(v)) else str(v)
+
+    venue, race_no, box, dog = col("track_name", "track"), col("race_number"), col("box"), col("dog_name", "dog")
+    rows = []
+    for i in np.flatnonzero(on & m):
+        rows.append({"venue": txt(venue[i]), "race": txt(race_no[i]), "box": txt(box[i]), "dog": txt(dog[i]),
+                     "race_id": int(t.race_id.values[i]), "tab_first": round(float(t.price.values[i]), 2),
+                     "paid": round(float(paid[i]), 3), "fair": round(float(1 / pm[i]), 2),
+                     "units": round(float(u[i]), 2), "won": int(t.won.values[i]) if np.isfinite(t.won.values[i]) else None})
+    rows.sort(key=lambda r: (r["venue"], int(r["race"]) if r["race"].isdigit() else 99, r["box"]))
+    payload = {"day": day, "state": state, "races": int(pd.Series(t.race_id.values[on]).nunique()),
+               "runners": int(on.sum()), "bets": rows}
+    lines, sha = seal(json.dumps(payload, separators=(",", ":")).encode())
+    staked = sum(r["units"] for r in rows)
+    back = sum(r["units"] * (r["paid"] - 1) if r["won"] == 1 else -r["units"] for r in rows if r["won"] is not None)
+    return (f"{day}: {payload['races']} races and {payload['runners']} runners at TAB's first price; {len(rows)} bets, "
+            f"{staked:.2f} units staked, {back:+.2f} units realised; sealed, sha256 {sha}\n" + "\n".join(lines))
+
+
 def main(d, label):
     os.environ.pop("WALK_LEAD_MODEL", None)
     t0 = time.monotonic()
@@ -262,6 +303,16 @@ def main(d, label):
     bets = R68.margin_bets(t, pm, 0.02)
     u = R73.raw_kelly(pm, paid) / UNIT_SHARE
     m = bets & (u > 0)
+
+    show = os.environ.get("ROUND91_SHOW_DAY", "").strip()
+    if show:
+        print("## The bets on " + show + ", sealed\n")
+        try:
+            print(show_day(show, state, t, pm, paid, u, m) + "\n")
+        except Exception as e:                          # the type and the place only: the log is public
+            import traceback
+            tb = traceback.extract_tb(e.__traceback__)[-1]
+            print(f"the day's bets failed ({type(e).__name__} at {Path(tb.filename).name}:{tb.lineno})\n")
 
     names, where, first = pull_states(d)
     if len(names) < 2:
