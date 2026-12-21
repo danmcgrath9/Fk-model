@@ -381,7 +381,7 @@ QLD-pool model, 2026, 6x cap. "Edge" is how far TAB's open must sit above the pr
 | to $30, edge x0.95 | 4437 | +1707u | +22.6% | +27.3% | +2063u | +13.8% | +32.4% |
 
 - QLD's thin-edge bets (open under 1.1x the needed price) are worth about +2% at BSP: break-even work. Edge x1.05 drops them, lifts ROI 25% to 30% (BSP 28% to 37%) and keeps the expected profit.
-- On the same rule Victoria returns 48.8% (BSP 42.5%) and NSW 42.8% (42.7%): the rule is not the cause (the cause is TAB's opening order, see "Why QLD paid less" below). Raising the edge lifts every state's ROI (VIC x1.1: 66%), so comparing QLD at x1.2 with VIC at x0.95 is not like for like.
+- On the same rule Victoria returns 48.8% (BSP 42.5%) and NSW 42.8% (42.7%): the rule is not the cause (the QLD opens are wrong before mid-September, see "Why QLD paid less" below). Raising the edge lifts every state's ROI (VIC x1.1: 66%), so comparing QLD at x1.2 with VIC at x0.95 is not like for like.
 - $15 to $30 adds nothing in QLD: horses we rate over $15 expect +6% to +16% at BSP.
 
 ### QLD set to edge x1.05 (founder, 22 Dec: "I want more profit so the 1.05x makes sense"), and the wet tracks
@@ -407,27 +407,32 @@ Going, 2026 (1 good, 2 soft, 3 heavy, 4 synthetic). **Corrected 22 Dec:** the fi
 - Heavy tracks expect more at BSP in every state. Soft is about the same as good.
 - A smaller edge on soft or heavy tracks adds nothing in QLD (+1,953u to +2,054u BSP-expected against +2,077u). Leaning QLD's chance toward the price (weight 0.9/0.8/0.7) lifts ROI but lowers BSP-expected profit (+1,972u/+1,845u/+1,640u).
 
-### Why QLD paid less: TAB used to open it after everyone else (22 Dec)
+### Why QLD paid less: our record of its opens is wrong before mid-September (22 Dec)
 
-**This replaces the earlier explanation ("the model forgives weak form, which pays in Victoria and not QLD"), which did not hold up.** Victoria's half of it changed sign between periods, and QLD's weak-form bets return no less than its other bets.
+**Found by the founder ("Tab is always first, I think there is a data problem"). This replaces two earlier explanations: "the model forgives weak form" and "TAB used to open QLD after everyone else". Both were wrong.**
 
-Until September TAB opened QLD about 20 minutes after the other bookies (first, or within 5 minutes of it, in 33% to 44% of races). From mid-September it opens first in nearly every race, as it always has in NSW and Victoria. The change date below was picked from the opening order, not from results. Same model throughout, TAB's first price, every runner priced:
+At every QLD track except Eagle Farm, Doomben and the Gold Coast, the recorded "first" prices before mid-September are not opening prices. The market was already up when the record starts.
 
-| state | period | edge | bets | profit | ROI | BSP-expected ROI |
-|---|---|---|---|---|---|---|
-| QLD | to 13 Sep | x0.95 | 2304 | +1090u | +23.8% | +28.7% |
-| QLD | from 14 Sep | x0.95 | 935 | +1180u | +58.2% | +48.8% |
-| QLD | to 13 Sep | x1.05 | 1655 | +981u | +27.4% | +39.4% |
-| QLD | from 14 Sep | x1.05 | 694 | +1206u | +73.8% | +59.1% |
-| NSW | to 13 Sep | x0.95 | 5184 | +4777u | +46.3% | +45.7% |
-| NSW | from 14 Sep | x0.95 | 1832 | +1778u | +48.8% | +46.9% |
-| VIC | to 13 Sep | x0.95 | 3722 | +3017u | +44.6% | +41.6% |
-| VIC | from 14 Sep | x0.95 | 1473 | +1548u | +58.6% | +48.4% |
+- A real TAB open sits about 0.14 from BSP and the bookies that follow it about 0.10 (NSW, Victoria, QLD metro, every period). At QLD's other tracks TAB's recorded first price was 0.068 and Sportsbet's 0.055.
+- Even the earliest price recorded by any of about 49 bookies in those races was 0.060 from BSP. Somebody had to open soft, and that price is not in the record.
+- From mid-September the same tracks read 0.153, with TAB first or level. QLD metro was right all year: TAB 52 minutes ahead of Sportsbet.
+- Form King's opens at those tracks are too sharp in the same months, so switching source does not fix it.
 
-- TAB's QLD first price sat about 0.09 to 0.11 from BSP each month to August, and 0.14 to 0.18 since. Our model's distance to BSP barely moved.
-- So on the same rule QLD now expects the same as NSW and Victoria. The timing fits; it does not prove the cause, and it is three months of races.
-- Edge x1.05 stays: since the change it expects the same profit as x0.95 (+965u against +989u) on 19% less staked.
-- If TAB goes back to opening QLD late, expect the old return. Worth watching the opening order.
+TAB's first price, 2026, 6x cap, to $15:
+
+| QLD tracks | races | edge x0.95: profit, ROI | BSP expected | edge x1.05: profit, ROI | BSP expected |
+|---|---|---|---|---|---|
+| metro, to 13 Sep | 674 | +816u, +46% | +847u, +48% | +692u, +48% | +843u, +58% |
+| metro, since | 253 | +300u, +43% | +326u, +47% | +325u, +57% | +315u, +55% |
+| other, to 13 Sep (BAD OPENS) | 1621 | +337u, +14% | +343u, +15% | +367u, +21% | +430u, +24% |
+| other, since | 577 | +667u, +58% | +548u, +48% | +673u, +73% | +534u, +58% |
+| **real opens only** | 1484 | **+1783u, +50%** | **+1720u, +48%** | **+1690u, +57%** | **+1692u, +57%** |
+
+- On real opens QLD matches NSW (+46%, BSP +45%) and Victoria (+48%, BSP +44%) on the same rule.
+- Every QLD total for 2026 in this file and in the month-by-month includes the bad opens, so it understates QLD.
+- Edge x1.05 was chosen on the bad opens. On real opens it expects the same profit as x0.95 on 18% less staked.
+- Other states: WA has TAB clearly first (24 min). In SA, TAS and NT all the bookies' records start within a couple of minutes of each other, so their first prices could be partly late too. Not shown either way.
+- Any QLD opening-price test must use metro all year plus the other tracks from 14 September only.
 
 ### QLD drift forecast: tested, not adopted (22 Dec)
 
@@ -439,6 +444,6 @@ A forecast of each runner's drift from the open to BSP, fitted month by month on
 | best with a QLD-only forecast | 6.08 | 3.67 | 4.89 |
 | best with an all-states forecast | 5.98 | 3.49 | 4.95 |
 
-About 5% at best, picked as the best of many settings, and next to nothing in the second half. Raw profit rises only because it stakes more.
+About 5% at best, picked as the best of many settings, and next to nothing in the second half. Raw profit rises only because it stakes more. The first half used QLD's bad opens (above), so only the second half says much, and it shows almost no gain.
 
 Founder's read (22 Dec): QLD's talent pool is spread wider, so a 65 rater is further from an 85 than in Victoria. Checked against Form King's benchmark and peak ratings: the model and BSP both price the gap to the top-rated horse correctly in QLD (winners per expected 0.95 to 1.08 in every gap band), and wins fall off with the gap at about the same rate as in Victoria and NSW.
