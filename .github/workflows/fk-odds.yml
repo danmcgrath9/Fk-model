@@ -18,6 +18,9 @@ on:
       date:
         description: 'meeting date YYYY-MM-DD'
         required: true
+      states:
+        description: 'states, comma separated (default VIC)'
+        default: 'VIC'
 
 concurrency:
   group: fk-odds
@@ -53,7 +56,9 @@ jobs:
           FK_API_KEY: ${{ steps.key.outputs.key == 'live' && secrets.FK_API_KEY || 'FK-TEST-API-KEY' }}
         run: |
           if [ -n "${{ github.event.inputs.date }}" ]; then
-            python scripts/morning_odds.py --key ${{ steps.key.outputs.key }} --date "${{ github.event.inputs.date }}" --yes | tee -a "$GITHUB_STEP_SUMMARY"
+            for ST in $(echo "${{ github.event.inputs.states || 'VIC' }}" | tr ',' ' '); do
+              python scripts/morning_odds.py --key ${{ steps.key.outputs.key }} --date "${{ github.event.inputs.date }}" --state "$ST" --yes | tee -a "$GITHUB_STEP_SUMMARY"
+            done
           else
             TODAY=$(TZ=Australia/Melbourne date +%F); TOMORROW=$(TZ=Australia/Melbourne date -d tomorrow +%F); H=$(date -u +%H)
             python scripts/morning_odds.py --key ${{ steps.key.outputs.key }} --date "$TODAY" --yes | tee -a "$GITHUB_STEP_SUMMARY"
