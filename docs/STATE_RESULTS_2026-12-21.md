@@ -381,47 +381,64 @@ QLD-pool model, 2026, 6x cap. "Edge" is how far TAB's open must sit above the pr
 | to $30, edge x0.95 | 4437 | +1707u | +22.6% | +27.3% | +2063u | +13.8% | +32.4% |
 
 - QLD's thin-edge bets (open under 1.1x the needed price) are worth about +2% at BSP: break-even work. Edge x1.05 drops them, lifts ROI 25% to 30% (BSP 28% to 37%) and keeps the expected profit.
-- On the same rule Victoria returns 48.8% (BSP 42.5%) and NSW 42.8% (42.7%): the rest of QLD's gap is the model, not the rule. Raising the edge lifts every state's ROI (VIC x1.1: 66%), so comparing QLD at x1.2 with VIC at x0.95 is not like for like.
+- On the same rule Victoria returns 48.8% (BSP 42.5%) and NSW 42.8% (42.7%): the rule is not the cause (the cause is TAB's opening order, see "Why QLD paid less" below). Raising the edge lifts every state's ROI (VIC x1.1: 66%), so comparing QLD at x1.2 with VIC at x0.95 is not like for like.
 - $15 to $30 adds nothing in QLD: horses we rate over $15 expect +6% to +16% at BSP.
-- Wet tracks (going 3-4) expect +46% at BSP against +24% on good: a lead for the model, small sample.
 
 ### QLD set to edge x1.05 (founder, 22 Dec: "I want more profit so the 1.05x makes sense"), and the wet tracks
 
 From 22 Dec, QLD's sheets need 1.05x at the open (FK_SHADE in betmatic_orders.py, set by price_state.sh); Wednesday's Ipswich sheet was rebuilt at 1.05 before TAB opened. Every other state stays at 0.95.
 
-Wet tracks, 2026 (going 3 soft, 4 heavy):
+Going, 2026 (1 good, 2 soft, 3 heavy, 4 synthetic). **Corrected 22 Dec:** the first version of this table labelled 1-2 "dry" and 3-4 "wet", which was wrong. QLD at x1.05 to $15, VIC and NSW at x0.95 to $30.
 
-| state | going | bets | ROI | BSP-expected ROI | our bets: wins the model expected / won / BSP expected |
+| state | going | bets | ROI | BSP-expected ROI | wins the model expected / won / BSP expected |
 |---|---|---|---|---|---|
-| QLD | 1 | 1373 | +20.7% | +34.3% | 248 / 186 / 201 |
-| QLD | 2 | 944 | +23.5% | +34.6% | 173 / 133 / 140 |
-| QLD | 3 | 231 | +95.8% | +57.3% | 44 / 46 / 38 |
-| QLD | 4 | 79 | +54.1% | +39.0% | 14 / 14 / 12 |
-| VIC | 1-2 | 3771 | +48.6% | +38.5% | 637 / 596 / 575 |
-| VIC | 3-4 | 1335 | +49.3% | +54.0% | 219 / 204 / 202 |
-| NSW | 1-2 | 5816 | +40.8% | +40.7% | 1054 / 950 / 955 |
-| NSW | 3 | 1013 | +55.0% | +54.2% | 178 / 163 / 164 |
+| QLD | good | 1373 | +20.7% | +34.3% | 248 / 186 / 201 |
+| QLD | soft | 944 | +23.5% | +34.6% | 173 / 133 / 140 |
+| QLD | heavy | 231 | +95.8% | +57.3% | 44 / 46 / 38 |
+| QLD | synthetic | 79 | +54.1% | +39.0% | 14 / 14 / 12 |
+| VIC | good | 2340 | +51.5% | +37.7% | 401 / 378 / 359 |
+| VIC | soft | 1431 | +43.9% | +39.7% | 236 / 218 / 216 |
+| VIC | heavy | 1018 | +48.3% | +54.4% | 166 / 152 / 152 |
+| VIC | synthetic | 317 | +52.5% | +52.7% | 53 / 52 / 50 |
+| NSW | good | 3296 | +41.3% | +41.5% | 600 / 549 / 547 |
+| NSW | soft | 2520 | +40.1% | +39.7% | 454 / 401 / 408 |
+| NSW | heavy | 1013 | +55.0% | +54.2% | 178 / 163 / 164 |
 
-- Wet tracks are better in every state, not just QLD: the market prices wet races worse.
-- QLD's real problem is the good and soft tracks: on our bets there the model expected 421 winners, 319 won and BSP expected 341. It overrates its QLD dry-track picks by about a quarter; Victoria's overrating there is about 7%.
-- Tried and not adopted: leaning QLD's chance toward the price (the metro-fix shape, weight 0.9/0.8/0.7) lifts ROI to 33%/37%/42% but lowers BSP-expected profit (+1,972u/+1,845u/+1,640u against +2,077u), the same trade as raising the edge. Betting more on wet tracks (edge x0.95 or x0.85 there, or to $30) adds nothing (+2,054u to +2,065u).
-- So more QLD profit has to come from the model itself (the tuned QLD run is training), not from a rule.
+- Heavy tracks expect more at BSP in every state. Soft is about the same as good.
+- A smaller edge on soft or heavy tracks adds nothing in QLD (+1,953u to +2,054u BSP-expected against +2,077u). Leaning QLD's chance toward the price (weight 0.9/0.8/0.7) lifts ROI but lowers BSP-expected profit (+1,972u/+1,845u/+1,640u).
 
-### Why QLD's dry-track picks are overrated (22 Dec)
+### Why QLD paid less: TAB used to open it after everyone else (22 Dec)
 
-Every runner, 2026, good/soft: horses we rate 30%+ above BSP won 503 in QLD where BSP expected 556 (VIC: 531 won, 517 expected). So in QLD the horses we like on dry tracks do worse than even the market says; in Victoria they do better.
+**This replaces the earlier explanation ("the model forgives weak form, which pays in Victoria and not QLD"), which did not hold up.** Victoria's half of it changed sign between periods, and QLD's weak-form bets return no less than its other bets.
 
-Among those picks, winners per BSP-expected winner by input (bottom 20% / top 20% of that input):
+Until September TAB opened QLD about 20 minutes after the other bookies (first, or within 5 minutes of it, in 33% to 44% of races). From mid-September it opens first in nearly every race, as it always has in NSW and Victoria. The change date below was picked from the opening order, not from results. Same model throughout, TAB's first price, every runner priced:
 
-| input | QLD low | QLD high | VIC low | VIC high |
-|---|---|---|---|---|
-| best speed rating | 0.71 | 1.01 | 1.25 | 0.99 |
-| last speed rating | 0.73 | 0.98 | 1.11 | 0.95 |
-| last-600 time | 0.81 | 1.01 | 1.24 | 0.90 |
-| trainer win rate | 0.73 | 0.93 | 1.14 | 0.93 |
-| market class | 0.51 | 0.87 | 1.03 | 1.05 |
-| days since run (log) | 0.80 | 0.82 | 1.21 | 0.91 |
+| state | period | edge | bets | profit | ROI | BSP-expected ROI |
+|---|---|---|---|---|---|---|
+| QLD | to 13 Sep | x0.95 | 2304 | +1090u | +23.8% | +28.7% |
+| QLD | from 14 Sep | x0.95 | 935 | +1180u | +58.2% | +48.8% |
+| QLD | to 13 Sep | x1.05 | 1655 | +981u | +27.4% | +39.4% |
+| QLD | from 14 Sep | x1.05 | 694 | +1206u | +73.8% | +59.1% |
+| NSW | to 13 Sep | x0.95 | 5184 | +4777u | +46.3% | +45.7% |
+| NSW | from 14 Sep | x0.95 | 1832 | +1778u | +48.8% | +46.9% |
+| VIC | to 13 Sep | x0.95 | 3722 | +3017u | +44.6% | +41.6% |
+| VIC | from 14 Sep | x0.95 | 1473 | +1548u | +58.6% | +48.4% |
 
-The model has learned to forgive poor speed figures, weak trainers and low class, and in Victoria that is where its edge is. In QLD those horses are as bad as they look. The pooled model learns that habit from the other states' races (and Victoria's style of race); the tuned model (more trees on QLD's own races) is the fix to test first.
+- TAB's QLD first price sat about 0.09 to 0.11 from BSP each month to August, and 0.14 to 0.18 since. Our model's distance to BSP barely moved.
+- So on the same rule QLD now expects the same as NSW and Victoria. The timing fits; it does not prove the cause, and it is three months of races.
+- Edge x1.05 stays: since the change it expects the same profit as x0.95 (+965u against +989u) on 19% less staked.
+- If TAB goes back to opening QLD late, expect the old return. Worth watching the opening order.
 
-Founder's read (22 Dec): QLD's talent pool is spread wider, so a 65 rater is further from an 85 than in Victoria. Checked against Form King's benchmark and peak ratings: across every runner, both the model and BSP price the gap to the race's top-rated horse correctly in QLD (winners per expected 0.95 to 1.08 in every gap band), and wins fall off with the gap at about the same rate as in Victoria and NSW. Among the overrated dry-track picks, QLD falls short in every gap band (0.82 to 0.99, top-rated horses included) where Victoria is 0.94 to 1.10. So the shortfall is not the rating gap itself; it follows the speed figures, trainer strike rate and market class above.
+### QLD drift forecast: tested, not adopted (22 Dec)
+
+A forecast of each runner's drift from the open to BSP, fitted month by month on earlier dates only. "Steadiness" is BSP-expected profit over its standard deviation, which bet size cannot move.
+
+| rule | steadiness | first half | second half |
+|---|---|---|---|
+| today, edge x1.05 | 5.80 | 3.40 | 4.82 |
+| best with a QLD-only forecast | 6.08 | 3.67 | 4.89 |
+| best with an all-states forecast | 5.98 | 3.49 | 4.95 |
+
+About 5% at best, picked as the best of many settings, and next to nothing in the second half. Raw profit rises only because it stakes more.
+
+Founder's read (22 Dec): QLD's talent pool is spread wider, so a 65 rater is further from an 85 than in Victoria. Checked against Form King's benchmark and peak ratings: the model and BSP both price the gap to the top-rated horse correctly in QLD (winners per expected 0.95 to 1.08 in every gap band), and wins fall off with the gap at about the same rate as in Victoria and NSW.
