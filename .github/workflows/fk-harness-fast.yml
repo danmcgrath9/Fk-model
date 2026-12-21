@@ -8,7 +8,18 @@ name: fk harness fast
 # each time), so they can be read while the run is going.
 # Stake: founder, 18 Dec 2026, "$100 a unit now". To stop betting: cancel the run and set the bet default to 'off'.
 
+# Starts: 5:37am Sydney in daylight time, then spares. A start while one is running waits its turn: if the first crashed the
+# spare takes over within minutes; if it finished normally the spare sees it is past the stop time and ends. In April
+# (AEST) the 19:37 start is 5:37am, so nothing needs moving.
 on:
+  schedule:
+    - cron: '37 18 * * *'
+    - cron: '52 18 * * *'
+    - cron: '7 19 * * *'
+    - cron: '37 19 * * *'
+    - cron: '22 20 * * *'
+    - cron: '22 21 * * *'
+    - cron: '22 22 * * *'
   workflow_dispatch:
     inputs:
       bet:

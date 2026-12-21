@@ -733,3 +733,16 @@ BetMatic roughly 6 to 15 minutes after TAB opens. Monopollie went from $3.60 to 
 Tide and Saltie were NOT picks at the open (edges 5% to 9%); they crossed 10% between 30 minutes and 2.5 hours later,
 probably on scratchings. "TAB first" results count such picks at an opening price nobody could have taken on our signal
 (those three: -0.5 units together); the backtests, which use the final field, carry the same flaw by an unknown amount.
+
+## The long run (22 Dec 2026, bw_fast.py, fk-harness-fast.yml)
+
+Founder, on why every run rebuilt the model: "Of course? I don't understand why we don't do that". The 5-minute runs spent
+about four minutes each on four years of form and retraining. The long run does that once from 5:37am Sydney, then reads
+TAB's prices every 20 seconds until 10:55 and sends each new pick at once. Picks, minimum and maximum prices, stake and
+labels are the same code as before.
+
+Checks before it went live, none with a bet: 21 Dec priced both ways, 322 runners in 35 races, all 99 inputs and every
+price equal (run 50919937291; the same check runs each morning and stops the run on any difference); on 22 Dec's live
+prices its ten highest edges equalled the 5-minute run that read the same data, to three decimals. The live code prices
+today with the trees alone while the tests used 0.8 trees + 0.2 logistic: on 2026's real books 149 bets are in both, 14 only in
+the first and 6 only in the second (+17.5% and +17.4% at TAB first), so it was left as it is.
