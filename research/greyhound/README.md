@@ -10651,6 +10651,66 @@ before the open, or a bet later in the day against a price that already carries 
 The open model's edge is that TAB's first price is further from the truth than ours, and that is measured against BSP
 with the late information already in it.
 
+## Test 124: the dog's weight as the live card has it, the night before (21 Dec 2026, gh topaz runs 50784293435, 50784297671, 50788911202 and 50788915185, `topaz_walk.py` WALK_WEIGHT=lagged, `topaz_round96.py` sections 4 and 5)
+
+Topaz fills a dog's weight at kennelling, after TAB opens, so the night-before card carries none (SA's card for 22 Dec:
+0 of 128 runners). Every walk above trained and priced on race-day weight; the live models price every runner with
+weight and weight change blank. `WALK_WEIGHT=lagged` gives each runner the weight and change of its last weighed start
+on an earlier day, which is what the card can know, and both states were walked again with it (Feb 2025 on, the live
+rule):
+
+| | VIC, race-day weight | VIC, the night before | SA, race-day weight | SA, the night before |
+|---|---|---|---|---|
+| of TAB's distance to BSP closed | +38.7% | +38.4% | +41.7% | +41.5% |
+| winners' log loss | 1.5604 | 1.5604 | 1.3246 | 1.3257 |
+| bets | 2,341 | 2,262 | 1,396 | 1,425 |
+| corrected BSP per unit staked | +14.2% | +14.9% | +12.6% | +12.6% |
+| corrected BSP units | +333.5 | +338.1 | +219.0 | +222.6 |
+| realised units | +218.3 | +243.2 | +303.2 | +234.4 |
+
+Race-day weight was not flattering the backtests: with only what the card knows, the corrected BSP units are the same
+or a little better in both states. The realised units move within their luck (VIC up 25 against
+a standard deviation of 79.5; SA down 69 against 56.5). The live models are still trained on race-day weight and priced with it blank; training them with
+`WALK_WEIGHT=lagged` would make them the walks in the second and fourth columns.
+
+**The weight on the day, against the late money (section 4).** Victoria, by the change since the dog's last weighed
+start (it is known only after TAB opens):
+
+| change | runners | share | A/E against ours | against BSP |
+|---|---|---|---|---|
+| down 1kg or more | 667 | 0.6% | 0.937 | 0.915 |
+| down 0.5 to 0.9kg | 6,955 | 5.8% | 1.015 | 1.021 |
+| within 0.4kg | 94,602 | 79.3% | 1.004 | 1.010 |
+| up 0.5 to 0.9kg | 7,296 | 6.1% | 0.951 | 0.900 |
+| up 1kg or more | 830 | 0.7% | 0.957 | 0.900 |
+
+A dog half a kilo or more heavier than last time wins about 10% less often than BSP says (SA: 1kg or more, 379
+runners, 0.727). The market does not fully price the weigh-in, but it reaches nobody before TAB's open, so it is
+nothing the morning bets can use.
+
+**Heavy at the last start and ran poorly (section 5, founder: "maybe if it's heavy and runs a bad race it's more
+likely to be good next start?").** A poor run is a dog GRV's SP made a 20%+ chance finishing 4th or worse. Victoria's
+dogs half a kilo or more heavier at that start win next time as often as we say (463 runners, A/E 1.022 against ours,
+1.030 against BSP; under $10, 311 runners, 1.018 and 1.030). SA's read 1.123 against ours, on 35 winners, too few to
+separate from luck. The model and the market already price it; there is no rule in it.
+
+## Test 125: who steams after TAB opens, and can we see them coming (21 Dec 2026, gh topaz runs 50790710136 and 50790713363, `topaz_round96.py` section 6)
+
+Founder: "The steamers, what do they weigh more than us". A steamer is a runner BSP backs to under 0.6 of our price:
+6.7% of Victoria's runners and 6.5% of SA's (Feb 2025 on). They win about twice as often as we say and as often as BSP
+says (A/E about 2.0 against ours, about 1.0 against BSP).
+
+- **Who they are.** The steam rate rises with our price (Victoria 0.3% under $3, 1.9% at $3 to $5, 5.5% at $5 to $10,
+  8.6% at $10 to $20, 10.8% at $20 and over). It is higher for debutants (13.4%), dogs back from 61 days or more
+  (8.6%), dogs GRV did not tip (9.1%, against 2.5% for its first tip), and dogs from trainers winning under 10% (8.6%,
+  against 4.1% at 20% or more). SA reads the same.
+- **Can we see them coming.** A model of who steams, fitted on what is known at TAB's open: AUC 0.660 on the prices
+  alone (ours, TAB's and the gap between them) and 0.691 with every morning input in Victoria (SA 0.656 and 0.678).
+  The prices carry most of it; weight carries 1.0% of the gain.
+- **The top 5% it predicts.** Victoria: A/E 0.757 against TAB's first price, 1.234 against ours, 1.070 against BSP (SA
+  0.881, 1.315 and 1.217). They win more often than we say, but less often than TAB's first price says, so there is no
+  back bet at TAB's open in them. The late money knows something on the day that the morning cannot see.
+
 ## The band sheet, live: BetMatic orders for TAB's open, set the night before (20 Nov 2026, `topaz_sheet.py`, `gh-betmatic-sheet.yml`)
 
 Founder, on 20 Nov: "We need to create like a betmatic sheet to bet before open". This puts Test 101's sheet on the
