@@ -85,12 +85,19 @@ jobs:
           set -o pipefail
           python -m greyhound.pull --states "$STATE" --from 2020-01 --by-day --workers 8 --per-minute 72 --max-calls 100000 --max-minutes 60 | tail -3
 
-      - name: Save the state's pulled months (Actions cache)
+      - name: Name the cache by what it holds (unchanged data saves nothing new)
+        id: topazkey
         if: always() && (env.MODE == 'train' || env.MODE == 'price')
+        run: |
+          fp=$(cd greyhound/cache/topaz 2>/dev/null && find . -type f -printf '%P %s\n' | sort | sha256sum | cut -c1-16)
+          echo "key=topaz-${{ env.STATE }}-c${fp:-empty}" >> "$GITHUB_OUTPUT"
+
+      - name: Save the state's pulled months (Actions cache)
+        if: always() && (env.MODE == 'train' || env.MODE == 'price') && steps.topazkey.outputs.key != '' && !endsWith(steps.topazkey.outputs.key, '-cempty')
         uses: actions/cache/save@v4
         with:
           path: greyhound/cache/topaz
-          key: topaz-${{ env.STATE }}-${{ github.run_id }}
+          key: ${{ steps.topazkey.outputs.key }}
 
       - name: Betfair's free ANZ greyhound files (BSP, the training label)
         if: env.MODE == 'train'
@@ -131,12 +138,19 @@ jobs:
           python -m greyhound.betwatch pull --from "$(TZ=Australia/Melbourne date -d '-1 month' +%Y-%m)" \
             --dir greyhound/cache/betwatch --max-minutes 45 --locations Australia | tail -4
 
-      - name: Save the Betwatch history (Actions cache)
+      - name: Name the cache by what it holds (unchanged data saves nothing new)
+        id: bwkey
         if: always() && env.MODE == 'price'
+        run: |
+          fp=$(cd greyhound/cache/betwatch 2>/dev/null && find . -type f -printf '%P %s\n' | sort | sha256sum | cut -c1-16)
+          echo "key=betwatch-Australia-G-c${fp:-empty}" >> "$GITHUB_OUTPUT"
+
+      - name: Save the Betwatch history (Actions cache)
+        if: always() && env.MODE == 'price' && steps.bwkey.outputs.key != '' && !endsWith(steps.bwkey.outputs.key, '-cempty')
         uses: actions/cache/save@v4
         with:
           path: greyhound/cache/betwatch
-          key: betwatch-Australia-G-${{ github.run_id }}
+          key: ${{ steps.bwkey.outputs.key }}
 
       - name: Restore the state's research walk (Actions cache, read only)
         if: env.MODE == 'train'

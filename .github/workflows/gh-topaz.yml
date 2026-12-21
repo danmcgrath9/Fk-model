@@ -232,12 +232,19 @@ jobs:
           echo "complete=$([ "${LEFT:-0}" = "0" ] && [ "${FAILED:-0}" = "0" ] && echo yes || echo no)" >> "$GITHUB_OUTPUT"
           grep -E "failed|outside" races-report.md | head -20 >> "$GITHUB_STEP_SUMMARY" || true
 
-      - name: Save the pulled months (Actions cache)
+      - name: Name the cache by what it holds (unchanged data saves nothing new)
+        id: topazkey
         if: always() && github.event.inputs.mode == 'run'
+        run: |
+          fp=$(cd greyhound/cache/topaz 2>/dev/null && find . -type f -printf '%P %s\n' | sort | sha256sum | cut -c1-16)
+          echo "key=topaz-${{ github.event.inputs.states }}-c${fp:-empty}" >> "$GITHUB_OUTPUT"
+
+      - name: Save the pulled months (Actions cache)
+        if: always() && github.event.inputs.mode == 'run' && steps.topazkey.outputs.key != '' && !endsWith(steps.topazkey.outputs.key, '-cempty')
         uses: actions/cache/save@v4
         with:
           path: greyhound/cache/topaz
-          key: topaz-${{ github.event.inputs.states }}-${{ github.run_id }}
+          key: ${{ steps.topazkey.outputs.key }}
 
       - name: Not every month is in yet
         if: github.event.inputs.mode == 'run' && (steps.pullrun.outputs.complete != 'yes' || (github.event.inputs.trials == 'yes' && steps.pulltrials.outputs.complete != 'yes') || (github.event.inputs.races == 'yes' && steps.pullraces.outputs.complete != 'yes'))
