@@ -627,3 +627,48 @@ was downloaded**: no other state's terms allow it the way Racing Queensland's pe
 So Racing Queensland remains the only state whose sectionals can be held under its own terms. The route to the rest is
 the one already open: RISE (emailed 25 Oct and followed up since; no reply yet), or a written request to HRNSW, RWWA and Tasracing
 for personal-use access.
+
+## Test 15: Tasracing's sectionals in the form price (22 Dec 2026, bw_sect.py with sect=tas, run 50901223285)
+
+Founder, 22 Dec: plug in the Tasmanian sectionals. Data: the private repository danmcgrath9/harness-data (Tasracing's
+written permission of 21 Dec, personal modelling only), checked out onto the runner only with a read-only token; the log
+prints counts. tas_join.py maps each runner's last 800m and last 400m times onto Queensland's last-half and
+last-quarter speeds and its metres-behind at the 400m onto a third-quarter position; Tasracing has no per-runner lead
+time, first half or top speed, so those stay blank. Same model, splits and scoring as Test 10, scored on Tasmania.
+
+**The join:** 50,734 Tasracing runners in 5,310 races (2020 to 19 Dec 2026), last 800m timed on 86%. Of 28,172
+Betwatch runners at Tasmanian tracks in those dates, 78.5% joined a sectional row; on joined runners the winner and the
+TAB number agree 100%. Races: train 36,026 (1,747 Tasmanian with sectionals), validation 6,779 (362), 2026 13,401 (677);
+78% of Tasmania's 2026 runners had an earlier timed run.
+
+**Holdout: Tasmania 2026, 677 races, split at 26 Jun**
+
+| price | LL 1st half | LL 2nd half | beats TAB first? |
+|---|---|---|---|
+| equal chances | 2.1860 | 2.1512 | no |
+| form | 1.9725 | 1.9315 | no |
+| **form + sectionals** | **1.8694** | **1.8532** | no |
+| TAB first price | 1.7762 | 1.7377 | |
+| stage 2: form + TAB first | 1.7653 | 1.7271 | yes, both halves |
+| **stage 2: form + sectionals + TAB first** | **1.7534** | **1.7183** | yes, both halves |
+| TAB last price | 1.6611 | 1.6176 | yes, both halves |
+
+Sectionals take 0.08 to 0.10 off the form price's log loss, and stage 2 improves by 0.009 to 0.012 in both halves:
+about three times Queensland's stage-2 gain in Test 10. Without sectionals the Tasmanian form got NO weight next to TAB's
+price (stage 2: 0.00 log form + 1.15 log TAB first); with them it gets 0.20. Sectional inputs carry 2.6% of the trees'
+gain (only 1,747 Tasmanian training races have them).
+
+**Bets at TAB's first price, Tasmania 2026 (10% edge)**
+
+| | half | bets | winners | ROI at TAB first | shortened after | ROI at TAB last |
+|---|---|---|---|---|---|---|
+| without sectionals | 1st | 43 | 5 | +15.6% | 67% | -35.2% |
+| without sectionals | 2nd | 20 | 4 | +43.0% | 70% | -0.2% |
+| with sectionals | 1st | 36 | 5 | +43.6% | 72% | -11.0% |
+| with sectionals | 2nd | 18 | 4 | +58.9% | 72% | +10.8% |
+
+Better in both halves at every edge (5%, 10%, 20%), and more of the picks shorten after the open (72% against 67%),
+which is the sign the market agrees with them. The bet samples are small (4 or 5 winners a half) and prove little on
+their own; the log loss is the evidence.
+
+**Conclusion:** the Tasmanian sectionals belong in the live model, the same as Queensland's.
