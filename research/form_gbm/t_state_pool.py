@@ -8,7 +8,8 @@ to better the model just for there".) Walk-forward, scored on STATE's races only
   tune:W       a pool:W model first, then more trees fitted on the state's own races on top of it
 
     python3.13 t_state_pool.py all STATE own,pool:0.3,tune:1,nb:VIC:0.3 [seeds] [rounds]
-Prints totals only. Saves the chances in out/pool_<STATE>_<variant>.npy."""
+"profit BSP expects" is what the same bets would make if every horse won as often as its Betfair SP says: the edge
+with the luck taken out, so the steadier number to compare variants on. Prints totals only. Saves the chances in out/pool_<STATE>_<variant>.npy."""
 import sys, time, numpy as np, lightgbm as lgb
 import bench as b, gbm
 tag, state = sys.argv[1], sys.argv[2].upper()
@@ -83,12 +84,14 @@ for spec in variants:
 
 h1 = (date >= cuts[0]) & (date < "2026-06-03"); h2 = date >= "2026-06-03"; al = date >= cuts[0]
 print(f"\n## {state}: what the model learns from (walk-forward from {cuts[0]}, 6x ceiling)\n")
-print("| learns from | KL to BSP first part | second part | all | bets | staked | profit | ROI | first part | second part |\n|---|---|---|---|---|---|---|---|---|---|")
+print("| learns from | KL to BSP first part | second part | all | bets | staked | profit | ROI | first part | second part | profit BSP expects |\n|---|---|---|---|---|---|---|---|---|---|---|")
+qs = np.asarray(D["q"], float)
 for spec, p in res.items():
     B = L.bets(D, p, cap=6.0); d = date[B[:, 0].astype(int)]
     p1 = B[d < "2026-06-03", 3].sum(); p2 = B[d >= "2026-06-03", 3].sum()
     k1 = L.kl(D, p, h1) if h1.any() else float("nan")
     print(f"| {spec} | {k1:.4f} | {L.kl(D, p, h2):.4f} | {L.kl(D, p, al):.4f} | {len(B)} | {B[:,1].sum():.0f}u | {p1+p2:+.0f}u | "
-          f"{(p1+p2)/max(B[:,1].sum(),1e-9):+.1%} | {p1:+.0f}u | {p2:+.0f}u |", flush=True)
+          f"{(p1+p2)/max(B[:,1].sum(),1e-9):+.1%} | {p1:+.0f}u | {p2:+.0f}u | "
+          f"{(B[:,1] * ((B[:,2] - 1) * (1 - L.DED) * qs[B[:,0].astype(int)] - (1 - qs[B[:,0].astype(int)]))).sum():+.0f}u |", flush=True)
 for spec, p in res.items():
     L.month_table(D, p, B=L.bets(D, p, cap=6.0), title=f"## {state}: {spec}, by month")

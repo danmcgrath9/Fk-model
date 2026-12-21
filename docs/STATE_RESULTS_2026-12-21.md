@@ -103,3 +103,37 @@ other): failed in QLD and WA, about level in SA, mixed in VIC, passed in TAS and
 `t_state_break.py` (where the profit sits), `t_state_tune.py` (settings), `t_state_bsp.py` (the ten Betfair rules),
 `t_state_bsp_scan.py` (a state's own Betfair search), `merge_states.py` (several states in one file).
 `fk retrain` with `state` and `dataset` trains a state's full recipe from its exported dataset branch.
+
+## The edge with the luck taken out (full recipe, 2026, 6x ceiling; t_state_clv.py)
+
+"Profit BSP expects" is what the same bets would make if every horse won as often as its Betfair SP says.
+
+| state | bets | beat BSP | open / BSP | actual profit | profit BSP expects | first half | second half |
+|---|---|---|---|---|---|---|---|
+| VIC | 4,252 | 78% | 1.45x | +4,381u | +3,792u | +1,486u | +2,306u |
+| NSW | 5,818 | 78% | 1.43x | +5,570u | +5,614u | +2,554u | +3,060u |
+| QLD | 3,666 | 67% | 1.25x | +1,689u | +1,939u | +648u | +1,291u |
+| WA | 1,477 | 70% | 1.23x | +1,048u | +620u | +330u | +290u |
+| NT | 195 | 69% | 1.31x | +198u | +98u | +43u | +55u |
+| SA | 1,014 | 72% | 1.26x | +111u | +360u | +208u | +153u |
+| SA, Morphettville | 336 | 67% | 1.16x | -70u | +69u | +32u | +37u |
+| SA, other tracks | 678 | 75% | 1.32x | +182u | +291u | +176u | +116u |
+| TAS | 236 | 69% | 1.21x | +67u | +76u | +41u | +35u |
+
+- Across the seven states the two columns agree (+13,064u actual, +12,499u expected), so the measure is sound.
+- SA beats Betfair SP as often as QLD and WA. Its 2026 result ran about 250u under what its prices earned.
+- TAS is up on this measure in both halves; it is small (236 bets a year), not broken.
+- Leaning SA's or Tasmania's chance toward the open (Victoria's metro fix, t_state_lean.py) did not help: Morphettville
+  loses at every lean, and Tasmania's second half does not improve.
+
+## Betfair SP rules on the full-recipe prices (Jul 2025 to Dec 2026, 1u at BSP, 8% commission)
+
+Each state's own search (t_state_bsp_scan.py), with the honest check (rules picked on one part, scored on the other):
+- NT passed both ways. Best: lay $15-$25 when BSP is 1.25x our price or more, +164u on 351 bets, 14/18 months.
+- TAS passed one way. Lay $15-$25 drifters (2x from the open) +142u on 326 bets, 14/18 months: the same rule the test
+  model found, so it has now shown up on two versions of the model.
+- SA passed one way. Back $12-$15 when our price is 1.5x BSP or more, +148u on 215 bets, 13/18 months.
+- VIC: the search as a whole fails, but one lay stands out: $25-$40 when our price is 2x BSP or more, +128u on 167
+  bets, 17/18 months.
+- NSW, QLD, WA: nothing holds. Fewer rules were up in both parts than luck alone would give.
+- The ten tracked rules, all ten together: VIC +195u, SA +1u, TAS -100u, NT -196u, WA -605u, QLD -1,039u, NSW -962u.
