@@ -460,6 +460,12 @@ last-half speed against the race, measured against today's field.
 
 **Paper bets at TAB's first price, Queensland 2026** (no commission):
 
+**Correction, 22 Dec 2026: these bet tables include placeholder markets.** bw_sect.py does not drop races whose TAB first
+book is under 100% (Test 12), which the live picks refuse. With them removed, Queensland and Tasmania together had 70
+bets in 2026 at a 10% edge (Test 16: +46.2% at TAB first, 95% range about +1% to +91%), not the 272 to 372 shown in
+Tests 10 and 15. Do not quote the ROI here as something that could have been bet. The log-loss results stand: under 1.5%
+of races are placeholders, and the case for the sectionals rests on those.
+
 | edge | half | without sectionals: bets, ROI at TAB first, at TAB last | with sectionals: bets, ROI at TAB first, at TAB last |
 |---|---|---|---|
 | 5% | 1st | 201, +20.4%, -17.4% | 287, +32.7%, -2.2% |
@@ -660,6 +666,12 @@ gain (only 1,747 Tasmanian training races have them).
 
 **Bets at TAB's first price, Tasmania 2026 (10% edge)**
 
+**Correction, 22 Dec 2026: these bet tables include placeholder markets.** bw_sect.py does not drop races whose TAB first
+book is under 100% (Test 12), which the live picks refuse. With them removed, Queensland and Tasmania together had 70
+bets in 2026 at a 10% edge (Test 16: +46.2% at TAB first, 95% range about +1% to +91%), not the 272 to 372 shown in
+Tests 10 and 15. Do not quote the ROI here as something that could have been bet. The log-loss results stand: under 1.5%
+of races are placeholders, and the case for the sectionals rests on those.
+
 | | half | bets | winners | ROI at TAB first | shortened after | ROI at TAB last |
 |---|---|---|---|---|---|---|
 | without sectionals | 1st | 43 | 5 | +15.6% | 67% | -35.2% |
@@ -690,3 +702,34 @@ sectionals 223 bets, +33.2% and -26.5%.
 
 **Decision:** the live picks use both states' sectionals from 22 Dec 2026 (bw_live.py --tas; fk-harness-auto.yml checks
 the Tasmanian data out with the read-only HARNESS_DATA_TOKEN, and prices Tasmania as before if it cannot).
+
+## Test 16: can the bets sit at TAB before it opens? (22 Dec 2026, bw_preopen.py, run 50917043323)
+
+Founder, 22 Dec: "ideally the order sits there before the odds come out?" BetMatic can hold such an order (Market Open,
+minimum and maximum odds). The question is whether our price can set the range without seeing TAB's. The rest of the
+field's opening prices were guessed from our form (TAB opening share ~ form^0.87, within-race R2 only 0.37) and TAB's
+usual opening book (median 136%), both fitted on Jul to Dec 2025, then scored on 2026. Real books (100% and over) only.
+
+| rule | bets | winners | ROI at TAB first (95% range) | shortened after | ROI at TAB last |
+|---|---|---|---|---|---|
+| live rule, actual prices, 10% edge | 155 | 57 | +17.4% (+/-28%) | 70% | -6.4% |
+| - first half / second half | 92 / 63 | 28 / 29 | -1.1% / +44.3% | 70% / 71% | -24.2% / +19.6% |
+| - races with sectionals (QLD, TAS) | 70 | 31 | +46.2% (+/-45%) | 74% | +13.5% |
+| - races without | 85 | 26 | -6.4% (+/-35%) | 67% | -22.8% |
+| waiting order, range at a 10% edge | 14 | 7 | +35.0% (+/-72%) | 71% | -2.5% |
+| waiting order, 15% / 20% / 30% | 2 / 0 / 0 | | | | |
+
+**Answer: no, not with this price.** Only 58 orders could be placed in 13,401 races, 14 fired, and they caught 5% of the
+live picks. At TAB's usual 136% book almost no horse clears a 10% edge; the live picks come from races where TAB opens
+with a smaller book than usual, and that is not known until it opens. (Reading of the result, not separately tested.)
+History also holds the final field and drivers, which the night before does not, so the real thing would be worse.
+
+**What it says about the live rule.** On markets that could be bet, a 10% edge has given 155 bets in 2026, about three a
+week, and +17.4% with a range that runs from about -11% to +45%: not distinguishable from nothing. The races without
+sectionals show no sign of an edge. The split by sectionals was looked at after the fact, so it is a lead, not a proof.
+
+**Timing, from the live runs' own logs (19 to 22 Dec).** A run takes 6 to 10 minutes and starts every 5, so a pick reaches
+BetMatic roughly 6 to 15 minutes after TAB opens. Monopollie went from $3.60 to $2.60 in about ten. But Lewielewis, Queen
+Tide and Saltie were NOT picks at the open (edges 5% to 9%); they crossed 10% between 30 minutes and 2.5 hours later,
+probably on scratchings. "TAB first" results count such picks at an opening price nobody could have taken on our signal
+(those three: -0.5 units together); the backtests, which use the final field, carry the same flaw by an unknown amount.
