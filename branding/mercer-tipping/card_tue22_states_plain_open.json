@@ -8,6 +8,14 @@
    "note": "",
    "bets": [
     {
+     "race": 1,
+     "time": "1:55PM",
+     "horse": "Circus Queen",
+     "price": "$6.50",
+     "units": "2.02u",
+     "rated": "$4.70"
+    },
+    {
      "race": 2,
      "time": "2:30PM",
      "horse": "Mayweather",
@@ -35,7 +43,7 @@
      "race": 6,
      "time": "4:50PM",
      "horse": "Naval Officer",
-     "price": "$11.88",
+     "price": "$15",
      "units": "4.40u",
      "rated": "$5.20"
     },
@@ -43,17 +51,39 @@
      "race": 6,
      "time": "4:50PM",
      "horse": "Shipshape",
-     "price": "$18.50",
-     "units": "0.73u",
+     "price": "$21",
+     "units": "0.91u",
      "rated": "$11.38"
     },
     {
      "race": 7,
      "time": "5:30PM",
      "horse": "Onyspeed",
-     "price": "$16.67",
+     "price": "$21",
      "units": "1.17u",
      "rated": "$9.04"
+    },
+    {
+     "race": 7,
+     "time": "5:30PM",
+     "horse": "Jolly Good Fellow",
+     "price": "$15",
+     "units": "0.86u",
+     "rated": "$9.80"
+    }
+   ]
+  },
+  {
+   "name": "Mackay (QLD)",
+   "note": "",
+   "bets": [
+    {
+     "race": 7,
+     "time": "5:45PM",
+     "horse": "Carpaccio",
+     "price": "$4.40",
+     "units": "3.00u",
+     "rated": "$3.42"
     }
    ]
   }
