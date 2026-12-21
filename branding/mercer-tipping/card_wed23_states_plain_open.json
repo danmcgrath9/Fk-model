@@ -1,0 +1,45 @@
+{
+ "day": "Wednesday",
+ "date": "23 Dec",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "Canterbury (NSW)",
+   "note": "",
+   "bets": [
+    {
+     "race": 2,
+     "time": "2:55PM",
+     "horse": "Storm Seeker",
+     "price": "$6",
+     "units": "3.99u",
+     "rated": "$3.16"
+    },
+    {
+     "race": 3,
+     "time": "3:30PM",
+     "horse": "Wildfire",
+     "price": "$26",
+     "units": "0.44u",
+     "rated": "$18.07"
+    },
+    {
+     "race": 5,
+     "time": "4:40PM",
+     "horse": "Ninette",
+     "price": "$6",
+     "units": "2.32u",
+     "rated": "$4.20"
+    },
+    {
+     "race": 7,
+     "time": "5:50PM",
+     "horse": "Five Of A Kind",
+     "price": "$11",
+     "units": "1.72u",
+     "rated": "$6.42"
+    }
+   ]
+  }
+ ]
+}
