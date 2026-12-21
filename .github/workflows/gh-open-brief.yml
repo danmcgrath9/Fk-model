@@ -1,0 +1,153 @@
+name: gh open brief
+
+# The open brief (22 Dec 2026, founder: "Sure" to locking September to December away and starting an open-brief run on
+# Victoria): beat the open model on Victorian races it has never seen, by any method (research/greyhound/open_brief.py).
+#
+#   try     each method in `methods`, one job each, over the search table gh topaz built (open_brief_build.py), walked
+#           forward and scored on February 2025 to August 2026; its chances kept in the Actions cache for mixes
+#   mix     averages of saved tries: `mixes` as NAME=TRY+TRY, space separated ("open" is the open model)
+#   final   the one method in open_brief_final.json on the locked races, once. The only step that restores the vault; it
+#           stops when open_brief_opened.json is in the repository
+#
+# No Topaz, Betwatch or BetMatic key. GRV's data stays in this repository's Actions cache; the logs hold counts and
+# rates only.
+
+on:
+  workflow_dispatch:
+    inputs:
+      what:
+        description: 'try, mix or final'
+        default: 'try'
+      methods:
+        description: 'what=try: methods, comma separated (open_brief_methods.ABOUT)'
+        default: 'net_race'
+      mixes:
+        description: 'what=mix: NAME=TRY+TRY, space separated'
+        default: ''
+
+permissions:
+  contents: read
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      methods: ${{ steps.m.outputs.methods }}
+    steps:
+      - id: m
+        env:
+          METHODS: ${{ github.event.inputs.methods }}
+          WHAT: ${{ github.event.inputs.what }}
+        run: |
+          [ "$WHAT" = "try" ] || { echo 'methods=[]' >> "$GITHUB_OUTPUT"; exit 0; }
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, os, re
+          print("methods=" + json.dumps([m for m in os.environ["METHODS"].split(",") if re.fullmatch(r"[a-z0-9_]+", m)]))
+          PY
+
+  try:
+    needs: plan
+    if: github.event.inputs.what == 'try' && needs.plan.outputs.methods != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        method: ${{ fromJson(needs.plan.outputs.methods) }}
+    env:
+      PYTHONUNBUFFERED: '1'
+      METHOD: ${{ matrix.method }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas numpy lightgbm scikit-learn scipy 'jax[cpu]' optax 'requests>=2.31'
+      - name: Restore the search table (Actions cache, this repository only)
+        uses: actions/cache/restore@v4
+        with:
+          path: greyhound/cache/open_brief/search
+          key: open-brief-search-${{ github.run_id }}
+          restore-keys: open-brief-search-
+      - name: Try the method
+        run: |
+          set -o pipefail
+          python research/greyhound/open_brief.py try "$METHOD" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Keep its chances for mixes (Actions cache)
+        uses: actions/cache/save@v4
+        with:
+          path: greyhound/cache/open_brief_preds
+          key: open-brief-preds-${{ matrix.method }}-${{ github.run_id }}
+
+  read:
+    if: github.event.inputs.what == 'mix' || github.event.inputs.what == 'final'
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      PYTHONUNBUFFERED: '1'
+      WHAT: ${{ github.event.inputs.what }}
+      MIXES: ${{ github.event.inputs.mixes }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: The vault opens once
+        if: github.event.inputs.what == 'final'
+        run: |
+          test -f research/greyhound/open_brief_final.json || { echo "No open_brief_final.json: the method is not written down"; exit 1; }
+          if [ -f research/greyhound/open_brief_opened.json ]; then echo "The vault has been opened already"; exit 1; fi
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas numpy lightgbm scikit-learn scipy 'jax[cpu]' optax 'requests>=2.31'
+      - name: Restore the search table (Actions cache, this repository only)
+        uses: actions/cache/restore@v4
+        with:
+          path: greyhound/cache/open_brief/search
+          key: open-brief-search-${{ github.run_id }}
+          restore-keys: open-brief-search-
+      - name: Restore the locked races, for the final reading only
+        if: github.event.inputs.what == 'final'
+        uses: actions/cache/restore@v4
+        with:
+          path: greyhound/cache/open_brief/vault
+          key: open-brief-vault-${{ github.run_id }}
+          restore-keys: open-brief-vault-
+          fail-on-cache-miss: true
+      - name: Name the tries the mixes read
+        id: t
+        if: github.event.inputs.what == 'mix'
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import os, re
+          names = sorted({p for m in os.environ["MIXES"].split() for p in m.split("=", 1)[-1].split("+")
+                          if p != "open" and re.fullmatch(r"[a-z0-9_]+", p)})
+          for i, n in enumerate(names[:8], 1):
+              print(f"t{i}={n}")
+          PY
+      - uses: actions/cache/restore@v4
+        if: steps.t.outputs.t1 != ''
+        with: { path: greyhound/cache/open_brief_preds, key: 'open-brief-preds-${{ steps.t.outputs.t1 }}-x${{ github.run_id }}', restore-keys: 'open-brief-preds-${{ steps.t.outputs.t1 }}-' }
+      - uses: actions/cache/restore@v4
+        if: steps.t.outputs.t2 != ''
+        with: { path: greyhound/cache/open_brief_preds, key: 'open-brief-preds-${{ steps.t.outputs.t2 }}-x${{ github.run_id }}', restore-keys: 'open-brief-preds-${{ steps.t.outputs.t2 }}-' }
+      - uses: actions/cache/restore@v4
+        if: steps.t.outputs.t3 != ''
+        with: { path: greyhound/cache/open_brief_preds, key: 'open-brief-preds-${{ steps.t.outputs.t3 }}-x${{ github.run_id }}', restore-keys: 'open-brief-preds-${{ steps.t.outputs.t3 }}-' }
+      - uses: actions/cache/restore@v4
+        if: steps.t.outputs.t4 != ''
+        with: { path: greyhound/cache/open_brief_preds, key: 'open-brief-preds-${{ steps.t.outputs.t4 }}-x${{ github.run_id }}', restore-keys: 'open-brief-preds-${{ steps.t.outputs.t4 }}-' }
+      - uses: actions/cache/restore@v4
+        if: steps.t.outputs.t5 != ''
+        with: { path: greyhound/cache/open_brief_preds, key: 'open-brief-preds-${{ steps.t.outputs.t5 }}-x${{ github.run_id }}', restore-keys: 'open-brief-preds-${{ steps.t.outputs.t5 }}-' }
+      - uses: actions/cache/restore@v4
+        if: steps.t.outputs.t6 != ''
+        with: { path: greyhound/cache/open_brief_preds, key: 'open-brief-preds-${{ steps.t.outputs.t6 }}-x${{ github.run_id }}', restore-keys: 'open-brief-preds-${{ steps.t.outputs.t6 }}-' }
+      - uses: actions/cache/restore@v4
+        if: steps.t.outputs.t7 != ''
+        with: { path: greyhound/cache/open_brief_preds, key: 'open-brief-preds-${{ steps.t.outputs.t7 }}-x${{ github.run_id }}', restore-keys: 'open-brief-preds-${{ steps.t.outputs.t7 }}-' }
+      - uses: actions/cache/restore@v4
+        if: steps.t.outputs.t8 != ''
+        with: { path: greyhound/cache/open_brief_preds, key: 'open-brief-preds-${{ steps.t.outputs.t8 }}-x${{ github.run_id }}', restore-keys: 'open-brief-preds-${{ steps.t.outputs.t8 }}-' }
+      - name: Read them
+        run: |
+          set -o pipefail
+          python research/greyhound/open_brief.py "$WHAT" $MIXES | tee -a "$GITHUB_STEP_SUMMARY"
