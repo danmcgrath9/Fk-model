@@ -67,7 +67,7 @@ def tab_and_books(bdir: str) -> pd.DataFrame:
     before the jump, its first price that differs from its first, how many prices it had, and the geometric mean of the
     other books' first prices (exchanges left out)."""
     rows = []
-    for f in sorted(Path(bdir).glob("betwatch_VIC_G_*.json.gz")):
+    for f in sorted(Path(bdir).glob(os.environ.get("BETWATCH_GLOB", "betwatch_VIC_G_*.json.gz"))):
         with gzip.open(f, "rt", encoding="utf-8") as fh:
             for r in json.load(fh).get("races", []):
                 start = R32.ts(r.get("start"))

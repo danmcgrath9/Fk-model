@@ -44,7 +44,7 @@ def load_betwatch(d: str) -> pd.DataFrame:
     """One row per runner: date, normalised name, TAB's first and last prices (and when), Sportsbet's and Ladbrokes'
     first prices."""
     rows = []
-    for f in sorted(Path(d).glob("betwatch_VIC_G_*.json.gz")):
+    for f in sorted(Path(d).glob(os.environ.get("BETWATCH_GLOB", "betwatch_VIC_G_*.json.gz"))):
         with gzip.open(f, "rt", encoding="utf-8") as fh:
             for r in json.load(fh).get("races", []):
                 start = pd.to_datetime(r.get("start"), utc=True, errors="coerce")

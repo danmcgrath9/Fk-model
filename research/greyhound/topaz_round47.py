@@ -58,7 +58,7 @@ def race_times(r: dict) -> dict:
 
 def open_times(d: str) -> pd.DataFrame:
     rows = []
-    for f in sorted(Path(d).glob("betwatch_VIC_G_*.json.gz")):
+    for f in sorted(Path(d).glob(os.environ.get("BETWATCH_GLOB", "betwatch_VIC_G_*.json.gz"))):
         with gzip.open(f, "rt", encoding="utf-8") as fh:
             rows.extend(race_times(r) for r in json.load(fh).get("races", []))
     return pd.DataFrame(rows).drop_duplicates("bw_race")
