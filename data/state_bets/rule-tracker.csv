@@ -1,4 +1,6 @@
 state,date,meeting,rule,side,race,horse,ours,open,bsp,won,units,late_scr
+NSW,2026-12-21,tamworth,QLD_B47d15_f8,BACK,1,Disco Prince,4.38,2.45,4.05,0,-1.0,0
+NSW,2026-12-21,tamworth,QLD_L35fm_top,LAY,1,Taipan Legend,3.67,7.0,4.7,0,0.92,0
 NSW,2026-12-21,tamworth,L1540x15,LAY,1,Godwits,9.17,8.5,16.0,0,0.92,0
 NSW,2026-12-21,tamworth,NT_L1525x125,LAY,1,Godwits,9.17,8.5,16.0,0,0.92,0
 NSW,2026-12-21,tamworth,TAS_L1525drift15,LAY,1,Godwits,9.17,8.5,16.0,0,0.92,0
@@ -32,6 +34,7 @@ NSW,2026-12-21,tamworth,NT_L812d_f911,LAY,6,Age Of Aquarius,11.92,8.25,11.5,0,0.
 NSW,2026-12-21,tamworth,L2540drift2,LAY,6,The Great Armada,16.96,11.0,39.74,0,0.92,0
 NSW,2026-12-21,tamworth,L1540x15,LAY,6,The Great Armada,16.96,11.0,39.74,0,0.92,0
 NSW,2026-12-21,tamworth,B35firm,BACK,6,Burning Ambition,3.88,6.0,3.75,0,-1.0,0
+NSW,2026-12-21,tamworth,QLD_L35fm_top,LAY,6,Burning Ambition,3.88,6.0,3.75,0,0.92,0
 NSW,2026-12-21,tamworth,B47firm,BACK,6,Jason Darren,7.45,11.0,6.53,0,-1.0,0
 NSW,2026-12-21,tamworth,TAS_L1525drift15,LAY,6,Zou Big Boy,13.93,8.25,16.5,0,0.92,0
 NSW,2026-12-21,tamworth,B35firm,BACK,6,Saintly Sands,4.52,5.4,3.51,1,2.3092,0

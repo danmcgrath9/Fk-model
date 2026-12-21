@@ -50,6 +50,12 @@ WIDE = [
     ("TAS_L812d_f8", "LAY", "TAS wide: lay $8-$12, drifted 1.25x, fields <= 8", lambda r: 8 <= r["bsp"] < 12 and dr(r, 1.25) and r["field"] <= 8),
     ("NT_L1525dl", "LAY", "NT wide: lay $15-$25, drifted 1.25x and BSP >= 1.25x ours", lambda r: 15 <= r["bsp"] < 25 and dr(r, 1.25) and r["bsp"] >= 1.25 * r["ours"]),
     ("NT_L812d_f911", "LAY", "NT wide: lay $8-$12, drifted 1.25x, fields of 9 to 11", lambda r: 8 <= r["bsp"] < 12 and dr(r, 1.25) and 9 <= r["field"] <= 11),
+    # 21 Dec 2026, the same search on the borrowed-races models (now pricing SA, TAS, NT, QLD): the best new keepers
+    ("SA_L1530x125_f8", "LAY", "SA pool: lay $1.50-$3, ours >= 1.25x BSP, fields <= 8", lambda r: 1.5 <= r["bsp"] < 3 and r["ours"] >= 1.25 * r["bsp"] and r["field"] <= 8),
+    ("NT_L58dl_f8", "LAY", "NT pool: lay $5-$8, drifted 1.25x and BSP >= 1.25x ours, fields <= 8", lambda r: 5 <= r["bsp"] < 8 and dr(r, 1.25) and r["bsp"] >= 1.25 * r["ours"] and r["field"] <= 8),
+    ("NT_L35d_1200", "LAY", "NT pool: lay $3-$5, drifted 1.25x, 1200m to 1599m", lambda r: 3 <= r["bsp"] < 5 and dr(r, 1.25) and 1200 <= r["dist"] < 1600),
+    ("QLD_L35fm_top", "LAY", "QLD pool: lay $3-$5, firmed 1.25x, our top pick", lambda r: 3 <= r["bsp"] < 5 and fm(r, 1.25) and r["orank"] == 1),
+    ("QLD_B47d15_f8", "BACK", "QLD pool: back $4-$7, drifted 1.5x, fields <= 8", lambda r: 4 <= r["bsp"] < 7 and dr(r, 1.5) and r["field"] <= 8),
 ]
 ALL_OWN = [r for st in OWN for r in OWN[st]] + WIDE
 
