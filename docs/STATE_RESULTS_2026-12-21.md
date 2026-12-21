@@ -406,3 +406,20 @@ Wet tracks, 2026 (going 3 soft, 4 heavy):
 - QLD's real problem is the good and soft tracks: on our bets there the model expected 421 winners, 319 won and BSP expected 341. It overrates its QLD dry-track picks by about a quarter; Victoria's overrating there is about 7%.
 - Tried and not adopted: leaning QLD's chance toward the price (the metro-fix shape, weight 0.9/0.8/0.7) lifts ROI to 33%/37%/42% but lowers BSP-expected profit (+1,972u/+1,845u/+1,640u against +2,077u), the same trade as raising the edge. Betting more on wet tracks (edge x0.95 or x0.85 there, or to $30) adds nothing (+2,054u to +2,065u).
 - So more QLD profit has to come from the model itself (the tuned QLD run is training), not from a rule.
+
+### Why QLD's dry-track picks are overrated (22 Dec)
+
+Every runner, 2026, good/soft: horses we rate 30%+ above BSP won 503 in QLD where BSP expected 556 (VIC: 531 won, 517 expected). So in QLD the horses we like on dry tracks do worse than even the market says; in Victoria they do better.
+
+Among those picks, winners per BSP-expected winner by input (bottom 20% / top 20% of that input):
+
+| input | QLD low | QLD high | VIC low | VIC high |
+|---|---|---|---|---|
+| best speed rating | 0.71 | 1.01 | 1.25 | 0.99 |
+| last speed rating | 0.73 | 0.98 | 1.11 | 0.95 |
+| last-600 time | 0.81 | 1.01 | 1.24 | 0.90 |
+| trainer win rate | 0.73 | 0.93 | 1.14 | 0.93 |
+| market class | 0.51 | 0.87 | 1.03 | 1.05 |
+| days since run (log) | 0.80 | 0.82 | 1.21 | 0.91 |
+
+The model has learned to forgive poor speed figures, weak trainers and low class, and in Victoria that is where its edge is. In QLD those horses are as bad as they look. The pooled model learns that habit from the other states' races (and Victoria's style of race); the tuned model (more trees on QLD's own races) is the fix to test first.
