@@ -212,9 +212,9 @@ MARGINS = (0.02, 0.03, 0.04, 0.05, 0.06)
 
 
 def margin_table(st, t, tq, paid, pm, u, sel) -> None:
-    """Section 8: the same quarter-Kelly staking at margins of 2 to 6 points, fair under $15, Feb 2025 on, with each
+    """Section 9: the same quarter-Kelly staking at margins of 2 to 6 points, fair under $15, Feb 2025 on, with each
     half's corrected BSP per unit staked, so a thinner state can be checked for needing a bigger edge."""
-    print(f"## 8. {st}: the margin, Feb 2025 on, fair under $15, a quarter of Kelly\n")
+    print(f"## 9. {st}: the margin, Feb 2025 on, fair under $15, a quarter of Kelly\n")
     print("| margin | bets | a month | units staked | corrected BSP per unit staked (SE) | corrected BSP units | "
           "realised units | " + " | ".join(f"{h} per unit (SE)" for h, _, _ in R63.HALVES) + " |\n|" + "---|" * 9)
     since = R63.R36.in_period(t, R63.SINCE, None) & sel
