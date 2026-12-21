@@ -29,6 +29,9 @@ on:
       pool:
         description: 'TEST of borrowing (21 Dec 2026): a share 0 to 1 of the OTHER states races added to this state training set, e.g. 0.3. Needs dataset = every dataset branch, comma separated. Saved apart as challenger-STATE-pool, never live'
         default: ''
+      tune:
+        description: 'TEST (21 Dec 2026 overnight): yes = with pool, the softmax trees fit 1000 more trees on the state own races on top of the pooled model (research/form_gbm/oof_trees.py TUNE_STATE). Saved apart as challenger-STATE-pool-tune, never live'
+        default: 'no'
 
 concurrency:
   # one run per state at a time; different states train side by side (21 Dec 2026). They all save to the models
@@ -117,6 +120,8 @@ jobs:
           python scripts/data_checks.py research/form_gbm/ds/model_ds.npz --list data-flags.csv | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Retrain
         working-directory: research/form_gbm
+        env:
+          TUNE_STATE: ${{ github.event.inputs.tune == 'yes' && (github.event.inputs.state || 'VIC') || '' }}
         run: ./retrain.sh 2>&1 | tee retrain.log | grep -v -E "^(nn|cb|sm|rg|block) [0-9]"
       - name: Save as challenger (or promote)
         env:
@@ -136,6 +141,10 @@ jobs:
           ST="${{ github.event.inputs.state || 'VIC' }}"
           if [ "$ST" != "VIC" ]; then DEST=/tmp/models/challenger-$ST; ROLE=challenger-$ST; fi
           if [ -n "${{ github.event.inputs.pool }}" ]; then DEST=/tmp/models/challenger-$ST-pool; ROLE=challenger-$ST-pool; fi
+          if [ "${{ github.event.inputs.tune }}" = "yes" ]; then
+            [ -n "${{ github.event.inputs.pool }}" ] || { echo "tune needs pool"; exit 1; }
+            DEST=/tmp/models/challenger-$ST-pool-tune; ROLE=challenger-$ST-pool-tune
+          fi
           mkdir -p "$DEST"
           for f in all9_sm*.txt all9_rg*.txt S_hist.npy; do gzip -c "$f" > "$DEST/$f.gz"; done
           cp cb_all9.cbm p_oof_blend9.npy S_fields.npy stage2e_*.txt stage2f_*.txt "$DEST/"
