@@ -1,0 +1,21 @@
+{
+ "day": "Wednesday",
+ "date": "23 Dec",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "Sandown",
+   "note": "",
+   "bets": [
+    {
+     "race": 3,
+     "time": "4:15PM",
+     "horse": "Monumentum",
+     "price": "$11",
+     "units": "0.69u",
+     "rated": "$6.69"
+    }
+   ]
+  }
+ ]
+}
