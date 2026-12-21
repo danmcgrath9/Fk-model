@@ -1,0 +1,48 @@
+name: gh topaz fields
+
+# When is each Victorian day's card final? (22 Dec 2026, founder: "do it earliest that you can comfortably say all
+# fields are out"). Looks at the next eight days every three hours and says how many races are drawn and what changed
+# since the last look (research/greyhound/topaz_fields_ready.py). Counts and track names only; the look itself (race
+# numbers, boxes and dog ids) stays in the Actions cache. Topaz only: no Betwatch, no BetMatic.
+
+on:
+  schedule:
+    - cron: '37 */3 * * *'
+  workflow_dispatch: {}
+
+concurrency:
+  group: gh-topaz-fields
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  fields:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      PYTHONUNBUFFERED: '1'
+      TOPAZ_API_KEY: ${{ secrets.TOPAZ_API_KEY }}
+      TOPAZ_TERMS_READ: ${{ vars.TOPAZ_TERMS_READ }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'requests>=2.31' pandas numpy lightgbm scikit-learn scipy
+      - name: Restore the last look (Actions cache, this repository only)
+        uses: actions/cache/restore@v4
+        with:
+          path: greyhound/cache/fields
+          key: fields-VIC-${{ github.run_id }}
+          restore-keys: fields-VIC-
+      - name: Look at the days ahead
+        run: |
+          set -o pipefail
+          FIELDS_DIR="$PWD/greyhound/cache/fields" python research/greyhound/topaz_fields_ready.py greyhound/cache/topaz "VIC fields" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Keep the look (Actions cache)
+        uses: actions/cache/save@v4
+        with:
+          path: greyhound/cache/fields
+          key: fields-VIC-${{ github.run_id }}
