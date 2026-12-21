@@ -243,3 +243,18 @@ real TAB prices, not the soft back-filled opens that fooled the October test.
 
 Holds in VIC and NSW; thin elsewhere. Caveat: Betfair SP overrates long shots by about 5% in VIC at $20-$50, which
 flatters "expected" here by a few points.
+
+## Every bookie's first price, spread across bookies, and the minimum bet limit (21 Dec 2026)
+
+t_books_parse.py + t_books_mbl_check.py: the bet rule re-run at TAB, Sportsbet, Ladbrokes and Neds first prices (Betwatch), 2026, current models. 'All four' = one bet at each bookie whose own first price qualifies. MBL cap = stake limited so a winner wins at most $1,000 (country) or $2,000 (metro) at $50 a unit. 9am = the same at each bookie's 9am price. Backtest, not live.
+
+| state | TAB first | best of four, one bet | all four, MBL cap | 9am, all four, MBL cap |
+|---|---|---|---|---|
+| VIC | +4,556u | +5,066u | +8,676u | -1,941u |
+| NSW | +5,973u | +7,308u | +14,026u | +421u |
+| QLD | +1,750u | +1,970u | +3,173u | -698u |
+| SA | +452u | +449u | +634u | -224u |
+| WA | +478u | +579u | +1,496u | +275u |
+| TAS | +19u | +59u | -110u | -358u |
+| NT | +125u | +152u | +207u | -6u |
+| Total | +13,353u | +15,583u | +28,102u | -2,531u |
