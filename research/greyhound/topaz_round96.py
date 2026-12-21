@@ -254,9 +254,6 @@ def weight_section(R: pd.DataFrame, race: np.ndarray, won: np.ndarray, p: np.nda
         print()
 
 
-if __name__ == "__main__":
-    sys.exit(main(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else "round 96"))
-
 
 def last_start_section(R: pd.DataFrame, race: np.ndarray, won: np.ndarray, p: np.ndarray, q: np.ndarray,
                        tab: np.ndarray) -> None:
@@ -316,3 +313,7 @@ def last_start_section(R: pd.DataFrame, race: np.ndarray, won: np.ndarray, p: np
                       f"{w / qb[mm].sum():.3f} | {w / q[mm].sum():.3f} | "
                       f"{np.nanmean(tw) if np.isfinite(tw).any() else float('nan'):+.2f}kg |")
         print()
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else "round 96"))
