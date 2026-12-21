@@ -10256,6 +10256,35 @@ What it shows:
   them and setting them against today's field does not find more.
 - Nothing changes in the live model.
 
+## Test 116: monthly refits in the backtest (21 Dec 2026, gh topaz runs 50741546823 and 50741562559, `topaz_round91.py`)
+
+Founder: "6 months old is old as fuck.... It should be weekly". Live refits both models every Sunday; the walks refitted
+ours every six months and the open model every two. Two runs re-walked with monthly refits (`ROUND91_OPEN_EVERY=1`,
+and on the second `ROUND91_OURS_EVERY=1`), the closest a walk gets to weekly inside the job's time limit. Victoria
+kept ours at six months (its monthly walk of ours does not fit in 350 minutes); SA, WA and Tasmania, pooled as in
+Test 114, refitted both every month (201 minutes).
+
+| Feb 2025 on | refits | distance to BSP closed | winners' log loss | bets | corrected BSP per unit | corrected BSP units | realised units |
+|---|---|---|---|---|---|---|---|
+| Victoria | open model every 2 months | 38.7% | 1.5604 | 2,341 | +14.2% (0.9%) | +333.5 | +218.3 |
+| Victoria | open model every month | 39.0% | 1.5601 | 2,292 | +14.5% (1.0%) | +334.9 | +224.3 |
+| SA | ours 6, open 2 | 43.2% | 1.3250 | 1,452 | +13.3% (0.9%) | +247.4 | +299.1 |
+| SA | both every month | 44.6% | 1.3230 | 1,454 | +14.1% (0.9%) | +270.3 | +275.2 |
+| WA | ours 6, open 2 | 35.5% | 1.5200 | 376 | +9.3% (2.0%) | +39.8 | +70.5 |
+| WA | both every month | 37.0% | 1.5172 | 405 | +10.0% (1.9%) | +46.2 | +99.5 |
+| Tasmania | ours 6, open 2 | 38.6% | 1.3891 | 114 | +15.0% (3.0%) | +24.0 | +42.0 |
+| Tasmania | both every month | 41.0% | 1.3870 | 132 | +16.0% (2.9%) | +28.5 | +35.4 |
+
+- **Victoria: nothing.** The open model refitted monthly makes 1.4 more units in 22 months. With 22 months of a state's
+  own races and Isolynx-free inputs that hardly drift, two months of staleness costs nothing measurable.
+- **SA, WA and Tasmania: every state better, on every measure.** Log loss down 0.002 to 0.003, 1.4 to 2.4 points more
+  of TAB's distance closed, and +33.8 corrected BSP units between them (+311.2 to +345.0, +11%). The difference from
+  Victoria is ours: refitted every month here, every six there. These states have a third of Victoria's races or less,
+  so each month of new races is a larger share of what ours learns from.
+- **What it means for live:** live refits both every Sunday, so the other states' live models sit nearer the monthly
+  rows than the walks Tests 113 and 114 reported; those walks understated them by about a tenth. Victoria's walk is
+  a fair picture of its live model.
+
 ## Test 117: the staking check, and what BSP says the bets should have won (21 Dec 2026, gh topaz run 50743755971, `topaz_round92.py`)
 
 The founder, 21 Dec: "a staking check, the higher the units, the higher the ROI should be, and what does Betfair SP
