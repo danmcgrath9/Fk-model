@@ -339,3 +339,16 @@ The live model trains on Victoria's races alone. The same test as the other stat
   and refuses promote with it.
 - To price live on a tuned model, the day pricer would also need the tune trees (train_all_f9.py and the pricer add a
   second booster). Not built: only worth doing if the full-recipe test wins.
+
+## Victoria full recipe with borrowed races (overnight, 21-22 Dec)
+
+The full recipe (challenger-VIC-pool, 30% of other states' races) against Victoria's live full recipe, Victoria's 2026 races, 6x cap.
+
+| band | model | KL to BSP | bets | profit | ROI | first half | second half | BSP expects |
+|---|---|---|---|---|---|---|---|---|
+| to $15 | live | 0.0869 | 4252 | +4381u | +49.3% | +1964u | +2417u | +3792u |
+| to $15 | borrowed | 0.0857 | 4255 | +4148u | +47.1% | +1763u | +2385u | +3827u |
+| to $30 | live | 0.0869 | 5106 | +4527u | +48.8% | +2024u | +2503u | +3938u |
+| to $30 | borrowed | 0.0857 | 5083 | +4352u | +47.5% | +1830u | +2521u | +3994u |
+
+A little closer to BSP and +56u (1.4%) on what BSP expects, but 175u less actual profit, all of it in the first half. On the full recipe the gain the test models showed mostly disappears: Victoria already has the most races, so borrowing adds least here. Not worth changing the live model on this. The tuned version (challenger-VIC-pool-tune) is still training.
