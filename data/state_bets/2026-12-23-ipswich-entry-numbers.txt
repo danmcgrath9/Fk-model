@@ -1,6 +1,6 @@
 1|8|Vital Impact|False|False
 1|7|Mystical|False|False
-1|4|One Last Song|False|False
+1|4|One Last Song|False|True
 1|3|Motivating|False|False
 1|1|Abitloa|False|False
 1|2|How Ironic|False|False
@@ -10,13 +10,13 @@
 2|1|Miles High|False|False
 2|7|Queen Of Aces|False|False
 2|8|Riesa|False|False
-2|11|Vital Impact|False|False
-2|10|Mystical|False|False
+2|11|Vital Impact|False|True
+2|10|Mystical|False|True
 2|9|Lady Resolute|False|False
 2|4|One Last Song|False|False
 2|3|Motivating|False|False
 2|2|Abitloa|False|False
-2|5|Worthy Shot|False|False
+2|5|Worthy Shot|False|True
 3|3|Hurricane Hank|False|False
 3|1|Hard Knox|False|False
 3|6|Mansory|False|False
@@ -26,7 +26,7 @@
 3|5|King's Anchor|False|False
 3|17|Meaner Than Most|True|False
 3|2|He Says Lies|False|False
-3|12|Prize Witness|False|False
+3|12|Prize Witness|False|True
 3|11|Enterprise Steer|False|False
 3|14|Trusty Felina|False|False
 3|4|Kawerau|False|False
@@ -66,7 +66,7 @@
 6|4|Moon Sweeper|False|False
 6|1|Imperial Force|False|False
 6|3|Mercurial Lady|False|False
-6|6|Estrondo|False|False
+6|6|Estrondo|False|True
 6|9|Zoufani|False|False
 7|4|Superhero|False|False
 7|17|Sir Memphis|True|False
@@ -76,14 +76,14 @@
 7|7|Cafe Au Lait|False|False
 7|8|Ardie Three|False|False
 7|10|Krumac|False|False
-7|2|Vein Girl|False|False
+7|2|Vein Girl|False|True
 7|13|Lord Of Flames|False|False
 7|18|Truck Stop Honey|True|False
-7|16|Seven Oceans|False|False
+7|16|Seven Oceans|False|True
 7|6|Telling|False|False
 7|12|Disparate|False|False
 7|9|Ave Cantare|False|False
-7|3|Whispering Rogue|False|False
+7|3|Whispering Rogue|False|True
 7|1|Silent Thinker|False|False
 7|14|I'lltellyoutonight|False|False
 7|11|Brief Authority|False|False
@@ -98,7 +98,7 @@
 8|3|No Fooling|False|False
 8|9|Climb The Ladder|False|False
 8|2|Divine Source|False|False
-8|18|San Gabriel|True|False
+8|18|San Gabriel|True|True
 8|11|Savamoon|False|False
 8|14|Herman Said|False|False
 8|12|Chevallum|False|False

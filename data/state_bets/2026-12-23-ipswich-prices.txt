@@ -1,4 +1,4 @@
-# Ipswich (QLD) Wed 23 Dec, official going, final fields; QLD's own model; PAPER ONLY
+# Ipswich (QLD) Wed 23 Dec, Slow, final fields; QLD's own model; PAPER ONLY
 1, Vital Impact, 0, 0
 1, Mystical, 0, 0
 1, One Last Song, SCR
