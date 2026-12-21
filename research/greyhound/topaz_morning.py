@@ -246,6 +246,42 @@ def settle(rows: list, races: list) -> list:
     return out
 
 
+MISSED_FROM = "2026-12-22"
+
+
+def settle_missed(rows: list, races: list) -> list:
+    """What each bet we did not get would have made at TAB's first price, after its deduction (open_won, open_paid,
+    open_profit), for the founder to see beside the record (22 Dec 2026: "keep track"). Never placed, never in a
+    total. A race with no result yet is left for the next settle; a dog scratched makes nothing."""
+    byid = {r.get("id"): r for r in races}
+    out = []
+    for b in rows:
+        r = byid.get(b.get("bw_race"))
+        if b.get("placed") or "open_won" in b or not (r or {}).get("results") or not b.get("tab_open"):
+            out.append(b)
+            continue
+        res = r["results"]
+        first = res[0] if isinstance(res[0], list) else [res[0]]
+        gone = scratched(r, b.get("number"))
+        won = not gone and str(b.get("number")) in {str(v) for v in first}
+        fr = R33.field_rows(r, times=(0,))
+        paid = 1 + (float(b["tab_open"]) - 1) * (1 - (float(fr[0]["ded"]) if fr else 0.0))
+        out.append({**b, "open_won": won, "open_paid": round(paid, 4),
+                    "open_profit": 0.0 if gone else round(paid - 1, 4) if won else -1.0})
+    return out
+
+
+def missed_line(rows: list) -> str:
+    """The settled bets we did not get, at TAB's first price: counts and units, apart from every total (blank when
+    there are none)."""
+    m = [b for b in rows if not b.get("placed") and "open_won" in b]
+    if not m:
+        return ""
+    st = [topaz_best.units_of(b["kelly"]) if b.get("kelly") is not None else 1.0 for b in m]
+    return (f"not in the record: {len(m)} missed bet(s) at TAB's first price would have made "
+            f"{sum(b['open_profit'] * u for b, u in zip(m, st)):+.2f} units, {sum(b['open_won'] for b in m)} won")
+
+
 def add_bsp(ledger: list, bf_dir: str) -> list:
     """Betfair's starting price on each settled bet that has none yet (21 Dec 2026, founder: "add the Betfair SP
     column to the tracker"), from Betfair's free monthly ANZ files in BETFAIR_DIR, matched on the day and the dog's
@@ -478,6 +514,10 @@ def run_watch(day: str, cards, bst, meta, watch_today: bool = True) -> int:
         mine = [b for b in ledger if b["day"] == d]
         rest = [b for b in ledger if b["day"] != d]
         ledger = rest + settle(mine, races)
+    for d in sorted({b["day"] for b in ledger if not b.get("placed") and "open_won" not in b
+                     and MISSED_FROM <= b["day"] < day})[-7:]:
+        races = [B.compact(r) for r in B.fetch_day(session, d, locations=locations())]
+        ledger = [b for b in ledger if b["day"] != d] + settle_missed([b for b in ledger if b["day"] == d], races)
     for d in to_recheck(ledger, day):
         races = [B.compact(r) for r in B.fetch_day(session, d, locations=locations())]
         mine = [b for b in ledger if b["day"] == d]
@@ -485,7 +525,8 @@ def run_watch(day: str, cards, bst, meta, watch_today: bool = True) -> int:
         ledger = rest + refund_scratched(mine, races)
     ledger = add_bsp(ledger, os.environ.get("BETFAIR_DIR", ""))
     for d in sorted({b["day"] for b in ledger})[-14:]:
-        print(f"{d}: " + by_model([b for b in ledger if b["day"] == d]))
+        mine = [b for b in ledger if b["day"] == d]
+        print(f"{d}: " + by_model(mine) + (f"; {missed_line(mine)}" if missed_line(mine) else ""))
     if ledger:
         print("All days: " + by_model(ledger))
     best = None
