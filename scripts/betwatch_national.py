@@ -14,6 +14,7 @@ One row per runner between CSV-BEGIN and CSV-END. Times are minutes relative to 
       <bk>_first:<minute>   first price and when     <bk>_0900  last price at or before 9:00am local
       <bk>_t240 _t60 _t10 _t1   last price at or before 240 / 60 / 10 / 1 minutes before the jump   <bk>_n  moves
   x9: the 9:00am price of seven smaller bookmakers ("bookie:price;...")     last_min: the last price move of any of them
+  xf: the same seven smaller bookmakers' FIRST price and its minute ("bookie:price:minute;...", 21 Dec 2026)
 Key from BETWATCH_API_KEY, never printed. Our own use only, not shared or resold (Betwatch's terms, 13 Nov)."""
 import csv, datetime as dt, os, subprocess, sys, time
 from zoneinfo import ZoneInfo
@@ -54,7 +55,7 @@ print("CSV-BEGIN")
 head = ["date", "state", "track", "race", "number", "name", "barrier", "emergency", "scr_min", "nine_min", "jump_utc", "status", "pos",
         "dist", "cls", "cond", "bsp", "bf_matched", "bf_mkt"]
 for b in MAJORS: head += [f"{b}_first", f"{b}_0900", f"{b}_t240", f"{b}_t60", f"{b}_t10", f"{b}_t1", f"{b}_n"]
-w.writerow(head + ["x9", "last_min"])
+w.writerow(head + ["x9", "last_min", "xf"])
 days, races_n, rows_n, fails, t_start = 0, 0, 0, [], time.time()
 d = d0
 while d <= d1:
@@ -106,6 +107,7 @@ while d <= d1:
                     g = lambda m_: at(fl, jump - dt.timedelta(minutes=m_)) or ""
                     row += [f"{fl[0][1]:g}:{mn(fl[0][0])}", at(fl, nine) or "", g(240), g(60), g(10), g(1), len(fl)]
                 row += [";".join(f"{b}:{at(book[b], nine):g}" for b in EXTRA if b in book and at(book[b], nine)), mn(last)]
+                row += [";".join(f"{b}:{book[b][0][1]:g}:{mn(book[b][0][0])}" for b in EXTRA if b in book)]   # first price and minute
                 w.writerow(row); rows_n += 1
         time.sleep(0.3)
     days += 1
