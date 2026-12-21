@@ -56,6 +56,8 @@ WIDE = [
     ("NT_L35d_1200", "LAY", "NT pool: lay $3-$5, drifted 1.25x, 1200m to 1599m", lambda r: 3 <= r["bsp"] < 5 and dr(r, 1.25) and 1200 <= r["dist"] < 1600),
     ("QLD_L35fm_top", "LAY", "QLD pool: lay $3-$5, firmed 1.25x, our top pick", lambda r: 3 <= r["bsp"] < 5 and fm(r, 1.25) and r["orank"] == 1),
     ("QLD_B47d15_f8", "BACK", "QLD pool: back $4-$7, drifted 1.5x, fields <= 8", lambda r: 4 <= r["bsp"] < 7 and dr(r, 1.5) and r["field"] <= 8),
+    ("NSW_L47fm_short_notsat", "LAY", "NSW pool: lay $4-$7, firmed 1.25x, ours shorter than BSP, not Saturday", lambda r: 4 <= r["bsp"] < 7 and fm(r, 1.25) and r["ours"] < r["bsp"] and not r["sat"]),
+    ("NSW_B2540x15_metro", "BACK", "NSW pool: back $25-$40, BSP >= 1.5x ours, metro", lambda r: 25 <= r["bsp"] < 40 and r["bsp"] >= 1.5 * r["ours"] and r["track"] in METRO),
 ]
 ALL_OWN = [r for st in OWN for r in OWN[st]] + WIDE
 

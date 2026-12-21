@@ -1,6 +1,7 @@
 state,date,meeting,rule,side,race,horse,ours,open,bsp,won,units,late_scr
 NSW,2026-12-21,tamworth,QLD_B47d15_f8,BACK,1,Disco Prince,4.38,2.45,4.05,0,-1.0,0
 NSW,2026-12-21,tamworth,QLD_L35fm_top,LAY,1,Taipan Legend,3.67,7.0,4.7,0,0.92,0
+NSW,2026-12-21,tamworth,NSW_L47fm_short_notsat,LAY,1,Taipan Legend,3.67,7.0,4.7,0,0.92,0
 NSW,2026-12-21,tamworth,L1540x15,LAY,1,Godwits,9.17,8.5,16.0,0,0.92,0
 NSW,2026-12-21,tamworth,NT_L1525x125,LAY,1,Godwits,9.17,8.5,16.0,0,0.92,0
 NSW,2026-12-21,tamworth,TAS_L1525drift15,LAY,1,Godwits,9.17,8.5,16.0,0,0.92,0
