@@ -52,7 +52,7 @@
 5|14|Night Cruiser|True|False
 5|7|Flyin' For Us|False|False
 5|6|Lysander|False|False
-5|13|My Truth|False|False
+5|13|My Truth|False|True
 5|12|Arc De Puissance|False|False
 5|4|Voltage Point|False|False
 5|8|Aramoso|False|False

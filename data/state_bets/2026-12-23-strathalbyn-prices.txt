@@ -1,4 +1,4 @@
-# Strathalbyn (SA) Wed 23 Dec, official going, final fields; SA's own model; PAPER ONLY
+# Strathalbyn (SA) Wed 23 Dec, Slow, final fields; SA's own model; PAPER ONLY
 1, Testa Dura, 0, 0
 1, La Perentie, 0, 0
 1, Willebob, 0, 0
