@@ -10189,6 +10189,57 @@ What it shows:
 - One model for three states is one nightly train, not three. Victoria pooled in with them (gh topaz run 50724049849)
   follows below.
 
+## Test 117: the staking check, and what BSP says the bets should have won (21 Dec 2026, gh topaz run 50743755971, `topaz_round92.py`)
+
+The founder, 21 Dec: "a staking check, the higher the units, the higher the ROI should be, and what does Betfair SP
+tell us our units won should be versus what it is, because thats more of a reliable indicator". The open model's live
+rule (a quarter of Kelly at the 2-point margin, capped) on Test 113's Victorian fit with no Isolynx (r91_VIC), every
+bet at TAB's first price after its deduction, February 2025 on. "BSP says" is the price paid times BSP's chance, less
+1, summed over the stakes: what the bets would have won if BSP's chances were the truth. The luck is the standard
+deviation of the realised units if they were.
+
+| group | bets | units staked | mean price paid | winners | A/E against raw BSP | A/E against corrected BSP | realised units (per unit) | raw BSP says (per unit) | corrected BSP says (per unit) | luck (SD) | price paid over BSP, median | paid longer than BSP |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| all | 2,341 | 2,342 | $4.02 | 865 | 0.976 | 0.977 | +218.3 (+9.3%) | +339.7 (+14.5%) | +333.5 (+14.2%) | 79.0 | 1.066 | 59% |
+
+By stake (units of 1.87% of the bank):
+
+| group | bets | units staked | mean price paid | winners | A/E against raw BSP | A/E against corrected BSP | realised units (per unit) | raw BSP says (per unit) | corrected BSP says (per unit) | luck (SD) | price paid over BSP, median | paid longer than BSP |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 0 to 0.5 | 480 | 200 | $6.41 | 107 | 1.048 | 1.047 | +16.2 (+8.1%) | +12.5 (+6.3%) | +12.3 (+6.1%) | 21.0 | 1.000 | 50% |
+| 0.5 to 1 | 996 | 706 | $3.99 | 327 | 0.958 | 0.959 | +42.7 (+6.0%) | +58.4 (+8.3%) | +58.1 (+8.2%) | 39.7 | 1.028 | 54% |
+| 1 to 1.5 | 426 | 517 | $3.04 | 186 | 0.954 | 0.958 | +19.5 (+3.8%) | +81.0 (+15.7%) | +78.2 (+15.1%) | 37.6 | 1.086 | 64% |
+| 1.5 to 2 | 212 | 362 | $2.59 | 112 | 1.027 | 1.031 | +70.8 (+19.6%) | +60.2 (+16.6%) | +57.6 (+15.9%) | 32.6 | 1.116 | 72% |
+| 2 to 2.6 | 128 | 292 | $2.26 | 70 | 0.949 | 0.950 | +31.1 (+10.6%) | +50.9 (+17.4%) | +50.7 (+17.3%) | 29.2 | 1.117 | 75% |
+| 2.6 or more (the cap) | 99 | 264 | $2.16 | 63 | 0.964 | 0.964 | +37.9 (+14.3%) | +76.7 (+29.0%) | +76.7 (+29.0%) | 29.9 | 1.189 | 88% |
+
+By the edge at the price paid (our chance x the price paid, less 1):
+
+| group | bets | units staked | mean price paid | winners | A/E against raw BSP | A/E against corrected BSP | realised units (per unit) | raw BSP says (per unit) | corrected BSP says (per unit) | luck (SD) | price paid over BSP, median | paid longer than BSP |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 0% to 5% | 160 | 147 | $1.72 | 95 | 0.986 | 0.990 | +2.8 (+1.9%) | +1.7 (+1.2%) | +1.2 (+0.8%) | 8.8 | 1.021 | 56% |
+| 5% to 10% | 728 | 653 | $2.44 | 344 | 1.014 | 1.015 | +34.7 (+5.3%) | +29.8 (+4.6%) | +29.1 (+4.4%) | 24.7 | 1.037 | 57% |
+| 10% to 15% | 492 | 487 | $3.31 | 169 | 0.907 | 0.907 | +1.8 (+0.4%) | +43.3 (+8.9%) | +43.0 (+8.8%) | 27.4 | 1.065 | 59% |
+| 15% to 20% | 318 | 322 | $4.21 | 108 | 1.053 | 1.053 | +61.3 (+19.0%) | +42.8 (+13.3%) | +42.8 (+13.3%) | 26.4 | 1.102 | 61% |
+| 20% to 30% | 334 | 364 | $5.35 | 88 | 0.917 | 0.917 | +38.9 (+10.7%) | +74.7 (+20.5%) | +74.6 (+20.5%) | 33.9 | 1.117 | 62% |
+| 30% or more | 309 | 370 | $8.39 | 61 | 0.923 | 0.932 | +78.8 (+21.3%) | +147.5 (+39.9%) | +143.0 (+38.7%) | 54.4 | 1.216 | 61% |
+
+The halves: Feb 2025 to Jan 2026, 1,322 bets, realised +129.3 units (+9.8%), corrected BSP says +176.0 (+13.4%), luck
+60.8; Feb 2026 on, 1,019 bets, realised +88.9 (+8.7%), corrected BSP says +157.5 (+15.4%), luck 50.5, and 63% of the
+bets paid more than BSP (56% in the first half). At $50 a unit: $117,076 staked, the corrected BSP says +$16,675,
+realised +$10,913.
+
+What it shows:
+- **The staking is the right way up.** What BSP says a unit is worth rises with the stake at every step: 6.1%, 8.2%,
+  15.1%, 15.9%, 17.3% and 29.0% from the smallest stakes to the capped ones, and with the edge from 0.8% to 38.7%.
+  Each half climbs the same way (2.6% to 28.6%, and 10.4% to 29.4%) with one flat step. The biggest stakes also beat
+  BSP most often: 88% of the capped bets paid more than BSP, against 50% of the smallest.
+- **Realised is behind what BSP says, by luck's measure.** +218.3 units against +333.5 is 1.5 standard deviations of
+  luck short over 22 months, and it is short in both halves. The winners ran at 0.977 of BSP's count (865 against
+  about 885). The realised return by stake is noisy (the 1 to 1.5 unit bets made +3.8% where BSP says +15.1%; the
+  1.5 to 2 unit bets made +19.6% where it says +15.9%), which is why BSP is the better judge of a staking plan.
+- Nothing changes on the card: the stakes stay a quarter of Kelly, capped.
+
 ## The band sheet, live: BetMatic orders for TAB's open, set the night before (20 Nov 2026, `topaz_sheet.py`, `gh-betmatic-sheet.yml`)
 
 Founder, on 20 Nov: "We need to create like a betmatic sheet to bet before open". This puts Test 101's sheet on the
