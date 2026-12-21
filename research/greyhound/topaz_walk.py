@@ -114,11 +114,16 @@ def build_full(d, keep_unresulted=False):
     df, fpv, _ = PT.preview_features(df)
     notes = [bsp_note, f"preview: {len(fpv)} inputs"]
     iso_dir = os.environ.get("ISOLYNX_DIR", "")
-    fiso = []
+    fiso, iso_plus_rel = [], []
     if iso_dir and os.path.isdir(iso_dir):
         import topaz_round6 as R6      # here, not at the top: topaz_round6 imports this module
         df, fiso, iso_note = R6.isolynx_features(df, iso_dir)
         notes.append(iso_note)
+        if os.environ.get("WALK_ISO_PLUS", "").strip().lower() == "yes":
+            import topaz_iso_plus as IP    # the clean time, early position and the race (21 Dec 2026)
+            df, fplus, fplus_rel, plus_note = IP.iso_plus(df, iso_dir)
+            fiso, iso_plus_rel = fiso + fplus, fplus_rel
+            notes.append(plus_note)
     ftip = []
     races_dir = os.environ.get("RACES_DIR", "")
     if races_dir and os.path.isdir(races_dir):
@@ -148,7 +153,8 @@ def build_full(d, keep_unresulted=False):
         notes.append(f"track character IN (Test 33): a speed track when the leader wins {TRACK_SPEED_CUT:.0%} or more")
     df = df.copy()
     num = list(dict.fromkeys(num + fpv + fiso + ftip + fgrv + frel + ftrk))
-    rel = rel + [f for f in fiso if f.endswith("_m3")] + fgrv + frel_rel + ftrk_rel
+    rel = rel + [f for f in fiso if f.endswith("_m3") and f not in iso_plus_rel] + iso_plus_rel + fgrv + frel_rel \
+        + ftrk_rel
     if os.environ.get("WALK_LEAD", "").strip().lower() == "yes":
         saved = os.environ.get("WALK_LEAD_MODEL", "").strip()
         if saved:
