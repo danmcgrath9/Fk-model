@@ -52,7 +52,12 @@ def term_columns(t: pd.DataFrame) -> pd.DataFrame:
     t = t.copy()
     t["t_tip1"] = np.where(R55.col(t, "tip_rank").values == 1, np.e, 1.0)
     t["t_box1"] = np.where(R55.col(t, "box").values == 1, np.e, 1.0)
-    t["t_wup"] = np.where(R55.col(t, "weight_change").values >= 0.5, np.e, 1.0)
+    # the label's weight term reads the race-day change; under WALK_WEIGHT=lagged (Test 124) weight_change is the last
+    # start's and the race-day one is weight_change_day, so the label stays the same whichever the inputs see
+    wc = "weight_change_day" if "weight_change_day" in t else "weight_change"
+    if wc == "weight_change" and os.environ.get("WALK_WEIGHT", "").strip().lower() == "lagged":
+        raise ValueError("WALK_WEIGHT=lagged but the field has no race-day weight change: the label would change")
+    t["t_wup"] = np.where(R55.col(t, wc).values >= 0.5, np.e, 1.0)
     return t
 
 
