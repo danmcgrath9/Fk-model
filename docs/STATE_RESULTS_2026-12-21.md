@@ -352,3 +352,16 @@ The full recipe (challenger-VIC-pool, 30% of other states' races) against Victor
 | to $30 | borrowed | 0.0857 | 5083 | +4352u | +47.5% | +1830u | +2521u | +3994u |
 
 A little closer to BSP and +56u (1.4%) on what BSP expects, but 175u less actual profit, all of it in the first half. On the full recipe the gain the test models showed mostly disappears: Victoria already has the most races, so borrowing adds least here. Not worth changing the live model on this. The tuned version (challenger-VIC-pool-tune) is still training.
+
+### Tuned version (challenger-VIC-pool-tune)
+
+Borrowed races, then 1,000 more trees on Victoria's own races. Same test.
+
+| band | model | KL to BSP | bets | profit | ROI | first half | second half | BSP expects |
+|---|---|---|---|---|---|---|---|---|
+| to $15 | live | 0.0869 | 4252 | +4381u | +49.3% | +1964u | +2417u | +3792u |
+| to $15 | tuned | 0.0853 | 4248 | +4238u | +48.3% | +1788u | +2451u | +3836u |
+| to $30 | live | 0.0869 | 5106 | +4527u | +48.8% | +2024u | +2503u | +3938u |
+| to $30 | tuned | 0.0853 | 5093 | +4425u | +48.3% | +1867u | +2558u | +4004u |
+
+Closest to BSP of the three, +66u (1.7%) on what BSP expects and up in the second half, but 102u behind the live model on actual profit. Better than plain borrowing, still too small a gain to change Victoria's live model. Pricing live on it would also need train_all_f9 and the day pricer to carry the tuning step, which they do not yet.
