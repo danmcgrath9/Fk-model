@@ -1,0 +1,144 @@
+# Wangaratta Wed 23 Dec, official going, final fields; no market yet; PROVISIONAL: 11 runners without a rider
+1, Celestial Honor, 0, 0
+1, Brazen Bold, 0, 0
+1, My Lumenessa, 0, 0
+1, Snow Surge, 0, 0
+1, Riddell, 0, 0
+1, Brookelinda, 0, 0
+1, Press Jonkit, 0, 0
+1, Kermie, 0, 0
+1, Nic The Treasure, 0, 0
+1, Our Last Award, 0, 0
+1, Kurah, 0, 0
+1, Just Released, 0, 0
+1, Tiffany, 0, 0
+2, Red Goshawk, 0, 0
+2, Admire France, 0, 0
+2, Queens Of Vino, 0, 0
+2, Western Edge, 0, 0
+2, Fastuous, 0, 0
+2, Chasing Atlantis, 0, 0
+2, Skilled Spider, 0, 0
+2, Locard, 0, 0
+2, Cavallo Corsa, 0, 0
+2, Tallingas Rocky, 0, 0
+2, Cultural Interest, 0, 0
+2, Murky Morals, 0, 0
+2, Mighty Empress, 0, 0
+3, Magnus Mclaren, SCR
+3, Sonic Bolt, SCR
+3, Hellica, 0, 0
+3, Prestige Erick, 0, 0
+3, Veloce, 0, 0
+3, Sihaya, 0, 0
+3, Sharp Remark, 0, 0
+3, Ubique, 0, 0
+3, Waitaha Star, 0, 0
+3, Bold Amore, 0, 0
+3, Prestige Valley, SCR
+3, Noblesse Bleu, 0, 0
+3, Velvessa, SCR
+3, Frosted On, 0, 0
+3, The Holy Grail, 0, 0
+3, Sandzibar, 0, 0
+3, Wandjina Prince, 0, 0
+3, Lady Of Power, 0, 0
+4, Money Wheel, 0, 0
+4, All Too Swift, SCR
+4, Deal Done Fast, 0, 0
+4, Triumphant, 0, 0
+4, She's Astunnerarch, 0, 0
+4, Reel Raider, 0, 0
+4, Titan's Soul, 0, 0
+4, Flashman, 0, 0
+4, Katiya, 0, 0
+4, Miss Fine, 0, 0
+4, Typhoon Bassett, SCR
+4, Fiorente Charm, 0, 0
+4, Royal Canvas, 0, 0
+4, The Underquoter, 0, 0
+5, Star Blazer, 0, 0
+5, Vizie, 0, 0
+5, Flash Of Dallas, 0, 0
+5, Late Harvest, 0, 0
+5, Brassi Road, SCR
+5, Darken, SCR
+5, Without Fail, 0, 0
+5, Murgasty, 0, 0
+5, Sasterion, SCR
+5, King Kauffo, 0, 0
+5, Salina Special, 0, 0
+5, Set Me Free, 0, 0
+5, Julep, 0, 0
+5, Snakeinthegrass, 0, 0
+6, Lim's Ida, 0, 0
+6, Gobbo's Mate, SCR
+6, King's Taj, SCR
+6, Sunray Lass, 0, 0
+6, Three Musketeers, 0, 0
+6, Mr Crafty, 0, 0
+6, Montrock, SCR
+6, Ballistic Blue, 0, 0
+6, Ponte Arcobaleno, 0, 0
+6, Vaderlee, 0, 0
+6, Quick Spell, SCR
+6, Shelly's Legacy, 0, 0
+6, Back Up Barbie, 0, 0
+6, Dr Davinci, 0, 0
+6, Strong Box, 0, 0
+6, Inspiring, 0, 0
+6, Perfect Night, 0, 0
+6, Gold Bijoux, 0, 0
+7, Ima Guru, SCR
+7, Crown Crusher, 0, 0
+7, Royal Summer, SCR
+7, Patchouli Dream, 0, 0
+7, Wallaby Jack, SCR
+7, Magna Mak, 0, 0
+7, Rowdy Anthem, SCR
+7, More Highs On Me, 0, 0
+7, Brazenga, 0, 0
+7, Blaze Away, 0, 0
+7, True Spirit, 0, 0
+7, Share The Music, 0, 0
+7, Pee Plater, 0, 0
+7, Cooranga, 0, 0
+7, Super Scholar, 0, 0
+7, Hey Jessie, 0, 0
+7, Yes Maxi, 0, 0
+7, Regal Banter, 0, 0
+8, Isdell, 0, 0
+8, Moonbird, 0, 0
+8, Ginger Sweet, SCR
+8, Enigmatise, SCR
+8, Strummer, 0, 0
+8, Forrest Gump, 0, 0
+8, En Flique, 0, 0
+8, Lots To Love, 0, 0
+8, Kilmer, 0, 0
+8, Keep At 'em, 0, 0
+8, Impending Swan, 0, 0
+8, Silver Top Ridge, SCR
+8, Betty's Rubble, 0, 0
+8, Olatunde, 0, 0
+8, Hellofacury, 0, 0
+8, Apple Eyes, 0, 0
+8, Riverlea Prince, 0, 0
+9, O'reg, SCR
+9, Cumboogle, 0, 0
+9, Epic Centre, 0, 0
+9, Cilento, 0, 0
+9, Shadow Black, 0, 0
+9, Black Panther, SCR
+9, Legendary Diva, 0, 0
+9, Brilliant Beagle, 0, 0
+9, Barbecue Sauce, 0, 0
+9, Momentice, 0, 0
+9, Induction, 0, 0
+9, Rydell High, SCR
+9, Queue Jumper, 0, 0
+9, Smart Asset, SCR
+9, Winter Hail, 0, 0
+9, Unobscured, 0, 0
+9, Imperial Valley, 0, 0
+9, Cha Ching King, 0, 0

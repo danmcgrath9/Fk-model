@@ -1,0 +1,89 @@
+race,horse,ours,lay_if_bsp_at_least,lay_if_bsp_at_most,price_now,note,band
+1,Sound Byte,3.74,8.00,12,0,,8-12
+1,Sound Byte,3.74,15.00,40,0,,15-40
+1,Handee,3.96,8.00,12,0,,8-12
+1,Handee,3.96,15.00,40,0,,15-40
+1,My China Plate,5.93,9.49,12,0,,8-12
+1,My China Plate,5.93,15.00,40,0,,15-40
+1,Pen To Paper,5.93,9.49,12,0,,8-12
+1,Pen To Paper,5.93,15.00,40,0,,15-40
+1,Hells Gates,9.24,15.00,40,0,,15-40
+2,Cybersecurity,3.53,8.00,12,0,,8-12
+2,Cybersecurity,3.53,15.00,40,0,,15-40
+2,Havingaverygoodday,4.98,8.00,12,0,first starter: excluded,8-12
+2,Havingaverygoodday,4.98,15.00,40,0,first starter: excluded,15-40
+2,Burst Of Light,9.81,15.00,40,0,,15-40
+2,Savorthemoment,14.93,22.40,40,0,first starter: excluded,15-40
+2,Vale Of Tralee,15.48,23.23,40,0,first starter: excluded,15-40
+2,Remillik,19.80,29.70,40,0,,15-40
+2,Seed Capital,22.78,34.18,40,0,first starter: excluded,15-40
+2,Empire Belle,22.81,34.22,40,0,first starter: excluded,15-40
+2,Forceofone,24.95,37.43,40,0,,15-40
+2,Kirkabetta,26.25,39.37,40,0,,15-40
+3,Weeping Wonder,4.96,8.00,12,0,,8-12
+3,Weeping Wonder,4.96,15.00,40,0,,15-40
+3,Monumentum,6.42,10.28,12,0,,8-12
+3,Monumentum,6.42,15.00,40,0,,15-40
+3,Promisesneverkept,6.76,10.82,12,0,,8-12
+3,Promisesneverkept,6.76,15.00,40,0,,15-40
+3,Lionstrike,7.12,11.39,12,0,first starter: excluded,8-12
+3,Lionstrike,7.12,15.00,40,0,first starter: excluded,15-40
+3,Percipient,11.91,17.86,40,0,,15-40
+3,Action Point,13.89,20.83,40,0,,15-40
+3,Artistic Power,19.51,29.26,40,0,,15-40
+3,Sondera,24.17,36.26,40,0,,15-40
+4,General Blu,2.92,8.00,12,0,,8-12
+4,General Blu,2.92,15.00,40,0,,15-40
+4,Saludar,7.70,15.00,40,0,,15-40
+4,Pasadena,7.72,15.00,40,0,,15-40
+4,Redders,10.95,16.42,40,0,,15-40
+4,It's A Yes,11.98,17.97,40,0,,15-40
+4,Barbarino,12.98,19.47,40,0,,15-40
+4,Roussillon,14.70,22.05,40,0,,15-40
+4,Eton Affair,18.31,27.46,40,0,,15-40
+5,She's Got The Cash,5.66,9.06,12,0,,8-12
+5,She's Got The Cash,5.66,15.00,40,0,,15-40
+5,Rainsun,7.71,15.00,40,0,,15-40
+5,Just Call Me Jonny,9.40,15.00,40,0,,15-40
+5,My Brothers Keeper,15.27,22.90,40,0,,15-40
+5,Sarapo,15.87,23.80,40,0,,15-40
+5,Expeetee,15.92,23.87,40,0,,15-40
+5,Lightening Mann,16.31,24.47,40,0,,15-40
+5,Certainly Quiet,16.32,24.48,40,0,,15-40
+5,The Flying Popov,19.49,29.24,40,0,,15-40
+5,Winter Nights,20.50,30.74,40,0,,15-40
+5,El James,21.80,32.69,40,0,,15-40
+5,Winston,25.12,37.69,40,0,,15-40
+6,Imponderable,3.01,8.00,12,0,,8-12
+6,Imponderable,3.01,15.00,40,0,,15-40
+6,Orovero,7.69,15.00,40,0,,15-40
+6,Overcast,9.39,15.00,40,0,,15-40
+6,Waco Kid,11.13,16.69,40,0,,15-40
+6,The Mean Fiddler,13.97,20.96,40,0,,15-40
+6,Hot Too Go,14.10,21.16,40,0,,15-40
+6,King Maywin,14.55,21.82,40,0,,15-40
+7,Race For Rule,4.75,8.00,12,0,,8-12
+7,Race For Rule,4.75,15.00,40,0,,15-40
+7,Arctic Ambition,7.35,11.76,12,0,,8-12
+7,Arctic Ambition,7.35,15.00,40,0,,15-40
+7,Brutal World,11.71,17.56,40,0,,15-40
+7,Biologics,12.21,18.32,40,0,,15-40
+7,Jundah,13.46,20.19,40,0,,15-40
+7,Done Leavy,13.50,20.25,40,0,,15-40
+7,Alzaro,13.76,20.64,40,0,,15-40
+7,Jackie's Maid,15.46,23.20,40,0,,15-40
+7,Pravaha,20.87,31.31,40,0,,15-40
+7,Atlantic Dancer,22.67,34.01,40,0,,15-40
+7,Amber Queen,26.60,39.90,40,0,,15-40
+8,Berlemont,5.47,8.76,12,0,,8-12
+8,Berlemont,5.47,15.00,40,0,,15-40
+8,Discover Lupino,6.36,10.18,12,0,,8-12
+8,Discover Lupino,6.36,15.00,40,0,,15-40
+8,Mount Sabyinyo,9.65,15.00,40,0,,15-40
+8,Princing,10.64,15.96,40,0,,15-40
+8,Goodness,12.85,19.27,40,0,,15-40
+8,White Hot Mama,15.67,23.50,40,0,,15-40
+8,Vivacissimo,16.24,24.37,40,0,,15-40
+8,Flowerdale,17.76,26.65,40,0,,15-40
+8,Efferato,19.87,29.80,40,0,,15-40
+8,Galant Knight,21.40,32.11,40,0,,15-40

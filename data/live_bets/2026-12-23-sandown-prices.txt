@@ -1,0 +1,108 @@
+# Sandown Lakeside Wed 23 Dec, official going, final fields; no market yet; PROVISIONAL: 15 runners without a rider
+1, Lift Net, 0, 0
+1, My China Plate, 0, 0
+1, Handee, 0, 0
+1, Hells Gates, 0, 0
+1, Sound Byte, 0, 0
+1, Pen To Paper, 0, 0
+2, Dempsey, 0, 0
+2, Remillik, 0, 0
+2, Burst Of Light, 0, 0
+2, Big Fin, 0, 0
+2, Altadena, 0, 0
+2, Forceofone, 0, 0
+2, Cybersecurity, 0, 0
+2, Kirkabetta, 0, 0
+2, Savorthemoment, 0, 0
+2, Jenni The Big, 0, 0
+2, Vale Of Tralee, 0, 0
+2, Havingaverygoodday, 0, 0
+2, Seed Capital, 0, 0
+2, Empire Belle, 0, 0
+2, Skyblock, 0, 0
+3, Action Point, 0, 0
+3, Monumentum, 0, 0
+3, Percipient, 0, 0
+3, Just Jean, 0, 0
+3, Artistic Power, 0, 0
+3, Diamond Chain, 0, 0
+3, Promisesneverkept, 0, 0
+3, Cruise On Bye, 0, 0
+3, Lionstrike, 0, 0
+3, Sondera, 0, 0
+3, Weeping Wonder, 0, 0
+3, Native Grace, 0, 0
+4, Zethus, 0, 0
+4, Roussillon, 0, 0
+4, Inside Man, 0, 0
+4, It's A Yes, 0, 0
+4, General Blu, 0, 0
+4, Pasadena, 0, 0
+4, Eton Affair, 0, 0
+4, Redders, 0, 0
+4, Barbarino, 0, 0
+4, Saludar, 0, 0
+5, My Brothers Keeper, 0, 0
+5, Expeetee, 0, 0
+5, Amizetta, 0, 0
+5, Just Call Me Jonny, 0, 0
+5, El James, 0, 0
+5, Chaussette, SCR
+5, Winston, 0, 0
+5, Scottish Pearl, 0, 0
+5, Riozino, SCR
+5, Certainly Quiet, 0, 0
+5, Sarapo, 0, 0
+5, Lightening Mann, 0, 0
+5, Pressurised, 0, 0
+5, The Flying Popov, 0, 0
+5, Millsy's Award, 0, 0
+5, Winter Nights, 0, 0
+5, Rainsun, 0, 0
+5, She's Got The Cash, 0, 0
+6, Blondeau, 0, 0
+6, Aristonous, 0, 0
+6, Ashau Valley, 0, 0
+6, Clarapatra, 0, 0
+6, Waco Kid, 0, 0
+6, Move The Torana, 0, 0
+6, Orovero, 0, 0
+6, Shadeelaa, 0, 0
+6, Hot Too Go, 0, 0
+6, Happiness, 0, 0
+6, The Mean Fiddler, 0, 0
+6, Cool Savanna, 0, 0
+6, King Maywin, 0, 0
+6, Imponderable, 0, 0
+6, Overcast, 0, 0
+7, Jackie's Maid, 0, 0
+7, Divine Thoughts, 0, 0
+7, Brutal World, 0, 0
+7, Arctic Ambition, 0, 0
+7, Art's Alive, 0, 0
+7, Hot Chips, 0, 0
+7, Done Leavy, 0, 0
+7, Atlantic Dancer, 0, 0
+7, Biologics, 0, 0
+7, Race For Rule, 0, 0
+7, Jundah, 0, 0
+7, Pravaha, 0, 0
+7, Alzaro, 0, 0
+7, Amber Queen, 0, 0
+8, Scalextrics, 0, 0
+8, Lots Of Time, 0, 0
+8, Efferato, 0, 0
+8, Four Candles, 0, 0
+8, Vivacissimo, 0, 0
+8, She's Impeccable, 0, 0
+8, Squid Pro Quo, 0, 0
+8, Flowerdale, 0, 0
+8, Zourain, 0, 0
+8, Galant Knight, 0, 0
+8, Berlemont, 0, 0
+8, Princing, 0, 0
+8, Discover Lupino, 0, 0
+8, Luxor Gold, SCR
+8, Mount Sabyinyo, 0, 0
+8, White Hot Mama, 0, 0
+8, Goodness, 0, 0
