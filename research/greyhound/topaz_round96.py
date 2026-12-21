@@ -20,6 +20,10 @@ what is left, so the next test aims at the part that can be closed. Stated befor
      they win as we say, BSP was noise there and the distance overstates our error.
 
     ROUND96_FIT=r91_VIC  WALK_CACHE_USE / WALK_ISO_USE = the walk the fit was saved on
+
+Section 4 (Test 124): the dog's weight on the day (Topaz fills it at kennelling, after TAB opens; the night-before card
+has none) against the move from TAB's first price to BSP, and winners against TAB's first, ours, BSP and the corrected
+BSP, by the change since the dog's last weighed start.
     python research/greyhound/topaz_round96.py DIR LABEL
 
 Counts, sums and rates only: no race, dog or price is printed.
@@ -132,11 +136,14 @@ def main(d, label):
     st = None
     for c in ("start_time", "start", "race_start"):
         if c in R:
-            st = pd.to_datetime(R[c], errors="coerce", utc=True)
+            st = pd.to_datetime(R[c], errors="coerce")
+            if not pd.api.types.is_datetime64_any_dtype(st):     # mixed offsets: read as instants, then Melbourne
+                st = pd.to_datetime(R[c], errors="coerce", utc=True)
             break
     if st is not None and st.notna().mean() > 0.5:
-        hr = st.dt.tz_convert(MEL).dt.hour.values.astype(float)
-        table("Hour of the jump, Melbourne (TAB opened about 7:25am)",
+        # Topaz's start time carries no zone and is the track's local clock (Test 123 read it as UTC, wrongly)
+        hr = (st.dt.tz_convert(MEL) if st.dt.tz is not None else st).dt.hour.values.astype(float)
+        table("Hour of the jump, the track's local time (TAB opened about 7:25am Melbourne)",
               band(hr, [0, 12, 15, 18, 21, 25], ["before noon", "noon to 3pm", "3pm to 6pm", "6pm to 9pm", "9pm on"]),
               race, kt, kp, order=["before noon", "noon to 3pm", "3pm to 6pm", "6pm to 9pm", "9pm on"])
     else:
@@ -194,8 +201,42 @@ def main(d, label):
             continue
         w, e_p, e_q = won[m].sum(), p[m].sum(), q[m].sum()
         print(f"| {k} | {int(m.sum()):,} | {int(w):,} | {e_p:,.0f} | {e_q:,.0f} | {w / e_p:.3f} | {w / e_q:.3f} |")
+    weight_section(R, race, won, p, q, np.asarray(tab, dtype=float))
     print(f"\n{(time.monotonic() - t0) / 60:.0f} minutes")
     return 0
+
+
+def weight_section(R: pd.DataFrame, race: np.ndarray, won: np.ndarray, p: np.ndarray, q: np.ndarray,
+                   tab: np.ndarray) -> None:
+    """Section 4 (Test 124, founder: "is form data relying on a strong hunch like it's going to less today"): the dog's
+    weight on the day (Topaz fills it at kennelling, after TAB opens) against the move from TAB's first price to BSP,
+    and the winners against each price."""
+    print("\n## 4. The dog's weight on the day against the late money, Feb 2025 on\n")
+    wcol = next((c for c in ("weight_change_day", "weight_change") if c in R), None)
+    if wcol is None or "p_bsp" not in R:
+        print("No race-day weight change or BSP on the field: left out.\n")
+        return
+    wc = pd.to_numeric(R[wcol], errors="coerce").values.astype(float)
+    qb = race_norm(pd.to_numeric(R.p_bsp, errors="coerce").values.astype(float), race)   # BSP as it was
+    wl = ["down 1kg or more", "down 0.5 to 0.9kg", "within 0.4kg", "up 0.5 to 0.9kg", "up 1kg or more"]
+    wb = band(wc, [-np.inf, -0.95, -0.45, 0.45, 0.95, np.inf], wl)
+    wb = np.where(np.isnan(wc), "no earlier weight", wb)
+    ok = np.isfinite(qb) & (qb > 0) & np.isfinite(tab) & (tab > 0)
+    move = np.log(np.where(ok, qb, 1.0) / np.where(ok, tab, 1.0))
+    for title, sub in (("All runners", np.ones(len(R), bool)), ("Dogs we rate under $10 (where the bets are)", p > 0.1)):
+        print(f"### {title}\n\n| change since the dog's last weighed start | runners | share | BSP's chance against TAB's "
+              "first (geometric mean) | backed in 25%+ | eased 25%+ | winners | A/E against TAB's first | against ours "
+              "| against BSP | against the corrected BSP |\n|---|---|---|---|---|---|---|---|---|---|---|")
+        n_all = int((sub & ok).sum())
+        for k in wl + ["no earlier weight"]:
+            m = sub & ok & (wb == k)
+            if m.sum() < 200:
+                continue
+            w = won[m].sum()
+            print(f"| {k} | {int(m.sum()):,} | {m.sum() / n_all:.1%} | {np.exp(move[m].mean()) - 1:+.1%} | "
+                  f"{(move[m] > np.log(1.25)).mean():.0%} | {(move[m] < -np.log(1.25)).mean():.0%} | {int(w):,} | "
+                  f"{w / tab[m].sum():.3f} | {w / p[m].sum():.3f} | {w / qb[m].sum():.3f} | {w / q[m].sum():.3f} |")
+        print()
 
 
 if __name__ == "__main__":
