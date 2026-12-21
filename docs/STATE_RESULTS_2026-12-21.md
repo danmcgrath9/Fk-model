@@ -318,3 +318,24 @@ every state. Not worth the extra moving part: the pooled model alone stays.
 Tune is the closest to BSP of every version in all six states, and beats a plain pool share on expected profit in the
 three big ones. The full-recipe retrain only knows a pool
 share today; adding tune to it is the next model step for the other states if the founder wants it.
+
+## Overnight: Victoria borrowing from the other states (walk-forward test models, 2026, 6x ceiling)
+
+The live model trains on Victoria's races alone. The same test as the other states, scored on Victoria's races only:
+
+| learns from | KL to BSP | bets | profit | 1st half | 2nd half | BSP expects |
+|---|---|---|---|---|---|---|
+| own (as live) | 0.0945 | 4,430 | +3,871u (+41.9%) | +1,680u | +2,191u | +3,614u |
+| pool 0.3 | 0.0901 | 4,305 | +4,070u (+45.3%) | +1,871u | +2,199u | +3,701u |
+| pool 1 | 0.0916 | 4,363 | +4,085u (+45.3%) | +1,871u | +2,214u | +3,620u |
+| own + NSW at 0.3 | 0.0914 | 4,323 | +4,224u (+46.1%) | +1,952u | +2,272u | +3,698u |
+| tune 0.3 | 0.0890 | 4,326 | +4,288u (+47.5%) | +1,942u | +2,346u | +3,760u |
+| tune 1 | 0.0887 | 4,381 | +4,393u (+48.4%) | +2,049u | +2,344u | +3,746u |
+
+- Tune is 6% closer to BSP than the live way of training, and makes +417u to +522u more (+11% to +13%), up in both
+  halves. BSP expects +132u to +146u more (+4%): most of the extra profit is real edge, some is luck.
+- Running overnight on the FULL recipe, both saved apart and never live: challenger-VIC-pool (pool 0.3) and
+  challenger-VIC-pool-tune (pool 0.3 + tune, oof_trees.py TUNE_STATE). fk-retrain now lets Victoria run the pool test
+  and refuses promote with it.
+- To price live on a tuned model, the day pricer would also need the tune trees (train_all_f9.py and the pricer add a
+  second booster). Not built: only worth doing if the full-recipe test wins.
