@@ -34,6 +34,7 @@ Under the 3x ceiling the same table totalled +9,666u at +27.8%.
 
 | state | test model | full recipe, yardstick | full recipe, its own rule | months up | holdout KL |
 |---|---|---|---|---|---|
+| NSW | +5,160u (+37.6%) | +5,570u (+41.6%), 5,818 bets | edge x1.0: +5,540u (+45.6%), 5,030 bets | 12/12 | 0.0840 |
 | QLD | +1,466u (+19.0%) | +1,689u (+23.1%) | edge x1.0: +1,730u (+26.8%), 3,094 bets | 12/12 | 0.0843 |
 | WA | +930u (+28.1%) | +1,048u (+33.0%) | edge x1.0: +1,068u (+39.9%), 1,198 bets | 12/12 | 0.0784 |
 | SA | +84u (+4.6%) | +111u (+6.4%) | no Morphettville, rated to $10: +250u (+24.8%), 495 bets | 8/12 | 0.0891 |
@@ -47,7 +48,9 @@ Under the 3x ceiling the same table totalled +9,666u at +27.8%.
   every track. October lost 68u across all SA tracks.
 - TAS is not proven: February alone made +107u, the second half lost 27u, and it loses in about a quarter of
   resamples.
-- NSW's full recipe was still training when this was written.
+- NSW's full recipe landed 21 Dec about 11:30am (trained to 20 Dec): every month of 2026 up, +2,916u and +2,654u by
+  half. A tighter edge trades profit for return: x1.1 +5,111u (+52.2%), x1.2 +4,825u (+63.1%).
+- All seven states on the full recipe, yardstick rule, 6x: 16,658 bets, 35,408u staked, +13,063u (+36.9%).
 
 ## Each state's own rule (test models)
 
