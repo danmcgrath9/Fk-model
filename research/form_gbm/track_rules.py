@@ -90,35 +90,41 @@ def opens(pre):
     return d
 
 
+def meeting_bets(pre, f, rr, op):
+    """Every rule's paper bets for one meeting: pre = <date>-<track>, f = its -v6.json, rr = results, op = opens."""
+    bets = []
+    try: fs = {str(x) for x in json.load(open(f.replace("-v6.json", "-first-starters.json")))}
+    except Exception: fs = set()
+    by = collections.defaultdict(list); in_file = collections.Counter(); ran = collections.Counter()
+    for (rc_, _), (fin_, _) in rr.items():
+        if fin_ is not None: ran[rc_] += 1
+    for r in json.load(open(f)):
+        k = (int(r["race"]), nm(r["horse"])); in_file[int(r["race"])] += 1
+        if k in rr and rr[k][0] is not None and rr[k][1] and rr[k][1] > 1: by[int(r["race"])].append((r, rr[k]))
+    for rc, ents in by.items():
+        tot = sum(r.get("p_model", r["p"]) for r, _ in ents)
+        if tot <= 0 or not any(fin == "1" for _, (fin, _) in ents): continue
+        fav = min(b for _, (_, b) in ents)
+        for r, (fin, bsp) in ents:
+            if f"{rc}|{r['horse']}" in fs: continue
+            x = dict(bsp=bsp, ours=tot / r.get("p_model", r["p"]), open=op.get((rc, nm(r["horse"]))), fav=abs(bsp - fav) < 1e-9)
+            for key, side, _, test in RULES:
+                if not test(x): continue
+                w = fin == "1"
+                pl = (-(bsp - 1) if w else 0.92) if side == "LAY" else ((bsp - 1) * 0.92 if w else -1.0)
+                bets.append(dict(date=pre[:10], meeting=pre[11:], rule=key, side=side, race=rc, horse=r["horse"],
+                                 ours=round(x["ours"], 2), open=x["open"] or "", bsp=bsp, won=int(w), units=round(pl, 4),
+                                 late_scr=int(in_file[rc] > ran[rc])))   # a runner in our file did not run: scratched after we priced (11 Nov 2026)
+    return bets
+
+
 def main():
     res, mf = results(), model_files()
     bets, missing = [], []
     for pre, (ts, tag, f) in sorted(mf.items()):
         mid = f"{pre[11:]}-{pre[:10].replace('-', '')}"
         if mid not in res: missing.append(pre); continue
-        rr, op = res[mid], opens(pre)
-        try: fs = {str(x) for x in json.load(open(f.replace("-v6.json", "-first-starters.json")))}
-        except Exception: fs = set()
-        by = collections.defaultdict(list); in_file = collections.Counter(); ran = collections.Counter()
-        for (rc_, _), (fin_, _) in rr.items():
-            if fin_ is not None: ran[rc_] += 1
-        for r in json.load(open(f)):
-            k = (int(r["race"]), nm(r["horse"])); in_file[int(r["race"])] += 1
-            if k in rr and rr[k][0] is not None and rr[k][1] and rr[k][1] > 1: by[int(r["race"])].append((r, rr[k]))
-        for rc, ents in by.items():
-            tot = sum(r.get("p_model", r["p"]) for r, _ in ents)
-            if tot <= 0 or not any(fin == "1" for _, (fin, _) in ents): continue
-            fav = min(b for _, (_, b) in ents)
-            for r, (fin, bsp) in ents:
-                if f"{rc}|{r['horse']}" in fs: continue
-                x = dict(bsp=bsp, ours=tot / r.get("p_model", r["p"]), open=op.get((rc, nm(r["horse"]))), fav=abs(bsp - fav) < 1e-9)
-                for key, side, _, test in RULES:
-                    if not test(x): continue
-                    w = fin == "1"
-                    pl = (-(bsp - 1) if w else 0.92) if side == "LAY" else ((bsp - 1) * 0.92 if w else -1.0)
-                    bets.append(dict(date=pre[:10], meeting=pre[11:], rule=key, side=side, race=rc, horse=r["horse"],
-                                     ours=round(x["ours"], 2), open=x["open"] or "", bsp=bsp, won=int(w), units=round(pl, 4),
-                                     late_scr=int(in_file[rc] > ran[rc])))   # a runner in our file did not run: scratched after we priced (11 Nov 2026)
+        bets += meeting_bets(pre, f, res[mid], opens(pre))
     with open(f"{L}/rule-tracker.csv", "w", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=list(bets[0]) if bets else ["date"]); w.writeheader(); w.writerows(bets)
     print(f"{len({b['date'] + b['meeting'] for b in bets})} meetings settled, {len(bets)} bets -> data/live_bets/rule-tracker.csv"

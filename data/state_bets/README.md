@@ -12,6 +12,11 @@ How a meeting is priced (FK_SCRATCH = a scratch folder):
    backtest was measured on: `betmatic_orders.py --no-blend`, 6x ceiling).
 5. `state_page.sh STATE MEETING_ID PREFIX "title" "note"` builds the page.
 
+Betfair rules on paper: `research/form_gbm/track_rules_states.py` scores Victoria's ten Betfair SP rules on each
+meeting here from its `-g1-v6.json` (the state model's prices as priced that day), `-prices.txt` (the open) and
+`-results.txt` (`fk experiment`, script `meeting_results.py`, the morning after), and rebuilds `rule-tracker.csv`.
+Every priced meeting gets a row in `meetings.csv`. No lay or Betfair bet is placed from it.
+
 State rules on top of the sheet: SA is rated $10 or under and never Morphettville or Morphettville Parks.
 
 | day | state | meeting | orders | horses | most units | page |
