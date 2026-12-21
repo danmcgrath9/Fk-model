@@ -303,6 +303,61 @@ jobs:
           rm -rf greyhound/cache/walk_also
           echo "added from the second saved walk: $n files"
 
+      # TOPAZ_ALSO=VIC,SA in the env input (21 Dec 2026, founder: "did you try and do an individual SA model?"): up to
+      # three more states' saved pulls are restored after this run's own pull is saved, and their files added beside it
+      # only for the scripts, so one model can be walked on several states' races. Their caches are read, never written.
+      - name: Name the other states to read (TOPAZ_ALSO in the env input)
+        id: topazalso
+        if: github.event.inputs.mode == 'run'
+        env:
+          ENV_INPUT: ${{ github.event.inputs.env }}
+        run: |
+          also=""
+          for kv in $ENV_INPUT; do
+            case "$kv" in TOPAZ_ALSO=*) also="${kv#TOPAZ_ALSO=}" ;; esac
+          done
+          IFS=',' read -r s1 s2 s3 rest <<< "$also"
+          for v in s1 s2 s3; do
+            val="${!v}"
+            case "$val" in ""|VIC|NSW|QLD|SA|WA|TAS|NT) echo "$v=$val" >> "$GITHUB_OUTPUT" ;; *) echo "ignored state: $val" ;; esac
+          done
+          [ -n "$rest" ] && echo "only three other states are read; ignored: $rest" || true
+          echo "other states: ${also:-none}"
+      - name: Restore another state's pull (1)
+        if: github.event.inputs.mode == 'run' && steps.topazalso.outputs.s1 != ''
+        uses: actions/cache/restore@v4
+        with:
+          path: greyhound/cache/topaz_also1
+          key: topaz-${{ steps.topazalso.outputs.s1 }}-${{ github.run_id }}
+          restore-keys: topaz-${{ steps.topazalso.outputs.s1 }}-
+      - name: Restore another state's pull (2)
+        if: github.event.inputs.mode == 'run' && steps.topazalso.outputs.s2 != ''
+        uses: actions/cache/restore@v4
+        with:
+          path: greyhound/cache/topaz_also2
+          key: topaz-${{ steps.topazalso.outputs.s2 }}-${{ github.run_id }}
+          restore-keys: topaz-${{ steps.topazalso.outputs.s2 }}-
+      - name: Restore another state's pull (3)
+        if: github.event.inputs.mode == 'run' && steps.topazalso.outputs.s3 != ''
+        uses: actions/cache/restore@v4
+        with:
+          path: greyhound/cache/topaz_also3
+          key: topaz-${{ steps.topazalso.outputs.s3 }}-${{ github.run_id }}
+          restore-keys: topaz-${{ steps.topazalso.outputs.s3 }}-
+      - name: Add the other states' files beside this run's (for the scripts only)
+        if: github.event.inputs.mode == 'run' && steps.topazalso.outputs.s1 != ''
+        run: |
+          for dd in greyhound/cache/topaz_also1 greyhound/cache/topaz_also2 greyhound/cache/topaz_also3; do
+            [ -d "$dd" ] || continue
+            n=0
+            for f in "$dd"/*.json.gz; do
+              [ -e "$f" ] || continue
+              b=$(basename "$f")
+              [ -e "greyhound/cache/topaz/$b" ] || { mv "$f" "greyhound/cache/topaz/$b"; n=$((n + 1)); }
+            done
+            rm -rf "$dd"
+            echo "$dd: $n files added"
+          done
       - name: Run the scripts (results only; the data is not kept)
         if: github.event.inputs.mode == 'run' && steps.pullrun.outputs.complete == 'yes' && (github.event.inputs.trials != 'yes' || steps.pulltrials.outputs.complete == 'yes') && (github.event.inputs.races != 'yes' || steps.pullraces.outputs.complete == 'yes')
         run: |
