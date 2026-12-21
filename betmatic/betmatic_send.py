@@ -98,6 +98,10 @@ def check(a):
     want = getattr(a, "bookie", "TAB")
     tab = [b for b in bm.get_all("/bookie/names/") if str(b.get("title", "")).strip().lower() == want.lower()]
     print("bookmaker:", tab[0] if tab else f"{want!r} not found by title")
+    # 21 Dec 2026 (founder: "Check which bookies betmatic supports"): every bookmaker BetMatic lists, with its state
+    for b in bm.get_all("/bookie/names/"):
+        print(f"  supported: {b.get('title')} (id {b.get('id')})" + (" DISABLED" if not b.get("enabled", True) else "")
+              + (" IN MAINTENANCE" if b.get("maintain") else ""))
 
 
 PREFIX = {"Galloping": "fk", "Greyhounds": "gh", "Harness": "hn"}   # labels per code: Bendigo, Traralgon and Sale race
