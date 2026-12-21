@@ -573,6 +573,9 @@ def run_watch(day: str, cards, bst, meta, watch_today: bool = True) -> int:
         print(f"{polls} polls, {len(seen)} races priced. {day}: " + by_model(today))
         if missed_card(h, seen):
             print(missed_card(h, seen))
+        if not h.get("races"):
+            print(f"NO RACES IN THE FEED: Betwatch listed none for {', '.join(locations())} on {day}, and our card holds "
+                  f"{cards.race_key.nunique():,}. Read the day as unpriced, not as a day with no bet.")
         fo = h.get("first_open")
         print(f"At the last poll: {health_line(h)}. TAB open (half the races priced) first seen: "
               + (f"{fo:%H:%M}" if fo else "never") + ".")
