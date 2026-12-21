@@ -199,13 +199,19 @@ def lead_inputs(num, rel):
 
 
 def fit_lead_all(df, num, rel, rounds=None):
-    """One lead model on every one-leader race (the weekly train's, saved for the nightly price run); (booster, cols)."""
+    """One lead model on every one-leader race (the weekly train's, saved for the nightly price run); (booster, cols).
+
+    The booster is None when fewer than MIN_TRAIN_RACES one-leader races exist, the floor lead_forward uses: Tasmania's
+    results carry no running positions (Test 113's walk made 0 lead fits there), so its walk priced every race with no
+    lead chance, and the nightly price run must do the same (21 Dec 2026)."""
     import topaz_round14 as R14
     if "led" not in df:
         df = R14.lead_label(df)
     n, r = lead_inputs(num, rel)
     X = T.features(df, n, r)
     m = df.one_leader.values & df.led.notna().values
+    if df.race_id[m].nunique() < MIN_TRAIN_RACES:
+        return None, list(X.columns)
     today = df.date.max()
     rec = 0.5 ** ((((today - df.date[m]).dt.days) / 365.25).values / 3.0)
     bst = fit_fixed(X[m], df.led.values[m].astype(float), df.race_id[m], rec, rounds or LEAD_ROUNDS)

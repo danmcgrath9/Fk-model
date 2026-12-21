@@ -297,12 +297,15 @@ def train(d, label) -> int:
     meta = {"cols": list(X.columns), "num": num, "rel": rel, "rounds": int(W.ROUNDS_A), "fit_races": int(df.race_id.nunique()),
             "last_day": f"{df.date.max():%Y-%m-%d}", "trained": pd.Timestamp.now(tz=SYDNEY).isoformat(timespec="minutes")}
     (MODEL_DIR / "meta.json").write_text(json.dumps(meta))
-    if "p_lead" in num:
-        lb, lcols = W.fit_lead_all(df, num, rel)
+    lb, lcols = W.fit_lead_all(df, num, rel) if "p_lead" in num else (None, [])
+    if lb is not None:
         lb.save_model(str(MODEL_DIR / "lead.txt"))
         (MODEL_DIR / "lead.txt.json").write_text(json.dumps({"cols": lcols}))
         note += f"\nlead model saved: {len(lcols)} inputs, {W.LEAD_ROUNDS} rounds on every one-leader race"
     else:
+        if "p_lead" in num:
+            note += (f"\nno lead model: under {W.MIN_TRAIN_RACES:,} one-leader races (no running positions), so the"
+                     " nightly price run leaves the lead chance out, as the walk did")
         for f in ("lead.txt", "lead.txt.json"):
             (MODEL_DIR / f).unlink(missing_ok=True)       # a stale lead model must not outlive the model it went with
     print(f"# {label}: trained\n\n{note}\nfitted on {meta['fit_races']:,} races to {meta['last_day']}, {meta['rounds']:,} rounds, "
