@@ -1,72 +1,74 @@
 # Canterbury (NSW) Wed 23 Dec, official going, final fields; NSW's own model; PAPER ONLY
-1, Victor The Warrior, 0, 0
-1, Epic Andy, 0, 0
-1, Air Of Solace, 0, 0
-1, Heir Dancer, 0, 0
-1, Rebel Elegance, 0, 0
-1, Bumblebeel, 0, 0
-1, Visionary, 0, 0
-1, Run In Your Memory, 0, 0
-1, Zeitgeist, 0, 0
-2, Neferusobek, SCR
-2, Alabaster, 0, 0
-2, Claudel, 0, 0
-2, Moon Lander, 0, 0
-2, First Base, 0, 0
-2, Satono's Shout, 0, 0
-2, Shambala Rhythm, 0, 0
-2, Storm Seeker, 0, 0
-2, Palm Tree, 0, 0
-2, Darn Sure, 0, 0
-2, Milele, SCR
-2, Tokoriki, 0, 0
-2, Stellar Cipher, SCR
-3, Extreme Force, 0, 0
-3, Gone To Gowings, 0, 0
-3, Gatineau, 0, 0
-3, Balmain Gold, 0, 0
-3, Wildfire, 0, 0
-3, Promenade, 0, 0
-3, Vana, 0, 0
-3, Venetian Queen, 0, 0
-3, Kusanagi, 0, 0
-3, Mr Music, 0, 0
-3, Yuwin, 0, 0
-3, Faldo, 0, 0
-4, Sapling, 0, 0
-4, I Am Adonis, 0, 0
-4, Alphard, 0, 0
-4, Latteragh, 0, 0
-4, Home And Dry, 0, 0
-4, I'm Relevant, 0, 0
-4, Yes Thankyou, 0, 0
-4, Jaipur Maison, 0, 0
-5, Spartus, 0, 0
-5, Steel Strike, 0, 0
-5, Shalaa Gold, 0, 0
-5, Royal Commodore, 0, 0
-5, Mrs Maree, 0, 0
-5, Ninette, 0, 0
-5, Mind Ya Bizz, 0, 0
-5, Zoufame, 0, 0
-6, Tenderize, 0, 0
-6, Koios, 0, 0
-6, Oakfield Neptune, 0, 0
-6, Ascot Green, 0, 0
-6, Rach, 0, 0
-6, Nuns Chorus, 0, 0
-6, Harry's Halo, 0, 0
-6, Kosrae, 0, 0
-6, Mahershala, 0, 0
-6, Ready Forcocktails, 0, 0
-6, Diacon, 0, 0
-6, Tigroni, 0, 0
-7, Imatruestar, 0, 0
-7, Leica Storm, 0, 0
-7, Cormac T, 0, 0
-7, Flying Trapeze, 0, 0
-7, Seven's, 0, 0
-7, Perfect Justice, 0, 0
-7, Five Of A Kind, 0, 0
-7, Helen's Way, 0, 0
-7, Pierro Lad, 0, 0
+1, Victor The Warrior, 6.50, 6.50, fk_open 6.00
+1, Epic Andy, 13.00, 13.00, fk_open 15.00
+1, Air Of Solace, 26.00, 26.00, fk_open 26.00
+1, Heir Dancer, 6.50, 6.50, fk_open 6.00
+1, Vana, SCR
+1, Rebel Elegance, 8.50, 8.50, fk_open 8.00
+1, Bumblebeel, 5.00, 5.00, fk_open 6.00
+1, Visionary, 2.20, 2.20, fk_open 2.15
+1, Run In Your Memory, 26.00, 26.00, fk_open 26.00
+1, Zeitgeist, 17.00, 17.00, fk_open 15.00
+2, Neferusobek, SCR, fk_open 101.00
+2, Alabaster, 151.00, 151.00, fk_open 101.00
+2, Claudel, 9.00, 9.00, fk_open 8.00
+2, Moon Lander, 9.00, 9.00, fk_open 8.00
+2, First Base, 31.00, 31.00, fk_open 26.00
+2, Satono's Shout, 23.00, 23.00, fk_open 26.00
+2, Shambala Rhythm, 3.80, 3.80, fk_open 4.60
+2, Storm Seeker, 5.50, 5.50, fk_open 6.00
+2, Palm Tree, 13.00, 13.00, fk_open 11.00
+2, Darn Sure, 2.50, 2.50, fk_open 2.30
+2, Milele, SCR, fk_open 51.00
+2, Tokoriki, 18.00, 18.00, fk_open 15.00
+2, Stellar Cipher, SCR, fk_open 51.00
+3, Extreme Force, 17.00, 17.00, fk_open 15.00
+3, Gone To Gowings, 17.00, 17.00, fk_open 15.00
+3, Gatineau, 3.80, 3.80, fk_open 3.60
+3, Balmain Gold, 201.00, 201.00, fk_open 201.00
+3, Wildfire, 26.00, 26.00, fk_open 26.00
+3, Promenade, 9.00, 9.00, fk_open 11.00
+3, Vana, 17.00, 17.00, fk_open 15.00
+3, Venetian Queen, 12.00, 12.00, fk_open 11.00
+3, Kusanagi, 6.00, 6.00, fk_open 8.00
+3, Mr Music, 12.00, 12.00, fk_open 11.00
+3, Yuwin, 41.00, 41.00, fk_open 51.00
+3, Faldo, 3.00, 3.00, fk_open 2.80
+4, Sapling, 11.00, 11.00, fk_open 11.00
+4, I Am Adonis, 3.80, 3.80, fk_open 3.60
+4, Alphard, 4.80, 4.80, fk_open 4.60
+4, Latteragh, 4.40, 4.40, fk_open 4.60
+4, Home And Dry, 4.20, 4.20, fk_open 4.60
+4, I'm Relevant, 16.00, 16.00, fk_open 15.00
+4, Yes Thankyou, 16.00, 16.00, fk_open 15.00
+4, Jaipur Maison, 8.50, 8.50, fk_open 8.00
+5, Spartus, 19.00, 19.00, fk_open 23.50
+5, Steel Strike, 5.00, 5.00, fk_open 4.60
+5, Shalaa Gold, 17.00, 17.00, fk_open 15.00
+5, Royal Commodore, 12.00, 12.00, fk_open 11.00
+5, Mrs Maree, 3.00, 3.00, fk_open 2.80
+5, Ninette, 4.20, 4.20, fk_open 6.00
+5, Mind Ya Bizz, 9.00, 9.00, fk_open 8.00
+5, Zoufame, 5.00, 5.00, fk_open 4.60
+6, Tenderize, 101.00, 101.00, fk_open 113.50
+6, Koios, 19.00, 19.00, fk_open 15.50
+6, Oakfield Neptune, 17.00, 17.00, fk_open 26.00
+6, Ascot Green, 13.00, 13.00, fk_open 11.50
+6, Rach, 19.00, 19.00, fk_open 21.50
+6, Nuns Chorus, 3.20, 3.20, fk_open 2.80
+6, Harry's Halo, 34.00, 34.00, fk_open 26.00
+6, Kosrae, 19.00, 19.00, fk_open 15.50
+6, Mahershala, 6.00, 6.00, fk_open 6.00
+6, Ready Forcocktails, 5.00, 5.00, fk_open 4.70
+6, Diacon, 5.00, 5.00, fk_open 7.00
+6, Tigroni, 13.00, 13.00, fk_open 11.50
+7, Imatruestar, 19.00, 19.00, fk_open 16.00
+7, Leica Storm, 5.50, 5.50, fk_open 4.60
+7, Cormac T, 34.00, 34.00, fk_open 26.00
+7, Flying Trapeze, 81.00, 81.00, fk_open 101.00
+7, Seven's, 4.20, 4.20, fk_open 3.60
+7, Perfect Justice, 5.50, 5.50, fk_open 4.60
+7, Black Babylon, SCR
+7, Five Of A Kind, 10.00, 10.00, fk_open 11.00
+7, Helen's Way, 3.10, 3.10, fk_open 4.60
+7, Pierro Lad, 6.50, 6.50, fk_open 6.00

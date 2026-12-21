@@ -1,7 +1,7 @@
 # Ipswich (QLD) Wed 23 Dec, official going, final fields; QLD's own model; PAPER ONLY
 1, Vital Impact, 0, 0
 1, Mystical, 0, 0
-1, One Last Song, 0, 0
+1, One Last Song, SCR
 1, Motivating, 0, 0
 1, Abitloa, 0, 0
 1, How Ironic, 0, 0
@@ -11,13 +11,13 @@
 2, Miles High, 0, 0
 2, Queen Of Aces, 0, 0
 2, Riesa, 0, 0
-2, Vital Impact, 0, 0
-2, Mystical, 0, 0
+2, Vital Impact, SCR
+2, Mystical, SCR
 2, Lady Resolute, 0, 0
 2, One Last Song, 0, 0
 2, Motivating, 0, 0
 2, Abitloa, 0, 0
-2, Worthy Shot, 0, 0
+2, Worthy Shot, SCR
 3, Hurricane Hank, 0, 0
 3, Hard Knox, 0, 0
 3, Mansory, 0, 0
@@ -27,7 +27,7 @@
 3, King's Anchor, 0, 0
 3, Meaner Than Most, SCR
 3, He Says Lies, 0, 0
-3, Prize Witness, 0, 0
+3, Prize Witness, SCR
 3, Enterprise Steer, 0, 0
 3, Trusty Felina, 0, 0
 3, Kawerau, 0, 0
@@ -67,7 +67,7 @@
 6, Moon Sweeper, 0, 0
 6, Imperial Force, 0, 0
 6, Mercurial Lady, 0, 0
-6, Estrondo, 0, 0
+6, Estrondo, SCR
 6, Zoufani, 0, 0
 7, Superhero, 0, 0
 7, Sir Memphis, SCR
@@ -77,14 +77,14 @@
 7, Cafe Au Lait, 0, 0
 7, Ardie Three, 0, 0
 7, Krumac, 0, 0
-7, Vein Girl, 0, 0
+7, Vein Girl, SCR
 7, Lord Of Flames, 0, 0
 7, Truck Stop Honey, SCR
-7, Seven Oceans, 0, 0
+7, Seven Oceans, SCR
 7, Telling, 0, 0
 7, Disparate, 0, 0
 7, Ave Cantare, 0, 0
-7, Whispering Rogue, 0, 0
+7, Whispering Rogue, SCR
 7, Silent Thinker, 0, 0
 7, I'lltellyoutonight, 0, 0
 7, Brief Authority, 0, 0
