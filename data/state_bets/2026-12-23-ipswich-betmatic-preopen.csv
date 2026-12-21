@@ -1,89 +1,88 @@
 date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
-2026-12-23,Ipswich,1,,3,Motivating,WIN,18.72,81.84,0.60,30,1 of 2,0.60u,13.64,
-2026-12-23,Ipswich,1,,3,Motivating,WIN,23.40,81.84,0.14,7,2 of 2,0.74u,13.64,
-2026-12-23,Ipswich,1,,8,Vital Impact,WIN,17.29,75.88,0.65,32,1 of 2,0.65u,12.65,
-2026-12-23,Ipswich,1,,8,Vital Impact,WIN,21.61,75.88,0.16,8,2 of 2,0.81u,12.65,
-2026-12-23,Ipswich,2,,2,Abitloa,WIN,11.15,50.02,1.03,52,1 of 2,1.03u,8.34,
-2026-12-23,Ipswich,2,,2,Abitloa,WIN,13.94,50.02,0.25,12,2 of 2,1.28u,8.34,
-2026-12-23,Ipswich,2,,9,Lady Resolute,WIN,5.94,27.48,2.08,104,1 of 3,2.08u,4.58,
-2026-12-23,Ipswich,2,,9,Lady Resolute,WIN,7.43,27.48,0.46,23,2 of 3,2.54u,4.58,
-2026-12-23,Ipswich,2,,9,Lady Resolute,WIN,10.08,27.48,2.54,127,3 of 3,5.08u,4.58,opens $10.08+ (2.2x ours): stake doubled
-2026-12-23,Ipswich,2,,3,Motivating,WIN,8.41,38.24,1.41,70,1 of 3,1.41u,6.37,
-2026-12-23,Ipswich,2,,3,Motivating,WIN,10.51,38.24,0.32,16,2 of 3,1.73u,6.37,
-2026-12-23,Ipswich,2,,3,Motivating,WIN,14.03,38.24,1.73,86,3 of 3,3.46u,6.37,opens $14.03+ (2.2x ours): stake doubled
-2026-12-23,Ipswich,2,,8,Riesa,WIN,11.06,49.61,1.04,52,1 of 2,1.04u,8.27,
-2026-12-23,Ipswich,2,,8,Riesa,WIN,13.83,49.61,0.25,12,2 of 2,1.29u,8.27,
-2026-12-23,Ipswich,3,,8,Almaaz,WIN,7.84,35.77,1.52,76,1 of 3,1.52u,5.96,
-2026-12-23,Ipswich,3,,8,Almaaz,WIN,9.80,35.77,0.35,18,2 of 3,1.87u,5.96,
-2026-12-23,Ipswich,3,,8,Almaaz,WIN,13.12,35.77,1.87,94,3 of 3,3.74u,5.96,opens $13.12+ (2.2x ours): stake doubled
-2026-12-23,Ipswich,3,,9,Bomb Perignon,WIN,9.93,44.79,1.17,58,1 of 3,1.17u,7.46,
-2026-12-23,Ipswich,3,,9,Bomb Perignon,WIN,12.41,44.79,0.28,14,2 of 3,1.45u,7.46,
-2026-12-23,Ipswich,3,,9,Bomb Perignon,WIN,16.43,44.79,1.45,72,3 of 3,2.90u,7.46,opens $16.43+ (2.2x ours): stake doubled
-2026-12-23,Ipswich,3,,1,Hard Knox,WIN,13.20,58.71,0.86,43,1 of 2,0.86u,9.78,
-2026-12-23,Ipswich,3,,1,Hard Knox,WIN,16.50,58.71,0.21,10,2 of 2,1.07u,9.78,
-2026-12-23,Ipswich,3,,4,Kawerau,WIN,19.27,84.15,0.58,29,1 of 2,0.58u,14.03,
-2026-12-23,Ipswich,3,,4,Kawerau,WIN,24.09,84.15,0.14,7,2 of 2,0.72u,14.03,
-2026-12-23,Ipswich,3,,5,King's Anchor,WIN,11.40,51.05,1.01,50,1 of 2,1.01u,8.51,
-2026-12-23,Ipswich,3,,5,King's Anchor,WIN,14.25,51.05,0.24,12,2 of 2,1.25u,8.51,
-2026-12-23,Ipswich,3,,13,Symbolise,WIN,4.37,20.51,3.00,150,1 of 3,3.00u,3.42,
-2026-12-23,Ipswich,3,,13,Symbolise,WIN,5.46,20.51,0.62,31,2 of 3,3.62u,3.42,
-2026-12-23,Ipswich,3,,13,Symbolise,WIN,7.52,20.51,3.62,181,3 of 3,7.24u,3.42,opens $7.52+ (2.2x ours): stake doubled
-2026-12-23,Ipswich,4,,7,Chayse 'n' Bodhi,WIN,17.70,77.58,0.63,32,1 of 2,0.63u,12.93,
-2026-12-23,Ipswich,4,,7,Chayse 'n' Bodhi,WIN,22.12,77.58,0.16,8,2 of 2,0.79u,12.93,
-2026-12-23,Ipswich,4,,1,I Am Louie,WIN,9.80,44.22,1.19,60,1 of 3,1.19u,7.37,
-2026-12-23,Ipswich,4,,1,I Am Louie,WIN,12.25,44.22,0.28,14,2 of 3,1.47u,7.37,
-2026-12-23,Ipswich,4,,1,I Am Louie,WIN,16.22,44.22,1.47,74,3 of 3,2.94u,7.37,opens $16.22+ (2.2x ours): stake doubled
-2026-12-23,Ipswich,4,,2,No No No No No,WIN,2.67,3.99,4.91,246,1 of 2,4.91u,2.25,opens under $4: edge 1.15
-2026-12-23,Ipswich,4,,2,No No No No No,WIN,3.34,3.99,1.09,55,2 of 2,6.00u,2.25,opens under $4: edge 1.15
-2026-12-23,Ipswich,4,,2,No No No No No,WIN,4.00,13.52,5.29,264,1 of 3,5.29u,2.25,
-2026-12-23,Ipswich,4,,2,No No No No No,WIN,4.00,13.52,0.94,47,2 of 3,6.23u,2.25,
-2026-12-23,Ipswich,4,,2,No No No No No,WIN,4.96,13.52,3.77,188,3 of 3,10.00u,2.25,opens $4.96+ (2.2x ours): stake doubled
-2026-12-23,Ipswich,4,,3,Overoptomystic,WIN,16.96,74.51,0.66,33,1 of 2,0.66u,12.42,
-2026-12-23,Ipswich,4,,3,Overoptomystic,WIN,21.20,74.51,0.16,8,2 of 2,0.82u,12.42,
-2026-12-23,Ipswich,4,,5,Turf Gazette,WIN,11.74,52.52,0.98,49,1 of 2,0.98u,8.75,
-2026-12-23,Ipswich,4,,5,Turf Gazette,WIN,14.68,52.52,0.23,12,2 of 2,1.21u,8.75,
-2026-12-23,Ipswich,5,,1,Fiorsum Fred,WIN,7.48,34.21,1.60,80,1 of 3,1.60u,5.70,
-2026-12-23,Ipswich,5,,1,Fiorsum Fred,WIN,9.35,34.21,0.37,18,2 of 3,1.97u,5.70,
-2026-12-23,Ipswich,5,,1,Fiorsum Fred,WIN,12.55,34.21,1.97,98,3 of 3,3.94u,5.70,opens $12.55+ (2.2x ours): stake doubled
-2026-12-23,Ipswich,5,,2,Highgrove Rose,WIN,2.92,3.99,4.33,216,1 of 2,4.33u,2.45,opens under $4: edge 1.15
-2026-12-23,Ipswich,5,,2,Highgrove Rose,WIN,3.65,3.99,1.02,51,2 of 2,5.35u,2.45,opens under $4: edge 1.15
-2026-12-23,Ipswich,5,,2,Highgrove Rose,WIN,4.00,14.72,4.69,235,1 of 3,4.69u,2.45,
-2026-12-23,Ipswich,5,,2,Highgrove Rose,WIN,4.00,14.72,0.86,43,2 of 3,5.55u,2.45,
-2026-12-23,Ipswich,5,,2,Highgrove Rose,WIN,5.40,14.72,4.45,222,3 of 3,10.00u,2.45,opens $5.40+ (2.2x ours): stake doubled
-2026-12-23,Ipswich,5,,3,Kick On Command,WIN,19.23,83.98,0.58,29,1 of 2,0.58u,14.00,
-2026-12-23,Ipswich,5,,3,Kick On Command,WIN,24.04,83.98,0.14,7,2 of 2,0.72u,14.00,
-2026-12-23,Ipswich,5,,8,Shedrivesabentley,WIN,20.45,89.04,0.54,27,1 of 2,0.54u,14.84,
-2026-12-23,Ipswich,5,,8,Shedrivesabentley,WIN,25.56,89.04,0.14,7,2 of 2,0.68u,14.84,
-2026-12-23,Ipswich,5,,4,Taravia,WIN,13.01,57.89,0.88,44,1 of 2,0.88u,9.65,
-2026-12-23,Ipswich,5,,4,Taravia,WIN,16.26,57.89,0.21,10,2 of 2,1.09u,9.65,
-2026-12-23,Ipswich,6,,5,Acapulco Girl,WIN,7.09,32.52,1.70,85,1 of 3,1.70u,5.42,
-2026-12-23,Ipswich,6,,5,Acapulco Girl,WIN,8.86,32.52,0.39,20,2 of 3,2.09u,5.42,
-2026-12-23,Ipswich,6,,5,Acapulco Girl,WIN,11.93,32.52,2.09,104,3 of 3,4.18u,5.42,opens $11.93+ (2.2x ours): stake doubled
-2026-12-23,Ipswich,6,,1,Imperial Force,WIN,18.54,81.11,0.60,30,1 of 2,0.60u,13.52,
-2026-12-23,Ipswich,6,,1,Imperial Force,WIN,23.17,81.11,0.15,8,2 of 2,0.75u,13.52,
-2026-12-23,Ipswich,6,,12,Mamushka,WIN,7.10,32.53,1.70,85,1 of 3,1.70u,5.42,
-2026-12-23,Ipswich,6,,12,Mamushka,WIN,8.88,32.53,0.39,20,2 of 3,2.09u,5.42,
-2026-12-23,Ipswich,6,,12,Mamushka,WIN,11.93,32.53,2.09,104,3 of 3,4.18u,5.42,opens $11.93+ (2.2x ours): stake doubled
-2026-12-23,Ipswich,6,,3,Mercurial Lady,WIN,12.51,55.78,0.92,46,1 of 2,0.92u,9.30,
-2026-12-23,Ipswich,6,,3,Mercurial Lady,WIN,15.64,55.78,0.21,10,2 of 2,1.13u,9.30,
-2026-12-23,Ipswich,6,,9,Zoufani,WIN,12.25,54.70,0.93,46,1 of 2,0.93u,9.12,
-2026-12-23,Ipswich,6,,9,Zoufani,WIN,15.31,54.70,0.23,12,2 of 2,1.16u,9.12,
-2026-12-23,Ipswich,7,,9,Ave Cantare,WIN,12.41,15.01,0.51,26,1 of 1,0.51u,9.22,EARLY: $15 or shorter only
-2026-12-23,Ipswich,7,,7,Cafe Au Lait,WIN,16.77,73.72,0.67,34,1 of 2,0.67u,12.29,
-2026-12-23,Ipswich,7,,7,Cafe Au Lait,WIN,20.96,73.72,0.16,8,2 of 2,0.83u,12.29,
-2026-12-23,Ipswich,7,,12,Disparate,WIN,17.72,77.67,0.63,32,1 of 2,0.63u,12.95,
-2026-12-23,Ipswich,7,,12,Disparate,WIN,22.15,77.67,0.16,8,2 of 2,0.79u,12.95,
-2026-12-23,Ipswich,7,,14,I'lltellyoutonight,WIN,7.55,15.01,1.58,79,1 of 3,1.58u,5.75,EARLY: $15 or shorter only
-2026-12-23,Ipswich,7,,14,I'lltellyoutonight,WIN,9.44,15.01,0.37,18,2 of 3,1.95u,5.75,EARLY: $15 or shorter only
-2026-12-23,Ipswich,7,,14,I'lltellyoutonight,WIN,12.66,15.01,1.95,98,3 of 3,3.90u,5.75,EARLY: $15 or shorter only; opens $12.66+ (2.2x ours): stake doubled
-2026-12-23,Ipswich,8,,12,Chevallum,WIN,13.42,15.01,0.46,23,1 of 1,0.46u,9.94,EARLY: $15 or shorter only
-2026-12-23,Ipswich,8,,9,Climb The Ladder,WIN,13.78,61.17,0.82,41,1 of 2,0.82u,10.20,
-2026-12-23,Ipswich,8,,9,Climb The Ladder,WIN,17.22,61.17,0.20,10,2 of 2,1.02u,10.20,
-2026-12-23,Ipswich,8,,2,Divine Source,WIN,9.09,41.16,1.29,64,1 of 3,1.29u,6.86,
-2026-12-23,Ipswich,8,,2,Divine Source,WIN,11.36,41.16,0.30,15,2 of 3,1.59u,6.86,
-2026-12-23,Ipswich,8,,2,Divine Source,WIN,15.10,41.16,1.59,80,3 of 3,3.18u,6.86,opens $15.10+ (2.2x ours): stake doubled
-2026-12-23,Ipswich,8,,3,No Fooling,WIN,5.08,23.68,2.50,125,1 of 3,2.50u,3.95,
-2026-12-23,Ipswich,8,,3,No Fooling,WIN,6.35,23.68,0.54,27,2 of 3,3.04u,3.95,
-2026-12-23,Ipswich,8,,3,No Fooling,WIN,8.69,23.68,3.04,152,3 of 3,6.08u,3.95,opens $8.69+ (2.2x ours): stake doubled
-2026-12-23,Ipswich,8,,7,Rewrite,WIN,17.16,75.35,0.65,32,1 of 2,0.65u,12.56,
-2026-12-23,Ipswich,8,,7,Rewrite,WIN,21.45,75.35,0.16,8,2 of 2,0.81u,12.56,
+2026-12-23,Ipswich,1,,3,Motivating,WIN,20.69,81.84,0.69,34,1 of 2,0.69u,13.64,
+2026-12-23,Ipswich,1,,3,Motivating,WIN,25.86,81.84,0.11,6,2 of 2,0.80u,13.64,
+2026-12-23,Ipswich,1,,8,Vital Impact,WIN,19.11,75.88,0.74,37,1 of 2,0.74u,12.65,
+2026-12-23,Ipswich,1,,8,Vital Impact,WIN,23.89,75.88,0.13,6,2 of 2,0.87u,12.65,
+2026-12-23,Ipswich,2,,2,Abitloa,WIN,12.33,50.02,1.18,59,1 of 2,1.18u,8.34,
+2026-12-23,Ipswich,2,,2,Abitloa,WIN,15.41,50.02,0.19,10,2 of 2,1.37u,8.34,
+2026-12-23,Ipswich,2,,9,Lady Resolute,WIN,6.57,27.48,2.36,118,1 of 3,2.36u,4.58,
+2026-12-23,Ipswich,2,,9,Lady Resolute,WIN,8.21,27.48,0.36,18,2 of 3,2.72u,4.58,
+2026-12-23,Ipswich,2,,9,Lady Resolute,WIN,10.08,27.48,2.72,136,3 of 3,5.44u,4.58,opens $10.08+ (2.2x ours): stake doubled
+2026-12-23,Ipswich,2,,3,Motivating,WIN,9.30,38.24,1.60,80,1 of 3,1.60u,6.37,
+2026-12-23,Ipswich,2,,3,Motivating,WIN,11.62,38.24,0.26,13,2 of 3,1.86u,6.37,
+2026-12-23,Ipswich,2,,3,Motivating,WIN,14.03,38.24,1.86,93,3 of 3,3.72u,6.37,opens $14.03+ (2.2x ours): stake doubled
+2026-12-23,Ipswich,2,,8,Riesa,WIN,12.22,49.61,1.19,60,1 of 2,1.19u,8.27,
+2026-12-23,Ipswich,2,,8,Riesa,WIN,15.28,49.61,0.20,10,2 of 2,1.39u,8.27,
+2026-12-23,Ipswich,3,,8,Almaaz,WIN,8.67,35.77,1.73,86,1 of 3,1.73u,5.96,
+2026-12-23,Ipswich,3,,8,Almaaz,WIN,10.84,35.77,0.27,14,2 of 3,2.00u,5.96,
+2026-12-23,Ipswich,3,,8,Almaaz,WIN,13.12,35.77,2.00,100,3 of 3,4.00u,5.96,opens $13.12+ (2.2x ours): stake doubled
+2026-12-23,Ipswich,3,,9,Bomb Perignon,WIN,10.98,44.79,1.34,67,1 of 3,1.34u,7.46,
+2026-12-23,Ipswich,3,,9,Bomb Perignon,WIN,13.73,44.79,0.22,11,2 of 3,1.56u,7.46,
+2026-12-23,Ipswich,3,,9,Bomb Perignon,WIN,16.43,44.79,1.56,78,3 of 3,3.12u,7.46,opens $16.43+ (2.2x ours): stake doubled
+2026-12-23,Ipswich,3,,1,Hard Knox,WIN,14.59,58.71,0.99,50,1 of 2,0.99u,9.78,
+2026-12-23,Ipswich,3,,1,Hard Knox,WIN,18.24,58.71,0.16,8,2 of 2,1.15u,9.78,
+2026-12-23,Ipswich,3,,4,Kawerau,WIN,21.30,84.15,0.66,33,1 of 2,0.66u,14.03,
+2026-12-23,Ipswich,3,,4,Kawerau,WIN,26.62,84.15,0.12,6,2 of 2,0.78u,14.03,
+2026-12-23,Ipswich,3,,5,King's Anchor,WIN,12.60,51.05,1.16,58,1 of 2,1.16u,8.51,
+2026-12-23,Ipswich,3,,5,King's Anchor,WIN,15.75,51.05,0.18,9,2 of 2,1.34u,8.51,
+2026-12-23,Ipswich,3,,13,Symbolise,WIN,4.83,20.51,3.38,169,1 of 3,3.38u,3.42,
+2026-12-23,Ipswich,3,,13,Symbolise,WIN,6.04,20.51,0.47,24,2 of 3,3.85u,3.42,
+2026-12-23,Ipswich,3,,13,Symbolise,WIN,7.52,20.51,3.85,192,3 of 3,7.70u,3.42,opens $7.52+ (2.2x ours): stake doubled
+2026-12-23,Ipswich,4,,7,Chayse 'n' Bodhi,WIN,19.56,77.58,0.73,36,1 of 2,0.73u,12.93,
+2026-12-23,Ipswich,4,,7,Chayse 'n' Bodhi,WIN,24.45,77.58,0.12,6,2 of 2,0.85u,12.93,
+2026-12-23,Ipswich,4,,1,I Am Louie,WIN,10.83,44.22,1.36,68,1 of 3,1.36u,7.37,
+2026-12-23,Ipswich,4,,1,I Am Louie,WIN,13.54,44.22,0.22,11,2 of 3,1.58u,7.37,
+2026-12-23,Ipswich,4,,1,I Am Louie,WIN,16.22,44.22,1.58,79,3 of 3,3.16u,7.37,opens $16.22+ (2.2x ours): stake doubled
+2026-12-23,Ipswich,4,,2,No No No No No,WIN,2.95,3.99,5.59,280,1 of 2,5.59u,2.25,opens under $4: edge 1.15
+2026-12-23,Ipswich,4,,2,No No No No No,WIN,3.69,3.99,0.80,40,2 of 2,6.39u,2.25,opens under $4: edge 1.15
+2026-12-23,Ipswich,4,,2,No No No No No,WIN,4.00,13.52,5.89,294,1 of 3,5.89u,2.25,
+2026-12-23,Ipswich,4,,2,No No No No No,WIN,4.00,13.52,0.65,32,2 of 3,6.54u,2.25,
+2026-12-23,Ipswich,4,,2,No No No No No,WIN,4.96,13.52,3.46,173,3 of 3,10.00u,2.25,opens $4.96+ (2.2x ours): stake doubled
+2026-12-23,Ipswich,4,,3,Overoptomystic,WIN,18.75,74.51,0.76,38,1 of 2,0.76u,12.42,
+2026-12-23,Ipswich,4,,3,Overoptomystic,WIN,23.44,74.51,0.13,6,2 of 2,0.89u,12.42,
+2026-12-23,Ipswich,4,,5,Turf Gazette,WIN,12.98,52.52,1.12,56,1 of 2,1.12u,8.75,
+2026-12-23,Ipswich,4,,5,Turf Gazette,WIN,16.23,52.52,0.18,9,2 of 2,1.30u,8.75,
+2026-12-23,Ipswich,5,,1,Fiorsum Fred,WIN,8.27,34.21,1.82,91,1 of 3,1.82u,5.70,
+2026-12-23,Ipswich,5,,1,Fiorsum Fred,WIN,10.34,34.21,0.29,14,2 of 3,2.11u,5.70,
+2026-12-23,Ipswich,5,,1,Fiorsum Fred,WIN,12.55,34.21,2.11,106,3 of 3,4.22u,5.70,opens $12.55+ (2.2x ours): stake doubled
+2026-12-23,Ipswich,5,,2,Highgrove Rose,WIN,3.23,3.99,4.97,248,1 of 1,4.97u,2.45,opens under $4: edge 1.15
+2026-12-23,Ipswich,5,,2,Highgrove Rose,WIN,4.00,14.72,5.23,262,1 of 3,5.23u,2.45,
+2026-12-23,Ipswich,5,,2,Highgrove Rose,WIN,4.26,14.72,0.62,31,2 of 3,5.85u,2.45,
+2026-12-23,Ipswich,5,,2,Highgrove Rose,WIN,5.40,14.72,4.15,208,3 of 3,10.00u,2.45,opens $5.40+ (2.2x ours): stake doubled
+2026-12-23,Ipswich,5,,3,Kick On Command,WIN,21.26,83.98,0.67,34,1 of 2,0.67u,14.00,
+2026-12-23,Ipswich,5,,3,Kick On Command,WIN,26.58,83.98,0.11,6,2 of 2,0.78u,14.00,
+2026-12-23,Ipswich,5,,8,Shedrivesabentley,WIN,22.61,89.04,0.62,31,1 of 2,0.62u,14.84,
+2026-12-23,Ipswich,5,,8,Shedrivesabentley,WIN,28.26,89.04,0.11,6,2 of 2,0.73u,14.84,
+2026-12-23,Ipswich,5,,4,Taravia,WIN,14.38,57.89,1.00,50,1 of 2,1.00u,9.65,
+2026-12-23,Ipswich,5,,4,Taravia,WIN,17.98,57.89,0.17,8,2 of 2,1.17u,9.65,
+2026-12-23,Ipswich,6,,5,Acapulco Girl,WIN,7.84,32.52,1.93,96,1 of 3,1.93u,5.42,
+2026-12-23,Ipswich,6,,5,Acapulco Girl,WIN,9.80,32.52,0.30,15,2 of 3,2.23u,5.42,
+2026-12-23,Ipswich,6,,5,Acapulco Girl,WIN,11.93,32.52,2.23,112,3 of 3,4.46u,5.42,opens $11.93+ (2.2x ours): stake doubled
+2026-12-23,Ipswich,6,,1,Imperial Force,WIN,20.49,81.11,0.69,34,1 of 2,0.69u,13.52,
+2026-12-23,Ipswich,6,,1,Imperial Force,WIN,25.61,81.11,0.12,6,2 of 2,0.81u,13.52,
+2026-12-23,Ipswich,6,,12,Mamushka,WIN,7.84,32.53,1.93,96,1 of 3,1.93u,5.42,
+2026-12-23,Ipswich,6,,12,Mamushka,WIN,9.80,32.53,0.30,15,2 of 3,2.23u,5.42,
+2026-12-23,Ipswich,6,,12,Mamushka,WIN,11.93,32.53,2.23,112,3 of 3,4.46u,5.42,opens $11.93+ (2.2x ours): stake doubled
+2026-12-23,Ipswich,6,,3,Mercurial Lady,WIN,13.83,55.78,1.05,52,1 of 2,1.05u,9.30,
+2026-12-23,Ipswich,6,,3,Mercurial Lady,WIN,17.29,55.78,0.17,8,2 of 2,1.22u,9.30,
+2026-12-23,Ipswich,6,,9,Zoufani,WIN,13.54,54.70,1.07,54,1 of 2,1.07u,9.12,
+2026-12-23,Ipswich,6,,9,Zoufani,WIN,16.92,54.70,0.17,8,2 of 2,1.24u,9.12,
+2026-12-23,Ipswich,7,,9,Ave Cantare,WIN,13.71,15.01,0.72,36,1 of 1,0.72u,9.22,EARLY: $15 or shorter only
+2026-12-23,Ipswich,7,,7,Cafe Au Lait,WIN,18.53,73.72,0.77,38,1 of 2,0.77u,12.29,
+2026-12-23,Ipswich,7,,7,Cafe Au Lait,WIN,23.16,73.72,0.13,6,2 of 2,0.90u,12.29,
+2026-12-23,Ipswich,7,,12,Disparate,WIN,19.58,77.67,0.73,36,1 of 2,0.73u,12.95,
+2026-12-23,Ipswich,7,,12,Disparate,WIN,24.47,77.67,0.12,6,2 of 2,0.85u,12.95,
+2026-12-23,Ipswich,7,,14,I'lltellyoutonight,WIN,8.35,15.01,1.81,90,1 of 3,1.81u,5.75,EARLY: $15 or shorter only
+2026-12-23,Ipswich,7,,14,I'lltellyoutonight,WIN,10.44,15.01,0.28,14,2 of 3,2.09u,5.75,EARLY: $15 or shorter only
+2026-12-23,Ipswich,7,,14,I'lltellyoutonight,WIN,12.66,15.01,2.09,104,3 of 3,4.18u,5.75,EARLY: $15 or shorter only; opens $12.66+ (2.2x ours): stake doubled
+2026-12-23,Ipswich,8,,12,Chevallum,WIN,14.84,15.01,0.66,33,1 of 1,0.66u,9.94,EARLY: $15 or shorter only
+2026-12-23,Ipswich,8,,9,Climb The Ladder,WIN,15.23,61.17,0.94,47,1 of 2,0.94u,10.20,
+2026-12-23,Ipswich,8,,9,Climb The Ladder,WIN,19.04,61.17,0.16,8,2 of 2,1.10u,10.20,
+2026-12-23,Ipswich,8,,2,Divine Source,WIN,10.04,41.16,1.47,74,1 of 3,1.47u,6.86,
+2026-12-23,Ipswich,8,,2,Divine Source,WIN,12.55,41.16,0.24,12,2 of 3,1.71u,6.86,
+2026-12-23,Ipswich,8,,2,Divine Source,WIN,15.10,41.16,1.71,86,3 of 3,3.42u,6.86,opens $15.10+ (2.2x ours): stake doubled
+2026-12-23,Ipswich,8,,3,No Fooling,WIN,5.62,23.68,2.83,142,1 of 3,2.83u,3.95,
+2026-12-23,Ipswich,8,,3,No Fooling,WIN,7.03,23.68,0.41,20,2 of 3,3.24u,3.95,
+2026-12-23,Ipswich,8,,3,No Fooling,WIN,8.69,23.68,3.24,162,3 of 3,6.48u,3.95,opens $8.69+ (2.2x ours): stake doubled
+2026-12-23,Ipswich,8,,7,Rewrite,WIN,18.97,75.35,0.75,38,1 of 2,0.75u,12.56,
+2026-12-23,Ipswich,8,,7,Rewrite,WIN,23.71,75.35,0.13,6,2 of 2,0.88u,12.56,
