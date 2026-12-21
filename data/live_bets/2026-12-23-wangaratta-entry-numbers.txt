@@ -88,7 +88,6 @@
 6|8|Inspiring|False|False
 6|5|Perfect Night|False|False
 6|10|Gold Bijoux|False|False
-7|18|Ima Guru|True|False
 7|3|Crown Crusher|False|False
 7|17|Royal Summer|True|False
 7|13|Patchouli Dream|False|False

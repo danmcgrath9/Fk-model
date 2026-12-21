@@ -89,7 +89,6 @@
 6, Inspiring, 0, 0
 6, Perfect Night, 0, 0
 6, Gold Bijoux, 0, 0
-7, Ima Guru, SCR
 7, Crown Crusher, 0, 0
 7, Royal Summer, SCR
 7, Patchouli Dream, 0, 0
