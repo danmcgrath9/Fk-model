@@ -20,7 +20,8 @@ import json
 import os
 import sys
 import time
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 from pathlib import Path
 
 from greyhound.topaz import AUTHORITIES, TopazClient, TopazError, TopazForbidden, TopazNoAccess
@@ -202,8 +203,16 @@ def pull(client: TopazClient, states, span, out: Path, refresh: set[str], today:
     return report
 
 
+def melbourne_today(now: datetime | None = None) -> date:
+    """Today in Melbourne, which is the day Topaz counts "yesterday" from. The runner's clock is UTC, eleven hours
+    behind in summer, so date.today() there still read 21 Dec at 2:45am on 22 Dec in Melbourne and a pull after
+    midnight left out the day that had just finished (21 Dec 2026, the WA and Tasmania look-back at Monday)."""
+    now = now or datetime.now(timezone.utc)
+    return now.astimezone(ZoneInfo("Australia/Melbourne")).date()
+
+
 def main(argv=None) -> int:
-    today = date.today()
+    today = melbourne_today()
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--probe", action="store_true", help="health + one day's column list, nothing stored")
     ap.add_argument("--probe-day", default=(today - timedelta(days=7)).isoformat())
