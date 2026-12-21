@@ -55,3 +55,4 @@ re-price, settling). A meeting the rules keep on paper is named so, e.g. "Balnar
 | Sat 19 Dec | https://claude.ai/artifact/Va3pB8cEuFGJG9gvg9gYXC | Colac (provisional) VqNW6Lcb3kKpLEDtD7msBG, Sandown (provisional) EYubmGViuUBadZYLFfe1hk, Woolamai AGJJrQBBDrUZmgABoVQgiF |
 | Sun 20 Dec | https://claude.ai/artifact/V5K9s9HedutN1LkCYCyzQJ | Horsham (provisional) 9XoK2e9njvkRCz7zqkWaMp, Moe (provisional) RkapYvy7do3ZznzrtnFNC7 |
 | Tue 22 Dec | https://claude.ai/artifact/MCLwVmBLx6fovdfSwzWK64 | Wangaratta (provisional) XgqKgFqEw8KzjU3ar7vkHW |
+| Wed 23 Dec | https://claude.ai/artifact/KWQJiFN4kW6DJhxtAtqL6s | Sandown (provisional) 2gtQ3nAcaqBx15B9ia4ssE, Wangaratta (provisional, moved from Tue 22 Dec) 4mriyJekFNxWKxt9pDjbkS |

@@ -1,0 +1,64 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2026-12-23,Strathalbyn,1,,8,Celestial Ruler,WIN,3.33,3.99,3.61,180,1 of 1,3.61u,2.78,opens under $4: edge 1.15
+2026-12-23,Strathalbyn,1,,8,Celestial Ruler,WIN,4.00,16.70,3.94,197,1 of 3,3.94u,2.78,
+2026-12-23,Strathalbyn,1,,8,Celestial Ruler,WIN,4.40,16.70,0.76,38,2 of 3,4.70u,2.78,
+2026-12-23,Strathalbyn,1,,8,Celestial Ruler,WIN,6.13,16.70,4.70,235,3 of 3,9.40u,2.78,opens $6.13+ (2.2x ours): stake doubled
+2026-12-23,Strathalbyn,1,,10,Mystrix,WIN,11.47,51.35,1.01,50,1 of 2,1.01u,8.56,
+2026-12-23,Strathalbyn,1,,10,Mystrix,WIN,14.34,51.35,0.23,12,2 of 2,1.24u,8.56,
+2026-12-23,Strathalbyn,1,,4,Willebob,WIN,7.29,33.36,1.65,82,1 of 3,1.65u,5.56,
+2026-12-23,Strathalbyn,1,,4,Willebob,WIN,9.11,33.36,0.38,19,2 of 3,2.03u,5.56,
+2026-12-23,Strathalbyn,1,,4,Willebob,WIN,12.24,33.36,2.03,101,3 of 3,4.06u,5.56,opens $12.24+ (2.2x ours): stake doubled
+2026-12-23,Strathalbyn,2,,7,I Am Speed,WIN,3.62,3.99,3.26,163,1 of 1,3.26u,3.01,opens under $4: edge 1.15
+2026-12-23,Strathalbyn,2,,7,I Am Speed,WIN,4.00,18.05,3.54,177,1 of 3,3.54u,3.01,
+2026-12-23,Strathalbyn,2,,7,I Am Speed,WIN,4.77,18.05,0.71,36,2 of 3,4.25u,3.01,
+2026-12-23,Strathalbyn,2,,7,I Am Speed,WIN,6.62,18.05,4.25,212,3 of 3,8.50u,3.01,opens $6.62+ (2.2x ours): stake doubled
+2026-12-23,Strathalbyn,2,,13,Kejayaan,WIN,7.32,33.51,1.64,82,1 of 3,1.64u,5.59,
+2026-12-23,Strathalbyn,2,,13,Kejayaan,WIN,9.15,33.51,0.38,19,2 of 3,2.02u,5.59,
+2026-12-23,Strathalbyn,2,,13,Kejayaan,WIN,12.29,33.51,2.02,101,3 of 3,4.04u,5.59,opens $12.29+ (2.2x ours): stake doubled
+2026-12-23,Strathalbyn,2,,11,Madam Moneybags,WIN,9.80,44.23,1.19,60,1 of 3,1.19u,7.37,
+2026-12-23,Strathalbyn,2,,11,Madam Moneybags,WIN,12.25,44.23,0.28,14,2 of 3,1.47u,7.37,
+2026-12-23,Strathalbyn,2,,11,Madam Moneybags,WIN,16.22,44.23,1.47,74,3 of 3,2.94u,7.37,opens $16.22+ (2.2x ours): stake doubled
+2026-12-23,Strathalbyn,3,,1,Liselle's Luck,WIN,8.70,39.48,1.36,68,1 of 3,1.36u,6.58,
+2026-12-23,Strathalbyn,3,,1,Liselle's Luck,WIN,10.88,39.48,0.31,16,2 of 3,1.67u,6.58,
+2026-12-23,Strathalbyn,3,,1,Liselle's Luck,WIN,14.48,39.48,1.67,84,3 of 3,3.34u,6.58,opens $14.48+ (2.2x ours): stake doubled
+2026-12-23,Strathalbyn,3,,4,Morlaix,WIN,3.52,3.99,3.37,168,1 of 1,3.37u,2.93,EARLY: $15 or shorter only; opens under $4: edge 1.15
+2026-12-23,Strathalbyn,3,,4,Morlaix,WIN,4.00,15.01,3.67,184,1 of 3,3.67u,2.93,EARLY: $15 or shorter only
+2026-12-23,Strathalbyn,3,,4,Morlaix,WIN,4.65,15.01,0.73,36,2 of 3,4.40u,2.93,EARLY: $15 or shorter only
+2026-12-23,Strathalbyn,3,,4,Morlaix,WIN,6.45,15.01,4.40,220,3 of 3,8.80u,2.93,EARLY: $15 or shorter only; opens $6.45+ (2.2x ours): stake doubled
+2026-12-23,Strathalbyn,3,,6,Scandalist,WIN,13.16,58.54,0.87,44,1 of 2,0.87u,9.76,
+2026-12-23,Strathalbyn,3,,6,Scandalist,WIN,16.45,58.54,0.20,10,2 of 2,1.07u,9.76,
+2026-12-23,Strathalbyn,3,,7,Sumambistarr,WIN,6.33,29.18,1.94,97,1 of 3,1.94u,4.86,
+2026-12-23,Strathalbyn,3,,7,Sumambistarr,WIN,7.91,29.18,0.43,22,2 of 3,2.37u,4.86,
+2026-12-23,Strathalbyn,3,,7,Sumambistarr,WIN,10.71,29.18,2.37,118,3 of 3,4.74u,4.86,opens $10.71+ (2.2x ours): stake doubled
+2026-12-23,Strathalbyn,4,,6,Big Rita June,WIN,3.14,3.99,3.94,197,1 of 2,3.94u,2.63,opens under $4: edge 1.15
+2026-12-23,Strathalbyn,4,,6,Big Rita June,WIN,3.93,3.99,0.94,47,2 of 2,4.88u,2.63,opens under $4: edge 1.15
+2026-12-23,Strathalbyn,4,,6,Big Rita June,WIN,4.00,15.76,4.26,213,1 of 3,4.26u,2.63,
+2026-12-23,Strathalbyn,4,,6,Big Rita June,WIN,4.14,15.76,0.81,40,2 of 3,5.07u,2.63,
+2026-12-23,Strathalbyn,4,,6,Big Rita June,WIN,5.78,15.76,4.93,246,3 of 3,10.00u,2.63,opens $5.78+ (2.2x ours): stake doubled
+2026-12-23,Strathalbyn,4,,3,Nunya,WIN,7.61,34.77,1.57,78,1 of 3,1.57u,5.79,
+2026-12-23,Strathalbyn,4,,3,Nunya,WIN,9.51,34.77,0.36,18,2 of 3,1.93u,5.79,
+2026-12-23,Strathalbyn,4,,3,Nunya,WIN,12.75,34.77,1.93,96,3 of 3,3.86u,5.79,opens $12.75+ (2.2x ours): stake doubled
+2026-12-23,Strathalbyn,5,,1,All Shot,WIN,12.91,57.46,0.89,44,1 of 2,0.89u,9.58,
+2026-12-23,Strathalbyn,5,,1,All Shot,WIN,16.14,57.46,0.21,10,2 of 2,1.10u,9.58,
+2026-12-23,Strathalbyn,5,,8,Aramoso,WIN,11.91,53.25,0.96,48,1 of 2,0.96u,8.87,
+2026-12-23,Strathalbyn,5,,8,Aramoso,WIN,14.89,53.25,0.23,12,2 of 2,1.19u,8.87,
+2026-12-23,Strathalbyn,5,,4,Voltage Point,WIN,9.19,41.59,1.28,64,1 of 3,1.28u,6.93,
+2026-12-23,Strathalbyn,5,,4,Voltage Point,WIN,11.49,41.59,0.30,15,2 of 3,1.58u,6.93,
+2026-12-23,Strathalbyn,5,,4,Voltage Point,WIN,15.25,41.59,1.58,79,3 of 3,3.16u,6.93,opens $15.25+ (2.2x ours): stake doubled
+2026-12-23,Strathalbyn,6,,3,Aitch D'amico,WIN,10.73,48.20,1.08,54,1 of 2,1.08u,8.03,
+2026-12-23,Strathalbyn,6,,3,Aitch D'amico,WIN,13.41,48.20,0.25,12,2 of 2,1.33u,8.03,
+2026-12-23,Strathalbyn,6,,2,Proshow,WIN,8.70,39.51,1.36,68,1 of 3,1.36u,6.58,
+2026-12-23,Strathalbyn,6,,2,Proshow,WIN,10.88,39.51,0.31,16,2 of 3,1.67u,6.58,
+2026-12-23,Strathalbyn,6,,2,Proshow,WIN,14.49,39.51,1.67,84,3 of 3,3.34u,6.58,opens $14.49+ (2.2x ours): stake doubled
+2026-12-23,Strathalbyn,6,,6,Royal Muse,WIN,4.46,20.92,2.93,146,1 of 3,2.93u,3.49,
+2026-12-23,Strathalbyn,6,,6,Royal Muse,WIN,5.58,20.92,0.61,30,2 of 3,3.54u,3.49,
+2026-12-23,Strathalbyn,6,,6,Royal Muse,WIN,7.68,20.92,3.54,177,3 of 3,7.08u,3.49,opens $7.68+ (2.2x ours): stake doubled
+2026-12-23,Strathalbyn,7,,9,Maldivica,WIN,13.50,59.96,0.84,42,1 of 2,0.84u,9.99,
+2026-12-23,Strathalbyn,7,,9,Maldivica,WIN,16.88,59.96,0.21,10,2 of 2,1.05u,9.99,
+2026-12-23,Strathalbyn,7,,3,Olive Baguette,WIN,11.53,51.63,1.00,50,1 of 2,1.00u,8.60,
+2026-12-23,Strathalbyn,7,,3,Olive Baguette,WIN,14.41,51.63,0.23,12,2 of 2,1.23u,8.60,
+2026-12-23,Strathalbyn,7,,7,Sweet Talkin Gal,WIN,12.86,57.25,0.89,44,1 of 2,0.89u,9.54,
+2026-12-23,Strathalbyn,7,,7,Sweet Talkin Gal,WIN,16.07,57.25,0.21,10,2 of 2,1.10u,9.54,
+2026-12-23,Strathalbyn,7,,12,Zarkana,WIN,5.65,26.21,2.20,110,1 of 3,2.20u,4.37,
+2026-12-23,Strathalbyn,7,,12,Zarkana,WIN,7.06,26.21,0.49,24,2 of 3,2.69u,4.37,
+2026-12-23,Strathalbyn,7,,12,Zarkana,WIN,9.62,26.21,2.69,134,3 of 3,5.38u,4.37,opens $9.62+ (2.2x ours): stake doubled

@@ -1,0 +1,24 @@
+# Other states: paper sheets
+
+Each meeting here is priced on its own state's model (the `challenger-<STATE>` folder on the `models` branch), never
+Victoria's. PAPER ONLY: nothing in this folder is sent to BetMatic, and nothing here is part of Victoria's record in
+`data/live_bets`. A state is bet only on the founder's word.
+
+How a meeting is priced (FK_SCRATCH = a scratch folder):
+1. `fk all states` pulls the day's fields for the other states (credits). It skips a meeting not yet at final fields.
+2. `fk state inputs` (state, date) writes that state's pricing inputs to the `pricing-states` branch, one state at a time.
+3. `research/form_gbm/pipeline/build_state_model.sh STATE` builds the state's model folder.
+4. `price_state.sh STATE MEETING_ID PREFIX "# header"` prices it and writes the order sheet (the open-price rule the
+   backtest was measured on: `betmatic_orders.py --no-blend`, 6x ceiling).
+5. `state_page.sh STATE MEETING_ID PREFIX "title" "note"` builds the page.
+
+State rules on top of the sheet: SA is rated $10 or under and never Morphettville or Morphettville Parks.
+
+| day | state | meeting | orders | horses | most units | page |
+|---|---|---|---|---|---|---|
+| Wed 23 Dec 2026 | NSW | Canterbury | 77 | 28 | 103.7u | https://claude.ai/artifact/HF8Ah5kHJvaQCrCegckCb5 |
+| Wed 23 Dec 2026 | QLD | Ipswich | 86 | 34 | 89.3u | https://claude.ai/artifact/1Zv9mhzC5vcGumnEJ2gyDQ |
+| Wed 23 Dec 2026 | SA | Strathalbyn | 63 | 22 | 88.0u | https://claude.ai/artifact/LA43qX1Qq7Q2F6kRSUaveW |
+| Wed 23 Dec 2026 | TAS | Hobart | 118 | 44 | 148.4u | https://claude.ai/artifact/Mdmuq6qoYSU7q4s79ZgU6W |
+
+Not priced: Ascot (WA) Wed 23 Dec, still at weights at 11:40am Mon 21 Dec.

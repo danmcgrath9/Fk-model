@@ -1,0 +1,111 @@
+# Ipswich (QLD) Wed 23 Dec, official going, final fields; QLD's own model; PAPER ONLY
+1, Vital Impact, 0, 0
+1, Mystical, 0, 0
+1, One Last Song, 0, 0
+1, Motivating, 0, 0
+1, Abitloa, 0, 0
+1, How Ironic, 0, 0
+1, Worthy Shot, 0, 0
+1, Cause For Divorce, 0, 0
+2, Pharmacy Slippers, 0, 0
+2, Miles High, 0, 0
+2, Queen Of Aces, 0, 0
+2, Riesa, 0, 0
+2, Vital Impact, 0, 0
+2, Mystical, 0, 0
+2, Lady Resolute, 0, 0
+2, One Last Song, 0, 0
+2, Motivating, 0, 0
+2, Abitloa, 0, 0
+2, Worthy Shot, 0, 0
+3, Hurricane Hank, 0, 0
+3, Hard Knox, 0, 0
+3, Mansory, 0, 0
+3, Bomb Perignon, 0, 0
+3, Symbolise, 0, 0
+3, Castlereagh Affair, 0, 0
+3, King's Anchor, 0, 0
+3, Meaner Than Most, SCR
+3, He Says Lies, 0, 0
+3, Prize Witness, 0, 0
+3, Enterprise Steer, 0, 0
+3, Trusty Felina, 0, 0
+3, Kawerau, 0, 0
+3, Violaceous, 0, 0
+3, Almaaz, 0, 0
+3, Pollengetsyadizzy, 0, 0
+3, Sir Verdi, 0, 0
+4, Gas Brigade, 0, 0
+4, Big Tech, 0, 0
+4, Chayse 'n' Bodhi, 0, 0
+4, Overoptomystic, 0, 0
+4, Rainbow Glitter, 0, 0
+4, Turf Gazette, 0, 0
+4, I Am Louie, 0, 0
+4, Vega Sicilia, 0, 0
+4, No No No No No, 0, 0
+4, Blue Skies Ahead, 0, 0
+4, Missile Baby, 0, 0
+5, Kick On Command, 0, 0
+5, Notes, 0, 0
+5, Fiorsum Fred, 0, 0
+5, Ring Bearer, 0, 0
+5, Shedrivesabentley, 0, 0
+5, Taravia, 0, 0
+5, Chayse 'n' Bodhi, 0, 0
+5, Highgrove Rose, 0, 0
+5, Ancestral, 0, 0
+5, Coccinella, 0, 0
+6, Tonneofgrit, 0, 0
+6, The Fixer, 0, 0
+6, Party Spirit, 0, 0
+6, Capital Heart, 0, 0
+6, Termagant, 0, 0
+6, Prince Of Parwan, 0, 0
+6, Mamushka, 0, 0
+6, Acapulco Girl, 0, 0
+6, Moon Sweeper, 0, 0
+6, Imperial Force, 0, 0
+6, Mercurial Lady, 0, 0
+6, Estrondo, 0, 0
+6, Zoufani, 0, 0
+7, Superhero, 0, 0
+7, Sir Memphis, SCR
+7, Conflict, 0, 0
+7, In Great Spirit, SCR
+7, Gagnante Enchere, 0, 0
+7, Cafe Au Lait, 0, 0
+7, Ardie Three, 0, 0
+7, Krumac, 0, 0
+7, Vein Girl, 0, 0
+7, Lord Of Flames, 0, 0
+7, Truck Stop Honey, SCR
+7, Seven Oceans, 0, 0
+7, Telling, 0, 0
+7, Disparate, 0, 0
+7, Ave Cantare, 0, 0
+7, Whispering Rogue, 0, 0
+7, Silent Thinker, 0, 0
+7, I'lltellyoutonight, 0, 0
+7, Brief Authority, 0, 0
+8, Ready Azz Eva, SCR
+8, Diana's Affair, 0, 0
+8, Smart As Smart, 0, 0
+8, Super Duck, 0, 0
+8, Debello, 0, 0
+8, Hills Of Minto, SCR
+8, Outakandy, 0, 0
+8, Galpin, 0, 0
+8, No Fooling, 0, 0
+8, Climb The Ladder, 0, 0
+8, Divine Source, 0, 0
+8, San Gabriel, SCR
+8, Savamoon, 0, 0
+8, Herman Said, 0, 0
+8, Chevallum, 0, 0
+8, Riez Souvent, 0, 0
+8, Kumbaya, SCR
+8, Next Jen, 0, 0
+8, Spoilt Rotten, SCR
+8, Rewrite, 0, 0
+8, Saint Aldwyn, 0, 0

@@ -1,0 +1,72 @@
+# Canterbury (NSW) Wed 23 Dec, official going, final fields; NSW's own model; PAPER ONLY
+1, Victor The Warrior, 0, 0
+1, Epic Andy, 0, 0
+1, Air Of Solace, 0, 0
+1, Heir Dancer, 0, 0
+1, Rebel Elegance, 0, 0
+1, Bumblebeel, 0, 0
+1, Visionary, 0, 0
+1, Run In Your Memory, 0, 0
+1, Zeitgeist, 0, 0
+2, Neferusobek, SCR
+2, Alabaster, 0, 0
+2, Claudel, 0, 0
+2, Moon Lander, 0, 0
+2, First Base, 0, 0
+2, Satono's Shout, 0, 0
+2, Shambala Rhythm, 0, 0
+2, Storm Seeker, 0, 0
+2, Palm Tree, 0, 0
+2, Darn Sure, 0, 0
+2, Milele, SCR
+2, Tokoriki, 0, 0
+2, Stellar Cipher, SCR
+3, Extreme Force, 0, 0
+3, Gone To Gowings, 0, 0
+3, Gatineau, 0, 0
+3, Balmain Gold, 0, 0
+3, Wildfire, 0, 0
+3, Promenade, 0, 0
+3, Vana, 0, 0
+3, Venetian Queen, 0, 0
+3, Kusanagi, 0, 0
+3, Mr Music, 0, 0
+3, Yuwin, 0, 0
+3, Faldo, 0, 0
+4, Sapling, 0, 0
+4, I Am Adonis, 0, 0
+4, Alphard, 0, 0
+4, Latteragh, 0, 0
+4, Home And Dry, 0, 0
+4, I'm Relevant, 0, 0
+4, Yes Thankyou, 0, 0
+4, Jaipur Maison, 0, 0
+5, Spartus, 0, 0
+5, Steel Strike, 0, 0
+5, Shalaa Gold, 0, 0
+5, Royal Commodore, 0, 0
+5, Mrs Maree, 0, 0
+5, Ninette, 0, 0
+5, Mind Ya Bizz, 0, 0
+5, Zoufame, 0, 0
+6, Tenderize, 0, 0
+6, Koios, 0, 0
+6, Oakfield Neptune, 0, 0
+6, Ascot Green, 0, 0
+6, Rach, 0, 0
+6, Nuns Chorus, 0, 0
+6, Harry's Halo, 0, 0
+6, Kosrae, 0, 0
+6, Mahershala, 0, 0
+6, Ready Forcocktails, 0, 0
+6, Diacon, 0, 0
+6, Tigroni, 0, 0
+7, Imatruestar, 0, 0
+7, Leica Storm, 0, 0
+7, Cormac T, 0, 0
+7, Flying Trapeze, 0, 0
+7, Seven's, 0, 0
+7, Perfect Justice, 0, 0
+7, Five Of A Kind, 0, 0
+7, Helen's Way, 0, 0
+7, Pierro Lad, 0, 0

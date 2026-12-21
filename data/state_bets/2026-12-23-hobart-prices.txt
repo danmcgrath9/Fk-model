@@ -1,0 +1,88 @@
+# Hobart (TAS) Wed 23 Dec, official going, final fields; Tasmania's own model; PAPER ONLY
+1, Zurich, 0, 0
+1, Montezulu, 0, 0
+1, Sir Jag, 0, 0
+1, Alpine Honey, 0, 0
+1, Stollaway Ned, 0, 0
+1, Star Performer, 0, 0
+2, Specimen, 0, 0
+2, Cool As You, 0, 0
+2, Conscious Bias, 0, 0
+2, Graphite Power, 0, 0
+2, Rebel Ronnie, 0, 0
+2, Queen Of Rap, 0, 0
+2, Midway Point, 0, 0
+2, Favourite Deputy, 0, 0
+2, One More Rozeay, 0, 0
+2, Steel Spaniel, 0, 0
+2, Kildavin, 0, 0
+2, Taglow, 0, 0
+3, Windara Rock It, 0, 0
+3, Raider's Own, 0, 0
+3, Courting Emily, 0, 0
+3, Royal Scene, 0, 0
+3, The Orrriginal, 0, 0
+3, Sorell Eagles, 0, 0
+3, Salamanked, 0, 0
+3, Graffiti Fox, 0, 0
+3, Highland Crystal, 0, 0
+3, Fancy Pants, 0, 0
+3, Saucy Girl, 0, 0
+3, Onyx Charm, 0, 0
+4, Berserker, 0, 0
+4, Scarletti, 0, 0
+4, Miss De Lune, 0, 0
+4, Sky Eagle, 0, 0
+4, Tassie Power, 0, 0
+4, Kion's Kingdom, 0, 0
+4, Pacific Witness, 0, 0
+5, Make A Decision, 0, 0
+5, The Wizard King, 0, 0
+5, Obviously Good, 0, 0
+5, Global Turn, 0, 0
+5, Street Diva, 0, 0
+5, Eastcoast Miss, 0, 0
+5, Gee Gees Me Boy, 0, 0
+5, Dancing Wolf, 0, 0
+5, Geegees Downpour, 0, 0
+5, Stroak Of Art, 0, 0
+6, Geegees Big Bird, 0, 0
+6, Bulbuk, 0, 0
+6, Big Olive, 0, 0
+6, Cheeky Tilly, 0, 0
+6, Lord Hear Us, 0, 0
+6, Irish Bloom, 0, 0
+6, Pitman, 0, 0
+6, Midnight Wanderer, 0, 0
+6, Joejoe, 0, 0
+6, Stratovision, 0, 0
+6, Time For Snow, 0, 0
+7, Mateus, 0, 0
+7, Whisper Of Matilda, 0, 0
+7, Cool Conquest, 0, 0
+7, Stratojack, 0, 0
+7, Last Tremble, 0, 0
+7, Northern Child, 0, 0
+7, Wounded Eagle, 0, 0
+7, Mr Tod, 0, 0
+7, The Pirate Queen, 0, 0
+7, Fantazy Man, 0, 0
+7, Who I Think I Am, 0, 0
+7, Walking Street, 0, 0
+8, Geegees Gemstone, 0, 0
+8, Furneaux, 0, 0
+8, Alpine Thunder, 0, 0
+8, Thespian Waters, 0, 0
+8, Perola, 0, 0
+8, Crack The Shutters, 0, 0
+8, Daytona Diva, 0, 0
+8, Taroona, 0, 0
+9, Authorised Access, 0, 0
+9, Argyll Diamond, 0, 0
+9, Dolce Carolina, 0, 0
+9, Warrior Smile, 0, 0
+9, Lawrenny Boys, 0, 0
+9, Miss Strat, 0, 0
+9, Roxy Dancer, 0, 0
+9, Nandi Clan, 0, 0
+9, Fierce Spirit, 0, 0

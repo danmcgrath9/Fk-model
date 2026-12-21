@@ -1,0 +1,71 @@
+1|4|Victor The Warrior|False|False
+1|2|Epic Andy|False|False
+1|10|Air Of Solace|False|False
+1|5|Heir Dancer|False|False
+1|9|Rebel Elegance|False|False
+1|1|Bumblebeel|False|False
+1|3|Visionary|False|False
+1|6|Run In Your Memory|False|False
+1|8|Zeitgeist|False|False
+2|13|Neferusobek|True|False
+2|1|Alabaster|False|False
+2|8|Claudel|False|False
+2|4|Moon Lander|False|False
+2|3|First Base|False|False
+2|5|Satono's Shout|False|False
+2|6|Shambala Rhythm|False|False
+2|7|Storm Seeker|False|False
+2|9|Palm Tree|False|False
+2|2|Darn Sure|False|False
+2|11|Milele|True|False
+2|10|Tokoriki|False|False
+2|12|Stellar Cipher|True|False
+3|2|Extreme Force|False|False
+3|8|Gone To Gowings|False|False
+3|3|Gatineau|False|False
+3|1|Balmain Gold|False|False
+3|12|Wildfire|False|False
+3|9|Promenade|False|False
+3|10|Vana|False|False
+3|11|Venetian Queen|False|False
+3|4|Kusanagi|False|False
+3|5|Mr Music|False|False
+3|6|Yuwin|False|False
+3|7|Faldo|False|False
+4|5|Sapling|False|False
+4|1|I Am Adonis|False|False
+4|2|Alphard|False|False
+4|4|Latteragh|False|False
+4|6|Home And Dry|False|False
+4|3|I'm Relevant|False|False
+4|8|Yes Thankyou|False|False
+4|7|Jaipur Maison|False|False
+5|4|Spartus|False|False
+5|3|Steel Strike|False|False
+5|7|Shalaa Gold|False|False
+5|1|Royal Commodore|False|False
+5|2|Mrs Maree|False|False
+5|8|Ninette|False|False
+5|5|Mind Ya Bizz|False|False
+5|6|Zoufame|False|False
+6|10|Tenderize|False|False
+6|2|Koios|False|False
+6|3|Oakfield Neptune|False|False
+6|11|Ascot Green|False|False
+6|12|Rach|False|False
+6|4|Nuns Chorus|False|False
+6|5|Harry's Halo|False|False
+6|6|Kosrae|False|False
+6|1|Mahershala|False|False
+6|7|Ready Forcocktails|False|False
+6|9|Diacon|False|False
+6|8|Tigroni|False|False
+7|9|Imatruestar|False|False
+7|8|Leica Storm|False|False
+7|3|Cormac T|False|False
+7|2|Flying Trapeze|False|False
+7|5|Seven's|False|False
+7|1|Perfect Justice|False|False
+7|10|Five Of A Kind|False|False
+7|7|Helen's Way|False|False
+7|4|Pierro Lad|False|False

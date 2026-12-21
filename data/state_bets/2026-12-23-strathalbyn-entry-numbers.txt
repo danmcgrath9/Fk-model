@@ -1,0 +1,94 @@
+1|3|Testa Dura|False|False
+1|2|La Perentie|False|False
+1|4|Willebob|False|False
+1|8|Celestial Ruler|False|False
+1|1|Aussie Pride|False|False
+1|10|Mystrix|False|False
+1|9|Mostly Joy|False|False
+1|6|So Bello|False|False
+1|12|Steely Miss|False|False
+1|11|Starlite Zerprise|False|False
+1|5|Charles Bridge|False|False
+1|7|To The Rippers|False|False
+2|10|Infected|False|False
+2|12|Tiny Bay|False|False
+2|2|Elite Thunder|False|False
+2|14|Habondia|True|False
+2|3|Galileo Gold|False|False
+2|5|Snow Doubt|False|False
+2|11|Madam Moneybags|False|False
+2|9|Final Spec|False|False
+2|4|Monarchy Lad|False|False
+2|1|Celtic Bhoy|False|False
+2|8|Fear The Zou|False|False
+2|7|I Am Speed|False|False
+2|6|Fire Up Johnny|False|False
+2|13|Kejayaan|False|False
+3|1|Liselle's Luck|False|False
+3|7|Sumambistarr|False|False
+3|5|Star Decorum|False|False
+3|4|Morlaix|False|False
+3|9|Omaha Princess|False|False
+3|6|Scandalist|False|False
+3|3|Goochee Gal|False|False
+3|2|Miami Miller|False|False
+3|8|Heat Of The Night|False|False
+4|9|Roll Start|False|False
+4|13|Fiery Moon|False|False
+4|1|Blackhill Boy|False|False
+4|11|Torrita|False|False
+4|4|Our Beau|False|False
+4|12|Veloce Girl|False|False
+4|6|Big Rita June|False|False
+4|2|Flying Brant|False|False
+4|7|Goodwin Guru|False|False
+4|5|Rock Shot|False|False
+4|8|Impending Fury|False|False
+4|3|Nunya|False|False
+4|10|Think Lu Bella|False|False
+4|14|Olympia Fields|True|False
+4|15|The Better Husband|True|False
+5|9|The True Believer|False|False
+5|14|Night Cruiser|True|False
+5|7|Flyin' For Us|False|False
+5|6|Lysander|False|False
+5|13|My Truth|False|False
+5|12|Arc De Puissance|False|False
+5|4|Voltage Point|False|False
+5|8|Aramoso|False|False
+5|11|Kindra Park|False|False
+5|3|Tannenburg|False|False
+5|2|Pieronimo|False|False
+5|5|Mr Ribtickler|False|False
+5|10|Ekanite|False|False
+5|1|All Shot|False|False
+6|3|Aitch D'amico|False|False
+6|13|Archdeacon|True|False
+6|16|The Ice Cutter|True|False
+6|4|Jamrock|False|False
+6|14|Enciphering|True|False
+6|15|Born To Shine|True|False
+6|2|Proshow|False|False
+6|12|Unwind|False|False
+6|11|Mapleway|False|False
+6|9|Sahha Sweetie|False|False
+6|8|Saint Boom|False|False
+6|7|Sassy Sophie|False|False
+6|6|Royal Muse|False|False
+6|1|Borchard|False|False
+6|5|Prancing Fool|False|False
+6|10|Backflips|False|False
+7|4|Lastar|False|False
+7|13|Glass Bay|False|False
+7|3|Olive Baguette|False|False
+7|11|Star Bling|False|False
+7|12|Zarkana|False|False
+7|6|Smashing Action|False|False
+7|2|Garcon Renard|False|False
+7|1|Murph|False|False
+7|5|Bonavena|False|False
+7|10|Serilo|False|False
+7|8|Vaninetti|False|False
+7|9|Maldivica|False|False
+7|7|Sweet Talkin Gal|False|False
+7|14|Dancingonmyown|True|False

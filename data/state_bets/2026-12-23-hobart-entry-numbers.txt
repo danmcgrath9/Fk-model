@@ -1,0 +1,87 @@
+1|1|Zurich|False|False
+1|4|Montezulu|False|False
+1|2|Sir Jag|False|False
+1|6|Alpine Honey|False|False
+1|3|Stollaway Ned|False|False
+1|5|Star Performer|False|False
+2|5|Specimen|False|False
+2|1|Cool As You|False|False
+2|7|Conscious Bias|False|False
+2|8|Graphite Power|False|False
+2|4|Rebel Ronnie|False|False
+2|9|Queen Of Rap|False|False
+2|3|Midway Point|False|False
+2|2|Favourite Deputy|False|False
+2|11|One More Rozeay|False|False
+2|12|Steel Spaniel|False|False
+2|6|Kildavin|False|False
+2|10|Taglow|False|False
+3|5|Windara Rock It|False|False
+3|3|Raider's Own|False|False
+3|1|Courting Emily|False|False
+3|9|Royal Scene|False|False
+3|11|The Orrriginal|False|False
+3|4|Sorell Eagles|False|False
+3|10|Salamanked|False|False
+3|2|Graffiti Fox|False|False
+3|8|Highland Crystal|False|False
+3|7|Fancy Pants|False|False
+3|12|Saucy Girl|False|False
+3|6|Onyx Charm|False|False
+4|1|Berserker|False|False
+4|2|Scarletti|False|False
+4|6|Miss De Lune|False|False
+4|5|Sky Eagle|False|False
+4|3|Tassie Power|False|False
+4|4|Kion's Kingdom|False|False
+4|7|Pacific Witness|False|False
+5|1|Make A Decision|False|False
+5|9|The Wizard King|False|False
+5|2|Obviously Good|False|False
+5|7|Global Turn|False|False
+5|5|Street Diva|False|False
+5|8|Eastcoast Miss|False|False
+5|6|Gee Gees Me Boy|False|False
+5|10|Dancing Wolf|False|False
+5|3|Geegees Downpour|False|False
+5|4|Stroak Of Art|False|False
+6|6|Geegees Big Bird|False|False
+6|1|Bulbuk|False|False
+6|9|Big Olive|False|False
+6|10|Cheeky Tilly|False|False
+6|3|Lord Hear Us|False|False
+6|7|Irish Bloom|False|False
+6|4|Pitman|False|False
+6|8|Midnight Wanderer|False|False
+6|2|Joejoe|False|False
+6|11|Stratovision|False|False
+6|5|Time For Snow|False|False
+7|11|Mateus|False|False
+7|12|Whisper Of Matilda|False|False
+7|8|Cool Conquest|False|False
+7|7|Stratojack|False|False
+7|9|Last Tremble|False|False
+7|5|Northern Child|False|False
+7|6|Wounded Eagle|False|False
+7|3|Mr Tod|False|False
+7|10|The Pirate Queen|False|False
+7|1|Fantazy Man|False|False
+7|2|Who I Think I Am|False|False
+7|4|Walking Street|False|False
+8|1|Geegees Gemstone|False|False
+8|6|Furneaux|False|False
+8|2|Alpine Thunder|False|False
+8|7|Thespian Waters|False|False
+8|4|Perola|False|False
+8|5|Crack The Shutters|False|False
+8|3|Daytona Diva|False|False
+8|8|Taroona|False|False
+9|1|Authorised Access|False|False
+9|9|Argyll Diamond|False|False
+9|3|Dolce Carolina|False|False
+9|2|Warrior Smile|False|False
+9|4|Lawrenny Boys|False|False
+9|7|Miss Strat|False|False
+9|5|Roxy Dancer|False|False
+9|8|Nandi Clan|False|False
+9|6|Fierce Spirit|False|False
