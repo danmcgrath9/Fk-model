@@ -10100,6 +10100,54 @@ needs the other states' Topaz form, and GRV approved our key for Victoria only, 
 model is not tested on any other state, and nothing changes the card. The founder confirmed on 20 Dec 2026 that we do
 not have GRV's permission for the other states yet: no other state's Topaz data is pulled until we do.
 
+## Test 113: the open model on SA's, WA's and Tasmania's own races (21 Dec 2026, gh topaz runs 50706757890, 50712205136 and 50715328092, `topaz_round91.py`)
+
+Founder: "Just got approved for other states". GRV approved our Topaz access for SA, Tasmania and WA that morning,
+but not NSW, QLD or NT. Each state's form was pulled from 2020, one state a run (cache keys cannot hold a comma), and
+probed (`topaz_state_probe.py`). The open model (Test 98, round 79) was then walked on each state's own races the way
+it was walked on Victoria's, with two changes the data forces:
+- Ours stands in for ours with Isolynx, because our Isolynx pull is Victoria's.
+- TAB's prices come from the all-states Betwatch pull, through `BETWATCH_GLOB`.
+
+The Betfair joins read `BSP_STATE`. Everything else is Test 98's: the walk's settings, the label (BSP corrected), TAB's
+first book as the offset, the inputs known on a live morning, and the live rule (the 2-point margin at TAB's first
+price after its deduction, fair under $15, a quarter of Kelly in units of 1.87% of the bank). The walks were scored
+from February 2025, to 13 Nov 2026.
+
+| state | walk of ours | runners at TAB's first price | of TAB's distance to BSP closed | bets a month | corrected BSP per unit staked (SE) | corrected BSP units | realised units | losing months |
+|---|---|---|---|---|---|---|---|---|
+| SA | 26b0038ccc88e559 | 80,648 in 13,661 races | +41.7% | 63 | +12.6% (0.9%) | +219.0 | +303.2 | 2 of 22 |
+| WA | edc96b9495822f49 | 52,450 in 7,529 races | +34.5% | 16 | +7.7% (1.5%) | +29.6 | +52.6 | 8 of 22 |
+| TAS | 764527da3aa3751f | 21,303 in 3,032 races | +38.2% | 10 | +10.8% (1.9%) | +32.5 | +8.6 | 8 of 22 |
+
+The two halves (corrected BSP per unit) were:
+- **SA:** +9.2% to January 2026, then +15.6% with no losing month in ten.
+- **WA:** +4.5%, then +10.3%.
+- **TAS:** +9.8%, then +12.0%.
+
+By the corrected BSP, every three-month block was positive in all three states. At $50 a unit, from February 2025:
+- **SA:** $87,076 staked; the corrected BSP says +$10,949; realised +$15,161 (+17.4% on turnover).
+- **WA:** $19,267 staked; corrected BSP +$1,482; realised +$2,628.
+- **TAS:** $15,051 staked; corrected BSP +$1,623; realised +$430. That is 1.1 standard deviations of luck below the
+  corrected BSP's verdict.
+
+Bet flat at one unit, the same rule's corrected BSP per bet was SA +10.4%, WA +7.6% and TAS +6.8%. Winners' log loss
+against TAB's first book was SA 1.3652 to 1.3246, WA 1.5565 to 1.5201 and TAS 1.4372 to 1.3967.
+
+What it shows:
+- **The open model works outside Victoria without Isolynx.** SA's edge is nearly Victoria's (+14.4% per unit in Test
+  98, with Isolynx). SA makes about 10 corrected BSP units a month, twice the 5.1 that Test 112's scaling from
+  Victoria suggested.
+- **WA's and Tasmania's edges are thinner and smaller.** They add about 2.8 units a month between them, at 16 and 10
+  bets a month.
+- Each state's model knows only that state's form: a dog's runs in another state are not in its history. The
+  combined walk on Victoria's and SA's races together, and Victoria walked without Isolynx, follow below when their
+  runs finish.
+
+What it means: SA comes first. `gh-topaz-state.yml` (21 Dec 2026) runs the state's train, nightly card and morning at
+TAB's open on paper, with the state's own caches. Nothing reaches BetMatic. ROUND91_SHOW_DAY seals one day's bets from
+the walk, for "what would we have bet today".
+
 ## The band sheet, live: BetMatic orders for TAB's open, set the night before (20 Nov 2026, `topaz_sheet.py`, `gh-betmatic-sheet.yml`)
 
 Founder, on 20 Nov: "We need to create like a betmatic sheet to bet before open". This puts Test 101's sheet on the
