@@ -1,0 +1,101 @@
+1|4|Ring Ahoy|False|False
+1|5|Disco Prince|False|False
+1|10|Uno Fred|False|False
+1|6|Grandini|False|False
+1|2|Taipan Legend|False|False
+1|3|Godwits|False|False
+1|7|Fulmen Filou|False|False
+1|9|Royal Optimism|False|False
+2|8|Babyfaced Assassin|False|False
+2|13|Pete The Prophet|False|False
+2|15|Kojak|True|False
+2|16|Ruairi|True|False
+2|17|Mazemblard|True|False
+2|14|Toke|False|False
+2|11|Oakfield Kansas|False|False
+2|7|Tibetan Power|False|False
+2|5|Dekka's Latest|False|False
+2|3|Diacceto|False|False
+2|2|Vaguely Red|False|False
+2|12|Opulent Legacy|False|False
+2|6|Sogni D'oro|False|False
+2|4|Imperial Spirit|False|False
+3|6|Master Gee|False|False
+3|8|Desert Cougar|False|False
+3|1|Soobooco|False|False
+3|2|Winged|False|False
+3|4|Jeunetos|False|False
+3|3|Orsum|False|False
+3|9|Tomoe Gozen|False|False
+3|7|Mossrocket|False|False
+3|5|Tricia's Rainbow|False|False
+4|3|Stainless Steel|False|False
+4|10|Milly's Image|False|False
+4|13|Stelletta|False|False
+4|1|Heligan|False|False
+4|9|Kiss The King|False|False
+4|12|She's Ourvalentine|False|False
+4|8|Get Litt|False|False
+4|2|Spellecast|False|False
+4|4|Apollo Lad|False|False
+4|5|Danny's Ocean|False|False
+4|6|Frog Rock|False|False
+4|15|Fort Lauderdale|True|False
+5|16|Slater's Boy|True|False
+5|1|Gidgea Tree|False|False
+5|6|Expanding Power|False|False
+5|8|Idol Bye|False|False
+5|2|Mongolian Master|False|False
+5|5|Reign 'em In|False|False
+5|13|Ten From Ten|True|False
+5|7|Quick Dip|False|False
+5|18|Oakfield Colorado|True|False
+5|15|Tigris Power|True|False
+5|11|Yasuna|False|False
+6|5|Red Beryl|False|False
+6|12|Mammoth Mountain|False|False
+6|1|Need A Miracle|False|False
+6|6|The Great Armada|False|False
+6|10|Gemtiki|False|False
+6|11|Age Of Aquarius|False|False
+6|2|Saintly Sands|False|False
+6|3|Jason Darren|False|False
+6|7|Zou Big Boy|False|False
+6|4|Burning Ambition|False|False
+6|9|Audit|False|False
+7|1|Castlebar Road|False|False
+7|8|Iron Hat|False|False
+7|9|Prince Of Sepang|False|False
+7|6|Great Point|False|False
+7|3|Arctic Legend|False|False
+7|11|Enniroc|False|False
+7|5|News Bound|False|False
+7|4|Night Fighter|False|False
+7|7|Halo Phenomena|False|False
+7|2|Bingi|False|False
+7|12|Lyon|False|False
+8|4|Bally Isle|False|False
+8|10|Little Surprise|False|False
+8|14|Our Boy Tom|True|False
+8|9|He'sthechief|False|False
+8|3|Beyond The Sky|False|False
+8|6|Exoflow|False|False
+8|1|Graphic Image|False|False
+8|7|Luke Skywalker|False|False
+8|11|Go Russian|False|False
+8|8|Graffanna|False|False
+8|12|Gay Tarantella|False|False
+9|18|Blazed Prince|True|False
+9|4|Paper Doll|False|False
+9|13|Honest Doll|False|False
+9|16|Celestial Bell|True|False
+9|15|Zougo Boss|True|False
+9|10|African Diamond|False|False
+9|6|Sirleaf|False|False
+9|17|Spicy Wings|True|False
+9|5|Hidden Detail|False|False
+9|2|Lamassu|False|False
+9|3|Midnight Rhythm|False|False
+9|14|Ring My Bell|False|False
+9|7|Cerano Magic|False|False
+9|12|Lady Of Malay|False|False

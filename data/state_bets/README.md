@@ -20,5 +20,6 @@ State rules on top of the sheet: SA is rated $10 or under and never Morphettvill
 | Wed 23 Dec 2026 | QLD | Ipswich | 86 | 34 | 89.3u | https://claude.ai/artifact/1Zv9mhzC5vcGumnEJ2gyDQ |
 | Wed 23 Dec 2026 | SA | Strathalbyn | 63 | 22 | 88.0u | https://claude.ai/artifact/LA43qX1Qq7Q2F6kRSUaveW |
 | Wed 23 Dec 2026 | TAS | Hobart | 118 | 44 | 148.4u | https://claude.ai/artifact/Mdmuq6qoYSU7q4s79ZgU6W |
+| Mon 21 Dec 2026 | NSW | Tamworth | 105 | 40 | priced after the open: 9 bets, 18.31u, would have filled at the open | - |
 
 Not priced: Ascot (WA) Wed 23 Dec, still at weights at 11:40am Mon 21 Dec.
