@@ -1,6 +1,6 @@
 # Bookie accounts to open
 
-Written 21 Dec 2026. Updated the same night: TABtouch dropped (WA only, no Victorian accounts); every other account downloaded and logged in. **Start with TAB only.** The rest are opened and funded as you go. Nothing is sent to them until you say to spread out.
+Written 21 Dec 2026. Updated the same night: TABtouch dropped (WA only, no Victorian accounts); opened and logged in from TAB down to WishBet; Betr and everything from Crownbet down still to open. **Start with TAB only.** The rest are opened and funded as you go. Nothing is sent to them until you say to spread out.
 
 ## How it works
 - TAB takes the open bet first, the same as now.
@@ -29,23 +29,23 @@ Tick off each account as it moves from **Opened** to **In BetMatic** to **Funded
 | 8 | Neds | $321,327 | +30% | $11,000 | Over | Opened, logged in | Entain (same owner as Ladbrokes) |
 | 9 | Ladbrokes | $320,199 | +30% | $11,000 | Over | Opened, logged in | Entain (same owner as Neds) |
 | 10 | Unibet | $310,594 | +30% | $11,000 | Over | Opened, logged in |  |
-| 11 | Betr | $272,899 | +28% | $10,000 | Over | Opened, logged in |  |
+| 11 | Betr | $272,899 | +28% | $10,000 | Over | To open |  |
 | 12 | Palmerbet | $263,051 | +30% | $9,000 | Over | Opened, logged in |  |
 | 13 | EliteBet | $192,109 | +23% | $9,000 | Probably under | Opened, logged in |  |
 | 14 | BetRight | $179,240 | +22% | $9,000 | Probably under | Opened, logged in |  |
 | 15 | Swiftbet | $148,575 | +19% | $8,000 | Probably under | Opened, logged in |  |
 | 16 | WishBet | $131,070 | +20% | $7,000 | Probably under | Opened, logged in |  |
 | 17 | PicnicBet | $123,259 | +17% | $8,000 | Probably under | Opened, logged in |  |
-| 18 | Crownbet | $94,859 | +16% | $6,000 | Probably under | Opened, logged in |  |
-| 19 | RealBookie | $92,552 | +14% | $7,000 | Probably under | Opened, logged in |  |
-| 20 | Colossalbet | $90,075 | +17% | $6,000 | Probably under | Opened, logged in |  |
-| 21 | PonyBet | $81,749 | +17% | $5,000 | Probably under | Opened, logged in |  |
-| 22 | Upcoz | $50,286 | +11% | $5,000 | Probably under | Opened, logged in |  |
-| 23 | PuntX | $43,173 | +9% | $5,000 | Probably under | Opened, logged in |  |
-| 24 | FatBet | $38,827 | +10% | $5,000 | Probably under | Opened, logged in |  |
-| 25 | Upyago | $33,964 | +7% | $5,000 | Probably under | Opened, logged in |  |
-| 26 | ChaseBet | $25,759 | +9% | $3,000 | Probably under | Opened, logged in |  |
-| 27 | Starsports | $12,385 | +24% | $1,000 | Probably under | Opened, logged in |  |
+| 18 | Crownbet | $94,859 | +16% | $6,000 | Probably under | To open |  |
+| 19 | RealBookie | $92,552 | +14% | $7,000 | Probably under | To open |  |
+| 20 | Colossalbet | $90,075 | +17% | $6,000 | Probably under | To open |  |
+| 21 | PonyBet | $81,749 | +17% | $5,000 | Probably under | To open |  |
+| 22 | Upcoz | $50,286 | +11% | $5,000 | Probably under | To open |  |
+| 23 | PuntX | $43,173 | +9% | $5,000 | Probably under | To open |  |
+| 24 | FatBet | $38,827 | +10% | $5,000 | Probably under | To open |  |
+| 25 | Upyago | $33,964 | +7% | $5,000 | Probably under | To open |  |
+| 26 | ChaseBet | $25,759 | +9% | $3,000 | Probably under | To open |  |
+| 27 | Starsports | $12,385 | +24% | $1,000 | Probably under | To open |  |
 
 ## Status checklist
 | Bookie | Opened | In BetMatic | Funded |
@@ -61,23 +61,23 @@ Tick off each account as it moves from **Opened** to **In BetMatic** to **Funded
 | Neds | [x] | [ ] | [ ] |
 | Ladbrokes | [x] | [ ] | [ ] |
 | Unibet | [x] | [ ] | [ ] |
-| Betr | [x] | [ ] | [ ] |
+| Betr | [ ] | [ ] | [ ] |
 | Palmerbet | [x] | [ ] | [ ] |
 | EliteBet | [x] | [ ] | [ ] |
 | BetRight | [x] | [ ] | [ ] |
 | Swiftbet | [x] | [ ] | [ ] |
 | WishBet | [x] | [ ] | [ ] |
 | PicnicBet | [x] | [ ] | [ ] |
-| Crownbet | [x] | [ ] | [ ] |
-| RealBookie | [x] | [ ] | [ ] |
-| Colossalbet | [x] | [ ] | [ ] |
-| PonyBet | [x] | [ ] | [ ] |
-| Upcoz | [x] | [ ] | [ ] |
-| PuntX | [x] | [ ] | [ ] |
-| FatBet | [x] | [ ] | [ ] |
-| Upyago | [x] | [ ] | [ ] |
-| ChaseBet | [x] | [ ] | [ ] |
-| Starsports | [x] | [ ] | [ ] |
+| Crownbet | [ ] | [ ] | [ ] |
+| RealBookie | [ ] | [ ] | [ ] |
+| Colossalbet | [ ] | [ ] | [ ] |
+| PonyBet | [ ] | [ ] | [ ] |
+| Upcoz | [ ] | [ ] | [ ] |
+| PuntX | [ ] | [ ] | [ ] |
+| FatBet | [ ] | [ ] | [ ] |
+| Upyago | [ ] | [ ] | [ ] |
+| ChaseBet | [ ] | [ ] | [ ] |
+| Starsports | [ ] | [ ] | [ ] |
 
 ## Notes
 - Noisy, Pulsebet, Surge, BetNation and BetDeluxe run on one platform with the same prices. Five accounts, one price.
