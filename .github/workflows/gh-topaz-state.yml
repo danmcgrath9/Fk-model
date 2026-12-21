@@ -1,0 +1,207 @@
+name: gh topaz state
+
+# Another state's open model, PAPER ONLY (21 Dec 2026, founder: "Just got approved for other states", then "What would
+# we of bet today"). GRV approved our Topaz access for SA, Tasmania and WA; Test 113 walked the open model on SA's own
+# races at +12.6% per unit by the corrected BSP. This is Victoria's nightly and morning programs for one other state,
+# with its own caches, and nothing of it reaches BetMatic:
+#
+#   train    the state's card model (topaz_price_upcoming PRICE_MODE=train), then ours (no Isolynx: ISO_NONE, ours
+#            stands in for ours with Isolynx, as in Test 113), the correction and the open model (PRICE_MODE=train_iso),
+#            on every resulted race of the state; the out-of-sample chances before the kept cards are the state's
+#            research walk (ISO_WALK_ID, copied once from the walk cache named by walk_key)
+#   price    tomorrow's card for the state (PRICE_STATE): the race records by authority, the runs and their form, priced
+#            by the card model and by ours, kept as card_DAY and card_iso_DAY in the state's card cache; the Betwatch
+#            all-states history is topped up for the month first, so the morning reads each dog's runs to yesterday
+#   watch    the morning: the state's races at TAB's first price from Betwatch (MORNING_LOCATIONS), the open model and
+#            the corrected blend over last night's card, the paper ledger kept and SEALED (topaz_morning)
+#   settle   the days before `day` settled, no watch
+#
+# Caches (Actions, this repository only): topaz-<STATE>- (the form), state-<STATE>-model-, state-<STATE>-cards-,
+# state-<STATE>-morning- (the ledger), betwatch-Australia-G- (TAB's prices, every state). The state caches start with
+# "state-" so that no restore-keys of Victoria's programs (topaz-cards-, topaz-model-, topaz-morning-) can ever match
+# them. GRV's values and Betwatch's prices never reach a log: counts, and the sealed card and ledger, only.
+
+# Dispatched only (from the nightly routine) until a week of paper runs has shown it works; schedules come after.
+on:
+  workflow_dispatch:
+    inputs:
+      state:
+        description: 'SA, WA or TAS (the authorities GRV approved on 21 Dec 2026)'
+        default: 'SA'
+      mode:
+        description: 'train, price, watch or settle'
+        default: 'price'
+      day:
+        description: 'mode=price: YYYY-MM-DD to price (blank = tomorrow in Melbourne); mode=watch/settle: the day (blank = today)'
+        default: ''
+      walk_key:
+        description: "mode=train: the walk cache holding the state's research walk of ours"
+        default: 'walk-50706757890'
+      walk_id:
+        description: "mode=train: that walk's signature (topaz_round91 prints it)"
+        default: '26b0038ccc88e559'
+
+concurrency:
+  group: gh-topaz-state-${{ github.event.inputs.state || 'SA' }}-${{ github.event.inputs.mode || 'scheduled' }}
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  state:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      PYTHONUNBUFFERED: '1'
+      TOPAZ_API_KEY: ${{ secrets.TOPAZ_API_KEY }}
+      TOPAZ_TERMS_READ: ${{ vars.TOPAZ_TERMS_READ }}
+      BETWATCH_API_KEY: ${{ secrets.BETWATCH_API_KEY }}
+      STATE: ${{ github.event.inputs.state || 'SA' }}
+      MODE: ${{ github.event.inputs.mode || 'price' }}
+    steps:
+      - name: Only the states GRV approved
+        run: |
+          case "$STATE" in SA|WA|TAS) echo "state $STATE, mode $MODE";; *) echo "not an approved state: $STATE"; exit 1;; esac
+          case "$MODE" in train|price|watch|settle) ;; *) echo "unknown mode: $MODE"; exit 1;; esac
+
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'requests>=2.31' pandas numpy lightgbm scikit-learn scipy
+
+      - name: Restore the state's pulled months (Actions cache, this repository only)
+        if: env.MODE == 'train' || env.MODE == 'price'
+        uses: actions/cache/restore@v4
+        with:
+          path: greyhound/cache/topaz
+          key: topaz-${{ env.STATE }}-${{ github.run_id }}
+          restore-keys: topaz-${{ env.STATE }}-
+
+      - name: Bring the state's runs up to yesterday
+        if: env.MODE == 'train' || env.MODE == 'price'
+        run: |
+          set -o pipefail
+          python -m greyhound.pull --states "$STATE" --from 2020-01 --by-day --workers 8 --per-minute 72 --max-calls 100000 --max-minutes 60 | tail -3
+
+      - name: Save the state's pulled months (Actions cache)
+        if: always() && (env.MODE == 'train' || env.MODE == 'price')
+        uses: actions/cache/save@v4
+        with:
+          path: greyhound/cache/topaz
+          key: topaz-${{ env.STATE }}-${{ github.run_id }}
+
+      - name: Betfair's free ANZ greyhound files (BSP, the training label)
+        if: env.MODE == 'train'
+        run: |
+          mkdir -p bf
+          for f in ANZ_Greyhounds_2020.zip ANZ_Greyhounds_2021.zip ANZ_Greyhounds_2022.zip ANZ_Greyhounds_2023.zip \
+                   ANZ_Greyhounds_2024.zip ANZ_Greyhounds_2025.zip $(for m in 01 02 03 04 05 06 07 08 09 10 11 12; do echo ANZ_Greyhounds_2026_$m.csv; done); do
+            curl -fsSL --retry 3 -o "bf/$f" "https://betfair-datascientists.github.io/data/assets/$f" 2>/dev/null \
+              && echo "$f $(stat -c %s "bf/$f") bytes" || { rm -f "bf/$f"; echo "not published: $f"; }
+          done
+
+      - name: Restore the state's saved models (Actions cache)
+        uses: actions/cache/restore@v4
+        with:
+          path: greyhound/cache/model
+          key: state-${{ env.STATE }}-model-${{ github.run_id }}
+          restore-keys: state-${{ env.STATE }}-model-
+
+      - name: Restore the state's kept cards (Actions cache)
+        uses: actions/cache/restore@v4
+        with:
+          path: greyhound/cache/cards
+          key: state-${{ env.STATE }}-cards-${{ github.run_id }}
+          restore-keys: state-${{ env.STATE }}-cards-
+
+      - name: Restore every state's Betwatch price history (Actions cache)
+        uses: actions/cache/restore@v4
+        with:
+          path: greyhound/cache/betwatch
+          key: betwatch-Australia-G-${{ github.run_id }}
+          restore-keys: betwatch-Australia-G-
+
+      - name: Top up the Betwatch history for this month and last (every state; counts only)
+        if: env.MODE == 'price'
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          python -m greyhound.betwatch pull --from "$(TZ=Australia/Melbourne date -d '-1 month' +%Y-%m)" \
+            --dir greyhound/cache/betwatch --max-minutes 45 --locations Australia | tail -4
+
+      - name: Save the Betwatch history (Actions cache)
+        if: always() && env.MODE == 'price'
+        uses: actions/cache/save@v4
+        with:
+          path: greyhound/cache/betwatch
+          key: betwatch-Australia-G-${{ github.run_id }}
+
+      - name: Restore the state's research walk (Actions cache, read only)
+        if: env.MODE == 'train'
+        uses: actions/cache/restore@v4
+        with:
+          path: greyhound/cache/walk
+          key: ${{ github.event.inputs.walk_key || 'walk-50706757890' }}
+
+      - name: Train, or price tomorrow's card
+        if: env.MODE == 'train' || env.MODE == 'price'
+        run: |
+          set -o pipefail
+          [ -d bf ] && export BETFAIR_DIR="$PWD/bf"
+          export WALK_GRV_RATING=yes WALK_ROUNDS_A=4000 MODEL_DIR="$PWD/greyhound/cache/model"
+          export WALK_RELIABLE=yes WALK_LEAD=yes WALK_SP_WEIGHT=0.5 WALK_TRACK=yes
+          export BSP_STATE="$STATE" PRICE_STATE="$STATE" ISO_NONE=yes
+          export BETWATCH_DIR="$PWD/greyhound/cache/betwatch" BETWATCH_GLOB="betwatch_AU_G_*.json.gz"
+          export CARDS_DIR="$PWD/greyhound/cache/cards" WALK_CACHE_DIR="$PWD/greyhound/cache/walk"
+          if [ "$MODE" = "train" ]; then
+            PRICE_MODE=train python research/greyhound/topaz_price_upcoming.py greyhound/cache/topaz "topaz $STATE weekly train" | tee -a "$GITHUB_STEP_SUMMARY"
+            ISO_WALK_ID="${{ github.event.inputs.walk_id || '26b0038ccc88e559' }}" PRICE_MODE=train_iso \
+              python research/greyhound/topaz_price_upcoming.py greyhound/cache/topaz "topaz $STATE weekly train, ours and the open model" | tee -a "$GITHUB_STEP_SUMMARY"
+          else
+            DAY="${{ github.event.inputs.day }}"; [ -n "$DAY" ] || DAY=$(TZ=Australia/Melbourne date -d tomorrow +%F)
+            export WALK_LEAD_MODEL="$PWD/greyhound/cache/model/lead.txt"
+            PRICE_CARD_DIR="$PWD/greyhound/cache/cards" PRICE_DAY="$DAY" PRICE_TRACK="" PRICE_HISTORY_FROM="2020-01" \
+              python research/greyhound/topaz_price_upcoming.py greyhound/cache/topaz "topaz $STATE prices for $DAY"
+          fi
+
+      - name: Keep the card (Actions cache)
+        if: env.MODE == 'price' && hashFiles('greyhound/cache/cards/*') != ''
+        uses: actions/cache/save@v4
+        with:
+          path: greyhound/cache/cards
+          key: state-${{ env.STATE }}-cards-${{ github.run_id }}
+
+      - name: Save the trained models (Actions cache)
+        if: env.MODE == 'train' && hashFiles('greyhound/cache/model/*') != ''
+        uses: actions/cache/save@v4
+        with:
+          path: greyhound/cache/model
+          key: state-${{ env.STATE }}-model-${{ github.run_id }}
+
+      - name: Restore the state's paper ledger (Actions cache)
+        if: env.MODE == 'watch' || env.MODE == 'settle'
+        uses: actions/cache/restore@v4
+        with:
+          path: greyhound/cache/morning
+          key: state-${{ env.STATE }}-morning-${{ github.run_id }}
+          restore-keys: state-${{ env.STATE }}-morning-
+
+      - name: The morning at TAB's open, paper (counts and units; the bets sealed)
+        if: env.MODE == 'watch' || env.MODE == 'settle'
+        run: |
+          set -o pipefail
+          export CARDS_DIR="$PWD/greyhound/cache/cards" MODEL_DIR="$PWD/greyhound/cache/model" \
+                 MORNING_DIR="$PWD/greyhound/cache/morning" BETWATCH_DIR="$PWD/greyhound/cache/betwatch" \
+                 BETWATCH_GLOB="betwatch_AU_G_*.json.gz" MORNING_LOCATIONS="$STATE"
+          export MORNING_DAY="${{ github.event.inputs.day }}" MORNING_MODE="$MODE"
+          python research/greyhound/topaz_morning.py "topaz $STATE morning" | tee morning.out
+          grep -v '^SEALED' morning.out >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Save the state's paper ledger (Actions cache)
+        if: always() && (env.MODE == 'watch' || env.MODE == 'settle') && hashFiles('greyhound/cache/morning/*') != ''
+        uses: actions/cache/save@v4
+        with:
+          path: greyhound/cache/morning
+          key: state-${{ env.STATE }}-morning-${{ github.run_id }}

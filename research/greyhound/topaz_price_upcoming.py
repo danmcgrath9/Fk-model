@@ -204,7 +204,12 @@ def state_races(races: list, state: str) -> tuple:
 def fetch_day(client: TopazClient, day: str, workers: int = 8):
     """Tonight's runs in the bulk feed's shape, plus the race records, plus the field names seen; the state's races
     only (PRICE_STATE). The races dropped as another state's are counted in names["other_states"]."""
-    races = [r for r in (client._get("race/upcoming", params={"from": f"{day} 00:00"}) or []) if isinstance(r, dict)]
+    if price_state() == "VIC":
+        races = [r for r in (client._get("race/upcoming", params={"from": f"{day} 00:00"}) or []) if isinstance(r, dict)]
+    else:
+        # /race/upcoming answers with Victoria's races only, whatever authority is asked for (probe, 21 Dec 2026); the
+        # race records by authority and date carry another state's card the day before (SA: 22 races for the 22nd)
+        races = [r for r in (client.races(price_state(), day, day) or []) if isinstance(r, dict)]
     races = [r for r in races if str(pick(r, RACE_ALIASES["meetingDate"]) or day)[:10] == day]
     races, other = state_races(races, price_state())
     rows, names = [], {"race": set(), "run": set(), "form": set()}
@@ -390,8 +395,9 @@ def main(d, label):
     t_fetch = time.time()
     rows, races, names = fetch_day(client, day)
     print(f"# {label}: the model's prices for {day}\n")
-    print(f"{len(races)} {price_state()} races on {day} from /race/upcoming, {len(rows)} runners, {client.calls} calls "
-          f"in {time.time() - t_fetch:,.0f}s; {names['other_states']} other states' races left off")
+    print(f"{len(races)} {price_state()} races on {day}, {len(rows)} runners, {client.calls} calls "
+          f"in {time.time() - t_fetch:,.0f}s; {names['other_states']} other states' races left off "
+          f"({'/race/upcoming' if price_state() == 'VIC' else '/race by authority'})")
     for k in ("race", "run", "form"):
         print(f"  {k} fields: {', '.join(names[k])}")
     missing = [c for c in NEED if rows and c not in rows[0]]
