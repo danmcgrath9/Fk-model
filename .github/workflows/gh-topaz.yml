@@ -31,7 +31,7 @@ on:
         description: "mode=run: yes = restore the Isolynx pull beside the runs (ISOLYNX_DIR for the scripts)"
         default: 'no'
       betwatch:
-        description: "mode=run: yes = restore the Betwatch price history (gh betwatch pull) as BETWATCH_DIR for the scripts; place = that and the place prices (pull with place=yes) as BETWATCH_PLACE_DIR"
+        description: "mode=run: yes = restore the Betwatch price history (gh betwatch pull) as BETWATCH_DIR for the scripts; place = that and the place prices (pull with place=yes) as BETWATCH_PLACE_DIR; australia = every state's (locations=Australia pull) as BETWATCH_DIR"
         default: 'no'
       trials:
         description: 'mode=run: yes = also pull trial results (trials_<STATE>_<YYYY-MM>), cached beside the runs'
@@ -137,6 +137,17 @@ jobs:
           path: greyhound/cache/betwatch
           key: betwatch-VIC-G-${{ github.run_id }}
           restore-keys: betwatch-VIC-G-
+
+      # betwatch=australia (21 Dec 2026, GRV approved SA, Tasmania and WA): every state's TAB prices (gh betwatch
+      # mode=pull locations=Australia, files betwatch_AU_G_*) in place of Victoria's; the scripts read them through
+      # BETWATCH_GLOB and join them to the state's runners by date and name, as Victoria's are joined.
+      - name: Restore every state's Betwatch price history (Actions cache, this repository only)
+        if: github.event.inputs.mode == 'run' && github.event.inputs.betwatch == 'australia'
+        uses: actions/cache/restore@v4
+        with:
+          path: greyhound/cache/betwatch
+          key: betwatch-Australia-G-${{ github.run_id }}
+          restore-keys: betwatch-Australia-G-
 
       - name: Restore the Betwatch place prices (Actions cache, this repository only)
         if: github.event.inputs.mode == 'run' && github.event.inputs.betwatch == 'place'
@@ -300,6 +311,7 @@ jobs:
           [ -d bf ] && export BETFAIR_DIR="$PWD/bf"
           [ -d greyhound/cache/isolynx ] && export ISOLYNX_DIR="$PWD/greyhound/cache/isolynx"
           [ -d greyhound/cache/betwatch ] && export BETWATCH_DIR="$PWD/greyhound/cache/betwatch"
+          [ "${{ github.event.inputs.betwatch }}" = "australia" ] && export BETWATCH_GLOB="betwatch_AU_G_*.json.gz"
           [ -d greyhound/cache/betwatch_place ] && export BETWATCH_PLACE_DIR="$PWD/greyhound/cache/betwatch_place"
           export WALK_CACHE_DIR="$PWD/greyhound/cache/walk"
           ls greyhound/cache/topaz/races_*.json.gz >/dev/null 2>&1 && export RACES_DIR="$PWD/greyhound/cache/topaz"

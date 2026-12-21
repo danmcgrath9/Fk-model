@@ -56,7 +56,7 @@ def load_books(bdir: str) -> pd.DataFrame:
     """One row per runner (not scratched): date, normalised name, and for every book its first price before the jump
     (`<book>_first`) and when (`<book>_t`, epoch seconds)."""
     rows = []
-    for f in sorted(Path(bdir).glob("betwatch_VIC_G_*.json.gz")):
+    for f in sorted(Path(bdir).glob(os.environ.get("BETWATCH_GLOB", "betwatch_VIC_G_*.json.gz"))):
         with gzip.open(f, "rt", encoding="utf-8") as fh:
             for r in json.load(fh).get("races", []):
                 start = R32.ts(r.get("start"))
