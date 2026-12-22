@@ -986,3 +986,12 @@ betmatic_send.py's dry run. Nothing can be sent. First check, run 51172426566, t
 schedule by venue, race, number and name. It was made at 8:34am, after TAB had opened, so it shows only that the plumbing works; mornings count
 from 24 Dec. Against that morning's first prices, 33 races priced: 6 orders would have fired, among them 5 of the 7 live 10% picks. What was found
 on the way: BetMatic had TAB's harness session at $0.43, so it needs money before any real order.
+
+**The sheet goes live for one day (23 Dec 2026, bw_send.py; founder, asked whether to send it for real on Thursday 24 December, how much and which
+states: "That's fine, send them at $50 a bet live").** He named no states, so it is VIC and QLD, the ones agreed on 22 Dec to go first. The workflow
+holds the date (LIVE_DAY); any other day needs his own words. This is ahead of the plan (a month or 100 paper bets): when it was switched on the new
+model had no settled bet at all, only the backtest. The live picks stay on paper beside it. Rules: one order a horse; changed cards cancel and resend;
+nothing sent once TAB prices a runner; an unfired order is cancelled 3 minutes after the open, and every waiting one when the run ends; no sending
+unless the self-test passes and 2026 re-scores to Test 25. Checked: test_bw_send.py, and a rehearsal of the whole loop on 12 made-up races against a
+pretend BetMatic that began by failing (39 sent, 1 cancelled for a changed card, 13 fired, 25 cleared at the end, no horse twice, other orders
+untouched). Not yet proven: a harness order waiting at the real BetMatic through TAB's open. On 23 Dec's card it would have been 41 orders and 5 bets.
