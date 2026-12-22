@@ -1,0 +1,125 @@
+# Werribee Thu 24 Dec, Soft (15mm+ rain), final fields; no market yet; PROVISIONAL: 15 runners without a rider; NEW VENUE, SENT (the model has 68 races at this venue, 0 since the 3 Jun holdout)
+1, Call Me Francis, 0, 0
+1, Mwamba, 0, 0
+1, Charlie Messy Hair, 0, 0
+1, No Need For Tears, 0, 0
+1, Heidi High, 0, 0
+1, Lord Lonny, 0, 0
+1, Up For A Flag, 0, 0
+1, Iskadeel, 0, 0
+1, Path To Victory, 0, 0
+1, Lord Timo, 0, 0
+1, Aces Full, 0, 0
+1, Luminized, 0, 0
+2, Style Guide, 0, 0
+2, Oh La Belle, 0, 0
+2, Blue Parrot, 0, 0
+2, Cool Aza Kiss, 0, 0
+2, Makeshift, 0, 0
+2, Hardunby, 0, 0
+2, Sobine, 0, 0
+2, Lei, 0, 0
+2, Half Scotch, 0, 0
+2, Many Peaks, SCR
+2, Pretend, 0, 0
+2, I'm A Believer, SCR
+2, Roses For Rita, SCR
+2, Go Mango, 0, 0
+2, Flying White Robe, 0, 0
+2, Lovers In Lights, 0, 0
+2, Hurricane Ram, SCR
+2, Brandon Bay, 0, 0
+3, Mirador, SCR
+3, Oman, 0, 0
+3, Dancell, SCR
+3, Sunday Zoomies, 0, 0
+3, Epponnee Rae, SCR
+3, Mr Mortal, 0, 0
+3, Shakedownthethunda, 0, 0
+3, Countmyluckystars, 0, 0
+3, Two Run Herman, 0, 0
+3, Ruff Gamble, 0, 0
+3, On A Journey, 0, 0
+3, Magic Jo, 0, 0
+3, Lifetime Ban, 0, 0
+3, Equuleus, 0, 0
+3, Supikaze, 0, 0
+3, Hot'n'howling, 0, 0
+3, Lumination, 0, 0
+4, It's Justa Guess, SCR
+4, Shaykhlislamova, 0, 0
+4, Last Dandelion, 0, 0
+4, Baroness Du Lac, 0, 0
+4, Crossways, 0, 0
+4, Doubt It's Love, SCR
+4, Siduri, 0, 0
+4, Sunset Royale, 0, 0
+4, Embodiment, SCR
+4, Fastuous, SCR
+4, Superior Dame, 0, 0
+4, Buchan Outkast, 0, 0
+4, Blitz Air, 0, 0
+4, Kokomos, 0, 0
+4, Big Boy Bowie, 0, 0
+4, Time Poor, 0, 0
+4, Vallo, 0, 0
+4, Reina Del Rio, 0, 0
+5, Francine, 0, 0
+5, First Division, 0, 0
+5, Octrain, 0, 0
+5, Free To Play, 0, 0
+5, Laura's Gold, 0, 0
+5, Just Bolts, 0, 0
+5, Bolting Blue, 0, 0
+5, Pacific Glamour, 0, 0
+5, Lange Nelle, 0, 0
+5, Long Island Oyster, 0, 0
+5, Valentina Girl, 0, 0
+6, The Maggstar, 0, 0
+6, Tolpuddle, 0, 0
+6, Sinister Sauce, 0, 0
+6, Enigmatise, 0, 0
+6, Miss Xtravaganza, 0, 0
+6, Sara's Rocket, 0, 0
+6, Sotomayor, 0, 0
+6, So Long Ago, 0, 0
+6, Tipsy Gypsy, 0, 0
+6, Positivo, 0, 0
+6, Dealer Sing, 0, 0
+6, Osaka Castle, 0, 0
+7, Vail Mountain, 0, 0
+7, Snore, SCR
+7, Shubael, 0, 0
+7, I Will Shine, 0, 0
+7, Hellberg, SCR
+7, Tipping Rain, SCR
+7, Power Of Time, 0, 0
+7, Vianarra, 0, 0
+7, Colt Forty Five, 0, 0
+7, John In English, SCR
+7, Wonboyn, 0, 0
+7, Lucky Single, 0, 0
+7, Salt Spray, 0, 0
+7, Luxor Gold, 0, 0
+7, Labelmaker, 0, 0
+7, Thankful Smile, 0, 0
+7, I'm Confused, 0, 0
+7, Cirque De Coco, 0, 0
+8, White Bear, SCR
+8, Divine Vicky, 0, 0
+8, Ti Tree Lad, SCR
+8, Crackle 'n' Burn, SCR
+8, Intimeofneed, SCR
+8, Villa Capitalista, 0, 0
+8, Packers Journey, 0, 0
+8, Pentonville Road, 0, 0
+8, Mosquito Award, 0, 0
+8, Affirmative Lad, 0, 0
+8, Tillya Tepe, 0, 0
+8, Harry De Lad, 0, 0
+8, Triple Salute, 0, 0
+8, Kilcarn, 0, 0
+8, Fully Funded, 0, 0
+8, Wazing, 0, 0
+8, Pare Brise, 0, 0
+8, Meisho, 0, 0

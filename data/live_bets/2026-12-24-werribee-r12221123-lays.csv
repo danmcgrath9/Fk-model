@@ -1,0 +1,84 @@
+race,horse,ours,lay_if_bsp_at_least,lay_if_bsp_at_most,price_now,note,band
+1,Lord Timo,4.80,8.00,12,0,,8-12
+1,Lord Timo,4.80,15.00,40,0,,15-40
+1,Up For A Flag,6.74,10.78,12,0,,8-12
+1,Up For A Flag,6.74,15.00,40,0,,15-40
+1,Heidi High,7.78,15.00,40,0,,15-40
+1,Path To Victory,10.63,15.95,40,0,,15-40
+1,Iskadeel,11.74,17.61,40,0,,15-40
+1,Lord Lonny,12.16,18.24,40,0,,15-40
+1,Luminized,13.37,20.05,40,0,,15-40
+1,Charlie Messy Hair,17.62,26.42,40,0,,15-40
+1,Call Me Francis,17.96,26.93,40,0,,15-40
+2,Brandon Bay,3.30,8.00,12,0,,8-12
+2,Brandon Bay,3.30,15.00,40,0,,15-40
+2,Go Mango,6.24,9.98,12,0,first starter: excluded,8-12
+2,Go Mango,6.24,15.00,40,0,first starter: excluded,15-40
+2,Half Scotch,7.70,15.00,40,0,,15-40
+2,Lovers In Lights,8.51,15.00,40,0,first starter: excluded,15-40
+2,Flying White Robe,9.97,15.00,40,0,,15-40
+2,Lei,13.66,20.48,40,0,,15-40
+2,Hardunby,25.67,38.50,40,0,,15-40
+3,On A Journey,5.79,9.27,12,0,,8-12
+3,On A Journey,5.79,15.00,40,0,,15-40
+3,Magic Jo,6.92,11.07,12,0,,8-12
+3,Magic Jo,6.92,15.00,40,0,,15-40
+3,Lumination,7.37,11.79,12,0,first starter: excluded,8-12
+3,Lumination,7.37,15.00,40,0,first starter: excluded,15-40
+3,Equuleus,9.90,15.00,40,0,first starter: excluded,15-40
+3,Lifetime Ban,11.09,16.63,40,0,first starter: excluded,15-40
+3,Oman,13.14,19.71,40,0,,15-40
+3,Sunday Zoomies,14.61,21.92,40,0,first starter: excluded,15-40
+3,Ruff Gamble,16.87,25.30,40,0,first starter: excluded,15-40
+3,Hot'n'howling,21.67,32.51,40,0,first starter: excluded,15-40
+3,Mr Mortal,26.55,39.83,40,0,first starter: excluded,15-40
+4,Superior Dame,2.29,8.00,12,0,,8-12
+4,Superior Dame,2.29,15.00,40,0,,15-40
+4,Crossways,4.91,8.00,12,0,,8-12
+4,Crossways,4.91,15.00,40,0,,15-40
+4,Big Boy Bowie,10.83,16.24,40,0,,15-40
+4,Baroness Du Lac,13.18,19.77,40,0,,15-40
+4,Siduri,19.18,28.77,40,0,,15-40
+5,Bolting Blue,3.72,8.00,12,0,,8-12
+5,Bolting Blue,3.72,15.00,40,0,,15-40
+5,Just Bolts,5.36,8.57,12,0,,8-12
+5,Just Bolts,5.36,15.00,40,0,,15-40
+5,Long Island Oyster,5.88,9.40,12,0,,8-12
+5,Long Island Oyster,5.88,15.00,40,0,,15-40
+5,Valentina Girl,10.16,15.23,40,0,,15-40
+5,Pacific Glamour,11.01,16.51,40,0,,15-40
+5,Octrain,16.68,25.02,40,0,,15-40
+5,Francine,21.68,32.51,40,0,,15-40
+6,Dealer Sing,3.93,8.00,12,0,,8-12
+6,Dealer Sing,3.93,15.00,40,0,,15-40
+6,Sotomayor,5.39,8.62,12,0,,8-12
+6,Sotomayor,5.39,15.00,40,0,,15-40
+6,Sinister Sauce,6.33,10.13,12,0,,8-12
+6,Sinister Sauce,6.33,15.00,40,0,,15-40
+6,So Long Ago,10.13,15.20,40,0,,15-40
+6,Sara's Rocket,11.77,17.66,40,0,,15-40
+6,Tipsy Gypsy,13.54,20.32,40,0,,15-40
+6,Positivo,16.09,24.13,40,0,,15-40
+7,Thankful Smile,5.23,8.36,12,0,,8-12
+7,Thankful Smile,5.23,15.00,40,0,,15-40
+7,Labelmaker,5.56,8.90,12,0,,8-12
+7,Labelmaker,5.56,15.00,40,0,,15-40
+7,Lucky Single,7.70,15.00,40,0,,15-40
+7,Wonboyn,10.48,15.72,40,0,,15-40
+7,I Will Shine,12.26,18.39,40,0,,15-40
+7,Salt Spray,12.29,18.44,40,0,,15-40
+7,Power Of Time,15.71,23.56,40,0,,15-40
+7,Cirque De Coco,18.71,28.07,40,0,,15-40
+8,Villa Capitalista,6.42,10.27,12,0,,8-12
+8,Villa Capitalista,6.42,15.00,40,0,,15-40
+8,Wazing,7.88,15.00,40,0,,15-40
+8,Fully Funded,11.48,17.22,40,0,,15-40
+8,Harry De Lad,12.32,18.48,40,0,,15-40
+8,Pare Brise,13.04,19.56,40,0,,15-40
+8,Packers Journey,13.30,19.96,40,0,,15-40
+8,Pentonville Road,14.68,22.02,40,0,,15-40
+8,Tillya Tepe,15.30,22.96,40,0,,15-40
+8,Meisho,16.01,24.01,40,0,,15-40
+8,Kilcarn,19.65,29.48,40,0,,15-40
+8,Affirmative Lad,21.35,32.02,40,0,,15-40
+8,Mosquito Award,24.37,36.55,40,0,,15-40
