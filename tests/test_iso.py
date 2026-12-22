@@ -220,3 +220,19 @@ def test_a_dog_grv_had_already_scratched_leaves_tabs_field_with_its_deduction(tm
     I.keep_scratched(tmp_path, "2026-11-10", ["DOG E"])                             # a dog on the card stays in the race
     assert I.at_open(f, iso_card(), None, {"rounds": 0}).empty
     assert I.known_out("", ["2026-11-10"]) == set() and I.known_out(tmp_path, ["2026-11-11"]) == set()
+
+
+def test_a_reserve_that_runs_in_another_race_is_a_reserve_here(monkeypatch):
+    """23 Dec 2026: Ballarat's reserve for race 2 ran in race 1, so race 2 seemed to hold two cards and was not priced."""
+    monkeypatch.setattr(I, "RESERVES_FROM", "2026-11-10")
+    first = iso_card(dogs=("Dog A", "Dog B", "Dog C", "Dog D")).assign(race_key="r1", race_no="1")
+    cards = pd.concat([first, iso_card()], ignore_index=True)
+    r = pd.DataFrame([{**fact("Dog A", 10.0), "emergency": True}])
+    f = pd.concat([facts().assign(emergency=False), r], ignore_index=True)
+    assert I.ELSEWHERE_FROM == "2026-12-24" and I.at_open(f, cards, None, {"rounds": 0}).empty       # before it: as it was
+    monkeypatch.setattr(I, "ELSEWHERE_FROM", "2026-11-10")
+    x, y = I.at_open(f, cards, None, {"rounds": 0}), I.at_open(facts(), cards, None, {"rounds": 0})
+    assert sorted(x.dog_name) == ["Dog E", "Dog F", "Dog G", "Dog H"] and np.allclose(x.p_corr, y.p_corr)
+    assert np.allclose(x.res_ded, 0.10) and (x.n_bet == 5).all()                     # a reserve like any other
+    # not flagged a reserve, the two fields are still mixed: left alone
+    assert I.at_open(f.assign(emergency=False), cards, None, {"rounds": 0}).empty

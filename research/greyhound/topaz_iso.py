@@ -303,6 +303,7 @@ def iso_cards(d: str) -> pd.DataFrame:
 # Races with a reserve are priced from this day on. The tracker prices every kept day again with this week's correction,
 # so an earlier day's races, unpriced at the time, would come back as bets made with hindsight.
 RESERVES_FROM = "2026-12-22"
+ELSEWHERE_FROM = "2026-12-24"     # a reserve that runs in another race that day (elsewhere): earlier days keep their record
 
 
 def keep_scratched(cards_dir, day: str, names: list) -> None:
@@ -342,6 +343,20 @@ def reserves_out(x: pd.DataFrame, on_card: pd.Series) -> pd.DataFrame:
     return x[~x._res & ~short].drop(columns=["_res", "_known"])
 
 
+def elsewhere(x: pd.DataFrame, card_cols: list) -> pd.DataFrame:
+    """A reserve that runs in ANOTHER of the day's races is a stranger to this one (23 Dec 2026: Ballarat's reserve for
+    race 2 ran in race 1, so race 2 seemed to hold a dog of race 1's card and was not priced): the card's columns are
+    blanked on a reserve whose card race is not the one most of its field is on."""
+    if "emergency" not in x or x.empty:
+        return x
+    main = x.groupby("bw_race").race_key.transform(lambda s: s.mode().iloc[0] if s.notna().any() else np.nan)
+    off = x.emergency.fillna(False).astype(bool) & x.race_key.notna() & (x.race_key != main) & (x.date.astype(str) >= ELSEWHERE_FROM)
+    if off.any():
+        x = x.copy()
+        x[card_cols] = x[card_cols].apply(lambda s: s.where(~off))
+    return x
+
+
 def paid_price(x: pd.DataFrame) -> np.ndarray:
     """TAB's first price after the deduction for the reserves in its market (the price itself where there are none)."""
     price = x.price.values.astype(float)
@@ -359,7 +374,7 @@ def at_open(facts: pd.DataFrame, cards: pd.DataFrame, bst, meta: dict) -> pd.Dat
     c = cards.assign(_dn=norm(cards.dog_name)).rename(columns={"day": "date", "dog_name": "card_dog", "venue": "card_venue",
                                                                "race_no": "card_race_no", "box": "card_box"})
     c = c.drop_duplicates(["date", "_dn"], keep=False)
-    x = f.merge(c, on=["date", "_dn"], how="left")
+    x = elsewhere(f.merge(c, on=["date", "_dn"], how="left"), [k for k in c if k not in f])
     # TAB can open with a dog GRV scratched the day before (23 Dec 2026: six Victorian races, none priced): it is not on
     # the card, will not run, and its deduction comes off what we are paid, exactly as a reserve's does
     gone = known_out(os.environ.get("CARDS_DIR", ""), x.date.unique())

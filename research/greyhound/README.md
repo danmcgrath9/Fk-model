@@ -11048,6 +11048,10 @@ Checked the same morning (gh topaz nightly run 51181823339, gh topaz morning run
 blend had no bet in the races they had missed; the band sheet had one bet fewer, a dog at The Meadows priced as if the
 reserve were not running.
 
+The 52nd race was Ballarat 2: one of its reserves runs in Ballarat 1, so matched by name it looked like a race holding
+two cards. From 24 December a reserve whose card race is not its field's (`topaz_iso.elsewhere`) is read as a reserve,
+and a runner that is also a reserve elsewhere keeps its band-sheet order when the sheet is scored.
+
 SA's card is not helped: Topaz had not marked SA's scratched dogs by the next morning. Orders on a reserve are still
 skipped by the sender, whose number check expects the box.
 

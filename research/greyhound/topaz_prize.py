@@ -126,10 +126,11 @@ def apart(a: np.ndarray, b: np.ndarray) -> str:
     return f"{x.mean():.3f} of a point apart on average, {np.quantile(x, .99):.2f} at the 99th percentile, {x.max():.2f} at most"
 
 
-def main(d: str, label: str) -> int:
+def priced_twice(d: str, label: str, t0: float) -> tuple:
+    """Everything fitted once with the prize filled, and every race priced filled and blank by the open model:
+    (the table, R, its inputs filled, its inputs blank, the open model's refits, the filled chances, the blank ones)."""
     os.environ.pop("WALK_LEAD_MODEL", None)
     os.environ["WALK_CACHE_DIR"] = tempfile.mkdtemp()      # these walks answer one question: they are not kept
-    t0 = time.monotonic()
     print(f"# {label}: the race's prize filled and blank\n")
     df, b, num, rel, note = base_twice(d)
     print(note)
@@ -155,7 +156,12 @@ def main(d: str, label: str) -> int:
         at = (when >= M.start_time.to_datetime64()) & (when < hi)
         blank[at] = R41.score(bst, XRb[at], R.off.values[at], R.race_id.values[at])
     print(f"- the open model: {apart(filled, blank)}; {(time.monotonic() - t0) / 60:.0f} minutes in\n")
+    return t, R, XR, XRb, models, filled, blank
 
+
+def main(d: str, label: str) -> int:
+    t0 = time.monotonic()
+    t, _, _, _, _, filled, blank = priced_twice(d, label, t0)
     t = t.assign(state=os.environ.get("BSP_STATE", "VIC").split(",")[0], p_open=blank, _f=filled)
     t = t.sort_values(["date", "race_id"], kind="mergesort").reset_index(drop=True)
     print("Here \"the open model\" is the live one, priced with the prize blank; beside it, the same model with the prize "
