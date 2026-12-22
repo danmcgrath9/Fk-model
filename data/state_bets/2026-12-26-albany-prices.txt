@@ -1,0 +1,82 @@
+# Albany (WA) Sat 26 Dec, Dead, final fields; WA's own model; PAPER ONLY
+1, I Love Lucy A Lot, 0, 0
+1, Tasman Jewel, 0, 0
+1, Heaps True Aye, 0, 0
+1, No Comebacks, 0, 0
+1, Dolce Maschino, 0, 0
+1, Luz Del Sol, 0, 0
+1, Blue Symphony, 0, 0
+2, Twilight God, SCR
+2, Quagmire, 0, 0
+2, Kaihautu, 0, 0
+2, Tasman Queen, SCR
+2, Peigi, 0, 0
+2, Miss Bickmore, 0, 0
+2, Dundeemicky, 0, 0
+2, Rueben Rocks, 0, 0
+2, Brazen Terror, 0, 0
+2, Sheknowseverything, SCR
+2, Dark Velvet, 0, 0
+2, Buddy Mak, 0, 0
+2, Automatic Man, 0, 0
+3, Ezelove, 0, 0
+3, Brazen Bid, 0, 0
+3, Miss Banoffee, 0, 0
+3, Lovin' On Me, 0, 0
+3, Token King, 0, 0
+3, Miss Rompin, 0, 0
+3, Tradings Over, 0, 0
+3, Is This Thing On, 0, 0
+4, Henry The Aviator, 0, 0
+4, Flick The Switch, 0, 0
+4, Holdout, 0, 0
+4, Shooting Spirit, 0, 0
+4, King Cartel, 0, 0
+4, Insyde Success, 0, 0
+4, Gingerquest, 0, 0
+4, Art Session, 0, 0
+4, We Love Charlie, 0, 0
+5, The Mighty Butch, 0, 0
+5, Great Deal, 0, 0
+5, Petite Vitesse, 0, 0
+5, Jotopeli, 0, 0
+5, Peanut Butter, 0, 0
+5, Whiplash, 0, 0
+5, Capricious Ruler, 0, 0
+5, Testy Pharoah, 0, 0
+5, Crashed And Burned, 0, 0
+5, Swing Dancer, 0, 0
+6, Deadly And Fast, 0, 0
+6, Pray Again, 0, 0
+6, Alaskalot, 0, 0
+6, Arafisio, 0, 0
+6, Makin Prophets, 0, 0
+6, Red Top, 0, 0
+6, Odinaka, 0, 0
+6, Sir Bear A Lot, 0, 0
+6, Fight In Flight, 0, 0
+6, Kidding Me, 0, 0
+7, First Law, SCR
+7, Head'em, 0, 0
+7, Storm Commander, 0, 0
+7, Avoidance, 0, 0
+7, Uni Queen, 0, 0
+7, Gift Of The Heart, 0, 0
+7, Manavendra, 0, 0
+7, God Has Drifted, 0, 0
+7, Hostile Talk, 0, 0
+7, Magali Magic, SCR
+7, Smart Energy, 0, 0
+7, Niccy's Affair, 0, 0
+8, American Que Tee, 0, 0
+8, Petite Vitesse, SCR
+8, Reggio Calabria, 0, 0
+8, Kamakazi Shooter, 0, 0
+8, Four Seas, SCR
+8, Lady Kiki, 0, 0
+8, Jellybean Jones, 0, 0
+8, Twisted Trickster, 0, 0
+8, God'll Getya, 0, 0
+8, Brave Dragon, 0, 0
+8, Golden Chatter, 0, 0
+8, Tora Bora, 0, 0

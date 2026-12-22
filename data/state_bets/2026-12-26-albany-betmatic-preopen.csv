@@ -1,0 +1,100 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2026-12-26,Albany,1,,4,I Love Lucy A Lot,WIN,6.69,27.98,2.31,116,1 of 3,2.31u,4.66,
+2026-12-26,Albany,1,,4,I Love Lucy A Lot,WIN,8.36,27.98,0.35,18,2 of 3,2.66u,4.66,
+2026-12-26,Albany,1,,4,I Love Lucy A Lot,WIN,10.26,27.98,2.66,133,3 of 3,5.32u,4.66,opens $10.26+ (2.2x ours): stake doubled
+2026-12-26,Albany,1,,6,Luz Del Sol,WIN,10.78,44.03,1.36,68,1 of 3,1.36u,7.34,
+2026-12-26,Albany,1,,6,Luz Del Sol,WIN,13.47,44.03,0.22,11,2 of 3,1.58u,7.34,
+2026-12-26,Albany,1,,6,Luz Del Sol,WIN,16.15,44.03,1.58,79,3 of 3,3.16u,7.34,opens $16.15+ (2.2x ours): stake doubled
+2026-12-26,Albany,1,,1,No Comebacks,WIN,19.80,78.49,0.72,36,1 of 2,0.72u,13.08,
+2026-12-26,Albany,1,,1,No Comebacks,WIN,24.75,78.49,0.12,6,2 of 2,0.84u,13.08,
+2026-12-26,Albany,1,,3,Tasman Jewel,WIN,3.13,3.99,5.14,257,1 of 2,5.14u,2.39,opens under $4: edge 1.15
+2026-12-26,Albany,1,,3,Tasman Jewel,WIN,3.91,3.99,0.77,38,2 of 2,5.91u,2.39,opens under $4: edge 1.15
+2026-12-26,Albany,1,,3,Tasman Jewel,WIN,4.00,14.32,5.43,272,1 of 3,5.43u,2.39,
+2026-12-26,Albany,1,,3,Tasman Jewel,WIN,4.14,14.32,0.63,32,2 of 3,6.06u,2.39,
+2026-12-26,Albany,1,,3,Tasman Jewel,WIN,5.26,14.32,3.94,197,3 of 3,10.00u,2.39,opens $5.26+ (2.2x ours): stake doubled
+2026-12-26,Albany,2,,4,Automatic Man,WIN,4.75,15.01,3.46,173,1 of 3,3.46u,3.36,EARLY: $15 or shorter only
+2026-12-26,Albany,2,,4,Automatic Man,WIN,5.94,15.01,0.47,24,2 of 3,3.93u,3.36,EARLY: $15 or shorter only
+2026-12-26,Albany,2,,4,Automatic Man,WIN,7.40,15.01,3.93,196,3 of 3,7.86u,3.36,EARLY: $15 or shorter only; opens $7.40+ (2.2x ours): stake doubled
+2026-12-26,Albany,2,,9,Miss Bickmore,WIN,4.39,18.73,3.80,190,1 of 3,3.80u,3.12,
+2026-12-26,Albany,2,,9,Miss Bickmore,WIN,5.49,18.73,0.50,25,2 of 3,4.30u,3.12,
+2026-12-26,Albany,2,,9,Miss Bickmore,WIN,6.87,18.73,4.30,215,3 of 3,8.60u,3.12,opens $6.87+ (2.2x ours): stake doubled
+2026-12-26,Albany,3,,1,Brazen Bid,WIN,5.85,24.60,2.70,135,1 of 3,2.70u,4.10,
+2026-12-26,Albany,3,,1,Brazen Bid,WIN,7.31,24.60,0.40,20,2 of 3,3.10u,4.10,
+2026-12-26,Albany,3,,1,Brazen Bid,WIN,9.02,24.60,3.10,155,3 of 3,6.20u,4.10,opens $9.02+ (2.2x ours): stake doubled
+2026-12-26,Albany,3,,5,Is This Thing On,WIN,4.81,20.45,3.39,170,1 of 3,3.39u,3.41,
+2026-12-26,Albany,3,,5,Is This Thing On,WIN,6.01,20.45,0.47,24,2 of 3,3.86u,3.41,
+2026-12-26,Albany,3,,5,Is This Thing On,WIN,7.50,20.45,3.86,193,3 of 3,7.72u,3.41,opens $7.50+ (2.2x ours): stake doubled
+2026-12-26,Albany,3,,7,Miss Banoffee,WIN,20.54,81.30,0.69,34,1 of 2,0.69u,13.55,
+2026-12-26,Albany,3,,7,Miss Banoffee,WIN,25.67,81.30,0.12,6,2 of 2,0.81u,13.55,
+2026-12-26,Albany,3,,3,Miss Rompin,WIN,5.23,22.13,3.08,154,1 of 3,3.08u,3.69,
+2026-12-26,Albany,3,,3,Miss Rompin,WIN,6.54,22.13,0.43,22,2 of 3,3.51u,3.69,
+2026-12-26,Albany,3,,3,Miss Rompin,WIN,8.12,22.13,3.51,176,3 of 3,7.02u,3.69,opens $8.12+ (2.2x ours): stake doubled
+2026-12-26,Albany,4,,3,Art Session,WIN,4.90,20.79,3.32,166,1 of 3,3.32u,3.47,
+2026-12-26,Albany,4,,3,Art Session,WIN,6.12,20.79,0.47,24,2 of 3,3.79u,3.47,
+2026-12-26,Albany,4,,3,Art Session,WIN,7.63,20.79,3.79,190,3 of 3,7.58u,3.47,opens $7.63+ (2.2x ours): stake doubled
+2026-12-26,Albany,4,,1,Flick The Switch,WIN,13.30,53.77,1.09,55,1 of 2,1.09u,8.96,
+2026-12-26,Albany,4,,1,Flick The Switch,WIN,16.62,53.77,0.18,9,2 of 2,1.27u,8.96,
+2026-12-26,Albany,4,,6,Insyde Success,WIN,8.82,36.38,1.70,85,1 of 3,1.70u,6.06,
+2026-12-26,Albany,4,,6,Insyde Success,WIN,11.03,36.38,0.27,14,2 of 3,1.97u,6.06,
+2026-12-26,Albany,4,,6,Insyde Success,WIN,13.35,36.38,1.97,98,3 of 3,3.94u,6.06,opens $13.35+ (2.2x ours): stake doubled
+2026-12-26,Albany,4,,5,Shooting Spirit,WIN,14.58,58.68,0.99,50,1 of 2,0.99u,9.78,
+2026-12-26,Albany,4,,5,Shooting Spirit,WIN,18.23,58.68,0.16,8,2 of 2,1.15u,9.78,
+2026-12-26,Albany,4,,7,We Love Charlie,WIN,11.81,48.03,1.24,62,1 of 2,1.24u,8.00,
+2026-12-26,Albany,4,,7,We Love Charlie,WIN,14.76,48.03,0.20,10,2 of 2,1.44u,8.00,
+2026-12-26,Albany,5,,3,Capricious Ruler,WIN,12.71,51.48,1.14,57,1 of 2,1.14u,8.58,
+2026-12-26,Albany,5,,3,Capricious Ruler,WIN,15.89,51.48,0.19,10,2 of 2,1.33u,8.58,
+2026-12-26,Albany,5,,4,Crashed And Burned,WIN,15.39,61.78,0.93,46,1 of 2,0.93u,10.30,
+2026-12-26,Albany,5,,4,Crashed And Burned,WIN,19.24,61.78,0.16,8,2 of 2,1.09u,10.30,
+2026-12-26,Albany,5,,5,Great Deal,WIN,9.40,38.66,1.58,79,1 of 3,1.58u,6.44,
+2026-12-26,Albany,5,,5,Great Deal,WIN,11.75,38.66,0.25,12,2 of 3,1.83u,6.44,
+2026-12-26,Albany,5,,5,Great Deal,WIN,14.18,38.66,1.83,92,3 of 3,3.66u,6.44,opens $14.18+ (2.2x ours): stake doubled
+2026-12-26,Albany,5,,7,Jotopeli,WIN,11.10,15.01,1.32,66,1 of 1,1.32u,7.54,EARLY: $15 or shorter only
+2026-12-26,Albany,5,,2,Peanut Butter,WIN,12.90,52.22,1.13,56,1 of 2,1.13u,8.70,
+2026-12-26,Albany,5,,2,Peanut Butter,WIN,16.12,52.22,0.18,9,2 of 2,1.31u,8.70,
+2026-12-26,Albany,5,,8,Swing Dancer,WIN,8.36,34.57,1.80,90,1 of 3,1.80u,5.76,
+2026-12-26,Albany,5,,8,Swing Dancer,WIN,10.45,34.57,0.28,14,2 of 3,2.08u,5.76,
+2026-12-26,Albany,5,,8,Swing Dancer,WIN,12.68,34.57,2.08,104,3 of 3,4.16u,5.76,opens $12.68+ (2.2x ours): stake doubled
+2026-12-26,Albany,5,,1,Testy Pharoah,WIN,11.44,46.58,1.28,64,1 of 3,1.28u,7.76,
+2026-12-26,Albany,5,,1,Testy Pharoah,WIN,14.30,46.58,0.21,10,2 of 3,1.49u,7.76,
+2026-12-26,Albany,5,,1,Testy Pharoah,WIN,17.08,46.58,1.49,74,3 of 3,2.98u,7.76,opens $17.08+ (2.2x ours): stake doubled
+2026-12-26,Albany,6,,6,Alaskalot,WIN,12.46,50.51,1.17,58,1 of 2,1.17u,8.42,
+2026-12-26,Albany,6,,6,Alaskalot,WIN,15.58,50.51,0.19,10,2 of 2,1.36u,8.42,
+2026-12-26,Albany,6,,7,Kidding Me,WIN,4.31,18.40,3.89,194,1 of 3,3.89u,3.07,
+2026-12-26,Albany,6,,7,Kidding Me,WIN,5.39,18.40,0.51,26,2 of 3,4.40u,3.07,
+2026-12-26,Albany,6,,7,Kidding Me,WIN,6.75,18.40,4.40,220,3 of 3,8.80u,3.07,opens $6.75+ (2.2x ours): stake doubled
+2026-12-26,Albany,6,,5,Makin Prophets,WIN,16.15,64.68,0.89,44,1 of 2,0.89u,10.78,
+2026-12-26,Albany,6,,5,Makin Prophets,WIN,20.19,64.68,0.14,7,2 of 2,1.03u,10.78,
+2026-12-26,Albany,6,,2,Odinaka,WIN,7.50,31.17,2.04,102,1 of 3,2.04u,5.19,
+2026-12-26,Albany,6,,2,Odinaka,WIN,9.38,31.17,0.31,16,2 of 3,2.35u,5.19,
+2026-12-26,Albany,6,,2,Odinaka,WIN,11.43,31.17,2.35,118,3 of 3,4.70u,5.19,opens $11.43+ (2.2x ours): stake doubled
+2026-12-26,Albany,6,,4,Pray Again,WIN,15.89,63.66,0.90,45,1 of 2,0.90u,10.61,
+2026-12-26,Albany,6,,4,Pray Again,WIN,19.86,63.66,0.15,8,2 of 2,1.05u,10.61,
+2026-12-26,Albany,6,,3,Red Top,WIN,22.37,88.17,0.63,32,1 of 2,0.63u,14.70,
+2026-12-26,Albany,6,,3,Red Top,WIN,27.96,88.17,0.11,6,2 of 2,0.74u,14.70,
+2026-12-26,Albany,7,,7,Gift Of The Heart,WIN,20.28,80.32,0.70,35,1 of 2,0.70u,13.39,
+2026-12-26,Albany,7,,7,Gift Of The Heart,WIN,25.35,80.32,0.12,6,2 of 2,0.82u,13.39,
+2026-12-26,Albany,7,,5,God Has Drifted,WIN,7.13,29.72,2.15,108,1 of 3,2.15u,4.95,
+2026-12-26,Albany,7,,5,God Has Drifted,WIN,8.91,29.72,0.33,16,2 of 3,2.48u,4.95,
+2026-12-26,Albany,7,,5,God Has Drifted,WIN,10.90,29.72,2.48,124,3 of 3,4.96u,4.95,opens $10.90+ (2.2x ours): stake doubled
+2026-12-26,Albany,7,,9,Niccy's Affair,WIN,6.13,25.73,2.56,128,1 of 3,2.56u,4.29,
+2026-12-26,Albany,7,,9,Niccy's Affair,WIN,7.66,25.73,0.38,19,2 of 3,2.94u,4.29,
+2026-12-26,Albany,7,,9,Niccy's Affair,WIN,9.44,25.73,2.94,147,3 of 3,5.88u,4.29,opens $9.44+ (2.2x ours): stake doubled
+2026-12-26,Albany,7,,10,Smart Energy,WIN,5.34,22.55,3.00,150,1 of 3,3.00u,3.76,
+2026-12-26,Albany,7,,10,Smart Energy,WIN,6.67,22.55,0.43,22,2 of 3,3.43u,3.76,
+2026-12-26,Albany,7,,10,Smart Energy,WIN,8.28,22.55,3.43,172,3 of 3,6.86u,3.76,opens $8.28+ (2.2x ours): stake doubled
+2026-12-26,Albany,8,,2,Brave Dragon,WIN,7.26,30.24,2.11,106,1 of 3,2.11u,5.04,
+2026-12-26,Albany,8,,2,Brave Dragon,WIN,9.07,30.24,0.32,16,2 of 3,2.43u,5.04,
+2026-12-26,Albany,8,,2,Brave Dragon,WIN,11.09,30.24,2.43,122,3 of 3,4.86u,5.04,opens $11.09+ (2.2x ours): stake doubled
+2026-12-26,Albany,8,,1,God'll Getya,WIN,6.13,25.75,2.55,127,1 of 3,2.55u,4.29,
+2026-12-26,Albany,8,,1,God'll Getya,WIN,7.66,25.75,0.38,19,2 of 3,2.93u,4.29,
+2026-12-26,Albany,8,,1,God'll Getya,WIN,9.45,25.75,2.93,146,3 of 3,5.86u,4.29,opens $9.45+ (2.2x ours): stake doubled
+2026-12-26,Albany,8,,5,Golden Chatter,WIN,10.08,41.29,1.47,74,1 of 3,1.47u,6.88,
+2026-12-26,Albany,8,,5,Golden Chatter,WIN,12.60,41.29,0.23,12,2 of 3,1.70u,6.88,
+2026-12-26,Albany,8,,5,Golden Chatter,WIN,15.14,41.29,1.70,85,3 of 3,3.40u,6.88,opens $15.14+ (2.2x ours): stake doubled
+2026-12-26,Albany,8,,3,Jellybean Jones,WIN,14.01,56.48,1.03,52,1 of 2,1.03u,9.41,
+2026-12-26,Albany,8,,3,Jellybean Jones,WIN,17.51,56.48,0.17,8,2 of 2,1.20u,9.41,
+2026-12-26,Albany,8,,6,Kamakazi Shooter,WIN,19.52,77.44,0.73,36,1 of 2,0.73u,12.91,
+2026-12-26,Albany,8,,6,Kamakazi Shooter,WIN,24.40,77.44,0.12,6,2 of 2,0.85u,12.91,
+2026-12-26,Albany,8,,10,Lady Kiki,WIN,10.84,44.24,1.36,68,1 of 3,1.36u,7.37,
+2026-12-26,Albany,8,,10,Lady Kiki,WIN,13.55,44.24,0.22,11,2 of 3,1.58u,7.37,
+2026-12-26,Albany,8,,10,Lady Kiki,WIN,16.23,44.24,1.58,79,3 of 3,3.16u,7.37,opens $16.23+ (2.2x ours): stake doubled

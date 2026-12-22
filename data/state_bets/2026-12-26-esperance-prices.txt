@@ -1,0 +1,86 @@
+# Esperance Bay (WA) Sat 26 Dec, Slow, final fields; WA's own model; PAPER ONLY
+1, I Had A Dream, 0, 0
+1, Mighty Roar, 0, 0
+1, Cobar Sky, 0, 0
+1, Samkerbam, 0, 0
+1, Willow's Gal, 0, 0
+1, Cash On Demand, 0, 0
+1, Mensesh, 0, 0
+1, He's A Firecracker, 0, 0
+1, Celestial Boom, 0, 0
+1, Push The Limits, 0, 0
+1, Flying Temptation, 0, 0
+1, Hurricane Storm, 0, 0
+1, Marlaina Miss, 0, 0
+1, Snippet Of Doubt, 0, 0
+2, Star Assault, 0, 0
+2, Secret Intent, 0, 0
+2, Market Player, 0, 0
+2, Desert Madame, 0, 0
+2, Bellona Girl, 0, 0
+2, Cannotstop, 0, 0
+2, Winlosewedrinkbooz, 0, 0
+2, Pacific Frost, 0, 0
+2, Social Playboy, 0, 0
+2, No Plead, 0, 0
+2, Kala Rose, 0, 0
+2, Flag High, 0, 0
+2, Guard The Moet, 0, 0
+2, The Adelicia, 0, 0
+3, God's Wrath, 0, 0
+3, Blitzem Babe, 0, 0
+3, Matrooshi, 0, 0
+3, Virikah, 0, 0
+3, Simply Royalty, 0, 0
+3, Highland Jeuney, 0, 0
+3, Silent Amarda, 0, 0
+3, Puissance Playboy, 0, 0
+3, Dolce Diva, 0, 0
+3, Mrs Harris, 0, 0
+3, Gingeriffic, 0, 0
+3, Snippets Return, 0, 0
+4, Shinboner, 0, 0
+4, Lipstick Jungle, 0, 0
+4, Catch Carter, 0, 0
+4, Golden Opera, 0, 0
+4, Pancho's Place, 0, 0
+4, Joyhouse Rock, 0, 0
+4, Doubt In The Sky, 0, 0
+4, Vienna Calling, 0, 0
+4, Knockonheavensdoor, 0, 0
+4, Tiger Tank, 0, 0
+4, Guard The Mullah, 0, 0
+5, Kentucky Dream, 0, 0
+5, My Boy Eddy, 0, 0
+5, City Of Sin, 0, 0
+5, Captain Rogers, 0, 0
+5, Celebrity Prince, 0, 0
+5, Big Opinion, 0, 0
+5, Meat Pie Artie, 0, 0
+5, Favaios, 0, 0
+5, Harlequin Prancer, 0, 0
+5, Diego Dynamite, 0, 0
+5, Brullen, 0, 0
+5, Eighty Mile Beach, 0, 0
+6, Splash Some Cash, 0, 0
+6, Our Kiwi Princess, 0, 0
+6, Leniency, 0, 0
+6, West Coast Warrior, 0, 0
+6, Small Town Ruby, 0, 0
+6, Gondrinkin, 0, 0
+6, Razmas, 0, 0
+6, Ilgiro Delmondo, 0, 0
+6, Zadows Landing, 0, 0
+6, Kirrily, 0, 0
+6, I'll Keep Half, 0, 0
+7, Dothraki, 0, 0
+7, Satay Chicken, 0, 0
+7, Jackemjames, 0, 0
+7, Roey Clam, 0, 0
+7, Uncompromised, 0, 0
+7, Under Influence, 0, 0
+7, Mocha Dream, 0, 0
+7, Galaxy Affair, 0, 0
+7, Debonnaire, 0, 0
+7, Midnight Rush, 0, 0
+7, Angry Skies, 0, 0
