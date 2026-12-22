@@ -1,0 +1,87 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2026-12-24,Beaudesert,1,,1,Coccinella,WIN,13.34,53.92,1.09,55,1 of 2,1.09u,8.99,
+2026-12-24,Beaudesert,1,,1,Coccinella,WIN,16.68,53.92,0.17,8,2 of 2,1.26u,8.99,
+2026-12-24,Beaudesert,1,,7,Decarbonise,WIN,10.70,43.71,1.38,69,1 of 3,1.38u,7.29,
+2026-12-24,Beaudesert,1,,7,Decarbonise,WIN,13.38,43.71,0.22,11,2 of 3,1.60u,7.29,
+2026-12-24,Beaudesert,1,,7,Decarbonise,WIN,16.03,43.71,1.60,80,3 of 3,3.20u,7.29,opens $16.03+ (2.2x ours): stake doubled
+2026-12-24,Beaudesert,1,,5,Don Stefano,WIN,4.82,20.46,3.40,170,1 of 3,3.40u,3.41,
+2026-12-24,Beaudesert,1,,5,Don Stefano,WIN,6.03,20.46,0.46,23,2 of 3,3.86u,3.41,
+2026-12-24,Beaudesert,1,,5,Don Stefano,WIN,7.51,20.46,3.86,193,3 of 3,7.72u,3.41,opens $7.51+ (2.2x ours): stake doubled
+2026-12-24,Beaudesert,1,,6,Taradale,WIN,22.27,87.79,0.63,32,1 of 2,0.63u,14.63,
+2026-12-24,Beaudesert,1,,6,Taradale,WIN,27.84,87.79,0.11,6,2 of 2,0.74u,14.63,
+2026-12-24,Beaudesert,1,,3,Vermilion Kirin,WIN,6.30,26.39,2.48,124,1 of 3,2.48u,4.40,
+2026-12-24,Beaudesert,1,,3,Vermilion Kirin,WIN,7.88,26.39,0.37,18,2 of 3,2.85u,4.40,
+2026-12-24,Beaudesert,1,,3,Vermilion Kirin,WIN,9.68,26.39,2.85,142,3 of 3,5.70u,4.40,opens $9.68+ (2.2x ours): stake doubled
+2026-12-24,Beaudesert,2,,3,Lemons Latest,WIN,19.70,78.14,0.72,36,1 of 2,0.72u,13.02,
+2026-12-24,Beaudesert,2,,3,Lemons Latest,WIN,24.62,78.14,0.12,6,2 of 2,0.84u,13.02,
+2026-12-24,Beaudesert,2,,6,Monarchal,WIN,8.16,33.77,1.85,92,1 of 3,1.85u,5.63,
+2026-12-24,Beaudesert,2,,6,Monarchal,WIN,10.20,33.77,0.29,14,2 of 3,2.14u,5.63,
+2026-12-24,Beaudesert,2,,6,Monarchal,WIN,12.39,33.77,2.14,107,3 of 3,4.28u,5.63,opens $12.39+ (2.2x ours): stake doubled
+2026-12-24,Beaudesert,2,,4,Mr Paragon,WIN,14.35,57.79,1.01,50,1 of 2,1.01u,9.63,
+2026-12-24,Beaudesert,2,,4,Mr Paragon,WIN,17.94,57.79,0.16,8,2 of 2,1.17u,9.63,
+2026-12-24,Beaudesert,2,,5,Puharich,WIN,8.39,34.69,1.80,90,1 of 3,1.80u,5.78,
+2026-12-24,Beaudesert,2,,5,Puharich,WIN,10.49,34.69,0.28,14,2 of 3,2.08u,5.78,
+2026-12-24,Beaudesert,2,,5,Puharich,WIN,12.72,34.69,2.08,104,3 of 3,4.16u,5.78,opens $12.72+ (2.2x ours): stake doubled
+2026-12-24,Beaudesert,2,,2,Sine Dubio,WIN,13.38,54.09,1.08,54,1 of 2,1.08u,9.01,
+2026-12-24,Beaudesert,2,,2,Sine Dubio,WIN,16.73,54.09,0.18,9,2 of 2,1.26u,9.01,
+2026-12-24,Beaudesert,3,,5,Poroto,WIN,6.43,26.93,2.42,121,1 of 3,2.42u,4.49,
+2026-12-24,Beaudesert,3,,5,Poroto,WIN,8.04,26.93,0.36,18,2 of 3,2.78u,4.49,
+2026-12-24,Beaudesert,3,,5,Poroto,WIN,9.88,26.93,2.78,139,3 of 3,5.56u,4.49,opens $9.88+ (2.2x ours): stake doubled
+2026-12-24,Beaudesert,3,,12,She's Our Vega,WIN,6.51,27.25,2.39,120,1 of 3,2.39u,4.54,
+2026-12-24,Beaudesert,3,,12,She's Our Vega,WIN,8.14,27.25,0.35,18,2 of 3,2.74u,4.54,
+2026-12-24,Beaudesert,3,,12,She's Our Vega,WIN,10.00,27.25,2.74,137,3 of 3,5.48u,4.54,opens $10.00+ (2.2x ours): stake doubled
+2026-12-24,Beaudesert,4,,8,All Too Foxy,WIN,9.04,37.24,1.65,82,1 of 3,1.65u,6.21,
+2026-12-24,Beaudesert,4,,8,All Too Foxy,WIN,11.30,37.24,0.26,13,2 of 3,1.91u,6.21,
+2026-12-24,Beaudesert,4,,8,All Too Foxy,WIN,13.66,37.24,1.91,96,3 of 3,3.82u,6.21,opens $13.66+ (2.2x ours): stake doubled
+2026-12-24,Beaudesert,4,,2,Bee Two,WIN,21.35,84.33,0.66,33,1 of 2,0.66u,14.05,
+2026-12-24,Beaudesert,4,,2,Bee Two,WIN,26.69,84.33,0.12,6,2 of 2,0.78u,14.05,
+2026-12-24,Beaudesert,4,,4,Mishani Devine,WIN,8.86,36.53,1.69,84,1 of 3,1.69u,6.09,
+2026-12-24,Beaudesert,4,,4,Mishani Devine,WIN,11.07,36.53,0.27,14,2 of 3,1.96u,6.09,
+2026-12-24,Beaudesert,4,,4,Mishani Devine,WIN,13.40,36.53,1.96,98,3 of 3,3.92u,6.09,opens $13.40+ (2.2x ours): stake doubled
+2026-12-24,Beaudesert,4,,10,Mishani Senorita,WIN,7.97,33.01,1.90,95,1 of 3,1.90u,5.50,
+2026-12-24,Beaudesert,4,,10,Mishani Senorita,WIN,9.96,33.01,0.30,15,2 of 3,2.20u,5.50,
+2026-12-24,Beaudesert,4,,10,Mishani Senorita,WIN,12.11,33.01,2.20,110,3 of 3,4.40u,5.50,opens $12.11+ (2.2x ours): stake doubled
+2026-12-24,Beaudesert,4,,5,Shame On Sue,WIN,7.81,32.38,1.95,98,1 of 3,1.95u,5.40,
+2026-12-24,Beaudesert,4,,5,Shame On Sue,WIN,9.76,32.38,0.30,15,2 of 3,2.25u,5.40,
+2026-12-24,Beaudesert,4,,5,Shame On Sue,WIN,11.88,32.38,2.25,112,3 of 3,4.50u,5.40,opens $11.88+ (2.2x ours): stake doubled
+2026-12-24,Beaudesert,5,,1,Debello,WIN,8.93,15.01,1.68,84,1 of 3,1.68u,6.13,EARLY: $15 or shorter only
+2026-12-24,Beaudesert,5,,1,Debello,WIN,11.16,15.01,0.26,13,2 of 3,1.94u,6.13,EARLY: $15 or shorter only
+2026-12-24,Beaudesert,5,,1,Debello,WIN,13.50,15.01,1.94,97,3 of 3,3.88u,6.13,EARLY: $15 or shorter only; opens $13.50+ (2.2x ours): stake doubled
+2026-12-24,Beaudesert,5,,8,Ed I Am,WIN,10.28,42.08,1.44,72,1 of 3,1.44u,7.01,
+2026-12-24,Beaudesert,5,,8,Ed I Am,WIN,12.85,42.08,0.23,12,2 of 3,1.67u,7.01,
+2026-12-24,Beaudesert,5,,8,Ed I Am,WIN,15.43,42.08,1.67,84,3 of 3,3.34u,7.01,opens $15.43+ (2.2x ours): stake doubled
+2026-12-24,Beaudesert,5,,2,Next Jen,WIN,16.50,65.98,0.87,44,1 of 2,0.87u,11.00,
+2026-12-24,Beaudesert,5,,2,Next Jen,WIN,20.62,65.98,0.14,7,2 of 2,1.01u,11.00,
+2026-12-24,Beaudesert,5,,3,Speed Map,WIN,7.72,32.06,1.97,98,1 of 3,1.97u,5.34,
+2026-12-24,Beaudesert,5,,3,Speed Map,WIN,9.65,32.06,0.30,15,2 of 3,2.27u,5.34,
+2026-12-24,Beaudesert,5,,3,Speed Map,WIN,11.76,32.06,2.27,114,3 of 3,4.54u,5.34,opens $11.76+ (2.2x ours): stake doubled
+2026-12-24,Beaudesert,5,,4,Vacillation,WIN,13.08,52.91,1.11,56,1 of 2,1.11u,8.82,
+2026-12-24,Beaudesert,5,,4,Vacillation,WIN,16.35,52.91,0.18,9,2 of 2,1.29u,8.82,
+2026-12-24,Beaudesert,6,,4,Busker,WIN,9.22,37.92,1.62,81,1 of 3,1.62u,6.32,
+2026-12-24,Beaudesert,6,,4,Busker,WIN,11.53,37.92,0.26,13,2 of 3,1.88u,6.32,
+2026-12-24,Beaudesert,6,,4,Busker,WIN,13.91,37.92,1.88,94,3 of 3,3.76u,6.32,opens $13.91+ (2.2x ours): stake doubled
+2026-12-24,Beaudesert,6,,1,Cracker Essgee,WIN,15.09,60.62,0.95,48,1 of 2,0.95u,10.10,
+2026-12-24,Beaudesert,6,,1,Cracker Essgee,WIN,18.86,60.62,0.16,8,2 of 2,1.11u,10.10,
+2026-12-24,Beaudesert,6,,10,Escape Beach,WIN,14.03,56.57,1.03,52,1 of 2,1.03u,9.43,
+2026-12-24,Beaudesert,6,,10,Escape Beach,WIN,17.54,56.57,0.17,8,2 of 2,1.20u,9.43,
+2026-12-24,Beaudesert,6,,6,Express Star,WIN,21.01,83.04,0.67,34,1 of 2,0.67u,13.84,
+2026-12-24,Beaudesert,6,,6,Express Star,WIN,26.26,83.04,0.12,6,2 of 2,0.79u,13.84,
+2026-12-24,Beaudesert,6,,12,Happy Wins,WIN,22.02,86.84,0.64,32,1 of 2,0.64u,14.47,
+2026-12-24,Beaudesert,6,,12,Happy Wins,WIN,27.52,86.84,0.11,6,2 of 2,0.75u,14.47,
+2026-12-24,Beaudesert,6,,3,Prince Phoenix,WIN,17.85,71.14,0.80,40,1 of 2,0.80u,11.86,
+2026-12-24,Beaudesert,6,,3,Prince Phoenix,WIN,22.31,71.14,0.13,6,2 of 2,0.93u,11.86,
+2026-12-24,Beaudesert,6,,5,Xtra La Vita,WIN,6.59,27.58,2.35,118,1 of 3,2.35u,4.60,
+2026-12-24,Beaudesert,6,,5,Xtra La Vita,WIN,8.24,27.58,0.35,18,2 of 3,2.70u,4.60,
+2026-12-24,Beaudesert,6,,5,Xtra La Vita,WIN,10.12,27.58,2.70,135,3 of 3,5.40u,4.60,opens $10.12+ (2.2x ours): stake doubled
+2026-12-24,Beaudesert,7,,1,Decadad,WIN,18.86,74.96,0.75,38,1 of 2,0.75u,12.49,
+2026-12-24,Beaudesert,7,,1,Decadad,WIN,23.57,74.96,0.13,6,2 of 2,0.88u,12.49,
+2026-12-24,Beaudesert,7,,10,Ever So Ready,WIN,12.81,51.89,1.13,56,1 of 2,1.13u,8.65,
+2026-12-24,Beaudesert,7,,10,Ever So Ready,WIN,16.01,51.89,0.19,10,2 of 2,1.32u,8.65,
+2026-12-24,Beaudesert,7,,11,Hot Cocoa,WIN,6.81,28.45,2.26,113,1 of 3,2.26u,4.74,
+2026-12-24,Beaudesert,7,,11,Hot Cocoa,WIN,8.51,28.45,0.35,18,2 of 3,2.61u,4.74,
+2026-12-24,Beaudesert,7,,11,Hot Cocoa,WIN,10.44,28.45,2.61,130,3 of 3,5.22u,4.74,opens $10.44+ (2.2x ours): stake doubled
+2026-12-24,Beaudesert,7,,5,Thunderous,WIN,22.04,86.93,0.64,32,1 of 2,0.64u,14.49,
+2026-12-24,Beaudesert,7,,5,Thunderous,WIN,27.55,86.93,0.11,6,2 of 2,0.75u,14.49,
+2026-12-24,Beaudesert,7,,12,Warrego River,WIN,5.16,21.85,3.12,156,1 of 3,3.12u,3.64,
+2026-12-24,Beaudesert,7,,12,Warrego River,WIN,6.45,21.85,0.45,22,2 of 3,3.57u,3.64,
+2026-12-24,Beaudesert,7,,12,Warrego River,WIN,8.02,21.85,3.57,178,3 of 3,7.14u,3.64,opens $8.02+ (2.2x ours): stake doubled

@@ -1,0 +1,104 @@
+# Sunshine Coast (QLD) Sat 26 Dec, Heavy, final fields; QLD's own model; PAPER ONLY
+1, Seaphira, 0, 0
+1, Etta, 0, 0
+1, Ranger's Dream, 0, 0
+1, Too Darn Smart, 0, 0
+1, Insain Lady, 0, 0
+1, King Of The Road, 0, 0
+1, Caption This, 0, 0
+1, Boom Chika Wow, 0, 0
+1, Abundantly, 0, 0
+1, Venetian Saint, 0, 0
+1, Storm Passage, 0, 0
+1, Zous A Chance, 0, 0
+2, Melodrama Miss, 0, 0
+2, Torque To Blondie, 0, 0
+2, Pretty Smashing, 0, 0
+2, Dellagraff, 0, 0
+2, Hen's Night, 0, 0
+2, Tempting Conza, 0, 0
+2, Mishani Tango, 0, 0
+2, Perfect Charm, 0, 0
+2, Torn Trophy, 0, 0
+2, Starafy, 0, 0
+2, Bellatrix Boom, 0, 0
+2, Wild Butterfly, 0, 0
+2, Wild Lass, 0, 0
+2, My Queen, 0, 0
+3, Vickers Vimy, 0, 0
+3, Yotei, 0, 0
+3, Benefit Of Doubt, 0, 0
+3, Crypto Boom, 0, 0
+3, Big Hands, 0, 0
+3, Lawn Derby, 0, 0
+3, Urban Reality, SCR
+3, Metal Boss, 0, 0
+3, Stop It Oli, 0, 0
+3, Bound For Moscow, 0, 0
+3, Mishani Adios, 0, 0
+3, Saint Vin Rouge, 0, 0
+3, Weatherfordrinking, 0, 0
+3, Shellfire, 0, 0
+3, Bold Rupert, 0, 0
+3, He's Worthy, 0, 0
+3, Mean King, 0, 0
+4, Blueprint, 0, 0
+4, Benzino, 0, 0
+4, In Society, 0, 0
+4, Canadian Fling, 0, 0
+4, Misting, 0, 0
+4, Tap High, 0, 0
+4, I'm Nelson, 0, 0
+4, Knee Deep, 0, 0
+4, Highgrove Rose, 0, 0
+4, Chance De Lune, 0, 0
+4, Cast Party, 0, 0
+4, Via Flaminia, 0, 0
+4, Espoir Da Tap, 0, 0
+5, Better Blitzem, 0, 0
+5, Areprice, 0, 0
+5, Zia Maria, 0, 0
+5, High Prophet, 0, 0
+5, Hot Image, 0, 0
+5, Mynemesis, 0, 0
+5, Watchman, 0, 0
+5, Warrego River, 0, 0
+5, Boonie Boom, 0, 0
+5, Flying Scarlett, 0, 0
+6, King Of The Jungle, 0, 0
+6, Super Daisy, 0, 0
+6, Saxon King, 0, 0
+6, Miss Kim Kar, 0, 0
+6, Vein Girl, 0, 0
+6, Satisfied Mugs, 0, 0
+6, Wax On Wax Off, 0, 0
+6, Hot Cocoa, 0, 0
+6, Jimmy's Brother, 0, 0
+6, Watchman, 0, 0
+7, Mishani Devine, 0, 0
+7, Synergize, 0, 0
+7, Winnie Fortune, 0, 0
+7, Bama Slama, 0, 0
+7, The Aviator, 0, 0
+7, Kahlua Girl, 0, 0
+7, Conformity, 0, 0
+7, Pretty Dubious, 0, 0
+7, Not Telling, 0, 0
+7, Jada Rose, 0, 0
+7, Miss Deceiver, 0, 0
+7, Triple Spirit, 0, 0
+7, Montagnola, 0, 0
+7, Hidden Whisper, 0, 0
+7, Flying Scarlett, 0, 0
+8, Gulf Of Saros, 0, 0
+8, Crown Guinea, 0, 0
+8, Bit Of Grunt, 0, 0
+8, Inca Trail, 0, 0
+8, Mayfair, 0, 0
+8, Ikasara, 0, 0
+8, Ramp It Up, 0, 0
+8, San Gabriel, 0, 0
+8, Herman Said, 0, 0
+8, So D'oro, 0, 0
+8, Urban Lad, 0, 0
+8, Aliquam, 0, 0

@@ -485,3 +485,11 @@ The one thing that holds in every state and every period: bets where the open is
 - Nothing else held across the three periods: price bands, ceiling, field size, distance, going, day and track all move with luck.
 - WA: TAB opens about 90 minutes after TABtouch there, so its WA open is a follower's price (0.103 from BSP against 0.146 in NSW). That caps WA below Victoria and NSW.
 - Not applied yet: the four states stay at x0.95 until the founder says.
+
+## 22 Dec 2026, 1:40pm: live in every state, and a two-meeting fault fixed
+- Founder, 22 Dec: "We are live for every single state", then "send like you normally would". The other states' sheets are
+  sent to BetMatic the same way Victoria's are ($50 a unit, at the open) once a TAB session is running. Before this they were paper.
+- Fault: the state pricer priced a state's whole-day export for each meeting, so on the first two-meeting day (QLD, Sat 26 Dec)
+  Eagle Farm's races 9 and 10 leaked into the Sunshine Coast sheet (24 orders, no saddlecloth numbers). price_state.sh now cuts
+  each meeting's races out of the export first. The Sunshine Coast sheet had those 24 orders removed (75 orders left); prices
+  for its own 8 races are unchanged because each race is normalised on its own.

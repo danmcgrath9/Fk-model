@@ -1,0 +1,127 @@
+1|7|Andshelovesyou|False|False
+1|14|Storm Royale|False|False
+1|6|The Muscle|False|False
+1|4|Lunetta|False|False
+1|10|Foxy Flipper|False|False
+1|17|Queen Dassie|True|False
+1|5|Stormforge|False|False
+1|12|Secret Alliance|False|False
+1|9|Dancing Voyage|False|False
+1|1|End In Tears|False|False
+1|15|Pelting Reign|True|False
+1|2|I Am Speed|False|False
+1|16|Blue Spanish Sky|True|False
+1|13|Sheezon|False|False
+1|8|Auristella|False|False
+1|3|Love Trap|False|False
+1|11|Playback Time|False|False
+2|2|Big Sue|False|False
+2|6|Mr Trafficanti|False|False
+2|9|Holmes|False|False
+2|3|Dartboard|False|False
+2|4|Savsonic|False|False
+2|7|Skytalker|False|False
+2|8|Flaming Navy|False|False
+2|1|Bargain Boy|False|False
+2|13|Rock Shot|True|False
+2|5|Tiptop Tori|False|False
+2|10|Nunya|False|False
+2|14|Celtic Maley|True|False
+2|11|Rousing Refrain|False|False
+2|12|Yarrawizardharry|False|False
+3|11|The Magistrate|False|False
+3|16|Brave Action|True|False
+3|3|Mercury Eight|False|False
+3|1|Been Our Angel|False|False
+3|13|Sharendipity|False|False
+3|9|Blanc Visage|False|False
+3|10|Olive Baguette|False|False
+3|15|The Big Wheel|True|False
+3|6|She's Xtravagant|False|False
+3|2|Brighella|False|False
+3|7|So Polite|False|False
+3|4|Bjarne|False|False
+3|8|Rubiquity|False|False
+3|5|La Roux|False|False
+3|14|What Once Was|False|False
+4|15|Mahsay|True|False
+4|16|Let It Ride|True|False
+4|8|Precipice|False|False
+4|4|Justa Star|False|False
+4|9|Magic Mariner|False|False
+4|5|Compressing|False|False
+4|2|Little Rocket|False|False
+4|14|Aliandra|False|False
+4|10|Brand Her Bold|False|False
+4|1|Officiate|False|False
+4|6|Mean Mazzle|False|False
+4|7|Morgana|False|False
+4|11|Sir Castleton|False|False
+4|3|Took Gardner|False|False
+4|13|The Jazz Furrier|False|False
+5|11|Win To Retire|False|False
+5|5|Cyclone Harmony|False|False
+5|4|Wine Barron|False|False
+5|14|Kamikaze Fighter|False|False
+5|10|Hidden Witness|False|False
+5|9|Rikki Rikkardo|False|False
+5|3|Explicable|False|False
+5|1|Frontpoint|False|False
+5|2|Taking Omaha|False|False
+5|6|Dazelles|False|False
+5|13|Sassy Sophie|False|False
+5|8|Arcturus Star|False|False
+5|7|Latibulate|False|False
+6|8|Mesrour|False|False
+6|3|Bel Ragazzo|False|False
+6|5|Olivia Marie|False|False
+6|2|Firerated|False|False
+6|13|Belle Montagne|False|False
+6|12|Dancingonmyown|False|False
+6|14|Act Of Treachery|False|False
+6|1|Metal Man|False|False
+6|11|Light Filled|False|False
+6|6|Power Dancer|False|False
+6|7|Kayla Kruzen|False|False
+6|9|Blandford Baron|False|False
+7|13|Ichibansan|False|False
+7|12|Flash Feeling|False|False
+7|5|Andrew's Memory|False|False
+7|3|Nicish|False|False
+7|2|Harsh|False|False
+7|4|Big Brute|False|False
+7|1|Teardrop Rotation|False|False
+7|11|Somewhere Soon|False|False
+7|9|Tropical House|False|False
+7|6|Talisay|False|False
+7|7|Dubai Focus|False|False
+7|10|Midlife Crisis|False|False
+7|8|Silvaloa|False|False
+8|1|Sghirripa|False|False
+8|12|Streetcar Apollo|False|False
+8|3|Power Beau|False|False
+8|8|Fine Future|False|False
+8|13|Vexatious Dancer|False|False
+8|6|Marble Nine|False|False
+8|9|Great Maximus|False|False
+8|4|Sir Sway|False|False
+8|10|Stormageddon|False|False
+8|5|The Stalker|False|False
+8|7|Holy Racket|False|False
+8|16|Bohemian Angel|True|False
+8|11|Mystic Wonder|False|False
+8|14|You Sexy Thing|False|False
+8|15|Violet Lovebug|True|False
+9|4|Delightful Shecky|False|False
+9|9|Flashing Steel|False|False
+9|8|Clarence|False|False
+9|1|O'tycoon|False|False
+9|6|Brave Apache|False|False
+9|13|Attain|False|False
+9|2|Santastico|False|False
+9|11|Meg's Magic|False|False
+9|7|Bohemian Angel|False|False
+9|12|Zatanna|False|False
+9|10|Shystar|False|False
+9|3|Sir Myka|False|False
+9|5|More Than Hope|False|False

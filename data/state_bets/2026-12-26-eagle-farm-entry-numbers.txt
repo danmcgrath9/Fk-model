@@ -1,0 +1,133 @@
+1|3|Our Magnus|False|False
+1|14|Treasurer|False|False
+1|13|Fighting Idol|False|False
+1|1|Addriel|False|False
+1|7|Counter|False|False
+1|5|Rhuvaal|False|False
+1|16|Rubydoo|False|False
+1|6|Super Quick|False|False
+1|2|Moonan Quartz|False|False
+1|9|Superalloy|False|False
+1|15|Standlee|False|False
+1|4|Astern Effort|False|False
+1|12|Hello Dolly Diva|False|False
+1|10|American Conquest|False|False
+1|8|Norty Forty|False|False
+1|11|Duomo|False|False
+2|7|Kick On Command|False|False
+2|13|Mr Fabulous|False|False
+2|1|Tapildoodledo|False|False
+2|5|El Jasor|False|False
+2|9|Half Listening|False|False
+2|3|Prochester|False|False
+2|12|Makamae|False|False
+2|8|Taravia|False|False
+2|2|Hot Majesty|False|False
+2|11|Castello Grande|False|False
+2|4|Power Reece|False|False
+2|10|Peccavi|False|False
+2|14|Hopeful Cause|False|False
+2|6|Hard Evidence|False|False
+3|4|Sydney Bowler|False|False
+3|8|Ready To Ignite|False|False
+3|3|Ramp It Up|False|False
+3|1|Another Cashie|False|False
+3|10|Cryptic Beauty|False|False
+3|9|Stiktodascrypt|False|False
+3|14|Smexy|False|False
+3|2|Enforceable|False|False
+3|6|Call Da Vinci|False|False
+3|11|Shadwell Lane|False|False
+3|5|Zalique|False|False
+3|7|Hillier|False|False
+3|15|Zia Maria|False|False
+3|13|Hellenic Belle|False|False
+3|12|The Grey One|False|False
+4|2|Maximum Output|False|False
+4|5|Emperor|False|False
+4|4|Demon Award|False|False
+4|6|Cho Oyu|False|False
+4|10|Laydownlily|False|False
+4|3|Mean Approach|False|False
+4|1|Gin A Tonic|False|False
+4|8|Surprise Honey|False|False
+4|11|Miss Kim Kar|False|False
+4|7|Zoubaby|False|False
+4|9|Esha|False|False
+5|13|Fortune|True|False
+5|9|Shiny New Deel|False|False
+5|7|Fiorsum Fred|False|False
+5|5|Jenni Moreese|False|False
+5|8|Out Of Luck|False|False
+5|3|Prince Levi|False|False
+5|2|Sacrify|False|False
+5|4|Liberty Park|False|False
+5|10|Stranglehold|False|False
+5|1|Sun Worshipper|False|False
+5|6|Barrelling|False|False
+5|12|Alabama Charm|False|False
+5|11|Highgrove Rose|False|False
+6|1|War Eternal|False|False
+6|2|Kronenbourg|False|False
+6|3|Rising Pacific|False|False
+6|4|Encoder|False|False
+6|7|Lord Of Biscay|False|False
+6|6|Express Payment|False|False
+6|8|Becamo|False|False
+6|9|Diamond Epic|False|False
+6|5|Depth Of Character|False|False
+7|12|No Saga|False|False
+7|11|Spicy Angel|False|False
+7|10|Infallible|False|False
+7|6|Ole Gator|False|False
+7|5|Chayse 'n' Mishani|False|False
+7|3|Power Witness|False|False
+7|7|Autocracy|False|False
+7|1|River Of Rome|False|False
+7|8|Musandam|False|False
+7|2|Swim Up Bar|False|False
+7|4|Stefido|False|False
+7|9|Exo Velocity|False|False
+8|4|Far Too Easy|False|False
+8|10|King Kapa|False|False
+8|9|Hatchet|False|False
+8|5|Pereille|False|False
+8|14|Ser Joh|False|False
+8|11|Battlefield|False|False
+8|18|Fire Star|True|False
+8|7|Taltarni Fields|False|False
+8|13|Barber|False|False
+8|6|Sunshineinmypocket|False|False
+8|12|About To Explode|False|False
+8|8|Cosmic Fire|False|False
+8|1|Let'sfacethemusic|False|False
+8|16|Imperial Force|False|False
+8|15|Street Chase|False|False
+8|2|Earn To Burn|False|False
+8|3|Torque To Be Sure|False|False
+8|17|Vintage Vibes|False|False
+9|5|Bold Envoy|False|False
+9|4|My Utopia|False|False
+9|1|Rolling Home|False|False
+9|12|Tessa|False|False
+9|10|Tisani James|False|False
+9|9|Mystical|False|False
+9|11|Pilgarlic|False|False
+9|6|Say You Will|False|False
+9|2|Elevating|False|False
+9|7|Ted Lasso|False|False
+9|3|Apex Predator|False|False
+9|8|Raging Raider|False|False
+10|8|Eye Of The Eagle|False|False
+10|4|Bat Out Of Hell|False|False
+10|12|Smart As Smart|False|False
+10|2|Ser Joh|False|False
+10|6|Money Team|False|False
+10|11|Rubology|False|False
+10|3|Nails Murphy|False|False
+10|7|Just Flying|False|False
+10|1|Thunderlips|False|False
+10|9|I'm Heroic|False|False
+10|10|Moonan Quartz|False|False
+10|13|Tessatori|False|False
+10|5|Barrelling|False|False
