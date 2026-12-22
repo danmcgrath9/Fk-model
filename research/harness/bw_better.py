@@ -50,11 +50,12 @@ def by_race(tr, X, rounds, va=None, seed=0, y="won"):
     return lgb.train(P, lgb.Dataset(a[X], a[y]), num_boost_round=rounds, **kw)
 
 
-def build(bw_dir, label, clock):
-    """Every starter with all inputs. Returns (rows, index of usable races, base inputs, market inputs, time inputs)."""
+def build(bw_dir, label, clock, closing=None):
+    """Every starter with all inputs. Returns (rows, index of usable races, base inputs, market inputs, time inputs).
+    closing: a function giving each PAST race's closing chances for the market rating (Test 24: BSP), instead of TAB's last price."""
     bw = load_betwatch(bw_dir).drop_duplicates(["bw_race", "number"], keep="last")
     base = frame(bw, date(2100, 1, 1)).reset_index(drop=True); td = os.environ.get("TAS_DIR", "tas-data")
-    P = prepare(base, margins(td, base)); o = ratings(P, **TUNED); pm = last_chance(base)
+    P = prepare(base, margins(td, base)); o = ratings(P, **TUNED); pm = last_chance(base) if closing is None else closing(base)
     raw = pd.concat([load_dir(os.environ.get("RQ_DIR", "rq-cache")), load_tas(td), load_vic(td, bw)], ignore_index=True)
     d = add_vs(attach(base, run_features(raw))); assert len(d) == len(base)
     d["covered"] = d.rq_track & d.groupby("race").sec_runs.transform(lambda s: s.notna().any())
