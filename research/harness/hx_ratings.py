@@ -16,6 +16,20 @@ BASE = dict(kh=.55, kh2=.16, tau=4.0, kd=.035, kt=.03, kb=.02, kz=.002, gap=6.0)
 OUT = ["rt_score", "rt_horse", "rt_driver", "rt_trainer", "rt_draw", "rt_runs"]
 
 
+TUNED = dict(kh=.1375, kh2=.08, tau=3.6, kd=.035, kt=.054, kb=.005, kz=.0018, gap=2.7)      # chosen on Jan to Jun 2025 (Test 21)
+
+
+def add_inputs(d, o):
+    """The ratings (from ratings()) as inputs for the form model, on rows in the same order. Returns the new column names."""
+    for i, c in enumerate(OUT):
+        d[c] = o[:, i]
+    g = d.groupby("race"); new = list(OUT)
+    for c in ("rt_score", "rt_horse", "rt_driver"):
+        d[f"{c}_vs"] = d[c] - g[c].transform("mean"); d[f"{c}_rank"] = g[c].rank(ascending=False, method="min"); new += [f"{c}_vs", f"{c}_rank"]
+    d["rt_field"] = g.rt_horse.transform("mean"); d["rt_top_gap"] = d.rt_score - g.rt_score.transform("max")
+    return new + ["rt_field", "rt_top_gap"]
+
+
 def codes(s):
     c, _ = pd.factorize(s); return c            # -1 = missing
 

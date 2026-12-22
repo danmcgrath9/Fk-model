@@ -784,3 +784,28 @@ picks gives scratched runners TAB's own share, since our rows hold no form for t
 "already cut" when found, or that appeared hours after the open: bw_live.py and bw_fast.py compare today's remaining runners with
 prices set while the scratched horse was still in. Fixed the same day (bw_live.at_open): a pick must have had its 10% edge
 with every runner TAB had priced still in the race.
+
+**Test 21, one rating per horse** (hx_ratings.py, bw_ratings.py, run 50950543537). Founder: do what Dave Pfundt does with Form King. His
+is a hand-checked time rating per run, priced and then calibrated. Three states here have no times, so ours is built from form
+lines: a rating moves by how a horse finished against each rival compared with what the ratings expected, with driver, trainer,
+draw and handicap parts. 60,442 races rated; metres beaten used in 16,394. Settings from 33 tries on Jan to Jun 2025, weights on
+Jul to Dec 2025, 2026 scored once.
+
+| 2026 log loss (13,401 races) | all | VIC | NSW | QLD | WA | SA | TAS |
+|---|---|---|---|---|---|---|---|
+| ratings alone | 1.9579 | 1.8878 | 2.0348 | 1.9356 | 2.0281 | 1.8053 | 1.9429 |
+| form model (Test 17) | 1.9158 | 1.7899 | 2.0387 | 1.8330 | 2.0500 | 1.8113 | 1.8572 |
+| **form + ratings** | **1.8848** | 1.7685 | 2.0066 | 1.8071 | 2.0016 | 1.7758 | 1.8251 |
+| TAB first | 1.7076 | 1.6703 | 1.7793 | 1.6507 | 1.7387 | 1.5793 | 1.7552 |
+| with TAB, before | 1.6859 | 1.6430 | 1.7688 | 1.6107 | 1.7194 | 1.5688 | 1.7351 |
+| **with TAB + ratings** | **1.6821** | 1.6377 | 1.7661 | 1.6070 | 1.7156 | 1.5694 | 1.7265 |
+
+Better in both halves and every state (SA level once TAB is in). Our own prices still trail TAB's first by 0.177, was 0.208. The
+prices are honest: horses given 20 to 30% won 24.4%, 40 to 50% won 44.6%.
+
+Bets as they could have been made at the open, after deductions: 5% edge 879 bets, +9.6% (+/-12%), first half +15.8%, second +3.3%;
+10% edge (the live rule) 313 bets, -8.3% (+/-19%). A bigger edge doing worse means the size of our edge is not yet to be trusted, and
+5% was not the rule set beforehand, so it is something to follow on paper, not a result. Backing our own prices with no TAB in them
+loses 37%.
+
+bw_prices.py prices the day's card three ways (rating, rating + form, with TAB); sealed, nothing sent.

@@ -19,7 +19,7 @@ from bw_vic import usable, stage2, STATES
 import bw_scr
 from tas_join import load_tas
 from vic_join import load_vic
-from hx_ratings import prepare, ratings, price, OUT, BASE
+from hx_ratings import prepare, ratings, price, add_inputs, BASE
 
 F = FEATS + SECT_ALL
 
@@ -64,12 +64,7 @@ def main(_bf, bw_dir, label):
                     cur, score = c, s
     print(f"settings after {tried} tries on Jan to Jun 2025: " + ", ".join(f"{k} {v:.3g}" for k, v in cur.items()) + f"; log loss {score[0]:.4f} [{(time.time() - t0) / 60:.1f} min]", flush=True)
     o = ratings(P, **cur)
-    for i, c in enumerate(OUT):
-        d[c] = o[:, i]
-    g = d.groupby("race"); new = list(OUT)
-    for c in ("rt_score", "rt_horse", "rt_driver"):
-        d[f"{c}_vs"] = d[c] - g[c].transform("mean"); d[f"{c}_rank"] = g[c].rank(ascending=False, method="min"); new += [f"{c}_vs", f"{c}_rank"]
-    d["rt_field"] = g.rt_horse.transform("mean"); d["rt_top_gap"] = d.rt_score - g.rt_score.transform("max"); new += ["rt_field", "rt_top_gap"]
+    new = add_inputs(d, o)
     u = d.loc[ok]
     tr, va, te = u[u.date < TRAIN_END], u[(u.date >= TRAIN_END) & (u.date < VALID_END)], u[u.date >= TEST_START]
     lam, sk = min(((l, s) for l in np.arange(.6, 3.01, .1) for s in np.arange(-.3, .61, .1)), key=lambda x: ll(price(va.rt_score, va.race, *x), va))
