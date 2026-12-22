@@ -10,6 +10,12 @@ The first round, chosen before any result was seen:
   net_runs    net_race with each dog's last ten runs read in order by an attention layer, in place of our averages alone
   net_pre     net_runs, its run reader and runner layers first taught on every race since 2020 without TAB's price
 
+What a live card can read (22 Dec 2026). Betfair publishes a month's BSP early the next month, so on a race morning a dog's
+latest runs have only their starting price. The walks above read every earlier run at BSP. Two versions that do not:
+
+  <name>_sp   a dog's earlier runs, and the market rating, at their starting price always
+  <name>_pub  at BSP once Betfair would have published that run's month (the 8th of the next), the starting price before
+
 The second round (22 Dec, after the first: net_pre alone forecast as well as the open model from scratch, and half of
 each closed 41.9% of TAB's distance to BSP against 39.5%):
 
@@ -25,6 +31,7 @@ from __future__ import annotations
 import os
 import sys
 import time
+from contextlib import contextmanager
 
 import numpy as np
 import pandas as pd
@@ -53,16 +60,57 @@ ABOUT = {
 SIZE = {"width": 96, "seq_width": 32}              # the network's layers, set by net()
 
 
+MARKET_AS = "bsp"                                  # how an earlier run's market is read: bsp, sp or pub (see the top)
+PUBLISHED_ON = 8                                   # the day of the next month a month's BSP counts as published
+
+
+def plain(name: str) -> tuple:
+    """(the method's own name, how it reads an earlier run's market)."""
+    for end in ("_sp", "_pub"):
+        if name.endswith(end):
+            return name[:-len(end)], end[1:]
+    return name, "bsp"
+
+
 def about(name: str) -> str:
-    return ABOUT[name]
+    base, how = plain(name)
+    return ABOUT[base] + {"bsp": "", "sp": ", earlier runs at their starting price",
+                          "pub": ", earlier runs at BSP only once Betfair had published it"}[how]
+
+
+def published(run_day: np.ndarray, race_day: np.ndarray) -> np.ndarray:
+    """Was a run's BSP out by the race's day? Days since 1970 (or dates), any shapes that broadcast."""
+    a, b = (np.asarray(x).astype("datetime64[D]") for x in (run_day, race_day))
+    gap = b.astype("datetime64[M]").astype(int) - a.astype("datetime64[M]").astype(int)
+    dom = (b - b.astype("datetime64[M]").astype("datetime64[D]")).astype(int) + 1
+    return (gap >= 2) | ((gap == 1) & (dom >= PUBLISHED_ON))
+
+
+@contextmanager
+def market_as(how: str):
+    """MARKET_AS set for one fit or one card."""
+    global MARKET_AS
+    old, MARKET_AS = MARKET_AS, how
+    try:
+        yield
+    finally:
+        MARKET_AS = old
 
 
 def needs_runs(name: str) -> bool:
-    return name in ("net_runs", "net_pre", "net_big", "net_huge", "net_won", "net_free", "hx_ours", "hx_open", "gbm_rate",
+    return plain(name)[0] in ("net_runs", "net_pre", "net_big", "net_huge", "net_won", "net_free", "hx_ours", "hx_open", "gbm_rate",
                     "net_rate")
 
 
 def method(name: str):
+    base, how = plain(name)
+    if how != "bsp":
+        fn = method(base)
+
+        def as_known(*a):
+            with market_as(how):
+                return fn(*a)
+        return as_known
     if name in ("hx_ours", "hx_open", "gbm_rate", "net_rate"):
         import open_brief_harness as HX
         return {"hx_ours": lambda *a: HX.hx(*a, tab=False), "hx_open": lambda *a: HX.hx(*a, tab=True),
@@ -70,12 +118,13 @@ def method(name: str):
     return {"gbm_same": lambda *a: gbm(*a, bags=1), "gbm_bag": lambda *a: gbm(*a, bags=4),
             "net_race": lambda *a: net(*a), "net_runs": lambda *a: net(*a, seq=True),
             "net_pre": lambda *a: net(*a, seq=True, pre=True),
-            "net_big": lambda *a: net(*a, seq=True, pre=True, fits=6, width=160, seq_width=48, last=12, taught=12),
+            "net_big": lambda *a: net(*a, seq=True, **NET_BIG),
             "net_huge": lambda *a: net(*a, seq=True, pre=True, fits=6, width=256, seq_width=80, last=16, taught=18),
             "net_won": lambda *a: net(*a, seq=True, pre=True, won=0.2),
             "net_free": lambda *a: net(*a, seq=True, pre=True, without=OURS)}[name]
 
 
+NET_BIG = dict(pre=True, fits=6, width=160, seq_width=48, last=12, taught=12)
 OURS = ("x_lp_ours", "x_gap")                      # our own model's forecast among the inputs
 
 
@@ -91,45 +140,58 @@ def split_val(t: pd.DataFrame, month) -> tuple:
 
 # ---- the open model's own fit ---------------------------------------------------------------------------------------
 
-def gbm(train, price, view, month, bags=1):
+def gbm_fit(train, view, month, bags=1, levels=None) -> dict:
     """Round 41's race softmax from TAB's book, as round 70 runs it (learning rate 0.04, up to 4,000 rounds chosen on the
-    three months before by the winners' log loss)."""
+    three months before by the winners' log loss). Its parts: the inputs, each category's values and the boosters."""
     import topaz_round41 as R41
     import topaz_round70 as R70
-    cols = view.inputs + view.cats
-
-    def X(t):
-        x = t[cols].rename(columns=lambda c: c[2:]).copy()
-        for c in view.cats:
-            x[c[2:]] = pd.Categorical(x[c[2:]], categories=cats[c])
-        return x
-    cats = {c: sorted(set(train[c]) | set(price[c])) for c in view.cats}
+    parts = dict(cols=view.inputs + view.cats, cats=list(view.cats), bst=[],
+                 levels=levels or {c: sorted(set(train[c])) for c in view.cats})
     old = R41.MAX_ROUNDS, R41.PARAMS
     R41.MAX_ROUNDS, R41.PARAMS = R70.WALK_ROUNDS, dict(R41.PARAMS, learning_rate=R70.LEARNING_RATE)
     try:
         use = train.full.values.astype(bool)
         a, v = split_val(train, month)
         a = a & use
-        xt, q, o, race = X(train), train.q.values.astype(float), off(train), train.race_id.values
+        xt, q, o, race = gbm_inputs(parts, train), train.q.values.astype(float), off(train), train.race_id.values
         k, _, _ = R41.choose_rounds((xt[a], q[a], o[a], race[a]),
                                     (xt[v], train.won.values[v].astype(float), o[v], race[v]))
-        xp, op, rp = X(price), off(price), price.race_id.values
-        s = np.zeros(len(price))
         for i in range(bags):
             if bags > 1:
                 R41.PARAMS = dict(R41.PARAMS, seed=1 + i, feature_fraction=0.35, bagging_fraction=0.7)
-            bst = R41.fit(xt[use], q[use], o[use], race[use], k)
-            s += (bst.predict(xp, raw_score=True) if bst is not None else 0.0) / bags
-        return np.exp(np.clip(s + op, -30, 30))
+            parts["bst"].append(R41.fit(xt[use], q[use], o[use], race[use], k))
+        parts["rounds"] = int(k)
+        return parts
     finally:
         R41.MAX_ROUNDS, R41.PARAMS = old
+
+
+def gbm_inputs(parts: dict, t: pd.DataFrame) -> pd.DataFrame:
+    x = t[parts["cols"]].rename(columns=lambda c: c[2:]).copy()
+    for c in parts["cats"]:
+        x[c[2:]] = pd.Categorical(x[c[2:]], categories=parts["levels"][c])
+    return x
+
+
+def gbm_score(parts: dict, t: pd.DataFrame) -> np.ndarray:
+    x, s = gbm_inputs(parts, t), np.zeros(len(t))
+    for bst in parts["bst"]:
+        s += (bst.predict(x, raw_score=True) if bst is not None else 0.0) / len(parts["bst"])
+    return np.exp(np.clip(s + off(t), -30, 30))
+
+
+def gbm(train, price, view, month, bags=1):
+    """The open model's own fit, walked: gbm_fit on the races before the month, gbm_score on the month's."""
+    levels = {c: sorted(set(train[c]) | set(price[c])) for c in view.cats}
+    return gbm_score(gbm_fit(train, view, month, bags, levels), price)
 
 
 # ---- a dog's last runs, in order ------------------------------------------------------------------------------------
 
 def run_tokens(runs: pd.DataFrame) -> tuple:
-    """Every run as a row of numbers a network can read, sorted by dog and day: (tokens, dog codes, days, names).
-    Times are set against the track and distance's own median of the runs on EARLIER days."""
+    """Every run as a row of numbers a network can read, sorted by dog and day: (tokens, dog codes, days, names, dogs,
+    tracks). Times are set against the track and distance's own median of the runs on EARLIER days. MARKET_AS says what
+    the "mkt" token holds; sequences() reads "pub" run by run against the race's day."""
     r = runs.sort_values(["date", "race_id"], kind="mergesort").reset_index(drop=True)
     g = [r.track, r.distance if "distance" in r else pd.Series(0, index=r.index)]
 
@@ -144,7 +206,7 @@ def run_tokens(runs: pd.DataFrame) -> tuple:
         "place": (r.h_finish - 1) / (f - 1).clip(lower=1), "won": r.h_won, "no_result": r.h_finish.isna().astype(float),
         "margin": np.log1p(r.h_margin.clip(0, 30)), "time": (r.h_time - par("h_time")).clip(-3, 3),
         "split": (r.h_split - par("h_split")).clip(-1, 1), "sp": np.log(r.h_p_sp.clip(1e-3)),
-        "mkt": np.log(r.h_p_mkt.clip(1e-3)) if "h_p_mkt" in r else np.nan,
+        "mkt": np.log(r["h_p_sp" if MARKET_AS == "sp" else "h_p_mkt"].clip(1e-3)) if "h_p_mkt" in r else np.nan,
         "early": r.get("h__early", np.nan), "late": r.get("h__late", np.nan),
         "box": (r.get("box", np.nan) - 4.5) / 3, "distance": (r.get("distance", np.nan) - 450) / 150, "field": (f - 7) / 2,
     }
@@ -159,7 +221,8 @@ def run_tokens(runs: pd.DataFrame) -> tuple:
 def sequences(t: pd.DataFrame, bank: tuple, last: int = LAST) -> np.ndarray:
     """(rows, LAST, tokens + 3) for each runner's last runs on EARLIER days, newest first; blank slots are all nan.
     The three added: years since the run, the same track or not, and a mark that the slot holds a run."""
-    T, codes, day, _, dogs, tracks = bank
+    T, codes, day, names, dogs, tracks = bank
+    mkt, sp = names.index("mkt"), names.index("sp")
     first = {d: i for i, d in reversed(list(enumerate(dogs)))}
     at = np.array([first.get(d, -1) for d in t.dog.values.astype(str)])
     td = t.date.values.astype("datetime64[D]").astype("int64")
@@ -175,6 +238,8 @@ def sequences(t: pd.DataFrame, bank: tuple, last: int = LAST) -> np.ndarray:
         if not (day[ii] < td[ok]).all():
             raise RuntimeError("a run on or after the day it is read for")
         out[ok, j, :-3] = T[ii]
+        if MARKET_AS == "pub":
+            out[ok, j, mkt] = np.where(published(day[ii], td[ok]), T[ii, mkt], T[ii, sp])
         out[ok, j, -3] = (td[ok] - day[ii]) / 365.25
         out[ok, j, -2] = (tracks[ii] == t.track_now.values[ok]).astype("float32")
         out[ok, j, -1] = 1.0
@@ -348,59 +413,100 @@ def predict_net(p, data, with_offset=True, batch=512) -> np.ndarray:
     return out
 
 
-def net(train, price, view, month, seq=False, pre=False, fits=6, epochs=40, width=96, seq_width=32, last=LAST, taught=8,
-        won=0.0, without=()):
-    """The neural network: passes chosen on the three months before, then refitted on every race before the month.
-    won: the share of the label that is the winner rather than BSP's chances. without: inputs left out."""
+def predict_np(p, data, with_offset=True) -> np.ndarray:
+    """predict_net without jax, for a live morning: the same sums in numpy (tests hold the two together)."""
+    x, cat, seq, idx, mask, offs, _ = data
+
+    def d(layer, h):
+        return h @ np.asarray(layer["w"]) + np.asarray(layer["b"])
+
+    def gelu(h):                                    # jax.nn.gelu's own (tanh) form
+        return 0.5 * h * (1 + np.tanh(np.sqrt(2 / np.pi) * (h + 0.044715 * h ** 3)))
+
+    def softmax(a, axis):
+        e = np.exp(a - a.max(axis=axis, keepdims=True))
+        return e / e.sum(axis=axis, keepdims=True)
+    parts = [x] + [np.asarray(e)[cat[:, i]] for i, e in enumerate(p["emb"])]
+    if seq is not None:
+        there = seq[..., -1] > 0
+        h = gelu(d(p["tok1"], seq))
+        h = gelu(d(p["tok2"], h)) + h
+        w = softmax(np.where(there[..., None], d(p["att"], h), -1e9), -2) * there.any(-1)[..., None, None]
+        parts.append(np.einsum("nlh,nlw->nhw", w, h).reshape(len(x), -1))
+    h = gelu(d(p["in"], np.concatenate(parts, -1)))
+    h = (h + gelu(d(p["mid"], h)))[idx]              # races, dogs, width
+    q, k, v = d(p["q"], h), d(p["k"], h), d(p["v"], h)
+    a = softmax(np.where(mask[:, None, :], np.einsum("rih,rjh->rij", q, k) / np.sqrt(q.shape[-1]), -1e9), -1)
+    h = h + gelu(d(p["ff"], np.concatenate([h, a @ v], -1)))
+    s = d(p["out"], h)[..., 0]
+    if with_offset:
+        s = s + offs[idx] * mask * (1 + np.asarray(p["scale"])[0])
+    out = np.zeros(len(x))
+    out[idx[mask]] = s[mask]
+    return out
+
+
+def net_data(parts: dict, t: pd.DataFrame, S) -> tuple:
+    """The rows as the network reads them: (inputs, categories, last runs, races, mask, TAB's book in logs)."""
+    race = t.race_id.values
+    x = parts["scale"](t[parts["inputs"]].values.astype("float32"), race)
+    cat = np.zeros((len(t), len(parts["cats"])), "int32")
+    for j, (c, m) in enumerate(zip(parts["cats"], parts["names"])):
+        cat[:, j] = t[c].map(m).fillna(0).astype(int)              # 0: never seen before the month
+    if S is not None:
+        S = np.where(np.isnan(S), 0, S).astype("float32")
+    return (x, cat, S, *pack(race), np.maximum(off(t), -12).astype("float32"))
+
+
+def net_fit(train, view, month, bank=None, S=None, pre=False, fits=6, epochs=40, width=96, seq_width=32, last=LAST, taught=8,
+            won=0.0, without=()) -> dict:
+    """The neural network's parts: passes chosen on the three months before, then refitted on every race before the month.
+    bank: run_tokens of the runs; S: the training rows' last runs. won: the share of the label that is the winner rather
+    than BSP's chances. without: inputs left out."""
     t0 = time.monotonic()
     SIZE.update(width=width, seq_width=seq_width)
     inputs = [c for c in view.inputs if c not in without]
-    both = pd.concat([train, price], ignore_index=True)
-    n = len(train)
-    race = both.race_id.values
-    X = both[inputs].values.astype("float32")
-    sc = Scale(X[:n])
-    x = sc(X, race)
-    del X
-    cat, names = np.zeros((len(both), len(view.cats)), "int32"), []
-    CATN.clear()
-    for j, c in enumerate(view.cats):
-        names.append({v: i + 1 for i, v in enumerate(sorted(train[c].unique()))})
-        cat[:, j] = both[c].map(names[j]).fillna(0).astype(int)   # 0: never seen before the month
-        CATN.append(len(names[j]) + 1)
-    S, bank = None, None
-    if seq:
-        bank = run_tokens(view.all_runs)
-        S = sequences(both.assign(track_now=both["x_track"].values), bank, last)
-        S = np.where(np.isnan(S), 0, S).astype("float32")
-    idx, mask = pack(race)
-    rfirst = idx[:, 0]
-    offs = np.maximum(off(both), -12).astype("float32")
-    q = np.nan_to_num(both.q.values.astype("float32"))
-    w = np.nan_to_num(both.won.values.astype("float32"))              # blank on the races priced, never read there
-    y = (1 - won) * q + won * w if won else q                         # rounds are chosen on BSP's chances either way
-    full = both.full.fillna(False).astype(bool).values
+    names = [{v: i + 1 for i, v in enumerate(sorted(train[c].unique()))} for c in view.cats]
+    CATN[:] = [len(m) + 1 for m in names]
+    parts = dict(inputs=inputs, cats=list(view.cats), names=names, last=last, params=[],
+                 scale=Scale(train[inputs].values.astype("float32")))
+    x, cat, S, idx, mask, offs = net_data(parts, train, S)
+    q = np.nan_to_num(train.q.values.astype("float32"))
+    y = (1 - won) * q + won * np.nan_to_num(train.won.values.astype("float32")) if won else q
+    full = train.full.fillna(False).astype(bool).values
 
-    def data(rr):
-        return x, cat, S, idx[rr], mask[rr], offs, y
-    tr = np.flatnonzero((rfirst < n) & full[rfirst])
-    vs = (month - VAL_MONTHS).start_time.to_datetime64()
-    late = both.date.values[rfirst[tr]] >= vs
-    pr = np.flatnonzero(rfirst >= n)
-    out = np.zeros(len(both))
-    start = pretrained(view, month, sc, names, bank, inputs, taught, last) if pre else None
+    def data(rr, label=y):                          # rounds are chosen on BSP's chances either way
+        return x, cat, S, idx[rr], mask[rr], offs, label
+    rfirst = idx[:, 0]
+    tr = np.flatnonzero(full[rfirst])
+    late = train.date.values[rfirst[tr]] >= (month - VAL_MONTHS).start_time.to_datetime64()
+    start = pretrained(view, month, parts["scale"], names, bank, inputs, taught, last) if pre else None
     e, tail = None, []
     for i in range(fits):
         if i < 2:                                  # the passes chosen twice and averaged: one choice is noisy
-            _, best, v = fit_net(data(tr[~late]), epochs, i, start=start, val=(*data(tr[late])[:6], q))
+            _, best, _ = fit_net(data(tr[~late]), epochs, i, start=start, val=data(tr[late], q))
             tail.append(best)
             e = max(1, int(round(np.mean(tail) * 1.1)))        # a little longer on a little more data
         p, _, _ = fit_net(data(tr), e, 100 + i, start=start)
-        out += predict_net(p, data(pr)) / fits
-    print(f"  {month}: {x.shape[1]} inputs" + (f", {S.shape[1]} runs of {S.shape[2]}" if seq else "")
+        parts["params"].append(p)
+    print(f"  {month}: {x.shape[1]} inputs" + (f", {S.shape[1]} runs of {S.shape[2]}" if S is not None else "")
           + f", {e} passes, {(time.monotonic() - t0) / 60:.1f} minutes", flush=True)
-    s = out[n:]
-    return np.exp(s - pd.Series(s).groupby(price.race_id.values).transform("max").values).clip(1e-9)
+    return parts
+
+
+def net_score(parts: dict, t: pd.DataFrame, S=None, predict=None) -> np.ndarray:
+    d = (*net_data(parts, t, S), None)
+    s = np.zeros(len(t))
+    for p in parts["params"]:
+        s += (predict or predict_net)(p, d) / len(parts["params"])
+    return np.exp(s - pd.Series(s).groupby(t.race_id.values).transform("max").values).clip(1e-9)
+
+
+def net(train, price, view, month, seq=False, last=LAST, **kw):
+    """The neural network, walked: net_fit on the races before the month, net_score on the month's."""
+    bank = run_tokens(view.all_runs) if seq else None
+    S, Sp = (sequences(t.assign(track_now=t["x_track"].values), bank, last) if seq else None for t in (train, price))
+    return net_score(net_fit(train, view, month, bank, S, last=last, **kw), price, Sp)
 
 
 def pretrained(view, month, sc: Scale, names: list, bank: tuple | None, inputs: list, passes=8, last=LAST,

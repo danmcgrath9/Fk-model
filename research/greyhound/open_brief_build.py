@@ -67,11 +67,28 @@ def split_save(name: str, df: pd.DataFrame) -> None:
               f"{(d / f'{name}.pkl.gz').stat().st_size / 1e6:.0f}MB")
 
 
+def race_table(d, t0: float) -> tuple:
+    """The races at TAB's first price as a try reads them: (the table, its number inputs, its categories, what round 70's
+    walk takes: (R with its offset, the inputs, BSP corrected, the races with one))."""
+    import topaz_round67 as R67
+    import topaz_round79 as R79
+    x, R, XR, q, use, off_tab, tab, inputs = R67.build(d, t0)
+    keep, drop = R79.live_inputs(inputs)
+    keep = [c for c in dict.fromkeys(keep) if c not in SKIP and c != "s_later"]
+    print(f"Runners that ran at TAB's first price: {len(R):,} in {R.race_id.nunique():,} races, inputs {len(keep)} "
+          f"({len(drop)} left out as BSP-based). {(time.monotonic() - t0) / 60:.0f} minutes in.\n")
+    cats = [c for c in CATS if c in keep]
+    nums = [c for c in keep if c not in cats]
+    t = pd.concat([R[META].reset_index(drop=True).assign(dog=R.dog.astype(str).values),
+                   pd.DataFrame({"q": q, "full": np.asarray(use, bool), "tab": tab}),
+                   f32(XR, nums).reset_index(drop=True).add_prefix("x_"),
+                   XR[cats].astype(str).reset_index(drop=True).add_prefix("x_")], axis=1)
+    return t, nums, cats, (R.assign(off=off_tab), XR[keep], q, use)
+
+
 def main(d, label):
     import topaz_round50 as R50
-    import topaz_round67 as R67
     import topaz_round70 as R70
-    import topaz_round79 as R79
     import topaz_round91 as R91
 
     os.environ.pop("WALK_LEAD_MODEL", None)
@@ -96,24 +113,13 @@ def main(d, label):
     os.environ["WALK_CACHE_USE"] = os.environ["WALK_ISO_USE"] = name
 
     print("## 2. The field at TAB's first price\n")
-    x, R, XR, q, use, off_tab, tab, inputs = R67.build(d, t0)
-    keep, drop = R79.live_inputs(inputs)
-    keep = [c for c in dict.fromkeys(keep) if c not in SKIP and c != "s_later"]
-    print(f"Runners that ran at TAB's first price: {len(R):,} in {R.race_id.nunique():,} races, inputs {len(keep)} "
-          f"({len(drop)} left out as BSP-based). {(time.monotonic() - t0) / 60:.0f} minutes in.\n")
-
+    t, nums, cats, fitted = race_table(d, t0)
     print("## 3. The open model, walked (every two months)\n")
-    p, log, share = R70.walk_faster(R.assign(off=off_tab), XR[keep], q, use)
+    p, log, share = R70.walk_faster(*fitted)
     print("; ".join(log[:-2]) + f"; and {min(2, len(log))} later refits\n")      # the last refits price the vault
-
-    cats = [c for c in CATS if c in keep]
-    nums = [c for c in keep if c not in cats]
     names, where, _ = R91.pull_states(d)                    # one state: its name; several: each race's own
-    state = R.race_id.map(where).fillna("?").values if len(names) > 1 else (names or ["VIC"])[0]
-    t = pd.concat([R[META].reset_index(drop=True).assign(dog=R.dog.astype(str).values, state=state),
-                   pd.DataFrame({"q": q, "full": np.asarray(use, bool), "tab": tab, "p_open": p}),
-                   f32(XR, nums).reset_index(drop=True).add_prefix("x_"),
-                   XR[cats].astype(str).reset_index(drop=True).add_prefix("x_")], axis=1)
+    t["state"] = t.race_id.map(where).fillna("?").values if len(names) > 1 else (names or ["VIC"])[0]
+    t["p_open"] = p
     print("## 4. Saved\n")
     split_save("races", t)
     meta = {"inputs": ["x_" + c for c in nums], "cats": ["x_" + c for c in cats], "holdout": OB.HOLDOUT,

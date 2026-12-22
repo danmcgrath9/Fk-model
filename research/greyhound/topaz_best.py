@@ -103,12 +103,12 @@ def kelly(p: np.ndarray, price: np.ndarray) -> np.ndarray:
     return np.where(np.isfinite(f), np.clip(f, 0, CAP), 0.0)
 
 
-def bets(p: np.ndarray, price: np.ndarray) -> np.ndarray:
+def bets(p: np.ndarray, price: np.ndarray, margin: float = MARGIN) -> np.ndarray:
     """The 2-point margin at TAB's price: our chance at least 2 points over the price's (1 / price), our fair price under
-    $15, and a stake above zero."""
+    $15, and a stake above zero. margin: another model's own."""
     p, price = np.asarray(p, float), np.asarray(price, float)
     with np.errstate(divide="ignore", invalid="ignore"):
-        ok = np.isfinite(p) & (p > 0) & (price > 1) & (p - 1 / price >= MARGIN - 1e-12) & (1 / p < FAIR_UNDER)
+        ok = np.isfinite(p) & (p > 0) & (price > 1) & (p - 1 / price >= margin - 1e-12) & (1 / p < FAIR_UNDER)
     return ok & (kelly(p, price) > 0)
 
 
