@@ -809,3 +809,21 @@ Bets as they could have been made at the open, after deductions: 5% edge 879 bet
 loses 37%.
 
 bw_prices.py prices the day's card three ways (rating, rating + form, with TAB); sealed, nothing sent.
+
+**Test 22, better prices** (bw_better.py, run 50954538115). Four additions to Test 21's form + ratings, chosen on Jul to Dec 2025: past market
+strength (TAB's last prices of a horse's earlier races, rival by rival), time figures against par and the meeting (hx_times.py),
+learning by race (softmax over the field), and training to Dec 2025.
+
+| log loss | Jul to Dec 2025: ours / with TAB | 2026: ours / with TAB | 2026 bets at 5% | 2026 bets at 10% |
+|---|---|---|---|---|
+| form + ratings | 1.9100 / 1.7127 | 1.8859 / 1.6822 | 868, +4.4% (+/-11%) | 315, -12.9% (+/-18%) |
+| + market | 1.8882 / 1.7111 | 1.8599 / 1.6807 | 1,039, +3.5% (+/-15%) | 448, +1.2% (+/-19%) |
+| + times | 1.9081 / 1.7124 | 1.8829 / 1.6818 | 900, +3.4% (+/-11%) | 300, -9.9% (+/-19%) |
+| by race: ratings | 1.8993 / 1.7112 | 1.8787 / 1.6813 | 1,034, +6.2% (+/-11%) | 487, +10.1% (+/-17%) |
+| **by race: ratings + market + times** (best on 2025) | **1.8759 / 1.7088** | 1.8519 / 1.6797 | 1,676, +4.7% (+/-11%) | 798, +9.1% (+/-18%) |
+| **the same, trained to Dec 2025** | | **1.8494 / 1.6793** | 1,645, +3.7% (+/-11%) | 821, +8.3% (+/-17%) |
+| TAB first | 1.7366 | 1.7076 | | |
+
+Every part helps our own price in 2025 and 2026; past market strength most, times least. With TAB in, the gain is small (1.6822 to
+1.6793): much of it TAB already knows. Our own price is now 0.142 behind TAB's first, from 0.208 before Test 21. Bets are at TAB's
+first price with scratchings and deductions counted; every range includes nil, and at TAB's last price all of them lose.
