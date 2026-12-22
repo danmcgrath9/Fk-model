@@ -28,29 +28,30 @@ PAST = ["bwh_last_tab_mr", "bwh_tab_mr_ewm", "bwh_tab_mr_best5", "bwh_tabperf_ew
 SEEDS = 3
 
 
-def by_race(tr, X, rounds, va=None, seed=0):
-    """LightGBM learning the winner of each race (softmax over its runners). va: stop when it no longer improves there."""
+def by_race(tr, X, rounds, va=None, seed=0, y="won"):
+    """LightGBM learning each race as one contest (softmax over its runners): the winner (y="won"), or a whole market's chances
+    (y = a column that adds to 1 over each race; Test 23). va: stop when it no longer improves there."""
     def prep(d):
         d = d.sort_values("race", kind="stable"); r = pd.factorize(d.race)[0]; return d, np.flatnonzero(np.r_[True, r[1:] != r[:-1]]), r
-    a, cut, r = prep(tr); y = a.won.to_numpy(float)
+    a, cut, r = prep(tr); t = a[y].to_numpy(float)
 
     def soft(s, cut, r):
         e = np.exp(s - np.maximum.reduceat(s, cut)[r]); return e / np.add.reduceat(e, cut)[r]
 
     def obj(s, _):
-        p = soft(s, cut, r); return p - y, np.maximum(p * (1 - p), 1e-6)
+        p = soft(s, cut, r); return p - t, np.maximum(p * (1 - p), 1e-6)
     P = dict(objective=obj, learning_rate=.04, num_leaves=47, min_data_in_leaf=200, feature_fraction=.5, bagging_fraction=.8, bagging_freq=1,
              lambda_l2=5.0, verbose=-1, seed=seed, min_sum_hessian_in_leaf=5.0)
     kw = {}
     if va is not None:
-        b, c2, r2 = prep(va); w = b.won.to_numpy() == 1
-        kw = dict(valid_sets=[lgb.Dataset(b[X], b.won, free_raw_data=False)], feval=lambda s, _: ("ll", -np.log(np.clip(soft(s, c2, r2)[w], 1e-9, 1)).mean(), False),
+        b, c2, r2 = prep(va); w = b[y].to_numpy(float); k = len(c2)
+        kw = dict(valid_sets=[lgb.Dataset(b[X], b[y], free_raw_data=False)], feval=lambda s, _: ("ll", -(w * np.log(np.clip(soft(s, c2, r2), 1e-9, 1))).sum() / k, False),
                   callbacks=[lgb.early_stopping(80, verbose=False)])
-    return lgb.train(P, lgb.Dataset(a[X], a.won), num_boost_round=rounds, **kw)
+    return lgb.train(P, lgb.Dataset(a[X], a[y]), num_boost_round=rounds, **kw)
 
 
-def main(_bf, bw_dir, label):
-    t0 = time.time(); clock = lambda: f"[{(time.time() - t0) / 60:.1f} min]"
+def build(bw_dir, label, clock):
+    """Every starter with all inputs. Returns (rows, index of usable races, base inputs, market inputs, time inputs)."""
     bw = load_betwatch(bw_dir).drop_duplicates(["bw_race", "number"], keep="last")
     base = frame(bw, date(2100, 1, 1)).reset_index(drop=True); td = os.environ.get("TAS_DIR", "tas-data")
     P = prepare(base, margins(td, base)); o = ratings(P, **TUNED); pm = last_chance(base)
@@ -58,7 +59,7 @@ def main(_bf, bw_dir, label):
     d = add_vs(attach(base, run_features(raw))); assert len(d) == len(base)
     d["covered"] = d.rq_track & d.groupby("race").sec_runs.transform(lambda s: s.notna().any())
     ok = usable(d).index; meta = d.loc[ok, ["race", "won", "date"]]; a = meta[(meta.date >= "2025-01-01") & (meta.date < TRAIN_END)]
-    print(f"# {label}: Test 22, better prices\n\nrows ready {clock()}", flush=True)
+    print(f"rows ready {clock()}", flush=True)
     best = lambda s: min((ll(price(s[a.index, 0], a.race, l), a), l) for l in (.7, .85, 1.0, 1.2, 1.5))
     cur = dict(MARKET); mk = ratings(P, market=pm, **cur); score = best(mk); tried = 1
     for k in ("kh2", "kh", "kd", "kt", "kb", "kh2"):
@@ -71,6 +72,14 @@ def main(_bf, bw_dir, label):
     for c in ("bwh_tab_mr_ewm", "bwh_tabperf_ewm"):
         d[f"{c}_vs"] = d[c] - g[c].transform("mean"); mkt.append(f"{c}_vs")
     mkt += PAST; tim = add_figures(d, figures(base, times(td, raw, base), o[:, 1], TRAIN_END)); d = d.copy()
+    print(f"inputs: {len(FEATS + SECT_ALL)} form, {len(new)} ratings, {len(mkt)} market, {len(tim)} times {clock()}", flush=True)
+    return d, ok, new, mkt, tim
+
+
+def main(_bf, bw_dir, label):
+    t0 = time.time(); clock = lambda: f"[{(time.time() - t0) / 60:.1f} min]"
+    print(f"# {label}: Test 22, better prices\n")
+    d, ok, new, mkt, tim = build(bw_dir, label, clock)
     B = FEATS + SECT_ALL + new; u = d.loc[ok]
     tr, va, te = u[u.date < TRAIN_END], u[(u.date >= TRAIN_END) & (u.date < VALID_END)], u[u.date >= TEST_START]
     V, T = {}, {}
