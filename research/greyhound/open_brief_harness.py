@@ -158,9 +158,10 @@ def tuned(P: dict, market: bool, start: dict) -> tuple:
     return o, cur, score
 
 
-def rating_inputs(runs: pd.DataFrame) -> tuple:
+def rating_inputs(runs: pd.DataFrame, settings: dict | None = None) -> tuple:
     """(race_id, dog and the ratings as inputs, their names): each rating, its dog's part, the races it stands on, and
-    set against the race: less the mean, less the best, its rank, and the field's mean."""
+    set against the race: less the mean, less the best, its rank, and the field's mean. settings: the tuned settings of
+    an earlier run (KEEP["settings"]), so a nightly card works the ratings out as its train did."""
     import open_brief_methods as OM
     how = OM.MARKET_AS                                 # how an earlier run's market is read (open_brief_methods)
     if KEEP.get("as") == how:
@@ -169,11 +170,16 @@ def rating_inputs(runs: pd.DataFrame) -> tuple:
     if how == "sp":
         P["pm"] = P["ps"]
     out = {"race_id": P["race"], "dog": runs.reset_index(drop=True).dog.astype(str).values[P["row"]]}
-    race = P["race"]
+    race, used = P["race"], {}
     for pre, market, start in (("rt", False, FORM), ("rm", True, MARKET)):
-        o, cur, s = tuned(P, market, start)
-        print(f"  {'market' if market else 'form-line'} rating alone, Jan to Oct 2024: log loss {s:.4f} at "
-              + ", ".join(f"{k} {v:.3g}" for k, v in cur.items() if not (market and k == "gap")), flush=True)
+        if settings:
+            cur = settings[pre]
+            o = ratings(P, market, **cur) if not (market and how == "pub") else None
+        else:
+            o, cur, s = tuned(P, market, start)
+            print(f"  {'market' if market else 'form-line'} rating alone, Jan to Oct 2024: log loss {s:.4f} at "
+                  + ", ".join(f"{k} {v:.3g}" for k, v in cur.items() if not (market and k == "gap")), flush=True)
+        used[pre] = cur
         if market and how == "pub":
             o = ratings_as_published(P, cur)
         for i, c in enumerate(("score", "dog", "draw", "runs")):
@@ -187,7 +193,7 @@ def rating_inputs(runs: pd.DataFrame) -> tuple:
         out[f"x_{pre}_top"] = (v - v.groupby(race).transform("max")).astype("float32").values
         out[f"x_{pre}_field"] = pd.Series(o[:, 1]).groupby(race).transform("mean").astype("float32").values
     t = pd.DataFrame(out)
-    KEEP["table"], KEEP["names"], KEEP["as"] = t, [c for c in t if c.startswith("x_")], how
+    KEEP.update({"table": t, "names": [c for c in t if c.startswith("x_")], "as": how, "settings": used})
     return KEEP["table"], KEEP["names"]
 
 

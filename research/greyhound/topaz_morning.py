@@ -112,7 +112,8 @@ def detect(x: pd.DataFrame, races: list, now: datetime, day: str) -> list:
     return out
 
 
-def best_detect(xb: pd.DataFrame, races: list, now: datetime, day: str) -> list:
+def best_detect(xb: pd.DataFrame, races: list, now: datetime, day: str, name: str = BEST,
+                margin: float = topaz_best.MARGIN) -> list:
     """The best model's bets in the races just priced: the 2-point margin at TAB's first price, our fair price under
     $15, the price it needs (1 / (our chance - 2 points)), the quarter-Kelly share of the bank; placed at TAB's price
     when seen if that still needs no more than it, else missed."""
@@ -124,10 +125,10 @@ def best_detect(xb: pd.DataFrame, races: list, now: datetime, day: str) -> list:
     for _, r in xb[xb.best_bet.values].iterrows():
         p = float(r.p_best)
         cut = 1 - float(getattr(r, "res_ded", 0) or 0)          # TAB's price that still clears it after the reserves
-        need = round(1 + (1 / (p - topaz_best.MARGIN) - 1) / cut, 2)
+        need = round(1 + (1 / (p - margin) - 1) / cut, 2)
         now_p = lp.get((r.venue, str(r.race_no), T.norm(pd.Series([r.dog_name or ""]))[0]), {})
         tp = now_p.get("tab_now")
-        out.append({"model": BEST, "venue": r.venue, "race_no": str(r.race_no), "start": r.start,
+        out.append({"model": name, "venue": r.venue, "race_no": str(r.race_no), "start": r.start,
                     "box": str(r.card_box), "dog": r.card_dog, "fair": round(1 / p, 3), "need": need,
                     "kelly": round(float(r.best_kelly), 4), "tab_open": float(r.price), "tab_open_at": r.tab_first_t,
                     **now_p, "day": day, "detected_at": stamp, "tab_at_detect": tp,
@@ -392,7 +393,7 @@ def delay_line(lags: list) -> str:
 
 def watch(day: str, cards, bst, meta, until: datetime, every: float, fetch, clock=None, sleep=time.sleep,
           best=None, late: datetime | None = None, after_open: float = 60, fast: float | None = None,
-          fast_for: float = 10, timer=time.monotonic, sheet: pd.DataFrame | None = None) -> tuple:
+          fast_for: float = 10, timer=time.monotonic, sheet: pd.DataFrame | None = None, pricer=None) -> tuple:
     """Poll today's races until `until`, pricing each race the first time TAB has priced its whole field: the corrected
     blend, and the best model when `best` is (booster, meta, Betwatch history). The band sheet's orders (`sheet`, last
     night's topaz_sheet orders) are read against each race's TAB first price the first time its field is full.
@@ -407,12 +408,22 @@ def watch(day: str, cards, bst, meta, until: datetime, every: float, fetch, cloc
     The edge goes in the first minutes after TAB's open (Test 95), so the polls run start to start, `every` seconds
     apart (19 Nov: a 45-second wait AFTER each poll's fetch and pricing made 50 to 62 seconds), and `fast` seconds
     apart for `fast_for` minutes after a poll that saw a race newly priced by TAB or newly full, while any race is
-    still to price."""
+    still to price. pricer(facts, races, now) -> (the runners priced, the bets), when given, prices the races in place
+    of the two models (topaz_blend.py: the new blend, on its own card and ledger)."""
     clock = clock or (lambda: datetime.now(MEL))
     began = None                          # the first poll: a race TAB opened well before it is not a delay of ours
     seen, bets, polls, sheet_seen = set(), [], 0, set()
     first_open, shown, h = None, None, {}
     moved, lags, fetch_s, price_s = None, [], [], []
+
+    def both_models(facts, races, now) -> tuple:
+        x = topaz_iso.at_open(facts, cards, bst, meta)
+        if not len(x):
+            return x, []
+        new = detect(x, races, now, day)
+        if best is not None and best[1] is not None:
+            new += best_detect(topaz_best.at_open(x, *best), races, now, day)
+        return x, new
 
     def stop_at() -> datetime:
         if late is None or late <= until:
@@ -450,11 +461,8 @@ def watch(day: str, cards, bst, meta, until: datetime, every: float, fetch, cloc
         if len(facts) and full:
             t_price = timer()
             facts = facts[facts.bw_race.isin(full)]
-            x = topaz_iso.at_open(facts, cards, bst, meta) if len(facts) else pd.DataFrame()
+            x, new = (pricer or both_models)(facts, races, now) if len(facts) else (pd.DataFrame(), [])
             if len(x):
-                new = detect(x, races, now, day)
-                if best is not None and best[1] is not None:
-                    new += best_detect(topaz_best.at_open(x, *best), races, now, day)
                 bets += new
                 done = set(x.bw_race.unique())
                 took = timer() - t_price
@@ -466,6 +474,8 @@ def watch(day: str, cards, bst, meta, until: datetime, every: float, fetch, cloc
                 seen |= done
                 print(f"{now:%H:%M:%S} poll {polls}: {len(set(x.bw_race.unique()))} race(s) priced, {len(new)} bet(s) "
                       f"({sum(b['placed'] for b in new)} still at the price); {len(seen)} races priced today")
+        if pricer is not None and 0 < h["races"] <= len(seen):
+            break                             # every race priced: nothing left to wait for
         quick = (fast is not None and moved is not None and now < moved + timedelta(minutes=fast_for)
                  and len(seen) < h.get("races", 0))
         sleep(max(1.0, (fast if quick else every) - (timer() - t_start)))
@@ -495,12 +505,12 @@ def ledger_path() -> Path:
     return Path(os.environ.get("MORNING_DIR", "greyhound/cache/morning")) / "ledger.json"
 
 
-def run_watch(day: str, cards, bst, meta, watch_today: bool = True) -> int:
+def run_watch(day: str, cards, bst, meta, watch_today: bool = True, pricer=None) -> int:
     """Settle the earlier days, watch today until MORNING_UNTIL (Melbourne, default 08:20), or later when TAB opens
     late (MORNING_LATE, default 09:50; see watch), keep the ledger, seal it. watch_today=False (mode=settle) settles,
     keeps and seals without waiting for or watching the day: the night's results when the night run passes midnight
     (20 Dec 2026: a long weekly train put the settle at 12:50am, and a watch run slept toward 6:45am and would have hit
-    its time limit before keeping anything)."""
+    its time limit before keeping anything). pricer: see watch; the open model and the band sheet are then left out."""
     from greyhound import sealed
     lp = ledger_path()
     ledger = json.loads(lp.read_text()) if lp.exists() else []
@@ -529,22 +539,23 @@ def run_watch(day: str, cards, bst, meta, watch_today: bool = True) -> int:
         print(f"{d}: " + by_model(mine) + (f"; {missed_line(mine)}" if missed_line(mine) else ""))
     if ledger:
         print("All days: " + by_model(ledger))
-    best = None
-    bb, bm = topaz_best.load_best()
-    bdir = os.environ.get("BETWATCH_DIR", "")
-    if bm is None:
-        print("No open model yet (best_meta.json in MODEL_DIR): the corrected blend only")
-    elif not bdir or not os.path.isdir(bdir):
-        print("No Betwatch history (BETWATCH_DIR): the open model is left out")
-    else:
-        import topaz_round65 as R65
-        hist = topaz_best.runs_history(R65.tab_and_books(bdir))
-        best = (bb, bm, topaz_best.mh_table(hist))     # built once, so a poll at TAB's open prices in seconds
-        print(f"The open model: {bm.get('rounds', 0)} rounds, trained {bm.get('trained', '?')}; "
-              f"{len(hist):,} Betwatch runs of history")
-    sheet = topaz_sheet.load_sheet(os.environ.get("CARDS_DIR", ""), day)
-    print(f"The band sheet: {len(sheet)} orders on {sheet.groupby(['race_key', 'dog']).ngroups if len(sheet) else 0} "
-          f"dogs" if len(sheet) else f"No band sheet for {day} (sheet_{day}.csv.gz in CARDS_DIR): left out")
+    best, sheet = None, None
+    if pricer is None:
+        bb, bm = topaz_best.load_best()
+        bdir = os.environ.get("BETWATCH_DIR", "")
+        if bm is None:
+            print("No open model yet (best_meta.json in MODEL_DIR): the corrected blend only")
+        elif not bdir or not os.path.isdir(bdir):
+            print("No Betwatch history (BETWATCH_DIR): the open model is left out")
+        else:
+            import topaz_round65 as R65
+            hist = topaz_best.runs_history(R65.tab_and_books(bdir))
+            best = (bb, bm, topaz_best.mh_table(hist))     # built once, so a poll at TAB's open prices in seconds
+            print(f"The open model: {bm.get('rounds', 0)} rounds, trained {bm.get('trained', '?')}; "
+                  f"{len(hist):,} Betwatch runs of history")
+        sheet = topaz_sheet.load_sheet(os.environ.get("CARDS_DIR", ""), day)
+        print(f"The band sheet: {len(sheet)} orders on {sheet.groupby(['race_key', 'dog']).ngroups if len(sheet) else 0} "
+              f"dogs" if len(sheet) else f"No band sheet for {day} (sheet_{day}.csv.gz in CARDS_DIR): left out")
     hh, mm = (int(v) for v in os.environ.get("MORNING_UNTIL", "08:20").split(":"))
     until = datetime.now(MEL).replace(hour=hh, minute=mm, second=0, microsecond=0)
     every = float(os.environ.get("MORNING_EVERY", "30") or 30)
@@ -569,7 +580,7 @@ def run_watch(day: str, cards, bst, meta, watch_today: bool = True) -> int:
             print(f"If TAB has not opened by then, watching on to {late:%H:%M} at the latest")
         today, polls, seen, h = watch(day, cards, bst, meta, until, every,
                                       lambda: [B.compact(r) for r in B.fetch_day(session, day, locations=locations())], best=best, late=late,
-                                      fast=fast, sheet=sheet)
+                                      fast=fast, sheet=sheet, pricer=pricer)
         print(f"{polls} polls, {len(seen)} races priced. {day}: " + by_model(today))
         if missed_card(h, seen):
             print(missed_card(h, seen))

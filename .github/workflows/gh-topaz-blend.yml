@@ -1,0 +1,223 @@
+name: gh topaz blend
+
+# The new blend (Test 130) on PAPER in Victoria, SA, WA and Tasmania, one model for the four (22 Dec 2026, founder told:
+# "I'm building it to run on paper in all four states next to the current models. Nothing live changes unless you say
+# so"). Its own model, cards and ledger; Victoria's nightly and morning programs, the state programs and the live sheet
+# are not touched, and nothing here reaches BetMatic. research/greyhound/topaz_blend.py:
+#
+#   train    weekly: both halves fitted on the four states' races to yesterday, kept with what they need to price again
+#   price    after midnight, for the day: the four states' cards through the backtest's own build
+#   proof    a day already run, carded as the night before and held against the backtest's own table
+#   watch    the morning: each race at TAB's first price, the paper ledger kept and SEALED; the days before are settled
+#   settle   the days before `day` settled, no watch
+#
+# Caches (Actions, this repository only): read, never written: topaz-<STATE>-, topaz-isolynx-, betwatch-Australia-G-,
+# and the research walk on the first train. Its own: state-ALL-model-, state-ALL-cards-, state-ALL-morning-. GRV's values
+# and Betwatch's prices never reach a log: counts, and the sealed ledger, only.
+
+# Dispatched only until the proof has matched and a week of paper runs has shown it works; schedules come after.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'train, price, proof, watch or settle'
+        default: 'price'
+      day:
+        description: 'YYYY-MM-DD (blank: price = today after midnight, tomorrow in the evening; watch and settle = today; proof needs one)'
+        default: ''
+      until:
+        description: 'mode=watch: watch until HH:MM Melbourne (blank = 10:30), or until every race is priced'
+        default: ''
+      walk_key:
+        description: "mode=train, first time: the walk cache holding ours walked on the four states"
+        default: 'walk-50981842517'
+
+concurrency:
+  group: gh-topaz-blend-${{ github.event.inputs.mode || 'price' }}-${{ github.event.inputs.mode == 'proof' && github.event.inputs.day || '' }}
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  blend:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      PYTHONUNBUFFERED: '1'
+      TOPAZ_API_KEY: ${{ secrets.TOPAZ_API_KEY }}
+      TOPAZ_TERMS_READ: ${{ vars.TOPAZ_TERMS_READ }}
+      BETWATCH_API_KEY: ${{ secrets.BETWATCH_API_KEY }}
+      MODE: ${{ github.event.inputs.mode || 'price' }}
+      BLEND_DAY: ${{ github.event.inputs.day }}
+      UNTIL: ${{ github.event.inputs.until }}
+    steps:
+      - name: Check what was asked for
+        run: |
+          case "$MODE" in train|price|proof|watch|settle) ;; *) echo "unknown mode: $MODE"; exit 1;; esac
+          [[ -z "$BLEND_DAY" || "$BLEND_DAY" =~ ^20[0-9]{2}-[01][0-9]-[0-3][0-9]$ ]] || { echo "not a day: $BLEND_DAY"; exit 1; }
+          [[ "$MODE" != proof || -n "$BLEND_DAY" ]] || { echo "mode=proof needs a day"; exit 1; }
+          [[ -z "$UNTIL" || "$UNTIL" =~ ^[0-2][0-9]:[0-5][0-9]$ ]] || { echo "not a time: $UNTIL"; exit 1; }
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'requests>=2.31' pandas numpy lightgbm scikit-learn scipy ${{ github.event.inputs.mode == 'train' && '"jax[cpu]" optax' || '' }}
+
+      # The four states' form. A cache restores only to the path it was saved from, so each is restored at
+      # greyhound/cache/topaz and moved aside; then all four lie side by side, as in the backtest's build.
+      - name: Victoria's pulled months
+        if: env.MODE == 'train' || env.MODE == 'price' || env.MODE == 'proof'
+        uses: actions/cache/restore@v4
+        with:
+          path: greyhound/cache/topaz
+          key: topaz-VIC-${{ github.run_id }}
+          restore-keys: topaz-VIC-
+      - name: Set Victoria's aside
+        if: env.MODE == 'train' || env.MODE == 'price' || env.MODE == 'proof'
+        run: mv greyhound/cache/topaz greyhound/cache/form_VIC
+      - name: SA's pulled months
+        if: env.MODE == 'train' || env.MODE == 'price' || env.MODE == 'proof'
+        uses: actions/cache/restore@v4
+        with:
+          path: greyhound/cache/topaz
+          key: topaz-SA-${{ github.run_id }}
+          restore-keys: topaz-SA-
+      - name: Set SA's aside
+        if: env.MODE == 'train' || env.MODE == 'price' || env.MODE == 'proof'
+        run: mv greyhound/cache/topaz greyhound/cache/form_SA
+      - name: WA's pulled months
+        if: env.MODE == 'train' || env.MODE == 'price' || env.MODE == 'proof'
+        uses: actions/cache/restore@v4
+        with:
+          path: greyhound/cache/topaz
+          key: topaz-WA-${{ github.run_id }}
+          restore-keys: topaz-WA-
+      - name: Set WA's aside
+        if: env.MODE == 'train' || env.MODE == 'price' || env.MODE == 'proof'
+        run: mv greyhound/cache/topaz greyhound/cache/form_WA
+      - name: Tasmania's pulled months
+        if: env.MODE == 'train' || env.MODE == 'price' || env.MODE == 'proof'
+        uses: actions/cache/restore@v4
+        with:
+          path: greyhound/cache/topaz
+          key: topaz-TAS-${{ github.run_id }}
+          restore-keys: topaz-TAS-
+      - name: Lay the four states side by side, from January 2020
+        if: env.MODE == 'train' || env.MODE == 'price' || env.MODE == 'proof'
+        run: |
+          mv greyhound/cache/topaz greyhound/cache/form_TAS
+          mkdir -p greyhound/cache/topaz
+          for st in VIC SA WA TAS; do
+            n=0
+            for f in greyhound/cache/form_$st/runs_${st}_*.json.gz greyhound/cache/form_$st/races_${st}_*.json.gz; do
+              [ -e "$f" ] || continue
+              b=$(basename "$f")
+              # GRV's race records are read for Victoria only, as in the backtest's build
+              case "$b" in races_*) [ "$st" = VIC ] || continue ;; esac
+              m=$(echo "$b" | grep -oE '[0-9]{4}-[0-9]{2}' | head -1)
+              [[ "$m" < "2020-01" ]] && continue
+              mv "$f" "greyhound/cache/topaz/$b"; n=$((n + 1))
+            done
+            rm -rf "greyhound/cache/form_$st"
+            echo "$st: $n files"
+            [ "$n" -gt 0 ] || { echo "no form for $st: stopped"; exit 1; }
+          done
+      - name: Bring the four states up to yesterday
+        if: env.MODE == 'train' || env.MODE == 'price'
+        run: |
+          set -o pipefail
+          python -m greyhound.pull --states VIC,SA,WA,TAS --from 2020-01 --by-day --workers 8 --per-minute 72 --max-calls 100000 --max-minutes 60 | tail -5
+          python -m greyhound.pull --races --states VIC --from 2020-01 --workers 8 --per-minute 72 --max-calls 100000 --max-minutes 30 | tail -2
+
+      - name: Isolynx's runs (Victoria's tracks; read only)
+        if: env.MODE == 'train' || env.MODE == 'price' || env.MODE == 'proof'
+        uses: actions/cache/restore@v4
+        with:
+          path: greyhound/cache/isolynx
+          key: topaz-isolynx-${{ github.run_id }}
+          restore-keys: topaz-isolynx-
+      - name: Every state's Betwatch price history (read only)
+        if: env.MODE == 'train' || env.MODE == 'price' || env.MODE == 'proof'
+        uses: actions/cache/restore@v4
+        with:
+          path: greyhound/cache/betwatch
+          key: betwatch-Australia-G-${{ github.run_id }}
+          restore-keys: betwatch-Australia-G-
+      - name: Top up the Betwatch history for this month and last (for this run only; counts only)
+        if: env.MODE == 'train' || env.MODE == 'price'
+        run: |
+          set -o pipefail
+          python -m greyhound.betwatch pull --from "$(TZ=Australia/Melbourne date -d '-1 month' +%Y-%m)" \
+            --dir greyhound/cache/betwatch --max-minutes 45 --locations Australia | tail -4
+      - name: Betfair's free ANZ greyhound files (BSP)
+        if: env.MODE == 'train' || env.MODE == 'price' || env.MODE == 'proof'
+        run: |
+          mkdir -p bf
+          for f in ANZ_Greyhounds_2020.zip ANZ_Greyhounds_2021.zip ANZ_Greyhounds_2022.zip ANZ_Greyhounds_2023.zip \
+                   ANZ_Greyhounds_2024.zip ANZ_Greyhounds_2025.zip $(for y in 2026 2027; do for m in 01 02 03 04 05 06 07 08 09 10 11 12; do echo ANZ_Greyhounds_${y}_$m.csv; done; done); do
+            curl -fsSL --retry 3 -o "bf/$f" "https://betfair-datascientists.github.io/data/assets/$f" 2>/dev/null \
+              && echo "$f $(stat -c %s "bf/$f") bytes" || { rm -f "bf/$f"; echo "not published: $f"; }
+          done
+          [ "$(ls bf | wc -l)" -ge 15 ] || { echo "Betfair's files did not download: stopped"; exit 1; }
+
+      - name: The blend's own model
+        uses: actions/cache/restore@v4
+        with:
+          path: greyhound/cache/model
+          key: state-ALL-model-${{ github.run_id }}
+          restore-keys: state-ALL-model-
+      - name: The blend's own cards
+        uses: actions/cache/restore@v4
+        with:
+          path: greyhound/cache/cards
+          key: state-ALL-cards-${{ github.run_id }}
+          restore-keys: state-ALL-cards-
+      - name: The blend's own paper ledger
+        if: env.MODE == 'watch' || env.MODE == 'settle'
+        uses: actions/cache/restore@v4
+        with:
+          path: greyhound/cache/morning
+          key: state-ALL-morning-${{ github.run_id }}
+          restore-keys: state-ALL-morning-
+      - name: Ours walked on the four states (read only, first train)
+        if: env.MODE == 'train' && hashFiles('greyhound/cache/model/ours_walk.csv.gz') == ''
+        uses: actions/cache/restore@v4
+        with:
+          path: greyhound/cache/walk
+          key: ${{ github.event.inputs.walk_key || 'walk-50981842517' }}
+
+      - name: Run it (counts only; the ledger sealed)
+        run: |
+          set -o pipefail
+          C="$PWD/greyhound/cache"
+          export MODEL_DIR="$C/model" CARDS_DIR="$C/cards" MORNING_DIR="$C/morning" WALK_CACHE_DIR="$C/walk"
+          export BETWATCH_DIR="$C/betwatch" BETWATCH_GLOB="betwatch_AU_G_*.json.gz" ISOLYNX_DIR="$C/isolynx" RACES_DIR="$C/topaz"
+          [ -d bf ] && export BETFAIR_DIR="$PWD/bf"
+          # as gh topaz run 50981842517 built the backtest's table and walk
+          export BSP_STATE=VIC,SA,WA,TAS WALK_WEIGHT=lagged WALK_GRV_RATING=yes WALK_RELIABLE=yes WALK_LEAD=yes \
+                 WALK_SP_WEIGHT=0.5 WALK_TRACK=yes WALK_REFIT_EVERY=6
+          export MORNING_LOCATIONS=VIC,SA,WA,TAS MORNING_FROM=06:00 MORNING_UNTIL="${UNTIL:-10:30}" \
+                 MORNING_LATE="${UNTIL:-10:30}" MORNING_EVERY=30 MORNING_FAST=15
+          [ -n "$UNTIL" ] && export MORNING_REREAD=yes
+          python research/greyhound/topaz_blend.py "$MODE" greyhound/cache/topaz | tee out.txt
+          grep -v '^SEALED' out.txt >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Keep the model (Actions cache)
+        if: env.MODE == 'train' && hashFiles('greyhound/cache/model/blend.pkl') != ''
+        uses: actions/cache/save@v4
+        with:
+          path: greyhound/cache/model
+          key: state-ALL-model-${{ github.run_id }}
+      - name: Keep the card (Actions cache)
+        if: env.MODE == 'price' && hashFiles('greyhound/cache/cards/*') != ''
+        uses: actions/cache/save@v4
+        with:
+          path: greyhound/cache/cards
+          key: state-ALL-cards-${{ github.run_id }}
+      - name: Keep the paper ledger (Actions cache)
+        if: always() && (env.MODE == 'watch' || env.MODE == 'settle') && hashFiles('greyhound/cache/morning/*') != ''
+        uses: actions/cache/save@v4
+        with:
+          path: greyhound/cache/morning
+          key: state-ALL-morning-${{ github.run_id }}
