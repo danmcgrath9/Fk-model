@@ -995,3 +995,7 @@ nothing sent once TAB prices a runner; an unfired order is cancelled 3 minutes a
 unless the self-test passes and 2026 re-scores to Test 25. Checked: test_bw_send.py, and a rehearsal of the whole loop on 12 made-up races against a
 pretend BetMatic that began by failing (39 sent, 1 cancelled for a changed card, 13 fired, 25 cleared at the end, no horse twice, other orders
 untouched). Not yet proven: a harness order waiting at the real BetMatic through TAB's open. On 23 Dec's card it would have been 41 orders and 5 bets.
+
+**States for 24 Dec, later the same day.** The founder: "All states have positive ROI so probably should just do all of them?" They do not: WA is
+-9.5% (110 bets) and SA -18.0% (17 bets) in Test 25, and WA's sheet is worth -12.2% in Test 27. So the live sheet is VIC, QLD, NSW and TAS, the four that
+made money; WA and SA stay on paper. TAS is the weak one: +12.6%, but worth only +1.9%.
