@@ -25,6 +25,7 @@ body{{width:1080px;height:1350px;background:{NAVY};color:{INK};font-family:BC;di
 .t{{font:600 22px/1 BC;color:{PALE};text-align:center;letter-spacing:1px;margin-top:7px}}
 .h{{font:800 {{hs}}px/1 BC;text-transform:uppercase;letter-spacing:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
 .p{{font:800 {{hs}}px/1 BC;color:{GOLD};text-align:right}}
+.tk{{display:block;font:600 22px/1 BC;color:{PALE};letter-spacing:3px;margin-top:6px}}
 .u{{font:600 30px/1 BC;color:{INK};text-align:right;letter-spacing:2px;border-left:2px solid {LINE};padding-left:18px}}
 .rt{{display:block;font:600 22px/1 BC;color:{PALE};letter-spacing:1px;margin-top:6px}}
 .foot{{display:flex;justify-content:space-between;font:600 24px/1.2 BC;color:{PALE};letter-spacing:2px;border-top:2px solid {LINE};padding-top:22px}}
@@ -55,9 +56,10 @@ def card(d):
         dense += ".top{justify-content:flex-start}.when{text-align:left}"
     rows = []
     for m in d["meetings"]:
-        b = "".join(f"<div class='row'><div><div class='r'>R{x['race']}</div>" + (f"<div class='t'>{html.escape(x['time'])}</div>" if x.get('time') else "") + f"</div><div class='h'>{html.escape(x['horse'])}</div>"
+        b = "".join(f"<div class='row'><div><div class='r'>R{x['race']}</div>" + (f"<div class='t'>{html.escape(x['time'])}</div>" if x.get('time') else "") + f"</div><div class='h'>{html.escape(x['horse'])}" + (f"<small class='tk'>{html.escape(x['track'])}</small>" if x.get('track') else "") + "</div>"
                     + (f"<div class='p'>{'SCR' if x.get('scr') else html.escape(x['price'])}" + (f"<small class='rt'>rated {html.escape(x['rated'])}</small>" if x.get('rated') and not x.get('scr') else "") + "</div>" if show_p else "") + f"<div class='u'>{('' if d.get('refund') is False else 'REFUND') if x.get('scr') else html.escape(x['units']) + ' WIN'}</div></div>" for x in m["bets"])   # "refund": false on the card leaves a scratched row as SCR alone (founder, 4 Nov 2026: "leave scratchings on, just the refund bit")
-        rows.append(f"<div class='mtg'><h2>{html.escape(m['name'])}<small>{html.escape(m.get('note',''))}</small></h2>{b}</div>")
+        # a meeting with no name is one running list in race-time order, each row carrying its own "track" (23 Dec 2026, founder: "1 picture all in a big line in order of race times")
+        rows.append(f"<div class='mtg'>" + (f"<h2>{html.escape(m['name'])}<small>{html.escape(m.get('note',''))}</small></h2>" if m.get('name') else "") + f"{b}</div>")
     return (f"<html><head><style>{CSS.replace('{hs}', str(hs))}{dense}</style></head><body>"
             f"<div class='top'><div class='lock'>" + ("<div class='mark'><span>M</span></div><div class='brand'>MERCER<span>TIPPING</span></div>" if brand else "") + f"</div><div class='when'>{html.escape(d['day'])}<span>{html.escape(d['date'])}</span></div></div>"
             f"<div class='list'>{''.join(rows)}</div>"
