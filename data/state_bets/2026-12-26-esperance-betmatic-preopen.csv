@@ -1,0 +1,94 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2026-12-26,Esperance,1,,11,Celestial Boom,WIN,2.57,3.99,6.80,340,1 of 2,6.80u,1.97,EARLY: $15 or shorter only; opens under $4: edge 1.15
+2026-12-26,Esperance,1,,11,Celestial Boom,WIN,3.21,3.99,0.87,44,2 of 2,7.67u,1.97,EARLY: $15 or shorter only; opens under $4: edge 1.15
+2026-12-26,Esperance,1,,11,Celestial Boom,WIN,4.00,11.85,7.12,356,1 of 3,7.12u,1.97,EARLY: $15 or shorter only
+2026-12-26,Esperance,1,,11,Celestial Boom,WIN,4.00,11.85,0.71,36,2 of 3,7.83u,1.97,EARLY: $15 or shorter only
+2026-12-26,Esperance,1,,11,Celestial Boom,WIN,4.35,11.85,2.17,108,3 of 3,10.00u,1.97,EARLY: $15 or shorter only; opens $4.35+ (2.2x ours): stake doubled
+2026-12-26,Esperance,1,,1,I Had A Dream,WIN,20.21,80.04,0.70,35,1 of 2,0.70u,13.34,
+2026-12-26,Esperance,1,,1,I Had A Dream,WIN,25.26,80.04,0.12,6,2 of 2,0.82u,13.34,
+2026-12-26,Esperance,1,,14,Marlaina Miss,WIN,20.77,82.14,0.68,34,1 of 2,0.68u,13.69,
+2026-12-26,Esperance,1,,14,Marlaina Miss,WIN,25.96,82.14,0.12,6,2 of 2,0.80u,13.69,
+2026-12-26,Esperance,1,,6,Samkerbam,WIN,11.69,47.56,1.25,62,1 of 3,1.25u,7.93,
+2026-12-26,Esperance,1,,6,Samkerbam,WIN,14.61,47.56,0.20,10,2 of 3,1.45u,7.93,
+2026-12-26,Esperance,1,,6,Samkerbam,WIN,17.44,47.56,1.45,72,3 of 3,2.90u,7.93,opens $17.44+ (2.2x ours): stake doubled
+2026-12-26,Esperance,2,,1,Cannotstop,WIN,2.70,3.99,6.34,317,1 of 2,6.34u,2.07,opens under $4: edge 1.15
+2026-12-26,Esperance,2,,1,Cannotstop,WIN,3.38,3.99,0.84,42,2 of 2,7.18u,2.07,opens under $4: edge 1.15
+2026-12-26,Esperance,2,,1,Cannotstop,WIN,4.00,12.42,6.64,332,1 of 3,6.64u,2.07,
+2026-12-26,Esperance,2,,1,Cannotstop,WIN,4.00,12.42,0.70,35,2 of 3,7.34u,2.07,
+2026-12-26,Esperance,2,,1,Cannotstop,WIN,4.56,12.42,2.66,133,3 of 3,10.00u,2.07,opens $4.56+ (2.2x ours): stake doubled
+2026-12-26,Esperance,2,,11,Flag High,WIN,7.54,31.34,2.02,101,1 of 3,2.02u,5.22,
+2026-12-26,Esperance,2,,11,Flag High,WIN,9.43,31.34,0.31,16,2 of 3,2.33u,5.22,
+2026-12-26,Esperance,2,,11,Flag High,WIN,11.50,31.34,2.33,116,3 of 3,4.66u,5.22,opens $11.50+ (2.2x ours): stake doubled
+2026-12-26,Esperance,2,,5,Market Player,WIN,22.75,89.58,0.62,31,1 of 2,0.62u,14.93,
+2026-12-26,Esperance,2,,5,Market Player,WIN,28.44,89.58,0.11,6,2 of 2,0.73u,14.93,
+2026-12-26,Esperance,2,,10,Star Assault,WIN,16.53,66.10,0.87,44,1 of 2,0.87u,11.02,
+2026-12-26,Esperance,2,,10,Star Assault,WIN,20.66,66.10,0.14,7,2 of 2,1.01u,11.02,
+2026-12-26,Esperance,3,,1,Highland Jeuney,WIN,5.51,23.24,2.90,145,1 of 3,2.90u,3.87,
+2026-12-26,Esperance,3,,1,Highland Jeuney,WIN,6.89,23.24,0.41,20,2 of 3,3.31u,3.87,
+2026-12-26,Esperance,3,,1,Highland Jeuney,WIN,8.53,23.24,3.31,166,3 of 3,6.62u,3.87,opens $8.53+ (2.2x ours): stake doubled
+2026-12-26,Esperance,3,,4,Silent Amarda,WIN,6.89,15.01,2.24,112,1 of 3,2.24u,4.79,EARLY: $15 or shorter only
+2026-12-26,Esperance,3,,4,Silent Amarda,WIN,8.61,15.01,0.34,17,2 of 3,2.58u,4.79,EARLY: $15 or shorter only
+2026-12-26,Esperance,3,,4,Silent Amarda,WIN,10.55,15.01,2.58,129,3 of 3,5.16u,4.79,EARLY: $15 or shorter only; opens $10.55+ (2.2x ours): stake doubled
+2026-12-26,Esperance,3,,5,Simply Royalty,WIN,22.55,88.83,0.63,32,1 of 2,0.63u,14.81,
+2026-12-26,Esperance,3,,5,Simply Royalty,WIN,28.19,88.83,0.10,5,2 of 2,0.73u,14.81,
+2026-12-26,Esperance,3,,6,Snippets Return,WIN,9.79,40.16,1.52,76,1 of 3,1.52u,6.69,
+2026-12-26,Esperance,3,,6,Snippets Return,WIN,12.24,40.16,0.24,12,2 of 3,1.76u,6.69,
+2026-12-26,Esperance,3,,6,Snippets Return,WIN,14.73,40.16,1.76,88,3 of 3,3.52u,6.69,opens $14.73+ (2.2x ours): stake doubled
+2026-12-26,Esperance,4,,1,Catch Carter,WIN,6.35,26.59,2.46,123,1 of 3,2.46u,4.43,
+2026-12-26,Esperance,4,,1,Catch Carter,WIN,7.94,26.59,0.36,18,2 of 3,2.82u,4.43,
+2026-12-26,Esperance,4,,1,Catch Carter,WIN,9.76,26.59,2.82,141,3 of 3,5.64u,4.43,opens $9.76+ (2.2x ours): stake doubled
+2026-12-26,Esperance,4,,2,Guard The Mullah,WIN,18.64,74.13,0.76,38,1 of 2,0.76u,12.35,
+2026-12-26,Esperance,4,,2,Guard The Mullah,WIN,23.30,74.13,0.13,6,2 of 2,0.89u,12.35,
+2026-12-26,Esperance,4,,3,Lipstick Jungle,WIN,16.90,67.51,0.85,42,1 of 2,0.85u,11.25,
+2026-12-26,Esperance,4,,3,Lipstick Jungle,WIN,21.12,67.51,0.14,7,2 of 2,0.99u,11.25,
+2026-12-26,Esperance,4,,5,Pancho's Place,WIN,21.31,84.19,0.66,33,1 of 2,0.66u,14.03,
+2026-12-26,Esperance,4,,5,Pancho's Place,WIN,26.64,84.19,0.12,6,2 of 2,0.78u,14.03,
+2026-12-26,Esperance,4,,4,Tiger Tank,WIN,8.21,33.98,1.84,92,1 of 3,1.84u,5.66,
+2026-12-26,Esperance,4,,4,Tiger Tank,WIN,10.26,33.98,0.29,14,2 of 3,2.13u,5.66,
+2026-12-26,Esperance,4,,4,Tiger Tank,WIN,12.46,33.98,2.13,106,3 of 3,4.26u,5.66,opens $12.46+ (2.2x ours): stake doubled
+2026-12-26,Esperance,4,,6,Vienna Calling,WIN,7.70,31.98,1.97,98,1 of 3,1.97u,5.33,
+2026-12-26,Esperance,4,,6,Vienna Calling,WIN,9.62,31.98,0.31,16,2 of 3,2.28u,5.33,
+2026-12-26,Esperance,4,,6,Vienna Calling,WIN,11.73,31.98,2.28,114,3 of 3,4.56u,5.33,opens $11.73+ (2.2x ours): stake doubled
+2026-12-26,Esperance,5,,9,Big Opinion,WIN,8.75,36.11,1.71,86,1 of 3,1.71u,6.02,
+2026-12-26,Esperance,5,,9,Big Opinion,WIN,10.94,36.11,0.27,14,2 of 3,1.98u,6.02,
+2026-12-26,Esperance,5,,9,Big Opinion,WIN,13.25,36.11,1.98,99,3 of 3,3.96u,6.02,opens $13.25+ (2.2x ours): stake doubled
+2026-12-26,Esperance,5,,7,Diego Dynamite,WIN,7.09,29.55,2.17,108,1 of 3,2.17u,4.92,
+2026-12-26,Esperance,5,,7,Diego Dynamite,WIN,8.86,29.55,0.33,16,2 of 3,2.50u,4.92,
+2026-12-26,Esperance,5,,7,Diego Dynamite,WIN,10.84,29.55,2.50,125,3 of 3,5.00u,4.92,opens $10.84+ (2.2x ours): stake doubled
+2026-12-26,Esperance,5,,5,Eighty Mile Beach,WIN,21.84,86.18,0.65,32,1 of 2,0.65u,14.36,
+2026-12-26,Esperance,5,,5,Eighty Mile Beach,WIN,27.30,86.18,0.11,6,2 of 2,0.76u,14.36,
+2026-12-26,Esperance,5,,3,Harlequin Prancer,WIN,17.02,67.96,0.84,42,1 of 2,0.84u,11.33,
+2026-12-26,Esperance,5,,3,Harlequin Prancer,WIN,21.27,67.96,0.14,7,2 of 2,0.98u,11.33,
+2026-12-26,Esperance,5,,1,Meat Pie Artie,WIN,4.23,18.08,3.98,199,1 of 3,3.98u,3.01,
+2026-12-26,Esperance,5,,1,Meat Pie Artie,WIN,5.29,18.08,0.52,26,2 of 3,4.50u,3.01,
+2026-12-26,Esperance,5,,1,Meat Pie Artie,WIN,6.63,18.08,4.50,225,3 of 3,9.00u,3.01,opens $6.63+ (2.2x ours): stake doubled
+2026-12-26,Esperance,6,,6,I'll Keep Half,WIN,12.34,50.06,1.18,59,1 of 2,1.18u,8.34,
+2026-12-26,Esperance,6,,6,I'll Keep Half,WIN,15.43,50.06,0.19,10,2 of 2,1.37u,8.34,
+2026-12-26,Esperance,6,,9,Kirrily,WIN,15.84,63.47,0.91,46,1 of 2,0.91u,10.58,
+2026-12-26,Esperance,6,,9,Kirrily,WIN,19.80,63.47,0.15,8,2 of 2,1.06u,10.58,
+2026-12-26,Esperance,6,,4,Razmas,WIN,3.24,3.99,4.94,247,1 of 1,4.94u,2.46,opens under $4: edge 1.15
+2026-12-26,Esperance,6,,4,Razmas,WIN,4.00,14.77,5.21,260,1 of 3,5.21u,2.46,
+2026-12-26,Esperance,6,,4,Razmas,WIN,4.28,14.77,0.62,31,2 of 3,5.83u,2.46,
+2026-12-26,Esperance,6,,4,Razmas,WIN,5.42,14.77,4.17,208,3 of 3,10.00u,2.46,opens $5.42+ (2.2x ours): stake doubled
+2026-12-26,Esperance,6,,11,Small Town Ruby,WIN,18.66,74.18,0.76,38,1 of 2,0.76u,12.36,
+2026-12-26,Esperance,6,,11,Small Town Ruby,WIN,23.32,74.18,0.13,6,2 of 2,0.89u,12.36,
+2026-12-26,Esperance,6,,3,West Coast Warrior,WIN,21.13,83.49,0.67,34,1 of 2,0.67u,13.91,
+2026-12-26,Esperance,6,,3,West Coast Warrior,WIN,26.41,83.49,0.11,6,2 of 2,0.78u,13.91,
+2026-12-26,Esperance,6,,1,Zadows Landing,WIN,12.58,50.99,1.16,58,1 of 2,1.16u,8.50,
+2026-12-26,Esperance,6,,1,Zadows Landing,WIN,15.72,50.99,0.19,10,2 of 2,1.35u,8.50,
+2026-12-26,Esperance,7,,2,Angry Skies,WIN,12.99,52.57,1.12,56,1 of 2,1.12u,8.76,
+2026-12-26,Esperance,7,,2,Angry Skies,WIN,16.24,52.57,0.18,9,2 of 2,1.30u,8.76,
+2026-12-26,Esperance,7,,5,Debonnaire,WIN,11.81,48.01,1.24,62,1 of 2,1.24u,8.00,
+2026-12-26,Esperance,7,,5,Debonnaire,WIN,14.76,48.01,0.20,10,2 of 2,1.44u,8.00,
+2026-12-26,Esperance,7,,4,Dothraki,WIN,9.64,39.59,1.54,77,1 of 3,1.54u,6.60,
+2026-12-26,Esperance,7,,4,Dothraki,WIN,12.05,39.59,0.25,12,2 of 3,1.79u,6.60,
+2026-12-26,Esperance,7,,4,Dothraki,WIN,14.52,39.59,1.79,90,3 of 3,3.58u,6.60,opens $14.52+ (2.2x ours): stake doubled
+2026-12-26,Esperance,7,,1,Galaxy Affair,WIN,15.82,63.40,0.91,46,1 of 2,0.91u,10.57,
+2026-12-26,Esperance,7,,1,Galaxy Affair,WIN,19.77,63.40,0.15,8,2 of 2,1.06u,10.57,
+2026-12-26,Esperance,7,,7,Jackemjames,WIN,13.98,56.38,1.03,52,1 of 2,1.03u,9.40,
+2026-12-26,Esperance,7,,7,Jackemjames,WIN,17.48,56.38,0.17,8,2 of 2,1.20u,9.40,
+2026-12-26,Esperance,7,,8,Midnight Rush,WIN,14.91,59.94,0.97,48,1 of 2,0.97u,9.99,
+2026-12-26,Esperance,7,,8,Midnight Rush,WIN,18.64,59.94,0.16,8,2 of 2,1.13u,9.99,
+2026-12-26,Esperance,7,,9,Mocha Dream,WIN,17.01,67.92,0.84,42,1 of 2,0.84u,11.32,
+2026-12-26,Esperance,7,,9,Mocha Dream,WIN,21.26,67.92,0.14,7,2 of 2,0.98u,11.32,
+2026-12-26,Esperance,7,,3,Under Influence,WIN,12.45,15.01,0.79,40,1 of 1,0.79u,8.42,EARLY: $15 or shorter only

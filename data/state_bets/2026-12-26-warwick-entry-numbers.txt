@@ -1,0 +1,69 @@
+1|11|Ready To Boil|False|False
+1|7|Coolazcanbe|False|False
+1|4|Tap Out|False|False
+1|1|Carat King|False|False
+1|3|One Last Song|False|False
+1|8|Goddor|False|False
+1|9|Imagoodsort|False|False
+1|10|Mishani Passion|False|False
+1|2|King Dusty|False|False
+1|5|Worthy Shot|False|False
+1|6|Champagne Baby|False|False
+2|3|Our Warrior|False|False
+2|8|Summer Ready|False|False
+2|2|Nuts 'n' Bolts|False|False
+2|6|Silent Fox|False|False
+2|4|Pretty Rho|False|False
+2|1|Kingsland|False|False
+2|5|Need For Spieth|False|False
+2|7|Zousain Girl|False|False
+3|3|Uncle Russ|False|False
+3|8|Husson's Revenge|False|False
+3|15|Summer Ready|True|False
+3|11|Miss Dramatic|False|False
+3|10|Vesper Lynd|False|False
+3|1|Bee Two|False|False
+3|5|Bartle Frere|False|False
+3|4|Raging|False|False
+3|2|Express Star|False|False
+3|6|Exostova|False|False
+3|7|Flying Vision|False|False
+3|14|My Shalona|True|False
+4|2|Treporti|False|False
+4|8|Super Duck|False|False
+4|4|Under The Limit|False|False
+4|10|Black 'n' Deadly|False|False
+4|7|Surreal Ascot|False|False
+4|5|Inatick|False|False
+4|3|Este Dia|False|False
+4|1|Spirit Of Brodie|False|False
+4|9|Star Rapper|False|False
+4|6|Smackeroony|False|False
+5|12|Cracker Essgee|False|False
+5|1|Kat Chinna|False|False
+5|2|Maurice's Medad|False|False
+5|8|Minimal|False|False
+5|10|Command Approved|False|False
+5|13|Botanica|True|False
+5|4|Starboard|False|False
+5|3|Rubology|False|False
+5|14|Ludik|True|False
+5|7|Golden Loom|False|False
+5|5|Kingsland|False|False
+5|9|Switch To Go|False|False
+5|11|The Cops|False|False
+5|6|Star Of Ascot|False|False
+6|8|Better Yet|False|False
+6|6|Mighty Judd|False|False
+6|4|Bitoftheblarney|False|False
+6|12|Pampuni|False|False
+6|3|Water Lad|False|False
+6|1|Rubology|False|False
+6|9|Happy Wins|False|False
+6|13|Mondello|True|False
+6|11|Ilana The First|False|False
+6|5|Johnny The Kid|False|False
+6|2|Bate|False|False
+6|10|Lettie's Lot|False|False
+6|14|Do What I Say|True|False
+6|7|Lights Will Guide|False|False

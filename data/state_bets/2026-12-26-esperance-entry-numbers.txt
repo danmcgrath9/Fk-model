@@ -1,0 +1,85 @@
+1|1|I Had A Dream|False|False
+1|4|Mighty Roar|False|False
+1|2|Cobar Sky|False|False
+1|6|Samkerbam|False|False
+1|13|Willow's Gal|False|False
+1|7|Cash On Demand|False|False
+1|12|Mensesh|False|False
+1|3|He's A Firecracker|False|False
+1|11|Celestial Boom|False|False
+1|5|Push The Limits|False|False
+1|8|Flying Temptation|False|False
+1|9|Hurricane Storm|False|False
+1|14|Marlaina Miss|False|False
+1|10|Snippet Of Doubt|False|False
+2|10|Star Assault|False|False
+2|8|Secret Intent|False|False
+2|5|Market Player|False|False
+2|12|Desert Madame|False|False
+2|9|Bellona Girl|False|False
+2|1|Cannotstop|False|False
+2|4|Winlosewedrinkbooz|False|False
+2|3|Pacific Frost|False|False
+2|2|Social Playboy|False|False
+2|6|No Plead|False|False
+2|13|Kala Rose|False|False
+2|11|Flag High|False|False
+2|7|Guard The Moet|False|False
+2|14|The Adelicia|False|False
+3|3|God's Wrath|False|False
+3|11|Blitzem Babe|False|False
+3|12|Matrooshi|False|False
+3|7|Virikah|False|False
+3|5|Simply Royalty|False|False
+3|1|Highland Jeuney|False|False
+3|4|Silent Amarda|False|False
+3|2|Puissance Playboy|False|False
+3|10|Dolce Diva|False|False
+3|9|Mrs Harris|False|False
+3|8|Gingeriffic|False|False
+3|6|Snippets Return|False|False
+4|11|Shinboner|False|False
+4|3|Lipstick Jungle|False|False
+4|1|Catch Carter|False|False
+4|10|Golden Opera|False|False
+4|5|Pancho's Place|False|False
+4|7|Joyhouse Rock|False|False
+4|9|Doubt In The Sky|False|False
+4|6|Vienna Calling|False|False
+4|8|Knockonheavensdoor|False|False
+4|4|Tiger Tank|False|False
+4|2|Guard The Mullah|False|False
+5|8|Kentucky Dream|False|False
+5|6|My Boy Eddy|False|False
+5|11|City Of Sin|False|False
+5|10|Captain Rogers|False|False
+5|2|Celebrity Prince|False|False
+5|9|Big Opinion|False|False
+5|1|Meat Pie Artie|False|False
+5|12|Favaios|False|False
+5|3|Harlequin Prancer|False|False
+5|7|Diego Dynamite|False|False
+5|4|Brullen|False|False
+5|5|Eighty Mile Beach|False|False
+6|2|Splash Some Cash|False|False
+6|10|Our Kiwi Princess|False|False
+6|7|Leniency|False|False
+6|3|West Coast Warrior|False|False
+6|11|Small Town Ruby|False|False
+6|8|Gondrinkin|False|False
+6|4|Razmas|False|False
+6|5|Ilgiro Delmondo|False|False
+6|1|Zadows Landing|False|False
+6|9|Kirrily|False|False
+6|6|I'll Keep Half|False|False
+7|4|Dothraki|False|False
+7|11|Satay Chicken|False|False
+7|7|Jackemjames|False|False
+7|10|Roey Clam|False|False
+7|6|Uncompromised|False|False
+7|3|Under Influence|False|False
+7|9|Mocha Dream|False|False
+7|1|Galaxy Affair|False|False
+7|5|Debonnaire|False|False
+7|8|Midnight Rush|False|False
+7|2|Angry Skies|False|False

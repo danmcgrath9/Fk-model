@@ -1,0 +1,70 @@
+# Sunshine Coast Poly Track (QLD) Sat 26 Dec, Synthetic, final fields; QLD's own model; PAPER ONLY
+1, Little Bit Crypto, 0, 0
+1, Astropartical, 0, 0
+1, Ranger's Dream, 0, 0
+1, Diamond Drunk, 0, 0
+1, Pretty Smashing, 0, 0
+1, Caption This, 0, 0
+1, Lawn Derby, 0, 0
+1, Mishani Adios, 0, 0
+1, Torn Trophy, 0, 0
+1, Boom Chika Wow, 0, 0
+1, Saint Vin Rouge, 0, 0
+1, Wild Butterfly, 0, 0
+2, Mr Montessu, 0, 0
+2, You Drive Me Crazy, 0, 0
+2, Choosy, 0, 0
+2, Insain Lady, 0, 0
+2, Vickers Vimy, 0, 0
+2, Benefit Of Doubt, 0, 0
+2, Dellagraff, 0, 0
+2, Starafy, 0, 0
+2, Weatherfordrinking, 0, 0
+2, Storm Passage, 0, 0
+2, Wild Lass, 0, 0
+2, He's Worthy, 0, 0
+2, Our Girl Snip, 0, 0
+3, Gold Merchant, 0, 0
+3, In Society, 0, 0
+3, Twilight Steps, 0, 0
+3, Planned Encounter, 0, 0
+3, Canadian Fling, 0, 0
+3, Fast Blue, 0, 0
+3, The Big Blue, 0, 0
+3, Full Strength, 0, 0
+3, Cast Party, 0, 0
+4, Blood Red, 0, 0
+4, Miss Firestar, 0, 0
+4, He's A Fighter, 0, 0
+4, Secret Encounter, 0, 0
+4, Ryjatah, 0, 0
+4, Shibui, 0, 0
+4, Super Swazey, 0, 0
+4, Make It Loud, 0, 0
+4, Brilliant Disguise, 0, 0
+4, Zoucoup, 0, 0
+5, Roaring Success, 0, 0
+5, Limero, 0, 0
+5, Rubology, 0, 0
+5, Watermelon, 0, 0
+5, Lord Danilo, 0, 0
+5, Gold Dazzler, 0, 0
+5, Harley Charlie, 0, 0
+5, Busker, 0, 0
+5, Oakfield Montana, 0, 0
+5, Rumble Town, 0, 0
+5, Inquisitor, 0, 0
+5, Hell Of A High, 0, 0
+6, River Ribble, 0, 0
+6, Hollywood Epic, 0, 0
+6, Revitup Charlie, 0, 0
+6, Zouslayer, 0, 0
+6, Bama Slama, 0, 0
+6, Varejao, 0, 0
+6, Kahlua Girl, 0, 0
+6, Rhetoric, 0, 0
+6, Torque Too Easy, 0, 0
+6, Rumble Town, 0, 0
+6, Wax On Wax Off, 0, 0
+6, Miss Deceiver, 0, 0
+6, Grit 'n' Glory, 0, 0

@@ -1,0 +1,68 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2026-12-26,Mareeba,1,,4,Amore Sirena,WIN,12.80,51.84,1.14,57,1 of 2,1.14u,8.64,
+2026-12-26,Mareeba,1,,4,Amore Sirena,WIN,16.00,51.84,0.18,9,2 of 2,1.32u,8.64,
+2026-12-26,Mareeba,1,,7,Fake,WIN,6.94,28.95,2.22,111,1 of 3,2.22u,4.83,
+2026-12-26,Mareeba,1,,7,Fake,WIN,8.68,28.95,0.34,17,2 of 3,2.56u,4.83,
+2026-12-26,Mareeba,1,,7,Fake,WIN,10.62,28.95,2.56,128,3 of 3,5.12u,4.83,opens $10.62+ (2.2x ours): stake doubled
+2026-12-26,Mareeba,1,,3,Gold Classic,WIN,8.32,34.42,1.81,90,1 of 3,1.81u,5.74,
+2026-12-26,Mareeba,1,,3,Gold Classic,WIN,10.40,34.42,0.28,14,2 of 3,2.09u,5.74,
+2026-12-26,Mareeba,1,,3,Gold Classic,WIN,12.63,34.42,2.09,104,3 of 3,4.18u,5.74,opens $12.63+ (2.2x ours): stake doubled
+2026-12-26,Mareeba,1,,6,Laser Beam,WIN,14.15,57.01,1.02,51,1 of 2,1.02u,9.50,
+2026-12-26,Mareeba,1,,6,Laser Beam,WIN,17.69,57.01,0.17,8,2 of 2,1.19u,9.50,
+2026-12-26,Mareeba,1,,8,Power Puff,WIN,19.10,75.86,0.74,37,1 of 2,0.74u,12.64,
+2026-12-26,Mareeba,1,,8,Power Puff,WIN,23.88,75.86,0.13,6,2 of 2,0.87u,12.64,
+2026-12-26,Mareeba,1,,1,Speedy Target,WIN,6.04,25.37,2.60,130,1 of 3,2.60u,4.23,
+2026-12-26,Mareeba,1,,1,Speedy Target,WIN,7.55,25.37,0.38,19,2 of 3,2.98u,4.23,
+2026-12-26,Mareeba,1,,1,Speedy Target,WIN,9.31,25.37,2.98,149,3 of 3,5.96u,4.23,opens $9.31+ (2.2x ours): stake doubled
+2026-12-26,Mareeba,2,,1,Lucky Rolla,WIN,11.56,47.04,1.27,64,1 of 3,1.27u,7.84,
+2026-12-26,Mareeba,2,,1,Lucky Rolla,WIN,14.45,47.04,0.20,10,2 of 3,1.47u,7.84,
+2026-12-26,Mareeba,2,,1,Lucky Rolla,WIN,17.25,47.04,1.47,74,3 of 3,2.94u,7.84,opens $17.25+ (2.2x ours): stake doubled
+2026-12-26,Mareeba,2,,3,Machine Head,WIN,6.30,26.41,2.48,124,1 of 3,2.48u,4.40,
+2026-12-26,Mareeba,2,,3,Machine Head,WIN,7.88,26.41,0.36,18,2 of 3,2.84u,4.40,
+2026-12-26,Mareeba,2,,3,Machine Head,WIN,9.69,26.41,2.84,142,3 of 3,5.68u,4.40,opens $9.69+ (2.2x ours): stake doubled
+2026-12-26,Mareeba,2,,2,Materialist,WIN,2.84,3.99,5.90,295,1 of 2,5.90u,2.17,opens under $4: edge 1.15
+2026-12-26,Mareeba,2,,2,Materialist,WIN,3.55,3.99,0.82,41,2 of 2,6.72u,2.17,opens under $4: edge 1.15
+2026-12-26,Mareeba,2,,2,Materialist,WIN,4.00,13.04,6.20,310,1 of 3,6.20u,2.17,
+2026-12-26,Mareeba,2,,2,Materialist,WIN,4.00,13.04,0.67,34,2 of 3,6.87u,2.17,
+2026-12-26,Mareeba,2,,2,Materialist,WIN,4.78,13.04,3.13,156,3 of 3,10.00u,2.17,opens $4.78+ (2.2x ours): stake doubled
+2026-12-26,Mareeba,2,,4,Shamouti,WIN,7.82,32.43,1.94,97,1 of 3,1.94u,5.40,
+2026-12-26,Mareeba,2,,4,Shamouti,WIN,9.78,32.43,0.30,15,2 of 3,2.24u,5.40,
+2026-12-26,Mareeba,2,,4,Shamouti,WIN,11.90,32.43,2.24,112,3 of 3,4.48u,5.40,opens $11.90+ (2.2x ours): stake doubled
+2026-12-26,Mareeba,3,,6,Fake,WIN,5.92,24.88,2.66,133,1 of 3,2.66u,4.15,
+2026-12-26,Mareeba,3,,6,Fake,WIN,7.40,24.88,0.39,20,2 of 3,3.05u,4.15,
+2026-12-26,Mareeba,3,,6,Fake,WIN,9.13,24.88,3.05,152,3 of 3,6.10u,4.15,opens $9.13+ (2.2x ours): stake doubled
+2026-12-26,Mareeba,3,,2,Gem Tycoon,WIN,12.88,52.13,1.13,56,1 of 2,1.13u,8.69,
+2026-12-26,Mareeba,3,,2,Gem Tycoon,WIN,16.10,52.13,0.18,9,2 of 2,1.31u,8.69,
+2026-12-26,Mareeba,3,,5,Grovers Prediction,WIN,13.16,53.24,1.10,55,1 of 2,1.10u,8.87,
+2026-12-26,Mareeba,3,,5,Grovers Prediction,WIN,16.45,53.24,0.18,9,2 of 2,1.28u,8.87,
+2026-12-26,Mareeba,3,,1,Pro Forma,WIN,5.21,22.03,3.09,154,1 of 3,3.09u,3.67,
+2026-12-26,Mareeba,3,,1,Pro Forma,WIN,6.51,22.03,0.44,22,2 of 3,3.53u,3.67,
+2026-12-26,Mareeba,3,,1,Pro Forma,WIN,8.08,22.03,3.53,176,3 of 3,7.06u,3.67,opens $8.08+ (2.2x ours): stake doubled
+2026-12-26,Mareeba,3,,4,Third Master,WIN,11.86,48.21,1.23,62,1 of 2,1.23u,8.04,
+2026-12-26,Mareeba,3,,4,Third Master,WIN,14.82,48.21,0.20,10,2 of 2,1.43u,8.04,
+2026-12-26,Mareeba,4,,5,Grigia,WIN,11.46,46.64,1.28,64,1 of 3,1.28u,7.77,
+2026-12-26,Mareeba,4,,5,Grigia,WIN,14.33,46.64,0.21,10,2 of 3,1.49u,7.77,
+2026-12-26,Mareeba,4,,5,Grigia,WIN,17.11,46.64,1.49,74,3 of 3,2.98u,7.77,opens $17.11+ (2.2x ours): stake doubled
+2026-12-26,Mareeba,4,,1,It's Showtime,WIN,3.44,3.99,4.55,228,1 of 1,4.55u,2.61,opens under $4: edge 1.15
+2026-12-26,Mareeba,4,,1,It's Showtime,WIN,4.00,15.66,4.81,240,1 of 3,4.81u,2.61,
+2026-12-26,Mareeba,4,,1,It's Showtime,WIN,4.55,15.66,0.59,30,2 of 3,5.40u,2.61,
+2026-12-26,Mareeba,4,,1,It's Showtime,WIN,5.75,15.66,4.60,230,3 of 3,10.00u,2.61,opens $5.75+ (2.2x ours): stake doubled
+2026-12-26,Mareeba,4,,2,Onoma,WIN,12.34,50.08,1.18,59,1 of 2,1.18u,8.35,
+2026-12-26,Mareeba,4,,2,Onoma,WIN,15.43,50.08,0.19,10,2 of 2,1.37u,8.35,
+2026-12-26,Mareeba,4,,3,Takethemoneyandrun,WIN,4.53,19.31,3.65,182,1 of 3,3.65u,3.22,
+2026-12-26,Mareeba,4,,3,Takethemoneyandrun,WIN,5.66,19.31,0.49,24,2 of 3,4.14u,3.22,
+2026-12-26,Mareeba,4,,3,Takethemoneyandrun,WIN,7.09,19.31,4.14,207,3 of 3,8.28u,3.22,opens $7.09+ (2.2x ours): stake doubled
+2026-12-26,Mareeba,5,,3,Better Draw,WIN,14.59,58.69,0.99,50,1 of 2,0.99u,9.78,
+2026-12-26,Mareeba,5,,3,Better Draw,WIN,18.24,58.69,0.16,8,2 of 2,1.15u,9.78,
+2026-12-26,Mareeba,5,,5,Missy Lyn,WIN,8.67,35.78,1.73,86,1 of 3,1.73u,5.96,
+2026-12-26,Mareeba,5,,5,Missy Lyn,WIN,10.84,35.78,0.27,14,2 of 3,2.00u,5.96,
+2026-12-26,Mareeba,5,,5,Missy Lyn,WIN,13.13,35.78,2.00,100,3 of 3,4.00u,5.96,opens $13.13+ (2.2x ours): stake doubled
+2026-12-26,Mareeba,5,,2,Roth Authority,WIN,4.79,20.37,3.41,170,1 of 3,3.41u,3.39,
+2026-12-26,Mareeba,5,,2,Roth Authority,WIN,5.99,20.37,0.47,24,2 of 3,3.88u,3.39,
+2026-12-26,Mareeba,5,,2,Roth Authority,WIN,7.47,20.37,3.88,194,3 of 3,7.76u,3.39,opens $7.47+ (2.2x ours): stake doubled
+2026-12-26,Mareeba,5,,4,Tariff,WIN,7.48,31.10,2.04,102,1 of 3,2.04u,5.18,
+2026-12-26,Mareeba,5,,4,Tariff,WIN,9.35,31.10,0.31,16,2 of 3,2.35u,5.18,
+2026-12-26,Mareeba,5,,4,Tariff,WIN,11.41,31.10,2.35,118,3 of 3,4.70u,5.18,opens $11.41+ (2.2x ours): stake doubled
+2026-12-26,Mareeba,5,,1,Youmeanddupre,WIN,7.23,30.11,2.12,106,1 of 3,2.12u,5.02,
+2026-12-26,Mareeba,5,,1,Youmeanddupre,WIN,9.04,30.11,0.32,16,2 of 3,2.44u,5.02,
+2026-12-26,Mareeba,5,,1,Youmeanddupre,WIN,11.04,30.11,2.44,122,3 of 3,4.88u,5.02,opens $11.04+ (2.2x ours): stake doubled

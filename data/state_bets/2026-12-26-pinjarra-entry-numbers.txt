@@ -1,0 +1,83 @@
+1|1|Dark Avalanche|False|False
+1|2|Zippy Zany|False|False
+1|9|Hidden Jewels|False|False
+1|7|Solar Crest|False|False
+1|4|Jolson Al|False|False
+1|6|London's Rascal|False|False
+1|5|I'm A Soulman|False|False
+1|8|Leg Godt|False|False
+1|3|Intimidation Time|False|False
+2|4|Alot Of Grace|False|False
+2|8|Miss Korbut|False|False
+2|5|Axopar|False|False
+2|9|Da Hinchi Belle|False|False
+2|3|Kirisame|False|False
+2|7|Luna Will Do|False|False
+2|1|Optimus Prime|False|False
+2|2|Heza Hellraiser|False|False
+2|6|Blue Haven|False|False
+3|8|Rhaenya|False|False
+3|3|Winning Shoooz|False|False
+3|18|Hidden Jewels|True|False
+3|15|Malolo|True|False
+3|12|Fairy Bread|False|False
+3|14|Tin Soldier|False|False
+3|7|Kazzamatazz|False|False
+3|1|Oscars No Grouch|False|False
+3|6|Perfectly Proper|False|False
+3|9|Passionenuff|False|False
+3|11|Queen's First|False|False
+3|2|Funky Boy|False|False
+3|13|Fried Rice|False|False
+3|10|Neubronner|False|False
+3|4|Awesome Dreams|False|False
+3|5|Awesome Wind Up|False|False
+3|16|Run Yogi Run|True|False
+3|17|Kirisame|True|False
+4|7|Le Troy|False|False
+4|9|Pavliani|False|False
+4|3|Ihtsaking|False|False
+4|8|O'so Demanding|False|False
+4|6|Jesa Lupa|False|False
+4|2|Hanselle|False|False
+4|1|Super Sentai|False|False
+4|4|Final Flush|False|False
+4|5|Blue Tang|False|False
+5|8|Novatorio|False|False
+5|7|Amarlime|False|False
+5|4|Short Straw|False|False
+5|9|Rising Fame|False|False
+5|1|Mighty Hosanna|False|False
+5|2|Pure Silver|False|False
+5|3|Riva Aquarama|False|False
+5|6|Gangster Goddess|False|False
+5|5|Superb Vintage|False|False
+6|10|Cryptic Joy|False|False
+6|3|Jazalot|False|False
+6|4|Lash Out|False|False
+6|5|Masterly|False|False
+6|6|Bonditram|False|False
+6|1|Uxorious|False|False
+6|8|Deeply Rooted|False|False
+6|2|Belaura Star|False|False
+6|9|Yamashita's Gold|False|False
+6|7|Beyond A Doubt|False|False
+7|2|Fast Flicker|False|False
+7|3|Thermosphere Lad|False|False
+7|5|Platinum Shot|False|False
+7|9|Wubin Gold|False|False
+7|6|Capper Thirtynine|False|False
+7|1|Charino|False|False
+7|4|Black Ora|False|False
+7|7|Hurricane Harley|False|False
+7|8|Too Darn Stormy|False|False
+8|10|Manhattan Strip|False|False
+8|1|Madame Magic|False|False
+8|2|Bondi's Future|False|False
+8|8|Macciateau|False|False
+8|3|Starating|False|False
+8|9|Lien Hyphen|False|False
+8|5|Belvedere Rock|False|False
+8|4|Amamus|False|False
+8|7|Conchetta's Dream|False|False
+8|6|Forgotten Son|False|False
