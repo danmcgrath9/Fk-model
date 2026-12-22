@@ -10796,6 +10796,14 @@ reading takes that out.
   than a plain half and half.
 - By the live rule the blends bet about half as often, because they are less sure. Taking the open model's number of bets
   puts their smallest edge at 0.6 to 0.8 of a point.
+- **Wider again stops paying** (`net_huge`, 256 wide, sixteen runs, run 50973514869): 42.9% alone and 44.5% averaged with
+  the open model given Test 128's ratings, against 43.7% for `net_big` there, but +17.5% a unit at the same bets and
+  money against +18.1%. With both networks in, 44.3% and +18.3%. The three cannot be told apart, so the simplest stands:
+  half the open model with the ratings, half `net_big`.
+- **By the live rule every blend makes fewer units than the open model** (+246.6 against +313.0 for the best), because it
+  is less sure of its edges and bets about half as often. The rule for the locked months first compared units that way.
+  It was changed on 22 Dec, after these months were read and before the locked ones were opened, to the same bets and
+  money; the live rule's units will be printed beside it.
 - **Not adopted.** Several versions were tried on these months. One is chosen, written down, and read once on the locked
   ones.
 
@@ -10827,6 +10835,29 @@ past markets.
 - **The ratings are the part worth having.** Added to the open model's inputs they take 0.0019 (SE 0.0007) off its log loss
   and nothing off its betting by itself; in the blend with `net_big` they take the distance closed from 42.7% to 43.7%.
 - Adding them to `net_pre` did not help it (39.5% against 40.0%).
+
+## Test 129: pricing BSP before the jump from three books, the last of the harness approach (22 Dec 2026, gh topaz run 50970888466, gh open brief run 50975525114, `open_brief_late_build.py`, `open_brief_late.py`)
+
+TAB's, Sportsbet's and Ladbrokes' prices 120, 60, 30 and 10 minutes before the jump, their moves since TAB's open, and
+everything the open model reads, fitted to BSP two ways (the harness learner and the open model's own) and averaged. Walked and
+scored as in Test 127 on the same 15,051 races. A bet is struck a MINUTE after the prices the model saw, with later
+scratchings counted. "New" bets are on dogs the open model did not already back at TAB's open.
+
+| minutes before | TAB's log loss then | the model's | of TAB's distance to BSP closed | new bets at TAB (harness way) | corrected BSP units (SE) | new bets at the best of three books | corrected BSP units (SE) |
+|---|---|---|---|---|---|---|---|
+| 120 | 1.5320 | 1.5080 | 43.2% | 76 | +9.3 (6.5) | 148 | +14.6 (7.5) |
+| 60 | 1.5301 | 1.5068 | 43.3% | 53 | +2.5 (2.0) | 108 | +5.5 (2.3) |
+| 30 | 1.5292 | 1.5058 | 43.5% | 45 | +2.4 (1.2) | 94 | +4.4 (1.7) |
+| 10 | 1.5279 | 1.5051 | 43.5% | 43 | +1.7 (0.9) | 104 | +14.5 (7.4) |
+
+(The model's columns are the two fits averaged; the bets are the harness way's, the better of the two on new bets.)
+
+- **It prices BSP far better than TAB does at every moment, and there is almost nothing to bet.** One to three new bets a
+  month at TAB, four to eight at the best of three books, for at most 15 units in nineteen months.
+- **The two bigger totals are not dependable.** At 120 and 10 minutes most of the units are from February to August 2026
+  with a standard error near seven, which is what one or two large bets do.
+- **The open model bet at these moments loses** (-7% to -9% a unit at TAB): its edge is TAB's first price, not the race.
+- Not adopted, and nothing to run on paper.
 
 ## The band sheet, live: BetMatic orders for TAB's open, set the night before (20 Nov 2026, `topaz_sheet.py`, `gh-betmatic-sheet.yml`)
 
@@ -10863,6 +10894,14 @@ live models. It is paper only until the founder says otherwise.
   never placed those races, because TAB had cut the prices by the morning. Their misses are now counted apart:
   "TAB had cut the price" or "TAB opened the market before the card was made". The delay figure also leaves out a race
   TAB opened more than ten minutes before the first poll; Sandown's had read 230,814 seconds.
+- **The sheet goes as soon as the fields are out** (founder, 22 Dec 2026: "do it earliest that you can comfortably say all
+  fields are out"). Fields are drawn about two days ahead, so it goes about 1pm the day before, and Saturday's city
+  meeting on Wednesday about 1pm, before TAB's 2:38pm. `topaz_fields_ready.py` (gh topaz fields, every three hours)
+  counts the drawn races so the time can be moved. Since 20 Nov, 21 of the band sheet's 212 bets had been lost to
+  markets opened before the sheet existed.
+- **Each race goes once, held in code** (`betmatic/sheet_once.py`). Every send writes the races it sent; a later send of
+  the same day leaves them out and stops when nothing is left. The night's re-price keeps a sent race's orders as they
+  went (`topaz_sheet.keep_sent`), so the paper record is what BetMatic holds.
 - **Still to prove live:** whether BetMatic places within seconds of TAB's open at TAB's first price. BetMatic fired
   Geelong R1's eight market-open orders at TAB's open on 27 Oct, but the bot skipped them because the TAB account held
   under $1.
@@ -10891,6 +10930,11 @@ live". Every backtest above reads history; this reads the cards as they were sen
      - **Only what is known at the open.** No dog is known to be scratched later, so a dog scratched after the bet is a
        refund. The backtests put those dogs at TAB's chance instead (Test 51).
 - **How the corrected blend is kept and trained.**
+  - **Two field faults fixed on 22 Dec 2026.** Topaz listed every Angle Park race twice, so none matched TAB's field and
+    the morning said "no bets" for a card it had never priced (`topaz_price_upcoming.once_each`; the morning now says
+    NOT PRICED). And a race where TAB lists a reserve our card does not was skipped whole: 55 of 184 races over five
+    Victorian mornings. The reserve now stays in TAB's book and its deduction comes off the price
+    (`topaz_iso.reserves_out`, from 22 Dec only; the record before it is left as it was).
   - **Each night** the Isolynx pull is topped up (the dogs with a tracked run in the last four days), and tomorrow's
     runners are priced by ours with Isolynx and kept beside the card (`card_iso_DAY`, with every input the correction
     needs).
