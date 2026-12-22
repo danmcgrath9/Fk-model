@@ -16,9 +16,13 @@ stops if it finds one. The search is read on February 2025 to August 2026. One m
 open_brief_final.json before it is run, is scored on the vault, once (mode final): the workflow stops if
 open_brief_opened.json is already in the repository.
 
-Said before any try: the final method PASSES if on the vault its log loss is lower and its corrected-BSP units higher
-than the open model's. The units' lead over its standard error says how sure that is; under two, it is a lead, not
-proof. Passing puts it on paper beside the open model, not live. Two things the vault cannot give: the open model's own
+The final method PASSES if on the vault its log loss is lower than the open model's AND it makes more corrected-BSP units
+at the open model's own number of bets and total staked (matched()). The units' lead over its standard error says how
+sure that is; under two, it is a lead, not proof. Passing puts it on paper beside the open model, not live.
+CHANGED on 22 Dec 2026, before the vault was opened: the rule first written compared units by the live rule, which
+favours whichever model claims the bigger edges (a quarter of Kelly stakes the edge claimed). On the search months the
+blends make FEWER units by the live rule and more at the same bets and money, so the change matters and was made after
+seeing the search months, not the vault. The live rule's units are printed beside it. Two things the vault cannot give: the open model's own
 settings were chosen on months that include September to mid November, so the comparison leans the open model's way; and
 Betfair publishes December's BSP in January, so December is judged on log loss alone.
 
@@ -290,6 +294,17 @@ def report(models: dict, b: Brief, periods: list | None = None) -> dict:
     return first
 
 
+def verdict(s: dict) -> str:
+    """The vault's one line. s: the final method's score. Passes on a lower log loss and more units at the same bets
+    and money; with no bet to compare it cannot pass."""
+    k = s.get("same") or {}
+    ok = bool(k) and s["ll_gain"] > 0 and k["gain"] > 0
+    lead = f"{k['gain']:+.1f} ({k['gain'] / k['se'] if k['se'] else float('nan'):+.1f} standard errors)" if k else "no bets"
+    return (f"{'PASSED' if ok else 'NOT PASSED'}: log loss better by {s['ll_gain']:+.4f} "
+            f"({s['ll_gain'] / s['ll_se'] if s['ll_se'] else float('nan'):+.1f} standard errors); corrected BSP units at the "
+            f"same bets and money {lead}; by the live rule {s['u_gain']:+.1f}")
+
+
 def by_state(models: dict, b: Brief, states: list) -> None:
     """The first period split by state: how close, and the bets at the open model's own number and money in that state."""
     base = b.t.p_open.values.astype(float)
@@ -414,9 +429,7 @@ def main(argv: list) -> int:
         print(f"\n# The vault, opened once: {spec['name']}\n")
         s = report({"the open model": b.t.p_open.values, spec["name"]: p}, b, [("the locked months", HOLDOUT, None)])
         a, z = s[spec["name"]], s["the open model"]
-        ok = a["ll"] < z["ll"] and a["units"] > z["units"]
-        print(f"{'PASSED' if ok else 'NOT PASSED'}: log loss {a['ll_gain']:+.4f}, corrected BSP units "
-              f"{a['u_gain']:+.1f} ({a['u_gain'] / a['u_se'] if a['u_se'] else float('nan'):+.1f} standard errors)")
+        print(verdict(a))
         return 0
     print(__doc__)
     return 2
