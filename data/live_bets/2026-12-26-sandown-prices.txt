@@ -14,15 +14,15 @@
 2, Shintono, 0, 0, tab_open 6
 2, Subscription, 0, 0, tab_open 26
 2, Grifter, 0, 0, tab_open 6
-3, Charisse, 0, 0
-3, Bon Mistress, 0, 0
-3, Cat Noir, 0, 0
-3, Cardi Bee, 0, 0
-3, Girijaala, 0, 0
-3, Parvenu, 0, 0
-3, Naraghi, 0, 0
-3, Just A Journey, 0, 0
-3, Imponderable, 0, 0
+3, Charisse, 0, 0, tab_open 26
+3, Bon Mistress, 0, 0, tab_open 26
+3, Cat Noir, 0, 0, tab_open 9
+3, Cardi Bee, 0, 0, tab_open 7.5
+3, Girijaala, 0, 0, tab_open 11
+3, Parvenu, 0, 0, tab_open 3.9
+3, Naraghi, 0, 0, tab_open 11
+3, Just A Journey, 0, 0, tab_open 6
+3, Imponderable, 0, 0, tab_open 2.9
 4, First Encounter, 0, 0
 4, My Brothers Keeper, 0, 0
 4, Tikemyson, 0, 0

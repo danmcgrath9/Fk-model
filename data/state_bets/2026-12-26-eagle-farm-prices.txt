@@ -1,49 +1,49 @@
 # Eagle Farm (QLD) Sat 26 Dec, Slow, final fields; QLD's own model; PAPER ONLY
-1, Our Magnus, 0, 0
-1, Treasurer, 0, 0
-1, Fighting Idol, 0, 0
-1, Addriel, 0, 0
-1, Counter, 0, 0
-1, Rhuvaal, 0, 0
-1, Rubydoo, 0, 0
-1, Super Quick, 0, 0
-1, Moonan Quartz, 0, 0
-1, Superalloy, 0, 0
-1, Standlee, 0, 0
-1, Astern Effort, 0, 0
-1, Hello Dolly Diva, 0, 0
-1, American Conquest, 0, 0
-1, Norty Forty, 0, 0
-1, Duomo, 0, 0
-2, Kick On Command, 0, 0
-2, Mr Fabulous, 0, 0
-2, Tapildoodledo, 0, 0
-2, El Jasor, 0, 0
-2, Half Listening, 0, 0
-2, Prochester, 0, 0
-2, Makamae, 0, 0
-2, Taravia, 0, 0
-2, Hot Majesty, 0, 0
-2, Castello Grande, 0, 0
-2, Power Reece, 0, 0
-2, Peccavi, 0, 0
-2, Hopeful Cause, 0, 0
-2, Hard Evidence, 0, 0
-3, Sydney Bowler, 0, 0
-3, Ready To Ignite, 0, 0
+1, Our Magnus, 0, 0, tab_open 26
+1, Treasurer, 0, 0, tab_open 34
+1, Fighting Idol, 0, 0, tab_open 51
+1, Addriel, 0, 0, tab_open 26
+1, Counter, 0, 0, tab_open 61
+1, Rhuvaal, 0, 0, tab_open 12
+1, Rubydoo, 0, 0, tab_open 31
+1, Super Quick, 0, 0, tab_open 10
+1, Moonan Quartz, 0, 0, tab_open 6.5
+1, Superalloy, 0, 0, tab_open 18
+1, Standlee, 0, 0, tab_open 61
+1, Astern Effort, 0, 0, tab_open 4.8
+1, Hello Dolly Diva, 0, 0, tab_open 4.2
+1, American Conquest, 0, 0, tab_open 21
+1, Norty Forty, 0, 0, tab_open 10
+1, Duomo, 0, 0, tab_open 10
+2, Kick On Command, 0, 0, tab_open 19
+2, Mr Fabulous, 0, 0, tab_open 15
+2, Tapildoodledo, 0, 0, tab_open 51
+2, El Jasor, 0, 0, tab_open 26
+2, Half Listening, 0, 0, tab_open 9
+2, Prochester, 0, 0, tab_open 14
+2, Makamae, 0, 0, tab_open 14
+2, Taravia, 0, 0, tab_open 8
+2, Hot Majesty, 0, 0, tab_open 9
+2, Castello Grande, 0, 0, tab_open 21
+2, Power Reece, 0, 0, tab_open 5.5
+2, Peccavi, 0, 0, tab_open 10
+2, Hopeful Cause, 0, 0, tab_open 12
+2, Hard Evidence, 0, 0, tab_open 5.5
+3, Sydney Bowler, 0, 0, tab_open 15
+3, Ready To Ignite, 0, 0, tab_open 61
 3, Ramp It Up, 0, 0
-3, Another Cashie, 0, 0
-3, Cryptic Beauty, 0, 0
-3, Stiktodascrypt, 0, 0
-3, Smexy, 0, 0
-3, Enforceable, 0, 0
-3, Call Da Vinci, 0, 0
-3, Shadwell Lane, 0, 0
-3, Zalique, 0, 0
-3, Hillier, 0, 0
-3, Zia Maria, 0, 0
-3, Hellenic Belle, 0, 0
-3, The Grey One, 0, 0
+3, Another Cashie, 0, 0, tab_open 5.5
+3, Cryptic Beauty, 0, 0, tab_open 15
+3, Stiktodascrypt, 0, 0, tab_open 18
+3, Smexy, 0, 0, tab_open 8
+3, Enforceable, 0, 0, tab_open 11
+3, Call Da Vinci, 0, 0, tab_open 6.5
+3, Shadwell Lane, 0, 0, tab_open 9
+3, Zalique, 0, 0, tab_open 34
+3, Hillier, 0, 0, tab_open 10
+3, Zia Maria, 0, 0, tab_open 61
+3, Hellenic Belle, 0, 0, tab_open 19
+3, The Grey One, 0, 0, tab_open 5
 4, Maximum Output, 0, 0, tab_open 11
 4, Emperor, 0, 0, tab_open 14
 4, Demon Award, 0, 0, tab_open 21

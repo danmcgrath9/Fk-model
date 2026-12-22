@@ -1,16 +1,16 @@
 # Werribee Thu 24 Dec, Soft (15mm+ rain), final fields; no market yet; PROVISIONAL: 3 runners without a rider; NEW VENUE, SENT (the model has 68 races at this venue, 0 since the 3 Jun holdout)
-1, Call Me Francis, 0, 0
-1, Mwamba, 0, 0
-1, Charlie Messy Hair, 0, 0
-1, No Need For Tears, 0, 0
-1, Heidi High, 0, 0
-1, Lord Lonny, 0, 0
-1, Up For A Flag, 0, 0
-1, Iskadeel, 0, 0
-1, Path To Victory, 0, 0
-1, Lord Timo, 0, 0
-1, Aces Full, 0, 0
-1, Luminized, 0, 0
+1, Call Me Francis, 0, 0, tab_open 10
+1, Mwamba, 0, 0, tab_open 51
+1, Charlie Messy Hair, 0, 0, tab_open 10
+1, No Need For Tears, 0, 0, tab_open 34
+1, Heidi High, 0, 0, tab_open 5.5
+1, Lord Lonny, 0, 0, tab_open 7
+1, Up For A Flag, 0, 0, tab_open 6.5
+1, Iskadeel, 0, 0, tab_open 9.5
+1, Path To Victory, 0, 0, tab_open 6.5
+1, Lord Timo, 0, 0, tab_open 6.5
+1, Aces Full, 0, 0, tab_open 9.5
+1, Luminized, 0, 0, tab_open 11
 2, Style Guide, 0, 0
 2, Oh La Belle, 0, 0
 2, Blue Parrot, 0, 0
@@ -29,21 +29,21 @@
 2, Hurricane Ram, SCR
 2, Brandon Bay, 0, 0
 3, Mirador, SCR
-3, Oman, 0, 0
+3, Oman, 0, 0, tab_open 6
 3, Dancell, SCR
-3, Sunday Zoomies, 0, 0
+3, Sunday Zoomies, 0, 0, tab_open 5
 3, Epponnee Rae, SCR
-3, Mr Mortal, 0, 0
-3, Shakedownthethunda, 0, 0
-3, Countmyluckystars, 0, 0
-3, Two Run Herman, 0, 0
-3, Ruff Gamble, 0, 0
-3, On A Journey, 0, 0
-3, Magic Jo, 0, 0
-3, Lifetime Ban, 0, 0
-3, Equuleus, 0, 0
-3, Supikaze, 0, 0
-3, Hot'n'howling, 0, 0
+3, Mr Mortal, 0, 0, tab_open 41
+3, Shakedownthethunda, 0, 0, tab_open 51
+3, Countmyluckystars, 0, 0, tab_open 41
+3, Two Run Herman, 0, 0, tab_open 51
+3, Ruff Gamble, 0, 0, tab_open 71
+3, On A Journey, 0, 0, tab_open 5
+3, Magic Jo, 0, 0, tab_open 13
+3, Lifetime Ban, 0, 0, tab_open 6
+3, Equuleus, 0, 0, tab_open 5
+3, Supikaze, 0, 0, tab_open 51
+3, Hot'n'howling, 0, 0, tab_open 34
 4, It's Justa Guess, SCR
 4, Shaykhlislamova, 0, 0
 4, Last Dandelion, 0, 0
