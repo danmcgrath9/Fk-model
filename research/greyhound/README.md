@@ -11043,6 +11043,11 @@ number or the month. From 23 Dec:
 - a dog GRV had scratched when the card was made is taken out of TAB's field at the open with its deduction, as TAB's
   reserves are (`topaz_iso.known_out`), so the race is priced.
 
+Checked the same morning (gh topaz nightly run 51181823339, gh topaz morning run 51186162050, a throwaway ledger): with
+23 Dec's card made again, 51 of the 52 races priced at TAB's first price against 45. The open model and the corrected
+blend had no bet in the races they had missed; the band sheet had one bet fewer, a dog at The Meadows priced as if the
+reserve were not running.
+
 SA's card is not helped: Topaz had not marked SA's scratched dogs by the next morning. Orders on a reserve are still
 skipped by the sender, whose number check expects the box.
 
