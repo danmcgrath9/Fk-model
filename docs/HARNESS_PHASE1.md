@@ -827,3 +827,19 @@ learning by race (softmax over the field), and training to Dec 2025.
 Every part helps our own price in 2025 and 2026; past market strength most, times least. With TAB in, the gain is small (1.6822 to
 1.6793): much of it TAB already knows. Our own price is now 0.142 behind TAB's first, from 0.208 before Test 21. Bets are at TAB's
 first price with scratchings and deductions counted; every range includes nil, and at TAB's last price all of them lose.
+
+**Test 23, learning from Betfair's starting price** (bw_bsp.py, run 50955803108). Same inputs as Test 22; the target is every runner's BSP
+chance instead of the one winner. BSP is never an input. Bets at TAB's first price as they could have been made at the open, after
+deductions; WORTH = BSP's own chance x the price taken.
+
+| 10% edge, 2026 | 2026 log loss (BSP races) | bets, winners | returned | worth at BSP | halves | worth 1 min later |
+|---|---|---|---|---|---|---|
+| learnt from winners, with TAB | 1.6775 | 817, 245 | +8.2% (+/-17%) | +7.3% (+/-4.3%) | +11.9% / +2.6% | +6.6% |
+| **learnt from BSP, with TAB** | **1.6762** | 1,053, 329 | **+14.2% (+/-13%)** | **+10.4% (+/-4.4%)** | +15.1% / +5.6% | +9.6% |
+| the same without past prices | 1.6772 | 711, 247 | +14.6% (+/-14%) | +9.6% (+/-4.4%) | +14.1% / +5.4% | +8.8% |
+| TAB's open as an input, to Dec 2025 | 1.6676 | 2,991, 433 | +1.3% (+/-15%) | +9.5% (+/-3.4%) | +12.1% / +6.1% | +9.1% |
+| every runner | | 92,784 | -39.0% | -37.9% | | |
+
+Horses that started at $20 or less: typical miss against BSP 32% for TAB's first price, 29 to 31% for ours, 13% for TAB's last. The first positive
+result whose range clears nil, but one of about 28 lines looked at on 2026, and the second half is weaker. Not accepted until Test 25
+(bw_proof.py) has tried to break it. The gap-to-BSP column failed on runners with an endless BSP; fixed for Tests 24 and 25.
