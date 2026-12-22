@@ -10789,7 +10789,7 @@ reading takes that out.
 
 - **The first thing to beat the open model's forecast since it was built.** Alone, a network taught on form first forecasts
   as well as the open model or better; averaged with it, better by four standard errors on the winners, which owes
-  nothing to BSP, and by 65 to 83 units in every one of eight blends tried, in both halves.
+  nothing to BSP, and by 55 to 83 units in each of the ten plain averages tried, in both halves.
 - **The runs in order and the first teaching are what matter** (37.1% to 40.0%), then width (41.6%). Averaging the open
   model's own fits does nothing.
 - Weights learnt on the walk's earlier months close more of the distance (43.4%) and choose worse bets (+16.1% a unit)
