@@ -94,3 +94,20 @@ def test_mixing_a_model_with_itself_changes_nothing():
     p = np.array([0.5, 0.3, 0.2])
     assert np.allclose(OB.mix([p, p], race), p)
     assert np.allclose(OB.mix([p, np.array([0.2, 0.3, 0.5])], race, [1.0, 0.0]), p)
+
+
+def test_the_same_bets_and_money_judges_the_ranking_not_the_confidence():
+    """Two models that rank alike, one half as sure: the live rule gives them different money, this gives them the same."""
+    t = table([d.strftime("%Y-%m-%d") for d in pd.date_range("2025-03-01", periods=150)], dogs=4, seed=3)
+    rng = np.random.default_rng(1)
+    lift = rng.normal(0, 0.25, len(t))
+    sure = OB.softmax(np.log(t.q) + lift, t.race_id.values)
+    m = np.ones(len(t), bool)
+    s = OB.matched(t, sure, sure, m)
+    b, _, u = OB.bets(t, sure)
+    assert s["n"] == b.sum() > 50 and s["gain"] == pytest.approx(0, abs=1e-3)     # itself against itself
+    # the open model's bets are the base's; the other brings as many, for as much money, none over the cap
+    other = OB.softmax(np.log(t.q) + 0.5 * lift, t.race_id.values)
+    o = OB.matched(t, other, sure, m)
+    assert o["n"] == b.sum() and o["staked"] == pytest.approx(u[b].sum(), rel=1e-4)
+    assert o["per"] > s["per"]                                                    # nearer the truth, better bets
