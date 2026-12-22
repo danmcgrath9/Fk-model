@@ -1,5 +1,12 @@
 # Harness Phase 1: data sources (25 Oct 2026)
 
+> **Read this first (22 Dec 2026, Test 20). The opening-price profits in Tests 9 to 19 are mostly not real.** They used the
+> final field with TAB's first prices. When a horse TAB had priced was scratched later, the rest looked generous, and a real
+> bet on them would have carried a deduction. 214 of 2026's 272 picks were in such races. Made as they could have been made at
+> the open, with deductions: 71 bets, +9.4% (95% range -33% to +51%), about +$660 at $100 a bet, not +$6,650. No edge is
+> proven. The log-loss results (sectionals, form) stand: in the 10,427 races with no later scratching, ours beats TAB's first
+> price 1.6932 to 1.7156.
+
 Follows docs/HARNESS_MODEL_BRIEF.md, Phase 1. Founder's call the same day: harness now, not after greyhounds.
 
 ## How this was checked, and what is not yet checked
@@ -746,3 +753,33 @@ price equal (run 50919937291; the same check runs each morning and stops the run
 prices its ten highest edges equalled the 5-minute run that read the same data, to three decimals. The live code prices
 today with the trees alone while the tests used 0.8 trees + 0.2 logistic: on 2026's real books 149 bets are in both, 14 only in
 the first and 6 only in the second (+17.5% and +17.4% at TAB first), so it was left as it is.
+
+## Tests 17 to 20 (22 Dec 2026)
+
+**Test 17, Victoria's sectionals** (bw_vic.py, runs 50940811492 and 50943112650). HRV hub data, 124,459 runners in 13,841 races, Jan
+2023 to 19 Dec 2026; 94.4% of Betwatch's Victorian runners match a row and the winner agrees on 100%. 2026 log loss, Victoria:
+form alone 1.9147 to 1.7928, stage 2 1.6500 to 1.6427. One shared stage 2 cost Queensland 0.003 (1.6105 to 1.6137); giving
+Victoria its own (0.35/0.95) put it back (1.6101) and scored best on the validation half-year (1.7170 against 1.7193 without
+Victoria). Letting sectionals follow a horse to untimed tracks gained nothing. Built into bw_fast.py (--vic), off by default.
+
+**Test 18, the other bookmakers at TAB's open** (bw_books.py, run 50945607888). TAB is first with a whole field in 87% of races;
+Sportsbet and Ladbrokes follow about two hours later (median). Where they were up first their prices made ours slightly worse.
+
+**Test 19, Sportsbet and Ladbrokes priced off TAB** (bw_books2.py, run 50947615696). Backing what they open too long against TAB two
+hours in, 5% edge: Sportsbet 449 bets, -30.2% (+/-26%); Ladbrokes 282 bets, -10.3% (+/-43%). Dropped.
+
+**Test 20, scratchings after TAB opens** (bw_scr.py, run 50949079399). A runner TAB had priced came out later in 22% of races, and in
+100% of races whose first book reads under 110%: the "placeholder markets" of Test 12 were scratchings.
+
+| 2026 picks, 10% edge | bets, winners | ROI | $ at $100 |
+|---|---|---|---|
+| as tested so far (final field, first price) | 272, 96 | +24.4% (+/-24%) | +6,650 |
+| - in races with a later scratching | 214, 77 | +28.6% | +6,120 |
+| - the same, after deductions | 214, 77 | +6.6% | +1,419 |
+| - in races without one | 58, 19 | +9.1% (+/-44%) | +530 |
+| **as they could have been made at the open, after deductions** | **71, 22** | **+9.4% (+/-42%)** | **+664** |
+
+Deductions are approximated as 1 / the scratched runner's TAB price when it came out, not TAB's published table. Remaking the
+picks gives scratched runners TAB's own share, since our rows hold no form for them. It also explains the live picks that were
+"already cut" when found, or that appeared hours after the open: bw_live.py and bw_fast.py compare today's remaining runners with
+prices set while the scratched horse was still in. Still to be fixed there.
