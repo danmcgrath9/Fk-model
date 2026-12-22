@@ -57,7 +57,8 @@ SINCE = "2020-01"
 RECENT = 35                                        # days of the backtest's table kept with the model, for the proof
 AT_OPEN = ("x_lp_ours", "x_lp_tab", "x_gap", "x_tab_book", "x_n_bet")       # known only when TAB opens
 IDS = ["day", "race_key", "venue", "race_no", "box", "dog_name", "race_id", "dog", "p_iso"]
-RESULT = ("place", "resultTime", "resultMargin", "firstSplitTime", "pir", "startPrice", "weightInKg", "abnormalResult")
+RESULT = ("place", "resultTime", "resultMargin", "firstSplitTime", "pir", "startPrice", "weightInKg", "abnormalResult",
+          "prizeMoney")
 
 
 def model_dir() -> Path:
@@ -116,6 +117,31 @@ def out_of_sample(walk_dir: Path) -> int:
     return sum(len(c) for c in cards)
 
 
+def half_year(day) -> int:
+    day = pd.Timestamp(day)
+    return day.year * 2 + int(day.month > 6)
+
+
+def base_keeping_lead(d: str) -> tuple:
+    """The backtest's base build, keeping its last early-leader model (the current half-year's): fitted again each night
+    it came out a little different on each machine, and moved the blend by a tenth of a point."""
+    import topaz_round50 as R50
+    import topaz_walk as W
+    real, last = W.lead_forward, {}
+
+    def keep(X, *a):
+        last["bst"], last["cols"] = W.fit_fixed(X, *a), list(X.columns)
+        return last["bst"]
+    W.lead_forward = lambda df, num, rel: real(df, num, rel, fit=keep)
+    try:
+        out = R50.base(d)
+    finally:
+        W.lead_forward = real
+    last["bst"].save_model(str(model_dir() / "lead.txt"))
+    (model_dir() / "lead.txt.json").write_text(json.dumps({"cols": last["cols"]}))
+    return out
+
+
 def train(d: str, label: str) -> int:
     import open_brief_build as OBB
     import open_brief_harness as HX
@@ -129,7 +155,7 @@ def train(d: str, label: str) -> int:
     mdir, walk_dir = model_dir(), Path(os.environ["WALK_CACHE_DIR"])
     mdir.mkdir(parents=True, exist_ok=True)
     print(f"# {label}: the new blend, trained\n")
-    df, num, rel, note = R50.base(d)
+    df, num, rel, note = base_keeping_lead(d)
     print(f"{note}\n\n{df.race_id.nunique():,} races to {df.date.max():%Y-%m-%d}; {minutes(t0)}", flush=True)
     runs = OBB.runs_table(df, num)
     X = T.features(df, num, rel)
@@ -161,7 +187,8 @@ def train(d: str, label: str) -> int:
           f"{peak():.1f}GB at most")
     parts = {"gbm": gbm, "market": MARKET, "margin": MARGIN, "settings": HX.KEEP["settings"], "ours_cols": cols,
              "inputs": b.meta["inputs"], "cats": b.meta["cats"], "rating_names": names,
-             "races": int(t.race_id[t.full.values.astype(bool)].nunique()), "last_day": f"{df.date.max():%Y-%m-%d}"}
+             "races": int(t.race_id[t.full.values.astype(bool)].nunique()), "last_day": f"{df.date.max():%Y-%m-%d}",
+             "lead_half": half_year(df.date.max())}
     pd.to_pickle({"parts": parts, "t": rated, "runs": runs, "mine": mine, "month": month}, walk_dir / "half.pkl")
     return 0
 
@@ -224,6 +251,7 @@ def fetch(day: str) -> tuple:
         for st in STATES:
             os.environ["PRICE_STATE"] = st
             got, rec, names = U.fetch_day(client, day)
+            first_prize(got, rec)
             print(f"{st}: {len(rec)} races, {len(got)} runners; {names['other_states']} other states' races and "
                   f"{names['copies']} second copies left off")
             rows[st] = got
@@ -231,6 +259,16 @@ def fetch(day: str) -> tuple:
     finally:
         os.environ.pop("PRICE_STATE", None) if old is None else os.environ.update(PRICE_STATE=old)
     return rows, races
+
+
+def first_prize(rows: list, records: list) -> None:
+    """The race's first prize on its runners before the race. The runs carry prize money only once it is won (the input
+    is the most any runner won, so the first prize); the race record has it from the start as prizeMoney1."""
+    prize = {str(r.get("raceId")): float(r["prizeMoney1"]) for r in records
+             if isinstance(r, dict) and re.fullmatch(r"\d+(\.\d+)?", str(r.get("prizeMoney1")))}
+    for r in rows:
+        if r.get("prizeMoney") in (None, ""):
+            r["prizeMoney"] = prize.get(str(r.get("raceId")))
 
 
 def stage(cache: Path, day: str, rows: dict, races: list, past: bool = False) -> Path:
@@ -263,8 +301,9 @@ def write(f: Path, rows: list) -> None:
         json.dump(rows, fh)
 
 
-def night_before(cache: Path, day: str) -> tuple:
-    """A past day's rows as the night before had them: no scratching, no result, no weight, no starting price."""
+def night_before(cache: Path, day: str, records=None) -> tuple:
+    """A past day's rows as the night before had them: no scratching, no result, no weight, no starting price; the first
+    prize from records (each state's race records, state -> list), or from Victoria's saved ones."""
     rows, races = {}, []
     for st in STATES:
         f = cache / f"runs_{st}_{day[:7]}.json.gz"
@@ -273,12 +312,21 @@ def night_before(cache: Path, day: str) -> tuple:
     f = cache / f"races_VIC_{day[:7]}.json.gz"
     if f.exists():
         races = [r for r in read(f) if str(r.get("meetingDate") or r.get("raceDate") or r.get("date") or "")[:10] == day]
+    for st in STATES:
+        first_prize(rows[st], (records or {}).get(st) or (races if st == "VIC" else []))
     return rows, races
 
 
-def base_with_card(d: Path, day: str) -> tuple:
+def race_records(day: str) -> dict:
+    from greyhound.topaz import TopazClient
+    client = TopazClient(max_per_minute=float(os.environ.get("TOPAZ_PER_MINUTE", "72") or 72))
+    return {st: client.races(st, day, day) or [] for st in STATES}
+
+
+def base_with_card(d: Path, day: str, lead_half: int | None = None) -> tuple:
     """The backtest's base build over the staged folder, the day's unresulted races kept (and no other day's: a meeting
-    abandoned in the past is no part of the backtest)."""
+    abandoned in the past is no part of the backtest). lead_half: the half-year the train's saved early-leader model is
+    for; a day in another one fits its own, as the backtest does."""
     import topaz_round50 as R50
     import topaz_v1 as V1
     import topaz_walk as W
@@ -292,6 +340,8 @@ def base_with_card(d: Path, day: str) -> tuple:
     os.environ.update(CARD_NO_PRICE="yes", RACES_DIR=str(d))
     for k in ("WALK_TO", "WALK_LEAD_MODEL"):
         os.environ.pop(k, None)
+    if lead_half == half_year(day):
+        os.environ["WALK_LEAD_MODEL"] = str(model_dir() / "lead.txt")
     W.build_full, V1.build = (lambda folder, **k: full(folder, keep_unresulted=True)), only_the_day
     try:
         return R50.base(str(d))
@@ -325,7 +375,7 @@ def make_card(d: Path, day: str, parts: dict) -> dict:
     import topaz_theories as T
     import topaz_v1 as V1
     from topaz_price_upcoming import txt
-    df, num, rel, note = base_with_card(d, day)
+    df, num, rel, note = base_with_card(d, day, parts.get("lead_half"))
     print(note, flush=True)
     now = (df.date == pd.Timestamp(day)).values
     t = df[now].reset_index(drop=True)
@@ -433,25 +483,36 @@ def apart(a: np.ndarray, b: np.ndarray) -> str:
 
 
 def proof(d: str, label: str, day: str) -> int:
-    """The card path against the backtest's table on a day already run: same races, same dogs, same chances."""
+    """The card path against the backtest's table on a day already run: same races, same dogs, same chances. When the
+    day's own card was kept (it was priced live), that card too: what the feed gave the night before, against the table."""
     import topaz_track as TR
     parts, t0 = load_parts(), time.monotonic()
     print(f"# {label}: the card path against the backtest's table, {day}\n")
     rec = pd.read_pickle(model_dir() / "recent.pkl.gz")
-    r = rec["t"].assign(_s=np.arange(len(rec["t"])))
-    r = r[(r.date == pd.Timestamp(day)).values]
-    rows, races = night_before(Path(d), day)
-    c = make_card(stage(Path(d), day, rows, races, past=True), day, parts)
     pat = os.environ.get("BETWATCH_GLOB", "betwatch_AU_G_*.json.gz").replace("*", day[:7])
     with gzip.open(Path(os.environ["BETWATCH_DIR"]) / pat, "rt", encoding="utf-8") as fh:
-        bw = [x for x in json.load(fh)["races"] if x.get("date") == day and x.get("location") in STATES]
-    x = at_open(TR.open_field(bw), c, parts)
+        facts = TR.open_field([x for x in json.load(fh)["races"] if x.get("date") == day and x.get("location") in STATES])
+    rows, races = night_before(Path(d), day, race_records(day))
+    ok = compare(rec, day, make_card(stage(Path(d), day, rows, races, past=True), day, parts), facts, parts)
+    kept = cards_dir() / f"blend_{day}.pkl.gz"
+    if kept.exists():
+        print(f"\n## The card priced live for {day}\n")
+        compare(rec, day, pd.read_pickle(kept), facts, parts)
+    print(f"\n{'THE CARD PATH MATCHES' if ok else 'THE CARD PATH DOES NOT MATCH'}; {minutes(t0)}")
+    return 0 if ok else 1
+
+
+def compare(rec: dict, day: str, c: dict, facts: pd.DataFrame, parts: dict) -> bool:
+    """One card priced at TAB's first price by the saved model, against the backtest's rows for the day."""
+    r = rec["t"].assign(_s=np.arange(len(rec["t"])))
+    r = r[(r.date == pd.Timestamp(day)).values]
+    x = at_open(facts, c, parts)
     print(f"\nthe backtest's table: {r.race_id.nunique()} races, {int((r.n_later == 0).groupby(r.race_id.values).all().sum())} "
           f"with nothing scratched after TAB opened; the card: {c['card'].race_id.nunique()} races; priced at TAB's open: "
           f"{x.bw_race.nunique() if len(x) else 0}")
     if x.empty:
-        print("NOTHING PRICED: the proof fails")
-        return 1
+        print("NOTHING PRICED")
+        return False
     # the card's own race id was replaced by Betwatch's when it was priced; its row number still names the runner
     x["race_id"] = c["card"].race_id.values[x._row.values.astype(int)]
     m = r.merge(x, on=["race_id", "dog"], suffixes=("", "_card"))
@@ -459,8 +520,8 @@ def proof(d: str, label: str, day: str) -> int:
     m = m[whole & (m.n_later == 0).values]
     print(f"compared: {m.race_id.nunique()} races, {len(m)} runners")
     if m.empty:
-        print("NO RACE ON BOTH: the proof fails")
-        return 1
+        print("NO RACE ON BOTH")
+        return False
     print(f"- ours: {apart(m.p_ours, m.p_i_open)}\n- the first half: {apart(m.p_gbm, m.p_gbm_card)}\n- the network: "
           f"{apart(m.p_net, m.p_net_card)}\n- **the blend: {apart(m.p_new, m.p_best)}**")
     bet = topaz_best.bets(m.p_new.values, 1 + (m.price.values - 1) * (1 - m.ded.fillna(0).values), parts["margin"])
@@ -470,8 +531,9 @@ def proof(d: str, label: str, day: str) -> int:
     off = {}
     for n in names:
         a, b = m[n].astype(float).values, m[n + "_card"].astype(float).values
-        sd = np.nanstd(rec["t"][n].astype(float).values) or 1.0
-        off[n] = float(np.mean((np.isnan(a) != np.isnan(b)) | (np.abs(a - b) > 0.01 * sd)))
+        col = rec["t"][n].astype(float).values
+        sd = np.nanstd(col) if np.isfinite(col).any() else 1.0
+        off[n] = float(np.mean((np.isnan(a) != np.isnan(b)) | (np.abs(a - b) > 0.01 * (sd or 1.0))))
     off.update({n: float((m[n] != m[n + "_card"]).mean()) for n in parts["cats"]})
     worst = pd.Series(off).sort_values(ascending=False)
     print(f"- inputs: {int((worst == 0).sum())} of {len(worst)} the same on every runner"
@@ -480,9 +542,7 @@ def proof(d: str, label: str, day: str) -> int:
     A, B = rec["S"][m._s.values.astype(int)], c["S"][m._row.values.astype(int)]
     same = np.isclose(A, B, atol=1e-3, equal_nan=True).all(axis=(1, 2))
     print(f"- the last twelve runs: the same on {same.mean():.1%} of runners")
-    ok = float(np.abs(m.p_new - m.p_best).mean()) < 0.001 and m.race_id.nunique() >= 0.8 * r[r.n_later == 0].race_id.nunique()
-    print(f"\n{'THE CARD PATH MATCHES' if ok else 'THE CARD PATH DOES NOT MATCH'}; {minutes(t0)}")
-    return 0 if ok else 1
+    return float(np.abs(m.p_new - m.p_best).mean()) < 0.001 and m.race_id.nunique() >= 0.8 * r[r.n_later == 0].race_id.nunique()
 
 
 def main(argv: list) -> int:
