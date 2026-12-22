@@ -83,17 +83,17 @@
 8, Astral Flame, 0, 0, tab_open 9
 8, Guerite, 0, 0, tab_open 34
 8, Buccleuch, 0, 0, tab_open 4
-9, Sistine Express, 0, 0
-9, Chasing Rainbows, 0, 0
-9, Jetsetter Jack, 0, 0
-9, Clevor Trever, 0, 0
-9, Royal Sway, 0, 0
-9, Our Chief, 0, 0
-9, Obvious, 0, 0
-9, Front Page Edition, 0, 0
-9, Russian Moonlite, 0, 0
-9, Spellbinding, 0, 0
-9, Cirque De Coco, 0, 0
+9, Sistine Express, 0, 0, tab_open 9
+9, Chasing Rainbows, 0, 0, tab_open 26
+9, Jetsetter Jack, 0, 0, tab_open 17
+9, Clevor Trever, 0, 0, tab_open 2.8
+9, Royal Sway, 0, 0, tab_open 4
+9, Our Chief, 0, 0, tab_open 15
+9, Obvious, 0, 0, tab_open 17
+9, Front Page Edition, 0, 0, tab_open 17
+9, Russian Moonlite, 0, 0, tab_open 4.6
+9, Spellbinding, 0, 0, tab_open 101
+9, Cirque De Coco, 0, 0, tab_open 26
 10, Celsius Star, 0, 0
 10, Ka Ying Cheer, 0, 0
 10, Fission, 0, 0

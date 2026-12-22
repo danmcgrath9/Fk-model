@@ -107,28 +107,28 @@
 8, Earn To Burn, 0, 0, tab_open 7
 8, Torque To Be Sure, 0, 0, tab_open 41
 8, Vintage Vibes, 0, 0
-9, Bold Envoy, 0, 0
-9, My Utopia, 0, 0
-9, Rolling Home, 0, 0
-9, Tessa, 0, 0
-9, Tisani James, 0, 0
-9, Mystical, 0, 0
+9, Bold Envoy, 0, 0, tab_open 15
+9, My Utopia, 0, 0, tab_open 6
+9, Rolling Home, 0, 0, tab_open 4.8
+9, Tessa, 0, 0, tab_open 61
+9, Tisani James, 0, 0, tab_open 51
+9, Mystical, 0, 0, tab_open 14
 9, Pilgarlic, 0, 0
-9, Say You Will, 0, 0
-9, Elevating, 0, 0
-9, Ted Lasso, 0, 0
-9, Apex Predator, 0, 0
-9, Raging Raider, 0, 0
-10, Eye Of The Eagle, 0, 0
-10, Bat Out Of Hell, 0, 0
-10, Smart As Smart, 0, 0
-10, Ser Joh, 0, 0
-10, Money Team, 0, 0
-10, Rubology, 0, 0
-10, Nails Murphy, 0, 0
-10, Just Flying, 0, 0
-10, Thunderlips, 0, 0
-10, I'm Heroic, 0, 0
+9, Say You Will, 0, 0, tab_open 4.6
+9, Elevating, 0, 0, tab_open 4.6
+9, Ted Lasso, 0, 0, tab_open 41
+9, Apex Predator, 0, 0, tab_open 4.6
+9, Raging Raider, 0, 0, tab_open 31
+10, Eye Of The Eagle, 0, 0, tab_open 7
+10, Bat Out Of Hell, 0, 0, tab_open 3.5
+10, Smart As Smart, 0, 0, tab_open 34
+10, Ser Joh, 0, 0, tab_open 7
+10, Money Team, 0, 0, tab_open 12
+10, Rubology, 0, 0, tab_open 81
+10, Nails Murphy, 0, 0, tab_open 8
+10, Just Flying, 0, 0, tab_open 13
+10, Thunderlips, 0, 0, tab_open 8
+10, I'm Heroic, 0, 0, tab_open 34
 10, Moonan Quartz, 0, 0
-10, Tessatori, 0, 0
-10, Barrelling, 0, 0
+10, Tessatori, 0, 0, tab_open 9
+10, Barrelling, 0, 0, tab_open 10
