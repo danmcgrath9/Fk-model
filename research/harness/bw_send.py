@@ -134,3 +134,15 @@ class Sender:
 
     def record(self):
         return {"unit": self.unit, "states": sorted(self.states), "problem": self.problem, "orders": list(self.on.values()), "log": self.log}
+
+
+if __name__ == "__main__":
+    # python bw_send.py clear YYYY-MM-DD: cancel that day's waiting harness orders. The workflow runs it after the morning run however that ended.
+    if len(sys.argv) != 3 or sys.argv[1] != "clear" or len(sys.argv[2]) != 10:
+        sys.exit("usage: bw_send.py clear YYYY-MM-DD")
+    for i in range(5):
+        try:
+            ok, bad = Sender(sys.argv[2], 0, "", []).clear("after the run"); print(f"harness orders of {sys.argv[2]}: {ok} still waiting cancelled, {bad} would not cancel"); sys.exit(1 if bad else 0)
+        except Exception as e:                                             # noqa: BLE001
+            print(f"BetMatic did not answer ({type(e).__name__})"); time.sleep(10)
+    sys.exit("COULD NOT CLEAR the waiting orders: cancel them in BetMatic by hand")

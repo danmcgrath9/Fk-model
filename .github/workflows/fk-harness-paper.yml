@@ -128,3 +128,12 @@ jobs:
           SH
           python -W ignore research/harness/bw_paper.py bf betwatch-cache/Harness --td tas-data --rq rq-cache --pub "$(cat research/harness/live_pub.b64)" \
             --session "$SESSION" --live-day "$LIVE_DAY" --unit "$LIVE_UNIT" --live-states "$LIVE_STATES" ${SHEET_ONLY:+--sheet-only} --until "$UNTIL" --state "$F" --publish "bash $RUNNER_TEMP/publish.sh" ${SELFTEST:+--selftest "$SELFTEST"} ${LOOK:+--look "$LOOK"}
+      - name: No live order left waiting, however the run ended (stopped, crashed or done)
+        if: always() && steps.t.outputs.go == 'yes'
+        env:
+          BETMATIC_EMAIL: ${{ secrets.BETMATIC_EMAIL }}
+          BETMATIC_PASSWORD: ${{ secrets.BETMATIC_PASSWORD }}
+        run: |
+          [ "$(TZ=Australia/Sydney date +%F)" = "$LIVE_DAY" ] || { echo "not a live day"; exit 0; }
+          [ -z "$SELFTEST$LOOK$SHEET_ONLY" ] || { echo "a test run: it sends nothing, so it clears nothing"; exit 0; }
+          python research/harness/bw_send.py clear "$LIVE_DAY"
