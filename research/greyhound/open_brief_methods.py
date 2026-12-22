@@ -10,6 +10,13 @@ The first round, chosen before any result was seen:
   net_runs    net_race with each dog's last ten runs read in order by an attention layer, in place of our averages alone
   net_pre     net_runs, its run reader and runner layers first taught on every race since 2020 without TAB's price
 
+The second round (22 Dec, after the first: net_pre alone forecast as well as the open model from scratch, and half of
+each closed 41.9% of TAB's distance to BSP against 39.5%):
+
+  net_big     net_pre two thirds wider, reading twelve runs, taught longer first
+  net_won     net_pre with a fifth of its label the winner itself, so it does not only copy the market's close
+  net_free    net_pre without ours in its inputs, to differ more from the open model it is blended with
+
 A method is a function (train, price, view, month) -> numbers. Nothing here prints a race, dog or price.
 """
 from __future__ import annotations
@@ -33,7 +40,11 @@ ABOUT = {
     "net_race": "a neural network over the whole race, from TAB's first book",
     "net_runs": "net_race reading each dog's last ten runs in order",
     "net_pre": "net_runs first taught on every race without TAB's price",
+    "net_big": "net_pre two thirds wider, twelve runs, taught longer first",
+    "net_won": "net_pre with a fifth of its label the winner",
+    "net_free": "net_pre without our own model's forecast in its inputs",
 }
+SIZE = {"width": 96, "seq_width": 32}              # the network's layers, set by net()
 
 
 def about(name: str) -> str:
@@ -41,13 +52,19 @@ def about(name: str) -> str:
 
 
 def needs_runs(name: str) -> bool:
-    return name in ("net_runs", "net_pre")
+    return name in ("net_runs", "net_pre", "net_big", "net_won", "net_free")
 
 
 def method(name: str):
     return {"gbm_same": lambda *a: gbm(*a, bags=1), "gbm_bag": lambda *a: gbm(*a, bags=4),
             "net_race": lambda *a: net(*a), "net_runs": lambda *a: net(*a, seq=True),
-            "net_pre": lambda *a: net(*a, seq=True, pre=True)}[name]
+            "net_pre": lambda *a: net(*a, seq=True, pre=True),
+            "net_big": lambda *a: net(*a, seq=True, pre=True, fits=6, width=160, seq_width=48, last=12, taught=12),
+            "net_won": lambda *a: net(*a, seq=True, pre=True, won=0.2),
+            "net_free": lambda *a: net(*a, seq=True, pre=True, without=OURS)}[name]
+
+
+OURS = ("x_lp_ours", "x_gap")                      # our own model's forecast among the inputs
 
 
 def off(t: pd.DataFrame) -> np.ndarray:
@@ -127,7 +144,7 @@ def run_tokens(runs: pd.DataFrame) -> tuple:
     return T[o], codes[o], day[o], names, r.dog.values[o], r.track.values[o]
 
 
-def sequences(t: pd.DataFrame, bank: tuple) -> np.ndarray:
+def sequences(t: pd.DataFrame, bank: tuple, last: int = LAST) -> np.ndarray:
     """(rows, LAST, tokens + 3) for each runner's last runs on EARLIER days, newest first; blank slots are all nan.
     The three added: years since the run, the same track or not, and a mark that the slot holds a run."""
     T, codes, day, _, dogs, tracks = bank
@@ -138,8 +155,8 @@ def sequences(t: pd.DataFrame, bank: tuple) -> np.ndarray:
     code_of = np.where(at >= 0, codes[np.clip(at, 0, None)], -1)
     key = codes.astype("int64") * 100000 + day
     end = np.searchsorted(key, code_of.astype("int64") * 100000 + td, side="left")
-    out = np.full((len(t), LAST, T.shape[1] + 3), np.nan, "float32")
-    for j in range(LAST):
+    out = np.full((len(t), last, T.shape[1] + 3), np.nan, "float32")
+    for j in range(last):
         i = end - 1 - j
         ok = (at >= 0) & (i >= at)
         ii = i[ok]
@@ -188,8 +205,9 @@ def pack(race: np.ndarray) -> tuple:
     return idx, mask
 
 
-def init_params(key, n_in, cats, n_tok, width=96, seq_width=32):
+def init_params(key, n_in, cats, n_tok):
     import jax
+    width, seq_width = SIZE["width"], SIZE["seq_width"]
     k = iter(jax.random.split(key, 40))
 
     def dense(a, b, scale=1.0):
@@ -318,13 +336,17 @@ def predict_net(p, data, with_offset=True, batch=512) -> np.ndarray:
     return out
 
 
-def net(train, price, view, month, seq=False, pre=False, fits=6, epochs=40):
-    """The neural network: passes chosen on the three months before, then refitted on every race before the month."""
+def net(train, price, view, month, seq=False, pre=False, fits=6, epochs=40, width=96, seq_width=32, last=LAST, taught=8,
+        won=0.0, without=()):
+    """The neural network: passes chosen on the three months before, then refitted on every race before the month.
+    won: the share of the label that is the winner rather than BSP's chances. without: inputs left out."""
     t0 = time.monotonic()
+    SIZE.update(width=width, seq_width=seq_width)
+    inputs = [c for c in view.inputs if c not in without]
     both = pd.concat([train, price], ignore_index=True)
     n = len(train)
     race = both.race_id.values
-    X = both[view.inputs].values.astype("float32")
+    X = both[inputs].values.astype("float32")
     sc = Scale(X[:n])
     x = sc(X, race)
     del X
@@ -337,12 +359,14 @@ def net(train, price, view, month, seq=False, pre=False, fits=6, epochs=40):
     S, bank = None, None
     if seq:
         bank = run_tokens(view.all_runs)
-        S = sequences(both.assign(track_now=both["x_track"].values), bank)
+        S = sequences(both.assign(track_now=both["x_track"].values), bank, last)
         S = np.where(np.isnan(S), 0, S).astype("float32")
     idx, mask = pack(race)
     rfirst = idx[:, 0]
     offs = np.maximum(off(both), -12).astype("float32")
-    y = np.nan_to_num(both.q.values.astype("float32"))
+    q = np.nan_to_num(both.q.values.astype("float32"))
+    w = np.nan_to_num(both.won.values.astype("float32"))              # blank on the races priced, never read there
+    y = (1 - won) * q + won * w if won else q                         # rounds are chosen on BSP's chances either way
     full = both.full.fillna(False).astype(bool).values
 
     def data(rr):
@@ -352,11 +376,11 @@ def net(train, price, view, month, seq=False, pre=False, fits=6, epochs=40):
     late = both.date.values[rfirst[tr]] >= vs
     pr = np.flatnonzero(rfirst >= n)
     out = np.zeros(len(both))
-    start = pretrained(view, month, sc, names, bank) if pre else None
+    start = pretrained(view, month, sc, names, bank, inputs, taught, last) if pre else None
     e, tail = None, []
     for i in range(fits):
         if i < 2:                                  # the passes chosen twice and averaged: one choice is noisy
-            _, best, v = fit_net(data(tr[~late]), epochs, i, start=start, val=data(tr[late]))
+            _, best, v = fit_net(data(tr[~late]), epochs, i, start=start, val=(*data(tr[late])[:6], q))
             tail.append(best)
             e = max(1, int(round(np.mean(tail) * 1.1)))        # a little longer on a little more data
         p, _, _ = fit_net(data(tr), e, 100 + i, start=start)
@@ -367,7 +391,8 @@ def net(train, price, view, month, seq=False, pre=False, fits=6, epochs=40):
     return np.exp(s - pd.Series(s).groupby(price.race_id.values).transform("max").values).clip(1e-9)
 
 
-def pretrained(view, month, sc: Scale, names: list, bank: tuple | None, passes=8, since="2020-01-01"):
+def pretrained(view, month, sc: Scale, names: list, bank: tuple | None, inputs: list, passes=8, last=LAST,
+               since="2020-01-01"):
     """The network taught on every race since 2020 before the month, from form alone (no TAB price, no offset), toward
     where the market closed (BSP, else the starting price). Inputs the runs do not carry are blank. Its weights are
     where net()'s fits then start."""
@@ -377,13 +402,13 @@ def pretrained(view, month, sc: Scale, names: list, bank: tuple | None, passes=8
     r = r[ok].reset_index(drop=True)
     race = r.race_id.values
     X = np.column_stack([r[c[2:]].values.astype("float32") if c[2:] in r else np.full(len(r), np.nan, "float32")
-                         for c in view.inputs])
+                         for c in inputs])
     x = sc(X, race)
     del X
     cat = np.column_stack([r[c[2:]].map(m).fillna(0).astype("int32") for c, m in zip(view.cats, names)])
     S = None
     if bank is not None:
-        S = sequences(r.assign(track_now=r.track.values), bank)
+        S = sequences(r.assign(track_now=r.track.values), bank, last)
         S = np.where(np.isnan(S), 0, S).astype("float32")
     idx, mask = pack(race)
     y = (r.h_p_mkt / r.groupby("race_id").h_p_mkt.transform("sum")).values.astype("float32")

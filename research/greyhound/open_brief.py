@@ -308,6 +308,41 @@ def mix(ps: list, race: np.ndarray, w: list | None = None) -> np.ndarray:
     return softmax(sum(a * np.log(np.clip(p, 1e-12, None)) for a, p in zip(w, ps)), race)
 
 
+def learnt(ps: list, t: pd.DataFrame, history: int = 2) -> tuple:
+    """The tries and TAB's first book combined in the log at weights learnt on the walk's EARLIER months, refitted every
+    two months: the weights that bring the combination closest to BSP on the races before. Weights that add to more
+    than one stretch it away from TAB, which a plain average, unsurer than its parts, cannot. NaN until `history`
+    refit periods of the tries exist. (chances, the last weights)."""
+    from scipy.optimize import minimize
+    race, d = t.race_id.values, t.date.values
+    L = np.column_stack([np.log(np.clip(t.tab.values.astype(float), 1e-12, None))]
+                        + [np.log(np.clip(p, 1e-12, None)) for p in ps])
+    ok = np.isfinite(L).all(axis=1)
+    use = pd.Series(ok & t.full.values.astype(bool)).groupby(race).transform("all").values
+    q = t.q.values.astype(float)
+    out, w = np.full(len(t), np.nan), None
+    for i, (M, tr, pr) in enumerate(refits(t)):
+        if i < history:
+            continue
+        a = tr & use
+        start = np.flatnonzero(np.r_[True, race[a][1:] != race[a][:-1]])
+        size = np.diff(np.r_[start, a.sum()])
+        X, y = L[a], q[a]
+
+        def loss(v):
+            z = X @ v
+            z = z - np.repeat(np.maximum.reduceat(z, start), size)
+            p = np.exp(z)
+            tot = np.add.reduceat(p, start)
+            g = X.T @ (p / np.repeat(tot, size) - y) / len(start)
+            return float((np.log(tot).sum() - (y * z).sum()) / len(start)), g
+        w0 = np.r_[0.0, np.full(len(ps), 1.0 / len(ps))] if w is None else w
+        w = minimize(loss, w0, jac=True, method="L-BFGS-B").x
+        pr = pr & ok
+        out[pr] = softmax(L[pr] @ w, race[pr])
+    return out, w
+
+
 def main(argv: list) -> int:
     what = argv[0] if argv else ""
     if what == "try":
@@ -330,7 +365,13 @@ def main(argv: list) -> int:
         out = {"the open model": b.t.p_open.values}
         for a in argv[1:]:
             name, parts = a.split("=", 1)
-            out[f"{name} ({parts})"] = mix([read(n, b) for n in parts.split("+")], b.t.race_id.values)
+            ps = [read(n, b) for n in parts.split("+")]
+            out[f"{name} ({parts})"] = mix(ps, b.t.race_id.values)
+            if len(ps) > 1:
+                p, w = learnt(ps, b.t)
+                out[f"{name}, weights learnt"] = p
+                print(f"{name}: last weights TAB {w[0]:+.2f}, " + ", ".join(f"{n} {v:+.2f}" for n, v in
+                                                                            zip(parts.split("+"), w[1:])))
         report(out, b)
         return 0
     if what == "final":
