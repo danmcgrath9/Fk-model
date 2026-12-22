@@ -23,7 +23,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT)); sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from hx_model import fit, renorm
 from bw_data import load_betwatch, runner_rows
-from bw_live import (frame, class_top, stage2_fit, apply2, fetch_recent, order_row, pick_row, ORDER_COLS, FEATS, CATS, SYD, EDGE,
+from bw_live import (frame, class_top, stage2_fit, apply2, fetch_recent, order_row, pick_row, at_open, late_share, ORDER_COLS, FEATS, CATS, SYD, EDGE,
                      TRAIN_END, VALID_END, TEST_START)
 from rq_join import load_dir, run_features, attach, add_vs, SECT_ALL
 
@@ -106,7 +106,7 @@ class Model:
         df["p_model"] = renorm(self.m.predict_proba(df[FEAT + CATS], num_iteration=self.m.best_iteration_)[:, 1], df.race)
         return df
 
-    def price(self, df):
+    def price(self, df, late=None):
         """Stage 2 on TAB's first prices; only races where every runner has one."""
         inv = (1 / df.tab_open).where(df.tab_open > 1); g = inv.groupby(df.race)
         df["p_tab_open"] = (inv / g.transform("sum")).where(inv.notna().groupby(df.race).transform("all"))
@@ -116,9 +116,7 @@ class Model:
             i = pd.Series(gd == k, d.index)
             if i.any():
                 d.loc[i, "p_s2"] = np.asarray(apply2(d[i], *self.w[k]))
-        d["edge"] = d.p_s2 * d.tab_open - 1
-        d["book_first"] = (1 / d.tab_open).groupby(d.race).transform("sum")
-        return d
+        return at_open(d, {} if late is None else late)
 
 
 def selftest(m, rows):
@@ -167,9 +165,9 @@ def compare_live(m):
             p[i] = np.asarray(apply2(x[i], *m.w[k]))
         b = (p * t.tab_open >= 1 + EDGE) & (t.book >= 1) & (t.tab_last > 1); out[n] = b
         for g, j in (("all", t.qld | True), ("VIC", t.state.astype(str) == "VIC"), ("QLD+TAS", t.state.astype(str).isin(["QLD", "TAS"])), ("other", ~t.state.astype(str).isin(["VIC", "QLD", "TAS"]))):
-            y = t[b & j]; r = np.where(y.won == 1, y.tab_open - 1, -1.0)
-            print(f"{n}, {g}: log loss {winner_ll(p[j], t.won[j], t.race[j]):.4f}; {len(y)} bets, {int(y.won.sum())} winners, "
-                  f"ROI at TAB first {r.mean():+.1%} (+/-{1.96 * r.std() / max(len(r), 1) ** .5:.0%})")
+            y = t[b & j]
+            # no ROI here: these bets include races with a later scratching, whose first prices were not real value (Test 20)
+            print(f"{n}, {g}: log loss {winner_ll(p[j], t.won[j], t.race[j]):.4f}; {len(y)} bets")
     a, b = out.values(); print(f"bets in both {int((a & b).sum())}, trees alone only {int((a & ~b).sum())}, blend only {int((b & ~a).sum())}")
 
 
@@ -269,7 +267,7 @@ def main():
             i = pd.MultiIndex.from_arrays([cur.race, cur.number])
             for c in px:
                 cur[c] = px[c].reindex(i).to_numpy()
-            d = m.price(cur); d = d[d.book_first >= 1]       # a first book under 100% is a placeholder, not a price
+            d = m.price(cur, late_share(rows)); d = d[d.book_first >= 1]       # a first book under 100% is a placeholder, not a price
             soon = pd.Timestamp.now(tz="UTC").tz_localize(None) + pd.Timedelta(minutes=2)
             picks = d[(d.edge >= EDGE) & (d.start > soon)].sort_values("start")
             keys = set()

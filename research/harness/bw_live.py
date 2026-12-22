@@ -137,6 +137,22 @@ def apply2(d, a, b):
     return renorm(np.exp(a * np.log(d.p_model) + b * np.log(d.p_tab_open)), d.race)
 
 
+def at_open(d, late):
+    """Edge and TAB's first book as they stood WHEN TAB opened (22 Dec 2026, Test 20). `late`: race -> the sum of 1 / first
+    price over runners TAB had priced that were scratched later. TAB's first prices were set with them in the race, so our
+    chances are scaled down to leave them TAB's own share; without this a scratching makes every horse left look like value."""
+    late = d.race.map(late).fillna(0.0).astype(float)
+    d["book_first"] = (1 / d.tab_open).groupby(d.race).transform("sum") + late
+    d["edge"] = d.p_s2 * (1 - late / d.book_first) * d.tab_open - 1
+    return d
+
+
+def late_share(rows):
+    """race -> that sum, from Betwatch runner rows (bw_data.runner_rows)."""
+    p = pd.to_numeric(rows.scr_first, errors="coerce")
+    return (1 / p.where(p > 1)).groupby(rows.bw_race).sum()
+
+
 ORDER_COLS = ["date", "venue", "race", "number", "horse", "min_odds", "max_odds", "stake_units", "bet"]
 
 
@@ -269,8 +285,7 @@ def main():
     if len(td):
         td["p_model"] = renorm(m.predict_proba(td[feats + CATS], num_iteration=m.best_iteration_)[:, 1], td.race)
         td["p_s2"] = s2(td)
-        td["edge"] = td.p_s2 * td.tab_open - 1
-        td["book_first"] = (1 / td.tab_open).groupby(td.race).transform("sum")
+        td = at_open(td, late_share(bw[is_today]))
         suspect = td[(td.edge >= EDGE) & (td.book_first < 1)]
         td = td[td.book_first >= 1]                         # a first book under 100% is not a price to bet into
         print(f"races left out because TAB's first book was under 100%: {suspect.race.nunique()} "

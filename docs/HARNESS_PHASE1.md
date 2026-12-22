@@ -782,4 +782,5 @@ hours in, 5% edge: Sportsbet 449 bets, -30.2% (+/-26%); Ladbrokes 282 bets, -10.
 Deductions are approximated as 1 / the scratched runner's TAB price when it came out, not TAB's published table. Remaking the
 picks gives scratched runners TAB's own share, since our rows hold no form for them. It also explains the live picks that were
 "already cut" when found, or that appeared hours after the open: bw_live.py and bw_fast.py compare today's remaining runners with
-prices set while the scratched horse was still in. Still to be fixed there.
+prices set while the scratched horse was still in. Fixed the same day (bw_live.at_open): a pick must have had its 10% edge
+with every runner TAB had priced still in the race.
