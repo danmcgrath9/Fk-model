@@ -137,7 +137,7 @@ def soft_export(d: str, out: Path, going: str = "Soft 5"):
         time.sleep(10)
     if gh(f"/actions/runs/{rid}")["conclusion"] != "success":
         log(f"{going} export for {d}: run {rid} failed; wet meetings NOT priced"); return None
-    subprocess.run(f"cd {FK} && git fetch -q origin upcoming && git show origin/upcoming:upcoming.npz > {out}", shell=True, check=True)
+    subprocess.run(f"cd {FK} && git fetch -q origin +upcoming:refs/remotes/origin/upcoming && git show origin/upcoming:upcoming.npz > {out}", shell=True, check=True)
     import numpy as np
     z = np.load(out, allow_pickle=True)
     if set(map(str, z["date"])) != {d}:
