@@ -6,7 +6,9 @@ name: fk harness fast
 # everything every 5 minutes and took 6 to 15 minutes to send. A label already on BetMatic is never bet again.
 # Public log: counts only. The sealed picks and their BetMatic result go to the harness-live branch (one file, replaced
 # each time), so they can be read while the run is going.
-# Stake: founder, 18 Dec 2026, "$100 a unit now". To stop betting: cancel the run and set the bet default to 'off'.
+# ON PAPER since 22 Dec 2026: the founder agreed to switch real bets off (no proven edge in this model; Test 20). Scheduled runs only check
+# their picks against BetMatic and send nothing. Going live again needs the founder's word, then BET's default back to 'send'.
+# Stake if live: founder, 18 Dec 2026, "$100 a unit now".
 
 # Starts: 5:37am Sydney in daylight time, then spares. A start while one is running waits its turn: if the first crashed the
 # spare takes over within minutes; if it finished normally the spare sees it is past the stop time and ends. In April
@@ -26,7 +28,7 @@ on:
         description: 'send = real bets; dry = check picks against BetMatic, send nothing; off = picks only'
         type: choice
         options: ['send', 'dry', 'off']
-        default: 'send'
+        default: 'dry'
       until:
         description: 'stop at this Sydney time'
         default: '10:55'
@@ -46,7 +48,7 @@ permissions:
   contents: write      # only to replace the sealed state file on the harness-live branch
 
 env:
-  BET: ${{ github.event.inputs.bet || 'send' }}
+  BET: ${{ github.event.inputs.bet || 'dry' }}      # PAPER since 22 Dec 2026 (founder); 'send' = real bets again
   UNTIL: ${{ github.event.inputs.until || '10:55' }}
   SELFTEST: ${{ github.event.inputs.selftest }}
   STAKE: '100'
