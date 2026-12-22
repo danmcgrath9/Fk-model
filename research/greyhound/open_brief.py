@@ -298,6 +298,10 @@ def save(name: str, b: Brief, p: np.ndarray) -> None:
 def read(name: str, b: Brief) -> np.ndarray:
     if name == "open":
         return b.t.p_open.values.astype(float)
+    if name == "tab":                                     # TAB's first book as it is
+        return b.t.tab.values.astype(float)
+    if name == "ours":                                    # our own model with no bookmaker's price
+        return share(np.exp(b.t.x_lp_ours.values.astype(float)), b.t.race_id.values)
     k = pd.read_pickle(PREDS / f"{name}.pkl.gz")
     return b.t[["race_id", "dog"]].merge(k, on=["race_id", "dog"], how="left").p.values.astype(float)
 
@@ -367,7 +371,7 @@ def main(argv: list) -> int:
             name, parts = a.split("=", 1)
             ps = [read(n, b) for n in parts.split("+")]
             out[f"{name} ({parts})"] = mix(ps, b.t.race_id.values)
-            if len(ps) > 1:
+            if parts not in ("open", "tab"):              # alone, a try is combined with TAB's first book
                 p, w = learnt(ps, b.t)
                 out[f"{name}, weights learnt"] = p
                 print(f"{name}: last weights TAB {w[0]:+.2f}, " + ", ".join(f"{n} {v:+.2f}" for n, v in
