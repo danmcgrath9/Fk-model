@@ -105,7 +105,9 @@ def rescore(m, bw_dir):
     q = x.p_s2 * (1 - x.late_first / bt); ok = x.late_n.notna() & (bt >= 1) & (x.tab_last > 1)
     print(f"2026 again: {te.race.nunique():,} races, log loss with TAB {ll(p.p_s2, p):.4f} (TAB first {ll(p.p_tab_open, p):.4f})", flush=True)
     for e in (LOW, HIGH):
-        b = x[ok & (q * x.tab_open >= 1 + e)]; r = np.where(b.won == 1, (b.tab_open - 1) * (1 - b.late_out), -1.0); print(f"{e:.0%} edge: {len(b):,} bets, {int(b.won.sum())} winners, {r.mean():+.1%}", flush=True)
+        b = x[ok & (q * x.tab_open >= 1 + e)]; r = np.where(b.won == 1, (b.tab_open - 1) * (1 - b.late_out), -1.0); big = (b.tab_open > 15).to_numpy(); top = np.sort(r)[::-1][:5]
+        print(f"{e:.0%} edge: {len(b):,} bets, {int(b.won.sum())} winners, {r.mean():+.1%} ({r.sum():+.1f} units); $15 or less {(~big).sum():,}, {int(b.won[~big].sum())} winners, {r[~big].mean():+.1%} ({r[~big].sum():+.1f}); "
+              f"over $15 {big.sum()}, {int(b.won[big].sum())} winners ({r[big].sum():+.1f}); five biggest wins {top.round(1).tolist()}", flush=True)
 
 
 def selftest(m, rows):
