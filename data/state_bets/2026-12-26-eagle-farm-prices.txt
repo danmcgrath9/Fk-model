@@ -44,30 +44,30 @@
 3, Zia Maria, 0, 0
 3, Hellenic Belle, 0, 0
 3, The Grey One, 0, 0
-4, Maximum Output, 0, 0
-4, Emperor, 0, 0
-4, Demon Award, 0, 0
-4, Cho Oyu, 0, 0
-4, Laydownlily, 0, 0
-4, Mean Approach, 0, 0
-4, Gin A Tonic, 0, 0
-4, Surprise Honey, 0, 0
-4, Miss Kim Kar, 0, 0
-4, Zoubaby, 0, 0
-4, Esha, 0, 0
+4, Maximum Output, 0, 0, tab_open 11
+4, Emperor, 0, 0, tab_open 14
+4, Demon Award, 0, 0, tab_open 21
+4, Cho Oyu, 0, 0, tab_open 10
+4, Laydownlily, 0, 0, tab_open 18
+4, Mean Approach, 0, 0, tab_open 10
+4, Gin A Tonic, 0, 0, tab_open 6
+4, Surprise Honey, 0, 0, tab_open 6.5
+4, Miss Kim Kar, 0, 0, tab_open 19
+4, Zoubaby, 0, 0, tab_open 5.5
+4, Esha, 0, 0, tab_open 4
 5, Fortune, SCR
-5, Shiny New Deel, 0, 0
-5, Fiorsum Fred, 0, 0
-5, Jenni Moreese, 0, 0
-5, Out Of Luck, 0, 0
-5, Prince Levi, 0, 0
-5, Sacrify, 0, 0
-5, Liberty Park, 0, 0
-5, Stranglehold, 0, 0
-5, Sun Worshipper, 0, 0
+5, Shiny New Deel, 0, 0, tab_open 10
+5, Fiorsum Fred, 0, 0, tab_open 7.5
+5, Jenni Moreese, 0, 0, tab_open 23
+5, Out Of Luck, 0, 0, tab_open 34
+5, Prince Levi, 0, 0, tab_open 7.5
+5, Sacrify, 0, 0, tab_open 3.5
+5, Liberty Park, 0, 0, tab_open 5
+5, Stranglehold, 0, 0, tab_open 21
+5, Sun Worshipper, 0, 0, tab_open 31
 5, Barrelling, 0, 0
-5, Alabama Charm, 0, 0
-5, Highgrove Rose, 0, 0
+5, Alabama Charm, 0, 0, tab_open 17
+5, Highgrove Rose, 0, 0, tab_open 8
 6, War Eternal, 0, 0, tab_open 4
 6, Kronenbourg, 0, 0, tab_open 6.5
 6, Rising Pacific, 0, 0, tab_open 4.4

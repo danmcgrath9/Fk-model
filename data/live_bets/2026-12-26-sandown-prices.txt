@@ -94,18 +94,18 @@
 9, Russian Moonlite, 0, 0, tab_open 4.6
 9, Spellbinding, 0, 0, tab_open 101
 9, Cirque De Coco, 0, 0, tab_open 26
-10, Celsius Star, 0, 0
-10, Ka Ying Cheer, 0, 0
-10, Fission, 0, 0
-10, Dirty Grin, 0, 0
-10, Nation State, 0, 0
-10, Mytemptation, 0, 0
-10, Full Credit, 0, 0
-10, Wingsandpropellers, 0, 0
-10, Xarpo, 0, 0
-10, Ferivia, 0, 0
-10, Queen Peta, 0, 0
-10, Madero, 0, 0
-10, Miss Ole, 0, 0
-10, Teine Aulelei, 0, 0
-10, Marsept, 0, 0
+10, Celsius Star, 0, 0, tab_open 26
+10, Ka Ying Cheer, 0, 0, tab_open 15
+10, Fission, 0, 0, tab_open 26
+10, Dirty Grin, 0, 0, tab_open 101
+10, Nation State, 0, 0, tab_open 17
+10, Mytemptation, 0, 0, tab_open 26
+10, Full Credit, 0, 0, tab_open 101
+10, Wingsandpropellers, 0, 0, tab_open 34
+10, Xarpo, 0, 0, tab_open 15
+10, Ferivia, 0, 0, tab_open 26
+10, Queen Peta, 0, 0, tab_open 1.7
+10, Madero, 0, 0, tab_open 26
+10, Miss Ole, 0, 0, tab_open 15
+10, Teine Aulelei, 0, 0, tab_open 13
+10, Marsept, 0, 0, tab_open 9
