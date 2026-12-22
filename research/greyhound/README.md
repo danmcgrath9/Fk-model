@@ -10804,8 +10804,7 @@ reading takes that out.
   is less sure of its edges and bets about half as often. The rule for the locked months first compared units that way.
   It was changed on 22 Dec, after these months were read and before the locked ones were opened, to the same bets and
   money; the live rule's units will be printed beside it.
-- **Not adopted.** Several versions were tried on these months. One is chosen, written down, and read once on the locked
-  ones.
+- **Then:** one version was chosen, written down and read once on the locked months. It passed (Test 130).
 
 ## Test 128: the harness model's approach on greyhounds (22 Dec 2026, gh open brief runs 50970597013 and 50981463168, `open_brief_harness.py`)
 
@@ -10858,6 +10857,60 @@ scratchings counted. "New" bets are on dogs the open model did not already back 
   with a standard error near seven, which is what one or two large bets do.
 - **The open model bet at these moments loses** (-7% to -9% a unit at TAB): its edge is TAB's first price, not the race.
 - Not adopted, and nothing to run on paper.
+
+## Test 130: the blend on all four states, and the locked months (22 Dec 2026, gh topaz run 50981842517, gh open brief runs 51011255677, 51043343256 and 51043820085)
+
+Founder, 22 Dec: "State by state?" Tests 127 and 128 were Victoria alone. The table is built again on Victoria, SA, WA and
+Tasmania pooled, with Victoria's tracking data, in its own cache, and the same methods walked over it: 25,999 races in
+the search months. The bar is Test 121's model, the open model fitted on all four states, and each state is read at that
+model's own number of bets and total staked there.
+
+| February 2025 to August 2026, all four states | winners' log loss better by (SE) | of TAB's distance to BSP closed | same bets and money: corrected BSP per unit | units | more than the four-state open model (SE) | realised |
+|---|---|---|---|---|---|---|
+| **the four-state open model** | | 40.3% | +15.2% | +645.0 | | +605.2 |
+| the open model's way with the ratings (`gbm_rate`) | +0.0004 (0.0006) | 40.1% | +14.9% | +634.2 | -10.7 (16.8) | +585.0 |
+| `net_big` | +0.0024 (0.0007) | 43.2% | +17.9% | +762.8 | +117.8 (22.2) | +697.2 |
+| `net_huge` | +0.0039 (0.0007) | 44.6% | +16.5% | +702.6 | +57.7 (22.2) | +674.0 |
+| **half `gbm_rate`, half `net_big`** | **+0.0035 (0.0005)** | **44.3%** | **+18.3%** | **+780.5** | **+135.5 (15.7)** | **+723.7** |
+| half `gbm_rate`, half `net_huge` | +0.0044 (0.0005) | 45.2% | +18.0% | +765.5 | +120.6 (15.3) | +699.5 |
+| the open model, `gbm_rate`, `net_big` and `net_huge` averaged | +0.0040 (0.0004) | 44.8% | +18.3% | +778.3 | +133.4 (12.7) | +727.8 |
+
+| state | races | bets | four-state open model: per unit, units | the blend: per unit, units | more (SE) | realised, open model and blend |
+|---|---|---|---|---|---|---|
+| VIC | 15,051 | 2,266 | +16.0%, +357.5 | **+18.7%, +418.9** | +61.3 (12.5) | +228.9, +263.9 |
+| SA | 6,433 | 1,161 | +14.9%, +227.7 | **+18.7%, +285.9** | +58.2 (8.5) | +267.7, +313.3 |
+| WA | 3,095 | 325 | +10.7%, +38.4 | **+14.6%, +52.0** | +13.6 (3.3) | +78.5, +92.0 |
+| TAS | 1,420 | 102 | +16.3%, +21.3 | **+18.8%, +24.6** | +3.3 (2.4) | +30.0, +43.8 |
+
+- **Better in every state and in both halves** (+93.8 and +39.7 units more). Tasmania's gain is within luck on 102 bets.
+- **A network alone gains more with four states than with one:** SA is where it adds most (+61.2 units by itself).
+- **The version chosen** is the one chosen on Victoria that afternoon, half `gbm_rate` and half `net_big`: no blend beats
+  it by more than chance, and it is the simplest. It was written into `open_brief_final.json` with its pass mark before the
+  locked months were read (PR 385).
+
+**The locked months, read once (1 September to 21 December 2026, 5,442 races): PASSED.** The refits at September and
+November saw only earlier races. Betfair has not published December's BSP, so December is judged on the winners alone.
+
+| | races | winners' log loss better by (SE) | of TAB's distance to BSP closed: open model, blend | bets | same bets and money: open model per unit, units | the blend: per unit, units | more (SE) | realised, open model and blend |
+|---|---|---|---|---|---|---|---|---|
+| **all locked months** | 5,442 | **+0.0041 (0.0009)** | 44.3%, **47.7%** | 677 | +20.4%, +166.5 | **+23.9%, +195.2** | **+28.7 (6.9)** | +154.5, +155.8 |
+| September | 1,504 | +0.0039 (0.0017) | 43.9%, 47.8% | 237 | +16.5%, +46.3 | +21.5%, +60.2 | +14.0 (3.7) | +27.8, +36.4 |
+| October | 1,491 | +0.0045 (0.0016) | 43.0%, 46.7% | 196 | +22.9%, +55.1 | +25.1%, +60.3 | +5.2 (4.8) | +69.2, +62.2 |
+| November | 1,484 | +0.0040 (0.0017) | 45.8%, 48.6% | 244 | +22.1%, +65.1 | +25.3%, +74.6 | +9.5 (3.5) | +57.4, +56.7 |
+| December | 963 | +0.0039 (0.0022) | no BSP yet | | | | | |
+| VIC | 3,272 | +0.0042 (0.0012) | 42.8%, 45.7% | 368 | +21.9%, +85.3 | +24.1%, +93.7 | +8.4 (4.0) | +100.7, +121.3 |
+| SA | 1,178 | +0.0028 (0.0019) | 49.3%, 53.5% | 253 | +20.0%, +71.7 | +25.5%, +91.1 | +19.4 (4.4) | +41.9, +39.3 |
+| WA | 685 | +0.0053 (0.0023) | 40.2%, 44.0% | 45 | +12.6%, +7.1 | +14.8%, +8.4 | +1.2 (0.9) | +1.0, +8.0 |
+| TAS | 307 | +0.0053 (0.0031) | 41.0%, 45.8% | 11 | +19.4%, +2.4 | +21.0%, +2.6 | +0.2 (0.7) | +10.9, +7.4 |
+
+- **It holds on races it never saw:** a better forecast in every month and every state, 4.5 standard errors on the winners
+  and 4.1 on the units. The gain in log loss is no smaller than on the search months (0.0041 against 0.0035), so choosing
+  among several versions did not flatter it.
+- **By results alone the two are level** (+155.8 units against +154.5), over 677 bets.
+- **Not at the live rule.** At a 2-point margin the blend makes 28.7 units FEWER (450 bets against 677): it is less sure,
+  so it must take a smaller edge, about 0.9 of a point here, to make the same number of bets.
+- **What it earns:** a place on paper beside the open model in all four states, with its margin set at 0.9 of a point. Not
+  live. The locked months are spent: any later change has to be judged on races from 22 December 2026 on.
 
 ## The band sheet, live: BetMatic orders for TAB's open, set the night before (20 Nov 2026, `topaz_sheet.py`, `gh-betmatic-sheet.yml`)
 
