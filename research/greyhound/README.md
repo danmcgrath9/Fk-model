@@ -10579,6 +10579,34 @@ What it shows:
 - **Next, on the founder's word only:** record the live Betfair book for these dogs from TAB's open (a paper run), or
   rest small real orders. Either needs an API key, added as an Actions secret. Nothing is placed without his OK.
 
+## Test 121: all four states pooled, with Victoria's tracking data (21 Dec 2026, gh topaz run 50757993225, `topaz_round91.py`)
+
+Test 114 left one combination untried: the four states' races in one model, with Isolynx on Victoria's dogs. This is
+it: ours walked on SA's, WA's, Tasmania's and Victoria's races from 2020 (776,404 runners, 187 inputs, refitted every six
+months), the open model on top, scored for each state on its own by the live rule. February 2025 to 13 November 2026.
+
+| state | own model (as it runs now): bets, corrected BSP per unit (SE), units, realised | all four with the tracking: bets, corrected BSP per unit (SE), units, realised | by half (corrected BSP per unit) | winners' log loss, own / all four |
+|---|---|---|---|---|
+| VIC (own has the tracking, Test 115) | 2,610, +14.8% (0.9%), +381.9, +280.3 | 2,588, **+16.2% (0.9%), +416.3**, +313.6 | +15.4% / +17.3% | 1.5581 / 1.5583 |
+| SA | 1,396, +12.6% (0.9%), +219.0, +303.2 | 1,432, **+14.9% (1.0%), +279.4**, +325.8 | +10.3% / +19.7% | 1.3246 / 1.3271 |
+| WA | 353, +7.7% (1.5%), +29.6, +52.6 | 365, **+11.0% (2.9%), +45.1**, +89.9 | +7.8% / +14.9% | 1.5201 / 1.5179 |
+| TAS | 216, +10.8% (1.9%), +32.5, +8.6 | 113, **+15.0% (3.2%)**, +22.5, +35.5 | +11.5% / +19.6% | 1.3967 / 1.3843 |
+| all four | 4,575, +13.2%, +663.0, +644.7 | 4,498, **+15.3%, +763.3, +764.8** | | |
+
+What it shows:
+- **The best result so far, on the same number of bets:** +100.3 units by the corrected BSP and +120.1 realised over 22
+  months, about $230 to $270 a month at $50 a unit. The return per unit staked goes from 13.2% to 15.3%.
+- **Victoria gains on top of its tracking data** (+34.4 units), as it did without it (+39.8, Test 114). Each state's gain
+  is inside the luck on its own; three states of four gain by the corrected BSP, all four gain realised, and both halves
+  are positive everywhere.
+- **The forecast is no sharper** (Victoria's distance to BSP closed is 40.2% either way), as in Test 114: the gain is on
+  the dogs it bets.
+- For SA the tracking adds nothing (+281.4 without it, +279.4 with); it is Victoria's dogs that carry it.
+
+This was reported on 21 December as failed: an earlier attempt had been, and this run was filed with it. It was found on
+22 December when the founder asked where Victoria was in the comparison. What it means: run it on paper in all four
+states beside the models running now.
+
 ## Test 122: Tasmania's first position from the first split (21 Dec 2026, gh topaz runs 50765586147, 50765589123, 50766019376 and 50766562504, `topaz_pir_probe.py`, `topaz_round91.py`)
 
 Founder, on Tasmania's weekly train dying for want of running positions: "Surely they do". They do, in another field.
