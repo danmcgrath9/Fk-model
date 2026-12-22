@@ -305,6 +305,22 @@ def iso_cards(d: str) -> pd.DataFrame:
 RESERVES_FROM = "2026-12-22"
 
 
+def keep_scratched(cards_dir, day: str, names: list) -> None:
+    """The dogs GRV had already scratched when the day's card was made, beside the card (Actions cache only)."""
+    Path(cards_dir).mkdir(parents=True, exist_ok=True)
+    (Path(cards_dir) / f"scratched_{day}.json").write_text(json.dumps(sorted(set(map(str, names)))))
+
+
+def known_out(cards_dir, days) -> set:
+    """{(day, normalised name)} of the dogs already scratched when each day's card was made."""
+    out = set()
+    for d in sorted(set(map(str, days))) if cards_dir else []:
+        f = Path(cards_dir) / f"scratched_{d}.json"
+        if f.exists():
+            out |= {(d, n) for n in norm(pd.Series(json.loads(f.read_text()), dtype=object))}
+    return out
+
+
 def reserves_out(x: pd.DataFrame, on_card: pd.Series) -> pd.DataFrame:
     """TAB's reserves taken out of the races they are the only strangers in, as the walks treat a dog scratched after the
     open: its price stays in TAB's book (tab_book) and the field TAB priced (n_bet), and the deduction its scratching
@@ -344,6 +360,12 @@ def at_open(facts: pd.DataFrame, cards: pd.DataFrame, bst, meta: dict) -> pd.Dat
                                                                "race_no": "card_race_no", "box": "card_box"})
     c = c.drop_duplicates(["date", "_dn"], keep=False)
     x = f.merge(c, on=["date", "_dn"], how="left")
+    # TAB can open with a dog GRV scratched the day before (23 Dec 2026: six Victorian races, none priced): it is not on
+    # the card, will not run, and its deduction comes off what we are paid, exactly as a reserve's does
+    gone = known_out(os.environ.get("CARDS_DIR", ""), x.date.unique())
+    if gone:
+        was = x.emergency.fillna(False).astype(bool).values if "emergency" in x else np.zeros(len(x), bool)
+        x["emergency"] = was | np.array([k in gone for k in zip(x.date.astype(str), x._dn)], dtype=bool)
     x = reserves_out(x, c.groupby("race_key").size())
     if x.empty:
         return x
