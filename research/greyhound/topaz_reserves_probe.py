@@ -61,6 +61,42 @@ def history(d: Path, state: str, frm: str) -> None:
     print(f"  - dogs scratched a race: {dict(sorted(gone_boxes.items()))}; one scratched and a reserve ran: {dict(order)}")
 
 
+def who(d: Path, state: str, frm: str) -> None:
+    """Which reserve gets the box when it is not the first in order, and races short a box with no scratching listed."""
+    c, pick, short = Counter(), Counter(), Counter()
+    bix = {}
+    for f in sorted(d.glob(f"races_{state}_*.json.gz")):
+        for r in json.load(gzip.open(f, "rt", encoding="utf-8")):
+            bix[r.get("raceId")] = bool(r.get("isBixSix"))
+    for f in sorted(d.glob(f"runs_{state}_*.json.gz")):
+        if f.name[len(f"runs_{state}_"):][:7] < frm:
+            continue
+        races = {}
+        for u in json.load(gzip.open(f, "rt", encoding="utf-8")):
+            races.setdefault(u.get("raceId"), []).append(u)
+        for rid, runs in races.items():
+            rug = {id(u): num(u.get("rugNumber")) or 0 for u in runs}
+            res = sorted((u for u in runs if rug[id(u)] > 8), key=lambda u: rug[id(u)])
+            if not res:
+                continue
+            out = [u for u in runs if u.get("scratched") is True and rug[id(u)] <= 8]
+            have = {rug[id(u)] for u in runs if 1 <= rug[id(u)] <= 8}
+            ran = [u for u in res if u.get("scratched") is not True and num(u.get("boxNumber"))]
+            k = ("bix six" if bix.get(rid) else "ordinary") + (", a scratching listed" if out else ", none listed")
+            short[k + f", {8 - len(have)} numbers missing" + (", a reserve ran" if ran else ", no reserve ran")] += 1
+            if len(out) == 1 and len(ran) == 1 and len(res) >= 2:
+                live = [u for u in res if u.get("scratched") is not True]
+                c["two or more reserves, one ran"] += 1
+                pick["order: " + str([id(u) for u in res].index(id(ran[0])) + 1) + f" of {len(res)}"] += 1
+                pick["the rest scratched" if len(live) == 1 else "another reserve still listed"] += 1
+                for name, best in (("rating", max), ("startPrice", min), ("careerPrizeMoney", max)):
+                    v = [num(u.get(name)) for u in live]
+                    if len(live) > 1 and all(x is not None for x in v) and len(set(v)) > 1:
+                        pick[f"best {name}: " + ("yes" if num(ran[0].get(name)) == best(v) else "no")] += 1
+    print(f"- {state}: {dict(c)}; {dict(sorted(pick.items()))}")
+    print(f"  - races with reserves: {dict(sorted(short.items()))}")
+
+
 def now(client, state: str, day: str) -> None:
     import topaz_price_upcoming as P
     races = [r for r in (client.races(state, day, day) or []) if isinstance(r, dict)]
@@ -103,6 +139,7 @@ def main(d: str, label: str) -> int:
     states = os.environ.get("PROBE_STATES", "VIC,SA,WA").split(",")
     for st in states:
         history(Path(d), st, os.environ.get("PROBE_FROM", "2025-01"))
+        who(Path(d), st, os.environ.get("PROBE_FROM", "2025-01"))
     print("\n## 2. As Topaz has it now\n")
     client = TopazClient(max_per_minute=60)
     t = pd.Timestamp.now(tz="Australia/Melbourne")
