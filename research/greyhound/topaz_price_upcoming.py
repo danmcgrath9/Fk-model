@@ -232,6 +232,29 @@ def once_each(races: list, dogs: dict) -> tuple:
     return keep, len(races) - len(keep)
 
 
+def _num(v):
+    x = pd.to_numeric(v, errors="coerce")
+    return int(x) if pd.notna(x) else None
+
+
+def reserves_in(runs: list) -> dict:
+    """{dogId: box} for the reserves who get a run: a dog in a box is out and a reserve (a number over 8, no box yet) is
+    waiting. The reserve takes the scratched dog's box (2,340 of 2,340 Victorian races with one scratching and a reserve
+    who ran, Jan 2025 to Nov 2026); with two waiting the first in order gets it 56% of the time, close to a coin toss.
+    GRV can take hours to write the box in, and the card was made without the reserve: on 23 Dec 2026 three of
+    Victoria's 52 races were priced as seven dogs with eight running. A box counts as emptied only by a dog listed as scratched, never because it was not drawn."""
+    live = [u for u in runs if u.get("scratched") is not True]
+    taken = {_num(u.get("boxNumber")) for u in live}
+    gone = set()
+    for u in runs:
+        if u.get("scratched") is True and (_num(u.get("rugNumber")) or 0) <= 8:
+            gone.add(_num(u.get("boxNumber")) or _num(u.get("rugNumber")))
+    empty = sorted(b for b in gone - taken if b)
+    waiting = sorted((u for u in live if _num(u.get("boxNumber")) is None and (_num(u.get("rugNumber")) or 0) > 8
+                      and u.get("dogId") is not None), key=lambda u: _num(u["rugNumber"]))
+    return {u["dogId"]: b for u, b in zip(waiting, empty)}
+
+
 def fetch_day(client: TopazClient, day: str, workers: int = 8):
     """Tonight's runs in the bulk feed's shape, plus the race records, plus the field names seen; the state's races
     only (PRICE_STATE), one record a race. The races dropped as another state's are counted in names["other_states"],
@@ -259,9 +282,13 @@ def fetch_day(client: TopazClient, day: str, workers: int = 8):
     paths = [p for r in races for p in (f"race/{r.get('raceId')}/runs", f"race/{r.get('raceId')}/runs/form")]
     with ThreadPoolExecutor(max_workers=workers) as ex:
         got = dict(zip(paths, ex.map(lambda p: client._get(p) or [], paths)))
-    dogs = {}
+    dogs, out_names, filled = {}, set(), 0
     for r in races:
         rid = r.get("raceId")
+        for u in reserves_in([u for u in got[f"race/{rid}/runs"] if isinstance(u, dict)]).items():
+            for v in got[f"race/{rid}/runs"] + got[f"race/{rid}/runs/form"]:
+                if isinstance(v, dict) and v.get("dogId") == u[0]:
+                    v["boxNumber"] = u[1]
         dogs[rid] = {u.get("dogId") for u in (got[f"race/{rid}/runs"] or got[f"race/{rid}/runs/form"])
                      if isinstance(u, dict) and u.get("dogId") is not None
                      and u.get("boxNumber") not in (None, "") and u.get("scratched") is not True}
@@ -275,6 +302,9 @@ def fetch_day(client: TopazClient, day: str, workers: int = 8):
         by_dog = {u.get("dogId"): u for u in form if u.get("dogId") is not None}
         if not runs:
             runs = form
+        filled += sum((_num(u.get("rugNumber")) or 0) > 8 and u.get("boxNumber") not in (None, "")
+                      and u.get("scratched") is not True for u in runs)
+        out_names |= {str(u.get("dogName")) for u in runs if u.get("scratched") is True and u.get("dogName")}
         for u in runs:
             names["run"].update(u.keys())
             if u.get("boxNumber") in (None, "") or u.get("scratched") is True:
@@ -298,6 +328,7 @@ def fetch_day(client: TopazClient, day: str, workers: int = 8):
             rows.append(row)
     out = {k: (sorted(v) if isinstance(v, set) else v) for k, v in names.items()}
     out["other_states"], out["copies"] = other, copies
+    out["reserves_in"], out["scratched"] = filled, sorted(out_names)
     return rows, races, out
 
 
@@ -449,6 +480,7 @@ def main(d, label):
           f"in {time.time() - t_fetch:,.0f}s; {names['other_states']} other states' races left off, {names['copies']} "
           f"second copies of a race left off "
           f"({names['endpoint']})")
+    print(f"{names['reserves_in']} reserves in a scratched dog's box; {len(names['scratched'])} dogs already scratched")
     for k in ("race", "run", "form"):
         print(f"  {k} fields: {', '.join(names[k])}")
     missing = [c for c in NEED if rows and c not in rows[0]]
@@ -512,6 +544,8 @@ def main(d, label):
     if keep:
         f = save_card(card, day, payload["blend"], Path(keep))
         print(f"tonight's card kept for the live tracker (Actions cache only): {f.name}, {len(card)} runners")
+        import topaz_iso
+        topaz_iso.keep_scratched(keep, day, names["scratched"])
         iso_card(cache, rows, races, day, since, keep)
         if price_state() == "VIC":                      # the band sheet is Victoria's, the one that goes to BetMatic
             payload["sheet"] = sheet_card(day, keep)

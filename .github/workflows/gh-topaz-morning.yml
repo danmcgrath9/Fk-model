@@ -102,7 +102,7 @@ jobs:
                  MORNING_DIR="$PWD/greyhound/cache/morning" BETWATCH_DIR="$PWD/greyhound/cache/betwatch"
           export MORNING_DAY="${{ github.event.inputs.day }}" MORNING_MODE="${{ github.event.inputs.mode || 'watch' }}"
           if [ -n "${{ github.event.inputs.test_until }}" ]; then
-            export MORNING_UNTIL="${{ github.event.inputs.test_until }}" MORNING_FROM="00:00" MORNING_DIR="$RUNNER_TEMP/morning-test"
+            export MORNING_UNTIL="${{ github.event.inputs.test_until }}" MORNING_LATE="${{ github.event.inputs.test_until }}" MORNING_FROM="00:00" MORNING_DIR="$RUNNER_TEMP/morning-test"
             echo "TEST: watching until ${{ github.event.inputs.test_until }} on a throwaway ledger"
           fi
           python research/greyhound/topaz_morning.py "topaz morning" | tee morning.out

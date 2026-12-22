@@ -10961,6 +10961,29 @@ money, so the race's prize was blank. The blend's card now takes the first prize
 every runner. The current models'
 cards have the same blank and are not changed here.
 
+## Test 132: the race's first prize, blank on every live card, filled in (23 Dec 2026, gh topaz run 51152502031, `topaz_prize.py`)
+
+GRV's runs carry prize money only once it is won, so on a card priced before the race `race_prize_log` is blank, though
+the model was trained with it on every race. The race record holds it from the start (`prizeMoney1`); the new blend's
+card already fills it, Victoria's live card does not. One set of models (the lead model, ours, the open model) priced
+every race twice, prize filled and prize blank, Feb 2025 to Aug 2026. "The open model" here is the live one, prize blank.
+
+| period | model | races | of TAB's distance to BSP closed | bets | corrected BSP per unit | corrected BSP units | units more (SE) | realised units |
+|---|---|---|---|---|---|---|---|---|
+| all 19 months | prize blank (live) | 15,051 | +39.2% | 2,037 | +14.6% | +285.1 | | +177.4 |
+| all 19 months | prize filled | 15,051 | +39.4% | 2,265 | +13.8% | +308.6 | +23.4 (4.2) | +200.7 |
+| Feb 2025 to Jan 2026 | prize filled | 9,075 | +38.5% (38.3%) | 1,430 (1,287) | +13.6% | +195.0 (183.0) | +12.0 (3.1) | +155.7 (126.7) |
+| Feb to Aug 2026 | prize filled | 5,976 | +40.6% (40.4%) | 835 (750) | +14.2% | +113.6 (102.1) | +11.5 (2.8) | +45.0 (50.7) |
+
+In brackets, the prize blank. At the same number of bets and the same money the two are level: -0.8 units (SE 3.5).
+
+- **It is worth about 1.2 units a month, from more bets.** Filled, the model finds 12 more bets a month at the same
+  2-point margin, at about +8% a unit (23.4 units on about 283 more staked); it does not pick better among the ones it already makes.
+- **A blank moves the open model's chance by 0.20 of a point on average,** 1.27 at the 99th percentile: through the lead
+  model (0.14) and ours (0.39).
+- **The live card is unchanged.** Filling it changes live bets, so it waits for the founder's word. The band sheet, the
+  one that is live, reads the same model of ours but was not scored here.
+
 ## The band sheet, live: BetMatic orders for TAB's open, set the night before (20 Nov 2026, `topaz_sheet.py`, `gh-betmatic-sheet.yml`)
 
 Founder, on 20 Nov: "We need to create like a betmatic sheet to bet before open". This puts Test 101's sheet on the
@@ -11007,6 +11030,26 @@ live models. It is paper only until the founder says otherwise.
 - **Still to prove live:** whether BetMatic places within seconds of TAB's open at TAB's first price. BetMatic fired
   Geelong R1's eight market-open orders at TAB's open on 27 Oct, but the bot skipped them because the TAB account held
   under $1.
+
+**Reserves and scratchings (23 Dec 2026, gh topaz runs 51178490440, 51180104935 and 51181688647,
+`topaz_reserves_probe.py`).** TAB opened eight races that morning that our cards could not price: seven of Victoria's 52
+and one of SA's 12. In six of the Victorian ones TAB still had a dog GRV had scratched the evening before; in three of
+those six a reserve had since been given the box and our card, made at 10:56pm, had seven dogs for a race of eight, so
+the sheet's chances were a little high. The seventh was not traced. From Jan 2025 to Nov 2026, 4,131 Victorian races had a scratching and a reserve
+listed, and a reserve ran in 3,127 (76%), in the scratched dog's own box every time only one dog was out (2,340 of 2,340).
+With two reserves waiting it is close to a coin toss which: the first in order 56% of 1,609, whatever the box, the race
+number or the month. From 23 Dec:
+- the card puts the first waiting reserve in a scratched dog's empty box (`topaz_price_upcoming.reserves_in`);
+- a dog GRV had scratched when the card was made is taken out of TAB's field at the open with its deduction, as TAB's
+  reserves are (`topaz_iso.known_out`), so the race is priced.
+
+Checked the same morning (gh topaz nightly run 51181823339, gh topaz morning run 51186162050, a throwaway ledger): with
+23 Dec's card made again, 51 of the 52 races priced at TAB's first price against 45. The open model and the corrected
+blend had no bet in the races they had missed; the band sheet had one bet fewer, a dog at The Meadows priced as if the
+reserve were not running.
+
+SA's card is not helped: Topaz had not marked SA's scratched dogs by the next morning. Orders on a reserve are still
+skipped by the sender, whose number check expects the box.
 
 ## The live tracker: what the card would have taken at TAB's open (from 14 Nov 2026, `topaz_track.py`, gh topaz track)
 

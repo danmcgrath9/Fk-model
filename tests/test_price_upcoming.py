@@ -207,3 +207,41 @@ def test_a_race_listed_twice_goes_on_the_card_once():
 def test_races_with_no_dogs_known_are_never_taken_for_copies():
     races = [{"raceId": 40, "raceNumber": 1}, {"raceId": 41, "raceNumber": 1}]
     assert PU.once_each(races, {40: set(), 41: set()}) == (races, 0)
+
+
+def test_a_reserve_takes_the_scratched_dogs_box():
+    def u(dog, rug, box, out=False):
+        return {"dogId": dog, "rugNumber": rug, "boxNumber": box, "scratched": out}
+    full = [u(i, i, i) for i in range(1, 9)]
+    res = [u(9, 9, None), u(10, 10, None)]
+    assert PU.reserves_in(full + res) == {}                                   # nobody out: the reserves wait
+    one = [u(3, 3, 3, True) if d["dogId"] == 3 else d for d in full]
+    assert PU.reserves_in(one + res) == {9: 3}                                # GRV keeps the box on the row
+    assert PU.reserves_in([u(3, 3, None, True) if d["dogId"] == 3 else d for d in full] + res) == {9: 3}      # or not
+    assert PU.reserves_in(one + [u(9, 9, None, True), u(10, 10, None)]) == {10: 3}        # the first is out too
+    assert PU.reserves_in(one + [u(9, 9, 3), u(10, 10, None)]) == {}          # GRV has already written the box in
+    assert PU.reserves_in(full[:6] + res) == {}                               # boxes never drawn stay empty
+    two = [u(d["dogId"], d["rugNumber"], d["boxNumber"], d["dogId"] in (2, 7)) for d in full]
+    assert PU.reserves_in(two + res) == {9: 2, 10: 7}
+
+
+def test_the_card_carries_the_reserve_who_gets_a_run_and_the_scratched_names():
+    from greyhound.topaz import TopazClient
+    sys.path.insert(0, os.path.dirname(__file__))
+    from test_topaz import Resp
+    race = {"raceId": 1, "meetingDate": "2026-12-23", "meetingId": 9, "trackCode": "MEP", "distance": 525}
+    runs = [{"runId": i, "dogId": i, "dogName": f"D{i}", "rugNumber": i, "boxNumber": i if i < 9 else None,
+             "scratched": i == 1, "startPrice": 5.0} for i in range(1, 11)]
+
+    class S:
+        def get(self, url, headers=None, params=None, timeout=None):
+            if url.endswith("race/upcoming"):
+                return Resp(200, [race])
+            if url.rstrip("/").endswith("/race"):
+                return Resp(200, [])
+            return Resp(200, [dict(r) for r in runs])
+
+    rows, _, names = PU.fetch_day(TopazClient("k", session=S(), sleep=lambda _: None, max_per_minute=100000), "2026-12-23")
+    assert sorted((r["dogName"], r["boxNumber"]) for r in rows) == [("D2", 2), ("D3", 3), ("D4", 4), ("D5", 5), ("D6", 6),
+                                                                   ("D7", 7), ("D8", 8), ("D9", 1)]
+    assert names["reserves_in"] == 1 and names["scratched"] == ["D1"]

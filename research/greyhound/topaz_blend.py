@@ -247,18 +247,21 @@ def fetch(day: str) -> tuple:
     import topaz_price_upcoming as U
     from greyhound.topaz import TopazClient
     client = TopazClient(max_per_minute=float(os.environ.get("TOPAZ_PER_MINUTE", "72") or 72))
-    rows, races, old = {}, [], os.environ.get("PRICE_STATE")
+    rows, races, gone, old = {}, [], [], os.environ.get("PRICE_STATE")
     try:
         for st in STATES:
             os.environ["PRICE_STATE"] = st
             got, rec, names = U.fetch_day(client, day)
             first_prize(got, rec)
             print(f"{st}: {len(rec)} races, {len(got)} runners; {names['other_states']} other states' races and "
-                  f"{names['copies']} second copies left off")
+                  f"{names['copies']} second copies left off; {names['reserves_in']} reserves in a scratched dog's box, "
+                  f"{len(names['scratched'])} dogs already scratched")
+            gone += names["scratched"]
             rows[st] = got
             races = rec if st == "VIC" else races
     finally:
         os.environ.pop("PRICE_STATE", None) if old is None else os.environ.update(PRICE_STATE=old)
+    topaz_iso.keep_scratched(cards_dir(), day, gone)
     return rows, races
 
 

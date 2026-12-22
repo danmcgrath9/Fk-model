@@ -204,3 +204,19 @@ def test_days_before_the_change_keep_their_record():
     r = pd.DataFrame([{**fact("Res R", 10.0), "emergency": True}])
     f = pd.concat([facts().assign(emergency=False), r], ignore_index=True)
     assert I.RESERVES_FROM == "2026-12-22" and I.at_open(f, iso_card(), None, {"rounds": 0}).empty
+
+
+def test_a_dog_grv_had_already_scratched_leaves_tabs_field_with_its_deduction(tmp_path, monkeypatch):
+    """23 Dec 2026: TAB opened six Victorian races with a dog GRV had scratched the night before, and none was priced."""
+    monkeypatch.setattr(I, "RESERVES_FROM", "2026-11-10")
+    monkeypatch.setenv("CARDS_DIR", str(tmp_path))
+    f = pd.concat([facts().assign(emergency=False), pd.DataFrame([{**fact("Dog Z", 1.8), "emergency": False}])],
+                  ignore_index=True)
+    assert I.at_open(f, iso_card(), None, {"rounds": 0}).empty                      # nobody told us: as before
+    I.keep_scratched(tmp_path, "2026-11-10", ["DOG Z"])
+    x = I.at_open(f, iso_card(), None, {"rounds": 0})
+    assert sorted(x.dog_name) == ["Dog E", "Dog F", "Dog G", "Dog H"]
+    assert np.allclose(x.res_ded, 0.55) and np.isclose(I.paid_price(x)[0], 1 + 3.5 * 0.45)     # 100 // 1.8 = 55c
+    I.keep_scratched(tmp_path, "2026-11-10", ["DOG E"])                             # a dog on the card stays in the race
+    assert I.at_open(f, iso_card(), None, {"rounds": 0}).empty
+    assert I.known_out("", ["2026-11-10"]) == set() and I.known_out(tmp_path, ["2026-11-11"]) == set()
