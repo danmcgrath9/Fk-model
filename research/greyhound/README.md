@@ -11045,6 +11045,7 @@ published November, so there is no BSP yet.
 | 18 Dec | 50471706532 | 48 | 48 | 37 | 5 | 5 | 3 | 1.79 | 6.56 | +0.87 | 0 | 1 | 6, 0, -6.00 (-100.0%) | 3, 0, -3.00 (-100.0%) |
 | 19 Dec | 50609129724 | 24 | 24 | 5 | 7 | 7 | 3 | 2.28 | 19.53 | -4.31 | 2 | 0 | 0 | 0 |
 | 20 Dec | 50482947208 | 24 | 24 | 19 | 2 | 1 | 0 | 0.57 | 4.00 | -4.00 | 0 | 0 | 2, 0, -2.00 (-100.0%) | 1, 0, -1.00 (-100.0%) |
+| 21 Dec | 50630892270 | 48 | 48 | 39 | 3 | 3 | 3 | 1.61 | 8.64 | +7.34 | 0 | 0 | 3, 1, -0.30 (-10.0%) | 0 |
 
 All four 15 Nov bets opened shorter on TAB than GRV's evening price (TAB at 24% to 49% of it) and below the card's own
 blended price, the same pattern as the first nine nights. Two won, at TAB's first price less the deduction: +5.77
@@ -11390,13 +11391,21 @@ scratched after the bet and refunded. The card was made at about 10:57pm on 19 D
 no bet. The corrected blend made two bets at 1.1x and one at 1.2x, all at Healesville from markets TAB opened at 8:00am
 and 8:09am: Aston Winslet (R2) lost at $5.00 at both, and Evil Eye (R11) at $2.60 at 1.1x, -2.00 and -1.00.
 
-The card as sent so far, 6 Nov to 20 Dec: 314 bets, 311 settled (two refunds, one void), 113 winners against 124.29
-expected at the prices taken (A/E 0.91), 694.62 units staked, -46.26 units won (-6.7% at the card's units, -7.6% flat),
--28.56 at the best first price of three. The rule at TAB's open has made three bets, Black Boss 13 Dec -1.59, Scott
+Three 21 Dec bets on the card as sent, and all three won: +7.34 units on 8.64 staked. Pace of Grace (Ballarat R9) at
+TAB's first $2.00, +3.24 at 4.00 units after a 19c deduction; Aston Berry (Sandown R4) at $2.00, +3.25 at 3.69 units
+after a 12c deduction; and Paw Tiffy (Ballarat R11) at $1.90, +0.86 at 0.95 units. The card was made at about 12:45am on
+21 Dec, and TAB opened Sandown from 7:22am and Ballarat from 8:31am, after it. None was still 1.3x the card's blended
+price at TAB's first price, and the rule at TAB's open made no bet. The corrected blend made three bets at 1.1x and none
+at 1.2x: Black Mascara (Shepparton R6) won at $2.70, and Ken Kaneki (Shepparton R7, $2.70) and Aston McEvoy
+(Warrnambool R4, $7.00) lost, -0.30 together. TAB had opened Shepparton at 9:37pm on 20 Dec, before the card.
+
+The card as sent so far, 6 Nov to 21 Dec: 317 bets, 314 settled (two refunds, one void), 116 winners against 125.90
+expected at the prices taken (A/E 0.92), 703.26 units staked, -38.92 units won (-5.5% at the card's units, -6.7% flat),
+-21.12 at the best first price of three. The rule at TAB's open has made three bets, Black Boss 13 Dec -1.59, Scott
 Enigma 17 Dec +4.18 and Big Darryl 18 Dec -0.74, +1.85 together; the first two came from markets TAB opened before the
-card. The corrected blend so far: 75 bets at 1.1x (19 won, +34.80 units) and 30 at 1.2x (7 won, +12.50), each day as
-first scored; Blue Storm's +5.00 and Black Boss's -1.00 at both and Scott Salish's -1.00 at 1.1x are in those totals
-and came from markets TAB opened before the card.
+card. The corrected blend so far: 78 bets at 1.1x (20 won, +34.50 units) and 30 at 1.2x (7 won, +12.50), each day as
+first scored; Blue Storm's +5.00 and Black Boss's -1.00 at both, and Scott Salish's -1.00, Black Mascara's +1.70 and Ken
+Kaneki's -1.00 at 1.1x, are in those totals and came from markets TAB opened before the card.
 
 There is no VIC card for Tuesday 22 Dec: Topaz holds no Victorian race that day (21 Dec's 48 and 23 Dec's 52 either
 side of it), so /race/upcoming answered with none and the nightly price stopped on 0 races, harmlessly.
