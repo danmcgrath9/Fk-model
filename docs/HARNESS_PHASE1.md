@@ -908,3 +908,74 @@ and every chance equal. Ready 15 to 19 minutes after the data is in.
 The same model rebuilt gives the same accuracy (1.6771, 1.6773, 1.6772) but not the same return on 2026 at 10%: +15.1% (1,036 bets, 339 winners), +21.8%
 (1,038, 341), +18.8% (1,048, 341; +197 units). Long prices are not the cause: at $15 or less 987 bets won 224.7 units, above it 61 bets lost 27.7. Small
 changes move bets across the 10% line, so 4 to 7 points of return is noise from the rebuild alone. Worth at BSP (+11.2%) stays the guide.
+
+## Test 26: what to do when a pick drifts, on the BSP-taught model (22 Dec 2026, bw_drift.py, run 51032876463)
+
+Founder, after Dark Velocity went $4.60 to $7.00 in five minutes: "What do we do if it drifts?", then "Ok well test". The same bets as
+Test 25 (full, to Dec, 10% edge). "Worth" = BSP's chance x the price taken, less deductions. The cap was to be chosen on Jul to Dec 2025.
+
+**Not on yet**, by TAB's move 5 minutes after its first price, bet at the price THEN:
+
+| move | 2025 H2: bets, winners | returned | worth | 2026: bets, winners | returned | worth |
+|---|---|---|---|---|---|---|
+| shortened 10%+ | 74, 33 | +17.2% | +5.9% | 131, 57 | +5.9% | +6.0% |
+| shortened under 10% | 14, 10 | +100.1% | +11.4% | 24, 11 | -4.8% | +19.6% |
+| held | 331, 87 | +4.9% | +10.0% | 802, 252 | +11.5% | +8.6% |
+| drifted under 10% | 46, 7 | -2.7% | +7.0% | 50, 14 | -12.7% | -7.8% |
+| drifted 10% to 25% | 15, 3 | +14.7% | +23.2% | 22, 5 | +33.1% | -20.0% |
+| drifted 25%+ | 9, 1 | -16.7% | +36.3% | 7, 0 | -100.0% | -18.2% |
+
+(This table has no minimum price; the next one does.)
+
+**The cap** (at least 1.1 x our price, under the cap x TAB's first):
+
+| | 2025 H2, 5 min | 2026, 1 min | 2026, 5 min | 2026, 15 min | 2026, 30 min |
+|---|---|---|---|---|---|
+| no drift at all | 337 bets, +8.0%, worth +10.1% | 972, +14.8%, +10.7% | 811, +11.3%, +8.6% | 601, +8.2%, +2.9% | 507, +2.5%, +0.2% |
+| 1.25x (the rule) | 398, +7.0%, +10.3% | 995, +14.0%, +10.2% | 883, +10.4%, +6.8% | 749, +6.6%, +1.8% | 670, +0.5%, -1.3% |
+| no cap | 407, +6.5%, +11.0% | 996, +13.9%, +10.2% | 890, +9.6%, +6.7% | 771, +4.8%, +1.5% | 696, -1.9%, -1.6% |
+
+**Already on at the first price**, by the move to TAB's LAST price (known only afterwards), 2026:
+
+| move | bets, winners | returned | $ at $100 | worth |
+|---|---|---|---|---|
+| shortened | 720, 300 | +44.8% | +32,290 | |
+| held | 38, 4 | -40.8% | -1,550 | -25.1% |
+| drifted under 25% | 133, 18 | -56.4% | -7,504 | |
+| drifted 25%+ | 145, 17 | -52.6% | -7,633 | -53.1% |
+
+**Not a pick at the first price, 10% value only once it drifted**: 2026 at 5 minutes 504 bets, 44 winners, -44.2% (worth -18.3%); at 30
+minutes 1,551 bets, -33.3% (worth -17.6%). 2025 H2: -1.7% and -6.5%.
+
+**Reading.** The cap hardly matters while we are early: it stops 1 bet of 996 at one minute and 7 of 890 at five. 2025 leaned to no cap by
+a hair on worth, and 2026 did not bear it out, so there is no case for changing it: **the 1.25x rule stays**, as cheap insurance and not as a
+proven edge. 2026 alone would favour skipping every drifter (worth +8.6% against +6.8% at five minutes); 2025 does not (+10.1% against
++10.3%), so that is not adopted. What costs money is being LATE: +10.2% worth at one minute, +6.8% at five, +1.8% at fifteen, below zero at
+thirty. Never chase a horse that became value by drifting. Once on, nothing about a drift can be acted on without paying the new price.
+
+## Test 27: a sheet of orders waiting before TAB opens, on the new model (22 Dec 2026, bw_sheet.py, run 51040868876)
+
+Founder, 22 Dec: "Though we made it to bet before open with a sheet to betmatic?" No: Test 16 had failed on the old model (14 orders fired),
+so harness has only ever bet after TAB opens. Asked again of the BSP-taught model, whose price uses nothing of today's market. TAB's opening
+share follows our price to the power 0.75 (within-race R2 0.52; the old model 0.37), usual book 137%, both from Jul to Dec 2025.
+
+| 2026, 10% edge unless said | bets, winners | returned | $ at $100 | worth at BSP | worth, halves |
+|---|---|---|---|---|---|
+| live rule at TAB's first price | 1,036, 339 | +15.1% (+/-12%) | +15,603 | +11.2% (+/-4.4%) | +14.0 / +8.2% |
+| live rule, 1 minute later | 995, 318 | +14.0% (+/-13%) | +13,915 | +10.2% (+/-4.5%) | +12.8 / +7.6% |
+| live rule, 5 minutes later | 883, 274 | +10.4% (+/-14%) | +9,216 | +6.8% (+/-4.6%) | +9.1 / +4.5% |
+| **range sheet, 10%** | 819, 258 | +13.7% (+/-14%) | +11,241 | +7.9% (+/-4.2%) | +13.0 / +2.9% |
+| - of them live picks too | 716, 237 | +16.6% | +11,897 | +9.5% | +14.2 / +4.6% |
+| - of them not live picks | 103, 21 | -6.4% | -657 | -3.6% | +3.0 / -9.6% |
+| range sheet, 5% | 1,539, 499 | +11.5% (+/-10%) | +17,753 | +7.3% (+/-3.0%) | +11.2 / +3.2% |
+| plain sheet (our price x 2 to x 3, chosen on 2025) | 5,562, 232 | -36.9% | -205,225 | -28.3% | -25.3 / -31.5% |
+
+Jul to Dec 2025, 10%: range sheet 404 bets, +20.4%, worth +17.6%; live rule 489, +14.4%, +15.8%; a minute later +14.0%; five +10.1%.
+The 10% sheet is 8,652 orders in 13,401 races, 9% of which fire. By state, worth: VIC +9.7%, QLD +12.6%, NSW +19.2%, TAS +1.2%, WA -12.2%.
+
+**Reading.** The new model CAN set orders before the open, where the old one could not: it catches 716 of the 1,036 live picks and its edge is
+clear of zero. It is not better than reading TAB and betting within a minute (worth +7.9% against +10.2%), and only about level with
+betting five minutes late. It misses three picks in ten because it must guess the rest of TAB's market. The test is also kind to the sheet:
+it knows the final drivers, and fills every order at the first price. A minimum price alone, with no range from the rest of the field, loses
+heavily: it buys the horses TAB knows are poor. **So: stay with reading TAB, and let the paper run's measured seconds from TAB's first price
+to our finding it decide.** If that is about five minutes or more on real mornings, the sheet becomes the better way.

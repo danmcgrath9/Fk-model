@@ -21,9 +21,12 @@ on:
       selftest:
         description: 'a past day (YYYY-MM-DD): price it from the card alone and the full way, compare, stop'
         default: ''
+      look:
+        description: "a day (YYYY-MM-DD): price its whole card at the first TAB prices, blind to its results, sealed; then stop"
+        default: ''
 
 concurrency:
-  group: ${{ github.event.inputs.selftest != '' && github.event_name == 'workflow_dispatch' && 'fk-harness-paper-test' || 'fk-harness-paper' }}
+  group: ${{ (github.event.inputs.selftest != '' || github.event.inputs.look != '') && github.event_name == 'workflow_dispatch' && 'fk-harness-paper-test' || 'fk-harness-paper' }}
   cancel-in-progress: false
 
 permissions:
@@ -32,6 +35,7 @@ permissions:
 env:
   UNTIL: ${{ github.event.inputs.until || '10:50' }}
   SELFTEST: ${{ github.event.inputs.selftest }}
+  LOOK: ${{ github.event.inputs.look }}
 
 jobs:
   paper:
@@ -45,7 +49,7 @@ jobs:
         id: t
         run: |
           N=$(TZ=Australia/Sydney date +%H%M); go=yes
-          [ -z "$SELFTEST" ] && { [ "$N" -ge "${UNTIL/:/}" ] || [ "$N" -lt 0500 ]; } && go=no
+          [ -z "$SELFTEST$LOOK" ] && { [ "$N" -ge "${UNTIL/:/}" ] || [ "$N" -lt 0500 ]; } && go=no
           echo "go=$go" >> "$GITHUB_OUTPUT"; echo "Sydney $N, until $UNTIL: go=$go"
       - uses: actions/checkout@v4
         if: steps.t.outputs.go == 'yes'
@@ -111,4 +115,4 @@ jobs:
           git push -qf "$U" HEAD:refs/heads/harness-paper; rm -rf "$W"
           SH
           python -W ignore research/harness/bw_paper.py bf betwatch-cache/Harness --td tas-data --rq rq-cache --pub "$(cat research/harness/live_pub.b64)" \
-            --until "$UNTIL" --state "$F" --publish "bash $RUNNER_TEMP/publish.sh" ${SELFTEST:+--selftest "$SELFTEST"}
+            --until "$UNTIL" --state "$F" --publish "bash $RUNNER_TEMP/publish.sh" ${SELFTEST:+--selftest "$SELFTEST"} ${LOOK:+--look "$LOOK"}
