@@ -6,6 +6,7 @@ name: gh open brief
 #   try     each method in `methods`, one job each, over the search table gh topaz built (open_brief_build.py), walked
 #           forward and scored on February 2025 to August 2026; its chances kept in the Actions cache for mixes
 #   mix     averages of saved tries: `mixes` as NAME=TRY+TRY, space separated ("open" is the open model)
+#   late    pricing BSP 120, 60, 30 and 10 minutes before the jump, one job a moment (open_brief_late.py)
 #   final   the one method in open_brief_final.json on the locked races, once. The only step that restores the vault; it
 #           stops when open_brief_opened.json is in the repository
 #
@@ -16,7 +17,7 @@ on:
   workflow_dispatch:
     inputs:
       what:
-        description: 'try, mix or final'
+        description: 'try, mix, late or final'
         default: 'try'
       methods:
         description: 'what=try: methods, comma separated (open_brief_methods.ABOUT)'
@@ -78,6 +79,44 @@ jobs:
         with:
           path: greyhound/cache/open_brief_preds
           key: open-brief-preds-${{ matrix.method }}-${{ github.run_id }}
+
+  late:
+    if: github.event.inputs.what == 'late'
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        minutes: [120, 60, 30, 10]
+    env:
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas numpy lightgbm scikit-learn scipy 'jax[cpu]' optax 'requests>=2.31'
+      - name: Restore the search table (Actions cache, this repository only)
+        uses: actions/cache/restore@v4
+        with:
+          path: greyhound/cache/open_brief/search
+          key: open-brief-search-${{ github.run_id }}
+          restore-keys: open-brief-search-
+      - name: Restore the prices before each race (Actions cache, this repository only)
+        uses: actions/cache/restore@v4
+        with:
+          path: greyhound/cache/open_brief/late_search
+          key: open-brief-late-search-${{ github.run_id }}
+          restore-keys: open-brief-late-search-
+      - name: Price BSP at the moment
+        run: |
+          set -o pipefail
+          python research/greyhound/open_brief_late.py "${{ matrix.minutes }}" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Keep its chances (Actions cache)
+        uses: actions/cache/save@v4
+        with:
+          path: greyhound/cache/open_brief_preds
+          key: open-brief-preds-late${{ matrix.minutes }}-${{ github.run_id }}
 
   read:
     if: github.event.inputs.what == 'mix' || github.event.inputs.what == 'final'
