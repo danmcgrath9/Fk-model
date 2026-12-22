@@ -1,0 +1,98 @@
+1|1|Vos Savant|False|False
+1|7|Silent Fox|False|False
+1|4|Stabilizer|False|False
+1|8|Zanjeer|False|False
+1|5|Revantas|False|False
+1|3|Booya Boy|False|False
+1|10|I'm Lucky Two|False|False
+1|6|Need For Spieth|False|False
+1|9|Aeropower|False|False
+1|11|Elonia|False|False
+1|2|Cause She Can|False|False
+2|14|Ancient Mission|False|False
+2|16|Cafe Mocha|True|False
+2|12|Worksmeup|False|False
+2|4|Azafran|False|False
+2|1|Innervisions|False|False
+2|11|Bartle Frere|False|False
+2|9|Raging|False|False
+2|10|Shame On Sue|False|False
+2|13|Miss Rapide|False|False
+2|3|Sir Snackalot|False|False
+2|8|Jelaila|False|False
+2|7|Ladies Ocean Run|False|False
+2|2|Steel Knight|False|False
+2|17|Two Minds|True|False
+2|6|La Reine|False|False
+2|15|Minxy|True|False
+2|18|Trooper Sam|True|False
+2|5|Damelli|False|False
+3|7|Don't Diss Around|False|False
+3|4|Tuhinga|False|False
+3|14|Going To The Sun|True|False
+3|2|Last Chance Saloon|False|False
+3|5|New Joy|False|False
+3|10|Kinross Lane|False|False
+3|1|Fire And Light|False|False
+3|11|Switchblade|False|False
+3|3|Out Of Luck|False|False
+3|8|Galpin|False|False
+3|6|Alfa Dundee|False|False
+3|13|Standlee|True|False
+3|12|She Conquers|False|False
+3|9|Go Maro|False|False
+4|11|Territory Dreamer|False|False
+4|14|Brave Like Lily|True|False
+4|1|Mummie's Bay|False|False
+4|8|Secret Encounter|False|False
+4|9|Because I Can|False|False
+4|7|Yelarbon Lad|False|False
+4|13|Symphonion|True|False
+4|2|Spicy Rich|False|False
+4|5|Shrewdness|False|False
+4|15|Faulty Logic|True|False
+4|3|Wild Bean|False|False
+4|4|Big Smile|False|False
+4|10|Beelzie|False|False
+4|17|Coolazcanbe|True|False
+4|12|Goddor|False|False
+4|16|Run For The Girls|True|False
+4|6|Tarzam|False|False
+5|13|Seeress|False|False
+5|5|Vivenzo|False|False
+5|12|Flying Rothe|False|False
+5|11|California Grass|False|False
+5|1|Fagin|False|False
+5|6|Ambassadors|False|False
+5|3|Rugby|False|False
+5|7|Wittelsbach|False|False
+5|10|Taradale|False|False
+5|2|Narrow Openings|False|False
+5|4|Sir Goldalot|False|False
+5|8|Michifuku|False|False
+5|9|Irish Handcuffs|False|False
+6|6|Fire Island|False|False
+6|4|Coco's The Deel|False|False
+6|5|Silvertail|False|False
+6|9|Concador|False|False
+6|2|Josephine Of Tuffy|False|False
+6|3|Showbiz Vega|False|False
+6|8|Pearl Of Sicily|False|False
+6|7|Miss Chamonix|False|False
+6|1|Gunna Wannabe|False|False
+7|6|Ebony Belle|False|False
+7|4|Jethro|False|False
+7|3|King Of The Road|False|False
+7|8|Tenacious Chic|False|False
+7|9|Undoubtedmessenger|False|False
+7|13|Dance The Boogie|True|False
+7|2|Untitled Baron|False|False
+7|1|Surprise Me|False|False
+7|12|Ella's Legacy|False|False
+7|15|Mishani Tango|True|False
+7|10|Champagne Dolly|False|False
+7|14|Starafy|True|False
+7|5|Portly Jack|False|False
+7|16|Just Jimmy|True|False
+7|7|Ellie's Reign|False|False
+7|11|Naughty Nanna|False|False

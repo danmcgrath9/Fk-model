@@ -1,0 +1,80 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2026-12-26,Warwick,1,,1,Carat King,WIN,21.03,83.12,0.67,34,1 of 2,0.67u,13.85,
+2026-12-26,Warwick,1,,1,Carat King,WIN,26.29,83.12,0.12,6,2 of 2,0.79u,13.85,
+2026-12-26,Warwick,1,,7,Coolazcanbe,WIN,6.59,27.57,2.35,118,1 of 3,2.35u,4.60,
+2026-12-26,Warwick,1,,7,Coolazcanbe,WIN,8.24,27.57,0.35,18,2 of 3,2.70u,4.60,
+2026-12-26,Warwick,1,,7,Coolazcanbe,WIN,10.12,27.57,2.70,135,3 of 3,5.40u,4.60,opens $10.12+ (2.2x ours): stake doubled
+2026-12-26,Warwick,1,,2,King Dusty,WIN,4.84,20.55,3.37,168,1 of 3,3.37u,3.43,
+2026-12-26,Warwick,1,,2,King Dusty,WIN,6.05,20.55,0.47,24,2 of 3,3.84u,3.43,
+2026-12-26,Warwick,1,,2,King Dusty,WIN,7.54,20.55,3.84,192,3 of 3,7.68u,3.43,opens $7.54+ (2.2x ours): stake doubled
+2026-12-26,Warwick,1,,5,Worthy Shot,WIN,11.86,48.21,1.23,62,1 of 2,1.23u,8.03,
+2026-12-26,Warwick,1,,5,Worthy Shot,WIN,14.82,48.21,0.20,10,2 of 2,1.43u,8.03,
+2026-12-26,Warwick,2,,1,Kingsland,WIN,4.49,19.14,3.69,184,1 of 3,3.69u,3.19,
+2026-12-26,Warwick,2,,1,Kingsland,WIN,5.61,19.14,0.50,25,2 of 3,4.19u,3.19,
+2026-12-26,Warwick,2,,1,Kingsland,WIN,7.02,19.14,4.19,210,3 of 3,8.38u,3.19,opens $7.02+ (2.2x ours): stake doubled
+2026-12-26,Warwick,2,,2,Nuts 'n' Bolts,WIN,6.04,25.39,2.60,130,1 of 3,2.60u,4.23,
+2026-12-26,Warwick,2,,2,Nuts 'n' Bolts,WIN,7.55,25.39,0.38,19,2 of 3,2.98u,4.23,
+2026-12-26,Warwick,2,,2,Nuts 'n' Bolts,WIN,9.31,25.39,2.98,149,3 of 3,5.96u,4.23,opens $9.31+ (2.2x ours): stake doubled
+2026-12-26,Warwick,2,,7,Zousain Girl,WIN,5.77,15.01,2.74,137,1 of 3,2.74u,4.05,EARLY: $15 or shorter only
+2026-12-26,Warwick,2,,7,Zousain Girl,WIN,7.21,15.01,0.40,20,2 of 3,3.14u,4.05,EARLY: $15 or shorter only
+2026-12-26,Warwick,2,,7,Zousain Girl,WIN,8.91,15.01,3.14,157,3 of 3,6.28u,4.05,EARLY: $15 or shorter only; opens $8.91+ (2.2x ours): stake doubled
+2026-12-26,Warwick,3,,5,Bartle Frere,WIN,22.50,88.66,0.63,32,1 of 2,0.63u,14.78,
+2026-12-26,Warwick,3,,5,Bartle Frere,WIN,28.12,88.66,0.10,5,2 of 2,0.73u,14.78,
+2026-12-26,Warwick,3,,1,Bee Two,WIN,19.95,79.05,0.71,36,1 of 2,0.71u,13.18,
+2026-12-26,Warwick,3,,1,Bee Two,WIN,24.94,79.05,0.12,6,2 of 2,0.83u,13.18,
+2026-12-26,Warwick,3,,2,Express Star,WIN,5.46,23.05,2.92,146,1 of 3,2.92u,3.84,
+2026-12-26,Warwick,3,,2,Express Star,WIN,6.83,23.05,0.42,21,2 of 3,3.34u,3.84,
+2026-12-26,Warwick,3,,2,Express Star,WIN,8.46,23.05,3.34,167,3 of 3,6.68u,3.84,opens $8.46+ (2.2x ours): stake doubled
+2026-12-26,Warwick,3,,11,Miss Dramatic,WIN,12.76,51.67,1.14,57,1 of 2,1.14u,8.61,
+2026-12-26,Warwick,3,,11,Miss Dramatic,WIN,15.95,51.67,0.19,10,2 of 2,1.33u,8.61,
+2026-12-26,Warwick,3,,4,Raging,WIN,10.35,42.34,1.43,72,1 of 3,1.43u,7.06,
+2026-12-26,Warwick,3,,4,Raging,WIN,12.94,42.34,0.23,12,2 of 3,1.66u,7.06,
+2026-12-26,Warwick,3,,4,Raging,WIN,15.53,42.34,1.66,83,3 of 3,3.32u,7.06,opens $15.53+ (2.2x ours): stake doubled
+2026-12-26,Warwick,3,,10,Vesper Lynd,WIN,11.78,47.91,1.24,62,1 of 3,1.24u,7.98,
+2026-12-26,Warwick,3,,10,Vesper Lynd,WIN,14.72,47.91,0.20,10,2 of 3,1.44u,7.98,
+2026-12-26,Warwick,3,,10,Vesper Lynd,WIN,17.57,47.91,1.44,72,3 of 3,2.88u,7.98,opens $17.57+ (2.2x ours): stake doubled
+2026-12-26,Warwick,4,,1,Spirit Of Brodie,WIN,9.14,37.63,1.63,82,1 of 3,1.63u,6.27,
+2026-12-26,Warwick,4,,1,Spirit Of Brodie,WIN,11.43,37.63,0.26,13,2 of 3,1.89u,6.27,
+2026-12-26,Warwick,4,,1,Spirit Of Brodie,WIN,13.80,37.63,1.89,94,3 of 3,3.78u,6.27,opens $13.80+ (2.2x ours): stake doubled
+2026-12-26,Warwick,4,,9,Star Rapper,WIN,8.60,35.52,1.75,88,1 of 3,1.75u,5.92,
+2026-12-26,Warwick,4,,9,Star Rapper,WIN,10.75,35.52,0.27,14,2 of 3,2.02u,5.92,
+2026-12-26,Warwick,4,,9,Star Rapper,WIN,13.03,35.52,2.02,101,3 of 3,4.04u,5.92,opens $13.03+ (2.2x ours): stake doubled
+2026-12-26,Warwick,4,,8,Super Duck,WIN,7.34,30.55,2.08,104,1 of 3,2.08u,5.09,
+2026-12-26,Warwick,4,,8,Super Duck,WIN,9.18,30.55,0.32,16,2 of 3,2.40u,5.09,
+2026-12-26,Warwick,4,,8,Super Duck,WIN,11.21,30.55,2.40,120,3 of 3,4.80u,5.09,opens $11.21+ (2.2x ours): stake doubled
+2026-12-26,Warwick,4,,7,Surreal Ascot,WIN,11.45,46.61,1.28,64,1 of 3,1.28u,7.77,
+2026-12-26,Warwick,4,,7,Surreal Ascot,WIN,14.31,46.61,0.21,10,2 of 3,1.49u,7.77,
+2026-12-26,Warwick,4,,7,Surreal Ascot,WIN,17.09,46.61,1.49,74,3 of 3,2.98u,7.77,opens $17.09+ (2.2x ours): stake doubled
+2026-12-26,Warwick,4,,2,Treporti,WIN,8.28,34.26,1.82,91,1 of 3,1.82u,5.71,
+2026-12-26,Warwick,4,,2,Treporti,WIN,10.35,34.26,0.28,14,2 of 3,2.10u,5.71,
+2026-12-26,Warwick,4,,2,Treporti,WIN,12.57,34.26,2.10,105,3 of 3,4.20u,5.71,opens $12.57+ (2.2x ours): stake doubled
+2026-12-26,Warwick,5,,10,Command Approved,WIN,20.40,80.75,0.70,35,1 of 2,0.70u,13.46,
+2026-12-26,Warwick,5,,10,Command Approved,WIN,25.50,80.75,0.11,6,2 of 2,0.81u,13.46,
+2026-12-26,Warwick,5,,12,Cracker Essgee,WIN,13.85,55.87,1.04,52,1 of 2,1.04u,9.31,
+2026-12-26,Warwick,5,,12,Cracker Essgee,WIN,17.31,55.87,0.18,9,2 of 2,1.22u,9.31,
+2026-12-26,Warwick,5,,5,Kingsland,WIN,10.99,44.82,1.34,67,1 of 3,1.34u,7.47,
+2026-12-26,Warwick,5,,5,Kingsland,WIN,13.74,44.82,0.21,10,2 of 3,1.55u,7.47,
+2026-12-26,Warwick,5,,5,Kingsland,WIN,16.44,44.82,1.55,78,3 of 3,3.10u,7.47,opens $16.44+ (2.2x ours): stake doubled
+2026-12-26,Warwick,5,,3,Rubology,WIN,16.50,66.01,0.87,44,1 of 2,0.87u,11.00,
+2026-12-26,Warwick,5,,3,Rubology,WIN,20.62,66.01,0.14,7,2 of 2,1.01u,11.00,
+2026-12-26,Warwick,5,,6,Star Of Ascot,WIN,3.50,3.99,4.47,224,1 of 1,4.47u,2.65,opens under $4: edge 1.15
+2026-12-26,Warwick,5,,6,Star Of Ascot,WIN,4.00,15.89,4.71,236,1 of 3,4.71u,2.65,
+2026-12-26,Warwick,5,,6,Star Of Ascot,WIN,4.61,15.89,0.59,30,2 of 3,5.30u,2.65,
+2026-12-26,Warwick,5,,6,Star Of Ascot,WIN,5.83,15.89,4.70,235,3 of 3,10.00u,2.65,opens $5.83+ (2.2x ours): stake doubled
+2026-12-26,Warwick,6,,2,Bate,WIN,10.88,44.40,1.35,68,1 of 3,1.35u,7.40,
+2026-12-26,Warwick,6,,2,Bate,WIN,13.60,44.40,0.22,11,2 of 3,1.57u,7.40,
+2026-12-26,Warwick,6,,2,Bate,WIN,16.29,44.40,1.57,78,3 of 3,3.14u,7.40,opens $16.29+ (2.2x ours): stake doubled
+2026-12-26,Warwick,6,,8,Better Yet,WIN,20.53,81.24,0.69,34,1 of 2,0.69u,13.54,
+2026-12-26,Warwick,6,,8,Better Yet,WIN,25.66,81.24,0.12,6,2 of 2,0.81u,13.54,
+2026-12-26,Warwick,6,,4,Bitoftheblarney,WIN,19.85,78.67,0.72,36,1 of 2,0.72u,13.11,
+2026-12-26,Warwick,6,,4,Bitoftheblarney,WIN,24.81,78.67,0.12,6,2 of 2,0.84u,13.11,
+2026-12-26,Warwick,6,,5,Johnny The Kid,WIN,7.48,31.08,2.04,102,1 of 3,2.04u,5.18,
+2026-12-26,Warwick,6,,5,Johnny The Kid,WIN,9.35,31.08,0.31,16,2 of 3,2.35u,5.18,
+2026-12-26,Warwick,6,,5,Johnny The Kid,WIN,11.40,31.08,2.35,118,3 of 3,4.70u,5.18,opens $11.40+ (2.2x ours): stake doubled
+2026-12-26,Warwick,6,,7,Lights Will Guide,WIN,19.05,75.68,0.75,38,1 of 2,0.75u,12.61,
+2026-12-26,Warwick,6,,7,Lights Will Guide,WIN,23.81,75.68,0.12,6,2 of 2,0.87u,12.61,
+2026-12-26,Warwick,6,,1,Rubology,WIN,8.75,36.09,1.72,86,1 of 3,1.72u,6.01,
+2026-12-26,Warwick,6,,1,Rubology,WIN,10.94,36.09,0.26,13,2 of 3,1.98u,6.01,
+2026-12-26,Warwick,6,,1,Rubology,WIN,13.24,36.09,1.98,99,3 of 3,3.96u,6.01,opens $13.24+ (2.2x ours): stake doubled
+2026-12-26,Warwick,6,,3,Water Lad,WIN,15.01,60.31,0.96,48,1 of 2,0.96u,10.05,
+2026-12-26,Warwick,6,,3,Water Lad,WIN,18.76,60.31,0.16,8,2 of 2,1.12u,10.05,

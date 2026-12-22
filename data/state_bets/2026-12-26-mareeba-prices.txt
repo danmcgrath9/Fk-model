@@ -1,0 +1,31 @@
+# Mareeba (QLD) Sat 26 Dec, Dead, final fields; QLD's own model; PAPER ONLY
+1, Power Puff, 0, 0
+1, Speedy Target, 0, 0
+1, On The Quiet, 0, 0
+1, Laser Beam, 0, 0
+1, Amore Sirena, 0, 0
+1, Fake, 0, 0
+1, Gold Classic, 0, 0
+1, A Little Xtra, 0, 0
+2, Lucky Rolla, 0, 0
+2, Materialist, 0, 0
+2, Machine Head, 0, 0
+2, Shamouti, 0, 0
+3, Catch A Break, 0, 0
+3, Lord Power, 0, 0
+3, Grovers Prediction, 0, 0
+3, Third Master, 0, 0
+3, Pro Forma, 0, 0
+3, Fake, 0, 0
+3, Gem Tycoon, 0, 0
+4, It's Showtime, 0, 0
+4, Takethemoneyandrun, 0, 0
+4, Grigia, 0, 0
+4, Don't Doubt Biz, 0, 0
+4, Onoma, 0, 0
+5, Tariff, 0, 0
+5, Missy Lyn, 0, 0
+5, Bubble Tea, 0, 0
+5, Roth Authority, 0, 0
+5, Better Draw, 0, 0
+5, Youmeanddupre, 0, 0

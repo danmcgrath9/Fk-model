@@ -1,0 +1,29 @@
+{
+ "day": "Saturday",
+ "date": "26 Dec",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "Eagle Farm (QLD)",
+   "note": "",
+   "bets": [
+    {
+     "race": 5,
+     "time": "2:38PM",
+     "horse": "Shiny New Deel",
+     "price": "$10",
+     "units": "5.56u",
+     "rated": "$4.49"
+    },
+    {
+     "race": 7,
+     "time": "3:57PM",
+     "horse": "Spicy Angel",
+     "price": "$21",
+     "units": "0.69u",
+     "rated": "$13.48"
+    }
+   ]
+  }
+ ]
+}

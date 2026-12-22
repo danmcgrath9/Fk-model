@@ -1,0 +1,99 @@
+# Toowoomba (QLD) Sat 26 Dec, Dead, final fields; QLD's own model; PAPER ONLY
+1, Vos Savant, 0, 0
+1, Silent Fox, 0, 0
+1, Stabilizer, 0, 0
+1, Zanjeer, 0, 0
+1, Revantas, 0, 0
+1, Booya Boy, 0, 0
+1, I'm Lucky Two, 0, 0
+1, Need For Spieth, 0, 0
+1, Aeropower, 0, 0
+1, Elonia, 0, 0
+1, Cause She Can, 0, 0
+2, Ancient Mission, 0, 0
+2, Cafe Mocha, SCR
+2, Worksmeup, 0, 0
+2, Azafran, 0, 0
+2, Innervisions, 0, 0
+2, Bartle Frere, 0, 0
+2, Raging, 0, 0
+2, Shame On Sue, 0, 0
+2, Miss Rapide, 0, 0
+2, Sir Snackalot, 0, 0
+2, Jelaila, 0, 0
+2, Ladies Ocean Run, 0, 0
+2, Steel Knight, 0, 0
+2, Two Minds, SCR
+2, La Reine, 0, 0
+2, Minxy, SCR
+2, Trooper Sam, SCR
+2, Damelli, 0, 0
+3, Don't Diss Around, 0, 0
+3, Tuhinga, 0, 0
+3, Going To The Sun, SCR
+3, Last Chance Saloon, 0, 0
+3, New Joy, 0, 0
+3, Kinross Lane, 0, 0
+3, Fire And Light, 0, 0
+3, Switchblade, 0, 0
+3, Out Of Luck, 0, 0
+3, Galpin, 0, 0
+3, Alfa Dundee, 0, 0
+3, Standlee, SCR
+3, She Conquers, 0, 0
+3, Go Maro, 0, 0
+4, Territory Dreamer, 0, 0
+4, Brave Like Lily, SCR
+4, Mummie's Bay, 0, 0
+4, Secret Encounter, 0, 0
+4, Because I Can, 0, 0
+4, Yelarbon Lad, 0, 0
+4, Symphonion, SCR
+4, Spicy Rich, 0, 0
+4, Shrewdness, 0, 0
+4, Faulty Logic, SCR
+4, Wild Bean, 0, 0
+4, Big Smile, 0, 0
+4, Beelzie, 0, 0
+4, Coolazcanbe, SCR
+4, Goddor, 0, 0
+4, Run For The Girls, SCR
+4, Tarzam, 0, 0
+5, Seeress, 0, 0
+5, Vivenzo, 0, 0
+5, Flying Rothe, 0, 0
+5, California Grass, 0, 0
+5, Fagin, 0, 0
+5, Ambassadors, 0, 0
+5, Rugby, 0, 0
+5, Wittelsbach, 0, 0
+5, Taradale, 0, 0
+5, Narrow Openings, 0, 0
+5, Sir Goldalot, 0, 0
+5, Michifuku, 0, 0
+5, Irish Handcuffs, 0, 0
+6, Fire Island, 0, 0
+6, Coco's The Deel, 0, 0
+6, Silvertail, 0, 0
+6, Concador, 0, 0
+6, Josephine Of Tuffy, 0, 0
+6, Showbiz Vega, 0, 0
+6, Pearl Of Sicily, 0, 0
+6, Miss Chamonix, 0, 0
+6, Gunna Wannabe, 0, 0
+7, Ebony Belle, 0, 0
+7, Jethro, 0, 0
+7, King Of The Road, 0, 0
+7, Tenacious Chic, 0, 0
+7, Undoubtedmessenger, 0, 0
+7, Dance The Boogie, SCR
+7, Untitled Baron, 0, 0
+7, Surprise Me, 0, 0
+7, Ella's Legacy, 0, 0
+7, Mishani Tango, SCR
+7, Champagne Dolly, 0, 0
+7, Starafy, SCR
+7, Portly Jack, 0, 0
+7, Just Jimmy, SCR
+7, Ellie's Reign, 0, 0
+7, Naughty Nanna, 0, 0

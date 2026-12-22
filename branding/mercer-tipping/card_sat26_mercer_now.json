@@ -1,0 +1,29 @@
+{
+ "day": "Saturday",
+ "date": "26 Dec",
+ "footer": "Win bets.",
+ "brand": true,
+ "prices_as_at": "4:38pm Tue",
+ "meetings": [
+  {
+   "name": "Eagle Farm (QLD)",
+   "note": "",
+   "bets": [
+    {
+     "race": 5,
+     "time": "2:38PM",
+     "horse": "Shiny New Deel",
+     "price": "$4",
+     "units": "5.56u"
+    },
+    {
+     "race": 7,
+     "time": "3:57PM",
+     "horse": "Spicy Angel",
+     "price": "$11",
+     "units": "0.69u"
+    }
+   ]
+  }
+ ]
+}

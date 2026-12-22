@@ -1,0 +1,69 @@
+1|7|Little Bit Crypto|False|False
+1|6|Astropartical|False|False
+1|1|Ranger's Dream|False|False
+1|9|Diamond Drunk|False|False
+1|10|Pretty Smashing|False|False
+1|8|Caption This|False|False
+1|3|Lawn Derby|False|False
+1|4|Mishani Adios|False|False
+1|11|Torn Trophy|False|False
+1|2|Boom Chika Wow|False|False
+1|5|Saint Vin Rouge|False|False
+1|12|Wild Butterfly|False|False
+2|1|Mr Montessu|False|False
+2|9|You Drive Me Crazy|False|False
+2|7|Choosy|False|False
+2|8|Insain Lady|False|False
+2|5|Vickers Vimy|False|False
+2|2|Benefit Of Doubt|False|False
+2|10|Dellagraff|False|False
+2|12|Starafy|False|False
+2|6|Weatherfordrinking|False|False
+2|4|Storm Passage|False|False
+2|13|Wild Lass|False|False
+2|3|He's Worthy|False|False
+2|11|Our Girl Snip|False|False
+3|8|Gold Merchant|False|False
+3|5|In Society|False|False
+3|6|Twilight Steps|False|False
+3|9|Planned Encounter|False|False
+3|3|Canadian Fling|False|False
+3|7|Fast Blue|False|False
+3|4|The Big Blue|False|False
+3|2|Full Strength|False|False
+3|1|Cast Party|False|False
+4|1|Blood Red|False|False
+4|6|Miss Firestar|False|False
+4|2|He's A Fighter|False|False
+4|7|Secret Encounter|False|False
+4|3|Ryjatah|False|False
+4|8|Shibui|False|False
+4|11|Super Swazey|False|False
+4|10|Make It Loud|False|False
+4|4|Brilliant Disguise|False|False
+4|5|Zoucoup|False|False
+5|11|Roaring Success|False|False
+5|2|Limero|False|False
+5|1|Rubology|False|False
+5|3|Watermelon|False|False
+5|10|Lord Danilo|False|False
+5|4|Gold Dazzler|False|False
+5|7|Harley Charlie|False|False
+5|6|Busker|False|False
+5|12|Oakfield Montana|False|False
+5|8|Rumble Town|False|False
+5|9|Inquisitor|False|False
+5|5|Hell Of A High|False|False
+6|3|River Ribble|False|False
+6|1|Hollywood Epic|False|False
+6|8|Revitup Charlie|False|False
+6|10|Zouslayer|False|False
+6|6|Bama Slama|False|False
+6|4|Varejao|False|False
+6|11|Kahlua Girl|False|False
+6|2|Rhetoric|False|False
+6|12|Torque Too Easy|False|False
+6|9|Rumble Town|False|False
+6|5|Wax On Wax Off|False|False
+6|7|Miss Deceiver|False|False
+6|14|Grit 'n' Glory|False|False

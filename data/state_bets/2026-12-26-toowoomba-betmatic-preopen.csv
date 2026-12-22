@@ -1,0 +1,85 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2026-12-26,Toowoomba,1,,3,Booya Boy,WIN,6.16,25.86,2.54,127,1 of 3,2.54u,4.31,
+2026-12-26,Toowoomba,1,,3,Booya Boy,WIN,7.70,25.86,0.38,19,2 of 3,2.92u,4.31,
+2026-12-26,Toowoomba,1,,3,Booya Boy,WIN,9.49,25.86,2.92,146,3 of 3,5.84u,4.31,opens $9.49+ (2.2x ours): stake doubled
+2026-12-26,Toowoomba,1,,2,Cause She Can,WIN,3.30,3.99,4.80,240,1 of 1,4.80u,2.51,opens under $4: edge 1.15
+2026-12-26,Toowoomba,1,,2,Cause She Can,WIN,4.00,15.04,5.08,254,1 of 3,5.08u,2.51,
+2026-12-26,Toowoomba,1,,2,Cause She Can,WIN,4.36,15.04,0.61,30,2 of 3,5.69u,2.51,
+2026-12-26,Toowoomba,1,,2,Cause She Can,WIN,5.52,15.04,4.31,215,3 of 3,10.00u,2.51,opens $5.52+ (2.2x ours): stake doubled
+2026-12-26,Toowoomba,1,,10,I'm Lucky Two,WIN,19.86,78.72,0.71,36,1 of 2,0.71u,13.12,
+2026-12-26,Toowoomba,1,,10,I'm Lucky Two,WIN,24.82,78.72,0.13,6,2 of 2,0.84u,13.12,
+2026-12-26,Toowoomba,1,,4,Stabilizer,WIN,20.71,81.92,0.68,34,1 of 2,0.68u,13.65,
+2026-12-26,Toowoomba,1,,4,Stabilizer,WIN,25.89,81.92,0.12,6,2 of 2,0.80u,13.65,
+2026-12-26,Toowoomba,2,,1,Innervisions,WIN,6.10,25.62,2.57,128,1 of 3,2.57u,4.27,
+2026-12-26,Toowoomba,2,,1,Innervisions,WIN,7.62,25.62,0.38,19,2 of 3,2.95u,4.27,
+2026-12-26,Toowoomba,2,,1,Innervisions,WIN,9.40,25.62,2.95,148,3 of 3,5.90u,4.27,opens $9.40+ (2.2x ours): stake doubled
+2026-12-26,Toowoomba,2,,7,Ladies Ocean Run,WIN,8.55,35.31,1.76,88,1 of 3,1.76u,5.88,
+2026-12-26,Toowoomba,2,,7,Ladies Ocean Run,WIN,10.69,35.31,0.27,14,2 of 3,2.03u,5.88,
+2026-12-26,Toowoomba,2,,7,Ladies Ocean Run,WIN,12.95,35.31,2.03,101,3 of 3,4.06u,5.88,opens $12.95+ (2.2x ours): stake doubled
+2026-12-26,Toowoomba,2,,10,Shame On Sue,WIN,13.40,54.15,1.08,54,1 of 2,1.08u,9.03,
+2026-12-26,Toowoomba,2,,10,Shame On Sue,WIN,16.75,54.15,0.18,9,2 of 2,1.26u,9.03,
+2026-12-26,Toowoomba,2,,2,Steel Knight,WIN,5.49,23.16,2.91,146,1 of 3,2.91u,3.86,
+2026-12-26,Toowoomba,2,,2,Steel Knight,WIN,6.86,23.16,0.42,21,2 of 3,3.33u,3.86,
+2026-12-26,Toowoomba,2,,2,Steel Knight,WIN,8.50,23.16,3.33,166,3 of 3,6.66u,3.86,opens $8.50+ (2.2x ours): stake doubled
+2026-12-26,Toowoomba,3,,1,Fire And Light,WIN,7.08,29.53,2.17,108,1 of 3,2.17u,4.92,
+2026-12-26,Toowoomba,3,,1,Fire And Light,WIN,8.85,29.53,0.33,16,2 of 3,2.50u,4.92,
+2026-12-26,Toowoomba,3,,1,Fire And Light,WIN,10.83,29.53,2.50,125,3 of 3,5.00u,4.92,opens $10.83+ (2.2x ours): stake doubled
+2026-12-26,Toowoomba,3,,8,Galpin,WIN,17.39,69.36,0.82,41,1 of 2,0.82u,11.56,
+2026-12-26,Toowoomba,3,,8,Galpin,WIN,21.74,69.36,0.14,7,2 of 2,0.96u,11.56,
+2026-12-26,Toowoomba,3,,9,Go Maro,WIN,14.32,15.01,0.68,34,1 of 1,0.68u,9.61,EARLY: $15 or shorter only
+2026-12-26,Toowoomba,3,,10,Kinross Lane,WIN,20.15,79.82,0.70,35,1 of 2,0.70u,13.30,
+2026-12-26,Toowoomba,3,,10,Kinross Lane,WIN,25.19,79.82,0.12,6,2 of 2,0.82u,13.30,
+2026-12-26,Toowoomba,3,,2,Last Chance Saloon,WIN,18.40,73.19,0.77,38,1 of 2,0.77u,12.20,
+2026-12-26,Toowoomba,3,,2,Last Chance Saloon,WIN,23.00,73.19,0.13,6,2 of 2,0.90u,12.20,
+2026-12-26,Toowoomba,3,,3,Out Of Luck,WIN,22.40,88.27,0.63,32,1 of 2,0.63u,14.71,
+2026-12-26,Toowoomba,3,,3,Out Of Luck,WIN,28.00,88.27,0.11,6,2 of 2,0.74u,14.71,
+2026-12-26,Toowoomba,3,,12,She Conquers,WIN,12.94,52.37,1.12,56,1 of 2,1.12u,8.73,
+2026-12-26,Toowoomba,3,,12,She Conquers,WIN,16.18,52.37,0.19,10,2 of 2,1.31u,8.73,
+2026-12-26,Toowoomba,3,,4,Tuhinga,WIN,9.78,40.14,1.52,76,1 of 3,1.52u,6.69,
+2026-12-26,Toowoomba,3,,4,Tuhinga,WIN,12.22,40.14,0.24,12,2 of 3,1.76u,6.69,
+2026-12-26,Toowoomba,3,,4,Tuhinga,WIN,14.72,40.14,1.76,88,3 of 3,3.52u,6.69,opens $14.72+ (2.2x ours): stake doubled
+2026-12-26,Toowoomba,4,,10,Beelzie,WIN,6.29,26.38,2.48,124,1 of 3,2.48u,4.40,
+2026-12-26,Toowoomba,4,,10,Beelzie,WIN,7.86,26.38,0.37,18,2 of 3,2.85u,4.40,
+2026-12-26,Toowoomba,4,,10,Beelzie,WIN,9.68,26.38,2.85,142,3 of 3,5.70u,4.40,opens $9.68+ (2.2x ours): stake doubled
+2026-12-26,Toowoomba,4,,3,Wild Bean,WIN,3.37,3.99,4.66,233,1 of 1,4.66u,2.56,EARLY: $15 or shorter only; opens under $4: edge 1.15
+2026-12-26,Toowoomba,4,,3,Wild Bean,WIN,4.00,15.01,4.93,246,1 of 3,4.93u,2.56,EARLY: $15 or shorter only
+2026-12-26,Toowoomba,4,,3,Wild Bean,WIN,4.45,15.01,0.60,30,2 of 3,5.53u,2.56,EARLY: $15 or shorter only
+2026-12-26,Toowoomba,4,,3,Wild Bean,WIN,5.64,15.01,4.47,224,3 of 3,10.00u,2.56,EARLY: $15 or shorter only; opens $5.64+ (2.2x ours): stake doubled
+2026-12-26,Toowoomba,5,,6,Ambassadors,WIN,17.43,69.52,0.82,41,1 of 2,0.82u,11.59,
+2026-12-26,Toowoomba,5,,6,Ambassadors,WIN,21.79,69.52,0.14,7,2 of 2,0.96u,11.59,
+2026-12-26,Toowoomba,5,,11,California Grass,WIN,18.99,75.42,0.75,38,1 of 2,0.75u,12.57,
+2026-12-26,Toowoomba,5,,11,California Grass,WIN,23.74,75.42,0.13,6,2 of 2,0.88u,12.57,
+2026-12-26,Toowoomba,5,,1,Fagin,WIN,7.07,29.48,2.17,108,1 of 3,2.17u,4.91,
+2026-12-26,Toowoomba,5,,1,Fagin,WIN,8.84,29.48,0.33,16,2 of 3,2.50u,4.91,
+2026-12-26,Toowoomba,5,,1,Fagin,WIN,10.82,29.48,2.50,125,3 of 3,5.00u,4.91,opens $10.82+ (2.2x ours): stake doubled
+2026-12-26,Toowoomba,5,,8,Michifuku,WIN,18.18,72.37,0.78,39,1 of 2,0.78u,12.06,
+2026-12-26,Toowoomba,5,,8,Michifuku,WIN,22.73,72.37,0.14,7,2 of 2,0.92u,12.06,
+2026-12-26,Toowoomba,5,,2,Narrow Openings,WIN,10.35,42.33,1.43,72,1 of 3,1.43u,7.06,
+2026-12-26,Toowoomba,5,,2,Narrow Openings,WIN,12.94,42.33,0.23,12,2 of 3,1.66u,7.06,
+2026-12-26,Toowoomba,5,,2,Narrow Openings,WIN,15.53,42.33,1.66,83,3 of 3,3.32u,7.06,opens $15.53+ (2.2x ours): stake doubled
+2026-12-26,Toowoomba,5,,3,Rugby,WIN,7.25,30.18,2.11,106,1 of 3,2.11u,5.03,
+2026-12-26,Toowoomba,5,,3,Rugby,WIN,9.06,30.18,0.33,16,2 of 3,2.44u,5.03,
+2026-12-26,Toowoomba,5,,3,Rugby,WIN,11.07,30.18,2.44,122,3 of 3,4.88u,5.03,opens $11.07+ (2.2x ours): stake doubled
+2026-12-26,Toowoomba,5,,4,Sir Goldalot,WIN,18.34,72.99,0.78,39,1 of 2,0.78u,12.16,
+2026-12-26,Toowoomba,5,,4,Sir Goldalot,WIN,22.93,72.99,0.13,6,2 of 2,0.91u,12.16,
+2026-12-26,Toowoomba,6,,9,Concador,WIN,18.85,74.89,0.76,38,1 of 2,0.76u,12.48,
+2026-12-26,Toowoomba,6,,9,Concador,WIN,23.56,74.89,0.12,6,2 of 2,0.88u,12.48,
+2026-12-26,Toowoomba,6,,1,Gunna Wannabe,WIN,17.47,69.68,0.82,41,1 of 2,0.82u,11.61,
+2026-12-26,Toowoomba,6,,1,Gunna Wannabe,WIN,21.84,69.68,0.13,6,2 of 2,0.95u,11.61,
+2026-12-26,Toowoomba,6,,2,Josephine Of Tuffy,WIN,5.93,24.93,2.65,132,1 of 3,2.65u,4.16,
+2026-12-26,Toowoomba,6,,2,Josephine Of Tuffy,WIN,7.41,24.93,0.39,20,2 of 3,3.04u,4.16,
+2026-12-26,Toowoomba,6,,2,Josephine Of Tuffy,WIN,9.15,24.93,3.04,152,3 of 3,6.08u,4.16,opens $9.15+ (2.2x ours): stake doubled
+2026-12-26,Toowoomba,6,,7,Miss Chamonix,WIN,11.26,45.89,1.30,65,1 of 3,1.30u,7.65,
+2026-12-26,Toowoomba,6,,7,Miss Chamonix,WIN,14.07,45.89,0.21,10,2 of 3,1.51u,7.65,
+2026-12-26,Toowoomba,6,,7,Miss Chamonix,WIN,16.83,45.89,1.51,76,3 of 3,3.02u,7.65,opens $16.83+ (2.2x ours): stake doubled
+2026-12-26,Toowoomba,6,,3,Showbiz Vega,WIN,8.41,34.75,1.79,90,1 of 3,1.79u,5.79,
+2026-12-26,Toowoomba,6,,3,Showbiz Vega,WIN,10.51,34.75,0.28,14,2 of 3,2.07u,5.79,
+2026-12-26,Toowoomba,6,,3,Showbiz Vega,WIN,12.75,34.75,2.07,103,3 of 3,4.14u,5.79,opens $12.75+ (2.2x ours): stake doubled
+2026-12-26,Toowoomba,6,,5,Silvertail,WIN,6.25,26.21,2.50,125,1 of 3,2.50u,4.37,
+2026-12-26,Toowoomba,6,,5,Silvertail,WIN,7.81,26.21,0.37,18,2 of 3,2.87u,4.37,
+2026-12-26,Toowoomba,6,,5,Silvertail,WIN,9.62,26.21,2.87,144,3 of 3,5.74u,4.37,opens $9.62+ (2.2x ours): stake doubled
+2026-12-26,Toowoomba,7,,3,King Of The Road,WIN,3.21,3.99,4.98,249,1 of 1,4.98u,2.44,opens under $4: edge 1.15
+2026-12-26,Toowoomba,7,,3,King Of The Road,WIN,4.00,14.65,5.26,263,1 of 3,5.26u,2.44,
+2026-12-26,Toowoomba,7,,3,King Of The Road,WIN,4.24,14.65,0.62,31,2 of 3,5.88u,2.44,
+2026-12-26,Toowoomba,7,,3,King Of The Road,WIN,5.38,14.65,4.12,206,3 of 3,10.00u,2.44,opens $5.38+ (2.2x ours): stake doubled
+2026-12-26,Toowoomba,7,,11,Naughty Nanna,WIN,12.79,15.01,0.77,38,1 of 1,0.77u,8.63,EARLY: $15 or shorter only
