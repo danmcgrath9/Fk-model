@@ -35,8 +35,8 @@ def usable(df):
 def stage2(va, te):
     out = pd.Series(np.nan, te.index); w = {}
     for k in (True, False):
-        v = va[va.cov == k]; w[k] = stage2_fit(v if v.race.nunique() >= 200 else va)
-        i = te["cov"] == k
+        v = va[va["covered"] == k]; w[k] = stage2_fit(v if v.race.nunique() >= 200 else va)
+        i = te["covered"] == k
         if i.any():
             out[i] = np.asarray(apply2(te[i], *w[k]))
     return out, w
@@ -51,7 +51,7 @@ def roi(b):
 
 def main(_bf, bw_dir, label):
     bw = load_betwatch(bw_dir).drop_duplicates(["bw_race", "number"], keep="last")
-    base = frame(bw, date(2100, 1, 1))
+    base = frame(bw, date(2100, 1, 1)).reset_index(drop=True)      # one row numbering, kept by attach and attach_asof alike
     tas_dir = os.environ.get("TAS_DIR", "tas-data")
     two = [load_dir(os.environ.get("RQ_DIR", "rq-cache")), load_tas(tas_dir)]; vic = load_vic(tas_dir, bw)
     r2, r3 = run_features(pd.concat(two, ignore_index=True)), run_features(pd.concat(two + [vic], ignore_index=True))
@@ -59,7 +59,7 @@ def main(_bf, bw_dir, label):
 
     def built(runs, asof):
         d = add_vs((attach_asof if asof else attach)(base, runs))
-        d["cov"] = d.sec_cover >= 0.5 if asof else (d.rq_track & d.groupby("race").sec_runs.transform(lambda s: s.notna().any()))
+        d["covered"] = d.sec_cover >= 0.5 if asof else (d.rq_track & d.groupby("race").sec_runs.transform(lambda s: s.notna().any()))
         return usable(d)
     vicn = base[base.state.eq("VIC") & (base.date >= "2023-01-01")]
     k = vicn.assign(k_track=vicn.TRACK.astype(str).map(lambda t: "".join(c for c in t.upper() if c.isalpha())))
@@ -69,6 +69,8 @@ def main(_bf, bw_dir, label):
     print(f"\nVictoria in Betwatch since 2023: {len(j):,} runners, {hit.mean():.1%} matched to a sectional row; same name on "
           f"{(j.name[hit] == j.horse_name[hit].map(lambda n: ''.join(c for c in str(n).upper() if c.isalnum()))).mean():.1%}; "
           f"same winner on {((j['rank'] == 1) == (j.won == 1))[hit & j.res].mean():.1%}")
+    raw = pd.read_csv(os.path.join(tas_dir, "vic", "data", "pj_runners.csv"), usecols=["horse"]).horse.astype(str)
+    print(f"names in the PJ file ending in a country code: {raw.str.contains(r'(?: |[(])(?:NZ|USA|AUS)[)]?$').mean():.1%}")
     lost = j[~hit].groupby("k_track").size().sort_values(ascending=False).head(6)
     print("unmatched by track: " + ", ".join(f"{t} {n:,}" for t, n in lost.items()) + "\n")
 
@@ -85,12 +87,14 @@ def main(_bf, bw_dir, label):
         t_["p_model"] = t_.p_tree
         t_["p"], w = stage2(v_, t_)
         vv = v_.assign(p_model=v_.p_tree); vv["p"], _ = stage2(v_, vv)
-        print(f"{n}: covered races train {tr[tr['cov']].race.nunique():,}, 2026 {te[te['cov']].race.nunique():,}; stage 2 {w[True][0]:.2f}/{w[True][1]:.2f} covered, "
+        print(f"{n}: covered races train {tr[tr['covered']].race.nunique():,}, 2026 {te[te['covered']].race.nunique():,}; stage 2 {w[True][0]:.2f}/{w[True][1]:.2f} covered, "
               f"{w[False][0]:.2f}/{w[False][1]:.2f} not; validation log loss {winner_ll(vv.p, vv.won, vv.race):.4f}")
+        assert not res or ((t_.race.to_numpy() == res["A"].race.to_numpy()).all() and (t_.number.to_numpy() == res["A"].number.to_numpy()).all())
         res[n] = t_
         if n == "A":
-            s_ = star[star.date >= TEST_START].reindex(t_.index).copy()
-            s_["cov"] = t_["cov"]
+            s_ = star[star.date >= TEST_START].copy()
+            assert s_.index.equals(t_.index) and (s_.race == t_.race).all() and (s_.number == t_.number).all()
+            s_["covered"] = t_["covered"]
             for c in CATS:
                 s_[c] = t_[c]
             s_["p_model"] = renorm(m.predict_proba(s_[F + CATS], num_iteration=m.best_iteration_)[:, 1], s_.race)

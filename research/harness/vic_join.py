@@ -9,8 +9,8 @@ load_vic(dir, bw) -> one row per runner with the columns rq_join.run_features ex
     Racing Queensland gives.
   pj_runners (PJ Data, nearly every meeting): the runner's third and fourth quarter times (last half = both, 800m) and its
     metres behind the leader at the 400, ranked. The rest stays blank.
-PJ files of 2023 cut long names short, so where a name is the start of Betwatch's name for the same date, track, race and
-number, Betwatch's is used.
+PJ files of 2023 cut long names short and some names are written differently, so wherever Betwatch lists a runner at the same
+date, track, race and number, Betwatch's name is used (Test 17: the winner agrees on 100% of those).
 """
 import os
 import numpy as np, pandas as pd
@@ -61,9 +61,9 @@ def load_vic(d, bw=None):
         w = pd.DataFrame({"date": pd.to_datetime(w.bw_date), "track": w.bw_track.map(norm_track),
                           "race_number": num(w.race_number).astype(float), "tab": num(w.number), "full": w.horse_name.map(norm_name)})
         full = out[KEY].merge(w.drop_duplicates(KEY), on=KEY, how="left").full
-        cut = [isinstance(f, str) and f != n and len(n) >= 6 and f.startswith(n) for f, n in zip(full, out.name)]
-        out.loc[cut, "name"] = full[cut]; fixed = int(np.sum(cut))
+        use = full.notna() & full.ne(out.name)
+        out.loc[use, "name"] = full[use]; fixed = int(use.sum())
     print(f"Victorian runners read: {len(out):,} in {out.groupby(KEY[:3]).ngroups:,} races ({out.date.min():%Y-%m-%d} to "
           f"{out.date.max():%Y-%m-%d}); full tracking on {(out.src == 'sss').mean():.0%}, last half timed on "
-          f"{out.t_last_half.notna().mean():.0%}; {fixed:,} shortened names completed")
+          f"{out.t_last_half.notna().mean():.0%}; {fixed:,} names taken from Betwatch")
     return out.drop(columns="src")
