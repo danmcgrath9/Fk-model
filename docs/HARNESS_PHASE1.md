@@ -866,3 +866,20 @@ QLD 266, +12.4%; NSW 87, +47.2% (+/-34%); TAS 82, +1.9%; WA 110, -9.2%; SA 17, -
 It survives, with limits: half the bets are worth under +3.9%, so much of the edge sits in a few big TAB openers (dropping the best 5% in hindsight
 always hurts, so that line is harsh); it is gone after about 10 minutes; 2026 has been looked at many times; nothing here shows TAB would take the
 bet or the stake. Next is paper on new races.
+
+**Test 24, pricing BSP nearer the jump** (bw_late.py, run 50964413863). Learnt from BSP, seeing TAB, Sportsbet and Ladbrokes at each moment. Share of the
+gap from equal chances to BSP closed, 2026, 10,382 races:
+
+| moment | model | TAB alone | three books averaged | model's typical miss, BSP to $20 | model within 20% of BSP |
+|---|---|---|---|---|---|
+| before any price | 53.0% | | | 43% | 25% |
+| TAB's open | 80.5% | 75.8% | | 30% | 35% |
+| 2 hours | 89.9% | 86.4% | 86.6% | 22% | 46% |
+| 1 hour | 90.0% | 86.7% | 86.9% | 22% | 46% |
+| 30 minutes | 90.2% | 87.0% | 87.2% | 22% | 46% |
+| 10 minutes | 90.6% | 87.6% | 87.8% | 21% | 47% |
+
+The model beats the books at every moment, in both halves. Little changes between 2 hours and 10 minutes: what is left to learn arrives in the last
+minutes. Bets there look worth +7% to +19% at BSP, but they are nearly all longshots (30 minutes, TAB, 10%: 17 winners in 690) and
+returned -15% to +55% with ranges of 34 to 100 points: no evidence yet, since BSP itself is loose on longshots. A fault in this run: races with two
+endless BSPs made the past market rating blank for those horses and their later races. Fixed; rerun with 5 and 2 minutes and a $15 cap.

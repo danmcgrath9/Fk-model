@@ -2,7 +2,7 @@
 
     python research/harness/bw_late.py BETFAIR_DIR BETWATCH_DIR LABEL      (RQ_DIR; TAS_DIR = the harness-data checkout)
 
-Test 23's model at 2 hours, 1 hour, 30 and 10 minutes before the scheduled start. It then also sees what TAB, Sportsbet and Ladbrokes show
+Test 23's model at 2 hours, 30, 10, 5 and 2 minutes before the scheduled start. It then also sees what TAB, Sportsbet and Ladbrokes show
 at that moment, how each has moved, and where they differ. Nothing after the moment is an input. Learnt from BSP on past races; the
 market rating now learns from BSP too (TAB's last where Betfair has no full book). A runner scratched after the moment was still in the
 prices: its share is left out of our chances and a bet carries the deduction (as Test 20).
@@ -25,7 +25,7 @@ from bw_books import secs, series, at
 from bw_bsp import add_bsp, near, open_inputs
 from hx_ratings import price, last_chance
 
-SEEDS, MOMENTS = 2, [120, 60, 30, 10]
+SEEDS, MOMENTS = 2, [120, 30, 10, 5, 2]
 BK = {"tb": "Tab", "sb": "Sportsbet", "lb": "Ladbrokes"}
 
 
@@ -69,7 +69,7 @@ def main(bf_dir, bw_dir, label):
     t0 = time.time(); clock = lambda: f"[{(time.time() - t0) / 60:.1f} min]"
     print(f"# {label}: Test 24, pricing BSP nearer the jump\n"); bf = load_bf(bf_dir)
     def closing(base):
-        z = add_bsp(base[["race", "race_bw_bf", "horse_bw", "tab_last", "won"]].copy(), bf); return z.p_bsp.fillna(z.p_last)
+        z = add_bsp(base[["race", "race_bw_bf", "horse_bw", "tab_last", "won"]].copy(), bf); return z.p_bsp.clip(lower=1e-4).fillna(z.p_last)      # two endless BSPs in a race were 0 / 0: the first run's market rating went blank
     d, ok, new, mkt, tim = build(bw_dir, label, clock, closing); d = add_bsp(d, bf); u = d.loc[ok]; A = FEATS + SECT_ALL + new + mkt + tim
     s = snaps(bw_dir, MOMENTS); print(f"{len(s):,} runner moments read {clock()}", flush=True)
     sm = lambda v, x: pd.Series(price(v, x.race, 1.0), x.index); R, B = [], []
@@ -94,10 +94,11 @@ def main(bf_dir, bw_dir, label):
         for n, c in (("TAB", "q_tb"), ("three books averaged", "p_all")):
             i, j = va[c].notna().groupby(va.race).transform("all"), te[c].notna().groupby(te.race).transform("all"); score(f"{m} min: {n}", va[i], te[j], va[c][i], te[c][j])
         cut = np.sort(te.date.unique())[te.date.nunique() // 2]; te = te.assign(p=pt); bt = (1 / te.tb).groupby(te.race).transform("sum") + te.late; te["q"] = te.p * (1 - te.late / bt)
-        for who, now, then in (("TAB", ["tb"], ["tb1"]), ("best of three", ["tb", "sb", "lb"], ["tb1", "sb1", "lb1"])):
+        cap = te.tb <= 15
+        for who, now, then in (("TAB", ["tb"], ["tb1"]), ("TAB $15 or less", ["tb"], ["tb1"]), ("best of three", ["tb", "sb", "lb"], ["tb1", "sb1", "lb1"]), ("best of three $15 or less", ["tb", "sb", "lb"], ["tb1", "sb1", "lb1"])):
             a = te[now].max(axis=1); w = te[now].fillna(0).to_numpy().argmax(1); take = te[then].to_numpy()[np.arange(len(te)), w]            # the SAME book a minute later
-            for e in (.02, .05, .10):
-                k = (te.q * a >= 1 + e) & (te.q * take >= 1.0) & (bt >= 1); y = te[k & te.p_bsp.notna()]; got = pd.Series(take, te.index)[y.index]
+            for e in (.05, .10):
+                k = (te.q * a >= 1 + e) & (te.q * take >= 1.0) & (bt >= 1) & (cap if "$15" in who else True); y = te[k & te.p_bsp.notna()]; got = pd.Series(take, te.index)[y.index]
                 if len(y) < 5:
                     B.append(f"| {m} min, {who}, {e:.0%} | {len(y)} | | | | | |"); continue
                 back = 1 + (got - 1) * (1 - y.late.clip(upper=.95)); worth = y.p_bsp * back - 1; r = np.where(y.won == 1, back - 1, -1.0)
