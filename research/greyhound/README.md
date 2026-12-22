@@ -10978,7 +10978,7 @@ every race twice, prize filled and prize blank, Feb 2025 to Aug 2026. "The open 
 In brackets, the prize blank. At the same number of bets and the same money the two are level: -0.8 units (SE 3.5).
 
 - **It is worth about 1.2 units a month, from more bets.** Filled, the model finds 12 more bets a month at the same
-  2-point margin, at about +7% a unit; it does not pick better among the ones it already makes.
+  2-point margin, at about +8% a unit (23.4 units on about 283 more staked); it does not pick better among the ones it already makes.
 - **A blank moves the open model's chance by 0.20 of a point on average,** 1.27 at the 99th percentile: through the lead
   model (0.14) and ours (0.39).
 - **The live card is unchanged.** Filling it changes live bets, so it waits for the founder's word. The band sheet, the
@@ -11035,7 +11035,7 @@ live models. It is paper only until the founder says otherwise.
 `topaz_reserves_probe.py`).** TAB opened eight races that morning that our cards could not price: seven of Victoria's 52
 and one of SA's 12. In six of the Victorian ones TAB still had a dog GRV had scratched the evening before; in three of
 those six a reserve had since been given the box and our card, made at 10:56pm, had seven dogs for a race of eight, so
-the sheet's chances were a little high. From Jan 2025 to Nov 2026, 4,131 Victorian races had a scratching and a reserve
+the sheet's chances were a little high. The seventh was not traced. From Jan 2025 to Nov 2026, 4,131 Victorian races had a scratching and a reserve
 listed, and a reserve ran in 3,127 (76%), in the scratched dog's own box every time only one dog was out (2,340 of 2,340).
 With two reserves waiting it is close to a coin toss which: the first in order 56% of 1,609, whatever the box, the race
 number or the month. From 23 Dec:

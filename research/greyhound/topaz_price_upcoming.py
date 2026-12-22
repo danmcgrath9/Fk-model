@@ -240,9 +240,9 @@ def _num(v):
 def reserves_in(runs: list) -> dict:
     """{dogId: box} for the reserves who get a run: a dog in a box is out and a reserve (a number over 8, no box yet) is
     waiting. The reserve takes the scratched dog's box (2,340 of 2,340 Victorian races with one scratching and a reserve
-    who ran, Jan 2025 to Nov 2026); with two waiting the first in order gets it 56% of the time, close to a coin toss. GRV can take hours to write the box in, and the card
-    was made without the reserve: on 23 Dec 2026 three of Victoria's 52 races were priced as seven dogs with eight
-    running. A box counts as emptied only by a dog listed as scratched, never because it was not drawn."""
+    who ran, Jan 2025 to Nov 2026); with two waiting the first in order gets it 56% of the time, close to a coin toss.
+    GRV can take hours to write the box in, and the card was made without the reserve: on 23 Dec 2026 three of
+    Victoria's 52 races were priced as seven dogs with eight running. A box counts as emptied only by a dog listed as scratched, never because it was not drawn."""
     live = [u for u in runs if u.get("scratched") is not True]
     taken = {_num(u.get("boxNumber")) for u in live}
     gone = set()
