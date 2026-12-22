@@ -1,0 +1,73 @@
+{
+ "day": "Wednesday",
+ "date": "23 Dec",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "Wangaratta",
+   "note": "",
+   "bets": [
+    {
+     "race": 5,
+     "time": "2:15PM",
+     "horse": "Snakeinthegrass",
+     "price": "$9",
+     "units": "1.51u",
+     "rated": "$6.02"
+    }
+   ]
+  },
+  {
+   "name": "Canterbury (NSW)",
+   "note": "",
+   "bets": [
+    {
+     "race": 2,
+     "time": "2:55PM",
+     "horse": "Storm Seeker",
+     "price": "$6",
+     "units": "3.39u",
+     "rated": "$3.61"
+    },
+    {
+     "race": 5,
+     "time": "4:40PM",
+     "horse": "Ninette",
+     "price": "$6",
+     "units": "2.57u",
+     "rated": "$3.87"
+    },
+    {
+     "race": 7,
+     "time": "5:50PM",
+     "horse": "Five Of A Kind",
+     "price": "$11",
+     "units": "1.77u",
+     "rated": "$6.25"
+    }
+   ]
+  },
+  {
+   "name": "Ipswich (QLD)",
+   "note": "",
+   "bets": [
+    {
+     "race": 3,
+     "time": "1:38PM",
+     "horse": "Bomb Perignon",
+     "price": "$11",
+     "units": "1.34u",
+     "rated": "$7.46"
+    },
+    {
+     "race": 5,
+     "time": "2:48PM",
+     "horse": "Shedrivesabentley",
+     "price": "$31",
+     "units": "0.73u",
+     "rated": "$14.84"
+    }
+   ]
+  }
+ ]
+}

@@ -31,6 +31,8 @@ body{{width:1080px;height:1350px;background:{NAVY};color:{INK};font-family:BC;di
 """
 def card(d):
     n = sum(len(m["bets"]) for m in d["meetings"]); hs = 58 if n <= 6 else 48 if n <= 9 else 40
+    # a heading takes about a row: eight rated rows over five meetings ran off the card (23 Dec 2026), so headings past the third count as rows
+    n += max(0, len(d["meetings"]) - 3)
     # nine or more rows (was ten; 2 Nov 2026, nine rated rows over three meetings ran off the card): tighter rows and badges, or the last rows and the footer fall off the 1350px card (17 Oct 2026)
     dense = (".row{padding:7px 0}.r{font-size:28px;padding:4px 0}.t{font-size:19px;margin-top:4px}.list{gap:22px}"
              ".u{font-size:27px}") if n >= 9 else ""
