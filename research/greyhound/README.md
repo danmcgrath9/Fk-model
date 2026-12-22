@@ -10739,6 +10739,31 @@ says (A/E about 2.0 against ours, about 1.0 against BSP).
   0.881, 1.315 and 1.217). They win more often than we say, but less often than TAB's first price says, so there is no
   back bet at TAB's open in them. The late money knows something on the day that the morning cannot see.
 
+## Test 126: does a smaller edge mean more profit? (22 Dec 2026, gh topaz run 50938870908, `topaz_round97.py`)
+
+The founder, 22 Dec: "just want to see our edge if we make it smaller does it mean more profit". Test 90 said no for
+Victoria's own model. This asks it of Test 121's four-state model on its saved fit, the same stakes, February 2025 to 13
+November 2026. All four states:
+
+| edge needed | bets | a month | units staked | corrected BSP per unit (SE) | corrected BSP units | realised units |
+|---|---|---|---|---|---|---|
+| any | 9,404 | 427 | 5,939 | +13.2% (0.6%) | +781.7 | +779.6 |
+| 0.5 points | 7,768 | 353 | 5,853 | +13.4% (0.6%) | +783.0 | +784.9 |
+| 1 point | 6,469 | 294 | 5,645 | +13.9% (0.6%) | +783.3 | +775.7 |
+| 1.5 points | 5,392 | 245 | 5,347 | +14.5% (0.6%) | +776.1 | +763.9 |
+| **2 points (the live rule)** | 4,498 | 204 | 5,000 | +15.3% (0.7%) | +763.3 | +764.9 |
+| 2.5 points | 3,760 | 171 | 4,628 | +16.2% (0.7%) | +748.3 | +729.5 |
+| 3 points | 3,092 | 141 | 4,194 | +17.4% (0.8%) | +729.5 | +671.9 |
+
+What each step down adds on its own: 1.5 to 2 points, 894 bets at +3.7% (0.9%), +12.8 units; 1 to 1.5 points, 1,077 at
++2.4% (0.8%), +7.2; 0.5 to 1 point, 1,299 at -0.1%, -0.3; under 0.5, 1,636 at -1.5%, -1.3.
+
+- **The edge is real down to 1 point and gone below it.** Going from 2 points to 1 adds 1,971 bets (90 a month) and +20.0
+  units over 22 months, about $45 a month at $50 a unit, on stakes averaging a third of a unit.
+- State by state the gain from 2 points to 1 is +10.1 units in Victoria, +5.5 in SA, +2.6 in Tasmania, +1.8 in WA.
+- The other way costs more: 3 points gives up 33.8 units (93 realised) for a third fewer bets.
+- The rule stays at 2 points.
+
 ## The band sheet, live: BetMatic orders for TAB's open, set the night before (20 Nov 2026, `topaz_sheet.py`, `gh-betmatic-sheet.yml`)
 
 Founder, on 20 Nov: "We need to create like a betmatic sheet to bet before open". This puts Test 101's sheet on the

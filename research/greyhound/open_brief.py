@@ -186,6 +186,44 @@ def day_units(t: pd.DataFrame, p: np.ndarray, m: np.ndarray) -> tuple:
     return g.v, g.r, int(y.sum()), float(u[y].sum())
 
 
+def matched(t: pd.DataFrame, p: np.ndarray, base: np.ndarray, m: np.ndarray) -> dict:
+    """The model's bets at the open model's own number and money (22 Dec 2026). A quarter of Kelly stakes the edge a
+    model CLAIMS, so of two models as good as each other the surer one bets more dogs for more money and makes more
+    units: the first networks forecast as well as the open model and bet a quarter as often. Here each takes its best
+    bets by the same margin until it has as many as the open model, fair price under $15, staked by its own Kelly
+    scaled to the same total under the same cap. Also what each says its bets are worth, against what BSP says."""
+    b0, paid, u0 = bets(t, base)
+    y = m & t.full.values.astype(bool)
+    n0, s0 = int((b0 & y).sum()), float(u0[b0 & y].sum())
+    with np.errstate(divide="ignore", invalid="ignore"):
+        edge = p - 1 / paid
+        k = (paid * p - 1) / (paid - 1)
+        can = np.flatnonzero(y & np.isfinite(edge) & (edge > 0) & (1 / p < FAIR_MAX) & (t.price.values > 1))
+    if not n0 or not len(can):
+        return {}
+    take = can[np.argsort(-edge[can], kind="stable")[:n0]]
+    u = np.zeros(len(t))
+    raw, scale = k[take], 1.0
+    for _ in range(60):                                       # the cap holds some stakes back, so the rest are raised
+        u[take] = np.minimum(raw * scale, CAP / UNIT)
+        if abs(u[take].sum() - s0) < 1e-6 * s0:
+            break
+        scale *= s0 / max(u[take].sum(), 1e-12)
+    q, won = t.q.values.astype(float), t.won.values
+    day = t.date.values
+
+    def by_day(uu, mm):
+        return pd.Series(np.where(mm, uu * (paid * q - 1), 0.0)[m]).groupby(day[m]).sum()
+    mine = np.zeros(len(t), bool)
+    mine[take] = True
+    d = by_day(u, mine) - by_day(u0, b0 & y)
+    got = float((u * (paid * q - 1))[mine].sum())
+    said = float((u * (paid * p - 1))[mine].sum())
+    real = float((u * np.where(won == 1, paid - 1, -1.0))[mine].sum())
+    return dict(n=len(take), staked=float(u.sum()), units=got, gain=float(d.sum()), se=float(d.std() * np.sqrt(len(d))),
+                per=got / u.sum(), said=said / u.sum(), real=real, margin=float(edge[take].min()))
+
+
 def score(t: pd.DataFrame, p: np.ndarray, base: np.ndarray, lo: str, hi: str | None) -> dict:
     """One model against the open model (base) on the races of [lo, hi) both price."""
     d = t.date.values
@@ -205,6 +243,7 @@ def score(t: pd.DataFrame, p: np.ndarray, base: np.ndarray, lo: str, hi: str | N
     v, r, n, staked = day_units(t, p, m)
     v0, r0, _, _ = day_units(t, base, m)
     diff = v - v0
+    out["same"] = matched(t, p, base, m)
     out.update(bets=n, staked=staked, units=v.sum(), real=r.sum(), per=v.sum() / staked if staked else np.nan,
                u_gain=diff.sum(), u_se=float(diff.std() * np.sqrt(len(diff))) if len(diff) > 1 else np.nan,
                r_gain=(r - r0).sum())
@@ -232,6 +271,18 @@ def report(models: dict, b: Brief, periods: list | None = None) -> dict:
                   + ("" if same or "d_gain" not in s else f"{s['d_gain']:+.2f} ({s['d_se']:.2f})")
                   + f" | {s['bets']:,} | {s['per']:+.1%} | {s['units']:+,.1f} | "
                   + ("" if same else f"{s['u_gain']:+,.1f} ({s['u_se']:.1f})") + f" | {s['real']:+,.1f} |")
+    print()
+    print("The same number of bets and the same money as the open model:\n\n| period | model | bets | smallest edge taken | "
+          "units staked | it says a unit is worth | corrected BSP per unit | corrected BSP units | more than the open model "
+          "(SE) | realised units |\n|" + "---|" * 10)
+    for pname, lo, hi in periods:
+        for name, p in models.items():
+            s = score(b.t, np.asarray(p, float), base, lo, hi)["same"]
+            if not s:
+                continue
+            print(f"| {pname} | {name} | {s['n']:,} | {s['margin'] * 100:.1f} points | {s['staked']:,.0f} | {s['said']:+.1%} | "
+                  f"{s['per']:+.1%} | {s['units']:+,.1f} | "
+                  + ("" if name == "the open model" else f"{s['gain']:+,.1f} ({s['se']:.1f})") + f" | {s['real']:+,.1f} |")
     print()
     return first
 
