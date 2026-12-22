@@ -70,3 +70,16 @@ def test_the_network_first_taught_on_every_run_still_finds_it():
     b = OB.Brief(t, r, {"inputs": ["x_a", "x_noise"], "cats": ["x_track"]})
     p = OB.walk(lambda *a: OM.net(*a, seq=True, pre=True, fits=1, epochs=8), b, say=lambda s: None)
     assert OB.score(b.t, p, b.t.p_open.values, "2025-01-01", None)["closed"] > 0.6
+
+
+def test_a_wider_net_with_the_winner_in_its_label_and_an_input_left_out():
+    t = world(races=1200)
+    t["x_lp_ours"] = t.x_noise
+    r = pd.DataFrame({"race_id": t.race_id + 10 ** 6, "date": t.date - pd.Timedelta(days=365), "dog": t.dog,
+                      "track": t.x_track, "distance": 400.0, "box": 1.0, "field": 6.0, "a": t.x_a, "h_finish": 1.0,
+                      "h_won": t.won.astype(float), "h_margin": 0.0, "h_time": 23.0, "h_split": 5.0, "h_p_sp": t.q,
+                      "h_p_mkt": t.q})
+    b = OB.Brief(t, r, {"inputs": ["x_a", "x_lp_ours"], "cats": ["x_track"]})
+    p = OB.walk(lambda *a: OM.net(*a, seq=True, pre=True, fits=1, epochs=6, width=48, seq_width=16, last=4, taught=3,
+                                  won=0.2, without=OM.OURS), b, say=lambda s: None)
+    assert OB.score(b.t, p, b.t.p_open.values, "2025-01-01", None)["closed"] > 0.4

@@ -120,3 +120,16 @@ def test_the_same_bets_and_money_judges_the_ranking_not_the_confidence():
     assert best["per"] > itself["per"] and best["said"] == pytest.approx(best["per"])      # the truth is worth what it says
     assert itself["said"] > itself["per"]                                                  # noise promises too much
     assert abs(less["per"] - itself["per"]) < 0.25 * itself["per"]
+
+
+def test_learnt_weights_find_the_mix_that_made_the_truth():
+    """BSP's chances are TAB's to the 0.4 times a model's to the 0.8: the weights come back, from earlier races only."""
+    t = table([d.strftime("%Y-%m-%d") for d in pd.date_range("2024-11-01", periods=420)], dogs=6, seed=5)
+    rng = np.random.default_rng(2)
+    race = t.race_id.values
+    a, c = OB.softmax(rng.normal(size=len(t)), race), OB.softmax(rng.normal(size=len(t)), race)
+    t["tab"], t["q"] = a, OB.softmax(0.4 * np.log(a) + 0.8 * np.log(c), race)
+    p, w = OB.learnt([c], t)
+    assert w == pytest.approx([0.4, 0.8], abs=0.01)
+    early = (t.date < "2025-03-01").values
+    assert np.isnan(p[early]).all() and np.allclose(p[~early], t.q[~early], atol=1e-3)
