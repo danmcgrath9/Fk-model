@@ -6,7 +6,7 @@ twelve runs in order (net_big), both fitted on the four states pooled, beat the 
 never seen. This runs it as it would be bet, on its own caches and its own ledger. The live Victorian sheet and the
 models already on paper are not touched, and nothing here reaches BetMatic.
 
-  train(DIR)         weekly: ours fitted on every resulted race of the four states; the races at TAB's first price built
+  train, train_net   weekly: ours fitted on every resulted race of the four states; the races at TAB's first price built
                      by the backtest's own code (open_brief_build.race_table) with ours' out-of-sample chances (the
                      research walk, then every kept card); both halves fitted to yesterday and saved with what they need
                      to price again
@@ -148,7 +148,7 @@ def train(d: str, label: str) -> int:
     os.environ["WALK_CACHE_USE"] = os.environ["WALK_ISO_USE"] = "live"
     real, R50.base = R50.base, lambda folder: (df, num, rel, note)          # built once, read again by the table
     try:
-        t, nums, cats, _ = OBB.race_table(d, t0)
+        t, nums, cats = OBB.race_table(d, t0)[:3]
     finally:
         R50.base = real
     t = t.sort_values(["date", "race_id"], kind="mergesort").reset_index(drop=True)
@@ -157,21 +157,41 @@ def train(d: str, label: str) -> int:
     with OM.market_as(MARKET):
         rated, names = HX.with_ratings(t, view)
         gbm = OM.gbm_fit(rated, HX.Wider(view, names), month)
-        print(f"the open model's way with the ratings: {gbm['rounds']:,} rounds, {len(gbm['cols'])} inputs; {minutes(t0)}",
-              flush=True)
+    print(f"the open model's way with the ratings: {gbm['rounds']:,} rounds, {len(gbm['cols'])} inputs; {minutes(t0)}, "
+          f"{peak():.1f}GB at most")
+    parts = {"gbm": gbm, "market": MARKET, "margin": MARGIN, "settings": HX.KEEP["settings"], "ours_cols": cols,
+             "inputs": b.meta["inputs"], "cats": b.meta["cats"], "rating_names": names,
+             "races": int(t.race_id[t.full.values.astype(bool)].nunique()), "last_day": f"{df.date.max():%Y-%m-%d}"}
+    pd.to_pickle({"parts": parts, "t": rated, "runs": runs, "mine": mine, "month": month}, walk_dir / "half.pkl")
+    return 0
+
+
+def train_net(label: str) -> int:
+    """The network half, in a process of its own as the backtest fits it: after the first half's build the machine had
+    no memory left for it (gh topaz blend run 51061212940 was shut down there)."""
+    from greyhound.preview import SYDNEY
+    t0, half = time.monotonic(), Path(os.environ["WALK_CACHE_DIR"]) / "half.pkl"
+    h = pd.read_pickle(half)
+    half.unlink()
+    parts, t, runs, mine, month = (h.pop(k) for k in ("parts", "t", "runs", "mine", "month"))
+    print(f"\n# {label}: the network half\n")
+    view = OB.Brief_view(OB.Brief(t, runs, {k: parts[k] for k in ("inputs", "cats")}), runs)
+    with OM.market_as(parts["market"]):
         bank = OM.run_tokens(runs)
         S = OM.sequences(t.assign(track_now=t.x_track.values), bank, OM.NET_BIG["last"])
         net = OM.net_fit(t, view, month, bank, S, **OM.NET_BIG)
-        net["params"] = [plain_arrays(p) for p in net["params"]]
-    parts = {"gbm": gbm, "net": net, "market": MARKET, "margin": MARGIN, "settings": HX.KEEP["settings"], "ours_cols": cols,
-             "inputs": b.meta["inputs"], "cats": b.meta["cats"], "rating_names": names,
-             "races": int(t.race_id[t.full.values.astype(bool)].nunique()), "last_day": f"{df.date.max():%Y-%m-%d}",
-             "trained": pd.Timestamp.now(tz=SYDNEY).isoformat(timespec="minutes")}
-    (mdir / "blend.pkl").write_bytes(pickle.dumps(parts))
-    save_recent(parts, rated, S, mine)
+    net["params"] = [plain_arrays(p) for p in net["params"]]
+    parts.update(net=net, trained=pd.Timestamp.now(tz=SYDNEY).isoformat(timespec="minutes"))
+    save_recent(parts, t, S, mine)
+    (model_dir() / "blend.pkl").write_bytes(pickle.dumps(parts))            # last: a model on file is a whole one
     print(f"\nboth halves fitted on {parts['races']:,} races with a BSP, runs to {parts['last_day']}; saved "
-          f"({(mdir / 'blend.pkl').stat().st_size / 1e6:.0f}MB); {minutes(t0)}")
+          f"({(model_dir() / 'blend.pkl').stat().st_size / 1e6:.0f}MB); {minutes(t0)}, {peak():.1f}GB at most")
     return 0
+
+
+def peak() -> float:
+    import resource
+    return resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1e6
 
 
 def plain_arrays(p):
@@ -472,6 +492,8 @@ def main(argv: list) -> int:
     day = os.environ.get("BLEND_DAY", "").strip()
     if mode == "train":
         return train(d, "topaz blend")
+    if mode == "train_net":                         # straight after, in its own process
+        return train_net("topaz blend")
     if mode == "price":                             # after midnight the day is today; in the evening, tomorrow
         return price(d, "topaz blend", day or (now if now.hour < 12 else now + pd.Timedelta(days=1)).strftime("%Y-%m-%d"))
     if mode == "proof":

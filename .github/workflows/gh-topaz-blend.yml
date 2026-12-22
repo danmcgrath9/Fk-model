@@ -201,6 +201,8 @@ jobs:
                  MORNING_LATE="${UNTIL:-10:30}" MORNING_EVERY=30 MORNING_FAST=15
           [ -n "$UNTIL" ] && export MORNING_REREAD=yes
           python research/greyhound/topaz_blend.py "$MODE" greyhound/cache/topaz | tee out.txt
+          # the network half in its own process, as the backtest fits it (both in one ran out of memory)
+          if [ "$MODE" = train ]; then python research/greyhound/topaz_blend.py train_net | tee -a out.txt; fi
           grep -v '^SEALED' out.txt >> "$GITHUB_STEP_SUMMARY"
 
       - name: Keep the model (Actions cache)
