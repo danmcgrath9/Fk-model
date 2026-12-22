@@ -115,7 +115,9 @@ jobs:
           repository: danmcgrath9/harness-data
           token: ${{ secrets.HARNESS_DATA_TOKEN }}
           path: tas-data
-          sparse-checkout: data
+          sparse-checkout: |
+            data
+            vic/data
 
       - name: Download Betfair's free harness files (model)
         if: github.event.inputs.mode == 'model'
