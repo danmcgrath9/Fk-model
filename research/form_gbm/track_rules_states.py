@@ -72,7 +72,10 @@ def main():
         if not os.path.exists(f) or mid not in res: missing.append(pre); continue
         tr.RULES = TEN + ALL_OWN
         for b in tr.meeting_bets(pre, f, res[mid], tr.opens(pre)):
-            bets.append(dict(state=m["state"], **b))
+            # home: 1 when a state's own rule is scored in that state, 0 when it is scored somewhere else, blank for the ten
+            # (founder, 23 Dec 2026: "States own rules should only apply there?"). The headline counts home rows only.
+            own = b["rule"].split("_")[0] if "_" in b["rule"] and b["rule"].split("_")[0] in ("NSW", "QLD", "SA", "WA", "TAS", "NT") else ""
+            bets.append(dict(state=m["state"], home=("" if not own else int(own == m["state"])), **b))
     with open(f"{SB}/rule-tracker.csv", "w", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=list(bets[0]) if bets else ["state", "date"]); w.writeheader(); w.writerows(bets)
     done = {b["date"] + b["meeting"] for b in bets}
@@ -87,7 +90,14 @@ def main():
     print(f"  {'ALL':4} {line(tb)}")
     print("\nBy rule, all states:")
     for key, side, desc, _ in TEN: print(f"  {desc:76} | {line([b for b in bets if b['rule'] == key])}")
-    print("\nThe states' own rules, in every state (home state first in the name):")
+    hb = [b for b in bets if b["home"] == 1]
+    print("\nEach state's own rules, in that state only (the headline for own rules):")
+    for s in states: print(f"  {s:4} {line([b for b in hb if b['state'] == s])}")
+    print(f"  {'ALL':4} {line(hb)}")
+    for key, side, desc, _ in ALL_OWN:
+        g = [b for b in hb if b["rule"] == key]
+        if g: print(f"  {desc:76} | {line(g)}")
+    print("\nThe states' own rules, in every state (home state first in the name; away rows are tracking only):")
     for key, side, desc, _ in ALL_OWN: print(f"  {desc:76} | {line([b for b in bets if b['rule'] == key])}")
     print("\nBy state and rule (units):")
     print("  " + f"{'rule':20}" + "".join(f"{s:>9}" for s in states))

@@ -1,0 +1,72 @@
+## orange-20261222: 71 entries
+R1 Miss Leeway              finish 1  SP 26  BSP 36.0
+R1 Calippo                  finish 2  SP 2.1  BSP 2.16
+R1 Savvy Prince             finish 3  SP 8.5  BSP 9.92
+R1 Highland Lad             finish 4  SP 26  BSP 40.54
+R1 Castro                   finish 5  SP 9  BSP 13.0
+R1 Circus Queen             finish 6  SP 4.8  BSP 6.4
+R1 Litlfela                 finish 7  SP 20  BSP 40.69
+R1 True Love                finish 8  SP 6.5  BSP 7.42
+R1 Rubyregis                finish 9  SP 61  BSP 139.05
+R1 Majestic Roca            finish 10  SP 71  BSP 299.07
+R2 Skeldale House           finish 0  SP 101  BSP 552.9
+R2 Blackstone Plaza         finish 1  SP 11  BSP 20.0
+R2 Ravaged                  finish 2  SP 2.35  BSP 2.54
+R2 Gekido                   finish 3  SP 31  BSP 44.35
+R2 The Diplomat             finish 4  SP 2.3  BSP 2.87
+R2 Mayweather               finish 5  SP 5.5  BSP 6.2
+R2 Jet's Gift               finish 6  SP 61  BSP 336.27
+R2 Miss Strategic           finish 7  SP 101  BSP 370.0
+R2 Vidacii                  finish 8  SP 101  BSP 640.0
+R2 Lady Jennie              finish 9  SP 91  BSP 290.0
+R3 Demarcate                finish 1  SP 2.6  BSP 2.88
+R3 Pauline's Dream          finish 2  SP 3.9  BSP 5.0
+R3 Call Me Terry            finish 3  SP 13  BSP 16.77
+R3 Irrefutably              finish 4  SP 26  BSP 34.0
+R3 Comongin                 finish 5  SP 3.6  BSP 4.3
+R3 Midnight Revolt          finish 6  SP 9  BSP 15.09
+R3 La Chaparron             finish 7  SP 20  BSP 21.47
+R3 Andale                   finish 8  SP 26  BSP 36.12
+R4 Forgotten Goddess        finish 1  SP 3.4  BSP 3.4
+R4 Long Live                finish 2  SP 12  BSP 13.99
+R4 Entirely Oak             finish 3  SP 6.5  BSP 9.0
+R4 Sort It                  finish 4  SP 2  BSP 2.55
+R4 Jenni Moo Moo            finish 5  SP 11  BSP 18.0
+R4 Red Wing                 finish 6  SP 61  BSP 154.26
+R4 Cool Warrior             finish 7  SP 31  BSP 50.0
+R4 Winning Pleasure         finish 8  SP 61  BSP 140.0
+R4 Amy's Crown              finish 9  SP 61  BSP 160.0
+R4 The Fire Inside          finish 10  SP 101  BSP 396.37
+R5 Travelon Dory            finish 1  SP 3.9  BSP 4.8
+R5 Honey Slider             finish 2  SP 17  BSP 29.0
+R5 Wellspring               finish 3  SP 3.6  BSP 3.44
+R5 Denman Force             finish 4  SP 4.6  BSP 4.8
+R5 Can Do It                finish 5  SP 6.5  BSP 7.24
+R5 Brief Statement          finish 6  SP 8.5  BSP 10.09
+R5 There She Goes           finish 7  SP 31  BSP 61.21
+R5 Media Coverage           finish 8  SP 31  BSP 42.0
+R5 Adviser                  finish 9  SP 51  BSP 92.3
+R5 French Harp              finish 10  SP 101  BSP 324.73
+R5 Cumnock                  finish 11  SP 19  BSP 29.33
+R6 Talakai                  finish 1  SP 5.5  BSP 8.26
+R6 Naval Officer            finish 2  SP 3.6  BSP 4.1
+R6 Written Story            finish 3  SP 4  BSP 5.54
+R6 Shipshape                finish 4  SP 12  BSP 12.34
+R6 Rufus Winright           finish 5  SP 26  BSP 35.68
+R6 Commando Jack            finish 6  SP 14  BSP 24.58
+R6 Tillman                  finish 7  SP 20  BSP 26.0
+R6 Allusive Intent          finish 8  SP 7.5  BSP 8.0
+R6 Bon Batan                finish 9  SP 51  BSP 81.13
+R6 Sidenay                  finish 10  SP 11  BSP 12.45
+R6 Geostorm                 finish 11  SP 51  BSP 56.61
+R7 Meltdown                 finish 1  SP 5.5  BSP 7.0
+R7 Tulipwood                finish 2  SP 6.5  BSP 10.16
+R7 Green Pineapple          finish 3  SP 19  BSP 21.76
+R7 Moon Zone                finish 4  SP 13  BSP 18.69
+R7 Maid In Dubai            finish 5  SP 12  BSP 17.0
+R7 Metallic Ruler           finish 6  SP 12  BSP 18.54
+R7 Jolly Good Fellow        finish 7  SP 8  BSP 7.99
+R7 Vinari                   finish 8  SP 4.8  BSP 5.3
+R7 Lang Park                finish 9  SP 31  BSP 30.5
+R7 Twin Gift                finish 10  SP 9.5  BSP 12.0
+R7 Onyspeed                 finish 11  SP 7.5  BSP 8.49
