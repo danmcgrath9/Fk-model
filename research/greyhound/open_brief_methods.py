@@ -14,6 +14,7 @@ The second round (22 Dec, after the first: net_pre alone forecast as well as the
 each closed 41.9% of TAB's distance to BSP against 39.5%):
 
   net_big     net_pre two thirds wider, reading twelve runs, taught longer first
+  net_huge    after net_big alone closed 41.6% against the open model's 39.5%: wider and longer again
   net_won     net_pre with a fifth of its label the winner itself, so it does not only copy the market's close
   net_free    net_pre without ours in its inputs, to differ more from the open model it is blended with
 
@@ -41,6 +42,7 @@ ABOUT = {
     "net_runs": "net_race reading each dog's last ten runs in order",
     "net_pre": "net_runs first taught on every race without TAB's price",
     "net_big": "net_pre two thirds wider, twelve runs, taught longer first",
+    "net_huge": "net_big wider and longer again: 256 wide, sixteen runs",
     "net_won": "net_pre with a fifth of its label the winner",
     "net_free": "net_pre without our own model's forecast in its inputs",
     "hx_ours": "the harness model's approach, no bookmaker's price (open_brief_harness.py)",
@@ -56,7 +58,7 @@ def about(name: str) -> str:
 
 
 def needs_runs(name: str) -> bool:
-    return name in ("net_runs", "net_pre", "net_big", "net_won", "net_free", "hx_ours", "hx_open", "gbm_rate",
+    return name in ("net_runs", "net_pre", "net_big", "net_huge", "net_won", "net_free", "hx_ours", "hx_open", "gbm_rate",
                     "net_rate")
 
 
@@ -69,6 +71,7 @@ def method(name: str):
             "net_race": lambda *a: net(*a), "net_runs": lambda *a: net(*a, seq=True),
             "net_pre": lambda *a: net(*a, seq=True, pre=True),
             "net_big": lambda *a: net(*a, seq=True, pre=True, fits=6, width=160, seq_width=48, last=12, taught=12),
+            "net_huge": lambda *a: net(*a, seq=True, pre=True, fits=6, width=256, seq_width=80, last=16, taught=18),
             "net_won": lambda *a: net(*a, seq=True, pre=True, won=0.2),
             "net_free": lambda *a: net(*a, seq=True, pre=True, without=OURS)}[name]
 
