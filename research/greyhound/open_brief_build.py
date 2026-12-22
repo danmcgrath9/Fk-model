@@ -108,7 +108,9 @@ def main(d, label):
 
     cats = [c for c in CATS if c in keep]
     nums = [c for c in keep if c not in cats]
-    t = pd.concat([R[META].reset_index(drop=True).assign(dog=R.dog.astype(str).values),
+    names, where, _ = R91.pull_states(d)                    # one state: its name; several: each race's own
+    state = R.race_id.map(where).fillna("?").values if len(names) > 1 else (names or ["VIC"])[0]
+    t = pd.concat([R[META].reset_index(drop=True).assign(dog=R.dog.astype(str).values, state=state),
                    pd.DataFrame({"q": q, "full": np.asarray(use, bool), "tab": tab, "p_open": p}),
                    f32(XR, nums).reset_index(drop=True).add_prefix("x_"),
                    XR[cats].astype(str).reset_index(drop=True).add_prefix("x_")], axis=1)

@@ -22,12 +22,20 @@ on:
       methods:
         description: 'what=try: methods, comma separated (open_brief_methods.ABOUT)'
         default: 'net_race'
+      set:
+        description: 'VIC (the Victorian table) or ALL4 (all four states pooled, its own caches)'
+        type: choice
+        options: [VIC, ALL4]
+        default: 'VIC'
       mixes:
         description: 'what=mix: NAME=TRY+TRY, space separated'
         default: ''
 
 permissions:
   contents: read
+
+env:
+  OB: ${{ github.event.inputs.set == 'ALL4' && 'open-brief4' || 'open-brief' }}
 
 jobs:
   plan:
@@ -68,8 +76,8 @@ jobs:
         uses: actions/cache/restore@v4
         with:
           path: greyhound/cache/open_brief/search
-          key: open-brief-search-${{ github.run_id }}
-          restore-keys: open-brief-search-
+          key: ${{ env.OB }}-search-${{ github.run_id }}
+          restore-keys: ${{ env.OB }}-search-
       - name: Try the method
         run: |
           set -o pipefail
@@ -78,7 +86,7 @@ jobs:
         uses: actions/cache/save@v4
         with:
           path: greyhound/cache/open_brief_preds
-          key: open-brief-preds-${{ matrix.method }}-${{ github.run_id }}
+          key: ${{ env.OB }}-preds-${{ matrix.method }}-${{ github.run_id }}
 
   late:
     if: github.event.inputs.what == 'late'
@@ -100,8 +108,8 @@ jobs:
         uses: actions/cache/restore@v4
         with:
           path: greyhound/cache/open_brief/search
-          key: open-brief-search-${{ github.run_id }}
-          restore-keys: open-brief-search-
+          key: ${{ env.OB }}-search-${{ github.run_id }}
+          restore-keys: ${{ env.OB }}-search-
       - name: Restore the prices before each race (Actions cache, this repository only)
         uses: actions/cache/restore@v4
         with:
@@ -141,15 +149,15 @@ jobs:
         uses: actions/cache/restore@v4
         with:
           path: greyhound/cache/open_brief/search
-          key: open-brief-search-${{ github.run_id }}
-          restore-keys: open-brief-search-
+          key: ${{ env.OB }}-search-${{ github.run_id }}
+          restore-keys: ${{ env.OB }}-search-
       - name: Restore the locked races, for the final reading only
         if: github.event.inputs.what == 'final'
         uses: actions/cache/restore@v4
         with:
           path: greyhound/cache/open_brief/vault
-          key: open-brief-vault-${{ github.run_id }}
-          restore-keys: open-brief-vault-
+          key: ${{ env.OB }}-vault-${{ github.run_id }}
+          restore-keys: ${{ env.OB }}-vault-
           fail-on-cache-miss: true
       - name: Name the tries the mixes read
         id: t
@@ -164,28 +172,28 @@ jobs:
           PY
       - uses: actions/cache/restore@v4
         if: steps.t.outputs.t1 != ''
-        with: { path: greyhound/cache/open_brief_preds, key: 'open-brief-preds-${{ steps.t.outputs.t1 }}-x${{ github.run_id }}', restore-keys: 'open-brief-preds-${{ steps.t.outputs.t1 }}-' }
+        with: { path: greyhound/cache/open_brief_preds, key: '${{ env.OB }}-preds-${{ steps.t.outputs.t1 }}-x${{ github.run_id }}', restore-keys: '${{ env.OB }}-preds-${{ steps.t.outputs.t1 }}-' }
       - uses: actions/cache/restore@v4
         if: steps.t.outputs.t2 != ''
-        with: { path: greyhound/cache/open_brief_preds, key: 'open-brief-preds-${{ steps.t.outputs.t2 }}-x${{ github.run_id }}', restore-keys: 'open-brief-preds-${{ steps.t.outputs.t2 }}-' }
+        with: { path: greyhound/cache/open_brief_preds, key: '${{ env.OB }}-preds-${{ steps.t.outputs.t2 }}-x${{ github.run_id }}', restore-keys: '${{ env.OB }}-preds-${{ steps.t.outputs.t2 }}-' }
       - uses: actions/cache/restore@v4
         if: steps.t.outputs.t3 != ''
-        with: { path: greyhound/cache/open_brief_preds, key: 'open-brief-preds-${{ steps.t.outputs.t3 }}-x${{ github.run_id }}', restore-keys: 'open-brief-preds-${{ steps.t.outputs.t3 }}-' }
+        with: { path: greyhound/cache/open_brief_preds, key: '${{ env.OB }}-preds-${{ steps.t.outputs.t3 }}-x${{ github.run_id }}', restore-keys: '${{ env.OB }}-preds-${{ steps.t.outputs.t3 }}-' }
       - uses: actions/cache/restore@v4
         if: steps.t.outputs.t4 != ''
-        with: { path: greyhound/cache/open_brief_preds, key: 'open-brief-preds-${{ steps.t.outputs.t4 }}-x${{ github.run_id }}', restore-keys: 'open-brief-preds-${{ steps.t.outputs.t4 }}-' }
+        with: { path: greyhound/cache/open_brief_preds, key: '${{ env.OB }}-preds-${{ steps.t.outputs.t4 }}-x${{ github.run_id }}', restore-keys: '${{ env.OB }}-preds-${{ steps.t.outputs.t4 }}-' }
       - uses: actions/cache/restore@v4
         if: steps.t.outputs.t5 != ''
-        with: { path: greyhound/cache/open_brief_preds, key: 'open-brief-preds-${{ steps.t.outputs.t5 }}-x${{ github.run_id }}', restore-keys: 'open-brief-preds-${{ steps.t.outputs.t5 }}-' }
+        with: { path: greyhound/cache/open_brief_preds, key: '${{ env.OB }}-preds-${{ steps.t.outputs.t5 }}-x${{ github.run_id }}', restore-keys: '${{ env.OB }}-preds-${{ steps.t.outputs.t5 }}-' }
       - uses: actions/cache/restore@v4
         if: steps.t.outputs.t6 != ''
-        with: { path: greyhound/cache/open_brief_preds, key: 'open-brief-preds-${{ steps.t.outputs.t6 }}-x${{ github.run_id }}', restore-keys: 'open-brief-preds-${{ steps.t.outputs.t6 }}-' }
+        with: { path: greyhound/cache/open_brief_preds, key: '${{ env.OB }}-preds-${{ steps.t.outputs.t6 }}-x${{ github.run_id }}', restore-keys: '${{ env.OB }}-preds-${{ steps.t.outputs.t6 }}-' }
       - uses: actions/cache/restore@v4
         if: steps.t.outputs.t7 != ''
-        with: { path: greyhound/cache/open_brief_preds, key: 'open-brief-preds-${{ steps.t.outputs.t7 }}-x${{ github.run_id }}', restore-keys: 'open-brief-preds-${{ steps.t.outputs.t7 }}-' }
+        with: { path: greyhound/cache/open_brief_preds, key: '${{ env.OB }}-preds-${{ steps.t.outputs.t7 }}-x${{ github.run_id }}', restore-keys: '${{ env.OB }}-preds-${{ steps.t.outputs.t7 }}-' }
       - uses: actions/cache/restore@v4
         if: steps.t.outputs.t8 != ''
-        with: { path: greyhound/cache/open_brief_preds, key: 'open-brief-preds-${{ steps.t.outputs.t8 }}-x${{ github.run_id }}', restore-keys: 'open-brief-preds-${{ steps.t.outputs.t8 }}-' }
+        with: { path: greyhound/cache/open_brief_preds, key: '${{ env.OB }}-preds-${{ steps.t.outputs.t8 }}-x${{ github.run_id }}', restore-keys: '${{ env.OB }}-preds-${{ steps.t.outputs.t8 }}-' }
       - name: Read them
         run: |
           set -o pipefail
