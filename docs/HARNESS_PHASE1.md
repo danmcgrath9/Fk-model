@@ -952,3 +952,30 @@ a hair on worth, and 2026 did not bear it out, so there is no case for changing 
 proven edge. 2026 alone would favour skipping every drifter (worth +8.6% against +6.8% at five minutes); 2025 does not (+10.1% against
 +10.3%), so that is not adopted. What costs money is being LATE: +10.2% worth at one minute, +6.8% at five, +1.8% at fifteen, below zero at
 thirty. Never chase a horse that became value by drifting. Once on, nothing about a drift can be acted on without paying the new price.
+
+## Test 27: a sheet of orders waiting before TAB opens, on the new model (22 Dec 2026, bw_sheet.py, run 51040868876)
+
+Founder, 22 Dec: "Though we made it to bet before open with a sheet to betmatic?" No: Test 16 had failed on the old model (14 orders fired),
+so harness has only ever bet after TAB opens. Asked again of the BSP-taught model, whose price uses nothing of today's market. TAB's opening
+share follows our price to the power 0.75 (within-race R2 0.52; the old model 0.37), usual book 137%, both from Jul to Dec 2025.
+
+| 2026, 10% edge unless said | bets, winners | returned | $ at $100 | worth at BSP | worth, halves |
+|---|---|---|---|---|---|
+| live rule at TAB's first price | 1,036, 339 | +15.1% (+/-12%) | +15,603 | +11.2% (+/-4.4%) | +14.0 / +8.2% |
+| live rule, 1 minute later | 995, 318 | +14.0% (+/-13%) | +13,915 | +10.2% (+/-4.5%) | +12.8 / +7.6% |
+| live rule, 5 minutes later | 883, 274 | +10.4% (+/-14%) | +9,216 | +6.8% (+/-4.6%) | +9.1 / +4.5% |
+| **range sheet, 10%** | 819, 258 | +13.7% (+/-14%) | +11,241 | +7.9% (+/-4.2%) | +13.0 / +2.9% |
+| - of them live picks too | 716, 237 | +16.6% | +11,897 | +9.5% | +14.2 / +4.6% |
+| - of them not live picks | 103, 21 | -6.4% | -657 | -3.6% | +3.0 / -9.6% |
+| range sheet, 5% | 1,539, 499 | +11.5% (+/-10%) | +17,753 | +7.3% (+/-3.0%) | +11.2 / +3.2% |
+| plain sheet (our price x 2 to x 3, chosen on 2025) | 5,562, 232 | -36.9% | -205,225 | -28.3% | -25.3 / -31.5% |
+
+Jul to Dec 2025, 10%: range sheet 404 bets, +20.4%, worth +17.6%; live rule 489, +14.4%, +15.8%; a minute later +14.0%; five +10.1%.
+The 10% sheet is 8,652 orders in 13,401 races, 9% of which fire. By state, worth: VIC +9.7%, QLD +12.6%, NSW +19.2%, TAS +1.2%, WA -12.2%.
+
+**Reading.** The new model CAN set orders before the open, where the old one could not: it catches 716 of the 1,036 live picks and its edge is
+clear of zero. It is not better than reading TAB and betting within a minute (worth +7.9% against +10.2%), and only about level with
+betting five minutes late. It misses three picks in ten because it must guess the rest of TAB's market. The test is also kind to the sheet:
+it knows the final drivers, and fills every order at the first price. A minimum price alone, with no range from the rest of the field, loses
+heavily: it buys the horses TAB knows are poor. **So: stay with reading TAB, and let the paper run's measured seconds from TAB's first price
+to our finding it decide.** If that is about five minutes or more on real mornings, the sheet becomes the better way.
