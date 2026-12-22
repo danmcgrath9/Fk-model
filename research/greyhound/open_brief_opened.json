@@ -1,0 +1,12 @@
+{
+ "opened": "2026-12-22",
+ "run": 51043820085,
+ "method": "open_brief_final.json as of PR 385",
+ "result": "PASSED",
+ "races": 5442,
+ "log_loss_better": 0.0041,
+ "log_loss_se": 0.0009,
+ "same_bets_and_money_units_better": 28.7,
+ "se": 6.9,
+ "live_rule_units_better": -28.7
+}
