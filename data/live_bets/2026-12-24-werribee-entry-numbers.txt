@@ -63,7 +63,6 @@
 4|5|Time Poor|False|False
 4|6|Vallo|False|False
 4|10|Reina Del Rio|False|False
-5|9|Francine|False|False
 5|5|First Division|False|False
 5|2|Octrain|False|False
 5|11|Free To Play|False|False
