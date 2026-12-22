@@ -883,3 +883,19 @@ The model beats the books at every moment, in both halves. Little changes betwee
 minutes. Bets there look worth +7% to +19% at BSP, but they are nearly all longshots (30 minutes, TAB, 10%: 17 winners in 690) and
 returned -15% to +55% with ranges of 34 to 100 points: no evidence yet, since BSP itself is loose on longshots. A fault in this run: races with two
 endless BSPs made the past market rating blank for those horses and their later races. Fixed; rerun with 5 and 2 minutes and a $15 cap.
+
+**Test 24 again, blank fixed, 5 and 2 minutes added** (run 50971720377). This replaces the table above.
+
+| moment | model: gap to BSP closed | TAB alone | three books averaged | model's typical miss, BSP to $20 | model within 20% of BSP |
+|---|---|---|---|---|---|
+| before any price | 56.3% | | | 42% | 25% |
+| TAB's open | 81.0% | 75.8% | | 29% | 35% |
+| 2 hours | 90.0% | 86.4% | 86.6% | 22% | 46% |
+| 30 minutes | 90.3% | 87.0% | 87.2% | 22% | 47% |
+| 10 minutes | 90.7% | 87.6% | 87.8% | 21% | 48% |
+| 5 minutes | 93.8% | 90.2% | 91.4% | 16% | 58% |
+| 2 minutes | 96.2% | 93.4% | 94.1% | 13% | 70% |
+
+Late bets are not accepted. At 30 and 10 minutes, TAB at $15 or less with a 10% edge is 20 to 25 bets; without the cap it is longshots (30 minutes: 15 winners
+in 694). At 5 minutes they are worth nil or less. At 2 minutes the best of three books at $15 or less is 68 bets, 13 winners, worth +33.9% (+/-11.7%):
+a lead only. It is small, one of 40 lines, and a book Betwatch is slow to read looks exactly like this. TAB alone shows nothing there.
