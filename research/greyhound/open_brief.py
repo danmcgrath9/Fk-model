@@ -114,12 +114,14 @@ def refits(t: pd.DataFrame, frm: str = WALK_FROM, every: int = EVERY) -> list:
     return out
 
 
-def walk(method, b: Brief, say=print, minutes: float = 330.0) -> np.ndarray:
-    """The method's chances over every race from WALK_FROM on. method(train, price, b, month) -> scores or chances for
+def walk(method, b: Brief, say=print, minutes: float = 330.0, frm: str | None = None) -> np.ndarray:
+    """The method's chances over every race from WALK_FROM on (with frm, only the refits from that date on). method(train, price, b, month) -> scores or chances for
     `price`'s rows, any positive scale: they are made to sum to one over each race's runners here."""
     t0 = time.monotonic()
     p = np.full(len(b.t), np.nan)
     for M, tr, pr in refits(b.t):
+        if frm and M.start_time < pd.Timestamp(frm):
+            continue
         if (time.monotonic() - t0) / 60 > minutes:
             say(f"- {M}: stopped by the time limit, nothing priced from here")
             break
@@ -290,7 +292,7 @@ def report(models: dict, b: Brief, periods: list | None = None) -> dict:
     print()
     states = sorted(set(b.t.state)) if "state" in b.t else []
     if len(states) > 1:
-        by_state(models, b, states)
+        by_state(models, b, states, *periods[0][1:])
     return first
 
 
@@ -305,17 +307,17 @@ def verdict(s: dict) -> str:
             f"same bets and money {lead}; by the live rule {s['u_gain']:+.1f}")
 
 
-def by_state(models: dict, b: Brief, states: list) -> None:
+def by_state(models: dict, b: Brief, states: list, lo: str = SCORE_FROM, hi: str | None = HOLDOUT) -> None:
     """The first period split by state: how close, and the bets at the open model's own number and money in that state."""
     base = b.t.p_open.values.astype(float)
-    print(f"By state, {SCORE_FROM} to {HOLDOUT}, each at the open model's own number of bets and money there:\n\n| state | model | "
+    print(f"By state, {lo} to {hi or 'the end'}, each at the open model's own number of bets and money there:\n\n| state | model | "
           "races | log loss better by (SE) | of TAB's distance closed | bets | corrected BSP per unit | corrected BSP units | "
           "more than the open model (SE) | realised units |\n|" + "---|" * 10)
     for st in states:
         m = (b.t.state == st).values
         t = b.t[m].reset_index(drop=True)
         for name, p in models.items():
-            s = score(t, np.asarray(p, float)[m], base[m], SCORE_FROM, HOLDOUT)
+            s = score(t, np.asarray(p, float)[m], base[m], lo, hi)
             k, same = s["same"], name == "the open model"
             if not k:
                 continue
@@ -424,10 +426,17 @@ def main(argv: list) -> int:
         import open_brief_methods as OM
         names = spec["tries"]
         b = load(OUT / "search", runs=any(OM.needs_runs(n) for n in names if n != "open"), final=True)
-        ps = [b.t.p_open.values.astype(float) if n == "open" else walk(OM.method(n), b) for n in names]
+        states = sorted(set(b.t.state)) if "state" in b.t else ["VIC"]
+        if states != sorted(spec["states"]):
+            print(f"The table holds {', '.join(states)}, not the states written down: stopped, nothing read")
+            return 1
+        ps = [b.t.p_open.values.astype(float) if n == "open" else walk(OM.method(n), b, frm=HOLDOUT) for n in names]
         p = mix(ps, b.t.race_id.values, spec.get("weights"))
         print(f"\n# The vault, opened once: {spec['name']}\n")
-        s = report({"the open model": b.t.p_open.values, spec["name"]: p}, b, [("the locked months", HOLDOUT, None)])
+        s = report({"the open model": b.t.p_open.values, spec["name"]: p}, b,
+                   [("the locked months", HOLDOUT, None), ("September", "2026-09-01", "2026-10-01"),
+                    ("October", "2026-10-01", "2026-11-01"), ("November", "2026-11-01", "2026-12-01"),
+                    ("December (no BSP yet)", "2026-12-01", None)])
         a, z = s[spec["name"]], s["the open model"]
         print(verdict(a))
         return 0

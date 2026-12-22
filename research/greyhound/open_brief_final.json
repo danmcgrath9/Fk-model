@@ -1,0 +1,21 @@
+{
+ "name": "half the open model's way with the harness ratings, half net_big, all four states",
+ "tries": [
+  "gbm_rate",
+  "net_big"
+ ],
+ "weights": [
+  0.5,
+  0.5
+ ],
+ "states": [
+  "VIC",
+  "SA",
+  "WA",
+  "TAS"
+ ],
+ "written": "2026-12-22, before the locked months were read",
+ "why": "The simplest of three blends the search months could not tell apart in Victoria (Tests 127 and 128), and on all four states the most units at the open model's bets and money. Plain halves, because learnt weights chose worse bets.",
+ "against": "the open model fitted on the same four states, at its own number of bets and total staked",
+ "passes_if": "the winners' log loss is lower AND the corrected-BSP units at the same bets and money are higher, all four states together over the locked months"
+}

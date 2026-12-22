@@ -154,3 +154,43 @@ def test_the_verdict_is_read_at_the_same_bets_and_money():
     assert OB.verdict({**s, "same": dict(gain=-1.0, se=8.0)}).startswith("NOT PASSED")
     assert OB.verdict({**s, "ll_gain": -0.001}).startswith("NOT PASSED")
     assert OB.verdict({**s, "same": {}}).startswith("NOT PASSED")
+
+
+def test_the_final_run_end_to_end(tmp_path, monkeypatch, capsys):
+    import json as J
+    import open_brief_methods as OM
+    search = pd.concat([table(["2025-03-01"] * 30, seed=1).assign(state="VIC"),
+                        table(["2026-05-01"] * 30, seed=2).assign(state="SA")], ignore_index=True)
+    search["race_id"] = search.groupby(["state", "race_id"]).ngroup()
+    vault = pd.concat([table([d] * 25, seed=i).assign(state=st) for i, (d, st) in enumerate(
+        [("2026-09-05", "VIC"), ("2026-10-05", "SA"), ("2026-11-05", "VIC"), ("2026-12-05", "SA")], 3)], ignore_index=True)
+    vault["race_id"] = 9000 + vault.groupby(["date", "race_id"]).ngroup()
+    late = vault.date >= np.datetime64("2026-12-01")
+    for x in (search, vault):
+        x["price"], x["p_open"] = 1.3 / x.q, OB.softmax(np.log(x.q) + 0.1 * (x.dog.astype(str).str[-1] == "1"), x.race_id.values)
+    seen = []
+
+    def fake(train, price, view, month):                              # BSP itself, so it must pass where BSP exists
+        assert price.won.isna().all() and price.q.isna().all() and train.date.max() < np.datetime64(month.start_time)
+        seen.append(str(month))
+        return price.price.astype(float).rdiv(1.0).values
+    vault.loc[late, "q"], vault.loc[late, "full"] = np.nan, False
+    for part, x in (("search", search), ("vault", vault)):
+        (tmp_path / part).mkdir()
+        x.to_pickle(tmp_path / part / "races.pkl.gz")
+    (tmp_path / "search" / "meta.json").write_text(J.dumps({"inputs": [], "cats": []}))
+    spec = {"name": "x", "tries": ["a", "b"], "weights": [0.5, 0.5], "states": ["SA", "VIC"]}
+    (tmp_path / "open_brief_final.json").write_text(J.dumps(spec))
+    monkeypatch.setattr(OB, "HERE", tmp_path)
+    monkeypatch.setattr(OB, "OUT", tmp_path)
+    monkeypatch.setattr(OM, "method", lambda n: fake)
+    monkeypatch.setattr(OM, "needs_runs", lambda n: False)
+    assert OB.main(["final"]) == 0
+    out = capsys.readouterr().out
+    assert set(seen) == {"2026-09", "2026-11"}                        # only the refits the locked months need
+    assert "PASSED" in out and "| the locked months | x | 100 |" in out and "| December (no BSP yet) | x | 25 |" in out
+    assert "By state, 2026-09-01 to the end" in out
+    (tmp_path / "open_brief_final.json").write_text(J.dumps({**spec, "states": ["VIC"]}))
+    assert OB.main(["final"]) == 1 and "nothing read" in capsys.readouterr().out
+    (tmp_path / "open_brief_opened.json").write_text("{}")
+    assert OB.main(["final"]) == 1 and "opened once already" in capsys.readouterr().out
