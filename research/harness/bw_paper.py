@@ -123,12 +123,33 @@ def selftest(m, rows):
     return not bad
 
 
+def look(m, races, late_of=None):
+    """A whole day at TAB's first prices, the model blind to its results: every runner with our price, TAB's first, 1 and 5 minutes after the
+    whole field was priced, TAB's last, and the result. The field and drivers are the day's latest; later scratchings are allowed for (at_open)."""
+    from bw_books import secs, series, at
+    raw = pd.DataFrame([x for r in races for x in runner_rows(r)]).drop_duplicates(["bw_race", "number"], keep="last"); rows = same_day_blind(fill_today(raw))
+    d = m.price(m.inputs(rows), late_share(rows)); d = d[d.book_first >= 1]; px = {}
+    for r in races:
+        live = [x for x in r.get("runners") or [] if not x.get("scratched")]; t = [series(x, "Tab") for x in live]
+        if t and all(z[0] for z in t):
+            t0 = max(z[0][0] for z in t)
+            for x, z in zip(live, t):
+                px[(r["id"], float(x["number"]))] = (at(z, t0 + 60), at(z, t0 + 300))
+    res = raw.set_index(["bw_race", "number"]); num = lambda v, n=2: None if v is None or v != v else round(float(v), n); out = []
+    for q in d.sort_values(["start", "race", "number"]).itertuples():
+        z = res.loc[(q.race, q.number)]; a, b = px.get((q.race, float(q.number)), (None, None))
+        out.append({"track": q.TRACK, "state": str(q.state), "race": int(q.race_number), "no": int(q.number), "horse": q.horse_name, "start": str(q.start), "edge": num(q.edge, 3), "fair": num(q.tab_open / (q.edge + 1)),
+                    "ours": num(1 / q.p_model), "tab_first": num(q.tab_open), "tab_1m": num(a), "tab_5m": num(b), "tab_last": num(z.tab_last), "pos": num(z.bw_pos, 0), "done": bool(z.bw_has_results),
+                    "first_book": num(q.book_first, 3), "own_book": num((1 / d.tab_open[d.race == q.race]).sum(), 3)})
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("bf"); ap.add_argument("cache"); ap.add_argument("--td", required=True); ap.add_argument("--rq", required=True); ap.add_argument("--pub", required=True)
-    ap.add_argument("--until", default="10:50"); ap.add_argument("--every", type=float, default=30); ap.add_argument("--state", default=""); ap.add_argument("--publish", default=""); ap.add_argument("--selftest", default="")
+    ap.add_argument("--until", default="10:50"); ap.add_argument("--every", type=float, default=30); ap.add_argument("--state", default=""); ap.add_argument("--publish", default=""); ap.add_argument("--selftest", default=""); ap.add_argument("--look", default="", help="a day: price its whole card at TAB's first prices, sealed with the results; then stop")
     a = ap.parse_args()
     from greyhound import betwatch as B, sealed
-    now = lambda: datetime.now(SYD); today = date.fromisoformat(a.selftest) if a.selftest else now().date(); t0 = time.time()
+    now = lambda: datetime.now(SYD); today = date.fromisoformat(a.selftest or a.look) if a.selftest or a.look else now().date(); t0 = time.time()
     bw = load_betwatch(a.cache).drop_duplicates(["bw_race", "number"], keep="last"); day = lambda d: pd.to_datetime(d.bw_date).dt.date
     if a.selftest:
         rows = same_day_blind(fill_today(bw[day(bw) == today]))
@@ -141,6 +162,9 @@ def main():
         print(f"{d.race.nunique()} races priced; {int((d.edge >= LOW).sum())} picks at 5%, {int((d.edge >= HIGH).sum())} at 10%"); return None if ok else sys.exit("the card alone does not match the full way")
     with tempfile.NamedTemporaryFile("wb", suffix=".pem", delete=False) as fh:
         fh.write(base64.b64decode(a.pub)); pk = Path(fh.name)
+    if a.look:
+        o = look(m, [B.compact(r) for r in B.fetch_day(B._session(), today.isoformat(), ("Harness",), B.AU_STATES)]); lines, _ = sealed.seal(json.dumps(o).encode(), pk); print("\n".join(lines))
+        print(f"{today}: {len({(x['track'], x['race']) for x in o})} races priced, {len({(x['track'], x['race']) for x in o if x['done']})} run; {sum(x['edge'] >= HIGH for x in o)} at 10%, {sum(x['edge'] >= LOW for x in o)} at 5%"); return
     s = B._session(); hh, mm = map(int, a.until.split(":")); form, sig, picks, sheet = {}, {}, {}, {}; tested, polls, errs, shown, last, line, lines = None, 0, 0, None, 0, 0, []
     while (now().hour, now().minute) < (hh, mm):
         t = time.time()
