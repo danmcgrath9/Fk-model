@@ -45,19 +45,25 @@ def prepare(runs: pd.DataFrame) -> dict:
         "box", pd.Series(0, index=r.index)).astype(str)
     fin = r.h_finish.values.astype(float)
     mk = r.h_p_mkt.astype(float)
-    return dict(row=r.index.values, cut=cut, end=np.r_[cut[1:], len(r)], day=r.date.values[cut], h=pd.factorize(r.dog)[0],
+    sp = (r.h_p_sp if "h_p_sp" in r else r.h_p_mkt).astype(float)
+    return dict(ps=(sp / sp.groupby(race).transform("sum")).values,
+                row=r.index.values, cut=cut, end=np.r_[cut[1:], len(r)], day=r.date.values[cut], h=pd.factorize(r.dog)[0],
                 b=pd.factorize(draw)[0], pos=np.where(np.isfinite(fin), fin, 99.0), mg=r.h_margin.values.astype(float),
                 pm=(mk / mk.groupby(race).transform("sum")).values, res=np.maximum.reduceat(np.nan_to_num(r.h_won.values.astype(float)), cut) > 0,
                 race=race, won=r.h_won.values.astype(float), date=r.date.values, n=len(r))
 
 
-def ratings(P: dict, market: bool, kh, kh2, tau, kb, gap) -> np.ndarray:
+def ratings(P: dict, market: bool, kh, kh2, tau, kb, gap, frm: int = 0, to: int | None = None, state: tuple | None = None,
+            prob: str = "pm"):
     """hx_ratings.ratings for dogs: (score, the dog's part, the draw's part, races it stands on) before each race. After a
     race each dog's part moves by how it did against each rival, by finish and margin or by the market's chances, less
-    how its rating said it should."""
-    H, N, B = np.zeros(P["h"].max() + 1), np.zeros(P["h"].max() + 1), np.zeros(P["b"].max() + 1)
+    how its rating said it should. With state, the races frm to `to` only, from that state: (the numbers, the state after
+    them), the market read from P[prob]."""
+    whole = state is None
+    H, N, B = ((np.zeros(P["h"].max() + 1), np.zeros(P["h"].max() + 1), np.zeros(P["b"].max() + 1)) if whole
+               else tuple(a.copy() for a in state))
     out, wait, last = np.zeros((P["n"], 4)), [], None
-    h_, b_, pos, mg, pm = P["h"], P["b"], P["pos"], P["mg"], P["pm"]
+    h_, b_, pos, mg, pm = P["h"], P["b"], P["pos"], P["mg"], P[prob]
 
     def settle():
         for i, j in wait:
@@ -80,7 +86,8 @@ def ratings(P: dict, market: bool, kh, kh2, tau, kb, gap) -> np.ndarray:
             N[h] += 1
             np.add.at(B, b_[i:j], kb * g)
         wait.clear()
-    for r, (i, j) in enumerate(zip(P["cut"], P["end"])):
+    for r in range(frm, len(P["cut"]) if to is None else to):
+        i, j = P["cut"][r], P["end"][r]
         if P["day"][r] != last:
             settle()
             last = P["day"][r]
@@ -89,6 +96,35 @@ def ratings(P: dict, market: bool, kh, kh2, tau, kb, gap) -> np.ndarray:
         out[i:j, 0] = out[i:j, 1] + out[i:j, 2]
         if P["res"][r]:
             wait.append((i, j))
+    if whole:
+        return out
+    settle()
+    return out, (H, N, B)
+
+
+def ratings_as_published(P: dict, cur: dict) -> np.ndarray:
+    """The market rating as a live morning could have worked it out: each race's rating from the runs whose BSP Betfair
+    had published by then (open_brief_methods.published) at BSP, and the runs since at their starting price."""
+    import open_brief_methods as OM
+    day = P["day"].astype("datetime64[D]")
+    month = day.astype("datetime64[M]")
+    dom = (day - month.astype("datetime64[D]")).astype(int) + 1
+    out = np.zeros((P["n"], 4))
+    zero = (np.zeros(P["h"].max() + 1), np.zeros(P["h"].max() + 1), np.zeros(P["b"].max() + 1))
+    before, before_at, full, at = zero, 0, zero, 0       # every race at BSP to the end of the month before last, and of last
+    for M in np.unique(month):
+        a, e = np.searchsorted(month, M, "left"), np.searchsorted(month, M, "right")
+        c = a + int((dom[a:e] < OM.PUBLISHED_ON).sum())
+        for lo, hi, state, since in ((a, c, before, before_at), (c, e, full, at)):
+            if hi > lo:
+                _, s = ratings(P, True, **cur, frm=since, to=a, state=state, prob="ps") if since < a else (None, state)
+                # the month's own races from its first, so the second part has the first's runs at their starting price
+                o, _ = ratings(P, True, **cur, frm=a, to=hi, state=s, prob="ps")
+                i, j = P["cut"][lo], P["end"][hi - 1]
+                out[i:j] = o[i:j]
+        before, before_at = full, a
+        _, full = ratings(P, True, **cur, frm=a, to=e, state=full)
+        at = e
     return out
 
 
@@ -125,15 +161,21 @@ def tuned(P: dict, market: bool, start: dict) -> tuple:
 def rating_inputs(runs: pd.DataFrame) -> tuple:
     """(race_id, dog and the ratings as inputs, their names): each rating, its dog's part, the races it stands on, and
     set against the race: less the mean, less the best, its rank, and the field's mean."""
-    if "table" in KEEP:
+    import open_brief_methods as OM
+    how = OM.MARKET_AS                                 # how an earlier run's market is read (open_brief_methods)
+    if KEEP.get("as") == how:
         return KEEP["table"], KEEP["names"]
     P = prepare(runs.reset_index(drop=True))
+    if how == "sp":
+        P["pm"] = P["ps"]
     out = {"race_id": P["race"], "dog": runs.reset_index(drop=True).dog.astype(str).values[P["row"]]}
     race = P["race"]
     for pre, market, start in (("rt", False, FORM), ("rm", True, MARKET)):
         o, cur, s = tuned(P, market, start)
         print(f"  {'market' if market else 'form-line'} rating alone, Jan to Oct 2024: log loss {s:.4f} at "
               + ", ".join(f"{k} {v:.3g}" for k, v in cur.items() if not (market and k == "gap")), flush=True)
+        if market and how == "pub":
+            o = ratings_as_published(P, cur)
         for i, c in enumerate(("score", "dog", "draw", "runs")):
             out[f"x_{pre}_{c}"] = o[:, i].astype("float32")
         for c in ("score", "dog"):
@@ -145,7 +187,7 @@ def rating_inputs(runs: pd.DataFrame) -> tuple:
         out[f"x_{pre}_top"] = (v - v.groupby(race).transform("max")).astype("float32").values
         out[f"x_{pre}_field"] = pd.Series(o[:, 1]).groupby(race).transform("mean").astype("float32").values
     t = pd.DataFrame(out)
-    KEEP["table"], KEEP["names"] = t, [c for c in t if c.startswith("x_")]
+    KEEP["table"], KEEP["names"], KEEP["as"] = t, [c for c in t if c.startswith("x_")], how
     return KEEP["table"], KEEP["names"]
 
 

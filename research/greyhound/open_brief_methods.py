@@ -10,6 +10,12 @@ The first round, chosen before any result was seen:
   net_runs    net_race with each dog's last ten runs read in order by an attention layer, in place of our averages alone
   net_pre     net_runs, its run reader and runner layers first taught on every race since 2020 without TAB's price
 
+What a live card can read (22 Dec 2026). Betfair publishes a month's BSP early the next month, so on a race morning a dog's
+latest runs have only their starting price. The walks above read every earlier run at BSP. Two versions that do not:
+
+  <name>_sp   a dog's earlier runs, and the market rating, at their starting price always
+  <name>_pub  at BSP once Betfair would have published that run's month (the 8th of the next), the starting price before
+
 The second round (22 Dec, after the first: net_pre alone forecast as well as the open model from scratch, and half of
 each closed 41.9% of TAB's distance to BSP against 39.5%):
 
@@ -53,16 +59,50 @@ ABOUT = {
 SIZE = {"width": 96, "seq_width": 32}              # the network's layers, set by net()
 
 
+MARKET_AS = "bsp"                                  # how an earlier run's market is read: bsp, sp or pub (see the top)
+PUBLISHED_ON = 8                                   # the day of the next month a month's BSP counts as published
+
+
+def plain(name: str) -> tuple:
+    """(the method's own name, how it reads an earlier run's market)."""
+    for end in ("_sp", "_pub"):
+        if name.endswith(end):
+            return name[:-len(end)], end[1:]
+    return name, "bsp"
+
+
 def about(name: str) -> str:
-    return ABOUT[name]
+    base, how = plain(name)
+    return ABOUT[base] + {"bsp": "", "sp": ", earlier runs at their starting price",
+                          "pub": ", earlier runs at BSP only once Betfair had published it"}[how]
+
+
+def published(run_day: np.ndarray, race_day: np.ndarray) -> np.ndarray:
+    """Was a run's BSP out by the race's day? Days since 1970 (or dates), any shapes that broadcast."""
+    a, b = (np.asarray(x).astype("datetime64[D]") for x in (run_day, race_day))
+    gap = b.astype("datetime64[M]").astype(int) - a.astype("datetime64[M]").astype(int)
+    dom = (b - b.astype("datetime64[M]").astype("datetime64[D]")).astype(int) + 1
+    return (gap >= 2) | ((gap == 1) & (dom >= PUBLISHED_ON))
 
 
 def needs_runs(name: str) -> bool:
-    return name in ("net_runs", "net_pre", "net_big", "net_huge", "net_won", "net_free", "hx_ours", "hx_open", "gbm_rate",
+    return plain(name)[0] in ("net_runs", "net_pre", "net_big", "net_huge", "net_won", "net_free", "hx_ours", "hx_open", "gbm_rate",
                     "net_rate")
 
 
 def method(name: str):
+    base, how = plain(name)
+    if how != "bsp":
+        fn = method(base)
+
+        def as_known(*a):
+            global MARKET_AS
+            old, MARKET_AS = MARKET_AS, how
+            try:
+                return fn(*a)
+            finally:
+                MARKET_AS = old
+        return as_known
     if name in ("hx_ours", "hx_open", "gbm_rate", "net_rate"):
         import open_brief_harness as HX
         return {"hx_ours": lambda *a: HX.hx(*a, tab=False), "hx_open": lambda *a: HX.hx(*a, tab=True),
@@ -128,8 +168,9 @@ def gbm(train, price, view, month, bags=1):
 # ---- a dog's last runs, in order ------------------------------------------------------------------------------------
 
 def run_tokens(runs: pd.DataFrame) -> tuple:
-    """Every run as a row of numbers a network can read, sorted by dog and day: (tokens, dog codes, days, names).
-    Times are set against the track and distance's own median of the runs on EARLIER days."""
+    """Every run as a row of numbers a network can read, sorted by dog and day: (tokens, dog codes, days, names, dogs,
+    tracks). Times are set against the track and distance's own median of the runs on EARLIER days. MARKET_AS says what
+    the "mkt" token holds; sequences() reads "pub" run by run against the race's day."""
     r = runs.sort_values(["date", "race_id"], kind="mergesort").reset_index(drop=True)
     g = [r.track, r.distance if "distance" in r else pd.Series(0, index=r.index)]
 
@@ -144,7 +185,7 @@ def run_tokens(runs: pd.DataFrame) -> tuple:
         "place": (r.h_finish - 1) / (f - 1).clip(lower=1), "won": r.h_won, "no_result": r.h_finish.isna().astype(float),
         "margin": np.log1p(r.h_margin.clip(0, 30)), "time": (r.h_time - par("h_time")).clip(-3, 3),
         "split": (r.h_split - par("h_split")).clip(-1, 1), "sp": np.log(r.h_p_sp.clip(1e-3)),
-        "mkt": np.log(r.h_p_mkt.clip(1e-3)) if "h_p_mkt" in r else np.nan,
+        "mkt": np.log(r["h_p_sp" if MARKET_AS == "sp" else "h_p_mkt"].clip(1e-3)) if "h_p_mkt" in r else np.nan,
         "early": r.get("h__early", np.nan), "late": r.get("h__late", np.nan),
         "box": (r.get("box", np.nan) - 4.5) / 3, "distance": (r.get("distance", np.nan) - 450) / 150, "field": (f - 7) / 2,
     }
@@ -159,7 +200,8 @@ def run_tokens(runs: pd.DataFrame) -> tuple:
 def sequences(t: pd.DataFrame, bank: tuple, last: int = LAST) -> np.ndarray:
     """(rows, LAST, tokens + 3) for each runner's last runs on EARLIER days, newest first; blank slots are all nan.
     The three added: years since the run, the same track or not, and a mark that the slot holds a run."""
-    T, codes, day, _, dogs, tracks = bank
+    T, codes, day, names, dogs, tracks = bank
+    mkt, sp = names.index("mkt"), names.index("sp")
     first = {d: i for i, d in reversed(list(enumerate(dogs)))}
     at = np.array([first.get(d, -1) for d in t.dog.values.astype(str)])
     td = t.date.values.astype("datetime64[D]").astype("int64")
@@ -175,6 +217,8 @@ def sequences(t: pd.DataFrame, bank: tuple, last: int = LAST) -> np.ndarray:
         if not (day[ii] < td[ok]).all():
             raise RuntimeError("a run on or after the day it is read for")
         out[ok, j, :-3] = T[ii]
+        if MARKET_AS == "pub":
+            out[ok, j, mkt] = np.where(published(day[ii], td[ok]), T[ii, mkt], T[ii, sp])
         out[ok, j, -3] = (td[ok] - day[ii]) / 365.25
         out[ok, j, -2] = (tracks[ii] == t.track_now.values[ok]).astype("float32")
         out[ok, j, -1] = 1.0

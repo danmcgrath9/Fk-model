@@ -194,3 +194,71 @@ def test_the_final_run_end_to_end(tmp_path, monkeypatch, capsys):
     assert OB.main(["final"]) == 1 and "nothing read" in capsys.readouterr().out
     (tmp_path / "open_brief_opened.json").write_text("{}")
     assert OB.main(["final"]) == 1 and "opened once already" in capsys.readouterr().out
+
+
+# ---- what a live card can read of a dog's earlier runs (22 Dec 2026) --------------------------------------------------
+
+def past(months=5, dogs=12, seed=0):
+    """Four-dog races every third day, each with a BSP chance and a different starting price chance."""
+    rng = np.random.default_rng(seed)
+    rows = []
+    for i, d in enumerate(pd.date_range("2026-01-02", periods=months * 10, freq="3D")):
+        pick = rng.permutation(dogs)[:4]
+        b, s = rng.dirichlet(np.ones(4) * 3), rng.dirichlet(np.ones(4) * 3)
+        order = rng.permutation(4)
+        for j in range(4):
+            rows.append(dict(race_id=i, dog=f"d{pick[j]}", date=d, track="A", distance=400, field=4, box=j + 1, h_finish=order[j] + 1.0,
+                             h_margin=float(order[j]), h_won=float(order[j] == 0), h_time=23.0 + order[j] / 10, h_split=5.0,
+                             h_p_sp=s[j], h_p_mkt=b[j]))
+    return pd.DataFrame(rows)
+
+
+def test_a_runs_bsp_is_out_on_the_eighth_of_the_next_month():
+    import open_brief_methods as OM
+    run = np.array(["2026-11-30", "2026-11-01", "2026-11-30", "2026-10-31", "2026-12-01", "2025-12-31", "2025-12-31"], "datetime64[D]")
+    race = np.array(["2026-12-07", "2026-12-08", "2026-12-08", "2026-12-01", "2026-12-31", "2026-01-07", "2026-01-08"], "datetime64[D]")
+    assert OM.published(run, race).tolist() == [False, True, True, True, False, False, True]
+
+
+def test_the_market_rating_as_published_is_the_rating_a_live_morning_would_work_out():
+    """Each race day worked out from scratch: the runs published by that day at BSP, the ones since at their starting price."""
+    import open_brief_harness as HX
+    import open_brief_methods as OM
+    runs = past()
+    P = HX.prepare(runs)
+    got = HX.ratings_as_published(P, HX.MARKET)
+    day = P["day"].astype("datetime64[D]")
+    want = np.zeros_like(got)
+    for d in np.unique(day):
+        known = np.repeat(OM.published(day, d), P["end"] - P["cut"])
+        o = HX.ratings({**P, "pm": np.where(known, P["pm"], P["ps"])}, True, **HX.MARKET)
+        now = np.repeat(day == d, P["end"] - P["cut"])
+        want[now] = o[now]
+    assert np.allclose(got, want) and not np.allclose(got, HX.ratings(P, True, **HX.MARKET))
+
+
+def test_a_dogs_earlier_runs_are_read_at_what_was_known(monkeypatch):
+    import open_brief_methods as OM
+    runs = past()
+    t = runs[runs.date >= "2026-04-01"].reset_index(drop=True).assign(track_now="A")
+    seen = {}
+    for how in ("bsp", "sp", "pub"):
+        monkeypatch.setattr(OM, "MARKET_AS", how)
+        bank = OM.run_tokens(runs)
+        seen[how] = OM.sequences(t, bank, 4)
+    mkt, sp = bank[3].index("mkt"), bank[3].index("sp")
+    assert np.array_equal(seen["sp"][..., mkt], seen["sp"][..., sp], equal_nan=True)
+    there, day = seen["bsp"][..., -1] == 1, t.date.values.astype("datetime64[D]")[:, None]
+    out = OM.published(day - np.nan_to_num(seen["bsp"][..., -3] * 365.25).round().astype("timedelta64[D]"), day)
+    assert (there & out).any() and (there & ~out).any()
+    assert np.array_equal(seen["pub"][there & out], seen["bsp"][there & out], equal_nan=True)
+    assert np.array_equal(seen["pub"][there & ~out], seen["sp"][there & ~out], equal_nan=True)
+
+
+def test_a_version_named_for_what_it_reads_puts_the_setting_back(monkeypatch):
+    import open_brief_methods as OM
+    seen = []
+    monkeypatch.setattr(OM, "gbm", lambda *a, **k: seen.append(OM.MARKET_AS) or 1)
+    assert OM.method("gbm_same_pub")() == 1 and OM.method("gbm_same_sp")() == 1 and OM.method("gbm_same")() == 1
+    assert seen == ["pub", "sp", "bsp"] and OM.MARKET_AS == "bsp"
+    assert OM.needs_runs("net_big_pub") and OM.needs_runs("gbm_rate_sp") and "published" in OM.about("net_big_pub")
