@@ -16,7 +16,6 @@
 2|7|Cool Aza Kiss|False|False
 2|10|Makeshift|False|False
 2|1|Hardunby|False|False
-2|2|Sobine|False|False
 2|9|Lei|False|False
 2|8|Half Scotch|False|False
 2|17|Many Peaks|True|False
@@ -44,7 +43,6 @@
 3|1|Equuleus|False|False
 3|7|Supikaze|False|False
 3|2|Hot'n'howling|False|False
-3|11|Lumination|False|False
 4|17|It's Justa Guess|True|False
 4|11|Shaykhlislamova|False|False
 4|4|Last Dandelion|False|False
