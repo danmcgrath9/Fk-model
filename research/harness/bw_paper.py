@@ -1,4 +1,4 @@
-"""The BSP-taught model on paper, live (22 Dec 2026; Tests 23 and 25). It places nothing: there is no BetMatic code or login here.
+"""The BSP-taught model on paper, live (22 Dec 2026; Tests 23 and 25). It places nothing: BetMatic is only ever asked to CHECK (sheet_check).
 
     python research/harness/bw_paper.py BETFAIR_DIR BETWATCH_DIR --td tas-data --rq rq-cache --pub PUBKEY_B64 --state FILE --publish CMD
     ... --selftest YYYY-MM-DD       a past day, priced from the card alone and the full way, compared; then stop
@@ -8,8 +8,14 @@ to Dec 2025, joined with TAB's first price. Built once before TAB opens, then to
 moment TAB has priced the whole field: our price and TAB's for EVERY runner, so new races can be scored against the final market, not only
 the few bets. Kept for each pick (5% edge or more; 10% marked): TAB's price when found and 1 and 5 minutes later, and the driver as listed
 then. The log shows counts only; everything else is sealed. On start it re-scores 2026, which must match Test 25.
+
+THE SHEET (23 Dec 2026, founder: "When I say bet sheet I mean sent to betmatic", "Yes" to building it in check mode first; Test 27). Before
+TAB opens, each race's orders: a horse, the lowest and highest TAB price that clear a 10% edge, worked out from our own price alone. Made
+again when a race's card changes, frozen when TAB prices its first runner, and checked against BetMatic's own race schedule by
+betmatic_send.py's dry run. Nothing here can send an order: going live needs the founder's own words and a separate change.
+    ... --sheet-only     today's sheet from the card as it stands, checked and sealed; then stop
 """
-import argparse, base64, json, math, os, subprocess, sys, tempfile, time
+import argparse, base64, csv, json, math, os, subprocess, sys, tempfile, time
 from datetime import date, datetime, timedelta
 from pathlib import Path
 import numpy as np, pandas as pd
@@ -19,7 +25,7 @@ sys.path.insert(0, str(ROOT)); sys.path.insert(0, os.path.dirname(os.path.abspat
 import bw_fast, bw_scr
 from bw_fast import SIG, hkey, fill_today
 from bw_data import load_betwatch, runner_rows
-from bw_live import frame, class_top, fetch_recent, late_share, FEATS, CATS, SYD, TRAIN_END, VALID_END, TEST_START, MAX_DRIFT
+from bw_live import frame, class_top, fetch_recent, late_share, FEATS, CATS, SYD, TRAIN_END, VALID_END, TEST_START, MAX_DRIFT, ORDER_COLS
 from hx_data import load as load_bf
 from rq_join import load_dir, run_features, attach, add_vs, norm_name, SECT_ALL
 from bw_vic import usable, stage2
@@ -30,8 +36,11 @@ from tas_join import load_tas
 from vic_join import load_vic
 from hx_ratings import prepare, ratings, ahead, price, add_inputs, last_chance, TUNED, TUNED_MARKET
 from hx_times import times, figures, add_figures, FIG
+from bw_sheet import ranges
 
 SEEDS, LOW, HIGH, MIN_TRAIN = 2, .05, .10, 20000
+FOLLOW, BOOK = .75, 1.37          # Test 27, fitted on Jul to Dec 2025: TAB's opening share ~ our price to this power, and TAB's usual opening book
+STAKE = 100                       # dollars an order: only what the dry run is told
 
 
 def rated(d, o, mk):
@@ -123,6 +132,37 @@ def selftest(m, rows):
     return not bad
 
 
+def sheet_orders(m, d):
+    """{race: [[number, horse, lowest, highest price], ...]} for races not yet priced, from our own price and no price of today's."""
+    d = d[d.groupby("race").race.transform("size") >= 4]
+    if not len(d):
+        return {}
+    x = d.assign(gone=0.0, p0=d.p_model, grp=np.where(~d.covered.astype(bool), "none", np.where(d.state.astype(str).eq("VIC"), "VIC", "covered")))
+    lo, hi = ranges(x, m.w, FOLLOW, BOOK)[HIGH].T; x = x.assign(lo=lo, hi=hi); out = {k: [] for k in x.race.unique()}
+    for q in x[x.lo.notna()].itertuples():
+        out[q.race].append([int(q.number), q.horse_name, round(float(q.lo), 2), round(float(q.hi), 2)])
+    return out
+
+
+def sheet_check(day, book, session):
+    """The sheet through betmatic_send.py's DRY RUN: every order matched to BetMatic's schedule (venue, race, number, name). --send is never passed,
+    so nothing can be placed. Returns (counts, which name no runner; the skipped orders, for the sealed record only)."""
+    with tempfile.TemporaryDirectory() as f:
+        fn = os.path.join(f, "sheet.csv")
+        with open(fn, "w", newline="") as fh:
+            w = csv.writer(fh); w.writerow(ORDER_COLS); w.writerows([str(day), b["track"], b["race"], n, h, f"{lo:.2f}", f"{hi:.2f}", 1, "WIN"] for b in book.values() for n, h, lo, hi in b["orders"])
+        try:
+            p = subprocess.run([sys.executable, str(ROOT / "betmatic/betmatic_send.py"), "send", fn, "--unit", str(STAKE), "--session", session, "--bookie", "TAB", "--code", "Harness"], capture_output=True, text=True, timeout=75)
+        except subprocess.TimeoutExpired:
+            return "BetMatic did not answer in 75 seconds", []
+    out = (p.stdout + "\n" + p.stderr).strip().splitlines(); skips = [l[:220] for l in out if l.startswith("SKIP")]
+    tally = next((l for l in reversed(out) if l.startswith(("dry run, would send", "skipped", "nothing to send"))), "")
+    if p.returncode or not tally:
+        return next((n for k, n in (("is not running", "the BetMatic session is not running"), ("no bot machine", "no BetMatic machine is connected"), ("not found on this account", "BetMatic session not found")) if k in "\n".join(out)),
+                    "BetMatic check failed (details sealed)"), skips + out[-3:]
+    return tally[:300], skips
+
+
 def look(m, races, late_of=None):
     """A whole day at TAB's first prices, the model blind to its results: every runner with our price, TAB's first, 1 and 5 minutes after the
     whole field was priced, TAB's last, and the result. The field and drivers are the day's latest; later scratchings are allowed for (at_open)."""
@@ -146,7 +186,7 @@ def look(m, races, late_of=None):
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("bf"); ap.add_argument("cache"); ap.add_argument("--td", required=True); ap.add_argument("--rq", required=True); ap.add_argument("--pub", required=True)
-    ap.add_argument("--until", default="10:50"); ap.add_argument("--every", type=float, default=30); ap.add_argument("--state", default=""); ap.add_argument("--publish", default=""); ap.add_argument("--selftest", default=""); ap.add_argument("--look", default="", help="a day: price its whole card at TAB's first prices, sealed with the results; then stop")
+    ap.add_argument("--until", default="10:50"); ap.add_argument("--every", type=float, default=30); ap.add_argument("--state", default=""); ap.add_argument("--publish", default=""); ap.add_argument("--session", default=""); ap.add_argument("--sheet-only", action="store_true"); ap.add_argument("--selftest", default=""); ap.add_argument("--look", default="", help="a day: price its whole card at TAB's first prices, sealed with the results; then stop")
     a = ap.parse_args()
     from greyhound import betwatch as B, sealed
     now = lambda: datetime.now(SYD); today = date.fromisoformat(a.selftest or a.look) if a.selftest or a.look else now().date(); t0 = time.time()
@@ -165,7 +205,13 @@ def main():
     if a.look:
         o = look(m, [B.compact(r) for r in B.fetch_day(B._session(), today.isoformat(), ("Harness",), B.AU_STATES)]); lines, _ = sealed.seal(json.dumps(o).encode(), pk); print("\n".join(lines))
         print(f"{today}: {len({(x['track'], x['race']) for x in o})} races priced, {len({(x['track'], x['race']) for x in o if x['done']})} run; {sum(x['edge'] >= HIGH for x in o)} at 10%, {sum(x['edge'] >= LOW for x in o)} at 5%"); return
-    s = B._session(); hh, mm = map(int, a.until.split(":")); form, sig, picks, sheet = {}, {}, {}, {}; tested, polls, errs, shown, last, line, lines = None, 0, 0, None, 0, 0, []
+    s = B._session(); hh, mm = map(int, a.until.split(":")); form, sig, picks, sheet, orders, checked, check_at, check = {}, {}, {}, {}, {}, None, 0, None; tested, polls, errs, shown, last, line, lines = None, 0, 0, None, 0, 0, []
+    if a.sheet_only:
+        rows = fill_today(pd.DataFrame([x for r in B.fetch_day(s, today.isoformat(), ("Harness",), B.AU_STATES) for x in runner_rows(B.compact(r))]).drop_duplicates(["bw_race", "number"], keep="last")); x = m.inputs(rows)
+        for k, o in sheet_orders(m, x).items():
+            q = x[x.race == k].iloc[0]; orders[k] = {"track": q.TRACK, "state": str(q.state), "race": int(q.race_number), "start": str(q.start), "made": f"{now():%H:%M:%S}", "orders": o}
+        check = sheet_check(today, orders, a.session) if a.session else None; n = sum(len(b["orders"]) for b in orders.values())
+        lines, _ = sealed.seal(json.dumps({"day": str(today), "orders": list(orders.values()), "check": check}).encode(), pk); print("\n".join(lines)); print(f"sheet for {today}: {len(orders)} races, {n} orders; BetMatic check: {check and check[0]}"); return
     while (now().hour, now().minute) < (hh, mm):
         t = time.time()
         try:
@@ -188,6 +234,18 @@ def main():
                 x = m.inputs(rows[rows.bw_race.isin(ch)])
                 for k in ch:
                     form[k], sig[k] = x[x.race == k], new[k]
+                # the sheet: races where TAB has priced no runner yet, made again whenever their card changes
+                wait = rows.groupby("bw_race").tab_open.apply(lambda z: z.isna().all()); x = x[x.race.isin([k for k in ch if wait[k] and k not in sheet])]
+                for k, o in sheet_orders(m, x).items():
+                    q = x[x.race == k].iloc[0]; was = orders.get(k); b = {"track": q.TRACK, "state": str(q.state), "race": int(q.race_number), "start": str(q.start), "made": f"{now():%H:%M:%S}", "orders": o}
+                    orders[k] = dict(b, first=was["first"], changes=was["changes"] + 1) if was else dict(b, first=o, changes=0)
+            for k in orders:
+                if "open_by" not in orders[k] and k in new and rows.loc[rows.bw_race == k, "tab_open"].notna().any():
+                    orders[k]["open_by"] = f"{now():%H:%M:%S}"                                  # TAB has priced a runner: the orders stand as they were
+            todo = {k: b for k, b in orders.items() if "open_by" not in b and k in new and b["orders"]}; key = json.dumps({k: b["orders"] for k, b in todo.items()}, sort_keys=True)
+            if a.session and todo and (key != checked and time.time() - check_at > 300 or time.time() - check_at > 1800):
+                check, checked, check_at = [f"{now():%H:%M:%S}", *sheet_check(today, todo, a.session)], key, time.time()
+                print(f"{check[0]} sheet: {len(todo)} races, {sum(len(b['orders']) for b in todo.values())} orders waiting (none sent); BetMatic check: {check[1]}", flush=True)
             have = [form[k] for k in new if len(form.get(k, ()))]; cur = pd.concat(have) if have else pd.DataFrame()
             if len(cur):
                 px = rows.set_index(["bw_race", "number"])[["tab_open", "tab_last", "tab_open_hours"]]; i = pd.MultiIndex.from_arrays([cur.race, cur.number])
@@ -214,9 +272,9 @@ def main():
                     for n, z in (("tab_1m", 60), ("tab_5m", 300)):
                         if n not in p and time.time() - p["_t"] >= z:
                             p[n] = num(seen.get(k, np.nan), 2)                                                                   # None: scratched since
-                state = (len(sheet), len(picks), sum("tab_1m" in p for p in picks.values()), sum("tab_5m" in p for p in picks.values()), tuple(p["still"] for p in picks.values()))
+                state = (len(sheet), len(picks), sum("tab_1m" in p for p in picks.values()), sum("tab_5m" in p for p in picks.values()), tuple(p["still"] for p in picks.values()), tuple((b["changes"], "open_by" in b) for b in orders.values()), check and check[1])
                 if state != shown and (time.time() - last > 60 or shown is None) or time.time() - last > 900:
-                    body = {"day": str(today), "updated": f"{now():%H:%M:%S}", "self_test": tested, "polls": polls, "races": len(new), "picks": [{k: v for k, v in p.items() if k != "_t"} for p in picks.values()], "sheet": list(sheet.values())}
+                    body = {"day": str(today), "updated": f"{now():%H:%M:%S}", "self_test": tested, "polls": polls, "races": len(new), "picks": [{k: v for k, v in p.items() if k != "_t"} for p in picks.values()], "sheet": list(sheet.values()), "orders": list(orders.values()), "check": check}
                     lines, _ = sealed.seal(json.dumps(body, default=str).encode(), pk); shown, last = state, time.time()
                     if a.state:
                         Path(a.state).write_text("\n".join(lines) + "\n")

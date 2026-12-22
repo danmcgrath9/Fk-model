@@ -1,7 +1,8 @@
 name: fk harness paper
 
 # The BSP-taught harness model on PAPER, live beside the real run (22 Dec 2026; Tests 23 and 25; standing rule: paper before
-# live). It cannot bet: no BetMatic step, login or environment. research/harness/bw_paper.py builds the model once, reads TAB's prices from
+# live). It cannot bet: BetMatic is only asked to CHECK the sheet of orders (betmatic_send.py's dry run; 23 Dec 2026, founder's yes to a
+# harness bet sheet in check mode first). research/harness/bw_paper.py builds the model once, reads TAB's prices from
 # Betwatch every 30 seconds, and seals its price and TAB's for every runner, plus its paper picks, to the harness-paper branch: one
 # file a run, all kept. Public log: counts only.
 
@@ -24,9 +25,12 @@ on:
       look:
         description: "a day (YYYY-MM-DD): price its whole card at the first TAB prices, blind to its results, sealed; then stop"
         default: ''
+      sheet_only:
+        description: 'yes = make the sheet from the card as it stands, check it with BetMatic (nothing sent), seal it; then stop'
+        default: ''
 
 concurrency:
-  group: ${{ (github.event.inputs.selftest != '' || github.event.inputs.look != '') && github.event_name == 'workflow_dispatch' && 'fk-harness-paper-test' || 'fk-harness-paper' }}
+  group: ${{ (github.event.inputs.selftest != '' || github.event.inputs.look != '' || github.event.inputs.sheet_only != '') && github.event_name == 'workflow_dispatch' && 'fk-harness-paper-test' || 'fk-harness-paper' }}
   cancel-in-progress: false
 
 permissions:
@@ -36,10 +40,13 @@ env:
   UNTIL: ${{ github.event.inputs.until || '10:50' }}
   SELFTEST: ${{ github.event.inputs.selftest }}
   LOOK: ${{ github.event.inputs.look }}
+  SHEET_ONLY: ${{ github.event.inputs.sheet_only }}
+  SESSION: '638379'      # the harness TAB session, as in fk-harness-fast.yml: only asked whether it is running
 
 jobs:
   paper:
     runs-on: ubuntu-latest
+    environment: betmatic      # for the login the sheet's check needs
     timeout-minutes: 355
     env:
       PYTHONUNBUFFERED: '1'
@@ -49,7 +56,7 @@ jobs:
         id: t
         run: |
           N=$(TZ=Australia/Sydney date +%H%M); go=yes
-          [ -z "$SELFTEST$LOOK" ] && { [ "$N" -ge "${UNTIL/:/}" ] || [ "$N" -lt 0500 ]; } && go=no
+          [ -z "$SELFTEST$LOOK$SHEET_ONLY" ] && { [ "$N" -ge "${UNTIL/:/}" ] || [ "$N" -lt 0500 ]; } && go=no
           echo "go=$go" >> "$GITHUB_OUTPUT"; echo "Sydney $N, until $UNTIL: go=$go"
       - uses: actions/checkout@v4
         if: steps.t.outputs.go == 'yes'
@@ -104,6 +111,8 @@ jobs:
         if: steps.t.outputs.go == 'yes'
         env:
           PUSH_TOKEN: ${{ github.token }}
+          BETMATIC_EMAIL: ${{ secrets.BETMATIC_EMAIL }}            # the sheet's check only: bw_paper.py never passes --send
+          BETMATIC_PASSWORD: ${{ secrets.BETMATIC_PASSWORD }}
         run: |
           mkdir -p "$RUNNER_TEMP/paper"; F="$RUNNER_TEMP/paper/paper_$(TZ=Australia/Sydney date +%F_%H%M).sealed"
           cat > "$RUNNER_TEMP/publish.sh" <<'SH'
@@ -115,4 +124,4 @@ jobs:
           git push -qf "$U" HEAD:refs/heads/harness-paper; rm -rf "$W"
           SH
           python -W ignore research/harness/bw_paper.py bf betwatch-cache/Harness --td tas-data --rq rq-cache --pub "$(cat research/harness/live_pub.b64)" \
-            --until "$UNTIL" --state "$F" --publish "bash $RUNNER_TEMP/publish.sh" ${SELFTEST:+--selftest "$SELFTEST"} ${LOOK:+--look "$LOOK"}
+            --session "$SESSION" ${SHEET_ONLY:+--sheet-only} --until "$UNTIL" --state "$F" --publish "bash $RUNNER_TEMP/publish.sh" ${SELFTEST:+--selftest "$SELFTEST"} ${LOOK:+--look "$LOOK"}
