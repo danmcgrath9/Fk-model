@@ -43,6 +43,10 @@ ABOUT = {
     "net_big": "net_pre two thirds wider, twelve runs, taught longer first",
     "net_won": "net_pre with a fifth of its label the winner",
     "net_free": "net_pre without our own model's forecast in its inputs",
+    "hx_ours": "the harness model's approach, no bookmaker's price (open_brief_harness.py)",
+    "hx_open": "the harness model's approach with TAB's first price",
+    "gbm_rate": "the open model's own fit with the harness side's two ratings added",
+    "net_rate": "net_pre with the harness side's two ratings added",
 }
 SIZE = {"width": 96, "seq_width": 32}              # the network's layers, set by net()
 
@@ -52,10 +56,15 @@ def about(name: str) -> str:
 
 
 def needs_runs(name: str) -> bool:
-    return name in ("net_runs", "net_pre", "net_big", "net_won", "net_free")
+    return name in ("net_runs", "net_pre", "net_big", "net_won", "net_free", "hx_ours", "hx_open", "gbm_rate",
+                    "net_rate")
 
 
 def method(name: str):
+    if name in ("hx_ours", "hx_open", "gbm_rate", "net_rate"):
+        import open_brief_harness as HX
+        return {"hx_ours": lambda *a: HX.hx(*a, tab=False), "hx_open": lambda *a: HX.hx(*a, tab=True),
+                "gbm_rate": lambda *a: HX.rated(gbm, *a), "net_rate": lambda *a: HX.rated(net, *a, seq=True, pre=True)}[name]
     return {"gbm_same": lambda *a: gbm(*a, bags=1), "gbm_bag": lambda *a: gbm(*a, bags=4),
             "net_race": lambda *a: net(*a), "net_runs": lambda *a: net(*a, seq=True),
             "net_pre": lambda *a: net(*a, seq=True, pre=True),
