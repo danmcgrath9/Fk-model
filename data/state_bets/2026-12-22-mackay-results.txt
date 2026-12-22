@@ -1,0 +1,58 @@
+## mackay-20261222: 57 entries
+R1 Wings Of Fire            finish 1  SP 3.6  BSP 4.65
+R1 Mr Strong                finish 2  SP 2.6  BSP 2.55
+R1 Kings Ex                 finish 3  SP 2.8  BSP 3.7
+R1 Bang Bang Mcgregor       finish 4  SP 12  BSP 17.0
+R1 Blister Sister           finish 5  SP 12  BSP 17.28
+R2 Farnanheit               finish 1  SP 5  BSP 8.03
+R2 Menacing Kaiser          finish 2  SP 2.7  BSP 3.15
+R2 Queen's Barics           finish 3  SP 11  BSP 16.72
+R2 Mo Spirit                finish 4  SP 2.8  BSP 3.25
+R2 Royal Prophecy           finish 5  SP 31  BSP 50.0
+R2 Metal Thief              finish 6  SP 8  BSP 13.41
+R2 Long Tall James          finish 7  SP 17  BSP 27.14
+R2 Flash Dream              finish 8  SP 101  BSP 476.12
+R3 Johnny Dash              finish 1  SP 10  BSP 12.61
+R3 Pepperdine               finish 1  SP 1.95  BSP 2.3
+R3 Rajnish                  finish 3  SP 2.15  BSP 2.26
+R3 Sir Rocket               finish 4  SP 14  BSP 27.35
+R4 Wheeler Dealer           finish 1  SP 1.5  BSP 1.68
+R4 Watch The Fort           finish 2  SP 7  BSP 10.5
+R4 Dixie Rayn               finish 3  SP 8.5  BSP 13.75
+R4 Unega Wahy'a             finish 4  SP 6  BSP 7.0
+R4 Mr Sheffield             finish 5  SP 101  BSP 401.35
+R4 Rum And Kirk             finish 6  SP 10  BSP 14.2
+R4 Playmate Pamela          finish 7  SP 51  BSP 160.0
+R4 That's Sid               finish 8  SP 81  BSP 250.0
+R4 Big Barry                finish 9  SP 101  BSP 560.0
+R5 Brazen Breccia           finish 1  SP 26  BSP 23.0
+R5 Stellar Legend           finish 2  SP 6  BSP 7.68
+R5 Trapeze Legend           finish 3  SP 19  BSP 19.04
+R5 She's Got Lyrics         finish 4  SP 2.5  BSP 3.53
+R5 Willow Capri             finish 5  SP 14  BSP 22.0
+R5 Ceretti                  finish 6  SP 2.8  BSP 3.05
+R5 Blue Allure              finish 7  SP 7.5  BSP 13.8
+R5 Boom Crusher             finish 8  SP 51  BSP 100.0
+R6 Native Bee               finish 0  SP 26  BSP 48.0
+R6 Gotcha Moment            finish 1  SP 6  BSP 7.14
+R6 Royal Armada             finish 2  SP 2.35  BSP 2.94
+R6 Tell Us Toll             finish 3  SP 6.5  BSP 8.36
+R6 Trickemezi               finish 4  SP 4  BSP 5.19
+R6 Betty's Impact           finish 5  SP 6  BSP 7.4
+R6 Love That Girl           finish 6  SP 31  BSP 24.0
+R7 Hella Fast               finish 1  SP 1.5  BSP 1.52
+R7 Carpaccio                finish 2  SP 4  BSP 6.27
+R7 Zoodoo                   finish 3  SP 19  BSP 42.0
+R7 Bubbles Time             finish 4  SP 41  BSP 130.0
+R7 Maquisa                  finish 5  SP 5.5  BSP 7.25
+R7 Ravenite                 finish 6  SP 51  BSP 160.0
+R7 Irish Rocket             finish 7  SP 41  BSP 107.05
+R7 Gathers No Stone         finish None  SP None  BSP None
+R8 Amberinger               finish 1  SP 3.7  BSP 4.43
+R8 Silver Hammer            finish 2  SP 6.5  BSP 9.84
+R8 Heavenly Legend          finish 3  SP 10  BSP 17.24
+R8 Forcefilly               finish 4  SP 7  BSP 9.6
+R8 Elegant Venus            finish 5  SP 3  BSP 3.65
+R8 Cobbo                    finish 6  SP 4.2  BSP 4.5
+R8 Zaya                     finish None  SP None  BSP None
+R8 The Kobay Train          finish None  SP None  BSP None
