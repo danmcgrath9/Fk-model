@@ -23,21 +23,21 @@
 3, Naraghi, 0, 0, tab_open 11
 3, Just A Journey, 0, 0, tab_open 6
 3, Imponderable, 0, 0, tab_open 2.9
-4, First Encounter, 0, 0
-4, My Brothers Keeper, 0, 0
-4, Tikemyson, 0, 0
-4, Durban Harbour, 0, 0
-4, Just Call Me Jonny, 0, 0
-4, Pariah Pearl, 0, 0
-4, Yahoo Bar, 0, 0
-4, Navy King, 0, 0
-4, Swan Dance, 0, 0
-4, Bur Dubai, 0, 0
-4, Cliste, 0, 0
-4, Jackknife, 0, 0
-4, Ardashir, 0, 0
-4, Pressurised, 0, 0
-4, Dad And Dave, 0, 0
+4, First Encounter, 0, 0, tab_open 9
+4, My Brothers Keeper, 0, 0, tab_open 17
+4, Tikemyson, 0, 0, tab_open 51
+4, Durban Harbour, 0, 0, tab_open 34
+4, Just Call Me Jonny, 0, 0, tab_open 9
+4, Pariah Pearl, 0, 0, tab_open 7.5
+4, Yahoo Bar, 0, 0, tab_open 15
+4, Navy King, 0, 0, tab_open 34
+4, Swan Dance, 0, 0, tab_open 7.5
+4, Bur Dubai, 0, 0, tab_open 17
+4, Cliste, 0, 0, tab_open 26
+4, Jackknife, 0, 0, tab_open 11
+4, Ardashir, 0, 0, tab_open 4.2
+4, Pressurised, 0, 0, tab_open 26
+4, Dad And Dave, 0, 0, tab_open 9
 5, Sparring, 0, 0, tab_open 15
 5, Unflinching, 0, 0, tab_open 51
 5, Katsu, 0, 0, tab_open 13

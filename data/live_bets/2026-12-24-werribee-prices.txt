@@ -11,23 +11,23 @@
 1, Lord Timo, 0, 0, tab_open 6.5
 1, Aces Full, 0, 0, tab_open 9.5
 1, Luminized, 0, 0, tab_open 11
-2, Style Guide, 0, 0
-2, Oh La Belle, 0, 0
-2, Blue Parrot, 0, 0
-2, Cool Aza Kiss, 0, 0
-2, Makeshift, 0, 0
-2, Hardunby, 0, 0
-2, Lei, 0, 0
-2, Half Scotch, 0, 0
+2, Style Guide, 0, 0, tab_open 51
+2, Oh La Belle, 0, 0, tab_open 26
+2, Blue Parrot, 0, 0, tab_open 15
+2, Cool Aza Kiss, 0, 0, tab_open 26
+2, Makeshift, 0, 0, tab_open 17
+2, Hardunby, 0, 0, tab_open 13
+2, Lei, 0, 0, tab_open 8.5
+2, Half Scotch, 0, 0, tab_open 8.5
 2, Many Peaks, SCR
-2, Pretend, 0, 0
+2, Pretend, 0, 0, tab_open 51
 2, I'm A Believer, SCR
 2, Roses For Rita, SCR
-2, Go Mango, 0, 0
-2, Flying White Robe, 0, 0
-2, Lovers In Lights, 0, 0
+2, Go Mango, 0, 0, tab_open 7
+2, Flying White Robe, 0, 0, tab_open 4.4
+2, Lovers In Lights, 0, 0, tab_open 10
 2, Hurricane Ram, SCR
-2, Brandon Bay, 0, 0
+2, Brandon Bay, 0, 0, tab_open 3.3
 3, Mirador, SCR
 3, Oman, 0, 0, tab_open 6
 3, Dancell, SCR
@@ -45,78 +45,78 @@
 3, Supikaze, 0, 0, tab_open 51
 3, Hot'n'howling, 0, 0, tab_open 34
 4, It's Justa Guess, SCR
-4, Shaykhlislamova, 0, 0
-4, Last Dandelion, 0, 0
-4, Baroness Du Lac, 0, 0
-4, Crossways, 0, 0
+4, Shaykhlislamova, 0, 0, tab_open 101
+4, Last Dandelion, 0, 0, tab_open 101
+4, Baroness Du Lac, 0, 0, tab_open 13
+4, Crossways, 0, 0, tab_open 2.8
 4, Doubt It's Love, SCR
-4, Siduri, 0, 0
-4, Sunset Royale, 0, 0
+4, Siduri, 0, 0, tab_open 15
+4, Sunset Royale, 0, 0, tab_open 26
 4, Embodiment, SCR
 4, Fastuous, SCR
-4, Superior Dame, 0, 0
-4, Buchan Outkast, 0, 0
-4, Blitz Air, 0, 0
-4, Kokomos, 0, 0
-4, Big Boy Bowie, 0, 0
-4, Time Poor, 0, 0
-4, Vallo, 0, 0
-4, Reina Del Rio, 0, 0
-5, First Division, 0, 0
-5, Octrain, 0, 0
-5, Free To Play, 0, 0
-5, Laura's Gold, 0, 0
-5, Just Bolts, 0, 0
-5, Bolting Blue, 0, 0
-5, Pacific Glamour, 0, 0
-5, Lange Nelle, 0, 0
-5, Long Island Oyster, 0, 0
-5, Valentina Girl, 0, 0
-6, The Maggstar, 0, 0
-6, Tolpuddle, 0, 0
-6, Sinister Sauce, 0, 0
-6, Enigmatise, 0, 0
-6, Miss Xtravaganza, 0, 0
-6, Sara's Rocket, 0, 0
-6, Sotomayor, 0, 0
-6, So Long Ago, 0, 0
-6, Tipsy Gypsy, 0, 0
-6, Positivo, 0, 0
-6, Dealer Sing, 0, 0
-6, Osaka Castle, 0, 0
-7, Vail Mountain, 0, 0
+4, Superior Dame, 0, 0, tab_open 3.3
+4, Buchan Outkast, 0, 0, tab_open 101
+4, Blitz Air, 0, 0, tab_open 17
+4, Kokomos, 0, 0, tab_open 51
+4, Big Boy Bowie, 0, 0, tab_open 5.5
+4, Time Poor, 0, 0, tab_open 17
+4, Vallo, 0, 0, tab_open 13
+4, Reina Del Rio, 0, 0, tab_open 17
+5, First Division, 0, 0, tab_open 23
+5, Octrain, 0, 0, tab_open 9.5
+5, Free To Play, 0, 0, tab_open 41
+5, Laura's Gold, 0, 0, tab_open 13
+5, Just Bolts, 0, 0, tab_open 15
+5, Bolting Blue, 0, 0, tab_open 2.6
+5, Pacific Glamour, 0, 0, tab_open 7.5
+5, Lange Nelle, 0, 0, tab_open 18
+5, Long Island Oyster, 0, 0, tab_open 4.8
+5, Valentina Girl, 0, 0, tab_open 4.4
+6, The Maggstar, 0, 0, tab_open 51
+6, Tolpuddle, 0, 0, tab_open 11
+6, Sinister Sauce, 0, 0, tab_open 9
+6, Enigmatise, 0, 0, tab_open 26
+6, Miss Xtravaganza, 0, 0, tab_open 101
+6, Sara's Rocket, 0, 0, tab_open 4.4
+6, Sotomayor, 0, 0, tab_open 4.4
+6, So Long Ago, 0, 0, tab_open 11
+6, Tipsy Gypsy, 0, 0, tab_open 9
+6, Positivo, 0, 0, tab_open 6
+6, Dealer Sing, 0, 0, tab_open 6
+6, Osaka Castle, 0, 0, tab_open 17
+7, Vail Mountain, 0, 0, tab_open 26
 7, Snore, SCR
-7, Shubael, 0, 0
-7, I Will Shine, 0, 0
+7, Shubael, 0, 0, tab_open 71
+7, I Will Shine, 0, 0, tab_open 11
 7, Hellberg, SCR
 7, Tipping Rain, SCR
-7, Power Of Time, 0, 0
-7, Vianarra, 0, 0
-7, Colt Forty Five, 0, 0
+7, Power Of Time, 0, 0, tab_open 11
+7, Vianarra, 0, 0, tab_open 8.5
+7, Colt Forty Five, 0, 0, tab_open 23
 7, John In English, SCR
-7, Wonboyn, 0, 0
-7, Lucky Single, 0, 0
-7, Salt Spray, 0, 0
-7, Luxor Gold, 0, 0
-7, Labelmaker, 0, 0
-7, Thankful Smile, 0, 0
-7, I'm Confused, 0, 0
-7, Cirque De Coco, 0, 0
+7, Wonboyn, 0, 0, tab_open 10
+7, Lucky Single, 0, 0, tab_open 7.5
+7, Salt Spray, 0, 0, tab_open 15
+7, Luxor Gold, 0, 0, tab_open 26
+7, Labelmaker, 0, 0, tab_open 5
+7, Thankful Smile, 0, 0, tab_open 4.2
+7, I'm Confused, 0, 0, tab_open 18
+7, Cirque De Coco, 0, 0, tab_open 9.5
 8, White Bear, SCR
-8, Divine Vicky, 0, 0
+8, Divine Vicky, 0, 0, tab_open 14
 8, Ti Tree Lad, SCR
 8, Crackle 'n' Burn, SCR
 8, Intimeofneed, SCR
-8, Villa Capitalista, 0, 0
-8, Packers Journey, 0, 0
-8, Pentonville Road, 0, 0
-8, Mosquito Award, 0, 0
-8, Affirmative Lad, 0, 0
-8, Tillya Tepe, 0, 0
-8, Harry De Lad, 0, 0
-8, Triple Salute, 0, 0
-8, Kilcarn, 0, 0
-8, Fully Funded, 0, 0
-8, Wazing, 0, 0
-8, Pare Brise, 0, 0
-8, Meisho, 0, 0
+8, Villa Capitalista, 0, 0, tab_open 14
+8, Packers Journey, 0, 0, tab_open 8.5
+8, Pentonville Road, 0, 0, tab_open 12
+8, Mosquito Award, 0, 0, tab_open 16
+8, Affirmative Lad, 0, 0, tab_open 26
+8, Tillya Tepe, 0, 0, tab_open 10
+8, Harry De Lad, 0, 0, tab_open 14
+8, Triple Salute, 0, 0, tab_open 26
+8, Kilcarn, 0, 0, tab_open 26
+8, Fully Funded, 0, 0, tab_open 4.4
+8, Wazing, 0, 0, tab_open 5.5
+8, Pare Brise, 0, 0, tab_open 5.5
+8, Meisho, 0, 0, tab_open 16

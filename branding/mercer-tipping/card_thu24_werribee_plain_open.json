@@ -1,0 +1,77 @@
+{
+ "day": "Thursday",
+ "date": "24 Dec",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "Werribee",
+   "note": "",
+   "bets": [
+    {
+     "race": 1,
+     "time": "1:30PM",
+     "horse": "Lord Timo",
+     "price": "$6.50",
+     "units": "1.94u",
+     "rated": "$4.85"
+    },
+    {
+     "race": 3,
+     "time": "2:30PM",
+     "horse": "Magic Jo",
+     "price": "$13",
+     "units": "1.67u",
+     "rated": "$6.58"
+    },
+    {
+     "race": 4,
+     "time": "3:00PM",
+     "horse": "Baroness Du Lac",
+     "price": "$13",
+     "units": "1.09u",
+     "rated": "$7.96"
+    },
+    {
+     "race": 5,
+     "time": "3:30PM",
+     "horse": "Just Bolts",
+     "price": "$15",
+     "units": "4.74u",
+     "rated": "$4.86"
+    },
+    {
+     "race": 6,
+     "time": "4:00PM",
+     "horse": "Dealer Sing",
+     "price": "$6",
+     "units": "2.31u",
+     "rated": "$4.20"
+    },
+    {
+     "race": 6,
+     "time": "4:00PM",
+     "horse": "Sinister Sauce",
+     "price": "$9",
+     "units": "1.40u",
+     "rated": "$6.41"
+    },
+    {
+     "race": 8,
+     "time": "5:00PM",
+     "horse": "Villa Capitalista",
+     "price": "$14",
+     "units": "1.73u",
+     "rated": "$6.40"
+    },
+    {
+     "race": 8,
+     "time": "5:00PM",
+     "horse": "Kilcarn",
+     "price": "$26",
+     "units": "0.52u",
+     "rated": "$15.60"
+    }
+   ]
+  }
+ ]
+}
