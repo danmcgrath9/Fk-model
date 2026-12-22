@@ -1,17 +1,17 @@
-1|6|Celestial Honor|False|False
+1|6|Celestial Honor|False|True
 1|1|Brazen Bold|False|False
 1|9|My Lumenessa|False|False
-1|4|Snow Surge|False|False
+1|4|Snow Surge|False|True
 1|12|Riddell|False|False
 1|5|Brookelinda|False|False
 1|3|Press Jonkit|False|False
 1|7|Kermie|False|False
 1|10|Nic The Treasure|False|False
-1|11|Our Last Award|False|False
+1|11|Our Last Award|False|True
 1|8|Kurah|False|False
-1|2|Just Released|False|False
+1|2|Just Released|False|True
 1|13|Tiffany|False|False
-2|10|Red Goshawk|False|False
+2|10|Red Goshawk|False|True
 2|1|Admire France|False|False
 2|9|Queens Of Vino|False|False
 2|3|Western Edge|False|False
@@ -23,23 +23,23 @@
 2|6|Tallingas Rocky|False|False
 2|5|Cultural Interest|False|False
 2|13|Murky Morals|False|False
-2|12|Mighty Empress|False|False
+2|12|Mighty Empress|False|True
 3|18|Magnus Mclaren|True|False
-3|17|Sonic Bolt|True|False
-3|8|Hellica|False|False
+3|17|Sonic Bolt|True|True
+3|8|Hellica|False|True
 3|2|Prestige Erick|False|False
 3|12|Veloce|False|False
 3|10|Sihaya|False|False
 3|9|Sharp Remark|False|False
 3|11|Ubique|False|False
 3|3|Waitaha Star|False|False
-3|1|Bold Amore|False|False
-3|15|Prestige Valley|True|False
-3|14|Noblesse Bleu|False|False
+3|1|Bold Amore|False|True
+3|15|Prestige Valley|True|True
+3|14|Noblesse Bleu|False|True
 3|16|Velvessa|True|False
 3|4|Frosted On|False|False
-3|6|The Holy Grail|False|False
-3|5|Sandzibar|False|False
+3|6|The Holy Grail|False|True
+3|5|Sandzibar|False|True
 3|7|Wandjina Prince|False|False
 3|13|Lady Of Power|False|False
 4|3|Money Wheel|False|False
@@ -52,91 +52,94 @@
 4|2|Flashman|False|False
 4|9|Katiya|False|False
 4|10|Miss Fine|False|False
-4|14|Typhoon Bassett|True|False
+4|14|Typhoon Bassett|True|True
 4|6|Fiorente Charm|False|False
-4|7|Royal Canvas|False|False
+4|7|Royal Canvas|False|True
 4|8|The Underquoter|False|False
 5|1|Star Blazer|False|False
 5|7|Vizie|False|False
 5|5|Flash Of Dallas|False|False
 5|2|Late Harvest|False|False
-5|15|Brassi Road|True|False
-5|14|Darken|True|False
+5|15|Brassi Road|True|True
+5|14|Darken|True|True
 5|11|Without Fail|False|False
 5|6|Murgasty|False|False
 5|13|Sasterion|True|False
 5|9|King Kauffo|False|False
 5|4|Salina Special|False|False
 5|3|Set Me Free|False|False
+5|12|Creusa|False|True
 5|8|Julep|False|False
 5|10|Snakeinthegrass|False|False
-6|1|Lim's Ida|False|False
-6|16|Gobbo's Mate|True|False
+6|1|Lim's Ida|False|True
+6|16|Gobbo's Mate|True|True
 6|15|King's Taj|True|False
 6|14|Sunray Lass|False|False
 6|4|Three Musketeers|False|False
 6|3|Mr Crafty|False|False
 6|18|Montrock|True|False
-6|13|Ballistic Blue|False|False
+6|13|Ballistic Blue|False|True
 6|11|Ponte Arcobaleno|False|False
 6|7|Vaderlee|False|False
 6|17|Quick Spell|True|False
 6|9|Shelly's Legacy|False|False
-6|12|Back Up Barbie|False|False
-6|2|Dr Davinci|False|False
-6|6|Strong Box|False|False
-6|8|Inspiring|False|False
+6|12|Back Up Barbie|False|True
+6|2|Dr Davinci|False|True
+6|6|Strong Box|False|True
+6|8|Inspiring|False|True
 6|5|Perfect Night|False|False
 6|10|Gold Bijoux|False|False
+7|18|Ima Guru|True|True
 7|3|Crown Crusher|False|False
 7|17|Royal Summer|True|False
 7|13|Patchouli Dream|False|False
-7|15|Wallaby Jack|True|False
+7|15|Wallaby Jack|True|True
 7|10|Magna Mak|False|False
-7|16|Rowdy Anthem|True|False
+7|16|Rowdy Anthem|True|True
 7|12|More Highs On Me|False|False
-7|4|Brazenga|False|False
+7|4|Brazenga|False|True
 7|6|Blaze Away|False|False
-7|11|True Spirit|False|False
+7|11|True Spirit|False|True
 7|1|Share The Music|False|False
 7|2|Pee Plater|False|False
 7|5|Cooranga|False|False
 7|8|Super Scholar|False|False
-7|7|Hey Jessie|False|False
+7|7|Hey Jessie|False|True
 7|9|Yes Maxi|False|False
 7|14|Regal Banter|False|False
 8|7|Isdell|False|False
+8|18|The Cast Off|True|True
 8|9|Moonbird|False|False
-8|16|Ginger Sweet|True|False
-8|17|Enigmatise|True|False
+8|16|Ginger Sweet|True|True
+8|17|Enigmatise|True|True
 8|13|Strummer|False|False
 8|3|Forrest Gump|False|False
 8|2|En Flique|False|False
-8|4|Lots To Love|False|False
+8|4|Lots To Love|False|True
 8|8|Kilmer|False|False
 8|1|Keep At 'em|False|False
 8|14|Impending Swan|False|False
 8|15|Silver Top Ridge|True|False
 8|12|Betty's Rubble|False|False
-8|5|Olatunde|False|False
+8|5|Olatunde|False|True
 8|6|Hellofacury|False|False
-8|11|Apple Eyes|False|False
-8|10|Riverlea Prince|False|False
+8|11|Apple Eyes|False|True
+8|10|Riverlea Prince|False|True
 9|16|O'reg|True|False
 9|6|Cumboogle|False|False
-9|7|Epic Centre|False|False
-9|13|Cilento|False|False
+9|7|Epic Centre|False|True
+9|13|Cilento|False|True
 9|12|Shadow Black|False|False
 9|17|Black Panther|True|False
-9|14|Legendary Diva|False|False
+9|14|Legendary Diva|False|True
 9|10|Brilliant Beagle|False|False
 9|1|Barbecue Sauce|False|False
 9|11|Momentice|False|False
-9|4|Induction|False|False
+9|4|Induction|False|True
 9|15|Rydell High|True|False
-9|8|Queue Jumper|False|False
+9|8|Queue Jumper|False|True
 9|18|Smart Asset|True|False
-9|9|Winter Hail|False|False
-9|5|Unobscured|False|False
-9|3|Imperial Valley|False|False
+9|9|Winter Hail|False|True
+9|5|Unobscured|False|True
+9|3|Imperial Valley|False|True
 9|2|Cha Ching King|False|False

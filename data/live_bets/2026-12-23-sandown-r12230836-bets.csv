@@ -1,0 +1,10 @@
+race,race_id,horse,plan,price,price_now,open,fk_open,tab_open,model_price,value,angles,stake,hurdle,result,returned
+1,SANL_231226_1,Sound Byte,top_pick,3.5,3.5,2.95,2.95,2.9,3.69,-0.2,Well backed before a bad last run; Class drop (rating),1.0,no,,
+2,SANL_231226_2,Cybersecurity,top_pick,2.1,2.1,2.65,2.65,2.6,2.32,0.144,Beaten by the pace last start; Already run to today's class; New career-best last start; Class drop (rating); Above the field in all three sections; EARLY ONLY: bet near the open,1.0,no,,
+3,SANL_231226_3,Weeping Wonder,top_pick,4.2,4.2,6.0,6.0,6.0,4.41,0.361,Already run to today's class,1.0,no,,
+4,SANL_231226_4,General Blu,top_pick,2.8,2.8,3.5,3.5,3.5,2.85,0.229,"Beaten by the pace last start; Third-up, improving",1.0,no,,
+5,SANL_231226_5,She's Got The Cash,top_pick,7.0,7.0,12.83,12.83,14.0,6.17,1.08,,1.0,no,,
+6,SANL_231226_6,Orovero,top_pick,6.0,6.0,8.25,8.25,8.0,5.62,0.468,"Already run to today's class; Third-up, improving",1.0,no,,
+7,SANL_231226_7,Race For Rule,top_pick,2.45,2.45,4.0,4.0,4.0,3.62,0.105,Beaten by the pace last start; Already run to today's class; Class drop (rating),1.0,no,,
+7,SANL_231226_7,Brutal World,value_20c,9.5,9.5,11.0,11.0,11.0,7.87,0.398,,0.91,no,,
+8,SANL_231226_8,Discover Lupino,top_pick,4.6,4.6,4.8,4.8,4.8,4.76,0.009,,1.0,no,,

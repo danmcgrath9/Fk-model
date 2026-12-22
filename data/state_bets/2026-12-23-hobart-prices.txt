@@ -69,20 +69,20 @@
 7, Fantazy Man, 0, 0, tab_open 5
 7, Who I Think I Am, 0, 0, tab_open 3.3
 7, Walking Street, 0, 0, tab_open 5
-8, Geegees Gemstone, 0, 0
-8, Furneaux, 0, 0
+8, Geegees Gemstone, 0, 0, tab_open 8
+8, Furneaux, 0, 0, tab_open 7
 8, Alpine Thunder, SCR
-8, Thespian Waters, 0, 0
-8, Perola, 0, 0
-8, Crack The Shutters, 0, 0
-8, Daytona Diva, 0, 0
-8, Taroona, 0, 0
-9, Authorised Access, 0, 0
-9, Argyll Diamond, 0, 0
-9, Dolce Carolina, 0, 0
-9, Warrior Smile, 0, 0
-9, Lawrenny Boys, 0, 0
-9, Miss Strat, 0, 0
-9, Roxy Dancer, 0, 0
-9, Nandi Clan, 0, 0
-9, Fierce Spirit, 0, 0
+8, Thespian Waters, 0, 0, tab_open 41
+8, Perola, 0, 0, tab_open 11
+8, Crack The Shutters, 0, 0, tab_open 4
+8, Daytona Diva, 0, 0, tab_open 3.2
+8, Taroona, 0, 0, tab_open 2.7
+9, Authorised Access, 0, 0, tab_open 2.6
+9, Argyll Diamond, 0, 0, tab_open 15
+9, Dolce Carolina, 0, 0, tab_open 5
+9, Warrior Smile, 0, 0, tab_open 14
+9, Lawrenny Boys, 0, 0, tab_open 8
+9, Miss Strat, 0, 0, tab_open 9
+9, Roxy Dancer, 0, 0, tab_open 4.2
+9, Nandi Clan, 0, 0, tab_open 10
+9, Fierce Spirit, 0, 0, tab_open 18

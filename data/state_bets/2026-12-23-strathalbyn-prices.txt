@@ -1,95 +1,95 @@
 # Strathalbyn (SA) Wed 23 Dec, Slow, final fields; SA's own model; PAPER ONLY
-1, Testa Dura, 0, 0
-1, La Perentie, 0, 0
-1, Willebob, 0, 0
-1, Celestial Ruler, 0, 0
-1, Aussie Pride, 0, 0
-1, Mystrix, 0, 0
-1, Mostly Joy, 0, 0
-1, So Bello, 0, 0
-1, Steely Miss, 0, 0
-1, Starlite Zerprise, 0, 0
-1, Charles Bridge, 0, 0
-1, To The Rippers, 0, 0
-2, Infected, 0, 0
-2, Tiny Bay, 0, 0
-2, Elite Thunder, 0, 0
+1, Testa Dura, 0, 0, tab_open 151
+1, La Perentie, 0, 0, tab_open 19
+1, Willebob, 0, 0, tab_open 4
+1, Celestial Ruler, 0, 0, tab_open 2.9
+1, Aussie Pride, 0, 0, tab_open 151
+1, Mystrix, 0, 0, tab_open 6.5
+1, Mostly Joy, 0, 0, tab_open 4
+1, So Bello, 0, 0, tab_open 19
+1, Steely Miss, 0, 0, tab_open 11
+1, Starlite Zerprise, 0, 0, tab_open 151
+1, Charles Bridge, 0, 0, tab_open 26
+1, To The Rippers, 0, 0, tab_open 13
+2, Infected, 0, 0, tab_open 151
+2, Tiny Bay, 0, 0, tab_open 101
+2, Elite Thunder, 0, 0, tab_open 7
 2, Habondia, SCR
-2, Galileo Gold, 0, 0
-2, Snow Doubt, 0, 0
-2, Madam Moneybags, 0, 0
-2, Final Spec, 0, 0
-2, Monarchy Lad, 0, 0
-2, Celtic Bhoy, 0, 0
-2, Fear The Zou, 0, 0
-2, I Am Speed, 0, 0
-2, Fire Up Johnny, 0, 0
-2, Kejayaan, 0, 0
-3, Liselle's Luck, 0, 0
-3, Sumambistarr, 0, 0
-3, Star Decorum, 0, 0
-3, Morlaix, 0, 0
-3, Omaha Princess, 0, 0
-3, Scandalist, 0, 0
-3, Goochee Gal, 0, 0
-3, Miami Miller, 0, 0
-3, Heat Of The Night, 0, 0
-4, Roll Start, 0, 0
-4, Fiery Moon, 0, 0
-4, Blackhill Boy, 0, 0
-4, Torrita, 0, 0
-4, Our Beau, 0, 0
-4, Veloce Girl, 0, 0
-4, Big Rita June, 0, 0
-4, Flying Brant, 0, 0
-4, Goodwin Guru, 0, 0
-4, Rock Shot, 0, 0
-4, Impending Fury, 0, 0
-4, Nunya, 0, 0
-4, Think Lu Bella, 0, 0
+2, Galileo Gold, 0, 0, tab_open 9.5
+2, Snow Doubt, 0, 0, tab_open 23
+2, Madam Moneybags, 0, 0, tab_open 6
+2, Final Spec, 0, 0, tab_open 26
+2, Monarchy Lad, 0, 0, tab_open 15
+2, Celtic Bhoy, 0, 0, tab_open 10
+2, Fear The Zou, 0, 0, tab_open 26
+2, I Am Speed, 0, 0, tab_open 2.5
+2, Fire Up Johnny, 0, 0, tab_open 151
+2, Kejayaan, 0, 0, tab_open 4.8
+3, Liselle's Luck, 0, 0, tab_open 3.6
+3, Sumambistarr, 0, 0, tab_open 4.2
+3, Star Decorum, 0, 0, tab_open 34
+3, Morlaix, 0, 0, tab_open 2.3
+3, Omaha Princess, 0, 0, tab_open 126
+3, Scandalist, 0, 0, tab_open 7
+3, Goochee Gal, 0, 0, tab_open 11
+3, Miami Miller, 0, 0, tab_open 23
+3, Heat Of The Night, 0, 0, tab_open 21
+4, Roll Start, 0, 0, tab_open 61
+4, Fiery Moon, 0, 0, tab_open 151
+4, Blackhill Boy, 0, 0, tab_open 21
+4, Torrita, 0, 0, tab_open 14
+4, Our Beau, 0, 0, tab_open 31
+4, Veloce Girl, 0, 0, tab_open 8
+4, Big Rita June, 0, 0, tab_open 2.3
+4, Flying Brant, 0, 0, tab_open 6.5
+4, Goodwin Guru, 0, 0, tab_open 61
+4, Rock Shot, 0, 0, tab_open 81
+4, Impending Fury, 0, 0, tab_open 41
+4, Nunya, 0, 0, tab_open 4.6
+4, Think Lu Bella, 0, 0, tab_open 6.5
 4, Olympia Fields, SCR
 4, The Better Husband, SCR
-5, The True Believer, 0, 0
+5, The True Believer, 0, 0, tab_open 34
 5, Night Cruiser, SCR
-5, Flyin' For Us, 0, 0
-5, Lysander, 0, 0
+5, Flyin' For Us, 0, 0, tab_open 14
+5, Lysander, 0, 0, tab_open 12
 5, My Truth, SCR
-5, Arc De Puissance, 0, 0
-5, Voltage Point, 0, 0
-5, Aramoso, 0, 0
-5, Kindra Park, 0, 0
-5, Tannenburg, 0, 0
-5, Pieronimo, 0, 0
-5, Mr Ribtickler, 0, 0
-5, Ekanite, 0, 0
-5, All Shot, 0, 0
-6, Aitch D'amico, 0, 0
+5, Arc De Puissance, 0, 0, tab_open 41
+5, Voltage Point, 0, 0, tab_open 4
+5, Aramoso, 0, 0, tab_open 7
+5, Kindra Park, 0, 0, tab_open 11
+5, Tannenburg, 0, 0, tab_open 8
+5, Pieronimo, 0, 0, tab_open 7
+5, Mr Ribtickler, 0, 0, tab_open 15
+5, Ekanite, 0, 0, tab_open 13
+5, All Shot, 0, 0, tab_open 5
+6, Aitch D'amico, 0, 0, tab_open 9
 6, Archdeacon, SCR
 6, The Ice Cutter, SCR
-6, Jamrock, 0, 0
+6, Jamrock, 0, 0, tab_open 26
 6, Enciphering, SCR
 6, Born To Shine, SCR
-6, Proshow, 0, 0
-6, Unwind, 0, 0
-6, Mapleway, 0, 0
-6, Sahha Sweetie, 0, 0
-6, Saint Boom, 0, 0
-6, Sassy Sophie, 0, 0
-6, Royal Muse, 0, 0
-6, Borchard, 0, 0
-6, Prancing Fool, 0, 0
-6, Backflips, 0, 0
-7, Lastar, 0, 0
-7, Glass Bay, 0, 0
-7, Olive Baguette, 0, 0
-7, Star Bling, 0, 0
-7, Zarkana, 0, 0
-7, Smashing Action, 0, 0
-7, Garcon Renard, 0, 0
-7, Murph, 0, 0
-7, Bonavena, 0, 0
-7, Serilo, 0, 0
-7, Vaninetti, 0, 0
-7, Maldivica, 0, 0
-7, Sweet Talkin Gal, 0, 0
+6, Proshow, 0, 0, tab_open 5
+6, Unwind, 0, 0, tab_open 51
+6, Mapleway, 0, 0, tab_open 9.5
+6, Sahha Sweetie, 0, 0, tab_open 21
+6, Saint Boom, 0, 0, tab_open 12
+6, Sassy Sophie, 0, 0, tab_open 7.5
+6, Royal Muse, 0, 0, tab_open 2.5
+6, Borchard, 0, 0, tab_open 51
+6, Prancing Fool, 0, 0, tab_open 21
+6, Backflips, 0, 0, tab_open 8
+7, Lastar, 0, 0, tab_open 10
+7, Glass Bay, 0, 0, tab_open 19
+7, Olive Baguette, 0, 0, tab_open 8
+7, Star Bling, 0, 0, tab_open 81
+7, Zarkana, 0, 0, tab_open 5
+7, Smashing Action, 0, 0, tab_open 10
+7, Garcon Renard, 0, 0, tab_open 10
+7, Murph, 0, 0, tab_open 7.5
+7, Bonavena, 0, 0, tab_open 10
+7, Serilo, 0, 0, tab_open 13
+7, Vaninetti, 0, 0, tab_open 15
+7, Maldivica, 0, 0, tab_open 6.5
+7, Sweet Talkin Gal, 0, 0, tab_open 8
 7, Dancingonmyown, SCR

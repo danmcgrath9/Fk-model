@@ -632,7 +632,7 @@ was downloaded**: no other state's terms allow it the way Racing Queensland's pe
 |---|---|---|---|
 | QLD | Racing Queensland sectional CSVs | Personal, non-commercial use | Yes (already pulled) |
 | NSW | HRNSW per-meeting PDFs, hrnsw.com.au/Uploads/files/Sectional Times/ (data credited to RISE and HRA) | Website Terms and Conditions: personal, non-commercial use, and "You are not entitled to download all or any part of such files. You are only entitled to view such files on screen or print relevant information for your own personal use." | **No**, without HRNSW's written permission |
-| VIC | HRV Sectionals Hub (thetrots.com.au) | Refuses every request from GitHub's runners, robots.txt included (19 Nov); not worked around | **No** |
+| VIC | HRV Sectionals Hub (thetrots.com.au) | Refuses every request from GitHub's runners, robots.txt included (19 Nov); not worked around. Since Dec 2026 the data comes through the private data repository instead (Test 25) | **Yes, new model** |
 | WA | RWWA Harness Hub PDFs (rwwa.com.au) | The site and its terms page answered 429 Too Many Requests to the runner's first request; terms unread; not worked around | **Unknown** until the terms can be read |
 | TAS | Tasracing calculated sectionals (PJ Data PDFs) and FORMPLUS | Website terms of use: view, "download for caching purposes only", and print for personal use. **Update 22 Dec: Tasracing gave written permission for personal use only (no publishing, sharing or reselling).** Pulled by another session into the private repo danmcgrath9/harness-data: 659 meetings, 5,312 races, 54,395 runner rows, 1 Jan 2020 to 19 Dec 2026; lead time and quarters for 4,593 races from 19 Jul 2020; a daily job adds new meetings | **Yes, with permission** (not yet joined to this model) |
 | SA | None official found. harness.org.au/sa is RISE's site (no copying without approval); trotsguide.com.au did not resolve; Racing and Sports (rsn.net.au) prints only a leader's last 600m | - | **No source** |
@@ -979,3 +979,23 @@ betting five minutes late. It misses three picks in ten because it must guess th
 it knows the final drivers, and fills every order at the first price. A minimum price alone, with no range from the rest of the field, loses
 heavily: it buys the horses TAB knows are poor. **So: stay with reading TAB, and let the paper run's measured seconds from TAB's first price
 to our finding it decide.** If that is about five minutes or more on real mornings, the sheet becomes the better way.
+
+**The sheet, built in check mode (23 Dec 2026; founder: "When I say bet sheet I mean sent to betmatic", "Yes").** bw_paper.py now makes the 10%
+sheet from each race's card before TAB opens it, makes it again when the card changes, freezes it at TAB's first price, and passes it to
+betmatic_send.py's dry run. Nothing can be sent. First check, run 51172426566, today's card: 37 races, 43 orders, all 43 matched to BetMatic's
+schedule by venue, race, number and name. It was made at 8:34am, after TAB had opened, so it shows only that the plumbing works; mornings count
+from 24 Dec. Against that morning's first prices, 33 races priced: 6 orders would have fired, among them 5 of the 7 live 10% picks. What was found
+on the way: BetMatic had TAB's harness session at $0.43, so it needs money before any real order.
+
+**The sheet goes live for one day (23 Dec 2026, bw_send.py; founder, asked whether to send it for real on Thursday 24 December, how much and which
+states: "That's fine, send them at $50 a bet live").** He named no states, so it is VIC and QLD, the ones agreed on 22 Dec to go first. The workflow
+holds the date (LIVE_DAY); any other day needs his own words. This is ahead of the plan (a month or 100 paper bets): when it was switched on the new
+model had no settled bet at all, only the backtest. The live picks stay on paper beside it. Rules: one order a horse; changed cards cancel and resend;
+nothing sent once TAB prices a runner; an unfired order is cancelled 3 minutes after the open, and every waiting one when the run ends; no sending
+unless the self-test passes and 2026 re-scores to Test 25. Checked: test_bw_send.py, and a rehearsal of the whole loop on 12 made-up races against a
+pretend BetMatic that began by failing (39 sent, 1 cancelled for a changed card, 13 fired, 25 cleared at the end, no horse twice, other orders
+untouched). Not yet proven: a harness order waiting at the real BetMatic through TAB's open. On 23 Dec's card it would have been 41 orders and 5 bets.
+
+**States for 24 Dec, later the same day.** The founder: "All states have positive ROI so probably should just do all of them?" They do not: WA is
+-9.5% (110 bets) and SA -18.0% (17 bets) in Test 25, and WA's sheet is worth -12.2% in Test 27. So the live sheet is VIC, QLD, NSW and TAS, the four that
+made money; WA and SA stay on paper. TAS is the weak one: +12.6%, but worth only +1.9%.

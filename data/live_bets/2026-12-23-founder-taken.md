@@ -1,0 +1,15 @@
+# Bets the founder placed himself, 23 Dec 2026 (TAB open missed; taken at current prices that morning)
+
+| Day | Meeting | Race | Horse | Price | Stake | TAB open | Minimum | Our price | Note |
+|---|---|---|---|---|---|---|---|---|---|
+| Wed 23 | Hobart | R2 | Favourite Deputy | $5.50 | $191 | $5.00 | $3.97 | $3.28 | opening bet |
+| Wed 23 | Ipswich | R3 | Bomb Perignon | $11.00 | $67 | $11 | $10.98 | $7.46 | opening bet |
+| Wed 23 | Wangaratta | R5 | Snakeinthegrass | $9.50 | $76 | $9.00 | $7.92 | $6.02 | opening bet |
+| Wed 23 | Canterbury | R2 | Storm Seeker | $5.00 | $141 | $6.00 | $4.62 | $3.61 | opening bet |
+| Wed 23 | Hobart | R7 | Stratojack | $14.44 | $73 | $26 | $9.90 | $7.44 | opening bet |
+| Wed 23 | Ascot | R5 | Rostislav | $3.70 | $292 | $4.60 | $2.73 | $2.30 | opening bet |
+| Wed 23 | Canterbury | R7 | Five Of A Kind | $8.50 | $72 | $11 | $8.25 | $6.25 | opening bet |
+| Wed 23 | Canterbury | R7 | Pierro Lad | $10.00 | $97 | $6.00 | $7.62 | $5.80 | drifter: did not fill at the open |
+| Thu 24 | Werribee | R6 | Dealer Sing | $6.00 | $116 | $6.00 | $5.43 | $4.20 | opening bet (stake and price as listed; not confirmed by the founder) |
+| Thu 24 | Werribee | R1 | Lord Timo | $5.40 | $95 | $6.50 | $6.32 | $4.85 | opening bet, taken under the minimum |
+| Thu 24 | Werribee | R4 | Baroness Du Lac | $10.00 | $60 | $13 | $10.63 | $7.96 | opening bet, taken under the minimum |

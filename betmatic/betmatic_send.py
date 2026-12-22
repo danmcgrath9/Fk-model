@@ -116,7 +116,8 @@ def vnorm(s) -> str:
 
 # Form King's name for a venue -> the name TAB and BetMatic use (17 Dec 2026: Yarra Valley Fri 18 Dec, the first time the
 # venue was sent, skipped all 108 orders as "YARRA GLEN ... not in BetMatic's race schedule").
-VENUE_ALIASES = {"yarraglen": "yarravalley", "sandown": "sandownpark"}
+# Morphettville Parks (Sat 26 Dec 2026, the first SA sheet sent) is MORPHETTVILLE at TAB and BetMatic: all 106 orders skipped.
+VENUE_ALIASES = {"yarraglen": "yarravalley", "sandown": "sandownpark", "morphettvilleparks": "morphettville"}
 
 
 def skip_reason(prob: str) -> str:

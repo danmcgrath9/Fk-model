@@ -4,6 +4,20 @@
  "brand": false,
  "meetings": [
   {
+   "name": "Wangaratta",
+   "note": "",
+   "bets": [
+    {
+     "race": 5,
+     "time": "2:15PM",
+     "horse": "Snakeinthegrass",
+     "price": "$9",
+     "units": "1.51u",
+     "rated": "$6.02"
+    }
+   ]
+  },
+  {
    "name": "Canterbury (NSW)",
    "note": "",
    "bets": [
@@ -14,14 +28,6 @@
      "price": "$6",
      "units": "3.39u",
      "rated": "$3.61"
-    },
-    {
-     "race": 2,
-     "time": "2:55PM",
-     "horse": "Claudel",
-     "price": "$8",
-     "units": "1.73u",
-     "rated": "$5.34"
     },
     {
      "race": 5,
@@ -56,18 +62,48 @@
     {
      "race": 5,
      "time": "2:48PM",
-     "horse": "Kick On Command",
-     "price": "$31",
-     "units": "0.78u",
-     "rated": "$14"
-    },
-    {
-     "race": 5,
-     "time": "2:48PM",
      "horse": "Shedrivesabentley",
      "price": "$31",
      "units": "0.73u",
      "rated": "$14.84"
+    }
+   ]
+  },
+  {
+   "name": "Hobart (TAS)",
+   "note": "",
+   "bets": [
+    {
+     "race": 2,
+     "time": "1:20PM",
+     "horse": "Favourite Deputy",
+     "price": "$5",
+     "units": "3.17u",
+     "rated": "$3.28"
+    },
+    {
+     "race": 2,
+     "time": "1:20PM",
+     "horse": "Midway Point",
+     "price": "$21",
+     "units": "1.00u",
+     "rated": "$10.36"
+    },
+    {
+     "race": 4,
+     "time": "2:30PM",
+     "horse": "Kion's Kingdom",
+     "price": "$3.60",
+     "units": "3.33u",
+     "rated": "$2.96"
+    },
+    {
+     "race": 7,
+     "time": "4:19PM",
+     "horse": "Stratojack",
+     "price": "$26",
+     "units": "2.90u",
+     "rated": "$7.44"
     }
    ]
   },
@@ -98,50 +134,6 @@
      "price": "$4.60",
      "units": "6.05u",
      "rated": "$2.30"
-    }
-   ]
-  },
-  {
-   "name": "Wangaratta",
-   "note": "",
-   "bets": [
-    {
-     "race": 5,
-     "time": "",
-     "horse": "Snakeinthegrass",
-     "price": "$9",
-     "units": "1.51u",
-     "rated": "$6.02"
-    },
-    {
-     "race": 7,
-     "time": "",
-     "horse": "Hey Jessie",
-     "price": "$19",
-     "units": "0.63u",
-     "rated": "$13"
-    },
-    {
-     "race": 9,
-     "time": "",
-     "horse": "Queue Jumper",
-     "price": "$23",
-     "units": "0.55u",
-     "rated": "$14.74"
-    }
-   ]
-  },
-  {
-   "name": "Sandown",
-   "note": "",
-   "bets": [
-    {
-     "race": 3,
-     "time": "",
-     "horse": "Monumentum",
-     "price": "$11",
-     "units": "0.69u",
-     "rated": "$6.69"
     }
    ]
   }

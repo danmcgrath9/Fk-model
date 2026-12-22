@@ -7,20 +7,20 @@
 2|3|Dempsey|False|False
 2|5|Remillik|False|False
 2|2|Burst Of Light|False|False
-2|1|Big Fin|False|False
+2|1|Big Fin|False|True
 2|8|Altadena|False|False
 2|4|Forceofone|False|False
 2|6|Cybersecurity|False|False
 2|11|Kirkabetta|False|False
-2|12|Savorthemoment|False|False
+2|12|Savorthemoment|False|True
 2|10|Jenni The Big|False|False
-2|15|Vale Of Tralee|False|False
-2|7|Havingaverygoodday|False|False
+2|15|Vale Of Tralee|False|True
+2|7|Havingaverygoodday|False|True
 2|13|Seed Capital|False|False
 2|9|Empire Belle|False|False
 2|14|Skyblock|False|False
-3|1|Action Point|False|False
-3|10|Monumentum|False|False
+3|1|Action Point|False|True
+3|10|Monumentum|False|True
 3|4|Percipient|False|False
 3|9|Just Jean|False|False
 3|2|Artistic Power|False|False
@@ -40,18 +40,18 @@
 4|4|Eton Affair|False|False
 4|8|Redders|False|False
 4|1|Barbarino|False|False
-4|6|Saludar|False|False
+4|6|Saludar|False|True
 5|4|My Brothers Keeper|False|False
-5|2|Expeetee|False|False
+5|2|Expeetee|False|True
 5|7|Amizetta|False|False
 5|3|Just Call Me Jonny|False|False
 5|1|El James|False|False
-5|18|Chaussette|True|False
+5|18|Chaussette|True|True
 5|14|Winston|False|False
 5|16|Scottish Pearl|False|False
 5|17|Riozino|True|False
 5|12|Certainly Quiet|False|False
-5|9|Sarapo|False|False
+5|9|Sarapo|False|True
 5|5|Lightening Mann|False|False
 5|8|Pressurised|False|False
 5|10|The Flying Popov|False|False
@@ -61,43 +61,43 @@
 5|15|She's Got The Cash|False|False
 6|13|Blondeau|False|False
 6|3|Aristonous|False|False
-6|11|Ashau Valley|False|False
+6|11|Ashau Valley|False|True
 6|14|Clarapatra|False|False
 6|6|Waco Kid|False|False
 6|10|Move The Torana|False|False
 6|4|Orovero|False|False
 6|5|Shadeelaa|False|False
 6|2|Hot Too Go|False|False
-6|1|Happiness|False|False
+6|1|Happiness|False|True
 6|12|The Mean Fiddler|False|False
-6|7|Cool Savanna|False|False
+6|7|Cool Savanna|False|True
 6|15|King Maywin|False|False
-6|9|Imponderable|False|False
+6|9|Imponderable|False|True
 6|8|Overcast|False|False
 7|5|Jackie's Maid|False|False
 7|1|Divine Thoughts|False|False
 7|9|Brutal World|False|False
 7|3|Arctic Ambition|False|False
-7|4|Art's Alive|False|False
+7|4|Art's Alive|False|True
 7|2|Hot Chips|False|False
-7|10|Done Leavy|False|False
+7|10|Done Leavy|False|True
 7|11|Atlantic Dancer|False|False
-7|8|Biologics|False|False
+7|8|Biologics|False|True
 7|7|Race For Rule|False|False
 7|12|Jundah|False|False
 7|6|Pravaha|False|False
-7|13|Alzaro|False|False
-7|14|Amber Queen|False|False
+7|13|Alzaro|False|True
+7|14|Amber Queen|False|True
 8|5|Scalextrics|False|False
-8|15|Lots Of Time|False|False
+8|15|Lots Of Time|False|True
 8|12|Efferato|False|False
 8|9|Four Candles|False|False
-8|6|Vivacissimo|False|False
+8|6|Vivacissimo|False|True
 8|10|She's Impeccable|False|False
-8|14|Squid Pro Quo|False|False
-8|13|Flowerdale|False|False
+8|14|Squid Pro Quo|False|True
+8|13|Flowerdale|False|True
 8|1|Zourain|False|False
-8|2|Galant Knight|False|False
+8|2|Galant Knight|False|True
 8|8|Berlemont|False|False
 8|3|Princing|False|False
 8|11|Discover Lupino|False|False

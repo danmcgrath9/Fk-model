@@ -1,0 +1,57 @@
+"""bw_send.py against a pretend BetMatic: python research/harness/test_bw_send.py"""
+import csv, sys, os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import bw_send as L
+
+DB, T, REFUSE, STUCK, MODE = [], [0.0], set(), set(), {"rc": 0, "deaf": False}
+class BM:
+    def get(self, p, **k):
+        if p == "/notification/": return {"results": [n for n in DB if n["label"] == k["label"]]}
+        if p == "/notification/scheduled/": return [n for n in DB if not n["is_canceled"] and not n["is_triggered"]]
+        i = p.split("/")[3]; n = next(n for n in DB if n["id"] == i)
+        return {"bets": [{"amount": "50", "current_odds": 3.0, "submit_result": "Success", "status": ""}] if n["is_triggered"] else []}
+    def post(self, p, body=None):
+        n = next(n for n in DB if n["id"] == p.split("/")[2])
+        if n["is_triggered"] or n["id"] in STUCK: return 400, ""
+        n["is_canceled"] = True; return 200, "OK"
+def send(fn, unit, session):
+    assert unit == 50 and session == "638379"
+    if MODE["rc"]: return 1, "session is not running"
+    out = []
+    for r in csv.DictReader(open(fn)):
+        l = L.S.label(r, 1, "", "Harness")
+        if r["horse"] in REFUSE: out.append([l, "", "SKIPPED: not in schedule"]); continue
+        if any(n["label"] == l and not n["is_canceled"] for n in DB): continue          # betmatic_send's own rule
+        DB.append({"id": str(len(DB) + 1), "label": l, "is_canceled": False, "is_triggered": False, "lo": r["min_odds"]}); out.append([l, DB[-1]["id"], ""])
+    if MODE["deaf"]: raise L.subprocess.TimeoutExpired("x", 1)
+    with open(fn.replace(".csv", "-ledger.csv"), "w", newline="") as fh:
+        w = csv.writer(fh); w.writerow(["label", "notification_ids", "message"]); w.writerows(out)
+    return 0, "ok"
+new = lambda: L.Sender("2026-12-24", 50, "638379", ["VIC", "QLD"], BM, send, lambda: T[0])
+R = lambda track, race, st, *o: {"track": track, "state": st, "race": race, "orders": [list(x) for x in o]}
+live = lambda: sorted((n["label"].split("2026-12-24-")[1], n["lo"]) for n in DB if not n["is_canceled"])
+def one_each(): l = [x[0] for x in live()]; assert len(l) == len(set(l)), l
+
+s = new(); O = {"a": R("MELTON", 1, "VIC", (1, "A", 2.0, 30.5), (4, "D", 5.0, 30.5)), "b": R("ALBION PARK", 2, "QLD", (3, "C", 3.0, 30.5)), "c": R("PENRITH", 1, "NSW", (2, "N", 2.0, 30.5))}
+assert s.sync(O) == {"cancelled": 0, "sent": 3, "refused": 0, "waiting": 3} and len(live()) == 3 and not any("penrith" in x[0] for x in live()); assert s.sync(O) is None
+# the card changes: D scratched, A's range moves, E comes in
+O["a"]["orders"] = [[1, "A", 2.2, 30.5], [5, "E", 8.0, 30.5]]; r = s.sync(O); assert (r["cancelled"], r["sent"]) == (2, 2), r; one_each()
+assert live() == [("albionpark-r2-n3-s1", "3.00"), ("melton-r1-n1-s1", "2.20"), ("melton-r1-n5-s1", "8.00")], live()
+# an order that will not cancel (already firing) stays, once, and that horse is not sent again
+STUCK.add(s.on[("b", 3)]["id"]); O["b"]["orders"] = [[3, "C", 4.0, 30.5]]; r = s.sync(O); assert r["sent"] == 0; T[0] += 999; s.sync(O); assert ("albionpark-r2-n3-s1", "3.00") in live(); one_each(); STUCK.clear()
+# refused by BetMatic: tried again only after 4 minutes, then goes
+REFUSE.add("G"); O["d"] = R("MELTON", 3, "VIC", (7, "G", 2.5, 30.5)); assert s.sync(O)["refused"] == 1; assert s.sync(O) is None; REFUSE.clear(); T[0] += 241; assert s.sync(O)["sent"] == 1
+# sent, but we never heard back: found by its label, not sent twice
+MODE["deaf"] = True; O["e"] = R("MELTON", 4, "VIC", (2, "H", 2.5, 30.5)); assert s.sync(O)["sent"] == 1; MODE["deaf"] = False; T[0] += 999; assert s.sync(O) is None; one_each()
+# a race opens: no more changes to it; fired ones are recorded, an unfired one is cancelled after 3 minutes
+O["a"]["open_by"] = "08:00:00"; O["a"]["orders"] = [[1, "A", 9.0, 30.5]]; assert s.sync(O) is None
+next(n for n in DB if n["id"] == s.on[("a", 1)]["id"])["is_triggered"] = True; assert s.after_open(O) == 0; T[0] += 181; assert s.after_open(O) == 2
+assert s.on[("a", 1)]["end"] == "fired" and s.on[("a", 1)]["bets"][0]["amount"] == "50" and s.on[("a", 5)]["end"].endswith("cancelled") and s.after_open(O) == 0; print(s.counts())
+# a restart: everything waiting is cancelled, the fired bet stands and its horse is never sent again even if the race looks unopened
+z = new(); z.clear("restart"); assert [x[0] for x in live()] == ["melton-r1-n1-s1"], live(); O["a"].pop("open_by"); z.sync(O); one_each(); assert len(live()) == 4, live()
+assert ("melton-r1-n1-s1", "2.20") in live()
+# BetMatic not running: nothing sent, said plainly, tried again later
+z.clear("end"); MODE["rc"] = 1; y = new(); r = y.sync(O); assert r["sent"] in (0, 1) and y.problem == "session is not running"; MODE["rc"] = 0; T[0] += 241; assert y.sync(O)["sent"] >= 3 and not y.problem; one_each()
+# far too many orders: a fault, nothing sent
+n = len(DB); y = new(); assert y.sync({i: R("MELTON", i, "VIC", *[(j, f"X{i}{j}", 2.0, 30.5) for j in range(1, 6)]) for i in range(20, 31)}) is None and len(DB) == n and "nothing sent" in y.problem
+print("all passed")
