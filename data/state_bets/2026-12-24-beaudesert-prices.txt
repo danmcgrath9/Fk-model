@@ -1,95 +1,95 @@
 # Beaudesert (QLD) Thu 24 Dec, Dead, final fields; QLD's own model; PAPER ONLY
-1, Termite, 0, 0
-1, Decarbonise, 0, 0
-1, Shape Of Water, 0, 0
-1, Vermilion Kirin, 0, 0
-1, Think I'm Irish, 0, 0
-1, Don Stefano, 0, 0
-1, Triple Time, 0, 0
-1, Taradale, 0, 0
-1, Coccinella, 0, 0
-2, Pollengetsyadizzy, 0, 0
-2, Mr Paragon, 0, 0
-2, Puharich, 0, 0
-2, Sine Dubio, 0, 0
-2, China Lee Rose, 0, 0
-2, Lemons Latest, 0, 0
-2, Mighty Successful, 0, 0
-2, My House, 0, 0
-2, Sunshine Award, 0, 0
-2, Monarchal, 0, 0
+1, Termite, 0, 0, tab_open 51
+1, Decarbonise, 0, 0, tab_open 6
+1, Shape Of Water, 0, 0, tab_open 26
+1, Vermilion Kirin, 0, 0, tab_open 3.6
+1, Think I'm Irish, 0, 0, tab_open 11
+1, Don Stefano, 0, 0, tab_open 6
+1, Triple Time, 0, 0, tab_open 16
+1, Taradale, 0, 0, tab_open 4.6
+1, Coccinella, 0, 0, tab_open 3.6
+2, Pollengetsyadizzy, 0, 0, tab_open 51
+2, Mr Paragon, 0, 0, tab_open 3.5
+2, Puharich, 0, 0, tab_open 3.5
+2, Sine Dubio, 0, 0, tab_open 6
+2, China Lee Rose, 0, 0, tab_open 101
+2, Lemons Latest, 0, 0, tab_open 15
+2, Mighty Successful, 0, 0, tab_open 6
+2, My House, 0, 0, tab_open 15
+2, Sunshine Award, 0, 0, tab_open 8
+2, Monarchal, 0, 0, tab_open 8
 3, Flying Akeed, SCR
-3, Mr Montessu, 0, 0
-3, Poroto, 0, 0
+3, Mr Montessu, 0, 0, tab_open 6
+3, Poroto, 0, 0, tab_open 2.8
 3, Too Her Core, SCR
 3, Brash Magic, SCR
 3, Fat Barry, SCR
-3, Hi Korat, 0, 0
-3, Ryjatah, 0, 0
-3, Ivancho, 0, 0
-3, Bad And Boujee, 0, 0
-3, Makeaclaim, 0, 0
-3, Carat King, 0, 0
-3, She's Our Vega, 0, 0
-3, Run For The Girls, 0, 0
-3, Scandal, 0, 0
+3, Hi Korat, 0, 0, tab_open 101
+3, Ryjatah, 0, 0, tab_open 51
+3, Ivancho, 0, 0, tab_open 101
+3, Bad And Boujee, 0, 0, tab_open 26
+3, Makeaclaim, 0, 0, tab_open 11
+3, Carat King, 0, 0, tab_open 51
+3, She's Our Vega, 0, 0, tab_open 3.5
+3, Run For The Girls, 0, 0, tab_open 11
+3, Scandal, 0, 0, tab_open 15
 3, Captain Blood, SCR
-4, Husson's Revenge, 0, 0
-4, Love Rat, 0, 0
-4, Bee Two, 0, 0
-4, Torvecchio, 0, 0
-4, Mishani Devine, 0, 0
-4, Shame On Sue, 0, 0
-4, Zouslayer, 0, 0
-4, All Too Foxy, 0, 0
-4, Hannabana, 0, 0
-4, Mishani Senorita, 0, 0
-4, Exostova, 0, 0
-5, Cracker Essgee, 0, 0
-5, Speed Map, 0, 0
-5, Cool Panels, 0, 0
-5, Scopics, 0, 0
-5, Fighting Idol, 0, 0
-5, Roigard, 0, 0
-5, Debello, 0, 0
-5, Kiroro Peak, 0, 0
-5, Vacillation, 0, 0
-5, Kickuphigh, 0, 0
-5, Next Jen, 0, 0
-5, Ed I Am, 0, 0
-5, Raising Suspicion, 0, 0
-5, Nozomu, 0, 0
+4, Husson's Revenge, 0, 0, tab_open 26
+4, Love Rat, 0, 0, tab_open 15
+4, Bee Two, 0, 0, tab_open 8
+4, Torvecchio, 0, 0, tab_open 51
+4, Mishani Devine, 0, 0, tab_open 4.4
+4, Shame On Sue, 0, 0, tab_open 3.5
+4, Zouslayer, 0, 0, tab_open 11
+4, All Too Foxy, 0, 0, tab_open 8
+4, Hannabana, 0, 0, tab_open 51
+4, Mishani Senorita, 0, 0, tab_open 3.5
+4, Exostova, 0, 0, tab_open 26
+5, Cracker Essgee, 0, 0, tab_open 16
+5, Speed Map, 0, 0, tab_open 4.6
+5, Cool Panels, 0, 0, tab_open 16
+5, Scopics, 0, 0, tab_open 51
+5, Fighting Idol, 0, 0, tab_open 51
+5, Roigard, 0, 0, tab_open 101
+5, Debello, 0, 0, tab_open 3.6
+5, Kiroro Peak, 0, 0, tab_open 51
+5, Vacillation, 0, 0, tab_open 6
+5, Kickuphigh, 0, 0, tab_open 16
+5, Next Jen, 0, 0, tab_open 8
+5, Ed I Am, 0, 0, tab_open 8
+5, Raising Suspicion, 0, 0, tab_open 8
+5, Nozomu, 0, 0, tab_open 26
 6, Glenray's Mate, SCR
-6, Cracker Essgee, 0, 0
-6, That's All Good, 0, 0
-6, Majestic Angel, 0, 0
-6, Jidayubori, 0, 0
-6, Happy Wins, 0, 0
+6, Cracker Essgee, 0, 0, tab_open 11
+6, That's All Good, 0, 0, tab_open 26
+6, Majestic Angel, 0, 0, tab_open 51
+6, Jidayubori, 0, 0, tab_open 15
+6, Happy Wins, 0, 0, tab_open 15
 6, Mondello, SCR
-6, The Messiah, 0, 0
-6, Busker, 0, 0
-6, Xtra La Vita, 0, 0
-6, Express Star, 0, 0
+6, The Messiah, 0, 0, tab_open 11
+6, Busker, 0, 0, tab_open 8
+6, Xtra La Vita, 0, 0, tab_open 11
+6, Express Star, 0, 0, tab_open 15
 6, Oakfield Montana, SCR
-6, Britannia Rose, 0, 0
-6, Prince Phoenix, 0, 0
-6, Bowling Harry, 0, 0
-6, Escape Beach, 0, 0
-6, Rainbow Charlie, 0, 0
-7, Baltray, 0, 0
+6, Britannia Rose, 0, 0, tab_open 26
+6, Prince Phoenix, 0, 0, tab_open 4.4
+6, Bowling Harry, 0, 0, tab_open 6
+6, Escape Beach, 0, 0, tab_open 6
+6, Rainbow Charlie, 0, 0, tab_open 11
+7, Baltray, 0, 0, tab_open 15
 7, Midnight Dream, SCR
-7, Vos Savant, 0, 0
-7, Surreal Ascot, 0, 0
-7, Hollywood Epic, 0, 0
-7, Red Feather Boa, 0, 0
+7, Vos Savant, 0, 0, tab_open 26
+7, Surreal Ascot, 0, 0, tab_open 8
+7, Hollywood Epic, 0, 0, tab_open 11
+7, Red Feather Boa, 0, 0, tab_open 15
 7, Innervisions, SCR
-7, Thunderous, 0, 0
-7, Keiko Say, 0, 0
+7, Thunderous, 0, 0, tab_open 11
+7, Keiko Say, 0, 0, tab_open 6
 7, Steel Knight, SCR
 7, Pretty Dubious, SCR
-7, Gozo, 0, 0
-7, Decadad, 0, 0
+7, Gozo, 0, 0, tab_open 15
+7, Decadad, 0, 0, tab_open 11
 7, Bent Bridge, SCR
-7, Hot Cocoa, 0, 0
-7, Ever So Ready, 0, 0
-7, Warrego River, 0, 0
+7, Hot Cocoa, 0, 0, tab_open 3.5
+7, Ever So Ready, 0, 0, tab_open 8
+7, Warrego River, 0, 0, tab_open 8
