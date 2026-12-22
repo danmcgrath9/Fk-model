@@ -30,9 +30,9 @@ MOVES = (("shortened 10%+", 0, .9), ("shortened under 10%", .9, .9999), ("held",
 CAPS = (1.0001, 1.10, 1.25, 1.50, 2.0, 999)
 
 
-def main(bf_dir, bw_dir, label):
-    t0 = time.time(); clock = lambda: f"[{(time.time() - t0) / 60:.1f} min]"
-    print(f"# {label}: Test 26, picks that drift\n")
+def trained(bf_dir, bw_dir, label, clock):
+    """Test 25's model: {period: (runners with TAB's later prices and scratchings, our price with TAB first)}, 2026's middle day, stage-2 weights.
+    p_model on each frame is our price with no price of today's in it."""
     d, ok, new, mkt, tim = build(bw_dir, label, clock); d = add_bsp(d, load_bf(bf_dir)); X = FEATS + SECT_ALL + new + mkt + tim + CATS; u = d.loc[ok]
     lates = bw_scr.read(bw_dir, TRAIN_END[:7]).merge(delays(bw_dir, TRAIN_END[:7])[["race", "number"] + [f"d{m}" for m in DELAY]], on=["race", "number"], how="left")
     tr, va, te = u[u.date < TRAIN_END], u[(u.date >= TRAIN_END) & (u.date < VALID_END)], u[u.date >= TEST_START]; full = u[u.date < VALID_END]
@@ -44,7 +44,13 @@ def main(bf_dir, bw_dir, label):
         pl = pl + by_race(full, X, int(m.best_iteration * 1.1), None, s, "target").predict(te[X]) / SEEDS
     v = va.assign(p_model=sm(pv, va)); sv, w = stage2(v, v, True); st, _ = stage2(v, te.assign(p_model=sm(pl, te)), True)
     print(f"<!-- rounds {rounds}, weights {w} {clock()} -->", flush=True)
-    P = {"Jul to Dec 2025": (ready(va), sv), "2026": (ready(te), st)}; cut = np.sort(te.date.unique())[te.date.nunique() // 2]
+    P = {"Jul to Dec 2025": (ready(v), sv), "2026": (ready(te.assign(p_model=sm(pl, te))), st)}
+    return P, np.sort(te.date.unique())[te.date.nunique() // 2], w
+
+
+def main(bf_dir, bw_dir, label):
+    t0 = time.time(); clock = lambda: f"[{(time.time() - t0) / 60:.1f} min]"
+    print(f"# {label}: Test 26, picks that drift\n"); P, cut, _ = trained(bf_dir, bw_dir, label, clock)
     for e in (.10, .05):
         for when, (x, p) in P.items():
             b = T.bets(x, p, e); c = cut if when == "2026" else None
