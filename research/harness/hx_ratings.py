@@ -19,15 +19,16 @@ OUT = ["rt_score", "rt_horse", "rt_driver", "rt_trainer", "rt_draw", "rt_runs"]
 TUNED = dict(kh=.1375, kh2=.08, tau=3.6, kd=.035, kt=.054, kb=.005, kz=.0018, gap=2.7)      # chosen on Jan to Jun 2025 (Test 21)
 
 
-def add_inputs(d, o):
+def add_inputs(d, o, pre="rt"):
     """The ratings (from ratings()) as inputs for the form model, on rows in the same order. Returns the new column names."""
-    for i, c in enumerate(OUT):
+    new = [pre + c[2:] for c in OUT]
+    for i, c in enumerate(new):
         d[c] = o[:, i]
-    g = d.groupby("race"); new = list(OUT)
-    for c in ("rt_score", "rt_horse", "rt_driver"):
+    g = d.groupby("race")
+    for c in (f"{pre}_score", f"{pre}_horse", f"{pre}_driver"):
         d[f"{c}_vs"] = d[c] - g[c].transform("mean"); d[f"{c}_rank"] = g[c].rank(ascending=False, method="min"); new += [f"{c}_vs", f"{c}_rank"]
-    d["rt_field"] = g.rt_horse.transform("mean"); d["rt_top_gap"] = d.rt_score - g.rt_score.transform("max")
-    return new + ["rt_field", "rt_top_gap"]
+    d[f"{pre}_field"] = g[f"{pre}_horse"].transform("mean"); d[f"{pre}_top_gap"] = d[f"{pre}_score"] - g[f"{pre}_score"].transform("max")
+    return new + [f"{pre}_field", f"{pre}_top_gap"]
 
 
 def codes(s):
@@ -50,7 +51,19 @@ def prepare(df, margins=None):
                 b=codes(d.draw_key), hc=hc, pos=d.bw_pos.to_numpy(float), res=d.res.to_numpy(bool)[cut], mg=mg, n=len(d))
 
 
-def ratings(P, **kw):
+MARKET = dict(kh=1.0, kh2=.8, tau=2.0, kd=.05, kt=.05, kb=.01, kz=.002, gap=1.0)
+
+
+def last_chance(df):
+    """Each runner's chance at TAB's LAST price, whole field only. Only ever used after the race, to update a rating."""
+    inv = (1 / df.tab_last).where(df.tab_last > 1); g = inv.groupby(df.race)
+    return (inv / g.transform("sum")).where(inv.notna().groupby(df.race).transform("all"))
+
+
+def ratings(P, market=None, **kw):
+    """market: chances (last_chance) in df order. Then a race teaches by how TAB finally rated the runners against each other
+    instead of by how they finished: the same rival-by-rival rating, of far less noisy evidence. Races without it teach nothing."""
+    pm = None if market is None else np.asarray(market, float)[P["row"]]
     p = {**BASE, **kw}; n = P["n"]; size = lambda k: P[k].max() + 2          # the last slot is "missing" (code -1), kept at 0
     H, N, D, T, B = np.zeros(size("h")), np.zeros(size("h")), np.zeros(size("d")), np.zeros(size("t")), np.zeros(size("b"))
     z = 0.0; out = np.zeros((n, 6)); wait = []; last = None
@@ -60,7 +73,12 @@ def ratings(P, **kw):
         for i, j in wait:
             s = out[i:j, 0]; k = j - i
             po = P["pos"][i:j]; po = np.where(np.isfinite(po), po, 99.0); m = P["mg"][i:j]
-            if np.isfinite(m).all():
+            if pm is not None:
+                q = pm[i:j]
+                if not np.isfinite(q).all():
+                    continue
+                act = q[:, None] / (q[:, None] + q[None, :])
+            elif np.isfinite(m).all():
                 m = np.clip(m, 0, 60); act = 1 / (1 + np.exp(np.clip((m[:, None] - m[None, :]) / p["gap"], -30, 30)))
                 act = .5 * act + .5 * np.where(po[:, None] < po[None, :], 1.0, np.where(po[:, None] > po[None, :], 0.0, .5))
             else:
