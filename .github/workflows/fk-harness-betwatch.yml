@@ -133,7 +133,7 @@ jobs:
         if: github.event.inputs.mode == 'model'
         run: |
           set -o pipefail
-          SECT_SOURCES="${{ github.event.inputs.sect }}" TAS_DIR=tas-data \
+          SECT_SOURCES="${{ github.event.inputs.sect }}" TAS_DIR=tas-data MODELS=A,C,E \
             python "${{ github.event.inputs.script }}" bf "betwatch-cache/$TYPE" "Australian harness" | tee -a "$GITHUB_STEP_SUMMARY"
 
       - name: Racing Queensland's new sectional files (live; counts only)

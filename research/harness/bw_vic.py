@@ -7,6 +7,8 @@
   B  Queensland + Tasmania, sectionals follow the horse everywhere, in training and in pricing alike (attach_asof)
   C  Queensland + Tasmania + Victoria, A's way
   D  Queensland + Tasmania + Victoria, B's way
+  E  C, with stage 2 fitted separately for Victoria (added after C cost Queensland 0.003: the shared weights moved)
+MODELS=A,C,E runs only those (A is always the reference).
 Stage 2 is fitted separately on races with and without sectional cover, on Jul to Dec 2025. The choice between them is made on
 THAT half-year's log loss; 2026 is the check. Bets: 10% edge, TAB's first price, real books only (first book 100% or
 more; Test 12). Prices as the live code: the trees alone. Counts and scores only.
@@ -32,11 +34,13 @@ def usable(df):
     return p[(g.won.transform("sum") == 1) & (p.field >= 4) & g.p_tab_open.transform(lambda s: s.notna().all()) & (p.date >= "2023-01-01")]
 
 
-def stage2(va, te):
-    out = pd.Series(np.nan, te.index); w = {}
-    for k in (True, False):
-        v = va[va["covered"] == k]; w[k] = stage2_fit(v if v.race.nunique() >= 200 else va)
-        i = te["covered"] == k
+def stage2(va, te, by_state=False):
+    """by_state (model E): Victoria's covered races weigh form against TAB on their own, apart from Queensland's and Tasmania's."""
+    grp = lambda d: np.where(~d["covered"].astype(bool), "none", np.where(by_state & d.state.astype(str).eq("VIC"), "VIC", "covered"))
+    gv, gt = grp(va), grp(te); out = pd.Series(np.nan, te.index); w = {}
+    for k in sorted(set(gv) | set(gt)):
+        v = va[gv == k]; w[k] = stage2_fit(v if v.race.nunique() >= 200 else va)
+        i = pd.Series(gt == k, te.index)
         if i.any():
             out[i] = np.asarray(apply2(te[i], *w[k]))
     return out, w
@@ -75,23 +79,26 @@ def main(_bf, bw_dir, label):
     print("unmatched by track: " + ", ".join(f"{t} {n:,}" for t, n in lost.items()) + "\n")
 
     res, scores = {}, []
-    sets = {"A": (r2, False), "B": (r2, True), "C": (r3, False), "D": (r3, True)}
+    want = os.environ.get("MODELS", "A,A*,B,C,D,E").split(",")
+    sets = {k: v for k, v in {"A": (r2, False), "B": (r2, True), "C": (r3, False), "D": (r3, True)}.items() if k in want or k == "A"}
     for n, (runs, asof) in sets.items():
         d = built(runs, asof)
         tr, va = d[d.date < TRAIN_END], d[(d.date >= TRAIN_END) & (d.date < VALID_END)]
         te = d[d.date >= TEST_START]
-        if n == "A":
+        if n == "A" and "A*" in want:
             star = built(r2, True)
         v_, t_, m, _ = fit(tr, va, te, F, CATS)
         # stage 2 is fitted on the blend, today is priced on the trees (as the live code)
         t_["p_model"] = t_.p_tree
         t_["p"], w = stage2(v_, t_)
         vv = v_.assign(p_model=v_.p_tree); vv["p"], _ = stage2(v_, vv)
-        print(f"{n}: covered races train {tr[tr['covered']].race.nunique():,}, 2026 {te[te['covered']].race.nunique():,}; stage 2 {w[True][0]:.2f}/{w[True][1]:.2f} covered, "
-              f"{w[False][0]:.2f}/{w[False][1]:.2f} not; validation log loss {winner_ll(vv.p, vv.won, vv.race):.4f}")
+        print(f"{n}: covered races train {tr[tr['covered']].race.nunique():,}, 2026 {te[te['covered']].race.nunique():,}; stage 2 " + ", ".join(f"{g} {x[0]:.2f}/{x[1]:.2f}" for g, x in w.items()) + f"; validation log loss {winner_ll(vv.p, vv.won, vv.race):.4f}")
         assert not res or ((t_.race.to_numpy() == res["A"].race.to_numpy()).all() and (t_.number.to_numpy() == res["A"].number.to_numpy()).all())
         res[n] = t_
-        if n == "A":
+        if n == "C" and "E" in want:
+            e = t_.copy(); e["p"], w = stage2(v_, e, True); vv["p"], _ = stage2(v_, vv, True); res["E"] = e
+            print("E: stage 2 " + ", ".join(f"{g} {x[0]:.2f}/{x[1]:.2f}" for g, x in w.items()) + f"; validation log loss {winner_ll(vv.p, vv.won, vv.race):.4f}")
+        if n == "A" and "A*" in want:
             s_ = star[star.date >= TEST_START].copy()
             assert s_.index.equals(t_.index) and (s_.race == t_.race).all() and (s_.number == t_.number).all()
             s_["covered"] = t_["covered"]
@@ -101,7 +108,7 @@ def main(_bf, bw_dir, label):
             s_["p"], _ = stage2(v_, s_); res["A*"] = s_
         imp = pd.Series(m.booster_.feature_importance("gain"), index=F + CATS)
         print(f"   sectional inputs' share of the trees' gain {imp[[i for i in imp.index if i.startswith('sec_')]].sum() / imp.sum():.1%}")
-    names = ["A", "A*", "B", "C", "D"]
+    names = [k for k in ("A", "A*", "B", "C", "D", "E") if k in res]
     ref = res["A"]; cut = np.sort(ref.date.unique())[ref.date.nunique() // 2]
     print("\n## 2026 log loss, stage 2 (lower is better)\n\n| races | TAB first | " + " | ".join(names) + " |\n|---|---|" + "---|" * len(names))
     rows = [("all", ref.race.notna()), ("- first half", ref.date < cut), ("- second half", ref.date >= cut)] + [(s, ref.state.astype(str) == s) for s in STATES]
