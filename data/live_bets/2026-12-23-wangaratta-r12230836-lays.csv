@@ -1,0 +1,91 @@
+race,horse,ours,lay_if_bsp_at_least,lay_if_bsp_at_most,price_now,note,band
+1,Tiffany,3.50,8.00,12,2.70,,8-12
+1,Tiffany,3.50,15.00,40,2.70,,15-40
+1,Kermie,4.97,8.00,12,6.50,,8-12
+1,Kermie,4.97,15.00,40,6.50,,15-40
+1,Nic The Treasure,8.72,15.00,40,13.00,,15-40
+1,Press Jonkit,9.16,15.00,40,6.00,,15-40
+1,Brookelinda,9.55,15.00,40,5.00,,15-40
+1,My Lumenessa,11.76,17.64,40,7.50,,15-40
+1,Brazen Bold,25.38,38.07,40,15.00,,15-40
+2,Locard,3.22,8.00,12,2.80,,8-12
+2,Locard,3.22,15.00,40,2.80,,15-40
+2,Cultural Interest,6.66,10.65,12,4.80,,8-12
+2,Cultural Interest,6.66,15.00,40,4.80,,15-40
+2,Admire France,9.17,15.00,40,4.60,first starter: excluded,15-40
+2,Fastuous,9.99,15.00,40,9.00,first starter: excluded,15-40
+2,Murky Morals,13.11,19.66,40,16.00,first starter: excluded,15-40
+2,Skilled Spider,16.14,24.21,40,19.00,first starter: excluded,15-40
+2,Queens Of Vino,17.23,25.84,40,18.00,,15-40
+2,Tallingas Rocky,21.72,32.58,40,41.00,first starter: excluded,15-40
+2,Cavallo Corsa,23.39,35.09,40,13.00,,15-40
+2,Chasing Atlantis,24.28,36.42,40,26.00,,15-40
+3,Lady Of Power,2.04,8.00,12,2.15,,8-12
+3,Lady Of Power,2.04,15.00,40,2.15,,15-40
+3,Wandjina Prince,5.86,9.38,12,7.50,first starter: excluded,8-12
+3,Wandjina Prince,5.86,15.00,40,7.50,first starter: excluded,15-40
+3,Prestige Erick,11.72,17.58,40,9.00,,15-40
+3,Sihaya,11.76,17.64,40,10.00,,15-40
+3,Waitaha Star,16.84,25.26,40,9.00,,15-40
+3,Sharp Remark,25.71,38.57,40,11.00,,15-40
+4,Deal Done Fast,1.57,8.00,12,1.26,,8-12
+4,Deal Done Fast,1.57,15.00,40,1.26,,15-40
+4,Fiorente Charm,10.87,16.30,40,7.00,,15-40
+4,She's Astunnerarch,13.71,20.56,40,17.00,,15-40
+4,The Underquoter,15.58,23.37,40,18.00,,15-40
+4,Reel Raider,16.54,24.81,40,21.00,,15-40
+5,Set Me Free,4.77,8.00,12,3.40,,8-12
+5,Set Me Free,4.77,15.00,40,3.40,,15-40
+5,Snakeinthegrass,6.54,10.46,12,9.00,,8-12
+5,Snakeinthegrass,6.54,15.00,40,9.00,,15-40
+5,Julep,8.42,15.00,40,12.00,,15-40
+5,Vizie,9.44,15.00,40,5.00,,15-40
+5,Salina Special,9.44,15.00,40,15.00,,15-40
+5,Flash Of Dallas,15.19,22.78,40,7.00,,15-40
+5,Without Fail,15.27,22.90,40,16.00,,15-40
+5,Star Blazer,20.36,30.54,40,17.00,,15-40
+5,Late Harvest,20.68,31.02,40,13.00,,15-40
+6,Perfect Night,3.18,8.00,12,4.00,,8-12
+6,Perfect Night,3.18,15.00,40,4.00,,15-40
+6,Vaderlee,5.05,8.08,12,5.00,,8-12
+6,Vaderlee,5.05,15.00,40,5.00,,15-40
+6,Gold Bijoux,5.57,8.91,12,3.50,,8-12
+6,Gold Bijoux,5.57,15.00,40,3.50,,15-40
+6,Three Musketeers,8.06,15.00,40,9.50,,15-40
+6,Mr Crafty,18.99,28.49,40,18.00,,15-40
+6,King's Taj,25.56,38.34,40,19.00,,15-40
+7,Blaze Away,5.25,8.40,12,4.40,,8-12
+7,Blaze Away,5.25,15.00,40,4.40,,15-40
+7,Super Scholar,6.77,10.83,12,9.00,,8-12
+7,Super Scholar,6.77,15.00,40,9.00,,15-40
+7,Share The Music,6.91,11.05,12,4.00,,8-12
+7,Share The Music,6.91,15.00,40,4.00,,15-40
+7,More Highs On Me,8.43,15.00,40,17.00,,15-40
+7,Yes Maxi,9.54,15.00,40,8.50,,15-40
+7,Cooranga,15.85,23.77,40,41.00,,15-40
+7,Pee Plater,17.23,25.85,40,10.00,,15-40
+7,Crown Crusher,17.77,26.65,40,17.00,,15-40
+7,Magna Mak,20.82,31.23,40,71.00,,15-40
+8,En Flique,6.02,9.64,12,4.40,,8-12
+8,En Flique,6.02,15.00,40,4.40,,15-40
+8,Hellofacury,6.12,9.78,12,5.00,,8-12
+8,Hellofacury,6.12,15.00,40,5.00,,15-40
+8,Keep At 'em,7.16,11.45,12,10.00,,8-12
+8,Keep At 'em,7.16,15.00,40,10.00,,15-40
+8,Impending Swan,9.00,15.00,40,4.60,,15-40
+8,Strummer,10.52,15.79,40,19.00,,15-40
+8,Forrest Gump,10.76,16.14,40,9.00,,15-40
+8,Moonbird,12.76,19.14,40,29.00,,15-40
+8,Silver Top Ridge,15.92,23.88,40,10.00,,15-40
+8,Isdell,24.48,36.73,40,31.00,,15-40
+8,Kilmer,24.72,37.08,40,29.00,,15-40
+9,Cha Ching King,3.05,8.00,12,2.90,,8-12
+9,Cha Ching King,3.05,15.00,40,2.90,,15-40
+9,Brilliant Beagle,5.75,9.20,12,4.00,,8-12
+9,Brilliant Beagle,5.75,15.00,40,4.00,,15-40
+9,Cumboogle,6.17,9.87,12,4.40,,8-12
+9,Cumboogle,6.17,15.00,40,4.40,,15-40
+9,Shadow Black,7.47,11.95,12,5.50,,8-12
+9,Shadow Black,7.47,15.00,40,5.50,,15-40
+9,Barbecue Sauce,12.91,19.37,40,14.00,,15-40
+9,Momentice,24.00,36.01,40,21.00,,15-40

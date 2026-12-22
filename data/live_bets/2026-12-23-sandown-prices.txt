@@ -1,108 +1,108 @@
-# Sandown Lakeside Wed 23 Dec, official going, final fields; no market yet; PROVISIONAL: 4 runners without a rider
-1, Lift Net, 0, 0, tab_open 15
-1, My China Plate, 0, 0, tab_open 3.7
-1, Handee, 0, 0, tab_open 4.2
-1, Hells Gates, 0, 0, tab_open 6
-1, Sound Byte, 0, 0, tab_open 2.9
-1, Pen To Paper, 0, 0, tab_open 6
-2, Dempsey, 0, 0, tab_open 151
-2, Remillik, 0, 0, tab_open 11
-2, Burst Of Light, 0, 0, tab_open 6
-2, Big Fin, 0, 0, tab_open 101
-2, Altadena, 0, 0, tab_open 26
-2, Forceofone, 0, 0, tab_open 26
-2, Cybersecurity, 0, 0, tab_open 2.6
-2, Kirkabetta, 0, 0, tab_open 11
-2, Savorthemoment, 0, 0, tab_open 8
-2, Jenni The Big, 0, 0, tab_open 34
-2, Vale Of Tralee, 0, 0, tab_open 8
-2, Havingaverygoodday, 0, 0, tab_open 11
-2, Seed Capital, 0, 0, tab_open 26
-2, Empire Belle, 0, 0, tab_open 19
-2, Skyblock, 0, 0, tab_open 51
-3, Action Point, 0, 0, tab_open 11
-3, Monumentum, 0, 0, tab_open 11
-3, Percipient, 0, 0, tab_open 4.4
-3, Just Jean, 0, 0, tab_open 26
-3, Artistic Power, 0, 0, tab_open 9
-3, Diamond Chain, 0, 0, tab_open 19
-3, Promisesneverkept, 0, 0, tab_open 5
-3, Cruise On Bye, 0, 0, tab_open 34
-3, Lionstrike, 0, 0, tab_open 13
-3, Sondera, 0, 0, tab_open 6
-3, Weeping Wonder, 0, 0, tab_open 6
-3, Native Grace, 0, 0, tab_open 51
-4, Zethus, 0, 0, tab_open 41
-4, Roussillon, 0, 0, tab_open 11
-4, Inside Man, 0, 0, tab_open 51
-4, It's A Yes, 0, 0, tab_open 9
-4, General Blu, 0, 0, tab_open 3.5
-4, Pasadena, 0, 0, tab_open 9
-4, Eton Affair, 0, 0, tab_open 10
-4, Redders, 0, 0, tab_open 11
-4, Barbarino, 0, 0, tab_open 4
-4, Saludar, 0, 0, tab_open 5
-5, My Brothers Keeper, 0, 0, tab_open 8.5
-5, Expeetee, 0, 0, tab_open 12
-5, Amizetta, 0, 0, tab_open 51
-5, Just Call Me Jonny, 0, 0, tab_open 7.5
-5, El James, 0, 0, tab_open 10
-5, Chaussette, SCR
-5, Winston, 0, 0, tab_open 18
-5, Scottish Pearl, 0, 0, tab_open 101
-5, Riozino, SCR
-5, Certainly Quiet, 0, 0, tab_open 7.5
-5, Sarapo, 0, 0, tab_open 8.5
-5, Lightening Mann, 0, 0, tab_open 14
-5, Pressurised, 0, 0, tab_open 41
-5, The Flying Popov, 0, 0, tab_open 14
-5, Millsy's Award, 0, 0, tab_open 14
-5, Winter Nights, 0, 0, tab_open 10
-5, Rainsun, 0, 0, tab_open 7
-5, She's Got The Cash, 0, 0, tab_open 14
-6, Blondeau, 0, 0, tab_open 51
-6, Aristonous, 0, 0, tab_open 15
-6, Ashau Valley, 0, 0, tab_open 34
-6, Clarapatra, 0, 0, tab_open 51
-6, Waco Kid, 0, 0, tab_open 15
-6, Move The Torana, 0, 0, tab_open 26
-6, Orovero, 0, 0, tab_open 8
-6, Shadeelaa, 0, 0, tab_open 71
-6, Hot Too Go, 0, 0, tab_open 11
-6, Happiness, 0, 0, tab_open 101
-6, The Mean Fiddler, 0, 0, tab_open 9
-6, Cool Savanna, 0, 0, tab_open 15
-6, King Maywin, 0, 0, tab_open 9
-6, Imponderable, 0, 0, tab_open 2.8
-6, Overcast, 0, 0, tab_open 6
-7, Jackie's Maid, 0, 0, tab_open 8
-7, Divine Thoughts, 0, 0, tab_open 34
-7, Brutal World, 0, 0, tab_open 11
-7, Arctic Ambition, 0, 0, tab_open 5
-7, Art's Alive, 0, 0, tab_open 61
-7, Hot Chips, 0, 0, tab_open 41
-7, Done Leavy, 0, 0, tab_open 10
-7, Atlantic Dancer, 0, 0, tab_open 15
-7, Biologics, 0, 0, tab_open 9
-7, Race For Rule, 0, 0, tab_open 4
-7, Jundah, 0, 0, tab_open 17
-7, Pravaha, 0, 0, tab_open 19
-7, Alzaro, 0, 0, tab_open 10
-7, Amber Queen, 0, 0, tab_open 26
-8, Scalextrics, 0, 0, tab_open 18
-8, Lots Of Time, 0, 0, tab_open 14
-8, Efferato, 0, 0, tab_open 23
-8, Four Candles, 0, 0, tab_open 23
-8, Vivacissimo, 0, 0, tab_open 7.5
-8, She's Impeccable, 0, 0, tab_open 51
-8, Squid Pro Quo, 0, 0, tab_open 101
-8, Flowerdale, 0, 0, tab_open 14
-8, Zourain, 0, 0, tab_open 41
-8, Galant Knight, 0, 0, tab_open 14
-8, Berlemont, 0, 0, tab_open 10
-8, Princing, 0, 0, tab_open 10
-8, Discover Lupino, 0, 0, tab_open 4.8
-8, Luxor Gold, SCR
-8, Mount Sabyinyo, 0, 0, tab_open 7.5
-8, White Hot Mama, 0, 0, tab_open 10
-8, Goodness, 0, 0, tab_open 7.5
+# Sandown Lakeside Wed 23 Dec, official going, final fields; market open in R1,2,3,4,5,6,7,8; PROVISIONAL: 2 runners without a rider
+1, Lift Net, 21.00, 21.00, fk_open 15.50 tab_open 15
+1, My China Plate, 3.80, 3.80, fk_open 3.80 tab_open 3.7
+1, Handee, 3.70, 3.70, fk_open 3.90 tab_open 4.2
+1, Hells Gates, 7.50, 7.50, fk_open 6.25 tab_open 6
+1, Sound Byte, 3.50, 3.50, fk_open 2.95 tab_open 2.9
+1, Pen To Paper, 5.50, 5.50, fk_open 6.25 tab_open 6
+2, Dempsey, 81.00, 81.00, fk_open 176.00 tab_open 151
+2, Remillik, 12.00, 12.00, fk_open 11.50 tab_open 11
+2, Burst Of Light, 5.00, 5.00, fk_open 6.25 tab_open 6
+2, Big Fin, SCR, last 151.00, fk_open 113.50
+2, Altadena, 26.00, 26.00, fk_open 28.50 tab_open 26
+2, Forceofone, 14.00, 14.00, fk_open 28.50 tab_open 26
+2, Cybersecurity, 2.10, 2.10, fk_open 2.65 tab_open 2.6
+2, Kirkabetta, 7.00, 7.00, fk_open 11.50 tab_open 11
+2, Savorthemoment, SCR, fk_open 8.50
+2, Jenni The Big, 21.00, 21.00, fk_open 37.50 tab_open 34
+2, Vale Of Tralee, SCR, last 9.50, fk_open 8.50
+2, Havingaverygoodday, SCR, fk_open 8.38
+2, Seed Capital, 11.00, 11.00, fk_open 21.50 tab_open 26
+2, Empire Belle, 18.00, 18.00, fk_open 20.00 tab_open 19
+2, Skyblock, 67.00, 67.00, fk_open 56.00 tab_open 51
+3, Action Point, SCR, last 13.00, fk_open 11.00
+3, Monumentum, SCR, fk_open 11.00
+3, Percipient, 4.20, 4.20, fk_open 4.40 tab_open 4.4
+3, Just Jean, 17.00, 17.00, fk_open 26.00 tab_open 26
+3, Artistic Power, 17.00, 17.00, fk_open 9.00 tab_open 9
+3, Diamond Chain, 27.00, 27.00, fk_open 19.00 tab_open 19
+3, Promisesneverkept, 5.50, 5.50, fk_open 5.00 tab_open 5
+3, Cruise On Bye, 26.00, 26.00, fk_open 34.00 tab_open 34
+3, Lionstrike, 4.40, 4.40, fk_open 13.00 tab_open 13
+3, Sondera, 8.00, 8.00, fk_open 6.00 tab_open 6
+3, Weeping Wonder, 4.20, 4.20, fk_open 6.00 tab_open 6
+3, Native Grace, 81.00, 81.00, fk_open 51.00 tab_open 51
+4, Zethus, 71.00, 71.00, fk_open 41.00 tab_open 41
+4, Roussillon, 6.00, 6.00, fk_open 11.00 tab_open 11
+4, Inside Man, 71.00, 71.00, fk_open 51.00 tab_open 51
+4, It's A Yes, 10.00, 10.00, fk_open 9.00 tab_open 9
+4, General Blu, 2.80, 2.80, fk_open 3.50 tab_open 3.5
+4, Pasadena, 9.00, 9.00, fk_open 9.00 tab_open 9
+4, Eton Affair, 19.00, 19.00, fk_open 10.00 tab_open 10
+4, Redders, 13.00, 13.00, fk_open 11.00 tab_open 11
+4, Barbarino, 4.80, 4.80, fk_open 4.00 tab_open 4
+4, Saludar, SCR, fk_open 5.00
+5, My Brothers Keeper, 8.50, 8.50, fk_open 9.00 tab_open 8.5
+5, Expeetee, SCR
+5, Amizetta, 101.00, 101.00, fk_open 51.00 tab_open 51
+5, Just Call Me Jonny, 8.50, 8.50, fk_open 7.67 tab_open 7.5
+5, El James, 16.00, 16.00, fk_open 10.50 tab_open 10
+5, Chaussette, SCR, fk_open 201.00
+5, Winston, 15.00, 15.00, fk_open 18.50 tab_open 18
+5, Scottish Pearl, 151.00, 151.00, fk_open 113.50 tab_open 101
+5, Riozino, 51.00, 51.00, fk_open 61.00 tab_open 61
+5, Certainly Quiet, 13.00, 13.00, fk_open 7.75 tab_open 7.5
+5, Sarapo, SCR, fk_open 9.00
+5, Lightening Mann, 16.00, 16.00, fk_open 15.00 tab_open 14
+5, Pressurised, 26.00, 26.00, fk_open 41.00 tab_open 41
+5, The Flying Popov, 11.00, 11.00, fk_open 15.00 tab_open 14
+5, Millsy's Award, 21.00, 21.00, fk_open 15.00 tab_open 14
+5, Winter Nights, 9.50, 9.50, fk_open 8.75 tab_open 10
+5, Rainsun, 8.00, 8.00, fk_open 7.25 tab_open 7
+5, She's Got The Cash, 7.00, 7.00, fk_open 12.83 tab_open 14
+6, Blondeau, 31.00, 31.00, fk_open 46.00 tab_open 51
+6, Aristonous, 19.00, 19.00, fk_open 15.50 tab_open 15
+6, Ashau Valley, SCR, last 41.00, fk_open 34.00
+6, Clarapatra, 41.00, 41.00, fk_open 56.00 tab_open 51
+6, Waco Kid, 6.75, 6.75, fk_open 15.50 tab_open 15
+6, Move The Torana, 21.00, 21.00, fk_open 26.00 tab_open 26
+6, Orovero, 6.00, 6.00, fk_open 8.25 tab_open 8
+6, Shadeelaa, 67.00, 67.00, fk_open 76.00 tab_open 71
+6, Hot Too Go, 7.50, 7.50, fk_open 8.83 tab_open 11
+6, Happiness, SCR, fk_open 113.50
+6, The Mean Fiddler, 8.00, 8.00, fk_open 9.25 tab_open 9
+6, Cool Savanna, SCR, fk_open 15.50
+6, King Maywin, 10.00, 10.00, fk_open 9.25 tab_open 9
+6, Imponderable, SCR
+6, Overcast, 3.70, 3.70, fk_open 5.75 tab_open 6
+7, Jackie's Maid, 12.00, 12.00, fk_open 8.00 tab_open 8
+7, Divine Thoughts, 16.00, 16.00, fk_open 34.00 tab_open 34
+7, Brutal World, 9.50, 9.50, fk_open 11.00 tab_open 11
+7, Arctic Ambition, 3.80, 3.80, fk_open 4.60 tab_open 5
+7, Art's Alive, SCR, last 71.00, fk_open 61.00
+7, Hot Chips, 31.00, 31.00, fk_open 41.00 tab_open 41
+7, Done Leavy, SCR, fk_open 10.00
+7, Atlantic Dancer, 13.00, 13.00, fk_open 15.50 tab_open 15
+7, Biologics, SCR, fk_open 8.75
+7, Race For Rule, 2.45, 2.45, fk_open 4.00 tab_open 4
+7, Jundah, 8.50, 8.50, fk_open 16.50 tab_open 17
+7, Pravaha, 23.00, 23.00, fk_open 19.00 tab_open 19
+7, Alzaro, SCR, fk_open 10.00
+7, Amber Queen, SCR, last 35.00, fk_open 26.00
+8, Scalextrics, 31.00, 31.00, fk_open 18.00 tab_open 18
+8, Lots Of Time, SCR, fk_open 14.00
+8, Efferato, 10.00, 10.00, fk_open 23.00 tab_open 23
+8, Four Candles, 27.00, 27.00, fk_open 23.00 tab_open 23
+8, Vivacissimo, SCR, fk_open 7.50
+8, She's Impeccable, 31.00, 31.00, fk_open 51.00 tab_open 51
+8, Squid Pro Quo, SCR, fk_open 101.00
+8, Flowerdale, SCR, fk_open 14.00
+8, Zourain, 41.00, 41.00, fk_open 41.00 tab_open 41
+8, Galant Knight, SCR, fk_open 14.00
+8, Berlemont, 4.20, 4.20, fk_open 10.00 tab_open 10
+8, Princing, 8.50, 8.50, fk_open 10.00 tab_open 10
+8, Discover Lupino, 4.60, 4.60, fk_open 4.80 tab_open 4.8
+8, Luxor Gold, 101.00, 101.00, fk_open 71.00 tab_open 71
+8, Mount Sabyinyo, 4.80, 4.80, fk_open 7.50 tab_open 7.5
+8, White Hot Mama, 12.00, 12.00, fk_open 10.00 tab_open 10
+8, Goodness, 10.00, 10.00, fk_open 7.50 tab_open 7.5
