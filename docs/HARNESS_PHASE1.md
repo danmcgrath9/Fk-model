@@ -883,3 +883,28 @@ The model beats the books at every moment, in both halves. Little changes betwee
 minutes. Bets there look worth +7% to +19% at BSP, but they are nearly all longshots (30 minutes, TAB, 10%: 17 winners in 690) and
 returned -15% to +55% with ranges of 34 to 100 points: no evidence yet, since BSP itself is loose on longshots. A fault in this run: races with two
 endless BSPs made the past market rating blank for those horses and their later races. Fixed; rerun with 5 and 2 minutes and a $15 cap.
+
+**Test 24 again, blank fixed, 5 and 2 minutes added** (run 50971720377). This replaces the table above.
+
+| moment | model: gap to BSP closed | TAB alone | three books averaged | model's typical miss, BSP to $20 | model within 20% of BSP |
+|---|---|---|---|---|---|
+| before any price | 56.3% | | | 42% | 25% |
+| TAB's open | 81.0% | 75.8% | | 29% | 35% |
+| 2 hours | 90.0% | 86.4% | 86.6% | 22% | 46% |
+| 30 minutes | 90.3% | 87.0% | 87.2% | 22% | 47% |
+| 10 minutes | 90.7% | 87.6% | 87.8% | 21% | 48% |
+| 5 minutes | 93.8% | 90.2% | 91.4% | 16% | 58% |
+| 2 minutes | 96.2% | 93.4% | 94.1% | 13% | 70% |
+
+Late bets are not accepted. At 30 and 10 minutes, TAB at $15 or less with a 10% edge is 20 to 25 bets; without the cap it is longshots (30 minutes: 15 winners
+in 694). At 5 minutes they are worth nil or less. At 2 minutes the best of three books at $15 or less is 68 bets, 13 winners, worth +33.9% (+/-11.7%):
+a lead only. It is small, one of 40 lines, and a book Betwatch is slow to read looks exactly like this. TAB alone shows nothing there.
+
+**Paper run ready** (bw_paper.py, fk-harness-paper.yml; from 23 Dec 2026, 5:12am Sydney to 10:50am; it has no way to bet). It places Test 25's model on new races:
+our price and TAB's for every runner once TAB has priced the field, and each pick's TAB price when found and 1 and 5 minutes later, sealed on the
+harness-paper branch. Checked on two real days, card alone against a full rebuild: 19 Dec (510 runners, 53 races) and 21 Dec (322, 35), all 157 inputs
+and every chance equal. Ready 15 to 19 minutes after the data is in.
+
+The same model rebuilt gives the same accuracy (1.6771, 1.6773, 1.6772) but not the same return on 2026 at 10%: +15.1% (1,036 bets, 339 winners), +21.8%
+(1,038, 341), +18.8% (1,048, 341; +197 units). Long prices are not the cause: at $15 or less 987 bets won 224.7 units, above it 61 bets lost 27.7. Small
+changes move bets across the 10% line, so 4 to 7 points of return is noise from the rebuild alone. Worth at BSP (+11.2%) stays the guide.
