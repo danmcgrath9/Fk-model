@@ -10912,6 +10912,53 @@ November saw only earlier races. Betfair has not published December's BSP, so De
 - **What it earns:** a place on paper beside the open model in all four states, with its margin set at 0.9 of a point. Not
   live. The locked months are spent: any later change has to be judged on races from 22 December 2026 on.
 
+## Test 131: the blend with only what a live morning knows, and on paper in four states (23 Dec 2026, gh open brief runs 51056310054 and 51095594446, gh topaz blend runs 51072560266, 51092247904, 51092252936 and 51092256649, `topaz_blend.py`)
+
+Building the blend's live card turned up a gap in Test 130. It reads each dog's earlier runs at BSP, and Betfair publishes
+a month's BSP early the next month, so a live morning does not have it for the latest runs. Both halves were walked again
+two ways on the same 25,999 search-month races: `_pub`, BSP only once it would have been published (the 8th of the next
+month) and the starting price until then; and `_sp`, the starting price for every earlier run.
+
+| February 2025 to August 2026, all four states | winners' log loss better by (SE) | of TAB's distance to BSP closed | same bets and money: corrected BSP per unit | units | more than the four-state open model (SE) | realised |
+|---|---|---|---|---|---|---|
+| the four-state open model | | 40.3% | +15.2% | +645.0 | | +605.2 |
+| the blend as Test 130 read it | +0.0035 (0.0005) | 44.3% | +18.3% | +780.5 | +135.5 (15.7) | +723.7 |
+| the blend, BSP once published | +0.0037 (0.0005) | 44.4% | +18.5% | +788.2 | +143.3 (16.1) | +724.8 |
+| **the blend, starting prices only** | **+0.0051 (0.0005)** | **46.3%** | **+19.2%** | **+818.0** | **+173.1 (15.6)** | **+747.3** |
+| its first half alone (`gbm_rate_sp`) | +0.0036 (0.0006) | 44.2% | +16.2% | +690.6 | +45.6 (13.2) | +587.9 |
+| its network alone (`net_big_sp`) | +0.0024 (0.0007) | 43.3% | +18.1% | +769.1 | +124.1 (22.2) | +703.5 |
+
+| state | bets | four-state open model: per unit, units | the blend, starting prices only: per unit, units | more (SE) | realised, open model and blend |
+|---|---|---|---|---|---|
+| VIC | 2,266 | +16.0%, +357.5 | **+20.0%, +447.2** | +89.7 (11.7) | +228.9, +248.0 |
+| SA | 1,161 | +14.9%, +227.7 | **+19.5%, +298.3** | +70.6 (8.4) | +267.7, +352.3 |
+| WA | 325 | +10.7%, +38.4 | **+15.6%, +55.9** | +17.5 (3.5) | +78.5, +86.9 |
+| TAS | 102 | +16.3%, +21.3 | **+18.7%, +24.5** | +3.2 (2.7) | +30.0, +51.4 |
+
+- **The gap cost nothing.** Read as it would have been known, the blend is as good as Test 130 said, and with starting
+  prices throughout it is better, in every state and both halves of the search months (+108.1 and +64.2 units more).
+- **The gain is in the first half.** The market rating read at one kind of price for every run beats a mix of two; the
+  network does not mind which it reads.
+- **Not judged on locked months.** They were spent on Test 130's version, and this one was chosen from three on the search
+  months. The paper record from 23 December is its test.
+
+**On paper in all four states from 23 December.** One model fitted each Sunday on the four states, its own card at 1:23am
+and its own watch at TAB's open, at a margin of 0.9 of a point, fair price under $15, a quarter of Kelly capped at 5%. It
+keeps its own ledger and touches nothing live. Before it started, three past days were carded as the night before would
+have carded them and priced at TAB's first price by the saved model, against the backtest's own table:
+
+| day | races compared | the blend apart, on average and at most | bets by the table, by the card, the same |
+|---|---|---|---|
+| 26 November | 62 | 0.10 and 0.91 of a point | 27, 28, 27 |
+| 12 December | 21 | 0.07 and 0.62 | 1, 1, 1 |
+| 17 December | 48 | 0.09 and 0.82 | 11, 13, 11 |
+
+Of 262 inputs, 259 were the same on every runner; the last three come from the early-leader model, which was fitted again
+for each card and comes out slightly different on each machine, so the train now saves its own. Every dog's last twelve
+runs were the same. The first live card (23 December) showed one more gap: the night before, GRV's runs carry no prize
+money, so the race's prize was blank. The blend's card now takes the first prize from the race record. The current models'
+cards have the same blank and are not changed here.
+
 ## The band sheet, live: BetMatic orders for TAB's open, set the night before (20 Nov 2026, `topaz_sheet.py`, `gh-betmatic-sheet.yml`)
 
 Founder, on 20 Nov: "We need to create like a betmatic sheet to bet before open". This puts Test 101's sheet on the

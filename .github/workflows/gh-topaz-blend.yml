@@ -15,8 +15,14 @@ name: gh topaz blend
 # and the research walk on the first train. Its own: state-ALL-model-, state-ALL-cards-, state-ALL-morning-. GRV's values
 # and Betwatch's prices never reach a log: counts, and the sealed ledger, only.
 
-# Dispatched only until the proof has matched and a week of paper runs has shown it works; schedules come after.
+# The crons are in UTC, set for AEDT (UTC+11): the card every night at 1:23am Melbourne, after the day's runs are on
+# Topaz and the other programs have finished; the watch at 5:47am, ready before TAB's first market; the train on Sunday
+# at 9:37pm. They were added once the proof had matched on real days (26 Nov, 12 and 17 Dec 2026).
 on:
+  schedule:
+    - cron: '23 14 * * *'
+    - cron: '47 18 * * *'
+    - cron: '37 10 * * 0'
   workflow_dispatch:
     inputs:
       mode:
@@ -33,7 +39,7 @@ on:
         default: 'walk-50981842517'
 
 concurrency:
-  group: gh-topaz-blend-${{ github.event.inputs.mode || 'price' }}-${{ github.event.inputs.mode == 'proof' && github.event.inputs.day || '' }}
+  group: gh-topaz-blend-${{ github.event.inputs.mode || (github.event.schedule == '47 18 * * *' && 'watch') || (github.event.schedule == '37 10 * * 0' && 'train') || 'price' }}-${{ github.event.inputs.mode == 'proof' && github.event.inputs.day || '' }}
   cancel-in-progress: false
 
 permissions:
@@ -48,7 +54,7 @@ jobs:
       TOPAZ_API_KEY: ${{ secrets.TOPAZ_API_KEY }}
       TOPAZ_TERMS_READ: ${{ vars.TOPAZ_TERMS_READ }}
       BETWATCH_API_KEY: ${{ secrets.BETWATCH_API_KEY }}
-      MODE: ${{ github.event.inputs.mode || 'price' }}
+      MODE: ${{ github.event.inputs.mode || (github.event.schedule == '47 18 * * *' && 'watch') || (github.event.schedule == '37 10 * * 0' && 'train') || 'price' }}
       BLEND_DAY: ${{ github.event.inputs.day }}
       UNTIL: ${{ github.event.inputs.until }}
     steps:
@@ -62,7 +68,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install 'requests>=2.31' pandas numpy lightgbm scikit-learn scipy ${{ github.event.inputs.mode == 'train' && '"jax[cpu]" optax' || '' }}
+      - run: pip install 'requests>=2.31' pandas numpy lightgbm scikit-learn scipy ${{ (github.event.inputs.mode == 'train' || github.event.schedule == '37 10 * * 0') && '"jax[cpu]" optax' || '' }}
 
       # The four states' form. A cache restores only to the path it was saved from, so each is restored at
       # greyhound/cache/topaz and moved aside; then all four lie side by side, as in the backtest's build.
