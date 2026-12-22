@@ -97,17 +97,26 @@ def test_mixing_a_model_with_itself_changes_nothing():
 
 
 def test_the_same_bets_and_money_judges_the_ranking_not_the_confidence():
-    """Two models that rank alike, one half as sure: the live rule gives them different money, this gives them the same."""
-    t = table([d.strftime("%Y-%m-%d") for d in pd.date_range("2025-03-01", periods=150)], dogs=4, seed=3)
+    """TAB misprices each dog. One model knows the truth; one knows it with noise; one ranks as the noisy one does and is
+    half as sure. The live rule gives the last two different money; at the same bets and money they come out near
+    alike, and the model that knows the truth beats both."""
+    t = table([d.strftime("%Y-%m-%d") for d in pd.date_range("2025-01-01", periods=400)], dogs=6, seed=3)
     rng = np.random.default_rng(1)
-    lift = rng.normal(0, 0.25, len(t))
-    sure = OB.softmax(np.log(t.q) + lift, t.race_id.values)
+    race, truth = t.race_id.values, np.log(t.q.values)
+    miss = rng.normal(0, 0.3, len(t))
+    tab = OB.softmax(truth + miss, race)
+    t["price"] = 0.95 / tab
+    noisy = truth + rng.normal(0, 0.2, len(t))
+    sure = OB.softmax(noisy, race)
+    half = OB.softmax((noisy + np.log(tab)) / 2, race)
     m = np.ones(len(t), bool)
-    s = OB.matched(t, sure, sure, m)
     b, _, u = OB.bets(t, sure)
-    assert s["n"] == b.sum() > 50 and s["gain"] == pytest.approx(0, abs=1e-3)     # itself against itself
-    # the open model's bets are the base's; the other brings as many, for as much money, none over the cap
-    other = OB.softmax(np.log(t.q) + 0.5 * lift, t.race_id.values)
-    o = OB.matched(t, other, sure, m)
-    assert o["n"] == b.sum() and o["staked"] == pytest.approx(u[b].sum(), rel=1e-4)
-    assert o["per"] > s["per"]                                                    # nearer the truth, better bets
+    itself, less, best = (OB.matched(t, p, sure, m) for p in (sure, half, OB.softmax(truth, race)))
+    assert itself["n"] == b.sum() > 100 and itself["gain"] == pytest.approx(0, abs=1e-2)
+    assert less["n"] == best["n"] == b.sum()
+    for o in (less, best):
+        assert o["staked"] == pytest.approx(u[b].sum(), rel=1e-4)
+    assert OB.bets(t, half)[0].sum() < 0.7 * b.sum()                  # half as sure bets far fewer by the live rule
+    assert best["per"] > itself["per"] and best["said"] == pytest.approx(best["per"])      # the truth is worth what it says
+    assert itself["said"] > itself["per"]                                                  # noise promises too much
+    assert abs(less["per"] - itself["per"]) < 0.25 * itself["per"]
