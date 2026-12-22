@@ -843,3 +843,26 @@ deductions; WORTH = BSP's own chance x the price taken.
 Horses that started at $20 or less: typical miss against BSP 32% for TAB's first price, 29 to 31% for ours, 13% for TAB's last. The first positive
 result whose range clears nil, but one of about 28 lines looked at on 2026, and the second half is weaker. Not accepted until Test 25
 (bw_proof.py) has tried to break it. The gap-to-BSP column failed on runners with an endless BSP; fixed for Tests 24 and 25.
+
+**Test 25, trying to break Test 23's edge** (bw_proof.py, run 50964352165). Trained to Dec 2025, TAB's first price, 10% edge, 2026, after deductions:
+
+| check | bets, winners | returned (95% range) | worth at BSP (95% range) |
+|---|---|---|---|
+| all | 1,036, 339 | +15.1% (+/-12%) | +11.2% (+/-4.4%) |
+| no later scratching | 832, 278 | +13.9% (+/-13%) | +11.9% (+/-4.9%) |
+| never told today's driver or the condition | 373, 150 | +38.3% (+/-30%) | +16.8% (+/-7.0%) |
+| without the best 1% by worth | 1,028, 337 | +14.4% (+/-12%) | +7.6% (+/-3.4%) |
+| without the best 5% by worth | 996, 323 | +10.4% (+/-12%) | +2.1% (+/-2.9%) |
+| live price rule, 1 minute late | 995, 318 | +14.0% (+/-13%) | +10.2% (+/-4.5%) |
+| 5 minutes late | 883, 274 | +10.4% (+/-14%) | +6.8% (+/-4.6%) |
+| 10 minutes late | 794, 241 | +5.8% (+/-14%) | +3.4% (+/-4.7%) |
+| 30 minutes late | 670, 193 | +0.5% (+/-15%) | -1.3% (+/-4.2%) |
+
+Worth at BSP was above nil in each of the 11 months with BSP (December has none yet); halves +14.0% / +8.2%. By state: VIC 472 bets, worth +11.0%;
+QLD 266, +12.4%; NSW 87, +47.2% (+/-34%); TAS 82, +1.9%; WA 110, -9.2%; SA 17, -5.6%. Jul to Dec 2025 at 10%: 489 bets, +14.4% (+/-20%), worth
++15.8% (+/-5.7%), but that half-year also set the rounds and the blend. On 2025 a 5% edge earned the most in total; in 2026 it made 1,946 bets,
++12.8% (+/-11%), worth +7.9% (+/-2.8%).
+
+It survives, with limits: half the bets are worth under +3.9%, so much of the edge sits in a few big TAB openers (dropping the best 5% in hindsight
+always hurts, so that line is harsh); it is gone after about 10 minutes; 2026 has been looked at many times; nothing here shows TAB would take the
+bet or the stake. Next is paper on new races.
