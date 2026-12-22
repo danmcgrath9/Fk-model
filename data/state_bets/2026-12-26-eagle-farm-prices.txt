@@ -1,0 +1,134 @@
+# Eagle Farm (QLD) Sat 26 Dec, Slow, final fields; QLD's own model; PAPER ONLY
+1, Our Magnus, 0, 0
+1, Treasurer, 0, 0
+1, Fighting Idol, 0, 0
+1, Addriel, 0, 0
+1, Counter, 0, 0
+1, Rhuvaal, 0, 0
+1, Rubydoo, 0, 0
+1, Super Quick, 0, 0
+1, Moonan Quartz, 0, 0
+1, Superalloy, 0, 0
+1, Standlee, 0, 0
+1, Astern Effort, 0, 0
+1, Hello Dolly Diva, 0, 0
+1, American Conquest, 0, 0
+1, Norty Forty, 0, 0
+1, Duomo, 0, 0
+2, Kick On Command, 0, 0
+2, Mr Fabulous, 0, 0
+2, Tapildoodledo, 0, 0
+2, El Jasor, 0, 0
+2, Half Listening, 0, 0
+2, Prochester, 0, 0
+2, Makamae, 0, 0
+2, Taravia, 0, 0
+2, Hot Majesty, 0, 0
+2, Castello Grande, 0, 0
+2, Power Reece, 0, 0
+2, Peccavi, 0, 0
+2, Hopeful Cause, 0, 0
+2, Hard Evidence, 0, 0
+3, Sydney Bowler, 0, 0
+3, Ready To Ignite, 0, 0
+3, Ramp It Up, 0, 0
+3, Another Cashie, 0, 0
+3, Cryptic Beauty, 0, 0
+3, Stiktodascrypt, 0, 0
+3, Smexy, 0, 0
+3, Enforceable, 0, 0
+3, Call Da Vinci, 0, 0
+3, Shadwell Lane, 0, 0
+3, Zalique, 0, 0
+3, Hillier, 0, 0
+3, Zia Maria, 0, 0
+3, Hellenic Belle, 0, 0
+3, The Grey One, 0, 0
+4, Maximum Output, 0, 0
+4, Emperor, 0, 0
+4, Demon Award, 0, 0
+4, Cho Oyu, 0, 0
+4, Laydownlily, 0, 0
+4, Mean Approach, 0, 0
+4, Gin A Tonic, 0, 0
+4, Surprise Honey, 0, 0
+4, Miss Kim Kar, 0, 0
+4, Zoubaby, 0, 0
+4, Esha, 0, 0
+5, Fortune, SCR
+5, Shiny New Deel, 0, 0
+5, Fiorsum Fred, 0, 0
+5, Jenni Moreese, 0, 0
+5, Out Of Luck, 0, 0
+5, Prince Levi, 0, 0
+5, Sacrify, 0, 0
+5, Liberty Park, 0, 0
+5, Stranglehold, 0, 0
+5, Sun Worshipper, 0, 0
+5, Barrelling, 0, 0
+5, Alabama Charm, 0, 0
+5, Highgrove Rose, 0, 0
+6, War Eternal, 0, 0, tab_open 4
+6, Kronenbourg, 0, 0, tab_open 6.5
+6, Rising Pacific, 0, 0, tab_open 4.4
+6, Encoder, 0, 0, tab_open 13
+6, Lord Of Biscay, 0, 0, tab_open 6.5
+6, Express Payment, 0, 0, tab_open 6
+6, Becamo, 0, 0, tab_open 21
+6, Diamond Epic, 0, 0, tab_open 9
+6, Depth Of Character, 0, 0, tab_open 12
+7, No Saga, 0, 0, tab_open 126
+7, Spicy Angel, 0, 0, tab_open 21
+7, Infallible, 0, 0, tab_open 2.1
+7, Ole Gator, 0, 0, tab_open 71
+7, Chayse 'n' Mishani, 0, 0, tab_open 34
+7, Power Witness, 0, 0, tab_open 61
+7, Autocracy, 0, 0, tab_open 14
+7, River Of Rome, 0, 0, tab_open 4.2
+7, Musandam, 0, 0, tab_open 6
+7, Swim Up Bar, 0, 0, tab_open 81
+7, Stefido, 0, 0, tab_open 11
+7, Exo Velocity, 0, 0, tab_open 10
+8, Far Too Easy, 0, 0, tab_open 41
+8, King Kapa, 0, 0, tab_open 15
+8, Hatchet, 0, 0, tab_open 71
+8, Pereille, 0, 0, tab_open 16
+8, Ser Joh, 0, 0, tab_open 34
+8, Battlefield, 0, 0, tab_open 31
+8, Fire Star, SCR
+8, Taltarni Fields, 0, 0, tab_open 15
+8, Barber, 0, 0, tab_open 23
+8, Sunshineinmypocket, 0, 0, tab_open 6.5
+8, About To Explode, 0, 0, tab_open 18
+8, Cosmic Fire, 0, 0, tab_open 7.5
+8, Let'sfacethemusic, 0, 0, tab_open 4.8
+8, Imperial Force, 0, 0, tab_open 81
+8, Street Chase, 0, 0, tab_open 9.5
+8, Earn To Burn, 0, 0, tab_open 7
+8, Torque To Be Sure, 0, 0, tab_open 41
+8, Vintage Vibes, 0, 0
+9, Bold Envoy, 0, 0, tab_open 15
+9, My Utopia, 0, 0, tab_open 6
+9, Rolling Home, 0, 0, tab_open 4.8
+9, Tessa, 0, 0, tab_open 61
+9, Tisani James, 0, 0, tab_open 51
+9, Mystical, 0, 0, tab_open 14
+9, Pilgarlic, 0, 0
+9, Say You Will, 0, 0, tab_open 4.6
+9, Elevating, 0, 0, tab_open 4.6
+9, Ted Lasso, 0, 0, tab_open 41
+9, Apex Predator, 0, 0, tab_open 4.6
+9, Raging Raider, 0, 0, tab_open 31
+10, Eye Of The Eagle, 0, 0, tab_open 7
+10, Bat Out Of Hell, 0, 0, tab_open 3.5
+10, Smart As Smart, 0, 0, tab_open 34
+10, Ser Joh, 0, 0, tab_open 7
+10, Money Team, 0, 0, tab_open 12
+10, Rubology, 0, 0, tab_open 81
+10, Nails Murphy, 0, 0, tab_open 8
+10, Just Flying, 0, 0, tab_open 13
+10, Thunderlips, 0, 0, tab_open 8
+10, I'm Heroic, 0, 0, tab_open 34
+10, Moonan Quartz, 0, 0
+10, Tessatori, 0, 0, tab_open 9
+10, Barrelling, 0, 0, tab_open 10

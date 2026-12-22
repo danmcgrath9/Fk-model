@@ -1,0 +1,9 @@
+race,race_id,horse,plan,price,price_now,open,fk_open,tab_open,model_price,value,angles,stake,hurdle,result,returned
+1,WERR_241226_1,Lord Timo,top_pick,0.0,0.0,0.0,,,4.88,-1.0,,1.0,no,,
+2,WERR_241226_2,Brandon Bay,top_pick,0.0,0.0,0.0,,,3.3,-1.0,Class drop (rating); EARLY ONLY: bet near the open,1.0,no,,
+3,WERR_241226_3,On A Journey,top_pick,0.0,0.0,0.0,,,5.8,-1.0,"Third-up, improving; Class drop (rating)",1.0,no,,
+4,WERR_241226_4,Superior Dame,top_pick,0.0,0.0,0.0,,,2.29,-1.0,Already run to today's class; Class drop (rating); Late 600 beyond the tempo,1.0,no,,
+5,WERR_241226_5,Bolting Blue,top_pick,0.0,0.0,0.0,,,3.71,-1.0,Already run to today's class; Proven wet on a wet track; Late 600 beyond the tempo; Above the field in all three sections,1.0,no,,
+6,WERR_241226_6,Dealer Sing,top_pick,0.0,0.0,0.0,,,4.25,-1.0,Proven wet on a wet track; Class drop (rating),1.0,no,,
+7,WERR_241226_7,Thankful Smile,top_pick,0.0,0.0,0.0,,,5.33,-1.0,"Third-up, improving",1.0,no,,
+8,WERR_241226_8,Villa Capitalista,top_pick,0.0,0.0,0.0,,,6.43,-1.0,,1.0,no,,

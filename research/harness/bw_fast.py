@@ -23,7 +23,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT)); sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from hx_model import fit, renorm
 from bw_data import load_betwatch, runner_rows
-from bw_live import (frame, class_top, stage2_fit, apply2, fetch_recent, order_row, pick_row, ORDER_COLS, FEATS, CATS, SYD, EDGE,
+from bw_live import (frame, class_top, stage2_fit, apply2, fetch_recent, order_row, pick_row, at_open, late_share, ORDER_COLS, FEATS, CATS, SYD, EDGE,
                      TRAIN_END, VALID_END, TEST_START)
 from rq_join import load_dir, run_features, attach, add_vs, SECT_ALL
 
@@ -43,12 +43,19 @@ def fill_today(rows):
     """TAB's current price stands in where Betwatch has logged no price change yet (as bw_live.py)."""
     rows = rows.copy(); now = pd.to_numeric(rows.tab_now, errors="coerce").where(lambda x: x > 1)
     rows["tab_open"], rows["tab_last"] = rows.tab_open.fillna(now), rows.tab_last.fillna(now)
-    return rows
+    day = rows.bw_start.dt.tz_convert(SYD).dt.date                       # today's card up to midnight in Sydney (as frame)
+    return rows[day == pd.to_datetime(rows.bw_date).dt.date]
+
+
+def group(df, vic):
+    """Which stage 2 weights a race uses: Victoria's covered races have their own once its sectionals are in (Test 17, E)."""
+    return np.where(~df.qld.astype(bool), "none", np.where(vic & df.state.astype(str).eq("VIC"), "VIC", "covered"))
 
 
 class Model:
-    def __init__(self, hist, runs, today):
-        """hist: every Betwatch runner row before today. Trains once."""
+    def __init__(self, hist, runs, today, vic=False):
+        """hist: every Betwatch runner row before today. Trains once. vic: Victoria's sectionals are among `runs`."""
+        self.vic, self.exact = vic, True
         self.hist, self.runs, self.today, self.top = hist.reset_index(drop=True), runs, today, class_top(hist)
         self.key, self.tracks = hkey(self.hist), set(runs.track)
         ok = ~self.hist.scratched & self.hist.bw_start.notna()
@@ -65,13 +72,17 @@ class Model:
             sys.exit(f"only {tr.race.nunique():,} training races: the stored history is missing. Not betting on this model")
         va, te, self.m, self.blend = fit(tr, va, te, FEAT, CATS)
         self.w = {}
-        for k in (True, False):
-            v = va[va.qld == k]; self.w[k] = stage2_fit(v if v.race.nunique() >= 200 else va)
-        self.te = te[["race", "date", "won", "qld", "tab_open", "tab_last", "p_tab_open", "p_tree", "p_model"]].copy()
-        print("stage 2: with sectionals {:.2f}/{:.2f}, without {:.2f}/{:.2f}".format(*self.w[True], *self.w[False]), flush=True)
+        gv = group(va, vic)
+        for k in ("covered", "none") + (("VIC",) if vic else ()):
+            v = va[gv == k]; self.w[k] = stage2_fit(v if v.race.nunique() >= 200 else va)
+        self.te = te[["race", "date", "won", "qld", "tab_open", "tab_last", "p_tab_open", "p_tree", "p_model", "state"]].copy()
+        print("stage 2: " + ", ".join(f"{k} {a:.2f}/{b:.2f}" for k, (a, b) in self.w.items()), flush=True)
 
     def inputs(self, rows):
         """Form inputs for today's races in `rows`, from only the history rows that can touch them."""
+        if not self.exact:                                               # the shortcut failed its self-test: the slow, full way
+            df = frame(pd.concat([self.hist, rows], ignore_index=True), self.today, top=self.top)
+            return self.sections(df[df.today].copy())
         r = rows[~rows.scratched]; h = self.hist
         mine = self.key.isin(set(hkey(r).dropna()))
         races = h.bw_race.isin(set(h.bw_race[mine]) | {self.last_race})
@@ -87,26 +98,30 @@ class Model:
         few = self.runs[self.runs.name.isin(names | {self.runs.name.iloc[0]})]      # never empty
         df = add_vs(attach(df, few, self.today))
         df["qld"] = df.k_track.isin(self.tracks)
+        if self.vic:
+            # price a race as it was trained (Test 17): sectionals only at tracks that are timed, and there a horse with no
+            # timed run counts 0 runs, not blank. Without Victoria this hardly matters; with it NSW is full of timed horses
+            df["sec_runs"] = df.sec_runs.fillna(0.0)
+            df[SECT_ALL] = df[SECT_ALL].where(df.qld)
         df["p_model"] = renorm(self.m.predict_proba(df[FEAT + CATS], num_iteration=self.m.best_iteration_)[:, 1], df.race)
         return df
 
-    def price(self, df):
+    def price(self, df, late=None):
         """Stage 2 on TAB's first prices; only races where every runner has one."""
         inv = (1 / df.tab_open).where(df.tab_open > 1); g = inv.groupby(df.race)
         df["p_tab_open"] = (inv / g.transform("sum")).where(inv.notna().groupby(df.race).transform("all"))
         d = df[df.groupby("race").p_tab_open.transform(lambda s: s.notna().all()) & (df.field >= 4)].copy()
-        d["p_s2"] = np.nan
-        for k in (True, False):
-            i = d.qld == k
+        d["p_s2"] = np.nan; gd = group(d, self.vic)
+        for k in self.w:
+            i = pd.Series(gd == k, d.index)
             if i.any():
                 d.loc[i, "p_s2"] = np.asarray(apply2(d[i], *self.w[k]))
-        d["edge"] = d.p_s2 * d.tab_open - 1
-        d["book_first"] = (1 / d.tab_open).groupby(d.race).transform("sum")
-        return d
+        return at_open(d, {} if late is None else late)
 
 
 def selftest(m, rows):
-    """Today's shortcut against the full rebuild, on real rows. Stops on any difference."""
+    """Today's shortcut against the full rebuild, on real rows. On any difference the shortcut is not used: a live morning
+    carries on with full rebuilds (minutes slower when a field changes), so no bet ever rests on inputs that disagree."""
     full = frame(pd.concat([m.hist, rows], ignore_index=True), m.today, top=m.top)
     a = m.price(m.sections(full[full.today].copy())).set_index(["race", "number"]).sort_index()
     t = time.time(); b = m.price(m.inputs(rows)).set_index(["race", "number"]).sort_index(); t = time.time() - t
@@ -115,8 +130,8 @@ def selftest(m, rows):
     bad += [c for c in CATS if not (a[c].astype(str) == b[c].astype(str)).all()] if a.index.equals(b.index) else []
     print(f"self-test {m.today}: {len(a)} runners in {a.reset_index().race.nunique()} races, {len(FEAT)} inputs; shortcut {t:.1f}s; "
           + (f"DIFFERS in {len(bad)}: {bad[:8]}" if bad else "every input and price agrees"), flush=True)
-    if bad:
-        sys.exit("the fast inputs do not match the full rebuild: not betting on them")
+    m.exact = not bad
+    return not bad
 
 
 def send(order, bet, stake, session, folder):
@@ -144,14 +159,15 @@ def compare_live(m):
     t = m.te; t["book"] = (1 / t.tab_open).groupby(t.race).transform("sum"); out = {}
     for n, c in (("trees alone (live)", "p_tree"), (f"blend {m.blend:.1f}/{1 - m.blend:.1f} (tested)", "p_model")):
         x = t.assign(p_model=t[c]); p = pd.Series(np.nan, x.index)
-        for k in (True, False):
-            i = x.qld == k
+        gx = group(x, m.vic)
+        for k in m.w:
+            i = pd.Series(gx == k, x.index)
             p[i] = np.asarray(apply2(x[i], *m.w[k]))
         b = (p * t.tab_open >= 1 + EDGE) & (t.book >= 1) & (t.tab_last > 1); out[n] = b
-        for g, j in (("all", t.qld | True), ("QLD+TAS", t.qld), ("other", ~t.qld)):
-            y = t[b & j]; r = np.where(y.won == 1, y.tab_open - 1, -1.0)
-            print(f"{n}, {g}: log loss {winner_ll(p[j], t.won[j], t.race[j]):.4f}; {len(y)} bets, {int(y.won.sum())} winners, "
-                  f"ROI at TAB first {r.mean():+.1%} (+/-{1.96 * r.std() / max(len(r), 1) ** .5:.0%})")
+        for g, j in (("all", t.qld | True), ("VIC", t.state.astype(str) == "VIC"), ("QLD+TAS", t.state.astype(str).isin(["QLD", "TAS"])), ("other", ~t.state.astype(str).isin(["VIC", "QLD", "TAS"]))):
+            y = t[b & j]
+            # no ROI here: these bets include races with a later scratching, whose first prices were not real value (Test 20)
+            print(f"{n}, {g}: log loss {winner_ll(p[j], t.won[j], t.race[j]):.4f}; {len(y)} bets")
     a, b = out.values(); print(f"bets in both {int((a & b).sum())}, trees alone only {int((a & ~b).sum())}, blend only {int((b & ~a).sum())}")
 
 
@@ -182,6 +198,7 @@ def public(what):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("cache"); ap.add_argument("--pub", required=True); ap.add_argument("--rq", default=""); ap.add_argument("--tas", default="")
+    ap.add_argument("--vic", action="store_true", help="Victoria's sectionals too (vic_join.py, from the same checkout as --tas; Test 17)")
     ap.add_argument("--until", default="10:55"); ap.add_argument("--every", type=float, default=20)
     ap.add_argument("--bet", choices=["off", "dry", "send"], default="dry"); ap.add_argument("--stake", default="0"); ap.add_argument("--session", default="")
     ap.add_argument("--state", default="", help="write the sealed state here"); ap.add_argument("--publish", default="", help="command run after each write")
@@ -204,11 +221,16 @@ def main():
     if a.tas:
         from tas_join import load_tas
         parts.append(load_tas(a.tas))
+    if a.vic:
+        from vic_join import load_vic
+        v = load_vic(a.tas, bw); parts.append(v); age = (today - v.date.max().date()).days
+        print(f"Victoria's sectionals end {age} days ago" + (": TOP UP the hub list" if age > 14 else ""), flush=True)
     runs = pd.concat(parts, ignore_index=True); runs = run_features(runs[runs.date < pd.Timestamp(today)])
-    m = Model(bw, runs, today)
+    m = Model(bw, runs, today, a.vic)
     print(f"ready in {(time.time() - t0) / 60:.1f} minutes at {now():%H:%M:%S}", flush=True)
     if a.selftest:
-        selftest(m, rows); return compare_live(m)
+        ok = selftest(m, rows); compare_live(m)
+        return None if ok else sys.exit("the shortcut does not match the full rebuild")
 
     with tempfile.NamedTemporaryFile("wb", suffix=".pem", delete=False) as fh:
         fh.write(base64.b64decode(a.pub)); pk = Path(fh.name)
@@ -245,7 +267,7 @@ def main():
             i = pd.MultiIndex.from_arrays([cur.race, cur.number])
             for c in px:
                 cur[c] = px[c].reindex(i).to_numpy()
-            d = m.price(cur); d = d[d.book_first >= 1]       # a first book under 100% is a placeholder, not a price
+            d = m.price(cur, late_share(rows)); d = d[d.book_first >= 1]       # a first book under 100% is a placeholder, not a price
             soon = pd.Timestamp.now(tz="UTC").tz_localize(None) + pd.Timedelta(minutes=2)
             picks = d[(d.edge >= EDGE) & (d.start > soon)].sort_values("start")
             keys = set()

@@ -1,5 +1,12 @@
 # Harness Phase 1: data sources (25 Oct 2026)
 
+> **Read this first (22 Dec 2026, Test 20). The opening-price profits in Tests 9 to 19 are mostly not real.** They used the
+> final field with TAB's first prices. When a horse TAB had priced was scratched later, the rest looked generous, and a real
+> bet on them would have carried a deduction. 214 of 2026's 272 picks were in such races. Made as they could have been made at
+> the open, with deductions: 71 bets, +9.4% (95% range -33% to +51%), about +$660 at $100 a bet, not +$6,650. No edge is
+> proven. The log-loss results (sectionals, form) stand: in the 10,427 races with no later scratching, ours beats TAB's first
+> price 1.6932 to 1.7156.
+
 Follows docs/HARNESS_MODEL_BRIEF.md, Phase 1. Founder's call the same day: harness now, not after greyhounds.
 
 ## How this was checked, and what is not yet checked
@@ -746,3 +753,77 @@ price equal (run 50919937291; the same check runs each morning and stops the run
 prices its ten highest edges equalled the 5-minute run that read the same data, to three decimals. The live code prices
 today with the trees alone while the tests used 0.8 trees + 0.2 logistic: on 2026's real books 149 bets are in both, 14 only in
 the first and 6 only in the second (+17.5% and +17.4% at TAB first), so it was left as it is.
+
+## Tests 17 to 20 (22 Dec 2026)
+
+**Test 17, Victoria's sectionals** (bw_vic.py, runs 50940811492 and 50943112650). HRV hub data, 124,459 runners in 13,841 races, Jan
+2023 to 19 Dec 2026; 94.4% of Betwatch's Victorian runners match a row and the winner agrees on 100%. 2026 log loss, Victoria:
+form alone 1.9147 to 1.7928, stage 2 1.6500 to 1.6427. One shared stage 2 cost Queensland 0.003 (1.6105 to 1.6137); giving
+Victoria its own (0.35/0.95) put it back (1.6101) and scored best on the validation half-year (1.7170 against 1.7193 without
+Victoria). Letting sectionals follow a horse to untimed tracks gained nothing. Built into bw_fast.py (--vic), off by default.
+
+**Test 18, the other bookmakers at TAB's open** (bw_books.py, run 50945607888). TAB is first with a whole field in 87% of races;
+Sportsbet and Ladbrokes follow about two hours later (median). Where they were up first their prices made ours slightly worse.
+
+**Test 19, Sportsbet and Ladbrokes priced off TAB** (bw_books2.py, run 50947615696). Backing what they open too long against TAB two
+hours in, 5% edge: Sportsbet 449 bets, -30.2% (+/-26%); Ladbrokes 282 bets, -10.3% (+/-43%). Dropped.
+
+**Test 20, scratchings after TAB opens** (bw_scr.py, run 50949079399). A runner TAB had priced came out later in 22% of races, and in
+100% of races whose first book reads under 110%: the "placeholder markets" of Test 12 were scratchings.
+
+| 2026 picks, 10% edge | bets, winners | ROI | $ at $100 |
+|---|---|---|---|
+| as tested so far (final field, first price) | 272, 96 | +24.4% (+/-24%) | +6,650 |
+| - in races with a later scratching | 214, 77 | +28.6% | +6,120 |
+| - the same, after deductions | 214, 77 | +6.6% | +1,419 |
+| - in races without one | 58, 19 | +9.1% (+/-44%) | +530 |
+| **as they could have been made at the open, after deductions** | **71, 22** | **+9.4% (+/-42%)** | **+664** |
+
+Deductions are approximated as 1 / the scratched runner's TAB price when it came out, not TAB's published table. Remaking the
+picks gives scratched runners TAB's own share, since our rows hold no form for them. It also explains the live picks that were
+"already cut" when found, or that appeared hours after the open: bw_live.py and bw_fast.py compare today's remaining runners with
+prices set while the scratched horse was still in. Fixed the same day (bw_live.at_open): a pick must have had its 10% edge
+with every runner TAB had priced still in the race.
+
+**Test 21, one rating per horse** (hx_ratings.py, bw_ratings.py, run 50950543537). Founder: do what Dave Pfundt does with Form King. His
+is a hand-checked time rating per run, priced and then calibrated. Three states here have no times, so ours is built from form
+lines: a rating moves by how a horse finished against each rival compared with what the ratings expected, with driver, trainer,
+draw and handicap parts. 60,442 races rated; metres beaten used in 16,394. Settings from 33 tries on Jan to Jun 2025, weights on
+Jul to Dec 2025, 2026 scored once.
+
+| 2026 log loss (13,401 races) | all | VIC | NSW | QLD | WA | SA | TAS |
+|---|---|---|---|---|---|---|---|
+| ratings alone | 1.9579 | 1.8878 | 2.0348 | 1.9356 | 2.0281 | 1.8053 | 1.9429 |
+| form model (Test 17) | 1.9158 | 1.7899 | 2.0387 | 1.8330 | 2.0500 | 1.8113 | 1.8572 |
+| **form + ratings** | **1.8848** | 1.7685 | 2.0066 | 1.8071 | 2.0016 | 1.7758 | 1.8251 |
+| TAB first | 1.7076 | 1.6703 | 1.7793 | 1.6507 | 1.7387 | 1.5793 | 1.7552 |
+| with TAB, before | 1.6859 | 1.6430 | 1.7688 | 1.6107 | 1.7194 | 1.5688 | 1.7351 |
+| **with TAB + ratings** | **1.6821** | 1.6377 | 1.7661 | 1.6070 | 1.7156 | 1.5694 | 1.7265 |
+
+Better in both halves and every state (SA level once TAB is in). Our own prices still trail TAB's first by 0.177, was 0.208. The
+prices are honest: horses given 20 to 30% won 24.4%, 40 to 50% won 44.6%.
+
+Bets as they could have been made at the open, after deductions: 5% edge 879 bets, +9.6% (+/-12%), first half +15.8%, second +3.3%;
+10% edge (the live rule) 313 bets, -8.3% (+/-19%). A bigger edge doing worse means the size of our edge is not yet to be trusted, and
+5% was not the rule set beforehand, so it is something to follow on paper, not a result. Backing our own prices with no TAB in them
+loses 37%.
+
+bw_prices.py prices the day's card three ways (rating, rating + form, with TAB); sealed, nothing sent.
+
+**Test 22, better prices** (bw_better.py, run 50954538115). Four additions to Test 21's form + ratings, chosen on Jul to Dec 2025: past market
+strength (TAB's last prices of a horse's earlier races, rival by rival), time figures against par and the meeting (hx_times.py),
+learning by race (softmax over the field), and training to Dec 2025.
+
+| log loss | Jul to Dec 2025: ours / with TAB | 2026: ours / with TAB | 2026 bets at 5% | 2026 bets at 10% |
+|---|---|---|---|---|
+| form + ratings | 1.9100 / 1.7127 | 1.8859 / 1.6822 | 868, +4.4% (+/-11%) | 315, -12.9% (+/-18%) |
+| + market | 1.8882 / 1.7111 | 1.8599 / 1.6807 | 1,039, +3.5% (+/-15%) | 448, +1.2% (+/-19%) |
+| + times | 1.9081 / 1.7124 | 1.8829 / 1.6818 | 900, +3.4% (+/-11%) | 300, -9.9% (+/-19%) |
+| by race: ratings | 1.8993 / 1.7112 | 1.8787 / 1.6813 | 1,034, +6.2% (+/-11%) | 487, +10.1% (+/-17%) |
+| **by race: ratings + market + times** (best on 2025) | **1.8759 / 1.7088** | 1.8519 / 1.6797 | 1,676, +4.7% (+/-11%) | 798, +9.1% (+/-18%) |
+| **the same, trained to Dec 2025** | | **1.8494 / 1.6793** | 1,645, +3.7% (+/-11%) | 821, +8.3% (+/-17%) |
+| TAB first | 1.7366 | 1.7076 | | |
+
+Every part helps our own price in 2025 and 2026; past market strength most, times least. With TAB in, the gain is small (1.6822 to
+1.6793): much of it TAB already knows. Our own price is now 0.142 behind TAB's first, from 0.208 before Test 21. Bets are at TAB's
+first price with scratchings and deductions counted; every range includes nil, and at TAB's last price all of them lose.

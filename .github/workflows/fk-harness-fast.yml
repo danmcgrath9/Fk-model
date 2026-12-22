@@ -30,6 +30,9 @@ on:
       until:
         description: 'stop at this Sydney time'
         default: '10:55'
+      vic:
+        description: "Victoria's sectionals: on or off (blank = the default above)"
+        default: ''
       selftest:
         description: 'a past day (YYYY-MM-DD): price it the fast and the full way, compare, stop. No bets'
         default: ''
@@ -47,6 +50,7 @@ env:
   UNTIL: ${{ github.event.inputs.until || '10:55' }}
   SELFTEST: ${{ github.event.inputs.selftest }}
   STAKE: '100'
+  VIC: ${{ github.event.inputs.vic || 'off' }}      # Victoria's sectionals (Test 17). Built and checked; waiting for the founder's yes to make 'on' the default
   SESSION: '638379'    # K Tab (founder, 18 Dec 2026)
 
 jobs:
@@ -122,7 +126,9 @@ jobs:
           repository: danmcgrath9/harness-data
           token: ${{ secrets.HARNESS_DATA_TOKEN }}
           path: tas-data
-          sparse-checkout: data
+          sparse-checkout: |
+            data
+            vic/data
           persist-credentials: false
       - name: Train once, then watch TAB's prices (counts only; picks sealed)
         if: steps.t.outputs.go == 'yes'
@@ -139,5 +145,5 @@ jobs:
           git push -qf "https://x-access-token:$PUSH_TOKEN@github.com/$GITHUB_REPOSITORY" HEAD:refs/heads/harness-live
           SH
           python -W ignore research/harness/bw_fast.py betwatch-cache/Harness --pub "$(cat research/harness/live_pub.b64)" --rq rq-cache \
-            $( [ -f tas-data/data/runners.csv ] && echo --tas tas-data ) --until "$UNTIL" --bet "$BET" --stake "$STAKE" --session "$SESSION" \
+            $( [ -f tas-data/data/runners.csv ] && echo --tas tas-data ) $( [ "$VIC" = on ] && [ -f tas-data/vic/data/pj_runners.csv ] && echo --vic ) --until "$UNTIL" --bet "$BET" --stake "$STAKE" --session "$SESSION" \
             --state "$RUNNER_TEMP/live/live.sealed" --publish "bash $RUNNER_TEMP/publish.sh" ${SELFTEST:+--selftest "$SELFTEST"}

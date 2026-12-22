@@ -115,7 +115,9 @@ jobs:
           repository: danmcgrath9/harness-data
           token: ${{ secrets.HARNESS_DATA_TOKEN }}
           path: tas-data
-          sparse-checkout: data
+          sparse-checkout: |
+            data
+            vic/data
 
       - name: Download Betfair's free harness files (model)
         if: github.event.inputs.mode == 'model'
@@ -131,7 +133,7 @@ jobs:
         if: github.event.inputs.mode == 'model'
         run: |
           set -o pipefail
-          SECT_SOURCES="${{ github.event.inputs.sect }}" TAS_DIR=tas-data \
+          SECT_SOURCES="${{ github.event.inputs.sect }}" TAS_DIR=tas-data MODELS=A,C,E \
             python "${{ github.event.inputs.script }}" bf "betwatch-cache/$TYPE" "Australian harness" | tee -a "$GITHUB_STEP_SUMMARY"
 
       - name: Racing Queensland's new sectional files (live; counts only)

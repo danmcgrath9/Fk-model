@@ -1,0 +1,107 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2026-12-26,Morphettville Parks,1,,7,Andshelovesyou,WIN,9.22,15.01,1.27,64,1 of 2,1.27u,6.95,EARLY: $15 or shorter only
+2026-12-26,Morphettville Parks,1,,7,Andshelovesyou,WIN,11.53,15.01,0.30,15,2 of 2,1.57u,6.95,EARLY: $15 or shorter only
+2026-12-26,Morphettville Parks,1,,4,Lunetta,WIN,3.30,3.99,3.68,184,1 of 1,3.68u,2.75,opens under $4: edge 1.15
+2026-12-26,Morphettville Parks,1,,4,Lunetta,WIN,4.00,16.52,4.00,200,1 of 3,4.00u,2.75,
+2026-12-26,Morphettville Parks,1,,4,Lunetta,WIN,4.35,16.52,0.77,38,2 of 3,4.77u,2.75,
+2026-12-26,Morphettville Parks,1,,4,Lunetta,WIN,6.06,16.52,4.77,238,3 of 3,9.54u,2.75,opens $6.06+ (2.2x ours): stake doubled
+2026-12-26,Morphettville Parks,2,,1,Bargain Boy,WIN,6.54,30.10,1.87,94,1 of 3,1.87u,5.02,
+2026-12-26,Morphettville Parks,2,,1,Bargain Boy,WIN,8.18,30.10,0.41,20,2 of 3,2.28u,5.02,
+2026-12-26,Morphettville Parks,2,,1,Bargain Boy,WIN,11.04,30.10,2.28,114,3 of 3,4.56u,5.02,opens $11.04+ (2.2x ours): stake doubled
+2026-12-26,Morphettville Parks,2,,3,Dartboard,WIN,8.97,40.67,1.31,66,1 of 3,1.31u,6.78,
+2026-12-26,Morphettville Parks,2,,3,Dartboard,WIN,11.21,40.67,0.31,16,2 of 3,1.62u,6.78,
+2026-12-26,Morphettville Parks,2,,3,Dartboard,WIN,14.92,40.67,1.62,81,3 of 3,3.24u,6.78,opens $14.92+ (2.2x ours): stake doubled
+2026-12-26,Morphettville Parks,2,,9,Holmes,WIN,9.45,15.01,1.24,62,1 of 2,1.24u,7.12,EARLY: $15 or shorter only
+2026-12-26,Morphettville Parks,2,,9,Holmes,WIN,11.81,15.01,0.29,14,2 of 2,1.53u,7.12,EARLY: $15 or shorter only
+2026-12-26,Morphettville Parks,2,,10,Nunya,WIN,13.85,61.45,0.82,41,1 of 2,0.82u,10.24,
+2026-12-26,Morphettville Parks,2,,10,Nunya,WIN,17.31,61.45,0.20,10,2 of 2,1.02u,10.24,
+2026-12-26,Morphettville Parks,2,,11,Rousing Refrain,WIN,15.48,68.33,0.73,36,1 of 2,0.73u,11.39,
+2026-12-26,Morphettville Parks,2,,11,Rousing Refrain,WIN,19.35,68.33,0.18,9,2 of 2,0.91u,11.39,
+2026-12-26,Morphettville Parks,2,,5,Tiptop Tori,WIN,12.31,54.92,0.93,46,1 of 2,0.93u,9.15,
+2026-12-26,Morphettville Parks,2,,5,Tiptop Tori,WIN,15.39,54.92,0.22,11,2 of 2,1.15u,9.15,
+2026-12-26,Morphettville Parks,3,,9,Blanc Visage,WIN,14.53,64.30,0.78,39,1 of 2,0.78u,10.72,
+2026-12-26,Morphettville Parks,3,,9,Blanc Visage,WIN,18.16,64.30,0.19,10,2 of 2,0.97u,10.72,
+2026-12-26,Morphettville Parks,3,,5,La Roux,WIN,3.65,3.99,3.22,161,1 of 1,3.22u,3.03,opens under $4: edge 1.15
+2026-12-26,Morphettville Parks,3,,5,La Roux,WIN,4.00,18.20,3.50,175,1 of 3,3.50u,3.03,
+2026-12-26,Morphettville Parks,3,,5,La Roux,WIN,4.81,18.20,0.71,36,2 of 3,4.21u,3.03,
+2026-12-26,Morphettville Parks,3,,5,La Roux,WIN,6.68,18.20,4.21,210,3 of 3,8.42u,3.03,opens $6.68+ (2.2x ours): stake doubled
+2026-12-26,Morphettville Parks,3,,3,Mercury Eight,WIN,10.09,45.48,1.15,57,1 of 3,1.15u,7.58,
+2026-12-26,Morphettville Parks,3,,3,Mercury Eight,WIN,12.61,45.48,0.27,14,2 of 3,1.42u,7.58,
+2026-12-26,Morphettville Parks,3,,3,Mercury Eight,WIN,16.68,45.48,1.42,71,3 of 3,2.84u,7.58,opens $16.68+ (2.2x ours): stake doubled
+2026-12-26,Morphettville Parks,3,,14,What Once Was,WIN,11.24,50.37,1.03,52,1 of 2,1.03u,8.39,
+2026-12-26,Morphettville Parks,3,,14,What Once Was,WIN,14.05,50.37,0.24,12,2 of 2,1.27u,8.39,
+2026-12-26,Morphettville Parks,4,,2,Little Rocket,WIN,20.07,87.44,0.56,28,1 of 2,0.56u,14.57,
+2026-12-26,Morphettville Parks,4,,2,Little Rocket,WIN,25.09,87.44,0.13,6,2 of 2,0.69u,14.57,
+2026-12-26,Morphettville Parks,4,,7,Morgana,WIN,8.37,15.01,1.41,70,1 of 3,1.41u,6.35,EARLY: $15 or shorter only
+2026-12-26,Morphettville Parks,4,,7,Morgana,WIN,10.46,15.01,0.33,16,2 of 3,1.74u,6.35,EARLY: $15 or shorter only
+2026-12-26,Morphettville Parks,4,,7,Morgana,WIN,13.97,15.01,1.74,87,3 of 3,3.48u,6.35,EARLY: $15 or shorter only; opens $13.97+ (2.2x ours): stake doubled
+2026-12-26,Morphettville Parks,4,,8,Precipice,WIN,8.90,40.37,1.32,66,1 of 3,1.32u,6.73,
+2026-12-26,Morphettville Parks,4,,8,Precipice,WIN,11.12,40.37,0.31,16,2 of 3,1.63u,6.73,
+2026-12-26,Morphettville Parks,4,,8,Precipice,WIN,14.81,40.37,1.63,82,3 of 3,3.26u,6.73,opens $14.81+ (2.2x ours): stake doubled
+2026-12-26,Morphettville Parks,4,,11,Sir Castleton,WIN,14.83,65.59,0.76,38,1 of 2,0.76u,10.93,
+2026-12-26,Morphettville Parks,4,,11,Sir Castleton,WIN,18.54,65.59,0.19,10,2 of 2,0.95u,10.93,
+2026-12-26,Morphettville Parks,4,,3,Took Gardner,WIN,8.81,39.98,1.34,67,1 of 3,1.34u,6.66,
+2026-12-26,Morphettville Parks,4,,3,Took Gardner,WIN,11.01,39.98,0.31,16,2 of 3,1.65u,6.66,
+2026-12-26,Morphettville Parks,4,,3,Took Gardner,WIN,14.66,39.98,1.65,82,3 of 3,3.30u,6.66,opens $14.66+ (2.2x ours): stake doubled
+2026-12-26,Morphettville Parks,5,,6,Dazelles,WIN,6.01,27.76,2.06,103,1 of 3,2.06u,4.63,
+2026-12-26,Morphettville Parks,5,,6,Dazelles,WIN,7.51,27.76,0.46,23,2 of 3,2.52u,4.63,
+2026-12-26,Morphettville Parks,5,,6,Dazelles,WIN,10.18,27.76,2.52,126,3 of 3,5.04u,4.63,opens $10.18+ (2.2x ours): stake doubled
+2026-12-26,Morphettville Parks,5,,3,Explicable,WIN,15.79,69.61,0.71,36,1 of 2,0.71u,11.60,
+2026-12-26,Morphettville Parks,5,,3,Explicable,WIN,19.74,69.61,0.18,9,2 of 2,0.89u,11.60,
+2026-12-26,Morphettville Parks,5,,1,Frontpoint,WIN,12.36,55.15,0.93,46,1 of 2,0.93u,9.19,
+2026-12-26,Morphettville Parks,5,,1,Frontpoint,WIN,15.45,55.15,0.22,11,2 of 2,1.15u,9.19,
+2026-12-26,Morphettville Parks,5,,10,Hidden Witness,WIN,18.01,78.91,0.62,31,1 of 2,0.62u,13.15,
+2026-12-26,Morphettville Parks,5,,10,Hidden Witness,WIN,22.51,78.91,0.15,8,2 of 2,0.77u,13.15,
+2026-12-26,Morphettville Parks,5,,7,Latibulate,WIN,18.96,82.86,0.59,30,1 of 2,0.59u,13.81,
+2026-12-26,Morphettville Parks,5,,7,Latibulate,WIN,23.70,82.86,0.14,7,2 of 2,0.73u,13.81,
+2026-12-26,Morphettville Parks,5,,2,Taking Omaha,WIN,9.59,43.34,1.22,61,1 of 3,1.22u,7.22,
+2026-12-26,Morphettville Parks,5,,2,Taking Omaha,WIN,11.99,43.34,0.28,14,2 of 3,1.50u,7.22,
+2026-12-26,Morphettville Parks,5,,2,Taking Omaha,WIN,15.90,43.34,1.50,75,3 of 3,3.00u,7.22,opens $15.90+ (2.2x ours): stake doubled
+2026-12-26,Morphettville Parks,6,,3,Bel Ragazzo,WIN,13.64,60.57,0.83,42,1 of 2,0.83u,10.10,
+2026-12-26,Morphettville Parks,6,,3,Bel Ragazzo,WIN,17.05,60.57,0.20,10,2 of 2,1.03u,10.10,
+2026-12-26,Morphettville Parks,6,,9,Blandford Baron,WIN,17.78,77.92,0.63,32,1 of 2,0.63u,12.99,
+2026-12-26,Morphettville Parks,6,,9,Blandford Baron,WIN,22.23,77.92,0.15,8,2 of 2,0.78u,12.99,
+2026-12-26,Morphettville Parks,6,,11,Light Filled,WIN,15.44,68.14,0.73,36,1 of 2,0.73u,11.36,
+2026-12-26,Morphettville Parks,6,,11,Light Filled,WIN,19.30,68.14,0.18,9,2 of 2,0.91u,11.36,
+2026-12-26,Morphettville Parks,6,,8,Mesrour,WIN,12.43,55.43,0.92,46,1 of 2,0.92u,9.24,
+2026-12-26,Morphettville Parks,6,,8,Mesrour,WIN,15.54,55.43,0.22,11,2 of 2,1.14u,9.24,
+2026-12-26,Morphettville Parks,7,,4,Big Brute,WIN,17.73,77.71,0.63,32,1 of 2,0.63u,12.95,
+2026-12-26,Morphettville Parks,7,,4,Big Brute,WIN,22.16,77.71,0.16,8,2 of 2,0.79u,12.95,
+2026-12-26,Morphettville Parks,7,,10,Midlife Crisis,WIN,10.86,48.76,1.06,53,1 of 2,1.06u,8.13,
+2026-12-26,Morphettville Parks,7,,10,Midlife Crisis,WIN,13.57,48.76,0.26,13,2 of 2,1.32u,8.13,
+2026-12-26,Morphettville Parks,7,,8,Silvaloa,WIN,18.01,78.90,0.62,31,1 of 2,0.62u,13.15,
+2026-12-26,Morphettville Parks,7,,8,Silvaloa,WIN,22.51,78.90,0.15,8,2 of 2,0.77u,13.15,
+2026-12-26,Morphettville Parks,7,,11,Somewhere Soon,WIN,20.26,88.25,0.55,28,1 of 2,0.55u,14.71,
+2026-12-26,Morphettville Parks,7,,11,Somewhere Soon,WIN,25.33,88.25,0.13,6,2 of 2,0.68u,14.71,
+2026-12-26,Morphettville Parks,7,,6,Talisay,WIN,12.74,56.78,0.90,45,1 of 2,0.90u,9.46,
+2026-12-26,Morphettville Parks,7,,6,Talisay,WIN,15.93,56.78,0.21,10,2 of 2,1.11u,9.46,
+2026-12-26,Morphettville Parks,7,,1,Teardrop Rotation,WIN,11.64,52.08,0.99,50,1 of 2,0.99u,8.68,
+2026-12-26,Morphettville Parks,7,,1,Teardrop Rotation,WIN,14.55,52.08,0.23,12,2 of 2,1.22u,8.68,
+2026-12-26,Morphettville Parks,7,,9,Tropical House,WIN,6.24,28.79,1.97,98,1 of 3,1.97u,4.80,
+2026-12-26,Morphettville Parks,7,,9,Tropical House,WIN,7.80,28.79,0.44,22,2 of 3,2.41u,4.80,
+2026-12-26,Morphettville Parks,7,,9,Tropical House,WIN,10.56,28.79,2.41,120,3 of 3,4.82u,4.80,opens $10.56+ (2.2x ours): stake doubled
+2026-12-26,Morphettville Parks,8,,9,Great Maximus,WIN,11.86,53.04,0.97,48,1 of 2,0.97u,8.84,
+2026-12-26,Morphettville Parks,8,,9,Great Maximus,WIN,14.82,53.04,0.23,12,2 of 2,1.20u,8.84,
+2026-12-26,Morphettville Parks,8,,6,Marble Nine,WIN,7.94,36.18,1.50,75,1 of 3,1.50u,6.03,
+2026-12-26,Morphettville Parks,8,,6,Marble Nine,WIN,9.93,36.18,0.35,18,2 of 3,1.85u,6.03,
+2026-12-26,Morphettville Parks,8,,6,Marble Nine,WIN,13.27,36.18,1.85,92,3 of 3,3.70u,6.03,opens $13.27+ (2.2x ours): stake doubled
+2026-12-26,Morphettville Parks,8,,11,Mystic Wonder,WIN,13.40,15.01,0.46,23,1 of 1,0.46u,9.93,EARLY: $15 or shorter only
+2026-12-26,Morphettville Parks,8,,3,Power Beau,WIN,11.58,51.82,0.99,50,1 of 2,0.99u,8.64,
+2026-12-26,Morphettville Parks,8,,3,Power Beau,WIN,14.47,51.82,0.24,12,2 of 2,1.23u,8.64,
+2026-12-26,Morphettville Parks,8,,1,Sghirripa,WIN,9.89,44.62,1.18,59,1 of 3,1.18u,7.44,
+2026-12-26,Morphettville Parks,8,,1,Sghirripa,WIN,12.36,44.62,0.28,14,2 of 3,1.46u,7.44,
+2026-12-26,Morphettville Parks,8,,1,Sghirripa,WIN,16.36,44.62,1.46,73,3 of 3,2.92u,7.44,opens $16.36+ (2.2x ours): stake doubled
+2026-12-26,Morphettville Parks,9,,7,Bohemian Angel,WIN,4.30,20.18,3.07,154,1 of 3,3.07u,3.36,
+2026-12-26,Morphettville Parks,9,,7,Bohemian Angel,WIN,5.38,20.18,0.63,32,2 of 3,3.70u,3.36,
+2026-12-26,Morphettville Parks,9,,7,Bohemian Angel,WIN,7.40,20.18,3.70,185,3 of 3,7.40u,3.36,opens $7.40+ (2.2x ours): stake doubled
+2026-12-26,Morphettville Parks,9,,9,Flashing Steel,WIN,19.91,86.79,0.56,28,1 of 2,0.56u,14.46,
+2026-12-26,Morphettville Parks,9,,9,Flashing Steel,WIN,24.89,86.79,0.14,7,2 of 2,0.70u,14.46,
+2026-12-26,Morphettville Parks,9,,11,Meg's Magic,WIN,13.63,60.54,0.83,42,1 of 2,0.83u,10.09,
+2026-12-26,Morphettville Parks,9,,11,Meg's Magic,WIN,17.04,60.54,0.20,10,2 of 2,1.03u,10.09,
+2026-12-26,Morphettville Parks,9,,5,More Than Hope,WIN,13.34,59.31,0.85,42,1 of 2,0.85u,9.88,
+2026-12-26,Morphettville Parks,9,,5,More Than Hope,WIN,16.68,59.31,0.21,10,2 of 2,1.06u,9.88,
+2026-12-26,Morphettville Parks,9,,10,Shystar,WIN,9.18,41.55,1.28,64,1 of 3,1.28u,6.93,
+2026-12-26,Morphettville Parks,9,,10,Shystar,WIN,11.47,41.55,0.30,15,2 of 3,1.58u,6.93,
+2026-12-26,Morphettville Parks,9,,10,Shystar,WIN,15.24,41.55,1.58,79,3 of 3,3.16u,6.93,opens $15.24+ (2.2x ours): stake doubled
+2026-12-26,Morphettville Parks,9,,3,Sir Myka,WIN,19.39,84.65,0.58,29,1 of 2,0.58u,14.11,
+2026-12-26,Morphettville Parks,9,,3,Sir Myka,WIN,24.24,84.65,0.14,7,2 of 2,0.72u,14.11,

@@ -1,0 +1,110 @@
+1|1|Almontego|False|False
+1|2|Stars Of Dom|False|False
+1|4|Vega Vixen|False|False
+1|5|Bourne Legacy|False|False
+1|3|Bohemian Rhapsody|False|False
+1|6|Haruhi|False|False
+1|7|Galaxy Grace|False|False
+2|1|Give It A Year|False|False
+2|7|Move It|False|False
+2|3|Mongolian Hero|False|False
+2|8|Crimson Flame|False|False
+2|5|Honshu Hero|False|False
+2|4|Shintono|False|False
+2|6|Subscription|False|False
+2|2|Grifter|False|False
+3|1|Charisse|False|False
+3|3|Bon Mistress|False|False
+3|5|Cat Noir|False|False
+3|4|Cardi Bee|False|False
+3|8|Girijaala|False|False
+3|6|Parvenu|False|False
+3|7|Naraghi|False|False
+3|2|Just A Journey|False|False
+3|9|Imponderable|False|False
+4|1|First Encounter|False|False
+4|5|My Brothers Keeper|False|False
+4|9|Tikemyson|False|False
+4|14|Durban Harbour|False|False
+4|4|Just Call Me Jonny|False|False
+4|11|Pariah Pearl|False|False
+4|12|Yahoo Bar|False|False
+4|7|Navy King|False|False
+4|8|Swan Dance|False|False
+4|3|Bur Dubai|False|False
+4|15|Cliste|False|False
+4|2|Jackknife|False|False
+4|10|Ardashir|False|False
+4|13|Pressurised|False|False
+4|6|Dad And Dave|False|False
+5|4|Sparring|False|False
+5|2|Unflinching|False|False
+5|1|Katsu|False|False
+5|12|Over Shady|False|False
+5|8|Winsome Star|False|False
+5|9|Buvelot|False|False
+5|6|Lake Forest|False|False
+5|5|Blethyn|False|False
+5|3|Hello Romeo|False|False
+5|7|Chandler|False|False
+5|10|Gwen's Girl|False|False
+5|11|Bel Lupa|False|False
+6|2|Accredited|False|False
+6|3|Klabel|False|False
+6|1|Hedged|False|False
+6|6|Great Maximus|False|False
+6|4|Sunshineinmypocket|False|False
+6|5|Perilous Fighter|False|False
+6|7|Couples Retreat|False|False
+7|3|Angland|False|False
+7|6|Fire Tribe|False|False
+7|11|Autumn Slide|False|False
+7|1|Rosa Aotearoa|False|False
+7|8|Geffina|False|False
+7|14|Titan's Spirit|False|False
+7|4|Curse It|False|False
+7|9|Zorro's Flight|False|False
+7|2|Zourain|False|False
+7|10|Galant Knight|False|False
+7|12|Berlemont|False|False
+7|5|Dirnaseer|False|False
+7|7|Ole Royale|False|False
+7|13|Discover Lupino|False|False
+8|8|Presser|False|False
+8|5|Sammarco|False|False
+8|12|He'll Rip|False|False
+8|4|Dashing|False|False
+8|2|Diamond Scene|False|False
+8|3|Wymark|False|False
+8|6|Seafall|False|False
+8|10|Bustling|False|False
+8|1|Ramadan|False|False
+8|9|Astral Flame|False|False
+8|11|Guerite|False|False
+8|7|Buccleuch|False|False
+9|6|Sistine Express|False|False
+9|7|Chasing Rainbows|False|False
+9|4|Jetsetter Jack|False|False
+9|2|Clevor Trever|False|False
+9|5|Royal Sway|False|False
+9|1|Our Chief|False|False
+9|3|Obvious|False|False
+9|9|Front Page Edition|False|False
+9|8|Russian Moonlite|False|False
+9|11|Spellbinding|False|False
+9|10|Cirque De Coco|False|False
+10|1|Celsius Star|False|False
+10|2|Ka Ying Cheer|False|False
+10|11|Fission|False|False
+10|4|Dirty Grin|False|False
+10|12|Nation State|False|False
+10|3|Mytemptation|False|False
+10|6|Full Credit|False|False
+10|10|Wingsandpropellers|False|False
+10|9|Xarpo|False|False
+10|5|Ferivia|False|False
+10|8|Queen Peta|False|False
+10|7|Madero|False|False
+10|15|Miss Ole|False|False
+10|13|Teine Aulelei|False|False
+10|14|Marsept|False|False

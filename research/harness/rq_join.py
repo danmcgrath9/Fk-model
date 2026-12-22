@@ -166,6 +166,36 @@ def attach(df, runs, today=None):
     return df
 
 
+def attach_asof(df, runs, tracks=None):
+    """Sectional records by NAME AND DATE for every row, raced or today's: the horse's record from all its timed runs on
+    EARLIER days, wherever they were. attach() gives a raced row its record only if that very race was timed, but gives
+    today's row one wherever it runs, so a horse with Victorian runs racing in Sydney today had inputs its kind never
+    had in training. Here both sides are built the same way (Test 17)."""
+    df = df.copy()
+    df["k_track"], df["k_name"] = df.TRACK.astype(str).map(norm_track), df.horse_name.map(norm_name)
+    r = runs.sort_values(["date", "race_number"], kind="stable")
+    g = r.groupby("name", sort=False)
+    st = pd.DataFrame({"k_name": r.name, "sec_date": r.date, "sec_runs": g.cumcount() + 1.0})
+    for c in RUN_FEATS:
+        st[f"sec_last_{c}"] = r[c]
+        st[f"sec_ewm_{c}"] = g[c].transform(lambda x: x.ewm(alpha=0.4, ignore_na=True).mean())
+    for c in ("v_last_half", "v_q4", "v_lead", "top_speed", "v_last_half_rel", "v_lead_rel"):
+        st[f"sec_best5_{c}"] = g[c].transform(lambda x: x.rolling(5, min_periods=1).max())
+    st = st.drop_duplicates(["k_name", "sec_date"], keep="last")
+    st["sec_date"] = st.sec_date.astype("datetime64[ns]")
+    left = pd.DataFrame({"k_name": df.k_name, "at": df.date.astype("datetime64[ns]"), "_i": np.arange(len(df))})
+    left = left[left.k_name.notna()].sort_values("at", kind="stable")
+    m = pd.merge_asof(left, st.sort_values("sec_date", kind="stable"), left_on="at", right_on="sec_date", by="k_name", allow_exact_matches=False)
+    m["sec_days"] = (m["at"] - m.sec_date).dt.days.astype(float)
+    m = m.set_index("_i").reindex(np.arange(len(df)))
+    m["sec_runs"] = m.sec_runs.fillna(0.0)
+    add = m[SEC_FEATS]; add.index = df.index
+    df = pd.concat([df, add], axis=1)
+    df["rq_track"] = df.k_track.isin(set(runs.track) if tracks is None else tracks)
+    df["sec_cover"] = (df.sec_runs > 0).groupby(df.race).transform("mean")      # share of the field with a timed run behind it
+    return df
+
+
 VS = ["sec_ewm_v_last_half_rel", "sec_ewm_v_lead_rel", "sec_ewm_v_last_half", "sec_best5_v_last_half",
       "sec_ewm_top_speed", "sec_ewm_q1_pos"]
 

@@ -1,0 +1,111 @@
+# Sandown Lakeside Sat 26 Dec, Soft (15mm+ rain), final fields; no market yet; PROVISIONAL: 11 runners without a rider
+1, Almontego, 0, 0
+1, Stars Of Dom, 0, 0
+1, Vega Vixen, 0, 0
+1, Bourne Legacy, 0, 0
+1, Bohemian Rhapsody, 0, 0
+1, Haruhi, 0, 0
+1, Galaxy Grace, 0, 0
+2, Give It A Year, 0, 0
+2, Move It, 0, 0
+2, Mongolian Hero, 0, 0
+2, Crimson Flame, 0, 0
+2, Honshu Hero, 0, 0
+2, Shintono, 0, 0
+2, Subscription, 0, 0
+2, Grifter, 0, 0
+3, Charisse, 0, 0
+3, Bon Mistress, 0, 0
+3, Cat Noir, 0, 0
+3, Cardi Bee, 0, 0
+3, Girijaala, 0, 0
+3, Parvenu, 0, 0
+3, Naraghi, 0, 0
+3, Just A Journey, 0, 0
+3, Imponderable, 0, 0
+4, First Encounter, 0, 0
+4, My Brothers Keeper, 0, 0
+4, Tikemyson, 0, 0
+4, Durban Harbour, 0, 0
+4, Just Call Me Jonny, 0, 0
+4, Pariah Pearl, 0, 0
+4, Yahoo Bar, 0, 0
+4, Navy King, 0, 0
+4, Swan Dance, 0, 0
+4, Bur Dubai, 0, 0
+4, Cliste, 0, 0
+4, Jackknife, 0, 0
+4, Ardashir, 0, 0
+4, Pressurised, 0, 0
+4, Dad And Dave, 0, 0
+5, Sparring, 0, 0
+5, Unflinching, 0, 0
+5, Katsu, 0, 0
+5, Over Shady, 0, 0
+5, Winsome Star, 0, 0
+5, Buvelot, 0, 0
+5, Lake Forest, 0, 0
+5, Blethyn, 0, 0
+5, Hello Romeo, 0, 0
+5, Chandler, 0, 0
+5, Gwen's Girl, 0, 0
+5, Bel Lupa, 0, 0
+6, Accredited, 0, 0, tab_open 4.6
+6, Klabel, 0, 0, tab_open 7.5
+6, Hedged, 0, 0, tab_open 2.7
+6, Great Maximus, 0, 0, tab_open 13
+6, Sunshineinmypocket, 0, 0, tab_open 3.5
+6, Perilous Fighter, 0, 0, tab_open 13
+6, Couples Retreat, 0, 0, tab_open 11
+7, Angland, 0, 0
+7, Fire Tribe, 0, 0
+7, Autumn Slide, 0, 0
+7, Rosa Aotearoa, 0, 0
+7, Geffina, 0, 0
+7, Titan's Spirit, 0, 0
+7, Curse It, 0, 0
+7, Zorro's Flight, 0, 0
+7, Zourain, 0, 0
+7, Galant Knight, 0, 0
+7, Berlemont, 0, 0
+7, Dirnaseer, 0, 0
+7, Ole Royale, 0, 0
+7, Discover Lupino, 0, 0
+8, Presser, 0, 0, tab_open 7.5
+8, Sammarco, 0, 0, tab_open 51
+8, He'll Rip, 0, 0, tab_open 15
+8, Dashing, 0, 0, tab_open 26
+8, Diamond Scene, 0, 0, tab_open 9
+8, Wymark, 0, 0, tab_open 15
+8, Seafall, 0, 0, tab_open 13
+8, Bustling, 0, 0, tab_open 3.5
+8, Ramadan, 0, 0, tab_open 15
+8, Astral Flame, 0, 0, tab_open 9
+8, Guerite, 0, 0, tab_open 34
+8, Buccleuch, 0, 0, tab_open 4
+9, Sistine Express, 0, 0, tab_open 9
+9, Chasing Rainbows, 0, 0, tab_open 26
+9, Jetsetter Jack, 0, 0, tab_open 17
+9, Clevor Trever, 0, 0, tab_open 2.8
+9, Royal Sway, 0, 0, tab_open 4
+9, Our Chief, 0, 0, tab_open 15
+9, Obvious, 0, 0, tab_open 17
+9, Front Page Edition, 0, 0, tab_open 17
+9, Russian Moonlite, 0, 0, tab_open 4.6
+9, Spellbinding, 0, 0, tab_open 101
+9, Cirque De Coco, 0, 0, tab_open 26
+10, Celsius Star, 0, 0
+10, Ka Ying Cheer, 0, 0
+10, Fission, 0, 0
+10, Dirty Grin, 0, 0
+10, Nation State, 0, 0
+10, Mytemptation, 0, 0
+10, Full Credit, 0, 0
+10, Wingsandpropellers, 0, 0
+10, Xarpo, 0, 0
+10, Ferivia, 0, 0
+10, Queen Peta, 0, 0
+10, Madero, 0, 0
+10, Miss Ole, 0, 0
+10, Teine Aulelei, 0, 0
+10, Marsept, 0, 0

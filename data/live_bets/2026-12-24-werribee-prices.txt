@@ -1,4 +1,4 @@
-# Werribee Thu 24 Dec, Soft (15mm+ rain), final fields; no market yet; PROVISIONAL: 15 runners without a rider; NEW VENUE, SENT (the model has 68 races at this venue, 0 since the 3 Jun holdout)
+# Werribee Thu 24 Dec, Soft (15mm+ rain), final fields; no market yet; PROVISIONAL: 3 runners without a rider; NEW VENUE, SENT (the model has 68 races at this venue, 0 since the 3 Jun holdout)
 1, Call Me Francis, 0, 0
 1, Mwamba, 0, 0
 1, Charlie Messy Hair, 0, 0
@@ -17,7 +17,6 @@
 2, Cool Aza Kiss, 0, 0
 2, Makeshift, 0, 0
 2, Hardunby, 0, 0
-2, Sobine, 0, 0
 2, Lei, 0, 0
 2, Half Scotch, 0, 0
 2, Many Peaks, SCR
@@ -45,7 +44,6 @@
 3, Equuleus, 0, 0
 3, Supikaze, 0, 0
 3, Hot'n'howling, 0, 0
-3, Lumination, 0, 0
 4, It's Justa Guess, SCR
 4, Shaykhlislamova, 0, 0
 4, Last Dandelion, 0, 0
@@ -64,7 +62,6 @@
 4, Time Poor, 0, 0
 4, Vallo, 0, 0
 4, Reina Del Rio, 0, 0
-5, Francine, 0, 0
 5, First Division, 0, 0
 5, Octrain, 0, 0
 5, Free To Play, 0, 0

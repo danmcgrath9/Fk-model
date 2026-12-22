@@ -92,7 +92,11 @@ def runner_rows(race):
             "race_number": as_int(race.get("number")), "bw_state": race.get("location"),
             "bw_distance": as_int(race.get("distance")), "class": race.get("class"),
             "track_condition": race.get("track_condition"), "number": num, "barrier": as_int(ru.get("barrier")),
-            "scratched": bool(ru.get("scratched")), "emergency": bool(ru.get("emergency")),
+            "scratched": bool(ru.get("scratched")),
+            # TAB's first price on a runner scratched AFTER TAB had priced it (or with no readable time): it was in the
+            # first prices of all the others (Test 20). NaN = still in, or out before TAB priced it
+            "scr_first": tab[0][0] if tab and ru.get("scratched") and not _ts(ru["scratched"]) <= o_at else np.nan,
+            "emergency": bool(ru.get("emergency")),
             "driver": (ru.get("rider") or "").strip().upper() or None,
             "trainer": (ru.get("trainer") or "").strip().upper() or None,
             "bw_pos": pos.get(num) if pos else np.nan, "bw_has_results": bool(pos),
