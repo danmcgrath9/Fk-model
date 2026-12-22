@@ -12,7 +12,7 @@
      "time": "1:20PM",
      "horse": "Favourite Deputy",
      "price": "$5.50",
-     "units": "$191",
+     "units": "3.82u",
      "rated": "$3.28"
     },
     {
@@ -20,7 +20,7 @@
      "time": "4:19PM",
      "horse": "Stratojack",
      "price": "$14.44",
-     "units": "$73",
+     "units": "1.45u",
      "rated": "$7.44"
     }
    ]
@@ -34,7 +34,7 @@
      "time": "1:38PM",
      "horse": "Bomb Perignon",
      "price": "$11.00",
-     "units": "$67",
+     "units": "1.34u",
      "rated": "$7.46"
     }
    ]
@@ -48,7 +48,7 @@
      "time": "2:15PM",
      "horse": "Snakeinthegrass",
      "price": "$9.50",
-     "units": "$76",
+     "units": "1.51u",
      "rated": "$6.02"
     }
    ]
@@ -62,7 +62,7 @@
      "time": "2:55PM",
      "horse": "Storm Seeker",
      "price": "$5.00",
-     "units": "$141",
+     "units": "2.81u",
      "rated": "$3.61"
     },
     {
@@ -70,7 +70,7 @@
      "time": "5:50PM",
      "horse": "Five Of A Kind",
      "price": "$8.50",
-     "units": "$72",
+     "units": "1.44u",
      "rated": "$6.25"
     },
     {
@@ -78,7 +78,7 @@
      "time": "5:50PM",
      "horse": "Pierro Lad",
      "price": "$10.00",
-     "units": "$97",
+     "units": "1.93u",
      "rated": "$5.80"
     }
    ]
@@ -92,7 +92,7 @@
      "time": "4:20PM",
      "horse": "Rostislav",
      "price": "$3.70",
-     "units": "$292",
+     "units": "5.83u",
      "rated": "$2.30"
     }
    ]
