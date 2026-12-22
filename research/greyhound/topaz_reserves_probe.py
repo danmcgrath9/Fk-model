@@ -97,6 +97,52 @@ def who(d: Path, state: str, frm: str) -> None:
     print(f"  - races with reserves: {dict(sorted(short.items()))}")
 
 
+def why(d: Path, state: str, frm: str) -> None:
+    """One dog out, two reserves still listed, one of them ran: what says which? First in order's share, by split."""
+    days, cases = {}, []
+    for f in sorted(d.glob(f"runs_{state}_*.json.gz")):
+        if f.name[len(f"runs_{state}_"):][:7] < frm:
+            continue
+        races = {}
+        for u in json.load(gzip.open(f, "rt", encoding="utf-8")):
+            races.setdefault(u.get("raceId"), []).append(u)
+            if u.get("scratched") is not True and num(u.get("boxNumber")) and num(u.get("place")):
+                days.setdefault(u.get("dogId"), []).append(str(u.get("meetingDate"))[:10])
+        for runs in races.values():
+            rug = {id(u): num(u.get("rugNumber")) or 0 for u in runs}
+            res = sorted((u for u in runs if rug[id(u)] > 8 and u.get("scratched") is not True), key=lambda u: rug[id(u)])
+            out = [u for u in runs if u.get("scratched") is True and rug[id(u)] <= 8]
+            ran = [u for u in res if num(u.get("boxNumber"))]
+            if len(out) == 1 and len(res) == 2 and len(ran) == 1:
+                cases.append((out[0], res, ran[0]))
+    t = {}
+    for o, res, ran in cases:
+        first, day = ran is res[0], str(ran.get("meetingDate"))[:10]
+        other = res[1] if first else res[0]
+        near = [pd.Timestamp(x) - pd.Timestamp(day) for x in days.get(other.get("dogId"), [])]
+        a, b = num(res[0].get("startPrice")), num(res[1].get("startPrice"))
+        keys = {"all": "", "the empty box": int(num(o.get("rugNumber"))), "month": day[:7], "track": ran.get("trackCode"),
+                "late flag": bool(o.get("isLateScratching")), "race number": ran.get("raceNumber"),
+                "the other ran": "the same day" if any(x.days == 0 for x in near) else
+                                 "within 3 days" if any(abs(x.days) <= 3 for x in near) else "no",
+                "prices listed": f"{'yes' if a else 'no'}/{'yes' if b else 'no'}",
+                "lower dogId is the first": (res[0].get("dogId") or 0) < (res[1].get("dogId") or 0),
+                "lower runId is the first": (res[0].get("runId") or 0) < (res[1].get("runId") or 0)}
+        for col in ("isBestBet", "isQuad", "colourCode", "ownerState", "ratingType", "gradedTo"):
+            keys[f"same {col}"] = res[0].get(col) == res[1].get(col)
+        for k, v in keys.items():
+            c = t.setdefault(k, {}).setdefault(str(v), [0, 0])
+            c[0] += first
+            c[1] += 1
+    print(f"\n### {state}: which of two reserves runs, {len(cases):,} races: first in order / races\n")
+    for k, v in t.items():
+        print(f"- {k}: " + ", ".join(f"{a} {x / n:.0%} of {n}" for a, (x, n) in sorted(v.items(), key=lambda z: -z[1][1])[:16]))
+    lone, both = [r for _, r, w in cases for r in [w]], [x for _, r, w in cases for x in r if x is not w]
+    for name, g in (("ran", lone), ("did not", both)):
+        f = Counter(k for u in g for k, v in u.items() if v not in (None, "", []))
+        print(f"- fields held by the reserve who {name}: " + ", ".join(f"{k} {v / max(1, len(g)):.0%}" for k, v in f.most_common() if v < len(g)))
+
+
 def now(client, state: str, day: str) -> None:
     import topaz_price_upcoming as P
     races = [r for r in (client.races(state, day, day) or []) if isinstance(r, dict)]
@@ -140,6 +186,9 @@ def main(d: str, label: str) -> int:
     for st in states:
         history(Path(d), st, os.environ.get("PROBE_FROM", "2025-01"))
         who(Path(d), st, os.environ.get("PROBE_FROM", "2025-01"))
+        why(Path(d), st, os.environ.get("PROBE_FROM", "2025-01"))
+    if os.environ.get("PROBE_NOW", "yes") != "yes":
+        return 0
     print("\n## 2. As Topaz has it now\n")
     client = TopazClient(max_per_minute=60)
     t = pd.Timestamp.now(tz="Australia/Melbourne")
