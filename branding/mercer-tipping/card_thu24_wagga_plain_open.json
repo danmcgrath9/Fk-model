@@ -1,0 +1,77 @@
+{
+ "day": "Thursday",
+ "date": "24 Dec",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "Wagga (NSW)",
+   "note": "",
+   "bets": [
+    {
+     "race": 1,
+     "time": "1:00PM",
+     "horse": "Pasifae",
+     "price": "$4.60",
+     "units": "4.93u",
+     "rated": "$2.68"
+    },
+    {
+     "race": 1,
+     "time": "1:00PM",
+     "horse": "Naughton's Bar",
+     "price": "$26",
+     "units": "0.45u",
+     "rated": "$17.82"
+    },
+    {
+     "race": 2,
+     "time": "1:35PM",
+     "horse": "Miss Fennell",
+     "price": "$8",
+     "units": "1.80u",
+     "rated": "$5.17"
+    },
+    {
+     "race": 3,
+     "time": "2:10PM",
+     "horse": "Tallingas Immortal",
+     "price": "$3.50",
+     "units": "7.64u",
+     "rated": "$1.91"
+    },
+    {
+     "race": 4,
+     "time": "2:50PM",
+     "horse": "Harry Devil",
+     "price": "$11",
+     "units": "1.98u",
+     "rated": "$5.67"
+    },
+    {
+     "race": 6,
+     "time": "4:05PM",
+     "horse": "Wildfire",
+     "price": "$11",
+     "units": "1.89u",
+     "rated": "$5.91"
+    },
+    {
+     "race": 6,
+     "time": "4:05PM",
+     "horse": "Snow Surge",
+     "price": "$11",
+     "units": "1.07u",
+     "rated": "$8.11"
+    },
+    {
+     "race": 8,
+     "time": "5:15PM",
+     "horse": "Mer Char",
+     "price": "$26",
+     "units": "0.80u",
+     "rated": "$12.71"
+    }
+   ]
+  }
+ ]
+}
