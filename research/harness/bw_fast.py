@@ -46,9 +46,15 @@ def fill_today(rows):
     return rows
 
 
+def group(df, vic):
+    """Which stage 2 weights a race uses: Victoria's covered races have their own once its sectionals are in (Test 17, E)."""
+    return np.where(~df.qld.astype(bool), "none", np.where(vic & df.state.astype(str).eq("VIC"), "VIC", "covered"))
+
+
 class Model:
-    def __init__(self, hist, runs, today):
-        """hist: every Betwatch runner row before today. Trains once."""
+    def __init__(self, hist, runs, today, vic=False):
+        """hist: every Betwatch runner row before today. Trains once. vic: Victoria's sectionals are among `runs`."""
+        self.vic = vic
         self.hist, self.runs, self.today, self.top = hist.reset_index(drop=True), runs, today, class_top(hist)
         self.key, self.tracks = hkey(self.hist), set(runs.track)
         ok = ~self.hist.scratched & self.hist.bw_start.notna()
@@ -65,10 +71,11 @@ class Model:
             sys.exit(f"only {tr.race.nunique():,} training races: the stored history is missing. Not betting on this model")
         va, te, self.m, self.blend = fit(tr, va, te, FEAT, CATS)
         self.w = {}
-        for k in (True, False):
-            v = va[va.qld == k]; self.w[k] = stage2_fit(v if v.race.nunique() >= 200 else va)
-        self.te = te[["race", "date", "won", "qld", "tab_open", "tab_last", "p_tab_open", "p_tree", "p_model"]].copy()
-        print("stage 2: with sectionals {:.2f}/{:.2f}, without {:.2f}/{:.2f}".format(*self.w[True], *self.w[False]), flush=True)
+        gv = group(va, vic)
+        for k in ("covered", "none") + (("VIC",) if vic else ()):
+            v = va[gv == k]; self.w[k] = stage2_fit(v if v.race.nunique() >= 200 else va)
+        self.te = te[["race", "date", "won", "qld", "tab_open", "tab_last", "p_tab_open", "p_tree", "p_model", "state"]].copy()
+        print("stage 2: " + ", ".join(f"{k} {a:.2f}/{b:.2f}" for k, (a, b) in self.w.items()), flush=True)
 
     def inputs(self, rows):
         """Form inputs for today's races in `rows`, from only the history rows that can touch them."""
@@ -87,6 +94,11 @@ class Model:
         few = self.runs[self.runs.name.isin(names | {self.runs.name.iloc[0]})]      # never empty
         df = add_vs(attach(df, few, self.today))
         df["qld"] = df.k_track.isin(self.tracks)
+        if self.vic:
+            # price a race as it was trained (Test 17): sectionals only at tracks that are timed, and there a horse with no
+            # timed run counts 0 runs, not blank. Without Victoria this hardly matters; with it NSW is full of timed horses
+            df["sec_runs"] = df.sec_runs.fillna(0.0)
+            df[SECT_ALL] = df[SECT_ALL].where(df.qld)
         df["p_model"] = renorm(self.m.predict_proba(df[FEAT + CATS], num_iteration=self.m.best_iteration_)[:, 1], df.race)
         return df
 
@@ -95,9 +107,9 @@ class Model:
         inv = (1 / df.tab_open).where(df.tab_open > 1); g = inv.groupby(df.race)
         df["p_tab_open"] = (inv / g.transform("sum")).where(inv.notna().groupby(df.race).transform("all"))
         d = df[df.groupby("race").p_tab_open.transform(lambda s: s.notna().all()) & (df.field >= 4)].copy()
-        d["p_s2"] = np.nan
-        for k in (True, False):
-            i = d.qld == k
+        d["p_s2"] = np.nan; gd = group(d, self.vic)
+        for k in self.w:
+            i = pd.Series(gd == k, d.index)
             if i.any():
                 d.loc[i, "p_s2"] = np.asarray(apply2(d[i], *self.w[k]))
         d["edge"] = d.p_s2 * d.tab_open - 1
@@ -144,11 +156,12 @@ def compare_live(m):
     t = m.te; t["book"] = (1 / t.tab_open).groupby(t.race).transform("sum"); out = {}
     for n, c in (("trees alone (live)", "p_tree"), (f"blend {m.blend:.1f}/{1 - m.blend:.1f} (tested)", "p_model")):
         x = t.assign(p_model=t[c]); p = pd.Series(np.nan, x.index)
-        for k in (True, False):
-            i = x.qld == k
+        gx = group(x, m.vic)
+        for k in m.w:
+            i = pd.Series(gx == k, x.index)
             p[i] = np.asarray(apply2(x[i], *m.w[k]))
         b = (p * t.tab_open >= 1 + EDGE) & (t.book >= 1) & (t.tab_last > 1); out[n] = b
-        for g, j in (("all", t.qld | True), ("QLD+TAS", t.qld), ("other", ~t.qld)):
+        for g, j in (("all", t.qld | True), ("VIC", t.state.astype(str) == "VIC"), ("QLD+TAS", t.state.astype(str).isin(["QLD", "TAS"])), ("other", ~t.state.astype(str).isin(["VIC", "QLD", "TAS"]))):
             y = t[b & j]; r = np.where(y.won == 1, y.tab_open - 1, -1.0)
             print(f"{n}, {g}: log loss {winner_ll(p[j], t.won[j], t.race[j]):.4f}; {len(y)} bets, {int(y.won.sum())} winners, "
                   f"ROI at TAB first {r.mean():+.1%} (+/-{1.96 * r.std() / max(len(r), 1) ** .5:.0%})")
@@ -182,6 +195,7 @@ def public(what):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("cache"); ap.add_argument("--pub", required=True); ap.add_argument("--rq", default=""); ap.add_argument("--tas", default="")
+    ap.add_argument("--vic", action="store_true", help="Victoria's sectionals too (vic_join.py, from the same checkout as --tas; Test 17)")
     ap.add_argument("--until", default="10:55"); ap.add_argument("--every", type=float, default=20)
     ap.add_argument("--bet", choices=["off", "dry", "send"], default="dry"); ap.add_argument("--stake", default="0"); ap.add_argument("--session", default="")
     ap.add_argument("--state", default="", help="write the sealed state here"); ap.add_argument("--publish", default="", help="command run after each write")
@@ -204,8 +218,12 @@ def main():
     if a.tas:
         from tas_join import load_tas
         parts.append(load_tas(a.tas))
+    if a.vic:
+        from vic_join import load_vic
+        v = load_vic(a.tas, bw); parts.append(v); age = (today - v.date.max().date()).days
+        print(f"Victoria's sectionals end {age} days ago" + (": TOP UP the hub list" if age > 14 else ""), flush=True)
     runs = pd.concat(parts, ignore_index=True); runs = run_features(runs[runs.date < pd.Timestamp(today)])
-    m = Model(bw, runs, today)
+    m = Model(bw, runs, today, a.vic)
     print(f"ready in {(time.time() - t0) / 60:.1f} minutes at {now():%H:%M:%S}", flush=True)
     if a.selftest:
         selftest(m, rows); return compare_live(m)
