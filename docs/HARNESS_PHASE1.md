@@ -908,3 +908,47 @@ and every chance equal. Ready 15 to 19 minutes after the data is in.
 The same model rebuilt gives the same accuracy (1.6771, 1.6773, 1.6772) but not the same return on 2026 at 10%: +15.1% (1,036 bets, 339 winners), +21.8%
 (1,038, 341), +18.8% (1,048, 341; +197 units). Long prices are not the cause: at $15 or less 987 bets won 224.7 units, above it 61 bets lost 27.7. Small
 changes move bets across the 10% line, so 4 to 7 points of return is noise from the rebuild alone. Worth at BSP (+11.2%) stays the guide.
+
+## Test 26: what to do when a pick drifts, on the BSP-taught model (22 Dec 2026, bw_drift.py, run 51032876463)
+
+Founder, after Dark Velocity went $4.60 to $7.00 in five minutes: "What do we do if it drifts?", then "Ok well test". The same bets as
+Test 25 (full, to Dec, 10% edge). "Worth" = BSP's chance x the price taken, less deductions. The cap was to be chosen on Jul to Dec 2025.
+
+**Not on yet**, by TAB's move 5 minutes after its first price, bet at the price THEN:
+
+| move | 2025 H2: bets, winners | returned | worth | 2026: bets, winners | returned | worth |
+|---|---|---|---|---|---|---|
+| shortened 10%+ | 74, 33 | +17.2% | +5.9% | 131, 57 | +5.9% | +6.0% |
+| shortened under 10% | 14, 10 | +100.1% | +11.4% | 24, 11 | -4.8% | +19.6% |
+| held | 331, 87 | +4.9% | +10.0% | 802, 252 | +11.5% | +8.6% |
+| drifted under 10% | 46, 7 | -2.7% | +7.0% | 50, 14 | -12.7% | -7.8% |
+| drifted 10% to 25% | 15, 3 | +14.7% | +23.2% | 22, 5 | +33.1% | -20.0% |
+| drifted 25%+ | 9, 1 | -16.7% | +36.3% | 7, 0 | -100.0% | -18.2% |
+
+(This table has no minimum price; the next one does.)
+
+**The cap** (at least 1.1 x our price, under the cap x TAB's first):
+
+| | 2025 H2, 5 min | 2026, 1 min | 2026, 5 min | 2026, 15 min | 2026, 30 min |
+|---|---|---|---|---|---|
+| no drift at all | 337 bets, +8.0%, worth +10.1% | 972, +14.8%, +10.7% | 811, +11.3%, +8.6% | 601, +8.2%, +2.9% | 507, +2.5%, +0.2% |
+| 1.25x (the rule) | 398, +7.0%, +10.3% | 995, +14.0%, +10.2% | 883, +10.4%, +6.8% | 749, +6.6%, +1.8% | 670, +0.5%, -1.3% |
+| no cap | 407, +6.5%, +11.0% | 996, +13.9%, +10.2% | 890, +9.6%, +6.7% | 771, +4.8%, +1.5% | 696, -1.9%, -1.6% |
+
+**Already on at the first price**, by the move to TAB's LAST price (known only afterwards), 2026:
+
+| move | bets, winners | returned | $ at $100 | worth |
+|---|---|---|---|---|
+| shortened | 720, 300 | +44.8% | +32,290 | |
+| held | 38, 4 | -40.8% | -1,550 | -25.1% |
+| drifted under 25% | 133, 18 | -56.4% | -7,504 | |
+| drifted 25%+ | 145, 17 | -52.6% | -7,633 | -53.1% |
+
+**Not a pick at the first price, 10% value only once it drifted**: 2026 at 5 minutes 504 bets, 44 winners, -44.2% (worth -18.3%); at 30
+minutes 1,551 bets, -33.3% (worth -17.6%). 2025 H2: -1.7% and -6.5%.
+
+**Reading.** The cap hardly matters while we are early: it stops 1 bet of 996 at one minute and 7 of 890 at five. 2025 leaned to no cap by
+a hair on worth, and 2026 did not bear it out, so there is no case for changing it: **the 1.25x rule stays**, as cheap insurance and not as a
+proven edge. 2026 alone would favour skipping every drifter (worth +8.6% against +6.8% at five minutes); 2025 does not (+10.1% against
++10.3%), so that is not adopted. What costs money is being LATE: +10.2% worth at one minute, +6.8% at five, +1.8% at fifteen, below zero at
+thirty. Never chase a horse that became value by drifting. Once on, nothing about a drift can be acted on without paying the new price.
