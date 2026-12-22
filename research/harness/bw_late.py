@@ -22,7 +22,7 @@ from bw_vic import STATES
 from bw_ratings import ll
 from bw_better import build, by_race
 from bw_books import secs, series, at
-from bw_bsp import add_bsp, near
+from bw_bsp import add_bsp, near, open_inputs
 from hx_ratings import price, last_chance
 
 SEEDS, MOMENTS = 2, [120, 60, 30, 10]
@@ -86,6 +86,7 @@ def main(bf_dir, bw_dir, label):
         a, b = va.p_bsp.notna(), te.p_bsp.notna(); cut = np.sort(te.date.unique())[te.date.nunique() // 2]; h = te.date < cut
         k = near(pt[b], te[b]); R.append(f"| {n} | {te[b].race.nunique():,} | {near(pv[a], va[a])[1]:.1%} | {ll(pt[b], te[b]):.4f} | {k[1]:.1%} | {near(pt[b & h], te[b & h])[1]:.1%} | {near(pt[b & ~h], te[b & ~h])[1]:.1%} | {k[2]:.0%} | {k[3]:.0%} |")
     va, te, pv, pt = learn(u, A, "before any price"); score("ours, before any price", va, te, pv, pt)
+    op = u.copy(); O = open_inputs(op); va, te, pv, pt = learn(op, A + O, "TAB's open"); score("TAB's open: **model**", va, te, pv, pt); score("TAB's open: TAB", va, te, va.p_tab_open, te.p_tab_open)
     for m in MOMENTS:
         x = u.merge(s[s.m == m], on=["race", "number"], how="inner"); x = x[x.tb.notna().groupby(x.race).transform("all") & (x.groupby("race").race.transform("size") == x.field)].reset_index(drop=True)
         new_s = inputs(x); bad = {"bsp", "p_bsp", "p_last", "target", "won", "tb1", "sb1", "lb1", "tab_last"} & set(A + new_s); assert not bad, bad

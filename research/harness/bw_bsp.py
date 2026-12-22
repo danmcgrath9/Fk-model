@@ -37,18 +37,24 @@ def add_bsp(d, bf):
     return d
 
 
+def open_inputs(d):
+    """TAB's first prices as inputs. Returns their names."""
+    g = d.groupby("race"); d["o_log"] = np.log(d.p_tab_open); d["o_rank"] = g.tab_open.rank(method="min"); d["o_gap"] = d.o_log - d.o_log.groupby(d.race).transform("max")
+    d["o_book"] = (1 / d.tab_open).groupby(d.race).transform("sum"); d["o_hours"] = d.tab_open_hours; return ["o_log", "o_rank", "o_gap", "o_book", "o_hours"]
+
+
 def near(p, d):
     """KL from BSP, share of the distance from equal chances closed, and how close our price is on horses BSP had at $20 or less."""
-    p = np.asarray(p); q = d.p_bsp.to_numpy(); n = d.race.nunique(); kl = (q * np.log(q / p)).sum() / n; eq = (q * np.log(q * d.field.to_numpy())).sum() / n
+    p = np.asarray(p); q = d.p_bsp.to_numpy(); n = d.race.nunique(); i = q > 0                # a runner nobody backed has an endless BSP: chance 0, adds 0
+    kl = (q[i] * np.log(q[i] / p[i])).sum() / n; eq = (q[i] * np.log(q[i] * d.field.to_numpy()[i])).sum() / n
     s = d.bsp.to_numpy() <= 20; e = np.abs(q[s] / p[s] - 1); return kl, 1 - kl / eq, np.median(e), (e <= .2).mean()
 
 
 def main(bf_dir, bw_dir, label):
     t0 = time.time(); clock = lambda: f"[{(time.time() - t0) / 60:.1f} min]"
     print(f"# {label}: Test 23, pricing Betfair's starting price\n")
-    d, ok, new, mkt, tim = build(bw_dir, label, clock); d = add_bsp(d, load_bf(bf_dir)); g = d.groupby("race")
-    d["o_log"] = np.log(d.p_tab_open); d["o_rank"] = g.tab_open.rank(method="min"); d["o_gap"] = d.o_log - g.o_log.transform("max")
-    d["o_book"] = (1 / d.tab_open).groupby(d.race).transform("sum"); d["o_hours"] = d.tab_open_hours; OP = ["o_log", "o_rank", "o_gap", "o_book", "o_hours"]
+    d, ok, new, mkt, tim = build(bw_dir, label, clock); d = add_bsp(d, load_bf(bf_dir))
+    OP = open_inputs(d)
     u = d.loc[ok]; tr, va, te = u[u.date < TRAIN_END], u[(u.date >= TRAIN_END) & (u.date < VALID_END)], u[u.date >= TEST_START]
     for n, x in (("training", tr), ("Jul to Dec 2025", va), ("2026", te)):
         z = x.drop_duplicates("race"); print(f"{n}: {len(z):,} races, full BSP book on {z.p_bsp.notna().mean():.0%}")
