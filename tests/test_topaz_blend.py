@@ -125,11 +125,13 @@ def test_the_watch_prices_with_the_blend_alone_and_stops_when_every_race_is_pric
 def test_a_past_day_is_carded_as_the_night_before_had_it(tmp_path):
     def rows(day, rid):
         return [{"raceId": rid, "meetingDate": day + "T00:00:00", "dogId": i, "place": i, "resultTime": 23.1, "startPrice": 4.0,
-                 "weightInKg": 30.0, "scratched": i == 3, "rating": 70} for i in range(1, 5)]
+                 "weightInKg": 30.0, "prizeMoney": 500 // i, "scratched": i == 3, "rating": 70} for i in range(1, 5)]
     for ym, days in (("2026-11", ["2026-11-30"]), ("2026-12", ["2026-12-04", "2026-12-05", "2026-12-06"]), ("2027-01", ["2027-01-01"])):
         B.write(tmp_path / f"runs_SA_{ym}.json.gz", [r for k, d in enumerate(days) for r in rows(d, int(ym[-2:]) * 10 + k)])
     B.write(tmp_path / "races_VIC_2026-12.json.gz", [{"raceId": 1, "meetingDate": "2026-12-04"}, {"raceId": 2, "meetingDate": "2026-12-05"}])
-    got, races = B.night_before(tmp_path, "2026-12-05")
+    got, races = B.night_before(tmp_path, "2026-12-05", {"SA": [{"raceId": 121, "prizeMoney1": 1450}]})
+    assert {r["prizeMoney"] for r in got["SA"]} == {1450}                  # the race's first prize, not what each dog won
+    assert {r["prizeMoney"] for r in B.night_before(tmp_path, "2026-12-05")[0]["SA"]} == {None}
     assert [r["dogId"] for r in got["SA"]] == [1, 2, 4] and not got["VIC"] and [r["raceId"] for r in races] == [2]
     assert all(r[k] is None for r in got["SA"] for k in ("place", "resultTime", "startPrice", "weightInKg")) and got["SA"][0]["rating"] == 70
     d = B.stage(tmp_path, "2026-12-05", got, races, past=True)
