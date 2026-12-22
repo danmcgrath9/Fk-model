@@ -43,7 +43,8 @@ def fill_today(rows):
     """TAB's current price stands in where Betwatch has logged no price change yet (as bw_live.py)."""
     rows = rows.copy(); now = pd.to_numeric(rows.tab_now, errors="coerce").where(lambda x: x > 1)
     rows["tab_open"], rows["tab_last"] = rows.tab_open.fillna(now), rows.tab_last.fillna(now)
-    return rows
+    day = rows.bw_start.dt.tz_convert(SYD).dt.date                       # today's card up to midnight in Sydney (as frame)
+    return rows[day == pd.to_datetime(rows.bw_date).dt.date]
 
 
 def group(df, vic):
@@ -54,7 +55,7 @@ def group(df, vic):
 class Model:
     def __init__(self, hist, runs, today, vic=False):
         """hist: every Betwatch runner row before today. Trains once. vic: Victoria's sectionals are among `runs`."""
-        self.vic = vic
+        self.vic, self.exact = vic, True
         self.hist, self.runs, self.today, self.top = hist.reset_index(drop=True), runs, today, class_top(hist)
         self.key, self.tracks = hkey(self.hist), set(runs.track)
         ok = ~self.hist.scratched & self.hist.bw_start.notna()
@@ -79,6 +80,9 @@ class Model:
 
     def inputs(self, rows):
         """Form inputs for today's races in `rows`, from only the history rows that can touch them."""
+        if not self.exact:                                               # the shortcut failed its self-test: the slow, full way
+            df = frame(pd.concat([self.hist, rows], ignore_index=True), self.today, top=self.top)
+            return self.sections(df[df.today].copy())
         r = rows[~rows.scratched]; h = self.hist
         mine = self.key.isin(set(hkey(r).dropna()))
         races = h.bw_race.isin(set(h.bw_race[mine]) | {self.last_race})
@@ -118,7 +122,8 @@ class Model:
 
 
 def selftest(m, rows):
-    """Today's shortcut against the full rebuild, on real rows. Stops on any difference."""
+    """Today's shortcut against the full rebuild, on real rows. On any difference the shortcut is not used: a live morning
+    carries on with full rebuilds (minutes slower when a field changes), so no bet ever rests on inputs that disagree."""
     full = frame(pd.concat([m.hist, rows], ignore_index=True), m.today, top=m.top)
     a = m.price(m.sections(full[full.today].copy())).set_index(["race", "number"]).sort_index()
     t = time.time(); b = m.price(m.inputs(rows)).set_index(["race", "number"]).sort_index(); t = time.time() - t
@@ -127,8 +132,8 @@ def selftest(m, rows):
     bad += [c for c in CATS if not (a[c].astype(str) == b[c].astype(str)).all()] if a.index.equals(b.index) else []
     print(f"self-test {m.today}: {len(a)} runners in {a.reset_index().race.nunique()} races, {len(FEAT)} inputs; shortcut {t:.1f}s; "
           + (f"DIFFERS in {len(bad)}: {bad[:8]}" if bad else "every input and price agrees"), flush=True)
-    if bad:
-        sys.exit("the fast inputs do not match the full rebuild: not betting on them")
+    m.exact = not bad
+    return not bad
 
 
 def send(order, bet, stake, session, folder):
@@ -226,7 +231,8 @@ def main():
     m = Model(bw, runs, today, a.vic)
     print(f"ready in {(time.time() - t0) / 60:.1f} minutes at {now():%H:%M:%S}", flush=True)
     if a.selftest:
-        selftest(m, rows); return compare_live(m)
+        ok = selftest(m, rows); compare_live(m)
+        return None if ok else sys.exit("the shortcut does not match the full rebuild")
 
     with tempfile.NamedTemporaryFile("wb", suffix=".pem", delete=False) as fh:
         fh.write(base64.b64decode(a.pub)); pk = Path(fh.name)

@@ -74,7 +74,9 @@ def frame(bw, today, top=None, horse_rows=None):
     df["race"] = df.bw_race
     df["start"] = df.bw_start.dt.tz_convert(None)          # naive UTC: the window sums need plain datetimes
     df["date"] = df.bw_start.dt.tz_convert(SYD).dt.tz_localize(None).dt.normalize()
-    df["today"] = df.date.dt.date == today
+    # Betwatch's own race day too: a Perth night meeting runs past midnight in Sydney, so last night's late races carry
+    # today's date. They are finished races (history), not today's card (22 Dec 2026)
+    df["today"] = (df.date.dt.date == today) & (pd.to_datetime(df.bw_date).dt.date == today)
     df["won"] = (df.bw_pos == 1).astype(int)
     df["field"] = df.groupby("race").race.transform("size")
     df["TRACK"], df["DISTANCE"], df["TAB_NUMBER"] = df.bw_track, df.bw_distance, df.number
