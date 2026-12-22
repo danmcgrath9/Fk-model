@@ -133,3 +133,16 @@ def test_learnt_weights_find_the_mix_that_made_the_truth():
     assert w == pytest.approx([0.4, 0.8], abs=0.01)
     early = (t.date < "2025-03-01").values
     assert np.isnan(p[early]).all() and np.allclose(p[~early], t.q[~early], atol=1e-3)
+
+
+def test_the_states_are_read_apart(capsys):
+    a, c = table(["2025-03-01"] * 40, seed=1), table(["2025-04-01"] * 40, seed=2)
+    c["race_id"] += 5000
+    t = pd.concat([a.assign(state="VIC"), c.assign(state="SA")], ignore_index=True)
+    t["price"], t["p_open"] = 1.3 / t.q, OB.softmax(np.log(t.q) + 0.1, t.race_id.values)
+    b = OB.Brief(t, None, {"inputs": [], "cats": []})
+    OB.report({"the open model": t.p_open.values, "x": t.q.values}, b, [("all", "2025-02-01", OB.HOLDOUT)])
+    out = capsys.readouterr().out
+    assert "| SA | x | 40 |" in out and "| VIC | x | 40 |" in out
+    OB.report({"the open model": a.p_open.values}, OB.Brief(a, None, {}), [("all", "2025-02-01", OB.HOLDOUT)])
+    assert "By state" not in capsys.readouterr().out

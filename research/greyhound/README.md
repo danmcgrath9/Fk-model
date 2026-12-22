@@ -10764,6 +10764,70 @@ What each step down adds on its own: 1.5 to 2 points, 894 bets at +3.7% (0.9%), 
 - The other way costs more: 3 points gives up 33.8 units (93 realised) for a third fewer bets.
 - The rule stays at 2 points.
 
+## Test 127: the open brief, beat the open model by any method (22 Dec 2026, gh topaz run 50903304660, gh open brief runs 50945292663, 50964447625, 50964038168 and 50973317659, `open_brief.py`, `open_brief_methods.py`)
+
+Founder, 22 Dec: "Sure", to locking September to December 2026 away and trying any method on Victoria. Every try is walked
+the open model's way (refits every two months, only earlier races seen, the results of the races priced blanked) over
+February 2025 to August 2026: 15,051 races, weights as the night-before card has them. The locked months (3,273 races)
+sit in a cache the search cannot restore, and nothing here has seen them.
+
+The bets are read two ways: by the live rule, and at the open model's own number of bets and total staked. A quarter of
+Kelly stakes the edge a model claims, so of two models that forecast alike the surer one makes more units; the second
+reading takes that out.
+
+| try | winners' log loss better by (SE) | of TAB's distance to BSP closed | same bets and money: corrected BSP per unit | units | more than the open model (SE) | realised |
+|---|---|---|---|---|---|---|
+| **the open model** | | 39.5% | +14.5% | +313.0 | | +271.1 |
+| the open model's own fit through the harness (`gbm_same`) | -0.0000 (0.0003) | 39.5% | | | | |
+| that fit, four averaged (`gbm_bag`) | -0.0003 (0.0003) | 39.6% | | | | |
+| a network over the whole race (`net_race`) | -0.0034 (0.0007) | 37.1% | +15.4% | +333.6 | +20.6 (16.4) | +277.3 |
+| reading each dog's last ten runs in order (`net_runs`) | -0.0010 (0.0009) | 40.0% | +16.3% | +351.5 | +38.5 (17.1) | +232.2 |
+| first taught on every race since 2020 without TAB's price (`net_pre`) | -0.0006 (0.0010) | 40.0% | +17.5% | +378.0 | +65.0 (18.1) | +245.4 |
+| wider, twelve runs, taught longer (`net_big`) | +0.0008 (0.0010) | **41.6%** | +16.3% | +351.6 | +38.6 (15.4) | +217.5 |
+| half the open model, half `net_pre` | +0.0015 (0.0005) | 41.9% | +17.7% | +382.9 | +69.9 (8.6) | +293.0 |
+| **half the open model, half `net_big`** | **+0.0022 (0.0005)** | **42.7%** | **+17.5%** | **+378.0** | **+65.0 (8.3)** | **+295.1** |
+
+- **The first thing to beat the open model's forecast since it was built.** Alone, a network taught on form first forecasts
+  as well as the open model or better; averaged with it, better by four standard errors on the winners, which owes
+  nothing to BSP, and by 65 to 83 units in every one of eight blends tried, in both halves.
+- **The runs in order and the first teaching are what matter** (37.1% to 40.0%), then width (41.6%). Averaging the open
+  model's own fits does nothing.
+- Weights learnt on the walk's earlier months close more of the distance (43.4%) and choose worse bets (+16.1% a unit)
+  than a plain half and half.
+- By the live rule the blends bet about half as often, because they are less sure. Taking the open model's number of bets
+  puts their smallest edge at 0.6 to 0.8 of a point.
+- **Not adopted.** Several versions were tried on these months. One is chosen, written down, and read once on the locked
+  ones.
+
+## Test 128: the harness model's approach on greyhounds (22 Dec 2026, gh open brief runs 50970597013 and 50981463168, `open_brief_harness.py`)
+
+The founder, through the harness session: "try the same approach the Harness Model session used today on the greyhound
+model, and see if it beats your current model". Of its list, the greyhound model already had form and time ratings,
+learning by whole race, training on BSP, weekly refits, versions with and without TAB's price, and scratchings counted.
+New here is `hx_ratings`: one rating a dog moved rival by rival, by form lines and by how the MARKET priced the runners
+against each other in past races. Same races and scoring as Test 127.
+
+On January to October 2024 the ratings alone gave the winners a log loss of 1.8579 from form lines and **1.7384** from
+past markets.
+
+| | winners' log loss | of TAB's distance to BSP closed | same bets and money: corrected BSP per unit | more units than the open model (SE) | realised |
+|---|---|---|---|---|---|
+| TAB's first price | 1.5599 | 0% | | | |
+| no bookmaker's price: ours | 1.5633 | -7.3% | +6.7% | | |
+| no bookmaker's price: **the harness way** | **1.5559** | **+1.7%** | +10.0% | | |
+| with TAB's price: **the open model** | 1.5277 | 39.5% | +14.5% | | +271.1 |
+| with TAB's price: the harness way | 1.5267 | 40.9% | +15.0% | +10.1 (12.2) | +201.1 |
+| the open model with their two ratings added | **1.5258** | 40.5% | +14.6% | +3.1 (11.3) | +273.4 |
+| half the open model, half `net_big` (Test 127's best) | 1.5255 | 42.7% | +17.5% | +65.0 (8.3) | +295.1 |
+| **half the open model with the ratings, half `net_big`** | **1.5241** | **43.7%** | **+18.1%** | **+78.6 (12.2)** | +307.9 |
+
+- **With no bookmaker's price it clearly beats ours**, and picks winners as well as TAB's own first price does.
+- **With TAB's price it forecasts a little better than the open model and bets no better:** 0.0010 on the winners (SE
+  0.0007), 10 units more (SE 12), fewer realised.
+- **The ratings are the part worth having.** Added to the open model's inputs they take 0.0019 (SE 0.0007) off its log loss
+  and nothing off its betting by itself; in the blend with `net_big` they take the distance closed from 42.7% to 43.7%.
+- Adding them to `net_pre` did not help it (39.5% against 40.0%).
+
 ## The band sheet, live: BetMatic orders for TAB's open, set the night before (20 Nov 2026, `topaz_sheet.py`, `gh-betmatic-sheet.yml`)
 
 Founder, on 20 Nov: "We need to create like a betmatic sheet to bet before open". This puts Test 101's sheet on the

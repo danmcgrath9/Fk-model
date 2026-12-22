@@ -427,13 +427,13 @@ jobs:
         uses: actions/cache/save@v4
         with:
           path: greyhound/cache/open_brief/search
-          key: open-brief-search-${{ github.run_id }}
+          key: ${{ contains(github.event.inputs.env, 'OPEN_BRIEF_SET=ALL4') && 'open-brief4-search-' || 'open-brief-search-' }}${{ github.run_id }}
       - name: Save the open brief's locked races (Actions cache)
         if: github.event.inputs.mode == 'run' && hashFiles('greyhound/cache/open_brief/vault/meta.json') != ''
         uses: actions/cache/save@v4
         with:
           path: greyhound/cache/open_brief/vault
-          key: open-brief-vault-${{ github.run_id }}
+          key: ${{ contains(github.event.inputs.env, 'OPEN_BRIEF_SET=ALL4') && 'open-brief4-vault-' || 'open-brief-vault-' }}${{ github.run_id }}
       # open_brief_late_build.py: the three books' prices before each race, split the same way
       - name: Save the prices before each race (Actions cache)
         if: github.event.inputs.mode == 'run' && hashFiles('greyhound/cache/open_brief/late_search/late.pkl.gz') != ''

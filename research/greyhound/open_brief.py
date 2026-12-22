@@ -284,7 +284,30 @@ def report(models: dict, b: Brief, periods: list | None = None) -> dict:
                   f"{s['per']:+.1%} | {s['units']:+,.1f} | "
                   + ("" if name == "the open model" else f"{s['gain']:+,.1f} ({s['se']:.1f})") + f" | {s['real']:+,.1f} |")
     print()
+    states = sorted(set(b.t.state)) if "state" in b.t else []
+    if len(states) > 1:
+        by_state(models, b, states)
     return first
+
+
+def by_state(models: dict, b: Brief, states: list) -> None:
+    """The first period split by state: how close, and the bets at the open model's own number and money in that state."""
+    base = b.t.p_open.values.astype(float)
+    print(f"By state, {SCORE_FROM} to {HOLDOUT}, each at the open model's own number of bets and money there:\n\n| state | model | "
+          "races | log loss better by (SE) | of TAB's distance closed | bets | corrected BSP per unit | corrected BSP units | "
+          "more than the open model (SE) | realised units |\n|" + "---|" * 10)
+    for st in states:
+        m = (b.t.state == st).values
+        t = b.t[m].reset_index(drop=True)
+        for name, p in models.items():
+            s = score(t, np.asarray(p, float)[m], base[m], SCORE_FROM, HOLDOUT)
+            k, same = s["same"], name == "the open model"
+            if not k:
+                continue
+            print(f"| {st} | {name} | {s['races']:,} | " + ("" if same else f"{s['ll_gain']:+.4f} ({s['ll_se']:.4f})")
+                  + " | " + (f"{s['closed']:+.1%}" if "closed" in s else "no BSP") + f" | {k['n']:,} | {k['per']:+.1%} | "
+                  f"{k['units']:+,.1f} | " + ("" if same else f"{k['gain']:+,.1f} ({k['se']:.1f})") + f" | {k['real']:+,.1f} |")
+    print()
 
 
 # ---- the runs of the program ----------------------------------------------------------------------------------------
