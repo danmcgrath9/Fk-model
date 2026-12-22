@@ -50,13 +50,13 @@
 5, Chandler, 0, 0
 5, Gwen's Girl, 0, 0
 5, Bel Lupa, 0, 0
-6, Accredited, 0, 0
-6, Klabel, 0, 0
-6, Hedged, 0, 0
-6, Great Maximus, 0, 0
-6, Sunshineinmypocket, 0, 0
-6, Perilous Fighter, 0, 0
-6, Couples Retreat, 0, 0
+6, Accredited, 0, 0, tab_open 4.6
+6, Klabel, 0, 0, tab_open 7.5
+6, Hedged, 0, 0, tab_open 2.7
+6, Great Maximus, 0, 0, tab_open 13
+6, Sunshineinmypocket, 0, 0, tab_open 3.5
+6, Perilous Fighter, 0, 0, tab_open 13
+6, Couples Retreat, 0, 0, tab_open 11
 7, Angland, 0, 0
 7, Fire Tribe, 0, 0
 7, Autumn Slide, 0, 0
@@ -71,18 +71,18 @@
 7, Dirnaseer, 0, 0
 7, Ole Royale, 0, 0
 7, Discover Lupino, 0, 0
-8, Presser, 0, 0
-8, Sammarco, 0, 0
-8, He'll Rip, 0, 0
-8, Dashing, 0, 0
-8, Diamond Scene, 0, 0
-8, Wymark, 0, 0
-8, Seafall, 0, 0
-8, Bustling, 0, 0
-8, Ramadan, 0, 0
-8, Astral Flame, 0, 0
-8, Guerite, 0, 0
-8, Buccleuch, 0, 0
+8, Presser, 0, 0, tab_open 7.5
+8, Sammarco, 0, 0, tab_open 51
+8, He'll Rip, 0, 0, tab_open 15
+8, Dashing, 0, 0, tab_open 26
+8, Diamond Scene, 0, 0, tab_open 9
+8, Wymark, 0, 0, tab_open 15
+8, Seafall, 0, 0, tab_open 13
+8, Bustling, 0, 0, tab_open 3.5
+8, Ramadan, 0, 0, tab_open 15
+8, Astral Flame, 0, 0, tab_open 9
+8, Guerite, 0, 0, tab_open 34
+8, Buccleuch, 0, 0, tab_open 4
 9, Sistine Express, 0, 0
 9, Chasing Rainbows, 0, 0
 9, Jetsetter Jack, 0, 0

@@ -1,120 +1,120 @@
 # Wagga (NSW) Thu 24 Dec, Dead, final fields; NSW's own model; PAPER ONLY
-1, Phenomenorm, 0, 0
-1, Tristania, 0, 0
-1, Star Chic, 0, 0
-1, Blackbird, 0, 0
-1, Pasifae, 0, 0
-1, Master Psychic, 0, 0
-1, Naughton's Bar, 0, 0
-1, Little Sister, 0, 0
-1, Not Spacific, 0, 0
-1, Anthea's Boys, 0, 0
-1, Bronte Pier, 0, 0
-1, Borata's Girl, 0, 0
-1, Sandzibar, 0, 0
-2, Pietro Road, 0, 0
-2, Mctominay, 0, 0
-2, Trust In Chad, 0, 0
-2, Guru Two, 0, 0
-2, Ponte Arcobaleno, 0, 0
-2, Jenni Divine, 0, 0
-2, Elastane Miss, 0, 0
-2, Miss Fennell, 0, 0
+1, Phenomenorm, 0, 0, tab_open 51
+1, Tristania, 0, 0, tab_open 101
+1, Star Chic, 0, 0, tab_open 51
+1, Blackbird, 0, 0, tab_open 101
+1, Pasifae, 0, 0, tab_open 4.6
+1, Master Psychic, 0, 0, tab_open 26
+1, Naughton's Bar, 0, 0, tab_open 26
+1, Little Sister, 0, 0, tab_open 4.6
+1, Not Spacific, 0, 0, tab_open 51
+1, Anthea's Boys, 0, 0, tab_open 2.3
+1, Bronte Pier, 0, 0, tab_open 6
+1, Borata's Girl, 0, 0, tab_open 8
+1, Sandzibar, 0, 0, tab_open 51
+2, Pietro Road, 0, 0, tab_open 3.5
+2, Mctominay, 0, 0, tab_open 8
+2, Trust In Chad, 0, 0, tab_open 15
+2, Guru Two, 0, 0, tab_open 6
+2, Ponte Arcobaleno, 0, 0, tab_open 26
+2, Jenni Divine, 0, 0, tab_open 15
+2, Elastane Miss, 0, 0, tab_open 11
+2, Miss Fennell, 0, 0, tab_open 8
 2, Chebici, SCR
 2, French Lolly, SCR
 2, Blessing Season, SCR
-2, Transporter, 0, 0
-2, Capdiva, 0, 0
+2, Transporter, 0, 0, tab_open 26
+2, Capdiva, 0, 0, tab_open 11
 2, Petomai, SCR
 2, Tallingas Indirose, SCR
 2, Seguro, SCR
-2, Imperial Valley, 0, 0
-2, Kathleen's Prayer, 0, 0
-3, Ditterich, 0, 0
-3, Grouse Mountain, 0, 0
-3, Brutal Force, 0, 0
-3, Bolo Miss, 0, 0
-3, Justbetryin', 0, 0
-3, Ride The River, 0, 0
-3, Induction, 0, 0
-3, She's Elusive, 0, 0
-3, Tallingas Immortal, 0, 0
-3, Soviet Storm, 0, 0
-4, Sorry Sunshine, 0, 0
-4, Gold Tracker, 0, 0
-4, Ozzy The Equaliser, 0, 0
-4, Harry Devil, 0, 0
-4, Doc March, 0, 0
-4, Bonnie Murringo, 0, 0
-4, Divine Spark, 0, 0
-4, Edika, 0, 0
-4, Giant's Reprieve, 0, 0
-4, Midnight Eagle, 0, 0
-4, Anladio, 0, 0
-4, Black Frost, 0, 0
-5, Pretty Penguin, 0, 0
-5, King Taurus, 0, 0
-5, Gundy Guy, 0, 0
-5, Show County, 0, 0
-5, Super Infinity, 0, 0
-5, The Shaper, 0, 0
-5, Panic, 0, 0
-5, Cougars, 0, 0
-5, Paparazzo, 0, 0
-5, Demi God, 0, 0
-5, Brenlyn's Legacy, 0, 0
-6, Rogue Nation, 0, 0
+2, Imperial Valley, 0, 0, tab_open 6
+2, Kathleen's Prayer, 0, 0, tab_open 15
+3, Ditterich, 0, 0, tab_open 15
+3, Grouse Mountain, 0, 0, tab_open 26
+3, Brutal Force, 0, 0, tab_open 26
+3, Bolo Miss, 0, 0, tab_open 11
+3, Justbetryin', 0, 0, tab_open 51
+3, Ride The River, 0, 0, tab_open 3.5
+3, Induction, 0, 0, tab_open 11
+3, She's Elusive, 0, 0, tab_open 8
+3, Tallingas Immortal, 0, 0, tab_open 3.5
+3, Soviet Storm, 0, 0, tab_open 3.5
+4, Sorry Sunshine, 0, 0, tab_open 17
+4, Gold Tracker, 0, 0, tab_open 17
+4, Ozzy The Equaliser, 0, 0, tab_open 8
+4, Harry Devil, 0, 0, tab_open 11
+4, Doc March, 0, 0, tab_open 26
+4, Bonnie Murringo, 0, 0, tab_open 3.6
+4, Divine Spark, 0, 0, tab_open 8
+4, Edika, 0, 0, tab_open 8
+4, Giant's Reprieve, 0, 0, tab_open 6
+4, Midnight Eagle, 0, 0, tab_open 11
+4, Anladio, 0, 0, tab_open 11
+4, Black Frost, 0, 0, tab_open 11
+5, Pretty Penguin, 0, 0, tab_open 26
+5, King Taurus, 0, 0, tab_open 11
+5, Gundy Guy, 0, 0, tab_open 15
+5, Show County, 0, 0, tab_open 26
+5, Super Infinity, 0, 0, tab_open 2.3
+5, The Shaper, 0, 0, tab_open 11
+5, Panic, 0, 0, tab_open 8
+5, Cougars, 0, 0, tab_open 8
+5, Paparazzo, 0, 0, tab_open 6
+5, Demi God, 0, 0, tab_open 26
+5, Brenlyn's Legacy, 0, 0, tab_open 8
+6, Rogue Nation, 0, 0, tab_open 3.6
 6, Tara's Crown, SCR
 6, Fastuous, SCR
-6, Air Current, 0, 0
-6, Skilled Spider, 0, 0
-6, Smart Shoes, 0, 0
-6, Snow Surge, 0, 0
-6, Whip Cracker, 0, 0
-6, Miss Moulaga, 0, 0
-6, Timeless Halo, 0, 0
-6, Bow Lion, 0, 0
-6, De Grawin Queen, 0, 0
-6, Cryptic Crown, 0, 0
+6, Air Current, 0, 0, tab_open 8
+6, Skilled Spider, 0, 0, tab_open 51
+6, Smart Shoes, 0, 0, tab_open 16
+6, Snow Surge, 0, 0, tab_open 11
+6, Whip Cracker, 0, 0, tab_open 3.6
+6, Miss Moulaga, 0, 0, tab_open 16
+6, Timeless Halo, 0, 0, tab_open 51
+6, Bow Lion, 0, 0, tab_open 26
+6, De Grawin Queen, 0, 0, tab_open 16
+6, Cryptic Crown, 0, 0, tab_open 8
 6, Nic The Treasure, SCR
-6, Wildfire, 0, 0
-6, Bernie's Dream, 0, 0
+6, Wildfire, 0, 0, tab_open 11
+6, Bernie's Dream, 0, 0, tab_open 101
 6, Living On A Prayer, SCR
-6, Ordinary Star, 0, 0
+6, Ordinary Star, 0, 0, tab_open 11
 6, Highwire Artist, SCR
-7, Mathrin, 0, 0
-7, Copperfield, 0, 0
-7, Eamonn's Memory, 0, 0
-7, Blushing Tycoon, 0, 0
-7, Quamby, 0, 0
-7, Fox Appeal, 0, 0
-7, Morning Darling, 0, 0
-7, The Big Short, 0, 0
-7, Luna Angel, 0, 0
-7, Future Fund, 0, 0
-7, Good Prize, 0, 0
-7, Pride Of Jezza, 0, 0
-7, Stormbringer, 0, 0
-7, Mcadam, 0, 0
-7, Rileycat, 0, 0
-7, Super Paradise, 0, 0
-8, Gobbo's Mate, 0, 0
-8, Boy From Tennessee, 0, 0
-8, Mer Char, 0, 0
+7, Mathrin, 0, 0, tab_open 15
+7, Copperfield, 0, 0, tab_open 26
+7, Eamonn's Memory, 0, 0, tab_open 11
+7, Blushing Tycoon, 0, 0, tab_open 26
+7, Quamby, 0, 0, tab_open 15
+7, Fox Appeal, 0, 0, tab_open 15
+7, Morning Darling, 0, 0, tab_open 8
+7, The Big Short, 0, 0, tab_open 51
+7, Luna Angel, 0, 0, tab_open 26
+7, Future Fund, 0, 0, tab_open 15
+7, Good Prize, 0, 0, tab_open 8
+7, Pride Of Jezza, 0, 0, tab_open 15
+7, Stormbringer, 0, 0, tab_open 15
+7, Mcadam, 0, 0, tab_open 3.5
+7, Rileycat, 0, 0, tab_open 6
+7, Super Paradise, 0, 0, tab_open 51
+8, Gobbo's Mate, 0, 0, tab_open 51
+8, Boy From Tennessee, 0, 0, tab_open 51
+8, Mer Char, 0, 0, tab_open 26
 8, Deflector, SCR
 8, Riverbend Unicorn, SCR
-8, Straight Fire, 0, 0
-8, Reds City, 0, 0
-8, Santolini, 0, 0
-8, Distant Stripes, 0, 0
-8, O Cara Mia, 0, 0
+8, Straight Fire, 0, 0, tab_open 11
+8, Reds City, 0, 0, tab_open 15
+8, Santolini, 0, 0, tab_open 15
+8, Distant Stripes, 0, 0, tab_open 26
+8, O Cara Mia, 0, 0, tab_open 26
 8, My Inspiration, SCR
 8, Duke Of Zhou, SCR
-8, Tessarion, 0, 0
-8, Central Otago, 0, 0
-8, Opetaia, 0, 0
-8, Colorado Sun, 0, 0
-8, Serenading, 0, 0
-8, Let Up, 0, 0
-8, Yes Matty Yes, 0, 0
-8, Eyes Right, 0, 0
+8, Tessarion, 0, 0, tab_open 8
+8, Central Otago, 0, 0, tab_open 6
+8, Opetaia, 0, 0, tab_open 26
+8, Colorado Sun, 0, 0, tab_open 11
+8, Serenading, 0, 0, tab_open 4.4
+8, Let Up, 0, 0, tab_open 8
+8, Yes Matty Yes, 0, 0, tab_open 8
+8, Eyes Right, 0, 0, tab_open 15

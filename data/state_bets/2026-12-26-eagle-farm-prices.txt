@@ -68,44 +68,44 @@
 5, Barrelling, 0, 0
 5, Alabama Charm, 0, 0
 5, Highgrove Rose, 0, 0
-6, War Eternal, 0, 0
-6, Kronenbourg, 0, 0
-6, Rising Pacific, 0, 0
-6, Encoder, 0, 0
-6, Lord Of Biscay, 0, 0
-6, Express Payment, 0, 0
-6, Becamo, 0, 0
-6, Diamond Epic, 0, 0
-6, Depth Of Character, 0, 0
-7, No Saga, 0, 0
-7, Spicy Angel, 0, 0
-7, Infallible, 0, 0
-7, Ole Gator, 0, 0
-7, Chayse 'n' Mishani, 0, 0
-7, Power Witness, 0, 0
-7, Autocracy, 0, 0
-7, River Of Rome, 0, 0
-7, Musandam, 0, 0
-7, Swim Up Bar, 0, 0
-7, Stefido, 0, 0
-7, Exo Velocity, 0, 0
-8, Far Too Easy, 0, 0
-8, King Kapa, 0, 0
-8, Hatchet, 0, 0
-8, Pereille, 0, 0
-8, Ser Joh, 0, 0
-8, Battlefield, 0, 0
+6, War Eternal, 0, 0, tab_open 4
+6, Kronenbourg, 0, 0, tab_open 6.5
+6, Rising Pacific, 0, 0, tab_open 4.4
+6, Encoder, 0, 0, tab_open 13
+6, Lord Of Biscay, 0, 0, tab_open 6.5
+6, Express Payment, 0, 0, tab_open 6
+6, Becamo, 0, 0, tab_open 21
+6, Diamond Epic, 0, 0, tab_open 9
+6, Depth Of Character, 0, 0, tab_open 12
+7, No Saga, 0, 0, tab_open 126
+7, Spicy Angel, 0, 0, tab_open 21
+7, Infallible, 0, 0, tab_open 2.1
+7, Ole Gator, 0, 0, tab_open 71
+7, Chayse 'n' Mishani, 0, 0, tab_open 34
+7, Power Witness, 0, 0, tab_open 61
+7, Autocracy, 0, 0, tab_open 14
+7, River Of Rome, 0, 0, tab_open 4.2
+7, Musandam, 0, 0, tab_open 6
+7, Swim Up Bar, 0, 0, tab_open 81
+7, Stefido, 0, 0, tab_open 11
+7, Exo Velocity, 0, 0, tab_open 10
+8, Far Too Easy, 0, 0, tab_open 41
+8, King Kapa, 0, 0, tab_open 15
+8, Hatchet, 0, 0, tab_open 71
+8, Pereille, 0, 0, tab_open 16
+8, Ser Joh, 0, 0, tab_open 34
+8, Battlefield, 0, 0, tab_open 31
 8, Fire Star, SCR
-8, Taltarni Fields, 0, 0
-8, Barber, 0, 0
-8, Sunshineinmypocket, 0, 0
-8, About To Explode, 0, 0
-8, Cosmic Fire, 0, 0
-8, Let'sfacethemusic, 0, 0
-8, Imperial Force, 0, 0
-8, Street Chase, 0, 0
-8, Earn To Burn, 0, 0
-8, Torque To Be Sure, 0, 0
+8, Taltarni Fields, 0, 0, tab_open 15
+8, Barber, 0, 0, tab_open 23
+8, Sunshineinmypocket, 0, 0, tab_open 6.5
+8, About To Explode, 0, 0, tab_open 18
+8, Cosmic Fire, 0, 0, tab_open 7.5
+8, Let'sfacethemusic, 0, 0, tab_open 4.8
+8, Imperial Force, 0, 0, tab_open 81
+8, Street Chase, 0, 0, tab_open 9.5
+8, Earn To Burn, 0, 0, tab_open 7
+8, Torque To Be Sure, 0, 0, tab_open 41
 8, Vintage Vibes, 0, 0
 9, Bold Envoy, 0, 0
 9, My Utopia, 0, 0
