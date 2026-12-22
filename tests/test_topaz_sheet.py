@@ -162,3 +162,15 @@ def test_fired_carries_the_sheet_s_time():
                           "tab_first_t": "2026-11-20T20:10:35Z", "venue": "The Meadows", "race_no": "2",
                           "start": "2026-11-21T08:19:00Z", "bw_race": "r1"})
     assert S.fired(sheet, facts)[0]["sheet_at"] == "2026-11-20T12:05:00+00:00"
+
+
+def test_fired_reads_a_runner_that_is_a_reserve_in_another_race():
+    sheet = pd.DataFrame({"day": "2026-12-24", "race_key": "k", "venue": "Sale", "race_no": "1", "box": "5",
+                          "dog_name": "DOG A", "dog": "1", "low": [2.40], "high": [2.74], "stake": [0.031]})
+    facts = pd.DataFrame({"date": "2026-12-24", "dog_name": ["Dog A", "Dog A"], "price": [2.40, 2.60],
+                          "tab_first_t": "2026-12-23T20:10:35Z", "venue": "Sale", "race_no": ["1", "2"],
+                          "start": "2026-12-24T02:19:00Z", "bw_race": ["r1", "r2"], "emergency": [False, True]})
+    f = S.fired(sheet, facts)
+    assert len(f) == 1 and f[0]["bw_race"] == "r1" and f[0]["tab_open"] == 2.40
+    assert S.fired(sheet, facts.assign(emergency=False)) == []                       # two runners of one name: left out
+    assert S.fired(sheet, facts.assign(date="2026-12-23")) == []                     # earlier days keep their record

@@ -323,7 +323,12 @@ def fired(sheet: pd.DataFrame, facts: pd.DataFrame) -> list:
         return []
     import topaz_track as Tk
     f = facts.assign(_dn=Tk.norm(facts.dog_name))
-    f = f.drop_duplicates(["date", "_dn"], keep=False) if "date" in f else f.drop_duplicates("_dn", keep=False)
+    day = ["date", "_dn"] if "date" in f else ["_dn"]
+    if "emergency" in f and "date" in f:                   # a runner that is also a reserve in another race is one dog
+        import topaz_iso
+        spare = f.emergency.fillna(False).astype(bool) & (f.date.astype(str) >= topaz_iso.ELSEWHERE_FROM)
+        f = f[~(spare & f.duplicated(day, keep=False))]
+    f = f.drop_duplicates(day, keep=False)
     s = sheet.assign(_dn=Tk.norm(sheet.dog_name))
     once = s.groupby("_dn").race_key.transform("nunique") == 1
     s = s[once.values]
