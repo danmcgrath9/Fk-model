@@ -146,3 +146,11 @@ def test_the_states_are_read_apart(capsys):
     assert "| SA | x | 40 |" in out and "| VIC | x | 40 |" in out
     OB.report({"the open model": a.p_open.values}, OB.Brief(a, None, {}), [("all", "2025-02-01", OB.HOLDOUT)])
     assert "By state" not in capsys.readouterr().out
+
+
+def test_the_verdict_is_read_at_the_same_bets_and_money():
+    s = dict(ll_gain=0.002, ll_se=0.001, u_gain=-60.0, same=dict(gain=20.0, se=8.0))
+    assert OB.verdict(s).startswith("PASSED") and "-60.0" in OB.verdict(s)          # fewer by the live rule, still a pass
+    assert OB.verdict({**s, "same": dict(gain=-1.0, se=8.0)}).startswith("NOT PASSED")
+    assert OB.verdict({**s, "ll_gain": -0.001}).startswith("NOT PASSED")
+    assert OB.verdict({**s, "same": {}}).startswith("NOT PASSED")
