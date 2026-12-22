@@ -48,9 +48,10 @@ def prepare(df, margins=None):
     hc = pd.to_numeric(d.handicap, errors="coerce").fillna(0).clip(0, 60).to_numpy(float)
     mg = d.margin.to_numpy(float)
     return dict(row=d.row.to_numpy(), cut=cut, end=end, start=d.start.to_numpy()[cut], h=codes(d.hkey), d=codes(d.driver), t=codes(d.trainer),
-                b=codes(d.draw_key), hc=hc, pos=d.bw_pos.to_numpy(float), res=d.res.to_numpy(bool)[cut], mg=mg, n=len(d))
+                b=codes(d.draw_key), hc=hc, keys={k: pd.factorize(d[c])[1] for k, c in (("h", "hkey"), ("d", "driver"), ("t", "trainer"), ("b", "draw_key"))}, pos=d.bw_pos.to_numpy(float), res=d.res.to_numpy(bool)[cut], mg=mg, n=len(d))
 
 
+TUNED_MARKET = dict(kh=.5, kh2=.8, tau=2.0, kd=.09, kt=.09, kb=.018, kz=.002, gap=1.0)      # where Test 22's search ended, on Jan to Jun 2025
 MARKET = dict(kh=1.0, kh2=.8, tau=2.0, kd=.05, kt=.05, kb=.01, kz=.002, gap=1.0)
 
 
@@ -60,9 +61,10 @@ def last_chance(df):
     return (inv / g.transform("sum")).where(inv.notna().groupby(df.race).transform("all"))
 
 
-def ratings(P, market=None, **kw):
+def ratings(P, market=None, keep=None, **kw):
     """market: chances (last_chance) in df order. Then a race teaches by how TAB finally rated the runners against each other
-    instead of by how they finished: the same rival-by-rival rating, of far less noisy evidence. Races without it teach nothing."""
+    instead of by how they finished: the same rival-by-rival rating, of far less noisy evidence. Races without it teach nothing.
+    keep: a dict to fill with where every rating stands after the last race, for ahead()."""
     pm = None if market is None else np.asarray(market, float)[P["row"]]
     p = {**BASE, **kw}; n = P["n"]; size = lambda k: P[k].max() + 2          # the last slot is "missing" (code -1), kept at 0
     H, N, D, T, B = np.zeros(size("h")), np.zeros(size("h")), np.zeros(size("d")), np.zeros(size("t")), np.zeros(size("b"))
@@ -100,7 +102,16 @@ def ratings(P, market=None, **kw):
         if P["res"][r]:
             wait.append((i, j))
     f = np.empty_like(out); f[P["row"]] = out
+    if keep is not None:
+        settle(); keep.update({k: pd.Series(x[:len(P["keys"][q])], P["keys"][q]) for k, x, q in (("H", H, "h"), ("N", N, "h"), ("D", D, "d"), ("T", T, "t"), ("B", B, "b"))}, z=z)
     return f
+
+
+def ahead(S, df):
+    """The ratings of runners in races still to come, from a finished pass (ratings(keep=S)): same columns as ratings()."""
+    get = lambda k, c: S[k].reindex(df[c]).fillna(0.0).to_numpy(); hc = pd.to_numeric(df.handicap, errors="coerce").fillna(0).clip(0, 60).to_numpy(float)
+    x = np.column_stack([np.zeros(len(df)), get("H", "hkey"), get("D", "driver"), get("T", "trainer"), get("B", "draw_key") + S["z"] * hc / 10, get("N", "hkey")])
+    x[:, 0] = x[:, 1:5].sum(1); return x
 
 
 def price(score, race, lam, skew=0.0):
