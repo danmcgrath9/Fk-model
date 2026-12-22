@@ -10954,9 +10954,11 @@ have carded them and priced at TAB's first price by the saved model, against the
 | 17 December | 48 | 0.09 and 0.82 | 11, 13, 11 |
 
 Of 262 inputs, 259 were the same on every runner; the last three come from the early-leader model, which was fitted again
-for each card and comes out slightly different on each machine, so the train now saves its own. Every dog's last twelve
-runs were the same. The first live card (23 December) showed one more gap: the night before, GRV's runs carry no prize
-money, so the race's prize was blank. The blend's card now takes the first prize from the race record. The current models'
+for each card. A fit samples its inputs by their place in the table, so the same inputs in another order give a slightly
+different model (checked: two swapped are enough), and the comment words are placed by how often they appear. The train
+now saves its own and the card reads it. Every dog's last twelve runs were the same. The first live card (23 December) showed one more gap: the night before, GRV's runs carry no prize
+money, so the race's prize was blank. The blend's card now takes the first prize from the race record. Checked again on 17 December with the runs' prize money taken out: it was the backtest's on
+every runner. The current models'
 cards have the same blank and are not changed here.
 
 ## The band sheet, live: BetMatic orders for TAB's open, set the night before (20 Nov 2026, `topaz_sheet.py`, `gh-betmatic-sheet.yml`)

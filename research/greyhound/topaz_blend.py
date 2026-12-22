@@ -123,8 +123,9 @@ def half_year(day) -> int:
 
 
 def base_keeping_lead(d: str) -> tuple:
-    """The backtest's base build, keeping its last early-leader model (the current half-year's): fitted again each night
-    it came out a little different on each machine, and moved the blend by a tenth of a point."""
+    """The backtest's base build, keeping its last early-leader model (the current half-year's). Fitted again for each
+    card it moved the blend by a tenth of a point: a fit samples its inputs by their place, and the comment words are
+    placed by how often they have been written, which a day's data can change."""
     import topaz_round50 as R50
     import topaz_walk as W
     real, last = W.lead_forward, {}
