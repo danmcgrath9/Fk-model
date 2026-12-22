@@ -10852,8 +10852,8 @@ scratchings counted. "New" bets are on dogs the open model did not already back 
 
 (The model's columns are the two fits averaged; the bets are the harness way's, the better of the two on new bets.)
 
-- **It prices BSP far better than TAB does at every moment, and there is almost nothing to bet.** One to three new bets a
-  month at TAB, four to eight at the best of three books, for at most 15 units in nineteen months.
+- **It prices BSP far better than TAB does at every moment, and there is almost nothing to bet.** Two to four new bets a
+  month at TAB, five to eight at the best of three books, for at most 15 units in nineteen months.
 - **The two bigger totals are not dependable.** At 120 and 10 minutes most of the units are from February to August 2026
   with a standard error near seven, which is what one or two large bets do.
 - **The open model bet at these moments loses** (-7% to -9% a unit at TAB): its edge is TAB's first price, not the race.
