@@ -13,3 +13,10 @@
 | Thu 24 | Werribee | R6 | Dealer Sing | $6.00 | $116 | $6.00 | $5.43 | $4.20 | opening bet (stake and price as listed; not confirmed by the founder) |
 | Thu 24 | Werribee | R1 | Lord Timo | $5.40 | $95 | $6.50 | $6.32 | $4.85 | opening bet, taken under the minimum |
 | Thu 24 | Werribee | R4 | Baroness Du Lac | $10.00 | $60 | $13 | $10.63 | $7.96 | opening bet, taken under the minimum |
+
+## Wed 23 Dec results (provisional, from Betwatch placings 7:30pm; before any scratching deduction)
+
+- Won: Storm Seeker (Canterbury R2) $141 at $5.00, +$564.00. Rostislav (Ascot R5) $292 at $3.70, +$788.40.
+- Lost: Favourite Deputy (3rd), Bomb Perignon (4th), Snakeinthegrass, Stratojack, Five Of A Kind, Pierro Lad.
+- 8 bets, $1,009 staked, $1,785.40 returned, +$776.40.
+- The no-Mercer card at the open (13 bets, 30.41u): 3 winners (Kion's Kingdom $3.60, Storm Seeker $6.00, Rostislav $4.60), +29.75u.
