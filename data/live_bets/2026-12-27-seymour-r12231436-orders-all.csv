@@ -1,0 +1,106 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2026-12-27,Seymour,2,,12,Aerial Icon,WIN,31.19,133.00,0.35,18,1 of 2,0.35u,22.17,
+2026-12-27,Seymour,2,,12,Aerial Icon,WIN,38.99,133.00,0.09,4,2 of 2,0.44u,22.17,
+2026-12-27,Seymour,2,,4,Flyaway,WIN,6.64,30.53,1.83,92,1 of 3,1.83u,5.09,
+2026-12-27,Seymour,2,,4,Flyaway,WIN,8.30,30.53,0.42,21,2 of 3,2.25u,5.09,
+2026-12-27,Seymour,2,,4,Flyaway,WIN,11.20,30.53,2.25,112,3 of 3,4.50u,5.09,opens $11.20+ (2.2x ours): stake doubled
+2026-12-27,Seymour,2,,11,Vespers,WIN,30.32,129.50,0.36,18,1 of 2,0.36u,21.58,
+2026-12-27,Seymour,2,,11,Vespers,WIN,37.90,129.50,0.09,4,2 of 2,0.45u,21.58,
+2026-12-27,Seymour,3,,11,Blizzabella,WIN,8.06,15.01,1.48,74,1 of 3,1.48u,6.12,EARLY: $15 or shorter only
+2026-12-27,Seymour,3,,11,Blizzabella,WIN,10.08,15.01,0.34,17,2 of 3,1.82u,6.12,EARLY: $15 or shorter only
+2026-12-27,Seymour,3,,11,Blizzabella,WIN,13.47,15.01,1.82,91,3 of 3,3.64u,6.12,EARLY: $15 or shorter only; opens $13.47+ (2.2x ours): stake doubled
+2026-12-27,Seymour,3,,2,Celestial Blue,WIN,7.86,35.85,1.52,76,1 of 3,1.52u,5.98,
+2026-12-27,Seymour,3,,2,Celestial Blue,WIN,9.83,35.85,0.35,18,2 of 3,1.87u,5.98,
+2026-12-27,Seymour,3,,2,Celestial Blue,WIN,13.15,35.85,1.87,94,3 of 3,3.74u,5.98,opens $13.15+ (2.2x ours): stake doubled
+2026-12-27,Seymour,3,,4,Insolence,WIN,3.66,3.99,3.22,161,1 of 1,3.22u,3.04,opens under $4: edge 1.15
+2026-12-27,Seymour,3,,4,Insolence,WIN,4.00,18.24,3.50,175,1 of 3,3.50u,3.04,
+2026-12-27,Seymour,3,,4,Insolence,WIN,4.83,18.24,0.70,35,2 of 3,4.20u,3.04,
+2026-12-27,Seymour,3,,4,Insolence,WIN,6.69,18.24,4.20,210,3 of 3,8.40u,3.04,opens $6.69+ (2.2x ours): stake doubled
+2026-12-27,Seymour,3,,12,Just Jean,WIN,36.92,156.18,0.30,15,1 of 2,0.30u,26.03,
+2026-12-27,Seymour,3,,12,Just Jean,WIN,46.15,156.18,0.07,4,2 of 2,0.37u,26.03,
+2026-12-27,Seymour,3,,13,Lilac Storm,WIN,23.54,101.77,0.47,24,1 of 2,0.47u,16.96,
+2026-12-27,Seymour,3,,13,Lilac Storm,WIN,29.42,101.77,0.12,6,2 of 2,0.59u,16.96,
+2026-12-27,Seymour,3,,7,Percipient,WIN,19.76,86.19,0.56,28,1 of 2,0.56u,14.36,
+2026-12-27,Seymour,3,,7,Percipient,WIN,24.70,86.19,0.14,7,2 of 2,0.70u,14.36,
+2026-12-27,Seymour,4,,1,Barthaven,WIN,6.42,15.01,1.91,96,1 of 3,1.91u,4.93,EARLY: $15 or shorter only
+2026-12-27,Seymour,4,,1,Barthaven,WIN,8.03,15.01,0.42,21,2 of 3,2.33u,4.93,EARLY: $15 or shorter only
+2026-12-27,Seymour,4,,1,Barthaven,WIN,10.85,15.01,2.33,116,3 of 3,4.66u,4.93,EARLY: $15 or shorter only; opens $10.85+ (2.2x ours): stake doubled
+2026-12-27,Seymour,4,,12,Bo Loco,WIN,25.18,108.53,0.44,22,1 of 2,0.44u,18.09,
+2026-12-27,Seymour,4,,12,Bo Loco,WIN,31.48,108.53,0.11,6,2 of 2,0.55u,18.09,
+2026-12-27,Seymour,4,,3,Fear The Impact,WIN,3.84,3.99,3.02,151,1 of 1,3.02u,3.18,opens under $4: edge 1.15
+2026-12-27,Seymour,4,,3,Fear The Impact,WIN,4.05,19.10,3.29,164,1 of 3,3.29u,3.18,
+2026-12-27,Seymour,4,,3,Fear The Impact,WIN,5.06,19.10,0.67,34,2 of 3,3.96u,3.18,
+2026-12-27,Seymour,4,,3,Fear The Impact,WIN,7.01,19.10,3.96,198,3 of 3,7.92u,3.18,opens $7.01+ (2.2x ours): stake doubled
+2026-12-27,Seymour,4,,10,Reliability,WIN,10.62,15.01,1.09,55,1 of 1,1.09u,7.96,EARLY: $15 or shorter only
+2026-12-27,Seymour,4,,9,Thommo,WIN,7.76,35.42,1.54,77,1 of 3,1.54u,5.90,
+2026-12-27,Seymour,4,,9,Thommo,WIN,9.70,35.42,0.35,18,2 of 3,1.89u,5.90,
+2026-12-27,Seymour,4,,9,Thommo,WIN,12.99,35.42,1.89,94,3 of 3,3.78u,5.90,opens $12.99+ (2.2x ours): stake doubled
+2026-12-27,Seymour,5,,10,Butterfly Babe,WIN,24.00,103.67,0.46,23,1 of 2,0.46u,17.28,
+2026-12-27,Seymour,5,,10,Butterfly Babe,WIN,30.00,103.67,0.12,6,2 of 2,0.58u,17.28,
+2026-12-27,Seymour,5,,8,Camelot Time,WIN,26.94,115.71,0.41,20,1 of 2,0.41u,19.28,
+2026-12-27,Seymour,5,,8,Camelot Time,WIN,33.68,115.71,0.10,5,2 of 2,0.51u,19.28,
+2026-12-27,Seymour,5,,1,Cool Savanna,WIN,20.95,91.11,0.53,26,1 of 2,0.53u,15.19,
+2026-12-27,Seymour,5,,1,Cool Savanna,WIN,26.19,91.11,0.13,6,2 of 2,0.66u,15.19,
+2026-12-27,Seymour,5,,4,Instead,WIN,11.02,49.45,1.05,52,1 of 2,1.05u,8.24,
+2026-12-27,Seymour,5,,4,Instead,WIN,13.77,49.45,0.25,12,2 of 2,1.30u,8.24,
+2026-12-27,Seymour,5,,11,King Maywin,WIN,10.22,46.03,1.14,57,1 of 3,1.14u,7.67,
+2026-12-27,Seymour,5,,11,King Maywin,WIN,12.78,46.03,0.26,13,2 of 3,1.40u,7.67,
+2026-12-27,Seymour,5,,11,King Maywin,WIN,16.88,46.03,1.40,70,3 of 3,2.80u,7.67,opens $16.88+ (2.2x ours): stake doubled
+2026-12-27,Seymour,5,,9,Meleys,WIN,4.92,22.97,2.60,130,1 of 3,2.60u,3.83,
+2026-12-27,Seymour,5,,9,Meleys,WIN,6.15,22.97,0.55,28,2 of 3,3.15u,3.83,
+2026-12-27,Seymour,5,,9,Meleys,WIN,8.43,22.97,3.15,158,3 of 3,6.30u,3.83,opens $8.43+ (2.2x ours): stake doubled
+2026-12-27,Seymour,5,,12,Olney,WIN,29.03,124.24,0.38,19,1 of 2,0.38u,20.71,
+2026-12-27,Seymour,5,,12,Olney,WIN,36.29,124.24,0.09,4,2 of 2,0.47u,20.71,
+2026-12-27,Seymour,5,,13,Too Big,WIN,19.38,84.60,0.58,29,1 of 2,0.58u,14.10,
+2026-12-27,Seymour,5,,13,Too Big,WIN,24.22,84.60,0.14,7,2 of 2,0.72u,14.10,
+2026-12-27,Seymour,6,,4,Ardad Ned,WIN,25.87,111.34,0.43,22,1 of 2,0.43u,18.56,
+2026-12-27,Seymour,6,,4,Ardad Ned,WIN,32.34,111.34,0.10,5,2 of 2,0.53u,18.56,
+2026-12-27,Seymour,6,,5,Hurco,WIN,10.54,47.40,1.10,55,1 of 3,1.10u,7.90,
+2026-12-27,Seymour,6,,5,Hurco,WIN,13.17,47.40,0.26,13,2 of 3,1.36u,7.90,
+2026-12-27,Seymour,6,,5,Hurco,WIN,17.39,47.40,1.36,68,3 of 3,2.72u,7.90,opens $17.39+ (2.2x ours): stake doubled
+2026-12-27,Seymour,6,,10,Itsagiven,WIN,39.85,167.92,0.27,14,1 of 2,0.27u,27.99,
+2026-12-27,Seymour,6,,10,Itsagiven,WIN,49.81,167.92,0.07,4,2 of 2,0.34u,27.99,
+2026-12-27,Seymour,6,,9,Our Brud,WIN,40.28,169.65,0.27,14,1 of 2,0.27u,28.27,
+2026-12-27,Seymour,6,,9,Our Brud,WIN,50.35,169.65,0.07,4,2 of 2,0.34u,28.27,
+2026-12-27,Seymour,6,,7,Palladium,WIN,30.77,131.33,0.36,18,1 of 2,0.36u,21.89,
+2026-12-27,Seymour,6,,7,Palladium,WIN,38.46,131.33,0.09,4,2 of 2,0.45u,21.89,
+2026-12-27,Seymour,6,,11,Romuald,WIN,10.14,45.69,1.15,57,1 of 3,1.15u,7.62,
+2026-12-27,Seymour,6,,11,Romuald,WIN,12.68,45.69,0.27,14,2 of 3,1.42u,7.62,
+2026-12-27,Seymour,6,,11,Romuald,WIN,16.76,45.69,1.42,71,3 of 3,2.84u,7.62,opens $16.76+ (2.2x ours): stake doubled
+2026-12-27,Seymour,6,,2,Seaborn,WIN,12.61,56.22,0.91,46,1 of 2,0.91u,9.37,
+2026-12-27,Seymour,6,,2,Seaborn,WIN,15.76,56.22,0.21,10,2 of 2,1.12u,9.37,
+2026-12-27,Seymour,6,,3,Stuntman,WIN,6.34,29.24,1.93,96,1 of 3,1.93u,4.87,
+2026-12-27,Seymour,6,,3,Stuntman,WIN,7.92,29.24,0.43,22,2 of 3,2.36u,4.87,
+2026-12-27,Seymour,6,,3,Stuntman,WIN,10.73,29.24,2.36,118,3 of 3,4.72u,4.87,opens $10.73+ (2.2x ours): stake doubled
+2026-12-27,Seymour,6,,6,The Muffin Man,WIN,9.88,44.57,1.18,59,1 of 3,1.18u,7.43,
+2026-12-27,Seymour,6,,6,The Muffin Man,WIN,12.35,44.57,0.28,14,2 of 3,1.46u,7.43,
+2026-12-27,Seymour,6,,6,The Muffin Man,WIN,16.35,44.57,1.46,73,3 of 3,2.92u,7.43,opens $16.35+ (2.2x ours): stake doubled
+2026-12-27,Seymour,7,,7,Capital Storm,WIN,15.73,69.37,0.72,36,1 of 2,0.72u,11.56,
+2026-12-27,Seymour,7,,7,Capital Storm,WIN,19.66,69.37,0.17,8,2 of 2,0.89u,11.56,
+2026-12-27,Seymour,7,,2,Eeny Meeny,WIN,4.97,23.17,2.57,128,1 of 3,2.57u,3.86,
+2026-12-27,Seymour,7,,2,Eeny Meeny,WIN,6.21,23.17,0.55,28,2 of 3,3.12u,3.86,
+2026-12-27,Seymour,7,,2,Eeny Meeny,WIN,8.50,23.17,3.12,156,3 of 3,6.24u,3.86,opens $8.50+ (2.2x ours): stake doubled
+2026-12-27,Seymour,7,,5,Master Taj,WIN,3.51,3.99,3.38,169,1 of 1,3.38u,2.92,EARLY: $15 or shorter only; opens under $4: edge 1.15
+2026-12-27,Seymour,7,,5,Master Taj,WIN,4.00,15.01,3.69,184,1 of 3,3.69u,2.92,EARLY: $15 or shorter only
+2026-12-27,Seymour,7,,5,Master Taj,WIN,4.64,15.01,0.72,36,2 of 3,4.41u,2.92,EARLY: $15 or shorter only
+2026-12-27,Seymour,7,,5,Master Taj,WIN,6.44,15.01,4.41,220,3 of 3,8.82u,2.92,EARLY: $15 or shorter only; opens $6.44+ (2.2x ours): stake doubled
+2026-12-27,Seymour,7,,8,Soju,WIN,22.48,97.42,0.49,24,1 of 2,0.49u,16.24,
+2026-12-27,Seymour,7,,8,Soju,WIN,28.10,97.42,0.13,6,2 of 2,0.62u,16.24,
+2026-12-27,Seymour,7,,4,Viasain,WIN,8.86,40.16,1.33,66,1 of 3,1.33u,6.69,
+2026-12-27,Seymour,7,,4,Viasain,WIN,11.07,40.16,0.31,16,2 of 3,1.64u,6.69,
+2026-12-27,Seymour,7,,4,Viasain,WIN,14.73,40.16,1.64,82,3 of 3,3.28u,6.69,opens $14.73+ (2.2x ours): stake doubled
+2026-12-27,Seymour,8,,3,Deliberate Ploy,WIN,20.04,87.34,0.56,28,1 of 2,0.56u,14.56,
+2026-12-27,Seymour,8,,3,Deliberate Ploy,WIN,25.05,87.34,0.13,6,2 of 2,0.69u,14.56,
+2026-12-27,Seymour,8,,2,Les Braves,WIN,21.95,95.23,0.51,26,1 of 2,0.51u,15.87,
+2026-12-27,Seymour,8,,2,Les Braves,WIN,27.44,95.23,0.12,6,2 of 2,0.63u,15.87,
+2026-12-27,Seymour,8,,8,Lil Orlov,WIN,39.84,167.90,0.27,14,1 of 2,0.27u,27.98,
+2026-12-27,Seymour,8,,8,Lil Orlov,WIN,49.80,167.90,0.07,4,2 of 2,0.34u,27.98,
+2026-12-27,Seymour,8,,9,Princess Toro,WIN,27.49,117.96,0.40,20,1 of 2,0.40u,19.66,
+2026-12-27,Seymour,8,,9,Princess Toro,WIN,34.36,117.96,0.10,5,2 of 2,0.50u,19.66,
+2026-12-27,Seymour,8,,11,Sir Loyne,WIN,28.42,121.76,0.39,20,1 of 2,0.39u,20.29,
+2026-12-27,Seymour,8,,11,Sir Loyne,WIN,35.53,121.76,0.09,4,2 of 2,0.48u,20.29,
+2026-12-27,Seymour,8,,6,Undisputable,WIN,8.58,38.97,1.38,69,1 of 3,1.38u,6.49,
+2026-12-27,Seymour,8,,6,Undisputable,WIN,10.72,38.97,0.32,16,2 of 3,1.70u,6.49,
+2026-12-27,Seymour,8,,6,Undisputable,WIN,14.29,38.97,1.70,85,3 of 3,3.40u,6.49,opens $14.29+ (2.2x ours): stake doubled
+2026-12-27,Seymour,8,,14,Vegas Missile,WIN,18.81,82.22,0.59,30,1 of 2,0.59u,13.70,
+2026-12-27,Seymour,8,,14,Vegas Missile,WIN,23.51,82.22,0.15,8,2 of 2,0.74u,13.70,

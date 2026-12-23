@@ -1,0 +1,83 @@
+race,horse,ours,lay_if_bsp_at_least,lay_if_bsp_at_most,price_now,note,band
+1,Vain Beauty,4.53,8.00,12,0,,8-12
+1,Vain Beauty,4.53,15.00,40,0,,15-40
+1,At The Buffet,6.53,10.45,12,0,first starter: excluded,8-12
+1,At The Buffet,6.53,15.00,40,0,first starter: excluded,15-40
+1,Ninetyfiveinafifty,6.59,10.55,12,0,,8-12
+1,Ninetyfiveinafifty,6.59,15.00,40,0,,15-40
+1,Theycallmethunder,8.72,15.00,40,0,,15-40
+1,Roar Talent,9.72,15.00,40,0,,15-40
+1,Nectarous Prince,11.49,17.24,40,0,first starter: excluded,15-40
+1,Makati,13.68,20.52,40,0,,15-40
+1,Nic The Treasure,17.73,26.60,40,0,,15-40
+2,Diesel Desmond,2.69,8.00,12,0,,8-12
+2,Diesel Desmond,2.69,15.00,40,0,,15-40
+2,From Yesterday,3.72,8.00,12,0,,8-12
+2,From Yesterday,3.72,15.00,40,0,,15-40
+2,Ole Dansker,8.60,15.00,40,0,,15-40
+2,Better Shape Up,12.86,19.28,40,0,,15-40
+2,Empathetic,25.01,37.52,40,0,first starter: excluded,15-40
+3,Montoya Mak,5.33,8.53,12,0,,8-12
+3,Montoya Mak,5.33,15.00,40,0,,15-40
+3,Royal Overture,5.33,8.53,12,0,,8-12
+3,Royal Overture,5.33,15.00,40,0,,15-40
+3,Water Mill,7.14,11.42,12,0,,8-12
+3,Water Mill,7.14,15.00,40,0,,15-40
+3,Reel Raider,7.14,11.43,12,0,,8-12
+3,Reel Raider,7.14,15.00,40,0,,15-40
+3,Cee Rose,7.64,15.00,40,0,,15-40
+3,Cosmic Snitz,9.07,15.00,40,0,,15-40
+3,Fiore Darancio,22.05,33.07,40,0,,15-40
+4,Chantra,4.35,8.00,12,0,,8-12
+4,Chantra,4.35,15.00,40,0,,15-40
+4,Surely Special,4.66,8.00,12,0,,8-12
+4,Surely Special,4.66,15.00,40,0,,15-40
+4,Nightynight,8.94,15.00,40,0,,15-40
+4,Wambeen,10.86,16.29,40,0,,15-40
+4,Red Light Rachel,11.92,17.88,40,0,,15-40
+4,Apple Eyes,14.03,21.04,40,0,,15-40
+4,Warish,14.04,21.05,40,0,,15-40
+4,Jingu Express,16.21,24.32,40,0,,15-40
+5,Frederick,4.90,8.00,12,0,,8-12
+5,Frederick,4.90,15.00,40,0,,15-40
+5,Minesite,6.38,10.21,12,0,,8-12
+5,Minesite,6.38,15.00,40,0,,15-40
+5,Knock Of Beers,6.52,10.43,12,0,,8-12
+5,Knock Of Beers,6.52,15.00,40,0,,15-40
+5,Miss Himalaya,7.13,11.41,12,0,,8-12
+5,Miss Himalaya,7.13,15.00,40,0,,15-40
+5,Densetsu,7.90,15.00,40,0,,15-40
+5,Bokeem,10.44,15.66,40,0,,15-40
+6,Snappy Beau,3.45,8.00,12,0,,8-12
+6,Snappy Beau,3.45,15.00,40,0,,15-40
+6,Poetic Storm,5.96,9.54,12,0,,8-12
+6,Poetic Storm,5.96,15.00,40,0,,15-40
+6,Cool Charlie,6.29,10.06,12,0,,8-12
+6,Cool Charlie,6.29,15.00,40,0,,15-40
+6,Flux,8.96,15.00,40,0,,15-40
+6,Montrock,11.86,17.79,40,0,,15-40
+6,Raging Monkey,14.50,21.75,40,0,,15-40
+6,King's Chamber,15.26,22.89,40,0,,15-40
+6,Dougie's Dream,24.05,36.07,40,0,,15-40
+7,Caribbean Villa,4.73,8.00,12,0,,8-12
+7,Caribbean Villa,4.73,15.00,40,0,,15-40
+7,Packers Journey,7.26,11.61,12,0,,8-12
+7,Packers Journey,7.26,15.00,40,0,,15-40
+7,Super Scholar,7.37,11.79,12,0,,8-12
+7,Super Scholar,7.37,15.00,40,0,,15-40
+7,Vintell,8.44,15.00,40,0,,15-40
+7,The Birthday Party,10.31,15.47,40,0,,15-40
+7,Shalailed,10.84,16.26,40,0,,15-40
+7,Before The War,10.97,16.46,40,0,,15-40
+7,Tesoro Mio,18.99,28.48,40,0,,15-40
+8,Power Of Time,3.42,8.00,12,0,,8-12
+8,Power Of Time,3.42,15.00,40,0,,15-40
+8,Brazenga,4.74,8.00,12,0,,8-12
+8,Brazenga,4.74,15.00,40,0,,15-40
+8,Olatunde,5.50,8.80,12,0,,8-12
+8,Olatunde,5.50,15.00,40,0,,15-40
+8,Bella Pietra,16.47,24.71,40,0,,15-40
+8,Hollerasaurous,17.05,25.57,40,0,,15-40
+8,Nothin' Surer,18.83,28.25,40,0,,15-40
+8,Ollandia Beach,18.91,28.36,40,0,,15-40
+8,Lim's Ida,25.56,38.34,40,0,,15-40
