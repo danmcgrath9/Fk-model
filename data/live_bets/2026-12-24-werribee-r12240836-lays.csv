@@ -1,0 +1,79 @@
+race,horse,ours,lay_if_bsp_at_least,lay_if_bsp_at_most,price_now,note,band
+1,Lord Timo,4.44,8.00,12,3.70,,8-12
+1,Lord Timo,4.44,15.00,40,3.70,,15-40
+1,Up For A Flag,6.52,10.43,12,4.00,,8-12
+1,Up For A Flag,6.52,15.00,40,4.00,,15-40
+1,Heidi High,7.10,11.37,12,4.00,,8-12
+1,Heidi High,7.10,15.00,40,4.00,,15-40
+1,Path To Victory,9.76,15.00,40,9.00,,15-40
+1,Iskadeel,10.56,15.85,40,12.00,,15-40
+1,Luminized,11.31,16.96,40,21.00,,15-40
+1,Call Me Francis,15.23,22.84,40,18.00,,15-40
+1,Charlie Messy Hair,17.41,26.12,40,15.00,,15-40
+2,Go Mango,4.29,8.00,12,3.90,first starter: excluded,8-12
+2,Go Mango,4.29,15.00,40,3.90,first starter: excluded,15-40
+2,Half Scotch,5.27,8.43,12,3.20,,8-12
+2,Half Scotch,5.27,15.00,40,3.20,,15-40
+2,Flying White Robe,5.94,9.50,12,4.20,,8-12
+2,Flying White Robe,5.94,15.00,40,4.20,,15-40
+2,Lovers In Lights,6.25,9.99,12,9.50,first starter: excluded,8-12
+2,Lovers In Lights,6.25,15.00,40,9.50,first starter: excluded,15-40
+2,Lei,10.66,15.99,40,9.50,,15-40
+2,Hardunby,19.52,29.28,40,12.00,,15-40
+3,Sunday Zoomies,3.11,8.00,12,2.35,first starter: excluded,8-12
+3,Sunday Zoomies,3.11,15.00,40,2.35,first starter: excluded,15-40
+3,Hot'n'howling,6.13,9.81,12,14.00,first starter: excluded,8-12
+3,Hot'n'howling,6.13,15.00,40,14.00,first starter: excluded,15-40
+3,Equuleus,6.63,10.60,12,2.65,first starter: excluded,8-12
+3,Equuleus,6.63,15.00,40,2.65,first starter: excluded,15-40
+3,Dancell,6.84,10.94,12,6.50,,8-12
+3,Dancell,6.84,15.00,40,6.50,,15-40
+3,Ruff Gamble,12.25,18.37,40,26.00,first starter: excluded,15-40
+3,Epponnee Rae,25.31,37.96,40,19.00,,15-40
+4,Big Boy Bowie,2.96,8.00,12,5.00,,8-12
+4,Big Boy Bowie,2.96,15.00,40,5.00,,15-40
+4,Crossways,3.22,8.00,12,2.15,,8-12
+4,Crossways,3.22,15.00,40,2.15,,15-40
+4,Siduri,9.74,15.00,40,6.00,,15-40
+4,Reina Del Rio,14.43,21.64,40,9.50,,15-40
+4,Sunset Royale,18.10,27.16,40,26.00,,15-40
+4,Time Poor,18.61,27.91,40,9.50,,15-40
+5,Bolting Blue,3.15,8.00,12,3.10,,8-12
+5,Bolting Blue,3.15,15.00,40,3.10,,15-40
+5,Just Bolts,4.55,8.00,12,5.50,,8-12
+5,Just Bolts,4.55,15.00,40,5.50,,15-40
+5,Long Island Oyster,5.77,9.23,12,4.20,,8-12
+5,Long Island Oyster,5.77,15.00,40,4.20,,15-40
+5,Valentina Girl,9.00,15.00,40,6.00,,15-40
+5,Pacific Glamour,10.74,16.11,40,6.00,,15-40
+6,Dealer Sing,3.46,8.00,12,5.50,,8-12
+6,Dealer Sing,3.46,15.00,40,5.50,,15-40
+6,Sotomayor,4.68,8.00,12,4.80,,8-12
+6,Sotomayor,4.68,15.00,40,4.80,,15-40
+6,So Long Ago,8.24,15.00,40,3.30,,15-40
+6,Sara's Rocket,9.53,15.00,40,7.50,,15-40
+6,Tipsy Gypsy,10.49,15.73,40,6.00,,15-40
+6,Positivo,12.08,18.12,40,8.00,,15-40
+7,Thankful Smile,3.65,8.00,12,2.50,,8-12
+7,Thankful Smile,3.65,15.00,40,2.50,,15-40
+7,Lucky Single,5.17,8.28,12,5.00,,8-12
+7,Lucky Single,5.17,15.00,40,5.00,,15-40
+7,Wonboyn,6.91,11.06,12,5.00,,8-12
+7,Wonboyn,6.91,15.00,40,5.00,,15-40
+7,Salt Spray,8.54,15.00,40,10.00,,15-40
+7,Cirque De Coco,11.35,17.02,40,9.50,,15-40
+7,Colt Forty Five,18.86,28.29,40,21.00,,15-40
+7,Vianarra,21.84,32.75,40,18.00,,15-40
+7,I'm Confused,21.85,32.77,40,13.00,,15-40
+8,Villa Capitalista,5.19,8.30,12,5.50,,8-12
+8,Villa Capitalista,5.19,15.00,40,5.50,,15-40
+8,Wazing,6.51,10.42,12,3.70,,8-12
+8,Wazing,6.51,15.00,40,3.70,,15-40
+8,Fully Funded,9.93,15.00,40,5.50,,15-40
+8,Harry De Lad,10.46,15.69,40,21.00,,15-40
+8,Pare Brise,11.39,17.08,40,8.00,,15-40
+8,Pentonville Road,11.69,17.53,40,10.00,,15-40
+8,Tillya Tepe,12.51,18.76,40,15.00,,15-40
+8,Meisho,13.22,19.83,40,12.00,,15-40
+8,Mosquito Award,17.62,26.43,40,16.00,,15-40
+8,Divine Vicky,20.77,31.15,40,10.00,,15-40

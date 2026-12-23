@@ -1,0 +1,12 @@
+race,race_id,horse,plan,price,price_now,open,fk_open,tab_open,model_price,value,angles,stake,hurdle,result,returned
+1,WERR_241226_1,Lord Timo,top_pick,3.7,3.7,6.5,6.5,6.5,4.82,0.348,,1.0,no,,
+4,WERR_241226_4,Crossways,top_pick,2.15,2.15,2.8,2.8,2.8,2.93,-0.043,,1.0,no,,
+4,WERR_241226_4,Big Boy Bowie,value_20c,5.0,5.0,5.5,5.5,5.5,3.17,0.734,,4.99,no,,
+5,WERR_241226_5,Bolting Blue,top_pick,3.1,3.1,2.6,2.6,2.6,2.97,-0.125,Already run to today's class; Proven wet on a wet track; Late 600 beyond the tempo; Above the field in all three sections,1.0,no,,
+6,WERR_241226_6,Dealer Sing,EDGE,5.5,5.5,6.0,6.0,6.0,3.85,0.56,Proven wet on a wet track; Class drop (rating),3.4,no,,
+6,WERR_241226_6,Dealer Sing,value_20c,5.5,5.5,6.0,6.0,6.0,3.85,0.56,Proven wet on a wet track; Class drop (rating),3.4,no,,
+6,WERR_241226_6,Dealer Sing,top_pick,5.5,5.5,6.0,6.0,6.0,3.85,0.56,Proven wet on a wet track; Class drop (rating),1.0,no,,
+7,WERR_241226_7,Thankful Smile,top_pick,2.5,2.5,4.4,4.4,4.2,3.58,0.23,"Third-up, improving",1.0,no,,
+8,WERR_241226_8,Harry De Lad,EDGE,21.0,21.0,15.0,15.0,14.0,11.33,0.324,Well backed before a bad last run; Proven wet on a wet track,1.41,no,,
+8,WERR_241226_8,Harry De Lad,value_20c,21.0,21.0,15.0,15.0,14.0,11.33,0.324,Well backed before a bad last run; Proven wet on a wet track,1.41,no,,
+8,WERR_241226_8,Villa Capitalista,top_pick,5.5,5.5,12.5,12.5,14.0,6.12,1.042,,1.0,no,,
