@@ -211,6 +211,11 @@ def send(a):
             # the highest-priced bookmaker and moves down only if it is rejected or not filled (support, 18 Oct). It is
             # a standard bet only (not Market Open), works from one total, and spans every running session.
             b = bets[-1][2]; b.update(type="High Odds First", total_wager=b["stake"])
+    # biggest bets first (24 Dec 2026, Orange R5): the bot works through triggered orders one at a time, about 2 s each and
+    # mostly in the order they were sent, and 4.89u of opening bets shortened while it was busy with small ones. So every
+    # horse's first order goes in before any second one, largest stake first. Labels are set above, so they do not change.
+    if a.code == "Galloping" and not a.now:
+        bets.sort(key=lambda b: (int(re.search(r"-s(\d+)", b[0]).group(1)) > 1, -b[2]["stake"]))
     total = sum(b[2]["stake"] for b in bets)
     # --quiet (20 Nov 2026, greyhound band sheets): no line names a runner, race or price, only counts at the end, because
     # GRV's values are personal use and the Actions logs are public
