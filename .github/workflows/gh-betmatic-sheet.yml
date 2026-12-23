@@ -64,6 +64,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      # A branch keeps its own copy of the day's card, which can be an earlier trial (23 Dec 2026: 37 of Thursday's 51
+      # races on the branch against main's full sheet), so real orders go from main only.
+      - name: Real orders go from main only
+        if: github.event.inputs.dry_run != 'yes' && github.ref != 'refs/heads/main'
+        run: echo "a live run must be started on main" && exit 1
       - run: pip install requests
 
       - name: Restore the kept cards (Actions cache, read only; the night's sheet)
