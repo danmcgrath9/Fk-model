@@ -4,7 +4,7 @@ No re-pricing: the same minimums and the same stake at each open price, re-cut s
 
 With --ledger (a sheet already sent to BetMatic): the ledger beside it is split. Rows whose label now carries a
 different minimum, maximum or stake, or no longer exists, move to <sheet>-ledger-gapcancel.csv (to be cancelled); the
-rest stay. A send of the rewritten sheet then places only the cancelled labels again, because a label still live on
+rest stay (the 2% rule below decides what counts as different). A send of the rewritten sheet then places only the cancelled labels again, because a label still live on
 BetMatic is skipped. Prints "changed N, kept M". Exit 3: nothing to change. Exit 4: no ledger."""
 import csv, sys, os, importlib.util
 fn = sys.argv[1]; led = "--ledger" in sys.argv
@@ -35,6 +35,19 @@ if not led:
     with open(fn, "w", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=list(rows[0])); w.writeheader(); w.writerows(new)
     print(f"{fn}: rewritten, {len(rows)} -> {len(new)} orders"); sys.exit(0)
+# The 2% rule (founder, 23 Dec 2026: "Yep let's do it"). A re-price nudges nearly every minimum by a few cents, and
+# replacing 200 orders takes BetMatic about 10 minutes with part of the meeting's orders missing. An order already on
+# BetMatic is left alone unless its minimum or ceiling has moved 2% or more, or its stake by 2% (and more than $1).
+# The comparison is always the new sheet against what BetMatic holds (the ledger), so small moves cannot pile up
+# unseen: once they add to 2% the order is replaced.
+TOL = float(os.environ.get("FK_SWAP_TOL", "0.02"))
+
+
+def close(a, b, floor=0.0):
+    a, b = float(a), float(b)
+    return abs(a - b) <= floor or abs(a - b) < TOL * max(abs(b), 1e-9)
+
+
 lf = fn[:-4] + "-ledger.csv"
 if not os.path.exists(lf): sys.exit(4)
 L = list(csv.DictReader(open(lf)))
@@ -43,9 +56,10 @@ keep, drop = [], []
 for r in L:
     w_ = want.get(r["label"])
     live = bool(r["notification_ids"])
-    ok = w_ and live and (f"{float(r['min_odds']):.2f}", f"{float(r['max_odds']):.2f}" if r["max_odds"] else "", int(float(r["stake"]))) == w_
+    ok = w_ and live and close(r["min_odds"], w_[0]) and close(r["max_odds"] or 0, w_[1]) and close(r["stake"], w_[2], 1.0)
     (keep if ok or not live else drop).append(r)
-if not drop and same: sys.exit(3)
+tosend = len([k for k in want if k not in {r["label"] for r in keep if r["notification_ids"]}])
+if not drop and same and not tosend: sys.exit(3)
 with open(fn, "w", newline="") as fh:
     w = csv.DictWriter(fh, fieldnames=list(rows[0])); w.writeheader(); w.writerows(new)
 hd = list(L[0])
@@ -53,5 +67,4 @@ with open(lf, "w", newline="") as fh:
     w = csv.DictWriter(fh, fieldnames=hd); w.writeheader(); w.writerows([r for r in keep if r["notification_ids"]])
 with open(fn[:-4] + "-ledger-gapcancel.csv", "w", newline="") as fh:
     w = csv.DictWriter(fh, fieldnames=hd); w.writeheader(); w.writerows(drop)
-tosend = len([k for k in want if k not in {r["label"] for r in keep if r["notification_ids"]}])
 print(f"changed {len(drop)}, kept {len([r for r in keep if r['notification_ids']])}, to send {tosend}, sheet {len(rows)} -> {len(new)} orders")
