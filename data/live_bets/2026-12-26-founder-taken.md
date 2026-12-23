@@ -6,4 +6,4 @@
 | Ballina (NSW) | R1 | Antonucci | $7.00 (as listed to him) | $25 (as listed) | TAB knocked back BetMatic's top-up; he placed it himself, bookie not stated. "Got both on", 23 Dec about 2pm. |
 | Morphettville (SA) | R7 | Somewhere Soon | $26 to $27 (as listed) | $7 (as listed) | Same: TAB knocked back the top-up; bookie not stated. |
 
-Added 23 Dec, about 3pm: At Her Mercy (Randwick R6) $25 at $26.00 (TAB rejected BetMatic's main order at the open; minimum $22.58). Also "$300" at a price not clear from his message, horse not named: to be confirmed.
+Added 23 Dec, about 3pm: At Her Mercy (Randwick R6) $25 at $26.00 (TAB rejected BetMatic's main order at the open; minimum $22.58). Also Graffiti Tycoon (Randwick R9) $300, price read as $3.00 from his message ("$300 on @ !3"; horse confirmed 3:55pm). Under the $3.25 minimum; we rate it $2.72. Taken after BetMatic missed it at the open ($4.60, $4.00, $3.90: the step gap).
