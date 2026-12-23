@@ -1,70 +1,70 @@
 # Warwick (QLD) Sat 26 Dec, Dead, final fields; QLD's own model; PAPER ONLY
-1, Ready To Boil, 0, 0
-1, Coolazcanbe, 0, 0
-1, Tap Out, 0, 0
-1, Carat King, 0, 0
-1, One Last Song, 0, 0
-1, Goddor, 0, 0
-1, Imagoodsort, 0, 0
-1, Mishani Passion, 0, 0
-1, King Dusty, 0, 0
-1, Worthy Shot, 0, 0
-1, Champagne Baby, 0, 0
-2, Our Warrior, 0, 0
-2, Summer Ready, 0, 0
-2, Nuts 'n' Bolts, 0, 0
-2, Silent Fox, 0, 0
-2, Pretty Rho, 0, 0
-2, Kingsland, 0, 0
-2, Need For Spieth, 0, 0
-2, Zousain Girl, 0, 0
-3, Uncle Russ, 0, 0
-3, Husson's Revenge, 0, 0
+1, Ready To Boil, 0, 0, tab_open 6
+1, Coolazcanbe, 0, 0, tab_open 5
+1, Tap Out, 0, 0, tab_open 26
+1, Carat King, 0, 0, tab_open 26
+1, One Last Song, 0, 0, tab_open 4.6
+1, Goddor, 0, 0, tab_open 81
+1, Imagoodsort, 0, 0, tab_open 10
+1, Mishani Passion, 0, 0, tab_open 15
+1, King Dusty, 0, 0, tab_open 2.4
+1, Worthy Shot, 0, 0, tab_open 14
+1, Champagne Baby, 0, 0, tab_open 26
+2, Our Warrior, 0, 0, tab_open 19
+2, Summer Ready, 0, 0, tab_open 34
+2, Nuts 'n' Bolts, 0, 0, tab_open 1.65
+2, Silent Fox, 0, 0, tab_open 21
+2, Pretty Rho, 0, 0, tab_open 34
+2, Kingsland, 0, 0, tab_open 3.3
+2, Need For Spieth, 0, 0, tab_open 18
+2, Zousain Girl, 0, 0, tab_open 4.6
+3, Uncle Russ, 0, 0, tab_open 14
+3, Husson's Revenge, 0, 0, tab_open 11
 3, Summer Ready, SCR
-3, Miss Dramatic, 0, 0
-3, Vesper Lynd, 0, 0
-3, Bee Two, 0, 0
-3, Bartle Frere, 0, 0
-3, Raging, 0, 0
-3, Express Star, 0, 0
-3, Exostova, 0, 0
-3, Flying Vision, 0, 0
+3, Miss Dramatic, 0, 0, tab_open 14
+3, Vesper Lynd, 0, 0, tab_open 6
+3, Bee Two, 0, 0, tab_open 7
+3, Bartle Frere, 0, 0, tab_open 10
+3, Raging, 0, 0, tab_open 4.4
+3, Express Star, 0, 0, tab_open 9
+3, Exostova, 0, 0, tab_open 17
+3, Flying Vision, 0, 0, tab_open 7.5
 3, My Shalona, SCR
-4, Treporti, 0, 0
-4, Super Duck, 0, 0
-4, Under The Limit, 0, 0
-4, Black 'n' Deadly, 0, 0
-4, Surreal Ascot, 0, 0
-4, Inatick, 0, 0
-4, Este Dia, 0, 0
-4, Spirit Of Brodie, 0, 0
-4, Star Rapper, 0, 0
-4, Smackeroony, 0, 0
-5, Cracker Essgee, 0, 0
-5, Kat Chinna, 0, 0
-5, Maurice's Medad, 0, 0
-5, Minimal, 0, 0
-5, Command Approved, 0, 0
+4, Treporti, 0, 0, tab_open 3.3
+4, Super Duck, 0, 0, tab_open 9
+4, Under The Limit, 0, 0, tab_open 8
+4, Black 'n' Deadly, 0, 0, tab_open 31
+4, Surreal Ascot, 0, 0, tab_open 7.5
+4, Inatick, 0, 0, tab_open 6
+4, Este Dia, 0, 0, tab_open 15
+4, Spirit Of Brodie, 0, 0, tab_open 9
+4, Star Rapper, 0, 0, tab_open 5
+4, Smackeroony, 0, 0, tab_open 10
+5, Cracker Essgee, 0, 0, tab_open 7
+5, Kat Chinna, 0, 0, tab_open 61
+5, Maurice's Medad, 0, 0, tab_open 13
+5, Minimal, 0, 0, tab_open 101
+5, Command Approved, 0, 0, tab_open 18
 5, Botanica, SCR
-5, Starboard, 0, 0
-5, Rubology, 0, 0
+5, Starboard, 0, 0, tab_open 11
+5, Rubology, 0, 0, tab_open 16
 5, Ludik, SCR
-5, Golden Loom, 0, 0
-5, Kingsland, 0, 0
-5, Switch To Go, 0, 0
-5, The Cops, 0, 0
-5, Star Of Ascot, 0, 0
-6, Better Yet, 0, 0
-6, Mighty Judd, 0, 0
-6, Bitoftheblarney, 0, 0
-6, Pampuni, 0, 0
-6, Water Lad, 0, 0
-6, Rubology, 0, 0
-6, Happy Wins, 0, 0
+5, Golden Loom, 0, 0, tab_open 10
+5, Kingsland, 0, 0, tab_open 3.1
+5, Switch To Go, 0, 0, tab_open 13
+5, The Cops, 0, 0, tab_open 17
+5, Star Of Ascot, 0, 0, tab_open 3.1
+6, Better Yet, 0, 0, tab_open 8.5
+6, Mighty Judd, 0, 0, tab_open 14
+6, Bitoftheblarney, 0, 0, tab_open 5
+6, Pampuni, 0, 0, tab_open 21
+6, Water Lad, 0, 0, tab_open 6
+6, Rubology, 0, 0, tab_open 11
+6, Happy Wins, 0, 0, tab_open 8.5
 6, Mondello, SCR
-6, Ilana The First, 0, 0
-6, Johnny The Kid, 0, 0
-6, Bate, 0, 0
-6, Lettie's Lot, 0, 0
+6, Ilana The First, 0, 0, tab_open 26
+6, Johnny The Kid, 0, 0, tab_open 5
+6, Bate, 0, 0, tab_open 7
+6, Lettie's Lot, 0, 0, tab_open 31
 6, Do What I Say, SCR
-6, Lights Will Guide, 0, 0
+6, Lights Will Guide, 0, 0, tab_open 7

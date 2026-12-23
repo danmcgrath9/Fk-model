@@ -1,0 +1,40 @@
+1|9|Time To Roll|False|False
+1|7|Share Our Secret|False|False
+1|2|Irish Accolade|False|False
+1|8|Supercrisp|False|False
+1|6|Seditio|False|False
+1|1|Envisioned|False|False
+1|3|Morning Call|False|False
+1|5|Reylegado|False|False
+1|4|Prince Of Poetry|False|False
+1|11|Steventown|False|False
+1|10|Jayveer|False|False
+2|1|Hoo Haa|False|False
+2|5|Corpsman|False|False
+2|3|It's A Written|False|False
+2|6|Flee With Me|False|False
+2|2|Leica Queen|False|False
+2|4|Tigella|False|False
+3|6|Rivoli Star|False|False
+3|1|The Manager|False|False
+3|2|Fabs Cuz|False|False
+3|3|Thirty Degrees|False|False
+3|7|Mr Packer|False|False
+3|4|Surpasser|False|False
+3|5|On Me|False|False
+4|6|Maxikolo|False|False
+4|2|Nulkaba Star|False|False
+4|9|Dayu|False|False
+4|8|Barrieanna|False|False
+4|7|Shifa|False|False
+4|3|Fake Fiction|False|False
+4|1|Varius|False|False
+4|4|Overshoot|False|False
+4|5|Shooting For Joy|False|False
+5|5|Nature Boy|False|False
+5|6|Minister Garrett|False|False
+5|1|Mellencamp|False|False
+5|7|Tycoon Lad|False|False
+5|4|Banxi|False|False
+5|2|Gloryess|False|False
+5|3|Sinatra|False|False

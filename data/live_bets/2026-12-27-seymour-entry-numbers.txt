@@ -1,0 +1,113 @@
+1|5|Yataro|False|False
+1|6|Just Scandalous|False|False
+1|4|Kingower|False|False
+1|2|Demonic|False|False
+1|3|Jungle Boom|False|False
+1|1|Chevion|False|False
+2|3|Trojan King|False|False
+2|2|Pride Of Essay|False|False
+2|18|Sonic Bolt|True|False
+2|17|Full Of Knowledge|True|False
+2|10|Royal Wonder|False|False
+2|9|Full Display|False|False
+2|16|The Judge Ruled|True|False
+2|1|Forceofone|False|False
+2|11|Vespers|False|False
+2|15|Blues Traveler|True|False
+2|4|Flyaway|False|False
+2|6|Soulsease River|False|False
+2|14|Savorthemoment|False|False
+2|5|Samuel Whiskers|False|False
+2|12|Aerial Icon|False|False
+2|8|Wandjina Prince|False|False
+2|13|Lumination|False|False
+2|7|Starshot|False|False
+3|8|Tandarra|False|False
+3|10|Utopic Ruler|False|False
+3|2|Celestial Blue|False|False
+3|14|Noblesse Bleu|False|False
+3|17|Many Peaks|True|False
+3|11|Blizzabella|False|False
+3|15|Mr Flourescent|True|False
+3|16|Mrs Wynn|True|False
+3|1|Assyrian Empire|False|False
+3|7|Percipient|False|False
+3|9|The Holy Grail|False|False
+3|12|Just Jean|False|False
+3|6|Kirkland|False|False
+3|3|Hoi Village|False|False
+3|4|Insolence|False|False
+3|18|Hightailoutahere|True|False
+3|5|Jatoba|False|False
+3|13|Lilac Storm|False|False
+4|6|Turquoise Parrot|False|False
+4|5|San Marco Kid|False|False
+4|3|Fear The Impact|False|False
+4|4|Flashman|False|False
+4|10|Reliability|False|False
+4|2|Evasive Ruler|False|False
+4|1|Barthaven|False|False
+4|8|Theatric Story|False|False
+4|11|Artemis Too|False|False
+4|7|Dramarama|False|False
+4|9|Thommo|False|False
+4|12|Bo Loco|False|False
+5|15|Tasman Park|True|False
+5|5|Mercurial Boy|False|False
+5|3|Djockovic|False|False
+5|4|Instead|False|False
+5|7|Ashau Valley|False|False
+5|13|Too Big|False|False
+5|12|Olney|False|False
+5|14|Luvya Mumma|False|False
+5|9|Meleys|False|False
+5|1|Cool Savanna|False|False
+5|11|King Maywin|False|False
+5|8|Camelot Time|False|False
+5|6|Super Paradise|False|False
+5|10|Butterfly Babe|False|False
+5|2|Valiant Sun|False|False
+5|16|Crimson Flame|True|False
+6|13|Trinity's D'oro|False|False
+6|12|Under The Hat|False|False
+6|8|Marco Polo|False|False
+6|11|Romuald|False|False
+6|6|The Muffin Man|False|False
+6|5|Hurco|False|False
+6|3|Stuntman|False|False
+6|10|Itsagiven|False|False
+6|1|Ferrario|False|False
+6|7|Palladium|False|False
+6|4|Ardad Ned|False|False
+6|9|Our Brud|False|False
+6|2|Seaborn|False|False
+7|1|Projeto|False|False
+7|12|Read My Lips|False|False
+7|8|Soju|False|False
+7|6|Iluvcoffee|False|False
+7|3|Struggle Street|False|False
+7|11|Legendary Diva|False|False
+7|10|La Meeting|False|False
+7|9|Bronco Revolution|False|False
+7|4|Viasain|False|False
+7|5|Master Taj|False|False
+7|2|Eeny Meeny|False|False
+7|7|Capital Storm|False|False
+8|1|Heavenly Eagle|False|False
+8|13|Yoomee Wonder|False|False
+8|5|Mer Char|False|False
+8|4|Cameron Falls|False|False
+8|2|Les Braves|False|False
+8|18|Racey Casey|True|False
+8|9|Princess Toro|False|False
+8|16|Coronation Turbo|True|False
+8|17|Dream For Free|True|False
+8|12|Zuppa Inglese|False|False
+8|3|Deliberate Ploy|False|False
+8|11|Sir Loyne|False|False
+8|10|Triumvirate|False|False
+8|8|Lil Orlov|False|False
+8|15|Gran Paradiso|True|False
+8|7|Labelmaker|False|False
+8|6|Undisputable|False|False
+8|14|Vegas Missile|False|False

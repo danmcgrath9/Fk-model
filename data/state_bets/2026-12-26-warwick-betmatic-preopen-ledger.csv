@@ -1,0 +1,80 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-26-warwick-r1-n1-s1,1,1,Carat King,21.03,83.12,34,14265465,rebuilt
+fk-2026-12-26-warwick-r1-n1-s2,1,1,Carat King,26.29,83.12,6,14265470,rebuilt
+fk-2026-12-26-warwick-r1-n7-s1,1,7,Coolazcanbe,6.59,27.57,118,14265477,rebuilt
+fk-2026-12-26-warwick-r1-n7-s2,1,7,Coolazcanbe,8.24,27.57,18,14265482,rebuilt
+fk-2026-12-26-warwick-r1-n7-s3,1,7,Coolazcanbe,10.12,27.57,135,14265486,rebuilt
+fk-2026-12-26-warwick-r1-n2-s1,1,2,King Dusty,4.84,20.55,168,14265491,rebuilt
+fk-2026-12-26-warwick-r1-n2-s2,1,2,King Dusty,6.05,20.55,24,14265495,rebuilt
+fk-2026-12-26-warwick-r1-n2-s3,1,2,King Dusty,7.54,20.55,192,14265500,rebuilt
+fk-2026-12-26-warwick-r1-n5-s1,1,5,Worthy Shot,11.86,48.21,62,14265507,rebuilt
+fk-2026-12-26-warwick-r1-n5-s2,1,5,Worthy Shot,14.82,48.21,10,14265514,rebuilt
+fk-2026-12-26-warwick-r2-n1-s1,2,1,Kingsland,4.49,19.14,184,14265520,rebuilt
+fk-2026-12-26-warwick-r2-n1-s2,2,1,Kingsland,5.61,19.14,25,14265527,rebuilt
+fk-2026-12-26-warwick-r2-n1-s3,2,1,Kingsland,7.02,19.14,210,14265533,rebuilt
+fk-2026-12-26-warwick-r2-n2-s1,2,2,Nuts 'n' Bolts,6.04,25.39,130,14265540,rebuilt
+fk-2026-12-26-warwick-r2-n2-s2,2,2,Nuts 'n' Bolts,7.55,25.39,19,14265547,rebuilt
+fk-2026-12-26-warwick-r2-n2-s3,2,2,Nuts 'n' Bolts,9.31,25.39,149,14265553,rebuilt
+fk-2026-12-26-warwick-r2-n7-s1,2,7,Zousain Girl,5.77,15.01,137,14265559,rebuilt
+fk-2026-12-26-warwick-r2-n7-s2,2,7,Zousain Girl,7.21,15.01,20,14265565,rebuilt
+fk-2026-12-26-warwick-r2-n7-s3,2,7,Zousain Girl,8.91,15.01,157,14265572,rebuilt
+fk-2026-12-26-warwick-r3-n5-s1,3,5,Bartle Frere,22.50,88.66,32,14265579,rebuilt
+fk-2026-12-26-warwick-r3-n5-s2,3,5,Bartle Frere,28.12,88.66,5,14265585,rebuilt
+fk-2026-12-26-warwick-r3-n1-s1,3,1,Bee Two,19.95,79.05,36,14265592,rebuilt
+fk-2026-12-26-warwick-r3-n1-s2,3,1,Bee Two,24.94,79.05,6,14265598,rebuilt
+fk-2026-12-26-warwick-r3-n2-s1,3,2,Express Star,5.46,23.05,146,14265605,rebuilt
+fk-2026-12-26-warwick-r3-n2-s2,3,2,Express Star,6.83,23.05,21,14265612,rebuilt
+fk-2026-12-26-warwick-r3-n2-s3,3,2,Express Star,8.46,23.05,167,14265618,rebuilt
+fk-2026-12-26-warwick-r3-n11-s1,3,11,Miss Dramatic,12.76,51.67,57,14265623,rebuilt
+fk-2026-12-26-warwick-r3-n11-s2,3,11,Miss Dramatic,15.95,51.67,10,14265629,rebuilt
+fk-2026-12-26-warwick-r3-n4-s1,3,4,Raging,10.35,42.34,72,14265635,rebuilt
+fk-2026-12-26-warwick-r3-n4-s2,3,4,Raging,12.94,42.34,12,14265643,rebuilt
+fk-2026-12-26-warwick-r3-n4-s3,3,4,Raging,15.53,42.34,83,14265648,rebuilt
+fk-2026-12-26-warwick-r3-n10-s1,3,10,Vesper Lynd,11.78,47.91,62,14265655,rebuilt
+fk-2026-12-26-warwick-r3-n10-s2,3,10,Vesper Lynd,14.72,47.91,10,14265661,rebuilt
+fk-2026-12-26-warwick-r3-n10-s3,3,10,Vesper Lynd,17.57,47.91,72,14265667,rebuilt
+fk-2026-12-26-warwick-r4-n1-s1,4,1,Spirit Of Brodie,9.14,37.63,82,14265673,rebuilt
+fk-2026-12-26-warwick-r4-n1-s2,4,1,Spirit Of Brodie,11.43,37.63,13,14265679,rebuilt
+fk-2026-12-26-warwick-r4-n1-s3,4,1,Spirit Of Brodie,13.80,37.63,94,14265686,rebuilt
+fk-2026-12-26-warwick-r4-n9-s1,4,9,Star Rapper,8.60,35.52,88,14265692,rebuilt
+fk-2026-12-26-warwick-r4-n9-s2,4,9,Star Rapper,10.75,35.52,14,14265697,rebuilt
+fk-2026-12-26-warwick-r4-n9-s3,4,9,Star Rapper,13.03,35.52,101,14265703,rebuilt
+fk-2026-12-26-warwick-r4-n8-s1,4,8,Super Duck,7.34,30.55,104,14265710,rebuilt
+fk-2026-12-26-warwick-r4-n8-s2,4,8,Super Duck,9.18,30.55,16,14265716,rebuilt
+fk-2026-12-26-warwick-r4-n8-s3,4,8,Super Duck,11.21,30.55,120,14265722,rebuilt
+fk-2026-12-26-warwick-r4-n7-s1,4,7,Surreal Ascot,11.45,46.61,64,14265728,rebuilt
+fk-2026-12-26-warwick-r4-n7-s2,4,7,Surreal Ascot,14.31,46.61,10,14265735,rebuilt
+fk-2026-12-26-warwick-r4-n7-s3,4,7,Surreal Ascot,17.09,46.61,74,14265741,rebuilt
+fk-2026-12-26-warwick-r4-n2-s1,4,2,Treporti,8.28,34.26,91,14265746,rebuilt
+fk-2026-12-26-warwick-r4-n2-s2,4,2,Treporti,10.35,34.26,14,14265752,rebuilt
+fk-2026-12-26-warwick-r4-n2-s3,4,2,Treporti,12.57,34.26,105,14265758,rebuilt
+fk-2026-12-26-warwick-r5-n10-s1,5,10,Command Approved,20.40,80.75,35,14265764,rebuilt
+fk-2026-12-26-warwick-r5-n10-s2,5,10,Command Approved,25.50,80.75,6,14265770,rebuilt
+fk-2026-12-26-warwick-r5-n12-s1,5,12,Cracker Essgee,13.85,55.87,52,14265776,rebuilt
+fk-2026-12-26-warwick-r5-n12-s2,5,12,Cracker Essgee,17.31,55.87,9,14265782,rebuilt
+fk-2026-12-26-warwick-r5-n5-s1,5,5,Kingsland,10.99,44.82,67,14265788,rebuilt
+fk-2026-12-26-warwick-r5-n5-s2,5,5,Kingsland,13.74,44.82,10,14265795,rebuilt
+fk-2026-12-26-warwick-r5-n5-s3,5,5,Kingsland,16.44,44.82,78,14265802,rebuilt
+fk-2026-12-26-warwick-r5-n3-s1,5,3,Rubology,16.50,66.01,44,14265808,rebuilt
+fk-2026-12-26-warwick-r5-n3-s2,5,3,Rubology,20.62,66.01,7,14265815,rebuilt
+fk-2026-12-26-warwick-r5-n6-s1,5,6,Star Of Ascot,3.50,3.99,224,14265820,rebuilt
+fk-2026-12-26-warwick-r5-n6-s2,5,6,Star Of Ascot,4.00,15.89,236,14265826,rebuilt
+fk-2026-12-26-warwick-r5-n6-s3,5,6,Star Of Ascot,4.61,15.89,30,14265834,rebuilt
+fk-2026-12-26-warwick-r5-n6-s4,5,6,Star Of Ascot,5.83,15.89,235,14265839,rebuilt
+fk-2026-12-26-warwick-r6-n2-s1,6,2,Bate,10.88,44.40,68,14265844,rebuilt
+fk-2026-12-26-warwick-r6-n2-s2,6,2,Bate,13.60,44.40,11,14265849,rebuilt
+fk-2026-12-26-warwick-r6-n2-s3,6,2,Bate,16.29,44.40,78,14265852,rebuilt
+fk-2026-12-26-warwick-r6-n8-s1,6,8,Better Yet,20.53,81.24,34,14265858,rebuilt
+fk-2026-12-26-warwick-r6-n8-s2,6,8,Better Yet,25.66,81.24,6,14265863,rebuilt
+fk-2026-12-26-warwick-r6-n4-s1,6,4,Bitoftheblarney,19.85,78.67,36,14265868,rebuilt
+fk-2026-12-26-warwick-r6-n4-s2,6,4,Bitoftheblarney,24.81,78.67,6,14265874,rebuilt
+fk-2026-12-26-warwick-r6-n5-s1,6,5,Johnny The Kid,7.48,31.08,102,14265879,rebuilt
+fk-2026-12-26-warwick-r6-n5-s2,6,5,Johnny The Kid,9.35,31.08,16,14265884,rebuilt
+fk-2026-12-26-warwick-r6-n5-s3,6,5,Johnny The Kid,11.40,31.08,118,14265889,rebuilt
+fk-2026-12-26-warwick-r6-n7-s1,6,7,Lights Will Guide,19.05,75.68,38,14265894,rebuilt
+fk-2026-12-26-warwick-r6-n7-s2,6,7,Lights Will Guide,23.81,75.68,6,14265899,rebuilt
+fk-2026-12-26-warwick-r6-n1-s1,6,1,Rubology,8.75,36.09,86,14265905,rebuilt
+fk-2026-12-26-warwick-r6-n1-s2,6,1,Rubology,10.94,36.09,13,14265910,rebuilt
+fk-2026-12-26-warwick-r6-n1-s3,6,1,Rubology,13.24,36.09,99,14265914,rebuilt
+fk-2026-12-26-warwick-r6-n3-s1,6,3,Water Lad,15.01,60.31,48,14265919,rebuilt
+fk-2026-12-26-warwick-r6-n3-s2,6,3,Water Lad,18.76,60.31,8,14265924,rebuilt

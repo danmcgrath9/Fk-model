@@ -1,0 +1,141 @@
+1|1|Capitano|False|False
+1|12|Monroe|False|False
+1|9|Bellacina|False|False
+1|7|Farzou|False|False
+1|2|Runaway Boy|False|False
+1|10|Miss Malice|False|False
+1|4|Midnight Bandit|False|False
+1|6|Citreon|False|False
+1|3|River Of Rome|False|False
+1|8|Stefido|False|False
+1|11|Mayglass|False|False
+1|5|Exo Velocity|False|False
+2|19|The Main Event|True|False
+2|9|Ode So Much|False|False
+2|7|Speedy Henry|False|False
+2|11|Ritzsun|False|False
+2|13|Antilocapra|False|False
+2|10|Frankie's Shout|False|False
+2|2|Bengal|False|False
+2|12|Tough As Stone|False|False
+2|1|Another Cashie|False|False
+2|5|Neeson|False|False
+2|3|Portofino|False|False
+2|8|Indi Springs|False|False
+2|16|Flirtation|True|False
+2|18|The Dux Nuts|True|False
+2|17|Starverna|True|False
+2|4|Millennium Blade|False|False
+2|15|Yesspecially|True|False
+2|6|Big Lon|False|False
+2|14|Honniball Drive|False|False
+3|9|Forbidden Riff|False|False
+3|12|Allegro Miss|False|False
+3|10|Affermato|False|False
+3|6|Strawberry Impact|False|False
+3|1|Perfect Picture|False|False
+3|5|Magical Moments|False|False
+3|18|Tikiroo|True|False
+3|20|Fitzclarence|True|False
+3|8|Bryant|False|False
+3|19|Gravel Road|True|False
+3|3|I Am Carrot|False|False
+3|4|Cosmic Avenger|False|False
+3|15|Royal Corporal|True|False
+3|13|Stellaa Lass|False|False
+3|7|Aisle Two|False|False
+3|17|Dancer's Delight|True|False
+3|14|Autumn Blonde|False|False
+3|2|Master Yoda|False|False
+3|11|Krasina|False|False
+3|16|Iminastate|True|False
+4|4|Elliptical|False|False
+4|5|Sly Boots|False|False
+4|8|Alabama Fox|False|False
+4|3|Rotagilla|False|False
+4|2|Point And Shoot|False|False
+4|1|Narbold|False|False
+4|6|Hurstville Zagreb|False|False
+4|7|Watcha Matey|False|False
+5|6|Stylebender|False|False
+5|7|Zenmaster|False|False
+5|1|Rotagilla|False|False
+5|2|Imperialist|False|False
+5|3|Black Run|False|False
+5|4|Liberty Park|False|False
+5|5|Oceanfront|False|False
+5|8|Accidental Bid|False|False
+6|10|At Her Mercy|False|False
+6|12|Lighthouse Lass|False|False
+6|6|Brightburn|False|False
+6|14|Fornelli|False|False
+6|1|All Adore|False|False
+6|5|Taxation|False|False
+6|2|Emalyn|False|False
+6|7|She's Assort|False|False
+6|3|Nullarbor Jane|False|False
+6|4|Tuscany|False|False
+6|9|Scuro Star|False|False
+6|11|She's Extra|False|False
+6|8|Internal Affairs|False|False
+6|13|Thrill Hunter|False|False
+7|11|Miss Emma|False|False
+7|1|Lulumon|False|False
+7|2|Andale Andale|False|False
+7|12|Vexxy|False|False
+7|4|Aroha Stone|False|False
+7|8|Sapphire Rose|False|False
+7|9|Sequista|False|False
+7|5|Whoa Nellie|False|False
+7|3|Chix|False|False
+7|6|Emalyn|False|False
+7|7|Nullarbor Jane|False|False
+7|10|Scuro Star|False|False
+8|8|Touristic|False|False
+8|1|Tavi Time|False|False
+8|6|Doctor Askar|False|False
+8|2|Matusalem|False|False
+8|9|Rotagilla|False|False
+8|5|Sayedaty Sadaty|False|False
+8|4|Jenni's Meadow|False|False
+8|10|Imperialist|False|False
+8|7|Nobler|False|False
+8|3|Matias|False|False
+9|15|Mountain Chatter|True|False
+9|6|Fiddlers Green|False|False
+9|1|Bojangles|False|False
+9|5|Duvana|False|False
+9|18|Strawberry Impact|True|False
+9|7|Le Troisir|False|False
+9|3|Oakfield Jupiter|False|False
+9|11|Pretty Powerful|False|False
+9|17|Sociable|True|False
+9|9|Crossbow|False|False
+9|12|Trapdoor|False|False
+9|4|Cashout|False|False
+9|10|Funshow|False|False
+9|8|Peace Bird|False|False
+9|14|War King|False|False
+9|16|Supermassive|True|False
+9|13|Chilli Margs|False|False
+9|2|Graffiti Tycoon|False|False
+10|18|Who But Roo|True|False
+10|10|Fine Vintage|False|False
+10|4|Storm The Ramparts|False|False
+10|20|The Main Event|True|False
+10|16|Invader Zim|True|False
+10|3|Il Passero|False|False
+10|8|Stardeel|False|False
+10|17|Stagnum|True|False
+10|9|Tarzing|False|False
+10|7|Sociable|False|False
+10|6|Cheeky Smirk|False|False
+10|13|Hay Street|False|False
+10|1|Watson|False|False
+10|15|Pimlico|True|False
+10|2|Hello Captain|False|False
+10|19|Sauvitude|True|False
+10|14|Just Response|False|False
+10|12|Better Late|False|False
+10|5|Supermassive|False|False
+10|11|Barracks|False|False

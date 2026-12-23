@@ -1,0 +1,76 @@
+# Nhill Sat 26 Dec, official going, final fields; no market yet; PROVISIONAL: 18 runners without a rider; NEW VENUE, SENT (the model has 7 races at this venue, 0 since the 3 Jun holdout)
+1, Saraya, 0, 0, tab_open 2.7
+1, Norenson, 0, 0, tab_open 101
+1, Five Landings, 0, 0, tab_open 7
+1, Paycheck, 0, 0, tab_open 8.5
+1, Billy Be Good, 0, 0, tab_open 7.5
+1, Say You Say Me, 0, 0, tab_open 51
+1, Everrose, 0, 0, tab_open 6.5
+1, I Am A Stylist, 0, 0, tab_open 3.1
+1, Thekingspalace, 0, 0, tab_open 15
+2, Champagne Sabre, 0, 0, tab_open 3.7
+2, Brownnoseday Glory, 0, 0, tab_open 61
+2, Doppio, SCR
+2, Malbec, 0, 0, tab_open 34
+2, Engineering Marvel, 0, 0, tab_open 2.8
+2, Helichrysum, 0, 0, tab_open 12
+2, Vosstaniya, 0, 0, tab_open 8.5
+2, Lady Of Alsace, 0, 0, tab_open 12
+2, Grandstraz, 0, 0, tab_open 34
+2, Mauvais Cheval, 0, 0, tab_open 12
+2, Mistadeel, 0, 0, tab_open 3.7
+3, Monsoon Reins, 0, 0, tab_open 10
+3, Frose, 0, 0, tab_open 2.8
+3, Rain Lord, 0, 0, tab_open 8.5
+3, Squagaga, 0, 0, tab_open 23
+3, Epic Centre, 0, 0, tab_open 3.7
+3, Brazen Martini, 0, 0, tab_open 31
+3, Motorbike, 0, 0, tab_open 8.5
+3, Close To Midnight, SCR
+3, Simply Luscious, 0, 0, tab_open 8.5
+3, Fox Man, 0, 0, tab_open 7.5
+3, Titus Augustus, 0, 0, tab_open 19
+4, Whitchety Grub, SCR
+4, They Call Me Dusty, SCR
+4, Winds Of March, 0, 0, tab_open 11
+4, Drink Then Kiss, 0, 0, tab_open 19
+4, Party At Artie's, SCR
+4, Bellakai, 0, 0, tab_open 11
+4, French Love, 0, 0, tab_open 34
+4, I Run On Air, 0, 0, tab_open 3.7
+4, Whistler Girl, 0, 0, tab_open 11
+4, Tyndrum Gold, 0, 0, tab_open 9.5
+4, The Cast Off, 0, 0, tab_open 19
+4, Ring The Sheriff, 0, 0, tab_open 17
+4, Steely Hustler, 0, 0, tab_open 1.95
+4, Ain't Tellin, SCR
+5, Our Ellie Rose, SCR
+5, La Cache A Vin, 0, 0, tab_open 23
+5, Gaylord, 0, 0, tab_open 6
+5, Glorious Machine, 0, 0, tab_open 41
+5, Lonely One, 0, 0, tab_open 12
+5, Edges Diamond, 0, 0, tab_open 6
+5, Ellie's Song, 0, 0, tab_open 71
+5, Minato, 0, 0, tab_open 6
+5, License To Excite, 0, 0, tab_open 4.6
+5, Kilcarn, SCR
+5, Popthebubbly, 0, 0, tab_open 2.8
+5, Onlooker, 0, 0, tab_open 8
+6, Salsbury Hill, 0, 0, tab_open 8.5
+6, Big Sue, 0, 0, tab_open 6
+6, Commander Harry, 0, 0, tab_open 10
+6, Brung King, 0, 0, tab_open 2.9
+6, Aftermath, 0, 0, tab_open 2.2
+6, The Genius, 0, 0, tab_open 41
+6, Kirkliston Blu, 0, 0, tab_open 26
+6, Jewel Bay, 0, 0, tab_open 21
+6, Rhinestone Rory, 0, 0, tab_open 17
+7, Surfy Pete, 0, 0, tab_open 6
+7, Gift Of Oratory, 0, 0, tab_open 26
+7, Peyton Jane, 0, 0, tab_open 10
+7, Eminent Ella, 0, 0, tab_open 14
+7, Littlebitcheeky, 0, 0, tab_open 3.7
+7, Our Beau, 0, 0, tab_open 5.5
+7, Under Control, 0, 0, tab_open 4.6
+7, Creusa, 0, 0, tab_open 8
+7, Cashemcowboy, 0, 0, tab_open 5.5

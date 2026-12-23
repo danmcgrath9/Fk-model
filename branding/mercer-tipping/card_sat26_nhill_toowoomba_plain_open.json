@@ -1,0 +1,76 @@
+{
+ "day": "Saturday",
+ "date": "26 Dec",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "",
+   "note": "",
+   "bets": [
+    {
+     "race": 1,
+     "time": "1:41PM",
+     "horse": "Thekingspalace",
+     "price": "$15",
+     "units": "4.86u",
+     "rated": "$4.76",
+     "track": "Nhill"
+    },
+    {
+     "race": 2,
+     "time": "2:16PM",
+     "horse": "Champagne Sabre",
+     "price": "$3.70",
+     "units": "3.29u",
+     "rated": "$2.98",
+     "track": "Nhill"
+    },
+    {
+     "race": 3,
+     "time": "2:51PM",
+     "horse": "Fox Man",
+     "price": "$7.50",
+     "units": "1.66u",
+     "rated": "$5.53",
+     "track": "Nhill"
+    },
+    {
+     "race": 4,
+     "time": "3:26PM",
+     "horse": "Drink Then Kiss",
+     "price": "$19",
+     "units": "1.19u",
+     "rated": "$8.89",
+     "track": "Nhill"
+    },
+    {
+     "race": 4,
+     "time": "3:26PM",
+     "horse": "Whistler Girl",
+     "price": "$11",
+     "units": "1.09u",
+     "rated": "$7.99",
+     "track": "Nhill"
+    },
+    {
+     "race": 4,
+     "time": "7:25PM",
+     "horse": "Beelzie",
+     "price": "$7.50",
+     "units": "2.48u",
+     "rated": "$4.40",
+     "track": "Toowoomba (QLD)"
+    },
+    {
+     "race": 6,
+     "time": "8:32PM",
+     "horse": "Showbiz Vega",
+     "price": "$9.50",
+     "units": "1.79u",
+     "rated": "$5.79",
+     "track": "Toowoomba (QLD)"
+    }
+   ]
+  }
+ ]
+}

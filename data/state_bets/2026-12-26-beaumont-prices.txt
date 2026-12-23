@@ -1,0 +1,109 @@
+# Beaumont (NSW) Sat 26 Dec, Dead, final fields; NSW's own model; PAPER ONLY
+1, Purple Haze, 0, 0
+1, Aerostern Bro, 0, 0
+1, Roman City, 0, 0
+1, Nett's Girl, 0, 0
+1, Charlie Hustle, 0, 0
+1, Kurithea, 0, 0
+1, Ocean Predator, 0, 0
+1, Milchel, 0, 0
+1, Shocair, 0, 0
+1, Nearest, 0, 0
+1, Mochima, 0, 0
+2, Go Beau Go, 0, 0
+2, Lady Lieutenant, 0, 0
+2, Evicus, 0, 0
+2, The Fella, 0, 0
+2, Skyrise, 0, 0
+2, This Is The Key, 0, 0
+2, Wave Blaster, 0, 0
+2, Just To Say Hi, 0, 0
+2, Honour Award, 0, 0
+2, Pay Attention, 0, 0
+2, College Boy, SCR
+2, The Autumn Choice, 0, 0
+2, Gimme The Nod, 0, 0
+3, Much To Admire, 0, 0
+3, Miss Adblue, SCR
+3, Oakfield Texas, SCR
+3, Clementine Falls, 0, 0
+3, Saltbush Belle, 0, 0
+3, Sproutfire, 0, 0
+3, Crimson Fury, SCR
+3, Hellflight, 0, 0
+3, Thronebound, 0, 0
+3, Heir Dancer, 0, 0
+3, Northern Alliance, 0, 0
+3, Lipika, 0, 0
+3, Jungle Whisper, 0, 0
+3, Woodenbridge, 0, 0
+3, Yeasayer, 0, 0
+4, Irish Accolade, SCR
+4, Banner Banner, 0, 0
+4, Quadria, SCR
+4, Not Asking, 0, 0
+4, Iron Sovereign, SCR
+4, Jade Sunset, 0, 0
+4, On The Fritz, 0, 0
+4, Pacific Titan, 0, 0
+4, Blue Zone, SCR
+4, Hokori, 0, 0
+4, Mens Rea, 0, 0
+4, Two Birds, 0, 0
+4, Malua Bay, 0, 0
+4, Renowned, 0, 0
+4, Boesky, 0, 0
+4, Cedarwood Road, 0, 0
+4, Magic Artist, SCR
+4, Iconography, 0, 0
+4, Lord Bassett, SCR
+4, Sardar, 0, 0
+5, Chestime, 0, 0
+5, Justafever, 0, 0
+5, All Too Wild, SCR
+5, The Final Say, SCR
+5, Ahellbenda, 0, 0
+5, November Air, 0, 0
+5, Crime Of Passion, 0, 0
+5, Mountain Queen, 0, 0
+5, Dawn Or Dusk, 0, 0
+5, Oakfield Virginia, 0, 0
+5, Mamma Mia, 0, 0
+5, Firepop, SCR
+5, Hidden Star, 0, 0
+5, Chilli Margs, 0, 0
+5, Movie Night, 0, 0
+5, Crimson Wings, 0, 0
+5, Bella Joy Joy, 0, 0
+6, Full Regalia, 0, 0
+6, Earl Of Bantry, 0, 0
+6, Tanglewood Jimmy, 0, 0
+6, Johnny Smash, SCR
+6, Caleana, SCR
+6, Tikiroo, 0, 0
+6, Zoucratic, 0, 0
+6, Gravel Road, SCR
+6, Falcon Lair, 0, 0
+6, Fasvara, 0, 0
+6, Senjutsu, 0, 0
+6, Newy, 0, 0
+6, Agraffe Rocket, 0, 0
+6, Harry's Halo, 0, 0
+6, Take A Day Off, SCR
+6, War King, 0, 0
+6, Rockbarton Spear, SCR
+6, Gold Globe, SCR
+6, Stonecrest, 0, 0
+6, Baylie's Folly, 0, 0
+7, Take The Jackpot, 0, 0
+7, Inferencia, 0, 0
+7, Rockin' Millie, 0, 0
+7, Howzat Harry, 0, 0
+7, Broadway Bouncer, 0, 0
+7, The Final Say, 0, 0
+7, Vexxy, 0, 0
+7, Diva Rouge, 0, 0
+7, Divine Timing, 0, 0
+7, Dianella, 0, 0
+7, Captivating Tycoon, 0, 0
+7, Making News, 0, 0

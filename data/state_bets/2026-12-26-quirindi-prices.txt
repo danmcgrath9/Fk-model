@@ -1,0 +1,41 @@
+# Quirindi (NSW) Sat 26 Dec, Dead, final fields; NSW's own model; PAPER ONLY
+1, Time To Roll, 0, 0
+1, Share Our Secret, 0, 0
+1, Irish Accolade, 0, 0
+1, Supercrisp, 0, 0
+1, Seditio, 0, 0
+1, Envisioned, 0, 0
+1, Morning Call, 0, 0
+1, Reylegado, 0, 0
+1, Prince Of Poetry, 0, 0
+1, Steventown, 0, 0
+1, Jayveer, 0, 0
+2, Hoo Haa, 0, 0
+2, Corpsman, 0, 0
+2, It's A Written, 0, 0
+2, Flee With Me, 0, 0
+2, Leica Queen, 0, 0
+2, Tigella, 0, 0
+3, Rivoli Star, 0, 0
+3, The Manager, 0, 0
+3, Fabs Cuz, 0, 0
+3, Thirty Degrees, 0, 0
+3, Mr Packer, 0, 0
+3, Surpasser, 0, 0
+3, On Me, 0, 0
+4, Maxikolo, 0, 0
+4, Nulkaba Star, 0, 0
+4, Dayu, 0, 0
+4, Barrieanna, 0, 0
+4, Shifa, 0, 0
+4, Fake Fiction, 0, 0
+4, Varius, 0, 0
+4, Overshoot, 0, 0
+4, Shooting For Joy, 0, 0
+5, Nature Boy, 0, 0
+5, Minister Garrett, 0, 0
+5, Mellencamp, 0, 0
+5, Tycoon Lad, 0, 0
+5, Banxi, 0, 0
+5, Gloryess, 0, 0
+5, Sinatra, 0, 0
