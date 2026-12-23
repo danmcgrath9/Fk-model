@@ -17,6 +17,15 @@
      "track": "Werribee"
     },
     {
+     "race": 3,
+     "time": "2:10PM",
+     "horse": "Tallingas Immortal",
+     "price": "$3.80",
+     "units": "7.00u",
+     "rated": "$1.91",
+     "track": "Wagga (NSW)"
+    },
+    {
      "race": 4,
      "time": "3:00PM",
      "horse": "Baroness Du Lac",
@@ -33,6 +42,15 @@
      "units": "2.31u",
      "rated": "$4.20",
      "track": "Werribee"
+    },
+    {
+     "race": 6,
+     "time": "4:20PM",
+     "horse": "Xtra La Vita",
+     "price": "$7.75",
+     "units": "5.00u",
+     "rated": "$4.60",
+     "track": "Beaudesert (QLD)"
     }
    ]
   }

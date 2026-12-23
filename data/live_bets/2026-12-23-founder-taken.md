@@ -20,3 +20,10 @@
 - Lost: Favourite Deputy (3rd), Bomb Perignon (4th), Snakeinthegrass, Stratojack, Five Of A Kind, Pierro Lad.
 - 8 bets, $1,009 staked, $1,785.40 returned, +$776.40.
 - The no-Mercer card at the open (13 bets, 30.41u): 3 winners (Kion's Kingdom $3.60, Storm Seeker $6.00, Rostislav $4.60), +29.75u.
+
+## Thu 24 Dec, added 23 Dec about 8pm (founder: "I've got $250 on xtra la vita @ $7.75 at tab and then $350 @ $3.80 on tallingas immortal")
+
+| Day | Meeting | Race | Horse | Price | Stake | TAB open | Minimum | Our price | Note |
+|---|---|---|---|---|---|---|---|---|---|
+| Thu 24 | Beaudesert | R6 | Xtra La Vita | $7.75 | $250 | $11 | $6.59 | $4.60 | opening bet; placed at TAB |
+| Thu 24 | Wagga | R3 | Tallingas Immortal | $3.80 | $350 | $3.50 | $2.25 | $1.91 | opening bet; bookie not stated |
