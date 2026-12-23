@@ -1,84 +1,84 @@
 # Pinjarra (WA) Sat 26 Dec, Dead, final fields; WA's own model; PAPER ONLY
-1, Dark Avalanche, 0, 0
-1, Zippy Zany, 0, 0
-1, Hidden Jewels, 0, 0
-1, Solar Crest, 0, 0
-1, Jolson Al, 0, 0
-1, London's Rascal, 0, 0
-1, I'm A Soulman, 0, 0
-1, Leg Godt, 0, 0
-1, Intimidation Time, 0, 0
-2, Alot Of Grace, 0, 0
-2, Miss Korbut, 0, 0
-2, Axopar, 0, 0
-2, Da Hinchi Belle, 0, 0
-2, Kirisame, 0, 0
-2, Luna Will Do, 0, 0
-2, Optimus Prime, 0, 0
-2, Heza Hellraiser, 0, 0
-2, Blue Haven, 0, 0
-3, Rhaenya, 0, 0
-3, Winning Shoooz, 0, 0
+1, Dark Avalanche, 0, 0, tab_open 5
+1, Zippy Zany, 0, 0, tab_open 4.6
+1, Hidden Jewels, 0, 0, tab_open 34
+1, Solar Crest, 0, 0, tab_open 5
+1, Jolson Al, 0, 0, tab_open 5.5
+1, London's Rascal, 0, 0, tab_open 3.4
+1, I'm A Soulman, 0, 0, tab_open 11
+1, Leg Godt, 0, 0, tab_open 26
+1, Intimidation Time, 0, 0, tab_open 13
+2, Alot Of Grace, 0, 0, tab_open 17
+2, Miss Korbut, 0, 0, tab_open 81
+2, Axopar, 0, 0, tab_open 6.5
+2, Da Hinchi Belle, 0, 0, tab_open 12
+2, Kirisame, 0, 0, tab_open 81
+2, Luna Will Do, 0, 0, tab_open 2.3
+2, Optimus Prime, 0, 0, tab_open 2.4
+2, Heza Hellraiser, 0, 0, tab_open 8
+2, Blue Haven, 0, 0, tab_open 26
+3, Rhaenya, 0, 0, tab_open 71
+3, Winning Shoooz, 0, 0, tab_open 81
 3, Hidden Jewels, SCR
 3, Malolo, SCR
-3, Fairy Bread, 0, 0
-3, Tin Soldier, 0, 0
-3, Kazzamatazz, 0, 0
-3, Oscars No Grouch, 0, 0
-3, Perfectly Proper, 0, 0
-3, Passionenuff, 0, 0
-3, Queen's First, 0, 0
-3, Funky Boy, 0, 0
-3, Fried Rice, 0, 0
-3, Neubronner, 0, 0
-3, Awesome Dreams, 0, 0
-3, Awesome Wind Up, 0, 0
+3, Fairy Bread, 0, 0, tab_open 7
+3, Tin Soldier, 0, 0, tab_open 16
+3, Kazzamatazz, 0, 0, tab_open 6.5
+3, Oscars No Grouch, 0, 0, tab_open 6
+3, Perfectly Proper, 0, 0, tab_open 4.6
+3, Passionenuff, 0, 0, tab_open 8.5
+3, Queen's First, 0, 0, tab_open 71
+3, Funky Boy, 0, 0, tab_open 8.5
+3, Fried Rice, 0, 0, tab_open 34
+3, Neubronner, 0, 0, tab_open 11
+3, Awesome Dreams, 0, 0, tab_open 19
+3, Awesome Wind Up, 0, 0, tab_open 6.5
 3, Run Yogi Run, SCR
 3, Kirisame, SCR
-4, Le Troy, 0, 0
-4, Pavliani, 0, 0
-4, Ihtsaking, 0, 0
-4, O'so Demanding, 0, 0
-4, Jesa Lupa, 0, 0
-4, Hanselle, 0, 0
-4, Super Sentai, 0, 0
-4, Final Flush, 0, 0
-4, Blue Tang, 0, 0
-5, Novatorio, 0, 0
-5, Amarlime, 0, 0
-5, Short Straw, 0, 0
-5, Rising Fame, 0, 0
-5, Mighty Hosanna, 0, 0
-5, Pure Silver, 0, 0
-5, Riva Aquarama, 0, 0
-5, Gangster Goddess, 0, 0
-5, Superb Vintage, 0, 0
-6, Cryptic Joy, 0, 0
-6, Jazalot, 0, 0
-6, Lash Out, 0, 0
-6, Masterly, 0, 0
-6, Bonditram, 0, 0
-6, Uxorious, 0, 0
-6, Deeply Rooted, 0, 0
-6, Belaura Star, 0, 0
-6, Yamashita's Gold, 0, 0
-6, Beyond A Doubt, 0, 0
-7, Fast Flicker, 0, 0
-7, Thermosphere Lad, 0, 0
-7, Platinum Shot, 0, 0
-7, Wubin Gold, 0, 0
-7, Capper Thirtynine, 0, 0
-7, Charino, 0, 0
-7, Black Ora, 0, 0
-7, Hurricane Harley, 0, 0
-7, Too Darn Stormy, 0, 0
-8, Manhattan Strip, 0, 0
-8, Madame Magic, 0, 0
-8, Bondi's Future, 0, 0
-8, Macciateau, 0, 0
-8, Starating, 0, 0
-8, Lien Hyphen, 0, 0
-8, Belvedere Rock, 0, 0
-8, Amamus, 0, 0
-8, Conchetta's Dream, 0, 0
-8, Forgotten Son, 0, 0
+4, Le Troy, 0, 0, tab_open 26
+4, Pavliani, 0, 0, tab_open 23
+4, Ihtsaking, 0, 0, tab_open 3.4
+4, O'so Demanding, 0, 0, tab_open 41
+4, Jesa Lupa, 0, 0, tab_open 14
+4, Hanselle, 0, 0, tab_open 6
+4, Super Sentai, 0, 0, tab_open 3.7
+4, Final Flush, 0, 0, tab_open 7.5
+4, Blue Tang, 0, 0, tab_open 3.7
+5, Novatorio, 0, 0, tab_open 151
+5, Amarlime, 0, 0, tab_open 8.5
+5, Short Straw, 0, 0, tab_open 10
+5, Rising Fame, 0, 0, tab_open 11
+5, Mighty Hosanna, 0, 0, tab_open 5
+5, Pure Silver, 0, 0, tab_open 9.5
+5, Riva Aquarama, 0, 0, tab_open 3.3
+5, Gangster Goddess, 0, 0, tab_open 5
+5, Superb Vintage, 0, 0, tab_open 5
+6, Cryptic Joy, 0, 0, tab_open 71
+6, Jazalot, 0, 0, tab_open 9
+6, Lash Out, 0, 0, tab_open 21
+6, Masterly, 0, 0, tab_open 51
+6, Bonditram, 0, 0, tab_open 9
+6, Uxorious, 0, 0, tab_open 1.8
+6, Deeply Rooted, 0, 0, tab_open 26
+6, Belaura Star, 0, 0, tab_open 5.5
+6, Yamashita's Gold, 0, 0, tab_open 21
+6, Beyond A Doubt, 0, 0, tab_open 5
+7, Fast Flicker, 0, 0, tab_open 11
+7, Thermosphere Lad, 0, 0, tab_open 7.5
+7, Platinum Shot, 0, 0, tab_open 5.5
+7, Wubin Gold, 0, 0, tab_open 13
+7, Capper Thirtynine, 0, 0, tab_open 26
+7, Charino, 0, 0, tab_open 5.5
+7, Black Ora, 0, 0, tab_open 4
+7, Hurricane Harley, 0, 0, tab_open 5.5
+7, Too Darn Stormy, 0, 0, tab_open 5.5
+8, Manhattan Strip, 0, 0, tab_open 34
+8, Madame Magic, 0, 0, tab_open 5.5
+8, Bondi's Future, 0, 0, tab_open 3.6
+8, Macciateau, 0, 0, tab_open 12
+8, Starating, 0, 0, tab_open 16
+8, Lien Hyphen, 0, 0, tab_open 15
+8, Belvedere Rock, 0, 0, tab_open 6.5
+8, Amamus, 0, 0, tab_open 16
+8, Conchetta's Dream, 0, 0, tab_open 4.6
+8, Forgotten Son, 0, 0, tab_open 5

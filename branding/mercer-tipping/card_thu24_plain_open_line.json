@@ -62,15 +62,6 @@
      "track": "Wagga (NSW)"
     },
     {
-     "race": 3,
-     "time": "2:30PM",
-     "horse": "Magic Jo",
-     "price": "$13",
-     "units": "1.67u",
-     "rated": "$6.58",
-     "track": "Werribee"
-    },
-    {
      "race": 4,
      "time": "2:50PM",
      "horse": "Harry Devil",
@@ -95,15 +86,6 @@
      "price": "$6",
      "units": "2.31u",
      "rated": "$4.20",
-     "track": "Werribee"
-    },
-    {
-     "race": 6,
-     "time": "4:00PM",
-     "horse": "Sinister Sauce",
-     "price": "$9",
-     "units": "1.40u",
-     "rated": "$6.41",
      "track": "Werribee"
     },
     {
