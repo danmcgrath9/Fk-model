@@ -531,6 +531,28 @@ def scheduled(a):
               f"tracks {', '.join(sorted(g['comps'])) or '?'}, market-open orders {g['open']}, fired {g['fired']}")
 
 
+def rebuild(a):
+    """Write the ledger again for an order file whose send did not keep one (23 Dec 2026: the workflow kept only
+    data/live_bets ledgers, so the first other-state sends lost theirs). Read-only on BetMatic: each order's label is
+    rebuilt exactly as send() makes it and looked up (GET /notification/?label=); a cancelled order is left out."""
+    ledger_fn = a.orders.replace(".csv", "-ledger.csv")
+    if os.path.exists(ledger_fn): sys.exit(f"{ledger_fn} already exists")
+    bm = BM(); step = {}; found = miss = 0
+    with open(ledger_fn, "w", newline="") as fh:
+        w = csv.writer(fh); w.writerow(["label", "race", "number", "horse", "min_odds", "max_odds", "stake", "notification_ids", "message"])
+        for o in csv.DictReader(open(a.orders)):
+            k = (o.get("date"), o["venue"], o["race"], o["number"]); step[k] = step.get(k, 0) + 1
+            stake = whole_stake(float(o["stake_units"]) * a.unit)
+            if stake < 1: continue
+            lab = label(o, step[k], "", a.code)
+            ids = [str(n.get("id")) for n in results(bm.get("/notification/", label=lab, page_size=100))
+                   if isinstance(n, dict) and n.get("label") == lab and not n.get("is_canceled")]
+            found += bool(ids); miss += not ids
+            w.writerow([lab, o["race"], o["number"], o["horse"], o["min_odds"], o.get("max_odds", ""), stake, "&".join(ids), "rebuilt" if ids else "NOT ON BETMATIC"])
+            time.sleep(0.1)
+    print(f"rebuilt: {found} orders found on BetMatic, {miss} not found; ledger: {ledger_fn}")
+
+
 def whole_stake(dollars: float, step: float = 0) -> int:
     """The stake in whole dollars; with a step (20 Dec 2026, greyhound band sheets: the founder asked how to keep a
     winning account open, and odd Kelly amounts like $57, $34 and $47 read as a staking plan), rounded to the nearest
@@ -562,6 +584,7 @@ if __name__ == "__main__":
     pn = sp.add_parser("pending"); pn.add_argument("ledger")
     ins = sp.add_parser("inspect"); ins.add_argument("ledger"); ins.add_argument("--race")
     sp.add_parser("scheduled")
+    rb = sp.add_parser("rebuild"); rb.add_argument("orders"); rb.add_argument("--unit", type=float, required=True); rb.add_argument("--code", default="Galloping")
     sm = sp.add_parser("summary"); sm.add_argument("date", help="Sydney day, YYYY-MM-DD"); sm.add_argument("--ledger")
     a = ap.parse_args(); {"check": check, "send": send, "cancel": cancel, "status": status, "pending": pending,
-                          "summary": summary, "inspect": inspect, "scheduled": scheduled}[a.cmd](a)
+                          "summary": summary, "inspect": inspect, "scheduled": scheduled, "rebuild": rebuild}[a.cmd](a)
