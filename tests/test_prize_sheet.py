@@ -100,3 +100,24 @@ def test_the_report_runs_and_the_difference_is_filled_less_blank(capsys):
     out = capsys.readouterr().out
     units = S.tally(t, a, np.ones(len(t), bool))["units"]
     assert f"| all 19 months | the band sheet | filled | {int(a[0].sum()):,} |" in out and f"{units:+,.1f} (" in out
+
+
+def test_before_grv_publishes_the_preview_every_input_built_from_it_is_nought():
+    import pytest
+    df = pd.DataFrame({"pv_FAST": [1., 0.], "pv_len": [40, 12], "pv_bestbet": [1., 0.], "tip_rank": [1., 0.], "race_tips": [4., 4.],
+                       "analyst_len": [90, 90], "has_suggested": [1., 1.], "tip_top": [1., 0.], "grv_rating": [80., 70.],
+                       "race_prize_log": [7., 7.]})
+    b = S.P.without(df, "preview")
+    gone = [c for c in df if c not in ("grv_rating", "race_prize_log")]
+    assert (b[gone] == 0).all().all() and b[["grv_rating", "race_prize_log"]].equals(df[["grv_rating", "race_prize_log"]])
+    assert S.P.without(df, "prize").race_prize_log.isna().all() and S.P.without(df, "prize").pv_len.equals(df.pv_len)
+    with pytest.raises(ValueError):
+        S.P.without(df.drop(columns="tip_rank"), "preview")
+
+
+def test_the_card_before_the_tips_are_out_reads_as_the_test_has_it():
+    from greyhound.races import tip_features
+    d = pd.DataFrame({"race_id": [1, 1], "dog": [5, 6], "box": [1, 2]})
+    r = pd.DataFrame({"race_id": [1], "tips": [[]], "analyst_len": [0], "has_suggested": [0.]})
+    out, cols = tip_features(d, r)
+    assert set(cols) == set(S.P.TIPS) and (out[cols] == 0).all().all()
