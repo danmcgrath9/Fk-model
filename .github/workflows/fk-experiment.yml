@@ -76,6 +76,9 @@ jobs:
           REMOTE="https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
           rm -rf /tmp/exp && { git clone -q --depth 1 --branch experiments "$REMOTE" /tmp/exp 2>/dev/null || { mkdir /tmp/exp && cd /tmp/exp && git init -q -b experiments; }; }
           cd /tmp/exp && git config user.name "fk experiment" && git config user.email "actions@users.noreply.github.com"
-          cp "$GITHUB_WORKSPACE/out.md" "$NAME" && git add -A && git commit -q -m "$NAME" && git push -q "$REMOTE" experiments
+          cp "$GITHUB_WORKSPACE/out.md" "$NAME" && git add -A && git commit -q -m "$NAME"
+          # two runs finishing together collided here and the second lost its output (24 Dec 2026): every file name is
+          # unique, so take the other run's file and push again
+          for i in 1 2 3 4 5 6; do git push -q "$REMOTE" experiments && break; [ $i = 6 ] && exit 1; sleep $((i * 2)); git fetch -q "$REMOTE" experiments && git rebase -q FETCH_HEAD; done
           echo "kept as $NAME"
           test "${{ steps.trial.outputs.status }}" = "0"
