@@ -36,7 +36,16 @@ class BM:
         self.h = {"Authorization": f"Token {r.json()['token']}", "Content-Type": "application/json"}
 
     def get(self, path, **params):
-        r = requests.get(f"{API}{path}", headers=self.h, params=params, timeout=30); r.raise_for_status(); return r.json()
+        # A read is safe to repeat. 23 Dec 2026: /competition/namecodes/ took over 30s three times in a row and every
+        # send died before its first order; reads now wait 90s and try three times. Posts are never retried here.
+        for attempt in (1, 2, 3):
+            try:
+                r = requests.get(f"{API}{path}", headers=self.h, params=params, timeout=90); break
+            except (requests.exceptions.Timeout, requests.exceptions.ConnectionError):
+                if attempt == 3:
+                    raise
+                time.sleep(5 * attempt)
+        r.raise_for_status(); return r.json()
 
     def get_all(self, path, **params):
         """Every page of a paginated list. BetMatic pages at 10-20 rows by default (100 max), an out-of-range page
