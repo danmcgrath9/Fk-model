@@ -33,3 +33,18 @@ def test_a_meeting_is_found_under_betmatics_own_name():
     a = S.VENUE_ALIASES
     assert a[S.vnorm("Sandown Park")] == S.vnorm("SANDOWN") and a[S.vnorm("Sandown (SAP)")] == S.vnorm("SANDOWN PARK")
     assert a[S.vnorm("Yarra Glen")] == S.vnorm("YARRA VALLEY")
+
+
+def test_a_harness_name_may_carry_a_country_of_birth():
+    # 24 Dec 2026: Gloucester Park R4 No. 7 is 'MUNROES MATE NZ' on BetMatic, 'MUNROES MATE' on Betwatch
+    n = S.name_norm("Harness")
+    assert n("MUNROES MATE NZ") == n("Munroes Mate") == "munroesmate"
+    assert n("Tact Jane (NZ)") == n("TACT JANE") and n("Cambest USA") == n("Cambest")
+    assert n("Munroes Mate") != n("Munroes Pride NZ")
+    assert n("Kiwinz") == "kiwinz" and n("NZ") == "nz"          # only a separate last word goes
+
+
+def test_gallops_and_greyhound_names_are_compared_exactly_as_before():
+    for code in ("Galloping", "Greyhounds", ""):
+        n = S.name_norm(code)
+        assert n("O'Mara's Lad") == "omaraslad" and n("MUNROES MATE NZ") != n("Munroes Mate")

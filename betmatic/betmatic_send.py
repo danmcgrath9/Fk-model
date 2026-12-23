@@ -132,6 +132,18 @@ VENUE_ALIASES = {"yarraglen": "yarravalley", "sandown": "sandownpark", "sandownp
                  "beaumont": "newcastle"}   # Beaumont is Newcastle's second track; BetMatic lists it as NEWCASTLE
 
 
+def name_norm(code):
+    """How a runner's name is compared with BetMatic's, for one code: letters and digits only. Harness also drops a country of birth at the end
+    (24 Dec 2026: Gloucester Park R4 No. 7 is 'MUNROES MATE NZ' on BetMatic and 'MUNROES MATE' on Betwatch, so its order was skipped).
+    The number has to match as well. Gallops and greyhounds are compared exactly as before."""
+    def norm(s):
+        s = str(s).lower()
+        if code == "Harness":
+            s = re.sub(r"\s+\(?(?:nz|usa|aus)\)?\s*$", "", s)
+        return re.sub(r"[^a-z0-9]", "", s)
+    return norm
+
+
 def skip_reason(prob: str) -> str:
     """A skip's kind, naming no runner (for --quiet's counts)."""
     for key, kind in (("not in BetMatic's race schedule", "race not in BetMatic's schedule"),
@@ -268,7 +280,7 @@ def send(a):
             k = (int(c.get("event_number", 0)), str(c.get("startTime", ""))[:10])
             on_day[(str(c.get("name", "")).upper(), *k)] = c
             by_norm.setdefault((vnorm(c.get("name", "")), *k), []).append(c)
-    norm = lambda s: re.sub(r"[^a-z0-9]", "", str(s).lower())
+    norm = name_norm(getattr(a, "code", ""))
 
     venues_said = set()
 
