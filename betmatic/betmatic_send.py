@@ -271,7 +271,8 @@ def send(a):
         if c is None:
             if o["date"] not in venues_said:   # once a day: the venues BetMatic does hold that day, to fix a name
                 venues_said.add(o["date"])
-                say(f"BetMatic's schedule on {o['date']}: " + ", ".join(sorted({n for n, _, d_ in on_day if d_ == o['date']})))
+                # meetings only, so it is printed under --quiet too: it is what says how to fix the name (23 Dec 2026, Sandown)
+                print(f"BetMatic's schedule on {o['date']}: " + ", ".join(sorted({n for n, _, d_ in on_day if d_ == o['date']})))
             return f"{body['competition']} R{body['event_number']} on {o['date']} is not in BetMatic's race schedule"
         nums = [x.strip() for x in str(c.get("runners", "")).split(",")]
         names = str(c.get("runner_names", "")).split("#&#")
