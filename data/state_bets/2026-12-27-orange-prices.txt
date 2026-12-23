@@ -1,0 +1,92 @@
+# Orange (NSW) Sun 27 Dec, Dead, final fields; NSW's own model; PAPER ONLY
+1, Rutley Exceeds, 0, 0
+1, Long Live, 0, 0
+1, Cabaret Queen, 0, 0
+1, Prizing, 0, 0
+1, Hot Chocks, 0, 0
+1, Tass Mon, 0, 0
+1, Cleansing Aura, 0, 0
+1, Red Rocquette, 0, 0
+2, Will To Excel, 0, 0
+2, Semper Fortis, 0, 0
+2, Shadow Shot, 0, 0
+2, Minister Garrett, 0, 0
+2, Queen Tavane, 0, 0
+2, Anladio, 0, 0
+2, Kurithea, 0, 0
+3, Nightwalker, 0, 0
+3, Miss Maverick, 0, 0
+3, Pluck 'n' Spy, 0, 0
+3, Master Psychic, 0, 0
+3, Hallowedismyname, 0, 0
+3, Moon Fragment, 0, 0
+3, Silent Uprising, 0, 0
+3, Another Mission, 0, 0
+3, Segreto, 0, 0
+3, Bogey Free, 0, 0
+3, Blazing Courage, 0, 0
+3, Malua Bay, 0, 0
+3, Wichipu, 0, 0
+3, Lord Bassett, 0, 0
+4, Knife's Edge, 0, 0
+4, Philipsburg, 0, 0
+4, Macleay, 0, 0
+4, How's It Kev, 0, 0
+4, Deep Snow, 0, 0
+4, All In The Mind, 0, 0
+4, Sebilla, 0, 0
+4, Maracaibo Sun, 0, 0
+4, Johnny Smash, SCR
+4, The Stars Align, 0, 0
+4, Deepwater Artist, 0, 0
+4, Senjutsu, 0, 0
+4, Hip Hip Ole, 0, 0
+5, Dark Thinker, 0, 0
+5, Queen Kicker, SCR
+5, Portsmouth, 0, 0
+5, Highland Lad, 0, 0
+5, Bull Rush Boy, SCR
+5, The Beast, 0, 0
+5, Spanish Night, SCR
+5, Good Hotspur, 0, 0
+5, Allusive Intent, 0, 0
+5, Allusive Shadow, 0, 0
+5, Balmain Warrior, SCR
+5, Malietoa, 0, 0
+5, Kennedy Compound, 0, 0
+5, Propane, SCR
+5, Gittya Own, SCR
+5, Termeilian, 0, 0
+5, Mr Bohemian, 0, 0
+5, Above Board, 0, 0
+6, Flying Corsair, 0, 0
+6, Houdini Spirit, 0, 0
+6, Elderberry Wine, 0, 0
+6, Magic Forest, 0, 0
+6, Head Capitalist, 0, 0
+6, Cool As Ted, 0, 0
+6, Missile Mo, 0, 0
+6, Our Lady Peace, 0, 0
+6, Chappolicious, 0, 0
+6, Whittello Sun, 0, 0
+6, Zealands Princess, 0, 0
+6, Foray, 0, 0
+6, Forjori, 0, 0
+6, Wild Bombshell, 0, 0
+7, Street Swagger, 0, 0
+7, Extreme Merger, SCR
+7, Bushwalker, SCR
+7, Divine Conclusion, 0, 0
+7, Mariota, 0, 0
+7, Johnny Boz, 0, 0
+7, King Edward, 0, 0
+7, Coyote, 0, 0
+7, Chebici, 0, 0
+7, So You Ready, 0, 0
+7, Call The Option, 0, 0
+7, Borjnord, 0, 0
+7, Grande Diablo, 0, 0
+7, Gittya Own, 0, 0
+7, Hailstones, 0, 0
+7, Messy Star, SCR
+7, Tassorts Pride, 0, 0

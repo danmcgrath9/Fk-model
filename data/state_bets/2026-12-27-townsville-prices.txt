@@ -1,0 +1,117 @@
+# Townsville (QLD) Sun 27 Dec, Dead, final fields; QLD's own model; PAPER ONLY
+1, Andless Love, 0, 0
+1, Bob's Kokopop, 0, 0
+1, On Parole, 0, 0
+1, Bang Bang Mcgregor, 0, 0
+1, Lady Profit, 0, 0
+1, Shorts Fury, 0, 0
+1, Kings Ex, 0, 0
+2, Artful Persuasion, 0, 0
+2, Whirlwind, 0, 0
+2, It's Been A Trek, 0, 0
+2, Darts Daly, 0, 0
+2, Rashford, 0, 0
+2, Bovidae, 0, 0
+2, Okay Zoomer, 0, 0
+2, First Man, 0, 0
+2, Khamis, 0, 0
+2, Playful Puzzle, 0, 0
+2, Mister Doobee, 0, 0
+2, Corpulent, 0, 0
+3, Hang Five, 0, 0
+3, Pennypacker, 0, 0
+3, Surfers Royale, 0, 0
+3, Tango Fame, 0, 0
+3, Diamond Lucy, 0, 0
+3, Ask Me Mate, 0, 0
+3, Deep Stealth, 0, 0
+3, First Man, 0, 0
+3, Khabalov, 0, 0
+3, Red Code, 0, 0
+4, Stylish Diamond, 0, 0
+4, Daybreak Warrior, 0, 0
+4, Boomious, 0, 0
+4, Monday Close, 0, 0
+4, Yellow Crate, 0, 0
+4, Farhah, 0, 0
+4, Beersheba, 0, 0
+4, Heart Of Vienna, 0, 0
+4, Capter Le Vent, 0, 0
+4, Je Suis Boom, 0, 0
+5, Lieutenant Tambo, 0, 0
+5, Oracle Of Omaha, 0, 0
+5, Ice Ice Daisy, 0, 0
+5, Flying Jabali, 0, 0
+5, Missypie, 0, 0
+5, Forward Ho, 0, 0
+5, Hot Luci, SCR
+5, Foxtrotting, SCR
+5, Wade's Legacy, 0, 0
+5, Perfect Motion, 0, 0
+5, Mighty Conqueror, 0, 0
+5, Nuclear Rose, 0, 0
+5, Leap Of Joy, 0, 0
+5, Van Der Woodsen, SCR
+5, Army Green, 0, 0
+5, Imalooker, 0, 0
+5, The Rambler, 0, 0
+5, Leopard Tank, 0, 0
+5, Lucky Jay, 0, 0
+6, Sistine Explorer, 0, 0
+6, Manic Light, 0, 0
+6, Canny Prospect, 0, 0
+6, Aegipan, 0, 0
+6, Khumbila, 0, 0
+6, Lucky Duck, 0, 0
+6, Machine Head, 0, 0
+6, Super Freeze, 0, 0
+6, Coppabella Road, 0, 0
+6, Maxandus, 0, 0
+6, Kobayastar, 0, 0
+6, She's Speedy, 0, 0
+6, Lim's Teide, 0, 0
+6, Tassorting, 0, 0
+7, Fistsoffury, 0, 0
+7, Keep Safe, 0, 0
+7, Extra Free, 0, 0
+7, Tommy Flyer, 0, 0
+7, Arancia, 0, 0
+7, Golden Octavian, 0, 0
+7, Andi Don't Care, 0, 0
+7, Aqua Storm, 0, 0
+7, Future Soldier, 0, 0
+7, Grand Voile, 0, 0
+7, King Of Valhalla, 0, 0
+7, Tarong, 0, 0
+7, Supid Date, 0, 0
+7, Dub Stepping, 0, 0
+8, Brave Intent, 0, 0
+8, Looming One, 0, 0
+8, Monazel, 0, 0
+8, Let's Ride, 0, 0
+8, Sir Lunchalots, 0, 0
+8, Naughty Nurse, 0, 0
+8, Down The Kooka, SCR
+8, Webs, 0, 0
+8, Mister Tia, SCR
+8, Hurkle Durkle, 0, 0
+8, Wiser, 0, 0
+8, Far Beyond, 0, 0
+8, Properleigh, SCR
+8, Supid Date, 0, 0
+8, Dub Stepping, 0, 0
+8, Rocky Prince, 0, 0
+8, Octopolis, SCR
+9, Loud Noise, 0, 0
+9, Cochrane, 0, 0
+9, I Am A Marvel, 0, 0
+9, Russian Mint, 0, 0
+9, Octavian Treasure, 0, 0
+9, Sunnycoast, 0, 0
+9, Roweiner's Dance, 0, 0
+9, Upstart Legend, 0, 0
+9, Almighty Jab, 0, 0
+9, Got Gumption, 0, 0
+9, Metalcraft, 0, 0
+9, Exodas, 0, 0
+9, Mind Over Matter, 0, 0

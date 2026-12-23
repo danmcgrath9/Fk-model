@@ -1,0 +1,92 @@
+# Hobart (TAS) Sun 27 Dec, Dead, final fields; TAS's own model; PAPER ONLY
+1, Fiorente De Legend, 0, 0
+1, Goddess Of Rock, 0, 0
+1, Elegantly Written, 0, 0
+1, Eaglefurther, 0, 0
+1, I'm A Machine, 0, 0
+1, Pacific Witness, 0, 0
+2, Just A Needs, 0, 0
+2, Wolfy, 0, 0
+2, Alpine Fury, 0, 0
+2, The Trine, 0, 0
+2, Royal Dispatch, 0, 0
+2, Whippin Piccadilly, 0, 0
+3, The Wizard King, 0, 0
+3, Volkanovski, 0, 0
+3, Hububbajahn, 0, 0
+3, Geegees Mercedes, 0, 0
+3, Geegees Missile, 0, 0
+3, Buzzoffski, 0, 0
+4, Star Of Arizona, 0, 0
+4, The Dual, 0, 0
+4, Full Flight, 0, 0
+4, Artemis Lad, 0, 0
+4, Auntie Lisa, 0, 0
+4, Zero Valley, 0, 0
+4, Black Coffee, 0, 0
+4, Clover King, 0, 0
+5, Pipe Down Ellie, 0, 0
+5, Alpine Alfie, 0, 0
+5, Courting Emily, 0, 0
+5, Sorell Eagles, SCR
+5, Eucumbene, SCR
+5, Send Me Gold, 0, 0
+5, Upheaval, 0, 0
+5, Scottish Jean, 0, 0
+5, Geegees Avalanche, 0, 0
+5, Out Of Words, 0, 0
+5, Global Miracle, 0, 0
+5, Dream Riot, 0, 0
+5, Egyptian For Gold, SCR
+5, Lady Chara, 0, 0
+5, Sandy Encounter, 0, 0
+5, Taglow, 0, 0
+6, Mateus, 0, 0
+6, Jammin Jimmy, 0, 0
+6, April's Dance, 0, 0
+6, Ice Crystal, 0, 0
+6, Light Force, 0, 0
+6, Alpine Honey, 0, 0
+6, Sh'bourne Hiflyer, 0, 0
+6, Seditious Award, 0, 0
+6, Unfiltered, 0, 0
+6, Bella Chinkara, 0, 0
+6, Accusaient, 0, 0
+7, Happy Clan, 0, 0
+7, Zurich, 0, 0
+7, Distrustful Award, 0, 0
+7, Zulu Angel, 0, 0
+7, Island Warrior, 0, 0
+7, Miles 'n' Miles, 0, 0
+7, Sir Jag, 0, 0
+7, Georgaroni, 0, 0
+7, Florence Glass, 0, 0
+7, Night Invader, 0, 0
+7, Little El, 0, 0
+8, Day Nor The Hour, 0, 0
+8, Romantic Eye, 0, 0
+8, Bewicked, 0, 0
+8, Copper Reign, 0, 0
+8, Bohemian Boy, 0, 0
+8, Aristopolos, 0, 0
+8, All Intrique, 0, 0
+8, Valley Star, 0, 0
+8, King Candy, 0, 0
+8, Myrtle, 0, 0
+8, Zumumba, 0, 0
+9, Indispensable, 0, 0
+9, Asva, 0, 0
+9, Rubbleonthedouble, 0, 0
+9, Durazzo, 0, 0
+9, Just Cruisin', 0, 0
+9, Cripps, 0, 0
+9, Vino Novello, 0, 0
+10, Rare Oro, 0, 0
+10, Geegeehailstorm, 0, 0
+10, Geegeeschaser, 0, 0
+10, Crystal Moonbeam, 0, 0
+10, Outbush, 0, 0
+10, Gold Armour, 0, 0
+10, The Pirate Queen, 0, 0
+10, Onlyforaminute, 0, 0
+10, Zambezi Blonde, 0, 0
