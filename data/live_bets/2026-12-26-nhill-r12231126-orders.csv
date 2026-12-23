@@ -1,0 +1,120 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2026-12-26,Nhill,1,,1,Billy Be Good,WIN,13.23,58.83,0.86,43,1 of 2,0.86u,9.80,
+2026-12-26,Nhill,1,,1,Billy Be Good,WIN,16.54,58.83,0.21,10,2 of 2,1.07u,9.80,
+2026-12-26,Nhill,1,,2,Five Landings,WIN,7.20,32.99,1.67,84,1 of 3,1.67u,5.50,
+2026-12-26,Nhill,1,,2,Five Landings,WIN,9.00,32.99,0.38,19,2 of 3,2.05u,5.50,
+2026-12-26,Nhill,1,,2,Five Landings,WIN,12.10,32.99,2.05,102,3 of 3,4.10u,5.50,opens $12.10+ (2.2x ours): stake doubled
+2026-12-26,Nhill,1,,8,I Am A Stylist,WIN,6.30,29.06,1.95,98,1 of 3,1.95u,4.84,
+2026-12-26,Nhill,1,,8,I Am A Stylist,WIN,7.88,29.06,0.43,22,2 of 3,2.38u,4.84,
+2026-12-26,Nhill,1,,8,I Am A Stylist,WIN,10.66,29.06,2.38,119,3 of 3,4.76u,4.84,opens $10.66+ (2.2x ours): stake doubled
+2026-12-26,Nhill,1,,5,Paycheck,WIN,13.46,59.81,0.85,42,1 of 2,0.85u,9.97,
+2026-12-26,Nhill,1,,5,Paycheck,WIN,16.83,59.81,0.20,10,2 of 2,1.05u,9.97,
+2026-12-26,Nhill,1,,6,Saraya,WIN,35.23,149.35,0.31,16,1 of 2,0.31u,24.89,
+2026-12-26,Nhill,1,,6,Saraya,WIN,44.04,149.35,0.08,4,2 of 2,0.39u,24.89,
+2026-12-26,Nhill,1,,4,Thekingspalace,WIN,6.19,28.57,1.99,100,1 of 3,1.99u,4.76,
+2026-12-26,Nhill,1,,4,Thekingspalace,WIN,7.74,28.57,0.44,22,2 of 3,2.43u,4.76,
+2026-12-26,Nhill,1,,4,Thekingspalace,WIN,10.48,28.57,2.43,122,3 of 3,4.86u,4.76,opens $10.48+ (2.2x ours): stake doubled
+2026-12-26,Nhill,2,,1,Champagne Sabre,WIN,3.58,3.99,3.29,164,1 of 1,3.29u,2.98,opens under $4: edge 1.15
+2026-12-26,Nhill,2,,1,Champagne Sabre,WIN,4.00,17.88,3.58,179,1 of 3,3.58u,2.98,
+2026-12-26,Nhill,2,,1,Champagne Sabre,WIN,4.72,17.88,0.73,36,2 of 3,4.31u,2.98,
+2026-12-26,Nhill,2,,1,Champagne Sabre,WIN,6.56,17.88,4.31,215,3 of 3,8.62u,2.98,opens $6.56+ (2.2x ours): stake doubled
+2026-12-26,Nhill,2,,2,Engineering Marvel,WIN,3.88,3.99,2.97,148,1 of 1,2.97u,3.22,opens under $4: edge 1.15
+2026-12-26,Nhill,2,,2,Engineering Marvel,WIN,4.10,19.31,3.24,162,1 of 3,3.24u,3.22,
+2026-12-26,Nhill,2,,2,Engineering Marvel,WIN,5.12,19.31,0.67,34,2 of 3,3.91u,3.22,
+2026-12-26,Nhill,2,,2,Engineering Marvel,WIN,7.08,19.31,3.91,196,3 of 3,7.82u,3.22,opens $7.08+ (2.2x ours): stake doubled
+2026-12-26,Nhill,2,,8,Helichrysum,WIN,40.39,170.11,0.27,14,1 of 2,0.27u,28.35,
+2026-12-26,Nhill,2,,8,Helichrysum,WIN,50.49,170.11,0.07,4,2 of 2,0.34u,28.35,
+2026-12-26,Nhill,2,,9,Lady Of Alsace,WIN,27.48,117.92,0.40,20,1 of 2,0.40u,19.65,
+2026-12-26,Nhill,2,,9,Lady Of Alsace,WIN,34.35,117.92,0.10,5,2 of 2,0.50u,19.65,
+2026-12-26,Nhill,2,,5,Mistadeel,WIN,11.24,50.39,1.03,52,1 of 2,1.03u,8.40,
+2026-12-26,Nhill,2,,5,Mistadeel,WIN,14.05,50.39,0.24,12,2 of 2,1.27u,8.40,
+2026-12-26,Nhill,2,,10,Vosstaniya,WIN,24.17,104.37,0.46,23,1 of 2,0.46u,17.40,
+2026-12-26,Nhill,2,,10,Vosstaniya,WIN,30.21,104.37,0.11,6,2 of 2,0.57u,17.40,
+2026-12-26,Nhill,3,,2,Epic Centre,WIN,9.03,40.92,1.30,65,1 of 3,1.30u,6.82,
+2026-12-26,Nhill,3,,2,Epic Centre,WIN,11.29,40.92,0.30,15,2 of 3,1.60u,6.82,
+2026-12-26,Nhill,3,,2,Epic Centre,WIN,15.01,40.92,1.60,80,3 of 3,3.20u,6.82,opens $15.01+ (2.2x ours): stake doubled
+2026-12-26,Nhill,3,,3,Fox Man,WIN,7.25,33.20,1.66,83,1 of 3,1.66u,5.53,
+2026-12-26,Nhill,3,,3,Fox Man,WIN,9.06,33.20,0.38,19,2 of 3,2.04u,5.53,
+2026-12-26,Nhill,3,,3,Fox Man,WIN,12.18,33.20,2.04,102,3 of 3,4.08u,5.53,opens $12.18+ (2.2x ours): stake doubled
+2026-12-26,Nhill,3,,6,Frose,WIN,4.60,21.56,2.81,140,1 of 3,2.81u,3.59,
+2026-12-26,Nhill,3,,6,Frose,WIN,5.75,21.56,0.60,30,2 of 3,3.41u,3.59,
+2026-12-26,Nhill,3,,6,Frose,WIN,7.91,21.56,3.41,170,3 of 3,6.82u,3.59,opens $7.91+ (2.2x ours): stake doubled
+2026-12-26,Nhill,3,,8,Monsoon Reins,WIN,26.44,113.67,0.42,21,1 of 2,0.42u,18.94,
+2026-12-26,Nhill,3,,8,Monsoon Reins,WIN,33.05,113.67,0.10,5,2 of 2,0.52u,18.94,
+2026-12-26,Nhill,3,,1,Motorbike,WIN,27.16,116.63,0.41,20,1 of 2,0.41u,19.44,
+2026-12-26,Nhill,3,,1,Motorbike,WIN,33.95,116.63,0.10,5,2 of 2,0.51u,19.44,
+2026-12-26,Nhill,3,,7,Rain Lord,WIN,11.89,53.17,0.96,48,1 of 2,0.96u,8.86,
+2026-12-26,Nhill,3,,7,Rain Lord,WIN,14.86,53.17,0.24,12,2 of 2,1.20u,8.86,
+2026-12-26,Nhill,3,,4,Simply Luscious,WIN,12.34,55.06,0.93,46,1 of 2,0.93u,9.18,
+2026-12-26,Nhill,3,,4,Simply Luscious,WIN,15.43,55.06,0.22,11,2 of 2,1.15u,9.18,
+2026-12-26,Nhill,3,,9,Squagaga,WIN,31.38,133.79,0.35,18,1 of 2,0.35u,22.30,
+2026-12-26,Nhill,3,,9,Squagaga,WIN,39.23,133.79,0.09,4,2 of 2,0.44u,22.30,
+2026-12-26,Nhill,4,,8,Bellakai,WIN,13.55,60.17,0.84,42,1 of 2,0.84u,10.03,
+2026-12-26,Nhill,4,,8,Bellakai,WIN,16.94,60.17,0.20,10,2 of 2,1.04u,10.03,
+2026-12-26,Nhill,4,,9,Drink Then Kiss,WIN,11.93,53.32,0.96,48,1 of 2,0.96u,8.89,
+2026-12-26,Nhill,4,,9,Drink Then Kiss,WIN,14.91,53.32,0.23,12,2 of 2,1.19u,8.89,
+2026-12-26,Nhill,4,,6,I Run On Air,WIN,9.72,43.86,1.20,60,1 of 3,1.20u,7.31,
+2026-12-26,Nhill,4,,6,I Run On Air,WIN,12.15,43.86,0.28,14,2 of 3,1.48u,7.31,
+2026-12-26,Nhill,4,,6,I Run On Air,WIN,16.09,43.86,1.48,74,3 of 3,2.96u,7.31,opens $16.09+ (2.2x ours): stake doubled
+2026-12-26,Nhill,4,,1,Ring The Sheriff,WIN,25.43,109.55,0.43,22,1 of 2,0.43u,18.26,
+2026-12-26,Nhill,4,,1,Ring The Sheriff,WIN,31.79,109.55,0.11,6,2 of 2,0.54u,18.26,
+2026-12-26,Nhill,4,,2,Steely Hustler,WIN,3.92,3.99,2.95,148,1 of 1,2.95u,3.24,opens under $4: edge 1.15
+2026-12-26,Nhill,4,,2,Steely Hustler,WIN,4.14,19.47,3.21,160,1 of 3,3.21u,3.24,
+2026-12-26,Nhill,4,,2,Steely Hustler,WIN,5.17,19.47,0.66,33,2 of 3,3.87u,3.24,
+2026-12-26,Nhill,4,,2,Steely Hustler,WIN,7.14,19.47,3.87,194,3 of 3,7.74u,3.24,opens $7.14+ (2.2x ours): stake doubled
+2026-12-26,Nhill,4,,3,Tyndrum Gold,WIN,14.10,62.50,0.81,40,1 of 2,0.81u,10.42,
+2026-12-26,Nhill,4,,3,Tyndrum Gold,WIN,17.62,62.50,0.19,10,2 of 2,1.00u,10.42,
+2026-12-26,Nhill,4,,4,Whistler Girl,WIN,10.67,47.95,1.09,55,1 of 3,1.09u,7.99,
+2026-12-26,Nhill,4,,4,Whistler Girl,WIN,13.34,47.95,0.25,12,2 of 3,1.34u,7.99,
+2026-12-26,Nhill,4,,4,Whistler Girl,WIN,17.59,47.95,1.34,67,3 of 3,2.68u,7.99,opens $17.59+ (2.2x ours): stake doubled
+2026-12-26,Nhill,5,,1,Edges Diamond,WIN,6.82,31.31,1.78,89,1 of 3,1.78u,5.22,
+2026-12-26,Nhill,5,,1,Edges Diamond,WIN,8.53,31.31,0.40,20,2 of 3,2.18u,5.22,
+2026-12-26,Nhill,5,,1,Edges Diamond,WIN,11.48,31.31,2.18,109,3 of 3,4.36u,5.22,opens $11.48+ (2.2x ours): stake doubled
+2026-12-26,Nhill,5,,2,Gaylord,WIN,7.55,34.50,1.59,80,1 of 3,1.59u,5.75,
+2026-12-26,Nhill,5,,2,Gaylord,WIN,9.44,34.50,0.36,18,2 of 3,1.95u,5.75,
+2026-12-26,Nhill,5,,2,Gaylord,WIN,12.65,34.50,1.95,98,3 of 3,3.90u,5.75,opens $12.65+ (2.2x ours): stake doubled
+2026-12-26,Nhill,5,,8,Lonely One,WIN,22.42,97.18,0.50,25,1 of 2,0.50u,16.20,
+2026-12-26,Nhill,5,,8,Lonely One,WIN,28.03,97.18,0.12,6,2 of 2,0.62u,16.20,
+2026-12-26,Nhill,5,,7,Minato,WIN,11.22,50.28,1.03,52,1 of 2,1.03u,8.38,
+2026-12-26,Nhill,5,,7,Minato,WIN,14.03,50.28,0.24,12,2 of 2,1.27u,8.38,
+2026-12-26,Nhill,5,,4,Onlooker,WIN,11.73,52.49,0.98,49,1 of 2,0.98u,8.75,
+2026-12-26,Nhill,5,,4,Onlooker,WIN,14.66,52.49,0.23,12,2 of 2,1.21u,8.75,
+2026-12-26,Nhill,5,,5,Popthebubbly,WIN,6.15,28.39,2.00,100,1 of 3,2.00u,4.73,
+2026-12-26,Nhill,5,,5,Popthebubbly,WIN,7.69,28.39,0.45,22,2 of 3,2.45u,4.73,
+2026-12-26,Nhill,5,,5,Popthebubbly,WIN,10.42,28.39,2.45,123,3 of 3,4.90u,4.73,opens $10.42+ (2.2x ours): stake doubled
+2026-12-26,Nhill,6,,1,Aftermath,WIN,3.90,3.99,2.97,148,1 of 1,2.97u,3.23,opens under $4: edge 1.15
+2026-12-26,Nhill,6,,1,Aftermath,WIN,4.12,19.38,3.24,162,1 of 3,3.24u,3.23,
+2026-12-26,Nhill,6,,1,Aftermath,WIN,5.15,19.38,0.65,32,2 of 3,3.89u,3.23,
+2026-12-26,Nhill,6,,1,Aftermath,WIN,7.11,19.38,3.89,194,3 of 3,7.78u,3.23,opens $7.11+ (2.2x ours): stake doubled
+2026-12-26,Nhill,6,,5,Big Sue,WIN,9.34,42.27,1.25,62,1 of 3,1.25u,7.04,
+2026-12-26,Nhill,6,,5,Big Sue,WIN,11.68,42.27,0.30,15,2 of 3,1.55u,7.04,
+2026-12-26,Nhill,6,,5,Big Sue,WIN,15.50,42.27,1.55,78,3 of 3,3.10u,7.04,opens $15.50+ (2.2x ours): stake doubled
+2026-12-26,Nhill,6,,2,Brung King,WIN,6.42,29.58,1.91,96,1 of 3,1.91u,4.93,
+2026-12-26,Nhill,6,,2,Brung King,WIN,8.03,29.58,0.42,21,2 of 3,2.33u,4.93,
+2026-12-26,Nhill,6,,2,Brung King,WIN,10.85,29.58,2.33,116,3 of 3,4.66u,4.93,opens $10.85+ (2.2x ours): stake doubled
+2026-12-26,Nhill,6,,6,Kirkliston Blu,WIN,38.66,163.17,0.28,14,1 of 2,0.28u,27.19,
+2026-12-26,Nhill,6,,6,Kirkliston Blu,WIN,48.32,163.17,0.07,4,2 of 2,0.35u,27.19,
+2026-12-26,Nhill,6,,7,Salsbury Hill,WIN,13.62,60.48,0.84,42,1 of 2,0.84u,10.08,
+2026-12-26,Nhill,6,,7,Salsbury Hill,WIN,17.02,60.48,0.20,10,2 of 2,1.04u,10.08,
+2026-12-26,Nhill,7,,1,Cashemcowboy,WIN,8.58,38.95,1.38,69,1 of 3,1.38u,6.49,
+2026-12-26,Nhill,7,,1,Cashemcowboy,WIN,10.72,38.95,0.32,16,2 of 3,1.70u,6.49,
+2026-12-26,Nhill,7,,1,Cashemcowboy,WIN,14.29,38.95,1.70,85,3 of 3,3.40u,6.49,opens $14.29+ (2.2x ours): stake doubled
+2026-12-26,Nhill,7,,8,Creusa,WIN,12.09,54.00,0.95,48,1 of 2,0.95u,9.00,
+2026-12-26,Nhill,7,,8,Creusa,WIN,15.11,54.00,0.22,11,2 of 2,1.17u,9.00,
+2026-12-26,Nhill,7,,9,Eminent Ella,WIN,18.02,78.94,0.62,31,1 of 2,0.62u,13.16,
+2026-12-26,Nhill,7,,9,Eminent Ella,WIN,22.52,78.94,0.15,8,2 of 2,0.77u,13.16,
+2026-12-26,Nhill,7,,5,Gift Of Oratory,WIN,41.81,175.77,0.26,13,1 of 2,0.26u,29.30,
+2026-12-26,Nhill,7,,5,Gift Of Oratory,WIN,52.26,175.77,0.07,4,2 of 2,0.33u,29.30,
+2026-12-26,Nhill,7,,2,Littlebitcheeky,WIN,10.85,48.74,1.06,53,1 of 2,1.06u,8.12,
+2026-12-26,Nhill,7,,2,Littlebitcheeky,WIN,13.56,48.74,0.26,13,2 of 2,1.32u,8.12,
+2026-12-26,Nhill,7,,6,Our Beau,WIN,8.24,37.52,1.44,72,1 of 3,1.44u,6.25,
+2026-12-26,Nhill,7,,6,Our Beau,WIN,10.30,37.52,0.33,16,2 of 3,1.77u,6.25,
+2026-12-26,Nhill,7,,6,Our Beau,WIN,13.76,37.52,1.77,88,3 of 3,3.54u,6.25,opens $13.76+ (2.2x ours): stake doubled
+2026-12-26,Nhill,7,,3,Peyton Jane,WIN,28.24,121.04,0.39,20,1 of 2,0.39u,20.17,
+2026-12-26,Nhill,7,,3,Peyton Jane,WIN,35.30,121.04,0.10,5,2 of 2,0.49u,20.17,
+2026-12-26,Nhill,7,,4,Surfy Pete,WIN,8.79,39.87,1.34,67,1 of 3,1.34u,6.64,
+2026-12-26,Nhill,7,,4,Surfy Pete,WIN,10.99,39.87,0.31,16,2 of 3,1.65u,6.64,
+2026-12-26,Nhill,7,,4,Surfy Pete,WIN,14.62,39.87,1.65,82,3 of 3,3.30u,6.64,opens $14.62+ (2.2x ours): stake doubled
+2026-12-26,Nhill,7,,7,Under Control,WIN,9.37,42.37,1.25,62,1 of 3,1.25u,7.06,
+2026-12-26,Nhill,7,,7,Under Control,WIN,11.71,42.37,0.29,14,2 of 3,1.54u,7.06,
+2026-12-26,Nhill,7,,7,Under Control,WIN,15.54,42.37,1.54,77,3 of 3,3.08u,7.06,opens $15.54+ (2.2x ours): stake doubled

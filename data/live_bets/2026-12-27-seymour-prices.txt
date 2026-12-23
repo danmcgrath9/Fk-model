@@ -1,0 +1,114 @@
+# Seymour Sun 27 Dec, official going, final fields; no market yet; PROVISIONAL: 20 runners without a rider
+1, Yataro, 0, 0
+1, Just Scandalous, 0, 0
+1, Kingower, 0, 0
+1, Demonic, 0, 0
+1, Jungle Boom, 0, 0
+1, Chevion, 0, 0
+2, Trojan King, 0, 0
+2, Pride Of Essay, 0, 0
+2, Sonic Bolt, SCR
+2, Full Of Knowledge, SCR
+2, Royal Wonder, 0, 0
+2, Full Display, 0, 0
+2, The Judge Ruled, SCR
+2, Forceofone, 0, 0
+2, Vespers, 0, 0
+2, Blues Traveler, SCR
+2, Flyaway, 0, 0
+2, Soulsease River, 0, 0
+2, Savorthemoment, 0, 0
+2, Samuel Whiskers, 0, 0
+2, Aerial Icon, 0, 0
+2, Wandjina Prince, 0, 0
+2, Lumination, 0, 0
+2, Starshot, 0, 0
+3, Tandarra, 0, 0
+3, Utopic Ruler, 0, 0
+3, Celestial Blue, 0, 0
+3, Noblesse Bleu, 0, 0
+3, Many Peaks, SCR
+3, Blizzabella, 0, 0
+3, Mr Flourescent, SCR
+3, Mrs Wynn, SCR
+3, Assyrian Empire, 0, 0
+3, Percipient, 0, 0
+3, The Holy Grail, 0, 0
+3, Just Jean, 0, 0
+3, Kirkland, 0, 0
+3, Hoi Village, 0, 0
+3, Insolence, 0, 0
+3, Hightailoutahere, SCR
+3, Jatoba, 0, 0
+3, Lilac Storm, 0, 0
+4, Turquoise Parrot, 0, 0
+4, San Marco Kid, 0, 0
+4, Fear The Impact, 0, 0
+4, Flashman, 0, 0
+4, Reliability, 0, 0
+4, Evasive Ruler, 0, 0
+4, Barthaven, 0, 0
+4, Theatric Story, 0, 0
+4, Artemis Too, 0, 0
+4, Dramarama, 0, 0
+4, Thommo, 0, 0
+4, Bo Loco, 0, 0
+5, Tasman Park, SCR
+5, Mercurial Boy, 0, 0
+5, Djockovic, 0, 0
+5, Instead, 0, 0
+5, Ashau Valley, 0, 0
+5, Too Big, 0, 0
+5, Olney, 0, 0
+5, Luvya Mumma, 0, 0
+5, Meleys, 0, 0
+5, Cool Savanna, 0, 0
+5, King Maywin, 0, 0
+5, Camelot Time, 0, 0
+5, Super Paradise, 0, 0
+5, Butterfly Babe, 0, 0
+5, Valiant Sun, 0, 0
+5, Crimson Flame, SCR
+6, Trinity's D'oro, 0, 0
+6, Under The Hat, 0, 0
+6, Marco Polo, 0, 0
+6, Romuald, 0, 0
+6, The Muffin Man, 0, 0
+6, Hurco, 0, 0
+6, Stuntman, 0, 0
+6, Itsagiven, 0, 0
+6, Ferrario, 0, 0
+6, Palladium, 0, 0
+6, Ardad Ned, 0, 0
+6, Our Brud, 0, 0
+6, Seaborn, 0, 0
+7, Projeto, 0, 0
+7, Read My Lips, 0, 0
+7, Soju, 0, 0
+7, Iluvcoffee, 0, 0
+7, Struggle Street, 0, 0
+7, Legendary Diva, 0, 0
+7, La Meeting, 0, 0
+7, Bronco Revolution, 0, 0
+7, Viasain, 0, 0
+7, Master Taj, 0, 0
+7, Eeny Meeny, 0, 0
+7, Capital Storm, 0, 0
+8, Heavenly Eagle, 0, 0
+8, Yoomee Wonder, 0, 0
+8, Mer Char, 0, 0
+8, Cameron Falls, 0, 0
+8, Les Braves, 0, 0
+8, Racey Casey, SCR
+8, Princess Toro, 0, 0
+8, Coronation Turbo, SCR
+8, Dream For Free, SCR
+8, Zuppa Inglese, 0, 0
+8, Deliberate Ploy, 0, 0
+8, Sir Loyne, 0, 0
+8, Triumvirate, 0, 0
+8, Lil Orlov, 0, 0
+8, Gran Paradiso, SCR
+8, Labelmaker, 0, 0
+8, Undisputable, 0, 0
+8, Vegas Missile, 0, 0
