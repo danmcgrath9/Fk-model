@@ -1,0 +1,112 @@
+# Kerang Sun 27 Dec, official going (RAIN UNKNOWN: every weather source failed), final fields; no market yet; PROVISIONAL: 20 runners without a rider; NEW VENUE, SENT (the model has 15 races at this venue, 0 since the 3 Jun holdout)
+1, Ironbox, SCR
+1, Manhattan Darling, SCR
+1, Gravitational Girl, 0, 0
+1, Makati, 0, 0
+1, Ninetyfiveinafifty, 0, 0
+1, Wanted Enuff, SCR
+1, Theycallmethunder, 0, 0
+1, Nedhammer Hen, SCR
+1, Vain Beauty, 0, 0
+1, At The Buffet, 0, 0
+1, Nic The Treasure, 0, 0
+1, Nectarous Prince, 0, 0
+1, Spanish Royal, 0, 0
+1, Roar Talent, 0, 0
+2, Magnus Maximus, SCR
+2, Diesel Desmond, 0, 0
+2, Better Shape Up, 0, 0
+2, Makeshift, SCR
+2, Bushell, 0, 0
+2, Hellica, SCR
+2, Tennessee Sheriff, 0, 0
+2, Ole Dansker, 0, 0
+2, Empathetic, 0, 0
+2, Tilly Faith, 0, 0
+2, Anastasios, 0, 0
+2, Mirraway, SCR
+2, From Yesterday, 0, 0
+2, Not Your Party, 0, 0
+3, Shades Of Sheriff, 0, 0
+3, All Too Swift, SCR
+3, Wizardess, SCR
+3, La Shadow, 0, 0
+3, Cee Rose, 0, 0
+3, Montoya Mak, 0, 0
+3, Fiore Darancio, 0, 0
+3, Reel Raider, 0, 0
+3, Norfolk Victory, 0, 0
+3, Royal Overture, 0, 0
+3, Water Mill, 0, 0
+3, Chilly Sav, SCR
+3, Ruby From Zadar, SCR
+3, Cosmic Snitz, 0, 0
+4, Surely Special, 0, 0
+4, Nightynight, 0, 0
+4, Wambeen, 0, 0
+4, Eight Under, 0, 0
+4, Final Quarter, SCR
+4, Holly's Star, 0, 0
+4, Brassi Road, SCR
+4, Jingu Express, 0, 0
+4, Ruscello, SCR
+4, Chantra, 0, 0
+4, Warish, 0, 0
+4, The Comanche, SCR
+4, Apple Eyes, 0, 0
+4, Red Light Rachel, 0, 0
+5, Wagunda, 0, 0
+5, Roughnut, 0, 0
+5, Bokeem, 0, 0
+5, Snow On Her, SCR
+5, Cilento, SCR
+5, Hillbily Kynection, 0, 0
+5, Miss Himalaya, 0, 0
+5, Cortain, 0, 0
+5, Densetsu, 0, 0
+5, Frederick, 0, 0
+5, Minesite, 0, 0
+5, Altruist, SCR
+5, Knock Of Beers, 0, 0
+5, It's Gnarly, SCR
+6, Raging Monkey, 0, 0
+6, Mexican Moon, 0, 0
+6, Gypsy King, 0, 0
+6, Mahjing, SCR
+6, Dougie's Dream, 0, 0
+6, King's Chamber, 0, 0
+6, Lady Maestro, SCR
+6, Flux, 0, 0
+6, Cool Charlie, 0, 0
+6, Poetic Storm, 0, 0
+6, Montrock, 0, 0
+6, Snappy Beau, 0, 0
+6, See You Then, SCR
+6, Cavascot, SCR
+7, El Salto, SCR
+7, Shalailed, 0, 0
+7, Snappy Tycoon, SCR
+7, Before The War, 0, 0
+7, Magna Mak, 0, 0
+7, Packers Journey, 0, 0
+7, Please Me Do, SCR
+7, Tesoro Mio, 0, 0
+7, Vintell, 0, 0
+7, The Birthday Party, 0, 0
+7, Super Scholar, 0, 0
+7, Caribbean Villa, 0, 0
+7, Jailhouse, 0, 0
+8, Jet Jitsu, 0, 0
+8, The Maggstar, SCR
+8, Lim's Ida, 0, 0
+8, Snappy Pierro, SCR
+8, Snore, SCR
+8, Ollandia Beach, 0, 0
+8, Power Of Time, 0, 0
+8, Brazenga, 0, 0
+8, Black Aces, SCR
+8, Olatunde, 0, 0
+8, Mukatila, 0, 0
+8, Hollerasaurous, 0, 0
+8, Bella Pietra, 0, 0
+8, Nothin' Surer, 0, 0
