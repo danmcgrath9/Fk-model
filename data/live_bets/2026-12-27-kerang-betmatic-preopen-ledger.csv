@@ -1,133 +1,128 @@
 label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
-fk-2026-12-27-kerang-r1-n1-s1,1,1,Makati,14.92,15.01,20,14270936,Notification has been scheduled.
-fk-2026-12-27-kerang-r1-n7-s1,1,7,Nic The Treasure,21.53,93.51,26,14270938,Notification has been scheduled.
-fk-2026-12-27-kerang-r1-n7-s2,1,7,Nic The Treasure,26.91,93.51,6,14270940,Notification has been scheduled.
-fk-2026-12-27-kerang-r1-n5-s1,1,5,Ninetyfiveinafifty,8.84,40.08,66,14270942,Notification has been scheduled.
-fk-2026-12-27-kerang-r1-n5-s2,1,5,Ninetyfiveinafifty,11.05,40.08,16,14270944,Notification has been scheduled.
-fk-2026-12-27-kerang-r1-n5-s3,1,5,Ninetyfiveinafifty,14.70,40.08,82,14270946,Notification has been scheduled.
-fk-2026-12-27-kerang-r1-n8-s1,1,8,Roar Talent,13.91,61.69,41,14270948,Notification has been scheduled.
-fk-2026-12-27-kerang-r1-n8-s2,1,8,Roar Talent,17.39,61.69,10,14270950,Notification has been scheduled.
-fk-2026-12-27-kerang-r1-n2-s1,1,2,Theycallmethunder,11.82,15.01,48,14270952,Notification has been scheduled.
-fk-2026-12-27-kerang-r1-n10-s1,1,10,Vain Beauty,6.10,15.01,101,14270954,Notification has been scheduled.
-fk-2026-12-27-kerang-r1-n10-s2,1,10,Vain Beauty,7.62,15.01,22,14270956,Notification has been scheduled.
-fk-2026-12-27-kerang-r1-n10-s3,1,10,Vain Beauty,10.33,15.01,124,14270958,Notification has been scheduled.
-fk-2026-12-27-kerang-r2-n2-s1,2,2,Better Shape Up,17.43,76.46,32,14270960,Notification has been scheduled.
-fk-2026-12-27-kerang-r2-n2-s2,2,2,Better Shape Up,21.79,76.46,8,14270962,Notification has been scheduled.
-fk-2026-12-27-kerang-r2-n4-s1,2,4,Diesel Desmond,3.25,3.99,186,14270964,Notification has been scheduled.
-fk-2026-12-27-kerang-r2-n4-s2,2,4,Diesel Desmond,4.00,16.31,203,14270966,Notification has been scheduled.
-fk-2026-12-27-kerang-r2-n4-s3,2,4,Diesel Desmond,4.29,16.31,40,14270968,Notification has been scheduled.
-fk-2026-12-27-kerang-r2-n4-s4,2,4,Diesel Desmond,5.98,16.31,242,14270970,Notification has been scheduled.
-fk-2026-12-27-kerang-r2-n5-s1,2,5,From Yesterday,4.92,22.95,130,14270972,Notification has been scheduled.
-fk-2026-12-27-kerang-r2-n5-s2,2,5,From Yesterday,6.15,22.95,28,14270974,Notification has been scheduled.
-fk-2026-12-27-kerang-r2-n5-s3,2,5,From Yesterday,8.42,22.95,158,14270976,Notification has been scheduled.
-fk-2026-12-27-kerang-r2-n7-s1,2,7,Ole Dansker,10.99,49.30,52,14270978,Notification has been scheduled.
-fk-2026-12-27-kerang-r2-n7-s2,2,7,Ole Dansker,13.74,49.30,12,14270980,Notification has been scheduled.
-fk-2026-12-27-kerang-r3-n5-s1,3,5,Cee Rose,10.39,46.77,56,14270982,Notification has been scheduled.
-fk-2026-12-27-kerang-r3-n5-s2,3,5,Cee Rose,12.99,46.77,13,14270984,Notification has been scheduled.
-fk-2026-12-27-kerang-r3-n5-s3,3,5,Cee Rose,17.16,46.77,69,14270986,Notification has been scheduled.
-fk-2026-12-27-kerang-r3-n4-s1,3,4,Cosmic Snitz,11.39,51.03,50,14270988,Notification has been scheduled.
-fk-2026-12-27-kerang-r3-n4-s2,3,4,Cosmic Snitz,14.24,51.03,12,14270990,Notification has been scheduled.
-fk-2026-12-27-kerang-r3-n6-s1,3,6,Fiore Darancio,30.22,129.07,18,14270992,Notification has been scheduled.
-fk-2026-12-27-kerang-r3-n6-s2,3,6,Fiore Darancio,37.77,129.07,4,14270994,Notification has been scheduled.
-fk-2026-12-27-kerang-r3-n7-s1,3,7,La Shadow,42.17,177.22,13,14270996,Notification has been scheduled.
-fk-2026-12-27-kerang-r3-n7-s2,3,7,La Shadow,52.71,177.22,3,14270998,Notification has been scheduled.
-fk-2026-12-27-kerang-r3-n1-s1,3,1,Montoya Mak,6.53,15.01,94,14271000,Notification has been scheduled.
-fk-2026-12-27-kerang-r3-n1-s2,3,1,Montoya Mak,8.16,15.01,21,14271002,Notification has been scheduled.
-fk-2026-12-27-kerang-r3-n1-s3,3,1,Montoya Mak,11.02,15.01,114,14271004,Notification has been scheduled.
-fk-2026-12-27-kerang-r3-n9-s1,3,9,Reel Raider,12.74,56.74,45,14271006,Notification has been scheduled.
-fk-2026-12-27-kerang-r3-n9-s2,3,9,Reel Raider,15.93,56.74,10,14271008,Notification has been scheduled.
-fk-2026-12-27-kerang-r3-n10-s1,3,10,Royal Overture,6.51,29.96,94,14271010,Notification has been scheduled.
-fk-2026-12-27-kerang-r3-n10-s2,3,10,Royal Overture,8.14,29.96,21,14271012,Notification has been scheduled.
-fk-2026-12-27-kerang-r3-n10-s3,3,10,Royal Overture,10.99,29.96,115,14271014,Notification has been scheduled.
-fk-2026-12-27-kerang-r3-n3-s1,3,3,Water Mill,9.50,42.94,62,14271016,Notification has been scheduled.
-fk-2026-12-27-kerang-r3-n3-s2,3,3,Water Mill,11.88,42.94,14,14271018,Notification has been scheduled.
-fk-2026-12-27-kerang-r3-n3-s3,3,3,Water Mill,15.75,42.94,76,14271020,Notification has been scheduled.
-fk-2026-12-27-kerang-r4-n6-s1,4,6,Apple Eyes,18.84,82.36,30,14271022,Notification has been scheduled.
-fk-2026-12-27-kerang-r4-n6-s2,4,6,Apple Eyes,23.55,82.36,8,14271024,Notification has been scheduled.
-fk-2026-12-27-kerang-r4-n4-s1,4,4,Chantra,5.62,26.07,111,14271026,Notification has been scheduled.
-fk-2026-12-27-kerang-r4-n4-s2,4,4,Chantra,7.03,26.07,24,14271028,Notification has been scheduled.
-fk-2026-12-27-kerang-r4-n4-s3,4,4,Chantra,9.56,26.07,136,14271030,Notification has been scheduled.
-fk-2026-12-27-kerang-r4-n8-s1,4,8,Holly's Star,38.73,163.44,14,14271032,Notification has been scheduled.
-fk-2026-12-27-kerang-r4-n8-s2,4,8,Holly's Star,48.41,163.44,4,14271034,Notification has been scheduled.
-fk-2026-12-27-kerang-r4-n9-s1,4,9,Jingu Express,21.98,95.35,26,14271036,Notification has been scheduled.
-fk-2026-12-27-kerang-r4-n9-s2,4,9,Jingu Express,27.48,95.35,6,14271038,Notification has been scheduled.
-fk-2026-12-27-kerang-r4-n7-s1,4,7,Nightynight,11.69,52.31,49,14271040,Notification has been scheduled.
-fk-2026-12-27-kerang-r4-n7-s2,4,7,Nightynight,14.61,52.31,12,14271042,Notification has been scheduled.
-fk-2026-12-27-kerang-r4-n2-s1,4,2,Red Light Rachel,15.68,69.17,36,14271044,Notification has been scheduled.
-fk-2026-12-27-kerang-r4-n2-s2,4,2,Red Light Rachel,19.60,69.17,8,14271046,Notification has been scheduled.
-fk-2026-12-27-kerang-r4-n3-s1,4,3,Surely Special,5.89,27.24,106,14271048,Notification has been scheduled.
-fk-2026-12-27-kerang-r4-n3-s2,4,3,Surely Special,7.36,27.24,23,14271050,Notification has been scheduled.
-fk-2026-12-27-kerang-r4-n3-s3,4,3,Surely Special,9.99,27.24,128,14271052,Notification has been scheduled.
-fk-2026-12-27-kerang-r4-n5-s1,4,5,Wambeen,18.81,82.23,30,14271054,Notification has been scheduled.
-fk-2026-12-27-kerang-r4-n5-s2,4,5,Wambeen,23.51,82.23,8,14271056,Notification has been scheduled.
-fk-2026-12-27-kerang-r4-n1-s1,4,1,Warish,18.94,82.78,30,14271058,Notification has been scheduled.
-fk-2026-12-27-kerang-r4-n1-s2,4,1,Warish,23.68,82.78,7,14271060,Notification has been scheduled.
-fk-2026-12-27-kerang-r5-n7-s1,5,7,Bokeem,21.03,91.44,26,14271062,Notification has been scheduled.
-fk-2026-12-27-kerang-r5-n7-s2,5,7,Bokeem,26.29,91.44,6,14271064,Notification has been scheduled.
-fk-2026-12-27-kerang-r5-n3-s1,5,3,Densetsu,10.38,46.70,56,14271066,Notification has been scheduled.
-fk-2026-12-27-kerang-r5-n3-s2,5,3,Densetsu,12.98,46.70,13,14271068,Notification has been scheduled.
-fk-2026-12-27-kerang-r5-n3-s3,5,3,Densetsu,17.13,46.70,69,14271070,Notification has been scheduled.
-fk-2026-12-27-kerang-r5-n1-s1,5,1,Frederick,6.32,29.12,97,14271072,Notification has been scheduled.
-fk-2026-12-27-kerang-r5-n1-s2,5,1,Frederick,7.90,29.12,22,14271074,Notification has been scheduled.
-fk-2026-12-27-kerang-r5-n1-s3,5,1,Frederick,10.68,29.12,119,14271076,Notification has been scheduled.
-fk-2026-12-27-kerang-r5-n8-s1,5,8,Knock Of Beers,8.37,38.05,71,14271078,Notification has been scheduled.
-fk-2026-12-27-kerang-r5-n8-s2,5,8,Knock Of Beers,10.46,38.05,16,14271080,Notification has been scheduled.
-fk-2026-12-27-kerang-r5-n8-s3,5,8,Knock Of Beers,13.95,38.05,87,14271082,Notification has been scheduled.
-fk-2026-12-27-kerang-r5-n4-s1,5,4,Minesite,8.00,36.47,74,14271084,Notification has been scheduled.
-fk-2026-12-27-kerang-r5-n4-s2,5,4,Minesite,10.00,36.47,17,14271086,Notification has been scheduled.
-fk-2026-12-27-kerang-r5-n4-s3,5,4,Minesite,13.38,36.47,92,14271088,Notification has been scheduled.
-fk-2026-12-27-kerang-r5-n6-s1,5,6,Miss Himalaya,9.07,41.09,65,14271090,Notification has been scheduled.
-fk-2026-12-27-kerang-r5-n6-s2,5,6,Miss Himalaya,11.34,41.09,15,14271092,Notification has been scheduled.
-fk-2026-12-27-kerang-r5-n6-s3,5,6,Miss Himalaya,15.07,41.09,80,14271094,Notification has been scheduled.
-fk-2026-12-27-kerang-r5-n2-s1,5,2,Roughnut,40.70,171.35,14,14271096,Notification has been scheduled.
-fk-2026-12-27-kerang-r5-n2-s2,5,2,Roughnut,50.88,171.35,4,14271098,Notification has been scheduled.
-fk-2026-12-27-kerang-r6-n7-s1,6,7,Dougie's Dream,30.60,130.62,18,14271100,Notification has been scheduled.
-fk-2026-12-27-kerang-r6-n7-s2,6,7,Dougie's Dream,38.25,130.62,4,14271102,Notification has been scheduled.
-fk-2026-12-27-kerang-r6-n3-s1,6,3,Flux,11.71,52.39,49,14271104,Notification has been scheduled.
-fk-2026-12-27-kerang-r6-n3-s2,6,3,Flux,14.64,52.39,12,14271106,Notification has been scheduled.
-fk-2026-12-27-kerang-r6-n1-s1,6,1,King's Chamber,20.17,87.88,28,14271108,Notification has been scheduled.
-fk-2026-12-27-kerang-r6-n1-s2,6,1,King's Chamber,25.21,87.88,7,14271110,Notification has been scheduled.
-fk-2026-12-27-kerang-r6-n8-s1,6,8,Montrock,23.26,100.62,24,14271112,Notification has been scheduled.
-fk-2026-12-27-kerang-r6-n8-s2,6,8,Montrock,29.08,100.62,6,14271114,Notification has been scheduled.
-fk-2026-12-27-kerang-r6-n6-s1,6,6,Raging Monkey,19.05,83.24,30,14271116,Notification has been scheduled.
-fk-2026-12-27-kerang-r6-n6-s2,6,6,Raging Monkey,23.81,83.24,7,14271118,Notification has been scheduled.
-fk-2026-12-27-kerang-r6-n2-s1,6,2,Snappy Beau,3.94,3.99,145,14271121,Notification has been scheduled.
-fk-2026-12-27-kerang-r6-n2-s2,6,2,Snappy Beau,4.17,19.60,159,14271123,Notification has been scheduled.
-fk-2026-12-27-kerang-r6-n2-s3,6,2,Snappy Beau,5.21,19.60,33,14271126,Notification has been scheduled.
-fk-2026-12-27-kerang-r6-n2-s4,6,2,Snappy Beau,7.19,19.60,192,14271128,Notification has been scheduled.
-fk-2026-12-27-kerang-r7-n1-s1,7,1,Before The War,14.50,64.19,39,14271130,Notification has been scheduled.
-fk-2026-12-27-kerang-r7-n1-s2,7,1,Before The War,18.12,64.19,10,14271131,Notification has been scheduled.
-fk-2026-12-27-kerang-r7-n5-s1,7,5,Caribbean Villa,6.01,27.78,102,14271133,Notification has been scheduled.
-fk-2026-12-27-kerang-r7-n5-s2,7,5,Caribbean Villa,7.51,27.78,23,14271135,Notification has been scheduled.
-fk-2026-12-27-kerang-r7-n5-s3,7,5,Caribbean Villa,10.19,27.78,125,14271137,Notification has been scheduled.
-fk-2026-12-27-kerang-r7-n4-s1,7,4,Packers Journey,9.21,41.70,64,14271139,Notification has been scheduled.
-fk-2026-12-27-kerang-r7-n4-s2,7,4,Packers Journey,11.51,41.70,15,14271141,Notification has been scheduled.
-fk-2026-12-27-kerang-r7-n4-s3,7,4,Packers Journey,15.30,41.70,78,14271143,Notification has been scheduled.
-fk-2026-12-27-kerang-r7-n2-s1,7,2,Shalailed,14.53,64.32,39,14271145,Notification has been scheduled.
-fk-2026-12-27-kerang-r7-n2-s2,7,2,Shalailed,18.16,64.32,10,14271147,Notification has been scheduled.
-fk-2026-12-27-kerang-r7-n7-s1,7,7,Super Scholar,12.18,54.38,47,14271149,Notification has been scheduled.
-fk-2026-12-27-kerang-r7-n7-s2,7,7,Super Scholar,15.22,54.38,12,14271151,Notification has been scheduled.
-fk-2026-12-27-kerang-r7-n10-s1,7,10,Tesoro Mio,25.04,107.95,22,14271153,Notification has been scheduled.
-fk-2026-12-27-kerang-r7-n10-s2,7,10,Tesoro Mio,31.30,107.95,6,14271155,Notification has been scheduled.
-fk-2026-12-27-kerang-r7-n8-s1,7,8,The Birthday Party,13.33,59.24,43,14271157,Notification has been scheduled.
-fk-2026-12-27-kerang-r7-n8-s2,7,8,The Birthday Party,16.66,59.24,10,14271159,Notification has been scheduled.
-fk-2026-12-27-kerang-r7-n3-s1,7,3,Vintell,10.92,49.04,53,14271161,Notification has been scheduled.
-fk-2026-12-27-kerang-r7-n3-s2,7,3,Vintell,13.65,49.04,12,14271163,Notification has been scheduled.
-fk-2026-12-27-kerang-r8-n8-s1,8,8,Bella Pietra,22.08,95.77,25,14271165,Notification has been scheduled.
-fk-2026-12-27-kerang-r8-n8-s2,8,8,Bella Pietra,27.60,95.77,6,14271167,Notification has been scheduled.
-fk-2026-12-27-kerang-r8-n6-s1,8,6,Brazenga,7.27,33.28,83,14271169,Notification has been scheduled.
-fk-2026-12-27-kerang-r8-n6-s2,8,6,Brazenga,9.09,33.28,18,14271171,Notification has been scheduled.
-fk-2026-12-27-kerang-r8-n6-s3,8,6,Brazenga,12.21,33.28,101,14271173,Notification has been scheduled.
-fk-2026-12-27-kerang-r8-n7-s1,8,7,Hollerasaurous,21.26,92.39,26,14271176,Notification has been scheduled.
-fk-2026-12-27-kerang-r8-n7-s2,8,7,Hollerasaurous,26.58,92.39,6,14271178,Notification has been scheduled.
-fk-2026-12-27-kerang-r8-n1-s1,8,1,Lim's Ida,36.02,152.54,15,14271180,Notification has been scheduled.
-fk-2026-12-27-kerang-r8-n1-s2,8,1,Lim's Ida,45.03,152.54,4,14271182,Notification has been scheduled.
-fk-2026-12-27-kerang-r8-n10-s1,8,10,Nothin' Surer,25.66,110.50,22,14271184,Notification has been scheduled.
-fk-2026-12-27-kerang-r8-n10-s2,8,10,Nothin' Surer,32.08,110.50,6,14271186,Notification has been scheduled.
-fk-2026-12-27-kerang-r8-n5-s1,8,5,Olatunde,7.02,32.20,86,14271187,Notification has been scheduled.
-fk-2026-12-27-kerang-r8-n5-s2,8,5,Olatunde,8.77,32.20,20,14271188,Notification has been scheduled.
-fk-2026-12-27-kerang-r8-n5-s3,8,5,Olatunde,11.81,32.20,106,14271189,Notification has been scheduled.
-fk-2026-12-27-kerang-r8-n4-s1,8,4,Power Of Time,3.96,3.99,146,14271190,Notification has been scheduled.
-fk-2026-12-27-kerang-r8-n4-s2,8,4,Power Of Time,4.18,15.01,158,14271191,Notification has been scheduled.
-fk-2026-12-27-kerang-r8-n4-s3,8,4,Power Of Time,5.22,15.01,32,14271192,Notification has been scheduled.
-fk-2026-12-27-kerang-r8-n4-s4,8,4,Power Of Time,7.21,15.01,191,14271193,Notification has been scheduled.
+fk-2026-12-27-kerang-r1-n10-s1,1,10,Vain Beauty,5.87,15.01,106,14272685,Notification has been scheduled.
+fk-2026-12-27-kerang-r1-n10-s3,1,10,Vain Beauty,9.96,15.01,129,14272687,Notification has been scheduled.
+fk-2026-12-27-kerang-r4-n6-s1,4,6,Apple Eyes,19.28,84.16,29,14272719,Notification has been scheduled.
+fk-2026-12-27-kerang-r4-n6-s2,4,6,Apple Eyes,24.10,84.16,7,14272720,Notification has been scheduled.
+fk-2026-12-27-kerang-r4-n4-s1,4,4,Chantra,5.63,26.10,111,14272721,Notification has been scheduled.
+fk-2026-12-27-kerang-r4-n4-s2,4,4,Chantra,7.04,26.10,24,14272722,Notification has been scheduled.
+fk-2026-12-27-kerang-r4-n4-s3,4,4,Chantra,9.57,26.10,136,14272723,Notification has been scheduled.
+fk-2026-12-27-kerang-r4-n7-s1,4,7,Nightynight,12.01,53.67,48,14272728,Notification has been scheduled.
+fk-2026-12-27-kerang-r4-n3-s1,4,3,Surely Special,6.06,27.98,102,14272732,Notification has been scheduled.
+fk-2026-12-27-kerang-r4-n3-s2,4,3,Surely Special,7.57,27.98,22,14272733,Notification has been scheduled.
+fk-2026-12-27-kerang-r4-n3-s3,4,3,Surely Special,10.26,27.98,125,14272734,Notification has been scheduled.
+fk-2026-12-27-kerang-r4-n5-s1,4,5,Wambeen,14.73,65.16,38,14272750,Notification has been scheduled.
+fk-2026-12-27-kerang-r4-n5-s2,4,5,Wambeen,18.41,65.16,9,14272751,Notification has been scheduled.
+fk-2026-12-27-kerang-r4-n1-s1,4,1,Warish,19.29,84.21,29,14272752,Notification has been scheduled.
+fk-2026-12-27-kerang-r4-n1-s2,4,1,Warish,24.11,84.21,7,14272753,Notification has been scheduled.
+fk-2026-12-27-kerang-r6-n3-s1,6,3,Flux,12.03,53.76,48,14272773,Notification has been scheduled.
+fk-2026-12-27-kerang-r6-n3-s2,6,3,Flux,15.04,53.76,12,14272774,Notification has been scheduled.
+fk-2026-12-27-kerang-r6-n1-s1,6,1,King's Chamber,21.06,91.54,26,14272775,Notification has been scheduled.
+fk-2026-12-27-kerang-r6-n1-s2,6,1,King's Chamber,26.32,91.54,6,14272776,Notification has been scheduled.
+fk-2026-12-27-kerang-r6-n8-s1,6,8,Montrock,16.16,71.16,35,14272777,Notification has been scheduled.
+fk-2026-12-27-kerang-r6-n8-s2,6,8,Montrock,20.20,71.16,8,14272778,Notification has been scheduled.
+fk-2026-12-27-kerang-r6-n6-s1,6,6,Raging Monkey,19.96,87.00,28,14272779,Notification has been scheduled.
+fk-2026-12-27-kerang-r6-n6-s2,6,6,Raging Monkey,24.95,87.00,7,14272781,Notification has been scheduled.
+fk-2026-12-27-kerang-r7-n5-s1,7,5,Caribbean Villa,6.15,28.39,100,14272788,Notification has been scheduled.
+fk-2026-12-27-kerang-r7-n5-s2,7,5,Caribbean Villa,7.69,28.39,22,14272789,Notification has been scheduled.
+fk-2026-12-27-kerang-r8-n6-s3,8,6,Brazenga,10.42,28.41,123,14272809,Notification has been scheduled.
+fk-2026-12-27-kerang-r1-n7-s1,1,7,Nic The Treasure,24.60,106.13,22,14273377,Notification has been scheduled.
+fk-2026-12-27-kerang-r1-n7-s2,1,7,Nic The Treasure,30.75,106.13,6,14273378,Notification has been scheduled.
+fk-2026-12-27-kerang-r1-n5-s1,1,5,Ninetyfiveinafifty,8.72,39.58,68,14273379,Notification has been scheduled.
+fk-2026-12-27-kerang-r1-n5-s2,1,5,Ninetyfiveinafifty,10.90,39.58,16,14273380,Notification has been scheduled.
+fk-2026-12-27-kerang-r1-n5-s3,1,5,Ninetyfiveinafifty,14.52,39.58,84,14273381,Notification has been scheduled.
+fk-2026-12-27-kerang-r1-n8-s1,1,8,Roar Talent,13.11,58.33,44,14273382,Notification has been scheduled.
+fk-2026-12-27-kerang-r1-n8-s2,1,8,Roar Talent,16.39,58.33,10,14273383,Notification has been scheduled.
+fk-2026-12-27-kerang-r1-n2-s1,1,2,Theycallmethunder,11.78,15.01,48,14273385,Notification has been scheduled.
+fk-2026-12-27-kerang-r1-n10-s2,1,10,Vain Beauty,7.34,15.01,23,14273388,Notification has been scheduled.
+fk-2026-12-27-kerang-r2-n2-s1,2,2,Better Shape Up,17.61,77.24,32,14273389,Notification has been scheduled.
+fk-2026-12-27-kerang-r2-n2-s2,2,2,Better Shape Up,22.01,77.24,8,14273390,Notification has been scheduled.
+fk-2026-12-27-kerang-r2-n4-s1,2,4,Diesel Desmond,3.22,16.17,189,14273391,Notification has been scheduled.
+fk-2026-12-27-kerang-r2-n4-s2,2,4,Diesel Desmond,4.00,16.17,16,14273392,Notification has been scheduled.
+fk-2026-12-27-kerang-r2-n4-s3,2,4,Diesel Desmond,4.25,16.17,40,14273393,Notification has been scheduled.
+fk-2026-12-27-kerang-r2-n4-s4,2,4,Diesel Desmond,5.94,16.17,245,14273394,Notification has been scheduled.
+fk-2026-12-27-kerang-r2-n5-s1,2,5,From Yesterday,4.75,22.20,136,14273395,Notification has been scheduled.
+fk-2026-12-27-kerang-r2-n5-s2,2,5,From Yesterday,5.94,22.20,28,14273396,Notification has been scheduled.
+fk-2026-12-27-kerang-r2-n5-s3,2,5,From Yesterday,8.15,22.20,164,14273397,Notification has been scheduled.
+fk-2026-12-27-kerang-r2-n7-s1,2,7,Ole Dansker,11.53,51.62,50,14273400,Notification has been scheduled.
+fk-2026-12-27-kerang-r2-n7-s2,2,7,Ole Dansker,14.41,51.62,12,14273402,Notification has been scheduled.
+fk-2026-12-27-kerang-r3-n5-s1,3,5,Cee Rose,10.20,45.93,57,14273403,Notification has been scheduled.
+fk-2026-12-27-kerang-r3-n5-s2,3,5,Cee Rose,12.75,45.93,14,14273404,Notification has been scheduled.
+fk-2026-12-27-kerang-r3-n5-s3,3,5,Cee Rose,16.85,45.93,70,14273406,Notification has been scheduled.
+fk-2026-12-27-kerang-r3-n4-s1,3,4,Cosmic Snitz,12.23,54.59,47,14273407,Notification has been scheduled.
+fk-2026-12-27-kerang-r3-n4-s2,3,4,Cosmic Snitz,15.29,54.59,11,14273408,Notification has been scheduled.
+fk-2026-12-27-kerang-r3-n6-s1,3,6,Fiore Darancio,31.04,132.41,18,14273409,Notification has been scheduled.
+fk-2026-12-27-kerang-r3-n6-s2,3,6,Fiore Darancio,38.80,132.41,4,14273410,Notification has been scheduled.
+fk-2026-12-27-kerang-r3-n1-s1,3,1,Montoya Mak,6.88,15.01,88,14273411,Notification has been scheduled.
+fk-2026-12-27-kerang-r3-n1-s2,3,1,Montoya Mak,8.60,15.01,20,14273412,Notification has been scheduled.
+fk-2026-12-27-kerang-r3-n1-s3,3,1,Montoya Mak,11.59,15.01,108,14273413,Notification has been scheduled.
+fk-2026-12-27-kerang-r3-n9-s1,3,9,Reel Raider,9.51,42.97,62,14273414,Notification has been scheduled.
+fk-2026-12-27-kerang-r3-n9-s2,3,9,Reel Raider,11.89,42.97,14,14273415,Notification has been scheduled.
+fk-2026-12-27-kerang-r3-n9-s3,3,9,Reel Raider,15.76,42.97,76,14273416,Notification has been scheduled.
+fk-2026-12-27-kerang-r3-n10-s1,3,10,Royal Overture,6.99,32.05,86,14273417,Notification has been scheduled.
+fk-2026-12-27-kerang-r3-n10-s2,3,10,Royal Overture,8.74,32.05,20,14273418,Notification has been scheduled.
+fk-2026-12-27-kerang-r3-n10-s3,3,10,Royal Overture,11.76,32.05,106,14273419,Notification has been scheduled.
+fk-2026-12-27-kerang-r3-n3-s1,3,3,Water Mill,9.53,43.05,62,14273420,Notification has been scheduled.
+fk-2026-12-27-kerang-r3-n3-s2,3,3,Water Mill,11.91,43.05,14,14273421,Notification has been scheduled.
+fk-2026-12-27-kerang-r3-n3-s3,3,3,Water Mill,15.79,43.05,76,14273422,Notification has been scheduled.
+fk-2026-12-27-kerang-r4-n8-s1,4,8,Holly's Star,40.64,171.12,14,14273423,Notification has been scheduled.
+fk-2026-12-27-kerang-r4-n8-s2,4,8,Holly's Star,50.80,171.12,4,14273424,Notification has been scheduled.
+fk-2026-12-27-kerang-r4-n9-s1,4,9,Jingu Express,22.44,97.25,24,14273425,Notification has been scheduled.
+fk-2026-12-27-kerang-r4-n9-s2,4,9,Jingu Express,28.05,97.25,6,14273426,Notification has been scheduled.
+fk-2026-12-27-kerang-r4-n7-s2,4,7,Nightynight,15.01,53.67,12,14273428,Notification has been scheduled.
+fk-2026-12-27-kerang-r4-n2-s1,4,2,Red Light Rachel,16.25,71.54,34,14273429,Notification has been scheduled.
+fk-2026-12-27-kerang-r4-n2-s2,4,2,Red Light Rachel,20.31,71.54,8,14273430,Notification has been scheduled.
+fk-2026-12-27-kerang-r5-n7-s1,5,7,Bokeem,14.13,62.64,40,14273431,Notification has been scheduled.
+fk-2026-12-27-kerang-r5-n7-s2,5,7,Bokeem,17.66,62.64,10,14273432,Notification has been scheduled.
+fk-2026-12-27-kerang-r5-n3-s1,5,3,Densetsu,10.53,47.36,55,14273433,Notification has been scheduled.
+fk-2026-12-27-kerang-r5-n3-s2,5,3,Densetsu,13.16,47.36,13,14273434,Notification has been scheduled.
+fk-2026-12-27-kerang-r5-n3-s3,5,3,Densetsu,17.37,47.36,68,14273435,Notification has been scheduled.
+fk-2026-12-27-kerang-r5-n1-s1,5,1,Frederick,6.38,29.41,96,14273436,Notification has been scheduled.
+fk-2026-12-27-kerang-r5-n1-s2,5,1,Frederick,7.97,29.41,22,14273437,Notification has been scheduled.
+fk-2026-12-27-kerang-r5-n1-s3,5,1,Frederick,10.79,29.41,118,14273438,Notification has been scheduled.
+fk-2026-12-27-kerang-r5-n8-s1,5,8,Knock Of Beers,8.61,39.12,68,14273439,Notification has been scheduled.
+fk-2026-12-27-kerang-r5-n8-s2,5,8,Knock Of Beers,10.76,39.12,16,14273440,Notification has been scheduled.
+fk-2026-12-27-kerang-r5-n8-s3,5,8,Knock Of Beers,14.35,39.12,84,14273441,Notification has been scheduled.
+fk-2026-12-27-kerang-r5-n4-s1,5,4,Minesite,8.42,38.29,70,14273442,Notification has been scheduled.
+fk-2026-12-27-kerang-r5-n4-s2,5,4,Minesite,10.53,38.29,16,14273443,Notification has been scheduled.
+fk-2026-12-27-kerang-r5-n4-s3,5,4,Minesite,14.04,38.29,86,14273444,Notification has been scheduled.
+fk-2026-12-27-kerang-r5-n6-s1,5,6,Miss Himalaya,9.47,42.79,62,14273446,Notification has been scheduled.
+fk-2026-12-27-kerang-r5-n6-s2,5,6,Miss Himalaya,11.84,42.79,14,14273448,Notification has been scheduled.
+fk-2026-12-27-kerang-r5-n6-s3,5,6,Miss Himalaya,15.69,42.79,76,14273449,Notification has been scheduled.
+fk-2026-12-27-kerang-r6-n7-s1,6,7,Dougie's Dream,33.97,144.26,16,14273450,Notification has been scheduled.
+fk-2026-12-27-kerang-r6-n7-s2,6,7,Dougie's Dream,42.46,144.26,4,14273451,Notification has been scheduled.
+fk-2026-12-27-kerang-r6-n2-s1,6,2,Snappy Beau,4.42,20.72,148,14273452,Notification has been scheduled.
+fk-2026-12-27-kerang-r6-n2-s2,6,2,Snappy Beau,5.53,20.72,30,14273453,Notification has been scheduled.
+fk-2026-12-27-kerang-r6-n2-s3,6,2,Snappy Beau,7.60,20.72,179,14273454,Notification has been scheduled.
+fk-2026-12-27-kerang-r7-n1-s1,7,1,Before The War,14.88,65.80,38,14273455,Notification has been scheduled.
+fk-2026-12-27-kerang-r7-n1-s2,7,1,Before The War,18.60,65.80,9,14273456,Notification has been scheduled.
+fk-2026-12-27-kerang-r7-n5-s3,7,5,Caribbean Villa,10.41,28.39,123,14273457,Notification has been scheduled.
+fk-2026-12-27-kerang-r7-n4-s1,7,4,Packers Journey,9.66,43.62,60,14273458,Notification has been scheduled.
+fk-2026-12-27-kerang-r7-n4-s2,7,4,Packers Journey,12.07,43.62,14,14273459,Notification has been scheduled.
+fk-2026-12-27-kerang-r7-n4-s3,7,4,Packers Journey,16.00,43.62,74,14273461,Notification has been scheduled.
+fk-2026-12-27-kerang-r7-n2-s1,7,2,Shalailed,14.69,65.00,38,14273462,Notification has been scheduled.
+fk-2026-12-27-kerang-r7-n2-s2,7,2,Shalailed,18.36,65.00,10,14273463,Notification has been scheduled.
+fk-2026-12-27-kerang-r7-n7-s1,7,7,Super Scholar,9.80,44.20,60,14273464,Notification has been scheduled.
+fk-2026-12-27-kerang-r7-n7-s2,7,7,Super Scholar,12.25,44.20,14,14273465,Notification has been scheduled.
+fk-2026-12-27-kerang-r7-n7-s3,7,7,Super Scholar,16.21,44.20,74,14273466,Notification has been scheduled.
+fk-2026-12-27-kerang-r7-n10-s1,7,10,Tesoro Mio,26.44,113.67,21,14273467,Notification has been scheduled.
+fk-2026-12-27-kerang-r7-n10-s2,7,10,Tesoro Mio,33.05,113.67,5,14273468,Notification has been scheduled.
+fk-2026-12-27-kerang-r7-n8-s1,7,8,The Birthday Party,13.96,61.93,40,14273469,Notification has been scheduled.
+fk-2026-12-27-kerang-r7-n8-s2,7,8,The Birthday Party,17.45,61.93,10,14273470,Notification has been scheduled.
+fk-2026-12-27-kerang-r7-n3-s1,7,3,Vintell,11.29,50.61,51,14273471,Notification has been scheduled.
+fk-2026-12-27-kerang-r7-n3-s2,7,3,Vintell,14.11,50.61,12,14273473,Notification has been scheduled.
+fk-2026-12-27-kerang-r8-n8-s1,8,8,Bella Pietra,22.82,98.81,24,14273474,Notification has been scheduled.
+fk-2026-12-27-kerang-r8-n8-s2,8,8,Bella Pietra,28.52,98.81,6,14273475,Notification has been scheduled.
+fk-2026-12-27-kerang-r8-n6-s1,8,6,Brazenga,6.15,28.41,100,14273476,Notification has been scheduled.
+fk-2026-12-27-kerang-r8-n6-s2,8,6,Brazenga,7.69,28.41,22,14273477,Notification has been scheduled.
+fk-2026-12-27-kerang-r8-n7-s1,8,7,Hollerasaurous,23.68,102.37,24,14273478,Notification has been scheduled.
+fk-2026-12-27-kerang-r8-n7-s2,8,7,Hollerasaurous,29.60,102.37,6,14273479,Notification has been scheduled.
+fk-2026-12-27-kerang-r8-n1-s1,8,1,Lim's Ida,36.24,153.42,15,14273480,Notification has been scheduled.
+fk-2026-12-27-kerang-r8-n1-s2,8,1,Lim's Ida,45.30,153.42,4,14273481,Notification has been scheduled.
+fk-2026-12-27-kerang-r8-n10-s1,8,10,Nothin' Surer,26.31,113.13,21,14273482,Notification has been scheduled.
+fk-2026-12-27-kerang-r8-n10-s2,8,10,Nothin' Surer,32.89,113.13,5,14273483,Notification has been scheduled.
+fk-2026-12-27-kerang-r8-n5-s1,8,5,Olatunde,7.22,33.09,84,14273484,Notification has been scheduled.
+fk-2026-12-27-kerang-r8-n5-s2,8,5,Olatunde,9.03,33.09,19,14273485,Notification has been scheduled.
+fk-2026-12-27-kerang-r8-n5-s3,8,5,Olatunde,12.14,33.09,102,14273487,Notification has been scheduled.
+fk-2026-12-27-kerang-r8-n4-s1,8,4,Power Of Time,4.37,15.01,150,14273488,Notification has been scheduled.
+fk-2026-12-27-kerang-r8-n4-s2,8,4,Power Of Time,5.46,15.01,31,14273489,Notification has been scheduled.
+fk-2026-12-27-kerang-r8-n4-s3,8,4,Power Of Time,7.52,15.01,181,14273490,Notification has been scheduled.

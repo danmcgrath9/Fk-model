@@ -1,0 +1,94 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-26-beaumont-r2-n9-s1,2,9,Lady Lieutenant,3.85,15.01,150,14272965,Notification has been scheduled.
+fk-2026-12-26-beaumont-r2-n9-s2,2,9,Lady Lieutenant,4.07,15.01,14,14272966,Notification has been scheduled.
+fk-2026-12-26-sunshinecoast-r2-n6-s1,2,6,My Queen,2.80,12.85,301,14272967,Notification has been scheduled.
+fk-2026-12-26-sunshinecoast-r2-n6-s2,2,6,My Queen,3.50,12.85,42,14272968,Notification has been scheduled.
+fk-2026-12-26-sunshinecoast-r2-n6-s3,2,6,My Queen,4.00,12.85,8,14272969,Notification has been scheduled.
+fk-2026-12-26-sunshinecoast-r2-n6-s4,2,6,My Queen,4.72,12.85,150,14272970,Notification has been scheduled.
+fk-2026-12-26-sunshinecoast-r6-n1-s1,6,1,Jimmy's Brother,3.53,16.05,219,14272971,Notification has been scheduled.
+fk-2026-12-26-sunshinecoast-r6-n1-s2,6,1,Jimmy's Brother,4.00,16.05,13,14272972,Notification has been scheduled.
+fk-2026-12-26-sunshinecoast-r8-n7-s1,8,7,Mayfair,3.44,15.67,227,14272973,Notification has been scheduled.
+fk-2026-12-26-sunshinecoast-r8-n7-s2,8,7,Mayfair,4.00,15.67,13,14272974,Notification has been scheduled.
+fk-2026-12-26-pinjarra-r2-n7-s1,2,7,Luna Will Do,2.80,12.85,302,14272975,Notification has been scheduled.
+fk-2026-12-26-pinjarra-r2-n7-s2,2,7,Luna Will Do,3.50,12.85,42,14272977,Notification has been scheduled.
+fk-2026-12-26-pinjarra-r2-n7-s3,2,7,Luna Will Do,4.00,12.85,8,14272978,Notification has been scheduled.
+fk-2026-12-26-pinjarra-r2-n7-s4,2,7,Luna Will Do,4.72,12.85,150,14272979,Notification has been scheduled.
+fk-2026-12-26-pinjarra-r6-n1-s1,6,1,Uxorious,2.92,13.39,284,14272980,Notification has been scheduled.
+fk-2026-12-26-pinjarra-r6-n1-s2,6,1,Uxorious,3.65,13.39,40,14272981,Notification has been scheduled.
+fk-2026-12-26-pinjarra-r6-n1-s3,6,1,Uxorious,4.00,13.39,8,14272983,Notification has been scheduled.
+fk-2026-12-26-pinjarra-r6-n1-s4,6,1,Uxorious,4.91,13.39,168,14272984,Notification has been scheduled.
+fk-2026-12-26-quirindi-r1-n7-s1,1,7,Share Our Secret,3.84,19.12,150,14272985,Notification has been scheduled.
+fk-2026-12-26-quirindi-r1-n7-s2,1,7,Share Our Secret,4.06,19.12,14,14272986,Notification has been scheduled.
+fk-2026-12-26-quirindi-r2-n1-s1,2,1,Hoo Haa,2.13,10.89,346,14272987,Notification has been scheduled.
+fk-2026-12-26-quirindi-r2-n1-s2,2,1,Hoo Haa,2.66,10.89,66,14272988,Notification has been scheduled.
+fk-2026-12-26-quirindi-r2-n1-s3,2,1,Hoo Haa,4.00,10.89,88,14272989,Notification has been scheduled.
+fk-2026-12-26-quirindi-r3-n1-s1,3,1,The Manager,2.57,13.02,260,14272990,Notification has been scheduled.
+fk-2026-12-26-quirindi-r3-n1-s2,3,1,The Manager,3.21,13.02,57,14272991,Notification has been scheduled.
+fk-2026-12-26-quirindi-r3-n1-s3,3,1,The Manager,4.00,13.02,11,14272992,Notification has been scheduled.
+fk-2026-12-26-quirindi-r3-n1-s4,3,1,The Manager,4.78,13.02,172,14272993,Notification has been scheduled.
+fk-2026-12-26-queanbeyan-r3-n5-s1,3,5,Raining Violets,3.55,17.73,167,14272994,Notification has been scheduled.
+fk-2026-12-26-queanbeyan-r3-n5-s2,3,5,Raining Violets,4.00,17.73,15,14272995,Notification has been scheduled.
+fk-2026-12-26-queanbeyan-r4-n7-s1,4,7,Edorado,3.64,18.16,162,14272996,Notification has been scheduled.
+fk-2026-12-26-queanbeyan-r4-n7-s2,4,7,Edorado,4.00,18.16,14,14272997,Notification has been scheduled.
+fk-2026-12-26-wellington-r2-n4-s1,2,4,Chrislyn,3.89,19.32,149,14272998,Notification has been scheduled.
+fk-2026-12-26-wellington-r2-n4-s2,2,4,Chrislyn,4.10,19.32,12,14272999,Notification has been scheduled.
+fk-2026-12-26-wellington-r2-n5-s1,2,5,Pathelia,2.43,12.37,281,14273002,Notification has been scheduled.
+fk-2026-12-26-wellington-r2-n5-s2,2,5,Pathelia,3.04,12.37,60,14273003,Notification has been scheduled.
+fk-2026-12-26-wellington-r2-n5-s3,2,5,Pathelia,4.00,12.37,12,14273004,Notification has been scheduled.
+fk-2026-12-26-wellington-r2-n5-s4,2,5,Pathelia,4.54,12.37,147,14273005,Notification has been scheduled.
+fk-2026-12-27-townsville-r2-n5-s1,2,5,Corpulent,3.89,17.58,194,14273006,Notification has been scheduled.
+fk-2026-12-27-townsville-r2-n5-s2,2,5,Corpulent,4.11,17.58,12,14273007,Notification has been scheduled.
+fk-2026-12-27-townsville-r6-n3-s1,6,3,Lim's Teide,3.84,17.36,198,14273008,Notification has been scheduled.
+fk-2026-12-27-townsville-r6-n3-s2,6,3,Lim's Teide,4.05,17.36,11,14273009,Notification has been scheduled.
+fk-2026-12-27-townsville-r9-n2-s1,9,2,Metalcraft,3.86,17.44,197,14273010,Notification has been scheduled.
+fk-2026-12-27-townsville-r9-n2-s2,9,2,Metalcraft,4.07,17.44,11,14273011,Notification has been scheduled.
+fk-2026-12-27-murwillumbah-r1-n3-s1,1,3,Tomba,2.63,13.33,250,14273012,Notification has been scheduled.
+fk-2026-12-27-murwillumbah-r1-n3-s2,1,3,Tomba,3.29,13.33,56,14273013,Notification has been scheduled.
+fk-2026-12-27-murwillumbah-r1-n3-s3,1,3,Tomba,4.00,13.33,12,14273014,Notification has been scheduled.
+fk-2026-12-27-murwillumbah-r1-n3-s4,1,3,Tomba,4.89,13.33,182,14273015,Notification has been scheduled.
+fk-2026-12-27-orange-r1-n3-s1,1,3,Red Rocquette,2.39,12.16,290,14273016,Notification has been scheduled.
+fk-2026-12-27-orange-r1-n3-s2,1,3,Red Rocquette,2.99,12.16,60,14273017,Notification has been scheduled.
+fk-2026-12-27-orange-r1-n3-s3,1,3,Red Rocquette,4.00,12.16,12,14273018,Notification has been scheduled.
+fk-2026-12-27-orange-r1-n3-s4,1,3,Red Rocquette,4.46,12.16,138,14273019,Notification has been scheduled.
+fk-2026-12-27-orange-r3-n8-s1,3,8,Malua Bay,2.40,12.23,286,14273020,Notification has been scheduled.
+fk-2026-12-27-orange-r3-n8-s2,3,8,Malua Bay,3.00,12.23,61,14273021,Notification has been scheduled.
+fk-2026-12-27-orange-r3-n8-s3,3,8,Malua Bay,4.00,12.23,12,14273022,Notification has been scheduled.
+fk-2026-12-27-orange-r3-n8-s4,3,8,Malua Bay,4.49,12.23,141,14273023,Notification has been scheduled.
+fk-2026-12-27-orange-r5-n8-s1,5,8,Kennedy Compound,3.65,18.21,160,14273024,Notification has been scheduled.
+fk-2026-12-27-orange-r5-n8-s2,5,8,Kennedy Compound,4.00,18.21,16,14273025,Notification has been scheduled.
+fk-2026-12-27-hobart-r1-n4-s1,1,4,Fiorente De Legend,3.98,19.78,144,14273027,Notification has been scheduled.
+fk-2026-12-27-hobart-r1-n4-s2,1,4,Fiorente De Legend,4.21,19.78,14,14273028,Notification has been scheduled.
+fk-2026-12-27-hobart-r2-n2-s1,2,2,The Trine,3.46,17.30,173,14273049,Notification has been scheduled.
+fk-2026-12-27-hobart-r2-n2-s2,2,2,The Trine,4.00,17.30,14,14273050,Notification has been scheduled.
+fk-2026-12-27-hobart-r3-n1-s1,3,1,Geegees Missile,3.00,15.10,209,14273051,Notification has been scheduled.
+fk-2026-12-27-hobart-r3-n1-s2,3,1,Geegees Missile,3.75,15.10,50,14273052,Notification has been scheduled.
+fk-2026-12-27-hobart-r3-n1-s3,3,1,Geegees Missile,4.00,15.10,10,14273053,Notification has been scheduled.
+fk-2026-12-27-hobart-r3-n1-s4,3,1,Geegees Missile,5.54,15.10,232,14273054,Notification has been scheduled.
+fk-2026-12-27-hobart-r4-n1-s1,4,1,Artemis Lad,3.64,18.14,162,14273055,Notification has been scheduled.
+fk-2026-12-27-hobart-r4-n1-s2,4,1,Artemis Lad,4.00,18.14,14,14273056,Notification has been scheduled.
+fk-2026-12-27-hobart-r4-n6-s1,4,6,Auntie Lisa,3.00,15.01,209,14273057,Notification has been scheduled.
+fk-2026-12-27-hobart-r4-n6-s2,4,6,Auntie Lisa,3.75,15.01,50,14273058,Notification has been scheduled.
+fk-2026-12-27-hobart-r4-n6-s3,4,6,Auntie Lisa,4.00,15.01,10,14273059,Notification has been scheduled.
+fk-2026-12-27-hobart-r4-n6-s4,4,6,Auntie Lisa,5.54,15.01,232,14273060,Notification has been scheduled.
+fk-2026-12-27-hobart-r7-n7-s1,7,7,Little El,3.43,17.14,176,14273061,Notification has been scheduled.
+fk-2026-12-27-hobart-r7-n7-s2,7,7,Little El,4.00,17.14,15,14273062,Notification has been scheduled.
+fk-2026-12-27-hobart-r8-n1-s1,8,1,Aristopolos,2.63,13.35,250,14273063,Notification has been scheduled.
+fk-2026-12-27-hobart-r8-n1-s2,8,1,Aristopolos,3.29,13.35,56,14273064,Notification has been scheduled.
+fk-2026-12-27-hobart-r8-n1-s3,8,1,Aristopolos,4.00,13.35,12,14273065,Notification has been scheduled.
+fk-2026-12-27-hobart-r8-n1-s4,8,1,Aristopolos,4.90,13.35,183,14273066,Notification has been scheduled.
+fk-2026-12-27-hobart-r9-n4-s1,9,4,Cripps,2.70,13.69,240,14273067,Notification has been scheduled.
+fk-2026-12-27-hobart-r9-n4-s2,9,4,Cripps,3.38,13.69,55,14273068,Notification has been scheduled.
+fk-2026-12-27-hobart-r9-n4-s3,9,4,Cripps,4.00,13.69,12,14273069,Notification has been scheduled.
+fk-2026-12-27-hobart-r9-n4-s4,9,4,Cripps,5.02,13.69,193,14273070,Notification has been scheduled.
+fk-2026-12-27-hobart-r9-n1-s1,9,1,Durazzo,3.83,19.04,152,14273071,Notification has been scheduled.
+fk-2026-12-27-hobart-r9-n1-s2,9,1,Durazzo,4.04,19.04,13,14273072,Notification has been scheduled.
+fk-2026-12-27-geraldton-r1-n8-s1,1,8,Gold Chantilly,2.61,12.05,330,14273073,Notification has been scheduled.
+fk-2026-12-27-geraldton-r1-n8-s2,1,8,Gold Chantilly,3.26,12.05,44,14273074,Notification has been scheduled.
+fk-2026-12-27-geraldton-r1-n8-s3,1,8,Gold Chantilly,4.00,12.05,8,14273075,Notification has been scheduled.
+fk-2026-12-27-geraldton-r1-n8-s4,1,8,Gold Chantilly,4.42,12.05,118,14273076,Notification has been scheduled.
+fk-2026-12-27-geraldton-r2-n7-s1,2,7,Bubbles In Rio,3.40,15.01,231,14273077,Notification has been scheduled.
+fk-2026-12-27-geraldton-r2-n7-s2,2,7,Bubbles In Rio,4.00,15.01,14,14273078,Notification has been scheduled.
+fk-2026-12-27-geraldton-r2-n5-s1,2,5,Rastafari,3.88,17.54,195,14273079,Notification has been scheduled.
+fk-2026-12-27-geraldton-r2-n5-s2,2,5,Rastafari,4.10,17.54,12,14273080,Notification has been scheduled.
+fk-2026-12-27-geraldton-r3-n1-s1,3,1,Life Young Ever,3.29,14.98,242,14273081,Notification has been scheduled.
+fk-2026-12-27-geraldton-r3-n1-s2,3,1,Life Young Ever,4.00,14.98,13,14273082,Notification has been scheduled.

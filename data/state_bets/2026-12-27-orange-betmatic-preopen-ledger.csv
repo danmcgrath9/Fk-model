@@ -6,11 +6,6 @@ fk-2026-12-27-orange-r1-n5-s2,1,5,Cleansing Aura,9.20,33.69,18,14271797,Notifica
 fk-2026-12-27-orange-r1-n5-s3,1,5,Cleansing Aura,12.36,33.69,100,14271798,Notification has been scheduled.
 fk-2026-12-27-orange-r1-n2-s1,1,2,Long Live,16.10,70.90,35,14271799,Notification has been scheduled.
 fk-2026-12-27-orange-r1-n2-s2,1,2,Long Live,20.12,70.90,8,14271800,Notification has been scheduled.
-fk-2026-12-27-orange-r1-n3-s1,1,3,Red Rocquette,2.39,3.99,290,14271801,Notification has been scheduled.
-fk-2026-12-27-orange-r1-n3-s2,1,3,Red Rocquette,2.99,3.99,60,14271802,Notification has been scheduled.
-fk-2026-12-27-orange-r1-n3-s3,1,3,Red Rocquette,4.00,12.16,311,14271803,Notification has been scheduled.
-fk-2026-12-27-orange-r1-n3-s4,1,3,Red Rocquette,4.00,12.16,50,14271804,Notification has been scheduled.
-fk-2026-12-27-orange-r1-n3-s5,1,3,Red Rocquette,4.46,12.16,138,14271805,Notification has been scheduled.
 fk-2026-12-27-orange-r2-n5-s1,2,5,Anladio,6.33,29.20,96,14271806,Notification has been scheduled.
 fk-2026-12-27-orange-r2-n5-s2,2,5,Anladio,7.91,29.20,22,14271807,Notification has been scheduled.
 fk-2026-12-27-orange-r2-n5-s3,2,5,Anladio,10.71,29.20,118,14271808,Notification has been scheduled.
@@ -33,11 +28,6 @@ fk-2026-12-27-orange-r2-n2-s3,2,2,Will To Excel,14.49,39.52,84,14271824,Notifica
 fk-2026-12-27-orange-r3-n6-s1,3,6,Bogey Free,6.00,27.73,103,14271825,Notification has been scheduled.
 fk-2026-12-27-orange-r3-n6-s2,3,6,Bogey Free,7.50,27.73,23,14271826,Notification has been scheduled.
 fk-2026-12-27-orange-r3-n6-s3,3,6,Bogey Free,10.17,27.73,126,14271827,Notification has been scheduled.
-fk-2026-12-27-orange-r3-n8-s1,3,8,Malua Bay,2.40,3.99,286,14271828,Notification has been scheduled.
-fk-2026-12-27-orange-r3-n8-s2,3,8,Malua Bay,3.00,3.99,61,14271829,Notification has been scheduled.
-fk-2026-12-27-orange-r3-n8-s3,3,8,Malua Bay,4.00,12.23,308,14271830,Notification has been scheduled.
-fk-2026-12-27-orange-r3-n8-s4,3,8,Malua Bay,4.00,12.23,50,14271831,Notification has been scheduled.
-fk-2026-12-27-orange-r3-n8-s5,3,8,Malua Bay,4.49,12.23,141,14271832,Notification has been scheduled.
 fk-2026-12-27-orange-r3-n10-s1,3,10,Miss Maverick,31.35,133.65,18,14271833,Notification has been scheduled.
 fk-2026-12-27-orange-r3-n10-s2,3,10,Miss Maverick,39.19,133.65,4,14271834,Notification has been scheduled.
 fk-2026-12-27-orange-r3-n11-s1,3,11,Segreto,16.68,73.34,34,14271835,Notification has been scheduled.
@@ -67,8 +57,6 @@ fk-2026-12-27-orange-r5-n7-s1,5,7,Dark Thinker,35.10,148.85,16,14271893,Notifica
 fk-2026-12-27-orange-r5-n7-s2,5,7,Dark Thinker,43.88,148.85,4,14271894,Notification has been scheduled.
 fk-2026-12-27-orange-r5-n2-s1,5,2,Good Hotspur,11.43,51.20,50,14271895,Notification has been scheduled.
 fk-2026-12-27-orange-r5-n2-s2,5,2,Good Hotspur,14.29,51.20,12,14271896,Notification has been scheduled.
-fk-2026-12-27-orange-r5-n8-s1,5,8,Kennedy Compound,3.65,3.99,160,14271897,Notification has been scheduled.
-fk-2026-12-27-orange-r5-n8-s2,5,8,Kennedy Compound,4.00,18.21,176,14271898,Notification has been scheduled.
 fk-2026-12-27-orange-r5-n8-s3,5,8,Kennedy Compound,4.83,18.21,34,14271899,Notification has been scheduled.
 fk-2026-12-27-orange-r5-n8-s4,5,8,Kennedy Compound,6.68,18.21,210,14271900,Notification has been scheduled.
 fk-2026-12-27-orange-r5-n10-s1,5,10,Malietoa,36.06,152.72,15,14271901,Notification has been scheduled.
@@ -115,3 +103,13 @@ fk-2026-12-27-orange-r7-n5-s2,7,5,Mariota,43.17,146.58,4,14271941,Notification h
 fk-2026-12-27-orange-r7-n11-s1,7,11,Tassorts Pride,6.12,28.26,100,14271942,Notification has been scheduled.
 fk-2026-12-27-orange-r7-n11-s2,7,11,Tassorts Pride,7.65,28.26,22,14271943,Notification has been scheduled.
 fk-2026-12-27-orange-r7-n11-s3,7,11,Tassorts Pride,10.37,28.26,123,14271944,Notification has been scheduled.
+fk-2026-12-27-orange-r1-n3-s1,1,3,Red Rocquette,2.39,12.16,290,14273016,Notification has been scheduled.
+fk-2026-12-27-orange-r1-n3-s2,1,3,Red Rocquette,2.99,12.16,60,14273017,Notification has been scheduled.
+fk-2026-12-27-orange-r1-n3-s3,1,3,Red Rocquette,4.00,12.16,12,14273018,Notification has been scheduled.
+fk-2026-12-27-orange-r1-n3-s4,1,3,Red Rocquette,4.46,12.16,138,14273019,Notification has been scheduled.
+fk-2026-12-27-orange-r3-n8-s1,3,8,Malua Bay,2.40,12.23,286,14273020,Notification has been scheduled.
+fk-2026-12-27-orange-r3-n8-s2,3,8,Malua Bay,3.00,12.23,61,14273021,Notification has been scheduled.
+fk-2026-12-27-orange-r3-n8-s3,3,8,Malua Bay,4.00,12.23,12,14273022,Notification has been scheduled.
+fk-2026-12-27-orange-r3-n8-s4,3,8,Malua Bay,4.49,12.23,141,14273023,Notification has been scheduled.
+fk-2026-12-27-orange-r5-n8-s1,5,8,Kennedy Compound,3.65,18.21,160,14273024,Notification has been scheduled.
+fk-2026-12-27-orange-r5-n8-s2,5,8,Kennedy Compound,4.00,18.21,16,14273025,Notification has been scheduled.

@@ -1,0 +1,58 @@
+{
+ "day": "Saturday",
+ "date": "26 Dec",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "",
+   "note": "",
+   "bets": [
+    {
+     "race": 3,
+     "time": "1:45PM",
+     "horse": "Master Yoda",
+     "price": "$11",
+     "units": "1.11u",
+     "rated": "$7.84",
+     "track": "Randwick (NSW)"
+    },
+    {
+     "race": 6,
+     "time": "3:30PM",
+     "horse": "At Her Mercy",
+     "price": "$26",
+     "units": "0.49u",
+     "rated": "$16.31",
+     "track": "Randwick (NSW)"
+    },
+    {
+     "race": 7,
+     "time": "4:05PM",
+     "horse": "Emalyn",
+     "price": "$26",
+     "units": "0.49u",
+     "rated": "$16.21",
+     "track": "Randwick (NSW)"
+    },
+    {
+     "race": 9,
+     "time": "5:20PM",
+     "horse": "Graffiti Tycoon",
+     "price": "$4.60",
+     "units": "4.85u",
+     "rated": "$2.72",
+     "track": "Randwick (NSW)"
+    },
+    {
+     "race": 10,
+     "time": "5:55PM",
+     "horse": "Better Late",
+     "price": "$11",
+     "units": "1.17u",
+     "rated": "$7.50",
+     "track": "Randwick (NSW)"
+    }
+   ]
+  }
+ ]
+}

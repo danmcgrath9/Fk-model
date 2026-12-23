@@ -20,11 +20,10 @@ date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollar
 2026-12-26,Mareeba,2,,3,Machine Head,WIN,6.30,26.41,2.48,124,1 of 3,2.48u,4.40,
 2026-12-26,Mareeba,2,,3,Machine Head,WIN,7.88,26.41,0.36,18,2 of 3,2.84u,4.40,
 2026-12-26,Mareeba,2,,3,Machine Head,WIN,9.69,26.41,2.84,142,3 of 3,5.68u,4.40,opens $9.69+ (2.2x ours): stake doubled
-2026-12-26,Mareeba,2,,2,Materialist,WIN,2.84,3.99,5.90,295,1 of 2,5.90u,2.17,opens under $4: edge 1.15
-2026-12-26,Mareeba,2,,2,Materialist,WIN,3.55,3.99,0.82,41,2 of 2,6.72u,2.17,opens under $4: edge 1.15
-2026-12-26,Mareeba,2,,2,Materialist,WIN,4.00,13.04,6.20,310,1 of 3,6.20u,2.17,
-2026-12-26,Mareeba,2,,2,Materialist,WIN,4.00,13.04,0.67,34,2 of 3,6.87u,2.17,
-2026-12-26,Mareeba,2,,2,Materialist,WIN,4.78,13.04,3.13,156,3 of 3,10.00u,2.17,opens $4.78+ (2.2x ours): stake doubled
+2026-12-26,Mareeba,2,,2,Materialist,WIN,2.84,13.04,5.90,295,1 of 4,5.90u,2.17,opens under $4: edge 1.15
+2026-12-26,Mareeba,2,,2,Materialist,WIN,3.55,13.04,0.82,41,2 of 4,6.72u,2.17,opens under $4: edge 1.15
+2026-12-26,Mareeba,2,,2,Materialist,WIN,4.00,13.04,0.15,8,3 of 4,6.87u,2.17,
+2026-12-26,Mareeba,2,,2,Materialist,WIN,4.78,13.04,3.13,156,4 of 4,10.00u,2.17,opens $4.78+ (2.2x ours): stake doubled
 2026-12-26,Mareeba,2,,4,Shamouti,WIN,7.82,32.43,1.94,97,1 of 3,1.94u,5.40,
 2026-12-26,Mareeba,2,,4,Shamouti,WIN,9.78,32.43,0.30,15,2 of 3,2.24u,5.40,
 2026-12-26,Mareeba,2,,4,Shamouti,WIN,11.90,32.43,2.24,112,3 of 3,4.48u,5.40,opens $11.90+ (2.2x ours): stake doubled
@@ -43,10 +42,10 @@ date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollar
 2026-12-26,Mareeba,4,,5,Grigia,WIN,11.46,46.64,1.28,64,1 of 3,1.28u,7.77,
 2026-12-26,Mareeba,4,,5,Grigia,WIN,14.33,46.64,0.21,10,2 of 3,1.49u,7.77,
 2026-12-26,Mareeba,4,,5,Grigia,WIN,17.11,46.64,1.49,74,3 of 3,2.98u,7.77,opens $17.11+ (2.2x ours): stake doubled
-2026-12-26,Mareeba,4,,1,It's Showtime,WIN,3.44,3.99,4.55,228,1 of 1,4.55u,2.61,opens under $4: edge 1.15
-2026-12-26,Mareeba,4,,1,It's Showtime,WIN,4.00,15.66,4.81,240,1 of 3,4.81u,2.61,
-2026-12-26,Mareeba,4,,1,It's Showtime,WIN,4.55,15.66,0.59,30,2 of 3,5.40u,2.61,
-2026-12-26,Mareeba,4,,1,It's Showtime,WIN,5.75,15.66,4.60,230,3 of 3,10.00u,2.61,opens $5.75+ (2.2x ours): stake doubled
+2026-12-26,Mareeba,4,,1,It's Showtime,WIN,3.44,15.66,4.55,228,1 of 4,4.55u,2.61,opens under $4: edge 1.15
+2026-12-26,Mareeba,4,,1,It's Showtime,WIN,4.00,15.66,0.26,13,2 of 4,4.81u,2.61,
+2026-12-26,Mareeba,4,,1,It's Showtime,WIN,4.55,15.66,0.59,30,3 of 4,5.40u,2.61,
+2026-12-26,Mareeba,4,,1,It's Showtime,WIN,5.75,15.66,4.60,230,4 of 4,10.00u,2.61,opens $5.75+ (2.2x ours): stake doubled
 2026-12-26,Mareeba,4,,2,Onoma,WIN,12.34,50.08,1.18,59,1 of 2,1.18u,8.35,
 2026-12-26,Mareeba,4,,2,Onoma,WIN,15.43,50.08,0.19,10,2 of 2,1.37u,8.35,
 2026-12-26,Mareeba,4,,3,Takethemoneyandrun,WIN,4.53,19.31,3.65,182,1 of 3,3.65u,3.22,

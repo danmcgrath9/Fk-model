@@ -1,0 +1,8 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-26-wellington-r2-n4-s1,2,4,Chrislyn,3.89,3.99,149,14269114,Notification has been scheduled.
+fk-2026-12-26-wellington-r2-n4-s2,2,4,Chrislyn,4.10,19.32,162,14269115,Notification has been scheduled.
+fk-2026-12-26-wellington-r2-n5-s1,2,5,Pathelia,2.43,3.99,281,14269120,Notification has been scheduled.
+fk-2026-12-26-wellington-r2-n5-s2,2,5,Pathelia,3.04,3.99,60,14269121,Notification has been scheduled.
+fk-2026-12-26-wellington-r2-n5-s3,2,5,Pathelia,4.00,12.37,303,14269122,Notification has been scheduled.
+fk-2026-12-26-wellington-r2-n5-s4,2,5,Pathelia,4.00,12.37,50,14269123,Notification has been scheduled.
+fk-2026-12-26-wellington-r2-n5-s5,2,5,Pathelia,4.54,12.37,147,14269124,Notification has been scheduled.

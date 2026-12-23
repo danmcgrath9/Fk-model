@@ -1,0 +1,7 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-27-townsville-r2-n5-s1,2,5,Corpulent,3.89,3.99,194,14271234,Notification has been scheduled.
+fk-2026-12-27-townsville-r2-n5-s2,2,5,Corpulent,4.11,17.58,206,14271235,Notification has been scheduled.
+fk-2026-12-27-townsville-r6-n3-s1,6,3,Lim's Teide,3.84,3.99,198,14271267,Notification has been scheduled.
+fk-2026-12-27-townsville-r6-n3-s2,6,3,Lim's Teide,4.05,17.36,209,14271268,Notification has been scheduled.
+fk-2026-12-27-townsville-r9-n2-s1,9,2,Metalcraft,3.86,3.99,197,14271305,Notification has been scheduled.
+fk-2026-12-27-townsville-r9-n2-s2,9,2,Metalcraft,4.07,17.44,208,14271306,Notification has been scheduled.

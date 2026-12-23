@@ -13,11 +13,10 @@ date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollar
 2026-12-26,Pinjarra,1,,7,Solar Crest,WIN,15.00,48.76,0.19,10,2 of 2,1.41u,8.13,
 2026-12-26,Pinjarra,2,,9,Da Hinchi Belle,WIN,18.87,74.99,0.75,38,1 of 2,0.75u,12.50,
 2026-12-26,Pinjarra,2,,9,Da Hinchi Belle,WIN,23.59,74.99,0.13,6,2 of 2,0.88u,12.50,
-2026-12-26,Pinjarra,2,,7,Luna Will Do,WIN,2.80,3.99,6.03,302,1 of 2,6.03u,2.14,opens under $4: edge 1.15
-2026-12-26,Pinjarra,2,,7,Luna Will Do,WIN,3.50,3.99,0.83,42,2 of 2,6.86u,2.14,opens under $4: edge 1.15
-2026-12-26,Pinjarra,2,,7,Luna Will Do,WIN,4.00,12.85,6.32,316,1 of 3,6.32u,2.14,
-2026-12-26,Pinjarra,2,,7,Luna Will Do,WIN,4.00,12.85,0.69,34,2 of 3,7.01u,2.14,
-2026-12-26,Pinjarra,2,,7,Luna Will Do,WIN,4.72,12.85,2.99,150,3 of 3,10.00u,2.14,opens $4.72+ (2.2x ours): stake doubled
+2026-12-26,Pinjarra,2,,7,Luna Will Do,WIN,2.80,12.85,6.03,302,1 of 4,6.03u,2.14,opens under $4: edge 1.15
+2026-12-26,Pinjarra,2,,7,Luna Will Do,WIN,3.50,12.85,0.83,42,2 of 4,6.86u,2.14,opens under $4: edge 1.15
+2026-12-26,Pinjarra,2,,7,Luna Will Do,WIN,4.00,12.85,0.15,8,3 of 4,7.01u,2.14,
+2026-12-26,Pinjarra,2,,7,Luna Will Do,WIN,4.72,12.85,2.99,150,4 of 4,10.00u,2.14,opens $4.72+ (2.2x ours): stake doubled
 2026-12-26,Pinjarra,2,,1,Optimus Prime,WIN,5.62,23.70,2.83,142,1 of 3,2.83u,3.95,
 2026-12-26,Pinjarra,2,,1,Optimus Prime,WIN,7.03,23.70,0.40,20,2 of 3,3.23u,3.95,
 2026-12-26,Pinjarra,2,,1,Optimus Prime,WIN,8.70,23.70,3.23,162,3 of 3,6.46u,3.95,opens $8.70+ (2.2x ours): stake doubled
@@ -67,11 +66,10 @@ date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollar
 2026-12-26,Pinjarra,6,,7,Beyond A Doubt,WIN,14.26,38.86,1.82,91,3 of 3,3.64u,6.48,opens $14.26+ (2.2x ours): stake doubled
 2026-12-26,Pinjarra,6,,6,Bonditram,WIN,22.04,86.92,0.64,32,1 of 2,0.64u,14.49,
 2026-12-26,Pinjarra,6,,6,Bonditram,WIN,27.55,86.92,0.11,6,2 of 2,0.75u,14.49,
-2026-12-26,Pinjarra,6,,1,Uxorious,WIN,2.92,3.99,5.67,284,1 of 2,5.67u,2.23,opens under $4: edge 1.15
-2026-12-26,Pinjarra,6,,1,Uxorious,WIN,3.65,3.99,0.81,40,2 of 2,6.48u,2.23,opens under $4: edge 1.15
-2026-12-26,Pinjarra,6,,1,Uxorious,WIN,4.00,13.39,5.96,298,1 of 3,5.96u,2.23,
-2026-12-26,Pinjarra,6,,1,Uxorious,WIN,4.00,13.39,0.67,34,2 of 3,6.63u,2.23,
-2026-12-26,Pinjarra,6,,1,Uxorious,WIN,4.91,13.39,3.37,168,3 of 3,10.00u,2.23,opens $4.91+ (2.2x ours): stake doubled
+2026-12-26,Pinjarra,6,,1,Uxorious,WIN,2.92,13.39,5.67,284,1 of 4,5.67u,2.23,opens under $4: edge 1.15
+2026-12-26,Pinjarra,6,,1,Uxorious,WIN,3.65,13.39,0.81,40,2 of 4,6.48u,2.23,opens under $4: edge 1.15
+2026-12-26,Pinjarra,6,,1,Uxorious,WIN,4.00,13.39,0.15,8,3 of 4,6.63u,2.23,
+2026-12-26,Pinjarra,6,,1,Uxorious,WIN,4.91,13.39,3.37,168,4 of 4,10.00u,2.23,opens $4.91+ (2.2x ours): stake doubled
 2026-12-26,Pinjarra,7,,4,Black Ora,WIN,11.28,45.96,1.30,65,1 of 3,1.30u,7.66,
 2026-12-26,Pinjarra,7,,4,Black Ora,WIN,14.10,45.96,0.21,10,2 of 3,1.51u,7.66,
 2026-12-26,Pinjarra,7,,4,Black Ora,WIN,16.86,45.96,1.51,76,3 of 3,3.02u,7.66,opens $16.86+ (2.2x ours): stake doubled

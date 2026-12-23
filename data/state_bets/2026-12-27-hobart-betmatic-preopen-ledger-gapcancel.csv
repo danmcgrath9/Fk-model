@@ -1,0 +1,31 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-27-hobart-r1-n4-s1,1,4,Fiorente De Legend,3.98,3.99,144,14271995,Notification has been scheduled.
+fk-2026-12-27-hobart-r1-n4-s2,1,4,Fiorente De Legend,4.21,19.78,158,14271996,Notification has been scheduled.
+fk-2026-12-27-hobart-r2-n2-s1,2,2,The Trine,3.46,3.99,173,14272007,Notification has been scheduled.
+fk-2026-12-27-hobart-r2-n2-s2,2,2,The Trine,4.00,17.30,188,14272008,Notification has been scheduled.
+fk-2026-12-27-hobart-r3-n1-s1,3,1,Geegees Missile,3.00,3.99,209,14272021,Notification has been scheduled.
+fk-2026-12-27-hobart-r3-n1-s2,3,1,Geegees Missile,3.75,3.99,50,14272022,Notification has been scheduled.
+fk-2026-12-27-hobart-r3-n1-s3,3,1,Geegees Missile,4.00,15.10,226,14272023,Notification has been scheduled.
+fk-2026-12-27-hobart-r3-n1-s4,3,1,Geegees Missile,4.00,15.10,42,14272024,Notification has been scheduled.
+fk-2026-12-27-hobart-r3-n1-s5,3,1,Geegees Missile,5.54,15.10,232,14272025,Notification has been scheduled.
+fk-2026-12-27-hobart-r4-n1-s1,4,1,Artemis Lad,3.64,3.99,162,14272032,Notification has been scheduled.
+fk-2026-12-27-hobart-r4-n1-s2,4,1,Artemis Lad,4.00,18.14,176,14272036,Notification has been scheduled.
+fk-2026-12-27-hobart-r4-n6-s1,4,6,Auntie Lisa,3.00,3.99,209,14272039,Notification has been scheduled.
+fk-2026-12-27-hobart-r4-n6-s2,4,6,Auntie Lisa,3.75,3.99,50,14272040,Notification has been scheduled.
+fk-2026-12-27-hobart-r4-n6-s3,4,6,Auntie Lisa,4.00,15.01,226,14272041,Notification has been scheduled.
+fk-2026-12-27-hobart-r4-n6-s4,4,6,Auntie Lisa,4.00,15.01,42,14272042,Notification has been scheduled.
+fk-2026-12-27-hobart-r4-n6-s5,4,6,Auntie Lisa,5.54,15.01,232,14272043,Notification has been scheduled.
+fk-2026-12-27-hobart-r7-n7-s1,7,7,Little El,3.43,3.99,176,14272084,Notification has been scheduled.
+fk-2026-12-27-hobart-r7-n7-s2,7,7,Little El,4.00,17.14,190,14272085,Notification has been scheduled.
+fk-2026-12-27-hobart-r8-n1-s1,8,1,Aristopolos,2.63,3.99,250,14272092,Notification has been scheduled.
+fk-2026-12-27-hobart-r8-n1-s2,8,1,Aristopolos,3.29,3.99,56,14272093,Notification has been scheduled.
+fk-2026-12-27-hobart-r8-n1-s3,8,1,Aristopolos,4.00,13.35,270,14272094,Notification has been scheduled.
+fk-2026-12-27-hobart-r8-n1-s4,8,1,Aristopolos,4.00,13.35,48,14272095,Notification has been scheduled.
+fk-2026-12-27-hobart-r8-n1-s5,8,1,Aristopolos,4.90,13.35,183,14272096,Notification has been scheduled.
+fk-2026-12-27-hobart-r9-n4-s1,9,4,Cripps,2.70,3.99,240,14272105,Notification has been scheduled.
+fk-2026-12-27-hobart-r9-n4-s2,9,4,Cripps,3.38,3.99,55,14272106,Notification has been scheduled.
+fk-2026-12-27-hobart-r9-n4-s3,9,4,Cripps,4.00,13.69,260,14272107,Notification has been scheduled.
+fk-2026-12-27-hobart-r9-n4-s4,9,4,Cripps,4.00,13.69,46,14272108,Notification has been scheduled.
+fk-2026-12-27-hobart-r9-n4-s5,9,4,Cripps,5.02,13.69,193,14272110,Notification has been scheduled.
+fk-2026-12-27-hobart-r9-n1-s1,9,1,Durazzo,3.83,3.99,152,14272112,Notification has been scheduled.
+fk-2026-12-27-hobart-r9-n1-s2,9,1,Durazzo,4.04,19.04,165,14272114,Notification has been scheduled.

@@ -32,3 +32,4 @@ to the founder carries any new line. Started 9 Dec 2026 (routine audit, docs/ROU
 - 2026-12-22 11:56am: the send of Sandown Sat 26 Dec (62 orders) was refused: no TAB session has its bot running. The 11:41 pricing run was also cut off once by a 9.5 minute limit and restarted from the same inputs.
 - 2026-12-22 3:35pm: the Form King pull queue is held by an fk backtest run started at 2:26pm (not by the pricing session); the 3:15 price run and the other states' Saturday pull waited behind it and one cancelled the other. New fields cannot be pulled until it ends.
 - 2026-12-23 13:30: BetMatic's race-schedule read took over 30s; the Drouin, Kerang sends and a Seymour pending check failed before any order. Reads now retry (3 tries, 90s).
+- 23 Dec 2026, 3:37pm: BetMatic read timed out again (three tries of 90 seconds) on the Mareeba retry send; nothing was sent. BetMatic was also slow at 3:21pm (93 orders took 9 minutes). Retried at the next 15-minute check.

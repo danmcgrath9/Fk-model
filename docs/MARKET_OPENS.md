@@ -76,3 +76,27 @@ The rules that came out of it:
    at or above its minimum at another bookmaker is sent to the founder straight away (opening bets only, no drifters).
 6. Betwatch's first TAB price lags the true open by a few minutes. BetMatic's own status is the record of what the
    open was; a card built from Betwatch can show horses that were under the minimum at the true open.
+
+## 23 Dec 2026: no gaps between order steps
+
+Founder: "yes fix the step", "And change the way it's bet". The under-$4 orders were capped at $3.99 and the $4+ orders
+started at $4.00. BetMatic checks each order at its own instant, so a price moving at the open could miss both:
+Graffiti Tycoon (Randwick R9) opened $4.60, $4.00, $3.90 and neither order fired (4.06u lost); Champagne Sabre (Nhill R2)
+the same morning. From now every order is "this much more at this price or better" up to the runner's ceiling
+(betmatic_orders.no_gaps). The stake at each open price is unchanged, except that it no longer dips just above $4
+where the under-$4 ladder was already the bigger one. Sheets already sent are re-cut with scripts/nogap_sheet.py
+--ledger: only the changed orders are cancelled and sent again.
+
+## 23 Dec 2026: updating sent orders, the fast way and the 2% rule
+
+Founder: "I don't like this changeover for odds, it's taking to long", then "Yep let's do it" to the 2% rule.
+- An order already on BetMatic is left alone unless its minimum or ceiling moved 2% or more, or its stake by 2%
+  (and more than $1). Measured against what BetMatic actually holds, so small moves cannot pile up unseen. The
+  3:55pm re-price of Seymour and Kerang replaced 204 orders; under this rule it would have been 17.
+- Every meeting goes in one pass: `python3.13 scripts/swap_orders.py prepare OUT PREFIX... [--bw betwatch files]`,
+  commit and push, fk-betmatic cancel on OUT-cancel.csv, fk-betmatic send on OUT.csv, then
+  `python3.13 scripts/swap_orders.py merge OUT`, commit and push. No ledger is retired: unchanged orders keep their
+  rows, cancelled rows sit in <prefix>-betmatic-preopen-ledger-gapcancel.csv.
+- fk-betmatic now saves its ledger in 2 seconds (it was pulling every branch: 7 minutes a job).
+- BetMatic itself takes about 2.4 seconds an order, so 200 orders is still 8 to 10 minutes; fewer orders is the cure.
+- Never run two dispatch scripts at once: they find their run by "newest run" and mix each other up.

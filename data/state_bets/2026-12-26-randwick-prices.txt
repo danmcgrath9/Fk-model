@@ -12,86 +12,86 @@
 1, Mayglass, 0, 0, tab_open 26
 1, Exo Velocity, 0, 0, tab_open 15
 2, The Main Event, SCR
-2, Ode So Much, 0, 0
-2, Speedy Henry, 0, 0
-2, Ritzsun, 0, 0
-2, Antilocapra, 0, 0
-2, Frankie's Shout, 0, 0
-2, Bengal, 0, 0
-2, Tough As Stone, 0, 0
-2, Another Cashie, 0, 0
-2, Neeson, 0, 0
-2, Portofino, 0, 0
-2, Indi Springs, 0, 0
+2, Ode So Much, 0, 0, tab_open 26
+2, Speedy Henry, 0, 0, tab_open 26
+2, Ritzsun, 0, 0, tab_open 51
+2, Antilocapra, 0, 0, tab_open 26
+2, Frankie's Shout, 0, 0, tab_open 51
+2, Bengal, 0, 0, tab_open 15
+2, Tough As Stone, 0, 0, tab_open 15
+2, Another Cashie, 0, 0, tab_open 3.5
+2, Neeson, 0, 0, tab_open 15
+2, Portofino, 0, 0, tab_open 6
+2, Indi Springs, 0, 0, tab_open 11
 2, Flirtation, SCR
 2, The Dux Nuts, SCR
 2, Starverna, SCR
-2, Millennium Blade, 0, 0
+2, Millennium Blade, 0, 0, tab_open 15
 2, Yesspecially, SCR
-2, Big Lon, 0, 0
-2, Honniball Drive, 0, 0
-3, Forbidden Riff, 0, 0
-3, Allegro Miss, 0, 0
-3, Affermato, 0, 0
-3, Strawberry Impact, 0, 0
-3, Perfect Picture, 0, 0
-3, Magical Moments, 0, 0
+2, Big Lon, 0, 0, tab_open 11
+2, Honniball Drive, 0, 0, tab_open 4.4
+3, Forbidden Riff, 0, 0, tab_open 101
+3, Allegro Miss, 0, 0, tab_open 26
+3, Affermato, 0, 0, tab_open 101
+3, Strawberry Impact, 0, 0, tab_open 26
+3, Perfect Picture, 0, 0, tab_open 8
+3, Magical Moments, 0, 0, tab_open 15
 3, Tikiroo, SCR
 3, Fitzclarence, SCR
-3, Bryant, 0, 0
+3, Bryant, 0, 0, tab_open 11
 3, Gravel Road, SCR
-3, I Am Carrot, 0, 0
-3, Cosmic Avenger, 0, 0
+3, I Am Carrot, 0, 0, tab_open 11
+3, Cosmic Avenger, 0, 0, tab_open 11
 3, Royal Corporal, SCR
-3, Stellaa Lass, 0, 0
-3, Aisle Two, 0, 0
+3, Stellaa Lass, 0, 0, tab_open 6
+3, Aisle Two, 0, 0, tab_open 8
 3, Dancer's Delight, SCR
-3, Autumn Blonde, 0, 0
-3, Master Yoda, 0, 0
-3, Krasina, 0, 0
+3, Autumn Blonde, 0, 0, tab_open 26
+3, Master Yoda, 0, 0, tab_open 11
+3, Krasina, 0, 0, tab_open 3.5
 3, Iminastate, SCR
-4, Elliptical, 0, 0
-4, Sly Boots, 0, 0
-4, Alabama Fox, 0, 0
-4, Rotagilla, 0, 0
-4, Point And Shoot, 0, 0
-4, Narbold, 0, 0
-4, Hurstville Zagreb, 0, 0
-4, Watcha Matey, 0, 0
-5, Stylebender, 0, 0
-5, Zenmaster, 0, 0
-5, Rotagilla, 0, 0
-5, Imperialist, 0, 0
-5, Black Run, 0, 0
-5, Liberty Park, 0, 0
-5, Oceanfront, 0, 0
-5, Accidental Bid, 0, 0
-6, At Her Mercy, 0, 0
-6, Lighthouse Lass, 0, 0
-6, Brightburn, 0, 0
-6, Fornelli, 0, 0
-6, All Adore, 0, 0
-6, Taxation, 0, 0
+4, Elliptical, 0, 0, tab_open 51
+4, Sly Boots, 0, 0, tab_open 4.6
+4, Alabama Fox, 0, 0, tab_open 4.6
+4, Rotagilla, 0, 0, tab_open 4.6
+4, Point And Shoot, 0, 0, tab_open 11
+4, Narbold, 0, 0, tab_open 8
+4, Hurstville Zagreb, 0, 0, tab_open 2.8
+4, Watcha Matey, 0, 0, tab_open 101
+5, Stylebender, 0, 0, tab_open 15
+5, Zenmaster, 0, 0, tab_open 8
+5, Rotagilla, 0, 0, tab_open 3.5
+5, Imperialist, 0, 0, tab_open 8
+5, Black Run, 0, 0, tab_open 11
+5, Liberty Park, 0, 0, tab_open 6
+5, Oceanfront, 0, 0, tab_open 11
+5, Accidental Bid, 0, 0, tab_open 3.5
+6, At Her Mercy, 0, 0, tab_open 26
+6, Lighthouse Lass, 0, 0, tab_open 51
+6, Brightburn, 0, 0, tab_open 4.6
+6, Fornelli, 0, 0, tab_open 26
+6, All Adore, 0, 0, tab_open 26
+6, Taxation, 0, 0, tab_open 8
 6, Emalyn, 0, 0
-6, She's Assort, 0, 0
-6, Nullarbor Jane, 0, 0
-6, Tuscany, 0, 0
-6, Scuro Star, 0, 0
-6, She's Extra, 0, 0
-6, Internal Affairs, 0, 0
-6, Thrill Hunter, 0, 0
-7, Miss Emma, 0, 0
-7, Lulumon, 0, 0
-7, Andale Andale, 0, 0
-7, Vexxy, 0, 0
-7, Aroha Stone, 0, 0
-7, Sapphire Rose, 0, 0
-7, Sequista, 0, 0
-7, Whoa Nellie, 0, 0
-7, Chix, 0, 0
-7, Emalyn, 0, 0
-7, Nullarbor Jane, 0, 0
-7, Scuro Star, 0, 0
+6, She's Assort, 0, 0, tab_open 26
+6, Nullarbor Jane, 0, 0, tab_open 15
+6, Tuscany, 0, 0, tab_open 2.8
+6, Scuro Star, 0, 0, tab_open 1.01
+6, She's Extra, 0, 0, tab_open 8
+6, Internal Affairs, 0, 0, tab_open 15
+6, Thrill Hunter, 0, 0, tab_open 8
+7, Miss Emma, 0, 0, tab_open 26
+7, Lulumon, 0, 0, tab_open 11
+7, Andale Andale, 0, 0, tab_open 16
+7, Vexxy, 0, 0, tab_open 26
+7, Aroha Stone, 0, 0, tab_open 26
+7, Sapphire Rose, 0, 0, tab_open 8
+7, Sequista, 0, 0, tab_open 16
+7, Whoa Nellie, 0, 0, tab_open 3.6
+7, Chix, 0, 0, tab_open 3.6
+7, Emalyn, 0, 0, tab_open 26
+7, Nullarbor Jane, 0, 0, tab_open 8
+7, Scuro Star, 0, 0, tab_open 8
 8, Touristic, 0, 0, tab_open 51
 8, Tavi Time, 0, 0, tab_open 6
 8, Doctor Askar, 0, 0, tab_open 26

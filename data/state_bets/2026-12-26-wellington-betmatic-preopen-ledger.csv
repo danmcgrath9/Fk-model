@@ -15,17 +15,10 @@ fk-2026-12-26-wellington-r1-n5-s3,1,5,Zaibatsu,11.45,31.21,110,14269110,Notifica
 fk-2026-12-26-wellington-r1-n3-s1,1,3,Zous Apollo,7.51,34.35,80,14269111,Notification has been scheduled.
 fk-2026-12-26-wellington-r1-n3-s2,1,3,Zous Apollo,9.39,34.35,18,14269112,Notification has been scheduled.
 fk-2026-12-26-wellington-r1-n3-s3,1,3,Zous Apollo,12.60,34.35,98,14269113,Notification has been scheduled.
-fk-2026-12-26-wellington-r2-n4-s1,2,4,Chrislyn,3.89,3.99,149,14269114,Notification has been scheduled.
-fk-2026-12-26-wellington-r2-n4-s2,2,4,Chrislyn,4.10,19.32,162,14269115,Notification has been scheduled.
 fk-2026-12-26-wellington-r2-n4-s3,2,4,Chrislyn,5.12,19.32,34,14269116,Notification has been scheduled.
 fk-2026-12-26-wellington-r2-n4-s4,2,4,Chrislyn,7.09,19.32,195,14269117,Notification has been scheduled.
 fk-2026-12-26-wellington-r2-n2-s1,2,2,Morning Call,15.50,68.42,36,14269118,Notification has been scheduled.
 fk-2026-12-26-wellington-r2-n2-s2,2,2,Morning Call,19.38,68.42,8,14269119,Notification has been scheduled.
-fk-2026-12-26-wellington-r2-n5-s1,2,5,Pathelia,2.43,3.99,281,14269120,Notification has been scheduled.
-fk-2026-12-26-wellington-r2-n5-s2,2,5,Pathelia,3.04,3.99,60,14269121,Notification has been scheduled.
-fk-2026-12-26-wellington-r2-n5-s3,2,5,Pathelia,4.00,12.37,303,14269122,Notification has been scheduled.
-fk-2026-12-26-wellington-r2-n5-s4,2,5,Pathelia,4.00,12.37,50,14269123,Notification has been scheduled.
-fk-2026-12-26-wellington-r2-n5-s5,2,5,Pathelia,4.54,12.37,147,14269124,Notification has been scheduled.
 fk-2026-12-26-wellington-r2-n3-s1,2,3,Valzeera,17.40,76.37,32,14269125,Notification has been scheduled.
 fk-2026-12-26-wellington-r2-n3-s2,2,3,Valzeera,21.75,76.37,8,14269126,Notification has been scheduled.
 fk-2026-12-26-wellington-r3-n4-s1,3,4,Billabong Rose,8.13,37.02,73,14269127,Notification has been scheduled.
@@ -71,3 +64,9 @@ fk-2026-12-26-wellington-r5-n10-s2,5,10,Yael's Delight,8.73,32.01,20,14269167,No
 fk-2026-12-26-wellington-r5-n10-s3,5,10,Yael's Delight,11.74,32.01,106,14269168,Notification has been scheduled.
 fk-2026-12-26-wellington-r5-n7-s1,5,7,Zaibatsu,13.43,59.68,42,14269169,Notification has been scheduled.
 fk-2026-12-26-wellington-r5-n7-s2,5,7,Zaibatsu,16.79,59.68,10,14269171,Notification has been scheduled.
+fk-2026-12-26-wellington-r2-n4-s1,2,4,Chrislyn,3.89,19.32,149,14272998,Notification has been scheduled.
+fk-2026-12-26-wellington-r2-n4-s2,2,4,Chrislyn,4.10,19.32,12,14272999,Notification has been scheduled.
+fk-2026-12-26-wellington-r2-n5-s1,2,5,Pathelia,2.43,12.37,281,14273002,Notification has been scheduled.
+fk-2026-12-26-wellington-r2-n5-s2,2,5,Pathelia,3.04,12.37,60,14273003,Notification has been scheduled.
+fk-2026-12-26-wellington-r2-n5-s3,2,5,Pathelia,4.00,12.37,12,14273004,Notification has been scheduled.
+fk-2026-12-26-wellington-r2-n5-s4,2,5,Pathelia,4.54,12.37,147,14273005,Notification has been scheduled.

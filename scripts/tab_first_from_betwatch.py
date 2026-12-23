@@ -30,6 +30,7 @@ for (d, tr, _, _) in first:
 for f in files:
     P = os.path.basename(f)[:-len("-prices.txt")]
     day, trk = P[:10], norm(P[11:])
+    trk = {"beaumont": "newcastle"}.get(trk, trk)   # Betwatch and BetMatic both list Beaumont as Newcastle (23 Dec 2026)
     trk = ALIAS.get(trk, trk)
     cand = [tr for tr in tracks.get(day, ()) if tr.startswith(trk) or trk.startswith(tr)]
     if len(cand) != 1:

@@ -1,4 +1,4 @@
-# Kerang Sun 27 Dec, official going (RAIN UNKNOWN: every weather source failed), final fields; no market yet; PROVISIONAL: 20 runners without a rider; NEW VENUE, SENT (the model has 15 races at this venue, 0 since the 3 Jun holdout)
+# Kerang Sun 27 Dec, official going (RAIN UNKNOWN: every weather source failed), final fields; no market yet; PROVISIONAL: 12 runners without a rider; NEW VENUE, SENT (the model has 15 races at this venue, 0 since the 3 Jun holdout)
 1, Ironbox, SCR
 1, Manhattan Darling, SCR
 1, Gravitational Girl, 0, 0
