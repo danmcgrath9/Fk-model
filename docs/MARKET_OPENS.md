@@ -100,3 +100,7 @@ Founder: "I don't like this changeover for odds, it's taking to long", then "Yep
 - fk-betmatic now saves its ledger in 2 seconds (it was pulling every branch: 7 minutes a job).
 - BetMatic itself takes about 2.4 seconds an order, so 200 orders is still 8 to 10 minutes; fewer orders is the cure.
 - Never run two dispatch scripts at once: they find their run by "newest run" and mix each other up.
+
+## Christmas week 2026: opens run early (founder, 24 Dec 2026)
+
+Founder: "All these markets are opening early because of Christmas FYI and opening so quick ... normally Sunday wouldn't be till tomorrow I think". On Wed 23 Dec TAB opened Saturday 26 and Sunday 27 Dec meetings, many of them close together. Do not use this week's times to predict a normal week, and do not use the normal times this week: watch Betwatch and have every final field priced and sent as soon as it is out.
