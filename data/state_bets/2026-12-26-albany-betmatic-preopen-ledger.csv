@@ -1,0 +1,100 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-26-albany-r1-n4-s1,1,4,I Love Lucy A Lot,6.69,27.98,116,14265408,rebuilt
+fk-2026-12-26-albany-r1-n4-s2,1,4,I Love Lucy A Lot,8.36,27.98,18,14265409,rebuilt
+fk-2026-12-26-albany-r1-n4-s3,1,4,I Love Lucy A Lot,10.26,27.98,133,14265411,rebuilt
+fk-2026-12-26-albany-r1-n6-s1,1,6,Luz Del Sol,10.78,44.03,68,14265413,rebuilt
+fk-2026-12-26-albany-r1-n6-s2,1,6,Luz Del Sol,13.47,44.03,11,14265415,rebuilt
+fk-2026-12-26-albany-r1-n6-s3,1,6,Luz Del Sol,16.15,44.03,79,14265417,rebuilt
+fk-2026-12-26-albany-r1-n1-s1,1,1,No Comebacks,19.80,78.49,36,14265418,rebuilt
+fk-2026-12-26-albany-r1-n1-s2,1,1,No Comebacks,24.75,78.49,6,14265420,rebuilt
+fk-2026-12-26-albany-r1-n3-s1,1,3,Tasman Jewel,3.13,3.99,257,14265422,rebuilt
+fk-2026-12-26-albany-r1-n3-s2,1,3,Tasman Jewel,3.91,3.99,38,14265424,rebuilt
+fk-2026-12-26-albany-r1-n3-s3,1,3,Tasman Jewel,4.00,14.32,272,14265426,rebuilt
+fk-2026-12-26-albany-r1-n3-s4,1,3,Tasman Jewel,4.14,14.32,32,14265428,rebuilt
+fk-2026-12-26-albany-r1-n3-s5,1,3,Tasman Jewel,5.26,14.32,197,14265430,rebuilt
+fk-2026-12-26-albany-r2-n4-s1,2,4,Automatic Man,4.75,15.01,173,14265432,rebuilt
+fk-2026-12-26-albany-r2-n4-s2,2,4,Automatic Man,5.94,15.01,24,14265434,rebuilt
+fk-2026-12-26-albany-r2-n4-s3,2,4,Automatic Man,7.40,15.01,196,14265438,rebuilt
+fk-2026-12-26-albany-r2-n9-s1,2,9,Miss Bickmore,4.39,18.73,190,14265441,rebuilt
+fk-2026-12-26-albany-r2-n9-s2,2,9,Miss Bickmore,5.49,18.73,25,14265444,rebuilt
+fk-2026-12-26-albany-r2-n9-s3,2,9,Miss Bickmore,6.87,18.73,215,14265449,rebuilt
+fk-2026-12-26-albany-r3-n1-s1,3,1,Brazen Bid,5.85,24.60,135,14265453,rebuilt
+fk-2026-12-26-albany-r3-n1-s2,3,1,Brazen Bid,7.31,24.60,20,14265458,rebuilt
+fk-2026-12-26-albany-r3-n1-s3,3,1,Brazen Bid,9.02,24.60,155,14265463,rebuilt
+fk-2026-12-26-albany-r3-n5-s1,3,5,Is This Thing On,4.81,20.45,170,14265468,rebuilt
+fk-2026-12-26-albany-r3-n5-s2,3,5,Is This Thing On,6.01,20.45,24,14265473,rebuilt
+fk-2026-12-26-albany-r3-n5-s3,3,5,Is This Thing On,7.50,20.45,193,14265478,rebuilt
+fk-2026-12-26-albany-r3-n7-s1,3,7,Miss Banoffee,20.54,81.30,34,14265485,rebuilt
+fk-2026-12-26-albany-r3-n7-s2,3,7,Miss Banoffee,25.67,81.30,6,14265490,rebuilt
+fk-2026-12-26-albany-r3-n3-s1,3,3,Miss Rompin,5.23,22.13,154,14265496,rebuilt
+fk-2026-12-26-albany-r3-n3-s2,3,3,Miss Rompin,6.54,22.13,22,14265501,rebuilt
+fk-2026-12-26-albany-r3-n3-s3,3,3,Miss Rompin,8.12,22.13,176,14265508,rebuilt
+fk-2026-12-26-albany-r4-n3-s1,4,3,Art Session,4.90,20.79,166,14265515,rebuilt
+fk-2026-12-26-albany-r4-n3-s2,4,3,Art Session,6.12,20.79,24,14265522,rebuilt
+fk-2026-12-26-albany-r4-n3-s3,4,3,Art Session,7.63,20.79,190,14265528,rebuilt
+fk-2026-12-26-albany-r4-n1-s1,4,1,Flick The Switch,13.30,53.77,55,14265535,rebuilt
+fk-2026-12-26-albany-r4-n1-s2,4,1,Flick The Switch,16.62,53.77,9,14265542,rebuilt
+fk-2026-12-26-albany-r4-n6-s1,4,6,Insyde Success,8.82,36.38,85,14265548,rebuilt
+fk-2026-12-26-albany-r4-n6-s2,4,6,Insyde Success,11.03,36.38,14,14265554,rebuilt
+fk-2026-12-26-albany-r4-n6-s3,4,6,Insyde Success,13.35,36.38,98,14265562,rebuilt
+fk-2026-12-26-albany-r4-n5-s1,4,5,Shooting Spirit,14.58,58.68,50,14265569,rebuilt
+fk-2026-12-26-albany-r4-n5-s2,4,5,Shooting Spirit,18.23,58.68,8,14265575,rebuilt
+fk-2026-12-26-albany-r4-n7-s1,4,7,We Love Charlie,11.81,48.03,62,14265581,rebuilt
+fk-2026-12-26-albany-r4-n7-s2,4,7,We Love Charlie,14.76,48.03,10,14265589,rebuilt
+fk-2026-12-26-albany-r5-n3-s1,5,3,Capricious Ruler,12.71,51.48,57,14265595,rebuilt
+fk-2026-12-26-albany-r5-n3-s2,5,3,Capricious Ruler,15.89,51.48,10,14265601,rebuilt
+fk-2026-12-26-albany-r5-n4-s1,5,4,Crashed And Burned,15.39,61.78,46,14265608,rebuilt
+fk-2026-12-26-albany-r5-n4-s2,5,4,Crashed And Burned,19.24,61.78,8,14265616,rebuilt
+fk-2026-12-26-albany-r5-n5-s1,5,5,Great Deal,9.40,38.66,79,14265622,rebuilt
+fk-2026-12-26-albany-r5-n5-s2,5,5,Great Deal,11.75,38.66,12,14265628,rebuilt
+fk-2026-12-26-albany-r5-n5-s3,5,5,Great Deal,14.18,38.66,92,14265634,rebuilt
+fk-2026-12-26-albany-r5-n7-s1,5,7,Jotopeli,11.10,15.01,66,14265640,rebuilt
+fk-2026-12-26-albany-r5-n2-s1,5,2,Peanut Butter,12.90,52.22,56,14265650,rebuilt
+fk-2026-12-26-albany-r5-n2-s2,5,2,Peanut Butter,16.12,52.22,9,14265656,rebuilt
+fk-2026-12-26-albany-r5-n8-s1,5,8,Swing Dancer,8.36,34.57,90,14265663,rebuilt
+fk-2026-12-26-albany-r5-n8-s2,5,8,Swing Dancer,10.45,34.57,14,14265672,rebuilt
+fk-2026-12-26-albany-r5-n8-s3,5,8,Swing Dancer,12.68,34.57,104,14265678,rebuilt
+fk-2026-12-26-albany-r5-n1-s1,5,1,Testy Pharoah,11.44,46.58,64,14265684,rebuilt
+fk-2026-12-26-albany-r5-n1-s2,5,1,Testy Pharoah,14.30,46.58,10,14265691,rebuilt
+fk-2026-12-26-albany-r5-n1-s3,5,1,Testy Pharoah,17.08,46.58,74,14265698,rebuilt
+fk-2026-12-26-albany-r6-n6-s1,6,6,Alaskalot,12.46,50.51,58,14265706,rebuilt
+fk-2026-12-26-albany-r6-n6-s2,6,6,Alaskalot,15.58,50.51,10,14265712,rebuilt
+fk-2026-12-26-albany-r6-n7-s1,6,7,Kidding Me,4.31,18.40,194,14265719,rebuilt
+fk-2026-12-26-albany-r6-n7-s2,6,7,Kidding Me,5.39,18.40,26,14265725,rebuilt
+fk-2026-12-26-albany-r6-n7-s3,6,7,Kidding Me,6.75,18.40,220,14265732,rebuilt
+fk-2026-12-26-albany-r6-n5-s1,6,5,Makin Prophets,16.15,64.68,44,14265739,rebuilt
+fk-2026-12-26-albany-r6-n5-s2,6,5,Makin Prophets,20.19,64.68,7,14265747,rebuilt
+fk-2026-12-26-albany-r6-n2-s1,6,2,Odinaka,7.50,31.17,102,14265753,rebuilt
+fk-2026-12-26-albany-r6-n2-s2,6,2,Odinaka,9.38,31.17,16,14265759,rebuilt
+fk-2026-12-26-albany-r6-n2-s3,6,2,Odinaka,11.43,31.17,118,14265765,rebuilt
+fk-2026-12-26-albany-r6-n4-s1,6,4,Pray Again,15.89,63.66,45,14265772,rebuilt
+fk-2026-12-26-albany-r6-n4-s2,6,4,Pray Again,19.86,63.66,8,14265779,rebuilt
+fk-2026-12-26-albany-r6-n3-s1,6,3,Red Top,22.37,88.17,32,14265785,rebuilt
+fk-2026-12-26-albany-r6-n3-s2,6,3,Red Top,27.96,88.17,6,14265792,rebuilt
+fk-2026-12-26-albany-r7-n7-s1,7,7,Gift Of The Heart,20.28,80.32,35,14265799,rebuilt
+fk-2026-12-26-albany-r7-n7-s2,7,7,Gift Of The Heart,25.35,80.32,6,14265804,rebuilt
+fk-2026-12-26-albany-r7-n5-s1,7,5,God Has Drifted,7.13,29.72,108,14265811,rebuilt
+fk-2026-12-26-albany-r7-n5-s2,7,5,God Has Drifted,8.91,29.72,16,14265817,rebuilt
+fk-2026-12-26-albany-r7-n5-s3,7,5,God Has Drifted,10.90,29.72,124,14265823,rebuilt
+fk-2026-12-26-albany-r7-n9-s1,7,9,Niccy's Affair,6.13,25.73,128,14265831,rebuilt
+fk-2026-12-26-albany-r7-n9-s2,7,9,Niccy's Affair,7.66,25.73,19,14265836,rebuilt
+fk-2026-12-26-albany-r7-n9-s3,7,9,Niccy's Affair,9.44,25.73,147,14265842,rebuilt
+fk-2026-12-26-albany-r7-n10-s1,7,10,Smart Energy,5.34,22.55,150,14265847,rebuilt
+fk-2026-12-26-albany-r7-n10-s2,7,10,Smart Energy,6.67,22.55,22,14265855,rebuilt
+fk-2026-12-26-albany-r7-n10-s3,7,10,Smart Energy,8.28,22.55,172,14265860,rebuilt
+fk-2026-12-26-albany-r8-n2-s1,8,2,Brave Dragon,7.26,30.24,106,14265866,rebuilt
+fk-2026-12-26-albany-r8-n2-s2,8,2,Brave Dragon,9.07,30.24,16,14265871,rebuilt
+fk-2026-12-26-albany-r8-n2-s3,8,2,Brave Dragon,11.09,30.24,122,14265876,rebuilt
+fk-2026-12-26-albany-r8-n1-s1,8,1,God'll Getya,6.13,25.75,127,14265880,rebuilt
+fk-2026-12-26-albany-r8-n1-s2,8,1,God'll Getya,7.66,25.75,19,14265888,rebuilt
+fk-2026-12-26-albany-r8-n1-s3,8,1,God'll Getya,9.45,25.75,146,14265893,rebuilt
+fk-2026-12-26-albany-r8-n5-s1,8,5,Golden Chatter,10.08,41.29,74,14265897,rebuilt
+fk-2026-12-26-albany-r8-n5-s2,8,5,Golden Chatter,12.60,41.29,12,14265902,rebuilt
+fk-2026-12-26-albany-r8-n5-s3,8,5,Golden Chatter,15.14,41.29,85,14265907,rebuilt
+fk-2026-12-26-albany-r8-n3-s1,8,3,Jellybean Jones,14.01,56.48,52,14265915,rebuilt
+fk-2026-12-26-albany-r8-n3-s2,8,3,Jellybean Jones,17.51,56.48,8,14265921,rebuilt
+fk-2026-12-26-albany-r8-n6-s1,8,6,Kamakazi Shooter,19.52,77.44,36,14265928,rebuilt
+fk-2026-12-26-albany-r8-n6-s2,8,6,Kamakazi Shooter,24.40,77.44,6,14265931,rebuilt
+fk-2026-12-26-albany-r8-n10-s1,8,10,Lady Kiki,10.84,44.24,68,14265934,rebuilt
+fk-2026-12-26-albany-r8-n10-s2,8,10,Lady Kiki,13.55,44.24,11,14265936,rebuilt
+fk-2026-12-26-albany-r8-n10-s3,8,10,Lady Kiki,16.23,44.24,79,14265939,rebuilt
