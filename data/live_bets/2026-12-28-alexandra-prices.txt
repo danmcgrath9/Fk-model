@@ -1,0 +1,55 @@
+# Alexandra Mon 28 Dec, official going (RAIN UNKNOWN: every weather source failed), final fields; no market yet; PROVISIONAL: 3 runners without a rider; NEW VENUE, SENT (the model has 0 races at this venue, 0 since the 3 Jun holdout)
+1, Sierra Sun, 0, 0
+1, First Tosen, 0, 0
+1, Lord Chapel, 0, 0
+1, Ares Flight, 0, 0
+1, Artie Lady, 0, 0
+1, Princess Chic, 0, 0
+2, I Could Do Better, 0, 0
+2, Graham, 0, 0
+2, Testing The Cugat, 0, 0
+2, Dente's Inferno, 0, 0
+2, Amphactor, 0, 0
+2, Tussock, 0, 0
+2, Scandoval, 0, 0
+3, Cold Train, 0, 0
+3, Couldbetracy, 0, 0
+3, Pipe Hitter, 0, 0
+3, Highly Regarded, 0, 0
+3, Money Bags, 0, 0
+3, Helter Peltzer, 0, 0
+3, Opinion Leader, 0, 0
+3, Kayla Marie, 0, 0
+4, Some Eclipse, 0, 0
+4, Red Stiletto, 0, 0
+4, Turfie, 0, 0
+4, Wilma Wombat, 0, 0
+4, Mallee Maid, 0, 0
+4, Freddy's Shock, 0, 0
+4, Reel Blessed, 0, 0
+4, Springer Time, 0, 0
+4, Stellar Madame, 0, 0
+5, Gojiboy, SCR
+5, Graceful Mist, 0, 0
+5, Doumo, SCR
+5, Haunted Kynexion, SCR
+5, Prized Magic, 0, 0
+5, Bambu Babe, 0, 0
+5, Zouthila, 0, 0
+5, Princess Virginia, 0, 0
+5, Lady Of Bronte, 0, 0
+5, Go Go Ruby, SCR
+5, Black Pearl Rising, 0, 0
+5, Passio, 0, 0
+6, Mastmira, 0, 0
+6, Mexican Fiddler, 0, 0
+6, Alpinova, 0, 0
+6, Foggy Bottom, 0, 0
+6, Enough War, SCR
+6, Royal Summer, SCR
+6, Littlebirdie, 0, 0
+6, Deep Joy, SCR
+6, Elite Pete, 0, 0
+6, Oriental Dane, 0, 0
+6, Safe And Warm, SCR
+6, Dama Royale, 0, 0

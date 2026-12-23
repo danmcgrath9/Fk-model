@@ -1,0 +1,120 @@
+1|4|Maurie's Pride|False|False
+1|10|Gold Nugget|False|False
+1|2|Dexter|False|False
+1|1|Community Gaz|False|False
+1|5|Royal Business|False|False
+1|3|Hot Defense|False|False
+1|14|Reliability|True|False
+1|6|Shuwaib|False|False
+1|11|Hot Spirit|False|False
+1|9|Theatric Story|False|False
+1|7|Market Warrior|False|False
+1|13|Thommo|True|False
+1|8|Royal Canvas|False|False
+1|12|Runaway Rose|False|False
+2|10|Blue Jeans Talk|False|False
+2|15|Stingray Barb|True|False
+2|6|St Huey|False|False
+2|14|Darling Rose|True|False
+2|9|Berry Smooth|False|False
+2|13|I Love To Run|True|False
+2|4|Mr Sapphire|False|False
+2|8|Bella Cugina|False|False
+2|5|Portsea Pier|False|False
+2|1|Boridi|False|False
+2|3|Iron Pyrite|False|False
+2|12|Queen Clarion|False|False
+2|16|Samuel Whiskers|True|False
+2|2|Havingaverygoodday|False|False
+2|11|Galaxy Grace|False|False
+2|7|Assuringly|False|False
+3|13|Golden Zou|True|False
+3|5|Mywifeisnothere|False|False
+3|6|Now Hear This|False|False
+3|14|Highland Diva|True|False
+3|11|Rockbourg|False|False
+3|9|Faith In Zadar|False|False
+3|4|Mr Jameson|False|False
+3|16|Precious Alicia|True|False
+3|3|Magma Rising|False|False
+3|8|Wyandra|False|False
+3|12|Sassidora|False|False
+3|2|Fram Strait|False|False
+3|7|Son Of Magnus|False|False
+3|1|Black On Black|False|False
+3|10|La Velocita|False|False
+3|15|Honky Dory|True|False
+4|1|Clydebank Robber|False|False
+4|2|Fantastic Beast|False|False
+4|11|Ranselot|False|False
+4|9|Vadar|False|False
+4|5|Khan Capital|False|False
+4|8|The Long Mover|False|False
+4|3|Foxalation|False|False
+4|4|Hansard|False|False
+4|10|Crush Puppy|False|False
+4|7|Noble Falcon|False|False
+4|6|Mr Myrtlevale|False|False
+5|13|Warrandyte Road|True|False
+5|9|Blanche Bass|False|False
+5|5|Sinhalese|False|False
+5|4|Love Sparkles|False|False
+5|2|Hard To Go Wrong|False|False
+5|7|Opus|False|False
+5|16|Preservator|True|False
+5|6|Jazzanski|False|False
+5|1|Duke Of Clarence|False|False
+5|15|Mash And Gravy|True|False
+5|10|Chateau Dancer|False|False
+5|3|Chaussette|False|False
+5|11|Kaddari|False|False
+5|14|Scandoval|True|False
+5|12|Aberlutely|False|False
+5|8|Soul Mistress|False|False
+6|4|Fam Gorman|False|False
+6|9|Chambers Bay|False|False
+6|13|Ricky Runs|True|False
+6|6|Somethingintheair|False|False
+6|16|She Nailed It|True|False
+6|5|Queensbury|False|False
+6|10|Clinger|False|False
+6|11|Flying Jude|False|False
+6|1|Squid Pro Quo|False|False
+6|15|Monte Cassino|True|False
+6|2|Dr Davinci|False|False
+6|14|So You Excel|True|False
+6|3|Dealer Sing|False|False
+6|8|Dance Lady|False|False
+6|12|Sabeeria|False|False
+6|7|King Tagaloa|False|False
+7|10|Aquilion Girl|False|False
+7|13|Alpinova|True|False
+7|11|Laura's Gold|False|False
+7|7|Lady Maestro|False|False
+7|1|Time Bandit|False|False
+7|15|Poetic Storm|True|False
+7|4|Capital Grace|False|False
+7|12|Reelness|False|False
+7|8|Mordialloc Beach|False|False
+7|14|Rock Glory|True|False
+7|2|Salarae|False|False
+7|6|Inner Thoughts|False|False
+7|3|Tillya Tepe|False|False
+7|5|She's Loaded|False|False
+7|9|Too Much Too Soon|False|False
+8|1|Midnight Devil|False|False
+8|7|Irresistible Sir|False|False
+8|12|Mont Saint Michel|False|False
+8|15|Heartattack Jack|True|False
+8|14|Derelict|True|False
+8|16|Gentleman Jim|True|False
+8|13|Diamond Mila|True|False
+8|2|Royal Hill|False|False
+8|11|O'mosa|False|False
+8|10|Stewart|False|False
+8|6|Affirmative Lad|False|False
+8|4|Ulfberht|False|False
+8|3|Triple Salute|False|False
+8|9|It's Gnarly|False|False
+8|5|Yeah Right|False|False
+8|8|Satoshi|False|False

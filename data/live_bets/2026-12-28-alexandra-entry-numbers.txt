@@ -1,0 +1,54 @@
+1|2|Sierra Sun|False|False
+1|3|First Tosen|False|False
+1|5|Lord Chapel|False|False
+1|4|Ares Flight|False|False
+1|1|Artie Lady|False|False
+1|6|Princess Chic|False|False
+2|3|I Could Do Better|False|False
+2|1|Graham|False|False
+2|5|Testing The Cugat|False|False
+2|7|Dente's Inferno|False|False
+2|2|Amphactor|False|False
+2|6|Tussock|False|False
+2|4|Scandoval|False|False
+3|1|Cold Train|False|False
+3|6|Couldbetracy|False|False
+3|5|Pipe Hitter|False|False
+3|3|Highly Regarded|False|False
+3|7|Money Bags|False|False
+3|2|Helter Peltzer|False|False
+3|4|Opinion Leader|False|False
+3|8|Kayla Marie|False|False
+4|9|Some Eclipse|False|False
+4|1|Red Stiletto|False|False
+4|2|Turfie|False|False
+4|5|Wilma Wombat|False|False
+4|6|Mallee Maid|False|False
+4|3|Freddy's Shock|False|False
+4|7|Reel Blessed|False|False
+4|4|Springer Time|False|False
+4|8|Stellar Madame|False|False
+5|9|Gojiboy|True|False
+5|4|Graceful Mist|False|False
+5|11|Doumo|True|False
+5|12|Haunted Kynexion|True|False
+5|8|Prized Magic|False|False
+5|2|Bambu Babe|False|False
+5|1|Zouthila|False|False
+5|7|Princess Virginia|False|False
+5|5|Lady Of Bronte|False|False
+5|10|Go Go Ruby|True|False
+5|3|Black Pearl Rising|False|False
+5|6|Passio|False|False
+6|8|Mastmira|False|False
+6|6|Mexican Fiddler|False|False
+6|4|Alpinova|False|False
+6|1|Foggy Bottom|False|False
+6|12|Enough War|True|False
+6|11|Royal Summer|True|False
+6|5|Littlebirdie|False|False
+6|9|Deep Joy|True|False
+6|2|Elite Pete|False|False
+6|3|Oriental Dane|False|False
+6|10|Safe And Warm|True|False
+6|7|Dama Royale|False|False
