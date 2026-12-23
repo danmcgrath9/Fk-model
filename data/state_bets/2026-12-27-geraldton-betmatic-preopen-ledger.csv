@@ -1,26 +1,15 @@
 label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
-fk-2026-12-27-geraldton-r1-n8-s1,1,8,Gold Chantilly,2.61,3.99,330,14272140,Notification has been scheduled.
-fk-2026-12-27-geraldton-r1-n8-s2,1,8,Gold Chantilly,3.26,3.99,44,14272141,Notification has been scheduled.
-fk-2026-12-27-geraldton-r1-n8-s3,1,8,Gold Chantilly,4.00,12.05,348,14272142,Notification has been scheduled.
-fk-2026-12-27-geraldton-r1-n8-s4,1,8,Gold Chantilly,4.00,12.05,35,14272143,Notification has been scheduled.
-fk-2026-12-27-geraldton-r1-n8-s5,1,8,Gold Chantilly,4.42,12.05,118,14272144,Notification has been scheduled.
 fk-2026-12-27-geraldton-r1-n9-s1,1,9,Jolly Joy,5.32,22.47,151,14272145,Notification has been scheduled.
 fk-2026-12-27-geraldton-r1-n9-s2,1,9,Jolly Joy,6.65,22.47,22,14272146,Notification has been scheduled.
 fk-2026-12-27-geraldton-r1-n9-s3,1,9,Jolly Joy,8.24,22.47,172,14272147,Notification has been scheduled.
 fk-2026-12-27-geraldton-r1-n6-s1,1,6,Wild Gossip,14.92,59.98,48,14272148,Notification has been scheduled.
 fk-2026-12-27-geraldton-r1-n6-s2,1,6,Wild Gossip,18.65,59.98,8,14272149,Notification has been scheduled.
-fk-2026-12-27-geraldton-r2-n7-s1,2,7,Bubbles In Rio,3.40,3.99,231,14272150,Notification has been scheduled.
-fk-2026-12-27-geraldton-r2-n7-s2,2,7,Bubbles In Rio,4.00,15.01,244,14272151,Notification has been scheduled.
 fk-2026-12-27-geraldton-r2-n7-s3,2,7,Bubbles In Rio,4.49,15.01,30,14272152,Notification has been scheduled.
 fk-2026-12-27-geraldton-r2-n7-s4,2,7,Bubbles In Rio,5.68,15.01,226,14272153,Notification has been scheduled.
-fk-2026-12-27-geraldton-r2-n5-s1,2,5,Rastafari,3.88,3.99,195,14272154,Notification has been scheduled.
-fk-2026-12-27-geraldton-r2-n5-s2,2,5,Rastafari,4.10,17.54,206,14272155,Notification has been scheduled.
 fk-2026-12-27-geraldton-r2-n5-s3,2,5,Rastafari,5.12,17.54,27,14272156,Notification has been scheduled.
 fk-2026-12-27-geraldton-r2-n5-s4,2,5,Rastafari,6.44,17.54,234,14272157,Notification has been scheduled.
 fk-2026-12-27-geraldton-r3-n3-s1,3,3,Beau's A Lad,19.90,78.88,36,14272158,Notification has been scheduled.
 fk-2026-12-27-geraldton-r3-n3-s2,3,3,Beau's A Lad,24.88,78.88,6,14272159,Notification has been scheduled.
-fk-2026-12-27-geraldton-r3-n1-s1,3,1,Life Young Ever,3.29,3.99,242,14272160,Notification has been scheduled.
-fk-2026-12-27-geraldton-r3-n1-s2,3,1,Life Young Ever,4.00,14.98,255,14272161,Notification has been scheduled.
 fk-2026-12-27-geraldton-r3-n1-s3,3,1,Life Young Ever,4.34,14.98,31,14272162,Notification has been scheduled.
 fk-2026-12-27-geraldton-r3-n1-s4,3,1,Life Young Ever,5.50,14.98,214,14272163,Notification has been scheduled.
 fk-2026-12-27-geraldton-r3-n2-s1,3,2,She's Capitana,13.55,54.74,54,14272164,Notification has been scheduled.

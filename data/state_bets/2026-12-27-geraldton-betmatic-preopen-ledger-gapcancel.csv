@@ -1,0 +1,12 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-27-geraldton-r1-n8-s1,1,8,Gold Chantilly,2.61,3.99,330,14272140,Notification has been scheduled.
+fk-2026-12-27-geraldton-r1-n8-s2,1,8,Gold Chantilly,3.26,3.99,44,14272141,Notification has been scheduled.
+fk-2026-12-27-geraldton-r1-n8-s3,1,8,Gold Chantilly,4.00,12.05,348,14272142,Notification has been scheduled.
+fk-2026-12-27-geraldton-r1-n8-s4,1,8,Gold Chantilly,4.00,12.05,35,14272143,Notification has been scheduled.
+fk-2026-12-27-geraldton-r1-n8-s5,1,8,Gold Chantilly,4.42,12.05,118,14272144,Notification has been scheduled.
+fk-2026-12-27-geraldton-r2-n7-s1,2,7,Bubbles In Rio,3.40,3.99,231,14272150,Notification has been scheduled.
+fk-2026-12-27-geraldton-r2-n7-s2,2,7,Bubbles In Rio,4.00,15.01,244,14272151,Notification has been scheduled.
+fk-2026-12-27-geraldton-r2-n5-s1,2,5,Rastafari,3.88,3.99,195,14272154,Notification has been scheduled.
+fk-2026-12-27-geraldton-r2-n5-s2,2,5,Rastafari,4.10,17.54,206,14272155,Notification has been scheduled.
+fk-2026-12-27-geraldton-r3-n1-s1,3,1,Life Young Ever,3.29,3.99,242,14272160,Notification has been scheduled.
+fk-2026-12-27-geraldton-r3-n1-s2,3,1,Life Young Ever,4.00,14.98,255,14272161,Notification has been scheduled.

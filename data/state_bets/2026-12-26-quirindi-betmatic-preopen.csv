@@ -12,10 +12,10 @@ date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollar
 2026-12-26,Quirindi,1,,5,Reylegado,WIN,12.06,32.88,2.06,103,3 of 3,4.12u,5.48,opens $12.06+ (2.2x ours): stake doubled
 2026-12-26,Quirindi,1,,6,Seditio,WIN,20.47,89.12,0.54,27,1 of 2,0.54u,14.85,
 2026-12-26,Quirindi,1,,6,Seditio,WIN,25.59,89.12,0.14,7,2 of 2,0.68u,14.85,
-2026-12-26,Quirindi,1,,7,Share Our Secret,WIN,3.84,3.99,3.01,150,1 of 1,3.01u,3.19,opens under $4: edge 1.15
-2026-12-26,Quirindi,1,,7,Share Our Secret,WIN,4.06,19.12,3.29,164,1 of 3,3.29u,3.19,
-2026-12-26,Quirindi,1,,7,Share Our Secret,WIN,5.07,19.12,0.67,34,2 of 3,3.96u,3.19,
-2026-12-26,Quirindi,1,,7,Share Our Secret,WIN,7.01,19.12,3.96,198,3 of 3,7.92u,3.19,opens $7.01+ (2.2x ours): stake doubled
+2026-12-26,Quirindi,1,,7,Share Our Secret,WIN,3.84,19.12,3.01,150,1 of 4,3.01u,3.19,opens under $4: edge 1.15
+2026-12-26,Quirindi,1,,7,Share Our Secret,WIN,4.06,19.12,0.28,14,2 of 4,3.29u,3.19,
+2026-12-26,Quirindi,1,,7,Share Our Secret,WIN,5.07,19.12,0.67,34,3 of 4,3.96u,3.19,
+2026-12-26,Quirindi,1,,7,Share Our Secret,WIN,7.01,19.12,3.96,198,4 of 4,7.92u,3.19,opens $7.01+ (2.2x ours): stake doubled
 2026-12-26,Quirindi,1,,11,Steventown,WIN,7.64,34.90,1.57,78,1 of 3,1.57u,5.82,
 2026-12-26,Quirindi,1,,11,Steventown,WIN,9.55,34.90,0.35,18,2 of 3,1.92u,5.82,
 2026-12-26,Quirindi,1,,11,Steventown,WIN,12.80,34.90,1.92,96,3 of 3,3.84u,5.82,opens $12.80+ (2.2x ours): stake doubled
@@ -25,9 +25,9 @@ date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollar
 2026-12-26,Quirindi,2,,5,Corpsman,WIN,28.05,97.26,0.13,6,2 of 2,0.62u,16.21,
 2026-12-26,Quirindi,2,,6,Flee With Me,WIN,13.38,59.48,0.85,42,1 of 2,0.85u,9.91,
 2026-12-26,Quirindi,2,,6,Flee With Me,WIN,16.73,59.48,0.21,10,2 of 2,1.06u,9.91,
-2026-12-26,Quirindi,2,,1,Hoo Haa,WIN,2.13,3.99,6.91,346,1 of 2,6.91u,1.82,opens under $4: edge 1.15
-2026-12-26,Quirindi,2,,1,Hoo Haa,WIN,2.66,3.99,1.33,66,2 of 2,8.24u,1.82,opens under $4: edge 1.15
-2026-12-26,Quirindi,2,,1,Hoo Haa,WIN,4.00,10.89,10.00,500,1 of 1,10.00u,1.82,opens $4.00+ (2.2x ours): stake doubled
+2026-12-26,Quirindi,2,,1,Hoo Haa,WIN,2.13,10.89,6.91,346,1 of 3,6.91u,1.82,opens under $4: edge 1.15
+2026-12-26,Quirindi,2,,1,Hoo Haa,WIN,2.66,10.89,1.33,66,2 of 3,8.24u,1.82,opens under $4: edge 1.15
+2026-12-26,Quirindi,2,,1,Hoo Haa,WIN,4.00,10.89,1.76,88,3 of 3,10.00u,1.82,opens $4.00+ (2.2x ours): stake doubled
 2026-12-26,Quirindi,2,,3,It's A Written,WIN,14.65,64.84,0.77,38,1 of 2,0.77u,10.81,
 2026-12-26,Quirindi,2,,3,It's A Written,WIN,18.31,64.84,0.19,10,2 of 2,0.96u,10.81,
 2026-12-26,Quirindi,2,,2,Leica Queen,WIN,14.28,63.25,0.80,40,1 of 2,0.80u,10.54,
@@ -43,11 +43,10 @@ date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollar
 2026-12-26,Quirindi,3,,4,Surpasser,WIN,5.54,25.72,2.25,112,1 of 3,2.25u,4.29,
 2026-12-26,Quirindi,3,,4,Surpasser,WIN,6.92,25.72,0.50,25,2 of 3,2.75u,4.29,
 2026-12-26,Quirindi,3,,4,Surpasser,WIN,9.44,25.72,2.75,138,3 of 3,5.50u,4.29,opens $9.44+ (2.2x ours): stake doubled
-2026-12-26,Quirindi,3,,1,The Manager,WIN,2.57,3.99,5.20,260,1 of 2,5.20u,2.17,opens under $4: edge 1.15
-2026-12-26,Quirindi,3,,1,The Manager,WIN,3.21,3.99,1.15,57,2 of 2,6.35u,2.17,opens under $4: edge 1.15
-2026-12-26,Quirindi,3,,1,The Manager,WIN,4.00,13.02,5.62,281,1 of 3,5.62u,2.17,
-2026-12-26,Quirindi,3,,1,The Manager,WIN,4.00,13.02,0.95,48,2 of 3,6.57u,2.17,
-2026-12-26,Quirindi,3,,1,The Manager,WIN,4.78,13.02,3.43,172,3 of 3,10.00u,2.17,opens $4.78+ (2.2x ours): stake doubled
+2026-12-26,Quirindi,3,,1,The Manager,WIN,2.57,13.02,5.20,260,1 of 4,5.20u,2.17,opens under $4: edge 1.15
+2026-12-26,Quirindi,3,,1,The Manager,WIN,3.21,13.02,1.15,57,2 of 4,6.35u,2.17,opens under $4: edge 1.15
+2026-12-26,Quirindi,3,,1,The Manager,WIN,4.00,13.02,0.22,11,3 of 4,6.57u,2.17,
+2026-12-26,Quirindi,3,,1,The Manager,WIN,4.78,13.02,3.43,172,4 of 4,10.00u,2.17,opens $4.78+ (2.2x ours): stake doubled
 2026-12-26,Quirindi,3,,3,Thirty Degrees,WIN,13.88,61.57,0.82,41,1 of 2,0.82u,10.26,
 2026-12-26,Quirindi,3,,3,Thirty Degrees,WIN,17.35,61.57,0.20,10,2 of 2,1.02u,10.26,
 2026-12-26,Quirindi,4,,9,Dayu,WIN,17.60,77.19,0.64,32,1 of 2,0.64u,12.87,
