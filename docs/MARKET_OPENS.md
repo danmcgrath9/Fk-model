@@ -59,3 +59,20 @@ Acceptance (final fields) times are not in this data: fk-fields-watch.yml record
 | NT | Sat | country | 65 | Fri 11:01am | Fri 8:59am |
 | NT | Sun | country | 13 | Sat 10:04am | Sat 9:33am |
 | ACT | Fri | country | 25 | Wed 3:24pm | Wed 2:49pm |
+
+## 23 Dec 2026: never late to an open again (founder: "This can never happen again")
+
+Saturday 26 Dec lost about 11.75u at the open: Eagle Farm 6.25u and Nhill 4.06u because TAB opened before our first
+run of the day had a sheet, Randwick R10 1.17u because its orders were 13 minutes late, and 0.27u TAB knocked back.
+The rules that came out of it:
+
+1. Fields are watched every 15 minutes from 6am (fk-fields-watch, about 68 credits a day, approved 23 Dec). New final
+   fields are priced and sent at once, not at the next hourly fire. `fieldscheck.py` in the scratch folder lists
+   meetings with final fields and no order sheet.
+2. Metropolitan meetings are priced first (`METRO` in states_day.py), then the rest by most races.
+3. Each sheet is sent the moment it is priced: `states_day.py <date> --pull --send`.
+4. One fk-betmatic job at a time. Five at once timed BetMatic's schedule read out and three sends died (23 Dec, 1:20pm).
+5. After every open, read BetMatic's status for the meeting. Any opening bet TAB knocked back or missed that is still
+   at or above its minimum at another bookmaker is sent to the founder straight away (opening bets only, no drifters).
+6. Betwatch's first TAB price lags the true open by a few minutes. BetMatic's own status is the record of what the
+   open was; a card built from Betwatch can show horses that were under the minimum at the true open.
