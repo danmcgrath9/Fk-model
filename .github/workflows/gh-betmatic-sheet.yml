@@ -14,9 +14,9 @@ on:
   workflow_dispatch:
     inputs:
       action:
-        description: 'send (the sheet as Market Open bets), cancel (every order this job sent for the day), or release (after a cancel, on the founder''s word: the day''s races may be sent once more; refused while any of their orders is still waiting)'
+        description: 'send (the sheet as Market Open bets), cancel (every order this job sent for the day), or release (after a cancel, on the founder''s word: the day''s races may be sent once more; refused while any of their orders is still waiting), or check (read only: the balance and whether the bot is running)'
         type: choice
-        options: [send, cancel, release]
+        options: [send, cancel, release, check]
         default: 'send'
       day:
         description: 'the race day, YYYY-MM-DD in Melbourne (blank = tomorrow)'
@@ -123,6 +123,10 @@ jobs:
               python betmatic/betmatic_send.py scheduled --ids "$RUNNER_TEMP/waiting.txt"
               [ "$DRY" = "yes" ] && { echo "dry run: nothing released"; exit 0; }
               python betmatic/sheet_once.py release "$L/sent_${DAY}.csv" "$L"/sheet_"${DAY}"-betmatic*-ledger.csv --pending "$RUNNER_TEMP/waiting.txt" ;;
+            check)
+              # read only: each session's balance and bot, and the bot machines connected; session ids are left out
+              python betmatic/betmatic_send.py check > "$RUNNER_TEMP/check.txt"
+              grep -E '^(session|readiness)' "$RUNNER_TEMP/check.txt" | sed -E 's/^session [^:]*: //; s/(session\(s\) running)\..*/\1/' ;;
             *) echo "unknown action $A"; exit 1 ;;
           esac
 
