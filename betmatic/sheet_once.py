@@ -8,9 +8,14 @@ written down as sent BEFORE its first order goes, and is left out of every later
 
     python betmatic/sheet_once.py pick SHEET.csv SENT.csv OUT.csv [--venues "SANDOWN PARK,THE MEADOWS"]
     python betmatic/sheet_once.py mark OUT.csv SENT.csv
+    python betmatic/sheet_once.py release SENT.csv LEDGER.csv [LEDGER.csv ...] --pending IDS.txt
 
 pick writes the sheet's rows for races not in SENT (and, with --venues, only those meetings) and prints counts; it exits
 3 when nothing is left. mark adds OUT's races to SENT. Counts only: no dog or price is printed.
+
+release (23 Dec 2026, founder: the dogs' waiting orders were in the way of his horses, "cancel your order and put them in
+at 3am") takes a cancelled day's races off the record so they can go in once more. It runs only after a cancel, on his
+word, and refuses the whole day while BetMatic still lists any order from the ledgers as waiting (IDS.txt).
 """
 from __future__ import annotations
 
@@ -67,6 +72,25 @@ def mark(out: str, sent: str) -> int:
     return 0
 
 
+def release(sent: str, ledgers: list, pending: str) -> int:
+    """Take the ledgers' races off the day's record, only if none of their orders is still waiting on BetMatic."""
+    rows = [r for fn in ledgers for r in read(fn)]
+    ids = {i for r in rows for i in (r.get("notification_ids") or "").split("&") if i}
+    if not ids:
+        print("the ledgers hold no orders: nothing released")
+        return 1
+    with open(pending) as fh:
+        waiting = ids & {x.strip() for x in fh if x.strip()}
+    if waiting:
+        print(f"{len(waiting)} of {len(ids)} orders are still waiting on BetMatic: nothing released, cancel first")
+        return 1
+    done = read(sent)
+    with open(sent, "w", newline="") as fh:
+        csv.DictWriter(fh, fieldnames=FIELDS).writeheader()
+    print(f"none of {len(ids)} orders is waiting on BetMatic; {len(done)} races taken off the day's record")
+    return 0
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     sp = ap.add_subparsers(dest="cmd", required=True)
@@ -77,5 +101,11 @@ if __name__ == "__main__":
     m = sp.add_parser("mark")
     for n in ("out", "sent"):
         m.add_argument(n)
+    r = sp.add_parser("release")
+    r.add_argument("sent")
+    r.add_argument("ledgers", nargs="+")
+    r.add_argument("--pending", required=True)
     a = ap.parse_args()
+    if a.cmd == "release":
+        sys.exit(release(a.sent, a.ledgers, a.pending))
     sys.exit(pick(a.sheet, a.sent, a.out, a.venues) if a.cmd == "pick" else mark(a.out, a.sent))

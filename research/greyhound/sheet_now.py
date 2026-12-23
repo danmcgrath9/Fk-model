@@ -22,6 +22,7 @@ def prices_now(day: str) -> list:
     out = []
     for r in (M.B.compact(x) for x in M.B.fetch_day(M.B._session(), day, locations=("VIC", "SA", "WA", "TAS"))):
         out.append({"track": r["track"], "state": r["location"], "race": r["number"], "start": r["start"], "status": r["status"],
+                    "results": r["results"],
                     "dogs": [{"n": d["number"], "box": d["barrier"], "dog": d["name"], "res": d["emergency"], "out": d["scratched"],
                               "tab_open": M.B.first_price(d),
                               **{k: (d["books"].get(k) or {}).get("last") for k in ("Tab", "Sportsbet", "Ladbrokes", "Bet365")}}
@@ -32,15 +33,14 @@ def prices_now(day: str) -> list:
 def main() -> int:
     day = os.environ.get("MORNING_DAY", "").strip() or datetime.now(M.MEL).strftime("%Y-%m-%d")
     sheet = M.topaz_sheet.load_sheet(os.environ.get("CARDS_DIR", ""), day)
-    if sheet.empty:
+    if sheet.empty:                                      # the races and their prices are still sealed
         print(f"No band sheet for {day} in CARDS_DIR")
-        return 1
     races = [M.B.compact(r) for r in M.B.fetch_day(M.B._session(), day)]
     now = datetime.now(M.MEL)
     full = M.full_fields(races)
     facts = M.T.open_field(races)
     rows = []
-    if len(facts) and full:
+    if len(facts) and full and len(sheet):
         sf = facts[facts.bw_race.isin(full)]
         rows = M.sheet_detect(M.topaz_sheet.fired(sheet, sf), races, now, day)
     print(f"{day} at {now:%H:%M} Melbourne: {M.health_line(M.feed_health(races))}; {len(full)} fields full; "

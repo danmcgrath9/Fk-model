@@ -14,9 +14,9 @@ on:
   workflow_dispatch:
     inputs:
       action:
-        description: 'send (the sheet as Market Open bets) or cancel (every order this job sent for the day)'
+        description: 'send (the sheet as Market Open bets), cancel (every order this job sent for the day), or release (after a cancel, on the founder''s word: the day''s races may be sent once more; refused while any of their orders is still waiting)'
         type: choice
-        options: [send, cancel]
+        options: [send, cancel, release]
         default: 'send'
       day:
         description: 'the race day, YYYY-MM-DD in Melbourne (blank = tomorrow)'
@@ -117,6 +117,12 @@ jobs:
                 python betmatic/betmatic_send.py cancel "$G" $SEND
               done
               [ -n "$found" ] || { echo "No ledger for $DAY: nothing this job sent to cancel"; exit 1; } ;;
+            release)
+              # 23 Dec 2026, founder: "cancel your order and put them in at 3am". The record is cleared only once BetMatic
+              # lists none of the day's orders as waiting; the sender still asks BetMatic race by race before it sends
+              python betmatic/betmatic_send.py scheduled --ids "$RUNNER_TEMP/waiting.txt"
+              [ "$DRY" = "yes" ] && { echo "dry run: nothing released"; exit 0; }
+              python betmatic/sheet_once.py release "$L/sent_${DAY}.csv" "$L"/sheet_"${DAY}"-betmatic*-ledger.csv --pending "$RUNNER_TEMP/waiting.txt" ;;
             *) echo "unknown action $A"; exit 1 ;;
           esac
 

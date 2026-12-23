@@ -40,6 +40,22 @@ def test_a_race_sent_once_is_left_out_of_every_later_sheet(tmp_path):
     assert O.pick(late, sent, out) == 3                     # nothing left
 
 
+def test_a_cancelled_day_goes_once_more_only_when_nothing_is_waiting(tmp_path):
+    sent, out, led, ids = (str(tmp_path / n) for n in ("sent.csv", "out.csv", "x-ledger.csv", "ids.txt"))
+    f = sheet(tmp_path / "a.csv", [("SALE", 1, 3, "A", 2), ("SALE", 2, 4, "B", 2)])
+    assert O.pick(f, sent, out) == 0 and O.mark(out, sent) == 0
+    with open(led, "w") as fh:
+        fh.write("label,race,notification_ids\na,1,11&12\nb,2,13\n")
+    with open(ids, "w") as fh:
+        fh.write("99\n12\n")                               # someone else's order, and one of ours
+    assert O.release(sent, [led], ids) == 1 and O.pick(f, sent, out) == 3
+    with open(ids, "w") as fh:
+        fh.write("99\n")
+    assert O.release(sent, [led], ids) == 0 and O.pick(f, sent, out) == 0
+    assert races(out) == [("SALE", "1"), ("SALE", "2")]
+    assert O.release(sent, [str(tmp_path / "none.csv")], ids) == 1   # no ledger: nothing to go on
+
+
 def test_only_the_named_meetings_go(tmp_path):
     out = str(tmp_path / "out.csv")
     f = sheet(tmp_path / "a.csv", [("THE MEADOWS", 1, 3, "A", 2), ("CRANBOURNE", 1, 4, "B", 2)])

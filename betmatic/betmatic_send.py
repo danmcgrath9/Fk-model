@@ -537,6 +537,9 @@ def scheduled(a):
         if comp: g["comps"].add(str(comp))
         g["open"] += bool(n.get("is_market_open")); g["fired"] += bool(n.get("is_triggered") or n.get("triggered_at"))
     print(f"{len(live)} orders waiting on BetMatic ({len(got)} listed, cancelled ones left out)")
+    if getattr(a, "ids", ""):   # for betmatic/sheet_once.py release: the ids only, in a file, never in the log
+        with open(a.ids, "w") as fh:
+            fh.writelines(f"{n.get('id')}\n" for n in live)
     for k, g in sorted(groups.items(), key=lambda kv: -kv[1]["n"]):
         made = f"made {min(g['made'])} to {max(g['made'])}" if g["made"] else "made ?"
         start = f"races {min(g['start'])} to {max(g['start'])}" if g["start"] else "races ?"
@@ -596,7 +599,7 @@ if __name__ == "__main__":
     t = sp.add_parser("status"); t.add_argument("ledger")
     pn = sp.add_parser("pending"); pn.add_argument("ledger")
     ins = sp.add_parser("inspect"); ins.add_argument("ledger"); ins.add_argument("--race")
-    sp.add_parser("scheduled")
+    sc = sp.add_parser("scheduled"); sc.add_argument("--ids", default="", help="write the waiting orders' ids to this file")
     rb = sp.add_parser("rebuild"); rb.add_argument("orders"); rb.add_argument("--unit", type=float, required=True); rb.add_argument("--code", default="Galloping")
     sm = sp.add_parser("summary"); sm.add_argument("date", help="Sydney day, YYYY-MM-DD"); sm.add_argument("--ledger")
     a = ap.parse_args(); {"check": check, "send": send, "cancel": cancel, "status": status, "pending": pending,
