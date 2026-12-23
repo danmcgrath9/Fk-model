@@ -1769,3 +1769,18 @@ Sat 14 Nov is priced by the model with no hand shade for the leader bias.
 - The 9am bets: none. Back book: no backs on the newest sheet (r12200835).
 - Rules (paper at Betfair SP) on the day, in the 20 Dec split: held +8.88u (21 bets, 1 won); didn't hold +1.59u (11
   bets, 1 won). Since live (9 Oct) the open book is 350 bets, 74 won, 714.01u staked, +591.14u (+$29,557), ROI +83%.
+
+## Wednesday 23 Dec Sandown and Wangaratta settled (Form King results, Thu 24 Dec 5:14am)
+- Open book: 1 bet, 0 won, 1.51u staked, -1.51u (-$76 at $50), 1 of 1 beat Betfair SP (price/BSP 1.29x). Wangaratta
+  (sheet r12211323, the 1:23pm Mon sheet): R5 Snakeinthegrass $9 (BSP $7.00) 5th, -1.51u; R7 Hey Jessie ($19) and R9
+  Queue Jumper ($24.50) scratched, void. Sandown (sheet r12211329): R3 Monumentum ($11) scratched, void; no bets left.
+- BetMatic: neither meeting was on BetMatic at its open (no TAB session was running on Mon 21 Dec when both opened;
+  harness-problems.md 21 Dec). Real money $0 from the bot.
+- Cards: no-Mercer (card_wed23_vic_plain_open) 1 bet after scratchings, -1.51u. Mercer (card_wed23_vic_mercer_now,
+  prices at 3:46pm Mon) 1 bet after scratchings, Snakeinthegrass at $7.50, -1.51u.
+- The 9am bets: Sandown R5 She's Got The Cash 1.30u at $7.00 (BSP $7.40) 4th, -1.30u. Back book (r12230836): Sandown R8
+  Mount Sabyinyo (BSP fav $4.24) 2nd, -1.00u; Wangaratta R5 Vizie (BSP fav $4.16) WON, +2.91u; R7 Share The Music (BSP
+  fav $4.32) 4th, -1.00u.
+- Rules (paper at Betfair SP) on the day, in the 20 Dec split: held -13.06u (36 bets, 8 won; one $25-$40 lay won, -28.98u);
+  didn't hold +10.04u (13 bets, 0 won). Since live (9 Oct) the open book is 351 bets, 74 won, 715.52u staked, +589.63u
+  (+$29,482), ROI +82%.

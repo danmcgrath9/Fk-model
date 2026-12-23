@@ -1,0 +1,78 @@
+## wangaratta-20261223: 77 entries
+R1 My Lumenessa             finish 1  SP 4.4  BSP 5.0
+R1 Brazen Bold              finish 2  SP 18.0  BSP 26.0
+R1 Kurah                    finish 3  SP 19.0  BSP 23.34
+R1 Tiffany                  finish 4  SP 3.4  BSP 4.11
+R1 Brookelinda              finish 5  SP 5.0  BSP 5.6
+R1 Kermie                   finish 6  SP 12.0  BSP 17.5
+R1 Riddell                  finish 7  SP 61.0  BSP 91.65
+R1 Nic The Treasure         finish 8  SP 11.0  BSP 15.82
+R1 Press Jonkit             finish 9  SP 5.0  BSP 6.15
+R2 Cultural Interest        finish 1  SP 2.8  BSP 2.96
+R2 Chasing Atlantis         finish 2  SP 16.0  BSP 20.85
+R2 Fastuous                 finish 3  SP 7.0  BSP 9.95
+R2 Locard                   finish 4  SP 3.0  BSP 3.98
+R2 Cavallo Corsa            finish 5  SP 13.0  BSP 21.0
+R2 Tallingas Rocky          finish 6  SP 21.0  BSP 42.0
+R2 Murky Morals             finish 7  SP 9.0  BSP 9.8
+R2 Skilled Spider           finish 8  SP 11.0  BSP 12.5
+R2 Western Edge             finish 9  SP 101.0  BSP 321.51
+R3 Sharp Remark             finish 1  SP 7.0  BSP 7.12
+R3 Lady Of Power            finish 2  SP 1.8  BSP 2.21
+R3 Prestige Erick           finish 3  SP 4.4  BSP 5.8
+R3 Magnus Mclaren           finish 4  SP 61.0  BSP 200.0
+R3 Waitaha Star             finish 5  SP 6.0  BSP 6.6
+R3 Frosted On               finish 6  SP 31.0  BSP 55.0
+R3 Velvessa                 finish 7  SP 31.0  BSP 75.0
+R3 Veloce                   finish 8  SP 18.0  BSP 32.0
+R4 Deal Done Fast           finish 1  SP 1.18  BSP 1.2
+R4 Triumphant               finish 2  SP 61.0  BSP 150.0
+R4 Fiorente Charm           finish 3  SP 7.5  BSP 15.5
+R4 Titan's Soul             finish 4  SP 26.0  BSP 55.0
+R4 Miss Fine                finish 5  SP 26.0  BSP 75.0
+R4 All Too Swift            finish 6  SP 81.0  BSP 326.58
+R4 The Underquoter          finish 7  SP 16.0  BSP 26.0
+R4 Money Wheel              finish 8  SP 16.0  BSP 42.57
+R4 Flashman                 finish 9  SP 71.0  BSP 267.43
+R5 Vizie                    finish 1  SP 3.3  BSP 4.16
+R5 Salina Special           finish 2  SP 7.5  BSP 10.02
+R5 Late Harvest             finish 3  SP 7.0  BSP 9.8
+R5 Star Blazer              finish 4  SP 12.0  BSP 12.0
+R5 Snakeinthegrass          finish 5  SP 6.5  BSP 7.0
+R5 Julep                    finish 6  SP 7.5  BSP 10.0
+R5 Without Fail             finish 7  SP 6.5  BSP 6.4
+R5 Sasterion                finish 8  SP 21.0  BSP 36.0
+R5 Murgasty                 finish 9  SP 16.0  BSP 15.97
+R6 Quick Spell              finish 1  SP 20.0  BSP 30.9
+R6 Three Musketeers         finish 2  SP 4.8  BSP 7.34
+R6 Shelly's Legacy          finish 3  SP 12.0  BSP 15.5
+R6 Montrock                 finish 4  SP 20.0  BSP 31.12
+R6 Gold Bijoux              finish 5  SP 1.65  BSP 1.62
+R6 Ponte Arcobaleno         finish 6  SP 8.5  BSP 14.42
+R6 Sunray Lass              finish 7  SP 12.0  BSP 21.0
+R7 Pee Plater               finish 1  SP 7.0  BSP 9.22
+R7 Magna Mak                finish 2  SP 18.0  BSP 20.57
+R7 Crown Crusher            finish 3  SP 5.5  BSP 8.64
+R7 Share The Music          finish 4  SP 3.5  BSP 4.32
+R7 Regal Banter             finish 5  SP 16.0  BSP 25.0
+R7 Patchouli Dream          finish 6  SP 6.5  BSP 6.97
+R7 More Highs On Me         finish 7  SP 8.5  BSP 9.54
+R7 Super Scholar            finish 8  SP 5.0  BSP 5.2
+R7 Royal Summer             finish 9  SP 101.0  BSP 248.56
+R8 Silver Top Ridge         finish 1  SP 7.0  BSP 7.92
+R8 Betty's Rubble           finish 2  SP 31.0  BSP 90.0
+R8 Strummer                 finish 3  SP 9.0  BSP 13.11
+R8 En Flique                finish 4  SP 2.7  BSP 3.0
+R8 Impending Swan           finish 5  SP 5.5  BSP 7.28
+R8 Keep At 'em              finish 6  SP 11.0  BSP 16.48
+R8 Forrest Gump             finish 7  SP 10.0  BSP 14.19
+R8 Hellofacury              finish 8  SP 6.0  BSP 7.76
+R8 Kilmer                   finish 9  SP 31.0  BSP 60.0
+R9 Brilliant Beagle         finish 1  SP 3.8  BSP 5.46
+R9 Cumboogle                finish 2  SP 3.3  BSP 3.65
+R9 Cha Ching King           finish 3  SP 2.15  BSP 2.22
+R9 Rydell High              finish 4  SP 31.0  BSP 59.29
+R9 Black Panther            finish 5  SP 21.0  BSP 31.65
+R9 Smart Asset              finish 6  SP 81.0  BSP 210.0
+R9 O'reg                    finish 7  SP 21.0  BSP 34.0
+R9 Momentice                finish 8  SP 21.0  BSP 60.0
