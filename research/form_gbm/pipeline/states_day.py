@@ -26,6 +26,10 @@ STATES = ["QLD", "NSW", "SA", "TAS", "WA", "NT"]
 MODEL = {"TAS": "TAS-pool-tune", "SA": "SA-pool-tune", "NT": "NT-pool-tune", "QLD": "QLD-pool", "WA": "WA-pool-tune", "NSW": "NSW-pool-tune"}
 
 
+METRO = {"randwick", "royalrandwick", "rosehill", "rosehillgardens", "canterbury", "canterburypark", "warwickfarm",
+         "kensington", "eaglefarm", "doomben", "sunshinecoast", "goldcoast", "morphettville", "morphettvilleparks",
+         "ascot", "belmont", "belmontpark", "hobart", "launceston", "darwin", "fanniebay"}
+
 def run_workflow(wf, inputs):
     t0 = dt.datetime.now(dt.timezone.utc) - dt.timedelta(seconds=5)
     price_run.gh(f"/actions/workflows/{wf}/dispatches", {"ref": "main", "inputs": inputs})
@@ -77,6 +81,11 @@ def main():
             shutil.rmtree(S / f"model-{st}", ignore_errors=True)
             r = sh(f"FK_SCRATCH={S} bash {P}/build_state_model.sh {st} {src}")
             price_run.log(r.stdout.strip().splitlines()[-1] if r.stdout.strip() else f"{st} model build: {r.stderr[-300:]}")
+        # 23 Dec 2026: fields landed at 11:48am, TAB opened three Randwick races at 12:27pm, and Randwick was fifth
+        # in an alphabetical queue of eight NSW meetings (about 4 minutes each), so its orders were 13 minutes late.
+        # Metropolitan meetings are priced first, then the rest by most races.
+        idx.sort(key=lambda m: (0 if re.sub(r"[^a-z]", "", m["track"].lower()) in METRO else 1,
+                                -int(m.get("races") or 0), m["track"]))
         for m in idx:
             mid, track, pre = m["meeting_id"], m["track"], m["prefix"]
             stt = status.get(mid, {})
