@@ -76,3 +76,13 @@ The rules that came out of it:
    at or above its minimum at another bookmaker is sent to the founder straight away (opening bets only, no drifters).
 6. Betwatch's first TAB price lags the true open by a few minutes. BetMatic's own status is the record of what the
    open was; a card built from Betwatch can show horses that were under the minimum at the true open.
+
+## 23 Dec 2026: no gaps between order steps
+
+Founder: "yes fix the step", "And change the way it's bet". The under-$4 orders were capped at $3.99 and the $4+ orders
+started at $4.00. BetMatic checks each order at its own instant, so a price moving at the open could miss both:
+Graffiti Tycoon (Randwick R9) opened $4.60, $4.00, $3.90 and neither order fired (4.06u lost); Champagne Sabre (Nhill R2)
+the same morning. From now every order is "this much more at this price or better" up to the runner's ceiling
+(betmatic_orders.no_gaps). The stake at each open price is unchanged, except that it no longer dips just above $4
+where the under-$4 ladder was already the bigger one. Sheets already sent are re-cut with scripts/nogap_sheet.py
+--ledger: only the changed orders are cancelled and sent again.

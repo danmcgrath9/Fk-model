@@ -149,6 +149,45 @@ def live_minimum(pm, blk, first_starter, is_metro):
     return out
 
 
+def no_gaps(rows):
+    """23 Dec 2026 (founder: "yes fix the step"). The under-$4 ladder was capped at $3.99 and the $4+ ladder started at
+    $4.00, so each open price met exactly one of them. BetMatic checks every order at its own instant, and a price
+    that moves at the open can miss both: Graffiti Tycoon (Randwick R9, 26 Dec) showed $4.60 and $4.00 to the under-$4
+    order (over its ceiling) and $3.90 to the $4+ order (under its floor), 4.06u lost on a horse that was a bet at all
+    three prices; Champagne Sabre (Nhill R2) the same morning. Now the under-$4 steps carry the runner's real ceiling,
+    and the $4+ steps hold only what they add on top of the under-$4 total, so every order is "this much more at this
+    price or better" and no price between the floor and the ceiling can fall in a gap. The stake at each open price is
+    the larger of the two ladders' totals: the same as before everywhere except where the under-$4 total is the
+    bigger one just above $4 (the 1.15-edge ladder can out-stake the 1.2 ladder's first step), where the stake no
+    longer dips."""
+    by = {}
+    for r in rows:
+        by.setdefault((r["race"], r["horse"]), []).append(r)
+    out = []
+    for k, g in by.items():
+        under = sorted((r for r in g if float(r["max_odds"]) < SHORT_OPEN), key=lambda r: float(r["min_odds"]))
+        over = sorted((r for r in g if float(r["max_odds"]) >= SHORT_OPEN), key=lambda r: float(r["min_odds"]))
+        if not under or not over:
+            out += g; continue
+        hi = over[0]["max_odds"]
+        new, placed = [], 0.0
+        for r in under:
+            placed += float(r["stake_units"]); new.append(dict(r, max_odds=hi))
+        target = 0.0
+        for r in over:
+            target += float(r["stake_units"])
+            extra = round(max(placed, target) - placed, 2)
+            if extra >= 0.01:
+                placed = round(placed + extra, 2); new.append(dict(r, stake_units=f"{extra:.2f}"))
+        tot = 0.0
+        for i, r in enumerate(new, 1):
+            tot = round(tot + float(r["stake_units"]), 2)
+            r.update(order=f"{i} of {len(new)}", total_if_all_fire=f"{tot:.2f}u",
+                     stake_dollars=f"{float(r['stake_units']) * UNIT_DOLLARS:.0f}")
+        out += new
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("prefix"); ap.add_argument("gtag"); ap.add_argument("out")
@@ -309,6 +348,7 @@ def main():
                 add(r, ours, min_odds, cap, ch, note, "open4+")
             if min_short < min(cap, SHORT_OPEN):
                 add(r, ours, min_short, cap, ch, (note + "; " if note else "") + "opens under $4: edge 1.15", "under4")
+    rows = no_gaps(rows)
     rows.sort(key=lambda x: (x["race"], x["horse"], float(x["min_odds"])))
     with open(a.out, "w", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=list(rows[0]) if rows else ["date"]); w.writeheader(); w.writerows(rows)
