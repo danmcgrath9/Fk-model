@@ -1,0 +1,85 @@
+{
+ "day": "Sunday",
+ "date": "27 Dec",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "",
+   "note": "",
+   "bets": [
+    {
+     "race": 1,
+     "time": "1:30PM",
+     "horse": "High Dandy",
+     "price": "$7.50",
+     "units": "1.88u",
+     "rated": "$4.98",
+     "track": "Murwillumbah (NSW)"
+    },
+    {
+     "race": 3,
+     "time": "2:10PM",
+     "horse": "Insolence",
+     "price": "$6",
+     "units": "4.20u",
+     "rated": "$3.04",
+     "track": "Seymour"
+    },
+    {
+     "race": 3,
+     "time": "2:40PM",
+     "horse": "Boom Boom Bowie",
+     "price": "$6",
+     "units": "3.75u",
+     "rated": "$3.33",
+     "track": "Murwillumbah (NSW)"
+    },
+    {
+     "race": 5,
+     "time": "3:20PM",
+     "horse": "Too Big",
+     "price": "$26",
+     "units": "0.72u",
+     "rated": "$14.10",
+     "track": "Seymour"
+    },
+    {
+     "race": 5,
+     "time": "3:55PM",
+     "horse": "Amazigh Torque",
+     "price": "$8",
+     "units": "1.55u",
+     "rated": "$5.85",
+     "track": "Murwillumbah (NSW)"
+    },
+    {
+     "race": 6,
+     "time": "4:00PM",
+     "horse": "Romuald",
+     "price": "$11",
+     "units": "1.15u",
+     "rated": "$7.61",
+     "track": "Seymour"
+    },
+    {
+     "race": 6,
+     "time": "4:35PM",
+     "horse": "Venom Rush",
+     "price": "$15",
+     "units": "0.76u",
+     "rated": "$11.03",
+     "track": "Murwillumbah (NSW)"
+    },
+    {
+     "race": 7,
+     "time": "5:15PM",
+     "horse": "Flying Scarlett",
+     "price": "$26",
+     "units": "0.43u",
+     "rated": "$18.26",
+     "track": "Murwillumbah (NSW)"
+    }
+   ]
+  }
+ ]
+}
