@@ -1,0 +1,110 @@
+1|4|Mahoney's Machine|False|False
+1|5|Gigi Gogo|False|False
+1|3|Chasin' The Kiss|False|False
+1|2|Jet Power|False|False
+1|6|Wild Gossip|False|False
+1|1|Auburn|False|False
+1|7|Dakinis|False|False
+1|9|Jolly Joy|False|False
+1|8|Gold Chantilly|False|False
+2|4|Alittle Scooner|False|False
+2|7|Bubbles In Rio|False|False
+2|11|Wyangle Ruby|False|False
+2|2|Rule The Realm|False|False
+2|1|Kallahti|False|False
+2|12|Heartstopper|False|False
+2|15|Elite Enough|True|False
+2|10|Flick'n Rubies|False|False
+2|8|Ma Dame|False|False
+2|13|God's Dunwell|False|False
+2|9|Bahnbougle Baby|False|False
+2|3|Tedeschi|False|False
+2|5|Rastafari|False|False
+2|6|Blind Shot|False|False
+2|14|Splinterfly|False|False
+3|10|Weaponize|False|False
+3|1|Life Young Ever|False|False
+3|5|Inspirational Mac|False|False
+3|9|Purple Circle|False|False
+3|11|Aces To Win|False|False
+3|7|Violent|False|False
+3|6|Himizu|False|False
+3|3|Beau's A Lad|False|False
+3|2|She's Capitana|False|False
+3|4|Written Words|False|False
+3|8|Jewel Of Zavala|False|False
+4|1|Kentucky Blue|False|False
+4|2|Sparkle Corner|False|False
+4|4|Allegro Sonata|False|False
+4|3|Safari Boy|False|False
+4|8|Dark Mist|False|False
+4|5|Black Sands|False|False
+4|7|Clever Combat|False|False
+4|6|Cateran|False|False
+4|9|Mt Magnet Gold|False|False
+5|9|Desert Sleeve|False|False
+5|1|High Pressure|False|False
+5|4|Royal Gap|False|False
+5|7|All Our Faith|False|False
+5|5|Secret Identity|False|False
+5|10|Hot Puddin|False|False
+5|2|Cantilever|False|False
+5|6|Pro Aussie|False|False
+5|11|Mystery Bullet|False|False
+5|3|Truly Gallant|False|False
+5|12|Now Showing|False|False
+5|8|Caleb|False|False
+6|11|Kinky Boots|False|False
+6|13|Lotsamerit|False|False
+6|1|Crimmo|False|False
+6|8|Hillside Horace|False|False
+6|10|Best Result|False|False
+6|6|Blood Saint|False|False
+6|14|Nobildonna|False|False
+6|7|Truly Supreme|False|False
+6|15|Jet Planes|True|False
+6|9|Venus King|False|False
+6|2|Extra Zero|False|False
+6|3|Crampin' My Style|False|False
+6|12|Swishgobango|False|False
+6|4|Acquired Taste|False|False
+6|5|Lady Enfield|False|False
+7|7|Be Seated|False|False
+7|10|Oceans Above|False|False
+7|5|Collective|False|False
+7|3|Divine Inanna|False|False
+7|2|Touretto|False|False
+7|8|Lano|False|False
+7|9|Leonardo Da Grey|False|False
+7|6|Archenemy|False|False
+7|1|De Grandhomme|False|False
+7|4|Southland|False|False
+8|2|Hard Questions|False|False
+8|4|Let'sdeal|False|False
+8|5|Patchwork|False|False
+8|6|Truevinsky|False|False
+8|7|Vivarok|False|False
+8|11|Miff Muffered Moof|False|False
+8|8|Ana Carolina|False|False
+8|10|Knockoneback|False|False
+8|12|Noble Touch|False|False
+8|1|Cheyne Bay|False|False
+8|3|Dirty Habits|False|False
+8|9|Heavenly Rapture|False|False
+9|4|The Rush|False|False
+9|7|Where's My Lunch|False|False
+9|10|Spirit Man|False|False
+9|1|Gold Keeper|False|False
+9|3|Deep Discretion|False|False
+9|17|Mortgage Man|True|False
+9|16|Dream Illusion|True|False
+9|6|Champeze|False|False
+9|12|Undercover Sniper|False|False
+9|5|Delicate Ruler|False|False
+9|11|Battle On Battler|False|False
+9|13|Pat's Last Bang|False|False
+9|2|Snippy Sean|False|False
+9|15|Swexan|True|False
+9|8|Girls On Fire|False|False
+9|9|Just Walter John|False|False
+9|14|Tango Rhythm|False|False

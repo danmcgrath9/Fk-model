@@ -1,0 +1,111 @@
+# Geraldton (WA) Sun 27 Dec, Dead, final fields; WA's own model; PAPER ONLY
+1, Mahoney's Machine, 0, 0
+1, Gigi Gogo, 0, 0
+1, Chasin' The Kiss, 0, 0
+1, Jet Power, 0, 0
+1, Wild Gossip, 0, 0
+1, Auburn, 0, 0
+1, Dakinis, 0, 0
+1, Jolly Joy, 0, 0
+1, Gold Chantilly, 0, 0
+2, Alittle Scooner, 0, 0
+2, Bubbles In Rio, 0, 0
+2, Wyangle Ruby, 0, 0
+2, Rule The Realm, 0, 0
+2, Kallahti, 0, 0
+2, Heartstopper, 0, 0
+2, Elite Enough, SCR
+2, Flick'n Rubies, 0, 0
+2, Ma Dame, 0, 0
+2, God's Dunwell, 0, 0
+2, Bahnbougle Baby, 0, 0
+2, Tedeschi, 0, 0
+2, Rastafari, 0, 0
+2, Blind Shot, 0, 0
+2, Splinterfly, 0, 0
+3, Weaponize, 0, 0
+3, Life Young Ever, 0, 0
+3, Inspirational Mac, 0, 0
+3, Purple Circle, 0, 0
+3, Aces To Win, 0, 0
+3, Violent, 0, 0
+3, Himizu, 0, 0
+3, Beau's A Lad, 0, 0
+3, She's Capitana, 0, 0
+3, Written Words, 0, 0
+3, Jewel Of Zavala, 0, 0
+4, Kentucky Blue, 0, 0
+4, Sparkle Corner, 0, 0
+4, Allegro Sonata, 0, 0
+4, Safari Boy, 0, 0
+4, Dark Mist, 0, 0
+4, Black Sands, 0, 0
+4, Clever Combat, 0, 0
+4, Cateran, 0, 0
+4, Mt Magnet Gold, 0, 0
+5, Desert Sleeve, 0, 0
+5, High Pressure, 0, 0
+5, Royal Gap, 0, 0
+5, All Our Faith, 0, 0
+5, Secret Identity, 0, 0
+5, Hot Puddin, 0, 0
+5, Cantilever, 0, 0
+5, Pro Aussie, 0, 0
+5, Mystery Bullet, 0, 0
+5, Truly Gallant, 0, 0
+5, Now Showing, 0, 0
+5, Caleb, 0, 0
+6, Kinky Boots, 0, 0
+6, Lotsamerit, 0, 0
+6, Crimmo, 0, 0
+6, Hillside Horace, 0, 0
+6, Best Result, 0, 0
+6, Blood Saint, 0, 0
+6, Nobildonna, 0, 0
+6, Truly Supreme, 0, 0
+6, Jet Planes, SCR
+6, Venus King, 0, 0
+6, Extra Zero, 0, 0
+6, Crampin' My Style, 0, 0
+6, Swishgobango, 0, 0
+6, Acquired Taste, 0, 0
+6, Lady Enfield, 0, 0
+7, Be Seated, 0, 0
+7, Oceans Above, 0, 0
+7, Collective, 0, 0
+7, Divine Inanna, 0, 0
+7, Touretto, 0, 0
+7, Lano, 0, 0
+7, Leonardo Da Grey, 0, 0
+7, Archenemy, 0, 0
+7, De Grandhomme, 0, 0
+7, Southland, 0, 0
+8, Hard Questions, 0, 0
+8, Let'sdeal, 0, 0
+8, Patchwork, 0, 0
+8, Truevinsky, 0, 0
+8, Vivarok, 0, 0
+8, Miff Muffered Moof, 0, 0
+8, Ana Carolina, 0, 0
+8, Knockoneback, 0, 0
+8, Noble Touch, 0, 0
+8, Cheyne Bay, 0, 0
+8, Dirty Habits, 0, 0
+8, Heavenly Rapture, 0, 0
+9, The Rush, 0, 0
+9, Where's My Lunch, 0, 0
+9, Spirit Man, 0, 0
+9, Gold Keeper, 0, 0
+9, Deep Discretion, 0, 0
+9, Mortgage Man, SCR
+9, Dream Illusion, SCR
+9, Champeze, 0, 0
+9, Undercover Sniper, 0, 0
+9, Delicate Ruler, 0, 0
+9, Battle On Battler, 0, 0
+9, Pat's Last Bang, 0, 0
+9, Snippy Sean, 0, 0
+9, Swexan, SCR
+9, Girls On Fire, 0, 0
+9, Just Walter John, 0, 0
+9, Tango Rhythm, 0, 0
