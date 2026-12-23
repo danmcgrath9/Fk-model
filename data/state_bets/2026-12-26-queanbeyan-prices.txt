@@ -1,0 +1,47 @@
+# Queanbeyan (NSW) Sat 26 Dec, Dead, final fields; NSW's own model; PAPER ONLY
+1, Texas Open, 0, 0
+1, Designed Spindle, 0, 0
+1, King Lesong, 0, 0
+1, Bon Elton, 0, 0
+1, One More Bout, 0, 0
+1, Steffiewah, 0, 0
+1, Cascata Spritz, 0, 0
+1, Hit The Nos, 0, 0
+2, Beau Rock, 0, 0
+2, Aerobatic Warrior, 0, 0
+2, I Iz Brilliant, 0, 0
+2, Walk Up Start, SCR
+2, Hell Of A Show, 0, 0
+2, Our Lady Rockstar, 0, 0
+2, Do Ya Head In, 0, 0
+2, Liamena Avenue, 0, 0
+2, Head Capitalist, 0, 0
+2, Brass Monkeys, 0, 0
+2, Spiritual Mystery, 0, 0
+3, Roselily, 0, 0
+3, Tennessir, 0, 0
+3, Risk And Famous, 0, 0
+3, Raining Violets, 0, 0
+3, Impending Charm, 0, 0
+3, Sheza Risk, 0, 0
+3, Hazel Bay, 0, 0
+3, The Bodalla Flash, 0, 0
+4, Gwennybegg, 0, 0
+4, Bulla Vinaka, 0, 0
+4, Son O' War, 0, 0
+4, Edorado, 0, 0
+4, Lindos, 0, 0
+4, Hellcat, 0, 0
+4, Mane Angel, 0, 0
+4, North Star Miss, 0, 0
+4, Queen Medici, 0, 0
+4, Leica Fox, 0, 0
+5, Big Steve, 0, 0
+5, Walk Up Start, 0, 0
+5, Beograd Boy, 0, 0
+5, Builtthiscity, 0, 0
+5, Zeema, 0, 0
+5, Kotaishi, 0, 0
+5, Azzucca, 0, 0
+5, Liamena Avenue, 0, 0
+5, Golden Warrior, 0, 0

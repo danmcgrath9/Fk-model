@@ -1,0 +1,75 @@
+1|9|Hare Street|False|False
+1|7|Onigiri|False|False
+1|4|Gee Pee Jay Aye|False|False
+1|6|Antonucci|False|False
+1|1|Easy Red|False|False
+1|5|Sir Don|False|False
+1|8|Vega Nova|False|False
+1|3|Prestige Ice|False|False
+1|2|English Conqueror|False|False
+2|9|Secret Statement|False|False
+2|1|Bad Forest|False|False
+2|7|Ourlegseleven|False|False
+2|4|Gaming|False|False
+2|10|Rainbow Lass|False|False
+2|6|Encrypted Feeling|False|False
+2|3|Claudio|False|False
+2|8|Mariemac|False|False
+2|5|Sunstaz|False|False
+2|2|Need For Spieth|False|False
+3|6|Cosmic Sash|False|False
+3|1|Guardsman|False|False
+3|13|Choosy|True|False
+3|15|Choc Boss|True|False
+3|7|This Ain't Texas|False|False
+3|4|Prestige Annapurna|False|False
+3|5|Prestige Rioghan|False|False
+3|8|Crypto Chick|False|False
+3|10|Spell Breaker|False|False
+3|16|Our Kobe|True|False
+3|9|Pierabella|False|False
+3|12|Divine Blessing|True|False
+3|3|Ignatius|False|False
+3|11|Parole Denied|True|False
+3|2|Captain Blood|False|False
+4|14|Washik|False|False
+4|1|Firealarm|False|False
+4|10|Happy Wins|False|False
+4|9|Disgruntled|False|False
+4|6|Ocean Symphony|False|False
+4|13|Harlem Tickle|False|False
+4|3|Handsome Triumph|False|False
+4|12|Rainbow Glitter|False|False
+4|5|Mahmoa|False|False
+4|15|Flying Phoenix|True|False
+4|11|Lights Will Guide|False|False
+4|7|Oval Office|False|False
+4|2|Flop Shot|False|False
+4|8|Chateau Vega|False|False
+5|13|Showman|False|False
+5|1|Minimal|False|False
+5|14|Star Seeker|False|False
+5|2|Better Yet|False|False
+5|4|Stoinka|False|False
+5|10|Rephrase|False|False
+5|11|Raised By Wolves|False|False
+5|3|Risk For Reward|False|False
+5|5|Imarealamerican|False|False
+5|8|Happy Wins|False|False
+5|7|So Sain|False|False
+5|12|Oakfield Montana|False|False
+5|9|Flying Phoenix|False|False
+6|13|Uncle Darby'sdream|False|False
+6|2|Bourne|False|False
+6|8|Dellucy|False|False
+6|9|Miss Firestar|False|False
+6|1|Arabian Legacy|False|False
+6|12|Tendue's Spirit|False|False
+6|4|Zouman|False|False
+6|10|Secret Encounter|False|False
+6|11|Takes Two|False|False
+6|3|Comeon Kingwilliam|False|False
+6|15|Sailhant|True|False
+6|7|Vroom Bloom|False|False
+6|6|Prestige Vincent|False|False
+6|14|Redpro|False|False

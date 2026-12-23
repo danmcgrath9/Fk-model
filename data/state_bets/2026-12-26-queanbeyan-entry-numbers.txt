@@ -1,0 +1,46 @@
+1|2|Texas Open|False|False
+1|6|Designed Spindle|False|False
+1|7|King Lesong|False|False
+1|1|Bon Elton|False|False
+1|5|One More Bout|False|False
+1|4|Steffiewah|False|False
+1|3|Cascata Spritz|False|False
+1|8|Hit The Nos|False|False
+2|8|Beau Rock|False|False
+2|6|Aerobatic Warrior|False|False
+2|10|I Iz Brilliant|False|False
+2|11|Walk Up Start|True|False
+2|2|Hell Of A Show|False|False
+2|9|Our Lady Rockstar|False|False
+2|3|Do Ya Head In|False|False
+2|5|Liamena Avenue|False|False
+2|4|Head Capitalist|False|False
+2|1|Brass Monkeys|False|False
+2|7|Spiritual Mystery|False|False
+3|6|Roselily|False|False
+3|8|Tennessir|False|False
+3|3|Risk And Famous|False|False
+3|5|Raining Violets|False|False
+3|2|Impending Charm|False|False
+3|7|Sheza Risk|False|False
+3|1|Hazel Bay|False|False
+3|4|The Bodalla Flash|False|False
+4|2|Gwennybegg|False|False
+4|1|Bulla Vinaka|False|False
+4|10|Son O' War|False|False
+4|7|Edorado|False|False
+4|3|Lindos|False|False
+4|9|Hellcat|False|False
+4|8|Mane Angel|False|False
+4|5|North Star Miss|False|False
+4|6|Queen Medici|False|False
+4|4|Leica Fox|False|False
+5|9|Big Steve|False|False
+5|7|Walk Up Start|False|False
+5|8|Beograd Boy|False|False
+5|4|Builtthiscity|False|False
+5|6|Zeema|False|False
+5|1|Kotaishi|False|False
+5|5|Azzucca|False|False
+5|3|Liamena Avenue|False|False
+5|2|Golden Warrior|False|False
