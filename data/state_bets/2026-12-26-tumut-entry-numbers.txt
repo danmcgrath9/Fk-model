@@ -1,0 +1,53 @@
+1|6|Everyone's Mumma|False|False
+1|1|Prairie Legend|False|False
+1|2|Summoned Lou|False|False
+1|4|Alotofsoju|False|False
+1|5|Brutal To The Max|False|False
+1|9|Tara's Crown|False|False
+1|7|Hollows|False|False
+1|8|Sheza Risk|False|False
+1|3|Hit The Nos|False|False
+1|10|Sloopy Girl|False|False
+2|4|Mr Time|False|False
+2|8|Supreme Honours|False|False
+2|10|Rosy Sue|False|False
+2|5|Gamadale Indi|False|False
+2|11|Sweet And Sour|True|False
+2|2|Cilento|False|False
+2|3|Insane Volt|False|False
+2|6|Finn's The Icon|False|False
+2|1|Sparkingly|False|False
+2|7|The Favorite Son|False|False
+2|9|Gettin' Tipsy|False|False
+3|5|Ten Feathers|False|False
+3|11|Princess Prussia|True|False
+3|7|Roselily|False|False
+3|8|Tassy Fox|False|False
+3|6|Flying Betty|False|False
+3|2|Bokka Bokka|False|False
+3|4|Foreshore|False|False
+3|1|Bleue Dragon|False|False
+3|3|Doctorate|False|False
+3|9|Terra Nove|False|False
+3|10|Melbourne Miss|False|False
+4|1|Rager|False|False
+4|7|Incantata|False|False
+4|6|Rangatira|False|False
+4|13|Zartamay|True|False
+4|8|Roullottie|False|False
+4|4|Gustav|False|False
+4|5|Fleetly|False|False
+4|2|Wallaby Jack|False|False
+4|3|Memphis Tennessee|False|False
+4|10|My Inspiration|False|False
+4|9|Coachella Lass|False|False
+4|11|Ta La Masca|True|False
+4|12|Acrojack|True|False
+5|8|The Pres|False|False
+5|7|Beograd Boy|False|False
+5|2|Cumbrian Queen|False|False
+5|5|Destined To Dream|False|False
+5|4|Cinephile|False|False
+5|6|Sampson|False|False
+5|3|He Likes To Party|False|False
+5|1|Spanish Night|False|False

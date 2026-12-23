@@ -1,0 +1,54 @@
+# Tumut (NSW) Sat 26 Dec, Dead, final fields; NSW's own model; PAPER ONLY
+1, Everyone's Mumma, 0, 0
+1, Prairie Legend, 0, 0
+1, Summoned Lou, 0, 0
+1, Alotofsoju, 0, 0
+1, Brutal To The Max, 0, 0
+1, Tara's Crown, 0, 0
+1, Hollows, 0, 0
+1, Sheza Risk, 0, 0
+1, Hit The Nos, 0, 0
+1, Sloopy Girl, 0, 0
+2, Mr Time, 0, 0
+2, Supreme Honours, 0, 0
+2, Rosy Sue, 0, 0
+2, Gamadale Indi, 0, 0
+2, Sweet And Sour, SCR
+2, Cilento, 0, 0
+2, Insane Volt, 0, 0
+2, Finn's The Icon, 0, 0
+2, Sparkingly, 0, 0
+2, The Favorite Son, 0, 0
+2, Gettin' Tipsy, 0, 0
+3, Ten Feathers, 0, 0
+3, Princess Prussia, SCR
+3, Roselily, 0, 0
+3, Tassy Fox, 0, 0
+3, Flying Betty, 0, 0
+3, Bokka Bokka, 0, 0
+3, Foreshore, 0, 0
+3, Bleue Dragon, 0, 0
+3, Doctorate, 0, 0
+3, Terra Nove, 0, 0
+3, Melbourne Miss, 0, 0
+4, Rager, 0, 0
+4, Incantata, 0, 0
+4, Rangatira, 0, 0
+4, Zartamay, SCR
+4, Roullottie, 0, 0
+4, Gustav, 0, 0
+4, Fleetly, 0, 0
+4, Wallaby Jack, 0, 0
+4, Memphis Tennessee, 0, 0
+4, My Inspiration, 0, 0
+4, Coachella Lass, 0, 0
+4, Ta La Masca, SCR
+4, Acrojack, SCR
+5, The Pres, 0, 0
+5, Beograd Boy, 0, 0
+5, Cumbrian Queen, 0, 0
+5, Destined To Dream, 0, 0
+5, Cinephile, 0, 0
+5, Sampson, 0, 0
+5, He Likes To Party, 0, 0
+5, Spanish Night, 0, 0
