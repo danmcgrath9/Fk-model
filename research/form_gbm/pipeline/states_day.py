@@ -47,7 +47,8 @@ def run_workflow(wf, inputs):
 
 
 def sh(cmd, **kw):
-    return subprocess.run(cmd, shell=True, text=True, capture_output=True, **kw)
+    kw.setdefault("shell", True)
+    return subprocess.run(cmd, text=True, capture_output=True, **kw)
 
 
 def main():
@@ -120,7 +121,32 @@ def main():
             for x in rows:
                 k = (x["race"], x["horse"]); best[k] = max(best.get(k, 0.0), float(x["total_if_all_fire"].rstrip("u")))
             units = sum(best.values())
-            out.append(f"{st} {track}: {len(rows)} orders, {horses} horses, up to {units:.1f}u, first race {first}")
+            sent = ""
+            if "--send" in a:
+                # 23 Dec 2026 (founder: "Need this process to hurry up? We missed to much today"): the sheet goes to
+                # BetMatic the moment it is priced, not after the whole state has finished and been read by hand.
+                # Commit this meeting's files, push, dispatch the send; the run is not waited on. A label already
+                # live is never re-sent, so a repeat cannot double.
+                files = " ".join(str(SB / f"{pre}{suf}") for suf in ("-betmatic-preopen.csv", "-prices.txt",
+                                 "-entry-numbers.txt", "-g1-v6.json", "-g1-first-starters.json"))
+                sh(f"git add {files} {mf}", cwd=REPO)
+                foot = os.environ.get("FK_COMMIT_FOOTER", "")   # the session's own trailer lines, if it sets them
+                sh(["git", "commit", "-q", "-m", f"{st} {date}: {track} priced (final fields)"] + (["-m", foot] if foot else []),
+                   cwd=REPO, shell=False)
+                ok = False
+                for i in range(4):
+                    sh("git pull -q --rebase --autostash origin main", cwd=REPO)
+                    if sh("git push -q origin HEAD:main", cwd=REPO).returncode == 0: ok = True; break
+                    time.sleep(3 * (i + 1))
+                if ok:
+                    price_run.gh("/actions/workflows/fk-betmatic.yml/dispatches", {"ref": "main", "inputs": {
+                        "action": "send", "file": f"data/state_bets/{pre}-betmatic-preopen.csv", "unit": "50",
+                        "when": "open", "dry_run": "no"}})
+                    sent = "; SENT to BetMatic " + dt.datetime.now().strftime("%H:%M")
+                    price_run.log(f"{st} {track}: send dispatched")
+                else:
+                    sent = "; NOT SENT (push failed)"
+            out.append(f"{st} {track}: {len(rows)} orders, {horses} horses, up to {units:.1f}u, first race {first}{sent}")
     print("\n".join(out))
 
 
