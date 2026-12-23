@@ -1,0 +1,40 @@
+{
+ "day": "Thursday",
+ "date": "24 Dec",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "",
+   "note": "",
+   "bets": [
+    {
+     "race": 1,
+     "time": "1:30PM",
+     "horse": "Lord Timo",
+     "price": "$5.40",
+     "units": "1.90u",
+     "rated": "$4.85",
+     "track": "Werribee"
+    },
+    {
+     "race": 4,
+     "time": "3:00PM",
+     "horse": "Baroness Du Lac",
+     "price": "$10.00",
+     "units": "1.20u",
+     "rated": "$7.96",
+     "track": "Werribee"
+    },
+    {
+     "race": 6,
+     "time": "4:00PM",
+     "horse": "Dealer Sing",
+     "price": "$6.00",
+     "units": "2.31u",
+     "rated": "$4.20",
+     "track": "Werribee"
+    }
+   ]
+  }
+ ]
+}

@@ -30,6 +30,11 @@ body{{width:1080px;height:1350px;background:{NAVY};color:{INK};font-family:BC;di
 .rt{{display:block;font:600 22px/1 BC;color:{PALE};letter-spacing:1px;margin-top:6px}}
 .foot{{display:flex;justify-content:space-between;font:600 24px/1.2 BC;color:{PALE};letter-spacing:2px;border-top:2px solid {LINE};padding-top:22px}}
 """
+def card_height(d):
+    """1350px up to 15 rows; a longer one-line card grows by a row's height per extra bet, so nothing falls off the
+    bottom (23 Dec 2026: Thursday's 17-bet card lost its last two rows)."""
+    n = sum(len(m["bets"]) for m in d["meetings"])
+    return 1350 if n <= 15 else 1350 + (n - 15) * 78
 def card(d):
     n = sum(len(m["bets"]) for m in d["meetings"]); hs = 58 if n <= 6 else 48 if n <= 9 else 40
     # a heading takes about a row: eight rated rows over five meetings ran off the card (23 Dec 2026), so headings past the third count as rows
@@ -49,6 +54,8 @@ def card(d):
     # a double-figure stake ("10.43u WIN") wraps in the 150px units column (13 Nov 2026): widen it when one is on the card
     if any(len(x.get("units", "")) > 5 for m in d["meetings"] for x in m["bets"]):
         dense += ".row{grid-template-columns:96px 1fr auto 190px}"
+    if card_height(d) != 1350:
+        dense += f"body{{height:{card_height(d)}px}}"
     show_p, brand = d.get("prices", True), d.get("brand", True)
     if not show_p:
         dense += ".row{grid-template-columns:96px 1fr 150px}.u{border-left:0;padding-left:0}"
@@ -69,8 +76,9 @@ async def main(src, out):
     from playwright.async_api import async_playwright
     exe = glob.glob("/opt/pw-browsers/chromium-*/chrome-linux*/chrome")[0]
     async with async_playwright() as p:
-        b = await p.chromium.launch(executable_path=exe); pg = await b.new_page(viewport={"width": 1080, "height": 1350})
-        await pg.set_content(card(json.load(open(src)))); await pg.evaluate("document.fonts.ready"); await pg.wait_for_timeout(300)
+        d = json.load(open(src))
+        b = await p.chromium.launch(executable_path=exe); pg = await b.new_page(viewport={"width": 1080, "height": card_height(d)})
+        await pg.set_content(card(d)); await pg.evaluate("document.fonts.ready"); await pg.wait_for_timeout(300)
         await pg.screenshot(path=out); await b.close()
 if __name__ == "__main__":
     asyncio.run(main(sys.argv[1], sys.argv[2])); print("ok", sys.argv[2])
