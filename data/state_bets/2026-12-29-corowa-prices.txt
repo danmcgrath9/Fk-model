@@ -1,0 +1,92 @@
+# Corowa (NSW) Tue 29 Dec, Dead, final fields; NSW's own model; PAPER ONLY
+1, Curly Bend, 0, 0
+1, Blessing Season, 0, 0
+1, Reds Express, 0, 0
+1, Our Lady Peace, 0, 0
+1, Tully's Bell, 0, 0
+1, Silver Serenade, 0, 0
+1, Howie Do It, 0, 0
+2, Highlight Reel, SCR
+2, Smalltown Lilly, 0, 0
+2, Red Goshawk, SCR
+2, City Dollar, 0, 0
+2, Coral Jet, SCR
+2, Commedia, SCR
+2, Ever Brazen, 0, 0
+2, Magnificent Gem, 0, 0
+2, Midleton Babe, 0, 0
+2, Regal Belle, 0, 0
+2, Theladylovescash, 0, 0
+2, Actually Romantic, SCR
+2, Aerialize, 0, 0
+2, Mojo Junior, SCR
+2, Our Last Award, 0, 0
+3, Ironbox, SCR
+3, Phenomenorm, 0, 0
+3, Surreal Retirement, 0, 0
+3, Hellofa Gamble, SCR
+3, Denise's Dane, SCR
+3, Pobear, SCR
+3, Conmark, SCR
+3, Sunlightreflection, 0, 0
+3, Impenetrable, 0, 0
+3, Love Dad, 0, 0
+3, Air Current, 0, 0
+3, Samaka, 0, 0
+3, Tease The Breeze, 0, 0
+3, Tallingas Rocky, 0, 0
+3, Living On A Prayer, 0, 0
+3, Comanche Fire, 0, 0
+4, Four Esses, 0, 0
+4, Legal Size, 0, 0
+4, Forrest Gump, 0, 0
+4, Edika, 0, 0
+4, Rose Diamond, 0, 0
+4, Silver Top Ridge, 0, 0
+4, Spanish Night, 0, 0
+4, Asami, 0, 0
+4, Sensesational Star, 0, 0
+4, Miss Miyake, SCR
+4, No Worries, 0, 0
+4, San Marco Kid, SCR
+4, My Boy Grunt, SCR
+4, Apple Eyes, 0, 0
+4, Babushka's Pride, 0, 0
+4, Acrojack, 0, 0
+5, Adki, 0, 0
+5, Gobbo's Mate, 0, 0
+5, Bow Ribbon, 0, 0
+5, Divazou, 0, 0
+5, Group Chat, 0, 0
+5, Sundrop, 0, 0
+5, Mr Crafty, 0, 0
+5, King Edward, 0, 0
+5, Savahay, 0, 0
+5, Regal Reggie, 0, 0
+5, Yes Maxi, 0, 0
+6, Isdell, 0, 0
+6, Wannabeapoodle, 0, 0
+6, Rutilant, 0, 0
+6, Mer Char, 0, 0
+6, Three Musketeers, 0, 0
+6, Black Adam, 0, 0
+6, Brutal Eyes, 0, 0
+6, Sweet Treats, 0, 0
+6, Hellberg, 0, 0
+6, More Highs On Me, 0, 0
+6, Duke Of Zhou, 0, 0
+6, Tessarion, 0, 0
+6, Bar La La, 0, 0
+7, Rosie's Prophecy, 0, 0
+7, King Incanto, 0, 0
+7, Foreman's Gully, 0, 0
+7, Dolly, 0, 0
+7, Brutal Bowler, 0, 0
+7, Ponte Arcobaleno, 0, 0
+7, Magna Mak, 0, 0
+7, Queue Jumper, 0, 0
+7, Fourthtimelucky, SCR
+7, Chebici, SCR
+7, Rattle'n'roll, 0, 0
+7, Homeward, 0, 0
+7, Savahay, SCR

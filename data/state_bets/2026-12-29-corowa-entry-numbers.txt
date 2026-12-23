@@ -1,0 +1,91 @@
+1|4|Curly Bend|False|False
+1|7|Blessing Season|False|False
+1|5|Reds Express|False|False
+1|3|Our Lady Peace|False|False
+1|6|Tully's Bell|False|False
+1|2|Silver Serenade|False|False
+1|1|Howie Do It|False|False
+2|18|Highlight Reel|True|False
+2|10|Smalltown Lilly|False|False
+2|17|Red Goshawk|True|False
+2|1|City Dollar|False|False
+2|16|Coral Jet|True|False
+2|15|Commedia|True|False
+2|4|Ever Brazen|False|False
+2|5|Magnificent Gem|False|False
+2|2|Midleton Babe|False|False
+2|7|Regal Belle|False|False
+2|8|Theladylovescash|False|False
+2|14|Actually Romantic|True|False
+2|9|Aerialize|False|False
+2|13|Mojo Junior|True|False
+2|11|Our Last Award|False|False
+3|14|Ironbox|True|False
+3|3|Phenomenorm|False|False
+3|10|Surreal Retirement|False|False
+3|16|Hellofa Gamble|True|False
+3|15|Denise's Dane|True|False
+3|13|Pobear|True|False
+3|17|Conmark|True|False
+3|9|Sunlightreflection|False|False
+3|8|Impenetrable|False|False
+3|2|Love Dad|False|False
+3|1|Air Current|False|False
+3|4|Samaka|False|False
+3|12|Tease The Breeze|False|False
+3|7|Tallingas Rocky|False|False
+3|11|Living On A Prayer|False|False
+3|6|Comanche Fire|False|False
+4|9|Four Esses|False|False
+4|3|Legal Size|False|False
+4|2|Forrest Gump|False|False
+4|1|Edika|False|False
+4|10|Rose Diamond|False|False
+4|12|Silver Top Ridge|False|False
+4|4|Spanish Night|False|False
+4|7|Asami|False|False
+4|11|Sensesational Star|False|False
+4|17|Miss Miyake|True|False
+4|14|No Worries|False|False
+4|15|San Marco Kid|True|False
+4|16|My Boy Grunt|True|False
+4|6|Apple Eyes|False|False
+4|8|Babushka's Pride|False|False
+4|5|Acrojack|False|False
+5|12|Adki|False|False
+5|5|Gobbo's Mate|False|False
+5|7|Bow Ribbon|False|False
+5|2|Divazou|False|False
+5|11|Group Chat|False|False
+5|10|Sundrop|False|False
+5|3|Mr Crafty|False|False
+5|6|King Edward|False|False
+5|8|Savahay|False|False
+5|9|Regal Reggie|False|False
+5|4|Yes Maxi|False|False
+6|8|Isdell|False|False
+6|13|Wannabeapoodle|False|False
+6|10|Rutilant|False|False
+6|5|Mer Char|False|False
+6|2|Three Musketeers|False|False
+6|7|Black Adam|False|False
+6|1|Brutal Eyes|False|False
+6|4|Sweet Treats|False|False
+6|3|Hellberg|False|False
+6|9|More Highs On Me|False|False
+6|11|Duke Of Zhou|False|False
+6|6|Tessarion|False|False
+6|12|Bar La La|False|False
+7|1|Rosie's Prophecy|False|False
+7|10|King Incanto|False|False
+7|2|Foreman's Gully|False|False
+7|4|Dolly|False|False
+7|5|Brutal Bowler|False|False
+7|11|Ponte Arcobaleno|False|False
+7|7|Magna Mak|False|False
+7|12|Queue Jumper|False|False
+7|14|Fourthtimelucky|True|False
+7|13|Chebici|True|False
+7|3|Rattle'n'roll|False|False
+7|6|Homeward|False|False
+7|15|Savahay|True|False
