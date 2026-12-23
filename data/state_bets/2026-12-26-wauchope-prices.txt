@@ -1,0 +1,36 @@
+# Wauchope (NSW) Sat 26 Dec, Slow, final fields; NSW's own model; PAPER ONLY
+1, Legsliketwiggy, 0, 0
+1, Billybago, 0, 0
+1, Scaligeri, 0, 0
+1, Syzygy Earthlight, 0, 0
+1, Womensworld, 0, 0
+1, Moonrise Towers, 0, 0
+2, Rivoli Star, 0, 0
+2, Millennium Prayer, 0, 0
+2, Killimicat, 0, 0
+2, O'britzelle, 0, 0
+2, Avariella, 0, 0
+2, Sweet Enchantress, 0, 0
+3, Little Bunji, 0, 0
+3, Einstein's Theory, 0, 0
+3, Royston, 0, 0
+3, Small Fortune, 0, 0
+3, Armoury, 0, 0
+3, Morning Call, 0, 0
+4, Thinkin' Bo You, 0, 0
+4, Cenotes, 0, 0
+4, The Young Years, 0, 0
+4, Flash Prince, 0, 0
+4, Yianni, SCR
+4, Prince Of Wants, 0, 0
+4, Ms Hubble, 0, 0
+4, Crashmyplaya, 0, 0
+4, Sinatra, 0, 0
+5, Typhoon Neta, 0, 0
+5, Maxikolo, 0, 0
+5, Carbrook, 0, 0
+5, Kirona Storm, 0, 0
+5, Rips Law, 0, 0
+5, Enzoni, 0, 0
+5, Barsandbi, 0, 0
+5, Kanmuru, 0, 0

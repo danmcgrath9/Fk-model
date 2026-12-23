@@ -1,0 +1,40 @@
+# Wellington (NSW) Sat 26 Dec, Dead, final fields; NSW's own model; PAPER ONLY
+1, The Drafter, 0, 0
+1, Zaibatsu, 0, 0
+1, Notleanormean, 0, 0
+1, Casino Sting, 0, 0
+1, Hard Choice, 0, 0
+1, Zous Apollo, 0, 0
+2, Chrislyn, 0, 0
+2, Pathelia, 0, 0
+2, Captain Emert, 0, 0
+2, Morning Call, 0, 0
+2, Brighton Pier, 0, 0
+2, Valzeera, 0, 0
+3, Ultra White, 0, 0
+3, Dupenny, 0, 0
+3, Jade Division, 0, 0
+3, Ms Reeves, 0, 0
+3, Firestorm Boy, 0, 0
+3, Polens, 0, 0
+3, Trifecta Ruby, 0, 0
+3, Kiltiki, 0, 0
+3, Billabong Rose, 0, 0
+3, Billabong Alvin, 0, 0
+3, Cool Nanczye, 0, 0
+4, Pink Sunset, 0, 0
+4, The Batavia, 0, 0
+4, Kingdom Heart, 0, 0
+4, Monster Cod, 0, 0
+4, Smidgen, 0, 0
+4, Fleur Etoile, 0, 0
+5, Mr Pointer, 0, 0
+5, Mr Invincible, 0, 0
+5, Yael's Delight, 0, 0
+5, Zaibatsu, 0, 0
+5, Cool Space, 0, 0
+5, Magic Forest, 0, 0
+5, Street Skater, 0, 0
+5, Casino Sting, 0, 0
+5, Silent Drama, 0, 0
+5, Hard Choice, 0, 0

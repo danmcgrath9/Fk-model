@@ -1,0 +1,39 @@
+1|6|The Drafter|False|False
+1|5|Zaibatsu|False|False
+1|2|Notleanormean|False|False
+1|4|Casino Sting|False|False
+1|1|Hard Choice|False|False
+1|3|Zous Apollo|False|False
+2|4|Chrislyn|False|False
+2|5|Pathelia|False|False
+2|1|Captain Emert|False|False
+2|2|Morning Call|False|False
+2|6|Brighton Pier|False|False
+2|3|Valzeera|False|False
+3|11|Ultra White|False|False
+3|9|Dupenny|False|False
+3|6|Jade Division|False|False
+3|8|Ms Reeves|False|False
+3|2|Firestorm Boy|False|False
+3|10|Polens|False|False
+3|3|Trifecta Ruby|False|False
+3|7|Kiltiki|False|False
+3|4|Billabong Rose|False|False
+3|1|Billabong Alvin|False|False
+3|5|Cool Nanczye|False|False
+4|4|Pink Sunset|False|False
+4|1|The Batavia|False|False
+4|3|Kingdom Heart|False|False
+4|2|Monster Cod|False|False
+4|6|Smidgen|False|False
+4|5|Fleur Etoile|False|False
+5|8|Mr Pointer|False|False
+5|9|Mr Invincible|False|False
+5|10|Yael's Delight|False|False
+5|7|Zaibatsu|False|False
+5|3|Cool Space|False|False
+5|4|Magic Forest|False|False
+5|1|Street Skater|False|False
+5|6|Casino Sting|False|False
+5|5|Silent Drama|False|False
+5|2|Hard Choice|False|False

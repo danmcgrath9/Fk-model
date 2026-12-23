@@ -1,0 +1,35 @@
+1|4|Legsliketwiggy|False|False
+1|1|Billybago|False|False
+1|2|Scaligeri|False|False
+1|5|Syzygy Earthlight|False|False
+1|6|Womensworld|False|False
+1|3|Moonrise Towers|False|False
+2|6|Rivoli Star|False|False
+2|1|Millennium Prayer|False|False
+2|5|Killimicat|False|False
+2|3|O'britzelle|False|False
+2|2|Avariella|False|False
+2|4|Sweet Enchantress|False|False
+3|3|Little Bunji|False|False
+3|2|Einstein's Theory|False|False
+3|5|Royston|False|False
+3|6|Small Fortune|False|False
+3|1|Armoury|False|False
+3|4|Morning Call|False|False
+4|5|Thinkin' Bo You|False|False
+4|1|Cenotes|False|False
+4|7|The Young Years|False|False
+4|6|Flash Prince|False|False
+4|9|Yianni|True|False
+4|2|Prince Of Wants|False|False
+4|8|Ms Hubble|False|False
+4|4|Crashmyplaya|False|False
+4|3|Sinatra|False|False
+5|3|Typhoon Neta|False|False
+5|4|Maxikolo|False|False
+5|6|Carbrook|False|False
+5|8|Kirona Storm|False|False
+5|5|Rips Law|False|False
+5|7|Enzoni|False|False
+5|1|Barsandbi|False|False
+5|2|Kanmuru|False|False
