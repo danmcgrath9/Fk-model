@@ -117,7 +117,9 @@ def vnorm(s) -> str:
 # Form King's name for a venue -> the name TAB and BetMatic use (17 Dec 2026: Yarra Valley Fri 18 Dec, the first time the
 # venue was sent, skipped all 108 orders as "YARRA GLEN ... not in BetMatic's race schedule").
 # Morphettville Parks (Sat 26 Dec 2026, the first SA sheet sent) is MORPHETTVILLE at TAB and BetMatic: all 106 orders skipped.
-VENUE_ALIASES = {"yarraglen": "yarravalley", "sandown": "sandownpark", "morphettvilleparks": "morphettville",
+# Sandown Park's dogs (Thu 24 Dec 2026, the first Sandown greyhound sheet sent) are SANDOWN on BetMatic: 348 orders skipped in the dry run.
+VENUE_ALIASES = {"yarraglen": "yarravalley", "sandown": "sandownpark", "sandownpark": "sandown",
+                 "morphettvilleparks": "morphettville",
                  "beaumont": "newcastle"}   # Beaumont is Newcastle's second track; BetMatic lists it as NEWCASTLE
 
 
@@ -272,7 +274,8 @@ def send(a):
         if c is None:
             if o["date"] not in venues_said:   # once a day: the venues BetMatic does hold that day, to fix a name
                 venues_said.add(o["date"])
-                say(f"BetMatic's schedule on {o['date']}: " + ", ".join(sorted({n for n, _, d_ in on_day if d_ == o['date']})))
+                # meetings only, so it is printed under --quiet too: it is what says how to fix the name (23 Dec 2026, Sandown)
+                print(f"BetMatic's schedule on {o['date']}: " + ", ".join(sorted({n for n, _, d_ in on_day if d_ == o['date']})))
             return f"{body['competition']} R{body['event_number']} on {o['date']} is not in BetMatic's race schedule"
         nums = [x.strip() for x in str(c.get("runners", "")).split(",")]
         names = str(c.get("runner_names", "")).split("#&#")

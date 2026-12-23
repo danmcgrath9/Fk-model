@@ -26,3 +26,10 @@ def test_half_way_goes_to_the_even_multiple():
 
 def test_returns_int():
     assert isinstance(S.whole_stake(56.6, 5), int)
+
+
+def test_a_meeting_is_found_under_betmatics_own_name():
+    # 23 Dec 2026: BetMatic calls Sandown Park's dogs SANDOWN; Form King's Sandown is SANDOWN PARK on its gallops
+    a = S.VENUE_ALIASES
+    assert a[S.vnorm("Sandown Park")] == S.vnorm("SANDOWN") and a[S.vnorm("Sandown (SAP)")] == S.vnorm("SANDOWN PARK")
+    assert a[S.vnorm("Yarra Glen")] == S.vnorm("YARRA VALLEY")
