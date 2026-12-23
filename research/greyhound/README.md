@@ -10982,7 +10982,29 @@ In brackets, the prize blank. At the same number of bets and the same money the 
 - **A blank moves the open model's chance by 0.20 of a point on average,** 1.27 at the 99th percentile: through the lead
   model (0.14) and ours (0.39).
 - **The live card is unchanged.** Filling it changes live bets, so it waits for the founder's word. The band sheet, the
-  one that is live, reads the same model of ours but was not scored here.
+  one that is live, reads the same model of ours but is scored in Test 133.
+
+## Test 133: the prize filled in, scored on the band sheet itself (23 Dec 2026, gh topaz run 51195073367, `topaz_prize_sheet.py`)
+
+The band sheet is what goes to BetMatic, and it reads the prize twice more than the open model: in the prices it predicts
+for the rest of the field, and in the open model at each price on the ladder. Same fits as Test 132, every race priced
+filled and blank, the sheet judged as round 82 judged it (2 points, a quarter of Kelly, prices after TAB's deduction),
+Feb 2025 to Aug 2026. Only the ladder band TAB's first price falls in is priced, since no other order can fire
+(`tests/test_prize_sheet.py` checks it gives the whole ladder's bets).
+
+| period | band sheet, prize | bets | units staked | corrected BSP per unit | corrected BSP units | units more (SE) | realised units |
+|---|---|---|---|---|---|---|---|
+| all 19 months | blank (live) | 2,504 | 2,502 | +11.1% | +277.0 | | +222.5 |
+| all 19 months | filled | 2,729 | 2,794 | +10.6% | +296.7 | +19.7 (4.2) | +234.7 |
+| Feb 2025 to Jan 2026 | filled (blank) | 1,692 (1,535) | 1,733 (1,545) | +11.1% (+11.8%) | +193.1 (+182.6) | +10.5 (3.3) | +126.5 (+122.9) |
+| Feb to Aug 2026 | filled (blank) | 1,037 (969) | 1,061 (957) | +9.8% (+9.9%) | +103.6 (+94.4) | +9.2 (2.6) | +108.1 (+99.6) |
+
+- **About 1.0 unit a month more, for about 15 more units staked a month:** the extra money earns about +6.7% a unit.
+- **Three quarters of it is bigger stakes on the bets the sheet already makes** (2,428 bets: 2,618 units staked against
+  2,468, at the same +11.1%). The 301 new bets earn only +3.0% a unit on 176 staked; 76 bets it drops earned nothing.
+- **It does not pick better.** The live card with the prize blank slightly understates our edge; filled, the stake is
+  what the model was trained to ask for.
+- **The live card is unchanged** and waits for the founder's word.
 
 ## The band sheet, live: BetMatic orders for TAB's open, set the night before (20 Nov 2026, `topaz_sheet.py`, `gh-betmatic-sheet.yml`)
 
