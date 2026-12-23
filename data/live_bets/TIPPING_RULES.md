@@ -303,3 +303,7 @@ staking, same 6x ceiling. Victorian metro meetings are unchanged in practice: an
 horse we rate over $15 cannot fill. Evidence (2026, at TAB's first price, t_state_tabfirst_check.py): rated $15-$30, VIC
 country 799 bets, 358u staked, +98u made, +152u expected at Betfair SP; NSW 1,069 bets, 483u, +249u made, +207u expected.
 About half a unit a bet. EARLY runners still stop at $15. The 9am list is unchanged ($1.60-$15).
+
+## 24 December 2026: no Mercer cards unless asked
+
+Founder, 24 Dec: "Yes stop making Merced unless I ask" (after "let's just keep track through betmatic and stuff now"). No Mercer card is made, refreshed or settled unless he asks for one. The no-Mercer cards at the open carry on, one as each meeting finishes opening. The Anthony Don watcher stays on, shadow only.
