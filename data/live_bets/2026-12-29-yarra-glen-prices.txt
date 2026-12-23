@@ -1,0 +1,125 @@
+# Yarra Valley Tue 29 Dec, official going, final fields; no market yet; PROVISIONAL: 15 runners without a rider
+1, Our Broadway Belle, 0, 0
+1, Fire Of Kumari, 0, 0
+1, Monumentum, 0, 0
+1, Oman, 0, 0
+1, Purposeful Peg, 0, 0
+1, Albina, SCR
+1, Barbielicious, SCR
+1, Ivy, SCR
+1, Shinsiena, 0, 0
+1, Fine Sierra, 0, 0
+1, Weaver Of Dreams, 0, 0
+1, Moore Hart, 0, 0
+1, Bossy Babe, 0, 0
+1, Vale Of Tralee, 0, 0
+1, Leah Jet, 0, 0
+1, Bettylou Who, SCR
+2, Shoot Through, 0, 0
+2, Holler's Vision, SCR
+2, Toy Maker, SCR
+2, Dark Galaxy, 0, 0
+2, Our Rich Pop, SCR
+2, Royal Wonder, 0, 0
+2, Nedhammer Hen, 0, 0
+2, Hilovely, SCR
+2, Midday Blaze, 0, 0
+2, Stomping Ground, 0, 0
+2, Blues Traveler, 0, 0
+2, Flyaway, 0, 0
+2, Sorting Hat, 0, 0
+2, Savorthemoment, 0, 0
+2, Parson's Lass, 0, 0
+2, Starshot, 0, 0
+3, Belle Bars, SCR
+3, Ragnar The Viking, 0, 0
+3, Queens Of Vino, SCR
+3, Thundering Shadow, 0, 0
+3, Aerial Pursuit, 0, 0
+3, Pointy, 0, 0
+3, Mirador, 0, 0
+3, Stingray Barb, SCR
+3, Swiss Impact, 0, 0
+3, Mr Sapphire, SCR
+3, Precious Artifact, 0, 0
+3, Equuleus, 0, 0
+3, Murky Morals, 0, 0
+3, Little Bit, 0, 0
+3, Hot'n'howling, 0, 0
+3, Mighty Empress, 0, 0
+4, He's Our Boy, 0, 0
+4, Ardesha, 0, 0
+4, Vanvitelli, SCR
+4, Bellitsy, 0, 0
+4, Eastwick, SCR
+4, No Worries, SCR
+4, Full Of Knowledge, 0, 0
+4, Lady Courrege, 0, 0
+4, Savannah Queen, 0, 0
+4, Pretend, 0, 0
+4, Indigo Smile, SCR
+4, Chocolate Freckles, 0, 0
+4, I'm A Believer, 0, 0
+4, King Campania, 0, 0
+4, Not Your Party, 0, 0
+4, Lilac Storm, 0, 0
+5, Moose Jaw, SCR
+5, Mista Sizzle, 0, 0
+5, Blonde Suspect, SCR
+5, Tradeworx, 0, 0
+5, Yongtai, SCR
+5, Lots Of Time, 0, 0
+5, Rivazza, SCR
+5, Every Little Thing, 0, 0
+5, Morthan Efficient, 0, 0
+5, Ngongotaha, 0, 0
+5, Posh Diamante, 0, 0
+5, La Reel Deal, 0, 0
+5, Celestra, 0, 0
+5, Bella Pietra, 0, 0
+5, Queen Of The Surf, 0, 0
+5, Extreme Turbo, 0, 0
+6, Surely Special, SCR
+6, Spirit Angel, SCR
+6, Aseventy Seven, 0, 0
+6, Tarakash, SCR
+6, Vizie, 0, 0
+6, Gypsy Cove, 0, 0
+6, Flash Of Dallas, 0, 0
+6, Exceed And Believe, 0, 0
+6, Cheron Finale, SCR
+6, Warish, 0, 0
+6, Couldthisbetheone, 0, 0
+6, I Believe I Belong, 0, 0
+6, Cashemcowboy, 0, 0
+6, Wolves' Den, 0, 0
+6, Ardad Ned, 0, 0
+6, Five Roses, 0, 0
+7, Mr Time, 0, 0
+7, Do It Now, 0, 0
+7, Soju, 0, 0
+7, Derelict, 0, 0
+7, Overtoux, 0, 0
+7, Mystery Blonde, 0, 0
+7, Statice, 0, 0
+7, Gentleman Jim, SCR
+7, Calais Bliss, 0, 0
+7, Rowdy Anthem, 0, 0
+7, Xuxa Kiss, 0, 0
+7, Unobscured, 0, 0
+7, Queen's English, 0, 0
+8, Empressive Enuff, 0, 0
+8, Stolen Art, 0, 0
+8, Sunray Lass, 0, 0
+8, Vaafee, SCR
+8, Hustle In Heels, 0, 0
+8, Point Of Ecstasy, SCR
+8, I Am Vengeance, SCR
+8, Spirit Of Jo, 0, 0
+8, Tipping Rain, 0, 0
+8, Stormbourg, 0, 0
+8, True Spirit, 0, 0
+8, Dream For Free, 0, 0
+8, Red Rabbit, 0, 0
+8, Wilf, SCR
+8, Hey Jessie, 0, 0

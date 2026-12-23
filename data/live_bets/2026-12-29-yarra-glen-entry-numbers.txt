@@ -1,0 +1,124 @@
+1|8|Our Broadway Belle|False|False
+1|3|Fire Of Kumari|False|False
+1|5|Monumentum|False|False
+1|7|Oman|False|False
+1|9|Purposeful Peg|False|False
+1|15|Albina|True|False
+1|16|Barbielicious|True|False
+1|13|Ivy|True|False
+1|10|Shinsiena|False|False
+1|2|Fine Sierra|False|False
+1|12|Weaver Of Dreams|False|False
+1|6|Moore Hart|False|False
+1|1|Bossy Babe|False|False
+1|11|Vale Of Tralee|False|False
+1|4|Leah Jet|False|False
+1|14|Bettylou Who|True|False
+2|4|Shoot Through|False|False
+2|14|Holler's Vision|True|False
+2|16|Toy Maker|True|False
+2|1|Dark Galaxy|False|False
+2|15|Our Rich Pop|True|False
+2|10|Royal Wonder|False|False
+2|3|Nedhammer Hen|False|False
+2|13|Hilovely|True|False
+2|2|Midday Blaze|False|False
+2|9|Stomping Ground|False|False
+2|5|Blues Traveler|False|False
+2|6|Flyaway|False|False
+2|7|Sorting Hat|False|False
+2|12|Savorthemoment|False|False
+2|11|Parson's Lass|False|False
+2|8|Starshot|False|False
+3|15|Belle Bars|True|False
+3|1|Ragnar The Viking|False|False
+3|14|Queens Of Vino|True|False
+3|6|Thundering Shadow|False|False
+3|2|Aerial Pursuit|False|False
+3|10|Pointy|False|False
+3|8|Mirador|False|False
+3|13|Stingray Barb|True|False
+3|12|Swiss Impact|False|False
+3|16|Mr Sapphire|True|False
+3|11|Precious Artifact|False|False
+3|3|Equuleus|False|False
+3|9|Murky Morals|False|False
+3|5|Little Bit|False|False
+3|4|Hot'n'howling|False|False
+3|7|Mighty Empress|False|False
+4|2|He's Our Boy|False|False
+4|4|Ardesha|False|False
+4|16|Vanvitelli|True|False
+4|5|Bellitsy|False|False
+4|13|Eastwick|True|False
+4|14|No Worries|True|False
+4|1|Full Of Knowledge|False|False
+4|6|Lady Courrege|False|False
+4|7|Savannah Queen|False|False
+4|12|Pretend|False|False
+4|15|Indigo Smile|True|False
+4|8|Chocolate Freckles|False|False
+4|9|I'm A Believer|False|False
+4|3|King Campania|False|False
+4|11|Not Your Party|False|False
+4|10|Lilac Storm|False|False
+5|13|Moose Jaw|True|False
+5|5|Mista Sizzle|False|False
+5|16|Blonde Suspect|True|False
+5|12|Tradeworx|False|False
+5|15|Yongtai|True|False
+5|2|Lots Of Time|False|False
+5|14|Rivazza|True|False
+5|10|Every Little Thing|False|False
+5|3|Morthan Efficient|False|False
+5|4|Ngongotaha|False|False
+5|9|Posh Diamante|False|False
+5|7|La Reel Deal|False|False
+5|8|Celestra|False|False
+5|6|Bella Pietra|False|False
+5|11|Queen Of The Surf|False|False
+5|1|Extreme Turbo|False|False
+6|14|Surely Special|True|False
+6|16|Spirit Angel|True|False
+6|5|Aseventy Seven|False|False
+6|13|Tarakash|True|False
+6|10|Vizie|False|False
+6|3|Gypsy Cove|False|False
+6|9|Flash Of Dallas|False|False
+6|8|Exceed And Believe|False|False
+6|15|Cheron Finale|True|False
+6|6|Warish|False|False
+6|1|Couldthisbetheone|False|False
+6|12|I Believe I Belong|False|False
+6|7|Cashemcowboy|False|False
+6|4|Wolves' Den|False|False
+6|2|Ardad Ned|False|False
+6|11|Five Roses|False|False
+7|10|Mr Time|False|False
+7|1|Do It Now|False|False
+7|6|Soju|False|False
+7|9|Derelict|False|False
+7|12|Overtoux|False|False
+7|4|Mystery Blonde|False|False
+7|8|Statice|False|False
+7|13|Gentleman Jim|True|False
+7|7|Calais Bliss|False|False
+7|11|Rowdy Anthem|False|False
+7|3|Xuxa Kiss|False|False
+7|2|Unobscured|False|False
+7|5|Queen's English|False|False
+8|1|Empressive Enuff|False|False
+8|3|Stolen Art|False|False
+8|11|Sunray Lass|False|False
+8|16|Vaafee|True|False
+8|5|Hustle In Heels|False|False
+8|13|Point Of Ecstasy|True|False
+8|14|I Am Vengeance|True|False
+8|6|Spirit Of Jo|False|False
+8|12|Tipping Rain|False|False
+8|8|Stormbourg|False|False
+8|10|True Spirit|False|False
+8|4|Dream For Free|False|False
+8|9|Red Rabbit|False|False
+8|15|Wilf|True|False
+8|7|Hey Jessie|False|False
