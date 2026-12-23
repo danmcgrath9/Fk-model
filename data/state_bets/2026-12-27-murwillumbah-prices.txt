@@ -1,91 +1,91 @@
 # Murwillumbah (NSW) Sun 27 Dec, Heavy, final fields; NSW's own model; PAPER ONLY
-1, Golden Copper, 0, 0
-1, Sherriff Cody, 0, 0
-1, Tribbiani, 0, 0
-1, High Dandy, 0, 0
-1, Flying Bat, 0, 0
-1, Cape Crusader, 0, 0
-1, Tomba, 0, 0
-2, California Grass, 0, 0
-2, Castel Trosino, 0, 0
-2, Archers Reign, 0, 0
-2, Farwest, 0, 0
-2, Piplup, 0, 0
-2, Out Of Luck, 0, 0
-2, Down Under Stunnah, 0, 0
-2, Rock The Machine, 0, 0
-2, Launcher, 0, 0
-2, Maurraqa, 0, 0
-3, Miss Dipsey, 0, 0
-3, Guardsman, 0, 0
-3, Gosling, 0, 0
-3, Sajjetti, 0, 0
-3, Choc Boss, 0, 0
-3, Our Kobe, 0, 0
-3, Prophet Rising, 0, 0
-3, Boom Boom Bowie, 0, 0
-3, Togarashi, 0, 0
-3, Moonrise Towers, 0, 0
-3, Prestige Reign, 0, 0
-4, Harlem Tickle, 0, 0
-4, Arabian Legacy, 0, 0
-4, Wingeandwin, 0, 0
-4, Ace Haz, 0, 0
-4, St Andrews, 0, 0
-4, Defiant Miss, 0, 0
-4, Comeon Kingwilliam, 0, 0
-4, Flying Poppi, 0, 0
-4, Pollengetsyadizzy, 0, 0
-4, Sailhant, 0, 0
-4, Cornell, 0, 0
-4, Monarchal, 0, 0
-5, Master Of Rewards, 0, 0
-5, Dupont, 0, 0
-5, Risk For Reward, 0, 0
-5, Warrant, 0, 0
-5, Doingiteasy, 0, 0
-5, Amazigh Torque, 0, 0
+1, Golden Copper, 0, 0, tab_open 3.4
+1, Sherriff Cody, 0, 0, tab_open 15
+1, Tribbiani, 0, 0, tab_open 7.5
+1, High Dandy, 0, 0, tab_open 7.5
+1, Flying Bat, 0, 0, tab_open 5.5
+1, Cape Crusader, 0, 0, tab_open 11
+1, Tomba, 0, 0, tab_open 2.4
+2, California Grass, 0, 0, tab_open 6
+2, Castel Trosino, 0, 0, tab_open 101
+2, Archers Reign, 0, 0, tab_open 8
+2, Farwest, 0, 0, tab_open 15
+2, Piplup, 0, 0, tab_open 26
+2, Out Of Luck, 0, 0, tab_open 4.6
+2, Down Under Stunnah, 0, 0, tab_open 6
+2, Rock The Machine, 0, 0, tab_open 11
+2, Launcher, 0, 0, tab_open 4.6
+2, Maurraqa, 0, 0, tab_open 4.6
+3, Miss Dipsey, 0, 0, tab_open 51
+3, Guardsman, 0, 0, tab_open 2.5
+3, Gosling, 0, 0, tab_open 101
+3, Sajjetti, 0, 0, tab_open 11
+3, Choc Boss, 0, 0, tab_open 51
+3, Our Kobe, 0, 0, tab_open 51
+3, Prophet Rising, 0, 0, tab_open 6
+3, Boom Boom Bowie, 0, 0, tab_open 6
+3, Togarashi, 0, 0, tab_open 4.6
+3, Moonrise Towers, 0, 0, tab_open 19
+3, Prestige Reign, 0, 0, tab_open 6
+4, Harlem Tickle, 0, 0, tab_open 51
+4, Arabian Legacy, 0, 0, tab_open 51
+4, Wingeandwin, 0, 0, tab_open 11
+4, Ace Haz, 0, 0, tab_open 26
+4, St Andrews, 0, 0, tab_open 3
+4, Defiant Miss, 0, 0, tab_open 101
+4, Comeon Kingwilliam, 0, 0, tab_open 11
+4, Flying Poppi, 0, 0, tab_open 11
+4, Pollengetsyadizzy, 0, 0, tab_open 19
+4, Sailhant, 0, 0, tab_open 26
+4, Cornell, 0, 0, tab_open 4.6
+4, Monarchal, 0, 0, tab_open 3
+5, Master Of Rewards, 0, 0, tab_open 101
+5, Dupont, 0, 0, tab_open 26
+5, Risk For Reward, 0, 0, tab_open 8
+5, Warrant, 0, 0, tab_open 26
+5, Doingiteasy, 0, 0, tab_open 4.4
+5, Amazigh Torque, 0, 0, tab_open 8
 5, Virginia Breezes, SCR
-5, Frictional Force, 0, 0
-5, Valouri, 0, 0
+5, Frictional Force, 0, 0, tab_open 15
+5, Valouri, 0, 0, tab_open 6
 5, Lofty Macsporran, SCR
-5, No Woman No Cry, 0, 0
-5, Graceful Warrior, 0, 0
+5, No Woman No Cry, 0, 0, tab_open 15
+5, Graceful Warrior, 0, 0, tab_open 15
 5, Latin Lights, SCR
-5, Naystar, 0, 0
-5, Tomoyuki, 0, 0
-6, Brechen, 0, 0
+5, Naystar, 0, 0, tab_open 11
+5, Tomoyuki, 0, 0, tab_open 3.4
+6, Brechen, 0, 0, tab_open 7.5
 6, Queen Of Tayrona, SCR
 6, Miss Zermatt, SCR
-6, River Ribble, 0, 0
-6, National Interest, 0, 0
-6, Mofeed, 0, 0
-6, Dizzy Dee, 0, 0
+6, River Ribble, 0, 0, tab_open 51
+6, National Interest, 0, 0, tab_open 15
+6, Mofeed, 0, 0, tab_open 51
+6, Dizzy Dee, 0, 0, tab_open 26
 6, Gaming, SCR
-6, Bee Exact, 0, 0
-6, Thunderous, 0, 0
+6, Bee Exact, 0, 0, tab_open 7.5
+6, Thunderous, 0, 0, tab_open 7.5
 6, Shame On Sue, SCR
 6, In Great Spirit, SCR
-6, Lord Of Flames, 0, 0
-6, Headstrong, 0, 0
-6, Venom Rush, 0, 0
+6, Lord Of Flames, 0, 0, tab_open 3.3
+6, Headstrong, 0, 0, tab_open 15
+6, Venom Rush, 0, 0, tab_open 15
 6, Need For Spieth, SCR
-6, Ever So Ready, 0, 0
-6, Subsiding, 0, 0
+6, Ever So Ready, 0, 0, tab_open 5.5
+6, Subsiding, 0, 0, tab_open 5.5
 7, River Ribble, SCR
-7, Anglesea, 0, 0
-7, Here's Beau, 0, 0
-7, The Aviator, 0, 0
+7, Anglesea, 0, 0, tab_open 8
+7, Here's Beau, 0, 0, tab_open 101
+7, The Aviator, 0, 0, tab_open 15
 7, Britannia Rose, SCR
-7, Da Snoop Dog, 0, 0
-7, Escape Beach, 0, 0
+7, Da Snoop Dog, 0, 0, tab_open 11
+7, Escape Beach, 0, 0, tab_open 8
 7, Sir Don, SCR
-7, Hello Punters, 0, 0
+7, Hello Punters, 0, 0, tab_open 26
 7, Vega Nova, SCR
-7, Prestige Ice, 0, 0
-7, English Conqueror, 0, 0
+7, Prestige Ice, 0, 0, tab_open 15
+7, English Conqueror, 0, 0, tab_open 15
 7, Once A Warrior, SCR
-7, Legenderry, 0, 0
-7, Prestige Headwater, 0, 0
-7, Flying Scarlett, 0, 0
-7, Zoulini, 0, 0
+7, Legenderry, 0, 0, tab_open 3
+7, Prestige Headwater, 0, 0, tab_open 8
+7, Flying Scarlett, 0, 0, tab_open 26
+7, Zoulini, 0, 0, tab_open 4
