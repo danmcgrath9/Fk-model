@@ -1,76 +1,76 @@
 # Ballina (NSW) Sat 26 Dec, Heavy, final fields; NSW's own model; PAPER ONLY
-1, Hare Street, 0, 0
-1, Onigiri, 0, 0
-1, Gee Pee Jay Aye, 0, 0
-1, Antonucci, 0, 0
-1, Easy Red, 0, 0
-1, Sir Don, 0, 0
-1, Vega Nova, 0, 0
-1, Prestige Ice, 0, 0
-1, English Conqueror, 0, 0
-2, Secret Statement, 0, 0
-2, Bad Forest, 0, 0
-2, Ourlegseleven, 0, 0
-2, Gaming, 0, 0
-2, Rainbow Lass, 0, 0
-2, Encrypted Feeling, 0, 0
-2, Claudio, 0, 0
-2, Mariemac, 0, 0
-2, Sunstaz, 0, 0
-2, Need For Spieth, 0, 0
-3, Cosmic Sash, 0, 0
-3, Guardsman, 0, 0
+1, Hare Street, 0, 0, tab_open 61
+1, Onigiri, 0, 0, tab_open 81
+1, Gee Pee Jay Aye, 0, 0, tab_open 13
+1, Antonucci, 0, 0, tab_open 8.5
+1, Easy Red, 0, 0, tab_open 2.3
+1, Sir Don, 0, 0, tab_open 15
+1, Vega Nova, 0, 0, tab_open 18
+1, Prestige Ice, 0, 0, tab_open 3.6
+1, English Conqueror, 0, 0, tab_open 3.9
+2, Secret Statement, 0, 0, tab_open 34
+2, Bad Forest, 0, 0, tab_open 5
+2, Ourlegseleven, 0, 0, tab_open 26
+2, Gaming, 0, 0, tab_open 10
+2, Rainbow Lass, 0, 0, tab_open 6.5
+2, Encrypted Feeling, 0, 0, tab_open 13
+2, Claudio, 0, 0, tab_open 8.5
+2, Mariemac, 0, 0, tab_open 4.2
+2, Sunstaz, 0, 0, tab_open 3.6
+2, Need For Spieth, 0, 0, tab_open 10
+3, Cosmic Sash, 0, 0, tab_open 101
+3, Guardsman, 0, 0, tab_open 10
 3, Choosy, SCR
 3, Choc Boss, SCR
-3, This Ain't Texas, 0, 0
-3, Prestige Annapurna, 0, 0
-3, Prestige Rioghan, 0, 0
-3, Crypto Chick, 0, 0
-3, Spell Breaker, 0, 0
+3, This Ain't Texas, 0, 0, tab_open 34
+3, Prestige Annapurna, 0, 0, tab_open 51
+3, Prestige Rioghan, 0, 0, tab_open 26
+3, Crypto Chick, 0, 0, tab_open 1.75
+3, Spell Breaker, 0, 0, tab_open 5.5
 3, Our Kobe, SCR
-3, Pierabella, 0, 0
+3, Pierabella, 0, 0, tab_open 51
 3, Divine Blessing, SCR
-3, Ignatius, 0, 0
+3, Ignatius, 0, 0, tab_open 4.4
 3, Parole Denied, SCR
-3, Captain Blood, 0, 0
-4, Washik, 0, 0
-4, Firealarm, 0, 0
-4, Happy Wins, 0, 0
-4, Disgruntled, 0, 0
-4, Ocean Symphony, 0, 0
-4, Harlem Tickle, 0, 0
-4, Handsome Triumph, 0, 0
-4, Rainbow Glitter, 0, 0
-4, Mahmoa, 0, 0
+3, Captain Blood, 0, 0, tab_open 7.5
+4, Washik, 0, 0, tab_open 51
+4, Firealarm, 0, 0, tab_open 51
+4, Happy Wins, 0, 0, tab_open 13
+4, Disgruntled, 0, 0, tab_open 5
+4, Ocean Symphony, 0, 0, tab_open 23
+4, Harlem Tickle, 0, 0, tab_open 101
+4, Handsome Triumph, 0, 0, tab_open 6.5
+4, Rainbow Glitter, 0, 0, tab_open 14
+4, Mahmoa, 0, 0, tab_open 6
 4, Flying Phoenix, SCR
-4, Lights Will Guide, 0, 0
-4, Oval Office, 0, 0
-4, Flop Shot, 0, 0
-4, Chateau Vega, 0, 0
-5, Showman, 0, 0
-5, Minimal, 0, 0
-5, Star Seeker, 0, 0
-5, Better Yet, 0, 0
-5, Stoinka, 0, 0
-5, Rephrase, 0, 0
-5, Raised By Wolves, 0, 0
-5, Risk For Reward, 0, 0
-5, Imarealamerican, 0, 0
-5, Happy Wins, 0, 0
-5, So Sain, 0, 0
-5, Oakfield Montana, 0, 0
-5, Flying Phoenix, 0, 0
-6, Uncle Darby'sdream, 0, 0
-6, Bourne, 0, 0
-6, Dellucy, 0, 0
-6, Miss Firestar, 0, 0
-6, Arabian Legacy, 0, 0
-6, Tendue's Spirit, 0, 0
-6, Zouman, 0, 0
-6, Secret Encounter, 0, 0
-6, Takes Two, 0, 0
-6, Comeon Kingwilliam, 0, 0
+4, Lights Will Guide, 0, 0, tab_open 7
+4, Oval Office, 0, 0, tab_open 31
+4, Flop Shot, 0, 0, tab_open 6.5
+4, Chateau Vega, 0, 0, tab_open 5
+5, Showman, 0, 0, tab_open 34
+5, Minimal, 0, 0, tab_open 19
+5, Star Seeker, 0, 0, tab_open 34
+5, Better Yet, 0, 0, tab_open 6.5
+5, Stoinka, 0, 0, tab_open 14
+5, Rephrase, 0, 0, tab_open 19
+5, Raised By Wolves, 0, 0, tab_open 8.5
+5, Risk For Reward, 0, 0, tab_open 5
+5, Imarealamerican, 0, 0, tab_open 14
+5, Happy Wins, 0, 0, tab_open 5
+5, So Sain, 0, 0, tab_open 5.5
+5, Oakfield Montana, 0, 0, tab_open 9
+5, Flying Phoenix, 0, 0, tab_open 14
+6, Uncle Darby'sdream, 0, 0, tab_open 81
+6, Bourne, 0, 0, tab_open 71
+6, Dellucy, 0, 0, tab_open 13
+6, Miss Firestar, 0, 0, tab_open 31
+6, Arabian Legacy, 0, 0, tab_open 23
+6, Tendue's Spirit, 0, 0, tab_open 19
+6, Zouman, 0, 0, tab_open 34
+6, Secret Encounter, 0, 0, tab_open 8.5
+6, Takes Two, 0, 0, tab_open 9.5
+6, Comeon Kingwilliam, 0, 0, tab_open 10
 6, Sailhant, SCR
-6, Vroom Bloom, 0, 0
-6, Prestige Vincent, 0, 0
-6, Redpro, 0, 0
+6, Vroom Bloom, 0, 0, tab_open 2.15
+6, Prestige Vincent, 0, 0, tab_open 10
+6, Redpro, 0, 0, tab_open 26

@@ -1,0 +1,111 @@
+1|14|Ironbox|True|False
+1|13|Manhattan Darling|True|False
+1|4|Gravitational Girl|False|False
+1|1|Makati|False|False
+1|5|Ninetyfiveinafifty|False|False
+1|12|Wanted Enuff|True|False
+1|2|Theycallmethunder|False|False
+1|11|Nedhammer Hen|True|False
+1|10|Vain Beauty|False|False
+1|6|At The Buffet|False|False
+1|7|Nic The Treasure|False|False
+1|3|Nectarous Prince|False|False
+1|9|Spanish Royal|False|False
+1|8|Roar Talent|False|False
+2|12|Magnus Maximus|True|False
+2|4|Diesel Desmond|False|False
+2|2|Better Shape Up|False|False
+2|11|Makeshift|True|False
+2|3|Bushell|False|False
+2|14|Hellica|True|False
+2|8|Tennessee Sheriff|False|False
+2|7|Ole Dansker|False|False
+2|6|Empathetic|False|False
+2|9|Tilly Faith|False|False
+2|1|Anastasios|False|False
+2|13|Mirraway|True|False
+2|5|From Yesterday|False|False
+2|10|Not Your Party|False|False
+3|2|Shades Of Sheriff|False|False
+3|14|All Too Swift|True|False
+3|11|Wizardess|True|False
+3|7|La Shadow|False|False
+3|5|Cee Rose|False|False
+3|1|Montoya Mak|False|False
+3|6|Fiore Darancio|False|False
+3|9|Reel Raider|False|False
+3|8|Norfolk Victory|False|False
+3|10|Royal Overture|False|False
+3|3|Water Mill|False|False
+3|13|Chilly Sav|True|False
+3|12|Ruby From Zadar|True|False
+3|4|Cosmic Snitz|False|False
+4|3|Surely Special|False|False
+4|7|Nightynight|False|False
+4|5|Wambeen|False|False
+4|10|Eight Under|False|False
+4|14|Final Quarter|True|False
+4|8|Holly's Star|False|False
+4|13|Brassi Road|True|False
+4|9|Jingu Express|False|False
+4|11|Ruscello|True|False
+4|4|Chantra|False|False
+4|1|Warish|False|False
+4|12|The Comanche|True|False
+4|6|Apple Eyes|False|False
+4|2|Red Light Rachel|False|False
+5|5|Wagunda|False|False
+5|2|Roughnut|False|False
+5|7|Bokeem|False|False
+5|11|Snow On Her|True|False
+5|14|Cilento|True|False
+5|9|Hillbily Kynection|False|False
+5|6|Miss Himalaya|False|False
+5|10|Cortain|False|False
+5|3|Densetsu|False|False
+5|1|Frederick|False|False
+5|4|Minesite|False|False
+5|13|Altruist|True|False
+5|8|Knock Of Beers|False|False
+5|12|It's Gnarly|True|False
+6|6|Raging Monkey|False|False
+6|9|Mexican Moon|False|False
+6|10|Gypsy King|False|False
+6|12|Mahjing|True|False
+6|7|Dougie's Dream|False|False
+6|1|King's Chamber|False|False
+6|14|Lady Maestro|True|False
+6|3|Flux|False|False
+6|4|Cool Charlie|False|False
+6|5|Poetic Storm|False|False
+6|8|Montrock|False|False
+6|2|Snappy Beau|False|False
+6|13|See You Then|True|False
+6|11|Cavascot|True|False
+7|13|El Salto|True|False
+7|2|Shalailed|False|False
+7|12|Snappy Tycoon|True|False
+7|1|Before The War|False|False
+7|9|Magna Mak|False|False
+7|4|Packers Journey|False|False
+7|11|Please Me Do|True|False
+7|10|Tesoro Mio|False|False
+7|3|Vintell|False|False
+7|8|The Birthday Party|False|False
+7|7|Super Scholar|False|False
+7|5|Caribbean Villa|False|False
+7|6|Jailhouse|False|False
+8|2|Jet Jitsu|False|False
+8|13|The Maggstar|True|False
+8|1|Lim's Ida|False|False
+8|12|Snappy Pierro|True|False
+8|11|Snore|True|False
+8|3|Ollandia Beach|False|False
+8|4|Power Of Time|False|False
+8|6|Brazenga|False|False
+8|14|Black Aces|True|False
+8|5|Olatunde|False|False
+8|9|Mukatila|False|False
+8|7|Hollerasaurous|False|False
+8|8|Bella Pietra|False|False
+8|10|Nothin' Surer|False|False

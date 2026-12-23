@@ -57,5 +57,5 @@ re-price, settling). A meeting the rules keep on paper is named so, e.g. "Balnar
 | Tue 22 Dec | https://claude.ai/artifact/MCLwVmBLx6fovdfSwzWK64 | Wangaratta (provisional) XgqKgFqEw8KzjU3ar7vkHW |
 | Wed 23 Dec | https://claude.ai/artifact/KWQJiFN4kW6DJhxtAtqL6s | Sandown (provisional) 2gtQ3nAcaqBx15B9ia4ssE, Wangaratta (provisional, moved from Tue 22 Dec) 4mriyJekFNxWKxt9pDjbkS |
 | Thu 24 Dec | https://claude.ai/artifact/DvtP3Tygb8YMqx3wMyaXJw | Werribee (provisional) L48vTXQ2oLqtXKF7GytMX7 |
-| Sat 26 Dec | https://claude.ai/artifact/KexLbLDuqergjFj3cY1t8M | Sandown (provisional) SspmaQS5Qo1nY9Lo8UMdvi, Nhill (provisional) G4iUBPhKMiARQmjicLs1ji |
-| Sun 27 Dec | https://claude.ai/artifact/NczM3UcgzrTAwiQ2myDtgU | Seymour (provisional) VoaKbXoeJsi149TAKZjA5B |
+| Sat 26 Dec | https://claude.ai/artifact/KexLbLDuqergjFj3cY1t8M | Sandown (provisional) SspmaQS5Qo1nY9Lo8UMdvi, Nhill (provisional) G4iUBPhKMiARQmjicLs1ji, Drouin (provisional) 371EZCFkWxz6ygWHsYX5nj |
+| Sun 27 Dec | https://claude.ai/artifact/NczM3UcgzrTAwiQ2myDtgU | Seymour (provisional) VoaKbXoeJsi149TAKZjA5B, Kerang (provisional) V1P8FE3A2M1Bg2r3CwEtbf |

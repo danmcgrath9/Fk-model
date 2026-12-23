@@ -1,0 +1,52 @@
+# Drouin Sat 26 Dec, official going (RAIN UNKNOWN: every weather source failed), final fields; no market yet; PROVISIONAL: 2 runners without a rider; NEW VENUE, SENT (the model has 0 races at this venue, 0 since the 3 Jun holdout)
+1, Graceful Mist, 0, 0
+1, Miss Lil, 0, 0
+1, Doumo, SCR
+1, Gostumpygo, 0, 0
+1, Assertive Sway, 0, 0
+1, Silver Maid, SCR
+1, Station Road, 0, 0
+1, Miss Belajo, SCR
+1, The Dorkstar, 0, 0
+1, Princess Virginia, 0, 0
+1, Leelamon, 0, 0
+2, Kahungunu, SCR
+2, Annoy'en One, 0, 0
+2, A Beautiful Noise, 0, 0
+2, Persuasive Star, 0, 0
+2, Flower Gallery, 0, 0
+2, Enough War, 0, 0
+2, Strum, 0, 0
+2, Tartan Queen, 0, 0
+2, Duel Missile, 0, 0
+3, Some Eclipse, SCR
+3, Midivani, 0, 0
+3, Kyokushin, 0, 0
+3, Up To Me, SCR
+3, Peintre's Pride, 0, 0
+3, Rebillyous, 0, 0
+3, Shahin, 0, 0
+3, Foggy Bottom, 0, 0
+3, Royal Summer, SCR
+3, Crying Cougar, 0, 0
+3, Rock Glory, 0, 0
+4, Understated, 0, 0
+4, Anything But, 0, 0
+4, Little Richie Turf, SCR
+4, Red Stiletto, 0, 0
+4, Disclevaboy, 0, 0
+4, Testing The Cugat, 0, 0
+4, Eight Shout's, 0, 0
+4, Nic Says No, 0, 0
+4, In Your Hands, 0, 0
+4, Preservator, SCR
+4, Scandoval, SCR
+5, Ghazi, 0, 0
+5, Knight Wink, 0, 0
+5, Billie Stardom, 0, 0
+5, Dexter, 0, 0
+6, Everett, 0, 0
+6, Shintaro Samurai, 0, 0
+6, Lord Chapel, 0, 0
+6, Pubsmiriclescript, 0, 0
+6, Mogao, 0, 0

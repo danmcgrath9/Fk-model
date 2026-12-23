@@ -1,0 +1,7 @@
+race,race_id,horse,plan,price,price_now,open,fk_open,tab_open,model_price,value,angles,stake,hurdle,result,returned
+1,DROU_261226_1,Miss Lil,top_pick,0.0,0.0,0.0,,,2.87,-1.0,Class drop (rating); Late 600 beyond the tempo,1.0,no,,
+2,DROU_261226_2,Strum,top_pick,0.0,0.0,0.0,,,3.81,-1.0,Already run to today's class; Class drop (rating),1.0,no,,
+3,DROU_261226_3,Foggy Bottom,top_pick,0.0,0.0,0.0,,,4.89,-1.0,Already run to today's class; Class drop (rating); Late 600 beyond the tempo; EARLY ONLY: bet near the open,1.0,no,,
+4,DROU_261226_4,Testing The Cugat,top_pick,0.0,0.0,0.0,,,3.75,-1.0,Declining deep in prep; Class drop (rating),1.0,no,,
+5,DROU_261226_5,Ghazi,top_pick,0.0,0.0,0.0,,,2.89,-1.0,Already run to today's class; Class drop (rating),1.0,no,,
+6,DROU_261226_6,Shintaro Samurai,top_pick,0.0,0.0,0.0,,,2.43,-1.0,,1.0,no,,

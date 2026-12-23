@@ -1,16 +1,16 @@
 # Randwick (NSW) Sat 26 Dec, Dead, final fields; NSW's own model; PAPER ONLY
-1, Capitano, 0, 0
-1, Monroe, 0, 0
-1, Bellacina, 0, 0
-1, Farzou, 0, 0
-1, Runaway Boy, 0, 0
-1, Miss Malice, 0, 0
-1, Midnight Bandit, 0, 0
-1, Citreon, 0, 0
-1, River Of Rome, 0, 0
-1, Stefido, 0, 0
-1, Mayglass, 0, 0
-1, Exo Velocity, 0, 0
+1, Capitano, 0, 0, tab_open 3.5
+1, Monroe, 0, 0, tab_open 26
+1, Bellacina, 0, 0, tab_open 15
+1, Farzou, 0, 0, tab_open 51
+1, Runaway Boy, 0, 0, tab_open 6
+1, Miss Malice, 0, 0, tab_open 8
+1, Midnight Bandit, 0, 0, tab_open 26
+1, Citreon, 0, 0, tab_open 26
+1, River Of Rome, 0, 0, tab_open 2.8
+1, Stefido, 0, 0, tab_open 15
+1, Mayglass, 0, 0, tab_open 26
+1, Exo Velocity, 0, 0, tab_open 15
 2, The Main Event, SCR
 2, Ode So Much, 0, 0
 2, Speedy Henry, 0, 0
@@ -92,51 +92,51 @@
 7, Emalyn, 0, 0
 7, Nullarbor Jane, 0, 0
 7, Scuro Star, 0, 0
-8, Touristic, 0, 0
-8, Tavi Time, 0, 0
-8, Doctor Askar, 0, 0
-8, Matusalem, 0, 0
-8, Rotagilla, 0, 0
-8, Sayedaty Sadaty, 0, 0
-8, Jenni's Meadow, 0, 0
-8, Imperialist, 0, 0
-8, Nobler, 0, 0
-8, Matias, 0, 0
+8, Touristic, 0, 0, tab_open 51
+8, Tavi Time, 0, 0, tab_open 6
+8, Doctor Askar, 0, 0, tab_open 26
+8, Matusalem, 0, 0, tab_open 15
+8, Rotagilla, 0, 0, tab_open 4.6
+8, Sayedaty Sadaty, 0, 0, tab_open 15
+8, Jenni's Meadow, 0, 0, tab_open 11
+8, Imperialist, 0, 0, tab_open 1.01
+8, Nobler, 0, 0, tab_open 2.3
+8, Matias, 0, 0, tab_open 6
 9, Mountain Chatter, SCR
-9, Fiddlers Green, 0, 0
-9, Bojangles, 0, 0
-9, Duvana, 0, 0
+9, Fiddlers Green, 0, 0, tab_open 26
+9, Bojangles, 0, 0, tab_open 15
+9, Duvana, 0, 0, tab_open 11
 9, Strawberry Impact, SCR
-9, Le Troisir, 0, 0
-9, Oakfield Jupiter, 0, 0
-9, Pretty Powerful, 0, 0
+9, Le Troisir, 0, 0, tab_open 26
+9, Oakfield Jupiter, 0, 0, tab_open 26
+9, Pretty Powerful, 0, 0, tab_open 26
 9, Sociable, SCR
-9, Crossbow, 0, 0
-9, Trapdoor, 0, 0
-9, Cashout, 0, 0
-9, Funshow, 0, 0
-9, Peace Bird, 0, 0
-9, War King, 0, 0
+9, Crossbow, 0, 0, tab_open 15
+9, Trapdoor, 0, 0, tab_open 8
+9, Cashout, 0, 0, tab_open 6
+9, Funshow, 0, 0, tab_open 11
+9, Peace Bird, 0, 0, tab_open 8
+9, War King, 0, 0, tab_open 6
 9, Supermassive, SCR
-9, Chilli Margs, 0, 0
-9, Graffiti Tycoon, 0, 0
+9, Chilli Margs, 0, 0, tab_open 51
+9, Graffiti Tycoon, 0, 0, tab_open 4.6
 10, Who But Roo, SCR
-10, Fine Vintage, 0, 0
-10, Storm The Ramparts, 0, 0
+10, Fine Vintage, 0, 0, tab_open 101
+10, Storm The Ramparts, 0, 0, tab_open 51
 10, The Main Event, SCR
 10, Invader Zim, SCR
-10, Il Passero, 0, 0
-10, Stardeel, 0, 0
+10, Il Passero, 0, 0, tab_open 26
+10, Stardeel, 0, 0, tab_open 51
 10, Stagnum, SCR
-10, Tarzing, 0, 0
-10, Sociable, 0, 0
-10, Cheeky Smirk, 0, 0
-10, Hay Street, 0, 0
-10, Watson, 0, 0
+10, Tarzing, 0, 0, tab_open 8
+10, Sociable, 0, 0, tab_open 15
+10, Cheeky Smirk, 0, 0, tab_open 26
+10, Hay Street, 0, 0, tab_open 15
+10, Watson, 0, 0, tab_open 15
 10, Pimlico, SCR
-10, Hello Captain, 0, 0
+10, Hello Captain, 0, 0, tab_open 3.5
 10, Sauvitude, SCR
-10, Just Response, 0, 0
-10, Better Late, 0, 0
-10, Supermassive, 0, 0
-10, Barracks, 0, 0
+10, Just Response, 0, 0, tab_open 11
+10, Better Late, 0, 0, tab_open 11
+10, Supermassive, 0, 0, tab_open 4.4
+10, Barracks, 0, 0, tab_open 8
