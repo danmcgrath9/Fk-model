@@ -356,9 +356,24 @@ def cancel(a):
     if not a.send:
         print("DRY RUN:", ids); return
     bm = BM()
+    if getattr(a, "waiting", False):
+        # 23 Dec 2026: 79 of 1,282 cancels came back 500 and stayed live. The second pass goes only to what BetMatic still
+        # lists as waiting (last 24 hours), so it takes seconds and not the half hour every order of the day needs
+        got = bm.get("/notification/scheduled/"); got = got if isinstance(got, list) else results(got)
+        live = {str(n.get("id")) for n in got if isinstance(n, dict) and not n.get("is_canceled")}
+        ids = [i for i in ids if i in live]
+        print(f"{len(ids)} of them still waiting on BetMatic")
+    left = 0
     for i in ids:
-        code, resp = bm.post(f"/notification/{i}/cancel/")
+        for k in range(4):
+            code, resp = bm.post(f"/notification/{i}/cancel/")
+            if code < 500:
+                break
+            time.sleep(2 * (k + 1))
         print(i, code, resp)
+        left += code >= 500
+    if left:
+        print(f"{left} NOT CANCELLED: BetMatic answered 5xx four times; run it again")
 
 
 def pending(a):
@@ -596,6 +611,7 @@ if __name__ == "__main__":
     s.add_argument("--quiet", action="store_true", help="counts only in the output (greyhound sheets: the logs are public)")
     s.add_argument("--round", dest="round_to", type=float, default=0, help="round every stake to the nearest multiple of this many dollars (eg 5); 0 = whole dollars")
     c = sp.add_parser("cancel"); c.add_argument("ledger"); c.add_argument("--race"); c.add_argument("--number"); c.add_argument("--send", action="store_true")
+    c.add_argument("--waiting", action="store_true", help="only the orders BetMatic still lists as waiting (last 24 hours)")
     t = sp.add_parser("status"); t.add_argument("ledger")
     pn = sp.add_parser("pending"); pn.add_argument("ledger")
     ins = sp.add_parser("inspect"); ins.add_argument("ledger"); ins.add_argument("--race")
