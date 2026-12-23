@@ -1,0 +1,80 @@
+## hobart-20261223: 79 entries
+R1 Alpine Honey             finish 1  SP 9  BSP 12.0
+R1 Sir Jag                  finish 2  SP 2.1  BSP 2.54
+R1 Zurich                   finish 3  SP 3.4  BSP 4.8
+R1 Montezulu                finish 4  SP 8.5  BSP 9.16
+R1 Star Performer           finish 5  SP 5  BSP 5.45
+R2 Steel Spaniel            finish 1  SP 8  BSP 8.4
+R2 Queen Of Rap             finish 2  SP 2.6  BSP 3.2
+R2 Favourite Deputy         finish 3  SP 3.7  BSP 4.43
+R2 Rebel Ronnie             finish 4  SP 10  BSP 14.62
+R2 Cool As You              finish 5  SP 19  BSP 26.0
+R2 Kildavin                 finish 6  SP 41  BSP 57.15
+R2 Graphite Power           finish 7  SP 15  BSP 25.09
+R2 Midway Point             finish 8  SP 6.5  BSP 7.6
+R2 Specimen                 finish 9  SP 31  BSP 48.48
+R2 One More Rozeay          finish 10  SP 51  BSP 88.96
+R3 Raider's Own             finish 1  SP 41  BSP 50.0
+R3 Onyx Charm               finish 2  SP 1.95  BSP 2.31
+R3 Highland Crystal         finish 3  SP 19  BSP 23.67
+R3 Royal Scene              finish 4  SP 9  BSP 16.5
+R3 Sorell Eagles            finish 5  SP 31  BSP 40.0
+R3 Fancy Pants              finish 6  SP 16  BSP 24.02
+R3 Saucy Girl               finish 7  SP 18  BSP 22.26
+R3 Windara Rock It          finish 8  SP 3.6  BSP 4.0
+R3 The Orrriginal           finish 9  SP 8  BSP 14.5
+R3 Graffiti Fox             finish 10  SP 31  BSP 40.11
+R3 Salamanked               finish 11  SP 101  BSP 320.0
+R4 Kion's Kingdom           finish 1  SP 3.3  BSP 3.4
+R4 Tassie Power             finish 2  SP 5  BSP 5.1
+R4 Miss De Lune             finish 3  SP 3.7  BSP 5.2
+R4 Berserker                finish 4  SP 8  BSP 12.12
+R4 Sky Eagle                finish 5  SP 16  BSP 28.0
+R4 Pacific Witness          finish 6  SP 19  BSP 30.0
+R4 Scarletti                finish 7  SP 4.8  BSP 5.57
+R5 Global Turn              finish 1  SP 12  BSP 15.53
+R5 Street Diva              finish 2  SP 6.5  BSP 8.0
+R5 Eastcoast Miss           finish 3  SP 26  BSP 44.0
+R5 Obviously Good           finish 4  SP 4  BSP 4.4
+R5 Gee Gees Me Boy          finish 5  SP 6.5  BSP 7.6
+R5 Geegees Downpour         finish 6  SP 10  BSP 15.0
+R5 The Wizard King          finish 7  SP 4.8  BSP 6.69
+R5 Stroak Of Art            finish 8  SP 7  BSP 9.0
+R5 Make A Decision          finish 9  SP 20  BSP 32.0
+R5 Dancing Wolf             finish 10  SP 15  BSP 21.82
+R6 Pitman                   finish 1  SP 2.45  BSP 3.22
+R6 Lord Hear Us             finish 2  SP 16  BSP 19.5
+R6 Irish Bloom              finish 3  SP 3.4  BSP 3.6
+R6 Joejoe                   finish 4  SP 4.8  BSP 5.4
+R6 Big Olive                finish 5  SP 31  BSP 65.0
+R6 Bulbuk                   finish 6  SP 18  BSP 24.0
+R6 Time For Snow            finish 7  SP 8.5  BSP 12.5
+R6 Geegees Big Bird         finish 8  SP 101  BSP 314.08
+R6 Midnight Wanderer        finish 9  SP 41  BSP 57.49
+R6 Stratovision             finish 10  SP 81  BSP 150.0
+R6 Cheeky Tilly             finish 11  SP 31  BSP 50.0
+R7 Last Tremble             finish 1  SP 11  BSP 12.0
+R7 Northern Child           finish 2  SP 5  BSP 6.18
+R7 Wounded Eagle            finish 3  SP 16  BSP 19.71
+R7 Who I Think I Am         finish 4  SP 2.6  BSP 3.38
+R7 Walking Street           finish 5  SP 6  BSP 6.0
+R7 Stratojack               finish 6  SP 6  BSP 7.14
+R7 Cool Conquest            finish 7  SP 13  BSP 19.5
+R7 Whisper Of Matilda       finish 8  SP 21  BSP 32.0
+R7 Mr Tod                   finish 9  SP 26  BSP 44.85
+R7 Fantazy Man              finish 10  SP 41  BSP 100.0
+R8 Crack The Shutters       finish 1  SP 3  BSP 3.01
+R8 Perola                   finish 2  SP 16  BSP 27.55
+R8 Furneaux                 finish 3  SP 15  BSP 28.59
+R8 Geegees Gemstone         finish 4  SP 8.5  BSP 14.0
+R8 Taroona                  finish 5  SP 3.7  BSP 5.13
+R8 Thespian Waters          finish 6  SP 31  BSP 73.54
+R8 Daytona Diva             finish 7  SP 2.8  BSP 3.15
+R9 Lawrenny Boys            finish 1  SP 9  BSP 14.5
+R9 Authorised Access        finish 2  SP 2.6  BSP 2.91
+R9 Dolce Carolina           finish 3  SP 4.8  BSP 4.78
+R9 Fierce Spirit            finish 4  SP 11  BSP 17.0
+R9 Argyll Diamond           finish 5  SP 7.5  BSP 9.65
+R9 Nandi Clan               finish 6  SP 10  BSP 15.21
+R9 Roxy Dancer              finish 7  SP 6  BSP 8.54
+R9 Warrior Smile            finish 8  SP 14  BSP 21.14

@@ -1,0 +1,68 @@
+## ascot-20261223: 67 entries
+R1 Rock Silver              finish 1  SP 4.8  BSP 5.9
+R1 Fulmine                  finish 2  SP 2.35  BSP 2.68
+R1 Lucifer's Lady           finish 3  SP 7  BSP 11.5
+R1 Zali's Gift              finish 4  SP 14  BSP 21.0
+R1 Sweeter                  finish 5  SP 4.4  BSP 4.88
+R1 Infrastructure           finish 6  SP 16  BSP 18.58
+R1 Fabulous Maschino        finish 7  SP 14  BSP 18.93
+R2 Juniper                  finish 1  SP 3.9  BSP 4.37
+R2 Eddietemple              finish 2  SP 5  BSP 5.2
+R2 Ace Queen Suited         finish 3  SP 10  BSP 15.56
+R2 Rolling Commander        finish 4  SP 3  BSP 3.25
+R2 Whispering John          finish 5  SP 4  BSP 5.4
+R2 Right Ripper             finish 6  SP 31  BSP 55.0
+R2 Secret Session           finish 7  SP 21  BSP 32.0
+R2 Ole Sparkle              finish 8  SP 51  BSP 81.14
+R3 Smiling War Bandit       finish 1  SP 6.5  BSP 9.0
+R3 Skyhigh Journey          finish 2  SP 4.4  BSP 4.5
+R3 Time To Admire           finish 3  SP 5  BSP 6.4
+R3 Optimal                  finish 4  SP 21  BSP 38.0
+R3 Carrigane Boy            finish 5  SP 2.6  BSP 3.15
+R3 Universal Talk           finish 6  SP 10  BSP 11.0
+R3 Quickonmyfeet            finish 7  SP 26  BSP 46.0
+R3 Ellovaman                finish 8  SP 17  BSP 18.5
+R4 Maurice's Princess       finish 1  SP 21  BSP 26.74
+R4 Chixfromthestix          finish 2  SP 2.05  BSP 2.4
+R4 Mystic Chaos             finish 3  SP 18  BSP 22.0
+R4 Admire Astra             finish 4  SP 4.4  BSP 6.0
+R4 Stern Player             finish 5  SP 7  BSP 8.34
+R4 Can't Catch Me           finish 6  SP 19  BSP 27.49
+R4 Gingerbread Girl         finish 7  SP 12  BSP 14.26
+R4 Dominant Force           finish 8  SP 9  BSP 9.98
+R5 Rostislav                finish 1  SP 3.5  BSP 3.75
+R5 Paint It Red             finish 2  SP 9.5  BSP 8.86
+R5 Sound Of Speed           finish 3  SP 9.5  BSP 14.29
+R5 God She's Sassy          finish 4  SP 13  BSP 16.22
+R5 Invincible Ruby          finish 5  SP 21  BSP 28.44
+R5 Mandible Magic           finish 6  SP 20  BSP 30.0
+R5 Elite Beau               finish 7  SP 7.5  BSP 9.2
+R5 Rockin' Serenity         finish 8  SP 3  BSP 3.38
+R5 Soldier Of God           finish 9  SP 17  BSP 29.26
+R5 Let's Go Jarpo           finish 10  SP 151  BSP 205.32
+R5 The King's Uncle         finish 11  SP 201  BSP 565.29
+R6 Sherpa Express           finish 1  SP 3  BSP 3.15
+R6 Brave Spirit             finish 2  SP 31  BSP 53.75
+R6 Ruler Rocket             finish 3  SP 31  BSP 65.38
+R6 Shmoov Moova             finish 4  SP 4.6  BSP 6.62
+R6 Halatorion               finish 5  SP 101  BSP 251.17
+R6 Zouboltz                 finish 6  SP 41  BSP 60.0
+R6 Excelindeed              finish 7  SP 2.9  BSP 3.09
+R6 Bookends                 finish 8  SP 15  BSP 27.0
+R6 Prawns Eleven            finish 9  SP 26  BSP 32.71
+R6 Scream                   finish 10  SP 11  BSP 14.5
+R6 Do I Feel Lucky          finish 11  SP 26  BSP 34.69
+R6 Enticing                 finish 12  SP 61  BSP 120.0
+R7 Buster's Babe            finish 1  SP 2.5  BSP 2.68
+R7 Desert Edge              finish 2  SP 31  BSP 60.0
+R7 Arizona Sky              finish 3  SP 4.8  BSP 6.2
+R7 Bondi Express            finish 4  SP 41  BSP 85.0
+R7 Showlas                  finish 5  SP 7  BSP 9.4
+R7 Jackpot Bingo            finish 6  SP 61  BSP 140.0
+R7 The Nun                  finish 7  SP 9  BSP 11.94
+R7 Pure Obsession           finish 8  SP 10  BSP 11.5
+R7 Aurora Queen             finish 9  SP 51  BSP 78.3
+R7 Sister Mary              finish 10  SP 26  BSP 42.5
+R7 Opal Tango               finish 11  SP 101  BSP 260.0
+R7 Spiritart                finish 12  SP 21  BSP 28.0
+R7 You Can Call Me Al       finish 13  SP 10  BSP 15.72
