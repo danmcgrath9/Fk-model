@@ -1,122 +1,126 @@
-# Werribee Thu 24 Dec, Soft (15mm+ rain), final fields; no market yet; PROVISIONAL: 3 runners without a rider; NEW VENUE, SENT (the model has 68 races at this venue, 0 since the 3 Jun holdout)
-1, Call Me Francis, 0, 0, tab_open 10
-1, Mwamba, 0, 0, tab_open 51
-1, Charlie Messy Hair, 0, 0, tab_open 10
-1, No Need For Tears, 0, 0, tab_open 34
-1, Heidi High, 0, 0, tab_open 5.5
-1, Lord Lonny, 0, 0, tab_open 7
-1, Up For A Flag, 0, 0, tab_open 6.5
-1, Iskadeel, 0, 0, tab_open 9.5
-1, Path To Victory, 0, 0, tab_open 6.5
-1, Lord Timo, 0, 0, tab_open 6.5
-1, Aces Full, 0, 0, tab_open 9.5
-1, Luminized, 0, 0, tab_open 11
-2, Style Guide, 0, 0, tab_open 51
-2, Oh La Belle, 0, 0, tab_open 26
-2, Blue Parrot, 0, 0, tab_open 15
-2, Cool Aza Kiss, 0, 0, tab_open 26
-2, Makeshift, 0, 0, tab_open 17
-2, Hardunby, 0, 0, tab_open 13
-2, Lei, 0, 0, tab_open 8.5
-2, Half Scotch, 0, 0, tab_open 8.5
+# Werribee Thu 24 Dec, Soft (15mm+ rain), final fields; market open in R1,2,3,4,5,6,7,8; PROVISIONAL: 1 runners without a rider; NEW VENUE, SENT (the model has 68 races at this venue, 0 since the 3 Jun holdout)
+1, Call Me Francis, 18.00, 18.00, fk_open 10.00 tab_open 10
+1, Mwamba, 151.00, 151.00, fk_open 51.00 tab_open 51
+1, Charlie Messy Hair, 15.00, 15.00, fk_open 10.00 tab_open 10
+1, No Need For Tears, 41.00, 41.00, fk_open 34.00 tab_open 34
+1, Heidi High, 4.00, 4.00, fk_open 5.50 tab_open 5.5
+1, Lord Lonny, SCR, last 11.00, fk_open 7.00
+1, Up For A Flag, 4.00, 4.00, fk_open 6.50 tab_open 6.5
+1, Iskadeel, 12.00, 12.00, fk_open 9.50 tab_open 9.5
+1, Path To Victory, 9.00, 9.00, fk_open 6.50 tab_open 6.5
+1, Lord Timo, 3.70, 3.70, fk_open 6.50 tab_open 6.5
+1, Aces Full, 10.00, 10.00, fk_open 9.50 tab_open 9.5
+1, Luminized, 21.00, 21.00, fk_open 11.00 tab_open 11
+2, Style Guide, 81.00, 81.00, fk_open 56.00 tab_open 51
+2, Oh La Belle, 26.00, 26.00, fk_open 28.50 tab_open 26
+2, Blue Parrot, 21.00, 21.00, fk_open 16.00 tab_open 15
+2, Cool Aza Kiss, 35.00, 35.00, fk_open 28.50 tab_open 26
+2, Makeshift, SCR, last 31.00, fk_open 18.00
+2, Hardunby, 12.00, 12.00, fk_open 13.50 tab_open 13
+2, Sobine, SCR
+2, Lei, 9.50, 9.50, fk_open 9.00 tab_open 8.5
+2, Half Scotch, 3.20, 3.20, fk_open 9.00 tab_open 8.5
 2, Many Peaks, SCR
-2, Pretend, 0, 0, tab_open 51
-2, I'm A Believer, SCR
+2, Pretend, 91.00, 91.00, fk_open 56.00 tab_open 51
+2, I'm A Believer, 61.00, 61.00, fk_open 51.00 tab_open 51
 2, Roses For Rita, SCR
-2, Go Mango, 0, 0, tab_open 7
-2, Flying White Robe, 0, 0, tab_open 4.4
-2, Lovers In Lights, 0, 0, tab_open 10
-2, Hurricane Ram, SCR
-2, Brandon Bay, 0, 0, tab_open 3.3
-3, Mirador, SCR
-3, Oman, 0, 0, tab_open 6
-3, Dancell, SCR
-3, Sunday Zoomies, 0, 0, tab_open 5
-3, Epponnee Rae, SCR
-3, Mr Mortal, 0, 0, tab_open 41
-3, Shakedownthethunda, 0, 0, tab_open 51
-3, Countmyluckystars, 0, 0, tab_open 41
-3, Two Run Herman, 0, 0, tab_open 51
-3, Ruff Gamble, 0, 0, tab_open 71
-3, On A Journey, 0, 0, tab_open 5
-3, Magic Jo, 0, 0, tab_open 13
-3, Lifetime Ban, 0, 0, tab_open 6
-3, Equuleus, 0, 0, tab_open 5
-3, Supikaze, 0, 0, tab_open 51
-3, Hot'n'howling, 0, 0, tab_open 34
-4, It's Justa Guess, SCR
-4, Shaykhlislamova, 0, 0, tab_open 101
-4, Last Dandelion, 0, 0, tab_open 101
-4, Baroness Du Lac, 0, 0, tab_open 13
-4, Crossways, 0, 0, tab_open 2.8
-4, Doubt It's Love, SCR
-4, Siduri, 0, 0, tab_open 15
-4, Sunset Royale, 0, 0, tab_open 26
-4, Embodiment, SCR
-4, Fastuous, SCR
-4, Superior Dame, 0, 0, tab_open 3.3
-4, Buchan Outkast, 0, 0, tab_open 101
-4, Blitz Air, 0, 0, tab_open 17
-4, Kokomos, 0, 0, tab_open 51
-4, Big Boy Bowie, 0, 0, tab_open 5.5
-4, Time Poor, 0, 0, tab_open 17
-4, Vallo, 0, 0, tab_open 13
-4, Reina Del Rio, 0, 0, tab_open 17
-5, First Division, 0, 0, tab_open 23
-5, Octrain, 0, 0, tab_open 9.5
-5, Free To Play, 0, 0, tab_open 41
-5, Laura's Gold, 0, 0, tab_open 13
-5, Just Bolts, 0, 0, tab_open 15
-5, Bolting Blue, 0, 0, tab_open 2.6
-5, Pacific Glamour, 0, 0, tab_open 7.5
-5, Lange Nelle, 0, 0, tab_open 18
-5, Long Island Oyster, 0, 0, tab_open 4.8
-5, Valentina Girl, 0, 0, tab_open 4.4
-6, The Maggstar, 0, 0, tab_open 51
-6, Tolpuddle, 0, 0, tab_open 11
-6, Sinister Sauce, 0, 0, tab_open 9
-6, Enigmatise, 0, 0, tab_open 26
-6, Miss Xtravaganza, 0, 0, tab_open 101
-6, Sara's Rocket, 0, 0, tab_open 4.4
-6, Sotomayor, 0, 0, tab_open 4.4
-6, So Long Ago, 0, 0, tab_open 11
-6, Tipsy Gypsy, 0, 0, tab_open 9
-6, Positivo, 0, 0, tab_open 6
-6, Dealer Sing, 0, 0, tab_open 6
-6, Osaka Castle, 0, 0, tab_open 17
-7, Vail Mountain, 0, 0, tab_open 26
-7, Snore, SCR
-7, Shubael, 0, 0, tab_open 71
-7, I Will Shine, 0, 0, tab_open 11
-7, Hellberg, SCR
-7, Tipping Rain, SCR
-7, Power Of Time, 0, 0, tab_open 11
-7, Vianarra, 0, 0, tab_open 8.5
-7, Colt Forty Five, 0, 0, tab_open 23
-7, John In English, SCR
-7, Wonboyn, 0, 0, tab_open 10
-7, Lucky Single, 0, 0, tab_open 7.5
-7, Salt Spray, 0, 0, tab_open 15
-7, Luxor Gold, 0, 0, tab_open 26
-7, Labelmaker, 0, 0, tab_open 5
-7, Thankful Smile, 0, 0, tab_open 4.2
-7, I'm Confused, 0, 0, tab_open 18
-7, Cirque De Coco, 0, 0, tab_open 9.5
-8, White Bear, SCR
-8, Divine Vicky, 0, 0, tab_open 14
-8, Ti Tree Lad, SCR
-8, Crackle 'n' Burn, SCR
-8, Intimeofneed, SCR
-8, Villa Capitalista, 0, 0, tab_open 14
-8, Packers Journey, 0, 0, tab_open 8.5
-8, Pentonville Road, 0, 0, tab_open 12
-8, Mosquito Award, 0, 0, tab_open 16
-8, Affirmative Lad, 0, 0, tab_open 26
-8, Tillya Tepe, 0, 0, tab_open 10
-8, Harry De Lad, 0, 0, tab_open 14
-8, Triple Salute, 0, 0, tab_open 26
-8, Kilcarn, 0, 0, tab_open 26
-8, Fully Funded, 0, 0, tab_open 4.4
-8, Wazing, 0, 0, tab_open 5.5
-8, Pare Brise, 0, 0, tab_open 5.5
-8, Meisho, 0, 0, tab_open 16
+2, Go Mango, 3.90, 3.90, fk_open 7.50 tab_open 7
+2, Flying White Robe, 4.20, 4.20, fk_open 4.60 tab_open 4.4
+2, Lovers In Lights, 9.50, 9.50, fk_open 11.00 tab_open 10
+2, Hurricane Ram, 151.00, 151.00, fk_open 113.50 tab_open 101
+2, Brandon Bay, SCR, last 2.70, fk_open 2.85
+3, Mirador, SCR, fk_open 5.00
+3, Oman, SCR, fk_open 6.00
+3, Dancell, 6.50, 6.50, fk_open 21.00 tab_open 21
+3, Sunday Zoomies, 2.35, 2.35, fk_open 5.00 tab_open 5
+3, Epponnee Rae, 19.00, 19.00, fk_open 41.00 tab_open 41
+3, Mr Mortal, SCR, last 41.00, fk_open 41.00
+3, Shakedownthethunda, 35.00, 35.00, fk_open 51.00 tab_open 51
+3, Countmyluckystars, 27.00, 27.00, fk_open 41.00 tab_open 41
+3, Essence Of Irish, SCR
+3, Two Run Herman, 35.00, 35.00, fk_open 51.00 tab_open 51
+3, Ruff Gamble, 26.00, 26.00, fk_open 71.00 tab_open 71
+3, On A Journey, SCR, fk_open 5.00
+3, Magic Jo, SCR, fk_open 13.00
+3, Lifetime Ban, SCR, fk_open 6.00
+3, Equuleus, 2.65, 2.65, fk_open 5.00 tab_open 5
+3, Supikaze, 26.00, 26.00, fk_open 51.00 tab_open 51
+3, Hot'n'howling, 14.00, 14.00, fk_open 34.00 tab_open 34
+3, Lumination, SCR
+4, It's Justa Guess, 41.00, 41.00, fk_open 51.00 tab_open 51
+4, Shaykhlislamova, 101.00, 101.00, fk_open 126.00 tab_open 101
+4, Last Dandelion, 151.00, 151.00, fk_open 126.00 tab_open 101
+4, Baroness Du Lac, SCR, fk_open 11.25
+4, Crossways, 2.15, 2.15, fk_open 2.80 tab_open 2.8
+4, Doubt It's Love, 31.00, 31.00, fk_open 51.00 tab_open 51
+4, Siduri, 6.00, 6.00, fk_open 16.50 tab_open 15
+4, Sunset Royale, 26.00, 26.00, fk_open 28.50 tab_open 26
+4, Embodiment, 61.00, 61.00, fk_open 51.00 tab_open 51
+4, Fastuous, SCR, fk_open 17.00
+4, Superior Dame, SCR, fk_open 3.30
+4, Buchan Outkast, 151.00, 151.00, fk_open 126.00 tab_open 101
+4, Blitz Air, 19.00, 19.00, fk_open 17.00 tab_open 17
+4, Kokomos, 34.00, 34.00, fk_open 61.00 tab_open 51
+4, Big Boy Bowie, 5.00, 5.00, fk_open 5.50 tab_open 5.5
+4, Time Poor, 9.50, 9.50, fk_open 17.00 tab_open 17
+4, Vallo, SCR, last 23.00, fk_open 14.00
+4, Reina Del Rio, 9.50, 9.50, fk_open 17.00 tab_open 17
+5, Francine, SCR
+5, First Division, 26.00, 26.00, fk_open 23.00 tab_open 23
+5, Octrain, SCR, fk_open 9.50
+5, Free To Play, 61.00, 61.00, fk_open 41.00 tab_open 41
+5, Laura's Gold, 18.00, 18.00, fk_open 13.00 tab_open 13
+5, Just Bolts, 5.50, 5.50, fk_open 15.00 tab_open 15
+5, Bolting Blue, 3.10, 3.10, fk_open 2.60 tab_open 2.6
+5, Pacific Glamour, 6.00, 6.00, fk_open 7.50 tab_open 7.5
+5, Lange Nelle, 31.00, 31.00, fk_open 20.50 tab_open 18
+5, Long Island Oyster, 4.20, 4.20, fk_open 4.90 tab_open 4.8
+5, Valentina Girl, 6.00, 6.00, fk_open 4.60 tab_open 4.4
+6, The Maggstar, SCR
+6, Tolpuddle, 18.00, 18.00, fk_open 11.00 tab_open 11
+6, Sinister Sauce, SCR, fk_open 9.00
+6, Enigmatise, 41.00, 41.00, fk_open 26.00 tab_open 26
+6, Miss Xtravaganza, 126.00, 126.00, fk_open 101.00 tab_open 101
+6, Sara's Rocket, 7.50, 7.50, fk_open 4.40 tab_open 4.4
+6, Sotomayor, 4.80, 4.80, fk_open 4.40 tab_open 4.4
+6, So Long Ago, 3.30, 3.30, fk_open 11.00 tab_open 11
+6, Tipsy Gypsy, 6.00, 6.00, fk_open 9.00 tab_open 9
+6, Positivo, 8.00, 8.00, fk_open 6.00 tab_open 6
+6, Dealer Sing, 5.50, 5.50, fk_open 6.00 tab_open 6
+6, Osaka Castle, 23.00, 23.00, fk_open 17.00 tab_open 17
+7, Vail Mountain, SCR, fk_open 30.50
+7, Snore, 151.00, 151.00, fk_open 96.00 tab_open 101
+7, Shubael, SCR, fk_open 66.00
+7, I Will Shine, SCR, last 13.00, fk_open 11.50
+7, Hellberg, SCR, fk_open 20.00
+7, Tipping Rain, 34.00, 34.00, fk_open 48.50 tab_open 51
+7, Power Of Time, SCR, last 15.00, fk_open 12.00
+7, Vianarra, 18.00, 18.00, fk_open 9.75 tab_open 8.5
+7, Colt Forty Five, 21.00, 21.00, fk_open 23.00 tab_open 23
+7, John In English, 81.00, 81.00, fk_open 64.00 tab_open 61
+7, Wonboyn, 5.00, 5.00, fk_open 8.00 tab_open 10
+7, Lucky Single, 5.00, 5.00, fk_open 8.00 tab_open 7.5
+7, Salt Spray, 10.00, 10.00, fk_open 13.00 tab_open 15
+7, Luxor Gold, SCR, last 101.00, fk_open 33.50
+7, Labelmaker, SCR, fk_open 4.90
+7, Thankful Smile, 2.50, 2.50, fk_open 4.40 tab_open 4.2
+7, I'm Confused, 13.00, 13.00, fk_open 18.50 tab_open 18
+7, Cirque De Coco, 9.50, 9.50, fk_open 9.75 tab_open 9.5
+8, White Bear, SCR, fk_open 51.00
+8, Divine Vicky, 10.00, 10.00, fk_open 15.00 tab_open 14
+8, Ti Tree Lad, 101.00, 101.00, fk_open 51.00 tab_open 51
+8, Crackle 'n' Burn, 151.00, 151.00, fk_open 101.00 tab_open 101
+8, Intimeofneed, SCR, last 8.50, fk_open 13.00
+8, Villa Capitalista, 5.50, 5.50, fk_open 12.50 tab_open 14
+8, Packers Journey, SCR
+8, Pentonville Road, 10.00, 10.00, fk_open 12.50 tab_open 12
+8, Mosquito Award, 16.00, 16.00, fk_open 17.00 tab_open 16
+8, Affirmative Lad, SCR
+8, Tillya Tepe, 15.00, 15.00, fk_open 10.50 tab_open 10
+8, Harry De Lad, 21.00, 21.00, fk_open 15.00 tab_open 14
+8, Triple Salute, SCR, fk_open 26.00
+8, Kilcarn, SCR, last 18.00, fk_open 21.00
+8, Fully Funded, 5.50, 5.50, fk_open 4.50 tab_open 4.4
+8, Wazing, 3.70, 3.70, fk_open 5.75 tab_open 5.5
+8, Pare Brise, 8.00, 8.00, fk_open 5.75 tab_open 5.5
+8, Meisho, 12.00, 12.00, fk_open 17.00 tab_open 16
