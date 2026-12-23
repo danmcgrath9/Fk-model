@@ -14,9 +14,9 @@ on:
   workflow_dispatch:
     inputs:
       action:
-        description: 'send (the sheet as Market Open bets), cancel (every order this job sent for the day), or release (after a cancel, on the founder''s word: the day''s races may be sent once more; refused while any of their orders is still waiting), or check (read only: the balance and whether the bot is running)'
+        description: 'send (the sheet as Market Open bets), cancel (every order this job sent for the day), cancel-waiting (the same, only the ones BetMatic still lists as waiting: seconds, for what a cancel left behind), release (after a cancel, on the founder''s word: the day''s races may be sent once more; refused while any of their orders is still waiting), or check (read only: the balance and whether the bot is running)'
         type: choice
-        options: [send, cancel, release, check]
+        options: [send, cancel, cancel-waiting, release, check]
         default: 'send'
       day:
         description: 'the race day, YYYY-MM-DD in Melbourne (blank = tomorrow)'
@@ -109,12 +109,12 @@ jobs:
               [ "$rc" = 0 ] || exit "$rc"                       # 3 is "nothing left"; anything else is a fault, not a quiet day
               python betmatic/betmatic_send.py send "$O" --code Greyhounds --quiet --once --mark-sent "$S" --unit "$UNIT" \
                 --session running ${TAG:+--tag "$TAG"} ${ROUND:+--round "$ROUND"} $SEND ;;
-            cancel)
+            cancel|cancel-waiting)
               found=""
               for G in "$L"/sheet_"${DAY}"-betmatic*-ledger.csv; do
                 [ -f "$G" ] || continue
                 found=yes
-                python betmatic/betmatic_send.py cancel "$G" $SEND
+                python betmatic/betmatic_send.py cancel "$G" $([ "$A" = cancel-waiting ] && echo --waiting) $SEND
               done
               [ -n "$found" ] || { echo "No ledger for $DAY: nothing this job sent to cancel"; exit 1; } ;;
             release)
