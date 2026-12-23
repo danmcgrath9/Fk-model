@@ -103,23 +103,23 @@
 8, Nobler, 0, 0, tab_open 2.3
 8, Matias, 0, 0, tab_open 6
 9, Mountain Chatter, SCR
-9, Fiddlers Green, 0, 0
-9, Bojangles, 0, 0
-9, Duvana, 0, 0
+9, Fiddlers Green, 0, 0, tab_open 26
+9, Bojangles, 0, 0, tab_open 15
+9, Duvana, 0, 0, tab_open 11
 9, Strawberry Impact, SCR
-9, Le Troisir, 0, 0
-9, Oakfield Jupiter, 0, 0
-9, Pretty Powerful, 0, 0
+9, Le Troisir, 0, 0, tab_open 26
+9, Oakfield Jupiter, 0, 0, tab_open 26
+9, Pretty Powerful, 0, 0, tab_open 26
 9, Sociable, SCR
-9, Crossbow, 0, 0
-9, Trapdoor, 0, 0
-9, Cashout, 0, 0
-9, Funshow, 0, 0
-9, Peace Bird, 0, 0
-9, War King, 0, 0
+9, Crossbow, 0, 0, tab_open 15
+9, Trapdoor, 0, 0, tab_open 8
+9, Cashout, 0, 0, tab_open 6
+9, Funshow, 0, 0, tab_open 11
+9, Peace Bird, 0, 0, tab_open 8
+9, War King, 0, 0, tab_open 6
 9, Supermassive, SCR
-9, Chilli Margs, 0, 0
-9, Graffiti Tycoon, 0, 0
+9, Chilli Margs, 0, 0, tab_open 51
+9, Graffiti Tycoon, 0, 0, tab_open 4.6
 10, Who But Roo, SCR
 10, Fine Vintage, 0, 0, tab_open 101
 10, Storm The Ramparts, 0, 0, tab_open 51
