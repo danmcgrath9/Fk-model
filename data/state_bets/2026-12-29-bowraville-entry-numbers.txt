@@ -1,0 +1,33 @@
+1|2|Rebellious Dream|False|False
+1|1|Nomorecloudydays|False|False
+1|3|Secret Encounter|False|False
+1|4|Sweet Disposition|False|False
+1|5|Taverna|False|False
+2|5|Better Yet|False|False
+2|9|Pongola|False|False
+2|1|Legin|False|False
+2|3|Montgomery|False|False
+2|7|Finding Elle|False|False
+2|4|Cassie's Lad|False|False
+2|6|Winters Ending|False|False
+2|8|Green Meadows|False|False
+2|2|Tickle My Tosen|False|False
+3|6|Regnier|False|False
+3|3|Mini Magna|False|False
+3|4|Miss Gerti|False|False
+3|2|Choosy|False|False
+3|5|Rebel Blaze|False|False
+3|1|Grace's Stinger|False|False
+3|7|Songbird Yessiree|False|False
+4|2|Super Freds|False|False
+4|4|Fancy Shoulder|False|False
+4|1|Are Ee Que|False|False
+4|6|Egotistic|False|False
+4|5|She's A Wild One|False|False
+4|3|Bullion Hunter|False|False
+5|3|Carbrook|False|False
+5|6|Clan D'oro|False|False
+5|5|Helen's Crown|False|False
+5|4|Enzoni|False|False
+5|2|Avariella|False|False
+5|1|Barsandbi|False|False
