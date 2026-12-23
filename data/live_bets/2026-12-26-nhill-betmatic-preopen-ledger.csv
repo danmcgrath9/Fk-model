@@ -1,0 +1,120 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-26-nhill-r1-n1-s1,1,1,Billy Be Good,13.23,58.83,43,14266776,Notification has been sent.
+fk-2026-12-26-nhill-r1-n1-s2,1,1,Billy Be Good,16.54,58.83,10,14266777,Notification has been sent.
+fk-2026-12-26-nhill-r1-n2-s1,1,2,Five Landings,7.20,32.99,84,14266778,Notification has been sent.
+fk-2026-12-26-nhill-r1-n2-s2,1,2,Five Landings,9.00,32.99,19,14266779,Notification has been sent.
+fk-2026-12-26-nhill-r1-n2-s3,1,2,Five Landings,12.10,32.99,102,14266780,Notification has been sent.
+fk-2026-12-26-nhill-r1-n8-s1,1,8,I Am A Stylist,6.30,29.06,98,14266781,Notification has been sent.
+fk-2026-12-26-nhill-r1-n8-s2,1,8,I Am A Stylist,7.88,29.06,22,14266782,Notification has been sent.
+fk-2026-12-26-nhill-r1-n8-s3,1,8,I Am A Stylist,10.66,29.06,119,14266784,Notification has been sent.
+fk-2026-12-26-nhill-r1-n5-s1,1,5,Paycheck,13.46,59.81,42,14266786,Notification has been sent.
+fk-2026-12-26-nhill-r1-n5-s2,1,5,Paycheck,16.83,59.81,10,14266788,Notification has been sent.
+fk-2026-12-26-nhill-r1-n6-s1,1,6,Saraya,35.23,149.35,16,14266790,Notification has been sent.
+fk-2026-12-26-nhill-r1-n6-s2,1,6,Saraya,44.04,149.35,4,14266792,Notification has been sent.
+fk-2026-12-26-nhill-r1-n4-s1,1,4,Thekingspalace,6.19,28.57,100,14266794,Notification has been sent.
+fk-2026-12-26-nhill-r1-n4-s2,1,4,Thekingspalace,7.74,28.57,22,14266796,Notification has been sent.
+fk-2026-12-26-nhill-r1-n4-s3,1,4,Thekingspalace,10.48,28.57,122,14266798,Notification has been sent.
+fk-2026-12-26-nhill-r2-n1-s1,2,1,Champagne Sabre,3.58,3.99,164,14266800,Notification has been sent.
+fk-2026-12-26-nhill-r2-n1-s2,2,1,Champagne Sabre,4.00,17.88,179,14266802,Notification has been sent.
+fk-2026-12-26-nhill-r2-n1-s3,2,1,Champagne Sabre,4.72,17.88,36,14266805,Notification has been sent.
+fk-2026-12-26-nhill-r2-n1-s4,2,1,Champagne Sabre,6.56,17.88,215,14266807,Notification has been sent.
+fk-2026-12-26-nhill-r2-n2-s1,2,2,Engineering Marvel,3.88,3.99,148,14266809,Notification has been sent.
+fk-2026-12-26-nhill-r2-n2-s2,2,2,Engineering Marvel,4.10,19.31,162,14266811,Notification has been sent.
+fk-2026-12-26-nhill-r2-n2-s3,2,2,Engineering Marvel,5.12,19.31,34,14266813,Notification has been sent.
+fk-2026-12-26-nhill-r2-n2-s4,2,2,Engineering Marvel,7.08,19.31,196,14266815,Notification has been sent.
+fk-2026-12-26-nhill-r2-n8-s1,2,8,Helichrysum,40.39,170.11,14,14266817,Notification has been sent.
+fk-2026-12-26-nhill-r2-n8-s2,2,8,Helichrysum,50.49,170.11,4,14266819,Notification has been sent.
+fk-2026-12-26-nhill-r2-n9-s1,2,9,Lady Of Alsace,27.48,117.92,20,14266821,Notification has been sent.
+fk-2026-12-26-nhill-r2-n9-s2,2,9,Lady Of Alsace,34.35,117.92,5,14266823,Notification has been sent.
+fk-2026-12-26-nhill-r2-n5-s1,2,5,Mistadeel,11.24,50.39,52,14266825,Notification has been sent.
+fk-2026-12-26-nhill-r2-n5-s2,2,5,Mistadeel,14.05,50.39,12,14266827,Notification has been sent.
+fk-2026-12-26-nhill-r2-n10-s1,2,10,Vosstaniya,24.17,104.37,23,14266829,Notification has been sent.
+fk-2026-12-26-nhill-r2-n10-s2,2,10,Vosstaniya,30.21,104.37,6,14266831,Notification has been sent.
+fk-2026-12-26-nhill-r3-n2-s1,3,2,Epic Centre,9.03,40.92,65,14266833,Notification has been sent.
+fk-2026-12-26-nhill-r3-n2-s2,3,2,Epic Centre,11.29,40.92,15,14266835,Notification has been sent.
+fk-2026-12-26-nhill-r3-n2-s3,3,2,Epic Centre,15.01,40.92,80,14266837,Notification has been sent.
+fk-2026-12-26-nhill-r3-n3-s1,3,3,Fox Man,7.25,33.20,83,14266840,Notification has been sent.
+fk-2026-12-26-nhill-r3-n3-s2,3,3,Fox Man,9.06,33.20,19,14266841,Notification has been sent.
+fk-2026-12-26-nhill-r3-n3-s3,3,3,Fox Man,12.18,33.20,102,14266843,Notification has been sent.
+fk-2026-12-26-nhill-r3-n6-s1,3,6,Frose,4.60,21.56,140,14266847,Notification has been sent.
+fk-2026-12-26-nhill-r3-n6-s2,3,6,Frose,5.75,21.56,30,14266848,Notification has been sent.
+fk-2026-12-26-nhill-r3-n6-s3,3,6,Frose,7.91,21.56,170,14266851,Notification has been sent.
+fk-2026-12-26-nhill-r3-n8-s1,3,8,Monsoon Reins,26.44,113.67,21,14266853,Notification has been sent.
+fk-2026-12-26-nhill-r3-n8-s2,3,8,Monsoon Reins,33.05,113.67,5,14266855,Notification has been sent.
+fk-2026-12-26-nhill-r3-n1-s1,3,1,Motorbike,27.16,116.63,20,14266857,Notification has been sent.
+fk-2026-12-26-nhill-r3-n1-s2,3,1,Motorbike,33.95,116.63,5,14266859,Notification has been sent.
+fk-2026-12-26-nhill-r3-n7-s1,3,7,Rain Lord,11.89,53.17,48,14266861,Notification has been sent.
+fk-2026-12-26-nhill-r3-n7-s2,3,7,Rain Lord,14.86,53.17,12,14266863,Notification has been sent.
+fk-2026-12-26-nhill-r3-n4-s1,3,4,Simply Luscious,12.34,55.06,46,14266865,Notification has been sent.
+fk-2026-12-26-nhill-r3-n4-s2,3,4,Simply Luscious,15.43,55.06,11,14266867,Notification has been sent.
+fk-2026-12-26-nhill-r3-n9-s1,3,9,Squagaga,31.38,133.79,18,14266869,Notification has been sent.
+fk-2026-12-26-nhill-r3-n9-s2,3,9,Squagaga,39.23,133.79,4,14266871,Notification has been sent.
+fk-2026-12-26-nhill-r4-n8-s1,4,8,Bellakai,13.55,60.17,42,14266873,Notification has been sent.
+fk-2026-12-26-nhill-r4-n8-s2,4,8,Bellakai,16.94,60.17,10,14266875,Notification has been sent.
+fk-2026-12-26-nhill-r4-n9-s1,4,9,Drink Then Kiss,11.93,53.32,48,14266877,Notification has been sent.
+fk-2026-12-26-nhill-r4-n9-s2,4,9,Drink Then Kiss,14.91,53.32,12,14266879,Notification has been sent.
+fk-2026-12-26-nhill-r4-n6-s1,4,6,I Run On Air,9.72,43.86,60,14266881,Notification has been sent.
+fk-2026-12-26-nhill-r4-n6-s2,4,6,I Run On Air,12.15,43.86,14,14266886,Notification has been sent.
+fk-2026-12-26-nhill-r4-n6-s3,4,6,I Run On Air,16.09,43.86,74,14266891,Notification has been sent.
+fk-2026-12-26-nhill-r4-n1-s1,4,1,Ring The Sheriff,25.43,109.55,22,14266895,Notification has been sent.
+fk-2026-12-26-nhill-r4-n1-s2,4,1,Ring The Sheriff,31.79,109.55,6,14266899,Notification has been sent.
+fk-2026-12-26-nhill-r4-n2-s1,4,2,Steely Hustler,3.92,3.99,148,14266904,Notification has been sent.
+fk-2026-12-26-nhill-r4-n2-s2,4,2,Steely Hustler,4.14,19.47,160,14266906,Notification has been sent.
+fk-2026-12-26-nhill-r4-n2-s3,4,2,Steely Hustler,5.17,19.47,33,14266908,Notification has been sent.
+fk-2026-12-26-nhill-r4-n2-s4,4,2,Steely Hustler,7.14,19.47,194,14266910,Notification has been sent.
+fk-2026-12-26-nhill-r4-n3-s1,4,3,Tyndrum Gold,14.10,62.50,40,14266912,Notification has been sent.
+fk-2026-12-26-nhill-r4-n3-s2,4,3,Tyndrum Gold,17.62,62.50,10,14266914,Notification has been sent.
+fk-2026-12-26-nhill-r4-n4-s1,4,4,Whistler Girl,10.67,47.95,55,14266917,Notification has been sent.
+fk-2026-12-26-nhill-r4-n4-s2,4,4,Whistler Girl,13.34,47.95,12,14266919,Notification has been sent.
+fk-2026-12-26-nhill-r4-n4-s3,4,4,Whistler Girl,17.59,47.95,67,14266922,Notification has been sent.
+fk-2026-12-26-nhill-r5-n1-s1,5,1,Edges Diamond,6.82,31.31,89,14266924,Notification has been scheduled.
+fk-2026-12-26-nhill-r5-n1-s2,5,1,Edges Diamond,8.53,31.31,20,14266928,Notification has been scheduled.
+fk-2026-12-26-nhill-r5-n1-s3,5,1,Edges Diamond,11.48,31.31,109,14266932,Notification has been scheduled.
+fk-2026-12-26-nhill-r5-n2-s1,5,2,Gaylord,7.55,34.50,80,14266936,Notification has been scheduled.
+fk-2026-12-26-nhill-r5-n2-s2,5,2,Gaylord,9.44,34.50,18,14266941,Notification has been scheduled.
+fk-2026-12-26-nhill-r5-n2-s3,5,2,Gaylord,12.65,34.50,98,14266947,Notification has been scheduled.
+fk-2026-12-26-nhill-r5-n8-s1,5,8,Lonely One,22.42,97.18,25,14266953,Notification has been scheduled.
+fk-2026-12-26-nhill-r5-n8-s2,5,8,Lonely One,28.03,97.18,6,14266964,Notification has been scheduled.
+fk-2026-12-26-nhill-r5-n7-s1,5,7,Minato,11.22,50.28,52,14266974,Notification has been scheduled.
+fk-2026-12-26-nhill-r5-n7-s2,5,7,Minato,14.03,50.28,12,14266980,Notification has been scheduled.
+fk-2026-12-26-nhill-r5-n4-s1,5,4,Onlooker,11.73,52.49,49,14266986,Notification has been scheduled.
+fk-2026-12-26-nhill-r5-n4-s2,5,4,Onlooker,14.66,52.49,12,14266990,Notification has been scheduled.
+fk-2026-12-26-nhill-r5-n5-s1,5,5,Popthebubbly,6.15,28.39,100,14266992,Notification has been scheduled.
+fk-2026-12-26-nhill-r5-n5-s2,5,5,Popthebubbly,7.69,28.39,22,14266994,Notification has been scheduled.
+fk-2026-12-26-nhill-r5-n5-s3,5,5,Popthebubbly,10.42,28.39,123,14266996,Notification has been scheduled.
+fk-2026-12-26-nhill-r6-n1-s1,6,1,Aftermath,3.90,3.99,148,14266998,Notification has been scheduled.
+fk-2026-12-26-nhill-r6-n1-s2,6,1,Aftermath,4.12,19.38,162,14267000,Notification has been scheduled.
+fk-2026-12-26-nhill-r6-n1-s3,6,1,Aftermath,5.15,19.38,32,14267002,Notification has been scheduled.
+fk-2026-12-26-nhill-r6-n1-s4,6,1,Aftermath,7.11,19.38,194,14267004,Notification has been scheduled.
+fk-2026-12-26-nhill-r6-n5-s1,6,5,Big Sue,9.34,42.27,62,14267006,Notification has been scheduled.
+fk-2026-12-26-nhill-r6-n5-s2,6,5,Big Sue,11.68,42.27,15,14267008,Notification has been scheduled.
+fk-2026-12-26-nhill-r6-n5-s3,6,5,Big Sue,15.50,42.27,78,14267010,Notification has been scheduled.
+fk-2026-12-26-nhill-r6-n2-s1,6,2,Brung King,6.42,29.58,96,14267014,Notification has been scheduled.
+fk-2026-12-26-nhill-r6-n2-s2,6,2,Brung King,8.03,29.58,21,14267018,Notification has been scheduled.
+fk-2026-12-26-nhill-r6-n2-s3,6,2,Brung King,10.85,29.58,116,14267025,Notification has been scheduled.
+fk-2026-12-26-nhill-r6-n6-s1,6,6,Kirkliston Blu,38.66,163.17,14,14267031,Notification has been scheduled.
+fk-2026-12-26-nhill-r6-n6-s2,6,6,Kirkliston Blu,48.32,163.17,4,14267035,Notification has been scheduled.
+fk-2026-12-26-nhill-r6-n7-s1,6,7,Salsbury Hill,13.62,60.48,42,14267038,Notification has been scheduled.
+fk-2026-12-26-nhill-r6-n7-s2,6,7,Salsbury Hill,17.02,60.48,10,14267040,Notification has been scheduled.
+fk-2026-12-26-nhill-r7-n1-s1,7,1,Cashemcowboy,8.58,38.95,69,14267044,Notification has been scheduled.
+fk-2026-12-26-nhill-r7-n1-s2,7,1,Cashemcowboy,10.72,38.95,16,14267046,Notification has been scheduled.
+fk-2026-12-26-nhill-r7-n1-s3,7,1,Cashemcowboy,14.29,38.95,85,14267048,Notification has been scheduled.
+fk-2026-12-26-nhill-r7-n8-s1,7,8,Creusa,12.09,54.00,48,14267051,Notification has been scheduled.
+fk-2026-12-26-nhill-r7-n8-s2,7,8,Creusa,15.11,54.00,11,14267053,Notification has been scheduled.
+fk-2026-12-26-nhill-r7-n9-s1,7,9,Eminent Ella,18.02,78.94,31,14267057,Notification has been scheduled.
+fk-2026-12-26-nhill-r7-n9-s2,7,9,Eminent Ella,22.52,78.94,8,14267059,Notification has been scheduled.
+fk-2026-12-26-nhill-r7-n5-s1,7,5,Gift Of Oratory,41.81,175.77,13,14267061,Notification has been scheduled.
+fk-2026-12-26-nhill-r7-n5-s2,7,5,Gift Of Oratory,52.26,175.77,4,14267065,Notification has been scheduled.
+fk-2026-12-26-nhill-r7-n2-s1,7,2,Littlebitcheeky,10.85,48.74,53,14267069,Notification has been scheduled.
+fk-2026-12-26-nhill-r7-n2-s2,7,2,Littlebitcheeky,13.56,48.74,13,14267070,Notification has been scheduled.
+fk-2026-12-26-nhill-r7-n6-s1,7,6,Our Beau,8.24,37.52,72,14267071,Notification has been scheduled.
+fk-2026-12-26-nhill-r7-n6-s2,7,6,Our Beau,10.30,37.52,16,14267073,Notification has been scheduled.
+fk-2026-12-26-nhill-r7-n6-s3,7,6,Our Beau,13.76,37.52,88,14267074,Notification has been scheduled.
+fk-2026-12-26-nhill-r7-n3-s1,7,3,Peyton Jane,28.24,121.04,20,14267075,Notification has been scheduled.
+fk-2026-12-26-nhill-r7-n3-s2,7,3,Peyton Jane,35.30,121.04,5,14267077,Notification has been scheduled.
+fk-2026-12-26-nhill-r7-n4-s1,7,4,Surfy Pete,8.79,39.87,67,14267079,Notification has been scheduled.
+fk-2026-12-26-nhill-r7-n4-s2,7,4,Surfy Pete,10.99,39.87,16,14267080,Notification has been scheduled.
+fk-2026-12-26-nhill-r7-n4-s3,7,4,Surfy Pete,14.62,39.87,82,14267083,Notification has been scheduled.
+fk-2026-12-26-nhill-r7-n7-s1,7,7,Under Control,9.37,42.37,62,14267085,Notification has been scheduled.
+fk-2026-12-26-nhill-r7-n7-s2,7,7,Under Control,11.71,42.37,14,14267088,Notification has been scheduled.
+fk-2026-12-26-nhill-r7-n7-s3,7,7,Under Control,15.54,42.37,77,14267090,Notification has been scheduled.
