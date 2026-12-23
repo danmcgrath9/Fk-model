@@ -340,3 +340,88 @@ fk-2026-12-26-tumut-r5-n6-s2,5,6,Sampson,38.29,130.73,4,,SKIPPED: TUMUT R5 on 20
 fk-2026-12-26-tumut-r5-n1-s1,5,1,Spanish Night,5.59,25.93,112,,SKIPPED: TUMUT R5 on 2026-12-26 is not in BetMatic's race schedule
 fk-2026-12-26-tumut-r5-n1-s2,5,1,Spanish Night,6.99,25.93,24,,SKIPPED: TUMUT R5 on 2026-12-26 is not in BetMatic's race schedule
 fk-2026-12-26-tumut-r5-n1-s3,5,1,Spanish Night,9.51,25.93,136,,SKIPPED: TUMUT R5 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r1-n4-s1,1,4,Alotofsoju,12.35,55.12,46,,SKIPPED: TUMUT R1 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r1-n4-s2,1,4,Alotofsoju,15.44,55.12,11,,SKIPPED: TUMUT R1 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r1-n5-s1,1,5,Brutal To The Max,41.04,172.69,14,,SKIPPED: TUMUT R1 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r1-n5-s2,1,5,Brutal To The Max,51.30,172.69,3,,SKIPPED: TUMUT R1 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r1-n8-s1,1,8,Sheza Risk,15.81,69.69,36,,SKIPPED: TUMUT R1 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r1-n8-s2,1,8,Sheza Risk,19.76,69.69,9,,SKIPPED: TUMUT R1 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r1-n10-s1,1,10,Sloopy Girl,9.21,41.67,64,,SKIPPED: TUMUT R1 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r1-n10-s2,1,10,Sloopy Girl,11.51,41.67,15,,SKIPPED: TUMUT R1 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r1-n10-s3,1,10,Sloopy Girl,15.28,41.67,78,,SKIPPED: TUMUT R1 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r1-n2-s1,1,2,Summoned Lou,21.32,92.63,26,,SKIPPED: TUMUT R1 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r1-n2-s2,1,2,Summoned Lou,26.65,92.63,6,,SKIPPED: TUMUT R1 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r1-n9-s1,1,9,Tara's Crown,2.60,13.17,256,,SKIPPED: TUMUT R1 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r1-n9-s2,1,9,Tara's Crown,3.25,13.17,56,,SKIPPED: TUMUT R1 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r1-n9-s3,1,9,Tara's Crown,4.00,13.17,11,,SKIPPED: TUMUT R1 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r1-n9-s4,1,9,Tara's Crown,4.84,13.17,177,,SKIPPED: TUMUT R1 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r2-n2-s1,2,2,Cilento,8.40,38.17,70,,SKIPPED: TUMUT R2 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r2-n2-s2,2,2,Cilento,10.50,38.17,16,,SKIPPED: TUMUT R2 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r2-n2-s3,2,2,Cilento,14.00,38.17,87,,SKIPPED: TUMUT R2 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r2-n6-s1,2,6,Finn's The Icon,14.43,63.88,40,,SKIPPED: TUMUT R2 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r2-n6-s2,2,6,Finn's The Icon,18.04,63.88,10,,SKIPPED: TUMUT R2 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r2-n5-s1,2,5,Gamadale Indi,15.91,70.14,36,,SKIPPED: TUMUT R2 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r2-n5-s2,2,5,Gamadale Indi,19.89,70.14,8,,SKIPPED: TUMUT R2 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r2-n9-s1,2,9,Gettin' Tipsy,38.46,162.35,14,,SKIPPED: TUMUT R2 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r2-n9-s2,2,9,Gettin' Tipsy,48.08,162.35,4,,SKIPPED: TUMUT R2 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r2-n3-s1,2,3,Insane Volt,29.62,126.64,18,,SKIPPED: TUMUT R2 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r2-n3-s2,2,3,Insane Volt,37.02,126.64,4,,SKIPPED: TUMUT R2 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r2-n4-s1,2,4,Mr Time,11.68,52.25,50,,SKIPPED: TUMUT R2 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r2-n4-s2,2,4,Mr Time,14.60,52.25,12,,SKIPPED: TUMUT R2 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r2-n10-s1,2,10,Rosy Sue,14.09,62.45,40,,SKIPPED: TUMUT R2 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r2-n10-s2,2,10,Rosy Sue,17.61,62.45,10,,SKIPPED: TUMUT R2 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r2-n7-s1,2,7,The Favorite Son,5.21,24.23,122,,SKIPPED: TUMUT R2 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r2-n7-s2,2,7,The Favorite Son,6.51,24.23,26,,SKIPPED: TUMUT R2 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r2-n7-s3,2,7,The Favorite Son,8.89,24.23,148,,SKIPPED: TUMUT R2 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r3-n2-s1,3,2,Bokka Bokka,10.45,47.01,56,,SKIPPED: TUMUT R3 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r3-n2-s2,3,2,Bokka Bokka,13.06,47.01,13,,SKIPPED: TUMUT R3 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r3-n2-s3,3,2,Bokka Bokka,17.24,47.01,68,,SKIPPED: TUMUT R3 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r3-n3-s1,3,3,Doctorate,10.81,48.55,54,,SKIPPED: TUMUT R3 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r3-n3-s2,3,3,Doctorate,13.51,48.55,12,,SKIPPED: TUMUT R3 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r3-n6-s1,3,6,Flying Betty,11.68,52.28,49,,SKIPPED: TUMUT R3 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r3-n6-s2,3,6,Flying Betty,14.60,52.28,12,,SKIPPED: TUMUT R3 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r3-n10-s1,3,10,Melbourne Miss,21.53,93.49,26,,SKIPPED: TUMUT R3 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r3-n10-s2,3,10,Melbourne Miss,26.91,93.49,6,,SKIPPED: TUMUT R3 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r3-n7-s1,3,7,Roselily,5.71,26.44,110,,SKIPPED: TUMUT R3 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r3-n7-s2,3,7,Roselily,7.14,26.44,24,,SKIPPED: TUMUT R3 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r3-n7-s3,3,7,Roselily,9.70,26.44,133,,SKIPPED: TUMUT R3 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r3-n8-s1,3,8,Tassy Fox,7.87,35.89,76,,SKIPPED: TUMUT R3 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r3-n8-s2,3,8,Tassy Fox,9.84,35.89,17,,SKIPPED: TUMUT R3 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r3-n8-s3,3,8,Tassy Fox,13.17,35.89,93,,SKIPPED: TUMUT R3 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r4-n9-s1,4,9,Coachella Lass,36.15,153.06,15,,SKIPPED: TUMUT R4 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r4-n9-s2,4,9,Coachella Lass,45.19,153.06,4,,SKIPPED: TUMUT R4 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r4-n5-s1,4,5,Fleetly,18.62,81.43,30,,SKIPPED: TUMUT R4 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r4-n5-s2,4,5,Fleetly,23.28,81.43,8,,SKIPPED: TUMUT R4 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r4-n4-s1,4,4,Gustav,9.02,40.87,65,,SKIPPED: TUMUT R4 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r4-n4-s2,4,4,Gustav,11.27,40.87,16,,SKIPPED: TUMUT R4 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r4-n4-s3,4,4,Gustav,14.99,40.87,80,,SKIPPED: TUMUT R4 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r4-n3-s1,4,3,Memphis Tennessee,16.42,72.26,34,,SKIPPED: TUMUT R4 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r4-n3-s2,4,3,Memphis Tennessee,20.53,72.26,8,,SKIPPED: TUMUT R4 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r4-n10-s1,4,10,My Inspiration,4.77,22.31,134,,SKIPPED: TUMUT R4 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r4-n10-s2,4,10,My Inspiration,5.96,22.31,29,,SKIPPED: TUMUT R4 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r4-n10-s3,4,10,My Inspiration,8.18,22.31,164,,SKIPPED: TUMUT R4 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r4-n1-s1,4,1,Rager,12.65,56.37,45,,SKIPPED: TUMUT R4 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r4-n1-s2,4,1,Rager,15.81,56.37,11,,SKIPPED: TUMUT R4 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r4-n6-s1,4,6,Rangatira,29.72,127.05,18,,SKIPPED: TUMUT R4 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r4-n6-s2,4,6,Rangatira,37.15,127.05,4,,SKIPPED: TUMUT R4 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r4-n8-s1,4,8,Roullottie,17.68,77.52,32,,SKIPPED: TUMUT R4 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r4-n8-s2,4,8,Roullottie,22.10,77.52,8,,SKIPPED: TUMUT R4 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r4-n2-s1,4,2,Wallaby Jack,9.09,41.15,64,,SKIPPED: TUMUT R4 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r4-n2-s2,4,2,Wallaby Jack,11.36,41.15,15,,SKIPPED: TUMUT R4 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r4-n2-s3,4,2,Wallaby Jack,15.09,41.15,80,,SKIPPED: TUMUT R4 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r5-n4-s1,5,4,Cinephile,5.54,25.69,113,,SKIPPED: TUMUT R5 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r5-n4-s2,5,4,Cinephile,6.92,25.69,25,,SKIPPED: TUMUT R5 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r5-n4-s3,5,4,Cinephile,9.42,25.69,138,,SKIPPED: TUMUT R5 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r5-n2-s1,5,2,Cumbrian Queen,3.70,18.43,158,,SKIPPED: TUMUT R5 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r5-n2-s2,5,2,Cumbrian Queen,4.00,18.43,15,,SKIPPED: TUMUT R5 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r5-n2-s3,5,2,Cumbrian Queen,4.89,18.43,34,,SKIPPED: TUMUT R5 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r5-n2-s4,5,2,Cumbrian Queen,6.76,18.43,208,,SKIPPED: TUMUT R5 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r5-n5-s1,5,5,Destined To Dream,28.04,120.20,20,,SKIPPED: TUMUT R5 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r5-n5-s2,5,5,Destined To Dream,35.05,120.20,5,,SKIPPED: TUMUT R5 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r5-n3-s1,5,3,He Likes To Party,18.52,81.00,30,,SKIPPED: TUMUT R5 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r5-n3-s2,5,3,He Likes To Party,23.15,81.00,8,,SKIPPED: TUMUT R5 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r5-n6-s1,5,6,Sampson,30.63,130.73,18,,SKIPPED: TUMUT R5 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r5-n6-s2,5,6,Sampson,38.29,130.73,4,,SKIPPED: TUMUT R5 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r5-n1-s1,5,1,Spanish Night,5.59,25.93,112,,SKIPPED: TUMUT R5 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r5-n1-s2,5,1,Spanish Night,6.99,25.93,24,,SKIPPED: TUMUT R5 on 2026-12-26 is not in BetMatic's race schedule
+fk-2026-12-26-tumut-r5-n1-s3,5,1,Spanish Night,9.51,25.93,136,,SKIPPED: TUMUT R5 on 2026-12-26 is not in BetMatic's race schedule
