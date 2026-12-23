@@ -1,0 +1,80 @@
+1|1|Findout|False|False
+1|14|Wego One Wego All|True|False
+1|7|Malolo|False|False
+1|2|Syrtaki|False|False
+1|3|Perry Perfect|False|False
+1|9|Hot Like Wasabi|False|False
+1|6|Coracao|False|False
+1|8|First Gear|False|False
+1|16|Guard The Gold|True|False
+1|10|Onto It|False|False
+1|5|Salve Regina|False|False
+1|12|All Blonde|False|False
+1|11|Ash Warrior|False|False
+1|13|Rockstar Lady|False|False
+1|17|Brazen Terror|True|False
+1|4|Heaps 'n' Heaps|False|False
+1|15|Run Yogi Run|True|False
+2|1|Bold Fight|False|False
+2|7|Lucky Lea|False|False
+2|3|Cedarhurst|False|False
+2|6|Just Petty Cash|False|False
+2|4|Chantintune|False|False
+2|12|Rock'n'jean|False|False
+2|11|Serenity Point|False|False
+2|10|Ginger Glitz|False|False
+2|5|Rossini Magic|False|False
+2|9|Nakila|False|False
+2|13|Stepanenko|False|False
+3|6|Air Horse One|False|False
+3|2|Ain'tnocureforlove|False|False
+3|1|Wallenberg|False|False
+3|3|Bazaactly|False|False
+3|9|Lexan'ruby|False|False
+3|5|On The Fence|False|False
+3|10|My Breanna|False|False
+3|4|Banffshire|False|False
+3|7|Onyaken|False|False
+3|12|Kashmira|False|False
+3|8|Huons Choice|False|False
+3|11|Raptor Not|False|False
+4|7|Hot Chatter|False|False
+4|1|Ihtsaking|False|False
+4|10|Milly's Clever Too|False|False
+4|9|Cherokee Miss|False|False
+4|8|Moriah|False|False
+4|3|Tosen Impact|False|False
+4|4|Space Academy|False|False
+4|2|Beejay Boy|False|False
+4|6|Bella Violetta|False|False
+4|5|Free To Fly|False|False
+5|8|I'm That Girl|False|False
+5|6|Universal Hotness|False|False
+5|5|Cryptic Gem|False|False
+5|4|Helixion|False|False
+5|3|Extronize|False|False
+5|7|Mystic Empress|False|False
+5|1|Saigon Dancer|False|False
+5|9|Pretty Dandy|False|False
+5|2|Grey Ol' Day|False|False
+6|11|Who By Fire|False|False
+6|10|Almaya|False|False
+6|9|Magali Magic|False|False
+6|2|Gi Gi Pops|False|False
+6|7|Zouconi|False|False
+6|8|Return Of The Mach|False|False
+6|5|Great Edition|False|False
+6|6|Mangifera|False|False
+6|3|Harbour Rise|False|False
+7|8|Stylax|False|False
+7|12|Warralea Diamond|False|False
+7|11|Point Of Luck|False|False
+7|6|Savorski|False|False
+7|5|Keggs Later|False|False
+7|3|Long Genes|False|False
+7|10|Lordgivemestrength|False|False
+7|4|Neap Tide|False|False
+7|7|War Trail|False|False
+7|2|Arizona Sky|False|False
+7|9|Sunday Mass|False|False
+7|1|Buster Biff|False|False

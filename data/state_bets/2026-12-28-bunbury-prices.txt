@@ -1,0 +1,81 @@
+# Bunbury (WA) Mon 28 Dec, Dead, final fields; WA's own model; PAPER ONLY
+1, Findout, 0, 0
+1, Wego One Wego All, SCR
+1, Malolo, 0, 0
+1, Syrtaki, 0, 0
+1, Perry Perfect, 0, 0
+1, Hot Like Wasabi, 0, 0
+1, Coracao, 0, 0
+1, First Gear, 0, 0
+1, Guard The Gold, SCR
+1, Onto It, 0, 0
+1, Salve Regina, 0, 0
+1, All Blonde, 0, 0
+1, Ash Warrior, 0, 0
+1, Rockstar Lady, 0, 0
+1, Brazen Terror, SCR
+1, Heaps 'n' Heaps, 0, 0
+1, Run Yogi Run, SCR
+2, Bold Fight, 0, 0
+2, Lucky Lea, 0, 0
+2, Cedarhurst, 0, 0
+2, Just Petty Cash, 0, 0
+2, Chantintune, 0, 0
+2, Rock'n'jean, 0, 0
+2, Serenity Point, 0, 0
+2, Ginger Glitz, 0, 0
+2, Rossini Magic, 0, 0
+2, Nakila, 0, 0
+2, Stepanenko, 0, 0
+3, Air Horse One, 0, 0
+3, Ain'tnocureforlove, 0, 0
+3, Wallenberg, 0, 0
+3, Bazaactly, 0, 0
+3, Lexan'ruby, 0, 0
+3, On The Fence, 0, 0
+3, My Breanna, 0, 0
+3, Banffshire, 0, 0
+3, Onyaken, 0, 0
+3, Kashmira, 0, 0
+3, Huons Choice, 0, 0
+3, Raptor Not, 0, 0
+4, Hot Chatter, 0, 0
+4, Ihtsaking, 0, 0
+4, Milly's Clever Too, 0, 0
+4, Cherokee Miss, 0, 0
+4, Moriah, 0, 0
+4, Tosen Impact, 0, 0
+4, Space Academy, 0, 0
+4, Beejay Boy, 0, 0
+4, Bella Violetta, 0, 0
+4, Free To Fly, 0, 0
+5, I'm That Girl, 0, 0
+5, Universal Hotness, 0, 0
+5, Cryptic Gem, 0, 0
+5, Helixion, 0, 0
+5, Extronize, 0, 0
+5, Mystic Empress, 0, 0
+5, Saigon Dancer, 0, 0
+5, Pretty Dandy, 0, 0
+5, Grey Ol' Day, 0, 0
+6, Who By Fire, 0, 0
+6, Almaya, 0, 0
+6, Magali Magic, 0, 0
+6, Gi Gi Pops, 0, 0
+6, Zouconi, 0, 0
+6, Return Of The Mach, 0, 0
+6, Great Edition, 0, 0
+6, Mangifera, 0, 0
+6, Harbour Rise, 0, 0
+7, Stylax, 0, 0
+7, Warralea Diamond, 0, 0
+7, Point Of Luck, 0, 0
+7, Savorski, 0, 0
+7, Keggs Later, 0, 0
+7, Long Genes, 0, 0
+7, Lordgivemestrength, 0, 0
+7, Neap Tide, 0, 0
+7, War Trail, 0, 0
+7, Arizona Sky, 0, 0
+7, Sunday Mass, 0, 0
+7, Buster Biff, 0, 0
