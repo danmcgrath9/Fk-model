@@ -307,3 +307,7 @@ About half a unit a bet. EARLY runners still stop at $15. The 9am list is unchan
 ## 24 December 2026: no Mercer cards unless asked
 
 Founder, 24 Dec: "Yes stop making Merced unless I ask" (after "let's just keep track through betmatic and stuff now"). No Mercer card is made, refreshed or settled unless he asks for one. The no-Mercer cards at the open carry on, one as each meeting finishes opening. The Anthony Don watcher stays on, shadow only.
+
+## 24 December 2026: the 9am bets are stopped
+
+Founder, 24 Dec: "Thought we stopped the 9am bets, with how we know Mbl is" (20 Dec: "I'm not to concerned about the 9am rule now with MBL in QLD and VIc and soon to be NSW at final fields"). The 9am list is no longer made, sent or settled. Final record since 19 Nov: 14 bets, 0 won, -31.15u.
