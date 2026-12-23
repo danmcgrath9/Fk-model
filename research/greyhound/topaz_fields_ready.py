@@ -163,7 +163,49 @@ def wait_main(day: str, track: str) -> int:
     return 0
 
 
+GRV_SAYS = ("startPrice", "rating", "comment", "isBestBet", "weightInKg", "totalFormCount", "careerPrizeMoney")
+
+
+def said(races: list, runs: dict) -> dict:
+    """What GRV has filled in for a meeting so far: per field, the share of dogs in a box that have it, and the races with
+    a first tip and with the analyst's comment. runs = {race id: the race's runs, /runs with /runs/form merged in}."""
+    dogs = [u for r in races for u in runs.get(r.get("raceId"), []) if u.get("boxNumber") not in (None, "")
+            and u.get("scratched") is not True]
+    has = lambda v: v not in (None, "", 0, "0")                                                      # noqa: E731
+    out = {k: sum(has(u.get(k)) for u in dogs) for k in GRV_SAYS}
+    return {"races": len(races), "dogs": len(dogs), **out, "tip1": sum(has(r.get("tip1")) for r in races),
+            "analystComment": sum(has(r.get("analystComment")) for r in races)}
+
+
+def inputs_main(days: list) -> int:
+    """FIELDS_INPUTS=day,day: how much of what our model reads has GRV published, meeting by meeting. Counts only."""
+    import topaz_price_upcoming as P
+    from greyhound.topaz import TopazClient
+    client = TopazClient(max_per_minute=45)
+    cols = ["races", "dogs", *GRV_SAYS, "tip1", "analystComment"]
+    print("| day | meeting | " + " | ".join(cols) + " |\n|" + "---|" * (len(cols) + 2))
+    for day in days:
+        races = [r for r in (client.races("VIC", day, day) or []) if isinstance(r, dict)]
+        races, _ = P.state_races(P._on_day(races, day), "VIC")
+        with ThreadPoolExecutor(max_workers=8) as ex:
+            a = list(ex.map(lambda r: client._get(f"race/{r.get('raceId')}/runs") or [], races))
+            b = list(ex.map(lambda r: client._get(f"race/{r.get('raceId')}/runs/form") or [], races))
+        meet, runs = {}, {}
+        for r, x, y in zip(races, a, b):
+            form = {u.get("dogId"): u for u in y if isinstance(u, dict)}
+            x = [u for u in (x or y) if isinstance(u, dict)]
+            runs[r.get("raceId")] = [{**form.get(u.get("dogId"), {}), **{k: v for k, v in u.items() if v not in (None, "")}} for u in x]
+            name = next((str(u.get("trackName") or u.get("track")) for u in x if u.get("trackName") or u.get("track")), "?")
+            meet.setdefault(name, []).append(r)
+        for name, rs in sorted(meet.items()):
+            t = said(rs, runs)
+            print(f"| {day} | {name} | " + " | ".join(str(t[c]) for c in cols) + " |")
+    return 0
+
+
 def main(d, label):
+    if os.environ.get("FIELDS_INPUTS", "").strip():
+        return inputs_main([x.strip() for x in os.environ["FIELDS_INPUTS"].split(",") if x.strip()])
     if os.environ.get("WAIT_DAY", "").strip():
         return wait_main(os.environ["WAIT_DAY"].strip(), os.environ.get("WAIT_TRACK", "").strip() or "The Meadows")
     from greyhound.topaz import TopazClient

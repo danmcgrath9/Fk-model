@@ -62,3 +62,11 @@ def test_one_failed_look_does_not_end_the_wait():
     f = F.field([run(i, i) for i in range(1, 6)])
     end, looks, _, said = waited([ValueError("x"), {"1": f}], [ValueError("y"), (0, 1)])
     assert (end, looks) == ("ready", 2) and "GRV could not be read" in said[0] and "TAB could not be read" in said[1]
+
+
+def test_what_grv_has_published_counts_dogs_in_a_box_only():
+    races = [{"raceId": 1, "tip1": 4, "analystComment": "x"}, {"raceId": 2, "tip1": None}]
+    runs = {1: [{**run(1, 1), "rating": 80}, {**run(2, 2, price=None), "rating": None}, {**run(3), "rating": 70}],
+            2: [run(4, 1, out=True), run(5, 5)]}
+    t = F.said(races, runs)
+    assert (t["races"], t["dogs"], t["startPrice"], t["rating"], t["tip1"], t["analystComment"]) == (2, 3, 2, 1, 1, 1)
