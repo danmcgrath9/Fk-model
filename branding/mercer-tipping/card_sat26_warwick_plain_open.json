@@ -1,0 +1,67 @@
+{
+ "day": "Saturday",
+ "date": "26 Dec",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "",
+   "note": "",
+   "bets": [
+    {
+     "race": 1,
+     "time": "1:02PM",
+     "horse": "Worthy Shot",
+     "price": "$14",
+     "units": "1.23u",
+     "rated": "$8.03",
+     "track": "Warwick (QLD)"
+    },
+    {
+     "race": 1,
+     "time": "1:02PM",
+     "horse": "Carat King",
+     "price": "$26",
+     "units": "0.67u",
+     "rated": "$13.85",
+     "track": "Warwick (QLD)"
+    },
+    {
+     "race": 3,
+     "time": "2:12PM",
+     "horse": "Express Star",
+     "price": "$9",
+     "units": "6.68u",
+     "rated": "$3.84",
+     "track": "Warwick (QLD)"
+    },
+    {
+     "race": 3,
+     "time": "2:12PM",
+     "horse": "Miss Dramatic",
+     "price": "$14",
+     "units": "1.14u",
+     "rated": "$8.61",
+     "track": "Warwick (QLD)"
+    },
+    {
+     "race": 4,
+     "time": "2:46PM",
+     "horse": "Super Duck",
+     "price": "$9",
+     "units": "2.08u",
+     "rated": "$5.09",
+     "track": "Warwick (QLD)"
+    },
+    {
+     "race": 6,
+     "time": "4:08PM",
+     "horse": "Rubology",
+     "price": "$11",
+     "units": "1.98u",
+     "rated": "$6.01",
+     "track": "Warwick (QLD)"
+    }
+   ]
+  }
+ ]
+}
