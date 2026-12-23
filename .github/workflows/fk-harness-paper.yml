@@ -40,8 +40,9 @@ env:
   SELFTEST: ${{ github.event.inputs.selftest }}
   LOOK: ${{ github.event.inputs.look }}
   SHEET_ONLY: ${{ github.event.inputs.sheet_only }}
-  # REAL MONEY. 23 Dec 2026, founder: "That's fine, send them at $50 a bet live", asked about Thursday 24 December. One day only: another day needs his own words.
-  LIVE_DAY: '2026-12-24'
+  # REAL MONEY: OFF. 23 Dec 2026, evening, founder: "Just paper bets tomorrow no betmatic" (it had been set for 24 Dec that morning). Empty = nothing is
+  # ever sent, the sheet is only checked. A live day needs his own words, for that day.
+  LIVE_DAY: ''
   LIVE_UNIT: '50'
   LIVE_STATES: VIC,QLD,NSW,TAS      # every state the 2026 backtest made money in (founder, 23 Dec: "All states have positive ROI so probably should just do all of them?"); WA and SA lost
   SESSION: '638379'      # the harness TAB session, as in fk-harness-fast.yml: only asked whether it is running

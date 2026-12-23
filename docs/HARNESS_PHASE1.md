@@ -999,3 +999,6 @@ untouched). Not yet proven: a harness order waiting at the real BetMatic through
 **States for 24 Dec, later the same day.** The founder: "All states have positive ROI so probably should just do all of them?" They do not: WA is
 -9.5% (110 bets) and SA -18.0% (17 bets) in Test 25, and WA's sheet is worth -12.2% in Test 27. So the live sheet is VIC, QLD, NSW and TAS, the four that
 made money; WA and SA stay on paper. TAS is the weak one: +12.6%, but worth only +1.9%.
+
+**Called off the same evening (23 Dec).** The founder: "Just paper bets tomorrow no betmatic." LIVE_DAY is empty, so no harness order is sent on any day; the
+sheet is still made and checked with BetMatic's dry run each morning, and scored on paper. A live day needs his own words again.
