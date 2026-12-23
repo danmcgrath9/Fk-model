@@ -311,3 +311,7 @@ Founder, 24 Dec: "Yes stop making Merced unless I ask" (after "let's just keep t
 ## 24 December 2026: the 9am bets are stopped
 
 Founder, 24 Dec: "Thought we stopped the 9am bets, with how we know Mbl is" (20 Dec: "I'm not to concerned about the 9am rule now with MBL in QLD and VIc and soon to be NSW at final fields"). The 9am list is no longer made, sent or settled. Final record since 19 Nov: 14 bets, 0 won, -31.15u.
+
+## 24 December 2026: the Don is paper only
+
+Founder, 24 Dec: "just record on paper". His tips are recorded and settled on paper (research/don/RECORD.md); they are not messaged as they come and never bet.
