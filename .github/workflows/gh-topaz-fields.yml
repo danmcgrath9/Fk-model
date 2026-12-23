@@ -22,9 +22,12 @@ on:
       wait_every:
         description: 'minutes between looks'
         default: '5'
+      inputs_days:
+        description: 'YYYY-MM-DD,YYYY-MM-DD: count what GRV has published for those days (price, rating, tips, weights) and stop'
+        default: ''
 
 concurrency:
-  group: gh-topaz-fields${{ github.event.inputs.wait_day && '-wait' || '' }}
+  group: gh-topaz-fields${{ github.event.inputs.wait_day && '-wait' || github.event.inputs.inputs_days && '-inputs' || '' }}
   cancel-in-progress: false
 
 permissions:
@@ -61,13 +64,20 @@ jobs:
         run: |
           set -o pipefail
           python research/greyhound/topaz_fields_ready.py greyhound/cache/topaz wait | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: What GRV has published so far
+        if: github.event.inputs.inputs_days != ''
+        env:
+          FIELDS_INPUTS: ${{ github.event.inputs.inputs_days }}
+        run: |
+          set -o pipefail
+          python research/greyhound/topaz_fields_ready.py greyhound/cache/topaz inputs | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Look at the days ahead
-        if: github.event.inputs.wait_day == ''
+        if: github.event.inputs.wait_day == '' && github.event.inputs.inputs_days == ''
         run: |
           set -o pipefail
           FIELDS_DIR="$PWD/greyhound/cache/fields" python research/greyhound/topaz_fields_ready.py greyhound/cache/topaz "VIC fields" | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Keep the look (Actions cache)
-        if: github.event.inputs.wait_day == ''
+        if: github.event.inputs.wait_day == '' && github.event.inputs.inputs_days == ''
         uses: actions/cache/save@v4
         with:
           path: greyhound/cache/fields

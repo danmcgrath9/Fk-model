@@ -52,7 +52,7 @@ def test_waiting_ends_when_grv_prices_every_race_or_tab_opens_them_all():
     f = F.field([run(i, i) for i in range(1, 6)])
     no = F.field([run(i, i, price=None) for i in range(1, 6)])
     end, looks, secs, said = waited([{"1": no, "2": no}, {"1": f, "2": no}, {"1": f, "2": f}], [(0, 0), (0, 2)])
-    assert (end, looks, secs) == ("ready", 3, 600) and "priced 1 of 2" in said[1] and "opened 0 of 2" in said[1]
+    assert (end, looks, secs) == ("ready", 3, 600) and "tipped 1 of 2" in said[1] and "opened 0 of 2" in said[1]
     assert waited([{"1": no, "2": no}], [(0, 2), (1, 2), (2, 2)])[:2] == ("tab", 3)       # one race open is not all
     assert waited([{"1": no}], [(0, 0)], minutes=20)[:3] == ("time", 5, 1200)             # looks at 0, 5, 10, 15 and 20
     assert waited([{}], [(0, 0)], minutes=10)[0] == "time"                                # no races listed is not ready
@@ -62,3 +62,17 @@ def test_one_failed_look_does_not_end_the_wait():
     f = F.field([run(i, i) for i in range(1, 6)])
     end, looks, _, said = waited([ValueError("x"), {"1": f}], [ValueError("y"), (0, 1)])
     assert (end, looks) == ("ready", 2) and "GRV could not be read" in said[0] and "TAB could not be read" in said[1]
+
+
+def test_what_grv_has_published_counts_dogs_in_a_box_only():
+    races = [{"raceId": 1, "tip1": 4, "analystComment": "x"}, {"raceId": 2, "tip1": None}]
+    runs = {1: [{**run(1, 1), "rating": 80}, {**run(2, 2, price=None), "rating": None}, {**run(3), "rating": 70}],
+            2: [run(4, 1, out=True), run(5, 5)]}
+    t = F.said(races, runs)
+    assert (t["races"], t["dogs"], t["startPrice"], t["rating"], t["tip1"], t["analystComment"]) == (2, 3, 2, 1, 1, 1)
+
+
+def test_priced_without_tips_is_not_ready():
+    f = F.field([run(i, i) for i in range(1, 6)])
+    end, looks, _, _ = waited([{"1": {**f, "tips": False}}, {"1": {**f, "tips": True}}], [(0, 0)])
+    assert (end, looks) == ("ready", 2)

@@ -106,14 +106,14 @@ def report(t: pd.DataFrame, blank: dict, filled: dict) -> None:
 
     def per(s):
         return f"{s['units'] / s['staked']:+.1%}" if s["staked"] else ""
-    print("| period | model | prize | bets | units staked | corrected BSP per unit | corrected BSP units | units more "
+    print(f"| period | model | {P.WHAT} | bets | units staked | corrected BSP per unit | corrected BSP units | units more "
           "(SE) | realised units |\n|" + "---|" * 9)
     for pname, lo, hi in PERIODS + [("all 19 months, nothing scratched after the open", OB.SCORE_FROM, OB.HOLDOUT)]:
         m = (d >= np.datetime64(lo)) & (d < np.datetime64(hi)) & (clean if "nothing" in pname else True)
         for name in blank:
             a, b = tally(t, blank[name], m), tally(t, filled[name], m)
             diff = b["day"] - a["day"]
-            for lab, s, more in (("blank (live)", a, ""),
+            for lab, s, more in (("blank", a, ""),
                                  ("filled", b, f"{diff.sum():+,.1f} ({diff.std() * np.sqrt(len(diff)):.1f})")):
                 print(f"| {pname} | {name} | {lab} | {s['n']:,} | {s['staked']:,.0f} | {per(s)} | {s['units']:+,.1f} | "
                       f"{more} | {s['real']:+,.1f} |")
@@ -122,7 +122,7 @@ def report(t: pd.DataFrame, blank: dict, filled: dict) -> None:
           "units |\n|" + "---|" * 7)
     for name in blank:
         (b0, paid, u0), (b1, _, u1) = blank[name], filled[name]
-        for lab, bet in (("both, the prize blank", (b0 & b1, paid, u0)), ("both, the prize filled", (b0 & b1, paid, u1)),
+        for lab, bet in ((f"both, the {P.WHAT} blank", (b0 & b1, paid, u0)), (f"both, the {P.WHAT} filled", (b0 & b1, paid, u1)),
                          ("only with it filled", (b1 & ~b0, paid, u1)), ("only with it blank", (b0 & ~b1, paid, u0))):
             s = tally(t, bet, m)
             print(f"| {name} | {lab} | {s['n']:,} | {s['staked']:,.0f} | {per(s)} | {s['units']:+,.1f} | "
@@ -142,7 +142,7 @@ def main(d: str, label: str) -> int:
     for k, X, pred in (("filled", XR, pf), ("blank", XRb, pb)):
         inv, later = field_prices(R, pred, book)
         sheet[k] = sheet_bets(t, band_chances(R, X, inv, later, models))
-        print(f"- the sheet priced, prize {k}: {(time.monotonic() - t0) / 60:.0f} minutes in")
+        print(f"- the sheet priced, {P.WHAT} {k}: {(time.monotonic() - t0) / 60:.0f} minutes in")
     print()
     report(t, {"the band sheet": sheet["blank"], "the open model": OB.bets(t, blank)},
            {"the band sheet": sheet["filled"], "the open model": OB.bets(t, filled)})

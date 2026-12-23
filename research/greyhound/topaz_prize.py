@@ -14,6 +14,11 @@ Both are scored by the open brief's scorer on its search months (February 2025 t
 
     BSP_STATE=VIC WALK_WEIGHT=lagged ... WALK_TO=2026-09-01 python research/greyhound/topaz_prize.py DIR LABEL
 
+BLANK=preview asks the same of GRV's race preview (Test 134, 23 Dec 2026): GRV publishes its tips, its comment on each dog
+and its best bet a day or so before the race, and TAB can open a Saturday city meeting before that. "blank" is then every
+input built from them at 0, as the card has them before they are out. NEVER=yes takes them away from the first fit on, so
+both columns are a model that has never had them.
+
 Counts, sums and rates only: no race, dog or price is printed.
 """
 from __future__ import annotations
@@ -41,6 +46,23 @@ import topaz_walk as W             # noqa: E402
 
 PRIZE = "race_prize_log"
 LEAD = ("p_lead", "lead_rank")
+TIPS = ("tip_rank", "race_tips", "analyst_len", "has_suggested", "tip_top")
+WHAT = os.environ.get("BLANK", "").strip().lower() or "prize"          # what is taken away: prize, or preview
+NEVER = os.environ.get("NEVER", "").strip().lower() == "yes"
+
+
+def without(df: pd.DataFrame, what: str = "") -> pd.DataFrame:
+    """The same rows as the card has them before GRV publishes `what`: the prize missing; or, for the preview, no tips
+    in the race, no comment (so no word of one and no length) and no best bet, which the build reads as 0."""
+    what = what or WHAT
+    if what == "prize":
+        return df.assign(**{PRIZE: np.nan})
+    if what != "preview":
+        raise ValueError(f"BLANK is prize or preview, not {what}")
+    cols = [c for c in df.columns if c.startswith("pv_") or c in TIPS]
+    if not {"pv_len", "pv_bestbet", *TIPS} <= set(cols):
+        raise ValueError("the build has no preview inputs to take away (RACES_DIR?)")
+    return df.assign(**{c: 0.0 for c in cols})
 
 
 class Twice:
@@ -73,7 +95,8 @@ def base_twice(d: str) -> tuple:
 
     def lead(df, num, rel):
         df = df.reset_index(drop=True)
-        blank = T.features(df.assign(**{PRIZE: np.nan}), num, rel)
+        df = without(df) if NEVER else df
+        blank = T.features(without(df), num, rel)
         raw = np.full(len(df), np.nan)
         out, fits = real(df, num, rel, fit=lambda *a: Twice(W.fit_fixed(*a), blank, raw))
         out["_lead_blank"] = share(raw, out.race_id.values)
@@ -84,7 +107,7 @@ def base_twice(d: str) -> tuple:
     finally:
         W.lead_forward = real
     df = df.reset_index(drop=True)
-    b = df.assign(**{PRIZE: np.nan, "p_lead": df._lead_blank})
+    b = without(df).assign(p_lead=df._lead_blank)
     b["lead_rank"] = b.p_lead.groupby(b.race_id.values).rank(ascending=False, method="min")
     return df.drop(columns="_lead_blank"), b.drop(columns="_lead_blank"), num, rel, note
 
@@ -131,10 +154,11 @@ def priced_twice(d: str, label: str, t0: float) -> tuple:
     (the table, R, its inputs filled, its inputs blank, the open model's refits, the filled chances, the blank ones)."""
     os.environ.pop("WALK_LEAD_MODEL", None)
     os.environ["WALK_CACHE_DIR"] = tempfile.mkdtemp()      # these walks answer one question: they are not kept
-    print(f"# {label}: the race's prize filled and blank\n")
+    print(f"# {label}: GRV's {WHAT} filled and blank" + (", by a model that never had it" if NEVER else "") + "\n")
     df, b, num, rel, note = base_twice(d)
     print(note)
-    print(f"\n{len(df):,} runners; {PRIZE} filled on {df[PRIZE].notna().mean():.1%} of them; "
+    on = df[PRIZE].notna() if WHAT == "prize" else df.pv_len > 0
+    print(f"\n{len(df):,} runners; the {WHAT} filled on {on.mean():.1%} of them; "
           f"{(time.monotonic() - t0) / 60:.0f} minutes in")
     print(f"- the lead chance: {apart(df.p_lead.values, b.p_lead.values)}")
     pf, pb, log = ours_twice(df, b, num, rel, t0)
