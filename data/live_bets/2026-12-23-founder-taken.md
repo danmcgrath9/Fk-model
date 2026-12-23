@@ -29,3 +29,5 @@
 | Thu 24 | Wagga | R3 | Tallingas Immortal | $3.80 | $350 | $3.50 | $2.25 | $1.91 | opening bet; bookie not stated |
 
 Added 23 Dec about 8:10pm (founder: "Elitebet. Was a multi."): Tallingas Immortal is on Elitebet, and was placed as a multi (the other leg or legs not stated, so the $3.80 may be the multi's price, not the single's). TAB was topped up the same evening, with another top-up planned for 24 Dec.
+
+Thu 24 Dec, 7:15am: Baroness Du Lac (Werribee R4) scratched at 6:53am, bet void. BetMatic's reading of the TAB balance rose $60 ($591.20 to $651.20) between 5:16am and 7:11am, the size of that stake, so the bet was probably at TAB. Lord Lonny (Werribee R1, $7 at the open) was scratched at 6:43am, so Lord Timo, if he wins, is paid after a deduction. Live bets today: four, $811.
