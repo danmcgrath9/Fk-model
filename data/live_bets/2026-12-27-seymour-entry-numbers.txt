@@ -7,7 +7,6 @@
 2|3|Trojan King|False|False
 2|2|Pride Of Essay|False|False
 2|18|Sonic Bolt|True|False
-2|17|Full Of Knowledge|True|False
 2|10|Royal Wonder|False|False
 2|9|Full Display|False|False
 2|16|The Judge Ruled|True|False
@@ -18,7 +17,6 @@
 2|6|Soulsease River|False|False
 2|14|Savorthemoment|False|False
 2|5|Samuel Whiskers|False|False
-2|12|Aerial Icon|False|False
 2|8|Wandjina Prince|False|False
 2|13|Lumination|False|False
 2|7|Starshot|False|False
@@ -43,7 +41,6 @@
 4|6|Turquoise Parrot|False|False
 4|5|San Marco Kid|False|False
 4|3|Fear The Impact|False|False
-4|4|Flashman|False|False
 4|10|Reliability|False|False
 4|2|Evasive Ruler|False|False
 4|1|Barthaven|False|False

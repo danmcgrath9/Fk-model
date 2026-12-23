@@ -1,4 +1,4 @@
-# Seymour Sun 27 Dec, official going, final fields; no market yet; PROVISIONAL: 10 runners without a rider
+# Seymour Sun 27 Dec, official going, final fields; no market yet; PROVISIONAL: 8 runners without a rider
 1, Yataro, 0, 0
 1, Just Scandalous, 0, 0
 1, Kingower, 0, 0
@@ -8,7 +8,6 @@
 2, Trojan King, 0, 0
 2, Pride Of Essay, 0, 0
 2, Sonic Bolt, SCR
-2, Full Of Knowledge, SCR
 2, Royal Wonder, 0, 0
 2, Full Display, 0, 0
 2, The Judge Ruled, SCR
@@ -19,7 +18,6 @@
 2, Soulsease River, 0, 0
 2, Savorthemoment, 0, 0
 2, Samuel Whiskers, 0, 0
-2, Aerial Icon, 0, 0
 2, Wandjina Prince, 0, 0
 2, Lumination, 0, 0
 2, Starshot, 0, 0
@@ -44,7 +42,6 @@
 4, Turquoise Parrot, 0, 0
 4, San Marco Kid, 0, 0
 4, Fear The Impact, 0, 0
-4, Flashman, 0, 0
 4, Reliability, 0, 0
 4, Evasive Ruler, 0, 0
 4, Barthaven, 0, 0

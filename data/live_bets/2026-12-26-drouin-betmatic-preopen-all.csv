@@ -1,19 +1,19 @@
 date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
-2026-12-26,Drouin,1,,4,Assertive Sway,WIN,14.43,63.89,0.79,40,1 of 2,0.79u,10.65,
-2026-12-26,Drouin,1,,4,Assertive Sway,WIN,18.04,63.89,0.19,10,2 of 2,0.98u,10.65,
-2026-12-26,Drouin,1,,5,Graceful Mist,WIN,9.46,42.77,1.24,62,1 of 3,1.24u,7.13,
-2026-12-26,Drouin,1,,5,Graceful Mist,WIN,11.83,42.77,0.29,14,2 of 3,1.53u,7.13,
-2026-12-26,Drouin,1,,5,Graceful Mist,WIN,15.69,42.77,1.53,76,3 of 3,3.06u,7.13,opens $15.69+ (2.2x ours): stake doubled
-2026-12-26,Drouin,1,,6,Leelamon,WIN,18.91,82.62,0.59,30,1 of 2,0.59u,13.77,
-2026-12-26,Drouin,1,,6,Leelamon,WIN,23.64,82.62,0.15,8,2 of 2,0.74u,13.77,
-2026-12-26,Drouin,1,,7,Miss Lil,WIN,3.42,3.99,3.52,176,1 of 1,3.52u,2.85,opens under $4: edge 1.15
-2026-12-26,Drouin,1,,7,Miss Lil,WIN,4.00,17.10,3.81,190,1 of 3,3.81u,2.85,
-2026-12-26,Drouin,1,,7,Miss Lil,WIN,4.51,17.10,0.76,38,2 of 3,4.57u,2.85,
-2026-12-26,Drouin,1,,7,Miss Lil,WIN,6.27,17.10,4.57,228,3 of 3,9.14u,2.85,opens $6.27+ (2.2x ours): stake doubled
-2026-12-26,Drouin,1,,2,Station Road,WIN,38.72,163.41,0.28,14,1 of 2,0.28u,27.24,
-2026-12-26,Drouin,1,,2,Station Road,WIN,48.40,163.41,0.07,4,2 of 2,0.35u,27.24,
-2026-12-26,Drouin,1,,3,The Dorkstar,WIN,38.20,161.31,0.29,14,1 of 2,0.29u,26.88,
-2026-12-26,Drouin,1,,3,The Dorkstar,WIN,47.75,161.31,0.07,4,2 of 2,0.36u,26.88,
+2026-12-26,Drouin,1,,4,Assertive Sway,WIN,14.43,63.92,0.79,40,1 of 2,0.79u,10.65,
+2026-12-26,Drouin,1,,4,Assertive Sway,WIN,18.04,63.92,0.18,9,2 of 2,0.97u,10.65,
+2026-12-26,Drouin,1,,5,Graceful Mist,WIN,9.47,42.79,1.24,62,1 of 3,1.24u,7.13,
+2026-12-26,Drouin,1,,5,Graceful Mist,WIN,11.84,42.79,0.29,14,2 of 3,1.53u,7.13,
+2026-12-26,Drouin,1,,5,Graceful Mist,WIN,15.69,42.79,1.53,76,3 of 3,3.06u,7.13,opens $15.69+ (2.2x ours): stake doubled
+2026-12-26,Drouin,1,,6,Leelamon,WIN,18.91,82.65,0.59,30,1 of 2,0.59u,13.78,
+2026-12-26,Drouin,1,,6,Leelamon,WIN,23.64,82.65,0.15,8,2 of 2,0.74u,13.78,
+2026-12-26,Drouin,1,,7,Miss Lil,WIN,3.42,17.10,3.51,176,1 of 4,3.51u,2.85,opens under $4: edge 1.15
+2026-12-26,Drouin,1,,7,Miss Lil,WIN,4.00,17.10,0.30,15,2 of 4,3.81u,2.85,
+2026-12-26,Drouin,1,,7,Miss Lil,WIN,4.51,17.10,0.75,38,3 of 4,4.56u,2.85,
+2026-12-26,Drouin,1,,7,Miss Lil,WIN,6.28,17.10,4.56,228,4 of 4,9.12u,2.85,opens $6.28+ (2.2x ours): stake doubled
+2026-12-26,Drouin,1,,2,Station Road,WIN,38.74,163.48,0.28,14,1 of 2,0.28u,27.25,
+2026-12-26,Drouin,1,,2,Station Road,WIN,48.43,163.48,0.07,4,2 of 2,0.35u,27.25,
+2026-12-26,Drouin,1,,3,The Dorkstar,WIN,38.21,161.37,0.29,14,1 of 2,0.29u,26.89,
+2026-12-26,Drouin,1,,3,The Dorkstar,WIN,47.76,161.37,0.07,4,2 of 2,0.36u,26.89,
 2026-12-26,Drouin,2,,1,Annoy'en One,WIN,8.29,37.70,1.43,72,1 of 3,1.43u,6.28,
 2026-12-26,Drouin,2,,1,Annoy'en One,WIN,10.36,37.70,0.33,16,2 of 3,1.76u,6.28,
 2026-12-26,Drouin,2,,1,Annoy'en One,WIN,13.83,37.70,1.76,88,3 of 3,3.52u,6.28,opens $13.83+ (2.2x ours): stake doubled
@@ -73,26 +73,25 @@ date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollar
 2026-12-26,Drouin,5,,2,Dexter,WIN,6.08,28.06,2.03,101,1 of 3,2.03u,4.68,
 2026-12-26,Drouin,5,,2,Dexter,WIN,7.60,28.06,0.45,22,2 of 3,2.48u,4.68,
 2026-12-26,Drouin,5,,2,Dexter,WIN,10.30,28.06,2.48,124,3 of 3,4.96u,4.68,opens $10.30+ (2.2x ours): stake doubled
-2026-12-26,Drouin,5,,3,Ghazi,WIN,3.46,3.99,3.44,172,1 of 1,3.44u,2.89,opens under $4: edge 1.15
-2026-12-26,Drouin,5,,3,Ghazi,WIN,4.00,17.32,3.75,188,1 of 3,3.75u,2.89,
-2026-12-26,Drouin,5,,3,Ghazi,WIN,4.58,17.32,0.74,37,2 of 3,4.49u,2.89,
-2026-12-26,Drouin,5,,3,Ghazi,WIN,6.36,17.32,4.49,224,3 of 3,8.98u,2.89,opens $6.36+ (2.2x ours): stake doubled
-2026-12-26,Drouin,5,,4,Knight Wink,WIN,3.69,3.99,3.16,158,1 of 1,3.16u,3.07,opens under $4: edge 1.15
-2026-12-26,Drouin,5,,4,Knight Wink,WIN,4.00,18.41,3.46,173,1 of 3,3.46u,3.07,
-2026-12-26,Drouin,5,,4,Knight Wink,WIN,4.88,18.41,0.69,34,2 of 3,4.15u,3.07,
-2026-12-26,Drouin,5,,4,Knight Wink,WIN,6.75,18.41,4.15,208,3 of 3,8.30u,3.07,opens $6.75+ (2.2x ours): stake doubled
-2026-12-26,Drouin,6,,1,Everett,WIN,3.33,3.99,3.61,180,1 of 1,3.61u,2.78,opens under $4: edge 1.15
-2026-12-26,Drouin,6,,1,Everett,WIN,4.00,16.70,3.94,197,1 of 3,3.94u,2.78,
-2026-12-26,Drouin,6,,1,Everett,WIN,4.40,16.70,0.76,38,2 of 3,4.70u,2.78,
-2026-12-26,Drouin,6,,1,Everett,WIN,6.13,16.70,4.70,235,3 of 3,9.40u,2.78,opens $6.13+ (2.2x ours): stake doubled
+2026-12-26,Drouin,5,,3,Ghazi,WIN,3.46,17.32,3.44,172,1 of 4,3.44u,2.89,opens under $4: edge 1.15
+2026-12-26,Drouin,5,,3,Ghazi,WIN,4.00,17.32,0.31,16,2 of 4,3.75u,2.89,
+2026-12-26,Drouin,5,,3,Ghazi,WIN,4.58,17.32,0.74,37,3 of 4,4.49u,2.89,
+2026-12-26,Drouin,5,,3,Ghazi,WIN,6.36,17.32,4.49,224,4 of 4,8.98u,2.89,opens $6.36+ (2.2x ours): stake doubled
+2026-12-26,Drouin,5,,4,Knight Wink,WIN,3.69,18.41,3.16,158,1 of 4,3.16u,3.07,opens under $4: edge 1.15
+2026-12-26,Drouin,5,,4,Knight Wink,WIN,4.00,18.41,0.30,15,2 of 4,3.46u,3.07,
+2026-12-26,Drouin,5,,4,Knight Wink,WIN,4.88,18.41,0.69,34,3 of 4,4.15u,3.07,
+2026-12-26,Drouin,5,,4,Knight Wink,WIN,6.75,18.41,4.15,208,4 of 4,8.30u,3.07,opens $6.75+ (2.2x ours): stake doubled
+2026-12-26,Drouin,6,,1,Everett,WIN,3.33,16.70,3.61,180,1 of 4,3.61u,2.78,opens under $4: edge 1.15
+2026-12-26,Drouin,6,,1,Everett,WIN,4.00,16.70,0.33,16,2 of 4,3.94u,2.78,
+2026-12-26,Drouin,6,,1,Everett,WIN,4.40,16.70,0.76,38,3 of 4,4.70u,2.78,
+2026-12-26,Drouin,6,,1,Everett,WIN,6.13,16.70,4.70,235,4 of 4,9.40u,2.78,opens $6.13+ (2.2x ours): stake doubled
 2026-12-26,Drouin,6,,3,Lord Chapel,WIN,30.43,129.92,0.36,18,1 of 2,0.36u,21.65,
 2026-12-26,Drouin,6,,3,Lord Chapel,WIN,38.04,129.92,0.09,4,2 of 2,0.45u,21.65,
 2026-12-26,Drouin,6,,4,Mogao,WIN,11.33,50.78,1.02,51,1 of 2,1.02u,8.46,
 2026-12-26,Drouin,6,,4,Mogao,WIN,14.16,50.78,0.24,12,2 of 2,1.26u,8.46,
 2026-12-26,Drouin,6,,5,Pubsmiriclescript,WIN,20.47,89.12,0.54,27,1 of 2,0.54u,14.85,
 2026-12-26,Drouin,6,,5,Pubsmiriclescript,WIN,25.59,89.12,0.14,7,2 of 2,0.68u,14.85,
-2026-12-26,Drouin,6,,2,Shintaro Samurai,WIN,2.91,3.99,4.36,218,1 of 2,4.36u,2.44,opens under $4: edge 1.15
-2026-12-26,Drouin,6,,2,Shintaro Samurai,WIN,3.64,3.99,1.02,51,2 of 2,5.38u,2.44,opens under $4: edge 1.15
-2026-12-26,Drouin,6,,2,Shintaro Samurai,WIN,4.00,14.67,4.72,236,1 of 3,4.72u,2.44,
-2026-12-26,Drouin,6,,2,Shintaro Samurai,WIN,4.00,14.67,0.86,43,2 of 3,5.58u,2.44,
-2026-12-26,Drouin,6,,2,Shintaro Samurai,WIN,5.38,14.67,4.42,221,3 of 3,10.00u,2.44,opens $5.38+ (2.2x ours): stake doubled
+2026-12-26,Drouin,6,,2,Shintaro Samurai,WIN,2.91,14.67,4.36,218,1 of 4,4.36u,2.44,opens under $4: edge 1.15
+2026-12-26,Drouin,6,,2,Shintaro Samurai,WIN,3.64,14.67,1.02,51,2 of 4,5.38u,2.44,opens under $4: edge 1.15
+2026-12-26,Drouin,6,,2,Shintaro Samurai,WIN,4.00,14.67,0.20,10,3 of 4,5.58u,2.44,
+2026-12-26,Drouin,6,,2,Shintaro Samurai,WIN,5.38,14.67,4.42,221,4 of 4,10.00u,2.44,opens $5.38+ (2.2x ours): stake doubled
