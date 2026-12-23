@@ -1,0 +1,99 @@
+# Gosford (NSW) Tue 29 Dec, Dead, final fields; NSW's own model; PAPER ONLY
+1, Dekiru, 0, 0
+1, Maccbi, 0, 0
+1, Able Choices, 0, 0
+1, Graffic Thinking, 0, 0
+1, Stronghold, 0, 0
+1, Grand Olympic, 0, 0
+1, Bridge Too Far, 0, 0
+1, Yuwin, 0, 0
+2, Portsmouth, 0, 0
+2, Eternal Torment, 0, 0
+2, Sacrosanct, 0, 0
+2, Kennedy Compound, 0, 0
+2, Cadillac Sam, 0, 0
+2, Thyme To Go, 0, 0
+2, Divine Heights, 0, 0
+2, Hidden Tycoon, 0, 0
+2, Crunch, 0, 0
+2, Zenmode, 0, 0
+2, Somerford, 0, 0
+3, Givenbel, SCR
+3, Zecchini, SCR
+3, Radicals, 0, 0
+3, Fornelli, 0, 0
+3, Helluva Kiss, 0, 0
+3, Star Of Indigo, 0, 0
+3, Songbird Yessiree, SCR
+3, Mobilise, 0, 0
+3, Time For Mary, 0, 0
+3, Sproutfire, 0, 0
+3, Kotor, 0, 0
+3, Sway, 0, 0
+3, Velvet Shadow, 0, 0
+3, Skyrise, 0, 0
+3, She'sagogo, SCR
+3, Promenade, 0, 0
+3, Astra Via, 0, 0
+4, Sapphire Kiss, 0, 0
+4, Stardeel, 0, 0
+4, Fuadee, 0, 0
+4, Sociable, 0, 0
+4, Hay Street, 0, 0
+4, National News, 0, 0
+4, Sequista, 0, 0
+4, Pimlico, 0, 0
+4, Song For Rosie, 0, 0
+4, Stellaa Lass, 0, 0
+5, Keen To Exceed, 0, 0
+5, Celestial Charm, 0, 0
+5, Barracks, 0, 0
+5, I Am Dirty, 0, 0
+5, Thrill Hunter, 0, 0
+5, The Machine Gun, 0, 0
+5, Unit Five, 0, 0
+5, Dr Hook, 0, 0
+5, Bella Joy Joy, 0, 0
+5, Essay, 0, 0
+6, Miss Hades, 0, 0
+6, Alabama Fox, 0, 0
+6, Murphilly, 0, 0
+6, Placid Pearl, 0, 0
+6, Perfumist, 0, 0
+6, Amreekiyah, 0, 0
+6, Naina, 0, 0
+6, Miss Busslinger, 0, 0
+6, Darn Cute, 0, 0
+6, Perfect Picture, 0, 0
+6, Change My Address, 0, 0
+6, Probability Theory, 0, 0
+6, Ertijaaj, 0, 0
+6, Four Inthe Morning, 0, 0
+7, No Statement, 0, 0
+7, Sapphire Kiss, 0, 0
+7, Be Quiet, 0, 0
+7, Indecisive, 0, 0
+7, Bullion Hunter, 0, 0
+7, Singing Star, 0, 0
+7, Stratafy, 0, 0
+7, Bode Akuna, 0, 0
+7, Hayek, 0, 0
+7, Terra Lumina, 0, 0
+7, Extraglow, 0, 0
+7, Blind Squirrel, 0, 0
+7, Parthenon, 0, 0
+7, What A Scandal, 0, 0
+8, Lady Shenanigans, 0, 0
+8, Boss, 0, 0
+8, Super Freds, 0, 0
+8, Zoukerino, 0, 0
+8, Sneaky Sofia, 0, 0
+8, Zoutastic, 0, 0
+8, Alabama Hammer, 0, 0
+8, Difensivo, 0, 0
+8, Song For Rosie, 0, 0
+8, Powerful Tune, 0, 0
+8, Giddy Girl, 0, 0
+8, Hy, 0, 0
+8, Bivouella, 0, 0
+8, Too Delicious, 0, 0

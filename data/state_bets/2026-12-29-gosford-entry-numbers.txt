@@ -1,0 +1,98 @@
+1|1|Dekiru|False|False
+1|2|Maccbi|False|False
+1|4|Able Choices|False|False
+1|6|Graffic Thinking|False|False
+1|8|Stronghold|False|False
+1|7|Grand Olympic|False|False
+1|5|Bridge Too Far|False|False
+1|9|Yuwin|False|False
+2|1|Portsmouth|False|False
+2|5|Eternal Torment|False|False
+2|6|Sacrosanct|False|False
+2|11|Kennedy Compound|False|False
+2|2|Cadillac Sam|False|False
+2|10|Thyme To Go|False|False
+2|4|Divine Heights|False|False
+2|3|Hidden Tycoon|False|False
+2|8|Crunch|False|False
+2|7|Zenmode|False|False
+2|9|Somerford|False|False
+3|18|Givenbel|True|False
+3|16|Zecchini|True|False
+3|3|Radicals|False|False
+3|1|Fornelli|False|False
+3|2|Helluva Kiss|False|False
+3|4|Star Of Indigo|False|False
+3|17|Songbird Yessiree|True|False
+3|8|Mobilise|False|False
+3|13|Time For Mary|False|False
+3|11|Sproutfire|False|False
+3|7|Kotor|False|False
+3|12|Sway|False|False
+3|14|Velvet Shadow|False|False
+3|10|Skyrise|False|False
+3|15|She'sagogo|True|False
+3|9|Promenade|False|False
+3|5|Astra Via|False|False
+4|10|Sapphire Kiss|False|False
+4|2|Stardeel|False|False
+4|4|Fuadee|False|False
+4|1|Sociable|False|False
+4|3|Hay Street|False|False
+4|8|National News|False|False
+4|6|Sequista|False|False
+4|5|Pimlico|False|False
+4|9|Song For Rosie|False|False
+4|7|Stellaa Lass|False|False
+5|4|Keen To Exceed|False|False
+5|8|Celestial Charm|False|False
+5|3|Barracks|False|False
+5|6|I Am Dirty|False|False
+5|7|Thrill Hunter|False|False
+5|2|The Machine Gun|False|False
+5|1|Unit Five|False|False
+5|5|Dr Hook|False|False
+5|10|Bella Joy Joy|False|False
+5|9|Essay|False|False
+6|8|Miss Hades|False|False
+6|3|Alabama Fox|False|False
+6|14|Murphilly|False|False
+6|10|Placid Pearl|False|False
+6|1|Perfumist|False|False
+6|6|Amreekiyah|False|False
+6|11|Naina|False|False
+6|4|Miss Busslinger|False|False
+6|13|Darn Cute|False|False
+6|9|Perfect Picture|False|False
+6|7|Change My Address|False|False
+6|2|Probability Theory|False|False
+6|5|Ertijaaj|False|False
+6|12|Four Inthe Morning|False|False
+7|13|No Statement|False|False
+7|14|Sapphire Kiss|False|False
+7|4|Be Quiet|False|False
+7|1|Indecisive|False|False
+7|5|Bullion Hunter|False|False
+7|12|Singing Star|False|False
+7|2|Stratafy|False|False
+7|7|Bode Akuna|False|False
+7|3|Hayek|False|False
+7|9|Terra Lumina|False|False
+7|8|Extraglow|False|False
+7|11|Blind Squirrel|False|False
+7|6|Parthenon|False|False
+7|10|What A Scandal|False|False
+8|14|Lady Shenanigans|False|False
+8|4|Boss|False|False
+8|10|Super Freds|False|False
+8|13|Zoukerino|False|False
+8|7|Sneaky Sofia|False|False
+8|3|Zoutastic|False|False
+8|5|Alabama Hammer|False|False
+8|8|Difensivo|False|False
+8|6|Song For Rosie|False|False
+8|9|Powerful Tune|False|False
+8|2|Giddy Girl|False|False
+8|1|Hy|False|False
+8|11|Bivouella|False|False
+8|12|Too Delicious|False|False
