@@ -11006,6 +11006,27 @@ Feb 2025 to Aug 2026. Only the ladder band TAB's first price falls in is priced,
   what the model was trained to ask for.
 - **The live card is unchanged** and waits for the founder's word.
 
+## Test 134: a sheet made before GRV's tips are out (23 Dec 2026, gh topaz runs 51236582756 and 51236617237, `topaz_prize_sheet.py` with `BLANK=preview`)
+
+GRV can draw, price and rate a meeting days before its tips and comments appear (Saturday 26 Dec's The Meadows, on the
+Wednesday), and the live models read the tips and the comments. Would a sheet sent without them still pay? Two answers,
+on the band sheet, Feb 2025 to Aug 2026: today's model with the tips and comments left blank, and a model that never had
+them. Fits, races and staking as in Test 133, prize filled; its own fit, so "as now" is a little off Test 133's row.
+
+| band sheet, all 19 months | bets | units staked | corrected BSP per unit | corrected BSP units | realised units |
+|---|---|---|---|---|---|
+| as now, tips and comments in | 2,644 | 2,748 | +11.0% | +301.9 | +246.8 |
+| a model that never had them | 2,641 | 2,852 | +8.3% | +237.3 | +171.8 |
+| today's model, both left blank | 2,134 | 1,778 | +9.5% | +168.5 | +122.4 |
+
+- **Waiting for them is worth 133.4 units over 19 months (SE 15.1), about 7 a month,** against sending today's model
+  blind, and it held in both halves (+88.0 and +45.4). The open model says the same: +316.8 against +206.5.
+- **Blind, today's model bets less and swaps in worse bets:** it drops 1,193 bets that earned +5.0% a unit and adds 683
+  that lost 7.5%.
+- **A sheet without them still pays,** so if TAB is about to open a meeting GRV has not tipped, blind beats nothing. A
+  model fitted without them would do that job better (+237.3 against +168.5); it would need its own weekly fit.
+- **Nothing live changes:** a day is priced only once its tips and comments are out, unless the founder says otherwise.
+
 ## The band sheet, live: BetMatic orders for TAB's open, set the night before (20 Nov 2026, `topaz_sheet.py`, `gh-betmatic-sheet.yml`)
 
 Founder, on 20 Nov: "We need to create like a betmatic sheet to bet before open". This puts Test 101's sheet on the
