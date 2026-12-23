@@ -1,0 +1,101 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-28-alexandra-r1-n4-s1,1,4,Ares Flight,5.12,23.86,124,,SKIPPED: ALEXANDRA R1 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r1-n4-s2,1,4,Ares Flight,6.40,23.86,27,,SKIPPED: ALEXANDRA R1 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r1-n4-s3,1,4,Ares Flight,8.76,23.86,150,,SKIPPED: ALEXANDRA R1 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r1-n1-s1,1,1,Artie Lady,3.95,19.63,146,,SKIPPED: ALEXANDRA R1 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r1-n1-s2,1,1,Artie Lady,4.17,19.63,13,,SKIPPED: ALEXANDRA R1 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r1-n1-s3,1,1,Artie Lady,5.21,19.63,32,,SKIPPED: ALEXANDRA R1 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r1-n1-s4,1,1,Artie Lady,7.20,19.63,191,,SKIPPED: ALEXANDRA R1 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r1-n3-s1,1,3,First Tosen,17.74,77.77,32,,SKIPPED: ALEXANDRA R1 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r1-n3-s2,1,3,First Tosen,22.17,77.77,8,,SKIPPED: ALEXANDRA R1 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r1-n5-s1,1,5,Lord Chapel,36.65,155.07,15,,SKIPPED: ALEXANDRA R1 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r1-n5-s2,1,5,Lord Chapel,45.81,155.07,4,,SKIPPED: ALEXANDRA R1 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r1-n6-s1,1,6,Princess Chic,10.78,48.42,54,,SKIPPED: ALEXANDRA R1 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r1-n6-s2,1,6,Princess Chic,13.47,48.42,13,,SKIPPED: ALEXANDRA R1 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r1-n2-s1,1,2,Sierra Sun,6.41,29.53,96,,SKIPPED: ALEXANDRA R1 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r1-n2-s2,1,2,Sierra Sun,8.01,29.53,22,,SKIPPED: ALEXANDRA R1 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r1-n2-s3,1,2,Sierra Sun,10.83,29.53,117,,SKIPPED: ALEXANDRA R1 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r2-n2-s1,2,2,Amphactor,4.43,20.77,148,,SKIPPED: ALEXANDRA R2 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r2-n2-s2,2,2,Amphactor,5.54,20.77,30,,SKIPPED: ALEXANDRA R2 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r2-n2-s3,2,2,Amphactor,7.62,20.77,178,,SKIPPED: ALEXANDRA R2 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r2-n7-s1,2,7,Dente's Inferno,25.87,111.36,22,,SKIPPED: ALEXANDRA R2 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r2-n7-s2,2,7,Dente's Inferno,32.34,111.36,5,,SKIPPED: ALEXANDRA R2 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r2-n1-s1,2,1,Graham,10.22,46.02,57,,SKIPPED: ALEXANDRA R2 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r2-n1-s2,2,1,Graham,12.78,46.02,13,,SKIPPED: ALEXANDRA R2 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r2-n1-s3,2,1,Graham,16.88,46.02,70,,SKIPPED: ALEXANDRA R2 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r2-n3-s1,2,3,I Could Do Better,6.44,29.67,95,,SKIPPED: ALEXANDRA R2 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r2-n3-s2,2,3,I Could Do Better,8.05,29.67,21,,SKIPPED: ALEXANDRA R2 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r2-n3-s3,2,3,I Could Do Better,10.88,29.67,116,,SKIPPED: ALEXANDRA R2 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r2-n4-s1,2,4,Scandoval,18.49,80.90,30,,SKIPPED: ALEXANDRA R2 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r2-n4-s2,2,4,Scandoval,23.11,80.90,7,,SKIPPED: ALEXANDRA R2 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r2-n5-s1,2,5,Testing The Cugat,13.33,59.27,42,,SKIPPED: ALEXANDRA R2 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r2-n5-s2,2,5,Testing The Cugat,16.66,59.27,10,,SKIPPED: ALEXANDRA R2 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r2-n6-s1,2,6,Tussock,8.86,40.19,66,,SKIPPED: ALEXANDRA R2 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r2-n6-s2,2,6,Tussock,11.07,40.19,16,,SKIPPED: ALEXANDRA R2 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r2-n6-s3,2,6,Tussock,14.74,40.19,82,,SKIPPED: ALEXANDRA R2 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r3-n1-s1,3,1,Cold Train,8.60,39.07,68,,SKIPPED: ALEXANDRA R3 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r3-n1-s2,3,1,Cold Train,10.75,39.07,16,,SKIPPED: ALEXANDRA R3 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r3-n1-s3,3,1,Cold Train,14.33,39.07,84,,SKIPPED: ALEXANDRA R3 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r3-n2-s1,3,2,Helter Peltzer,13.64,60.56,42,,SKIPPED: ALEXANDRA R3 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r3-n2-s2,3,2,Helter Peltzer,17.05,60.56,10,,SKIPPED: ALEXANDRA R3 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r3-n3-s1,3,3,Highly Regarded,23.18,100.28,24,,SKIPPED: ALEXANDRA R3 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r3-n3-s2,3,3,Highly Regarded,28.98,100.28,6,,SKIPPED: ALEXANDRA R3 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r3-n8-s1,3,8,Kayla Marie,3.70,18.42,158,,SKIPPED: ALEXANDRA R3 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r3-n8-s2,3,8,Kayla Marie,4.00,18.42,14,,SKIPPED: ALEXANDRA R3 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r3-n8-s3,3,8,Kayla Marie,4.88,18.42,35,,SKIPPED: ALEXANDRA R3 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r3-n8-s4,3,8,Kayla Marie,6.76,18.42,208,,SKIPPED: ALEXANDRA R3 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r3-n7-s1,3,7,Money Bags,8.48,38.53,70,,SKIPPED: ALEXANDRA R3 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r3-n7-s2,3,7,Money Bags,10.60,38.53,16,,SKIPPED: ALEXANDRA R3 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r3-n7-s3,3,7,Money Bags,14.13,38.53,86,,SKIPPED: ALEXANDRA R3 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r3-n4-s1,3,4,Opinion Leader,8.79,39.88,67,,SKIPPED: ALEXANDRA R3 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r3-n4-s2,3,4,Opinion Leader,10.99,39.88,16,,SKIPPED: ALEXANDRA R3 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r3-n4-s3,3,4,Opinion Leader,14.63,39.88,82,,SKIPPED: ALEXANDRA R3 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r3-n5-s1,3,5,Pipe Hitter,42.69,179.29,13,,SKIPPED: ALEXANDRA R3 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r3-n5-s2,3,5,Pipe Hitter,53.36,179.29,3,,SKIPPED: ALEXANDRA R3 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r4-n3-s1,4,3,Freddy's Shock,8.20,37.33,72,,SKIPPED: ALEXANDRA R4 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r4-n3-s2,4,3,Freddy's Shock,10.25,37.33,16,,SKIPPED: ALEXANDRA R4 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r4-n3-s3,4,3,Freddy's Shock,13.69,37.33,89,,SKIPPED: ALEXANDRA R4 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r4-n6-s1,4,6,Mallee Maid,6.73,30.94,90,,SKIPPED: ALEXANDRA R4 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r4-n6-s2,4,6,Mallee Maid,8.41,30.94,20,,SKIPPED: ALEXANDRA R4 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r4-n6-s3,4,6,Mallee Maid,11.35,30.94,110,,SKIPPED: ALEXANDRA R4 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r4-n1-s1,4,1,Red Stiletto,26.78,115.05,20,,SKIPPED: ALEXANDRA R4 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r4-n1-s2,4,1,Red Stiletto,33.48,115.05,5,,SKIPPED: ALEXANDRA R4 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r4-n4-s1,4,4,Springer Time,12.72,56.66,45,,SKIPPED: ALEXANDRA R4 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r4-n4-s2,4,4,Springer Time,15.90,56.66,10,,SKIPPED: ALEXANDRA R4 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r4-n8-s1,4,8,Stellar Madame,6.98,32.01,87,,SKIPPED: ALEXANDRA R4 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r4-n8-s2,4,8,Stellar Madame,8.73,32.01,20,,SKIPPED: ALEXANDRA R4 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r4-n8-s3,4,8,Stellar Madame,11.74,32.01,106,,SKIPPED: ALEXANDRA R4 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r4-n2-s1,4,2,Turfie,7.54,34.44,80,,SKIPPED: ALEXANDRA R4 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r4-n2-s2,4,2,Turfie,9.43,34.44,18,,SKIPPED: ALEXANDRA R4 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r4-n2-s3,4,2,Turfie,12.63,34.44,98,,SKIPPED: ALEXANDRA R4 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r4-n5-s1,4,5,Wilma Wombat,17.91,78.49,32,,SKIPPED: ALEXANDRA R4 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r4-n5-s2,4,5,Wilma Wombat,22.39,78.49,8,,SKIPPED: ALEXANDRA R4 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r5-n4-s1,5,4,Graceful Mist,19.79,86.29,28,,SKIPPED: ALEXANDRA R5 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r5-n4-s2,5,4,Graceful Mist,24.74,86.29,7,,SKIPPED: ALEXANDRA R5 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r5-n5-s1,5,5,Lady Of Bronte,9.62,43.45,60,,SKIPPED: ALEXANDRA R5 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r5-n5-s2,5,5,Lady Of Bronte,12.02,43.45,14,,SKIPPED: ALEXANDRA R5 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r5-n5-s3,5,5,Lady Of Bronte,15.94,43.45,75,,SKIPPED: ALEXANDRA R5 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r5-n6-s1,5,6,Passio,2.35,11.98,296,,SKIPPED: ALEXANDRA R5 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r5-n6-s2,5,6,Passio,2.94,11.98,62,,SKIPPED: ALEXANDRA R5 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r5-n6-s3,5,6,Passio,4.00,11.98,12,,SKIPPED: ALEXANDRA R5 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r5-n6-s4,5,6,Passio,4.40,11.98,130,,SKIPPED: ALEXANDRA R5 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r5-n8-s1,5,8,Prized Magic,39.18,165.25,14,,SKIPPED: ALEXANDRA R5 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r5-n8-s2,5,8,Prized Magic,48.98,165.25,4,,SKIPPED: ALEXANDRA R5 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r5-n1-s1,5,1,Zouthila,32.45,138.14,17,,SKIPPED: ALEXANDRA R5 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r5-n1-s2,5,1,Zouthila,40.56,138.14,4,,SKIPPED: ALEXANDRA R5 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r6-n4-s1,6,4,Alpinova,4.38,20.57,149,,SKIPPED: ALEXANDRA R6 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r6-n4-s2,6,4,Alpinova,5.47,20.57,32,,SKIPPED: ALEXANDRA R6 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r6-n4-s3,6,4,Alpinova,7.55,20.57,180,,SKIPPED: ALEXANDRA R6 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r6-n7-s1,6,7,Dama Royale,8.78,39.84,67,,SKIPPED: ALEXANDRA R6 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r6-n7-s2,6,7,Dama Royale,10.97,39.84,16,,SKIPPED: ALEXANDRA R6 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r6-n7-s3,6,7,Dama Royale,14.61,39.84,82,,SKIPPED: ALEXANDRA R6 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r6-n2-s1,6,2,Elite Pete,7.06,32.38,86,,SKIPPED: ALEXANDRA R6 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r6-n2-s2,6,2,Elite Pete,8.82,32.38,20,,SKIPPED: ALEXANDRA R6 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r6-n2-s3,6,2,Elite Pete,11.88,32.38,105,,SKIPPED: ALEXANDRA R6 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r6-n1-s1,6,1,Foggy Bottom,8.52,15.01,70,,SKIPPED: ALEXANDRA R6 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r6-n1-s2,6,1,Foggy Bottom,10.65,15.01,16,,SKIPPED: ALEXANDRA R6 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r6-n1-s3,6,1,Foggy Bottom,14.19,15.01,86,,SKIPPED: ALEXANDRA R6 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r6-n5-s1,6,5,Littlebirdie,14.94,66.03,38,,SKIPPED: ALEXANDRA R6 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r6-n5-s2,6,5,Littlebirdie,18.68,66.03,9,,SKIPPED: ALEXANDRA R6 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r6-n6-s1,6,6,Mexican Fiddler,15.49,68.36,36,,SKIPPED: ALEXANDRA R6 on 2026-12-28 is not in BetMatic's race schedule
+fk-2026-12-28-alexandra-r6-n6-s2,6,6,Mexican Fiddler,19.36,68.36,9,,SKIPPED: ALEXANDRA R6 on 2026-12-28 is not in BetMatic's race schedule
