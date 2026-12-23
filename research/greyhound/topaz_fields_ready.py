@@ -9,13 +9,19 @@ or gone, races whose boxes or dogs changed, and dogs scratched since.
 
     python research/greyhound/topaz_fields_ready.py DIR LABEL      FIELDS_DAYS=8 FIELDS_DIR=... (TOPAZ_API_KEY)
 
+WAITING FOR ONE MEETING (23 Dec 2026, founder: "Keep checking every 5 minutes"): with WAIT_DAY and WAIT_TRACK set it looks
+at that meeting alone every WAIT_EVERY minutes, and at whether TAB has opened it (Betwatch, BETWATCH_API_KEY), and ends
+when GRV has priced every race, when TAB has opened every race first, or after WAIT_MINUTES.
+
 Counts and track names only: no dog, price or rating is printed.
 """
 from __future__ import annotations
 
 import json
 import os
+import re
 import sys
+import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -80,7 +86,86 @@ def look(client, days: list, workers: int = 8) -> dict:
     return out
 
 
+def same_track(a: str, b: str) -> bool:
+    """'The Meadows', 'Meadows (MEP)' and 'THE MEADOWS' are one track."""
+    n = [re.sub(r"[^a-z]", "", re.sub(r"\([^)]*\)", "", re.sub(r"^\s*the\s+", "", str(x).lower()))) for x in (a, b)]
+    return bool(n[0]) and n[0] == n[1]
+
+
+def meeting(client, day: str, track: str, ids: list, workers: int = 8) -> tuple:
+    """({race number: field} for one meeting, its race ids: the first look finds them, later ones ask for them alone)."""
+    import topaz_price_upcoming as P
+    races = [r for r in (client.races("VIC", day, day) or []) if isinstance(r, dict)]
+    races, _ = P.state_races(P._on_day(races, day), "VIC")
+    races = [r for r in races if not ids or r.get("raceId") in ids]
+    with ThreadPoolExecutor(max_workers=workers) as ex:
+        got = list(ex.map(lambda r: client._get(f"race/{r.get('raceId')}/runs") or [], races))
+    out, mine = {}, []
+    for r, runs in zip(races, got):
+        runs = [u for u in runs if isinstance(u, dict)]
+        if not any(same_track(u.get("trackName") or u.get("track") or "", track) for u in runs):
+            continue
+        mine.append(r.get("raceId"))
+        f, n = field(runs), str(P.pick(r, P.RACE_ALIASES["raceNumber"]))
+        if n not in out or len(f["box"]) > len(out[n]["box"]):
+            out[n] = f
+    return out, mine
+
+
+def tab_open(day: str, track: str) -> tuple:
+    """(races of the meeting with a TAB price, races Betwatch lists for it)."""
+    from greyhound import betwatch as B
+    races = [B.compact(r) for r in B.fetch_day(B._session(), day)]
+    races = [r for r in races if same_track(r["track"], track)]
+    return sum(any(B.first_price(u) for u in r["runners"]) for r in races), len(races)
+
+
+def wait(look_once, tab_once, minutes: float, every: float, say=print, clock=time.monotonic, sleep=time.sleep) -> str:
+    """Look until the meeting is ready: "ready" (every race drawn and priced by GRV), "tab" (TAB opened every race first)
+    or "time". look_once() -> {race number: field}; tab_once() -> (opened, listed). One failed look is said, not fatal."""
+    t0 = clock()
+    while True:
+        began, m, tab = clock(), None, None
+        try:
+            m = look_once()
+        except Exception as e:                                       # noqa: BLE001  (the next look is minutes away)
+            say(f"- GRV could not be read ({type(e).__name__})")
+        try:
+            tab = tab_once()
+        except Exception as e:                                       # noqa: BLE001
+            say(f"- TAB could not be read ({type(e).__name__})")
+        at = pd.Timestamp.now(tz="Australia/Melbourne")
+        ready = sum(f["priced"] and len(f["box"]) >= DRAWN for f in m.values()) if m else 0
+        say(f"- {at:%H:%M}: GRV has priced {ready if m is not None else '?'} of {len(m) if m is not None else '?'} races; TAB has "
+            f"opened {tab[0] if tab else '?'} of {tab[1] if tab else '?'}", flush=True)
+        if m and ready == len(m):
+            return "ready"
+        if tab and tab[1] and tab[0] == tab[1]:
+            return "tab"
+        if clock() - t0 + every * 60 > minutes * 60:
+            return "time"
+        sleep(max(0.0, every * 60 - (clock() - began)))
+
+
+def wait_main(day: str, track: str) -> int:
+    from greyhound.topaz import TopazClient
+    client, ids = TopazClient(max_per_minute=45), []
+
+    def look_once():
+        m, mine = meeting(client, day, track, ids)
+        ids[:] = mine or ids
+        return m
+    print(f"# Waiting for {track} on {day}\n")
+    end = wait(look_once, lambda: tab_open(day, track), float(os.environ.get("WAIT_MINUTES") or 300),
+               float(os.environ.get("WAIT_EVERY") or 5))
+    print({"ready": "\nREADY: every race is drawn and priced by GRV", "tab": "\nTAB OPENED FIRST: every race is open",
+           "time": "\nNOT READY: the time ran out"}[end])
+    return 0
+
+
 def main(d, label):
+    if os.environ.get("WAIT_DAY", "").strip():
+        return wait_main(os.environ["WAIT_DAY"].strip(), os.environ.get("WAIT_TRACK", "").strip() or "The Meadows")
     from greyhound.topaz import TopazClient
     n = int(os.environ.get("FIELDS_DAYS", "8") or 8)
     now = pd.Timestamp.now(tz="Australia/Melbourne")

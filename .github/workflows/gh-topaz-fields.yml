@@ -2,16 +2,29 @@ name: gh topaz fields
 
 # When is each Victorian day's card final? (22 Dec 2026, founder: "do it earliest that you can comfortably say all
 # fields are out"). Looks at the next eight days every three hours and says how many races are drawn and what changed
-# since the last look (research/greyhound/topaz_fields_ready.py). Counts and track names only; the look itself (race
-# numbers, boxes and dog ids) stays in the Actions cache. Topaz only: no Betwatch, no BetMatic.
+# since the last look (research/greyhound/topaz_fields_ready.py), or, with wait_day, waits for one meeting's prices. Counts and track names only; the look itself (race
+# numbers, boxes and dog ids) stays in the Actions cache. Topaz, and Betwatch when waiting (has TAB opened it); no BetMatic.
 
 on:
   schedule:
     - cron: '37 */3 * * *'
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      wait_day:
+        description: 'YYYY-MM-DD: look at one meeting every few minutes until GRV has priced it or TAB opens it (blank = one look at the days ahead)'
+        default: ''
+      wait_track:
+        description: 'the meeting to wait for'
+        default: 'The Meadows'
+      wait_minutes:
+        description: 'give up after this many minutes (at most 330)'
+        default: '300'
+      wait_every:
+        description: 'minutes between looks'
+        default: '5'
 
 concurrency:
-  group: gh-topaz-fields
+  group: gh-topaz-fields${{ github.event.inputs.wait_day && '-wait' || '' }}
   cancel-in-progress: false
 
 permissions:
@@ -20,7 +33,7 @@ permissions:
 jobs:
   fields:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: ${{ github.event.inputs.wait_day && 345 || 40 }}
     env:
       PYTHONUNBUFFERED: '1'
       TOPAZ_API_KEY: ${{ secrets.TOPAZ_API_KEY }}
@@ -37,11 +50,24 @@ jobs:
           path: greyhound/cache/fields
           key: fields-VIC-${{ github.run_id }}
           restore-keys: fields-VIC-
+      - name: Wait for one meeting to be priced
+        if: github.event.inputs.wait_day != ''
+        env:
+          BETWATCH_API_KEY: ${{ secrets.BETWATCH_API_KEY }}
+          WAIT_DAY: ${{ github.event.inputs.wait_day }}
+          WAIT_TRACK: ${{ github.event.inputs.wait_track }}
+          WAIT_MINUTES: ${{ github.event.inputs.wait_minutes }}
+          WAIT_EVERY: ${{ github.event.inputs.wait_every }}
+        run: |
+          set -o pipefail
+          python research/greyhound/topaz_fields_ready.py greyhound/cache/topaz wait | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Look at the days ahead
+        if: github.event.inputs.wait_day == ''
         run: |
           set -o pipefail
           FIELDS_DIR="$PWD/greyhound/cache/fields" python research/greyhound/topaz_fields_ready.py greyhound/cache/topaz "VIC fields" | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Keep the look (Actions cache)
+        if: github.event.inputs.wait_day == ''
         uses: actions/cache/save@v4
         with:
           path: greyhound/cache/fields
