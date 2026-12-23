@@ -5,11 +5,10 @@ date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollar
 2026-12-26,Wauchope,1,,4,Legsliketwiggy,WIN,5.90,27.29,2.10,105,1 of 3,2.10u,4.55,
 2026-12-26,Wauchope,1,,4,Legsliketwiggy,WIN,7.38,27.29,0.47,24,2 of 3,2.57u,4.55,
 2026-12-26,Wauchope,1,,4,Legsliketwiggy,WIN,10.01,27.29,2.57,128,3 of 3,5.14u,4.55,opens $10.01+ (2.2x ours): stake doubled
-2026-12-26,Wauchope,1,,6,Womensworld,WIN,2.29,3.99,6.13,306,1 of 2,6.13u,1.95,opens under $4: edge 1.15
-2026-12-26,Wauchope,1,,6,Womensworld,WIN,2.86,3.99,1.28,64,2 of 2,7.41u,1.95,opens under $4: edge 1.15
-2026-12-26,Wauchope,1,,6,Womensworld,WIN,4.00,11.69,6.60,330,1 of 3,6.60u,1.95,
-2026-12-26,Wauchope,1,,6,Womensworld,WIN,4.00,11.69,1.05,52,2 of 3,7.65u,1.95,
-2026-12-26,Wauchope,1,,6,Womensworld,WIN,4.29,11.69,2.35,118,3 of 3,10.00u,1.95,opens $4.29+ (2.2x ours): stake doubled
+2026-12-26,Wauchope,1,,6,Womensworld,WIN,2.29,11.69,6.13,306,1 of 4,6.13u,1.95,opens under $4: edge 1.15
+2026-12-26,Wauchope,1,,6,Womensworld,WIN,2.86,11.69,1.28,64,2 of 4,7.41u,1.95,opens under $4: edge 1.15
+2026-12-26,Wauchope,1,,6,Womensworld,WIN,4.00,11.69,0.24,12,3 of 4,7.65u,1.95,
+2026-12-26,Wauchope,1,,6,Womensworld,WIN,4.29,11.69,2.35,118,4 of 4,10.00u,1.95,opens $4.29+ (2.2x ours): stake doubled
 2026-12-26,Wauchope,2,,2,Avariella,WIN,17.36,76.17,0.65,32,1 of 2,0.65u,12.70,
 2026-12-26,Wauchope,2,,2,Avariella,WIN,21.70,76.17,0.15,8,2 of 2,0.80u,12.70,
 2026-12-26,Wauchope,2,,5,Killimicat,WIN,12.22,54.54,0.94,47,1 of 2,0.94u,9.09,
@@ -21,18 +20,17 @@ date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollar
 2026-12-26,Wauchope,2,,6,Rivoli Star,WIN,4.60,21.56,2.81,140,1 of 3,2.81u,3.59,
 2026-12-26,Wauchope,2,,6,Rivoli Star,WIN,5.75,21.56,0.60,30,2 of 3,3.41u,3.59,
 2026-12-26,Wauchope,2,,6,Rivoli Star,WIN,7.91,21.56,3.41,170,3 of 3,6.82u,3.59,opens $7.91+ (2.2x ours): stake doubled
-2026-12-26,Wauchope,2,,4,Sweet Enchantress,WIN,2.89,3.99,4.39,219,1 of 2,4.39u,2.43,opens under $4: edge 1.15
-2026-12-26,Wauchope,2,,4,Sweet Enchantress,WIN,3.61,3.99,1.03,52,2 of 2,5.42u,2.43,opens under $4: edge 1.15
-2026-12-26,Wauchope,2,,4,Sweet Enchantress,WIN,4.00,14.57,4.76,238,1 of 3,4.76u,2.43,
-2026-12-26,Wauchope,2,,4,Sweet Enchantress,WIN,4.00,14.57,0.87,44,2 of 3,5.63u,2.43,
-2026-12-26,Wauchope,2,,4,Sweet Enchantress,WIN,5.35,14.57,4.37,218,3 of 3,10.00u,2.43,opens $5.35+ (2.2x ours): stake doubled
+2026-12-26,Wauchope,2,,4,Sweet Enchantress,WIN,2.89,14.57,4.39,219,1 of 4,4.39u,2.43,opens under $4: edge 1.15
+2026-12-26,Wauchope,2,,4,Sweet Enchantress,WIN,3.61,14.57,1.03,52,2 of 4,5.42u,2.43,opens under $4: edge 1.15
+2026-12-26,Wauchope,2,,4,Sweet Enchantress,WIN,4.00,14.57,0.21,10,3 of 4,5.63u,2.43,
+2026-12-26,Wauchope,2,,4,Sweet Enchantress,WIN,5.35,14.57,4.37,218,4 of 4,10.00u,2.43,opens $5.35+ (2.2x ours): stake doubled
 2026-12-26,Wauchope,3,,1,Armoury,WIN,7.24,33.14,1.67,84,1 of 3,1.67u,5.52,
 2026-12-26,Wauchope,3,,1,Armoury,WIN,9.05,33.14,0.37,18,2 of 3,2.04u,5.52,
 2026-12-26,Wauchope,3,,1,Armoury,WIN,12.16,33.14,2.04,102,3 of 3,4.08u,5.52,opens $12.16+ (2.2x ours): stake doubled
-2026-12-26,Wauchope,3,,2,Einstein's Theory,WIN,3.53,3.99,3.34,167,1 of 1,3.34u,2.94,opens under $4: edge 1.15
-2026-12-26,Wauchope,3,,2,Einstein's Theory,WIN,4.00,17.65,3.65,182,1 of 3,3.65u,2.94,
-2026-12-26,Wauchope,3,,2,Einstein's Theory,WIN,4.66,17.65,0.72,36,2 of 3,4.37u,2.94,
-2026-12-26,Wauchope,3,,2,Einstein's Theory,WIN,6.48,17.65,4.37,218,3 of 3,8.74u,2.94,opens $6.48+ (2.2x ours): stake doubled
+2026-12-26,Wauchope,3,,2,Einstein's Theory,WIN,3.53,17.65,3.34,167,1 of 4,3.34u,2.94,opens under $4: edge 1.15
+2026-12-26,Wauchope,3,,2,Einstein's Theory,WIN,4.00,17.65,0.31,16,2 of 4,3.65u,2.94,
+2026-12-26,Wauchope,3,,2,Einstein's Theory,WIN,4.66,17.65,0.72,36,3 of 4,4.37u,2.94,
+2026-12-26,Wauchope,3,,2,Einstein's Theory,WIN,6.48,17.65,4.37,218,4 of 4,8.74u,2.94,opens $6.48+ (2.2x ours): stake doubled
 2026-12-26,Wauchope,3,,4,Morning Call,WIN,14.73,65.15,0.77,38,1 of 2,0.77u,10.86,
 2026-12-26,Wauchope,3,,4,Morning Call,WIN,18.41,65.15,0.18,9,2 of 2,0.95u,10.86,
 2026-12-26,Wauchope,3,,5,Royston,WIN,7.26,33.22,1.66,83,1 of 3,1.66u,5.54,
