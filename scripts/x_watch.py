@@ -44,9 +44,15 @@ def ocr_lines(path):
 #     WARWICK FARM R1 — TODAY / 🏇 CHURCHILLIAN  $3.60 TAB BETR $3.50 Others / 💰 5 Units WIN
 # and the recap CARD (an image, posted later): WARWICK FARM - R1 / CHURCHILLIAN / $3.50 | 5 UNITS WIN
 RACE = re.compile(r"^([A-Z][A-Z .'&]*?)\s*[-–—]?\s*R(?:ACE)?\s*([0-9IlO|]{1,2})(?:\s*[-–—:]\s*([A-Z].*))?$")
+# Three more of his shapes, all missed until 24 Dec 2026 (the founder had to place River Of Rome by hand):
+#     IPSWICH R7 WEDNESDAY (no dash before the day) / RANDWICK — SATURDAY (no race number) / 5U EW
+DAY = r"(TODAY|TOMORROW|(?:MON|TUES|WEDNES|THURS|FRI|SATUR|SUN)DAY|BOXING DAY)"
+RACE_DAY = re.compile(r"^([A-Z][A-Z .'&]*?)\s*[-–—]?\s*R(?:ACE)?\s*([0-9]{1,2})\s+" + DAY + r"$")
+TRACK_DAY = re.compile(r"^([A-Z][A-Z .'&]*?)\s*[-–—]\s*()" + DAY + r"$")          # the race is not given: found from the fields
+race_line = lambda l: next((m for m in (RACE.match(l), RACE_DAY.match(l), TRACK_DAY.match(l)) if m and len(m.group(1).strip()) >= 3), None) if l == l.upper() else None
 PRICE = re.compile(r"\$\s*(\d+(?:\.\d{1,2})?)")
-UNITS = re.compile(r"(\d+(?:\.\d+)?)\s*UNITS?", re.I)
-KIND = re.compile(r"(EACH\s*WAY|E/W|WIN|PLACE)\b", re.I)
+UNITS = re.compile(r"(\d+(?:\.\d+)?)\s*(?:UNITS?|U\b)", re.I)
+KIND = re.compile(r"(EACH\s*WAY|E/W|\bEW|WIN|PLACE)\b", re.I)
 num = lambda s: int(s.replace("I", "1").replace("l", "1").replace("|", "1").replace("O", "0"))
 name = lambda h: re.sub(r"[A-Za-z]+(?:'[A-Za-z]+)?", lambda m: m.group(0).capitalize(), h.strip())
 clean = lambda l: re.sub(r"\s+", " ", re.sub(r"^[^A-Za-z0-9$]+", "", l)).strip()          # drop a leading emoji
@@ -55,16 +61,17 @@ clean = lambda l: re.sub(r"\s+", " ", re.sub(r"^[^A-Za-z0-9$]+", "", l)).strip()
 def parse(lines):
     """Tips from the lines of a post or a card: a TRACK R1 line (in capitals), then the horse, the price(s), the units."""
     tips, i = [], 0
-    L = [clean(l) for l in lines]
+    # a late bet can come on one line (CANTERBURY R5 <horse emoji> LIPSTICK - $5.00 <money emoji> 2 Units): split at the emojis
+    L = [c for l in lines for c in (clean(q) for q in re.split("[\U0001F3C7\U0001F4B0]", l)) if c]
     while i < len(L):
-        m = RACE.match(L[i]) if L[i] == L[i].upper() else None
-        if not m or len(m.group(1).strip()) < 3:
+        m = race_line(L[i])
+        if not m:
             i += 1; continue
-        tip = dict(track=m.group(1).strip(), race=num(m.group(2)), when=(m.group(3) or "").strip() or None, horse=None, price=None,
+        tip = dict(track=m.group(1).strip(), race=num(m.group(2)) if m.group(2) else None, when=(m.group(3) or "").strip() or None, horse=None, price=None,
                    prices=[], units=None, kind=None, flags=[])
         j = i + 1
         while j < len(L) and j <= i + 4:
-            if L[j] == L[j].upper() and RACE.match(L[j]) and len(RACE.match(L[j]).group(1).strip()) >= 3: break
+            if race_line(L[j]): break
             ps, u, k = list(PRICE.finditer(L[j])), UNITS.search(L[j]), KIND.search(L[j])
             if ps or u:
                 if ps and tip["horse"] is None:
@@ -74,15 +81,17 @@ def parse(lines):
                     if u is not None and q.start() > u.start(): continue
                     stop = min([x for x in ([ps[n_ + 1].start()] if n_ + 1 < len(ps) else []) + ([u.start()] if u else []) if x > q.end()] or [len(L[j])])
                     lab = " ".join(re.findall(r"[A-Za-z]{2,}", L[j][q.end():stop]))
+                    # each way he writes win/place ($7.50/$2.70): the price after the slash is the place price
+                    if tip["prices"] and re.search(r"\$\s*\d+(?:\.\d{1,2})?\s*/\s*$", L[j][:q.start()]): tip.setdefault("place", []).append(float(q.group(1)))
                     tip["prices"].append([float(q.group(1)), lab])
                 if u: tip["units"] = float(u.group(1))
-                if k: tip["kind"] = re.sub(r"\s+", " ", k.group(1).upper()).replace("E/W", "EACH WAY")
+                if k: tip["kind"] = re.sub(r"\s+", " ", k.group(1).upper()).replace("E/W", "EACH WAY"); tip["kind"] = "EACH WAY" if tip["kind"] in ("EW", "EACHWAY") else tip["kind"]
             elif tip["horse"] is None and len(L[j]) >= 3:
                 tip["horse"] = name(L[j])
             if tip["horse"] and tip["prices"] and tip["units"]:
                 j += 1; break
             j += 1
-        if tip["prices"]: tip["price"] = min(q[0] for q in tip["prices"])          # the price most bookmakers have ("Others")
+        if tip["prices"]: tip["price"] = min([q[0] for q in tip["prices"] if q[0] not in tip.get("place", [])] or [q[0] for q in tip["prices"]])          # the win price; the price most bookmakers have ("Others")
         if tip["horse"] is None or tip["price"] is None or tip["units"] is None: tip["flags"].append("incomplete")
         if tip["units"] and tip["units"] > 10: tip["flags"].append("units over 10: the bar may have been read as a 1")
         if tip["kind"] is None: tip["flags"].append("no bet type read"); tip["kind"] = "WIN"
@@ -92,9 +101,11 @@ def parse(lines):
 
 def show(t, unit):
     st = f"${t['units'] * unit:,.0f}" if t["units"] else "?"
+    if t["kind"] == "EACH WAY" and t["units"]: st = f"{st} win and {st} place"
+    race = f" R{t['race']}" if t["race"] else " (race not given)"
     px = " / ".join(f"${q[0]:.2f}{' ' + q[1] if q[1] else ''}" for q in t.get("prices") or []) or f"${t['price']}"
-    return (f"{t['track']} R{t['race']}{' ' + t['when'] if t.get('when') else ''}: {t['horse']} {px}, {t['units']:g}u {t['kind']} -> would stake {st} at ${t['price']:.2f} or better"
-            if not t["flags"] or t["flags"] == ["no bet type read"] else f"{t['track']} R{t['race']} {t['horse']} price {t['price']} units {t['units']} {t['kind']} CHECK: {'; '.join(t['flags'])}")
+    return (f"{t['track']}{race}{' ' + t['when'] if t.get('when') else ''}: {t['horse']} {px}, {t['units']:g}u {t['kind']} -> would stake {st} at ${t['price']:.2f} or better"
+            if not t["flags"] or t["flags"] == ["no bet type read"] else f"{t['track']}{race} {t['horse']} price {t['price']} units {t['units']} {t['kind']} CHECK: {'; '.join(t['flags'])}")
 
 
 if a.image:
