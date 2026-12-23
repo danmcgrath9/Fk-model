@@ -29,6 +29,9 @@ on:
       day:
         description: 'YYYY-MM-DD in Melbourne (blank = today)'
         default: ''
+      until:
+        description: 'mode=watch, a second read of a morning already watched: until HH:MM Melbourne, on the real ledger. The bets already on it stay as they were made; only bets on dogs not on it are added (24 Dec 2026: TAB opened its last 6 of 51 races after the watch had stopped)'
+        default: ''
       test_until:
         description: 'a test only: watch until this HH:MM Melbourne, from now, on a throwaway ledger (blank = the real one)'
         default: ''
@@ -104,6 +107,10 @@ jobs:
           if [ -n "${{ github.event.inputs.test_until }}" ]; then
             export MORNING_UNTIL="${{ github.event.inputs.test_until }}" MORNING_LATE="${{ github.event.inputs.test_until }}" MORNING_FROM="00:00" MORNING_DIR="$RUNNER_TEMP/morning-test"
             echo "TEST: watching until ${{ github.event.inputs.test_until }} on a throwaway ledger"
+          fi
+          UNTIL="${{ github.event.inputs.until }}"
+          if [ -z "${{ github.event.inputs.test_until }}" ] && [[ "$UNTIL" =~ ^[0-2][0-9]:[0-5][0-9]$ ]]; then
+            export MORNING_UNTIL="$UNTIL" MORNING_LATE="$UNTIL" MORNING_REREAD=yes
           fi
           python research/greyhound/topaz_morning.py "topaz morning" | tee morning.out
           grep -v '^SEALED' morning.out >> "$GITHUB_STEP_SUMMARY"
