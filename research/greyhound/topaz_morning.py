@@ -401,7 +401,8 @@ def watch(day: str, cards, bst, meta, until: datetime, every: float, fetch, cloc
     TAB's open is the bet, whenever it comes (19 Nov 2026: at 8:38am Betwatch showed no price from any bookmaker on 390
     runners, against 338 of 338 by 8am the day before). So when `late` is later than `until`, the watch runs past
     `until`: to `late` until TAB has opened (priced half the day's races), else to `after_open` minutes after the poll
-    that first saw it open, never past `late`. (bets, polls, races priced, the last poll's feed_health with
+    that first saw it open, never past `late`. While TAB has races still to open it runs on to `late` (24 Dec 2026:
+    the watch stopped at 8:30am with 6 of 51 Victorian races unopened). (bets, polls, races priced, the last poll's feed_health with
     'first_open', the poll time that first saw TAB open, and 'lags', 'fetch_s', 'price_s': the seconds from each
     race's first TAB price to its bets being ready, and each poll's fetching and pricing time).
 
@@ -430,7 +431,10 @@ def watch(day: str, cards, bst, meta, until: datetime, every: float, fetch, cloc
             return until
         if first_open is None:
             return late
-        return min(late, max(until, first_open + timedelta(minutes=after_open)))
+        if h.get("tab_races", 0) < h.get("races", 0):
+            return late                       # TAB has races still to open (24 Dec 2026: 6 of 51 at 8:30am)
+        settle = moved + timedelta(minutes=3) if moved is not None else until    # the last race's field may still fill
+        return min(late, max(until, first_open + timedelta(minutes=after_open), settle))
 
     while clock() < stop_at():
         t_start = timer()

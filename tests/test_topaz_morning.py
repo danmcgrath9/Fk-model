@@ -144,12 +144,28 @@ def test_watch_stops_an_hour_after_a_late_open(monkeypatch):
     monkeypatch.setattr(M.T, "open_field", lambda races: pd.DataFrame())
     tick, sleep = _clock(datetime(2026, 11, 19, 8, 0, tzinfo=M.MEL), 600)
     closed = [race("a", [[]]), race("b", [[]])]
-    opened = [race("a", [[[3.0, "t"]]]), race("b", [[]])]
+    opened = [race("a", [[[3.0, "t"]]]), race("b", [[[2.0, "t"]]])]
     feed = iter([closed] * 4 + [opened] * 20)          # TAB opens on the poll at 8:40
     _, n, _, h = M.watch("2026-11-19", None, None, None, datetime(2026, 11, 19, 8, 20, tzinfo=M.MEL), 0,
                          lambda: next(feed), clock=tick, sleep=sleep, late=datetime(2026, 11, 19, 9, 50, tzinfo=M.MEL))
     # open seen at 8:40, so the watch runs to 9:40: polls at 8:00 ... 9:30, ten
     assert h["first_open"].strftime("%H:%M") == "08:40" and n == 10
+
+
+def test_watch_runs_on_while_tab_has_races_still_to_open(monkeypatch):
+    """24 Dec 2026: half the races were open at 7:30, 6 of 51 were not at 8:30, and the watch stopped without them."""
+    from datetime import datetime
+    monkeypatch.setattr(M.T, "open_field", lambda races: pd.DataFrame())
+    part = [race("a", [[[3.0, "t"]]]), race("b", [[]])]
+    both = [race("a", [[[3.0, "t"]]]), race("b", [[[2.0, "t"]]])]
+
+    def polls(feed):
+        tick, sleep = _clock(datetime(2026, 12, 24, 7, 0, tzinfo=M.MEL), 600)
+        return M.watch("2026-12-24", None, None, None, datetime(2026, 12, 24, 8, 20, tzinfo=M.MEL), 0,
+                       lambda: next(feed), clock=tick, sleep=sleep,
+                       late=datetime(2026, 12, 24, 9, 50, tzinfo=M.MEL))[1]
+    assert polls(iter([part] * 30)) == 17                    # b never opens: 7:00 ... 9:40, to the latest time
+    assert polls(iter([part] * 10 + [both] * 20)) == 11      # b opens on the 8:40 poll: nothing left after it
 
 
 def test_watch_on_a_normal_morning_stops_at_until(monkeypatch):
