@@ -1,0 +1,94 @@
+{
+ "day": "Saturday",
+ "date": "26 Dec",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "",
+   "note": "",
+   "bets": [
+    {
+     "race": 2,
+     "time": "1:07PM",
+     "horse": "Holmes",
+     "price": "$9.50",
+     "units": "1.24u",
+     "rated": "$7.12",
+     "track": "Morphettville (SA)"
+    },
+    {
+     "race": 4,
+     "time": "2:17PM",
+     "horse": "Sir Castleton",
+     "price": "$17",
+     "units": "0.76u",
+     "rated": "$10.93",
+     "track": "Morphettville (SA)"
+    },
+    {
+     "race": 1,
+     "time": "2:31PM",
+     "horse": "Antonucci",
+     "price": "$8.50",
+     "units": "2.72u",
+     "rated": "$4.33",
+     "track": "Ballina (NSW)"
+    },
+    {
+     "race": 3,
+     "time": "3:41PM",
+     "horse": "Ignatius",
+     "price": "$4.40",
+     "units": "5.29u",
+     "rated": "$2.55",
+     "track": "Ballina (NSW)"
+    },
+    {
+     "race": 7,
+     "time": "4:07PM",
+     "horse": "Somewhere Soon",
+     "price": "$23",
+     "units": "0.55u",
+     "rated": "$14.71",
+     "track": "Morphettville (SA)"
+    },
+    {
+     "race": 5,
+     "time": "5:00PM",
+     "horse": "Imarealamerican",
+     "price": "$14",
+     "units": "1.41u",
+     "rated": "$7.63",
+     "track": "Ballina (NSW)"
+    },
+    {
+     "race": 5,
+     "time": "5:00PM",
+     "horse": "Rephrase",
+     "price": "$19",
+     "units": "0.65u",
+     "rated": "$12.67",
+     "track": "Ballina (NSW)"
+    },
+    {
+     "race": 9,
+     "time": "5:30PM",
+     "horse": "Shystar",
+     "price": "$9.50",
+     "units": "1.28u",
+     "rated": "$6.93",
+     "track": "Morphettville (SA)"
+    },
+    {
+     "race": 6,
+     "time": "5:35PM",
+     "horse": "Comeon Kingwilliam",
+     "price": "$10",
+     "units": "1.93u",
+     "rated": "$5.80",
+     "track": "Ballina (NSW)"
+    }
+   ]
+  }
+ ]
+}
