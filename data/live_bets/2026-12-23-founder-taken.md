@@ -27,3 +27,5 @@
 |---|---|---|---|---|---|---|---|---|---|
 | Thu 24 | Beaudesert | R6 | Xtra La Vita | $7.75 | $250 | $11 | $6.59 | $4.60 | opening bet; placed at TAB |
 | Thu 24 | Wagga | R3 | Tallingas Immortal | $3.80 | $350 | $3.50 | $2.25 | $1.91 | opening bet; bookie not stated |
+
+Added 23 Dec about 8:10pm (founder: "Elitebet. Was a multi."): Tallingas Immortal is on Elitebet, and was placed as a multi (the other leg or legs not stated, so the $3.80 may be the multi's price, not the single's). TAB was topped up the same evening, with another top-up planned for 24 Dec.
