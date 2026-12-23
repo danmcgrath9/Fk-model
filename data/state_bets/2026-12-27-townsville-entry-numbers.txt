@@ -1,0 +1,116 @@
+1|1|Andless Love|False|False
+1|2|Bob's Kokopop|False|False
+1|4|On Parole|False|False
+1|7|Bang Bang Mcgregor|False|False
+1|6|Lady Profit|False|False
+1|5|Shorts Fury|False|False
+1|3|Kings Ex|False|False
+2|2|Artful Persuasion|False|False
+2|11|Whirlwind|False|False
+2|7|It's Been A Trek|False|False
+2|8|Darts Daly|False|False
+2|1|Rashford|False|False
+2|4|Bovidae|False|False
+2|9|Okay Zoomer|False|False
+2|6|First Man|False|False
+2|12|Khamis|False|False
+2|10|Playful Puzzle|False|False
+2|3|Mister Doobee|False|False
+2|5|Corpulent|False|False
+3|1|Hang Five|False|False
+3|6|Pennypacker|False|False
+3|2|Surfers Royale|False|False
+3|8|Tango Fame|False|False
+3|10|Diamond Lucy|False|False
+3|3|Ask Me Mate|False|False
+3|7|Deep Stealth|False|False
+3|9|First Man|False|False
+3|5|Khabalov|False|False
+3|4|Red Code|False|False
+4|3|Stylish Diamond|False|False
+4|4|Daybreak Warrior|False|False
+4|5|Boomious|False|False
+4|6|Monday Close|False|False
+4|10|Yellow Crate|False|False
+4|9|Farhah|False|False
+4|8|Beersheba|False|False
+4|1|Heart Of Vienna|False|False
+4|7|Capter Le Vent|False|False
+4|2|Je Suis Boom|False|False
+5|10|Lieutenant Tambo|False|False
+5|6|Oracle Of Omaha|False|False
+5|9|Ice Ice Daisy|False|False
+5|2|Flying Jabali|False|False
+5|16|Missypie|False|False
+5|8|Forward Ho|False|False
+5|17|Hot Luci|True|False
+5|18|Foxtrotting|True|False
+5|4|Wade's Legacy|False|False
+5|7|Perfect Motion|False|False
+5|1|Mighty Conqueror|False|False
+5|11|Nuclear Rose|False|False
+5|5|Leap Of Joy|False|False
+5|19|Van Der Woodsen|True|False
+5|13|Army Green|False|False
+5|14|Imalooker|False|False
+5|12|The Rambler|False|False
+5|3|Leopard Tank|False|False
+5|15|Lucky Jay|False|False
+6|6|Sistine Explorer|False|False
+6|13|Manic Light|False|False
+6|14|Canny Prospect|False|False
+6|7|Aegipan|False|False
+6|1|Khumbila|False|False
+6|15|Lucky Duck|False|False
+6|8|Machine Head|False|False
+6|2|Super Freeze|False|False
+6|10|Coppabella Road|False|False
+6|5|Maxandus|False|False
+6|11|Kobayastar|False|False
+6|12|She's Speedy|False|False
+6|3|Lim's Teide|False|False
+6|9|Tassorting|False|False
+7|2|Fistsoffury|False|False
+7|3|Keep Safe|False|False
+7|9|Extra Free|False|False
+7|4|Tommy Flyer|False|False
+7|10|Arancia|False|False
+7|6|Golden Octavian|False|False
+7|5|Andi Don't Care|False|False
+7|1|Aqua Storm|False|False
+7|8|Future Soldier|False|False
+7|11|Grand Voile|False|False
+7|7|King Of Valhalla|False|False
+7|14|Tarong|False|False
+7|13|Supid Date|False|False
+7|12|Dub Stepping|False|False
+8|15|Brave Intent|False|False
+8|1|Looming One|False|False
+8|11|Monazel|False|False
+8|13|Let's Ride|False|False
+8|7|Sir Lunchalots|False|False
+8|12|Naughty Nurse|False|False
+8|19|Down The Kooka|True|False
+8|14|Webs|False|False
+8|18|Mister Tia|True|False
+8|8|Hurkle Durkle|False|False
+8|2|Wiser|False|False
+8|3|Far Beyond|False|False
+8|17|Properleigh|True|False
+8|9|Supid Date|False|False
+8|6|Dub Stepping|False|False
+8|5|Rocky Prince|False|False
+8|16|Octopolis|True|False
+9|9|Loud Noise|False|False
+9|5|Cochrane|False|False
+9|13|I Am A Marvel|False|False
+9|3|Russian Mint|False|False
+9|10|Octavian Treasure|False|False
+9|4|Sunnycoast|False|False
+9|1|Roweiner's Dance|False|False
+9|6|Upstart Legend|False|False
+9|7|Almighty Jab|False|False
+9|12|Got Gumption|False|False
+9|2|Metalcraft|False|False
+9|8|Exodas|False|False
+9|11|Mind Over Matter|False|False
