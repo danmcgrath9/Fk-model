@@ -145,15 +145,6 @@
     {
      "race": 8,
      "time": "5:00PM",
-     "horse": "Kilcarn",
-     "price": "$26",
-     "units": "0.52u",
-     "rated": "$15.60",
-     "track": "Werribee"
-    },
-    {
-     "race": 8,
-     "time": "5:00PM",
      "horse": "Villa Capitalista",
      "price": "$14",
      "units": "1.73u",
