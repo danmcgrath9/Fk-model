@@ -1,0 +1,81 @@
+# Sapphire Coast (NSW) Mon 28 Dec, Dead, final fields; NSW's own model; PAPER ONLY
+1, Raining Violets, 0, 0
+1, Lady Cowan, 0, 0
+1, Pariah Time, 0, 0
+1, Dubai Jorge, 0, 0
+1, Bethany Beach, 0, 0
+1, Forgive Me Father, 0, 0
+1, Pellicia, 0, 0
+1, Glorious Song, 0, 0
+1, Teeming, 0, 0
+2, Setta Icon, 0, 0
+2, Uncommon Angel, 0, 0
+2, Fleeting Memory, 0, 0
+2, Flaming Desire, 0, 0
+2, Room Service, 0, 0
+2, Hysteria, 0, 0
+2, Reign Above, 0, 0
+2, Highwire Artist, 0, 0
+2, Yepstaa, 0, 0
+3, Rained Out, 0, 0
+3, Hell Of A Show, 0, 0
+3, Wild Sensation, 0, 0
+3, Curly Bend, 0, 0
+3, Shoreman, 0, 0
+3, Cool As Ted, 0, 0
+3, Our Lady Peace, 0, 0
+3, Dancing Mumma, 0, 0
+3, Cascata Spritz, 0, 0
+3, I Show Speed, 0, 0
+4, Landmark Lady, 0, 0
+4, Better Bloom, 0, 0
+4, Risk And Famous, 0, 0
+4, Pure Sin, 0, 0
+4, Ready Made Heir, 0, 0
+4, Pacific Mick, 0, 0
+4, Kaihalulu Beach, 0, 0
+4, Captain Peacock, 0, 0
+4, In The Attic, 0, 0
+5, Starsonus, 0, 0
+5, Cable King, 0, 0
+5, Comic Culture, 0, 0
+5, Double Rainbow, 0, 0
+5, Reckless Behaviour, 0, 0
+5, O Cara Mia, 0, 0
+5, Manzobeel, 0, 0
+5, Kindamagic, 0, 0
+5, Rose Of Fenway, 0, 0
+5, Masked Vision, 0, 0
+5, Colorado Sun, 0, 0
+6, Vella Magic, 0, 0
+6, Maracaibo Sun, 0, 0
+6, London Star, 0, 0
+6, Brutal Eyes, 0, 0
+6, Ciao Bella Mia, 0, 0
+6, Ziggy Rose, 0, 0
+6, Kitty Okay, 0, 0
+6, Remadosi, 0, 0
+6, Tillstrom, 0, 0
+6, Written By Lucy, 0, 0
+6, Sonnig, 0, 0
+7, Chairman's List, 0, 0
+7, Hardazhell, 0, 0
+7, Temple Garden, 0, 0
+7, Sir Sublime, 0, 0
+7, Edika, 0, 0
+7, Rose Diamond, 0, 0
+7, Johntialjo, 0, 0
+7, O'hellyeah, 0, 0
+7, Ladylike, 0, 0
+7, Rockabye Roxy, 0, 0
+7, Yes He Reigns, 0, 0
+8, You Wish, 0, 0
+8, Casino Shaw, 0, 0
+8, Lantau Island, 0, 0
+8, Girls Weekend, 0, 0
+8, Kitty Okay, 0, 0
+8, Bedda Mia, 0, 0
+8, Nights Inferno, 0, 0
+8, Sooo Crazy, 0, 0
+8, Diamond Frost, 0, 0
+8, Mandy Canrun, 0, 0
