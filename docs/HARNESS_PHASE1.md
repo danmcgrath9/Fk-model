@@ -1027,3 +1027,48 @@ looks like the ids arriving; that timing is inferred, the ids themselves were no
 So the prices barely moved overall, but the picks did, and picks are where the money goes. The paper bets of 23 and 24 December are not a fair test of the
 model. The old model uses the same lookup, so its live record since 19 November may be affected too; that has not been measured. The backtests had the ids.
 Fixed 25 December (bw_fast.known): a runner with no id takes the one its name last ran under; an id Betwatch gives is never replaced.
+
+## Test 29: knowing each horse by its name, not its Betfair id (25 Dec 2026, runs 51598133561, 51598156354, 51603552599)
+
+Test 28 turned up something bigger. **A Betfair id does not follow a horse.** The rows hold 17,510 names and 138,374 ids; a name with five runs or more has 10
+ids over 27 runs (medians). Only 0.7% of ids are on more than one name, so an id hardly ever mixes horses up, but it loses most of a horse's past: form, ratings,
+market strength and times all rested on it in every test so far. The key is now the name, falling back to the id. Everything rebuilt from scratch, same
+inputs, same dates. 2026 at TAB's first price, bw_paper.py's re-score (trained to Dec 2025):
+
+| | known by id | known by name |
+|---|---|---|
+| log loss with TAB (TAB first 1.7078) | 1.6772 | 1.6549 |
+| log loss, our price alone | not measured on these races | 1.7050 |
+| 10% edge | 1,052 bets, +18.5%, +194.9u | 4,031 bets, 1,154 winners, +23.8%, +960.8u |
+| 5% edge | not recorded here | 5,917 bets, 1,708 winners, +18.4%, +1,087.6u |
+
+**Trying to break it** (bw_proof.py, Test 25's checks, 10% edge, 2026, after deductions; its model has two seeds and its own rounds, so counts differ a little):
+
+| check | bets, winners | returned (95% range) | worth at BSP (95% range) |
+|---|---|---|---|
+| all | 4,569, 1,248 | +26.9% (+/-10%) | +26.3% (+/-2.5%) |
+| no race with a horse that ran under 20 hours before (a race listed twice) | 4,565, 1,248 | +27.0% (+/-10%) | +26.2% (+/-2.5%) |
+| no later scratching | 3,605, 980 | +26.1% (+/-11%) | +25.2% (+/-2.7%) |
+| **never told today's driver or the condition** | 2,222, 668 | **+13.9% (+/-10%)** | +18.7% (+/-3.4%) |
+| without the best 1% by worth | 4,533, 1,239 | +24.7% (+/-10%) | +21.9% (+/-1.9%) |
+| without the best 5% by worth | 4,393, 1,203 | +21.2% (+/-10%) | +15.0% (+/-1.6%) |
+| TAB first over $15 | 667, 44 | +57.0% (+/-53%) | +58.5% (+/-12.6%) |
+| live price rule, 1 minute late | 4,390, 1,192 | +26.8% (+/-10%) | +25.7% (+/-2.6%) |
+| 5 minutes late | 3,974, 1,061 | +22.8% (+/-10%) | +23.4% (+/-2.7%) |
+| 10 minutes late | 3,621, 940 | +19.5% (+/-11%) | +20.3% (+/-2.6%) |
+| 30 minutes late | 3,085, 765 | +14.7% (+/-12%) | +16.0% (+/-2.7%) |
+
+By state, returned and worth at BSP: VIC 1,068 bets, +24.0% / +30.1%; NSW 1,284, +38.5% / +35.8%; QLD 968, +20.3% / +24.7%; WA 759, +9.3% / +11.6%; SA 185, +23.0% / +14.7%;
+TAS 274, +36.3% / +19.2%. Worth at BSP was above nil in each of the 11 months with BSP; 11 of 12 months returned a profit (July -4.7%). Jul to Dec 2025: 2,707
+bets, +27.7%, worth +39.2%, but that half-year also set the rounds and the blend.
+
+**What is left to worry about.** The stored card names the driver who finally drove. Hidden from the model, half the return goes; some of that is honest (the driver is
+usually known at the open), some may be hindsight, so the live figure should lie between about +14% and +27%. Nothing here shows TAB would take the bets at size,
+and 2026 has been looked at many times. Only new races settle it.
+
+**23 and 24 December by name** (runs 51598156354, 51598133561), priced after the event from the final cards, so not paper bets. With TAB 1.6905 and 1.3511 against TAB first's
+1.7892 and 1.5283 (37 and 27 races). At 10%: 19 bets, 6 winners, +2.9u and 9 bets, 2 winners, -3.3u; together 28 bets, 8 winners, **-0.4u**. All 28 closed shorter at TAB
+than they opened (31% of all runners did), worth +52% at that close: far above the backtest's +21%, on two days, so not a figure to expect.
+
+**The paper run knows horses by name from 25 December** (fk-harness-paper.yml, horse_key; id brings the old one back). Its record starts again from nil. LIVE_DAY
+is still empty: nothing is sent.

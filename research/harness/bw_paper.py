@@ -43,7 +43,7 @@ import bw_send
 
 SEEDS, LOW, HIGH, MIN_TRAIN = 2, .05, .10, 20000
 FOLLOW, BOOK = .75, 1.37          # Test 27, fitted on Jul to Dec 2025: TAB's opening share ~ our price to this power, and TAB's usual opening book
-TEST25 = 1.6771     # 2026 log loss with TAB: a model far from this is not the tested one, and may not bet
+TEST25 = 1.6549 if os.environ.get("HARNESS_KEY") == "name" else 1.6771     # 2026 log loss with TAB (Test 29 by name, Test 25 by id): a model far from this is not the tested one, and may not bet
 STAKE = 100                       # dollars an order: only what the dry run is told
 
 

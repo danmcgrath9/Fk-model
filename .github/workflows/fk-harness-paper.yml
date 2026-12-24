@@ -25,7 +25,7 @@ on:
         description: "a day (YYYY-MM-DD): price its whole card at the first TAB prices, blind to its results, sealed; then stop"
         default: ''
       horse_key:
-        description: 'name = know each horse by its name, not its Betfair id (Test 29); blank = as the live run'
+        description: 'how a horse is known: name (Test 29, the default) or id (Test 25, as it was to 24 Dec 2026)'
         default: ''
       sheet_only:
         description: 'yes = make the sheet from the card as it stands, check it with BetMatic (nothing sent), seal it; then stop'
@@ -42,7 +42,7 @@ env:
   UNTIL: ${{ github.event.inputs.until || '10:50' }}
   SELFTEST: ${{ github.event.inputs.selftest }}
   LOOK: ${{ github.event.inputs.look }}
-  HARNESS_KEY: ${{ github.event.inputs.horse_key }}
+  HARNESS_KEY: ${{ github.event.inputs.horse_key || 'name' }}      # by name since 25 Dec 2026 (Test 29)
   SHEET_ONLY: ${{ github.event.inputs.sheet_only }}
   # REAL MONEY: OFF. 23 Dec 2026, evening, founder: "Just paper bets tomorrow no betmatic" (it had been set for 24 Dec that morning). Empty = nothing is
   # ever sent, the sheet is only checked. A live day needs his own words, for that day.
