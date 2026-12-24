@@ -1,0 +1,40 @@
+{
+ "day": "Monday",
+ "date": "28 Dec",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "",
+   "note": "",
+   "bets": [
+    {
+     "race": 3,
+     "time": "2:15PM",
+     "horse": "Mywifeisnothere",
+     "price": "$13",
+     "units": "1.07u",
+     "rated": "$8.06",
+     "track": "Stony Creek"
+    },
+    {
+     "race": 4,
+     "time": "2:50PM",
+     "horse": "Khan Capital",
+     "price": "$7.50",
+     "units": "1.65u",
+     "rated": "$5.57",
+     "track": "Stony Creek"
+    },
+    {
+     "race": 7,
+     "time": "4:40PM",
+     "horse": "Mordialloc Beach",
+     "price": "$15",
+     "units": "0.93u",
+     "rated": "$9.16",
+     "track": "Stony Creek"
+    }
+   ]
+  }
+ ]
+}
