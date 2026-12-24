@@ -1072,3 +1072,26 @@ than they opened (31% of all runners did), worth +52% at that close: far above t
 
 **The paper run knows horses by name from 25 December** (fk-harness-paper.yml, horse_key; id brings the old one back). Its record starts again from nil. LIVE_DAY
 is still empty: nothing is sent.
+
+## Test 30: the order sheet on the by-name model (25 Dec 2026, bw_sheet.py, run 51657991570)
+
+Founder: "Do we need tab prices? Or can we do an order sheet". Test 27 again, horses known by name. TAB's opening share follows our price to the power 0.70 (within-race
+R2 0.70, was 0.52), usual book 137%.
+
+| 2026, 10% edge unless said | bets, winners | returned (95% range) | $ at $100 | worth at BSP |
+|---|---|---|---|---|
+| live rule at TAB's first price | 4,583, 1,252 | +26.9% (+/-10%) | +123,272 | +26.3% (+/-2.5%) |
+| live rule, 1 minute later | 4,400, 1,195 | +27.1% (+/-10%) | +119,312 | +25.7% (+/-2.6%) |
+| live rule, 5 minutes later | 3,988, 1,065 | +23.0% (+/-10%) | +91,660 | +23.5% (+/-2.7%) |
+| **range sheet, 10%** | 3,752, 1,072 | **+23.3% (+/-8%)** | +87,521 | +24.1% (+/-2.3%) |
+| - of them not live picks | 144, 31 | -17.4% (+/-31%) | -2,506 | +5.2% (+/-9.2%) |
+| range sheet, 5% | 5,471, 1,581 | +19.5% (+/-7%) | +106,879 | +19.9% (+/-1.8%) |
+| plain sheet, minimum only (1.4 x our price, chosen on 2025) | 8,882, 987 | +8.2% (+/-10%) | +72,689 | +11.3% (+/-1.9%) |
+
+The 10% sheet catches 3,608 of the 4,583 live picks (79%, was 69%). By state, returned: VIC +20.7% (861), NSW +31.7% (1,058), QLD +20.7% (798), WA +8.7% (619), SA +30.9% (153), TAS
++10.1% (235). Jul to Dec 2025: 2,169 bets, +22.2%, worth +33.6%. It is 45,948 orders over 13,499 races, 3.4 a race, 8% of which fire: about 10 bets a day.
+
+**Reading.** About level with betting five minutes after the open, whatever our own speed. A range still beats a minimum alone. As before the test is kind to the sheet: final drivers, and
+every order filled at the first price. It is inside what the thoroughbred side found BetMatic can hand over in time (about 8 orders a race in about 6 seconds, docs/MARKET_OPENS.md), and
+that side has shown a Market Open order does fire and bet at TAB; no harness order has yet. The sender's stop for a faulty sheet was 3 orders a race and would have refused this one:
+it is 6 now. Nothing is live: LIVE_DAY is empty.

@@ -17,7 +17,7 @@ sys.path.insert(0, str(ROOT / "betmatic"))
 import betmatic_send as S
 
 COLS = ["date", "venue", "race", "number", "horse", "min_odds", "max_odds", "stake_units", "bet"]
-WAIT, RETRY, PER_RACE = 180, 240, 3.0      # seconds after the open; seconds before a refused order is tried again; more orders a race than this is a fault
+WAIT, RETRY, PER_RACE = 180, 240, 6.0      # seconds after the open; seconds before a refused order is tried again; more orders a race than this is a fault (the by-name sheet averages 3.4, Test 30)
 
 TOO_MANY = "far more orders than races, nothing sent"
 
