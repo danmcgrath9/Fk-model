@@ -1002,3 +1002,28 @@ made money; WA and SA stay on paper. TAS is the weak one: +12.6%, but worth only
 
 **Called off the same evening (23 Dec).** The founder: "Just paper bets tomorrow no betmatic." LIVE_DAY is empty, so no harness order is sent on any day; the
 sheet is still made and checked with BetMatic's dry run each morning, and scored on paper. A live day needs his own words again.
+
+## Test 28: why the morning's edges were gone at night (25 Dec 2026, bw_paper.py look mode, runs 51589943436, 51593187161, 51593226434)
+
+On 24 December the same model priced the same card twice, in the morning and after the last race, and disagreed with itself: the day's one 10% pick went
+from a 26% edge to 5%, and the three other 5% picks to between -2.9% and 1.6%. Something on the card had changed in between.
+
+**Track condition was my first guess, and it was wrong.** Blank, or filled with the track's usual, 2026 is the same: log loss with TAB 1.6772 either way, 10% bets
++18.5% (1,052) as stored, +18.8% (1,050) blank, +18.6% (1,053) usual.
+
+**The horse's Betfair id was missing.** Every form input is looked up by it, and Betwatch has none on a card days ahead (253 of 253 runners on the next
+card). A horse without one was looked up as a stranger. On 24 December all 27 races were rebuilt at once at 9:40am, about half an hour after TAB had finished opening, which
+looks like the ids arriving; that timing is inferred, the ids themselves were not logged. The same two days priced three ways, after the event:
+
+| day, card | runners with no past run | log loss alone | with TAB | TAB first | 5% picks | 10% picks |
+|---|---|---|---|---|---|---|
+| 23 Dec (37 races), ids blank | 77% | 1.8033 | 1.7244 | 1.7892 | 9 | 7 |
+| 23 Dec, ids as given later | 13% | 1.7686 | 1.7212 | 1.7892 | 9 | 6 |
+| 23 Dec, ids blank, found by name | 4% | 1.7581 | 1.7171 | 1.7892 | 9 | 6 |
+| 24 Dec (27 races), ids blank | 60% | 1.7342 | 1.4389 | 1.5283 | 3 | 1 |
+| 24 Dec, ids as given later | 7% | 1.7247 | 1.4381 | 1.5283 | 1 | 0 |
+| 24 Dec, ids blank, found by name | 2% | 1.7122 | 1.4359 | 1.5283 | 1 | 0 |
+
+So the prices barely moved overall, but the picks did, and picks are where the money goes. The paper bets of 23 and 24 December are not a fair test of the
+model. The old model uses the same lookup, so its live record since 19 November may be affected too; that has not been measured. The backtests had the ids.
+Fixed 25 December (bw_fast.known): a runner with no id takes the one its name last ran under; an id Betwatch gives is never replaced.
