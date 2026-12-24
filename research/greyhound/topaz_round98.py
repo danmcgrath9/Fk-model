@@ -16,7 +16,7 @@ QUEUE's first + (k - 1) x each seconds after TAB opened the race, bets if the pr
 second for a minute while the price is above it, and stops when it is below. TAB's prices by the second are Betwatch's.
 
     BSP_STATE=VIC WALK_WEIGHT=lagged ... WALK_TO=2026-09-01 python research/greyhound/topaz_round98.py DIR LABEL
-    ROUND98_REUSE=yes ROUND98_QUEUE="8:1.1 12:1.5" ...           score again from the kept ladder (ladder_r98.npz, which
+    ROUND98_REUSE=yes ROUND98_QUEUE=8:1.1,12:1.5 ...           score again from the kept ladder (ladder_r98.npz, which
                                                                   stays in the Actions cache)
 
 Counts, sums and rates only: no race, dog or price is printed.
@@ -47,7 +47,10 @@ GRID = R81.GRID
 SECONDS = 180                      # TAB's price kept for every second to here
 LOOKS = 60                         # an order over its ceiling is tried this many times, a second apart
 KEPT = "ladder_r98.npz"
-QUEUES = os.environ.get("ROUND98_QUEUE", "8:1.1")
+# (first look, seconds more for each order after it). The dogs' own arrivals on 19 and 20 Dec: the first order with the bot
+# 7 seconds after BetMatic fired the race, the last at 14 to 18 with 23 to 29 orders; the horses' first price is read at 7 to
+# 11 and 17 orders are worked by 20 to 26. An env input cannot hold a space, so the queues are split on a comma
+QUEUES = os.environ.get("ROUND98_QUEUE", "8:0.4,9:0.85,12:1.6")
 COLS = ("price", "ded", "q", "won", "full", "n_later")
 
 
@@ -218,6 +221,9 @@ def sheets(z: dict) -> dict:
            "up to two a dog, every dog": four(O.allot(fits, race, 99))}
     for cap in (4, 6, 8, 10, 12, 16):
         out[f"up to two a dog, {cap} a race"] = four(O.allot(fits, race, cap))
+    for cap in (6, 8, 10):                                     # as they would be sent at $50 a unit: $5 steps, none under $5
+        out[f"up to two a dog, {cap} a race, in $5 steps"] = [(r, a, b, round(u * 10) / 10) for r, a, b, u in four(O.allot(fits, race, cap))
+                                                              if round(u * 10) >= 1]
     out["one a dog, 6 a race"] = four(O.allot(ones, race, 6))
     out["our three shortest dogs, up to two each"] = four(O.allot(top3, race, 99))
     return {k: orders(v, race) for k, v in out.items()}
@@ -234,6 +240,9 @@ def report(z: dict, queues: list) -> None:
     print("TAB's first price against the TAB-open model's, 10th, 50th and 90th in a hundred, by the predicted price: " + "; ".join(
         f"{n} " + " ".join(f"{np.exp(v):.2f}" for v in np.quantile(gap[k & (O.bucket(z['pred']) == b)], (.1, .5, .9)))
         for b, n in enumerate(("under $3", "$3 to $6", "$6 to $12", "over $12")) if (k & (O.bucket(z['pred']) == b)).any()))
+    print("the same misses for the live sheet, every 20th of the way from the least to the most (log):")
+    for b, v in enumerate(O.misses(z["pred"][k], z["price"][k], 21)):
+        print(f"  bucket {b}: " + ", ".join(f"{x:.3f}" for x in v))
     allm = np.ones(len(day), bool)
     parts = [("all", allm), ("Feb 2025 to Jan 2026", day < np.datetime64(OB.HALF)), ("Feb to Aug 2026", day >= np.datetime64(OB.HALF)),
              ("nothing scratched after the open", clean)]
@@ -294,7 +303,7 @@ def main(d: str, label: str) -> int:
     y = b & tt.full.values.astype(bool)
     print(f"\nThe open model at TAB's first price, for scale: {int(y.sum()):,} bets, {u[y].sum():,.0f} units staked, "
           f"{(u * (paid * tt.q.values - 1))[y].sum():+,.1f} corrected BSP units")
-    report(z, [tuple(float(v) for v in q.split(":")) for q in QUEUES.split()])
+    report(z, [tuple(float(v) for v in q.split(":")) for q in QUEUES.split(",")])
     print(f"\n{(time.monotonic() - t0) / 60:.0f} minutes")
     return 0
 
