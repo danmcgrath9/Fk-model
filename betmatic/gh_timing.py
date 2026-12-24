@@ -148,6 +148,33 @@ def bets_on(bm, a: str, b: str) -> None:
     wait = [when(x["submit_time"]) - when(x["created_at"]) for x in ours if when(x.get("submit_time")) and when(x.get("created_at"))]
     if wait:
         print(f"  seconds from the record being made to the bet: median {median(wait):.0f}, {min(wait):.0f} to {max(wait):.0f}")
+    worked(rows)
+
+
+def worked(rows: list) -> None:
+    """How fast the bot really works a race: every order it tried carries the second it tried, so a race's tries in time
+    order give the seconds between one and the next. Only races with three or more tries inside ten minutes count."""
+    races, tries = {}, Counter()
+    for x in rows:
+        lab, t = str(x.get("label") or ""), when(x.get("submit_time"))
+        if lab.startswith("gh-") and t:
+            races.setdefault(re.sub(r"-n\d+.*$", "", lab), []).append((t, lab))
+            tries[lab] += 1
+    gaps, spans, alls = [], [], []
+    for v in races.values():
+        t = sorted(a for a, _ in v)
+        t = [a for a in t if a - t[0] <= 600]
+        if len(t) < 3:
+            continue
+        gaps += [b - a for a, b in zip(t, t[1:])]
+        spans.append(t[-1] - t[0])
+        alls.append(len(t))
+    if not spans:
+        print("  no race with three or more orders tried")
+        return
+    print(f"  {len(spans)} races with three or more orders tried, {median(alls):.0f} a race ({min(alls)} to {max(alls)}): first try to last "
+          f"{median(spans):.0f} seconds ({min(spans):.0f} to {max(spans):.0f}); between one try and the next, median {median(gaps):.1f}, "
+          f"mean {sum(gaps) / len(gaps):.1f}; orders tried more than once: {sum(n > 1 for n in tries.values())} of {len(tries)}")
 
 
 def show(rs: list) -> None:

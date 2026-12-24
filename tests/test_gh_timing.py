@@ -67,3 +67,11 @@ def test_a_dog_bet_by_two_orders_is_counted_once(capsys):
     out = capsys.readouterr().out
     assert "TAB took 3, 2 of them from our orders" in out and "on 1 dogs; 1 of them by more than one" in out
     assert "DARRYL" not in out.upper() and "insufficient funds" in out and "median 7" in out
+
+
+def test_the_seconds_between_tries_come_from_one_race(capsys):
+    r = lambda n, t: {"label": f"gh-2026-12-18-sale-r{n}-n1-s{t}", "submit_time": f"2026-12-18T10:0{n}:{t:02d}"}   # noqa: E731
+    G.worked([r(1, 10), r(1, 12), r(1, 16), r(2, 10), {"label": "fk-x", "submit_time": "2026-12-18T10:01:11"}])
+    out = capsys.readouterr().out
+    assert "1 races with three or more orders tried, 3 a race" in out and "first try to last 6 seconds" in out
+    assert "median 3.0" in out and "0 of 4" in out
