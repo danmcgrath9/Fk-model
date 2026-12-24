@@ -104,3 +104,16 @@ Founder: "I don't like this changeover for odds, it's taking to long", then "Yep
 ## Christmas week 2026: opens run early (founder, 24 Dec 2026)
 
 Founder: "All these markets are opening early because of Christmas FYI and opening so quick ... normally Sunday wouldn't be till tomorrow I think". On Wed 23 Dec TAB opened Saturday 26 and Sunday 27 Dec meetings, many of them close together. Do not use this week's times to predict a normal week, and do not use the normal times this week: watch Betwatch and have every final field priced and sent as soon as it is out.
+
+## Timing audit, 24 Dec 2026 (1pm), 43 races on 23 and 24 Dec, every step of the bot's log
+
+Read with a `-timing` ledger (`status` prints BetMatic's own `triggered_at` and each bot step). Times are seconds.
+- BetMatic marks the first order fired, then the bot has each order a median 5.8 later (middle 80%: 3.7 to 7.5). An order sent
+  straight into a market that is already open reaches the bot in under a second (206 orders). So the wait belongs to BetMatic's Market Open path.
+- A race's orders are fired over a median 3 to 4, up to 16.
+- First order fired to first price seen: median 7 to 11, up to 34. The TAB page was blank for 3+ in 11 of 40 races.
+- The bot then works through the race in a median 7, up to 20. First fired to last decision: median 20 (23 Dec), 26 (24 Dec).
+- Nothing got slower: hand-over was 8.4 at Horsham on 19 Dec. The account had no money then, so no late bet was visible.
+- Betwatch's open time is loose: BetMatic fired before it in 27 of 91 races, by up to 2.5 minutes. Time from `triggered_at`, never
+  from Betwatch, and treat a "TAB opening price" as the first price Betwatch saw.
+- 15 opening bets the bot priced: first look within 10 of the fire, 3 of 3 still at the opening price; 11 to 17, 4 of 8; 19 or later, 0 of 4.
