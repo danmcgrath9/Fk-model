@@ -1,0 +1,76 @@
+{
+ "day": "Monday",
+ "date": "28 Dec",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "",
+   "note": "",
+   "bets": [
+    {
+     "race": 2,
+     "time": "2:05PM",
+     "horse": "Setta Icon",
+     "price": "$16",
+     "units": "1.36u",
+     "rated": "$7.88",
+     "track": "Sapphire Coast"
+    },
+    {
+     "race": 3,
+     "time": "2:15PM",
+     "horse": "Mywifeisnothere",
+     "price": "$13",
+     "units": "1.07u",
+     "rated": "$8.06",
+     "track": "Stony Creek"
+    },
+    {
+     "race": 4,
+     "time": "2:50PM",
+     "horse": "Khan Capital",
+     "price": "$7.50",
+     "units": "1.65u",
+     "rated": "$5.57",
+     "track": "Stony Creek"
+    },
+    {
+     "race": 5,
+     "time": "3:50PM",
+     "horse": "Double Rainbow",
+     "price": "$13",
+     "units": "1.06u",
+     "rated": "$8.13",
+     "track": "Sapphire Coast"
+    },
+    {
+     "race": 7,
+     "time": "4:40PM",
+     "horse": "Mordialloc Beach",
+     "price": "$15",
+     "units": "0.93u",
+     "rated": "$9.16",
+     "track": "Stony Creek"
+    },
+    {
+     "race": 7,
+     "time": "5:10PM",
+     "horse": "Johntialjo",
+     "price": "$4.80",
+     "units": "4.45u",
+     "rated": "$2.91",
+     "track": "Sapphire Coast"
+    },
+    {
+     "race": 8,
+     "time": "5:50PM",
+     "horse": "Mandy Canrun",
+     "price": "$6.50",
+     "units": "2.21u",
+     "rated": "$4.37",
+     "track": "Sapphire Coast"
+    }
+   ]
+  }
+ ]
+}

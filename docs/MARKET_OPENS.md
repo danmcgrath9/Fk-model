@@ -222,3 +222,16 @@ $17. On: $13 of $68. Price $10 at TAB and Sportsbet two minutes later, under the
 Speed was not the problem. TAB's review was: this week at NSW and SA meetings TAB accepted 10 bets and rejected 8 that reached it at a
 good price (Ballina 4 and 2, Randwick 2 and 2, Murwillumbah 1 and 2, Morphettville Parks 2 and 1, Sapphire Coast 1 and 1); in Victoria
 and Queensland it accepted 13 and rejected none (Nhill 3, Toowoomba 2, Warwick 8). NSW and SA have no minimum bet rule at the open.
+
+## Sapphire Coast, Mon 28 Dec: the whole meeting on top 3 (opened 2:53pm to 3:05pm, 24 Dec)
+
+| race | horse | first price | due | on | bot placed the first order | why short |
+|---|---|---|---|---|---|---|
+| R2 | Setta Icon | $16 | $68 | $13 @ $17 | 10s after the fire | TAB rejected the $55 order after review |
+| R5 | Double Rainbow | $13 | $53 | $53 @ $13 | 5s | |
+| R7 | Johntialjo | $4.80 | $222 | $170 @ $4.20 | 8s | already $4.20 at 8s, so the $37 order (needs $4.61) missed; TAB rejected the $16 order |
+| R8 | Mandy Canrun | $6.50 | $110 | $110 @ $6.50 | 7s | |
+| total | | | $453 | $346 (76%) | | TAB rejected $71; the price moved on $37 |
+
+Every opening bet got a bet on. The bot placed its first order 5 to 10 seconds after the fire in all four races. TAB reviewed every
+bet for 6 to 16 seconds; it accepted 4 and rejected 2 (NSW, no minimum bet rule at the open).
