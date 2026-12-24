@@ -1,0 +1,37 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-27-orange-r6-n5-s1,6,5,Foray,11.10,15.01,52,14271916,Notification has been scheduled.
+fk-2026-12-27-orange-r7-n7-s1,7,7,Call The Option,5.34,24.81,118,14271930,Notification has been scheduled.
+fk-2026-12-27-orange-r7-n7-s2,7,7,Call The Option,6.67,24.81,26,14271931,Notification has been scheduled.
+fk-2026-12-27-orange-r7-n7-s3,7,7,Call The Option,9.10,24.81,144,14271932,Notification has been scheduled.
+fk-2026-12-27-orange-r6-n9-s1,6,9,Chappolicious,13.48,59.88,42,14271909,Notification has been scheduled.
+fk-2026-12-27-orange-r6-n9-s2,6,9,Chappolicious,16.85,59.88,10,14271910,Notification has been scheduled.
+fk-2026-12-27-orange-r6-n1-s1,6,1,Cool As Ted,10.22,46.02,57,14271911,Notification has been scheduled.
+fk-2026-12-27-orange-r6-n1-s2,6,1,Cool As Ted,12.78,46.02,14,14271912,Notification has been scheduled.
+fk-2026-12-27-orange-r6-n1-s3,6,1,Cool As Ted,16.88,46.02,70,14271913,Notification has been scheduled.
+fk-2026-12-27-orange-r6-n10-s1,6,10,Elderberry Wine,33.69,143.16,16,14271914,Notification has been scheduled.
+fk-2026-12-27-orange-r6-n10-s2,6,10,Elderberry Wine,42.11,143.16,4,14271915,Notification has been scheduled.
+fk-2026-12-27-orange-r6-n8-s1,6,8,Forjori,28.12,120.55,20,14271917,Notification has been scheduled.
+fk-2026-12-27-orange-r6-n8-s2,6,8,Forjori,35.15,120.55,5,14271918,Notification has been scheduled.
+fk-2026-12-27-orange-r6-n11-s1,6,11,Head Capitalist,23.64,102.19,24,14271919,Notification has been scheduled.
+fk-2026-12-27-orange-r6-n11-s2,6,11,Head Capitalist,29.55,102.19,6,14271920,Notification has been scheduled.
+fk-2026-12-27-orange-r6-n3-s1,6,3,Our Lady Peace,7.35,33.62,82,14271921,Notification has been scheduled.
+fk-2026-12-27-orange-r6-n3-s2,6,3,Our Lady Peace,9.19,33.62,18,14271922,Notification has been scheduled.
+fk-2026-12-27-orange-r6-n3-s3,6,3,Our Lady Peace,12.33,33.62,100,14271923,Notification has been scheduled.
+fk-2026-12-27-orange-r6-n6-s1,6,6,Whittello Sun,21.44,93.11,26,14271924,Notification has been scheduled.
+fk-2026-12-27-orange-r6-n6-s2,6,6,Whittello Sun,26.80,93.11,6,14271925,Notification has been scheduled.
+fk-2026-12-27-orange-r6-n7-s1,6,7,Wild Bombshell,13.38,59.49,42,14271926,Notification has been scheduled.
+fk-2026-12-27-orange-r6-n7-s2,6,7,Wild Bombshell,16.73,59.49,10,14271927,Notification has been scheduled.
+fk-2026-12-27-orange-r7-n3-s1,7,3,Borjnord,41.92,176.20,13,14271928,Notification has been scheduled.
+fk-2026-12-27-orange-r7-n3-s2,7,3,Borjnord,52.40,176.20,4,14271929,Notification has been scheduled.
+fk-2026-12-27-orange-r7-n1-s1,7,1,Coyote,19.33,84.40,29,14271933,Notification has been scheduled.
+fk-2026-12-27-orange-r7-n1-s2,7,1,Coyote,24.16,84.40,7,14271934,Notification has been scheduled.
+fk-2026-12-27-orange-r7-n4-s1,7,4,Divine Conclusion,36.42,154.14,15,14271935,Notification has been scheduled.
+fk-2026-12-27-orange-r7-n4-s2,7,4,Divine Conclusion,45.53,154.14,4,14271936,Notification has been scheduled.
+fk-2026-12-27-orange-r7-n13-s1,7,13,Gittya Own,10.52,47.31,55,14271937,Notification has been scheduled.
+fk-2026-12-27-orange-r7-n13-s2,7,13,Gittya Own,13.15,47.31,13,14271938,Notification has been scheduled.
+fk-2026-12-27-orange-r7-n13-s3,7,13,Gittya Own,17.35,47.31,68,14271939,Notification has been scheduled.
+fk-2026-12-27-orange-r7-n5-s1,7,5,Mariota,34.54,146.58,16,14271940,Notification has been scheduled.
+fk-2026-12-27-orange-r7-n5-s2,7,5,Mariota,43.17,146.58,4,14271941,Notification has been scheduled.
+fk-2026-12-27-orange-r7-n11-s1,7,11,Tassorts Pride,6.12,28.26,100,14271942,Notification has been scheduled.
+fk-2026-12-27-orange-r7-n11-s2,7,11,Tassorts Pride,7.65,28.26,22,14271943,Notification has been scheduled.
+fk-2026-12-27-orange-r7-n11-s3,7,11,Tassorts Pride,10.37,28.26,123,14271944,Notification has been scheduled.
