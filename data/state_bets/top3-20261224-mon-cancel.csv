@@ -1,0 +1,99 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-28-sapphirecoast-r1-n5-s1,1,5,Bethany Beach,23.32,100.86,24,14277455,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r1-n6-s1,1,6,Dubai Jorge,24.81,107.00,22,14277457,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r1-n9-s1,1,9,Raining Violets,13.67,60.69,42,14277467,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r2-n3-s2,2,3,Reign Above,33.81,116.16,5,14280415,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r3-n2-s2,3,2,Cool As Ted,13.85,49.69,12,14280399,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r3-n5-s2,3,5,Curly Bend,18.74,66.27,10,14280402,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r3-n8-s2,3,8,Hell Of A Show,29.84,103.13,6,14280410,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r4-n6-s2,4,6,Kaihalulu Beach,23.17,81.10,8,14280407,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r4-n2-s2,4,2,Pacific Mick,19.04,67.24,9,14280405,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r5-n8-s2,5,8,Colorado Sun,25.45,88.67,6,14280411,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r5-n5-s2,5,5,Masked Vision,32.15,110.71,6,14280412,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r5-n6-s2,5,6,Reckless Behaviour,14.30,51.22,12,14280401,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r6-n7-s1,6,7,Brutal Eyes,15.52,68.46,36,14277523,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r6-n9-s1,6,9,Ciao Bella Mia,16.63,73.14,34,14277525,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r6-n10-s1,6,10,London Star,16.86,74.11,34,14277530,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r6-n11-s1,6,11,Sonnig,23.02,99.65,24,14277534,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r6-n8-s1,6,8,Vella Magic,40.67,171.22,14,14277536,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r6-n6-s1,6,6,Ziggy Rose,21.20,92.13,26,14277540,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r7-n7-s2,7,7,Chairman's List,33.35,114.67,6,14280413,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r7-n6-s2,7,6,Edika,49.18,165.88,4,14280416,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r7-n1-s2,7,1,O'hellyeah,27.74,96.21,6,14280414,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r8-n7-s2,8,7,Casino Shaw,18.05,63.95,9,14280406,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r8-n3-s2,8,3,Girls Weekend,16.65,59.19,10,14280403,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r8-n5-s2,8,5,Nights Inferno,22.10,77.54,8,14280409,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r8-n9-s1,8,9,You Wish,30.23,129.13,18,14277572,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r3-n2-s1,3,2,Cool As Ted,11.08,49.69,52,14280365,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r5-n6-s1,5,6,Reckless Behaviour,11.44,51.22,50,14280366,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r8-n3-s1,8,3,Girls Weekend,13.32,59.19,43,14280367,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r8-n7-s1,8,7,Casino Shaw,14.44,63.95,40,14280368,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r3-n5-s1,3,5,Curly Bend,14.99,66.27,38,14280369,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r4-n2-s1,4,2,Pacific Mick,15.23,67.24,37,14280371,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r8-n5-s1,8,5,Nights Inferno,17.68,77.54,32,14280372,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r4-n6-s1,4,6,Kaihalulu Beach,18.54,81.10,30,14280373,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r5-n8-s1,5,8,Colorado Sun,20.36,88.67,28,14280375,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r7-n1-s1,7,1,O'hellyeah,22.19,96.21,25,14280376,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r3-n8-s1,3,8,Hell Of A Show,23.87,103.13,23,14280377,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r5-n5-s1,5,5,Masked Vision,25.72,110.71,22,14280378,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r2-n3-s1,2,3,Reign Above,27.05,116.16,20,14280379,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r7-n7-s1,7,7,Chairman's List,26.68,114.67,20,14280380,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r7-n6-s1,7,6,Edika,39.34,165.88,14,14280381,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r1-n9-s2,1,9,Raining Violets,17.09,60.69,10,14280733,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r6-n7-s2,6,7,Brutal Eyes,19.40,68.46,8,14280744,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r6-n9-s2,6,9,Ciao Bella Mia,20.79,73.14,8,14280745,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r6-n10-s2,6,10,London Star,21.07,74.11,8,14280746,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r1-n5-s2,1,5,Bethany Beach,29.15,100.86,6,14280752,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r1-n6-s2,1,6,Dubai Jorge,31.01,107.00,6,14280753,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r6-n11-s2,6,11,Sonnig,28.77,99.65,6,14280754,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r6-n6-s2,6,6,Ziggy Rose,26.50,92.13,6,14280755,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r6-n8-s2,6,8,Vella Magic,50.84,171.22,4,14280767,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r8-n9-s2,8,9,You Wish,37.79,129.13,4,14280768,Notification has been scheduled.
+fk-2026-12-28-bunbury-r3-n4-s2,3,4,Banffshire,19.44,62.39,8,14280448,Notification has been scheduled.
+fk-2026-12-28-bunbury-r3-n10-s2,3,10,My Breanna,17.48,56.38,8,14280449,Notification has been scheduled.
+fk-2026-12-28-bunbury-r4-n5-s2,4,5,Free To Fly,15.51,50.34,10,14280447,Notification has been scheduled.
+fk-2026-12-28-bunbury-r4-n10-s1,4,10,Milly's Clever Too,21.00,83.00,34,14277633,Notification has been scheduled.
+fk-2026-12-28-bunbury-r4-n3-s1,4,3,Tosen Impact,14.26,15.01,34,14277635,Notification has been scheduled.
+fk-2026-12-28-bunbury-r6-n6-s1,6,6,Mangifera,8.75,36.10,86,14277647,Notification has been scheduled.
+fk-2026-12-28-bunbury-r6-n6-s2,6,6,Mangifera,10.94,36.10,14,14280443,Notification has been scheduled.
+fk-2026-12-28-bunbury-r6-n6-s3,6,6,Mangifera,13.24,36.10,99,14280432,Notification has been scheduled.
+fk-2026-12-28-bunbury-r7-n4-s2,7,4,Neap Tide,22.59,71.95,6,14280451,Notification has been scheduled.
+fk-2026-12-28-bunbury-r7-n9-s2,7,9,Sunday Mass,20.35,65.16,8,14280450,Notification has been scheduled.
+fk-2026-12-28-bunbury-r4-n5-s1,4,5,Free To Fly,12.41,50.34,58,14280420,Notification has been scheduled.
+fk-2026-12-28-bunbury-r3-n10-s1,3,10,My Breanna,13.98,56.38,52,14280421,Notification has been scheduled.
+fk-2026-12-28-bunbury-r3-n4-s1,3,4,Banffshire,15.55,62.39,46,14280422,Notification has been scheduled.
+fk-2026-12-28-bunbury-r7-n9-s1,7,9,Sunday Mass,16.28,65.16,44,14280423,Notification has been scheduled.
+fk-2026-12-28-bunbury-r7-n4-s1,7,4,Neap Tide,18.07,71.95,40,14280424,Notification has been scheduled.
+fk-2026-12-28-bunbury-r4-n10-s2,4,10,Milly's Clever Too,26.25,83.00,6,14280756,Notification has been scheduled.
+fk-2026-12-28-naracoorte-r4-n1-s1,4,1,Free Beer,14.22,63.00,40,14279836,Notification has been scheduled.
+fk-2026-12-28-naracoorte-r5-n6-s1,5,6,Archdeacon,14.88,65.79,38,14279840,Notification has been scheduled.
+fk-2026-12-28-naracoorte-r5-n2-s1,5,2,Private Jet,14.67,64.89,38,14279841,Notification has been scheduled.
+fk-2026-12-28-naracoorte-r6-n8-s1,6,8,Capitalex,14.66,64.88,38,14279842,Notification has been scheduled.
+fk-2026-12-28-naracoorte-r6-n10-s1,6,10,Taino Rocket,14.85,65.65,38,14279844,Notification has been scheduled.
+fk-2026-12-28-naracoorte-r7-n7-s1,7,7,Eclair Vitality,15.82,69.74,36,14279847,Notification has been scheduled.
+fk-2026-12-28-naracoorte-r3-n8-s1,3,8,Hasta La Amnesty,16.08,70.84,35,14279848,Notification has been scheduled.
+fk-2026-12-28-naracoorte-r2-n9-s1,2,9,Faith'sacracker,16.39,72.15,34,14279849,Notification has been scheduled.
+fk-2026-12-28-naracoorte-r3-n6-s1,3,6,Bell's Bighouse,16.86,74.09,34,14279850,Notification has been scheduled.
+fk-2026-12-28-naracoorte-r3-n2-s1,3,2,Hasta La Silver,16.59,72.98,34,14279851,Notification has been scheduled.
+fk-2026-12-28-naracoorte-r6-n9-s1,6,9,Gopher Frank,18.00,78.86,31,14279852,Notification has been scheduled.
+fk-2026-12-28-naracoorte-r3-n7-s1,3,7,Fantastic Host,18.34,80.27,30,14279854,Notification has been scheduled.
+fk-2026-12-28-naracoorte-r3-n1-s1,3,1,Rock Shot,19.03,83.13,30,14279856,Notification has been scheduled.
+fk-2026-12-28-naracoorte-r5-n10-s1,5,10,My Truth,18.77,82.05,30,14279857,Notification has been scheduled.
+fk-2026-12-28-naracoorte-r3-n9-s1,3,9,Dangerous Secret,20.10,87.58,28,14279858,Notification has been scheduled.
+fk-2026-12-28-naracoorte-r5-n11-s1,5,11,Party At Artie's,20.63,89.76,27,14279859,Notification has been scheduled.
+fk-2026-12-28-naracoorte-r4-n1-s2,4,1,Free Beer,17.78,63.00,10,14279925,Notification has been scheduled.
+fk-2026-12-28-naracoorte-r5-n2-s2,5,2,Private Jet,18.34,64.89,10,14279929,Notification has been scheduled.
+fk-2026-12-28-naracoorte-r6-n8-s2,6,8,Capitalex,18.32,64.88,10,14279935,Notification has been scheduled.
+fk-2026-12-28-naracoorte-r6-n10-s2,6,10,Taino Rocket,18.56,65.65,10,14279939,Notification has been scheduled.
+fk-2026-12-28-naracoorte-r5-n6-s2,5,6,Archdeacon,18.60,65.79,9,14279943,Notification has been scheduled.
+fk-2026-12-28-naracoorte-r7-n7-s2,7,7,Eclair Vitality,19.77,69.74,9,14279949,Notification has been scheduled.
+fk-2026-12-28-naracoorte-r2-n9-s2,2,9,Faith'sacracker,20.49,72.15,8,14279952,Notification has been scheduled.
+fk-2026-12-28-naracoorte-r3-n6-s2,3,6,Bell's Bighouse,21.07,74.09,8,14279954,Notification has been scheduled.
+fk-2026-12-28-naracoorte-r3-n7-s2,3,7,Fantastic Host,22.93,80.27,8,14279956,Notification has been scheduled.
+fk-2026-12-28-naracoorte-r3-n8-s2,3,8,Hasta La Amnesty,20.10,70.84,8,14279958,Notification has been scheduled.
+fk-2026-12-28-naracoorte-r3-n2-s2,3,2,Hasta La Silver,20.74,72.98,8,14279961,Notification has been scheduled.
+fk-2026-12-28-naracoorte-r6-n9-s2,6,9,Gopher Frank,22.50,78.86,8,14279964,Notification has been scheduled.
+fk-2026-12-28-naracoorte-r3-n9-s2,3,9,Dangerous Secret,25.12,87.58,7,14279966,Notification has been scheduled.
+fk-2026-12-28-naracoorte-r3-n1-s2,3,1,Rock Shot,23.79,83.13,7,14279968,Notification has been scheduled.
+fk-2026-12-28-naracoorte-r5-n10-s2,5,10,My Truth,23.46,82.05,7,14279970,Notification has been scheduled.
+fk-2026-12-28-naracoorte-r5-n11-s2,5,11,Party At Artie's,25.79,89.76,6,14279974,Notification has been scheduled.

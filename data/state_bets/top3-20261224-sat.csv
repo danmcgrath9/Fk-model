@@ -1,0 +1,87 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2026-12-26,Queanbeyan,5,,5,Azzucca,WIN,9.06,41.02,1.30,65,1 of 3,1.30u,6.84,
+2026-12-26,Queanbeyan,5,,5,Azzucca,WIN,11.33,41.02,0.30,15,2 of 3,1.60u,6.84,
+2026-12-26,Queanbeyan,5,,5,Azzucca,WIN,15.05,41.02,1.60,80,3 of 3,3.20u,6.84,opens $15.05+ (2.2x ours): stake doubled
+2026-12-26,Queanbeyan,5,,4,Builtthiscity,WIN,9.14,41.38,1.29,64,1 of 3,1.29u,6.90,
+2026-12-26,Queanbeyan,5,,4,Builtthiscity,WIN,11.43,41.38,0.29,14,2 of 3,1.58u,6.90,
+2026-12-26,Queanbeyan,5,,4,Builtthiscity,WIN,15.18,41.38,1.58,79,3 of 3,3.16u,6.90,opens $15.18+ (2.2x ours): stake doubled
+2026-12-26,Queanbeyan,5,,3,Liamena Avenue,WIN,5.24,24.38,2.41,120,1 of 3,2.41u,4.06,
+2026-12-26,Queanbeyan,5,,3,Liamena Avenue,WIN,6.55,24.38,0.52,26,2 of 3,2.93u,4.06,
+2026-12-26,Queanbeyan,5,,3,Liamena Avenue,WIN,8.94,24.38,2.93,146,3 of 3,5.86u,4.06,opens $8.94+ (2.2x ours): stake doubled
+2026-12-26,Quirindi,1,,5,Reylegado,WIN,7.18,32.88,1.68,84,1 of 3,1.68u,5.48,
+2026-12-26,Quirindi,1,,5,Reylegado,WIN,8.97,32.88,0.38,19,2 of 3,2.06u,5.48,
+2026-12-26,Quirindi,1,,5,Reylegado,WIN,12.06,32.88,2.06,103,3 of 3,4.12u,5.48,opens $12.06+ (2.2x ours): stake doubled
+2026-12-26,Quirindi,1,,7,Share Our Secret,WIN,3.84,19.12,3.01,150,1 of 4,3.01u,3.19,opens under $4: edge 1.15
+2026-12-26,Quirindi,1,,7,Share Our Secret,WIN,4.06,19.12,0.28,14,2 of 4,3.29u,3.19,
+2026-12-26,Quirindi,1,,7,Share Our Secret,WIN,5.07,19.12,0.67,34,3 of 4,3.96u,3.19,
+2026-12-26,Quirindi,1,,7,Share Our Secret,WIN,7.01,19.12,3.96,198,4 of 4,7.92u,3.19,opens $7.01+ (2.2x ours): stake doubled
+2026-12-26,Quirindi,1,,11,Steventown,WIN,7.64,34.90,1.57,78,1 of 3,1.57u,5.82,
+2026-12-26,Quirindi,1,,11,Steventown,WIN,9.55,34.90,0.35,18,2 of 3,1.92u,5.82,
+2026-12-26,Quirindi,1,,11,Steventown,WIN,12.80,34.90,1.92,96,3 of 3,3.84u,5.82,opens $12.80+ (2.2x ours): stake doubled
+2026-12-26,Quirindi,2,,6,Flee With Me,WIN,13.38,59.48,0.85,42,1 of 2,0.85u,9.91,
+2026-12-26,Quirindi,2,,6,Flee With Me,WIN,16.73,59.48,0.21,10,2 of 2,1.06u,9.91,
+2026-12-26,Quirindi,2,,1,Hoo Haa,WIN,2.13,10.89,6.91,346,1 of 3,6.91u,1.82,opens under $4: edge 1.15
+2026-12-26,Quirindi,2,,1,Hoo Haa,WIN,2.66,10.89,1.33,66,2 of 3,8.24u,1.82,opens under $4: edge 1.15
+2026-12-26,Quirindi,2,,1,Hoo Haa,WIN,4.00,10.89,1.76,88,3 of 3,10.00u,1.82,opens $4.00+ (2.2x ours): stake doubled
+2026-12-26,Quirindi,2,,4,Tigella,WIN,13.60,60.42,0.84,42,1 of 2,0.84u,10.07,
+2026-12-26,Quirindi,2,,4,Tigella,WIN,17.00,60.42,0.20,10,2 of 2,1.04u,10.07,
+2026-12-26,Quirindi,3,,4,Surpasser,WIN,5.54,25.72,2.25,112,1 of 3,2.25u,4.29,
+2026-12-26,Quirindi,3,,4,Surpasser,WIN,6.92,25.72,0.50,25,2 of 3,2.75u,4.29,
+2026-12-26,Quirindi,3,,4,Surpasser,WIN,9.44,25.72,2.75,138,3 of 3,5.50u,4.29,opens $9.44+ (2.2x ours): stake doubled
+2026-12-26,Quirindi,3,,1,The Manager,WIN,2.57,13.02,5.20,260,1 of 4,5.20u,2.17,opens under $4: edge 1.15
+2026-12-26,Quirindi,3,,1,The Manager,WIN,3.21,13.02,1.15,57,2 of 4,6.35u,2.17,opens under $4: edge 1.15
+2026-12-26,Quirindi,3,,1,The Manager,WIN,4.00,13.02,0.22,11,3 of 4,6.57u,2.17,
+2026-12-26,Quirindi,3,,1,The Manager,WIN,4.78,13.02,3.43,172,4 of 4,10.00u,2.17,opens $4.78+ (2.2x ours): stake doubled
+2026-12-26,Quirindi,3,,3,Thirty Degrees,WIN,13.88,61.57,0.82,41,1 of 2,0.82u,10.26,
+2026-12-26,Quirindi,3,,3,Thirty Degrees,WIN,17.35,61.57,0.20,10,2 of 2,1.02u,10.26,
+2026-12-26,Sunshine Coast,2,,6,My Queen,WIN,2.80,12.85,6.02,301,1 of 4,6.02u,2.14,opens under $4: edge 1.15
+2026-12-26,Sunshine Coast,2,,6,My Queen,WIN,3.50,12.85,0.83,42,2 of 4,6.85u,2.14,opens under $4: edge 1.15
+2026-12-26,Sunshine Coast,2,,6,My Queen,WIN,4.00,12.85,0.15,8,3 of 4,7.00u,2.14,
+2026-12-26,Sunshine Coast,2,,6,My Queen,WIN,4.72,12.85,3.00,150,4 of 4,10.00u,2.14,opens $4.72+ (2.2x ours): stake doubled
+2026-12-26,Sunshine Coast,2,,8,Pretty Smashing,WIN,15.69,62.93,0.91,46,1 of 2,0.91u,10.49,
+2026-12-26,Sunshine Coast,2,,8,Pretty Smashing,WIN,19.61,62.93,0.16,8,2 of 2,1.07u,10.49,
+2026-12-26,Sunshine Coast,2,,10,Tempting Conza,WIN,11.56,47.06,1.27,64,1 of 3,1.27u,7.84,
+2026-12-26,Sunshine Coast,2,,10,Tempting Conza,WIN,14.45,47.06,0.20,10,2 of 3,1.47u,7.84,
+2026-12-26,Sunshine Coast,2,,10,Tempting Conza,WIN,17.26,47.06,1.47,74,3 of 3,2.94u,7.84,opens $17.26+ (2.2x ours): stake doubled
+2026-12-26,Sunshine Coast,3,,8,Mean King,WIN,14.41,58.01,1.00,50,1 of 2,1.00u,9.67,
+2026-12-26,Sunshine Coast,3,,8,Mean King,WIN,18.01,58.01,0.17,8,2 of 2,1.17u,9.67,
+2026-12-26,Sunshine Coast,3,,9,Metal Boss,WIN,8.69,35.87,1.73,86,1 of 3,1.73u,5.98,
+2026-12-26,Sunshine Coast,3,,9,Metal Boss,WIN,10.86,35.87,0.27,14,2 of 3,2.00u,5.98,
+2026-12-26,Sunshine Coast,3,,9,Metal Boss,WIN,13.16,35.87,2.00,100,3 of 3,4.00u,5.98,opens $13.16+ (2.2x ours): stake doubled
+2026-12-26,Sunshine Coast,3,,16,Yotei,WIN,4.48,19.11,3.70,185,1 of 3,3.70u,3.18,
+2026-12-26,Sunshine Coast,3,,16,Yotei,WIN,5.60,19.11,0.50,25,2 of 3,4.20u,3.18,
+2026-12-26,Sunshine Coast,3,,16,Yotei,WIN,7.01,19.11,4.20,210,3 of 3,8.40u,3.18,opens $7.01+ (2.2x ours): stake doubled
+2026-12-26,Sunshine Coast,6,,10,Hot Cocoa,WIN,17.70,70.55,0.81,40,1 of 2,0.81u,11.76,
+2026-12-26,Sunshine Coast,6,,10,Hot Cocoa,WIN,22.12,70.55,0.13,6,2 of 2,0.94u,11.76,
+2026-12-26,Sunshine Coast,6,,1,Jimmy's Brother,WIN,3.53,16.05,4.39,219,1 of 4,4.39u,2.67,opens under $4: edge 1.15
+2026-12-26,Sunshine Coast,6,,1,Jimmy's Brother,WIN,4.00,16.05,0.26,13,2 of 4,4.65u,2.67,
+2026-12-26,Sunshine Coast,6,,1,Jimmy's Brother,WIN,4.66,16.05,0.58,29,3 of 4,5.23u,2.67,
+2026-12-26,Sunshine Coast,6,,1,Jimmy's Brother,WIN,5.89,16.05,4.77,238,4 of 4,10.00u,2.67,opens $5.89+ (2.2x ours): stake doubled
+2026-12-26,Sunshine Coast,6,,4,Satisfied Mugs,WIN,6.87,15.01,2.24,112,1 of 3,2.24u,4.78,EARLY: $15 or shorter only
+2026-12-26,Sunshine Coast,6,,4,Satisfied Mugs,WIN,8.59,15.01,0.34,17,2 of 3,2.58u,4.78,EARLY: $15 or shorter only
+2026-12-26,Sunshine Coast,6,,4,Satisfied Mugs,WIN,10.53,15.01,2.58,129,3 of 3,5.16u,4.78,EARLY: $15 or shorter only; opens $10.53+ (2.2x ours): stake doubled
+2026-12-26,Sunshine Coast,7,,6,Conformity,WIN,16.12,64.57,0.89,44,1 of 2,0.89u,10.76,
+2026-12-26,Sunshine Coast,7,,6,Conformity,WIN,20.15,64.57,0.15,8,2 of 2,1.04u,10.76,
+2026-12-26,Sunshine Coast,7,,15,Montagnola,WIN,5.29,22.38,3.03,152,1 of 3,3.03u,3.73,
+2026-12-26,Sunshine Coast,7,,15,Montagnola,WIN,6.61,22.38,0.43,22,2 of 3,3.46u,3.73,
+2026-12-26,Sunshine Coast,7,,15,Montagnola,WIN,8.21,22.38,3.46,173,3 of 3,6.92u,3.73,opens $8.21+ (2.2x ours): stake doubled
+2026-12-26,Sunshine Coast,7,,3,Triple Spirit,WIN,21.63,85.37,0.65,32,1 of 2,0.65u,14.23,
+2026-12-26,Sunshine Coast,7,,3,Triple Spirit,WIN,27.04,85.37,0.11,6,2 of 2,0.76u,14.23,
+2026-12-26,Sunshine Coast,8,,7,Mayfair,WIN,3.44,15.67,4.54,227,1 of 4,4.54u,2.61,opens under $4: edge 1.15
+2026-12-26,Sunshine Coast,8,,7,Mayfair,WIN,4.00,15.67,0.26,13,2 of 4,4.80u,2.61,
+2026-12-26,Sunshine Coast,8,,7,Mayfair,WIN,4.55,15.67,0.60,30,3 of 4,5.40u,2.61,
+2026-12-26,Sunshine Coast,8,,7,Mayfair,WIN,5.75,15.67,4.60,230,4 of 4,10.00u,2.61,opens $5.75+ (2.2x ours): stake doubled
+2026-12-26,Sunshine Coast,8,,5,Ramp It Up,WIN,14.09,56.78,1.03,52,1 of 2,1.03u,9.46,
+2026-12-26,Sunshine Coast,8,,5,Ramp It Up,WIN,17.61,56.78,0.16,8,2 of 2,1.19u,9.46,
+2026-12-26,Sunshine Coast,8,,9,Urban Lad,WIN,12.13,49.27,1.20,60,1 of 2,1.20u,8.21,
+2026-12-26,Sunshine Coast,8,,9,Urban Lad,WIN,15.16,49.27,0.20,10,2 of 2,1.40u,8.21,
+2026-12-26,Wellington,2,,4,Chrislyn,WIN,3.89,19.32,2.98,149,1 of 4,2.98u,3.22,opens under $4: edge 1.15
+2026-12-26,Wellington,2,,4,Chrislyn,WIN,4.10,19.32,0.25,12,2 of 4,3.23u,3.22,
+2026-12-26,Wellington,2,,4,Chrislyn,WIN,5.12,19.32,0.67,34,3 of 4,3.90u,3.22,
+2026-12-26,Wellington,2,,4,Chrislyn,WIN,7.09,19.32,3.90,195,4 of 4,7.80u,3.22,opens $7.09+ (2.2x ours): stake doubled
+2026-12-26,Wellington,2,,2,Morning Call,WIN,15.50,68.42,0.73,36,1 of 2,0.73u,11.40,
+2026-12-26,Wellington,2,,2,Morning Call,WIN,19.38,68.42,0.17,8,2 of 2,0.90u,11.40,
+2026-12-26,Wellington,2,,5,Pathelia,WIN,2.43,12.37,5.62,281,1 of 4,5.62u,2.06,opens under $4: edge 1.15
+2026-12-26,Wellington,2,,5,Pathelia,WIN,3.04,12.37,1.21,60,2 of 4,6.83u,2.06,opens under $4: edge 1.15
+2026-12-26,Wellington,2,,5,Pathelia,WIN,4.00,12.37,0.23,12,3 of 4,7.06u,2.06,
+2026-12-26,Wellington,2,,5,Pathelia,WIN,4.54,12.37,2.94,147,4 of 4,10.00u,2.06,opens $4.54+ (2.2x ours): stake doubled

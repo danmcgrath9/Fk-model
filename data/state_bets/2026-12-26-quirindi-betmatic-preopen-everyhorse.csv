@@ -1,0 +1,81 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2026-12-26,Quirindi,1,,1,Envisioned,WIN,42.20,177.36,0.26,13,1 of 2,0.26u,29.56,
+2026-12-26,Quirindi,1,,1,Envisioned,WIN,52.75,177.36,0.06,3,2 of 2,0.32u,29.56,
+2026-12-26,Quirindi,1,,2,Irish Accolade,WIN,18.07,79.16,0.62,31,1 of 2,0.62u,13.19,
+2026-12-26,Quirindi,1,,2,Irish Accolade,WIN,22.59,79.16,0.15,8,2 of 2,0.77u,13.19,
+2026-12-26,Quirindi,1,,3,Morning Call,WIN,37.52,158.59,0.29,14,1 of 2,0.29u,26.43,
+2026-12-26,Quirindi,1,,3,Morning Call,WIN,46.90,158.59,0.07,4,2 of 2,0.36u,26.43,
+2026-12-26,Quirindi,1,,4,Prince Of Poetry,WIN,38.27,161.61,0.29,14,1 of 2,0.29u,26.93,
+2026-12-26,Quirindi,1,,4,Prince Of Poetry,WIN,47.84,161.61,0.07,4,2 of 2,0.36u,26.93,
+2026-12-26,Quirindi,1,,5,Reylegado,WIN,7.18,32.88,1.68,84,1 of 3,1.68u,5.48,
+2026-12-26,Quirindi,1,,5,Reylegado,WIN,8.97,32.88,0.38,19,2 of 3,2.06u,5.48,
+2026-12-26,Quirindi,1,,5,Reylegado,WIN,12.06,32.88,2.06,103,3 of 3,4.12u,5.48,opens $12.06+ (2.2x ours): stake doubled
+2026-12-26,Quirindi,1,,6,Seditio,WIN,20.47,89.12,0.54,27,1 of 2,0.54u,14.85,
+2026-12-26,Quirindi,1,,6,Seditio,WIN,25.59,89.12,0.14,7,2 of 2,0.68u,14.85,
+2026-12-26,Quirindi,1,,7,Share Our Secret,WIN,3.84,19.12,3.01,150,1 of 4,3.01u,3.19,opens under $4: edge 1.15
+2026-12-26,Quirindi,1,,7,Share Our Secret,WIN,4.06,19.12,0.28,14,2 of 4,3.29u,3.19,
+2026-12-26,Quirindi,1,,7,Share Our Secret,WIN,5.07,19.12,0.67,34,3 of 4,3.96u,3.19,
+2026-12-26,Quirindi,1,,7,Share Our Secret,WIN,7.01,19.12,3.96,198,4 of 4,7.92u,3.19,opens $7.01+ (2.2x ours): stake doubled
+2026-12-26,Quirindi,1,,11,Steventown,WIN,7.64,34.90,1.57,78,1 of 3,1.57u,5.82,
+2026-12-26,Quirindi,1,,11,Steventown,WIN,9.55,34.90,0.35,18,2 of 3,1.92u,5.82,
+2026-12-26,Quirindi,1,,11,Steventown,WIN,12.80,34.90,1.92,96,3 of 3,3.84u,5.82,opens $12.80+ (2.2x ours): stake doubled
+2026-12-26,Quirindi,1,,8,Supercrisp,WIN,34.06,144.62,0.32,16,1 of 2,0.32u,24.10,
+2026-12-26,Quirindi,1,,8,Supercrisp,WIN,42.58,144.62,0.08,4,2 of 2,0.40u,24.10,
+2026-12-26,Quirindi,2,,5,Corpsman,WIN,22.44,97.26,0.49,24,1 of 2,0.49u,16.21,
+2026-12-26,Quirindi,2,,5,Corpsman,WIN,28.05,97.26,0.13,6,2 of 2,0.62u,16.21,
+2026-12-26,Quirindi,2,,6,Flee With Me,WIN,13.38,59.48,0.85,42,1 of 2,0.85u,9.91,
+2026-12-26,Quirindi,2,,6,Flee With Me,WIN,16.73,59.48,0.21,10,2 of 2,1.06u,9.91,
+2026-12-26,Quirindi,2,,1,Hoo Haa,WIN,2.13,10.89,6.91,346,1 of 3,6.91u,1.82,opens under $4: edge 1.15
+2026-12-26,Quirindi,2,,1,Hoo Haa,WIN,2.66,10.89,1.33,66,2 of 3,8.24u,1.82,opens under $4: edge 1.15
+2026-12-26,Quirindi,2,,1,Hoo Haa,WIN,4.00,10.89,1.76,88,3 of 3,10.00u,1.82,opens $4.00+ (2.2x ours): stake doubled
+2026-12-26,Quirindi,2,,3,It's A Written,WIN,14.65,64.84,0.77,38,1 of 2,0.77u,10.81,
+2026-12-26,Quirindi,2,,3,It's A Written,WIN,18.31,64.84,0.19,10,2 of 2,0.96u,10.81,
+2026-12-26,Quirindi,2,,2,Leica Queen,WIN,14.28,63.25,0.80,40,1 of 2,0.80u,10.54,
+2026-12-26,Quirindi,2,,2,Leica Queen,WIN,17.85,63.25,0.19,10,2 of 2,0.99u,10.54,
+2026-12-26,Quirindi,2,,4,Tigella,WIN,13.60,60.42,0.84,42,1 of 2,0.84u,10.07,
+2026-12-26,Quirindi,2,,4,Tigella,WIN,17.00,60.42,0.20,10,2 of 2,1.04u,10.07,
+2026-12-26,Quirindi,3,,2,Fabs Cuz,WIN,20.60,89.66,0.54,27,1 of 2,0.54u,14.94,
+2026-12-26,Quirindi,3,,2,Fabs Cuz,WIN,25.75,89.66,0.13,6,2 of 2,0.67u,14.94,
+2026-12-26,Quirindi,3,,5,On Me,WIN,18.56,81.17,0.60,30,1 of 2,0.60u,13.53,
+2026-12-26,Quirindi,3,,5,On Me,WIN,23.20,81.17,0.15,8,2 of 2,0.75u,13.53,
+2026-12-26,Quirindi,3,,6,Rivoli Star,WIN,34.94,148.19,0.31,16,1 of 2,0.31u,24.70,
+2026-12-26,Quirindi,3,,6,Rivoli Star,WIN,43.67,148.19,0.08,4,2 of 2,0.39u,24.70,
+2026-12-26,Quirindi,3,,4,Surpasser,WIN,5.54,25.72,2.25,112,1 of 3,2.25u,4.29,
+2026-12-26,Quirindi,3,,4,Surpasser,WIN,6.92,25.72,0.50,25,2 of 3,2.75u,4.29,
+2026-12-26,Quirindi,3,,4,Surpasser,WIN,9.44,25.72,2.75,138,3 of 3,5.50u,4.29,opens $9.44+ (2.2x ours): stake doubled
+2026-12-26,Quirindi,3,,1,The Manager,WIN,2.57,13.02,5.20,260,1 of 4,5.20u,2.17,opens under $4: edge 1.15
+2026-12-26,Quirindi,3,,1,The Manager,WIN,3.21,13.02,1.15,57,2 of 4,6.35u,2.17,opens under $4: edge 1.15
+2026-12-26,Quirindi,3,,1,The Manager,WIN,4.00,13.02,0.22,11,3 of 4,6.57u,2.17,
+2026-12-26,Quirindi,3,,1,The Manager,WIN,4.78,13.02,3.43,172,4 of 4,10.00u,2.17,opens $4.78+ (2.2x ours): stake doubled
+2026-12-26,Quirindi,3,,3,Thirty Degrees,WIN,13.88,61.57,0.82,41,1 of 2,0.82u,10.26,
+2026-12-26,Quirindi,3,,3,Thirty Degrees,WIN,17.35,61.57,0.20,10,2 of 2,1.02u,10.26,
+2026-12-26,Quirindi,4,,9,Dayu,WIN,17.60,77.19,0.64,32,1 of 2,0.64u,12.87,
+2026-12-26,Quirindi,4,,9,Dayu,WIN,22.00,77.19,0.15,8,2 of 2,0.79u,12.87,
+2026-12-26,Quirindi,4,,3,Fake Fiction,WIN,7.38,33.78,1.62,81,1 of 3,1.62u,5.63,
+2026-12-26,Quirindi,4,,3,Fake Fiction,WIN,9.22,33.78,0.38,19,2 of 3,2.00u,5.63,
+2026-12-26,Quirindi,4,,3,Fake Fiction,WIN,12.39,33.78,2.00,100,3 of 3,4.00u,5.63,opens $12.39+ (2.2x ours): stake doubled
+2026-12-26,Quirindi,4,,6,Maxikolo,WIN,26.57,114.19,0.42,21,1 of 2,0.42u,19.03,
+2026-12-26,Quirindi,4,,6,Maxikolo,WIN,33.21,114.19,0.10,5,2 of 2,0.52u,19.03,
+2026-12-26,Quirindi,4,,4,Overshoot,WIN,5.29,24.62,2.38,119,1 of 3,2.38u,4.10,
+2026-12-26,Quirindi,4,,4,Overshoot,WIN,6.61,24.62,0.52,26,2 of 3,2.90u,4.10,
+2026-12-26,Quirindi,4,,4,Overshoot,WIN,9.03,24.62,2.90,145,3 of 3,5.80u,4.10,opens $9.03+ (2.2x ours): stake doubled
+2026-12-26,Quirindi,4,,7,Shifa,WIN,26.59,114.31,0.42,21,1 of 2,0.42u,19.05,
+2026-12-26,Quirindi,4,,7,Shifa,WIN,33.24,114.31,0.10,5,2 of 2,0.52u,19.05,
+2026-12-26,Quirindi,4,,5,Shooting For Joy,WIN,11.00,49.38,1.05,52,1 of 2,1.05u,8.23,
+2026-12-26,Quirindi,4,,5,Shooting For Joy,WIN,13.75,49.38,0.25,12,2 of 2,1.30u,8.23,
+2026-12-26,Quirindi,5,,4,Banxi,WIN,11.52,51.59,1.00,50,1 of 2,1.00u,8.60,
+2026-12-26,Quirindi,5,,4,Banxi,WIN,14.40,51.59,0.24,12,2 of 2,1.24u,8.60,
+2026-12-26,Quirindi,5,,2,Gloryess,WIN,6.96,31.92,1.74,87,1 of 3,1.74u,5.32,
+2026-12-26,Quirindi,5,,2,Gloryess,WIN,8.70,31.92,0.39,20,2 of 3,2.13u,5.32,
+2026-12-26,Quirindi,5,,2,Gloryess,WIN,11.71,31.92,2.13,106,3 of 3,4.26u,5.32,opens $11.71+ (2.2x ours): stake doubled
+2026-12-26,Quirindi,5,,1,Mellencamp,WIN,5.01,23.36,2.54,127,1 of 3,2.54u,3.89,
+2026-12-26,Quirindi,5,,1,Mellencamp,WIN,6.26,23.36,0.55,28,2 of 3,3.09u,3.89,
+2026-12-26,Quirindi,5,,1,Mellencamp,WIN,8.57,23.36,3.09,154,3 of 3,6.18u,3.89,opens $8.57+ (2.2x ours): stake doubled
+2026-12-26,Quirindi,5,,6,Minister Garrett,WIN,5.99,27.67,2.07,103,1 of 3,2.07u,4.61,
+2026-12-26,Quirindi,5,,6,Minister Garrett,WIN,7.49,27.67,0.45,22,2 of 3,2.52u,4.61,
+2026-12-26,Quirindi,5,,6,Minister Garrett,WIN,10.15,27.67,2.52,126,3 of 3,5.04u,4.61,opens $10.15+ (2.2x ours): stake doubled
+2026-12-26,Quirindi,5,,5,Nature Boy,WIN,32.63,138.85,0.34,17,1 of 2,0.34u,23.14,
+2026-12-26,Quirindi,5,,5,Nature Boy,WIN,40.79,138.85,0.08,4,2 of 2,0.42u,23.14,
+2026-12-26,Quirindi,5,,7,Tycoon Lad,WIN,7.61,34.76,1.57,78,1 of 3,1.57u,5.79,
+2026-12-26,Quirindi,5,,7,Tycoon Lad,WIN,9.51,34.76,0.36,18,2 of 3,1.93u,5.79,
+2026-12-26,Quirindi,5,,7,Tycoon Lad,WIN,12.75,34.76,1.93,96,3 of 3,3.86u,5.79,opens $12.75+ (2.2x ours): stake doubled
