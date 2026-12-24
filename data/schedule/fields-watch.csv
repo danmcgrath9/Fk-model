@@ -327,3 +327,4 @@ observed_utc,date,state,track,status,races,meeting_id
 2026-12-23T08:15:07+00:00,2026-12-23,SA,Strathalbyn,RESULTED,7,strathalbyn-20261223
 2026-12-23T08:30:16+00:00,2026-12-23,VIC,Sandown Lakeside,RESULTED,8,sandown-lakeside-20261223
 2026-12-23T10:16:12+00:00,2026-12-23,WA,Ascot,RESULTED,7,ascot-20261223
+2026-12-24T00:05:04+00:00,2026-12-28,SA,Naracoorte,FINAL_FIELDS,7,naracoorte-20261228
