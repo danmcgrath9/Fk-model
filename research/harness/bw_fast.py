@@ -22,7 +22,7 @@ import numpy as np, pandas as pd
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT)); sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from hx_model import fit, renorm
-from bw_data import load_betwatch, runner_rows
+from bw_data import horse_key, load_betwatch, runner_rows
 from bw_live import (frame, class_top, stage2_fit, apply2, fetch_recent, order_row, pick_row, at_open, late_share, ORDER_COLS, FEATS, CATS, SYD, EDGE,
                      TRAIN_END, VALID_END, TEST_START)
 from rq_join import load_dir, run_features, attach, add_vs, SECT_ALL
@@ -34,9 +34,8 @@ FEAT = FEATS + SECT_ALL
 
 
 def hkey(b):
-    """bw_live.frame's horse key: Betfair id, else name."""
-    k = b.horse_bw.map(lambda x: f"id{int(x)}" if pd.notna(x) else None)
-    return k.fillna(b.horse_name.map(lambda n: f"nm{n}" if n else None))
+    """bw_live.frame's horse key."""
+    return horse_key(b)
 
 
 def fill_today(rows):

@@ -116,7 +116,7 @@ def rescore(m, bw_dir):
     te = m.te.assign(p_model=m.chances(m.te)); p = m.price(te.assign(field=te.field))
     x = p.merge(bw_scr.read(bw_dir, TEST_START[:7]), on=["race", "number"], how="left"); bt = x.groupby("race").tab_open.transform(lambda s: (1 / s).sum()) + x.late_first
     q = x.p_s2 * (1 - x.late_first / bt); ok = x.late_n.notna() & (bt >= 1) & (x.tab_last > 1)
-    print(f"2026 again: {te.race.nunique():,} races, log loss with TAB {ll(p.p_s2, p):.4f} (TAB first {ll(p.p_tab_open, p):.4f})", flush=True)
+    print(f"2026 again: {te.race.nunique():,} races, log loss with TAB {ll(p.p_s2, p):.4f} (TAB first {ll(p.p_tab_open, p):.4f}), ours alone {ll(p.p_model, p):.4f}", flush=True)
     for e in (LOW, HIGH):
         b = x[ok & (q * x.tab_open >= 1 + e)]; r = np.where(b.won == 1, (b.tab_open - 1) * (1 - b.late_out), -1.0); big = (b.tab_open > 15).to_numpy(); top = np.sort(r)[::-1][:5]
         print(f"{e:.0%} edge: {len(b):,} bets, {int(b.won.sum())} winners, {r.mean():+.1%} ({r.sum():+.1f} units); $15 or less {(~big).sum():,}, {int(b.won[~big].sum())} winners, {r[~big].mean():+.1%} ({r[~big].sum():+.1f}); "
@@ -220,6 +220,9 @@ def card_test(m, races, session):
             no = r.horse_bw.isna(); print(f"a card {i} days off: {len(r)} runners, {int(no.sum())} with no id, {int(m.known(r).horse_bw[no].notna().sum())} of them known by name", flush=True)
     h = m.hist[m.hist.horse_bw.notna() & m.hist.horse_name.notna()].sort_values("bw_start", kind="stable"); prev = h.groupby("horse_name").horse_bw.shift(1); new = h.bw_date.astype(str) >= "2026"
     first = ~h.horse_bw.duplicated(); print(f"2026: name gives the right id on {(prev == h.horse_bw)[new & ~first].mean():.2%} of {int((new & ~first).sum()):,} runners that had run before, a wrong one on {(prev.notna() & (prev != h.horse_bw))[new].mean():.2%} of all", flush=True)
+    was = h.groupby("horse_bw").horse_name.shift(1); ran = h.duplicated("horse_name"); ids, nms = h.groupby("horse_name").horse_bw.nunique(), h.groupby("horse_bw").horse_name.nunique(); runs = h.groupby("horse_name").size()
+    print(f"horse key: {os.environ.get('HARNESS_KEY') or 'id'}. {len(ids):,} names, {len(nms):,} ids; names with 5 runs or more have {ids[runs >= 5].median():.0f} ids over {runs[runs >= 5].median():.0f} runs (median); {(nms > 1).mean():.1%} of ids are on more than one name; "
+          f"2026: the id's last run was ANOTHER horse for {(was.notna() & (was != h.horse_name))[new].mean():.1%} of runners, the id is new on a horse that has run before for {(first & ran)[new].mean():.1%}", flush=True)
     keep = m.known; none = rows.assign(horse_bw=np.nan)
     for name, r, fix in (("ids as they are now", rows, True), ("ids blank, as until now", none, False), ("ids blank, found by name", none, True)):
         m.known = keep if fix else (lambda z: z); x = m.inputs(r); d = m.price(x, late_share(r)); d = d[d.book_first >= 1]; d["won"] = [int(res.get((a, b)) == 1) for a, b in zip(d.race, d.number)]; d = d[d.groupby("race").won.transform("sum") == 1]

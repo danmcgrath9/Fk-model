@@ -23,7 +23,7 @@ import numpy as np, pandas as pd
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT)); sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from hx_model import fit, winner_ll, renorm
-from bw_data import (load_betwatch, runner_rows, add_bw_history, prior_totals, windowed_form)
+from bw_data import (load_betwatch, runner_rows, add_bw_history, horse_key, prior_totals, windowed_form)
 
 SYD = ZoneInfo("Australia/Sydney")
 TRAIN_END, VALID_END, TEST_START = "2025-07-01", "2026-01-01", "2026-01-01"
@@ -84,8 +84,7 @@ def frame(bw, today, top=None, horse_rows=None):
     df["trot"] = df.race_name.astype("string").str.upper().str.contains("TROT").fillna(False).astype(int)
     df["tab_rel"] = df.TAB_NUMBER / df.field
     df["emergency"] = df.emergency.astype(float)
-    df["hkey"] = df.horse_bw.map(lambda x: f"id{int(x)}" if pd.notna(x) else None).fillna(
-        df.horse_name.map(lambda n: f"nm{n}" if n else None))
+    df["hkey"] = horse_key(df)
     df["combo"] = (df.driver + " | " + df.trainer).where(df.driver.notna() & df.trainer.notna())
     df["dr_track"] = (df.driver + " | " + df.TRACK).where(df.driver.notna())
     df["h_track"] = (df.hkey + " | " + df.TRACK).where(df.hkey.notna())

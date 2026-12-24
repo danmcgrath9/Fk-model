@@ -228,6 +228,12 @@ BWH = ["bwh_runs", "bwh_days", "bwh_last_pos", "bwh_last_pos_rel", "bwh_pos_ewm"
        "bwh_class_change", "bwh_hcp_change", "handicap", "handicap_vs_min"]
 
 
+def horse_key(b):
+    """Which horse a row is: Betfair's id, else the name. HARNESS_KEY=name turns that round (Test 29, 25 Dec 2026)."""
+    i = b.horse_bw.map(lambda x: f"id{int(x)}" if pd.notna(x) else None); n = b.horse_name.map(lambda n: f"nm{n}" if isinstance(n, str) and n else None)
+    return n.fillna(i) if os.environ.get("HARNESS_KEY") == "name" else i.fillna(n)
+
+
 def add_bw_history(bw):
     """Each horse's record from Betwatch alone, earlier races only (a horse is never in two races at once, so a shift
     within the horse's own start-ordered runs is strict). Covers every Betwatch race, including the ~11% Betfair's files
@@ -240,8 +246,7 @@ def add_bw_history(bw):
       'barrier' field: 0 for most, the same for the whole field in most races) against its last start and the race.
     No price from the race being priced is used."""
     b = bw[~bw.scratched].copy()
-    b["hkey"] = b.horse_bw.map(lambda x: f"id{int(x)}" if pd.notna(x) else None)
-    b["hkey"] = b.hkey.fillna(b.horse_name.map(lambda n: f"nm{n}" if n else None))
+    b["hkey"] = horse_key(b)
     b = b[b.hkey.notna() & b.bw_start.notna()].copy()
     b["field_bw"] = b.groupby("bw_race").bw_race.transform("size")
     b["pos_rel"] = b.bw_pos / b.field_bw

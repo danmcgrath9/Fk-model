@@ -19,3 +19,9 @@ def test_blank_id_is_found_by_name_newest_horse_first():
 def test_an_id_on_the_card_is_never_replaced():
     card = pd.DataFrame({"horse_name": ["AAA", "BBB"], "horse_bw": [5, 9]})
     assert list(hkey(known(card, by_name(HIST)))) == ["id5", "id9"]
+
+
+def test_horse_key_by_id_or_by_name(monkeypatch):
+    b = pd.DataFrame({"horse_name": ["AAA", "BBB", None], "horse_bw": [5, np.nan, 7]})
+    monkeypatch.delenv("HARNESS_KEY", raising=False); assert list(hkey(b)) == ["id5", "nmBBB", "id7"]
+    monkeypatch.setenv("HARNESS_KEY", "name"); assert list(hkey(b)) == ["nmAAA", "nmBBB", "id7"]
