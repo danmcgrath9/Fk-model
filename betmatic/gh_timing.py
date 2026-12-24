@@ -2,9 +2,10 @@
 learned: few orders a race, biggest first). READ ONLY: it asks BetMatic when each order was fired and what the bot logged,
 and sends, changes and cancels nothing.
 
-    python betmatic/gh_timing.py LEDGER.csv [LEDGER.csv ...] [--races 5]
+    python betmatic/gh_timing.py 2026-12-14 2026-12-22 [--races 5]      orders MADE from the first day up to the second
 
-For a sample of each ledger's races, spread over the day: the seconds from BetMatic firing the race's first order
+BetMatic lists every order made on those days (GET /notification/, Sydney days, the second one left out); the dogs' are the
+ones labelled gh-. For a sample of each race day's races, spread over the day: the seconds from BetMatic firing the race's first order
 (triggered_at) to the bot having the first and the last of them, to the bot's last step, and how that grows with the number
 of orders; how many orders the bot never logged; how many dogs had more than one order bet. Counts and seconds only: no
 dog, race, price or stake is printed, because the sheet holds GRV's values and the Actions logs are public.
@@ -12,7 +13,6 @@ dog, race, price or stake is printed, because the sheet holds GRV's values and t
 from __future__ import annotations
 
 import argparse
-import csv
 import os
 import re
 import sys
@@ -86,26 +86,35 @@ def race_times(orders: list) -> dict | None:
             "bets": sum(bets.values()), "dogs_bet": len(bets), "doubled": sum(v > 1 for v in bets.values())}
 
 
-def read(bm, rows: list) -> list:
-    out = []
-    for r in rows:
-        for i in (r.get("notification_ids") or "").split("&"):
-            if not i:
-                continue
-            n = next((x for x in results(bm.get("/notification/", label=r["label"], page_size=100))
-                      if isinstance(x, dict) and str(x.get("id")) == i), {})
-            fired = when(n["triggered_at"]) if n.get("triggered_at") and not n.get("is_canceled") else None
-            logs, bet = [], False
-            if fired:
-                try:
-                    logs = steps(bm.get(f"/bot/logs/{i}/"))
-                    got = bm.get(f"/bet/notification/{i}/")
-                    recs = got.get("bets", results(got)) if isinstance(got, dict) else got
-                    bet = any(isinstance(x, dict) and x.get("submit_result") == "Success" for x in (recs if isinstance(recs, list) else [recs]))
-                except requests.HTTPError:
-                    pass
-            out.append({"fired": fired, "steps": logs, "bet": bet, "dog": r["number"]})
-            time.sleep(0.1)
+def listed(bm, a: str, b: str) -> dict:
+    """{race day: {race: [the orders BetMatic holds for it]}} of the dogs' orders made from day a up to day b."""
+    out: dict = {}
+    for n in bm.get_all("/notification/", date_from=a, date_to=b, code="Greyhounds"):
+        lab = str(n.get("label") or "") if isinstance(n, dict) else ""
+        if lab.startswith("gh-") and race_key(lab) and not n.get("is_canceled"):
+            out.setdefault(lab[3:13], {}).setdefault(race_key(lab), []).append(n)
+    return out
+
+
+def dog(lab: str) -> str:
+    return re.search(r"-n(\d*)-s\d+", lab)[1]
+
+
+def read(bm, race: list) -> list:
+    """What the bot logged and bet on each fired order of a race; nothing is asked about a race that never fired."""
+    out = [{"fired": when(n["triggered_at"]) if n.get("triggered_at") else None, "steps": [], "bet": False,
+            "dog": dog(n["label"]), "id": n.get("id")} for n in race]
+    for o in out:
+        if not o["fired"]:
+            continue
+        try:
+            o["steps"] = steps(bm.get(f"/bot/logs/{o['id']}/"))
+            got = bm.get(f"/bet/notification/{o['id']}/")
+            recs = got.get("bets", results(got)) if isinstance(got, dict) else got
+            o["bet"] = any(isinstance(x, dict) and x.get("submit_result") == "Success" for x in (recs if isinstance(recs, list) else [recs]))
+        except requests.HTTPError:
+            pass
+        time.sleep(0.05)
     return out
 
 
@@ -124,35 +133,32 @@ def show(rs: list) -> None:
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("ledgers", nargs="+")
+    ap.add_argument("first")
+    ap.add_argument("last")
     ap.add_argument("--races", type=int, default=5)
     a = ap.parse_args()
+    t0 = time.monotonic()
     bm, every, last = BM(), [], Counter()
-    for fn in sorted(a.ledgers):
-        rows = [r for r in csv.DictReader(open(fn)) if r.get("notification_ids")]
-        by: dict = {}
-        for r in rows:
-            by.setdefault(race_key(r["label"]), []).append(r)
-        by.pop("", None)
-        day, rs = re.sub(r"[^0-9-]", "", os.path.basename(fn))[:10], []
-        for k in sample(sorted(by), a.races):
-            orders = read(bm, by[k])
-            t = race_times(orders)
-            if t:
-                rs.append(t)
-            last.update(o["steps"][-1][1] for o in orders if o["steps"])
-        print(f"{day}: {len(by)} races and {len(rows)} orders in the ledger")
+    days = listed(bm, a.first, a.last)
+    print(f"{len(days)} race days with dogs' orders, read in {time.monotonic() - t0:.0f} seconds")
+    for day, by in sorted(days.items()):
+        fired = {k: v for k, v in by.items() if any(n.get("triggered_at") for n in v)}
+        print(f"{day}: {len(by)} races, {sum(map(len, by.values()))} orders not cancelled; {len(fired)} races fired")
+        rs = []
+        for k in sample(sorted(fired, key=lambda k: min(str(n["triggered_at"]) for n in fired[k] if n.get("triggered_at"))), a.races):
+            got = read(bm, fired[k])
+            rs.append(race_times(got))
+            last.update(o["steps"][-1][1] for o in got if o["steps"])
         if rs:
             show(rs)
             every += rs
-        else:
-            print("  none of the sampled races fired (cancelled, or never reached)")
     if every:
         print("every day read:")
         show(every)
         print("the bot's last word on an order, commonest first (dogs' names and numbers taken out):")
         for w, n in last.most_common(12):
             print(f"  {n}: {w or '(nothing in lower case)'}")
+    print(f"{time.monotonic() - t0:.0f} seconds")
     return 0
 
 

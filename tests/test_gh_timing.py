@@ -28,3 +28,26 @@ def test_a_race_that_never_fired_and_the_label():
 def test_steps_print_no_name_or_number():
     s = G.steps([{"logs": [{"log": "[2026/12/19 08:01:05] TAB, Some Person : Skipped BIG DARRYL price 4.2 is lower than 4.5"}]}])
     assert len(s) == 1 and "DARRYL" not in s[0][1] and not any(c.isdigit() for c in s[0][1]) and "erson" not in s[0][1]
+
+
+def test_only_the_dogs_orders_that_were_not_cancelled_and_nothing_asked_of_an_unfired_race():
+    lab = "gh-2026-12-19-sandownpark-r4-n{}-s{}"
+    held = [{"id": 1, "label": lab.format(3, 1), "triggered_at": "2026-12-18T21:00:00Z"},
+            {"id": 2, "label": lab.format(3, 2), "triggered_at": "2026-12-18T21:00:01Z"},
+            {"id": 3, "label": lab.format(4, 1), "triggered_at": None}, {"id": 4, "label": lab.format(5, 1), "is_canceled": True},
+            {"id": 5, "label": "fk-2026-12-19-sandownpark-r4-n3-s1", "triggered_at": "2026-12-18T21:00:00Z"}]
+    asked = []
+
+    class BM:
+        def get_all(self, path, **k):
+            assert path == "/notification/" and k == {"date_from": "2026-12-14", "date_to": "2026-12-22", "code": "Greyhounds"}
+            return held
+
+        def get(self, path):
+            asked.append(path)
+            return {"bets": [{"submit_result": "Success"}]} if "/bet/" in path else [
+                {"logs": [{"log": "[2026/12/19 08:00:06] TAB, X Y : placed"}]}]
+    days = G.listed(BM(), "2026-12-14", "2026-12-22")
+    assert [len(v) for v in days["2026-12-19"].values()] == [3]
+    got = G.read(BM(), next(iter(days["2026-12-19"].values())))
+    assert len(asked) == 4 and G.race_times(got)["doubled"] == 1 and G.race_times(got)["got"] == [6, 6]

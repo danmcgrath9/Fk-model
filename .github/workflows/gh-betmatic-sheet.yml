@@ -14,7 +14,7 @@ on:
   workflow_dispatch:
     inputs:
       action:
-        description: 'send (the sheet as Market Open bets), cancel (every order this job sent for the day), cancel-waiting (the same, only the ones BetMatic still lists as waiting: seconds, for what a cancel left behind), release (after a cancel, on the founder''s word: the day''s races may be sent once more; refused while any of their orders is still waiting), timing (read only: how many seconds after the open the bot had each order, on a few races of every day still held; seconds and counts only), or check (read only: the balance and whether the bot is running)'
+        description: 'send (the sheet as Market Open bets), cancel (every order this job sent for the day), cancel-waiting (the same, only the ones BetMatic still lists as waiting: seconds, for what a cancel left behind), release (after a cancel, on the founder''s word: the day''s races may be sent once more; refused while any of their orders is still waiting), timing (read only: how many seconds after the open the bot had each order, on a few races of each race day, for orders made in the week up to the day given; seconds and counts only), or check (read only: the balance and whether the bot is running)'
         type: choice
         options: [send, cancel, cancel-waiting, release, timing, check]
         default: 'send'
@@ -124,10 +124,9 @@ jobs:
               [ "$DRY" = "yes" ] && { echo "dry run: nothing released"; exit 0; }
               python betmatic/sheet_once.py release "$L/sent_${DAY}.csv" "$L"/sheet_"${DAY}"-betmatic*-ledger.csv --pending "$RUNNER_TEMP/waiting.txt" ;;
             timing)
-              # read only (betmatic/gh_timing.py): DAY=all reads every ledger kept, a day only its own
-              G=$(ls "$L"/sheet_*-ledger.csv 2>/dev/null | { [ -n "${{ github.event.inputs.day }}" ] && grep "sheet_${DAY}-" || cat; } | sort -u)
-              [ -n "$G" ] || { echo "No ledger kept"; exit 1; }
-              python betmatic/gh_timing.py $G --races 5 ;;
+              # read only (betmatic/gh_timing.py): the dogs' orders made in the eight days up to and including DAY
+              D="${{ github.event.inputs.day }}"; [ -n "$D" ] || D=$(TZ=Australia/Melbourne date +%F)
+              python betmatic/gh_timing.py "$(date -d "$D - 7 days" +%F)" "$(date -d "$D + 1 day" +%F)" --races 5 ;;
             check)
               # read only: each session's balance and bot, and the bot machines connected; session ids are left out
               python betmatic/betmatic_send.py check > "$RUNNER_TEMP/check.txt"
