@@ -1095,3 +1095,34 @@ The 10% sheet catches 3,608 of the 4,583 live picks (79%, was 69%). By state, re
 every order filled at the first price. It is inside what the thoroughbred side found BetMatic can hand over in time (about 8 orders a race in about 6 seconds, docs/MARKET_OPENS.md), and
 that side has shown a Market Open order does fire and bet at TAB; no harness order has yet. The sender's stop for a faulty sheet was 3 orders a race and would have refused this one:
 it is 6 now. Nothing is live: LIVE_DAY is empty.
+
+## Test 31: once TAB has to take the bet (25 Dec 2026, bw_mbl.py, run 51664454327)
+
+Founder, of the thoroughbreds' accepted bets: "Yeah but that's MBL stuff, harness we might get knocked back a bunch", then "Do testing on MBL". The harness minimum bet rules begin
+later than TAB's open: 10am on race day in Victoria and NSW; in Queensland, by a secondary source only, the last hour before the race (the official pages could not be opened from
+here, only search summaries). In 2026 TAB had its whole field up a middle 155 minutes before 10am (a quarter under 139). So before the rule starts TAB may refuse. Same bets as
+Test 29, 10% edge. "Left over" = a pick at TAB's first price whose price at that moment is still at least our minimum and under 1.25 x the first. "Capped" = the stake cut so a win
+pays no more than 10 units ($500 at $50 a bet, the limit outside the big meetings).
+
+| 2026 | bets, winners | returned (95% range) | worth at BSP | capped, on money staked |
+|---|---|---|---|---|
+| at TAB's first price | 4,572, 1,249 | +26.9% (+/-10%) | +26.2% (+/-2.5%) | +994u on 4,167u, +23.9% |
+| **10:01am, left over (44% of the picks)** | 1,966, 430 | **+2.7% (+/-12%)** | +7.3% (+/-2.7%) | +45u on 1,782u, +2.5% |
+| - VIC | 458, 106 | +5.8% (+/-27%) | +15.7% (+/-6.2%) | +4.6% |
+| - NSW | 554, 96 | +5.2% (+/-26%) | +11.5% (+/-5.5%) | +5.2% |
+| - QLD | 349, 105 | +10.6% (+/-24%) | +9.7% (+/-5.8%) | +8.0% |
+| 10:01am, every runner priced again | 855, 211 | +28.1% (+/-42%) | +14.5% (+/-5.0%) | +8u on 791u, +1.0% |
+| 59 minutes out, left over | 1,090, 230 | +5.4% (+/-24%) | -8.0% (+/-2.4%) | -47u on 1,005u, -4.7% |
+| 59 minutes out, priced again | 128, 27 | -27.6% (+/-31%) | -0.8% (+/-10.2%) | -23.0% |
+
+Jul to Dec 2025, left over at 10:01am: 1,032 bets, -0.5%, worth +10.9%. The +28.1% is longshots: capped it is +1.0%. At 10:01am the worth at BSP was +13.1% in the first half of
+2026 and -1.1% in the second.
+
+**Reading.** The minimum bet rule does not rescue the bets: by 10am 56% of the picks are gone and the rest are about break-even; an hour out there is nothing. The edge is at the
+open, where nothing makes TAB take us. If TAB knocks back bets at random the return on the ones it takes stands and the units shrink in step (half taken, about half the units); if
+it knocks back the best ones the return falls too, and no price history can show which. Retrying a knocked-back bet at 10am is worth little either way.
+
+**What TAB has done with our harness bets so far** (read back from BetMatic, runs 51666813367 and 51667229310, reads only): 4 orders, all Albion Park. The $1 bet of 15 Dec was
+taken at $2.50 and lost. The $50 of 18 Dec and the two of $100 on 19 Dec have NO bet record at all: nothing was staked. That is not a refusal by TAB, which would leave a record with
+its message; BetMatic's notes say an empty record means no TAB session received the order. So the real harness loss is **$1, not the $151 reported before**, and
+TAB has never yet been asked to take a harness bet above $1.
