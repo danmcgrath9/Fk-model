@@ -164,16 +164,18 @@ Minimum lowered across the board, price not moved (the extra bets are horses tha
 | 15% | 15,185 | +10,680u | +31% | 8,282u staked, -1,450u, -18% |
 
 Opening bets that then shortened, scored at TAB's 9am race-day price (the only later reading held; the price seconds after the open sits
-between the first price and this one), same stake:
+between the first price and this one), same stake, same 16% allowance off winnings as every backtest here. (First written without that
+allowance, which made the later-price column look 13 to 19 points better than it is; corrected the same afternoon.)
 
 | where the later price sat | bets | won | ROI at the first price | ROI at the later price |
 |---|---|---|---|---|
-| shortened, still at or above our minimum | 1,511 | 16.9% | +64% | +13% |
-| 0 to 5% under our minimum | 554 | 22.7% | +52% | +7% |
-| 5 to 10% under | 575 | 21.4% | +48% | 0% |
-| 10 to 15% under | 720 | 21.4% | +47% | -6% |
-| 15 to 25% under | 1,631 | 24.6% | +68% | 0% |
-| 25%+ under | 3,401 | 26.2% | +95% | -6% |
+| shortened, still at or above our minimum | 1,511 | 16.9% | +42% | -2% |
+| 0 to 5% under our minimum | 554 | 22.7% | +32% | -6% |
+| 5 to 10% under | 575 | 21.4% | +29% | -12% |
+| 10 to 15% under | 720 | 21.4% | +28% | -17% |
+| 15 to 25% under | 1,631 | 24.6% | +46% | -11% |
+| 25%+ under | 3,401 | 26.2% | +69% | -15% |
 
-6,223 of the 9,361 opening bets (66%) were 25% or more shorter by 9am on race day, and at that price they returned -2%. The profit is the
-opening price. A minimum 5% lower is about break-even on the extra money; 10% or more loses. Not a rule change: nothing live uses it.
+6,223 of the 9,361 opening bets (66%) were 25% or more shorter by 9am on race day. Those 6,223 made +11,008u of the +12,075u total (91%)
+at the first price, and -13% at the 9am price. The profit is the opening price. Lowering the minimum loses at every step. Not a rule
+change: nothing live uses it.
