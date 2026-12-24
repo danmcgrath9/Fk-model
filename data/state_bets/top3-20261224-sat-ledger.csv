@@ -1,0 +1,57 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-26-sunshinecoast-r6-n1-s4,6,1,Jimmy's Brother,5.89,16.05,238,14281169,Notification has been scheduled.
+fk-2026-12-26-sunshinecoast-r8-n7-s4,8,7,Mayfair,5.75,15.67,230,14281170,Notification has been scheduled.
+fk-2026-12-26-sunshinecoast-r3-n16-s3,3,16,Yotei,7.01,19.11,210,14281171,Notification has been scheduled.
+fk-2026-12-26-quirindi-r1-n7-s4,1,7,Share Our Secret,7.01,19.12,198,14281172,Notification has been scheduled.
+fk-2026-12-26-wellington-r2-n4-s4,2,4,Chrislyn,7.09,19.32,195,14281173,Notification has been scheduled.
+fk-2026-12-26-sunshinecoast-r7-n15-s3,7,15,Montagnola,8.21,22.38,173,14281174,Notification has been scheduled.
+fk-2026-12-26-quirindi-r3-n1-s4,3,1,The Manager,4.78,13.02,172,14281175,Notification has been scheduled.
+fk-2026-12-26-sunshinecoast-r2-n6-s4,2,6,My Queen,4.72,12.85,150,14281176,Notification has been scheduled.
+fk-2026-12-26-wellington-r2-n5-s4,2,5,Pathelia,4.54,12.37,147,14281177,Notification has been scheduled.
+fk-2026-12-26-queanbeyan-r5-n3-s3,5,3,Liamena Avenue,8.94,24.38,146,14281178,Notification has been scheduled.
+fk-2026-12-26-quirindi-r3-n4-s3,3,4,Surpasser,9.44,25.72,138,14281179,Notification has been scheduled.
+fk-2026-12-26-sunshinecoast-r6-n4-s3,6,4,Satisfied Mugs,10.53,15.01,129,14281180,Notification has been scheduled.
+fk-2026-12-26-quirindi-r1-n5-s3,1,5,Reylegado,12.06,32.88,103,14281181,Notification has been scheduled.
+fk-2026-12-26-sunshinecoast-r3-n9-s3,3,9,Metal Boss,13.16,35.87,100,14281182,Notification has been scheduled.
+fk-2026-12-26-quirindi-r1-n11-s3,1,11,Steventown,12.80,34.90,96,14281183,Notification has been scheduled.
+fk-2026-12-26-quirindi-r2-n1-s3,2,1,Hoo Haa,4.00,10.89,88,14281184,Notification has been scheduled.
+fk-2026-12-26-queanbeyan-r5-n5-s3,5,5,Azzucca,15.05,41.02,80,14281185,Notification has been scheduled.
+fk-2026-12-26-queanbeyan-r5-n4-s3,5,4,Builtthiscity,15.18,41.38,79,14281186,Notification has been scheduled.
+fk-2026-12-26-sunshinecoast-r2-n10-s3,2,10,Tempting Conza,17.26,47.06,74,14281187,Notification has been scheduled.
+fk-2026-12-26-quirindi-r2-n1-s2,2,1,Hoo Haa,2.66,10.89,66,14281188,Notification has been scheduled.
+fk-2026-12-26-wellington-r2-n5-s2,2,5,Pathelia,3.04,12.37,60,14281189,Notification has been scheduled.
+fk-2026-12-26-quirindi-r3-n1-s2,3,1,The Manager,3.21,13.02,57,14281190,Notification has been scheduled.
+fk-2026-12-26-sunshinecoast-r2-n6-s2,2,6,My Queen,3.50,12.85,42,14281191,Notification has been scheduled.
+fk-2026-12-26-quirindi-r1-n7-s3,1,7,Share Our Secret,5.07,19.12,34,14281192,Notification has been scheduled.
+fk-2026-12-26-wellington-r2-n4-s3,2,4,Chrislyn,5.12,19.32,34,14281193,Notification has been scheduled.
+fk-2026-12-26-sunshinecoast-r8-n7-s3,8,7,Mayfair,4.55,15.67,30,14281194,Notification has been scheduled.
+fk-2026-12-26-sunshinecoast-r6-n1-s3,6,1,Jimmy's Brother,4.66,16.05,29,14281195,Notification has been scheduled.
+fk-2026-12-26-queanbeyan-r5-n3-s2,5,3,Liamena Avenue,6.55,24.38,26,14281196,Notification has been scheduled.
+fk-2026-12-26-quirindi-r3-n4-s2,3,4,Surpasser,6.92,25.72,25,14281197,Notification has been scheduled.
+fk-2026-12-26-sunshinecoast-r3-n16-s2,3,16,Yotei,5.60,19.11,25,14281198,Notification has been scheduled.
+fk-2026-12-26-sunshinecoast-r7-n15-s2,7,15,Montagnola,6.61,22.38,22,14281199,Notification has been scheduled.
+fk-2026-12-26-quirindi-r1-n5-s2,1,5,Reylegado,8.97,32.88,19,14281200,Notification has been scheduled.
+fk-2026-12-26-quirindi-r1-n11-s2,1,11,Steventown,9.55,34.90,18,14281201,Notification has been scheduled.
+fk-2026-12-26-sunshinecoast-r6-n4-s2,6,4,Satisfied Mugs,8.59,15.01,17,14281202,Notification has been scheduled.
+fk-2026-12-26-queanbeyan-r5-n5-s2,5,5,Azzucca,11.33,41.02,15,14281203,Notification has been scheduled.
+fk-2026-12-26-queanbeyan-r5-n4-s2,5,4,Builtthiscity,11.43,41.38,14,14281204,Notification has been scheduled.
+fk-2026-12-26-quirindi-r1-n7-s2,1,7,Share Our Secret,4.06,19.12,14,14281205,Notification has been scheduled.
+fk-2026-12-26-sunshinecoast-r3-n9-s2,3,9,Metal Boss,10.86,35.87,14,14281206,Notification has been scheduled.
+fk-2026-12-26-sunshinecoast-r6-n1-s2,6,1,Jimmy's Brother,4.00,16.05,13,14281207,Notification has been scheduled.
+fk-2026-12-26-sunshinecoast-r8-n7-s2,8,7,Mayfair,4.00,15.67,13,14281208,Notification has been scheduled.
+fk-2026-12-26-wellington-r2-n4-s2,2,4,Chrislyn,4.10,19.32,12,14281209,Notification has been scheduled.
+fk-2026-12-26-wellington-r2-n5-s3,2,5,Pathelia,4.00,12.37,12,14281210,Notification has been scheduled.
+fk-2026-12-26-quirindi-r3-n1-s3,3,1,The Manager,4.00,13.02,11,14281211,Notification has been scheduled.
+fk-2026-12-26-quirindi-r2-n6-s2,2,6,Flee With Me,16.73,59.48,10,14281212,Notification has been scheduled.
+fk-2026-12-26-quirindi-r2-n4-s2,2,4,Tigella,17.00,60.42,10,14281213,Notification has been scheduled.
+fk-2026-12-26-quirindi-r3-n3-s2,3,3,Thirty Degrees,17.35,61.57,10,14281214,Notification has been scheduled.
+fk-2026-12-26-sunshinecoast-r2-n10-s2,2,10,Tempting Conza,14.45,47.06,10,14281215,Notification has been scheduled.
+fk-2026-12-26-sunshinecoast-r8-n9-s2,8,9,Urban Lad,15.16,49.27,10,14281217,Notification has been scheduled.
+fk-2026-12-26-sunshinecoast-r2-n6-s3,2,6,My Queen,4.00,12.85,8,14281218,Notification has been scheduled.
+fk-2026-12-26-sunshinecoast-r2-n8-s2,2,8,Pretty Smashing,19.61,62.93,8,14281219,Notification has been scheduled.
+fk-2026-12-26-sunshinecoast-r3-n8-s2,3,8,Mean King,18.01,58.01,8,14281220,Notification has been scheduled.
+fk-2026-12-26-sunshinecoast-r7-n6-s2,7,6,Conformity,20.15,64.57,8,14281221,Notification has been scheduled.
+fk-2026-12-26-sunshinecoast-r8-n5-s2,8,5,Ramp It Up,17.61,56.78,8,14281222,Notification has been scheduled.
+fk-2026-12-26-wellington-r2-n2-s2,2,2,Morning Call,19.38,68.42,8,14281223,Notification has been scheduled.
+fk-2026-12-26-sunshinecoast-r6-n10-s2,6,10,Hot Cocoa,22.12,70.55,6,14281224,Notification has been scheduled.
+fk-2026-12-26-sunshinecoast-r7-n3-s2,7,3,Triple Spirit,27.04,85.37,6,14281225,Notification has been scheduled.
