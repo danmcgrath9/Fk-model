@@ -32,5 +32,5 @@ $2.50 (was recorded as $2.60); Champagne Sabre's stake is $179 at $4.20 (was not
 | Mon 28 | Sapphire Coast | 4 | $346 | R2 Setta Icon $13 @ 17; R5 Double Rainbow $53 @ 13; R7 Johntialjo $170 @ 4.20; R8 Mandy Canrun $110 @ 6.50 |
 
 Not on the list: Rubology (Warwick R6), $86 and $13 at $11 placed by the bot on 23 Dec; Betwatch shows it scratched about
-two hours after TAB opened it, so TAB refunded the $99. At Her Mercy $25 at $26 and Somewhere Soon $7, which he said he
-placed himself on 23 Dec, are not on TAB's list either (bookie not confirmed).
+two hours after TAB opened it, so TAB refunded the $99. At Her Mercy $25 at $26 and Somewhere Soon $7, listed to him on
+23 Dec, did not go on (founder, 25 Dec: "Not go on").
