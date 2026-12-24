@@ -136,3 +136,16 @@ TAB first price, 15,559 races (scratch: own/target.py). Paper figures at TAB's f
 | rated under $8 | 2.8 | 9,276 | 26,069u | +12,377u | +47% | 88% |
 
 ROI hardly moves: the profit sits with the short-rated horses, so cutting the long ones costs little. Not a rule change; nothing live uses it yet.
+
+The same cut on the live record (the running record's open book, 2 Nov to 23 Dec 2026: Victoria 239 bets, other states 30; scratch: livetarget.py):
+
+| horse's place in our prices for its race | bets | won | staked | profit | ROI |
+|---|---|---|---|---|---|
+| 1st | 97 | 34 | 317.8u | +264.4u | +83% |
+| 2nd | 61 | 10 | 105.6u | +46.2u | +44% |
+| 3rd | 39 | 5 | 57.0u | +78.0u | +137% |
+| 4th or longer | 72 | 3 | 62.5u | -22.7u | -36% |
+| top 3 together | 197 | 49 | 480.4u | +388.6u | +81% |
+| every bet | 269 | 52 | 542.9u | +365.9u | +67% |
+
+72 bets is a small sample: the 2026 backtest has the 4th-and-longer horses making 13% of the profit, so read this as "they add little", not "they lose".
