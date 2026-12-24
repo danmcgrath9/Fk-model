@@ -24,13 +24,17 @@ each, $373 in all, every one in NSW or SA, where the minimum bet rule does not y
 
 ## $1 practice orders at Sportsbet (24 Dec 2026)
 
-Founder, 4:40pm: "Yeah let's do $1 practices on those starting next open." TAB stays the only bookie with real stakes.
+Founder, 4:40pm: "Yeah let's do $1 practices on those starting next open." Then, 5pm: "I thought we only do horses that
+are taken at open?" He is right, and that is the rule on record (21 Dec, docs/STATE_RESULTS_2026-12-21.md): another
+bookie is bet only on a horse TAB's open filled (+27% on stake in the backtest); its own open on a horse TAB missed
+roughly breaks even. The first practice sheets (an order on every top-3 horse, 269 orders) were pulled unsent.
 
-- One $1 order a top-3 horse, at that horse's lowest minimum, as a Market Open order to the Sportsbet session
-  (`scripts/sportsbet_practice.py` writes `PREFIX-sportsbet-practice.csv`; fk-betmatic `unit` 1, `bookie` Sportsbet;
-  labels end `-sb`). 269 orders across the 13 meetings unopened that afternoon.
+- After a race opens at TAB, each horse that was a bet at TAB's opening price gets ONE $1 order at Sportsbet, at that
+  horse's lowest minimum (`scripts/sportsbet_practice.py SHEET RACE-NUMBER ...` writes `PREFIX-sportsbet-practice.csv`;
+  fk-betmatic `unit` 1, `bookie` Sportsbet; labels end `-sb`). Market Open if Sportsbet has not priced the race yet,
+  placed now if it has.
 - It answers four things: does BetMatic fire at Sportsbet's open, how many seconds after, does Sportsbet accept, and does a
   second running session slow the TAB one.
 - Not sent until BetMatic shows a Sportsbet session with its bot running (the send refuses otherwise, and that refusal is
-  not bypassed). A new meeting gets its practice sheet after its TAB orders are on, never before.
+  not bypassed).
 - Ladbrokes has no session on BetMatic, so there is no practice there. Real stakes at Sportsbet need the founder's word.
