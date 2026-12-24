@@ -34,3 +34,6 @@ $2.50 (was recorded as $2.60); Champagne Sabre's stake is $179 at $4.20 (was not
 Not on the list: Rubology (Warwick R6), $86 and $13 at $11 placed by the bot on 23 Dec; Betwatch shows it scratched about
 two hours after TAB opened it, so TAB refunded the $99. At Her Mercy $25 at $26 and Somewhere Soon $7, listed to him on
 23 Dec, did not go on (founder, 25 Dec: "Not go on").
+
+Fri 25 Dec, 10:20am: Worthy Shot (Warwick R1, $62 at $14) was scratched at about 9:57am (Betwatch) and TAB refunded it:
+the TAB balance on BetMatic went from $0.05 to $62.05. Pending is now 37 bets, $2,746 at TAB, $3,046 with Graffiti Tycoon.
