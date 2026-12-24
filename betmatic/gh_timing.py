@@ -132,9 +132,22 @@ def read(bm, race: list) -> list:
 
 
 def bets_on(bm, a: str, b: str) -> None:
-    """Every dogs' bet TAB took on those days (GET /bet/): how many, on how many dogs, and how many dogs more than once."""
+    """Every record of a dogs' bet on those days (GET /bet/): how many TAB took, why the rest failed, how many dogs were bet
+    by more than one of our orders, and how long after BetMatic's record was made the bet went in."""
     rows = [x for x in bm.get_all("/bet/", date_from=a, date_to=b, code="Greyhounds") if isinstance(x, dict)]
-    print(f"bets on record for the dogs: {len(rows)}; what BetMatic keeps on one: {', '.join(sorted(rows[0])) if rows else 'nothing'}")
+    took = [x for x in rows if x.get("submit_result") == "Success"]
+    ours = [x for x in took if str(x.get("label") or "").startswith("gh-")]
+    print(f"bet records for the dogs: {len(rows)}; TAB took {len(took)}, {len(ours)} of them from our orders")
+    why = Counter((plain(str(x.get("submit_result"))) or "no result", plain(str(x.get("submit_error") or ""))) for x in rows if x not in took)
+    for (r, e), n in why.most_common(8):
+        print(f"  {n}: {r}{': ' + e if e else ''}")
+    dogs = Counter(re.sub(r"-s\d+.*$", "", x["label"]) for x in ours)
+    print(f"  our orders bet on {len(dogs)} dogs; {sum(n > 1 for n in dogs.values())} of them by more than one order")
+    days = Counter(x["label"][3:13] for x in ours)
+    print("  by race day: " + (", ".join(f"{d} {n}" for d, n in sorted(days.items())) or "none"))
+    wait = [when(x["submit_time"]) - when(x["created_at"]) for x in ours if when(x.get("submit_time")) and when(x.get("created_at"))]
+    if wait:
+        print(f"  seconds from the record being made to the bet: median {median(wait):.0f}, {min(wait):.0f} to {max(wait):.0f}")
 
 
 def show(rs: list) -> None:
@@ -154,11 +167,13 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("first")
     ap.add_argument("last")
-    ap.add_argument("--races", type=int, default=5)
+    ap.add_argument("--races", type=int, default=5, help="0 = the bets on record only")
     a = ap.parse_args()
     t0 = time.monotonic()
     bm, every, last, spans = BM(), [], Counter(), []
     bets_on(bm, a.first, a.last)
+    if not a.races:
+        return 0
     days = listed(bm, a.first, a.last)
     print(f"{len(days)} race days with dogs' orders, read in {time.monotonic() - t0:.0f} seconds")
     for day, by in sorted(days.items()):

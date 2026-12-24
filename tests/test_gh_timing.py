@@ -51,3 +51,19 @@ def test_only_the_dogs_orders_that_were_not_cancelled_and_nothing_asked_of_an_un
     assert [len(v) for v in days["2026-12-19"].values()] == [3]
     got = G.read(BM(), next(iter(days["2026-12-19"].values())))
     assert len(asked) == 4 and G.race_times(got)["doubled"] == 1 and G.race_times(got)["got"] == [6, 6]
+
+
+def test_a_dog_bet_by_two_orders_is_counted_once(capsys):
+    at = {"created_at": "2026-12-18T21:00:00Z", "submit_time": "2026-12-18T21:00:07Z"}
+    rows = [{"label": "gh-2026-12-19-sale-r1-n2-s3", "submit_result": "Success", **at},
+            {"label": "gh-2026-12-19-sale-r1-n2-s4", "submit_result": "Success", **at},
+            {"label": "gh-2026-12-19-sale-r1-n3-s1", "submit_result": "Failed", "submit_error": "Insufficient funds for BIG DARRYL", **at},
+            {"label": "", "submit_result": "Success", **at}]
+
+    class BM:
+        def get_all(self, path, **k):
+            return rows
+    G.bets_on(BM(), "2026-12-18", "2026-12-20")
+    out = capsys.readouterr().out
+    assert "TAB took 3, 2 of them from our orders" in out and "on 1 dogs; 1 of them by more than one" in out
+    assert "DARRYL" not in out.upper() and "insufficient funds" in out and "median 7" in out

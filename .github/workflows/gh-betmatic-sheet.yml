@@ -125,8 +125,9 @@ jobs:
               python betmatic/sheet_once.py release "$L/sent_${DAY}.csv" "$L"/sheet_"${DAY}"-betmatic*-ledger.csv --pending "$RUNNER_TEMP/waiting.txt" ;;
             timing)
               # read only (betmatic/gh_timing.py): the dogs' orders made in the three days up to and including DAY
+              # (round=0: only the bets on record, which takes a few seconds)
               D="${{ github.event.inputs.day }}"; [ -n "$D" ] || D=$(TZ=Australia/Melbourne date +%F)
-              python betmatic/gh_timing.py "$(date -d "$D - 2 days" +%F)" "$(date -d "$D + 1 day" +%F)" --races 6 ;;
+              python betmatic/gh_timing.py "$(date -d "$D - 2 days" +%F)" "$(date -d "$D + 1 day" +%F)" --races "${{ github.event.inputs.round == '0' && '0' || '6' }}" ;;
             check)
               # read only: each session's balance and bot, and the bot machines connected; session ids are left out
               python betmatic/betmatic_send.py check > "$RUNNER_TEMP/check.txt"
