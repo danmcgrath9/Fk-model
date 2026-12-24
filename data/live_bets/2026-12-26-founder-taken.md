@@ -11,3 +11,26 @@ Added 23 Dec, about 3pm: At Her Mercy (Randwick R6) $25 at $26.00 (TAB rejected 
 Added 23 Dec, 4:12pm: River Of Rome (Randwick R1) $300 at $2.60 (6 units at $50), his own bet following a tipster's post, not a model bet. Our sheet rates it $4.04 with a $5.21 minimum; TAB opened it $2.80.
 
 Corrected 23 Dec, 7:35pm (founder: "change Grafitti Tycoon to $300 @ $5"): Graffiti Tycoon (Randwick R9) is $300 at $5.00, not $3.00. That is above the $3.25 minimum and above TAB's $4.60 open; we rate it $2.72.
+
+## TAB pending bets as at Fri 25 Dec 6:58am (the founder's screenshots of TAB's own list)
+
+38 bets, $2,808 at TAB (the bot's bets and his own, as TAB shows them). Graffiti Tycoon (Randwick R9) $300 at $5.00 is at
+another site, so $3,108 is out in all. This list replaces earlier guesses where they differ: River Of Rome is $300 at
+$2.50 (was recorded as $2.60); Champagne Sabre's stake is $179 at $4.20 (was not stated).
+
+| Day | Meeting | Bets | Staked | The bets |
+|---|---|---|---|---|
+| Sat 26 | Nhill | 4 | $417 | R1 Thekingspalace $100 @ 7.50; R2 Champagne Sabre $179 @ 4.20; R3 Fox Man $83 @ 8.00; R4 Whistler Girl $55 @ 12 |
+| Sat 26 | Randwick | 3 | $327 | R1 River Of Rome $300 @ 2.50; R6 Shes Assort $21 @ 31; R6 At Her Mercy $6 @ 31 |
+| Sat 26 | Newcastle (Beaumont) | 6 | $272 | R2 The Autumn Choice $6 @ 34; R4 Malua Bay $63 @ 12 and $63 @ 8.50; R5 Oakfield Virginia $96 @ 7.00; R5 Crime Of Passion $22 @ 31; R7 Making News $22 @ 26 |
+| Sat 26 | Ballina | 5 | $438 | R1 Antonucci $112 @ 8.50 and $25 @ 7.00; R3 Ignatius $206 @ 3.50; R5 Imarealamerican $57 @ 15; R6 Dellucy $38 @ 16 |
+| Sat 26 | Morphettville | 2 | $92 | R7 Somewhere Soon $28 @ 26; R9 Shystar $64 @ 9.50 |
+| Sat 26 | Toowoomba | 2 | $214 | R4 Beelzie $124 @ 7.50; R6 Showbiz Vega $90 @ 10 |
+| Sat 26 | Warwick | 6 | $487 | R1 Worthy Shot $62 @ 14; R1 Carat King $34 @ 31; R3 Express Star $146 @ 7.00, $167 @ 9.00, $21 @ 9.00; R3 Miss Dramatic $57 @ 14 |
+| Sun 27 | Seymour | 2 | $45 | R3 Insolence $16 @ 6.00; R5 Too Big $29 @ 21 |
+| Sun 27 | Murwillumbah | 4 | $170 | R3 Boom Boom Bowie $32 @ 6.00; R5 Amazigh Torque $78 @ 8.00; R6 Venom Rush $38 @ 15; R7 Flying Scarlett $22 @ 26 |
+| Mon 28 | Sapphire Coast | 4 | $346 | R2 Setta Icon $13 @ 17; R5 Double Rainbow $53 @ 13; R7 Johntialjo $170 @ 4.20; R8 Mandy Canrun $110 @ 6.50 |
+
+Not on the list: Rubology (Warwick R6), $86 and $13 at $11 placed by the bot on 23 Dec; Betwatch shows it scratched about
+two hours after TAB opened it, so TAB refunded the $99. At Her Mercy $25 at $26 and Somewhere Soon $7, which he said he
+placed himself on 23 Dec, are not on TAB's list either (bookie not confirmed).
