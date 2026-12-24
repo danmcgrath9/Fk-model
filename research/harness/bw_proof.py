@@ -49,11 +49,21 @@ def line(n, b, px="tab_open", cut=None):
     print(f"| {n} | {len(b):,}, {int(b.won.sum())} | {r.mean():+.1%} (+/-{1.96 * r.std() / len(r) ** .5:.0%}) | {100 * r.sum():+,.0f} | {w.mean():+.1%} (+/-{1.96 * w.std() / max(len(w), 1) ** .5:.1%}) | {w.median():+.1%} | {l.mean():+.1%} | {h} |")
 
 
+def twice(d):
+    """Races holding a horse that also ran less than 20 hours earlier under the same key. A race listed twice would hand its own result to its
+    second listing as 'last start': the leak a key that joins MORE runs together could open (Test 29). Rows need no price here."""
+    o = d[d.hkey.notna()].sort_values(["hkey", "start"], kind="stable"); gap = o.groupby("hkey", sort=False).start.diff().dt.total_seconds() / 3600
+    near_, same = gap < 20, gap <= 2; new = o.date >= TEST_START
+    print(f"key {os.environ.get('HARNESS_KEY') or 'id'}: 2026 runners whose last run was under 2 hours before {int((same & new).sum())}, under 20 hours {int((near_ & new).sum())}, of {int(new.sum()):,}; "
+          f"horses twice in one race {int(o.duplicated(['race', 'hkey']).sum())}; days since last run, 2026: middle {gap[new].median() / 24:.0f}, one in twenty under {gap[new].quantile(.05) / 24:.1f}", flush=True)
+    return set(o.race[near_])
+
+
 def main(bf_dir, bw_dir, label):
     t0 = time.time(); clock = lambda: f"[{(time.time() - t0) / 60:.1f} min]"
     print(f"# {label}: Test 25, trying to break the edge\n")
     d, ok, new, mkt, tim = build(bw_dir, label, clock); d = add_bsp(d, load_bf(bf_dir)); A = FEATS + SECT_ALL + new + mkt + tim; N = no_driver(d, A); d = d.copy(); u = d.loc[ok]
-    lates = bw_scr.read(bw_dir, TRAIN_END[:7]).merge(delays(bw_dir, TRAIN_END[:7])[["race", "number"] + [f"d{m}" for m in DELAY]], on=["race", "number"], how="left")
+    dup = twice(d); lates = bw_scr.read(bw_dir, TRAIN_END[:7]).merge(delays(bw_dir, TRAIN_END[:7])[["race", "number"] + [f"d{m}" for m in DELAY]], on=["race", "number"], how="left")
     tr, va, te = u[u.date < TRAIN_END], u[(u.date >= TRAIN_END) & (u.date < VALID_END)], u[u.date >= TEST_START]
     def ready(z):
         x = z.merge(lates, on=["race", "number"], how="left").set_index(z.index); x["bt"] = (1 / x.tab_open).groupby(x.race).transform("sum") + x.late_first; return x
@@ -79,7 +89,7 @@ def main(bf_dir, bw_dir, label):
         for z in sorted({e, .10}):
             line(f"{n}, {z:.1%}", bets(xt, P[n][1], z), cut=cut)
     b = bets(xt, P["full, to Dec"][1], .10); w = (b.p_bsp * (1 + (b.tab_open - 1) * (1 - b.late_out)) - 1); print("\n## Trying to break it: full, to Dec, 10%\n\n| " + H)
-    line("all", b, cut=cut); line("no later scratching", b[b.late_n == 0], cut=cut); line("a later scratching", b[b.late_n > 0], cut=cut)
+    line("all", b, cut=cut); line("no race with a horse that ran under 20 hours before", b[~b.race.isin(dup)], cut=cut); line("no later scratching", b[b.late_n == 0], cut=cut); line("a later scratching", b[b.late_n > 0], cut=cut)
     line("without the best 1% by worth", b[~(w >= w.quantile(.99))], cut=cut); line("without the best 5% by worth", b[~(w >= w.quantile(.95))], cut=cut)
     for lo, hi in ((1, 2), (2, 3), (3, 5), (5, 8), (8, 15), (15, 999)):
         line(f"TAB first ${lo} to ${hi}", b[(b.tab_open >= lo) & (b.tab_open < hi)], cut=cut)

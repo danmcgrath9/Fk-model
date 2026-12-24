@@ -44,6 +44,9 @@ on:
       sect:
         description: "mode=model with bw_sect.py: sectionals to use: rq (Queensland), tas (Tasmania, needs the HARNESS_DATA_TOKEN secret) or rq,tas"
         default: 'rq'
+      horse_key:
+        description: 'mode=model: name = know each horse by its name, not its Betfair id (Test 29)'
+        default: ''
       unit:
         description: 'mode=live with bet: dollars a bet (one unit a pick)'
         default: '1'
@@ -133,7 +136,7 @@ jobs:
         if: github.event.inputs.mode == 'model'
         run: |
           set -o pipefail
-          SECT_SOURCES="${{ github.event.inputs.sect }}" TAS_DIR=tas-data MODELS=A,C,E \
+          HARNESS_KEY="${{ github.event.inputs.horse_key }}" SECT_SOURCES="${{ github.event.inputs.sect }}" TAS_DIR=tas-data MODELS=A,C,E \
             python "${{ github.event.inputs.script }}" bf "betwatch-cache/$TYPE" "Australian harness" | tee -a "$GITHUB_STEP_SUMMARY"
 
       - name: Racing Queensland's new sectional files (live; counts only)
