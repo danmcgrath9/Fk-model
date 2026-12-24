@@ -11032,6 +11032,47 @@ them. Fits, races and staking as in Test 133, prize filled; its own fit, so "as 
   model fitted without them would do that job better (+237.3 against +168.5); it would need its own weekly fit.
 - **Nothing live changes:** a day is priced only once its tips and comments are out, unless the founder says otherwise.
 
+## Test 135: the band sheet in fewer orders, with BetMatic's queue built in (25 Dec 2026, gh topaz runs 51660094186, 51683607144 and 51684033260, `topaz_round98.py`, `sheet_orders.py`, `betmatic/gh_timing.py`)
+
+The founder passed on what the thoroughbred side learned: BetMatic hands a race's orders to the bot one at a time, about
+8 are with it in 6 seconds, 15 to 20 take 10 to 11, and all codes share the one session. The dogs' sheet is one order a
+band, a median of 28 a race and 37 or more in one race in ten. Would fewer orders do better?
+
+Each dog's band stakes were told in up to one, two, three or four nested orders ("this much from $a to $b, this much more
+from $c to $d inside it"), weighted by the chance TAB's first price lands there, a race's most valuable first. Every order
+then waited its turn: the kth is looked at some seconds after TAB opened the race, bets if the price is in its range,
+keeps trying for 60 seconds while the price is over its ceiling, and stops once it is under its minimum. Prices are
+Betwatch's by the second. Feb 2025 to Aug 2026, Test 133's walk, prize filled; Sep to Dec 2026 not read.
+
+| corrected BSP units, 19 months | orders a race | at TAB's first price | first order at 8 s, 0.4 s more each | 9 s, 0.85 s | 12 s, 1.6 s | dogs with more on than asked |
+|---|---|---|---|---|---|---|
+| today, a band an order | 28 | +296.5 | +298.3 | +282.4 | +282.9 | 41 to 43 |
+| the same orders, likeliest first | 28 | +296.5 | +301.1 | +291.5 | +278.8 | 39 to 41 |
+| up to four a dog, 8 a race, $5 steps | 8 | +291.8 | +278.8 | +274.7 | +267.4 | 3 to 8 |
+| up to three a dog, 8 a race, $5 steps | 6 | +290.0 | +277.3 | +273.2 | +266.9 | 2 to 4 |
+| up to two a dog, 6 a race, $5 steps | 5 | +287.7 | +275.1 | +270.5 | +266.7 | 0 |
+| our three shortest dogs, up to two each | 4 | +279.4 | +267.2 | +262.8 | +259.3 | 0 |
+| one order a dog | 3 | +255.0 | +244.8 | +241.6 | +236.1 | 0 |
+
+- **Fewer orders do not earn more here.** Eight a race cost 19.4, 7.7 and 15.5 units against today's sheet at the three
+  speeds (SE 7.7, 5.7 and 6.0): 3% to 7% of the profit, 0.4 to 1.0 units a month. Actual results are level: +232.1,
+  +233.9 and +225.2 realised units against +232.2, +209.6 and +209.4. The dogs' prices hold long enough after TAB's open
+  (Test 99) that the wait costs a 28-order sheet little.
+- **Why the small sheet gives some up:** in the first seconds a price can fall under its lowest minimum, where today's
+  lower bands still catch it.
+- **Bands can put too much on a dog.** 41 to 43 of about 2,590 dogs (1.6%) got at least a tenth more than the sheet asks
+  at TAB's first price: a band fires, the price drops, and the next band down, still trying, fires too. Nested orders cut
+  that to 3 to 8 at four a dog and none at two. This was known only in theory; no such double is on BetMatic's record.
+- **Do not copy the horses' "top three runners" rule:** it costs 20 to 31 units here. Sorting today's orders by
+  chance adds +2.8, +9.1 and -4.1, and +12.2 (SE 6.0) at the first run's speed (8 s, 1.1 s more each): nothing reliable.
+- **The speeds are assumed, not measured for the dogs.** On 19 and 20 Dec the bot had a race's first order a median 7
+  seconds after BetMatic fired it and the last after 14 to 18, but it skipped the orders sampled (balance under the
+  minimum stake, or no session), so that is orders arriving, not being worked. On 18 Dec the orders were sent again into
+  open markets: TAB took one and refused 153 for a price under our minimum. The speeds here bracket those arrivals and the
+  horses' measured ones. A slower bot would favour the small sheet.
+- **What the backtest cannot see:** the dogs' orders sit in the same queue as the founder's horses.
+- **Nothing live changes.** The dogs are on paper; the sheet's shape is the founder's call.
+
 ## The band sheet, live: BetMatic orders for TAB's open, set the night before (20 Nov 2026, `topaz_sheet.py`, `gh-betmatic-sheet.yml`)
 
 Founder, on 20 Nov: "We need to create like a betmatic sheet to bet before open". This puts Test 101's sheet on the
