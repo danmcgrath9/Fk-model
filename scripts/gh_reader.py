@@ -5,6 +5,8 @@
     python scripts/gh_reader.py unseal LOG OUT.json         a run's log, unsealed with $CARD_PRIV
     python scripts/gh_reader.py day MORNING.json YYYY-MM-DD the day's bets and each model's total
     python scripts/gh_reader.py bets MORNING.json OUT.json  the tracker page's bets file, from the morning ledger
+    python scripts/gh_reader.py cards TRACK.json PREV.json OUT.json
+                                                            the tracker page's card file: PREV plus the newer days
 
 These lived in a cloud container's scratch folder with the private key, and went with it on 24 Nov and again on 24 Dec.
 The key is never committed, so a lost one is replaced (newkey, merge, run the settles again: the ledgers are in the
@@ -54,22 +56,49 @@ def result(b: dict) -> str:
 
 
 def tracker_rows(ledger: list) -> list[dict]:
-    """Every placed bet as the tracker page shows it, in the ledger's order within each model."""
+    """Every placed bet as the tracker page shows it, in the ledger's order."""
     out = []
-    for key, name in NAMES.items():
-        for b in ledger:
-            if b.get("model", "corrected blend") != key or not b.get("placed"):
-                continue
+    for b in ledger:
+        if b.get("placed"):
+            name = NAMES[b.get("model", "corrected blend")]
             u, res = units(b), result(b)
-            paid = b.get("paid")
+            paid = None if res == "refund" else b.get("paid")
             bsp = b.get("bsp")
             out.append({"model": name, "day": b["day"], "venue": b["venue"], "race": str(b["race_no"]),
-                        "box": str(b.get("box")), "dog": b["dog"], "our_price": round(float(b["fair"]), 2),
-                        "tab_price": b.get("tab_at_detect"), "deduction_c": round(100 * float(b.get("ded") or 0)),
+                        "box": str(b.get("box")), "dog": b["dog"].title(),
+                        "our_price": round(float(b["fair"]), 2) if b.get("fair") else None,
+                        "tab_price": b.get("tab_at_detect"), "deduction_c": None if res == "waiting" else round(100 * float(b.get("ded") or 0)),
                         "paid": None if paid is None else round(float(paid), 2), "tab_final": b.get("tab_final"),
                         "bsp": None if not bsp else round(float(bsp), 2), "units": round(u, 2), "result": res,
                         "units_won": None if res == "waiting" else round(float(b["profit"]) * u, 2),
                         "paid_over_bsp": round(float(paid) / float(bsp), 2) if bsp and paid else None})
+    return out
+
+
+WAYS = {"card": "Card as sent", "corr11": "Corrected blend 1.1x", "corr12": "Corrected blend 1.2x"}
+
+
+def card_rows(ledger: list, kept: list) -> list[dict]:
+    """The page's card ledger with the days after its last one added, from a gh topaz track run. The days already there
+    stay as they were first scored. Holds GRV's price, as the page's file always has: never print or commit it."""
+    last = max(r["day"] for r in kept)
+    key = lambda r: (r["day"], r["venue"], r["race_no"], r["dog_name"])
+    still = {key(r) for r in ledger if r["variant"] == "card_still"}
+    out = []
+    for way, name in WAYS.items():
+        out += [r for r in kept if r["way"] == name]
+        for r in ledger:
+            if r["variant"] != way or r["day"] <= last:
+                continue
+            st = r["status"].split(":")[0]
+            st = {"unsettled": "waiting", "void": "void (not in TAB's market)"}.get(st, st)
+            out.append({"way": name, "day": r["day"], "venue": r["venue"], "race": str(r["race_no"]),
+                        "box": str(int(float(r["box"]))), "dog": r["dog_name"].title(), "grv_price": r["grv_price"],
+                        "our_price": round(1 / r["p_blend"], 2), "tab_first": r["tab_first"],
+                        "deduction_c": round(100 * (r["ded"] or 0)), "paid": round(r["paid"], 2) if r["paid"] else None,
+                        "best_first": r["best_first"], "still_1_3x": "yes" if key(r) in still and way == "card" else "no",
+                        "units": r["units"], "result": st, "units_won": None if st == "waiting" else round(r["units_won"], 2),
+                        "bsp": r["bsp"]})
     return out
 
 
@@ -105,6 +134,10 @@ def main(a: list[str]) -> None:
         rows = tracker_rows(json.loads(Path(a[1]).read_text())["ledger"])
         Path(a[2]).write_text(json.dumps(rows))
         print(f"{len(rows)} bets")
+    elif a[:1] == ["cards"]:
+        rows = card_rows(json.loads(Path(a[1]).read_text())["ledger"], json.loads(Path(a[2]).read_text()))
+        Path(a[3]).write_text(json.dumps(rows))
+        print(f"{len(rows)} card bets")
     else:
         raise SystemExit(__doc__)
 
