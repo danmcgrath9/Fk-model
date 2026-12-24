@@ -235,3 +235,18 @@ and Queensland it accepted 13 and rejected none (Nhill 3, Toowoomba 2, Warwick 8
 
 Every opening bet got a bet on. The bot placed its first order 5 to 10 seconds after the fire in all four races. TAB reviewed every
 bet for 6 to 16 seconds; it accepted 4 and rejected 2 (NSW, no minimum bet rule at the open).
+
+## NSW at Sportsbet and Ladbrokes, 26 to 28 Dec meetings (founder, 24 Dec: "Could we get more on?")
+
+Top-3 opening bets at TAB at Ballina, Newcastle, Randwick, Murwillumbah, Orange and Sapphire Coast: 24 bets, 53.2u ($2,662) due at
+TAB's first price; BetMatic placed $818 of it at TAB (TAB's rejections, the 23 Dec outage, an empty account at Orange). Each bookie's
+own first price against our minimum (scratch: nswbooks.py, from the open watcher's file):
+
+| bookie | still a bet at its own first price | TAB-size stake on those |
+|---|---|---|
+| Sportsbet | 8 of 24 | 16.9u ($846) |
+| Ladbrokes | 5 of 24 | 13.4u ($670) |
+| either | 9 of 24 | 20.7u ($1,034) |
+
+They open shorter than TAB on our horses two times in three, so they are a second chance for part of what TAB misses or rejects, not
+a second TAB. TAB only still stands; a $1 Market Open test at Sportsbet comes first, on the founder's word.
