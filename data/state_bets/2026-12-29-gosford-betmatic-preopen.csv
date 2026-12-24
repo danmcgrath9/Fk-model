@@ -1,6 +1,4 @@
 date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
-2026-12-29,Gosford,1,,4,Able Choices,WIN,26.43,113.65,0.42,21,1 of 2,0.42u,18.94,
-2026-12-29,Gosford,1,,4,Able Choices,WIN,33.04,113.65,0.10,5,2 of 2,0.52u,18.94,
 2026-12-29,Gosford,1,,5,Bridge Too Far,WIN,10.01,15.01,1.16,58,1 of 1,1.16u,7.52,EARLY: $15 or shorter only
 2026-12-29,Gosford,1,,2,Maccbi,WIN,13.52,60.07,0.84,42,1 of 2,0.84u,10.01,
 2026-12-29,Gosford,1,,2,Maccbi,WIN,16.90,60.07,0.20,10,2 of 2,1.04u,10.01,
@@ -8,15 +6,9 @@ date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollar
 2026-12-29,Gosford,1,,8,Stronghold,WIN,4.00,18.11,0.29,14,2 of 4,3.53u,3.02,
 2026-12-29,Gosford,1,,8,Stronghold,WIN,4.79,18.11,0.71,36,3 of 4,4.24u,3.02,
 2026-12-29,Gosford,1,,8,Stronghold,WIN,6.65,18.11,4.24,212,4 of 4,8.48u,3.02,opens $6.65+ (2.2x ours): stake doubled
-2026-12-29,Gosford,2,,8,Crunch,WIN,22.74,98.49,0.49,24,1 of 2,0.49u,16.41,
-2026-12-29,Gosford,2,,8,Crunch,WIN,28.42,98.49,0.12,6,2 of 2,0.61u,16.41,
-2026-12-29,Gosford,2,,5,Eternal Torment,WIN,35.70,151.26,0.31,16,1 of 2,0.31u,25.21,
-2026-12-29,Gosford,2,,5,Eternal Torment,WIN,44.62,151.26,0.07,4,2 of 2,0.38u,25.21,
 2026-12-29,Gosford,2,,3,Hidden Tycoon,WIN,9.63,43.50,1.21,60,1 of 3,1.21u,7.25,
 2026-12-29,Gosford,2,,3,Hidden Tycoon,WIN,12.04,43.50,0.29,14,2 of 3,1.50u,7.25,
 2026-12-29,Gosford,2,,3,Hidden Tycoon,WIN,15.95,43.50,1.50,75,3 of 3,3.00u,7.25,opens $15.95+ (2.2x ours): stake doubled
-2026-12-29,Gosford,2,,11,Kennedy Compound,WIN,13.79,61.20,0.82,41,1 of 2,0.82u,10.20,
-2026-12-29,Gosford,2,,11,Kennedy Compound,WIN,17.24,61.20,0.20,10,2 of 2,1.02u,10.20,
 2026-12-29,Gosford,2,,6,Sacrosanct,WIN,11.80,52.76,0.97,48,1 of 2,0.97u,8.79,
 2026-12-29,Gosford,2,,6,Sacrosanct,WIN,14.75,52.76,0.24,12,2 of 2,1.21u,8.79,
 2026-12-29,Gosford,2,,10,Thyme To Go,WIN,2.89,14.59,4.37,218,1 of 4,4.37u,2.43,opens under $4: edge 1.15
@@ -28,57 +20,29 @@ date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollar
 2026-12-29,Gosford,3,,7,Kotor,WIN,3.86,15.53,0.97,48,2 of 4,4.97u,2.59,opens under $4: edge 1.15
 2026-12-29,Gosford,3,,7,Kotor,WIN,4.07,15.53,0.20,10,3 of 4,5.17u,2.59,
 2026-12-29,Gosford,3,,7,Kotor,WIN,5.70,15.53,4.83,242,4 of 4,10.00u,2.59,opens $5.70+ (2.2x ours): stake doubled
-2026-12-29,Gosford,3,,8,Mobilise,WIN,39.74,167.50,0.28,14,1 of 2,0.28u,27.92,
-2026-12-29,Gosford,3,,8,Mobilise,WIN,49.68,167.50,0.06,3,2 of 2,0.34u,27.92,
 2026-12-29,Gosford,3,,3,Radicals,WIN,33.39,141.93,0.33,16,1 of 2,0.33u,23.66,
 2026-12-29,Gosford,3,,3,Radicals,WIN,41.74,141.93,0.08,4,2 of 2,0.41u,23.66,
-2026-12-29,Gosford,4,,4,Fuadee,WIN,25.77,110.92,0.43,22,1 of 2,0.43u,18.49,
-2026-12-29,Gosford,4,,4,Fuadee,WIN,32.21,110.92,0.10,5,2 of 2,0.53u,18.49,
 2026-12-29,Gosford,4,,3,Hay Street,WIN,8.04,36.64,1.48,74,1 of 3,1.48u,6.11,
 2026-12-29,Gosford,4,,3,Hay Street,WIN,10.05,36.64,0.34,17,2 of 3,1.82u,6.11,
 2026-12-29,Gosford,4,,3,Hay Street,WIN,13.44,36.64,1.82,91,3 of 3,3.64u,6.11,opens $13.44+ (2.2x ours): stake doubled
-2026-12-29,Gosford,4,,8,National News,WIN,9.81,15.01,1.19,60,1 of 2,1.19u,7.38,EARLY: $15 or shorter only
-2026-12-29,Gosford,4,,8,National News,WIN,12.26,15.01,0.28,14,2 of 2,1.47u,7.38,EARLY: $15 or shorter only
 2026-12-29,Gosford,4,,5,Pimlico,WIN,7.56,34.56,1.58,79,1 of 3,1.58u,5.76,
 2026-12-29,Gosford,4,,5,Pimlico,WIN,9.45,34.56,0.37,18,2 of 3,1.95u,5.76,
 2026-12-29,Gosford,4,,5,Pimlico,WIN,12.68,34.56,1.95,98,3 of 3,3.90u,5.76,opens $12.68+ (2.2x ours): stake doubled
-2026-12-29,Gosford,4,,6,Sequista,WIN,9.70,43.80,1.20,60,1 of 3,1.20u,7.30,
-2026-12-29,Gosford,4,,6,Sequista,WIN,12.12,43.80,0.29,14,2 of 3,1.49u,7.30,
-2026-12-29,Gosford,4,,6,Sequista,WIN,16.06,43.80,1.49,74,3 of 3,2.98u,7.30,opens $16.06+ (2.2x ours): stake doubled
-2026-12-29,Gosford,4,,1,Sociable,WIN,9.90,44.64,1.18,59,1 of 3,1.18u,7.44,
-2026-12-29,Gosford,4,,1,Sociable,WIN,12.38,44.64,0.27,14,2 of 3,1.45u,7.44,
-2026-12-29,Gosford,4,,1,Sociable,WIN,16.37,44.64,1.45,72,3 of 3,2.90u,7.44,opens $16.37+ (2.2x ours): stake doubled
 2026-12-29,Gosford,4,,7,Stellaa Lass,WIN,9.08,41.11,1.30,65,1 of 3,1.30u,6.85,
 2026-12-29,Gosford,4,,7,Stellaa Lass,WIN,11.35,41.11,0.30,15,2 of 3,1.60u,6.85,
 2026-12-29,Gosford,4,,7,Stellaa Lass,WIN,15.08,41.11,1.60,80,3 of 3,3.20u,6.85,opens $15.08+ (2.2x ours): stake doubled
 2026-12-29,Gosford,5,,3,Barracks,WIN,7.08,32.47,1.70,85,1 of 3,1.70u,5.41,
 2026-12-29,Gosford,5,,3,Barracks,WIN,8.85,32.47,0.39,20,2 of 3,2.09u,5.41,
 2026-12-29,Gosford,5,,3,Barracks,WIN,11.91,32.47,2.09,104,3 of 3,4.18u,5.41,opens $11.91+ (2.2x ours): stake doubled
-2026-12-29,Gosford,5,,8,Celestial Charm,WIN,21.86,94.84,0.51,26,1 of 2,0.51u,15.81,
-2026-12-29,Gosford,5,,8,Celestial Charm,WIN,27.32,94.84,0.12,6,2 of 2,0.63u,15.81,
-2026-12-29,Gosford,5,,5,Dr Hook,WIN,18.01,78.90,0.62,31,1 of 2,0.62u,13.15,
-2026-12-29,Gosford,5,,5,Dr Hook,WIN,22.51,78.90,0.15,8,2 of 2,0.77u,13.15,
-2026-12-29,Gosford,5,,9,Essay,WIN,10.81,48.56,1.07,54,1 of 2,1.07u,8.09,
-2026-12-29,Gosford,5,,9,Essay,WIN,13.51,48.56,0.25,12,2 of 2,1.32u,8.09,
 2026-12-29,Gosford,5,,6,I Am Dirty,WIN,5.68,15.01,2.20,110,1 of 3,2.20u,4.39,EARLY: $15 or shorter only
 2026-12-29,Gosford,5,,6,I Am Dirty,WIN,7.10,15.01,0.48,24,2 of 3,2.68u,4.39,EARLY: $15 or shorter only
 2026-12-29,Gosford,5,,6,I Am Dirty,WIN,9.65,15.01,2.68,134,3 of 3,5.36u,4.39,EARLY: $15 or shorter only; opens $9.65+ (2.2x ours): stake doubled
 2026-12-29,Gosford,5,,2,The Machine Gun,WIN,9.65,43.56,1.21,60,1 of 3,1.21u,7.26,
 2026-12-29,Gosford,5,,2,The Machine Gun,WIN,12.06,43.56,0.29,14,2 of 3,1.50u,7.26,
 2026-12-29,Gosford,5,,2,The Machine Gun,WIN,15.98,43.56,1.50,75,3 of 3,3.00u,7.26,opens $15.98+ (2.2x ours): stake doubled
-2026-12-29,Gosford,6,,3,Alabama Fox,WIN,13.09,58.24,0.87,44,1 of 2,0.87u,9.71,
-2026-12-29,Gosford,6,,3,Alabama Fox,WIN,16.36,58.24,0.21,10,2 of 2,1.08u,9.71,
-2026-12-29,Gosford,6,,6,Amreekiyah,WIN,22.58,97.83,0.49,24,1 of 2,0.49u,16.30,
-2026-12-29,Gosford,6,,6,Amreekiyah,WIN,28.22,97.83,0.12,6,2 of 2,0.61u,16.30,
-2026-12-29,Gosford,6,,7,Change My Address,WIN,19.05,83.21,0.59,30,1 of 2,0.59u,13.87,
-2026-12-29,Gosford,6,,7,Change My Address,WIN,23.81,83.21,0.14,7,2 of 2,0.73u,13.87,
-2026-12-29,Gosford,6,,5,Ertijaaj,WIN,15.39,67.96,0.73,36,1 of 2,0.73u,11.33,
-2026-12-29,Gosford,6,,5,Ertijaaj,WIN,19.24,67.96,0.18,9,2 of 2,0.91u,11.33,
 2026-12-29,Gosford,6,,12,Four Inthe Morning,WIN,8.93,40.48,1.32,66,1 of 3,1.32u,6.75,
 2026-12-29,Gosford,6,,12,Four Inthe Morning,WIN,11.16,40.48,0.30,15,2 of 3,1.62u,6.75,
 2026-12-29,Gosford,6,,12,Four Inthe Morning,WIN,14.85,40.48,1.62,81,3 of 3,3.24u,6.75,opens $14.85+ (2.2x ours): stake doubled
-2026-12-29,Gosford,6,,4,Miss Busslinger,WIN,24.24,104.65,0.46,23,1 of 2,0.46u,17.44,
-2026-12-29,Gosford,6,,4,Miss Busslinger,WIN,30.30,104.65,0.11,6,2 of 2,0.57u,17.44,
 2026-12-29,Gosford,6,,1,Perfumist,WIN,5.73,26.52,2.18,109,1 of 3,2.18u,4.42,
 2026-12-29,Gosford,6,,1,Perfumist,WIN,7.16,26.52,0.48,24,2 of 3,2.66u,4.42,
 2026-12-29,Gosford,6,,1,Perfumist,WIN,9.73,26.52,2.66,133,3 of 3,5.32u,4.42,opens $9.73+ (2.2x ours): stake doubled
@@ -90,26 +54,14 @@ date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollar
 2026-12-29,Gosford,7,,8,Extraglow,WIN,13.79,37.60,1.77,88,3 of 3,3.54u,6.27,opens $13.79+ (2.2x ours): stake doubled
 2026-12-29,Gosford,7,,3,Hayek,WIN,13.70,60.80,0.83,42,1 of 2,0.83u,10.13,
 2026-12-29,Gosford,7,,3,Hayek,WIN,17.12,60.80,0.20,10,2 of 2,1.03u,10.13,
-2026-12-29,Gosford,7,,1,Indecisive,WIN,19.57,85.39,0.57,28,1 of 2,0.57u,14.23,
-2026-12-29,Gosford,7,,1,Indecisive,WIN,24.46,85.39,0.14,7,2 of 2,0.71u,14.23,
-2026-12-29,Gosford,7,,6,Parthenon,WIN,15.36,67.80,0.74,37,1 of 2,0.74u,11.30,
-2026-12-29,Gosford,7,,6,Parthenon,WIN,19.20,67.80,0.17,8,2 of 2,0.91u,11.30,
-2026-12-29,Gosford,7,,12,Singing Star,WIN,23.74,102.59,0.47,24,1 of 2,0.47u,17.10,
-2026-12-29,Gosford,7,,12,Singing Star,WIN,29.67,102.59,0.11,6,2 of 2,0.58u,17.10,
-2026-12-29,Gosford,7,,2,Stratafy,WIN,14.05,62.31,0.81,40,1 of 2,0.81u,10.38,
-2026-12-29,Gosford,7,,2,Stratafy,WIN,17.56,62.31,0.19,10,2 of 2,1.00u,10.38,
 2026-12-29,Gosford,7,,10,What A Scandal,WIN,8.08,36.83,1.47,74,1 of 3,1.47u,6.14,
 2026-12-29,Gosford,7,,10,What A Scandal,WIN,10.10,36.83,0.34,17,2 of 3,1.81u,6.14,
 2026-12-29,Gosford,7,,10,What A Scandal,WIN,13.51,36.83,1.81,90,3 of 3,3.62u,6.14,opens $13.51+ (2.2x ours): stake doubled
 2026-12-29,Gosford,8,,11,Bivouella,WIN,4.41,15.01,2.97,148,1 of 3,2.97u,3.45,EARLY: $15 or shorter only
 2026-12-29,Gosford,8,,11,Bivouella,WIN,5.51,15.01,0.62,31,2 of 3,3.59u,3.45,EARLY: $15 or shorter only
 2026-12-29,Gosford,8,,11,Bivouella,WIN,7.59,15.01,3.59,180,3 of 3,7.18u,3.45,EARLY: $15 or shorter only; opens $7.59+ (2.2x ours): stake doubled
-2026-12-29,Gosford,8,,2,Giddy Girl,WIN,36.56,154.71,0.30,15,1 of 2,0.30u,25.79,
-2026-12-29,Gosford,8,,2,Giddy Girl,WIN,45.70,154.71,0.07,4,2 of 2,0.37u,25.79,
 2026-12-29,Gosford,8,,1,Hy,WIN,4.56,21.36,2.85,142,1 of 3,2.85u,3.56,
 2026-12-29,Gosford,8,,1,Hy,WIN,5.70,21.36,0.60,30,2 of 3,3.45u,3.56,
 2026-12-29,Gosford,8,,1,Hy,WIN,7.84,21.36,3.45,172,3 of 3,6.90u,3.56,opens $7.84+ (2.2x ours): stake doubled
-2026-12-29,Gosford,8,,9,Powerful Tune,WIN,19.48,85.01,0.57,28,1 of 2,0.57u,14.17,
-2026-12-29,Gosford,8,,9,Powerful Tune,WIN,24.35,85.01,0.14,7,2 of 2,0.71u,14.17,
 2026-12-29,Gosford,8,,6,Song For Rosie,WIN,15.13,66.85,0.75,38,1 of 2,0.75u,11.14,
 2026-12-29,Gosford,8,,6,Song For Rosie,WIN,18.91,66.85,0.18,9,2 of 2,0.93u,11.14,

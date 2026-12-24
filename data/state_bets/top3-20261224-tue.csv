@@ -1,34 +1,51 @@
 date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2026-12-29,Gosford,6,,2,Probability Theory,WIN,7.52,34.36,1.60,80,1 of 3,1.60u,5.73,
 2026-12-29,Gosford,6,,2,Probability Theory,WIN,9.40,34.36,0.36,18,2 of 3,1.96u,5.73,
 2026-12-29,Gosford,6,,2,Probability Theory,WIN,12.60,34.36,1.96,98,3 of 3,3.92u,5.73,opens $12.60+ (2.2x ours): stake doubled
+2026-12-29,Gosford,7,,8,Extraglow,WIN,8.26,37.60,1.43,72,1 of 3,1.43u,6.27,
 2026-12-29,Gosford,7,,8,Extraglow,WIN,10.32,37.60,0.34,17,2 of 3,1.77u,6.27,
 2026-12-29,Gosford,7,,8,Extraglow,WIN,13.79,37.60,1.77,88,3 of 3,3.54u,6.27,opens $13.79+ (2.2x ours): stake doubled
+2026-12-29,Gosford,7,,3,Hayek,WIN,13.70,60.80,0.83,42,1 of 2,0.83u,10.13,
 2026-12-29,Gosford,7,,3,Hayek,WIN,17.12,60.80,0.20,10,2 of 2,1.03u,10.13,
+2026-12-29,Gosford,8,,1,Hy,WIN,4.56,21.36,2.85,142,1 of 3,2.85u,3.56,
 2026-12-29,Gosford,8,,1,Hy,WIN,5.70,21.36,0.60,30,2 of 3,3.45u,3.56,
 2026-12-29,Gosford,8,,1,Hy,WIN,7.84,21.36,3.45,172,3 of 3,6.90u,3.56,opens $7.84+ (2.2x ours): stake doubled
+2026-12-29,Corowa,2,,2,Midleton Babe,WIN,7.15,32.78,1.68,84,1 of 3,1.68u,5.46,
 2026-12-29,Corowa,2,,2,Midleton Babe,WIN,8.94,32.78,0.39,20,2 of 3,2.07u,5.46,
 2026-12-29,Corowa,2,,2,Midleton Babe,WIN,12.03,32.78,2.07,103,3 of 3,4.14u,5.46,opens $12.03+ (2.2x ours): stake doubled
+2026-12-29,Corowa,3,,10,Surreal Retirement,WIN,4.56,21.37,2.84,142,1 of 3,2.84u,3.56,
 2026-12-29,Corowa,3,,10,Surreal Retirement,WIN,5.70,21.37,0.60,30,2 of 3,3.44u,3.56,
 2026-12-29,Corowa,3,,10,Surreal Retirement,WIN,7.84,21.37,3.44,172,3 of 3,6.88u,3.56,opens $7.84+ (2.2x ours): stake doubled
+2026-12-29,Corowa,4,,12,Silver Top Ridge,WIN,6.36,29.32,1.92,96,1 of 3,1.92u,4.89,
 2026-12-29,Corowa,4,,12,Silver Top Ridge,WIN,7.95,29.32,0.44,22,2 of 3,2.36u,4.89,
 2026-12-29,Corowa,4,,12,Silver Top Ridge,WIN,10.76,29.32,2.36,118,3 of 3,4.72u,4.89,opens $10.76+ (2.2x ours): stake doubled
+2026-12-29,Corowa,5,,7,Bow Ribbon,WIN,7.78,35.48,1.54,77,1 of 3,1.54u,5.91,
 2026-12-29,Corowa,5,,7,Bow Ribbon,WIN,9.72,35.48,0.35,18,2 of 3,1.89u,5.91,
 2026-12-29,Corowa,5,,7,Bow Ribbon,WIN,13.02,35.48,1.89,94,3 of 3,3.78u,5.91,opens $13.02+ (2.2x ours): stake doubled
+2026-12-29,Corowa,5,,2,Divazou,WIN,9.34,42.25,1.26,63,1 of 3,1.26u,7.04,
 2026-12-29,Corowa,5,,2,Divazou,WIN,11.68,42.25,0.29,14,2 of 3,1.55u,7.04,
 2026-12-29,Corowa,5,,2,Divazou,WIN,15.50,42.25,1.55,78,3 of 3,3.10u,7.04,opens $15.50+ (2.2x ours): stake doubled
+2026-12-29,Corowa,6,,3,Hellberg,WIN,6.64,30.52,1.84,92,1 of 3,1.84u,5.09,
 2026-12-29,Corowa,6,,3,Hellberg,WIN,8.30,30.52,0.41,20,2 of 3,2.25u,5.09,
 2026-12-29,Corowa,6,,3,Hellberg,WIN,11.19,30.52,2.25,112,3 of 3,4.50u,5.09,opens $11.19+ (2.2x ours): stake doubled
+2026-12-29,Corowa,6,,9,More Highs On Me,WIN,11.47,51.37,1.00,50,1 of 2,1.00u,8.56,
 2026-12-29,Corowa,6,,9,More Highs On Me,WIN,14.34,51.37,0.24,12,2 of 2,1.24u,8.56,
+2026-12-29,Corowa,7,,1,Rosie's Prophecy,WIN,4.43,20.78,2.95,148,1 of 3,2.95u,3.46,
 2026-12-29,Corowa,7,,1,Rosie's Prophecy,WIN,5.54,20.78,0.62,31,2 of 3,3.57u,3.46,
 2026-12-29,Corowa,7,,1,Rosie's Prophecy,WIN,7.62,20.78,3.57,178,3 of 3,7.14u,3.46,opens $7.62+ (2.2x ours): stake doubled
+2026-12-29,Bowraville,1,,5,Taverna,WIN,5.48,25.45,2.29,114,1 of 3,2.29u,4.24,
 2026-12-29,Bowraville,1,,5,Taverna,WIN,6.85,25.45,0.50,25,2 of 3,2.79u,4.24,
 2026-12-29,Bowraville,1,,5,Taverna,WIN,9.34,25.45,2.79,140,3 of 3,5.58u,4.24,opens $9.34+ (2.2x ours): stake doubled
+2026-12-29,Bowraville,2,,2,Tickle My Tosen,WIN,5.15,24.00,2.46,123,1 of 3,2.46u,4.00,
 2026-12-29,Bowraville,2,,2,Tickle My Tosen,WIN,6.44,24.00,0.53,26,2 of 3,2.99u,4.00,
 2026-12-29,Bowraville,2,,2,Tickle My Tosen,WIN,8.80,24.00,2.99,150,3 of 3,5.98u,4.00,opens $8.80+ (2.2x ours): stake doubled
+2026-12-29,Bowraville,3,,1,Grace's Stinger,WIN,2.15,11.01,6.78,339,1 of 4,6.78u,1.84,EARLY: $15 or shorter only; opens under $4: edge 1.15
 2026-12-29,Bowraville,3,,1,Grace's Stinger,WIN,2.69,11.01,1.32,66,2 of 4,8.10u,1.84,EARLY: $15 or shorter only; opens under $4: edge 1.15
 2026-12-29,Bowraville,3,,1,Grace's Stinger,WIN,4.00,11.01,0.26,13,3 of 4,8.36u,1.84,EARLY: $15 or shorter only
 2026-12-29,Bowraville,3,,1,Grace's Stinger,WIN,4.04,11.01,1.64,82,4 of 4,10.00u,1.84,EARLY: $15 or shorter only; opens $4.04+ (2.2x ours): stake doubled
+2026-12-29,Bowraville,3,,7,Songbird Yessiree,WIN,7.94,36.22,1.50,75,1 of 3,1.50u,6.04,
 2026-12-29,Bowraville,3,,7,Songbird Yessiree,WIN,9.93,36.22,0.34,17,2 of 3,1.84u,6.04,
 2026-12-29,Bowraville,3,,7,Songbird Yessiree,WIN,13.29,36.22,1.84,92,3 of 3,3.68u,6.04,opens $13.29+ (2.2x ours): stake doubled
+2026-12-29,Bowraville,5,,5,Helen's Crown,WIN,6.28,28.98,1.95,98,1 of 3,1.95u,4.83,
 2026-12-29,Bowraville,5,,5,Helen's Crown,WIN,7.85,28.98,0.44,22,2 of 3,2.39u,4.83,
 2026-12-29,Bowraville,5,,5,Helen's Crown,WIN,10.63,28.98,2.39,120,3 of 3,4.78u,4.83,opens $10.63+ (2.2x ours): stake doubled

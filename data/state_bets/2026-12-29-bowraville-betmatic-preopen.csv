@@ -1,6 +1,4 @@
 date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
-2026-12-29,Bowraville,1,,1,Nomorecloudydays,WIN,40.82,171.81,0.27,14,1 of 2,0.27u,28.64,
-2026-12-29,Bowraville,1,,1,Nomorecloudydays,WIN,51.02,171.81,0.06,3,2 of 2,0.33u,28.64,
 2026-12-29,Bowraville,1,,2,Rebellious Dream,WIN,7.02,32.21,1.72,86,1 of 3,1.72u,5.37,
 2026-12-29,Bowraville,1,,2,Rebellious Dream,WIN,8.77,32.21,0.39,20,2 of 3,2.11u,5.37,
 2026-12-29,Bowraville,1,,2,Rebellious Dream,WIN,11.81,32.21,2.11,106,3 of 3,4.22u,5.37,opens $11.81+ (2.2x ours): stake doubled
@@ -13,61 +11,36 @@ date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollar
 2026-12-29,Bowraville,2,,5,Better Yet,WIN,6.90,31.65,1.76,88,1 of 3,1.76u,5.28,
 2026-12-29,Bowraville,2,,5,Better Yet,WIN,8.62,31.65,0.40,20,2 of 3,2.16u,5.28,
 2026-12-29,Bowraville,2,,5,Better Yet,WIN,11.61,31.65,2.16,108,3 of 3,4.32u,5.28,opens $11.61+ (2.2x ours): stake doubled
-2026-12-29,Bowraville,2,,4,Cassie's Lad,WIN,12.55,55.96,0.91,46,1 of 2,0.91u,9.33,
-2026-12-29,Bowraville,2,,4,Cassie's Lad,WIN,15.69,55.96,0.22,11,2 of 2,1.13u,9.33,
-2026-12-29,Bowraville,2,,7,Finding Elle,WIN,22.44,97.25,0.49,24,1 of 2,0.49u,16.21,
-2026-12-29,Bowraville,2,,7,Finding Elle,WIN,28.05,97.25,0.13,6,2 of 2,0.62u,16.21,
-2026-12-29,Bowraville,2,,8,Green Meadows,WIN,14.12,62.60,0.80,40,1 of 2,0.80u,10.43,
-2026-12-29,Bowraville,2,,8,Green Meadows,WIN,17.65,62.60,0.20,10,2 of 2,1.00u,10.43,
 2026-12-29,Bowraville,2,,1,Legin,WIN,8.81,39.97,1.34,67,1 of 3,1.34u,6.66,
 2026-12-29,Bowraville,2,,1,Legin,WIN,11.01,39.97,0.31,16,2 of 3,1.65u,6.66,
 2026-12-29,Bowraville,2,,1,Legin,WIN,14.66,39.97,1.65,82,3 of 3,3.30u,6.66,opens $14.66+ (2.2x ours): stake doubled
-2026-12-29,Bowraville,2,,3,Montgomery,WIN,17.39,76.33,0.65,32,1 of 2,0.65u,12.72,
-2026-12-29,Bowraville,2,,3,Montgomery,WIN,21.74,76.33,0.15,8,2 of 2,0.80u,12.72,
 2026-12-29,Bowraville,2,,2,Tickle My Tosen,WIN,5.15,24.00,2.46,123,1 of 3,2.46u,4.00,
 2026-12-29,Bowraville,2,,2,Tickle My Tosen,WIN,6.44,24.00,0.53,26,2 of 3,2.99u,4.00,
 2026-12-29,Bowraville,2,,2,Tickle My Tosen,WIN,8.80,24.00,2.99,150,3 of 3,5.98u,4.00,opens $8.80+ (2.2x ours): stake doubled
-2026-12-29,Bowraville,2,,6,Winters Ending,WIN,27.98,119.95,0.39,20,1 of 2,0.39u,19.99,
-2026-12-29,Bowraville,2,,6,Winters Ending,WIN,34.98,119.95,0.10,5,2 of 2,0.49u,19.99,
 2026-12-29,Bowraville,3,,2,Choosy,WIN,11.39,51.02,1.01,50,1 of 2,1.01u,8.50,
 2026-12-29,Bowraville,3,,2,Choosy,WIN,14.24,51.02,0.24,12,2 of 2,1.25u,8.50,
 2026-12-29,Bowraville,3,,1,Grace's Stinger,WIN,2.15,11.01,6.78,339,1 of 4,6.78u,1.84,EARLY: $15 or shorter only; opens under $4: edge 1.15
 2026-12-29,Bowraville,3,,1,Grace's Stinger,WIN,2.69,11.01,1.32,66,2 of 4,8.10u,1.84,EARLY: $15 or shorter only; opens under $4: edge 1.15
 2026-12-29,Bowraville,3,,1,Grace's Stinger,WIN,4.00,11.01,0.26,13,3 of 4,8.36u,1.84,EARLY: $15 or shorter only
 2026-12-29,Bowraville,3,,1,Grace's Stinger,WIN,4.04,11.01,1.64,82,4 of 4,10.00u,1.84,EARLY: $15 or shorter only; opens $4.04+ (2.2x ours): stake doubled
-2026-12-29,Bowraville,3,,5,Rebel Blaze,WIN,36.36,153.91,0.30,15,1 of 2,0.30u,25.65,
-2026-12-29,Bowraville,3,,5,Rebel Blaze,WIN,45.45,153.91,0.08,4,2 of 2,0.38u,25.65,
-2026-12-29,Bowraville,3,,6,Regnier,WIN,37.02,156.57,0.30,15,1 of 2,0.30u,26.10,
-2026-12-29,Bowraville,3,,6,Regnier,WIN,46.28,156.57,0.07,4,2 of 2,0.37u,26.10,
 2026-12-29,Bowraville,3,,7,Songbird Yessiree,WIN,7.94,36.22,1.50,75,1 of 3,1.50u,6.04,
 2026-12-29,Bowraville,3,,7,Songbird Yessiree,WIN,9.93,36.22,0.34,17,2 of 3,1.84u,6.04,
 2026-12-29,Bowraville,3,,7,Songbird Yessiree,WIN,13.29,36.22,1.84,92,3 of 3,3.68u,6.04,opens $13.29+ (2.2x ours): stake doubled
-2026-12-29,Bowraville,4,,1,Are Ee Que,WIN,16.44,72.32,0.69,34,1 of 2,0.69u,12.05,
-2026-12-29,Bowraville,4,,1,Are Ee Que,WIN,20.55,72.32,0.16,8,2 of 2,0.85u,12.05,
 2026-12-29,Bowraville,4,,3,Bullion Hunter,WIN,6.38,29.41,1.92,96,1 of 3,1.92u,4.90,
 2026-12-29,Bowraville,4,,3,Bullion Hunter,WIN,7.97,29.41,0.43,22,2 of 3,2.35u,4.90,
 2026-12-29,Bowraville,4,,3,Bullion Hunter,WIN,10.79,29.41,2.35,118,3 of 3,4.70u,4.90,opens $10.79+ (2.2x ours): stake doubled
 2026-12-29,Bowraville,4,,6,Egotistic,WIN,4.49,15.01,2.90,145,1 of 3,2.90u,3.51,EARLY: $15 or shorter only
 2026-12-29,Bowraville,4,,6,Egotistic,WIN,5.61,15.01,0.61,30,2 of 3,3.51u,3.51,EARLY: $15 or shorter only
 2026-12-29,Bowraville,4,,6,Egotistic,WIN,7.72,15.01,3.51,176,3 of 3,7.02u,3.51,EARLY: $15 or shorter only; opens $7.72+ (2.2x ours): stake doubled
-2026-12-29,Bowraville,4,,4,Fancy Shoulder,WIN,7.87,35.88,1.52,76,1 of 3,1.52u,5.98,
-2026-12-29,Bowraville,4,,4,Fancy Shoulder,WIN,9.84,35.88,0.34,17,2 of 3,1.86u,5.98,
-2026-12-29,Bowraville,4,,4,Fancy Shoulder,WIN,13.16,35.88,1.86,93,3 of 3,3.72u,5.98,opens $13.16+ (2.2x ours): stake doubled
 2026-12-29,Bowraville,4,,5,She's A Wild One,WIN,6.54,30.08,1.87,94,1 of 3,1.87u,5.01,
 2026-12-29,Bowraville,4,,5,She's A Wild One,WIN,8.18,30.08,0.42,21,2 of 3,2.29u,5.01,
 2026-12-29,Bowraville,4,,5,She's A Wild One,WIN,11.03,30.08,2.29,114,3 of 3,4.58u,5.01,opens $11.03+ (2.2x ours): stake doubled
-2026-12-29,Bowraville,4,,2,Super Freds,WIN,22.58,97.81,0.49,24,1 of 2,0.49u,16.30,
-2026-12-29,Bowraville,4,,2,Super Freds,WIN,28.22,97.81,0.12,6,2 of 2,0.61u,16.30,
-2026-12-29,Bowraville,5,,2,Avariella,WIN,23.28,100.69,0.48,24,1 of 2,0.48u,16.78,
-2026-12-29,Bowraville,5,,2,Avariella,WIN,29.10,100.69,0.11,6,2 of 2,0.59u,16.78,
 2026-12-29,Bowraville,5,,1,Barsandbi,WIN,8.99,40.74,1.31,66,1 of 3,1.31u,6.79,
 2026-12-29,Bowraville,5,,1,Barsandbi,WIN,11.24,40.74,0.30,15,2 of 3,1.61u,6.79,
 2026-12-29,Bowraville,5,,1,Barsandbi,WIN,14.94,40.74,1.61,80,3 of 3,3.22u,6.79,opens $14.94+ (2.2x ours): stake doubled
 2026-12-29,Bowraville,5,,3,Carbrook,WIN,5.10,23.78,2.49,125,1 of 3,2.49u,3.96,
 2026-12-29,Bowraville,5,,3,Carbrook,WIN,6.38,23.78,0.53,26,2 of 3,3.02u,3.96,
 2026-12-29,Bowraville,5,,3,Carbrook,WIN,8.72,23.78,3.02,151,3 of 3,6.04u,3.96,opens $8.72+ (2.2x ours): stake doubled
-2026-12-29,Bowraville,5,,6,Clan D'oro,WIN,41.01,172.56,0.27,14,1 of 2,0.27u,28.76,
-2026-12-29,Bowraville,5,,6,Clan D'oro,WIN,51.26,172.56,0.06,3,2 of 2,0.33u,28.76,
 2026-12-29,Bowraville,5,,5,Helen's Crown,WIN,6.28,28.98,1.95,98,1 of 3,1.95u,4.83,
 2026-12-29,Bowraville,5,,5,Helen's Crown,WIN,7.85,28.98,0.44,22,2 of 3,2.39u,4.83,
 2026-12-29,Bowraville,5,,5,Helen's Crown,WIN,10.63,28.98,2.39,120,3 of 3,4.78u,4.83,opens $10.63+ (2.2x ours): stake doubled
