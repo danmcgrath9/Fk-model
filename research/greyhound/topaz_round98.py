@@ -219,11 +219,18 @@ def sheets(z: dict) -> dict:
            "bands with 2% or more chance, likeliest first": likeliest_first(s, w, race, 0.02),
            "one order a dog, every dog": four(O.allot(ones, race, 99)),
            "up to two a dog, every dog": four(O.allot(fits, race, 99))}
-    for cap in (4, 6, 8, 10, 12, 16):
+    for cap in (4, 6, 8):
         out[f"up to two a dog, {cap} a race"] = four(O.allot(fits, race, cap))
-    for cap in (6, 8, 10):                                     # as they would be sent at $50 a unit: $5 steps, none under $5
+    for cap in (6, 8):                                     # as they would be sent at $50 a unit: $5 steps, none under $5
         out[f"up to two a dog, {cap} a race, in $5 steps"] = [(r, a, b, round(u * 10) / 10) for r, a, b, u in four(O.allot(fits, race, cap))
                                                               if round(u * 10) >= 1]
+    more = O.deeper(fits, s, w, GRID, 4)
+    for most in (3, 4):
+        f = [x[:most] for x in more]
+        for cap in (8, 12, 99):
+            name = f"up to {('three', 'four')[most - 3]} a dog, " + (f"{cap} a race" if cap < 99 else "every dog")
+            out[name] = four(O.allot(f, race, cap))
+            out[name + ", in $5 steps"] = [(r, a, b, round(u * 10) / 10) for r, a, b, u in out[name] if round(u * 10) >= 1]
     out["one a dog, 6 a race"] = four(O.allot(ones, race, 6))
     out["our three shortest dogs, up to two each"] = four(O.allot(top3, race, 99))
     return {k: orders(v, race) for k, v in out.items()}

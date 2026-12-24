@@ -71,3 +71,19 @@ def test_a_race_keeps_its_most_valuable_orders_firsts_before_seconds():
     one = O.allot(fits, race, 1)[0]
     assert np.isclose(one[3], fits[0][0][1][0][2])                    # one order: the stake that is best alone
     assert {x[0] for x in O.allot(fits, race, 9, floor=.5)} == {0, 2, 3}
+
+
+def test_a_third_order_is_nested_adds_value_and_goes_last():
+    s, w = np.array([[1., 2., 3., 2.]]), np.array([[.2, .3, .3, .2]])
+    two = O.fit(s, w, GRID)
+    f = O.deeper(two, s, w, GRID, 3)[0]
+    assert len(f) == 3 and f[2][0] > f[1][0] and np.isclose(f[2][0], value(s[0], w[0], f[2][1]))
+    c = np.zeros(4)
+    for a, b, st in f[2][1]:
+        assert st > 0
+        c[a:b + 1] += st
+    assert np.allclose(c, s[0])                                       # three steps say this ladder exactly
+    r = [(a, b) for a, b, _ in f[2][1]]
+    assert all(x[0] <= y[0] and x[1] >= y[1] for x, y in zip(r, r[1:]))
+    got = O.allot([f, two[0]], np.array([1, 1]), 9)
+    assert [x[0] for x in got] == [0, 1, 0, 1, 0] and O.deeper([[]], s, w, GRID) == [[]]

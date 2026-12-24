@@ -109,6 +109,47 @@ def fit(s: np.ndarray, w: np.ndarray, grid: np.ndarray, most: int = 2, chunk: in
     return out
 
 
+def deeper(fits: list, s: np.ndarray, w: np.ndarray, grid: np.ndarray, most: int = 3) -> list:
+    """fit()'s answers with a third (and fourth, ...) nested order where one adds value: the best run that can go outside,
+    between or inside the ones already there, every ring then staked at its own weighted mean."""
+    mid = np.sqrt(np.asarray(grid[:-1]) * np.asarray(grid[1:]))
+    s, om = np.asarray(s, float), np.asarray(w, float) * (mid - 1)[None, :]
+    k = s.shape[1]
+    A, B = np.triu_indices(k)
+    out = []
+    for r, f in enumerate(fits):
+        f = list(f)
+        cw, cs = np.r_[0, np.cumsum(om[r])], np.r_[0, np.cumsum(om[r] * s[r])]
+        while f and len(f) >= 2 and len(f) < most:
+            runs, best = [(a, b) for a, b, _ in f[-1][1]], (f[-1][0] * (1 + 1e-9), None)
+            for at in range(len(runs) + 1):                       # the new run's place, widest first
+                ok = np.ones(len(A), bool)
+                if at:
+                    ok &= (A >= runs[at - 1][0]) & (B <= runs[at - 1][1]) & ((A != runs[at - 1][0]) | (B != runs[at - 1][1]))
+                if at < len(runs):
+                    ok &= (A <= runs[at][0]) & (B >= runs[at][1]) & ((A != runs[at][0]) | (B != runs[at][1]))
+                a, b = A[ok], B[ok]
+                if not len(a):
+                    continue
+                lo = [np.full(len(a), x) for x, _ in runs[:at]] + [a] + [np.full(len(a), x) for x, _ in runs[at:]]
+                hi = [np.full(len(a), x) for _, x in runs[:at]] + [b] + [np.full(len(a), x) for _, x in runs[at:]]
+                W = np.array([cw[y + 1] - cw[x] for x, y in zip(lo, hi)])
+                S = np.array([cs[y + 1] - cs[x] for x, y in zip(lo, hi)])
+                W[:-1], S[:-1] = W[:-1] - W[1:], S[:-1] - S[1:]   # each ring without the run inside it
+                with np.errstate(divide="ignore", invalid="ignore"):
+                    m = np.where(W > 1e-15, S / W, 0.0)
+                good = (m[0] > 0) & (np.diff(m, axis=0) > 0).all(axis=0)
+                v = np.where(good, (m * S).sum(axis=0), 0.0)
+                j = int(v.argmax())
+                if v[j] > best[0]:
+                    best = (float(v[j]), [(int(x[j]), int(y[j]), float(z)) for x, y, z in zip(lo, hi, np.diff(m[:, j], prepend=0.0))])
+            if best[1] is None:
+                break
+            f.append(best)
+        out.append(f)
+    return out
+
+
 def allot(fits: list, race: np.ndarray, cap: int, floor: float = 0.0) -> list:
     """Each race's orders, at most `cap`, the most valuable first: [(row, first band, last band, stake, value)] in the
     order to send them. Every step is the cheapest way up: a dog's first order, or its second, whichever adds the most.
@@ -133,6 +174,7 @@ def allot(fits: list, race: np.ndarray, cap: int, floor: float = 0.0) -> list:
         firsts = [r for i, (r, _) in enumerate(got) if r not in {x for x, _ in got[:i]}]
         val = dict(reversed([(r, v) for r, v in got]))
         send = [(r, *fits[r][n[r] - 1][1][0], val[r]) for r in firsts]
-        send += [(r, *fits[r][n[r] - 1][1][1], 0.0) for r in firsts if n[r] > 1]
+        for k in range(1, max(n.values(), default=0)):
+            send += [(r, *fits[r][n[r] - 1][1][k], 0.0) for r in firsts if n[r] > k]
         out += send
     return out
