@@ -211,3 +211,14 @@ that were 25%+ shorter by 9am made 91% of the profit, about 1.77u a bet, so the 
 | 1 in 2 | $303,000 | $190,000 |
 
 13 opening bets is a small sample. Paper figures at TAB's first price.
+
+## First open on top 3: Sapphire Coast R2, 24 Dec 2026, 2:53pm
+
+Setta Icon (No. 1), first price $16, minimum $10.51, 1.36u ($68) due. Fired 2:53:28.9; with the bot 2:53:33 (4s); TAB's page blank at
+:38; price $16 read at :39 and the $55 order placed at once, 10 seconds after the fire, price still there. TAB put it "In Review" for
+16 seconds and rejected it ("Your bet has not been accepted"). The $13 order went in at :43, was reviewed 12 seconds and accepted at
+$17. On: $13 of $68. Price $10 at TAB and Sportsbet two minutes later, under the minimum.
+
+Speed was not the problem. TAB's review was: this week at NSW and SA meetings TAB accepted 10 bets and rejected 8 that reached it at a
+good price (Ballina 4 and 2, Randwick 2 and 2, Murwillumbah 1 and 2, Morphettville Parks 2 and 1, Sapphire Coast 1 and 1); in Victoria
+and Queensland it accepted 13 and rejected none (Nhill 3, Toowoomba 2, Warwick 8). NSW and SA have no minimum bet rule at the open.
