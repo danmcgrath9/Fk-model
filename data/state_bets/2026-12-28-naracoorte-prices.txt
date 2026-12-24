@@ -1,0 +1,86 @@
+# Naracoorte (SA) Mon 28 Dec, Dead, final fields; SA's own model; PAPER ONLY
+1, Tycoonette, 0, 0
+1, Popeye, 0, 0
+1, Jokes On You, 0, 0
+1, Miss Tempestas, 0, 0
+1, Artful Maximus, 0, 0
+1, Theycallmethunder, 0, 0
+1, Divine Reine, 0, 0
+1, Aurora Mink, 0, 0
+1, Coming To America, 0, 0
+1, Playback Time, 0, 0
+2, Always Bold, 0, 0
+2, Glowing Command, 0, 0
+2, Arizona Wildfire, 0, 0
+2, Light Brigade, 0, 0
+2, Faith'sacracker, 0, 0
+2, Isabellas, 0, 0
+2, Lady Of Alsace, 0, 0
+2, El Paso Senorita, 0, 0
+2, Classic Harry, 0, 0
+2, All Spent, 0, 0
+2, Luckydoorprize, 0, 0
+2, Tagalong Miss, 0, 0
+3, Bell's Bighouse, 0, 0
+3, Johnny Cigar, 0, 0
+3, Fantastic Host, 0, 0
+3, Dangerous Secret, 0, 0
+3, Hasta La Amnesty, 0, 0
+3, Final Quarter, 0, 0
+3, Hasta La Silver, 0, 0
+3, Rock Shot, 0, 0
+3, Celtic Maley, 0, 0
+3, Hexed, 0, 0
+3, The Better Husband, 0, 0
+4, Coraggio, 0, 0
+4, Crown And Anchor, 0, 0
+4, Free Beer, 0, 0
+4, Red Ripples, 0, 0
+4, Lost His Beans, 0, 0
+4, Girls Night, 0, 0
+4, Aquaholic, 0, 0
+4, Holder Maid, 0, 0
+4, Ripper, 0, 0
+4, Shaddap, 0, 0
+4, Giddy Up Bankcheck, 0, 0
+5, Galaxy Turf, SCR
+5, Archdeacon, 0, 0
+5, Party At Artie's, 0, 0
+5, Private Jet, 0, 0
+5, Lysander, 0, 0
+5, My Truth, 0, 0
+5, Ratnaraj, 0, 0
+5, Don't Matta Me, 0, 0
+5, Shal Exceed, SCR
+5, Liberty Rae, 0, 0
+5, Bare To Witness, 0, 0
+5, Ain't Tellin, 0, 0
+5, Ambushed, 0, 0
+5, Toes In First, 0, 0
+6, Monsoon Reins, 0, 0
+6, Cork Harbour, 0, 0
+6, Just Wai, SCR
+6, Gopher Frank, 0, 0
+6, Ambello, 0, 0
+6, Imacreedytwo, 0, 0
+6, Two Kay Klick, SCR
+6, Drumlargen, 0, 0
+6, Taino Rocket, 0, 0
+6, Capitalex, 0, 0
+6, Ville De Lumiere, 0, 0
+6, Harbour City, 0, 0
+6, Bonjour Madame, 0, 0
+6, Fashizlemanizle, 0, 0
+7, Classy Kenny, 0, 0
+7, Justica's Bonus, 0, 0
+7, Final Countdown, 0, 0
+7, Layin' Up, 0, 0
+7, Emerald Reward, 0, 0
+7, Thoros Of Myr, 0, 0
+7, Royal Inference, 0, 0
+7, Nosie By Nature, 0, 0
+7, I Will Shine, 0, 0
+7, Melodee Rose, 0, 0
+7, Eclair Vitality, 0, 0
+7, Bolshoi Babe, 0, 0
+7, Luminary Miss, 0, 0

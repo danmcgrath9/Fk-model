@@ -1,0 +1,85 @@
+1|8|Tycoonette|False|False
+1|3|Popeye|False|False
+1|2|Jokes On You|False|False
+1|7|Miss Tempestas|False|False
+1|1|Artful Maximus|False|False
+1|4|Theycallmethunder|False|False
+1|6|Divine Reine|False|False
+1|5|Aurora Mink|False|False
+1|9|Coming To America|False|False
+1|10|Playback Time|False|False
+2|1|Always Bold|False|False
+2|3|Glowing Command|False|False
+2|2|Arizona Wildfire|False|False
+2|4|Light Brigade|False|False
+2|9|Faith'sacracker|False|False
+2|10|Isabellas|False|False
+2|11|Lady Of Alsace|False|False
+2|8|El Paso Senorita|False|False
+2|6|Classic Harry|False|False
+2|5|All Spent|False|False
+2|7|Luckydoorprize|False|False
+2|12|Tagalong Miss|False|False
+3|6|Bell's Bighouse|False|False
+3|10|Johnny Cigar|False|False
+3|7|Fantastic Host|False|False
+3|9|Dangerous Secret|False|False
+3|8|Hasta La Amnesty|False|False
+3|11|Final Quarter|False|False
+3|2|Hasta La Silver|False|False
+3|1|Rock Shot|False|False
+3|3|Celtic Maley|False|False
+3|5|Hexed|False|False
+3|4|The Better Husband|False|False
+4|10|Coraggio|False|False
+4|7|Crown And Anchor|False|False
+4|1|Free Beer|False|False
+4|4|Red Ripples|False|False
+4|2|Lost His Beans|False|False
+4|8|Girls Night|False|False
+4|3|Aquaholic|False|False
+4|9|Holder Maid|False|False
+4|5|Ripper|False|False
+4|6|Shaddap|False|False
+4|11|Giddy Up Bankcheck|False|False
+5|13|Galaxy Turf|True|False
+5|6|Archdeacon|False|False
+5|11|Party At Artie's|False|False
+5|2|Private Jet|False|False
+5|1|Lysander|False|False
+5|10|My Truth|False|False
+5|8|Ratnaraj|False|False
+5|7|Don't Matta Me|False|False
+5|14|Shal Exceed|True|False
+5|3|Liberty Rae|False|False
+5|9|Bare To Witness|False|False
+5|12|Ain't Tellin|False|False
+5|5|Ambushed|False|False
+5|4|Toes In First|False|False
+6|12|Monsoon Reins|False|False
+6|4|Cork Harbour|False|False
+6|14|Just Wai|True|False
+6|9|Gopher Frank|False|False
+6|6|Ambello|False|False
+6|3|Imacreedytwo|False|False
+6|13|Two Kay Klick|True|False
+6|1|Drumlargen|False|False
+6|10|Taino Rocket|False|False
+6|8|Capitalex|False|False
+6|11|Ville De Lumiere|False|False
+6|2|Harbour City|False|False
+6|7|Bonjour Madame|False|False
+6|5|Fashizlemanizle|False|False
+7|6|Classy Kenny|False|False
+7|9|Justica's Bonus|False|False
+7|3|Final Countdown|False|False
+7|12|Layin' Up|False|False
+7|2|Emerald Reward|False|False
+7|1|Thoros Of Myr|False|False
+7|10|Royal Inference|False|False
+7|4|Nosie By Nature|False|False
+7|5|I Will Shine|False|False
+7|11|Melodee Rose|False|False
+7|7|Eclair Vitality|False|False
+7|13|Bolshoi Babe|False|False
+7|8|Luminary Miss|False|False
