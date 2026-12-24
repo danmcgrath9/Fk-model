@@ -11243,6 +11243,8 @@ published November, so there is no BSP yet.
 | 19 Dec | 50609129724 | 24 | 24 | 5 | 7 | 7 | 3 | 2.28 | 19.53 | -4.31 | 2 | 0 | 0 | 0 |
 | 20 Dec | 50482947208 | 24 | 24 | 19 | 2 | 1 | 0 | 0.57 | 4.00 | -4.00 | 0 | 0 | 2, 0, -2.00 (-100.0%) | 1, 0, -1.00 (-100.0%) |
 | 21 Dec | 50630892270 | 48 | 48 | 39 | 3 | 3 | 3 | 1.61 | 8.64 | +7.34 | 0 | 0 | 3, 1, -0.30 (-10.0%) | 0 |
+| 23 Dec | 51047881427 | 52 | 52 | 32 | 7 | 7 | 1 | 2.58 | 15.40 | -13.66 | 1 | 0 | 7, 1, +0.50 (+10.0%) | 3, 1, +3.50 (+175.0%) |
+| 24 Dec | 51322571311 | 51 | 51 | 32 | 10 | 10 | 4 | 3.52 | 28.62 | +5.04 | 1 | 0 | 5, 1, -1.73 (-34.5%) | 0 |
 
 All four 15 Nov bets opened shorter on TAB than GRV's evening price (TAB at 24% to 49% of it) and below the card's own
 blended price, the same pattern as the first nine nights. Two won, at TAB's first price less the deduction: +5.77
@@ -11606,5 +11608,19 @@ Kaneki's -1.00 at 1.1x, are in those totals and came from markets TAB opened bef
 
 There is no VIC card for Tuesday 22 Dec: Topaz holds no Victorian race that day (21 Dec's 48 and 23 Dec's 52 either
 side of it), so /race/upcoming answered with none and the nightly price stopped on 0 races, harmlessly.
+
+Seven 23 Dec bets on the card as sent, one won: -13.66 units on 15.40 staked. Eureka Mac (Bendigo R6) won at TAB's
+first $3.70 less a 35c deduction. Obito (Bendigo R1), still 1.3x the card's blended price at TAB's open, lost. The
+corrected blend made seven bets at 1.1x and three at 1.2x; Minter Whirl (Traralgon R2) won at $5.50 at both. Tipsy Tilly
+(Bendigo R3) was scratched and refunded. Holly Hook (Traralgon R8) has no result: races 6 to 12 there never got one.
+
+Ten 24 Dec bets on the card as sent, four won: +5.04 units on 28.62 staked. Minds Eye (Sandown R1, $3.70) made +10.80 at
+4 units, beside two losers in the same race; Thorkildsen (Sale R6), Trenton's Creed (Shepparton R6) and Zipping Cadel
+(Warrnambool R2) also won. Devil Storm (Sale R3), still 1.3x at TAB's open, lost. The corrected blend's five at 1.1x had
+one winner, Stilton Sydney (Warrnambool R1), -1.73.
+
+To 24 Dec the card as sent has 334 bets, 331 settled, 121 winners against 132.00 expected (A/E 0.92), 747.28 units
+staked and -47.54 won (-6.4%, -7.4% flat). The corrected blend has 90 bets at 1.1x (22 won, +33.27) and 33 at 1.2x (8 won,
++16.00), Holly Hook still open in both.
 
 Results go here as they come in.

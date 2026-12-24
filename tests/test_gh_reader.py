@@ -36,4 +36,17 @@ def test_rows_by_result():
     rows = R.tracker_rows([won, gone, BET, {**BET, "placed": False}, {**won, "model": "corrected blend", "kelly": None}])
     assert [r["result"] for r in rows] == ["won", "refund", "waiting", "won"]
     assert (rows[0]["units"], rows[0]["units_won"], rows[0]["deduction_c"], rows[0]["paid_over_bsp"]) == (1.0, 3.42, 10, 1.3)
-    assert rows[1]["units_won"] == 0.0 and rows[2]["units_won"] is None and rows[3]["model"] == "Corrected blend"
+    assert rows[1]["units_won"] == 0.0 and rows[1]["paid"] is None and rows[2]["units_won"] is None and rows[3]["model"] == "Corrected blend"
+
+
+def test_card_file_keeps_the_old_days_and_adds_the_new():
+    base = {"venue": "Sale", "race_no": "1", "box": "6.0", "dog_name": "BIG DOG", "p_blend": 0.25, "grv_price": 3.0,
+            "tab_first": 4.8, "ded": 0.1, "paid": 4.42, "best_first": 5.0, "units": 2.0, "bsp": None, "units_won": 6.84}
+    led = [{**base, "variant": v, "day": d, "status": s} for v, d, s in (
+        ("card", "2026-12-21", "lost"), ("card", "2026-12-23", "won"), ("card_still", "2026-12-23", "won"),
+        ("corr11", "2026-12-23", "unsettled: no result yet"), ("rule", "2026-12-23", "won"))]
+    old = {"way": "Card as sent", "day": "2026-12-21", "dog": "Kept", "units_won": 1.0}
+    rows = R.card_rows(led, [old])
+    assert rows[0] == old and len(rows) == 3
+    assert (rows[1]["dog"], rows[1]["our_price"], rows[1]["still_1_3x"], rows[1]["units_won"]) == ("Big Dog", 4.0, "yes", 6.84)
+    assert (rows[2]["way"], rows[2]["result"], rows[2]["units_won"]) == ("Corrected blend 1.1x", "waiting", None)
