@@ -1,8 +1,4 @@
 date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
-2026-12-28,Sapphire Coast,1,,5,Bethany Beach,WIN,23.32,100.86,0.48,24,1 of 2,0.48u,16.81,
-2026-12-28,Sapphire Coast,1,,5,Bethany Beach,WIN,29.15,100.86,0.11,6,2 of 2,0.59u,16.81,
-2026-12-28,Sapphire Coast,1,,6,Dubai Jorge,WIN,24.81,107.00,0.45,22,1 of 2,0.45u,17.83,
-2026-12-28,Sapphire Coast,1,,6,Dubai Jorge,WIN,31.01,107.00,0.11,6,2 of 2,0.56u,17.83,
 2026-12-28,Sapphire Coast,1,,2,Forgive Me Father,WIN,11.67,52.22,0.99,50,1 of 2,0.99u,8.70,
 2026-12-28,Sapphire Coast,1,,2,Forgive Me Father,WIN,14.59,52.22,0.23,12,2 of 2,1.22u,8.70,
 2026-12-28,Sapphire Coast,1,,3,Lady Cowan,WIN,9.29,42.01,1.26,63,1 of 3,1.26u,7.00,
@@ -11,25 +7,15 @@ date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollar
 2026-12-28,Sapphire Coast,1,,1,Pariah Time,WIN,8.87,40.24,1.33,66,1 of 3,1.33u,6.71,
 2026-12-28,Sapphire Coast,1,,1,Pariah Time,WIN,11.09,40.24,0.30,15,2 of 3,1.63u,6.71,
 2026-12-28,Sapphire Coast,1,,1,Pariah Time,WIN,14.76,40.24,1.63,82,3 of 3,3.26u,6.71,opens $14.76+ (2.2x ours): stake doubled
-2026-12-28,Sapphire Coast,1,,9,Raining Violets,WIN,13.67,60.69,0.83,42,1 of 2,0.83u,10.12,
-2026-12-28,Sapphire Coast,1,,9,Raining Violets,WIN,17.09,60.69,0.20,10,2 of 2,1.03u,10.12,
 2026-12-28,Sapphire Coast,2,,2,Highwire Artist,WIN,10.37,46.65,1.12,56,1 of 3,1.12u,7.78,
 2026-12-28,Sapphire Coast,2,,2,Highwire Artist,WIN,12.96,46.65,0.26,13,2 of 3,1.38u,7.78,
 2026-12-28,Sapphire Coast,2,,2,Highwire Artist,WIN,17.11,46.65,1.38,69,3 of 3,2.76u,7.78,opens $17.11+ (2.2x ours): stake doubled
-2026-12-28,Sapphire Coast,2,,3,Reign Above,WIN,27.05,116.16,0.41,20,1 of 2,0.41u,19.36,
-2026-12-28,Sapphire Coast,2,,3,Reign Above,WIN,33.81,116.16,0.10,5,2 of 2,0.51u,19.36,
 2026-12-28,Sapphire Coast,2,,8,Room Service,WIN,4.53,15.01,2.86,143,1 of 3,2.86u,3.54,EARLY: $15 or shorter only
 2026-12-28,Sapphire Coast,2,,8,Room Service,WIN,5.66,15.01,0.61,30,2 of 3,3.47u,3.54,EARLY: $15 or shorter only
 2026-12-28,Sapphire Coast,2,,8,Room Service,WIN,7.79,15.01,3.47,174,3 of 3,6.94u,3.54,EARLY: $15 or shorter only; opens $7.79+ (2.2x ours): stake doubled
 2026-12-28,Sapphire Coast,2,,1,Setta Icon,WIN,10.51,47.28,1.10,55,1 of 3,1.10u,7.88,
 2026-12-28,Sapphire Coast,2,,1,Setta Icon,WIN,13.14,47.28,0.26,13,2 of 3,1.36u,7.88,
 2026-12-28,Sapphire Coast,2,,1,Setta Icon,WIN,17.34,47.28,1.36,68,3 of 3,2.72u,7.88,opens $17.34+ (2.2x ours): stake doubled
-2026-12-28,Sapphire Coast,3,,2,Cool As Ted,WIN,11.08,49.69,1.04,52,1 of 2,1.04u,8.28,
-2026-12-28,Sapphire Coast,3,,2,Cool As Ted,WIN,13.85,49.69,0.25,12,2 of 2,1.29u,8.28,
-2026-12-28,Sapphire Coast,3,,5,Curly Bend,WIN,14.99,66.27,0.75,38,1 of 2,0.75u,11.05,
-2026-12-28,Sapphire Coast,3,,5,Curly Bend,WIN,18.74,66.27,0.19,10,2 of 2,0.94u,11.05,
-2026-12-28,Sapphire Coast,3,,8,Hell Of A Show,WIN,23.87,103.13,0.46,23,1 of 2,0.46u,17.19,
-2026-12-28,Sapphire Coast,3,,8,Hell Of A Show,WIN,29.84,103.13,0.12,6,2 of 2,0.58u,17.19,
 2026-12-28,Sapphire Coast,3,,1,I Show Speed,WIN,7.44,34.02,1.61,80,1 of 3,1.61u,5.67,
 2026-12-28,Sapphire Coast,3,,1,I Show Speed,WIN,9.30,34.02,0.37,18,2 of 3,1.98u,5.67,
 2026-12-28,Sapphire Coast,3,,1,I Show Speed,WIN,12.48,34.02,1.98,99,3 of 3,3.96u,5.67,opens $12.48+ (2.2x ours): stake doubled
@@ -45,76 +31,40 @@ date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollar
 2026-12-28,Sapphire Coast,4,,1,Captain Peacock,WIN,2.99,12.15,1.21,60,2 of 4,7.01u,2.02,opens under $4: edge 1.15
 2026-12-28,Sapphire Coast,4,,1,Captain Peacock,WIN,4.00,12.15,0.23,12,3 of 4,7.24u,2.02,
 2026-12-28,Sapphire Coast,4,,1,Captain Peacock,WIN,4.46,12.15,2.76,138,4 of 4,10.00u,2.02,opens $4.46+ (2.2x ours): stake doubled
-2026-12-28,Sapphire Coast,4,,6,Kaihalulu Beach,WIN,18.54,81.10,0.60,30,1 of 2,0.60u,13.52,
-2026-12-28,Sapphire Coast,4,,6,Kaihalulu Beach,WIN,23.17,81.10,0.15,8,2 of 2,0.75u,13.52,
-2026-12-28,Sapphire Coast,4,,2,Pacific Mick,WIN,15.23,67.24,0.74,37,1 of 2,0.74u,11.21,
-2026-12-28,Sapphire Coast,4,,2,Pacific Mick,WIN,19.04,67.24,0.18,9,2 of 2,0.92u,11.21,
 2026-12-28,Sapphire Coast,4,,9,Ready Made Heir,WIN,6.11,28.22,2.02,101,1 of 3,2.02u,4.70,
 2026-12-28,Sapphire Coast,4,,9,Ready Made Heir,WIN,7.64,28.22,0.45,22,2 of 3,2.47u,4.70,
 2026-12-28,Sapphire Coast,4,,9,Ready Made Heir,WIN,10.35,28.22,2.47,124,3 of 3,4.94u,4.70,opens $10.35+ (2.2x ours): stake doubled
-2026-12-28,Sapphire Coast,5,,8,Colorado Sun,WIN,20.36,88.67,0.55,28,1 of 2,0.55u,14.78,
-2026-12-28,Sapphire Coast,5,,8,Colorado Sun,WIN,25.45,88.67,0.13,6,2 of 2,0.68u,14.78,
 2026-12-28,Sapphire Coast,5,,3,Comic Culture,WIN,7.39,33.80,1.63,82,1 of 3,1.63u,5.63,
 2026-12-28,Sapphire Coast,5,,3,Comic Culture,WIN,9.24,33.80,0.37,18,2 of 3,2.00u,5.63,
 2026-12-28,Sapphire Coast,5,,3,Comic Culture,WIN,12.40,33.80,2.00,100,3 of 3,4.00u,5.63,opens $12.40+ (2.2x ours): stake doubled
 2026-12-28,Sapphire Coast,5,,10,Double Rainbow,WIN,10.86,48.78,1.06,53,1 of 2,1.06u,8.13,
 2026-12-28,Sapphire Coast,5,,10,Double Rainbow,WIN,13.57,48.78,0.26,13,2 of 2,1.32u,8.13,
-2026-12-28,Sapphire Coast,5,,5,Masked Vision,WIN,25.72,110.71,0.43,22,1 of 2,0.43u,18.45,
-2026-12-28,Sapphire Coast,5,,5,Masked Vision,WIN,32.15,110.71,0.11,6,2 of 2,0.54u,18.45,
-2026-12-28,Sapphire Coast,5,,6,Reckless Behaviour,WIN,11.44,51.22,1.01,50,1 of 2,1.01u,8.54,
-2026-12-28,Sapphire Coast,5,,6,Reckless Behaviour,WIN,14.30,51.22,0.24,12,2 of 2,1.25u,8.54,
 2026-12-28,Sapphire Coast,5,,4,Rose Of Fenway,WIN,3.56,17.76,3.33,166,1 of 4,3.33u,2.96,opens under $4: edge 1.15
 2026-12-28,Sapphire Coast,5,,4,Rose Of Fenway,WIN,4.00,17.76,0.30,15,2 of 4,3.63u,2.96,
 2026-12-28,Sapphire Coast,5,,4,Rose Of Fenway,WIN,4.70,17.76,0.72,36,3 of 4,4.35u,2.96,
 2026-12-28,Sapphire Coast,5,,4,Rose Of Fenway,WIN,6.52,17.76,4.35,217,4 of 4,8.70u,2.96,opens $6.52+ (2.2x ours): stake doubled
-2026-12-28,Sapphire Coast,6,,7,Brutal Eyes,WIN,15.52,68.46,0.73,36,1 of 2,0.73u,11.41,
-2026-12-28,Sapphire Coast,6,,7,Brutal Eyes,WIN,19.40,68.46,0.17,8,2 of 2,0.90u,11.41,
-2026-12-28,Sapphire Coast,6,,9,Ciao Bella Mia,WIN,16.63,73.14,0.68,34,1 of 2,0.68u,12.19,
-2026-12-28,Sapphire Coast,6,,9,Ciao Bella Mia,WIN,20.79,73.14,0.16,8,2 of 2,0.84u,12.19,
 2026-12-28,Sapphire Coast,6,,3,Kitty Okay,WIN,7.76,35.40,1.54,77,1 of 3,1.54u,5.90,
 2026-12-28,Sapphire Coast,6,,3,Kitty Okay,WIN,9.70,35.40,0.35,18,2 of 3,1.89u,5.90,
 2026-12-28,Sapphire Coast,6,,3,Kitty Okay,WIN,12.99,35.40,1.89,94,3 of 3,3.78u,5.90,opens $12.99+ (2.2x ours): stake doubled
-2026-12-28,Sapphire Coast,6,,10,London Star,WIN,16.86,74.11,0.67,34,1 of 2,0.67u,12.35,
-2026-12-28,Sapphire Coast,6,,10,London Star,WIN,21.07,74.11,0.16,8,2 of 2,0.83u,12.35,
 2026-12-28,Sapphire Coast,6,,1,Maracaibo Sun,WIN,12.44,55.50,0.92,46,1 of 2,0.92u,9.25,
 2026-12-28,Sapphire Coast,6,,1,Maracaibo Sun,WIN,15.55,55.50,0.22,11,2 of 2,1.14u,9.25,
-2026-12-28,Sapphire Coast,6,,11,Sonnig,WIN,23.02,99.65,0.48,24,1 of 2,0.48u,16.61,
-2026-12-28,Sapphire Coast,6,,11,Sonnig,WIN,28.77,99.65,0.12,6,2 of 2,0.60u,16.61,
-2026-12-28,Sapphire Coast,6,,8,Vella Magic,WIN,40.67,171.22,0.27,14,1 of 2,0.27u,28.54,
-2026-12-28,Sapphire Coast,6,,8,Vella Magic,WIN,50.84,171.22,0.07,4,2 of 2,0.34u,28.54,
 2026-12-28,Sapphire Coast,6,,2,Written By Lucy,WIN,11.91,53.22,0.97,48,1 of 2,0.97u,8.87,
 2026-12-28,Sapphire Coast,6,,2,Written By Lucy,WIN,14.89,53.22,0.22,11,2 of 2,1.19u,8.87,
-2026-12-28,Sapphire Coast,6,,6,Ziggy Rose,WIN,21.20,92.13,0.53,26,1 of 2,0.53u,15.36,
-2026-12-28,Sapphire Coast,6,,6,Ziggy Rose,WIN,26.50,92.13,0.12,6,2 of 2,0.65u,15.36,
-2026-12-28,Sapphire Coast,7,,7,Chairman's List,WIN,26.68,114.67,0.41,20,1 of 2,0.41u,19.11,
-2026-12-28,Sapphire Coast,7,,7,Chairman's List,WIN,33.35,114.67,0.11,6,2 of 2,0.52u,19.11,
-2026-12-28,Sapphire Coast,7,,6,Edika,WIN,39.34,165.88,0.28,14,1 of 2,0.28u,27.65,
-2026-12-28,Sapphire Coast,7,,6,Edika,WIN,49.18,165.88,0.07,4,2 of 2,0.35u,27.65,
 2026-12-28,Sapphire Coast,7,,4,Johntialjo,WIN,3.49,17.45,3.40,170,1 of 4,3.40u,2.91,opens under $4: edge 1.15
 2026-12-28,Sapphire Coast,7,,4,Johntialjo,WIN,4.00,17.45,0.31,16,2 of 4,3.71u,2.91,
 2026-12-28,Sapphire Coast,7,,4,Johntialjo,WIN,4.61,17.45,0.74,37,3 of 4,4.45u,2.91,
 2026-12-28,Sapphire Coast,7,,4,Johntialjo,WIN,6.40,17.45,4.45,222,4 of 4,8.90u,2.91,opens $6.40+ (2.2x ours): stake doubled
-2026-12-28,Sapphire Coast,7,,1,O'hellyeah,WIN,22.19,96.21,0.50,25,1 of 2,0.50u,16.04,
-2026-12-28,Sapphire Coast,7,,1,O'hellyeah,WIN,27.74,96.21,0.12,6,2 of 2,0.62u,16.04,
 2026-12-28,Sapphire Coast,7,,5,Rockabye Roxy,WIN,18.37,80.40,0.61,30,1 of 2,0.61u,13.40,
 2026-12-28,Sapphire Coast,7,,5,Rockabye Roxy,WIN,22.96,80.40,0.15,8,2 of 2,0.76u,13.40,
 2026-12-28,Sapphire Coast,7,,2,Yes He Reigns,WIN,3.32,16.62,3.65,182,1 of 4,3.65u,2.77,opens under $4: edge 1.15
 2026-12-28,Sapphire Coast,7,,2,Yes He Reigns,WIN,4.00,16.62,0.32,16,2 of 4,3.97u,2.77,
 2026-12-28,Sapphire Coast,7,,2,Yes He Reigns,WIN,4.38,16.62,0.76,38,3 of 4,4.73u,2.77,
 2026-12-28,Sapphire Coast,7,,2,Yes He Reigns,WIN,6.10,16.62,4.73,237,4 of 4,9.46u,2.77,opens $6.10+ (2.2x ours): stake doubled
-2026-12-28,Sapphire Coast,8,,7,Casino Shaw,WIN,14.44,63.95,0.79,40,1 of 2,0.79u,10.66,
-2026-12-28,Sapphire Coast,8,,7,Casino Shaw,WIN,18.05,63.95,0.18,9,2 of 2,0.97u,10.66,
-2026-12-28,Sapphire Coast,8,,3,Girls Weekend,WIN,13.32,59.19,0.86,43,1 of 2,0.86u,9.87,
-2026-12-28,Sapphire Coast,8,,3,Girls Weekend,WIN,16.65,59.19,0.20,10,2 of 2,1.06u,9.87,
 2026-12-28,Sapphire Coast,8,,2,Kitty Okay,WIN,10.78,48.42,1.07,54,1 of 2,1.07u,8.07,
 2026-12-28,Sapphire Coast,8,,2,Kitty Okay,WIN,13.47,48.42,0.26,13,2 of 2,1.33u,8.07,
 2026-12-28,Sapphire Coast,8,,8,Mandy Canrun,WIN,5.66,26.23,2.21,110,1 of 3,2.21u,4.37,
 2026-12-28,Sapphire Coast,8,,8,Mandy Canrun,WIN,7.08,26.23,0.48,24,2 of 3,2.69u,4.37,
 2026-12-28,Sapphire Coast,8,,8,Mandy Canrun,WIN,9.62,26.23,2.69,134,3 of 3,5.38u,4.37,opens $9.62+ (2.2x ours): stake doubled
-2026-12-28,Sapphire Coast,8,,5,Nights Inferno,WIN,17.68,77.54,0.63,32,1 of 2,0.63u,12.92,
-2026-12-28,Sapphire Coast,8,,5,Nights Inferno,WIN,22.10,77.54,0.16,8,2 of 2,0.79u,12.92,
 2026-12-28,Sapphire Coast,8,,1,Sooo Crazy,WIN,6.14,28.34,2.01,100,1 of 3,2.01u,4.72,
 2026-12-28,Sapphire Coast,8,,1,Sooo Crazy,WIN,7.67,28.34,0.44,22,2 of 3,2.45u,4.72,
 2026-12-28,Sapphire Coast,8,,1,Sooo Crazy,WIN,10.40,28.34,2.45,123,3 of 3,4.90u,4.72,opens $10.40+ (2.2x ours): stake doubled
-2026-12-28,Sapphire Coast,8,,9,You Wish,WIN,30.23,129.13,0.36,18,1 of 2,0.36u,21.52,
-2026-12-28,Sapphire Coast,8,,9,You Wish,WIN,37.79,129.13,0.09,4,2 of 2,0.45u,21.52,
