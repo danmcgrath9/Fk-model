@@ -53,5 +53,5 @@ assert ("melton-r1-n1-s1", "2.20") in live()
 # BetMatic not running: nothing sent, said plainly, tried again later
 z.clear("end"); MODE["rc"] = 1; y = new(); r = y.sync(O); assert r["sent"] in (0, 1) and y.problem == "session is not running"; MODE["rc"] = 0; T[0] += 241; assert y.sync(O)["sent"] >= 3 and not y.problem; one_each()
 # far too many orders: a fault, nothing sent
-n = len(DB); y = new(); assert y.sync({i: R("MELTON", i, "VIC", *[(j, f"X{i}{j}", 2.0, 30.5) for j in range(1, 6)]) for i in range(20, 31)}) is None and len(DB) == n and "nothing sent" in y.problem
+n = len(DB); y = new(); assert y.sync({i: R("MELTON", i, "VIC", *[(j, f"X{i}{j}", 2.0, 30.5) for j in range(1, 9)]) for i in range(20, 31)}) is None and len(DB) == n and "nothing sent" in y.problem
 print("all passed")
