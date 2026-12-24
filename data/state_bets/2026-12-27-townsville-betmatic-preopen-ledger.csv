@@ -1,10 +1,8 @@
 label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
 fk-2026-12-27-townsville-r1-n1-s1,1,1,Andless Love,5.34,22.55,150,14271221,Notification has been scheduled.
 fk-2026-12-27-townsville-r1-n2-s1,1,2,Bob's Kokopop,6.32,26.48,124,14271224,Notification has been scheduled.
-fk-2026-12-27-townsville-r1-n3-s1,1,3,Kings Ex,13.02,15.01,38,14271227,Notification has been scheduled.
 fk-2026-12-27-townsville-r1-n5-s1,1,5,Shorts Fury,6.52,27.29,119,14271228,Notification has been scheduled.
 fk-2026-12-27-townsville-r2-n2-s1,2,2,Artful Persuasion,8.77,36.19,86,14271231,Notification has been scheduled.
-fk-2026-12-27-townsville-r2-n1-s1,2,1,Rashford,13.50,54.55,54,14271238,Notification has been scheduled.
 fk-2026-12-27-townsville-r3-n7-s1,3,7,Deep Stealth,11.57,47.10,63,14271240,Notification has been scheduled.
 fk-2026-12-27-townsville-r3-n5-s1,3,5,Khabalov,10.01,41.04,74,14271243,Notification has been scheduled.
 fk-2026-12-27-townsville-r3-n2-s1,3,2,Surfers Royale,14.98,60.21,48,14271246,Notification has been scheduled.
@@ -13,24 +11,11 @@ fk-2026-12-27-townsville-r4-n2-s1,4,2,Je Suis Boom,5.43,22.95,147,14271251,Notif
 fk-2026-12-27-townsville-r4-n3-s1,4,3,Stylish Diamond,5.00,21.22,162,14271254,Notification has been scheduled.
 fk-2026-12-27-townsville-r5-n13-s1,5,13,Army Green,4.24,18.11,198,14271257,Notification has been scheduled.
 fk-2026-12-27-townsville-r5-n10-s1,5,10,Lieutenant Tambo,8.31,34.37,90,14271260,Notification has been scheduled.
-fk-2026-12-27-townsville-r6-n10-s1,6,10,Coppabella Road,19.52,77.42,36,14271263,Notification has been scheduled.
-fk-2026-12-27-townsville-r6-n1-s1,6,1,Khumbila,16.90,67.51,42,14271265,Notification has been scheduled.
-fk-2026-12-27-townsville-r6-n12-s1,6,12,She's Speedy,19.10,75.86,37,14271271,Notification has been scheduled.
-fk-2026-12-27-townsville-r6-n2-s1,6,2,Super Freeze,10.66,43.54,69,14271273,Notification has been scheduled.
-fk-2026-12-27-townsville-r7-n1-s1,7,1,Aqua Storm,10.05,41.18,74,14271276,Notification has been scheduled.
-fk-2026-12-27-townsville-r7-n6-s1,7,6,Golden Octavian,9.86,40.43,75,14271280,Notification has been scheduled.
-fk-2026-12-27-townsville-r7-n11-s1,7,11,Grand Voile,16.81,67.19,42,14271285,Notification has been scheduled.
 fk-2026-12-27-townsville-r7-n3-s1,7,3,Keep Safe,8.95,36.87,84,14271287,Notification has been scheduled.
 fk-2026-12-27-townsville-r7-n13-s1,7,13,Supid Date,11.69,15.01,62,14271290,Notification has been scheduled.
-fk-2026-12-27-townsville-r8-n6-s1,8,6,Dub Stepping,12.97,15.01,38,14271291,Notification has been scheduled.
-fk-2026-12-27-townsville-r8-n3-s1,8,3,Far Beyond,17.77,70.84,40,14271292,Notification has been scheduled.
 fk-2026-12-27-townsville-r8-n8-s1,8,8,Hurkle Durkle,5.58,23.53,142,14271294,Notification has been scheduled.
-fk-2026-12-27-townsville-r8-n13-s1,8,13,Let's Ride,19.19,76.20,37,14271297,Notification has been scheduled.
-fk-2026-12-27-townsville-r8-n1-s1,8,1,Looming One,19.32,76.70,37,14271300,Notification has been scheduled.
 fk-2026-12-27-townsville-r8-n9-s1,8,9,Supid Date,7.23,15.01,106,14271302,Notification has been scheduled.
 fk-2026-12-27-townsville-r9-n11-s1,9,11,Mind Over Matter,4.61,15.01,179,14271309,Notification has been scheduled.
-fk-2026-12-27-townsville-r9-n10-s1,9,10,Octavian Treasure,22.80,89.75,31,14271314,Notification has been scheduled.
-fk-2026-12-27-townsville-r9-n1-s1,9,1,Roweiner's Dance,21.00,83.03,34,14271317,Notification has been scheduled.
 fk-2026-12-27-townsville-r2-n5-s1,2,5,Corpulent,3.89,17.58,194,14273006,Notification has been scheduled.
 fk-2026-12-27-townsville-r6-n3-s1,6,3,Lim's Teide,3.84,17.36,198,14273008,Notification has been scheduled.
 fk-2026-12-27-townsville-r9-n2-s1,9,2,Metalcraft,3.86,17.44,197,14273010,Notification has been scheduled.
