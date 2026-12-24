@@ -16,7 +16,8 @@ made more than every bet together (docs/MARKET_OPENS.md). The 14 meetings not ye
 sheet is kept beside the sheet of record as <prefix>-betmatic-preopen-everyhorse.csv. The open book counts the sheet of record, so from
 these meetings on it counts the top 3 only.
 
-From the bot's logs the same day, three things hold the single TAB session for about 95 seconds (60 retries a second apart), with every
-order behind them waiting: a scratched runner's order, an order the account cannot fund, and a price over the order's ceiling. So: a
-runner scratched before its market opens has its orders cancelled as soon as the scratching shows; the TAB balance must cover the
-biggest order; and no order may have a ceiling a real open can pass (the under-$4 cap was removed on 23 Dec).
+From the bot's logs the same day (21 meetings, 1,190 orders at the 23 and 24 Dec opens): three kinds of order retry 60 times a second
+apart, about 95 seconds: a scratched runner's order, an order the account cannot fund, and a price over the order's ceiling. They do NOT
+hold up the rest of the race (Toowoomba R7, 26 Dec: the scratched runner's order looped 92 seconds while the other four orders were
+done in 1 to 2), so they cost nothing but log lines. TAB rejected 7 bets after review ("Your bet has not been accepted"), $6 to $155
+each, $373 in all, every one in NSW or SA, where the minimum bet rule does not yet start at the open; none in Victoria or Queensland.
