@@ -6,7 +6,11 @@ name: fk betmatic check (sealed)
 # research/harness/live_pub.b64 (public key): the log is public, so it shows ciphertext only.
 
 on:
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      history:
+        description: "yes = also read what TAB did with the harness bets of 14 to 19 Dec 2026 (reads only)"
+        default: ''
 
 permissions:
   contents: read
@@ -20,6 +24,7 @@ jobs:
       BETMATIC_EMAIL: ${{ secrets.BETMATIC_EMAIL }}
       BETMATIC_PASSWORD: ${{ secrets.BETMATIC_PASSWORD }}
       SESSION: ${{ secrets.BETMATIC_TAB_SESSION }}
+      HISTORY: ${{ github.event.inputs.history }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -45,6 +50,21 @@ jobs:
               out["sessions"].append(row)
           r = B.readiness(bm)
           out["readiness"] = {k: r.get(k) for k in ("problems", "bot_session_running", "accounts_running", "bot_session_note")}
+          # what TAB did with every harness bet we have sent (Test 31, 25 Dec 2026: does it knock harness back?). GETs only
+          seen, page, other = {}, 1, []
+          while page <= 80 and os.environ.get("HISTORY") == "yes":
+              got = B.results(bm.get("/notification/", date_from="2026-12-14", date_to="2026-12-20", page=page, page_size=100))
+              other += [float(n.get("total_accepted") or 0) > 0 for n in got if isinstance(n, dict) and not str(n.get("label") or "").startswith("hn-")]
+              seen.update({n["id"]: n for n in got if isinstance(n, dict) and str(n.get("label") or "").startswith("hn-")}); page += 1
+              if len(got) < 100:
+                  break
+          out["harness"] = []
+          for i, n in list(seen.items())[:150]:
+              b = bm.get(f"/bet/notification/{i}/"); b = b.get("bets", []) if isinstance(b, dict) else b
+              out["harness"].append({**{k: n.get(k) for k in ("label", "stake", "min_odds", "max_odds", "created_at", "triggered_at", "is_canceled", "total_accepted")},
+                                     "bets": [{k: x.get(k) for k in ("amount", "current_odds", "submit_result", "submit_error", "status", "created_at")} for x in b if isinstance(x, dict)]})
+          out["other_orders"] = {"read": len(other), "taken": sum(other)}; out["pages"] = page
+          print(f"harness orders read: {len(seen)}, pages {page}")
           with tempfile.NamedTemporaryFile("wb", suffix=".pem", delete=False) as fh:
               fh.write(base64.b64decode(open("research/harness/live_pub.b64").read())); pk = fh.name
           lines, sha = sealed.seal(json.dumps(out, default=str).encode(), Path(pk))
