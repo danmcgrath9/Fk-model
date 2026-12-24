@@ -1,0 +1,9 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-26-wellington-r5-n4-s1,5,4,Magic Forest,13.87,61.55,41,14280264,Notification has been scheduled.
+fk-2026-12-26-wellington-r1-n1-s1,1,1,Hard Choice,15.22,67.23,37,14280265,Notification has been scheduled.
+fk-2026-12-26-wellington-r2-n2-s1,2,2,Morning Call,15.50,68.42,36,14280266,Notification has been scheduled.
+fk-2026-12-26-wellington-r1-n6-s1,1,6,The Drafter,16.05,70.72,35,14280267,Notification has been scheduled.
+fk-2026-12-26-wellington-r2-n3-s1,2,3,Valzeera,17.40,76.37,32,14280268,Notification has been scheduled.
+fk-2026-12-26-wellington-r5-n6-s1,5,6,Casino Sting,23.92,103.33,23,14280269,Notification has been scheduled.
+fk-2026-12-26-wellington-r5-n2-s1,5,2,Hard Choice,29.02,124.19,19,14280270,Notification has been scheduled.
+fk-2026-12-26-wellington-r5-n8-s1,5,8,Mr Pointer,40.25,169.54,14,14280271,Notification has been scheduled.
