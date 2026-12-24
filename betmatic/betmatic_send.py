@@ -183,6 +183,11 @@ def races_on_betmatic(bm, rows, code) -> set:
 
 def send(a):
     rows = list(csv.DictReader(open(a.orders)))
+    # An order at another bookmaker carries that bookmaker in its label (Sportsbet: -sb), so it never collides with the
+    # TAB order for the same runner and step, which BetMatic would skip as a label it already holds (24 Dec 2026).
+    if str(a.bookie).strip().lower() != "tab" and not getattr(a, "tag", ""):
+        a.tag = {"sportsbet": "sb", "ladbrokes": "lb", "neds": "nd", "pointsbet": "pb", "unibet": "ub", "betr": "br"}.get(
+            str(a.bookie).strip().lower(), re.sub(r"[^a-z]", "", str(a.bookie).lower())[:4])
     # one race or one horse from the file (3 Nov 2026, the game-day back: the founder watches Betfair's projected SP and,
     # when the favourite is going to land in its range, fires that one row now at the top bookie price)
     if getattr(a, "race", None): rows = [r for r in rows if r["race"] == str(a.race)]
@@ -236,12 +241,14 @@ def send(a):
     # with the money, so TAB skipped every order ("not in target sessions"). This route cannot edit GitHub secrets, so
     # the workflow passes "running" and the target is the TAB session whose bot is running (the bigger balance if two).
     if str(a.session) == "running":
-        tab = [x for x in sessions(bm) if str(x.get("bookie", "")).strip().lower() == "tab" and x.get("bot_running")]
+        # the bookmaker is --bookie (TAB unless told): 24 Dec 2026, founder: "$1 practices" at Sportsbet's opens
+        want = str(a.bookie).strip().lower()
+        tab = [x for x in sessions(bm) if str(x.get("bookie", "")).strip().lower() == want and x.get("bot_running")]
         if not tab:
-            sys.exit("no TAB session has its bot running: start it in BetMatic first")
+            sys.exit(f"no {a.bookie} session has its bot running: start it in BetMatic first")
         tab.sort(key=lambda x: float(x.get("balance") or 0), reverse=True)
         a.session = str(tab[0]["id"])
-        print(f"target: the TAB session with its bot running, balance ${float(tab[0].get('balance') or 0):,.2f}", flush=True)
+        print(f"target: the {a.bookie} session with its bot running, balance ${float(tab[0].get('balance') or 0):,.2f}", flush=True)
     if not str(a.session).isdigit():
         sys.exit("--session must be the numeric session ID from 'check': BetMatic ignores a non-numeric target_session "
                  "and sends the bet to EVERY session (API reference, Create a Bet)")
@@ -268,7 +275,7 @@ def send(a):
     # no money fails at TAB, so a short balance means the later bets of the day fail. Stale by up to the update_time.
     bal = float(live[0].get("balance") or 0)
     if bal < total:
-        msg = (f"TAB balance ${bal:,.2f} (as at {live[0].get('update_time')}) is below the ${total:,} these bets "
+        msg = (f"{a.bookie} balance ${bal:,.2f} (as at {live[0].get('update_time')}) is below the ${total:,} these bets "
                f"need if every one fires")
         # Warning only (15 Oct 2026): BetMatic read the TAB session at $0.00 for an hour after the founder loaded $5
         # into that same account, so its balance is not a reliable gate. TAB itself refuses a bet it cannot cover,

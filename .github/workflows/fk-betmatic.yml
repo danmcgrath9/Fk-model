@@ -37,6 +37,9 @@ on:
       tag:
         description: "send: label suffix for a resend after the first set already fired and can't be cancelled (e.g. b); blank normally"
         default: ''
+      bookie:
+        description: "send: the bookmaker whose running session takes the orders (TAB normally; Sportsbet for the $1 practice orders, 24 Dec 2026)"
+        default: 'TAB'
 
 permissions:
   contents: write
@@ -62,6 +65,7 @@ jobs:
       DRY: ${{ github.event.inputs.dry_run }}
       WHEN: ${{ github.event.inputs.when }}
       TAG: ${{ github.event.inputs.tag }}
+      BOOKIE: ${{ github.event.inputs.bookie }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -80,7 +84,7 @@ jobs:
             check)  python betmatic/betmatic_send.py check ;;
             scheduled) python betmatic/betmatic_send.py scheduled ;;
             send)   NOW=""; [ "$WHEN" = "now" ] && NOW="--now"; [ "$WHEN" = "best" ] && NOW="--now --best-price"
-                    python betmatic/betmatic_send.py send "$FILE" --unit "$UNIT" --session running ${TAG:+--tag "$TAG"} ${RACE:+--race "$RACE"} ${NUM:+--number "$NUM"} $NOW $SEND ;;
+                    python betmatic/betmatic_send.py send "$FILE" --unit "$UNIT" --session running --bookie "${BOOKIE:-TAB}" ${TAG:+--tag "$TAG"} ${RACE:+--race "$RACE"} ${NUM:+--number "$NUM"} $NOW $SEND ;;
             cancel) python betmatic/betmatic_send.py cancel "$FILE" ${RACE:+--race "$RACE"} ${NUM:+--number "$NUM"} $SEND ;;
             status) python betmatic/betmatic_send.py status "$FILE" ;;
             pending) python betmatic/betmatic_send.py pending "$FILE" ;;
