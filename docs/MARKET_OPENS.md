@@ -250,3 +250,22 @@ own first price against our minimum (scratch: nswbooks.py, from the open watcher
 
 They open shorter than TAB on our horses two times in three, so they are a second chance for part of what TAB misses or rejects, not
 a second TAB. TAB only still stands; a $1 Market Open test at Sportsbet comes first, on the founder's word.
+
+## Following TAB to Sportsbet and Ladbrokes, top 3 rated (founder, 24 Dec: "Is that what the backtest was though?")
+
+The 21 Dec test (t_books_tab_missed.py) was every horse in the band: another bookie at its own first price made +27% on
+horses that were also a bet at TAB's first price and about break-even on the rest. Re-run on the top 3 rated a race with
+today's rules (scratch: own/follow3.py; 2026; VIC, NSW, QLD, SA, WA; races where TAB and the bookie priced every runner;
+bookie's own first price, full stake, no knock-backs; backtest, not live):
+
+| | bets | staked | profit | on stake |
+|---|---|---|---|---|
+| TAB opening bets | 8,919 | 24,603u | +11,548u | +47% |
+| Sportsbet, horse also a bet at TAB's open | 6,367 | 17,858u | +6,631u | +37% |
+| Sportsbet, horse not a bet at TAB's open | 1,962 | 4,296u | +234u | +5% |
+| Ladbrokes, horse also a bet at TAB's open | 5,896 | 16,772u | +5,477u | +33% |
+| Ladbrokes, horse not a bet at TAB's open | 1,294 | 2,982u | +29u | +1% |
+
+Sportsbet-only by state: NSW +15%, VIC -8%, QLD +3%, SA 0%, WA +16%. 71% of TAB's opening bets were still a bet at
+Sportsbet's first price in the backtest; this week's NSW sample was 9 of 24. The rule stands: other bookies only on
+horses that were a bet at TAB's open.
