@@ -312,3 +312,55 @@ SA,0,2026-12-23,strathalbyn,NT_L1525x125,LAY,6,Backflips,11.7,,16.5,0,0.92,0
 SA,,2026-12-23,strathalbyn,L1540x15,LAY,7,Bonavena,11.91,,20.86,0,0.92,1
 SA,0,2026-12-23,strathalbyn,NT_L1525x125,LAY,7,Bonavena,11.91,,20.86,0,0.92,1
 SA,,2026-12-23,strathalbyn,L1540x15,LAY,7,Garcon Renard,17.24,,28.94,0,0.92,1
+QLD,,2026-12-24,beaudesert,L1540x15,LAY,1,Coccinella,8.37,,15.5,0,0.92,1
+QLD,0,2026-12-24,beaudesert,NT_L1525x125,LAY,1,Coccinella,8.37,,15.5,0,0.92,1
+QLD,0,2026-12-24,beaudesert,SA_L1215x125,LAY,2,Sine Dubio,9.01,,14.42,0,0.92,0
+QLD,0,2026-12-24,beaudesert,NT_L1525x125,LAY,2,Lemons Latest,13.02,,18.75,0,0.92,0
+QLD,0,2026-12-24,beaudesert,SA_L1215x125,LAY,2,Monarchal,5.63,,12.0,0,0.92,0
+QLD,,2026-12-24,beaudesert,L1540x15,LAY,3,Run For The Girls,11.63,,20.0,0,0.92,0
+QLD,0,2026-12-24,beaudesert,NT_L1525x125,LAY,3,Run For The Girls,11.63,,20.0,0,0.92,0
+QLD,,2026-12-24,beaudesert,L812x16,LAY,3,She's Our Vega,3.45,,8.4,0,0.92,0
+QLD,1,2026-12-24,beaudesert,QLD_L812x15,LAY,3,She's Our Vega,3.45,,8.4,0,0.92,0
+QLD,1,2026-12-24,beaudesert,QLD_L812x15_notsat,LAY,3,She's Our Vega,3.45,,8.4,0,0.92,0
+QLD,1,2026-12-24,beaudesert,QLD_L812x15,LAY,4,Mishani Devine,5.65,,8.98,0,0.92,1
+QLD,1,2026-12-24,beaudesert,QLD_L812x15_notsat,LAY,4,Mishani Devine,5.65,,8.98,0,0.92,1
+QLD,,2026-12-24,beaudesert,L1540x15,LAY,4,Bee Two,13.03,,22.0,0,0.92,1
+QLD,0,2026-12-24,beaudesert,NT_L1525x125,LAY,4,Bee Two,13.03,,22.0,0,0.92,1
+QLD,,2026-12-24,beaudesert,L1540x15,LAY,4,Zouslayer,15.31,,25.9,0,0.92,1
+QLD,1,2026-12-24,beaudesert,QLD_L812x15,LAY,5,Vacillation,5.75,,9.05,0,0.92,1
+QLD,1,2026-12-24,beaudesert,QLD_L812x15_notsat,LAY,5,Vacillation,5.75,,9.05,0,0.92,1
+QLD,,2026-12-24,beaudesert,L1540x15,LAY,5,Raising Suspicion,10.69,,18.49,0,0.92,1
+QLD,0,2026-12-24,beaudesert,NT_L1525x125,LAY,5,Raising Suspicion,10.69,,18.49,0,0.92,1
+QLD,,2026-12-24,beaudesert,B47x16,BACK,5,Next Jen,7.18,,4.06,0,-1.0,1
+QLD,0,2026-12-24,beaudesert,NT_L1525x125,LAY,6,The Messiah,17.05,,22.47,0,0.92,1
+QLD,,2026-12-24,beaudesert,BfavX16,BACK,6,Prince Phoenix,7.81,,4.87,1,3.5604,1
+QLD,,2026-12-24,beaudesert,B47x16,BACK,6,Prince Phoenix,7.81,,4.87,1,3.5604,1
+QLD,,2026-12-24,beaudesert,L812x16,LAY,6,Escape Beach,6.21,,10.0,0,0.92,1
+QLD,1,2026-12-24,beaudesert,QLD_L812x15,LAY,6,Escape Beach,6.21,,10.0,0,0.92,1
+QLD,1,2026-12-24,beaudesert,QLD_L812x15_notsat,LAY,6,Escape Beach,6.21,,10.0,0,0.92,1
+QLD,,2026-12-24,beaudesert,L1540x15,LAY,7,Keiko Say,9.44,,30.0,0,0.92,1
+QLD,,2026-12-24,beaudesert,L1540x15,LAY,7,Thunderous,7.08,,17.5,0,0.92,1
+QLD,0,2026-12-24,beaudesert,NT_L1525x125,LAY,7,Thunderous,7.08,,17.5,0,0.92,1
+QLD,0,2026-12-24,beaudesert,NT_L1525x125,LAY,7,Baltray,12.6,,18.0,0,0.92,1
+QLD,,2026-12-24,beaudesert,L1540x15,LAY,7,Hot Cocoa,2.32,,16.42,0,0.92,1
+QLD,0,2026-12-24,beaudesert,NT_L1525x125,LAY,7,Hot Cocoa,2.32,,16.42,0,0.92,1
+NSW,,2026-12-24,wagga,B47x16,BACK,1,Borata's Girl,10.93,,6.4,0,-1.0,1
+NSW,,2026-12-24,wagga,L1540x15,LAY,1,Little Sister,11.93,,28.0,0,0.92,1
+NSW,,2026-12-24,wagga,L1540x15,LAY,2,Imperial Valley,11.88,,26.33,0,0.92,0
+NSW,,2026-12-24,wagga,L1540x15,LAY,2,Mctominay,12.48,,22.2,0,0.92,0
+NSW,0,2026-12-24,wagga,NT_L1525x125,LAY,2,Mctominay,12.48,,22.2,0,0.92,0
+NSW,0,2026-12-24,wagga,NT_L1525x125,LAY,2,Elastane Miss,14.58,,19.94,0,0.92,0
+NSW,0,2026-12-24,wagga,NT_L1525x125,LAY,3,Ride The River,11.76,,15.92,0,0.92,0
+NSW,,2026-12-24,wagga,L1540x15,LAY,3,Ditterich,15.9,,25.0,0,0.92,0
+NSW,0,2026-12-24,wagga,SA_B1215x15,BACK,4,Midnight Eagle,34.12,,14.89,0,-1.0,1
+NSW,0,2026-12-24,wagga,WA_B812x15,BACK,4,Gold Tracker,16.78,,11.07,0,-1.0,1
+NSW,0,2026-12-24,wagga,WA_B812x15,BACK,4,Doc March,25.5,,11.68,0,-1.0,1
+NSW,0,2026-12-24,wagga,WA_B812x15,BACK,5,Panic,16.46,,9.6,0,-1.0,1
+NSW,0,2026-12-24,wagga,WA_B812x15,BACK,5,The Shaper,14.51,,9.2,0,-1.0,1
+NSW,0,2026-12-24,wagga,SA_B1215x15,BACK,5,Show County,46.64,,14.0,0,-1.0,1
+NSW,0,2026-12-24,wagga,SA_L1215x125,LAY,6,Ordinary Star,7.13,,13.18,0,0.92,1
+NSW,,2026-12-24,wagga,L1540x15,LAY,7,Luna Angel,19.13,,38.0,0,0.92,1
+NSW,,2026-12-24,wagga,B47x16,BACK,7,Good Prize,11.36,,6.41,0,-1.0,1
+NSW,0,2026-12-24,wagga,NT_L1525x125,LAY,7,Future Fund,14.85,,18.96,0,0.92,1
+NSW,,2026-12-24,wagga,L2540worse,LAY,7,Mathrin,67.7,,37.57,0,0.92,1
+NSW,0,2026-12-24,wagga,WA_L2540worse125,LAY,7,Mathrin,67.7,,37.57,0,0.92,1

@@ -12,10 +12,19 @@ reported. Totals only; no per-runner market data is kept here.
 | Wed 23 Dec 2026 | QLD | Ipswich | 2 | 0 | 2.07u | -2.07u | 1 of 2 |
 | Wed 23 Dec 2026 | SA | Strathalbyn | 0 | 0 | 0.00u | +0.00u | - |
 | **Wed 23 Dec 2026** | **All other states** | | **12** | **3** | **28.90u** | **+31.26u (+$1,563)** | **10 of 12** |
+| Thu 24 Dec 2026 | NSW | Wagga | 7 | 2 | 19.76u | +18.68u | 6 of 7 |
+| Thu 24 Dec 2026 | QLD | Beaudesert | 2 | 0 | 8.80u | -8.80u | 2 of 2 |
+| **Thu 24 Dec 2026** | **All other states** | | **9** | **2** | **28.56u** | **+9.88u (+$494)** | **8 of 9** |
 
 Wed 23 Dec notes: two opening bets were scratched and are void (Canterbury R2, Ipswich R5). The Canterbury R2 winner's
 payout is before the deduction for that scratching. BetMatic placed nothing on these meetings (they opened before the
 TAB account was funded). With Victoria (1 bet, -1.51u) the country was 13 bets, 3 won, 30.41u staked, +29.75u (+$1,487).
+
+Thu 24 Dec notes: two opening bets were scratched and are void (Wagga R8, Beaudesert R7). Both Wagga winners (R1, R3)
+ran in races with a scratching, so their payouts are before that deduction. BetMatic placed nothing on these meetings
+(no orders for them were on BetMatic at their opens; there is no ledger). With Victoria (Werribee: 4 bets, 1 won, 10.72u, +1.89u) the country
+was 13 bets, 3 won, 39.28u staked, +11.77u (+$588). Since 23 Dec the other states are 21 bets, 5 won, 57.46u staked,
++41.14u (+$2,057).
 
 ## Betfair rules (paper, at Betfair SP), other states, day by day
 
@@ -25,7 +34,10 @@ rule counts in that state only, and a rule and its filtered copy count as one be
 | Day | Seven that hold | Three that don't | States' own rules | Total |
 |---|---|---|---|---|
 | Wed 23 Dec 2026 | -7.78u (17 bets, 5 won) | +6.28u (31 bets, 1 won) | -24.22u (11 bets, 1 won) | -25.72u |
-| Since 21 Dec 2026 | +21.14u (62 bets, 13 won) | +6.60u (53 bets, 2 won) | -23.62u (20 bets, 1 won) | +4.12u |
+| Thu 24 Dec 2026 | +1.48u (5 bets, 1 won) | +17.36u (16 bets, 1 won) | +3.68u (4 bets, 0 won) | +22.52u |
+| Since 21 Dec 2026 | +22.62u (67 bets, 14 won) | +23.96u (69 bets, 3 won) | -19.94u (24 bets, 1 won) | +26.64u |
 
 Wed 23 Dec: three lays were beaten by winners (NSW $12-$15 drifter -12.85u, SA $15-$40 -13.04u, WA's own $25-$40 rule
 -22.98u).
+
+Thu 24 Dec: no lay was beaten by a winner in the other states (Wagga and Beaudesert only).

@@ -1,0 +1,93 @@
+## wagga-20261224: 92 entries
+R1 Naughton's Bar           finish 1  SP 15  BSP 20.0
+R1 Pasifae                  finish 2  SP 2.9  BSP 2.96
+R1 Borata's Girl            finish 3  SP 5  BSP 6.4
+R1 Bronte Pier              finish 4  SP 4.8  BSP 6.1
+R1 Not Spacific             finish 5  SP 61  BSP 100.0
+R1 Little Sister            finish 6  SP 14  BSP 28.0
+R1 Sandzibar                finish 7  SP 101  BSP 229.23
+R1 Master Psychic           finish 8  SP 31  BSP 40.0
+R1 Anthea's Boys            finish 9  SP 3.6  BSP 4.8
+R1 Tristania                finish 10  SP 91  BSP 210.87
+R1 Star Chic                finish 11  SP 91  BSP 300.0
+R1 Blackbird                finish 12  SP 101  BSP 477.7
+R2 Guru Two                 finish 1  SP 5.5  BSP 7.0
+R2 Jenni Divine             finish 2  SP 11  BSP 12.5
+R2 Chebici                  finish 3  SP 41  BSP 100.0
+R2 Elastane Miss            finish 4  SP 17  BSP 19.94
+R2 Mctominay                finish 5  SP 17  BSP 22.2
+R2 Kathleen's Prayer        finish 6  SP 31  BSP 55.0
+R2 Pietro Road              finish 7  SP 3.7  BSP 5.2
+R2 Tallingas Indirose       finish 8  SP 6  BSP 5.9
+R2 Transporter              finish 9  SP 21  BSP 41.82
+R2 Miss Fennell             finish 10  SP 5  BSP 5.95
+R2 Imperial Valley          finish 11  SP 16  BSP 26.33
+R2 Trust In Chad            finish 12  SP 12  BSP 18.0
+R3 Tallingas Immortal       finish 1  SP 2.15  BSP 2.3
+R3 Ditterich                finish 2  SP 15  BSP 25.0
+R3 Induction                finish 3  SP 14  BSP 26.29
+R3 Ride The River           finish 4  SP 12  BSP 15.92
+R3 Soviet Storm             finish 5  SP 4.2  BSP 5.4
+R3 Bolo Miss                finish 6  SP 6.5  BSP 8.22
+R3 Brutal Force             finish 7  SP 16  BSP 23.0
+R3 She's Elusive            finish 8  SP 20  BSP 29.5
+R3 Grouse Mountain          finish 9  SP 81  BSP 180.0
+R3 Justbetryin'             finish 10  SP 101  BSP 230.0
+R4 Giant's Reprieve         finish 1  SP 6  BSP 11.33
+R4 Ozzy The Equaliser       finish 2  SP 6  BSP 7.33
+R4 Gold Tracker             finish 3  SP 9.5  BSP 11.07
+R4 Harry Devil              finish 4  SP 4  BSP 4.92
+R4 Doc March                finish 5  SP 8.5  BSP 11.68
+R4 Bonnie Murringo          finish 6  SP 3.5  BSP 3.95
+R4 Black Frost              finish 7  SP 11  BSP 13.02
+R4 Midnight Eagle           finish 8  SP 13  BSP 14.89
+R5 Paparazzo                finish 1  SP 7.5  BSP 8.56
+R5 Brenlyn's Legacy         finish 2  SP 7.5  BSP 8.26
+R5 Show County              finish 3  SP 14  BSP 14.0
+R5 Pretty Penguin           finish 4  SP 101  BSP 306.89
+R5 Panic                    finish 5  SP 8.5  BSP 9.6
+R5 Gundy Guy                finish 6  SP 20  BSP 37.57
+R5 The Shaper               finish 7  SP 8.5  BSP 9.2
+R5 Super Infinity           finish 8  SP 3.5  BSP 4.4
+R5 Cougars                  finish 9  SP 7  BSP 8.91
+R5 Demi God                 finish 10  SP 8  BSP 10.0
+R6 Air Current              finish 0  SP 21  BSP 31.76
+R6 Whip Cracker             finish 1  SP 2  BSP 2.16
+R6 Bow Lion                 finish 2  SP 26  BSP 38.18
+R6 Smart Shoes              finish 3  SP 101  BSP 236.36
+R6 Miss Moulaga             finish 4  SP 16  BSP 19.09
+R6 Timeless Halo            finish 5  SP 101  BSP 236.36
+R6 Ordinary Star            finish 6  SP 11  BSP 13.18
+R6 Rogue Nation             finish 7  SP 5  BSP 5.75
+R6 Snow Surge               finish 8  SP 5.5  BSP 5.73
+R6 Living On A Prayer       finish 9  SP 201  BSP 909.09
+R6 Bernie's Dream           finish 10  SP 81  BSP 135.79
+R7 Rileycat                 finish 1  SP 9  BSP 11.0
+R7 Pride Of Jezza           finish 2  SP 7  BSP 9.0
+R7 Morning Darling          finish 3  SP 12  BSP 13.0
+R7 Future Fund              finish 4  SP 12  BSP 18.96
+R7 Copperfield              finish 5  SP 26  BSP 42.0
+R7 Eamonn's Memory          finish 6  SP 26  BSP 34.0
+R7 Good Prize               finish 7  SP 6.5  BSP 6.41
+R7 Quamby                   finish 8  SP 26  BSP 36.0
+R7 Stormbringer             finish 9  SP 13  BSP 18.5
+R7 Fox Appeal               finish 10  SP 31  BSP 40.51
+R7 Mathrin                  finish 11  SP 31  BSP 37.57
+R7 Blushing Tycoon          finish 12  SP 31  BSP 62.08
+R7 Luna Angel               finish 13  SP 31  BSP 38.0
+R7 Mcadam                   finish 14  SP 3.1  BSP 3.41
+R7 The Big Short            finish 15  SP 101  BSP 250.0
+R8 Central Otago            finish 1  SP 3.1  BSP 4.4
+R8 Yes Matty Yes            finish 2  SP 4  BSP 4.3
+R8 Opetaia                  finish 3  SP 21  BSP 42.0
+R8 Boy From Tennessee       finish 4  SP 41  BSP 85.0
+R8 Riverbend Unicorn        finish 5  SP 31  BSP 60.0
+R8 Serenading               finish 6  SP 15  BSP 16.98
+R8 Tessarion                finish 7  SP 5.5  BSP 7.0
+R8 Santolini                finish 8  SP 21  BSP 26.0
+R8 Straight Fire            finish 9  SP 6.5  BSP 10.88
+R8 Reds City                finish 10  SP 18  BSP 28.0
+R8 Deflector                finish 11  SP 151  BSP 286.19
+R8 Distant Stripes          finish 12  SP 41  BSP 85.0
+R8 Eyes Right               finish 13  SP 26  BSP 50.0
+R8 Duke Of Zhou             finish 14  SP 101  BSP 335.94

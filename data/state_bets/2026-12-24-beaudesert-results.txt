@@ -1,0 +1,69 @@
+## beaudesert-20261224: 68 entries
+R1 Decarbonise              finish 1  SP 4.2  BSP 4.5
+R1 Vermilion Kirin          finish 2  SP 3.6  BSP 4.3
+R1 Triple Time              finish 3  SP 18  BSP 25.37
+R1 Don Stefano              finish 4  SP 3.2  BSP 3.8
+R1 Shape Of Water           finish 5  SP 8.5  BSP 12.0
+R1 Termite                  finish 6  SP 61  BSP 88.0
+R1 Think I'm Irish          finish 7  SP 11  BSP 12.5
+R1 Coccinella               finish 8  SP 10  BSP 15.5
+R2 Mr Paragon               finish 1  SP 6.5  BSP 6.57
+R2 Sunshine Award           finish 2  SP 2.35  BSP 2.7
+R2 Pollengetsyadizzy        finish 3  SP 26  BSP 43.02
+R2 Mighty Successful        finish 4  SP 26  BSP 43.96
+R2 Lemons Latest            finish 5  SP 12  BSP 18.75
+R2 My House                 finish 6  SP 51  BSP 92.44
+R2 Puharich                 finish 7  SP 3.9  BSP 4.77
+R2 Monarchal                finish 8  SP 8  BSP 12.0
+R2 China Lee Rose           finish 9  SP 101  BSP 394.49
+R2 Sine Dubio               finish 10  SP 13  BSP 14.42
+R3 Poroto                   finish 1  SP 2.05  BSP 2.32
+R3 Captain Blood            finish 2  SP 6.5  BSP 7.3
+R3 She's Our Vega           finish 3  SP 7  BSP 8.4
+R3 Makeaclaim               finish 4  SP 31  BSP 49.34
+R3 Run For The Girls        finish 5  SP 15  BSP 20.0
+R3 Fat Barry                finish 6  SP 8.5  BSP 11.38
+R3 Bad And Boujee           finish 7  SP 31  BSP 55.0
+R3 Carat King               finish 8  SP 51  BSP 85.48
+R3 Ryjatah                  finish 9  SP 51  BSP 93.39
+R3 Mr Montessu              finish 10  SP 21  BSP 32.0
+R3 Hi Korat                 finish 11  SP 101  BSP 283.11
+R4 All Too Foxy             finish 1  SP 3.2  BSP 3.1
+R4 Bee Two                  finish 2  SP 13  BSP 22.0
+R4 Shame On Sue             finish 3  SP 5.5  BSP 6.4
+R4 Mishani Devine           finish 4  SP 6.5  BSP 8.98
+R4 Love Rat                 finish 5  SP 17  BSP 27.2
+R4 Mishani Senorita         finish 6  SP 3.1  BSP 4.1
+R4 Husson's Revenge         finish 7  SP 26  BSP 50.0
+R4 Zouslayer                finish 8  SP 16  BSP 25.9
+R4 Torvecchio               finish 9  SP 41  BSP 40.0
+R5 Speed Map                finish 1  SP 4.6  BSP 6.62
+R5 Next Jen                 finish 2  SP 3.8  BSP 4.06
+R5 Ed I Am                  finish 3  SP 2.6  BSP 2.65
+R5 Vacillation              finish 4  SP 6  BSP 9.05
+R5 Cool Panels              finish 5  SP 26  BSP 34.0
+R5 Raising Suspicion        finish 6  SP 12  BSP 18.49
+R5 Kiroro Peak              finish 7  SP 41  BSP 65.0
+R5 Scopics                  finish 8  SP 31  BSP 47.39
+R5 Roigard                  finish 9  SP 101  BSP 308.59
+R6 Prince Phoenix           finish 1  SP 3.9  BSP 4.87
+R6 Mondello                 finish 2  SP 4.6  BSP 4.6
+R6 Xtra La Vita             finish 3  SP 5.5  BSP 6.4
+R6 Jidayubori               finish 4  SP 41  BSP 60.0
+R6 Express Star             finish 5  SP 8.5  BSP 10.88
+R6 Escape Beach             finish 6  SP 8  BSP 10.0
+R6 Bowling Harry            finish 7  SP 10  BSP 15.0
+R6 That's All Good          finish 8  SP 18  BSP 26.73
+R6 Glenray's Mate           finish 9  SP 61  BSP 139.08
+R6 Rainbow Charlie          finish 10  SP 19  BSP 23.46
+R6 The Messiah              finish 11  SP 14  BSP 22.47
+R6 Majestic Angel           finish 12  SP 101  BSP 217.96
+R7 Surreal Ascot            finish 1  SP 3.6  BSP 3.8
+R7 Bent Bridge              finish 2  SP 6  BSP 8.0
+R7 Hollywood Epic           finish 3  SP 21  BSP 34.0
+R7 Hot Cocoa                finish 4  SP 9  BSP 16.42
+R7 Thunderous               finish 5  SP 12  BSP 17.5
+R7 Innervisions             finish 6  SP 2.7  BSP 3.0
+R7 Keiko Say                finish 7  SP 20  BSP 30.0
+R7 Baltray                  finish 8  SP 12  BSP 18.0
+R7 Gozo                     finish 9  SP 21  BSP 36.0

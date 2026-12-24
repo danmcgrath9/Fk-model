@@ -1784,3 +1784,20 @@ Sat 14 Nov is priced by the model with no hand shade for the leader bias.
 - Rules (paper at Betfair SP) on the day, in the 20 Dec split: held -13.06u (36 bets, 8 won; one $25-$40 lay won, -28.98u);
   didn't hold +10.04u (13 bets, 0 won). Since live (9 Oct) the open book is 351 bets, 74 won, 715.52u staked, +589.63u
   (+$29,482), ROI +82%.
+
+## Thursday 24 Dec Werribee settled (Form King results, Fri 25 Dec 5:14am)
+- Open book: 4 bets, 1 won, 10.72u staked, +1.89u (+$94 at $50), 4 of 4 beat Betfair SP (price/BSP 2.56x). Werribee
+  (sheet r12240836): R1 Lord Timo $6.50 (BSP $5.70) WON, +10.67u, before the deduction for R1's scratching; R5 Just
+  Bolts $15 (BSP $3.35) 2nd, -4.74u; R6 Dealer Sing $6 (BSP $3.80) 3rd, -2.31u; R8 Villa Capitalista $14 (BSP $5.30)
+  3rd, -1.73u.
+- BetMatic: Werribee was not on BetMatic at its open (no ledger). Real money $0 from the bot. BetMatic's summary for the
+  day shows 4 racing bets pending, the Sapphire Coast (Mon 28 Dec) bets placed on Thu 24 Dec.
+- The founder's own bets, at the prices he took, before deductions: Lord Timo (Werribee R1) $95 at $5.40 WON, +$418;
+  Tallingas Immortal (Wagga R3) $350 at $3.80 WON, +$980; Dealer Sing (Werribee R6) $116 at $6.00 3rd, -$116; Xtra La
+  Vita (Beaudesert R6) $250 at $7.75 3rd, -$250. Staked $811, returned $1,843, profit +$1,032. Baroness Du Lac $60 at
+  $10 was scratched, void.
+- Cards: no-Mercer (card_thu24_plain_open_line, every state) 13 bets after scratchings, 3 won, 39.28u staked, +11.77u.
+- Back book (r12240836): no backs.
+- Rules (paper at Betfair SP) on the day, in the 20 Dec split: held -0.80u (20 bets, 0 won); didn't hold -11.91u (9
+  bets, 1 won; one $15-$40 lay won, Meisho R8, -19.27u). Since live (9 Oct) the open book is 355 bets, 75 won, 726.24u
+  staked, +591.52u (+$29,576), ROI +81%.
