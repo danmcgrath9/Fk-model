@@ -10,6 +10,9 @@ date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollar
 2026-12-29,Yarra Glen,4,,3,King Campania,WIN,10.45,47.02,1.11,56,1 of 3,1.11u,7.84,
 2026-12-29,Yarra Glen,4,,3,King Campania,WIN,13.06,47.02,0.26,13,2 of 3,1.37u,7.84,
 2026-12-29,Yarra Glen,4,,3,King Campania,WIN,17.25,47.02,1.37,68,3 of 3,2.74u,7.84,opens $17.25+ (2.2x ours): stake doubled
+2026-12-29,Yarra Glen,4,,10,Lilac Storm,WIN,4.44,20.82,2.95,148,1 of 3,2.95u,3.47,
+2026-12-29,Yarra Glen,4,,10,Lilac Storm,WIN,5.55,20.82,0.61,30,2 of 3,3.56u,3.47,
+2026-12-29,Yarra Glen,4,,10,Lilac Storm,WIN,7.64,20.82,3.56,178,3 of 3,7.12u,3.47,opens $7.64+ (2.2x ours): stake doubled
 2026-12-29,Yarra Glen,5,,6,Bella Pietra,WIN,21.91,95.07,0.51,26,1 of 2,0.51u,15.85,
 2026-12-29,Yarra Glen,5,,6,Bella Pietra,WIN,27.39,95.07,0.12,6,2 of 2,0.63u,15.85,
 2026-12-29,Yarra Glen,5,,8,Celestra,WIN,8.43,38.33,1.40,70,1 of 3,1.40u,6.39,
@@ -37,5 +40,8 @@ date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollar
 2026-12-29,Yarra Glen,7,,6,Soju,WIN,16.41,44.75,1.45,72,3 of 3,2.90u,7.46,opens $16.41+ (2.2x ours): stake doubled
 2026-12-29,Yarra Glen,7,,8,Statice,WIN,23.90,103.27,0.46,23,1 of 2,0.46u,17.21,
 2026-12-29,Yarra Glen,7,,8,Statice,WIN,29.88,103.27,0.12,6,2 of 2,0.58u,17.21,
+2026-12-29,Yarra Glen,7,,2,Unobscured,WIN,7.27,33.28,1.66,83,1 of 3,1.66u,5.55,
+2026-12-29,Yarra Glen,7,,2,Unobscured,WIN,9.09,33.28,0.37,18,2 of 3,2.03u,5.55,
+2026-12-29,Yarra Glen,7,,2,Unobscured,WIN,12.21,33.28,2.03,101,3 of 3,4.06u,5.55,opens $12.21+ (2.2x ours): stake doubled
 2026-12-29,Yarra Glen,8,,4,Dream For Free,WIN,16.60,73.00,0.68,34,1 of 2,0.68u,12.17,
 2026-12-29,Yarra Glen,8,,4,Dream For Free,WIN,20.75,73.00,0.16,8,2 of 2,0.84u,12.17,
