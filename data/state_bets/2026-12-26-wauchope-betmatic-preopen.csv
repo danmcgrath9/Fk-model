@@ -9,14 +9,8 @@ date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollar
 2026-12-26,Wauchope,1,,6,Womensworld,WIN,2.86,11.69,1.28,64,2 of 4,7.41u,1.95,opens under $4: edge 1.15
 2026-12-26,Wauchope,1,,6,Womensworld,WIN,4.00,11.69,0.24,12,3 of 4,7.65u,1.95,
 2026-12-26,Wauchope,1,,6,Womensworld,WIN,4.29,11.69,2.35,118,4 of 4,10.00u,1.95,opens $4.29+ (2.2x ours): stake doubled
-2026-12-26,Wauchope,2,,2,Avariella,WIN,17.36,76.17,0.65,32,1 of 2,0.65u,12.70,
-2026-12-26,Wauchope,2,,2,Avariella,WIN,21.70,76.17,0.15,8,2 of 2,0.80u,12.70,
 2026-12-26,Wauchope,2,,5,Killimicat,WIN,12.22,54.54,0.94,47,1 of 2,0.94u,9.09,
 2026-12-26,Wauchope,2,,5,Killimicat,WIN,15.28,54.54,0.22,11,2 of 2,1.16u,9.09,
-2026-12-26,Wauchope,2,,1,Millennium Prayer,WIN,17.67,77.46,0.64,32,1 of 2,0.64u,12.91,
-2026-12-26,Wauchope,2,,1,Millennium Prayer,WIN,22.09,77.46,0.15,8,2 of 2,0.79u,12.91,
-2026-12-26,Wauchope,2,,3,O'britzelle,WIN,32.32,137.60,0.34,17,1 of 2,0.34u,22.93,
-2026-12-26,Wauchope,2,,3,O'britzelle,WIN,40.40,137.60,0.08,4,2 of 2,0.42u,22.93,
 2026-12-26,Wauchope,2,,6,Rivoli Star,WIN,4.60,21.56,2.81,140,1 of 3,2.81u,3.59,
 2026-12-26,Wauchope,2,,6,Rivoli Star,WIN,5.75,21.56,0.60,30,2 of 3,3.41u,3.59,
 2026-12-26,Wauchope,2,,6,Rivoli Star,WIN,7.91,21.56,3.41,170,3 of 3,6.82u,3.59,opens $7.91+ (2.2x ours): stake doubled
@@ -31,11 +25,6 @@ date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollar
 2026-12-26,Wauchope,3,,2,Einstein's Theory,WIN,4.00,17.65,0.31,16,2 of 4,3.65u,2.94,
 2026-12-26,Wauchope,3,,2,Einstein's Theory,WIN,4.66,17.65,0.72,36,3 of 4,4.37u,2.94,
 2026-12-26,Wauchope,3,,2,Einstein's Theory,WIN,6.48,17.65,4.37,218,4 of 4,8.74u,2.94,opens $6.48+ (2.2x ours): stake doubled
-2026-12-26,Wauchope,3,,4,Morning Call,WIN,14.73,65.15,0.77,38,1 of 2,0.77u,10.86,
-2026-12-26,Wauchope,3,,4,Morning Call,WIN,18.41,65.15,0.18,9,2 of 2,0.95u,10.86,
-2026-12-26,Wauchope,3,,5,Royston,WIN,7.26,33.22,1.66,83,1 of 3,1.66u,5.54,
-2026-12-26,Wauchope,3,,5,Royston,WIN,9.07,33.22,0.38,19,2 of 3,2.04u,5.54,
-2026-12-26,Wauchope,3,,5,Royston,WIN,12.19,33.22,2.04,102,3 of 3,4.08u,5.54,opens $12.19+ (2.2x ours): stake doubled
 2026-12-26,Wauchope,3,,6,Small Fortune,WIN,6.58,30.26,1.85,92,1 of 3,1.85u,5.04,
 2026-12-26,Wauchope,3,,6,Small Fortune,WIN,8.22,30.26,0.42,21,2 of 3,2.27u,5.04,
 2026-12-26,Wauchope,3,,6,Small Fortune,WIN,11.10,30.26,2.27,114,3 of 3,4.54u,5.04,opens $11.10+ (2.2x ours): stake doubled
@@ -45,26 +34,12 @@ date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollar
 2026-12-26,Wauchope,4,,4,Crashmyplaya,WIN,6.26,28.85,1.96,98,1 of 3,1.96u,4.81,
 2026-12-26,Wauchope,4,,4,Crashmyplaya,WIN,7.82,28.85,0.44,22,2 of 3,2.40u,4.81,
 2026-12-26,Wauchope,4,,4,Crashmyplaya,WIN,10.58,28.85,2.40,120,3 of 3,4.80u,4.81,opens $10.58+ (2.2x ours): stake doubled
-2026-12-26,Wauchope,4,,6,Flash Prince,WIN,18.06,79.11,0.62,31,1 of 2,0.62u,13.19,
-2026-12-26,Wauchope,4,,6,Flash Prince,WIN,22.57,79.11,0.15,8,2 of 2,0.77u,13.19,
-2026-12-26,Wauchope,4,,8,Ms Hubble,WIN,21.93,95.17,0.51,26,1 of 2,0.51u,15.86,
-2026-12-26,Wauchope,4,,8,Ms Hubble,WIN,27.41,95.17,0.12,6,2 of 2,0.63u,15.86,
 2026-12-26,Wauchope,4,,2,Prince Of Wants,WIN,4.34,20.37,3.02,151,1 of 3,3.02u,3.40,
 2026-12-26,Wauchope,4,,2,Prince Of Wants,WIN,5.42,20.37,0.64,32,2 of 3,3.66u,3.40,
 2026-12-26,Wauchope,4,,2,Prince Of Wants,WIN,7.48,20.37,3.66,183,3 of 3,7.32u,3.40,opens $7.48+ (2.2x ours): stake doubled
-2026-12-26,Wauchope,4,,7,The Young Years,WIN,26.88,115.47,0.41,20,1 of 2,0.41u,19.24,
-2026-12-26,Wauchope,4,,7,The Young Years,WIN,33.60,115.47,0.10,5,2 of 2,0.51u,19.24,
-2026-12-26,Wauchope,5,,1,Barsandbi,WIN,13.18,58.64,0.86,43,1 of 2,0.86u,9.77,
-2026-12-26,Wauchope,5,,1,Barsandbi,WIN,16.48,58.64,0.21,10,2 of 2,1.07u,9.77,
 2026-12-26,Wauchope,5,,6,Carbrook,WIN,6.53,30.07,1.87,94,1 of 3,1.87u,5.01,
 2026-12-26,Wauchope,5,,6,Carbrook,WIN,8.16,30.07,0.42,21,2 of 3,2.29u,5.01,
 2026-12-26,Wauchope,5,,6,Carbrook,WIN,11.03,30.07,2.29,114,3 of 3,4.58u,5.01,opens $11.03+ (2.2x ours): stake doubled
-2026-12-26,Wauchope,5,,2,Kanmuru,WIN,17.43,76.49,0.64,32,1 of 2,0.64u,12.75,
-2026-12-26,Wauchope,5,,2,Kanmuru,WIN,21.79,76.49,0.16,8,2 of 2,0.80u,12.75,
-2026-12-26,Wauchope,5,,8,Kirona Storm,WIN,18.02,78.92,0.62,31,1 of 2,0.62u,13.15,
-2026-12-26,Wauchope,5,,8,Kirona Storm,WIN,22.52,78.92,0.15,8,2 of 2,0.77u,13.15,
-2026-12-26,Wauchope,5,,4,Maxikolo,WIN,30.40,129.80,0.36,18,1 of 2,0.36u,21.63,
-2026-12-26,Wauchope,5,,4,Maxikolo,WIN,38.00,129.80,0.09,4,2 of 2,0.45u,21.63,
 2026-12-26,Wauchope,5,,5,Rips Law,WIN,10.29,46.34,1.13,56,1 of 3,1.13u,7.72,
 2026-12-26,Wauchope,5,,5,Rips Law,WIN,12.86,46.34,0.26,13,2 of 3,1.39u,7.72,
 2026-12-26,Wauchope,5,,5,Rips Law,WIN,17.00,46.34,1.39,70,3 of 3,2.78u,7.72,opens $17.00+ (2.2x ours): stake doubled
