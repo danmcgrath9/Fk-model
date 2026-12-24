@@ -1,0 +1,88 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-26-ballina-r1-n6-s1,1,6,Antonucci,5.60,15.01,112,14268110,Notification has been sent.
+fk-2026-12-26-ballina-r1-n6-s2,1,6,Antonucci,7.00,15.01,24,14268111,Notification has been sent.
+fk-2026-12-26-ballina-r1-n6-s3,1,6,Antonucci,9.53,15.01,136,14268112,Notification has been sent.
+fk-2026-12-26-ballina-r1-n1-s1,1,1,Easy Red,3.69,3.99,159,14268113,Notification has been sent.
+fk-2026-12-26-ballina-r1-n1-s2,1,1,Easy Red,4.00,18.37,173,14268114,Notification has been sent.
+fk-2026-12-26-ballina-r1-n1-s3,1,1,Easy Red,4.86,18.37,35,14268115,Notification has been sent.
+fk-2026-12-26-ballina-r1-n1-s4,1,1,Easy Red,6.74,18.37,208,14268116,Notification has been sent.
+fk-2026-12-26-ballina-r1-n2-s1,1,2,English Conqueror,9.18,41.54,64,14268118,Notification has been sent.
+fk-2026-12-26-ballina-r1-n2-s2,1,2,English Conqueror,11.47,41.54,15,14268120,Notification has been sent.
+fk-2026-12-26-ballina-r1-n2-s3,1,2,English Conqueror,15.24,41.54,79,14268122,Notification has been sent.
+fk-2026-12-26-ballina-r1-n5-s1,1,5,Sir Don,16.72,73.52,34,14268124,Notification has been sent.
+fk-2026-12-26-ballina-r1-n5-s2,1,5,Sir Don,20.90,73.52,8,14268127,Notification has been sent.
+fk-2026-12-26-ballina-r2-n1-s1,2,1,Bad Forest,6.65,30.56,92,14268129,Notification has been sent.
+fk-2026-12-26-ballina-r2-n1-s2,2,1,Bad Forest,8.31,30.56,21,14268131,Notification has been sent.
+fk-2026-12-26-ballina-r2-n1-s3,2,1,Bad Forest,11.21,30.56,112,14268133,Notification has been sent.
+fk-2026-12-26-ballina-r2-n3-s1,2,3,Claudio,16.82,73.92,34,14268135,Notification has been sent.
+fk-2026-12-26-ballina-r2-n3-s2,2,3,Claudio,21.02,73.92,8,14268138,Notification has been sent.
+fk-2026-12-26-ballina-r2-n6-s1,2,6,Encrypted Feeling,13.37,59.44,42,14268140,Notification has been sent.
+fk-2026-12-26-ballina-r2-n6-s2,2,6,Encrypted Feeling,16.71,59.44,10,14268142,Notification has been sent.
+fk-2026-12-26-ballina-r2-n4-s1,2,4,Gaming,15.44,68.14,36,14268145,Notification has been sent.
+fk-2026-12-26-ballina-r2-n4-s2,2,4,Gaming,19.30,68.14,9,14268147,Notification has been sent.
+fk-2026-12-26-ballina-r2-n8-s1,2,8,Mariemac,6.61,15.01,92,14268149,Notification has been sent.
+fk-2026-12-26-ballina-r2-n8-s2,2,8,Mariemac,8.26,15.01,21,14268151,Notification has been sent.
+fk-2026-12-26-ballina-r2-n8-s3,2,8,Mariemac,11.15,15.01,113,14268153,Notification has been sent.
+fk-2026-12-26-ballina-r2-n10-s1,2,10,Rainbow Lass,12.83,57.13,44,14268155,Notification has been sent.
+fk-2026-12-26-ballina-r2-n10-s2,2,10,Rainbow Lass,16.04,57.13,10,14268157,Notification has been sent.
+fk-2026-12-26-ballina-r3-n2-s1,3,2,Captain Blood,10.01,45.12,58,14268159,Notification has been sent.
+fk-2026-12-26-ballina-r3-n2-s2,3,2,Captain Blood,12.51,45.12,14,14268161,Notification has been sent.
+fk-2026-12-26-ballina-r3-n2-s3,3,2,Captain Blood,16.55,45.12,72,14268163,Notification has been sent.
+fk-2026-12-26-ballina-r3-n3-s1,3,3,Ignatius,3.04,3.99,206,14268166,Notification has been sent.
+fk-2026-12-26-ballina-r3-n3-s2,3,3,Ignatius,3.80,3.99,49,14268168,Notification has been sent.
+fk-2026-12-26-ballina-r3-n3-s3,3,3,Ignatius,4.00,15.01,223,14268170,Notification has been sent.
+fk-2026-12-26-ballina-r3-n3-s4,3,3,Ignatius,4.01,15.01,42,14268172,Notification has been sent.
+fk-2026-12-26-ballina-r3-n3-s5,3,3,Ignatius,5.61,15.01,236,14268174,Notification has been sent.
+fk-2026-12-26-ballina-r3-n5-s1,3,5,Prestige Rioghan,34.51,146.45,16,14268176,Notification has been sent.
+fk-2026-12-26-ballina-r3-n5-s2,3,5,Prestige Rioghan,43.14,146.45,4,14268178,Notification has been sent.
+fk-2026-12-26-ballina-r4-n9-s1,4,9,Disgruntled,10.96,49.20,52,14268181,Notification has been sent.
+fk-2026-12-26-ballina-r4-n9-s2,4,9,Disgruntled,13.70,49.20,12,14268183,Notification has been sent.
+fk-2026-12-26-ballina-r4-n2-s1,4,2,Flop Shot,6.56,30.20,93,14268186,Notification has been sent.
+fk-2026-12-26-ballina-r4-n2-s2,4,2,Flop Shot,8.20,30.20,21,14268188,Notification has been sent.
+fk-2026-12-26-ballina-r4-n2-s3,4,2,Flop Shot,11.08,30.20,114,14268190,Notification has been sent.
+fk-2026-12-26-ballina-r4-n3-s1,4,3,Handsome Triumph,19.31,84.29,29,14268192,Notification has been sent.
+fk-2026-12-26-ballina-r4-n3-s2,4,3,Handsome Triumph,24.14,84.29,7,14268194,Notification has been sent.
+fk-2026-12-26-ballina-r4-n10-s1,4,10,Happy Wins,23.18,100.32,24,14268196,Notification has been sent.
+fk-2026-12-26-ballina-r4-n10-s2,4,10,Happy Wins,28.98,100.32,6,14268198,Notification has been sent.
+fk-2026-12-26-ballina-r4-n11-s1,4,11,Lights Will Guide,12.85,57.23,44,14268200,Notification has been sent.
+fk-2026-12-26-ballina-r4-n11-s2,4,11,Lights Will Guide,16.06,57.23,10,14268202,Notification has been sent.
+fk-2026-12-26-ballina-r4-n5-s1,4,5,Mahmoa,15.40,67.98,36,14268205,Notification has been sent.
+fk-2026-12-26-ballina-r4-n5-s2,4,5,Mahmoa,19.25,67.98,9,14268207,Notification has been sent.
+fk-2026-12-26-ballina-r4-n6-s1,4,6,Ocean Symphony,24.50,105.71,22,14268209,Notification has been sent.
+fk-2026-12-26-ballina-r4-n6-s2,4,6,Ocean Symphony,30.62,105.71,6,14268211,Notification has been sent.
+fk-2026-12-26-ballina-r5-n2-s1,5,2,Better Yet,13.89,61.64,41,14268213,Notification has been sent.
+fk-2026-12-26-ballina-r5-n2-s2,5,2,Better Yet,17.36,61.64,10,14268215,Notification has been sent.
+fk-2026-12-26-ballina-r5-n9-s1,5,9,Flying Phoenix,17.46,76.62,32,14268217,Notification has been sent.
+fk-2026-12-26-ballina-r5-n9-s2,5,9,Flying Phoenix,21.83,76.62,8,14268219,Notification has been sent.
+fk-2026-12-26-ballina-r5-n8-s1,5,8,Happy Wins,15.72,69.31,36,14268221,Notification has been sent.
+fk-2026-12-26-ballina-r5-n8-s2,5,8,Happy Wins,19.65,69.31,8,14268223,Notification has been sent.
+fk-2026-12-26-ballina-r5-n5-s1,5,5,Imarealamerican,10.16,45.78,57,14268225,Notification has been sent.
+fk-2026-12-26-ballina-r5-n5-s2,5,5,Imarealamerican,12.70,45.78,14,14268228,Notification has been sent.
+fk-2026-12-26-ballina-r5-n5-s3,5,5,Imarealamerican,16.79,45.78,70,14268232,Notification has been sent.
+fk-2026-12-26-ballina-r5-n1-s1,5,1,Minimal,27.49,117.97,20,14268237,Notification has been sent.
+fk-2026-12-26-ballina-r5-n1-s2,5,1,Minimal,34.36,117.97,5,14268242,Notification has been sent.
+fk-2026-12-26-ballina-r5-n12-s1,5,12,Oakfield Montana,12.42,55.38,46,14268247,Notification has been sent.
+fk-2026-12-26-ballina-r5-n12-s2,5,12,Oakfield Montana,15.53,55.38,11,14268252,Notification has been sent.
+fk-2026-12-26-ballina-r5-n11-s1,5,11,Raised By Wolves,11.95,53.39,48,14268257,Notification has been sent.
+fk-2026-12-26-ballina-r5-n11-s2,5,11,Raised By Wolves,14.94,53.39,12,14268262,Notification has been sent.
+fk-2026-12-26-ballina-r5-n10-s1,5,10,Rephrase,17.32,76.03,32,14268268,Notification has been sent.
+fk-2026-12-26-ballina-r5-n10-s2,5,10,Rephrase,21.65,76.03,8,14268270,Notification has been sent.
+fk-2026-12-26-ballina-r5-n3-s1,5,3,Risk For Reward,11.30,50.63,51,14268273,Notification has been sent.
+fk-2026-12-26-ballina-r5-n3-s2,5,3,Risk For Reward,14.12,50.63,12,14268275,Notification has been sent.
+fk-2026-12-26-ballina-r5-n7-s1,5,7,So Sain,28.19,120.83,20,14268277,Notification has been sent.
+fk-2026-12-26-ballina-r5-n7-s2,5,7,So Sain,35.24,120.83,5,14268279,Notification has been sent.
+fk-2026-12-26-ballina-r5-n4-s1,5,4,Stoinka,26.53,114.06,21,14268281,Notification has been sent.
+fk-2026-12-26-ballina-r5-n4-s2,5,4,Stoinka,33.16,114.06,5,14268283,Notification has been sent.
+fk-2026-12-26-ballina-r6-n3-s1,6,3,Comeon Kingwilliam,7.61,34.78,78,14268285,Notification has been sent.
+fk-2026-12-26-ballina-r6-n3-s2,6,3,Comeon Kingwilliam,9.51,34.78,18,14268287,Notification has been sent.
+fk-2026-12-26-ballina-r6-n3-s3,6,3,Comeon Kingwilliam,12.76,34.78,96,14268289,Notification has been sent.
+fk-2026-12-26-ballina-r6-n8-s1,6,8,Dellucy,14.95,66.11,38,14268291,Notification has been sent.
+fk-2026-12-26-ballina-r6-n8-s2,6,8,Dellucy,18.69,66.11,9,14268294,Notification has been sent.
+fk-2026-12-26-ballina-r6-n6-s1,6,6,Prestige Vincent,15.31,67.62,37,14268295,Notification has been sent.
+fk-2026-12-26-ballina-r6-n6-s2,6,6,Prestige Vincent,19.14,67.62,9,14268296,Notification has been sent.
+fk-2026-12-26-ballina-r6-n11-s1,6,11,Takes Two,13.33,59.28,42,14268297,Notification has been sent.
+fk-2026-12-26-ballina-r6-n11-s2,6,11,Takes Two,16.66,59.28,10,14268298,Notification has been sent.
+fk-2026-12-26-ballina-r6-n7-s1,6,7,Vroom Bloom,3.44,3.99,174,14268299,Notification has been sent.
+fk-2026-12-26-ballina-r6-n7-s2,6,7,Vroom Bloom,4.00,17.20,190,14268300,Notification has been sent.
+fk-2026-12-26-ballina-r6-n7-s3,6,7,Vroom Bloom,4.54,17.20,37,14268301,Notification has been sent.
+fk-2026-12-26-ballina-r6-n7-s4,6,7,Vroom Bloom,6.31,17.20,226,14268302,Notification has been sent.

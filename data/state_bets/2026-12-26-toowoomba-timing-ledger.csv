@@ -1,0 +1,85 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-26-toowoomba-r1-n3-s1,1,3,Booya Boy,6.16,25.86,127,14265504,rebuilt
+fk-2026-12-26-toowoomba-r1-n3-s2,1,3,Booya Boy,7.70,25.86,19,14265509,rebuilt
+fk-2026-12-26-toowoomba-r1-n3-s3,1,3,Booya Boy,9.49,25.86,146,14265513,rebuilt
+fk-2026-12-26-toowoomba-r1-n2-s1,1,2,Cause She Can,3.30,3.99,240,14265519,rebuilt
+fk-2026-12-26-toowoomba-r1-n2-s2,1,2,Cause She Can,4.00,15.04,254,14265525,rebuilt
+fk-2026-12-26-toowoomba-r1-n2-s3,1,2,Cause She Can,4.36,15.04,30,14265530,rebuilt
+fk-2026-12-26-toowoomba-r1-n2-s4,1,2,Cause She Can,5.52,15.04,215,14265536,rebuilt
+fk-2026-12-26-toowoomba-r1-n10-s1,1,10,I'm Lucky Two,19.86,78.72,36,14265541,rebuilt
+fk-2026-12-26-toowoomba-r1-n10-s2,1,10,I'm Lucky Two,24.82,78.72,6,14265545,rebuilt
+fk-2026-12-26-toowoomba-r1-n4-s1,1,4,Stabilizer,20.71,81.92,34,14265551,rebuilt
+fk-2026-12-26-toowoomba-r1-n4-s2,1,4,Stabilizer,25.89,81.92,6,14265556,rebuilt
+fk-2026-12-26-toowoomba-r2-n1-s1,2,1,Innervisions,6.10,25.62,128,14265561,rebuilt
+fk-2026-12-26-toowoomba-r2-n1-s2,2,1,Innervisions,7.62,25.62,19,14265567,rebuilt
+fk-2026-12-26-toowoomba-r2-n1-s3,2,1,Innervisions,9.40,25.62,148,14265573,rebuilt
+fk-2026-12-26-toowoomba-r2-n7-s1,2,7,Ladies Ocean Run,8.55,35.31,88,14265578,rebuilt
+fk-2026-12-26-toowoomba-r2-n7-s2,2,7,Ladies Ocean Run,10.69,35.31,14,14265584,rebuilt
+fk-2026-12-26-toowoomba-r2-n7-s3,2,7,Ladies Ocean Run,12.95,35.31,101,14265588,rebuilt
+fk-2026-12-26-toowoomba-r2-n10-s1,2,10,Shame On Sue,13.40,54.15,54,14265594,rebuilt
+fk-2026-12-26-toowoomba-r2-n10-s2,2,10,Shame On Sue,16.75,54.15,9,14265600,rebuilt
+fk-2026-12-26-toowoomba-r2-n2-s1,2,2,Steel Knight,5.49,23.16,146,14265606,rebuilt
+fk-2026-12-26-toowoomba-r2-n2-s2,2,2,Steel Knight,6.86,23.16,21,14265611,rebuilt
+fk-2026-12-26-toowoomba-r2-n2-s3,2,2,Steel Knight,8.50,23.16,166,14265615,rebuilt
+fk-2026-12-26-toowoomba-r3-n1-s1,3,1,Fire And Light,7.08,29.53,108,14265621,rebuilt
+fk-2026-12-26-toowoomba-r3-n1-s2,3,1,Fire And Light,8.85,29.53,16,14265626,rebuilt
+fk-2026-12-26-toowoomba-r3-n1-s3,3,1,Fire And Light,10.83,29.53,125,14265632,rebuilt
+fk-2026-12-26-toowoomba-r3-n8-s1,3,8,Galpin,17.39,69.36,41,14265638,rebuilt
+fk-2026-12-26-toowoomba-r3-n8-s2,3,8,Galpin,21.74,69.36,7,14265645,rebuilt
+fk-2026-12-26-toowoomba-r3-n9-s1,3,9,Go Maro,14.32,15.01,34,14265649,rebuilt
+fk-2026-12-26-toowoomba-r3-n10-s1,3,10,Kinross Lane,20.15,79.82,35,14265654,rebuilt
+fk-2026-12-26-toowoomba-r3-n10-s2,3,10,Kinross Lane,25.19,79.82,6,14265660,rebuilt
+fk-2026-12-26-toowoomba-r3-n2-s1,3,2,Last Chance Saloon,18.40,73.19,38,14265666,rebuilt
+fk-2026-12-26-toowoomba-r3-n2-s2,3,2,Last Chance Saloon,23.00,73.19,6,14265671,rebuilt
+fk-2026-12-26-toowoomba-r3-n3-s1,3,3,Out Of Luck,22.40,88.27,32,14265676,rebuilt
+fk-2026-12-26-toowoomba-r3-n3-s2,3,3,Out Of Luck,28.00,88.27,6,14265681,rebuilt
+fk-2026-12-26-toowoomba-r3-n12-s1,3,12,She Conquers,12.94,52.37,56,14265687,rebuilt
+fk-2026-12-26-toowoomba-r3-n12-s2,3,12,She Conquers,16.18,52.37,10,14265694,rebuilt
+fk-2026-12-26-toowoomba-r3-n4-s1,3,4,Tuhinga,9.78,40.14,76,14265699,rebuilt
+fk-2026-12-26-toowoomba-r3-n4-s2,3,4,Tuhinga,12.22,40.14,12,14265704,rebuilt
+fk-2026-12-26-toowoomba-r3-n4-s3,3,4,Tuhinga,14.72,40.14,88,14265708,rebuilt
+fk-2026-12-26-toowoomba-r4-n10-s1,4,10,Beelzie,6.29,26.38,124,14265714,rebuilt
+fk-2026-12-26-toowoomba-r4-n10-s2,4,10,Beelzie,7.86,26.38,18,14265720,rebuilt
+fk-2026-12-26-toowoomba-r4-n10-s3,4,10,Beelzie,9.68,26.38,142,14265726,rebuilt
+fk-2026-12-26-toowoomba-r4-n3-s1,4,3,Wild Bean,3.37,3.99,233,14265731,rebuilt
+fk-2026-12-26-toowoomba-r4-n3-s2,4,3,Wild Bean,4.00,15.01,246,14265737,rebuilt
+fk-2026-12-26-toowoomba-r4-n3-s3,4,3,Wild Bean,4.45,15.01,30,14265742,rebuilt
+fk-2026-12-26-toowoomba-r4-n3-s4,4,3,Wild Bean,5.64,15.01,224,14265749,rebuilt
+fk-2026-12-26-toowoomba-r5-n6-s1,5,6,Ambassadors,17.43,69.52,41,14265754,rebuilt
+fk-2026-12-26-toowoomba-r5-n6-s2,5,6,Ambassadors,21.79,69.52,7,14265760,rebuilt
+fk-2026-12-26-toowoomba-r5-n11-s1,5,11,California Grass,18.99,75.42,38,14265766,rebuilt
+fk-2026-12-26-toowoomba-r5-n11-s2,5,11,California Grass,23.74,75.42,6,14265771,rebuilt
+fk-2026-12-26-toowoomba-r5-n1-s1,5,1,Fagin,7.07,29.48,108,14265777,rebuilt
+fk-2026-12-26-toowoomba-r5-n1-s2,5,1,Fagin,8.84,29.48,16,14265781,rebuilt
+fk-2026-12-26-toowoomba-r5-n1-s3,5,1,Fagin,10.82,29.48,125,14265787,rebuilt
+fk-2026-12-26-toowoomba-r5-n8-s1,5,8,Michifuku,18.18,72.37,39,14265793,rebuilt
+fk-2026-12-26-toowoomba-r5-n8-s2,5,8,Michifuku,22.73,72.37,7,14265797,rebuilt
+fk-2026-12-26-toowoomba-r5-n2-s1,5,2,Narrow Openings,10.35,42.33,72,14265803,rebuilt
+fk-2026-12-26-toowoomba-r5-n2-s2,5,2,Narrow Openings,12.94,42.33,12,14265809,rebuilt
+fk-2026-12-26-toowoomba-r5-n2-s3,5,2,Narrow Openings,15.53,42.33,83,14265814,rebuilt
+fk-2026-12-26-toowoomba-r5-n3-s1,5,3,Rugby,7.25,30.18,106,14265819,rebuilt
+fk-2026-12-26-toowoomba-r5-n3-s2,5,3,Rugby,9.06,30.18,16,14265825,rebuilt
+fk-2026-12-26-toowoomba-r5-n3-s3,5,3,Rugby,11.07,30.18,122,14265830,rebuilt
+fk-2026-12-26-toowoomba-r5-n4-s1,5,4,Sir Goldalot,18.34,72.99,39,14265835,rebuilt
+fk-2026-12-26-toowoomba-r5-n4-s2,5,4,Sir Goldalot,22.93,72.99,6,14265840,rebuilt
+fk-2026-12-26-toowoomba-r6-n9-s1,6,9,Concador,18.85,74.89,38,14265845,rebuilt
+fk-2026-12-26-toowoomba-r6-n9-s2,6,9,Concador,23.56,74.89,6,14265850,rebuilt
+fk-2026-12-26-toowoomba-r6-n1-s1,6,1,Gunna Wannabe,17.47,69.68,41,14265854,rebuilt
+fk-2026-12-26-toowoomba-r6-n1-s2,6,1,Gunna Wannabe,21.84,69.68,6,14265857,rebuilt
+fk-2026-12-26-toowoomba-r6-n2-s1,6,2,Josephine Of Tuffy,5.93,24.93,132,14265862,rebuilt
+fk-2026-12-26-toowoomba-r6-n2-s2,6,2,Josephine Of Tuffy,7.41,24.93,20,14265867,rebuilt
+fk-2026-12-26-toowoomba-r6-n2-s3,6,2,Josephine Of Tuffy,9.15,24.93,152,14265872,rebuilt
+fk-2026-12-26-toowoomba-r6-n7-s1,6,7,Miss Chamonix,11.26,45.89,65,14265877,rebuilt
+fk-2026-12-26-toowoomba-r6-n7-s2,6,7,Miss Chamonix,14.07,45.89,10,14265882,rebuilt
+fk-2026-12-26-toowoomba-r6-n7-s3,6,7,Miss Chamonix,16.83,45.89,76,14265885,rebuilt
+fk-2026-12-26-toowoomba-r6-n3-s1,6,3,Showbiz Vega,8.41,34.75,90,14265890,rebuilt
+fk-2026-12-26-toowoomba-r6-n3-s2,6,3,Showbiz Vega,10.51,34.75,14,14265895,rebuilt
+fk-2026-12-26-toowoomba-r6-n3-s3,6,3,Showbiz Vega,12.75,34.75,103,14265900,rebuilt
+fk-2026-12-26-toowoomba-r6-n5-s1,6,5,Silvertail,6.25,26.21,125,14265904,rebuilt
+fk-2026-12-26-toowoomba-r6-n5-s2,6,5,Silvertail,7.81,26.21,18,14265909,rebuilt
+fk-2026-12-26-toowoomba-r6-n5-s3,6,5,Silvertail,9.62,26.21,144,14265913,rebuilt
+fk-2026-12-26-toowoomba-r7-n3-s1,7,3,King Of The Road,3.21,3.99,249,14265917,rebuilt
+fk-2026-12-26-toowoomba-r7-n3-s2,7,3,King Of The Road,4.00,14.65,263,14265922,rebuilt
+fk-2026-12-26-toowoomba-r7-n3-s3,7,3,King Of The Road,4.24,14.65,31,14265926,rebuilt
+fk-2026-12-26-toowoomba-r7-n3-s4,7,3,King Of The Road,5.38,14.65,206,14265929,rebuilt
+fk-2026-12-26-toowoomba-r7-n11-s1,7,11,Naughty Nanna,12.79,15.01,38,14265932,rebuilt

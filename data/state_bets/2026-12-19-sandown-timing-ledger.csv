@@ -1,0 +1,53 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-19-sandown-r1-n1-s1,1,1,Options,10.45,12.00,32,14219294,Notification has been scheduled.
+fk-2026-12-19-sandown-r1-n9-s1,1,9,Overactive,11.70,12.00,28,14219296,Notification has been scheduled.
+fk-2026-12-19-sandown-r2-n8-s1,2,8,Gazerati,4.35,12.00,136,14219298,Notification has been scheduled.
+fk-2026-12-19-sandown-r2-n8-s2,2,8,Gazerati,5.44,12.00,20,14219300,Notification has been scheduled.
+fk-2026-12-19-sandown-r2-n8-s3,2,8,Gazerati,6.83,12.00,157,14219302,Notification has been scheduled.
+fk-2026-12-19-sandown-r2-n11-s1,2,11,Loft Vega,6.00,12.00,93,14219304,Notification has been scheduled.
+fk-2026-12-19-sandown-r2-n11-s2,2,11,Loft Vega,7.50,12.00,15,14219306,Notification has been scheduled.
+fk-2026-12-19-sandown-r2-n11-s3,2,11,Loft Vega,9.25,12.00,108,14219308,Notification has been scheduled.
+fk-2026-12-19-sandown-r3-n7-s1,3,7,No Fuss,5.42,12.00,105,14219310,Notification has been scheduled.
+fk-2026-12-19-sandown-r3-n7-s2,3,7,No Fuss,6.78,12.00,16,14219312,Notification has been scheduled.
+fk-2026-12-19-sandown-r3-n7-s3,3,7,No Fuss,8.41,12.00,122,14219314,Notification has been scheduled.
+fk-2026-12-19-sandown-r3-n6-s1,3,6,Somewhere,3.85,3.99,134,14219316,Notification has been scheduled.
+fk-2026-12-19-sandown-r3-n6-s2,3,6,Somewhere,4.13,12.00,146,14219318,Notification has been scheduled.
+fk-2026-12-19-sandown-r3-n6-s3,3,6,Somewhere,5.16,12.00,22,14219320,Notification has been scheduled.
+fk-2026-12-19-sandown-r3-n6-s4,3,6,Somewhere,6.51,12.00,167,14219323,Notification has been scheduled.
+fk-2026-12-19-sandown-r4-n4-s1,4,4,Darn Spicy,2.85,3.99,200,14219325,Notification has been scheduled.
+fk-2026-12-19-sandown-r4-n4-s2,4,4,Darn Spicy,3.56,3.99,35,14219327,Notification has been scheduled.
+fk-2026-12-19-sandown-r4-n4-s3,4,4,Darn Spicy,4.00,12.00,215,14219329,Notification has been scheduled.
+fk-2026-12-19-sandown-r4-n4-s4,4,4,Darn Spicy,4.00,12.00,27,14219331,Notification has been scheduled.
+fk-2026-12-19-sandown-r4-n4-s5,4,4,Darn Spicy,4.90,12.00,242,14219334,Notification has been scheduled.
+fk-2026-12-19-sandown-r5-n3-s1,5,3,Give It A Year,5.60,12.00,101,14219335,Notification has been scheduled.
+fk-2026-12-19-sandown-r5-n3-s2,5,3,Give It A Year,7.00,12.00,16,14219337,Notification has been scheduled.
+fk-2026-12-19-sandown-r5-n3-s3,5,3,Give It A Year,8.67,12.00,117,14219339,Notification has been scheduled.
+fk-2026-12-19-sandown-r5-n8-s1,5,8,Oceans Blue,9.48,12.00,56,14219341,Notification has been scheduled.
+fk-2026-12-19-sandown-r5-n6-s1,5,6,Sunbliss,9.46,12.00,56,14219343,Notification has been scheduled.
+fk-2026-12-19-sandown-r6-n4-s1,6,4,Carriedo,7.89,12.00,68,14219346,Notification has been scheduled.
+fk-2026-12-19-sandown-r6-n4-s2,6,4,Carriedo,9.86,12.00,12,14219349,Notification has been scheduled.
+fk-2026-12-19-sandown-r6-n4-s3,6,4,Carriedo,11.95,12.00,80,14219351,Notification has been scheduled.
+fk-2026-12-19-sandown-r6-n3-s1,6,3,Davida,9.11,12.00,58,14219353,Notification has been scheduled.
+fk-2026-12-19-sandown-r6-n5-s1,6,5,Our Justify,6.20,12.00,90,14219355,Notification has been scheduled.
+fk-2026-12-19-sandown-r6-n5-s2,6,5,Our Justify,7.75,12.00,14,14219357,Notification has been scheduled.
+fk-2026-12-19-sandown-r6-n5-s3,6,5,Our Justify,9.53,12.00,104,14219359,Notification has been scheduled.
+fk-2026-12-19-sandown-r7-n6-s1,7,6,Desert Whisper,8.66,12.00,62,14219361,Notification has been scheduled.
+fk-2026-12-19-sandown-r7-n7-s1,7,7,Tennessee Spirit,11.17,12.00,30,14219363,Notification has been scheduled.
+fk-2026-12-19-sandown-r7-n10-s1,7,10,You're Two Vain,11.00,12.00,30,14219365,Notification has been scheduled.
+fk-2026-12-19-sandown-r8-n1-s1,8,1,Jimmy Recard,6.61,12.00,83,14219367,Notification has been scheduled.
+fk-2026-12-19-sandown-r8-n1-s2,8,1,Jimmy Recard,8.26,12.00,14,14219369,Notification has been scheduled.
+fk-2026-12-19-sandown-r8-n1-s3,8,1,Jimmy Recard,10.13,12.00,97,14219371,Notification has been scheduled.
+fk-2026-12-19-sandown-r9-n7-s1,9,7,Bel Mezyaan,6.38,12.00,86,14219373,Notification has been scheduled.
+fk-2026-12-19-sandown-r9-n7-s2,9,7,Bel Mezyaan,7.97,12.00,14,14219375,Notification has been scheduled.
+fk-2026-12-19-sandown-r9-n7-s3,9,7,Bel Mezyaan,9.79,12.00,101,14219377,Notification has been scheduled.
+fk-2026-12-19-sandown-r9-n6-s1,9,6,King Tut,9.62,12.00,36,14219379,Notification has been scheduled.
+fk-2026-12-19-sandown-r9-n9-s1,9,9,Rosa Aotearoa,11.04,12.00,30,14219381,Notification has been scheduled.
+fk-2026-12-19-sandown-r9-n4-s1,9,4,Sulek,4.92,12.00,118,14219383,Notification has been scheduled.
+fk-2026-12-19-sandown-r9-n4-s2,9,4,Sulek,6.15,12.00,18,14219385,Notification has been scheduled.
+fk-2026-12-19-sandown-r9-n4-s3,9,4,Sulek,7.67,12.00,136,14219387,Notification has been scheduled.
+fk-2026-12-19-sandown-r10-n1-s1,10,1,Esmahli,6.42,12.00,86,14219389,Notification has been scheduled.
+fk-2026-12-19-sandown-r10-n1-s2,10,1,Esmahli,8.03,12.00,14,14219391,Notification has been scheduled.
+fk-2026-12-19-sandown-r10-n1-s3,10,1,Esmahli,9.85,12.00,100,14219393,Notification has been scheduled.
+fk-2026-12-19-sandown-r10-n14-s1,10,14,Yes Yoshi,5.95,12.00,94,14219395,Notification has been scheduled.
+fk-2026-12-19-sandown-r10-n14-s2,10,14,Yes Yoshi,7.44,12.00,15,14219397,Notification has been scheduled.
+fk-2026-12-19-sandown-r10-n14-s3,10,14,Yes Yoshi,9.17,12.00,110,14219399,Notification has been scheduled.

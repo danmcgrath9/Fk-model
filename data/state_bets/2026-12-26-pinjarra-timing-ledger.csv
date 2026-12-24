@@ -1,0 +1,106 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-26-pinjarra-r1-n5-s1,1,5,I'm A Soulman,15.94,63.85,45,14265445,rebuilt
+fk-2026-12-26-pinjarra-r1-n5-s2,1,5,I'm A Soulman,19.93,63.85,8,14265448,rebuilt
+fk-2026-12-26-pinjarra-r1-n3-s1,1,3,Intimidation Time,22.39,88.22,32,14265452,rebuilt
+fk-2026-12-26-pinjarra-r1-n3-s2,1,3,Intimidation Time,27.99,88.22,6,14265456,rebuilt
+fk-2026-12-26-pinjarra-r1-n4-s1,1,4,Jolson Al,8.80,36.28,85,14265459,rebuilt
+fk-2026-12-26-pinjarra-r1-n4-s2,1,4,Jolson Al,11.00,36.28,14,14265462,rebuilt
+fk-2026-12-26-pinjarra-r1-n4-s3,1,4,Jolson Al,13.31,36.28,98,14265467,rebuilt
+fk-2026-12-26-pinjarra-r1-n6-s1,1,6,London's Rascal,11.20,45.65,66,14265472,rebuilt
+fk-2026-12-26-pinjarra-r1-n6-s2,1,6,London's Rascal,14.00,45.65,10,14265475,rebuilt
+fk-2026-12-26-pinjarra-r1-n6-s3,1,6,London's Rascal,16.74,45.65,76,14265479,rebuilt
+fk-2026-12-26-pinjarra-r1-n7-s1,1,7,Solar Crest,12.00,48.76,61,14265483,rebuilt
+fk-2026-12-26-pinjarra-r1-n7-s2,1,7,Solar Crest,15.00,48.76,10,14265488,rebuilt
+fk-2026-12-26-pinjarra-r2-n9-s1,2,9,Da Hinchi Belle,18.87,74.99,38,14265493,rebuilt
+fk-2026-12-26-pinjarra-r2-n9-s2,2,9,Da Hinchi Belle,23.59,74.99,6,14265498,rebuilt
+fk-2026-12-26-pinjarra-r2-n1-s1,2,1,Optimus Prime,5.62,23.70,142,14265529,rebuilt
+fk-2026-12-26-pinjarra-r2-n1-s2,2,1,Optimus Prime,7.03,23.70,20,14265534,rebuilt
+fk-2026-12-26-pinjarra-r2-n1-s3,2,1,Optimus Prime,8.70,23.70,162,14265539,rebuilt
+fk-2026-12-26-pinjarra-r3-n2-s1,3,2,Funky Boy,18.99,75.46,38,14265544,rebuilt
+fk-2026-12-26-pinjarra-r3-n2-s2,3,2,Funky Boy,23.74,75.46,6,14265549,rebuilt
+fk-2026-12-26-pinjarra-r3-n7-s1,3,7,Kazzamatazz,11.53,46.92,64,14265555,rebuilt
+fk-2026-12-26-pinjarra-r3-n7-s2,3,7,Kazzamatazz,14.41,46.92,10,14265560,rebuilt
+fk-2026-12-26-pinjarra-r3-n7-s3,3,7,Kazzamatazz,17.21,46.92,74,14265566,rebuilt
+fk-2026-12-26-pinjarra-r3-n9-s1,3,9,Passionenuff,9.69,39.78,76,14265571,rebuilt
+fk-2026-12-26-pinjarra-r3-n9-s2,3,9,Passionenuff,12.11,39.78,12,14265577,rebuilt
+fk-2026-12-26-pinjarra-r3-n9-s3,3,9,Passionenuff,14.59,39.78,89,14265582,rebuilt
+fk-2026-12-26-pinjarra-r3-n6-s1,3,6,Perfectly Proper,12.66,51.28,57,14265587,rebuilt
+fk-2026-12-26-pinjarra-r3-n6-s2,3,6,Perfectly Proper,15.82,51.28,10,14265593,rebuilt
+fk-2026-12-26-pinjarra-r4-n5-s1,4,5,Blue Tang,6.55,27.43,118,14265599,rebuilt
+fk-2026-12-26-pinjarra-r4-n5-s2,4,5,Blue Tang,8.19,27.43,18,14265604,rebuilt
+fk-2026-12-26-pinjarra-r4-n5-s3,4,5,Blue Tang,10.06,27.43,136,14265609,rebuilt
+fk-2026-12-26-pinjarra-r4-n4-s1,4,4,Final Flush,21.92,86.48,32,14265614,rebuilt
+fk-2026-12-26-pinjarra-r4-n4-s2,4,4,Final Flush,27.40,86.48,5,14265620,rebuilt
+fk-2026-12-26-pinjarra-r4-n3-s1,4,3,Ihtsaking,5.58,23.53,142,14265627,rebuilt
+fk-2026-12-26-pinjarra-r4-n3-s2,4,3,Ihtsaking,6.97,23.53,20,14265633,rebuilt
+fk-2026-12-26-pinjarra-r4-n3-s3,4,3,Ihtsaking,8.63,23.53,163,14265639,rebuilt
+fk-2026-12-26-pinjarra-r4-n6-s1,4,6,Jesa Lupa,17.20,68.65,42,14265642,rebuilt
+fk-2026-12-26-pinjarra-r4-n6-s2,4,6,Jesa Lupa,21.50,68.65,7,14265646,rebuilt
+fk-2026-12-26-pinjarra-r4-n1-s1,4,1,Super Sentai,6.35,26.63,123,14265652,rebuilt
+fk-2026-12-26-pinjarra-r4-n1-s2,4,1,Super Sentai,7.94,26.63,18,14265658,rebuilt
+fk-2026-12-26-pinjarra-r4-n1-s3,4,1,Super Sentai,9.77,26.63,141,14265664,rebuilt
+fk-2026-12-26-pinjarra-r5-n7-s1,5,7,Amarlime,20.47,81.03,34,14265668,rebuilt
+fk-2026-12-26-pinjarra-r5-n7-s2,5,7,Amarlime,25.59,81.03,6,14265674,rebuilt
+fk-2026-12-26-pinjarra-r5-n6-s1,5,6,Gangster Goddess,7.95,32.97,95,14265680,rebuilt
+fk-2026-12-26-pinjarra-r5-n6-s2,5,6,Gangster Goddess,9.94,32.97,15,14265685,rebuilt
+fk-2026-12-26-pinjarra-r5-n6-s3,5,6,Gangster Goddess,12.09,32.97,110,14265690,rebuilt
+fk-2026-12-26-pinjarra-r5-n1-s1,5,1,Mighty Hosanna,8.62,35.57,87,14265695,rebuilt
+fk-2026-12-26-pinjarra-r5-n1-s2,5,1,Mighty Hosanna,10.77,35.57,14,14265701,rebuilt
+fk-2026-12-26-pinjarra-r5-n1-s3,5,1,Mighty Hosanna,13.05,35.57,101,14265707,rebuilt
+fk-2026-12-26-pinjarra-r5-n9-s1,5,9,Rising Fame,20.96,82.88,34,14265713,rebuilt
+fk-2026-12-26-pinjarra-r5-n9-s2,5,9,Rising Fame,26.20,82.88,6,14265718,rebuilt
+fk-2026-12-26-pinjarra-r5-n3-s1,5,3,Riva Aquarama,7.21,30.01,106,14265724,rebuilt
+fk-2026-12-26-pinjarra-r5-n3-s2,5,3,Riva Aquarama,9.01,30.01,16,14265729,rebuilt
+fk-2026-12-26-pinjarra-r5-n3-s3,5,3,Riva Aquarama,11.01,30.01,123,14265734,rebuilt
+fk-2026-12-26-pinjarra-r5-n4-s1,5,4,Short Straw,20.83,82.36,34,14265740,rebuilt
+fk-2026-12-26-pinjarra-r5-n4-s2,5,4,Short Straw,26.04,82.36,6,14265744,rebuilt
+fk-2026-12-26-pinjarra-r5-n5-s1,5,5,Superb Vintage,7.09,29.54,108,14265750,rebuilt
+fk-2026-12-26-pinjarra-r5-n5-s2,5,5,Superb Vintage,8.86,29.54,16,14265756,rebuilt
+fk-2026-12-26-pinjarra-r5-n5-s3,5,5,Superb Vintage,10.84,29.54,125,14265761,rebuilt
+fk-2026-12-26-pinjarra-r6-n7-s1,6,7,Beyond A Doubt,9.46,38.86,79,14265767,rebuilt
+fk-2026-12-26-pinjarra-r6-n7-s2,6,7,Beyond A Doubt,11.83,38.86,12,14265773,rebuilt
+fk-2026-12-26-pinjarra-r6-n7-s3,6,7,Beyond A Doubt,14.26,38.86,91,14265778,rebuilt
+fk-2026-12-26-pinjarra-r6-n6-s1,6,6,Bonditram,22.04,86.92,32,14265784,rebuilt
+fk-2026-12-26-pinjarra-r6-n6-s2,6,6,Bonditram,27.55,86.92,6,14265790,rebuilt
+fk-2026-12-26-pinjarra-r7-n4-s1,7,4,Black Ora,11.28,45.96,65,14265822,rebuilt
+fk-2026-12-26-pinjarra-r7-n4-s2,7,4,Black Ora,14.10,45.96,10,14265827,rebuilt
+fk-2026-12-26-pinjarra-r7-n4-s3,7,4,Black Ora,16.86,45.96,76,14265832,rebuilt
+fk-2026-12-26-pinjarra-r7-n1-s1,7,1,Charino,15.23,61.17,47,14265837,rebuilt
+fk-2026-12-26-pinjarra-r7-n1-s2,7,1,Charino,19.04,61.17,8,14265841,rebuilt
+fk-2026-12-26-pinjarra-r7-n2-s1,7,2,Fast Flicker,17.33,69.17,41,14265846,rebuilt
+fk-2026-12-26-pinjarra-r7-n2-s2,7,2,Fast Flicker,21.66,69.17,7,14265851,rebuilt
+fk-2026-12-26-pinjarra-r7-n7-s1,7,7,Hurricane Harley,7.74,32.12,98,14265856,rebuilt
+fk-2026-12-26-pinjarra-r7-n7-s2,7,7,Hurricane Harley,9.68,32.12,16,14265861,rebuilt
+fk-2026-12-26-pinjarra-r7-n7-s3,7,7,Hurricane Harley,11.78,32.12,114,14265864,rebuilt
+fk-2026-12-26-pinjarra-r7-n5-s1,7,5,Platinum Shot,13.77,55.55,52,14265869,rebuilt
+fk-2026-12-26-pinjarra-r7-n5-s2,7,5,Platinum Shot,17.21,55.55,8,14265873,rebuilt
+fk-2026-12-26-pinjarra-r7-n3-s1,7,3,Thermosphere Lad,22.67,89.29,31,14265878,rebuilt
+fk-2026-12-26-pinjarra-r7-n3-s2,7,3,Thermosphere Lad,28.34,89.29,6,14265883,rebuilt
+fk-2026-12-26-pinjarra-r7-n8-s1,7,8,Too Darn Stormy,6.55,27.42,118,14265886,rebuilt
+fk-2026-12-26-pinjarra-r7-n8-s2,7,8,Too Darn Stormy,8.19,27.42,18,14265891,rebuilt
+fk-2026-12-26-pinjarra-r7-n8-s3,7,8,Too Darn Stormy,10.06,27.42,136,14265896,rebuilt
+fk-2026-12-26-pinjarra-r7-n9-s1,7,9,Wubin Gold,22.48,88.56,32,14265901,rebuilt
+fk-2026-12-26-pinjarra-r7-n9-s2,7,9,Wubin Gold,28.10,88.56,5,14265906,rebuilt
+fk-2026-12-26-pinjarra-r8-n5-s1,8,5,Belvedere Rock,10.73,43.83,68,14265911,rebuilt
+fk-2026-12-26-pinjarra-r8-n5-s2,8,5,Belvedere Rock,13.41,43.83,11,14265912,rebuilt
+fk-2026-12-26-pinjarra-r8-n5-s3,8,5,Belvedere Rock,16.08,43.83,80,14265918,rebuilt
+fk-2026-12-26-pinjarra-r8-n2-s1,8,2,Bondi's Future,6.64,27.78,116,14265923,rebuilt
+fk-2026-12-26-pinjarra-r8-n2-s2,8,2,Bondi's Future,8.30,27.78,18,14265927,rebuilt
+fk-2026-12-26-pinjarra-r8-n2-s3,8,2,Bondi's Future,10.19,27.78,134,14265930,rebuilt
+fk-2026-12-26-pinjarra-r8-n7-s1,8,7,Conchetta's Dream,7.88,32.67,96,14265933,rebuilt
+fk-2026-12-26-pinjarra-r8-n7-s2,8,7,Conchetta's Dream,9.85,32.67,14,14265935,rebuilt
+fk-2026-12-26-pinjarra-r8-n7-s3,8,7,Conchetta's Dream,11.98,32.67,111,14265937,rebuilt
+fk-2026-12-26-pinjarra-r8-n6-s1,8,6,Forgotten Son,9.93,40.71,74,14265938,rebuilt
+fk-2026-12-26-pinjarra-r8-n6-s2,8,6,Forgotten Son,12.41,40.71,12,14265940,rebuilt
+fk-2026-12-26-pinjarra-r8-n6-s3,8,6,Forgotten Son,14.93,40.71,86,14265941,rebuilt
+fk-2026-12-26-pinjarra-r8-n1-s1,8,1,Madame Magic,11.44,46.57,64,14265942,rebuilt
+fk-2026-12-26-pinjarra-r8-n1-s2,8,1,Madame Magic,14.30,46.57,10,14265943,rebuilt
+fk-2026-12-26-pinjarra-r8-n1-s3,8,1,Madame Magic,17.08,46.57,74,14265944,rebuilt
+fk-2026-12-26-pinjarra-r2-n7-s1,2,7,Luna Will Do,2.80,12.85,302,14272975,Notification has been scheduled.
+fk-2026-12-26-pinjarra-r2-n7-s2,2,7,Luna Will Do,3.50,12.85,42,14272977,Notification has been scheduled.
+fk-2026-12-26-pinjarra-r2-n7-s3,2,7,Luna Will Do,4.00,12.85,8,14272978,Notification has been scheduled.
+fk-2026-12-26-pinjarra-r2-n7-s4,2,7,Luna Will Do,4.72,12.85,150,14272979,Notification has been scheduled.
+fk-2026-12-26-pinjarra-r6-n1-s1,6,1,Uxorious,2.92,13.39,284,14272980,Notification has been scheduled.
+fk-2026-12-26-pinjarra-r6-n1-s2,6,1,Uxorious,3.65,13.39,40,14272981,Notification has been scheduled.
+fk-2026-12-26-pinjarra-r6-n1-s3,6,1,Uxorious,4.00,13.39,8,14272983,Notification has been scheduled.
+fk-2026-12-26-pinjarra-r6-n1-s4,6,1,Uxorious,4.91,13.39,168,14272984,Notification has been scheduled.

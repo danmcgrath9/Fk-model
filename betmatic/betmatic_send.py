@@ -494,10 +494,14 @@ def status(a):
     tim = "-timing" in os.path.basename(a.ledger)   # a "-timing" ledger prints the time of every bot step (24 Dec 2026, speed)
     tot_ask = tot_took = 0.0; n_cut = n_fail = 0
     deds = {}   # race -> (cents, horse): TAB's own deduction on our settled bets, filed for settling (15 Oct 2026)
+    if tim: out = os.devnull   # a timing read files nothing
     with open(out, "a") as fh:
         for r in csv.DictReader(open(a.ledger)):
             for i in r["notification_ids"].split("&"):
                 if not i: continue
+                if tim:
+                    n = next((x for x in results(bm.get("/notification/", label=r["label"], page_size=100)) if isinstance(x, dict) and str(x.get("id")) == i), {})
+                    print(f"fired {r['label']} #{i}: " + " ".join(f"{k}={n[k]}" for k in n if k.endswith("_at") or "time" in k and isinstance(n[k], (str, type(None)))))
                 got = bm.get(f"/bet/notification/{i}/")
                 # {"bets": [...]} per the API's worked examples; status is "" until settled as Won / Lost / Refund
                 recs = got.get("bets", results(got)) if isinstance(got, dict) else got
