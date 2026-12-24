@@ -117,3 +117,4 @@ Read with a `-timing` ledger (`status` prints BetMatic's own `triggered_at` and 
 - Betwatch's open time is loose: BetMatic fired before it in 27 of 91 races, by up to 2.5 minutes. Time from `triggered_at`, never
   from Betwatch, and treat a "TAB opening price" as the first price Betwatch saw.
 - 15 opening bets the bot priced: first look within 10 of the fire, 3 of 3 still at the opening price; 11 to 17, 4 of 8; 19 or later, 0 of 4.
+- Stony Creek R1 and R2 (1:15pm and 1:16pm), first races after the biggest-first move: the biggest order was fired first in both; the first order was with the bot about 6 and 4 after the fire (all orders, median 6.0 and 3.9). Every order was skipped for an empty account, so no price was read.
