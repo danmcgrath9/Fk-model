@@ -118,3 +118,21 @@ Read with a `-timing` ledger (`status` prints BetMatic's own `triggered_at` and 
   from Betwatch, and treat a "TAB opening price" as the first price Betwatch saw.
 - 15 opening bets the bot priced: first look within 10 of the fire, 3 of 3 still at the opening price; 11 to 17, 4 of 8; 19 or later, 0 of 4.
 - Stony Creek R1 and R2 (1:15pm and 1:16pm), first races after the biggest-first move: the biggest order was fired first in both; the first order was with the bot about 6 and 4 after the fire (all orders, median 6.0 and 3.9). Every order was skipped for an empty account, so no price was read.
+
+## Targeted horses, 24 Dec 2026 (founder: "fuck around with targeted horses")
+
+Orders for only K horses a race, chosen before the open by our own price (shortest rated first). Year 2026, every state's live rule,
+TAB first price, 15,559 races (scratch: own/target.py). Paper figures at TAB's first price.
+
+| orders sent for | horses a race | bets | staked | profit | ROI | share of profit |
+|---|---|---|---|---|---|---|
+| every horse in the band (now) | 6.1 | 16,013 | 31,305u | +13,993u | +45% | 100% |
+| top 1 rated | 1.0 | 3,840 | 15,497u | +7,092u | +46% | 51% |
+| top 2 rated | 2.0 | 6,834 | 22,054u | +10,456u | +47% | 75% |
+| top 3 rated | 3.0 | 9,398 | 25,904u | +12,130u | +47% | 87% |
+| top 4 rated | 3.9 | 11,546 | 28,256u | +13,050u | +46% | 93% |
+| top 5 rated | 4.7 | 13,303 | 29,733u | +13,569u | +46% | 97% |
+| rated under $6 | 1.9 | 6,733 | 22,340u | +10,885u | +49% | 78% |
+| rated under $8 | 2.8 | 9,276 | 26,069u | +12,377u | +47% | 88% |
+
+ROI hardly moves: the profit sits with the short-rated horses, so cutting the long ones costs little. Not a rule change; nothing live uses it yet.
