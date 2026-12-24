@@ -206,8 +206,8 @@ that were 25%+ shorter by 9am made 91% of the profit, about 1.77u a bet, so the 
 | share of opening bets got on | profit a year, misses at random | misses all from the big shorteners |
 |---|---|---|
 | all | $606,505 | $606,505 |
-| 6 in 7 (looked at within 13 seconds) | $520,000 | $490,000 |
-| 8 in 13 (this week, before top 3) | $373,000 | $288,000 |
-| 1 in 2 | $303,000 | $191,000 |
+| 6 in 7 (looked at within 13 seconds) | $520,000 | $488,000 |
+| 8 in 13 (this week, before top 3) | $373,000 | $285,000 |
+| 1 in 2 | $303,000 | $190,000 |
 
 13 opening bets is a small sample. Paper figures at TAB's first price.
