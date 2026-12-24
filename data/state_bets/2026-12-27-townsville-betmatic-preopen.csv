@@ -5,7 +5,6 @@ date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollar
 2026-12-27,Townsville,1,,2,Bob's Kokopop,WIN,6.32,26.48,2.47,124,1 of 3,2.47u,4.41,
 2026-12-27,Townsville,1,,2,Bob's Kokopop,WIN,7.90,26.48,0.37,18,2 of 3,2.84u,4.41,
 2026-12-27,Townsville,1,,2,Bob's Kokopop,WIN,9.72,26.48,2.84,142,3 of 3,5.68u,4.41,opens $9.72+ (2.2x ours): stake doubled
-2026-12-27,Townsville,1,,3,Kings Ex,WIN,13.02,15.01,0.76,38,1 of 1,0.76u,8.78,EARLY: $15 or shorter only
 2026-12-27,Townsville,1,,5,Shorts Fury,WIN,6.52,27.29,2.38,119,1 of 3,2.38u,4.55,
 2026-12-27,Townsville,1,,5,Shorts Fury,WIN,8.15,27.29,0.36,18,2 of 3,2.74u,4.55,
 2026-12-27,Townsville,1,,5,Shorts Fury,WIN,10.01,27.29,2.74,137,3 of 3,5.48u,4.55,opens $10.01+ (2.2x ours): stake doubled
@@ -41,16 +40,12 @@ date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollar
 2026-12-27,Townsville,5,,10,Lieutenant Tambo,WIN,8.31,34.37,1.81,90,1 of 3,1.81u,5.73,
 2026-12-27,Townsville,5,,10,Lieutenant Tambo,WIN,10.39,34.37,0.29,14,2 of 3,2.10u,5.73,
 2026-12-27,Townsville,5,,10,Lieutenant Tambo,WIN,12.61,34.37,2.10,105,3 of 3,4.20u,5.73,opens $12.61+ (2.2x ours): stake doubled
-2026-12-27,Townsville,6,,10,Coppabella Road,WIN,19.52,77.42,0.73,36,1 of 2,0.73u,12.90,
-2026-12-27,Townsville,6,,10,Coppabella Road,WIN,24.40,77.42,0.12,6,2 of 2,0.85u,12.90,
 2026-12-27,Townsville,6,,1,Khumbila,WIN,16.90,67.51,0.85,42,1 of 2,0.85u,11.25,
 2026-12-27,Townsville,6,,1,Khumbila,WIN,21.12,67.51,0.14,7,2 of 2,0.99u,11.25,
 2026-12-27,Townsville,6,,3,Lim's Teide,WIN,3.84,17.36,3.96,198,1 of 4,3.96u,2.89,opens under $4: edge 1.15
 2026-12-27,Townsville,6,,3,Lim's Teide,WIN,4.05,17.36,0.22,11,2 of 4,4.18u,2.89,
 2026-12-27,Townsville,6,,3,Lim's Teide,WIN,5.06,17.36,0.55,28,3 of 4,4.73u,2.89,
 2026-12-27,Townsville,6,,3,Lim's Teide,WIN,6.37,17.36,4.73,237,4 of 4,9.46u,2.89,opens $6.37+ (2.2x ours): stake doubled
-2026-12-27,Townsville,6,,12,She's Speedy,WIN,19.10,75.86,0.74,37,1 of 2,0.74u,12.64,
-2026-12-27,Townsville,6,,12,She's Speedy,WIN,23.88,75.86,0.13,6,2 of 2,0.87u,12.64,
 2026-12-27,Townsville,6,,2,Super Freeze,WIN,10.66,43.54,1.38,69,1 of 3,1.38u,7.26,
 2026-12-27,Townsville,6,,2,Super Freeze,WIN,13.32,43.54,0.23,12,2 of 3,1.61u,7.26,
 2026-12-27,Townsville,6,,2,Super Freeze,WIN,15.97,43.54,1.61,80,3 of 3,3.22u,7.26,opens $15.97+ (2.2x ours): stake doubled
@@ -60,22 +55,13 @@ date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollar
 2026-12-27,Townsville,7,,6,Golden Octavian,WIN,9.86,40.43,1.50,75,1 of 3,1.50u,6.74,
 2026-12-27,Townsville,7,,6,Golden Octavian,WIN,12.32,40.43,0.24,12,2 of 3,1.74u,6.74,
 2026-12-27,Townsville,7,,6,Golden Octavian,WIN,14.83,40.43,1.74,87,3 of 3,3.48u,6.74,opens $14.83+ (2.2x ours): stake doubled
-2026-12-27,Townsville,7,,11,Grand Voile,WIN,16.81,67.19,0.85,42,1 of 2,0.85u,11.20,
-2026-12-27,Townsville,7,,11,Grand Voile,WIN,21.01,67.19,0.14,7,2 of 2,0.99u,11.20,
 2026-12-27,Townsville,7,,3,Keep Safe,WIN,8.95,36.87,1.67,84,1 of 3,1.67u,6.15,
 2026-12-27,Townsville,7,,3,Keep Safe,WIN,11.19,36.87,0.27,14,2 of 3,1.94u,6.15,
 2026-12-27,Townsville,7,,3,Keep Safe,WIN,13.53,36.87,1.94,97,3 of 3,3.88u,6.15,opens $13.53+ (2.2x ours): stake doubled
-2026-12-27,Townsville,7,,13,Supid Date,WIN,11.69,15.01,1.25,62,1 of 1,1.25u,7.93,EARLY: $15 or shorter only
 2026-12-27,Townsville,8,,6,Dub Stepping,WIN,12.97,15.01,0.76,38,1 of 1,0.76u,8.75,EARLY: $15 or shorter only
-2026-12-27,Townsville,8,,3,Far Beyond,WIN,17.77,70.84,0.80,40,1 of 2,0.80u,11.81,
-2026-12-27,Townsville,8,,3,Far Beyond,WIN,22.21,70.84,0.14,7,2 of 2,0.94u,11.81,
 2026-12-27,Townsville,8,,8,Hurkle Durkle,WIN,5.58,23.53,2.85,142,1 of 3,2.85u,3.92,
 2026-12-27,Townsville,8,,8,Hurkle Durkle,WIN,6.97,23.53,0.41,20,2 of 3,3.26u,3.92,
 2026-12-27,Townsville,8,,8,Hurkle Durkle,WIN,8.63,23.53,3.26,163,3 of 3,6.52u,3.92,opens $8.63+ (2.2x ours): stake doubled
-2026-12-27,Townsville,8,,13,Let's Ride,WIN,19.19,76.20,0.74,37,1 of 2,0.74u,12.70,
-2026-12-27,Townsville,8,,13,Let's Ride,WIN,23.99,76.20,0.13,6,2 of 2,0.87u,12.70,
-2026-12-27,Townsville,8,,1,Looming One,WIN,19.32,76.70,0.74,37,1 of 2,0.74u,12.78,
-2026-12-27,Townsville,8,,1,Looming One,WIN,24.15,76.70,0.12,6,2 of 2,0.86u,12.78,
 2026-12-27,Townsville,8,,9,Supid Date,WIN,7.23,15.01,2.12,106,1 of 3,2.12u,5.01,EARLY: $15 or shorter only
 2026-12-27,Townsville,8,,9,Supid Date,WIN,9.04,15.01,0.33,16,2 of 3,2.45u,5.01,EARLY: $15 or shorter only
 2026-12-27,Townsville,8,,9,Supid Date,WIN,11.04,15.01,2.45,123,3 of 3,4.90u,5.01,EARLY: $15 or shorter only; opens $11.04+ (2.2x ours): stake doubled
@@ -86,7 +72,5 @@ date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollar
 2026-12-27,Townsville,9,,11,Mind Over Matter,WIN,4.61,15.01,3.58,179,1 of 3,3.58u,3.27,EARLY: $15 or shorter only
 2026-12-27,Townsville,9,,11,Mind Over Matter,WIN,5.76,15.01,0.49,24,2 of 3,4.07u,3.27,EARLY: $15 or shorter only
 2026-12-27,Townsville,9,,11,Mind Over Matter,WIN,7.19,15.01,4.07,204,3 of 3,8.14u,3.27,EARLY: $15 or shorter only; opens $7.19+ (2.2x ours): stake doubled
-2026-12-27,Townsville,9,,10,Octavian Treasure,WIN,22.80,89.75,0.62,31,1 of 2,0.62u,14.96,
-2026-12-27,Townsville,9,,10,Octavian Treasure,WIN,28.50,89.75,0.10,5,2 of 2,0.72u,14.96,
 2026-12-27,Townsville,9,,1,Roweiner's Dance,WIN,21.00,83.03,0.67,34,1 of 2,0.67u,13.84,
 2026-12-27,Townsville,9,,1,Roweiner's Dance,WIN,26.25,83.03,0.12,6,2 of 2,0.79u,13.84,
