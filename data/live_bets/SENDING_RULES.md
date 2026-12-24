@@ -24,7 +24,7 @@ each, $373 in all, every one in NSW or SA, where the minimum bet rule does not y
 
 ## $1 practice orders at Sportsbet (24 Dec 2026)
 
-Founder, 4:40pm: "Yeah let's do $1 practices on those starting next open." Then, 5pm: "I thought we only do horses that
+Founder, 4:40pm: "Yeah let's do $1 practices on those starting next open." Then, minutes later: "I thought we only do horses that
 are taken at open?" He is right, and that is the rule on record (21 Dec, docs/STATE_RESULTS_2026-12-21.md): another
 bookie is bet only on a horse TAB's open filled (+27% on stake in the backtest); its own open on a horse TAB missed
 roughly breaks even. The first practice sheets (an order on every top-3 horse, 269 orders) were pulled unsent.
