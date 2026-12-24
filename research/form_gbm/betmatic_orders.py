@@ -66,6 +66,12 @@ METRO_MAX_OPEN = 12.0
 # made / +152u expected at Betfair SP on 358u, NSW +249u / +207u on 483u; thin or negative elsewhere. Metro meetings
 # never reach it (an open over $12 is no bet there). pipeline/price_state.sh sets FK_MAX_OURS=15 for every state but NSW.
 MAX_OURS = float(os.environ.get("FK_MAX_OURS", "30"))
+# 24 Dec 2026 (founder: "Yes cancel and re send"): orders for our TOP_N shortest-rated runners a race only. BetMatic
+# works a race's orders one at a time, so 15 to 20 orders a race reached the bot 10 to 11 seconds after the open and the
+# price had gone; with about 8 they are all there in about 6. On 2026 at TAB's first price the top 3 kept 87% of the
+# profit at the same ROI, and on the live record (2 Nov to 23 Dec) they made more than every bet together
+# (docs/MARKET_OPENS.md). FK_TOP_N=0 sends every runner in the band, as before.
+TOP_N = int(os.environ.get("FK_TOP_N", "3"))
 METRO_W, METRO_C, METRO_STAKE = 0.8, 0.986, 1.0
 # BIG OVERLAYS (founder, 2 Nov 2026: "NIce fucking love it"; t_stake_edge.py). The live stake does not grow with the
 # overlay at the open (about 2u in every edge band), yet bets that OPEN at 2.2x our price or more made +99% on the
@@ -348,6 +354,15 @@ def main():
                 add(r, ours, min_odds, cap, ch, note, "open4+")
             if min_short < min(cap, SHORT_OPEN):
                 add(r, ours, min_short, cap, ch, (note + "; " if note else "") + "opens under $4: edge 1.15", "under4")
+    if TOP_N:
+        rated = {}
+        for x in rows:
+            rated.setdefault(x["race"], {})[x["horse"]] = float(x["our_price"])
+        keep = {(rc, h) for rc, d in rated.items() for h, pz in d.items() if pz <= sorted(d.values())[min(TOP_N, len(d)) - 1]}
+        left_out = sorted({f"R{x['race']} {x['horse']}" for x in rows if (x["race"], x["horse"]) not in keep})
+        rows = [x for x in rows if (x["race"], x["horse"]) in keep]
+        if left_out:
+            print(f"top {TOP_N} rated a race only: {len(left_out)} runners in the band left off the sheet")
     rows = no_gaps(rows)
     rows.sort(key=lambda x: (x["race"], x["horse"], float(x["min_odds"])))
     with open(a.out, "w", newline="") as fh:
