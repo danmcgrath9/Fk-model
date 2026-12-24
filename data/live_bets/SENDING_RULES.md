@@ -21,3 +21,16 @@ apart, about 95 seconds: a scratched runner's order, an order the account cannot
 hold up the rest of the race (Toowoomba R7, 26 Dec: the scratched runner's order looped 92 seconds while the other four orders were
 done in 1 to 2), so they cost nothing but log lines. TAB rejected 7 bets after review ("Your bet has not been accepted"), $6 to $155
 each, $373 in all, every one in NSW or SA, where the minimum bet rule does not yet start at the open; none in Victoria or Queensland.
+
+## $1 practice orders at Sportsbet (24 Dec 2026)
+
+Founder, 4:40pm: "Yeah let's do $1 practices on those starting next open." TAB stays the only bookie with real stakes.
+
+- One $1 order a top-3 horse, at that horse's lowest minimum, as a Market Open order to the Sportsbet session
+  (`scripts/sportsbet_practice.py` writes `PREFIX-sportsbet-practice.csv`; fk-betmatic `unit` 1, `bookie` Sportsbet;
+  labels end `-sb`). 269 orders across the 13 meetings unopened that afternoon.
+- It answers four things: does BetMatic fire at Sportsbet's open, how many seconds after, does Sportsbet accept, and does a
+  second running session slow the TAB one.
+- Not sent until BetMatic shows a Sportsbet session with its bot running (the send refuses otherwise, and that refusal is
+  not bypassed). A new meeting gets its practice sheet after its TAB orders are on, never before.
+- Ladbrokes has no session on BetMatic, so there is no practice there. Real stakes at Sportsbet need the founder's word.
