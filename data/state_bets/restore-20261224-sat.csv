@@ -1,0 +1,305 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2026-12-26,Queanbeyan,1,,1,Bon Elton,WIN,11.36,50.91,1.01,50,1 of 2,1.01u,8.48,
+2026-12-26,Queanbeyan,1,,1,Bon Elton,WIN,14.20,50.91,0.24,12,2 of 2,1.25u,8.48,
+2026-12-26,Queanbeyan,1,,3,Cascata Spritz,WIN,13.99,62.04,0.81,40,1 of 2,0.81u,10.34,
+2026-12-26,Queanbeyan,1,,3,Cascata Spritz,WIN,17.49,62.04,0.20,10,2 of 2,1.01u,10.34,
+2026-12-26,Queanbeyan,1,,6,Designed Spindle,WIN,5.38,25.00,2.34,117,1 of 3,2.34u,4.17,
+2026-12-26,Queanbeyan,1,,6,Designed Spindle,WIN,6.72,25.00,0.51,26,2 of 3,2.85u,4.17,
+2026-12-26,Queanbeyan,1,,6,Designed Spindle,WIN,9.17,25.00,2.85,142,3 of 3,5.70u,4.17,opens $9.17+ (2.2x ours): stake doubled
+2026-12-26,Queanbeyan,1,,4,Steffiewah,WIN,9.94,44.84,1.17,58,1 of 3,1.17u,7.47,
+2026-12-26,Queanbeyan,1,,4,Steffiewah,WIN,12.42,44.84,0.28,14,2 of 3,1.45u,7.47,
+2026-12-26,Queanbeyan,1,,4,Steffiewah,WIN,16.45,44.84,1.45,72,3 of 3,2.90u,7.47,opens $16.45+ (2.2x ours): stake doubled
+2026-12-26,Queanbeyan,1,,2,Texas Open,WIN,7.79,35.55,1.53,76,1 of 3,1.53u,5.92,
+2026-12-26,Queanbeyan,1,,2,Texas Open,WIN,9.74,35.55,0.36,18,2 of 3,1.89u,5.92,
+2026-12-26,Queanbeyan,1,,2,Texas Open,WIN,13.04,35.55,1.89,94,3 of 3,3.78u,5.92,opens $13.04+ (2.2x ours): stake doubled
+2026-12-26,Queanbeyan,2,,8,Beau Rock,WIN,20.85,90.70,0.53,26,1 of 2,0.53u,15.12,
+2026-12-26,Queanbeyan,2,,8,Beau Rock,WIN,26.06,90.70,0.13,6,2 of 2,0.66u,15.12,
+2026-12-26,Queanbeyan,2,,1,Brass Monkeys,WIN,7.00,32.13,1.73,86,1 of 3,1.73u,5.35,
+2026-12-26,Queanbeyan,2,,1,Brass Monkeys,WIN,8.75,32.13,0.39,20,2 of 3,2.12u,5.35,
+2026-12-26,Queanbeyan,2,,1,Brass Monkeys,WIN,11.78,32.13,2.12,106,3 of 3,4.24u,5.35,opens $11.78+ (2.2x ours): stake doubled
+2026-12-26,Queanbeyan,2,,3,Do Ya Head In,WIN,25.17,108.47,0.44,22,1 of 2,0.44u,18.08,
+2026-12-26,Queanbeyan,2,,3,Do Ya Head In,WIN,31.46,108.47,0.11,6,2 of 2,0.55u,18.08,
+2026-12-26,Queanbeyan,2,,4,Head Capitalist,WIN,5.44,25.28,2.30,115,1 of 3,2.30u,4.21,
+2026-12-26,Queanbeyan,2,,4,Head Capitalist,WIN,6.80,25.28,0.51,26,2 of 3,2.81u,4.21,
+2026-12-26,Queanbeyan,2,,4,Head Capitalist,WIN,9.28,25.28,2.81,140,3 of 3,5.62u,4.21,opens $9.28+ (2.2x ours): stake doubled
+2026-12-26,Queanbeyan,2,,2,Hell Of A Show,WIN,10.32,46.44,1.13,56,1 of 3,1.13u,7.74,
+2026-12-26,Queanbeyan,2,,2,Hell Of A Show,WIN,12.90,46.44,0.26,13,2 of 3,1.39u,7.74,
+2026-12-26,Queanbeyan,2,,2,Hell Of A Show,WIN,17.03,46.44,1.39,70,3 of 3,2.78u,7.74,opens $17.03+ (2.2x ours): stake doubled
+2026-12-26,Queanbeyan,2,,5,Liamena Avenue,WIN,4.54,21.27,2.86,143,1 of 3,2.86u,3.55,
+2026-12-26,Queanbeyan,2,,5,Liamena Avenue,WIN,5.67,21.27,0.61,30,2 of 3,3.47u,3.55,
+2026-12-26,Queanbeyan,2,,5,Liamena Avenue,WIN,7.80,21.27,3.47,174,3 of 3,6.94u,3.55,opens $7.80+ (2.2x ours): stake doubled
+2026-12-26,Queanbeyan,3,,1,Hazel Bay,WIN,25.02,107.87,0.44,22,1 of 2,0.44u,17.98,
+2026-12-26,Queanbeyan,3,,1,Hazel Bay,WIN,31.27,107.87,0.11,6,2 of 2,0.55u,17.98,
+2026-12-26,Queanbeyan,3,,5,Raining Violets,WIN,3.55,17.73,3.34,167,1 of 4,3.34u,2.95,opens under $4: edge 1.15
+2026-12-26,Queanbeyan,3,,5,Raining Violets,WIN,4.00,17.73,0.30,15,2 of 4,3.64u,2.95,
+2026-12-26,Queanbeyan,3,,5,Raining Violets,WIN,4.69,17.73,0.71,36,3 of 4,4.35u,2.95,
+2026-12-26,Queanbeyan,3,,5,Raining Violets,WIN,6.51,17.73,4.35,217,4 of 4,8.70u,2.95,opens $6.51+ (2.2x ours): stake doubled
+2026-12-26,Queanbeyan,3,,3,Risk And Famous,WIN,5.67,26.29,2.20,110,1 of 3,2.20u,4.38,
+2026-12-26,Queanbeyan,3,,3,Risk And Famous,WIN,7.09,26.29,0.48,24,2 of 3,2.68u,4.38,
+2026-12-26,Queanbeyan,3,,3,Risk And Famous,WIN,9.64,26.29,2.68,134,3 of 3,5.36u,4.38,opens $9.64+ (2.2x ours): stake doubled
+2026-12-26,Queanbeyan,3,,6,Roselily,WIN,6.70,30.79,1.82,91,1 of 3,1.82u,5.13,
+2026-12-26,Queanbeyan,3,,6,Roselily,WIN,8.38,30.79,0.41,20,2 of 3,2.23u,5.13,
+2026-12-26,Queanbeyan,3,,6,Roselily,WIN,11.30,30.79,2.23,112,3 of 3,4.46u,5.13,opens $11.30+ (2.2x ours): stake doubled
+2026-12-26,Queanbeyan,3,,7,Sheza Risk,WIN,13.42,59.64,0.85,42,1 of 2,0.85u,9.94,
+2026-12-26,Queanbeyan,3,,7,Sheza Risk,WIN,16.77,59.64,0.20,10,2 of 2,1.05u,9.94,
+2026-12-26,Queanbeyan,3,,4,The Bodalla Flash,WIN,32.52,138.40,0.34,17,1 of 2,0.34u,23.07,
+2026-12-26,Queanbeyan,3,,4,The Bodalla Flash,WIN,40.65,138.40,0.08,4,2 of 2,0.42u,23.07,
+2026-12-26,Queanbeyan,4,,1,Bulla Vinaka,WIN,7.36,33.68,1.63,82,1 of 3,1.63u,5.61,
+2026-12-26,Queanbeyan,4,,1,Bulla Vinaka,WIN,9.20,33.68,0.37,18,2 of 3,2.00u,5.61,
+2026-12-26,Queanbeyan,4,,1,Bulla Vinaka,WIN,12.36,33.68,2.00,100,3 of 3,4.00u,5.61,opens $12.36+ (2.2x ours): stake doubled
+2026-12-26,Queanbeyan,4,,7,Edorado,WIN,3.64,18.16,3.23,162,1 of 4,3.23u,3.03,opens under $4: edge 1.15
+2026-12-26,Queanbeyan,4,,7,Edorado,WIN,4.00,18.16,0.28,14,2 of 4,3.51u,3.03,
+2026-12-26,Queanbeyan,4,,7,Edorado,WIN,4.80,18.16,0.71,36,3 of 4,4.22u,3.03,
+2026-12-26,Queanbeyan,4,,7,Edorado,WIN,6.66,18.16,4.22,211,4 of 4,8.44u,3.03,opens $6.66+ (2.2x ours): stake doubled
+2026-12-26,Queanbeyan,4,,2,Gwennybegg,WIN,18.93,82.73,0.59,30,1 of 2,0.59u,13.79,
+2026-12-26,Queanbeyan,4,,2,Gwennybegg,WIN,23.66,82.73,0.14,7,2 of 2,0.73u,13.79,
+2026-12-26,Queanbeyan,4,,9,Hellcat,WIN,28.46,121.90,0.39,20,1 of 2,0.39u,20.32,
+2026-12-26,Queanbeyan,4,,9,Hellcat,WIN,35.58,121.90,0.09,4,2 of 2,0.48u,20.32,
+2026-12-26,Queanbeyan,4,,4,Leica Fox,WIN,20.99,91.24,0.53,26,1 of 2,0.53u,15.21,
+2026-12-26,Queanbeyan,4,,4,Leica Fox,WIN,26.24,91.24,0.13,6,2 of 2,0.66u,15.21,
+2026-12-26,Queanbeyan,4,,3,Lindos,WIN,6.41,29.53,1.91,96,1 of 3,1.91u,4.92,
+2026-12-26,Queanbeyan,4,,3,Lindos,WIN,8.01,29.53,0.43,22,2 of 3,2.34u,4.92,
+2026-12-26,Queanbeyan,4,,3,Lindos,WIN,10.83,29.53,2.34,117,3 of 3,4.68u,4.92,opens $10.83+ (2.2x ours): stake doubled
+2026-12-26,Queanbeyan,5,,5,Azzucca,WIN,9.06,41.02,1.30,65,1 of 3,1.30u,6.84,
+2026-12-26,Queanbeyan,5,,5,Azzucca,WIN,11.33,41.02,0.30,15,2 of 3,1.60u,6.84,
+2026-12-26,Queanbeyan,5,,5,Azzucca,WIN,15.05,41.02,1.60,80,3 of 3,3.20u,6.84,opens $15.05+ (2.2x ours): stake doubled
+2026-12-26,Queanbeyan,5,,9,Big Steve,WIN,21.78,94.54,0.51,26,1 of 2,0.51u,15.76,
+2026-12-26,Queanbeyan,5,,9,Big Steve,WIN,27.23,94.54,0.13,6,2 of 2,0.64u,15.76,
+2026-12-26,Queanbeyan,5,,4,Builtthiscity,WIN,9.14,41.38,1.29,64,1 of 3,1.29u,6.90,
+2026-12-26,Queanbeyan,5,,4,Builtthiscity,WIN,11.43,41.38,0.29,14,2 of 3,1.58u,6.90,
+2026-12-26,Queanbeyan,5,,4,Builtthiscity,WIN,15.18,41.38,1.58,79,3 of 3,3.16u,6.90,opens $15.18+ (2.2x ours): stake doubled
+2026-12-26,Queanbeyan,5,,2,Golden Warrior,WIN,14.34,63.51,0.79,40,1 of 2,0.79u,10.58,
+2026-12-26,Queanbeyan,5,,2,Golden Warrior,WIN,17.93,63.51,0.19,10,2 of 2,0.98u,10.58,
+2026-12-26,Queanbeyan,5,,1,Kotaishi,WIN,15.32,67.64,0.74,37,1 of 2,0.74u,11.27,
+2026-12-26,Queanbeyan,5,,1,Kotaishi,WIN,19.15,67.64,0.18,9,2 of 2,0.92u,11.27,
+2026-12-26,Queanbeyan,5,,3,Liamena Avenue,WIN,5.24,24.38,2.41,120,1 of 3,2.41u,4.06,
+2026-12-26,Queanbeyan,5,,3,Liamena Avenue,WIN,6.55,24.38,0.52,26,2 of 3,2.93u,4.06,
+2026-12-26,Queanbeyan,5,,3,Liamena Avenue,WIN,8.94,24.38,2.93,146,3 of 3,5.86u,4.06,opens $8.94+ (2.2x ours): stake doubled
+2026-12-26,Queanbeyan,5,,7,Walk Up Start,WIN,17.67,77.46,0.64,32,1 of 2,0.64u,12.91,
+2026-12-26,Queanbeyan,5,,7,Walk Up Start,WIN,22.09,77.46,0.15,8,2 of 2,0.79u,12.91,
+2026-12-26,Queanbeyan,5,,6,Zeema,WIN,10.95,49.16,1.05,52,1 of 2,1.05u,8.19,
+2026-12-26,Queanbeyan,5,,6,Zeema,WIN,13.69,49.16,0.25,12,2 of 2,1.30u,8.19,
+2026-12-26,Quirindi,1,,1,Envisioned,WIN,42.20,177.36,0.26,13,1 of 2,0.26u,29.56,
+2026-12-26,Quirindi,1,,1,Envisioned,WIN,52.75,177.36,0.06,3,2 of 2,0.32u,29.56,
+2026-12-26,Quirindi,1,,2,Irish Accolade,WIN,18.07,79.16,0.62,31,1 of 2,0.62u,13.19,
+2026-12-26,Quirindi,1,,2,Irish Accolade,WIN,22.59,79.16,0.15,8,2 of 2,0.77u,13.19,
+2026-12-26,Quirindi,1,,3,Morning Call,WIN,37.52,158.59,0.29,14,1 of 2,0.29u,26.43,
+2026-12-26,Quirindi,1,,3,Morning Call,WIN,46.90,158.59,0.07,4,2 of 2,0.36u,26.43,
+2026-12-26,Quirindi,1,,4,Prince Of Poetry,WIN,38.27,161.61,0.29,14,1 of 2,0.29u,26.93,
+2026-12-26,Quirindi,1,,4,Prince Of Poetry,WIN,47.84,161.61,0.07,4,2 of 2,0.36u,26.93,
+2026-12-26,Quirindi,1,,5,Reylegado,WIN,7.18,32.88,1.68,84,1 of 3,1.68u,5.48,
+2026-12-26,Quirindi,1,,5,Reylegado,WIN,8.97,32.88,0.38,19,2 of 3,2.06u,5.48,
+2026-12-26,Quirindi,1,,5,Reylegado,WIN,12.06,32.88,2.06,103,3 of 3,4.12u,5.48,opens $12.06+ (2.2x ours): stake doubled
+2026-12-26,Quirindi,1,,6,Seditio,WIN,20.47,89.12,0.54,27,1 of 2,0.54u,14.85,
+2026-12-26,Quirindi,1,,6,Seditio,WIN,25.59,89.12,0.14,7,2 of 2,0.68u,14.85,
+2026-12-26,Quirindi,1,,7,Share Our Secret,WIN,3.84,19.12,3.01,150,1 of 4,3.01u,3.19,opens under $4: edge 1.15
+2026-12-26,Quirindi,1,,7,Share Our Secret,WIN,4.06,19.12,0.28,14,2 of 4,3.29u,3.19,
+2026-12-26,Quirindi,1,,7,Share Our Secret,WIN,5.07,19.12,0.67,34,3 of 4,3.96u,3.19,
+2026-12-26,Quirindi,1,,7,Share Our Secret,WIN,7.01,19.12,3.96,198,4 of 4,7.92u,3.19,opens $7.01+ (2.2x ours): stake doubled
+2026-12-26,Quirindi,1,,11,Steventown,WIN,7.64,34.90,1.57,78,1 of 3,1.57u,5.82,
+2026-12-26,Quirindi,1,,11,Steventown,WIN,9.55,34.90,0.35,18,2 of 3,1.92u,5.82,
+2026-12-26,Quirindi,1,,11,Steventown,WIN,12.80,34.90,1.92,96,3 of 3,3.84u,5.82,opens $12.80+ (2.2x ours): stake doubled
+2026-12-26,Quirindi,1,,8,Supercrisp,WIN,34.06,144.62,0.32,16,1 of 2,0.32u,24.10,
+2026-12-26,Quirindi,1,,8,Supercrisp,WIN,42.58,144.62,0.08,4,2 of 2,0.40u,24.10,
+2026-12-26,Quirindi,2,,5,Corpsman,WIN,22.44,97.26,0.49,24,1 of 2,0.49u,16.21,
+2026-12-26,Quirindi,2,,5,Corpsman,WIN,28.05,97.26,0.13,6,2 of 2,0.62u,16.21,
+2026-12-26,Quirindi,2,,6,Flee With Me,WIN,13.38,59.48,0.85,42,1 of 2,0.85u,9.91,
+2026-12-26,Quirindi,2,,6,Flee With Me,WIN,16.73,59.48,0.21,10,2 of 2,1.06u,9.91,
+2026-12-26,Quirindi,2,,1,Hoo Haa,WIN,2.13,10.89,6.91,346,1 of 3,6.91u,1.82,opens under $4: edge 1.15
+2026-12-26,Quirindi,2,,1,Hoo Haa,WIN,2.66,10.89,1.33,66,2 of 3,8.24u,1.82,opens under $4: edge 1.15
+2026-12-26,Quirindi,2,,1,Hoo Haa,WIN,4.00,10.89,1.76,88,3 of 3,10.00u,1.82,opens $4.00+ (2.2x ours): stake doubled
+2026-12-26,Quirindi,2,,3,It's A Written,WIN,14.65,64.84,0.77,38,1 of 2,0.77u,10.81,
+2026-12-26,Quirindi,2,,3,It's A Written,WIN,18.31,64.84,0.19,10,2 of 2,0.96u,10.81,
+2026-12-26,Quirindi,2,,2,Leica Queen,WIN,14.28,63.25,0.80,40,1 of 2,0.80u,10.54,
+2026-12-26,Quirindi,2,,2,Leica Queen,WIN,17.85,63.25,0.19,10,2 of 2,0.99u,10.54,
+2026-12-26,Quirindi,2,,4,Tigella,WIN,13.60,60.42,0.84,42,1 of 2,0.84u,10.07,
+2026-12-26,Quirindi,2,,4,Tigella,WIN,17.00,60.42,0.20,10,2 of 2,1.04u,10.07,
+2026-12-26,Quirindi,3,,2,Fabs Cuz,WIN,20.60,89.66,0.54,27,1 of 2,0.54u,14.94,
+2026-12-26,Quirindi,3,,2,Fabs Cuz,WIN,25.75,89.66,0.13,6,2 of 2,0.67u,14.94,
+2026-12-26,Quirindi,3,,5,On Me,WIN,18.56,81.17,0.60,30,1 of 2,0.60u,13.53,
+2026-12-26,Quirindi,3,,5,On Me,WIN,23.20,81.17,0.15,8,2 of 2,0.75u,13.53,
+2026-12-26,Quirindi,3,,6,Rivoli Star,WIN,34.94,148.19,0.31,16,1 of 2,0.31u,24.70,
+2026-12-26,Quirindi,3,,6,Rivoli Star,WIN,43.67,148.19,0.08,4,2 of 2,0.39u,24.70,
+2026-12-26,Quirindi,3,,4,Surpasser,WIN,5.54,25.72,2.25,112,1 of 3,2.25u,4.29,
+2026-12-26,Quirindi,3,,4,Surpasser,WIN,6.92,25.72,0.50,25,2 of 3,2.75u,4.29,
+2026-12-26,Quirindi,3,,4,Surpasser,WIN,9.44,25.72,2.75,138,3 of 3,5.50u,4.29,opens $9.44+ (2.2x ours): stake doubled
+2026-12-26,Quirindi,3,,1,The Manager,WIN,2.57,13.02,5.20,260,1 of 4,5.20u,2.17,opens under $4: edge 1.15
+2026-12-26,Quirindi,3,,1,The Manager,WIN,3.21,13.02,1.15,57,2 of 4,6.35u,2.17,opens under $4: edge 1.15
+2026-12-26,Quirindi,3,,1,The Manager,WIN,4.00,13.02,0.22,11,3 of 4,6.57u,2.17,
+2026-12-26,Quirindi,3,,1,The Manager,WIN,4.78,13.02,3.43,172,4 of 4,10.00u,2.17,opens $4.78+ (2.2x ours): stake doubled
+2026-12-26,Quirindi,3,,3,Thirty Degrees,WIN,13.88,61.57,0.82,41,1 of 2,0.82u,10.26,
+2026-12-26,Quirindi,3,,3,Thirty Degrees,WIN,17.35,61.57,0.20,10,2 of 2,1.02u,10.26,
+2026-12-26,Quirindi,4,,9,Dayu,WIN,17.60,77.19,0.64,32,1 of 2,0.64u,12.87,
+2026-12-26,Quirindi,4,,9,Dayu,WIN,22.00,77.19,0.15,8,2 of 2,0.79u,12.87,
+2026-12-26,Quirindi,4,,3,Fake Fiction,WIN,7.38,33.78,1.62,81,1 of 3,1.62u,5.63,
+2026-12-26,Quirindi,4,,3,Fake Fiction,WIN,9.22,33.78,0.38,19,2 of 3,2.00u,5.63,
+2026-12-26,Quirindi,4,,3,Fake Fiction,WIN,12.39,33.78,2.00,100,3 of 3,4.00u,5.63,opens $12.39+ (2.2x ours): stake doubled
+2026-12-26,Quirindi,4,,6,Maxikolo,WIN,26.57,114.19,0.42,21,1 of 2,0.42u,19.03,
+2026-12-26,Quirindi,4,,6,Maxikolo,WIN,33.21,114.19,0.10,5,2 of 2,0.52u,19.03,
+2026-12-26,Quirindi,4,,4,Overshoot,WIN,5.29,24.62,2.38,119,1 of 3,2.38u,4.10,
+2026-12-26,Quirindi,4,,4,Overshoot,WIN,6.61,24.62,0.52,26,2 of 3,2.90u,4.10,
+2026-12-26,Quirindi,4,,4,Overshoot,WIN,9.03,24.62,2.90,145,3 of 3,5.80u,4.10,opens $9.03+ (2.2x ours): stake doubled
+2026-12-26,Quirindi,4,,7,Shifa,WIN,26.59,114.31,0.42,21,1 of 2,0.42u,19.05,
+2026-12-26,Quirindi,4,,7,Shifa,WIN,33.24,114.31,0.10,5,2 of 2,0.52u,19.05,
+2026-12-26,Quirindi,4,,5,Shooting For Joy,WIN,11.00,49.38,1.05,52,1 of 2,1.05u,8.23,
+2026-12-26,Quirindi,4,,5,Shooting For Joy,WIN,13.75,49.38,0.25,12,2 of 2,1.30u,8.23,
+2026-12-26,Quirindi,5,,4,Banxi,WIN,11.52,51.59,1.00,50,1 of 2,1.00u,8.60,
+2026-12-26,Quirindi,5,,4,Banxi,WIN,14.40,51.59,0.24,12,2 of 2,1.24u,8.60,
+2026-12-26,Quirindi,5,,2,Gloryess,WIN,6.96,31.92,1.74,87,1 of 3,1.74u,5.32,
+2026-12-26,Quirindi,5,,2,Gloryess,WIN,8.70,31.92,0.39,20,2 of 3,2.13u,5.32,
+2026-12-26,Quirindi,5,,2,Gloryess,WIN,11.71,31.92,2.13,106,3 of 3,4.26u,5.32,opens $11.71+ (2.2x ours): stake doubled
+2026-12-26,Quirindi,5,,1,Mellencamp,WIN,5.01,23.36,2.54,127,1 of 3,2.54u,3.89,
+2026-12-26,Quirindi,5,,1,Mellencamp,WIN,6.26,23.36,0.55,28,2 of 3,3.09u,3.89,
+2026-12-26,Quirindi,5,,1,Mellencamp,WIN,8.57,23.36,3.09,154,3 of 3,6.18u,3.89,opens $8.57+ (2.2x ours): stake doubled
+2026-12-26,Quirindi,5,,6,Minister Garrett,WIN,5.99,27.67,2.07,103,1 of 3,2.07u,4.61,
+2026-12-26,Quirindi,5,,6,Minister Garrett,WIN,7.49,27.67,0.45,22,2 of 3,2.52u,4.61,
+2026-12-26,Quirindi,5,,6,Minister Garrett,WIN,10.15,27.67,2.52,126,3 of 3,5.04u,4.61,opens $10.15+ (2.2x ours): stake doubled
+2026-12-26,Quirindi,5,,5,Nature Boy,WIN,32.63,138.85,0.34,17,1 of 2,0.34u,23.14,
+2026-12-26,Quirindi,5,,5,Nature Boy,WIN,40.79,138.85,0.08,4,2 of 2,0.42u,23.14,
+2026-12-26,Quirindi,5,,7,Tycoon Lad,WIN,7.61,34.76,1.57,78,1 of 3,1.57u,5.79,
+2026-12-26,Quirindi,5,,7,Tycoon Lad,WIN,9.51,34.76,0.36,18,2 of 3,1.93u,5.79,
+2026-12-26,Quirindi,5,,7,Tycoon Lad,WIN,12.75,34.76,1.93,96,3 of 3,3.86u,5.79,opens $12.75+ (2.2x ours): stake doubled
+2026-12-26,Wellington,1,,4,Casino Sting,WIN,6.64,30.55,1.83,92,1 of 3,1.83u,5.09,
+2026-12-26,Wellington,1,,4,Casino Sting,WIN,8.30,30.55,0.42,21,2 of 3,2.25u,5.09,
+2026-12-26,Wellington,1,,4,Casino Sting,WIN,11.20,30.55,2.25,112,3 of 3,4.50u,5.09,opens $11.20+ (2.2x ours): stake doubled
+2026-12-26,Wellington,1,,1,Hard Choice,WIN,15.22,67.23,0.74,37,1 of 2,0.74u,11.20,
+2026-12-26,Wellington,1,,1,Hard Choice,WIN,19.03,67.23,0.18,9,2 of 2,0.92u,11.20,
+2026-12-26,Wellington,1,,2,Notleanormean,WIN,4.90,22.85,2.62,131,1 of 3,2.62u,3.81,
+2026-12-26,Wellington,1,,2,Notleanormean,WIN,6.12,22.85,0.56,28,2 of 3,3.18u,3.81,
+2026-12-26,Wellington,1,,2,Notleanormean,WIN,8.38,22.85,3.18,159,3 of 3,6.36u,3.81,opens $8.38+ (2.2x ours): stake doubled
+2026-12-26,Wellington,1,,6,The Drafter,WIN,16.05,70.72,0.70,35,1 of 2,0.70u,11.79,
+2026-12-26,Wellington,1,,6,The Drafter,WIN,20.06,70.72,0.17,8,2 of 2,0.87u,11.79,
+2026-12-26,Wellington,1,,5,Zaibatsu,WIN,6.79,31.21,1.79,90,1 of 3,1.79u,5.20,
+2026-12-26,Wellington,1,,5,Zaibatsu,WIN,8.49,31.21,0.40,20,2 of 3,2.19u,5.20,
+2026-12-26,Wellington,1,,5,Zaibatsu,WIN,11.45,31.21,2.19,110,3 of 3,4.38u,5.20,opens $11.45+ (2.2x ours): stake doubled
+2026-12-26,Wellington,1,,3,Zous Apollo,WIN,7.51,34.35,1.59,80,1 of 3,1.59u,5.73,
+2026-12-26,Wellington,1,,3,Zous Apollo,WIN,9.39,34.35,0.37,18,2 of 3,1.96u,5.73,
+2026-12-26,Wellington,1,,3,Zous Apollo,WIN,12.60,34.35,1.96,98,3 of 3,3.92u,5.73,opens $12.60+ (2.2x ours): stake doubled
+2026-12-26,Wellington,2,,4,Chrislyn,WIN,3.89,19.32,2.98,149,1 of 4,2.98u,3.22,opens under $4: edge 1.15
+2026-12-26,Wellington,2,,4,Chrislyn,WIN,4.10,19.32,0.25,12,2 of 4,3.23u,3.22,
+2026-12-26,Wellington,2,,4,Chrislyn,WIN,5.12,19.32,0.67,34,3 of 4,3.90u,3.22,
+2026-12-26,Wellington,2,,4,Chrislyn,WIN,7.09,19.32,3.90,195,4 of 4,7.80u,3.22,opens $7.09+ (2.2x ours): stake doubled
+2026-12-26,Wellington,2,,2,Morning Call,WIN,15.50,68.42,0.73,36,1 of 2,0.73u,11.40,
+2026-12-26,Wellington,2,,2,Morning Call,WIN,19.38,68.42,0.17,8,2 of 2,0.90u,11.40,
+2026-12-26,Wellington,2,,5,Pathelia,WIN,2.43,12.37,5.62,281,1 of 4,5.62u,2.06,opens under $4: edge 1.15
+2026-12-26,Wellington,2,,5,Pathelia,WIN,3.04,12.37,1.21,60,2 of 4,6.83u,2.06,opens under $4: edge 1.15
+2026-12-26,Wellington,2,,5,Pathelia,WIN,4.00,12.37,0.23,12,3 of 4,7.06u,2.06,
+2026-12-26,Wellington,2,,5,Pathelia,WIN,4.54,12.37,2.94,147,4 of 4,10.00u,2.06,opens $4.54+ (2.2x ours): stake doubled
+2026-12-26,Wellington,2,,3,Valzeera,WIN,17.40,76.37,0.64,32,1 of 2,0.64u,12.73,
+2026-12-26,Wellington,2,,3,Valzeera,WIN,21.75,76.37,0.16,8,2 of 2,0.80u,12.73,
+2026-12-26,Wellington,3,,4,Billabong Rose,WIN,8.13,37.02,1.46,73,1 of 3,1.46u,6.17,
+2026-12-26,Wellington,3,,4,Billabong Rose,WIN,10.16,37.02,0.34,17,2 of 3,1.80u,6.17,
+2026-12-26,Wellington,3,,4,Billabong Rose,WIN,13.58,37.02,1.80,90,3 of 3,3.60u,6.17,opens $13.58+ (2.2x ours): stake doubled
+2026-12-26,Wellington,3,,5,Cool Nanczye,WIN,9.23,41.79,1.27,64,1 of 3,1.27u,6.97,
+2026-12-26,Wellington,3,,5,Cool Nanczye,WIN,11.54,41.79,0.30,15,2 of 3,1.57u,6.97,
+2026-12-26,Wellington,3,,5,Cool Nanczye,WIN,15.33,41.79,1.57,78,3 of 3,3.14u,6.97,opens $15.33+ (2.2x ours): stake doubled
+2026-12-26,Wellington,3,,9,Dupenny,WIN,14.26,63.17,0.80,40,1 of 2,0.80u,10.53,
+2026-12-26,Wellington,3,,9,Dupenny,WIN,17.82,63.17,0.19,10,2 of 2,0.99u,10.53,
+2026-12-26,Wellington,3,,2,Firestorm Boy,WIN,8.85,40.14,1.33,66,1 of 3,1.33u,6.69,
+2026-12-26,Wellington,3,,2,Firestorm Boy,WIN,11.06,40.14,0.31,16,2 of 3,1.64u,6.69,
+2026-12-26,Wellington,3,,2,Firestorm Boy,WIN,14.72,40.14,1.64,82,3 of 3,3.28u,6.69,opens $14.72+ (2.2x ours): stake doubled
+2026-12-26,Wellington,3,,6,Jade Division,WIN,28.49,122.06,0.39,20,1 of 2,0.39u,20.34,
+2026-12-26,Wellington,3,,6,Jade Division,WIN,35.61,122.06,0.09,4,2 of 2,0.48u,20.34,
+2026-12-26,Wellington,3,,7,Kiltiki,WIN,12.67,56.46,0.90,45,1 of 2,0.90u,9.41,
+2026-12-26,Wellington,3,,7,Kiltiki,WIN,15.84,56.46,0.22,11,2 of 2,1.12u,9.41,
+2026-12-26,Wellington,3,,8,Ms Reeves,WIN,14.85,65.66,0.76,38,1 of 2,0.76u,10.94,
+2026-12-26,Wellington,3,,8,Ms Reeves,WIN,18.56,65.66,0.19,10,2 of 2,0.95u,10.94,
+2026-12-26,Wellington,3,,3,Trifecta Ruby,WIN,17.44,76.52,0.64,32,1 of 2,0.64u,12.75,
+2026-12-26,Wellington,3,,3,Trifecta Ruby,WIN,21.80,76.52,0.16,8,2 of 2,0.80u,12.75,
+2026-12-26,Wellington,3,,11,Ultra White,WIN,16.10,70.92,0.70,35,1 of 2,0.70u,11.82,
+2026-12-26,Wellington,3,,11,Ultra White,WIN,20.12,70.92,0.17,8,2 of 2,0.87u,11.82,
+2026-12-26,Wellington,4,,3,Kingdom Heart,WIN,5.60,25.95,2.24,112,1 of 3,2.24u,4.33,
+2026-12-26,Wellington,4,,3,Kingdom Heart,WIN,7.00,25.95,0.48,24,2 of 3,2.72u,4.33,
+2026-12-26,Wellington,4,,3,Kingdom Heart,WIN,9.52,25.95,2.72,136,3 of 3,5.44u,4.33,opens $9.52+ (2.2x ours): stake doubled
+2026-12-26,Wellington,4,,6,Smidgen,WIN,9.75,44.00,1.20,60,1 of 3,1.20u,7.33,
+2026-12-26,Wellington,4,,6,Smidgen,WIN,12.19,44.00,0.28,14,2 of 3,1.48u,7.33,
+2026-12-26,Wellington,4,,6,Smidgen,WIN,16.14,44.00,1.48,74,3 of 3,2.96u,7.33,opens $16.14+ (2.2x ours): stake doubled
+2026-12-26,Wellington,5,,6,Casino Sting,WIN,23.92,103.33,0.46,23,1 of 2,0.46u,17.22,
+2026-12-26,Wellington,5,,6,Casino Sting,WIN,29.90,103.33,0.12,6,2 of 2,0.58u,17.22,
+2026-12-26,Wellington,5,,2,Hard Choice,WIN,29.02,124.19,0.38,19,1 of 2,0.38u,20.70,
+2026-12-26,Wellington,5,,2,Hard Choice,WIN,36.27,124.19,0.09,4,2 of 2,0.47u,20.70,
+2026-12-26,Wellington,5,,4,Magic Forest,WIN,13.87,61.55,0.82,41,1 of 2,0.82u,10.26,
+2026-12-26,Wellington,5,,4,Magic Forest,WIN,17.34,61.55,0.20,10,2 of 2,1.02u,10.26,
+2026-12-26,Wellington,5,,8,Mr Pointer,WIN,40.25,169.54,0.27,14,1 of 2,0.27u,28.26,
+2026-12-26,Wellington,5,,8,Mr Pointer,WIN,50.31,169.54,0.07,4,2 of 2,0.34u,28.26,
+2026-12-26,Wellington,5,,1,Street Skater,WIN,6.23,28.75,1.97,98,1 of 3,1.97u,4.79,
+2026-12-26,Wellington,5,,1,Street Skater,WIN,7.79,28.75,0.44,22,2 of 3,2.41u,4.79,
+2026-12-26,Wellington,5,,1,Street Skater,WIN,10.55,28.75,2.41,120,3 of 3,4.82u,4.79,opens $10.55+ (2.2x ours): stake doubled
+2026-12-26,Wellington,5,,10,Yael's Delight,WIN,6.98,32.01,1.74,87,1 of 3,1.74u,5.34,
+2026-12-26,Wellington,5,,10,Yael's Delight,WIN,8.73,32.01,0.39,20,2 of 3,2.13u,5.34,
+2026-12-26,Wellington,5,,10,Yael's Delight,WIN,11.74,32.01,2.13,106,3 of 3,4.26u,5.34,opens $11.74+ (2.2x ours): stake doubled
+2026-12-26,Wellington,5,,7,Zaibatsu,WIN,13.43,59.68,0.85,42,1 of 2,0.85u,9.95,
+2026-12-26,Wellington,5,,7,Zaibatsu,WIN,16.79,59.68,0.20,10,2 of 2,1.05u,9.95,
+2026-12-26,Sunshine Coast,1,,11,Abundantly,WIN,22.25,87.71,0.64,32,1 of 2,0.64u,14.62,
+2026-12-26,Sunshine Coast,1,,11,Abundantly,WIN,27.81,87.71,0.10,5,2 of 2,0.74u,14.62,
+2026-12-26,Sunshine Coast,1,,3,Boom Chika Wow,WIN,8.32,34.41,1.81,90,1 of 3,1.81u,5.74,
+2026-12-26,Sunshine Coast,1,,3,Boom Chika Wow,WIN,10.40,34.41,0.28,14,2 of 3,2.09u,5.74,
+2026-12-26,Sunshine Coast,1,,3,Boom Chika Wow,WIN,12.62,34.41,2.09,104,3 of 3,4.18u,5.74,opens $12.62+ (2.2x ours): stake doubled
+2026-12-26,Sunshine Coast,1,,4,King Of The Road,WIN,5.40,22.83,2.96,148,1 of 3,2.96u,3.80,
+2026-12-26,Sunshine Coast,1,,4,King Of The Road,WIN,6.75,22.83,0.42,21,2 of 3,3.38u,3.80,
+2026-12-26,Sunshine Coast,1,,4,King Of The Road,WIN,8.38,22.83,3.38,169,3 of 3,6.76u,3.80,opens $8.38+ (2.2x ours): stake doubled
+2026-12-26,Sunshine Coast,1,,7,Zous A Chance,WIN,13.00,52.59,1.12,56,1 of 2,1.12u,8.76,
+2026-12-26,Sunshine Coast,1,,7,Zous A Chance,WIN,16.25,52.59,0.18,9,2 of 2,1.30u,8.76,
+2026-12-26,Sunshine Coast,2,,6,My Queen,WIN,2.80,12.85,6.02,301,1 of 4,6.02u,2.14,opens under $4: edge 1.15
+2026-12-26,Sunshine Coast,2,,6,My Queen,WIN,3.50,12.85,0.83,42,2 of 4,6.85u,2.14,opens under $4: edge 1.15
+2026-12-26,Sunshine Coast,2,,6,My Queen,WIN,4.00,12.85,0.15,8,3 of 4,7.00u,2.14,
+2026-12-26,Sunshine Coast,2,,6,My Queen,WIN,4.72,12.85,3.00,150,4 of 4,10.00u,2.14,opens $4.72+ (2.2x ours): stake doubled
+2026-12-26,Sunshine Coast,2,,8,Pretty Smashing,WIN,15.69,62.93,0.91,46,1 of 2,0.91u,10.49,
+2026-12-26,Sunshine Coast,2,,8,Pretty Smashing,WIN,19.61,62.93,0.16,8,2 of 2,1.07u,10.49,
+2026-12-26,Sunshine Coast,2,,10,Tempting Conza,WIN,11.56,47.06,1.27,64,1 of 3,1.27u,7.84,
+2026-12-26,Sunshine Coast,2,,10,Tempting Conza,WIN,14.45,47.06,0.20,10,2 of 3,1.47u,7.84,
+2026-12-26,Sunshine Coast,2,,10,Tempting Conza,WIN,17.26,47.06,1.47,74,3 of 3,2.94u,7.84,opens $17.26+ (2.2x ours): stake doubled
+2026-12-26,Sunshine Coast,3,,8,Mean King,WIN,14.41,58.01,1.00,50,1 of 2,1.00u,9.67,
+2026-12-26,Sunshine Coast,3,,8,Mean King,WIN,18.01,58.01,0.17,8,2 of 2,1.17u,9.67,
+2026-12-26,Sunshine Coast,3,,9,Metal Boss,WIN,8.69,35.87,1.73,86,1 of 3,1.73u,5.98,
+2026-12-26,Sunshine Coast,3,,9,Metal Boss,WIN,10.86,35.87,0.27,14,2 of 3,2.00u,5.98,
+2026-12-26,Sunshine Coast,3,,9,Metal Boss,WIN,13.16,35.87,2.00,100,3 of 3,4.00u,5.98,opens $13.16+ (2.2x ours): stake doubled
+2026-12-26,Sunshine Coast,3,,16,Yotei,WIN,4.48,19.11,3.70,185,1 of 3,3.70u,3.18,
+2026-12-26,Sunshine Coast,3,,16,Yotei,WIN,5.60,19.11,0.50,25,2 of 3,4.20u,3.18,
+2026-12-26,Sunshine Coast,3,,16,Yotei,WIN,7.01,19.11,4.20,210,3 of 3,8.40u,3.18,opens $7.01+ (2.2x ours): stake doubled
+2026-12-26,Sunshine Coast,4,,3,Cast Party,WIN,8.72,35.98,1.72,86,1 of 3,1.72u,6.00,
+2026-12-26,Sunshine Coast,4,,3,Cast Party,WIN,10.90,35.98,0.27,14,2 of 3,1.99u,6.00,
+2026-12-26,Sunshine Coast,4,,3,Cast Party,WIN,13.20,35.98,1.99,100,3 of 3,3.98u,6.00,opens $13.20+ (2.2x ours): stake doubled
+2026-12-26,Sunshine Coast,4,,2,Highgrove Rose,WIN,9.29,38.20,1.61,80,1 of 3,1.61u,6.37,
+2026-12-26,Sunshine Coast,4,,2,Highgrove Rose,WIN,11.61,38.20,0.25,12,2 of 3,1.86u,6.37,
+2026-12-26,Sunshine Coast,4,,2,Highgrove Rose,WIN,14.01,38.20,1.86,93,3 of 3,3.72u,6.37,opens $14.01+ (2.2x ours): stake doubled
+2026-12-26,Sunshine Coast,4,,8,I'm Nelson,WIN,10.01,41.01,1.48,74,1 of 3,1.48u,6.84,
+2026-12-26,Sunshine Coast,4,,8,I'm Nelson,WIN,12.51,41.01,0.24,12,2 of 3,1.72u,6.84,
+2026-12-26,Sunshine Coast,4,,8,I'm Nelson,WIN,15.04,41.01,1.72,86,3 of 3,3.44u,6.84,opens $15.04+ (2.2x ours): stake doubled
+2026-12-26,Sunshine Coast,4,,4,Misting,WIN,13.24,53.51,1.10,55,1 of 2,1.10u,8.92,
+2026-12-26,Sunshine Coast,4,,4,Misting,WIN,16.55,53.51,0.18,9,2 of 2,1.28u,8.92,
+2026-12-26,Sunshine Coast,4,,5,Tap High,WIN,16.95,67.73,0.84,42,1 of 2,0.84u,11.29,
+2026-12-26,Sunshine Coast,4,,5,Tap High,WIN,21.19,67.73,0.14,7,2 of 2,0.98u,11.29,
+2026-12-26,Sunshine Coast,4,,7,Via Flaminia,WIN,13.34,53.92,1.09,55,1 of 2,1.09u,8.99,
+2026-12-26,Sunshine Coast,4,,7,Via Flaminia,WIN,16.68,53.92,0.17,8,2 of 2,1.26u,8.99,
+2026-12-26,Sunshine Coast,5,,1,Areprice,WIN,8.47,15.01,1.78,89,1 of 3,1.78u,5.83,EARLY: $15 or shorter only
+2026-12-26,Sunshine Coast,5,,1,Areprice,WIN,10.59,15.01,0.27,14,2 of 3,2.05u,5.83,EARLY: $15 or shorter only
+2026-12-26,Sunshine Coast,5,,1,Areprice,WIN,12.84,15.01,2.05,102,3 of 3,4.10u,5.83,EARLY: $15 or shorter only; opens $12.84+ (2.2x ours): stake doubled
+2026-12-26,Sunshine Coast,5,,8,Warrego River,WIN,15.53,62.32,0.92,46,1 of 2,0.92u,10.39,
+2026-12-26,Sunshine Coast,5,,8,Warrego River,WIN,19.41,62.32,0.16,8,2 of 2,1.08u,10.39,
+2026-12-26,Sunshine Coast,6,,10,Hot Cocoa,WIN,17.70,70.55,0.81,40,1 of 2,0.81u,11.76,
+2026-12-26,Sunshine Coast,6,,10,Hot Cocoa,WIN,22.12,70.55,0.13,6,2 of 2,0.94u,11.76,
+2026-12-26,Sunshine Coast,6,,1,Jimmy's Brother,WIN,3.53,16.05,4.39,219,1 of 4,4.39u,2.67,opens under $4: edge 1.15
+2026-12-26,Sunshine Coast,6,,1,Jimmy's Brother,WIN,4.00,16.05,0.26,13,2 of 4,4.65u,2.67,
+2026-12-26,Sunshine Coast,6,,1,Jimmy's Brother,WIN,4.66,16.05,0.58,29,3 of 4,5.23u,2.67,
+2026-12-26,Sunshine Coast,6,,1,Jimmy's Brother,WIN,5.89,16.05,4.77,238,4 of 4,10.00u,2.67,opens $5.89+ (2.2x ours): stake doubled
+2026-12-26,Sunshine Coast,6,,4,Satisfied Mugs,WIN,6.87,15.01,2.24,112,1 of 3,2.24u,4.78,EARLY: $15 or shorter only
+2026-12-26,Sunshine Coast,6,,4,Satisfied Mugs,WIN,8.59,15.01,0.34,17,2 of 3,2.58u,4.78,EARLY: $15 or shorter only
+2026-12-26,Sunshine Coast,6,,4,Satisfied Mugs,WIN,10.53,15.01,2.58,129,3 of 3,5.16u,4.78,EARLY: $15 or shorter only; opens $10.53+ (2.2x ours): stake doubled
+2026-12-26,Sunshine Coast,7,,6,Conformity,WIN,16.12,64.57,0.89,44,1 of 2,0.89u,10.76,
+2026-12-26,Sunshine Coast,7,,6,Conformity,WIN,20.15,64.57,0.15,8,2 of 2,1.04u,10.76,
+2026-12-26,Sunshine Coast,7,,15,Montagnola,WIN,5.29,22.38,3.03,152,1 of 3,3.03u,3.73,
+2026-12-26,Sunshine Coast,7,,15,Montagnola,WIN,6.61,22.38,0.43,22,2 of 3,3.46u,3.73,
+2026-12-26,Sunshine Coast,7,,15,Montagnola,WIN,8.21,22.38,3.46,173,3 of 3,6.92u,3.73,opens $8.21+ (2.2x ours): stake doubled
+2026-12-26,Sunshine Coast,7,,3,Triple Spirit,WIN,21.63,85.37,0.65,32,1 of 2,0.65u,14.23,
+2026-12-26,Sunshine Coast,7,,3,Triple Spirit,WIN,27.04,85.37,0.11,6,2 of 2,0.76u,14.23,
+2026-12-26,Sunshine Coast,8,,4,Inca Trail,WIN,17.37,69.32,0.82,41,1 of 2,0.82u,11.55,
+2026-12-26,Sunshine Coast,8,,4,Inca Trail,WIN,21.71,69.32,0.14,7,2 of 2,0.96u,11.55,
+2026-12-26,Sunshine Coast,8,,7,Mayfair,WIN,3.44,15.67,4.54,227,1 of 4,4.54u,2.61,opens under $4: edge 1.15
+2026-12-26,Sunshine Coast,8,,7,Mayfair,WIN,4.00,15.67,0.26,13,2 of 4,4.80u,2.61,
+2026-12-26,Sunshine Coast,8,,7,Mayfair,WIN,4.55,15.67,0.60,30,3 of 4,5.40u,2.61,
+2026-12-26,Sunshine Coast,8,,7,Mayfair,WIN,5.75,15.67,4.60,230,4 of 4,10.00u,2.61,opens $5.75+ (2.2x ours): stake doubled
+2026-12-26,Sunshine Coast,8,,5,Ramp It Up,WIN,14.09,56.78,1.03,52,1 of 2,1.03u,9.46,
+2026-12-26,Sunshine Coast,8,,5,Ramp It Up,WIN,17.61,56.78,0.16,8,2 of 2,1.19u,9.46,
+2026-12-26,Sunshine Coast,8,,9,Urban Lad,WIN,12.13,49.27,1.20,60,1 of 2,1.20u,8.21,
+2026-12-26,Sunshine Coast,8,,9,Urban Lad,WIN,15.16,49.27,0.20,10,2 of 2,1.40u,8.21,

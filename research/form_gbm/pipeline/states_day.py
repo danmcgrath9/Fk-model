@@ -107,9 +107,6 @@ def main():
             rows = list(csv.DictReader(open(sheet)))
             for suf in ("-betmatic-preopen.csv", "-prices.txt", "-entry-numbers.txt", "-g1-v6.json", "-g1-first-starters.json"):
                 shutil.copy(sl / f"{pre}{suf}", SB / f"{pre}{suf}")
-            # one BetMatic order a horse (founder, 24 Dec 2026; scripts/one_order.py), and the count below matches it
-            sh(f"{sys.executable} scripts/one_order.py trim {SB / (pre + '-betmatic-preopen.csv')}", cwd=REPO)
-            rows = list(csv.DictReader(open(SB / f"{pre}-betmatic-preopen.csv")))
             first = ""
             rt = ind / mid / "race_times.md"
             if rt.exists():

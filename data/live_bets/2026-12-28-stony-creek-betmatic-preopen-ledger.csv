@@ -1,95 +1,43 @@
 label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
 fk-2026-12-28-stonycreek-r1-n1-s1,1,1,Community Gaz,37.95,160.32,14,14277314,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r1-n1-s2,1,1,Community Gaz,47.44,160.32,4,14277315,Notification has been scheduled.
 fk-2026-12-28-stonycreek-r1-n11-s1,1,11,Hot Spirit,20.61,89.69,27,14277316,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r1-n11-s2,1,11,Hot Spirit,25.76,89.69,6,14277317,Notification has been scheduled.
 fk-2026-12-28-stonycreek-r1-n4-s1,1,4,Maurie's Pride,15.89,70.04,36,14277318,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r1-n4-s2,1,4,Maurie's Pride,19.86,70.04,8,14277319,Notification has been scheduled.
 fk-2026-12-28-stonycreek-r1-n5-s1,1,5,Royal Business,6.97,31.98,87,14277320,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r1-n5-s2,1,5,Royal Business,8.71,31.98,20,14277321,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r1-n5-s3,1,5,Royal Business,11.73,31.98,106,14277322,Notification has been scheduled.
 fk-2026-12-28-stonycreek-r1-n8-s1,1,8,Royal Canvas,10.51,47.25,55,14277323,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r1-n8-s2,1,8,Royal Canvas,13.14,47.25,14,14277324,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r1-n8-s3,1,8,Royal Canvas,17.33,47.25,68,14277325,Notification has been scheduled.
 fk-2026-12-28-stonycreek-r1-n12-s1,1,12,Runaway Rose,29.89,127.73,18,14277326,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r1-n12-s2,1,12,Runaway Rose,37.36,127.73,4,14277327,Notification has been scheduled.
 fk-2026-12-28-stonycreek-r1-n6-s1,1,6,Shuwaib,24.77,106.81,22,14277328,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r1-n6-s2,1,6,Shuwaib,30.96,106.81,6,14277329,Notification has been scheduled.
 fk-2026-12-28-stonycreek-r2-n7-s1,2,7,Assuringly,10.63,47.77,55,14277330,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r2-n7-s2,2,7,Assuringly,13.29,47.77,13,14277331,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r2-n7-s3,2,7,Assuringly,17.52,47.77,68,14277332,Notification has been scheduled.
 fk-2026-12-28-stonycreek-r2-n1-s1,2,1,Boridi,20.44,88.98,28,14277333,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r2-n1-s2,2,1,Boridi,25.55,88.98,6,14277334,Notification has been scheduled.
 fk-2026-12-28-stonycreek-r2-n11-s1,2,11,Galaxy Grace,7.80,15.01,76,14277335,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r2-n11-s2,2,11,Galaxy Grace,9.75,15.01,18,14277336,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r2-n11-s3,2,11,Galaxy Grace,13.05,15.01,94,14277337,Notification has been scheduled.
 fk-2026-12-28-stonycreek-r2-n4-s1,2,4,Mr Sapphire,32.89,139.92,16,14277338,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r2-n4-s2,2,4,Mr Sapphire,41.11,139.92,4,14277339,Notification has been scheduled.
 fk-2026-12-28-stonycreek-r3-n9-s1,3,9,Faith In Zadar,6.04,15.01,102,14277340,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r3-n9-s2,3,9,Faith In Zadar,7.55,15.01,22,14277341,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r3-n9-s3,3,9,Faith In Zadar,10.23,15.01,125,14277342,Notification has been scheduled.
 fk-2026-12-28-stonycreek-r3-n2-s1,3,2,Fram Strait,36.72,155.38,15,14277343,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r3-n2-s2,3,2,Fram Strait,45.90,155.38,4,14277344,Notification has been scheduled.
 fk-2026-12-28-stonycreek-r3-n10-s1,3,10,La Velocita,15.48,68.31,36,14277345,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r3-n10-s2,3,10,La Velocita,19.35,68.31,9,14277346,Notification has been scheduled.
 fk-2026-12-28-stonycreek-r3-n4-s1,3,4,Mr Jameson,9.31,15.01,63,14277347,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r3-n4-s2,3,4,Mr Jameson,11.64,15.01,14,14277348,Notification has been scheduled.
 fk-2026-12-28-stonycreek-r3-n5-s1,3,5,Mywifeisnothere,10.77,48.36,54,14277349,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r3-n5-s2,3,5,Mywifeisnothere,13.46,48.36,13,14277350,Notification has been scheduled.
 fk-2026-12-28-stonycreek-r3-n11-s1,3,11,Rockbourg,20.41,88.87,28,14277351,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r3-n11-s2,3,11,Rockbourg,25.51,88.87,6,14277352,Notification has been scheduled.
 fk-2026-12-28-stonycreek-r3-n12-s1,3,12,Sassidora,14.87,65.75,38,14277353,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r3-n12-s2,3,12,Sassidora,18.59,65.75,9,14277354,Notification has been scheduled.
 fk-2026-12-28-stonycreek-r3-n8-s1,3,8,Wyandra,11.77,52.63,49,14277355,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r3-n8-s2,3,8,Wyandra,14.71,52.63,12,14277356,Notification has been scheduled.
 fk-2026-12-28-stonycreek-r4-n1-s1,4,1,Clydebank Robber,34.77,147.50,16,14277357,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r4-n1-s2,4,1,Clydebank Robber,43.46,147.50,4,14277358,Notification has been scheduled.
 fk-2026-12-28-stonycreek-r4-n10-s1,4,10,Crush Puppy,3.52,17.60,168,14277359,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r4-n10-s2,4,10,Crush Puppy,4.00,17.60,15,14277360,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r4-n10-s3,4,10,Crush Puppy,4.65,17.60,36,14277361,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r4-n10-s4,4,10,Crush Puppy,6.46,17.60,220,14277362,Notification has been scheduled.
 fk-2026-12-28-stonycreek-r4-n2-s1,4,2,Fantastic Beast,18.27,79.98,30,14277363,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r4-n2-s2,4,2,Fantastic Beast,22.84,79.98,8,14277364,Notification has been scheduled.
 fk-2026-12-28-stonycreek-r4-n3-s1,4,3,Foxalation,14.57,64.48,39,14277365,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r4-n3-s2,4,3,Foxalation,18.21,64.48,10,14277366,Notification has been scheduled.
 fk-2026-12-28-stonycreek-r4-n5-s1,4,5,Khan Capital,7.29,33.39,82,14277367,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r4-n5-s2,4,5,Khan Capital,9.11,33.39,19,14277368,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r4-n5-s3,4,5,Khan Capital,12.25,33.39,101,14277369,Notification has been scheduled.
 fk-2026-12-28-stonycreek-r4-n8-s1,4,8,The Long Mover,23.07,99.84,24,14277370,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r4-n8-s2,4,8,The Long Mover,28.84,99.84,6,14277371,Notification has been scheduled.
 fk-2026-12-28-stonycreek-r4-n9-s1,4,9,Vadar,9.83,44.35,60,14277372,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r4-n9-s2,4,9,Vadar,12.29,44.35,14,14277373,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r4-n9-s3,4,9,Vadar,16.27,44.35,74,14277374,Notification has been scheduled.
 fk-2026-12-28-stonycreek-r5-n12-s1,5,12,Aberlutely,18.83,82.30,30,14277375,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r5-n12-s2,5,12,Aberlutely,23.54,82.30,8,14277376,Notification has been scheduled.
 fk-2026-12-28-stonycreek-r5-n9-s1,5,9,Blanche Bass,41.43,174.25,13,14277377,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r5-n9-s2,5,9,Blanche Bass,51.79,174.25,4,14277378,Notification has been scheduled.
 fk-2026-12-28-stonycreek-r5-n10-s1,5,10,Chateau Dancer,16.59,72.97,34,14277379,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r5-n10-s2,5,10,Chateau Dancer,20.74,72.97,8,14277380,Notification has been scheduled.
 fk-2026-12-28-stonycreek-r5-n1-s1,5,1,Duke Of Clarence,11.58,51.81,50,14277381,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r5-n1-s2,5,1,Duke Of Clarence,14.47,51.81,12,14277382,Notification has been scheduled.
 fk-2026-12-28-stonycreek-r5-n2-s1,5,2,Hard To Go Wrong,9.03,40.93,65,14277383,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r5-n2-s2,5,2,Hard To Go Wrong,11.29,40.93,15,14277384,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r5-n2-s3,5,2,Hard To Go Wrong,15.01,40.93,80,14277385,Notification has been scheduled.
 fk-2026-12-28-stonycreek-r5-n11-s1,5,11,Kaddari,23.39,101.16,24,14277386,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r5-n11-s2,5,11,Kaddari,29.24,101.16,6,14277387,Notification has been scheduled.
 fk-2026-12-28-stonycreek-r5-n4-s1,5,4,Love Sparkles,5.02,23.40,127,14277388,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r5-n4-s2,5,4,Love Sparkles,6.27,23.40,28,14277389,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r5-n4-s3,5,4,Love Sparkles,8.58,23.40,154,14277390,Notification has been scheduled.
 fk-2026-12-28-stonycreek-r5-n7-s1,5,7,Opus,14.64,64.79,38,14277391,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r5-n7-s2,5,7,Opus,18.30,64.79,10,14277392,Notification has been scheduled.
 fk-2026-12-28-stonycreek-r5-n8-s1,5,8,Soul Mistress,25.49,109.81,22,14277393,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r5-n8-s2,5,8,Soul Mistress,31.86,109.81,6,14277394,Notification has been scheduled.
 fk-2026-12-28-stonycreek-r6-n10-s1,6,10,Clinger,29.01,124.18,19,14277395,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r6-n10-s2,6,10,Clinger,36.26,124.18,4,14277396,Notification has been scheduled.
 fk-2026-12-28-stonycreek-r6-n8-s1,6,8,Dance Lady,26.28,113.02,21,14277397,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r6-n8-s2,6,8,Dance Lady,32.85,113.02,5,14277398,Notification has been scheduled.
 fk-2026-12-28-stonycreek-r6-n3-s1,6,3,Dealer Sing,8.97,40.66,66,14277399,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r6-n3-s2,6,3,Dealer Sing,11.21,40.66,16,14277400,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r6-n3-s3,6,3,Dealer Sing,14.92,40.66,81,14277401,Notification has been scheduled.
 fk-2026-12-28-stonycreek-r6-n4-s1,6,4,Fam Gorman,10.57,47.52,55,14277402,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r6-n4-s2,6,4,Fam Gorman,13.21,47.52,13,14277403,Notification has been scheduled.
-fk-2026-12-28-stonycreek-r6-n4-s3,6,4,Fam Gorman,17.43,47.52,68,14277404,Notification has been scheduled.
 fk-2026-12-28-stonycreek-r6-n11-s1,6,11,Flying Jude,7.06,32.37,86,14277405,Notification has been scheduled.
 fk-2026-12-28-stonycreek-r6-n11-s2,6,11,Flying Jude,8.82,32.37,20,14277406,Notification has been scheduled.
 fk-2026-12-28-stonycreek-r6-n11-s3,6,11,Flying Jude,11.87,32.37,105,14277407,Notification has been scheduled.

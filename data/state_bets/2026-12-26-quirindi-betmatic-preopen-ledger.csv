@@ -1,81 +1,34 @@
 label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
 fk-2026-12-26-quirindi-r1-n1-s1,1,1,Envisioned,42.20,177.36,13,14268554,Notification has been scheduled.
-fk-2026-12-26-quirindi-r1-n1-s2,1,1,Envisioned,52.75,177.36,3,14268556,Notification has been scheduled.
 fk-2026-12-26-quirindi-r1-n2-s1,1,2,Irish Accolade,18.07,79.16,31,14268560,Notification has been scheduled.
-fk-2026-12-26-quirindi-r1-n2-s2,1,2,Irish Accolade,22.59,79.16,8,14268563,Notification has been scheduled.
 fk-2026-12-26-quirindi-r1-n3-s1,1,3,Morning Call,37.52,158.59,14,14268565,Notification has been scheduled.
-fk-2026-12-26-quirindi-r1-n3-s2,1,3,Morning Call,46.90,158.59,4,14268567,Notification has been scheduled.
 fk-2026-12-26-quirindi-r1-n4-s1,1,4,Prince Of Poetry,38.27,161.61,14,14268569,Notification has been scheduled.
-fk-2026-12-26-quirindi-r1-n4-s2,1,4,Prince Of Poetry,47.84,161.61,4,14268574,Notification has been scheduled.
 fk-2026-12-26-quirindi-r1-n5-s1,1,5,Reylegado,7.18,32.88,84,14268576,Notification has been scheduled.
-fk-2026-12-26-quirindi-r1-n5-s2,1,5,Reylegado,8.97,32.88,19,14268577,Notification has been scheduled.
-fk-2026-12-26-quirindi-r1-n5-s3,1,5,Reylegado,12.06,32.88,103,14268581,Notification has been scheduled.
 fk-2026-12-26-quirindi-r1-n6-s1,1,6,Seditio,20.47,89.12,27,14268584,Notification has been scheduled.
-fk-2026-12-26-quirindi-r1-n6-s2,1,6,Seditio,25.59,89.12,7,14268586,Notification has been scheduled.
-fk-2026-12-26-quirindi-r1-n7-s3,1,7,Share Our Secret,5.07,19.12,34,14268598,Notification has been scheduled.
-fk-2026-12-26-quirindi-r1-n7-s4,1,7,Share Our Secret,7.01,19.12,198,14268602,Notification has been scheduled.
 fk-2026-12-26-quirindi-r1-n11-s1,1,11,Steventown,7.64,34.90,78,14268603,Notification has been scheduled.
-fk-2026-12-26-quirindi-r1-n11-s2,1,11,Steventown,9.55,34.90,18,14268606,Notification has been scheduled.
-fk-2026-12-26-quirindi-r1-n11-s3,1,11,Steventown,12.80,34.90,96,14268609,Notification has been scheduled.
 fk-2026-12-26-quirindi-r1-n8-s1,1,8,Supercrisp,34.06,144.62,16,14268615,Notification has been scheduled.
-fk-2026-12-26-quirindi-r1-n8-s2,1,8,Supercrisp,42.58,144.62,4,14268617,Notification has been scheduled.
 fk-2026-12-26-quirindi-r2-n5-s1,2,5,Corpsman,22.44,97.26,24,14268619,Notification has been scheduled.
-fk-2026-12-26-quirindi-r2-n5-s2,2,5,Corpsman,28.05,97.26,6,14268620,Notification has been scheduled.
 fk-2026-12-26-quirindi-r2-n6-s1,2,6,Flee With Me,13.38,59.48,42,14268622,Notification has been scheduled.
-fk-2026-12-26-quirindi-r2-n6-s2,2,6,Flee With Me,16.73,59.48,10,14268624,Notification has been scheduled.
 fk-2026-12-26-quirindi-r2-n3-s1,2,3,It's A Written,14.65,64.84,38,14268637,Notification has been scheduled.
-fk-2026-12-26-quirindi-r2-n3-s2,2,3,It's A Written,18.31,64.84,10,14268641,Notification has been scheduled.
 fk-2026-12-26-quirindi-r2-n2-s1,2,2,Leica Queen,14.28,63.25,40,14268643,Notification has been scheduled.
-fk-2026-12-26-quirindi-r2-n2-s2,2,2,Leica Queen,17.85,63.25,10,14268648,Notification has been scheduled.
 fk-2026-12-26-quirindi-r2-n4-s1,2,4,Tigella,13.60,60.42,42,14268653,Notification has been scheduled.
-fk-2026-12-26-quirindi-r2-n4-s2,2,4,Tigella,17.00,60.42,10,14268660,Notification has been scheduled.
 fk-2026-12-26-quirindi-r3-n2-s1,3,2,Fabs Cuz,20.60,89.66,27,14268665,Notification has been scheduled.
-fk-2026-12-26-quirindi-r3-n2-s2,3,2,Fabs Cuz,25.75,89.66,6,14268670,Notification has been scheduled.
 fk-2026-12-26-quirindi-r3-n5-s1,3,5,On Me,18.56,81.17,30,14268677,Notification has been scheduled.
-fk-2026-12-26-quirindi-r3-n5-s2,3,5,On Me,23.20,81.17,8,14268680,Notification has been scheduled.
 fk-2026-12-26-quirindi-r3-n6-s1,3,6,Rivoli Star,34.94,148.19,16,14268686,Notification has been scheduled.
-fk-2026-12-26-quirindi-r3-n6-s2,3,6,Rivoli Star,43.67,148.19,4,14268691,Notification has been scheduled.
 fk-2026-12-26-quirindi-r3-n4-s1,3,4,Surpasser,5.54,25.72,112,14268698,Notification has been scheduled.
-fk-2026-12-26-quirindi-r3-n4-s2,3,4,Surpasser,6.92,25.72,25,14268702,Notification has been scheduled.
-fk-2026-12-26-quirindi-r3-n4-s3,3,4,Surpasser,9.44,25.72,138,14268707,Notification has been scheduled.
 fk-2026-12-26-quirindi-r3-n3-s1,3,3,Thirty Degrees,13.88,61.57,41,14268733,Notification has been scheduled.
-fk-2026-12-26-quirindi-r3-n3-s2,3,3,Thirty Degrees,17.35,61.57,10,14268737,Notification has been scheduled.
 fk-2026-12-26-quirindi-r4-n9-s1,4,9,Dayu,17.60,77.19,32,14268742,Notification has been scheduled.
-fk-2026-12-26-quirindi-r4-n9-s2,4,9,Dayu,22.00,77.19,8,14268744,Notification has been scheduled.
 fk-2026-12-26-quirindi-r4-n3-s1,4,3,Fake Fiction,7.38,33.78,81,14268746,Notification has been scheduled.
-fk-2026-12-26-quirindi-r4-n3-s2,4,3,Fake Fiction,9.22,33.78,19,14268751,Notification has been scheduled.
-fk-2026-12-26-quirindi-r4-n3-s3,4,3,Fake Fiction,12.39,33.78,100,14268754,Notification has been scheduled.
 fk-2026-12-26-quirindi-r4-n6-s1,4,6,Maxikolo,26.57,114.19,21,14268757,Notification has been scheduled.
-fk-2026-12-26-quirindi-r4-n6-s2,4,6,Maxikolo,33.21,114.19,5,14268760,Notification has been scheduled.
 fk-2026-12-26-quirindi-r4-n4-s1,4,4,Overshoot,5.29,24.62,119,14268761,Notification has been scheduled.
-fk-2026-12-26-quirindi-r4-n4-s2,4,4,Overshoot,6.61,24.62,26,14268763,Notification has been scheduled.
-fk-2026-12-26-quirindi-r4-n4-s3,4,4,Overshoot,9.03,24.62,145,14268768,Notification has been scheduled.
 fk-2026-12-26-quirindi-r4-n7-s1,4,7,Shifa,26.59,114.31,21,14268770,Notification has been scheduled.
-fk-2026-12-26-quirindi-r4-n7-s2,4,7,Shifa,33.24,114.31,5,14268776,Notification has been scheduled.
 fk-2026-12-26-quirindi-r4-n5-s1,4,5,Shooting For Joy,11.00,49.38,52,14268779,Notification has been scheduled.
-fk-2026-12-26-quirindi-r4-n5-s2,4,5,Shooting For Joy,13.75,49.38,12,14268785,Notification has been scheduled.
 fk-2026-12-26-quirindi-r5-n4-s1,5,4,Banxi,11.52,51.59,50,14268787,Notification has been scheduled.
-fk-2026-12-26-quirindi-r5-n4-s2,5,4,Banxi,14.40,51.59,12,14268792,Notification has been scheduled.
 fk-2026-12-26-quirindi-r5-n2-s1,5,2,Gloryess,6.96,31.92,87,14268796,Notification has been scheduled.
-fk-2026-12-26-quirindi-r5-n2-s2,5,2,Gloryess,8.70,31.92,20,14268798,Notification has been scheduled.
-fk-2026-12-26-quirindi-r5-n2-s3,5,2,Gloryess,11.71,31.92,106,14268799,Notification has been scheduled.
 fk-2026-12-26-quirindi-r5-n1-s1,5,1,Mellencamp,5.01,23.36,127,14268802,Notification has been scheduled.
-fk-2026-12-26-quirindi-r5-n1-s2,5,1,Mellencamp,6.26,23.36,28,14268804,Notification has been scheduled.
-fk-2026-12-26-quirindi-r5-n1-s3,5,1,Mellencamp,8.57,23.36,154,14268806,Notification has been scheduled.
 fk-2026-12-26-quirindi-r5-n6-s1,5,6,Minister Garrett,5.99,27.67,103,14268808,Notification has been scheduled.
-fk-2026-12-26-quirindi-r5-n6-s2,5,6,Minister Garrett,7.49,27.67,22,14268810,Notification has been scheduled.
-fk-2026-12-26-quirindi-r5-n6-s3,5,6,Minister Garrett,10.15,27.67,126,14268812,Notification has been scheduled.
 fk-2026-12-26-quirindi-r5-n5-s1,5,5,Nature Boy,32.63,138.85,17,14268816,Notification has been scheduled.
-fk-2026-12-26-quirindi-r5-n5-s2,5,5,Nature Boy,40.79,138.85,4,14268818,Notification has been scheduled.
 fk-2026-12-26-quirindi-r5-n7-s1,5,7,Tycoon Lad,7.61,34.76,78,14268820,Notification has been scheduled.
-fk-2026-12-26-quirindi-r5-n7-s2,5,7,Tycoon Lad,9.51,34.76,18,14268822,Notification has been scheduled.
-fk-2026-12-26-quirindi-r5-n7-s3,5,7,Tycoon Lad,12.75,34.76,96,14268824,Notification has been scheduled.
 fk-2026-12-26-quirindi-r1-n7-s1,1,7,Share Our Secret,3.84,19.12,150,14272985,Notification has been scheduled.
-fk-2026-12-26-quirindi-r1-n7-s2,1,7,Share Our Secret,4.06,19.12,14,14272986,Notification has been scheduled.
 fk-2026-12-26-quirindi-r2-n1-s1,2,1,Hoo Haa,2.13,10.89,346,14272987,Notification has been scheduled.
-fk-2026-12-26-quirindi-r2-n1-s2,2,1,Hoo Haa,2.66,10.89,66,14272988,Notification has been scheduled.
-fk-2026-12-26-quirindi-r2-n1-s3,2,1,Hoo Haa,4.00,10.89,88,14272989,Notification has been scheduled.
 fk-2026-12-26-quirindi-r3-n1-s1,3,1,The Manager,2.57,13.02,260,14272990,Notification has been scheduled.
-fk-2026-12-26-quirindi-r3-n1-s2,3,1,The Manager,3.21,13.02,57,14272991,Notification has been scheduled.
-fk-2026-12-26-quirindi-r3-n1-s3,3,1,The Manager,4.00,13.02,11,14272992,Notification has been scheduled.
-fk-2026-12-26-quirindi-r3-n1-s4,3,1,The Manager,4.78,13.02,172,14272993,Notification has been scheduled.

@@ -1,122 +1,43 @@
 label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
 fk-2026-12-27-hobart-r1-n1-s1,1,1,Eaglefurther,10.11,45.57,57,14271989,Notification has been scheduled.
-fk-2026-12-27-hobart-r1-n1-s2,1,1,Eaglefurther,12.64,45.57,14,14271990,Notification has been scheduled.
-fk-2026-12-27-hobart-r1-n1-s3,1,1,Eaglefurther,16.71,45.57,71,14271991,Notification has been scheduled.
 fk-2026-12-27-hobart-r1-n3-s1,1,3,Elegantly Written,6.36,29.32,96,14271992,Notification has been scheduled.
-fk-2026-12-27-hobart-r1-n3-s2,1,3,Elegantly Written,7.95,29.32,22,14271993,Notification has been scheduled.
-fk-2026-12-27-hobart-r1-n3-s3,1,3,Elegantly Written,10.75,29.32,118,14271994,Notification has been scheduled.
-fk-2026-12-27-hobart-r1-n4-s3,1,4,Fiorente De Legend,5.26,19.78,32,14271997,Notification has been scheduled.
-fk-2026-12-27-hobart-r1-n4-s4,1,4,Fiorente De Legend,7.26,19.78,190,14271998,Notification has been scheduled.
 fk-2026-12-27-hobart-r1-n2-s1,1,2,Goddess Of Rock,10.28,46.28,56,14271999,Notification has been scheduled.
-fk-2026-12-27-hobart-r1-n2-s2,1,2,Goddess Of Rock,12.85,46.28,14,14272000,Notification has been scheduled.
-fk-2026-12-27-hobart-r1-n2-s3,1,2,Goddess Of Rock,16.97,46.28,70,14272001,Notification has been scheduled.
 fk-2026-12-27-hobart-r1-n5-s1,1,5,I'm A Machine,7.49,34.23,80,14272002,Notification has been scheduled.
-fk-2026-12-27-hobart-r1-n5-s2,1,5,I'm A Machine,9.36,34.23,18,14272003,Notification has been scheduled.
-fk-2026-12-27-hobart-r1-n5-s3,1,5,I'm A Machine,12.56,34.23,98,14272004,Notification has been scheduled.
 fk-2026-12-27-hobart-r2-n5-s1,2,5,Just A Needs,13.42,59.63,42,14272005,Notification has been scheduled.
-fk-2026-12-27-hobart-r2-n5-s2,2,5,Just A Needs,16.77,59.63,10,14272006,Notification has been scheduled.
-fk-2026-12-27-hobart-r2-n2-s3,2,2,The Trine,4.56,17.30,37,14272009,Notification has been scheduled.
-fk-2026-12-27-hobart-r2-n2-s4,2,2,The Trine,6.35,17.30,224,14272010,Notification has been scheduled.
 fk-2026-12-27-hobart-r2-n1-s1,2,1,Whippin Piccadilly,18.92,82.70,30,14272011,Notification has been scheduled.
-fk-2026-12-27-hobart-r2-n1-s2,2,1,Whippin Piccadilly,23.65,82.70,8,14272012,Notification has been scheduled.
 fk-2026-12-27-hobart-r2-n4-s1,2,4,Wolfy,13.21,58.75,43,14272014,Notification has been scheduled.
-fk-2026-12-27-hobart-r2-n4-s2,2,4,Wolfy,16.51,58.75,10,14272015,Notification has been scheduled.
 fk-2026-12-27-hobart-r3-n2-s1,3,2,Buzzoffski,6.84,31.42,88,14272016,Notification has been scheduled.
-fk-2026-12-27-hobart-r3-n2-s2,3,2,Buzzoffski,8.55,31.42,20,14272018,Notification has been scheduled.
-fk-2026-12-27-hobart-r3-n2-s3,3,2,Buzzoffski,11.53,31.42,108,14272020,Notification has been scheduled.
 fk-2026-12-27-hobart-r3-n3-s1,3,3,Hububbajahn,5.86,15.01,106,14272026,Notification has been scheduled.
-fk-2026-12-27-hobart-r3-n3-s2,3,3,Hububbajahn,7.33,15.01,24,14272027,Notification has been scheduled.
-fk-2026-12-27-hobart-r3-n3-s3,3,3,Hububbajahn,9.95,15.01,130,14272028,Notification has been scheduled.
 fk-2026-12-27-hobart-r3-n4-s1,3,4,The Wizard King,9.75,44.03,60,14272029,Notification has been scheduled.
-fk-2026-12-27-hobart-r3-n4-s2,3,4,The Wizard King,12.19,44.03,14,14272030,Notification has been scheduled.
-fk-2026-12-27-hobart-r3-n4-s3,3,4,The Wizard King,16.15,44.03,74,14272031,Notification has been scheduled.
-fk-2026-12-27-hobart-r4-n1-s3,4,1,Artemis Lad,4.80,18.14,36,14272037,Notification has been scheduled.
-fk-2026-12-27-hobart-r4-n1-s4,4,1,Artemis Lad,6.66,18.14,212,14272038,Notification has been scheduled.
 fk-2026-12-27-hobart-r4-n8-s1,4,8,Star Of Arizona,13.02,57.96,44,14272044,Notification has been scheduled.
-fk-2026-12-27-hobart-r4-n8-s2,4,8,Star Of Arizona,16.27,57.96,10,14272045,Notification has been scheduled.
 fk-2026-12-27-hobart-r5-n9-s1,5,9,Dream Riot,16.44,72.34,34,14272046,Notification has been scheduled.
-fk-2026-12-27-hobart-r5-n9-s2,5,9,Dream Riot,20.55,72.34,8,14272047,Notification has been scheduled.
 fk-2026-12-27-hobart-r5-n3-s1,5,3,Geegees Avalanche,11.76,52.61,49,14272048,Notification has been scheduled.
-fk-2026-12-27-hobart-r5-n3-s2,5,3,Geegees Avalanche,14.70,52.61,12,14272049,Notification has been scheduled.
 fk-2026-12-27-hobart-r5-n5-s1,5,5,Out Of Words,9.68,43.73,60,14272050,Notification has been scheduled.
-fk-2026-12-27-hobart-r5-n5-s2,5,5,Out Of Words,12.10,43.73,14,14272051,Notification has been scheduled.
-fk-2026-12-27-hobart-r5-n5-s3,5,5,Out Of Words,16.04,43.73,74,14272052,Notification has been scheduled.
 fk-2026-12-27-hobart-r5-n6-s1,5,6,Pipe Down Ellie,13.10,58.27,44,14272053,Notification has been scheduled.
-fk-2026-12-27-hobart-r5-n6-s2,5,6,Pipe Down Ellie,16.38,58.27,10,14272054,Notification has been scheduled.
 fk-2026-12-27-hobart-r5-n13-s1,5,13,Sandy Encounter,17.45,76.56,32,14272055,Notification has been scheduled.
-fk-2026-12-27-hobart-r5-n13-s2,5,13,Sandy Encounter,21.81,76.56,8,14272056,Notification has been scheduled.
 fk-2026-12-27-hobart-r5-n7-s1,5,7,Send Me Gold,9.64,43.54,60,14272057,Notification has been scheduled.
-fk-2026-12-27-hobart-r5-n7-s2,5,7,Send Me Gold,12.05,43.54,14,14272058,Notification has been scheduled.
-fk-2026-12-27-hobart-r5-n7-s3,5,7,Send Me Gold,15.97,43.54,75,14272059,Notification has been scheduled.
 fk-2026-12-27-hobart-r5-n14-s1,5,14,Taglow,17.54,76.93,32,14272060,Notification has been scheduled.
-fk-2026-12-27-hobart-r5-n14-s2,5,14,Taglow,21.92,76.93,8,14272061,Notification has been scheduled.
 fk-2026-12-27-hobart-r5-n8-s1,5,8,Upheaval,10.92,49.00,53,14272062,Notification has been scheduled.
-fk-2026-12-27-hobart-r5-n8-s2,5,8,Upheaval,13.65,49.00,12,14272063,Notification has been scheduled.
 fk-2026-12-27-hobart-r6-n5-s1,6,5,Accusaient,6.28,28.98,98,14272064,Notification has been scheduled.
-fk-2026-12-27-hobart-r6-n5-s2,6,5,Accusaient,7.85,28.98,22,14272065,Notification has been scheduled.
-fk-2026-12-27-hobart-r6-n5-s3,6,5,Accusaient,10.63,28.98,120,14272066,Notification has been scheduled.
 fk-2026-12-27-hobart-r6-n8-s1,6,8,April's Dance,13.20,58.69,43,14272067,Notification has been scheduled.
-fk-2026-12-27-hobart-r6-n8-s2,6,8,April's Dance,16.50,58.69,10,14272069,Notification has been scheduled.
 fk-2026-12-27-hobart-r6-n7-s1,6,7,Bella Chinkara,9.49,42.89,62,14272070,Notification has been scheduled.
-fk-2026-12-27-hobart-r6-n7-s2,6,7,Bella Chinkara,11.86,42.89,14,14272071,Notification has been scheduled.
-fk-2026-12-27-hobart-r6-n7-s3,6,7,Bella Chinkara,15.73,42.89,76,14272072,Notification has been scheduled.
 fk-2026-12-27-hobart-r6-n2-s1,6,2,Jammin Jimmy,6.19,28.58,100,14272073,Notification has been scheduled.
-fk-2026-12-27-hobart-r6-n2-s2,6,2,Jammin Jimmy,7.74,28.58,22,14272074,Notification has been scheduled.
-fk-2026-12-27-hobart-r6-n2-s3,6,2,Jammin Jimmy,10.48,28.58,122,14272075,Notification has been scheduled.
 fk-2026-12-27-hobart-r6-n1-s1,6,1,Light Force,10.10,45.53,57,14272076,Notification has been scheduled.
-fk-2026-12-27-hobart-r6-n1-s2,6,1,Light Force,12.62,45.53,14,14272077,Notification has been scheduled.
-fk-2026-12-27-hobart-r6-n1-s3,6,1,Light Force,16.70,45.53,71,14272078,Notification has been scheduled.
 fk-2026-12-27-hobart-r7-n1-s1,7,1,Distrustful Award,12.07,53.90,48,14272079,Notification has been scheduled.
-fk-2026-12-27-hobart-r7-n1-s2,7,1,Distrustful Award,15.09,53.90,12,14272080,Notification has been scheduled.
 fk-2026-12-27-hobart-r7-n3-s1,7,3,Island Warrior,8.87,40.24,66,14272081,Notification has been scheduled.
-fk-2026-12-27-hobart-r7-n3-s2,7,3,Island Warrior,11.09,40.24,15,14272082,Notification has been scheduled.
-fk-2026-12-27-hobart-r7-n3-s3,7,3,Island Warrior,14.76,40.24,82,14272083,Notification has been scheduled.
-fk-2026-12-27-hobart-r7-n7-s3,7,7,Little El,4.53,17.14,37,14272086,Notification has been scheduled.
-fk-2026-12-27-hobart-r7-n7-s4,7,7,Little El,6.29,17.14,228,14272087,Notification has been scheduled.
 fk-2026-12-27-hobart-r7-n4-s1,7,4,Night Invader,8.26,37.58,72,14272088,Notification has been scheduled.
-fk-2026-12-27-hobart-r7-n4-s2,7,4,Night Invader,10.32,37.58,16,14272089,Notification has been scheduled.
-fk-2026-12-27-hobart-r7-n4-s3,7,4,Night Invader,13.79,37.58,88,14272090,Notification has been scheduled.
 fk-2026-12-27-hobart-r8-n2-s1,8,2,King Candy,11.81,52.80,48,14272097,Notification has been scheduled.
-fk-2026-12-27-hobart-r8-n2-s2,8,2,King Candy,14.76,52.80,12,14272098,Notification has been scheduled.
 fk-2026-12-27-hobart-r8-n3-s1,8,3,Valley Star,5.72,26.49,109,14272099,Notification has been scheduled.
-fk-2026-12-27-hobart-r8-n3-s2,8,3,Valley Star,7.15,26.49,24,14272100,Notification has been scheduled.
-fk-2026-12-27-hobart-r8-n3-s3,8,3,Valley Star,9.72,26.49,133,14272102,Notification has been scheduled.
-fk-2026-12-27-hobart-r9-n1-s3,9,1,Durazzo,5.05,19.04,34,14272115,Notification has been scheduled.
-fk-2026-12-27-hobart-r9-n1-s4,9,1,Durazzo,6.99,19.04,199,14272117,Notification has been scheduled.
 fk-2026-12-27-hobart-r9-n6-s1,9,6,Just Cruisin',7.89,35.99,76,14272118,Notification has been scheduled.
-fk-2026-12-27-hobart-r9-n6-s2,9,6,Just Cruisin',9.86,35.99,18,14272119,Notification has been scheduled.
-fk-2026-12-27-hobart-r9-n6-s3,9,6,Just Cruisin',13.20,35.99,93,14272120,Notification has been scheduled.
 fk-2026-12-27-hobart-r10-n6-s1,10,6,Geegeeschaser,9.45,42.71,62,14272121,Notification has been scheduled.
-fk-2026-12-27-hobart-r10-n6-s2,10,6,Geegeeschaser,11.81,42.71,14,14272122,Notification has been scheduled.
-fk-2026-12-27-hobart-r10-n6-s3,10,6,Geegeeschaser,15.67,42.71,76,14272123,Notification has been scheduled.
 fk-2026-12-27-hobart-r10-n3-s1,10,3,Gold Armour,11.83,52.90,48,14272125,Notification has been scheduled.
-fk-2026-12-27-hobart-r10-n3-s2,10,3,Gold Armour,14.79,52.90,12,14272126,Notification has been scheduled.
 fk-2026-12-27-hobart-r10-n1-s1,10,1,Zambezi Blonde,4.99,23.26,128,14272127,Notification has been scheduled.
-fk-2026-12-27-hobart-r10-n1-s2,10,1,Zambezi Blonde,6.24,23.26,28,14272128,Notification has been scheduled.
-fk-2026-12-27-hobart-r10-n1-s3,10,1,Zambezi Blonde,8.53,23.26,156,14272129,Notification has been scheduled.
 fk-2026-12-27-hobart-r1-n4-s1,1,4,Fiorente De Legend,3.98,19.78,144,14273027,Notification has been scheduled.
-fk-2026-12-27-hobart-r1-n4-s2,1,4,Fiorente De Legend,4.21,19.78,14,14273028,Notification has been scheduled.
 fk-2026-12-27-hobart-r2-n2-s1,2,2,The Trine,3.46,17.30,173,14273049,Notification has been scheduled.
-fk-2026-12-27-hobart-r2-n2-s2,2,2,The Trine,4.00,17.30,14,14273050,Notification has been scheduled.
 fk-2026-12-27-hobart-r3-n1-s1,3,1,Geegees Missile,3.00,15.10,209,14273051,Notification has been scheduled.
-fk-2026-12-27-hobart-r3-n1-s2,3,1,Geegees Missile,3.75,15.10,50,14273052,Notification has been scheduled.
-fk-2026-12-27-hobart-r3-n1-s3,3,1,Geegees Missile,4.00,15.10,10,14273053,Notification has been scheduled.
-fk-2026-12-27-hobart-r3-n1-s4,3,1,Geegees Missile,5.54,15.10,232,14273054,Notification has been scheduled.
 fk-2026-12-27-hobart-r4-n1-s1,4,1,Artemis Lad,3.64,18.14,162,14273055,Notification has been scheduled.
-fk-2026-12-27-hobart-r4-n1-s2,4,1,Artemis Lad,4.00,18.14,14,14273056,Notification has been scheduled.
 fk-2026-12-27-hobart-r4-n6-s1,4,6,Auntie Lisa,3.00,15.01,209,14273057,Notification has been scheduled.
-fk-2026-12-27-hobart-r4-n6-s2,4,6,Auntie Lisa,3.75,15.01,50,14273058,Notification has been scheduled.
-fk-2026-12-27-hobart-r4-n6-s3,4,6,Auntie Lisa,4.00,15.01,10,14273059,Notification has been scheduled.
-fk-2026-12-27-hobart-r4-n6-s4,4,6,Auntie Lisa,5.54,15.01,232,14273060,Notification has been scheduled.
 fk-2026-12-27-hobart-r7-n7-s1,7,7,Little El,3.43,17.14,176,14273061,Notification has been scheduled.
-fk-2026-12-27-hobart-r7-n7-s2,7,7,Little El,4.00,17.14,15,14273062,Notification has been scheduled.
 fk-2026-12-27-hobart-r8-n1-s1,8,1,Aristopolos,2.63,13.35,250,14273063,Notification has been scheduled.
-fk-2026-12-27-hobart-r8-n1-s2,8,1,Aristopolos,3.29,13.35,56,14273064,Notification has been scheduled.
-fk-2026-12-27-hobart-r8-n1-s3,8,1,Aristopolos,4.00,13.35,12,14273065,Notification has been scheduled.
-fk-2026-12-27-hobart-r8-n1-s4,8,1,Aristopolos,4.90,13.35,183,14273066,Notification has been scheduled.
 fk-2026-12-27-hobart-r9-n4-s1,9,4,Cripps,2.70,13.69,240,14273067,Notification has been scheduled.
-fk-2026-12-27-hobart-r9-n4-s2,9,4,Cripps,3.38,13.69,55,14273068,Notification has been scheduled.
-fk-2026-12-27-hobart-r9-n4-s3,9,4,Cripps,4.00,13.69,12,14273069,Notification has been scheduled.
-fk-2026-12-27-hobart-r9-n4-s4,9,4,Cripps,5.02,13.69,193,14273070,Notification has been scheduled.
 fk-2026-12-27-hobart-r9-n1-s1,9,1,Durazzo,3.83,19.04,152,14273071,Notification has been scheduled.
-fk-2026-12-27-hobart-r9-n1-s2,9,1,Durazzo,4.04,19.04,13,14273072,Notification has been scheduled.

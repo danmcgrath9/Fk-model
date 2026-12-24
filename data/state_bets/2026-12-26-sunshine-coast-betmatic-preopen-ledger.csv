@@ -1,75 +1,30 @@
 label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
 fk-2026-12-26-sunshinecoast-r1-n11-s1,1,11,Abundantly,22.25,87.71,32,14265435,rebuilt
-fk-2026-12-26-sunshinecoast-r1-n11-s2,1,11,Abundantly,27.81,87.71,5,14265437,rebuilt
 fk-2026-12-26-sunshinecoast-r1-n3-s1,1,3,Boom Chika Wow,8.32,34.41,90,14265440,rebuilt
-fk-2026-12-26-sunshinecoast-r1-n3-s2,1,3,Boom Chika Wow,10.40,34.41,14,14265443,rebuilt
-fk-2026-12-26-sunshinecoast-r1-n3-s3,1,3,Boom Chika Wow,12.62,34.41,104,14265447,rebuilt
 fk-2026-12-26-sunshinecoast-r1-n4-s1,1,4,King Of The Road,5.40,22.83,148,14265451,rebuilt
-fk-2026-12-26-sunshinecoast-r1-n4-s2,1,4,King Of The Road,6.75,22.83,21,14265454,rebuilt
-fk-2026-12-26-sunshinecoast-r1-n4-s3,1,4,King Of The Road,8.38,22.83,169,14265457,rebuilt
 fk-2026-12-26-sunshinecoast-r1-n7-s1,1,7,Zous A Chance,13.00,52.59,56,14265461,rebuilt
-fk-2026-12-26-sunshinecoast-r1-n7-s2,1,7,Zous A Chance,16.25,52.59,9,14265466,rebuilt
 fk-2026-12-26-sunshinecoast-r2-n8-s1,2,8,Pretty Smashing,15.69,62.93,46,14265494,rebuilt
-fk-2026-12-26-sunshinecoast-r2-n8-s2,2,8,Pretty Smashing,19.61,62.93,8,14265499,rebuilt
 fk-2026-12-26-sunshinecoast-r2-n10-s1,2,10,Tempting Conza,11.56,47.06,64,14265505,rebuilt
-fk-2026-12-26-sunshinecoast-r2-n10-s2,2,10,Tempting Conza,14.45,47.06,10,14265511,rebuilt
-fk-2026-12-26-sunshinecoast-r2-n10-s3,2,10,Tempting Conza,17.26,47.06,74,14265516,rebuilt
 fk-2026-12-26-sunshinecoast-r3-n8-s1,3,8,Mean King,14.41,58.01,50,14265521,rebuilt
-fk-2026-12-26-sunshinecoast-r3-n8-s2,3,8,Mean King,18.01,58.01,8,14265526,rebuilt
 fk-2026-12-26-sunshinecoast-r3-n9-s1,3,9,Metal Boss,8.69,35.87,86,14265532,rebuilt
-fk-2026-12-26-sunshinecoast-r3-n9-s2,3,9,Metal Boss,10.86,35.87,14,14265538,rebuilt
-fk-2026-12-26-sunshinecoast-r3-n9-s3,3,9,Metal Boss,13.16,35.87,100,14265546,rebuilt
 fk-2026-12-26-sunshinecoast-r3-n16-s1,3,16,Yotei,4.48,19.11,185,14265552,rebuilt
-fk-2026-12-26-sunshinecoast-r3-n16-s2,3,16,Yotei,5.60,19.11,25,14265558,rebuilt
-fk-2026-12-26-sunshinecoast-r3-n16-s3,3,16,Yotei,7.01,19.11,210,14265563,rebuilt
 fk-2026-12-26-sunshinecoast-r4-n3-s1,4,3,Cast Party,8.72,35.98,86,14265568,rebuilt
-fk-2026-12-26-sunshinecoast-r4-n3-s2,4,3,Cast Party,10.90,35.98,14,14265574,rebuilt
-fk-2026-12-26-sunshinecoast-r4-n3-s3,4,3,Cast Party,13.20,35.98,100,14265580,rebuilt
 fk-2026-12-26-sunshinecoast-r4-n2-s1,4,2,Highgrove Rose,9.29,38.20,80,14265586,rebuilt
-fk-2026-12-26-sunshinecoast-r4-n2-s2,4,2,Highgrove Rose,11.61,38.20,12,14265591,rebuilt
-fk-2026-12-26-sunshinecoast-r4-n2-s3,4,2,Highgrove Rose,14.01,38.20,93,14265596,rebuilt
 fk-2026-12-26-sunshinecoast-r4-n8-s1,4,8,I'm Nelson,10.01,41.01,74,14265602,rebuilt
-fk-2026-12-26-sunshinecoast-r4-n8-s2,4,8,I'm Nelson,12.51,41.01,12,14265607,rebuilt
-fk-2026-12-26-sunshinecoast-r4-n8-s3,4,8,I'm Nelson,15.04,41.01,86,14265613,rebuilt
 fk-2026-12-26-sunshinecoast-r4-n4-s1,4,4,Misting,13.24,53.51,55,14265619,rebuilt
-fk-2026-12-26-sunshinecoast-r4-n4-s2,4,4,Misting,16.55,53.51,9,14265625,rebuilt
 fk-2026-12-26-sunshinecoast-r4-n5-s1,4,5,Tap High,16.95,67.73,42,14265631,rebuilt
-fk-2026-12-26-sunshinecoast-r4-n5-s2,4,5,Tap High,21.19,67.73,7,14265636,rebuilt
 fk-2026-12-26-sunshinecoast-r4-n7-s1,4,7,Via Flaminia,13.34,53.92,55,14265641,rebuilt
-fk-2026-12-26-sunshinecoast-r4-n7-s2,4,7,Via Flaminia,16.68,53.92,8,14265647,rebuilt
 fk-2026-12-26-sunshinecoast-r5-n1-s1,5,1,Areprice,8.47,15.01,89,14265653,rebuilt
-fk-2026-12-26-sunshinecoast-r5-n1-s2,5,1,Areprice,10.59,15.01,14,14265659,rebuilt
-fk-2026-12-26-sunshinecoast-r5-n1-s3,5,1,Areprice,12.84,15.01,102,14265665,rebuilt
 fk-2026-12-26-sunshinecoast-r5-n9-s1,5,9,Mynemesis,10.88,15.01,68,14265670,rebuilt
 fk-2026-12-26-sunshinecoast-r5-n8-s1,5,8,Warrego River,15.53,62.32,46,14265675,rebuilt
-fk-2026-12-26-sunshinecoast-r5-n8-s2,5,8,Warrego River,19.41,62.32,8,14265682,rebuilt
 fk-2026-12-26-sunshinecoast-r6-n10-s1,6,10,Hot Cocoa,17.70,70.55,40,14265688,rebuilt
-fk-2026-12-26-sunshinecoast-r6-n10-s2,6,10,Hot Cocoa,22.12,70.55,6,14265693,rebuilt
-fk-2026-12-26-sunshinecoast-r6-n1-s3,6,1,Jimmy's Brother,4.66,16.05,29,14265711,rebuilt
-fk-2026-12-26-sunshinecoast-r6-n1-s4,6,1,Jimmy's Brother,5.89,16.05,238,14265715,rebuilt
 fk-2026-12-26-sunshinecoast-r6-n4-s1,6,4,Satisfied Mugs,6.87,15.01,112,14265721,rebuilt
-fk-2026-12-26-sunshinecoast-r6-n4-s2,6,4,Satisfied Mugs,8.59,15.01,17,14265727,rebuilt
-fk-2026-12-26-sunshinecoast-r6-n4-s3,6,4,Satisfied Mugs,10.53,15.01,129,14265733,rebuilt
 fk-2026-12-26-sunshinecoast-r7-n6-s1,7,6,Conformity,16.12,64.57,44,14265738,rebuilt
-fk-2026-12-26-sunshinecoast-r7-n6-s2,7,6,Conformity,20.15,64.57,8,14265745,rebuilt
 fk-2026-12-26-sunshinecoast-r7-n15-s1,7,15,Montagnola,5.29,22.38,152,14265751,rebuilt
-fk-2026-12-26-sunshinecoast-r7-n15-s2,7,15,Montagnola,6.61,22.38,22,14265757,rebuilt
-fk-2026-12-26-sunshinecoast-r7-n15-s3,7,15,Montagnola,8.21,22.38,173,14265763,rebuilt
 fk-2026-12-26-sunshinecoast-r7-n3-s1,7,3,Triple Spirit,21.63,85.37,32,14265768,rebuilt
-fk-2026-12-26-sunshinecoast-r7-n3-s2,7,3,Triple Spirit,27.04,85.37,6,14265774,rebuilt
 fk-2026-12-26-sunshinecoast-r8-n4-s1,8,4,Inca Trail,17.37,69.32,41,14265780,rebuilt
-fk-2026-12-26-sunshinecoast-r8-n4-s2,8,4,Inca Trail,21.71,69.32,7,14265786,rebuilt
-fk-2026-12-26-sunshinecoast-r8-n7-s3,8,7,Mayfair,4.55,15.67,30,14265801,rebuilt
-fk-2026-12-26-sunshinecoast-r8-n7-s4,8,7,Mayfair,5.75,15.67,230,14265807,rebuilt
 fk-2026-12-26-sunshinecoast-r8-n5-s1,8,5,Ramp It Up,14.09,56.78,52,14265813,rebuilt
-fk-2026-12-26-sunshinecoast-r8-n5-s2,8,5,Ramp It Up,17.61,56.78,8,14265818,rebuilt
 fk-2026-12-26-sunshinecoast-r8-n9-s1,8,9,Urban Lad,12.13,49.27,60,14265824,rebuilt
-fk-2026-12-26-sunshinecoast-r8-n9-s2,8,9,Urban Lad,15.16,49.27,10,14265829,rebuilt
 fk-2026-12-26-sunshinecoast-r2-n6-s1,2,6,My Queen,2.80,12.85,301,14272967,Notification has been scheduled.
-fk-2026-12-26-sunshinecoast-r2-n6-s2,2,6,My Queen,3.50,12.85,42,14272968,Notification has been scheduled.
-fk-2026-12-26-sunshinecoast-r2-n6-s3,2,6,My Queen,4.00,12.85,8,14272969,Notification has been scheduled.
-fk-2026-12-26-sunshinecoast-r2-n6-s4,2,6,My Queen,4.72,12.85,150,14272970,Notification has been scheduled.
 fk-2026-12-26-sunshinecoast-r6-n1-s1,6,1,Jimmy's Brother,3.53,16.05,219,14272971,Notification has been scheduled.
-fk-2026-12-26-sunshinecoast-r6-n1-s2,6,1,Jimmy's Brother,4.00,16.05,13,14272972,Notification has been scheduled.
 fk-2026-12-26-sunshinecoast-r8-n7-s1,8,7,Mayfair,3.44,15.67,227,14272973,Notification has been scheduled.
-fk-2026-12-26-sunshinecoast-r8-n7-s2,8,7,Mayfair,4.00,15.67,13,14272974,Notification has been scheduled.

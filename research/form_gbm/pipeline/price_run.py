@@ -421,9 +421,6 @@ def main():
             else:
                 out.append(f"\n## {I['title']}: already has a pre-open sheet, left alone (priced as {G} for comparison)")
             continue
-        # one BetMatic order a horse (founder, 24 Dec 2026; scripts/one_order.py): the full ladder stays in -all.csv
-        sys.path.insert(0, str(FK / "scripts")); from one_order import first_only
-        rows = first_only([dict(r) for r in rows])
         for src, dst in ((rows, f"{P}-betmatic-preopen.csv"), (allrows, f"{P}-betmatic-preopen-all.csv")):
             keep = [r for r in src if r["race"] not in opened]
             # A RACE THAT HAS OPENED KEEPS ITS OLD ROWS (13 Nov 2026: the riders re-price of Moe, every race already open,
