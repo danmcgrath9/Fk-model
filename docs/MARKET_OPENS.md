@@ -179,3 +179,35 @@ allowance, which made the later-price column look 13 to 19 points better than it
 6,223 of the 9,361 opening bets (66%) were 25% or more shorter by 9am on race day. Those 6,223 made +11,008u of the +12,075u total (91%)
 at the first price, and -13% at the 9am price. The profit is the opening price. Lowering the minimum loses at every step. Not a rule
 change: nothing live uses it.
+
+## How long the opening price lasts, 24 Dec 2026 (founder: "backtest this 6 second thing")
+
+Every price the bot saw at a real open on 23 and 24 Dec: 190 horses, 42 races, 7 meetings (scratch: surv.py), by seconds from
+BetMatic firing the race's first order to the bot's first look at that horse, against Betwatch's first TAB price.
+
+| bot's first look | horses | already shorter than the open |
+|---|---|---|
+| under 10 seconds | 31 | 0 |
+| 10 to 14 seconds | 47 | 4 (9%) |
+| 15 to 19 seconds | 49 | 9 (18%) |
+| 20 seconds or more | 63 | 2 (3%: mostly long-priced horses nobody is chasing) |
+
+The 13 that were opening bets (first price at or above our minimum): looked at within 13 seconds, 6 of 7 still a bet; 15 to 19 seconds,
+2 of 5; 34 seconds, 0 of 1. Median first look for those 13 was 13 seconds, and 5 of the 13 were gone.
+
+"6 seconds" is when the orders reach the bot, not when it bets: it then loads TAB's page (first price in a race 7 to 11 seconds after
+the fire) and works the orders one at a time, about 0.4 seconds each. With about 8 orders a race that is first horse at 7 to 11 seconds,
+last by about 10 to 15, against 20 to 26 with 15 to 20 orders. Races that already had 9 orders or fewer did not get an earlier first
+look (median 15 seconds, 6 races), so the count shortens the tail of a race, not its start.
+
+What the share of bets got on does to the 2026 top-3 backtest (+12,130u, $606,505 at $50). The bets missed are not random: the 6,223
+that were 25%+ shorter by 9am made 91% of the profit, about 1.77u a bet, so the low figure takes every miss from them.
+
+| share of opening bets got on | profit a year, misses at random | misses all from the big shorteners |
+|---|---|---|
+| all | $606,505 | $606,505 |
+| 6 in 7 (looked at within 13 seconds) | $520,000 | $490,000 |
+| 8 in 13 (this week, before top 3) | $373,000 | $288,000 |
+| 1 in 2 | $303,000 | $191,000 |
+
+13 opening bets is a small sample. Paper figures at TAB's first price.
