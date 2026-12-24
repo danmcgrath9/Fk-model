@@ -1,0 +1,44 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-26-morphettvilleparks-r2-n1-s1,2,1,Bargain Boy,6.54,30.10,94,14265951,Notification has been scheduled.
+fk-2026-12-26-morphettvilleparks-r2-n1-s2,2,1,Bargain Boy,8.18,30.10,20,14265952,Notification has been scheduled.
+fk-2026-12-26-morphettvilleparks-r2-n1-s3,2,1,Bargain Boy,11.04,30.10,114,14265953,Notification has been scheduled.
+fk-2026-12-26-morphettvilleparks-r2-n3-s1,2,3,Dartboard,8.97,40.67,66,14265954,Notification has been scheduled.
+fk-2026-12-26-morphettvilleparks-r2-n3-s2,2,3,Dartboard,11.21,40.67,16,14265955,Notification has been scheduled.
+fk-2026-12-26-morphettvilleparks-r2-n3-s3,2,3,Dartboard,14.92,40.67,81,14265956,Notification has been scheduled.
+fk-2026-12-26-morphettvilleparks-r2-n9-s1,2,9,Holmes,9.45,15.01,62,14265957,Notification has been scheduled.
+fk-2026-12-26-morphettvilleparks-r2-n9-s2,2,9,Holmes,11.81,15.01,14,14265960,Notification has been scheduled.
+fk-2026-12-26-morphettvilleparks-r2-n10-s1,2,10,Nunya,13.85,61.45,41,14265963,Notification has been scheduled.
+fk-2026-12-26-morphettvilleparks-r2-n10-s2,2,10,Nunya,17.31,61.45,10,14265966,Notification has been scheduled.
+fk-2026-12-26-morphettvilleparks-r2-n11-s1,2,11,Rousing Refrain,15.48,68.33,36,14265970,Notification has been scheduled.
+fk-2026-12-26-morphettvilleparks-r2-n11-s2,2,11,Rousing Refrain,19.35,68.33,9,14265973,Notification has been scheduled.
+fk-2026-12-26-morphettvilleparks-r2-n5-s1,2,5,Tiptop Tori,12.31,54.92,46,14265976,Notification has been scheduled.
+fk-2026-12-26-morphettvilleparks-r2-n5-s2,2,5,Tiptop Tori,15.39,54.92,11,14265980,Notification has been scheduled.
+fk-2026-12-26-morphettvilleparks-r5-n6-s1,5,6,Dazelles,6.01,27.76,103,14266063,Notification has been scheduled.
+fk-2026-12-26-morphettvilleparks-r5-n6-s2,5,6,Dazelles,7.51,27.76,23,14266066,Notification has been scheduled.
+fk-2026-12-26-morphettvilleparks-r5-n6-s3,5,6,Dazelles,10.18,27.76,126,14266068,Notification has been scheduled.
+fk-2026-12-26-morphettvilleparks-r5-n3-s1,5,3,Explicable,15.79,69.61,36,14266069,Notification has been scheduled.
+fk-2026-12-26-morphettvilleparks-r5-n3-s2,5,3,Explicable,19.74,69.61,9,14266071,Notification has been scheduled.
+fk-2026-12-26-morphettvilleparks-r5-n1-s1,5,1,Frontpoint,12.36,55.15,46,14266072,Notification has been scheduled.
+fk-2026-12-26-morphettvilleparks-r5-n1-s2,5,1,Frontpoint,15.45,55.15,11,14266074,Notification has been scheduled.
+fk-2026-12-26-morphettvilleparks-r5-n10-s1,5,10,Hidden Witness,18.01,78.91,31,14266077,Notification has been scheduled.
+fk-2026-12-26-morphettvilleparks-r5-n10-s2,5,10,Hidden Witness,22.51,78.91,8,14266080,Notification has been scheduled.
+fk-2026-12-26-morphettvilleparks-r5-n7-s1,5,7,Latibulate,18.96,82.86,30,14266084,Notification has been scheduled.
+fk-2026-12-26-morphettvilleparks-r5-n7-s2,5,7,Latibulate,23.70,82.86,7,14266087,Notification has been scheduled.
+fk-2026-12-26-morphettvilleparks-r5-n2-s1,5,2,Taking Omaha,9.59,43.34,61,14266090,Notification has been scheduled.
+fk-2026-12-26-morphettvilleparks-r5-n2-s2,5,2,Taking Omaha,11.99,43.34,14,14266094,Notification has been scheduled.
+fk-2026-12-26-morphettvilleparks-r5-n2-s3,5,2,Taking Omaha,15.90,43.34,75,14266097,Notification has been scheduled.
+fk-2026-12-26-morphettvilleparks-r7-n4-s1,7,4,Big Brute,17.73,77.71,32,14266129,Notification has been scheduled.
+fk-2026-12-26-morphettvilleparks-r7-n4-s2,7,4,Big Brute,22.16,77.71,8,14266132,Notification has been scheduled.
+fk-2026-12-26-morphettvilleparks-r7-n10-s1,7,10,Midlife Crisis,10.86,48.76,53,14266133,Notification has been scheduled.
+fk-2026-12-26-morphettvilleparks-r7-n10-s2,7,10,Midlife Crisis,13.57,48.76,13,14266134,Notification has been scheduled.
+fk-2026-12-26-morphettvilleparks-r7-n8-s1,7,8,Silvaloa,18.01,78.90,31,14266135,Notification has been scheduled.
+fk-2026-12-26-morphettvilleparks-r7-n8-s2,7,8,Silvaloa,22.51,78.90,8,14266136,Notification has been scheduled.
+fk-2026-12-26-morphettvilleparks-r7-n11-s1,7,11,Somewhere Soon,20.26,88.25,28,14266137,Notification has been scheduled.
+fk-2026-12-26-morphettvilleparks-r7-n11-s2,7,11,Somewhere Soon,25.33,88.25,6,14266138,Notification has been scheduled.
+fk-2026-12-26-morphettvilleparks-r7-n6-s1,7,6,Talisay,12.74,56.78,45,14266139,Notification has been scheduled.
+fk-2026-12-26-morphettvilleparks-r7-n6-s2,7,6,Talisay,15.93,56.78,10,14266140,Notification has been scheduled.
+fk-2026-12-26-morphettvilleparks-r7-n1-s1,7,1,Teardrop Rotation,11.64,52.08,50,14266141,Notification has been scheduled.
+fk-2026-12-26-morphettvilleparks-r7-n1-s2,7,1,Teardrop Rotation,14.55,52.08,12,14266144,Notification has been scheduled.
+fk-2026-12-26-morphettvilleparks-r7-n9-s1,7,9,Tropical House,6.24,28.79,98,14266148,Notification has been scheduled.
+fk-2026-12-26-morphettvilleparks-r7-n9-s2,7,9,Tropical House,7.80,28.79,22,14266152,Notification has been scheduled.
+fk-2026-12-26-morphettvilleparks-r7-n9-s3,7,9,Tropical House,10.56,28.79,120,14266156,Notification has been scheduled.

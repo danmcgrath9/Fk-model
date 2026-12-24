@@ -447,7 +447,7 @@ def inspect(a):
                 print(f"    race detail: unavailable ({e})")
 
 
-def bot_logs(bm, nid):
+def bot_logs(bm, nid, timing=False):
     """The bot's own log lines for one bet (GET /bot/logs/{notification_id}/, grouped by bot instance). Empty when the
     bot never saw the bet, which is itself the diagnosis (API reference, Bot Diagnostics)."""
     try:
@@ -456,6 +456,13 @@ def bot_logs(bm, nid):
         print(f"    bot logs: unavailable ({e})"); return
     lines = [f"{g.get('bot_instance')}: {redact_account(l.get('log'))}" for g in (got if isinstance(got, list) else [])
              for l in g.get("logs") or []]
+    if timing:
+        # every step with its time but only its first five words: the logs are public and an unseen line could name someone
+        out = []
+        for l in lines:
+            m = re.search(r"\[(\d{4}/\d\d/\d\d \d\d:\d\d:\d\d)\] ?(.*)", l)
+            if m: out.append(m[1][11:] + " " + " ".join(re.sub(r"^.*\[account holder\] :", "", m[2]).split()[:5]))
+        print("    steps: " + " | ".join(out)); return
     print("    bot logs: " + (" | ".join(lines[-6:]) if lines else "none (the bot never received this bet)"))
 
 
@@ -484,6 +491,7 @@ def status(a):
     the odds taken (current_odds), submit_result / submit_error, status and profit. Flags a bet TAB took for LESS than
     we asked (reduced offer), a failed submission, and a fill below our minimum odds (should never happen)."""
     bm = BM(); out = a.ledger.replace("-ledger.csv", "-placed.jsonl")
+    tim = "-timing" in os.path.basename(a.ledger)   # a "-timing" ledger prints the time of every bot step (24 Dec 2026, speed)
     tot_ask = tot_took = 0.0; n_cut = n_fail = 0
     deds = {}   # race -> (cents, horse): TAB's own deduction on our settled bets, filed for settling (15 Oct 2026)
     with open(out, "a") as fh:
@@ -498,7 +506,7 @@ def status(a):
                 recs = [x for x in (recs if isinstance(recs, list) else [recs]) if isinstance(x, dict)]
                 ask = float(r["stake"] or 0); tot_ask += ask
                 if not recs:
-                    print(f"{r['label']} #{i}: no placement yet (waiting for the open, or nothing was sent)"); bot_logs(bm, i); continue
+                    print(f"{r['label']} #{i}: no placement yet (waiting for the open, or nothing was sent)"); bot_logs(bm, i, tim); continue
                 if ded not in (None, "") and any(x.get("status") for x in recs):
                     try:
                         c = round(float(str(ded).rstrip("%")))
@@ -516,8 +524,8 @@ def status(a):
                     if odds and r.get("min_odds") and float(odds) + 1e-9 < float(r["min_odds"]):
                         flag.append(f"BELOW MIN ODDS {r['min_odds']}")
                     print(f"{r['label']} #{i}: ${took:g} @ {odds} {x.get('status') or 'unsettled'} {x.get('profit', '')} deduction {ded} {'; '.join(flag)}")
-                    if x.get("submit_result") != "Success":
-                        bot_logs(bm, i)
+                    if tim or x.get("submit_result") != "Success":
+                        bot_logs(bm, i, tim)
     print(f"asked ${tot_ask:,.0f}, TAB took ${tot_took:,.0f}; {n_cut} reduced, {n_fail} failed. raw records: {out}")
     if deds:
         # DAYPREFIX-deductions-actual.txt is what deductions.py, betmatic_fills.py and the forward test settle with. A race
