@@ -1549,6 +1549,11 @@ card becomes the race page through `research/greyhound/card_page.py`, which is n
 artifact. The first run's log and its report artifact still hold those two races' GRV values; deleting them is the
 founder's call.
 
+The key and the scripts that read the logs were kept in a cloud container's scratch folder and went with it on 24 Nov
+and again overnight on 24 Dec. The scripts are now `scripts/gh_reader.py` (newkey, unseal, day, bets). The key still
+stays out of the repository: when it is lost, make a new one with `newkey`, merge its public half and run the settles
+again. The ledgers live in the Actions cache, so only the reading is lost, not the record.
+
 ## Test 21: the gallops value rule on the dogs, and early speed (5 Nov 2026, gh topaz run 41923647913, `topaz_round9.py`)
 
 Round 8's F2 model (D1 + preview + tips; early stopping chose 4,559 rounds), fitted once on the standard split and
