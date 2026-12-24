@@ -1,0 +1,62 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2026-12-28,Lismore,1,,6,Flying Bat,WIN,12.80,57.02,0.89,44,1 of 2,0.89u,9.50,
+2026-12-28,Lismore,1,,6,Flying Bat,WIN,16.00,57.02,0.22,11,2 of 2,1.11u,9.50,
+2026-12-28,Lismore,1,,1,High Dandy,WIN,6.83,31.37,1.78,89,1 of 3,1.78u,5.23,
+2026-12-28,Lismore,1,,1,High Dandy,WIN,8.54,31.37,0.40,20,2 of 3,2.18u,5.23,
+2026-12-28,Lismore,1,,1,High Dandy,WIN,11.51,31.37,2.18,109,3 of 3,4.36u,5.23,opens $11.51+ (2.2x ours): stake doubled
+2026-12-28,Lismore,1,,3,Tomba,WIN,2.41,12.27,5.68,284,1 of 4,5.68u,2.04,opens under $4: edge 1.15
+2026-12-28,Lismore,1,,3,Tomba,WIN,3.01,12.27,1.23,62,2 of 4,6.91u,2.04,opens under $4: edge 1.15
+2026-12-28,Lismore,1,,3,Tomba,WIN,4.00,12.27,0.23,12,3 of 4,7.14u,2.04,
+2026-12-28,Lismore,1,,3,Tomba,WIN,4.50,12.27,2.86,143,4 of 4,10.00u,2.04,opens $4.50+ (2.2x ours): stake doubled
+2026-12-28,Lismore,2,,7,Down Under Stunnah,WIN,6.32,29.15,1.94,97,1 of 3,1.94u,4.86,
+2026-12-28,Lismore,2,,7,Down Under Stunnah,WIN,7.90,29.15,0.43,22,2 of 3,2.37u,4.86,
+2026-12-28,Lismore,2,,7,Down Under Stunnah,WIN,10.69,29.15,2.37,118,3 of 3,4.74u,4.86,opens $10.69+ (2.2x ours): stake doubled
+2026-12-28,Lismore,2,,6,Launcher,WIN,9.86,44.50,1.18,59,1 of 3,1.18u,7.42,
+2026-12-28,Lismore,2,,6,Launcher,WIN,12.32,44.50,0.28,14,2 of 3,1.46u,7.42,
+2026-12-28,Lismore,2,,6,Launcher,WIN,16.32,44.50,1.46,73,3 of 3,2.92u,7.42,opens $16.32+ (2.2x ours): stake doubled
+2026-12-28,Lismore,2,,4,Maurraqa,WIN,5.83,26.97,2.13,106,1 of 3,2.13u,4.49,
+2026-12-28,Lismore,2,,4,Maurraqa,WIN,7.29,26.97,0.47,24,2 of 3,2.60u,4.49,
+2026-12-28,Lismore,2,,4,Maurraqa,WIN,9.89,26.97,2.60,130,3 of 3,5.20u,4.49,opens $9.89+ (2.2x ours): stake doubled
+2026-12-28,Lismore,3,,5,Boom Boom Bowie,WIN,4.39,20.62,2.98,149,1 of 3,2.98u,3.44,
+2026-12-28,Lismore,3,,5,Boom Boom Bowie,WIN,5.49,20.62,0.62,31,2 of 3,3.60u,3.44,
+2026-12-28,Lismore,3,,5,Boom Boom Bowie,WIN,7.57,20.62,3.60,180,3 of 3,7.20u,3.44,opens $7.57+ (2.2x ours): stake doubled
+2026-12-28,Lismore,3,,8,Prestige Reign,WIN,12.17,54.34,0.94,47,1 of 2,0.94u,9.06,
+2026-12-28,Lismore,3,,8,Prestige Reign,WIN,15.21,54.34,0.23,12,2 of 2,1.17u,9.06,
+2026-12-28,Lismore,3,,9,Prophet Rising,WIN,7.40,33.87,1.62,81,1 of 3,1.62u,5.64,
+2026-12-28,Lismore,3,,9,Prophet Rising,WIN,9.25,33.87,0.37,18,2 of 3,1.99u,5.64,
+2026-12-28,Lismore,3,,9,Prophet Rising,WIN,12.42,33.87,1.99,100,3 of 3,3.98u,5.64,opens $12.42+ (2.2x ours): stake doubled
+2026-12-28,Lismore,4,,1,Cornell,WIN,5.16,24.05,2.45,123,1 of 3,2.45u,4.01,
+2026-12-28,Lismore,4,,1,Cornell,WIN,6.45,24.05,0.53,26,2 of 3,2.98u,4.01,
+2026-12-28,Lismore,4,,1,Cornell,WIN,8.82,24.05,2.98,149,3 of 3,5.96u,4.01,opens $8.82+ (2.2x ours): stake doubled
+2026-12-28,Lismore,4,,2,Monarchal,WIN,5.99,27.68,2.07,103,1 of 3,2.07u,4.61,
+2026-12-28,Lismore,4,,2,Monarchal,WIN,7.49,27.68,0.45,22,2 of 3,2.52u,4.61,
+2026-12-28,Lismore,4,,2,Monarchal,WIN,10.16,27.68,2.52,126,3 of 3,5.04u,4.61,opens $10.16+ (2.2x ours): stake doubled
+2026-12-28,Lismore,4,,3,St Andrews,WIN,4.83,22.56,2.66,133,1 of 3,2.66u,3.76,
+2026-12-28,Lismore,4,,3,St Andrews,WIN,6.04,22.56,0.56,28,2 of 3,3.22u,3.76,
+2026-12-28,Lismore,4,,3,St Andrews,WIN,8.28,22.56,3.22,161,3 of 3,6.44u,3.76,opens $8.28+ (2.2x ours): stake doubled
+2026-12-28,Lismore,5,,6,Amazigh Torque,WIN,7.42,33.93,1.62,81,1 of 3,1.62u,5.66,
+2026-12-28,Lismore,5,,6,Amazigh Torque,WIN,9.28,33.93,0.37,18,2 of 3,1.99u,5.66,
+2026-12-28,Lismore,5,,6,Amazigh Torque,WIN,12.45,33.93,1.99,100,3 of 3,3.98u,5.66,opens $12.45+ (2.2x ours): stake doubled
+2026-12-28,Lismore,5,,1,Doingiteasy,WIN,6.17,28.46,2.00,100,1 of 3,2.00u,4.74,
+2026-12-28,Lismore,5,,1,Doingiteasy,WIN,7.71,28.46,0.44,22,2 of 3,2.44u,4.74,
+2026-12-28,Lismore,5,,1,Doingiteasy,WIN,10.44,28.46,2.44,122,3 of 3,4.88u,4.74,opens $10.44+ (2.2x ours): stake doubled
+2026-12-28,Lismore,5,,5,Tomoyuki,WIN,6.51,29.97,1.88,94,1 of 3,1.88u,5.00,
+2026-12-28,Lismore,5,,5,Tomoyuki,WIN,8.14,29.97,0.42,21,2 of 3,2.30u,5.00,
+2026-12-28,Lismore,5,,5,Tomoyuki,WIN,11.00,29.97,2.30,115,3 of 3,4.60u,5.00,opens $11.00+ (2.2x ours): stake doubled
+2026-12-28,Lismore,6,,11,Ever So Ready,WIN,5.48,25.44,2.29,114,1 of 3,2.29u,4.24,
+2026-12-28,Lismore,6,,11,Ever So Ready,WIN,6.85,25.44,0.50,25,2 of 3,2.79u,4.24,
+2026-12-28,Lismore,6,,11,Ever So Ready,WIN,9.33,25.44,2.79,140,3 of 3,5.58u,4.24,opens $9.33+ (2.2x ours): stake doubled
+2026-12-28,Lismore,6,,3,Lord Of Flames,WIN,5.74,15.01,2.17,108,1 of 3,2.17u,4.43,EARLY: $15 or shorter only
+2026-12-28,Lismore,6,,3,Lord Of Flames,WIN,7.18,15.01,0.47,24,2 of 3,2.64u,4.43,EARLY: $15 or shorter only
+2026-12-28,Lismore,6,,3,Lord Of Flames,WIN,9.76,15.01,2.64,132,3 of 3,5.28u,4.43,EARLY: $15 or shorter only; opens $9.76+ (2.2x ours): stake doubled
+2026-12-28,Lismore,6,,12,Subsiding,WIN,8.83,40.05,1.33,66,1 of 3,1.33u,6.67,
+2026-12-28,Lismore,6,,12,Subsiding,WIN,11.04,40.05,0.31,16,2 of 3,1.64u,6.67,
+2026-12-28,Lismore,6,,12,Subsiding,WIN,14.69,40.05,1.64,82,3 of 3,3.28u,6.67,opens $14.69+ (2.2x ours): stake doubled
+2026-12-28,Lismore,7,,2,Da Snoop Dog,WIN,11.71,52.40,0.98,49,1 of 2,0.98u,8.73,
+2026-12-28,Lismore,7,,2,Da Snoop Dog,WIN,14.64,52.40,0.23,12,2 of 2,1.21u,8.73,
+2026-12-28,Lismore,7,,9,Legenderry,WIN,5.16,15.01,2.46,123,1 of 3,2.46u,4.00,EARLY: $15 or shorter only
+2026-12-28,Lismore,7,,9,Legenderry,WIN,6.45,15.01,0.53,26,2 of 3,2.99u,4.00,EARLY: $15 or shorter only
+2026-12-28,Lismore,7,,9,Legenderry,WIN,8.81,15.01,2.99,150,3 of 3,5.98u,4.00,EARLY: $15 or shorter only; opens $8.81+ (2.2x ours): stake doubled
+2026-12-28,Lismore,7,,12,Zoulini,WIN,5.27,24.51,2.40,120,1 of 3,2.40u,4.09,
+2026-12-28,Lismore,7,,12,Zoulini,WIN,6.59,24.51,0.51,26,2 of 3,2.91u,4.09,
+2026-12-28,Lismore,7,,12,Zoulini,WIN,8.99,24.51,2.91,146,3 of 3,5.82u,4.09,opens $8.99+ (2.2x ours): stake doubled
