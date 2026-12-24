@@ -152,11 +152,11 @@ def bets_on(bm, a: str, b: str) -> None:
 
 
 def worked(rows: list) -> None:
-    """How fast the bot really works a race: every order it tried carries the second it tried, so a race's tries in time
-    order give the seconds between one and the next. Only races with three or more tries inside ten minutes count."""
+    """How fast the bot really works a race: BetMatic makes a record for every order it tried (a refused one has no
+    submit_time, so the record's own time is used), so a race's records in time order give the seconds between one and the next. Only races with three or more tries inside ten minutes count."""
     races, tries = {}, Counter()
     for x in rows:
-        lab, t = str(x.get("label") or ""), when(x.get("submit_time"))
+        lab, t = str(x.get("label") or ""), when(x.get("created_at"))
         if lab.startswith("gh-") and t:
             races.setdefault(re.sub(r"-n\d+.*$", "", lab), []).append((t, lab))
             tries[lab] += 1
@@ -170,7 +170,7 @@ def worked(rows: list) -> None:
         spans.append(t[-1] - t[0])
         alls.append(len(t))
     if not spans:
-        print("  no race with three or more orders tried")
+        print(f"  no race with three or more orders tried ({len(races)} races, {sum(tries.values())} timed records)")
         return
     print(f"  {len(spans)} races with three or more orders tried, {median(alls):.0f} a race ({min(alls)} to {max(alls)}): first try to last "
           f"{median(spans):.0f} seconds ({min(spans):.0f} to {max(spans):.0f}); between one try and the next, median {median(gaps):.1f}, "
