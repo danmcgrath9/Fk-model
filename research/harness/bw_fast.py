@@ -52,6 +52,18 @@ def group(df, vic):
     return np.where(~df.qld.astype(bool), "none", np.where(vic & df.state.astype(str).eq("VIC"), "VIC", "covered"))
 
 
+def by_name(hist):
+    """{horse name: its Betfair id the last time it ran}, from every past runner row that has one."""
+    h = hist[hist.horse_bw.notna() & hist.horse_name.notna()]
+    return h.sort_values("bw_start", kind="stable").drop_duplicates("horse_name", keep="last").set_index("horse_name").horse_bw
+
+
+def known(rows, ids):
+    """A card's horses with their ids. Betwatch has no Betfair id on a horse until Betfair's market is mapped, on 24 Dec 2026 about 9:40am, after
+    TAB's open; a horse without one was looked up as a stranger and priced with NO past form (Test 28). Its name finds it. An id Betwatch gives stands."""
+    return rows.assign(horse_bw=pd.to_numeric(rows.horse_bw, errors="coerce").fillna(rows.horse_name.map(ids).astype(float)))
+
+
 class Model:
     def __init__(self, hist, runs, today, vic=False):
         """hist: every Betwatch runner row before today. Trains once. vic: Victoria's sectionals are among `runs`."""
@@ -78,8 +90,14 @@ class Model:
         self.te = te[["race", "date", "won", "qld", "tab_open", "tab_last", "p_tab_open", "p_tree", "p_model", "state"]].copy()
         print("stage 2: " + ", ".join(f"{k} {a:.2f}/{b:.2f}" for k, (a, b) in self.w.items()), flush=True)
 
+    def known(self, rows):
+        if not hasattr(self, "ids"):
+            self.ids = by_name(self.hist)
+        return known(rows, self.ids)
+
     def inputs(self, rows):
         """Form inputs for today's races in `rows`, from only the history rows that can touch them."""
+        rows = self.known(rows)
         if not self.exact:                                               # the shortcut failed its self-test: the slow, full way
             df = frame(pd.concat([self.hist, rows], ignore_index=True), self.today, top=self.top)
             return self.sections(df[df.today].copy())
@@ -122,7 +140,7 @@ class Model:
 def selftest(m, rows):
     """Today's shortcut against the full rebuild, on real rows. On any difference the shortcut is not used: a live morning
     carries on with full rebuilds (minutes slower when a field changes), so no bet ever rests on inputs that disagree."""
-    full = frame(pd.concat([m.hist, rows], ignore_index=True), m.today, top=m.top)
+    rows = m.known(rows); full = frame(pd.concat([m.hist, rows], ignore_index=True), m.today, top=m.top)
     a = m.price(m.sections(full[full.today].copy())).set_index(["race", "number"]).sort_index()
     t = time.time(); b = m.price(m.inputs(rows)).set_index(["race", "number"]).sort_index(); t = time.time() - t
     bad = [c for c in FEAT + ["p_model", "p_s2", "edge"]

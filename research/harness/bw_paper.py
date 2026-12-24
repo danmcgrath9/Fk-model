@@ -101,7 +101,7 @@ class Paper(bw_fast.Model):
 
 def full_way(m, rows):
     """Today's races with every input worked out from the whole history with today's card in it: what sections() must equal."""
-    base = frame(pd.concat([m.hist, rows], ignore_index=True), m.today, top=m.top).reset_index(drop=True); P = prepare(base, margins(m.td, base))
+    base = frame(pd.concat([m.hist, m.known(rows)], ignore_index=True), m.today, top=m.top).reset_index(drop=True); P = prepare(base, margins(m.td, base))
     o, mk = ratings(P, **TUNED), ratings(P, market=last_chance(base), **TUNED_MARKET); d = add_vs(attach(base, m.runs, m.today)); assert len(d) == len(base)
     t = d.today; d["qld"] = d.k_track.isin(m.tracks); d.loc[t, "sec_runs"] = d.loc[t, "sec_runs"].fillna(0.0); d.loc[t, SECT_ALL] = d.loc[t, SECT_ALL].where(d.qld[t])
     rated(d, o, mk); add_figures(d, figures(base, times(m.td, m.raw, base), o[:, 1], TRAIN_END)); return d[t].copy()
@@ -210,27 +210,22 @@ def look(m, races, late_of=None):
 
 def card_test(m, races, session):
     """Test 28 (24 Dec 2026). The morning's edges on the day's picks were not there when the same card was priced again at night, by the same model.
-    Track condition is an input, and history is finished races, where it is filled in. Counts only: how much of a card is blank after the day and
-    before it; the day's picks with it blank; and 2026 with it blank ('none') or guessed (each track's commonest before 2026)."""
+    Track condition was blamed first and cleared (run 51589943436: blank or guessed, 2026 is the same). Horses' Betfair ids are the other blank: this
+    prices the day with them blank as the runs did until now, with the names standing in (bw_fast.known), and as Betwatch has them now. Counts only."""
     from greyhound import betwatch as B
-    blank = lambda r: ", ".join(f"{c} {(r[c].isna() | (r[c].astype(str).str.strip() == '')).mean():.0%}" for c in ("track_condition", "class", "driver", "trainer", "barrier", "bw_distance", "horse_bw"))
-    cards = lambda rs: pd.DataFrame([x for r in rs for x in runner_rows(r)]).drop_duplicates(["bw_race", "number"], keep="last")
-    raw = cards(races); print(f"blank on {m.today}'s card now: {blank(raw)}", flush=True)
-    for i in range(1, 5):
-        r = [B.compact(r) for r in B.fetch_day(session, (m.today + timedelta(days=i)).isoformat(), ("Harness",), B.AU_STATES)]
-        if r:
-            r = cards(r); print(f"blank on {m.today + timedelta(days=i)}'s card ({r.bw_race.nunique()} races, not run yet): {blank(r)}", flush=True)
-    h = m.hist[m.hist.bw_date.astype(str) >= "2026"]; print(f"blank in 2026's stored races: {blank(h)}", flush=True)
-    kind = lambda c: c.astype("string").str.split().str[0].str.upper().fillna("none"); old = m.hist[m.hist.bw_start < pd.Timestamp(TEST_START, tz="UTC")]
-    use = kind(old.track_condition).where(lambda c: c != "none").groupby(old.bw_track).agg(lambda c: c.mode().iloc[0] if c.notna().any() else "none")
-    rows = same_day_blind(fill_today(raw))
-    for name, r in (("as it is now", rows), ("condition blank", rows.assign(track_condition=None))):
-        d = m.price(m.inputs(r), late_share(r)); d = d[d.book_first >= 1]; print(f"{m.today}, {name}: {int((d.edge >= LOW).sum())} at 5%, {int((d.edge >= HIGH).sum())} at 10%, no-TAB price above 1 in 2 on {int((d.p_model > .5).sum())} runners", flush=True)
-    for name, f in (("as stored", lambda t: t.cond.astype(str)), ("blank", lambda t: pd.Series("none", t.index)), ("the track's usual", lambda t: t.TRACK.astype(str).map(use).fillna("none"))):
-        t = m.te.copy(); c = f(t); t["cond"] = pd.Categorical(c, categories=sorted(set(c) | set(m.te.cond.astype(str)) | {"none"})); t["p_model"] = m.chances(t); p = m.price(t)
-        x = p.merge(bw_scr.read(m.bw_dir, TEST_START[:7]), on=["race", "number"], how="left"); bt = x.groupby("race").tab_open.transform(lambda s: (1 / s).sum()) + x.late_first; q = x.p_s2 * (1 - x.late_first / bt)
-        b = x[x.late_n.notna() & (bt >= 1) & (x.tab_last > 1) & (q * x.tab_open >= 1 + HIGH)]; r = np.where(b.won == 1, (b.tab_open - 1) * (1 - b.late_out), -1.0)
-        print(f"2026, condition {name}: log loss alone {ll(p.p_model, p):.4f}, with TAB {ll(p.p_s2, p):.4f} (TAB first {ll(p.p_tab_open, p):.4f}); 10% edge {len(b):,} bets, {int(b.won.sum())} winners, {r.mean():+.1%} ({r.sum():+.1f} units)", flush=True)
+    raw = pd.DataFrame([x for r in races for x in runner_rows(r)]).drop_duplicates(["bw_race", "number"], keep="last"); rows = same_day_blind(fill_today(raw)); res = raw.set_index(["bw_race", "number"]).bw_pos
+    for i in range(1, 4):
+        r = pd.DataFrame([x for q in B.fetch_day(session, (date.today() + timedelta(days=i)).isoformat(), ("Harness",), B.AU_STATES) for x in runner_rows(B.compact(q))])
+        if len(r):
+            no = r.horse_bw.isna(); print(f"a card {i} days off: {len(r)} runners, {int(no.sum())} with no id, {int(m.known(r).horse_bw[no].notna().sum())} of them known by name", flush=True)
+    h = m.hist[m.hist.horse_bw.notna() & m.hist.horse_name.notna()].sort_values("bw_start", kind="stable"); prev = h.groupby("horse_name").horse_bw.shift(1); new = h.bw_date.astype(str) >= "2026"
+    first = ~h.horse_bw.duplicated(); print(f"2026: name gives the right id on {(prev == h.horse_bw)[new & ~first].mean():.2%} of {int((new & ~first).sum()):,} runners that had run before, a wrong one on {(prev.notna() & (prev != h.horse_bw))[new].mean():.2%} of all", flush=True)
+    keep = m.known; none = rows.assign(horse_bw=np.nan)
+    for name, r, fix in (("ids as they are now", rows, True), ("ids blank, as until now", none, False), ("ids blank, found by name", none, True)):
+        m.known = keep if fix else (lambda z: z); x = m.inputs(r); d = m.price(x, late_share(r)); d = d[d.book_first >= 1]; d["won"] = [int(res.get((a, b)) == 1) for a, b in zip(d.race, d.number)]; d = d[d.groupby("race").won.transform("sum") == 1]
+        print(f"{m.today}, {name}: {(x.bwh_runs.fillna(0) == 0).mean():.0%} of runners with no past run; {d.race.nunique()} races, log loss alone {ll(d.p_model, d):.4f}, with TAB {ll(d.p_s2, d):.4f}, TAB first {ll(d.p_tab_open, d):.4f}; "
+              f"{int((d.edge >= LOW).sum())} at 5%, {int((d.edge >= HIGH).sum())} at 10%", flush=True)
+    m.known = keep
 
 
 def main():
@@ -252,7 +247,7 @@ def main():
     with tempfile.NamedTemporaryFile("wb", suffix=".pem", delete=False) as fh:
         fh.write(base64.b64decode(a.pub)); pk = Path(fh.name)
     if a.look:
-        rs = [B.compact(r) for r in B.fetch_day(B._session(), today.isoformat(), ("Harness",), B.AU_STATES)]; m.bw_dir = a.cache; card_test(m, rs, B._session()); o = look(m, rs); lines, _ = sealed.seal(json.dumps(o).encode(), pk); print("\n".join(lines))
+        rs = [B.compact(r) for r in B.fetch_day(B._session(), today.isoformat(), ("Harness",), B.AU_STATES)]; card_test(m, rs, B._session()); o = look(m, rs); lines, _ = sealed.seal(json.dumps(o).encode(), pk); print("\n".join(lines))
         print(f"{today}: {len({(x['track'], x['race']) for x in o})} races priced, {len({(x['track'], x['race']) for x in o if x['done']})} run; {sum(x['edge'] >= HIGH for x in o)} at 10%, {sum(x['edge'] >= LOW for x in o)} at 5%"); return
     s = B._session(); hh, mm = map(int, a.until.split(":")); form, sig, picks, sheet, orders, checked, check_at, check = {}, {}, {}, {}, {}, None, 0, None; tested, polls, errs, shown, last, line, lines, body = None, 0, 0, None, 0, 0, [], None
     if a.sheet_only:
@@ -286,6 +281,7 @@ def main():
             if len(rows):
                 new = {k: hash(tuple(map(str, g[SIG].to_numpy().ravel()))) for k, g in rows.groupby("bw_race")}; ch = [k for k in new if sig.get(k) != new[k]]
                 if tested is None:
+                    no = rows.horse_bw.isna(); print(f"{int(no.sum())} of {len(rows)} runners have no Betfair id yet, {int(m.known(rows).horse_bw[no].notna().sum())} of them known by name", flush=True)
                     tested = selftest(m, rows)
                 if ch:
                     x = m.inputs(rows[rows.bw_race.isin(ch)])
