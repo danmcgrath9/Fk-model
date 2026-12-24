@@ -27,7 +27,7 @@ def test_a_race_that_never_fired_and_the_label():
 
 def test_steps_print_no_name_or_number():
     s = G.steps([{"logs": [{"log": "[2026/12/19 08:01:05] TAB, Some Person : Skipped BIG DARRYL price 4.2 is lower than 4.5"}]}])
-    assert len(s) == 1 and "DARRYL" not in s[0][1] and not any(c.isdigit() for c in s[0][1]) and "erson" not in s[0][1]
+    assert [w for _, w in s] == ["skipped price is lower than"]
 
 
 def test_only_the_dogs_orders_that_were_not_cancelled_and_nothing_asked_of_an_unfired_race():

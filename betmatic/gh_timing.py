@@ -18,6 +18,7 @@ import re
 import sys
 import time
 from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from statistics import median
 
@@ -26,6 +27,12 @@ import requests                            # noqa: E402
 from betmatic_send import BM, results      # noqa: E402
 
 STAMP = re.compile(r"\[(\d{4}/\d\d/\d\d \d\d:\d\d:\d\d)\] ?(.*)")
+
+
+OWN = set("""skipped skip queued checking bots bot price odds max min maximum minimum balance bet placed success successful failed
+error attempt attempts retry retrying waiting market open closed not available low lower higher high than insufficient funds
+session sessions review rejected accepted scratched suspended stopped cancelled started received placing found loading login
+page stake amount limit reached current required runner runners race""".split())
 
 
 def race_key(lab: str) -> str:
@@ -51,8 +58,14 @@ def steps(logs) -> list:
             m = STAMP.search(str(x.get("log")))
             if m:
                 t = datetime.strptime(m[1], "%Y/%m/%d %H:%M:%S").replace(tzinfo=timezone.utc).timestamp()
-                out.append((t, " ".join(re.findall(r"\b[a-z]{2,}\b", re.sub(r"^.*? :", "", m[2])))[:60]))
-    return sorted(out)
+                out.append((t, plain(m[2])))
+    return sorted(out, key=lambda x: x[0])           # the bot's own order within a second
+
+
+def plain(line: str) -> str:
+    """The bot's words with every name and number out: lower-case words, and the capitalised ones known to be its own."""
+    w = re.findall(r"[A-Za-z]+", re.sub(r"^[^:]*?, [^:|]*? ?:", "", line))
+    return " ".join(x.lower() for x in w if x.islower() and len(x) > 1 or x.lower() in OWN)[:90]
 
 
 def near(t: float, ref: float) -> float:
@@ -104,9 +117,8 @@ def read(bm, race: list) -> list:
     """What the bot logged and bet on each fired order of a race; nothing is asked about a race that never fired."""
     out = [{"fired": when(n["triggered_at"]) if n.get("triggered_at") else None, "steps": [], "bet": False,
             "dog": dog(n["label"]), "id": n.get("id")} for n in race]
-    for o in out:
-        if not o["fired"]:
-            continue
+
+    def ask(o):
         try:
             o["steps"] = steps(bm.get(f"/bot/logs/{o['id']}/"))
             got = bm.get(f"/bet/notification/{o['id']}/")
@@ -114,8 +126,15 @@ def read(bm, race: list) -> list:
             o["bet"] = any(isinstance(x, dict) and x.get("submit_result") == "Success" for x in (recs if isinstance(recs, list) else [recs]))
         except requests.HTTPError:
             pass
-        time.sleep(0.05)
+    with ThreadPoolExecutor(4) as ex:                # reads only; BetMatic puts no limit on its data endpoints
+        list(ex.map(ask, [o for o in out if o["fired"]]))
     return out
+
+
+def bets_on(bm, a: str, b: str) -> None:
+    """Every dogs' bet TAB took on those days (GET /bet/): how many, on how many dogs, and how many dogs more than once."""
+    rows = [x for x in bm.get_all("/bet/", date_from=a, date_to=b, code="Greyhounds") if isinstance(x, dict)]
+    print(f"bets on record for the dogs: {len(rows)}; what BetMatic keeps on one: {', '.join(sorted(rows[0])) if rows else 'nothing'}")
 
 
 def show(rs: list) -> None:
@@ -138,7 +157,8 @@ def main() -> int:
     ap.add_argument("--races", type=int, default=5)
     a = ap.parse_args()
     t0 = time.monotonic()
-    bm, every, last = BM(), [], Counter()
+    bm, every, last, spans = BM(), [], Counter(), []
+    bets_on(bm, a.first, a.last)
     days = listed(bm, a.first, a.last)
     print(f"{len(days)} race days with dogs' orders, read in {time.monotonic() - t0:.0f} seconds")
     for day, by in sorted(days.items()):
@@ -148,15 +168,17 @@ def main() -> int:
         for k in sample(sorted(fired, key=lambda k: min(str(n["triggered_at"]) for n in fired[k] if n.get("triggered_at"))), a.races):
             got = read(bm, fired[k])
             rs.append(race_times(got))
-            last.update(o["steps"][-1][1] for o in got if o["steps"])
+            last.update(" > ".join(dict.fromkeys(w for _, w in o["steps"])) for o in got if o["steps"])
+            spans += [o["steps"][-1][0] - o["steps"][0][0] for o in got if o["steps"]]
         if rs:
             show(rs)
             every += rs
     if every:
         print("every day read:")
         show(every)
-        print("the bot's last word on an order, commonest first (dogs' names and numbers taken out):")
-        for w, n in last.most_common(12):
+        print(f"orders the bot was still trying 20 seconds after it first had them: {sum(x > 20 for x in spans)} of {len(spans)}")
+        print("the bot's words on an order, commonest first (dogs' names and numbers taken out):")
+        for w, n in last.most_common(15):
             print(f"  {n}: {w or '(nothing in lower case)'}")
     print(f"{time.monotonic() - t0:.0f} seconds")
     return 0
