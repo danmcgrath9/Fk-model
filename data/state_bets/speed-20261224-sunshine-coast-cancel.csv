@@ -1,0 +1,10 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-26-sunshinecoast-r1-n11-s1,1,11,Abundantly,22.25,87.71,32,14265435,rebuilt
+fk-2026-12-26-sunshinecoast-r2-n8-s1,2,8,Pretty Smashing,15.69,62.93,46,14265494,rebuilt
+fk-2026-12-26-sunshinecoast-r2-n10-s1,2,10,Tempting Conza,11.56,47.06,64,14265505,rebuilt
+fk-2026-12-26-sunshinecoast-r3-n8-s1,3,8,Mean King,14.41,58.01,50,14265521,rebuilt
+fk-2026-12-26-sunshinecoast-r6-n10-s1,6,10,Hot Cocoa,17.70,70.55,40,14265688,rebuilt
+fk-2026-12-26-sunshinecoast-r7-n6-s1,7,6,Conformity,16.12,64.57,44,14265738,rebuilt
+fk-2026-12-26-sunshinecoast-r8-n4-s1,8,4,Inca Trail,17.37,69.32,41,14265780,rebuilt
+fk-2026-12-26-sunshinecoast-r8-n5-s1,8,5,Ramp It Up,14.09,56.78,52,14265813,rebuilt
+fk-2026-12-26-sunshinecoast-r8-n9-s1,8,9,Urban Lad,12.13,49.27,60,14265824,rebuilt

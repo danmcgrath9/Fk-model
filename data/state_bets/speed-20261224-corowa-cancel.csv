@@ -1,0 +1,20 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-29-corowa-r1-n4-s1,1,4,Curly Bend,26.77,115.00,20,14277780,Notification has been scheduled.
+fk-2026-12-29-corowa-r2-n9-s1,2,9,Aerialize,8.41,38.22,70,14277794,Notification has been scheduled.
+fk-2026-12-29-corowa-r3-n6-s1,3,6,Comanche Fire,17.75,77.82,32,14277800,Notification has been scheduled.
+fk-2026-12-29-corowa-r4-n6-s1,4,6,Apple Eyes,9.28,42.00,63,14277810,Notification has been scheduled.
+fk-2026-12-29-corowa-r4-n7-s1,4,7,Asami,18.92,82.67,30,14277813,Notification has been scheduled.
+fk-2026-12-29-corowa-r4-n8-s1,4,8,Babushka's Pride,37.93,160.23,14,14277815,Notification has been scheduled.
+fk-2026-12-29-corowa-r4-n1-s1,4,1,Edika,14.31,63.41,40,14277817,Notification has been scheduled.
+fk-2026-12-29-corowa-r4-n2-s1,4,2,Forrest Gump,8.19,37.29,72,14277819,Notification has been scheduled.
+fk-2026-12-29-corowa-r4-n3-s1,4,3,Legal Size,9.51,43.00,62,14277822,Notification has been scheduled.
+fk-2026-12-29-corowa-r6-n12-s1,6,12,Bar La La,29.69,126.92,18,14277851,Notification has been scheduled.
+fk-2026-12-29-corowa-r6-n7-s1,6,7,Black Adam,7.59,34.67,79,14277853,Notification has been scheduled.
+fk-2026-12-29-corowa-r6-n1-s1,6,1,Brutal Eyes,29.70,126.97,18,14277856,Notification has been scheduled.
+fk-2026-12-29-corowa-r7-n4-s1,7,4,Dolly,41.29,173.69,13,14277873,Notification has been scheduled.
+fk-2026-12-29-corowa-r7-n2-s1,7,2,Foreman's Gully,11.94,53.36,48,14277875,Notification has been scheduled.
+fk-2026-12-29-corowa-r7-n6-s1,7,6,Homeward,16.91,74.31,33,14277877,Notification has been scheduled.
+fk-2026-12-29-corowa-r7-n7-s1,7,7,Magna Mak,31.78,135.43,18,14277879,Notification has been scheduled.
+fk-2026-12-29-corowa-r7-n11-s1,7,11,Ponte Arcobaleno,24.27,104.80,23,14277881,Notification has been scheduled.
+fk-2026-12-29-corowa-r7-n12-s1,7,12,Queue Jumper,17.13,75.23,33,14277883,Notification has been scheduled.
+fk-2026-12-29-corowa-r7-n3-s1,7,3,Rattle'n'roll,11.82,52.83,48,14277885,Notification has been scheduled.

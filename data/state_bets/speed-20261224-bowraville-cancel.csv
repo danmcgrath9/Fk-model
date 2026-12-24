@@ -1,0 +1,14 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-29-bowraville-r1-n1-s1,1,1,Nomorecloudydays,40.82,171.81,14,14277890,Notification has been scheduled.
+fk-2026-12-29-bowraville-r1-n4-s1,1,4,Sweet Disposition,9.80,44.24,60,14277895,Notification has been scheduled.
+fk-2026-12-29-bowraville-r2-n4-s1,2,4,Cassie's Lad,12.55,55.96,46,14277904,Notification has been scheduled.
+fk-2026-12-29-bowraville-r2-n7-s1,2,7,Finding Elle,22.44,97.25,24,14277906,Notification has been scheduled.
+fk-2026-12-29-bowraville-r2-n8-s1,2,8,Green Meadows,14.12,62.60,40,14277908,Notification has been scheduled.
+fk-2026-12-29-bowraville-r2-n1-s1,2,1,Legin,8.81,39.97,67,14277910,Notification has been scheduled.
+fk-2026-12-29-bowraville-r2-n3-s1,2,3,Montgomery,17.39,76.33,32,14277913,Notification has been scheduled.
+fk-2026-12-29-bowraville-r3-n2-s1,3,2,Choosy,11.39,51.02,50,14277920,Notification has been scheduled.
+fk-2026-12-29-bowraville-r4-n1-s1,4,1,Are Ee Que,16.44,72.32,34,14277933,Notification has been scheduled.
+fk-2026-12-29-bowraville-r4-n4-s1,4,4,Fancy Shoulder,7.87,35.88,76,14277941,Notification has been scheduled.
+fk-2026-12-29-bowraville-r5-n2-s1,5,2,Avariella,23.28,100.69,24,14277949,Notification has been scheduled.
+fk-2026-12-29-bowraville-r5-n1-s1,5,1,Barsandbi,8.99,40.74,66,14277951,Notification has been scheduled.
+fk-2026-12-29-bowraville-r5-n6-s1,5,6,Clan D'oro,41.01,172.56,14,14277957,Notification has been scheduled.

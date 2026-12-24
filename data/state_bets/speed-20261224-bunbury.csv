@@ -1,0 +1,20 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2026-12-28,Bunbury,1,,11,Ash Warrior,WIN,11.17,45.54,1.31,66,1 of 3,1.31u,7.59,
+2026-12-28,Bunbury,1,,11,Ash Warrior,WIN,13.96,45.54,0.22,11,2 of 3,1.53u,7.59,
+2026-12-28,Bunbury,1,,11,Ash Warrior,WIN,16.70,45.54,1.53,76,3 of 3,3.06u,7.59,opens $16.70+ (2.2x ours): stake doubled
+2026-12-28,Bunbury,2,,10,Ginger Glitz,WIN,9.92,40.67,1.49,74,1 of 3,1.49u,6.78,
+2026-12-28,Bunbury,2,,10,Ginger Glitz,WIN,12.40,40.67,0.24,12,2 of 3,1.73u,6.78,
+2026-12-28,Bunbury,2,,10,Ginger Glitz,WIN,14.92,40.67,1.73,86,3 of 3,3.46u,6.78,opens $14.92+ (2.2x ours): stake doubled
+2026-12-28,Bunbury,3,,4,Banffshire,WIN,15.55,62.39,0.92,46,1 of 2,0.92u,10.40,
+2026-12-28,Bunbury,3,,4,Banffshire,WIN,19.44,62.39,0.16,8,2 of 2,1.08u,10.40,
+2026-12-28,Bunbury,3,,10,My Breanna,WIN,13.98,56.38,1.03,52,1 of 2,1.03u,9.40,
+2026-12-28,Bunbury,3,,10,My Breanna,WIN,17.48,56.38,0.17,8,2 of 2,1.20u,9.40,
+2026-12-28,Bunbury,4,,2,Beejay Boy,WIN,11.44,46.57,1.28,64,1 of 3,1.28u,7.76,
+2026-12-28,Bunbury,4,,2,Beejay Boy,WIN,14.30,46.57,0.21,10,2 of 3,1.49u,7.76,
+2026-12-28,Bunbury,4,,2,Beejay Boy,WIN,17.08,46.57,1.49,74,3 of 3,2.98u,7.76,opens $17.08+ (2.2x ours): stake doubled
+2026-12-28,Bunbury,4,,5,Free To Fly,WIN,12.41,50.34,1.17,58,1 of 2,1.17u,8.39,
+2026-12-28,Bunbury,4,,5,Free To Fly,WIN,15.51,50.34,0.19,10,2 of 2,1.36u,8.39,
+2026-12-28,Bunbury,7,,4,Neap Tide,WIN,18.07,71.95,0.79,40,1 of 2,0.79u,11.99,
+2026-12-28,Bunbury,7,,4,Neap Tide,WIN,22.59,71.95,0.13,6,2 of 2,0.92u,11.99,
+2026-12-28,Bunbury,7,,9,Sunday Mass,WIN,16.28,65.16,0.88,44,1 of 2,0.88u,10.86,
+2026-12-28,Bunbury,7,,9,Sunday Mass,WIN,20.35,65.16,0.15,8,2 of 2,1.03u,10.86,
