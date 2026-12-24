@@ -99,6 +99,8 @@ def check(a):
     for s in sessions(bm):
         print(f"session {s.get('id')}: bookie={s.get('bookie')} bot_running={s.get('bot_running')} "
               f"balance ${float(s.get('balance') or 0):,.2f} (bonus ${float(s.get('bonus_balance') or 0):,.2f}) as at {s.get('update_time')}")
+        if s.get("bot_running"):   # its settings, numbers and switches only (24 Dec 2026, speed audit): never a name or login
+            print("  settings:", {k: v for k, v in s.items() if v is None or isinstance(v, (bool, int, float))}, "| other fields:", sorted(k for k, v in s.items() if isinstance(v, (str, list, dict))))
     r = readiness(bm)
     print(f"readiness: {r.get('problems')} problem(s), {r.get('bot_session_running')} bot machine(s) connected, "
           f"{r.get('accounts_running')} session(s) running. {r.get('bot_session_note', '')} {r.get('bot_version_note', '')}".rstrip())
