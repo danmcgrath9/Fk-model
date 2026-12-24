@@ -1,0 +1,328 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-27-kerang-r2-n4-s4,2,4,Diesel Desmond,5.94,16.17,245,14279424,Notification has been scheduled.
+fk-2026-12-27-townsville-r6-n3-s4,6,3,Lim's Teide,6.37,17.36,237,14279425,Notification has been scheduled.
+fk-2026-12-27-townsville-r9-n2-s4,9,2,Metalcraft,6.40,17.44,236,14279427,Notification has been scheduled.
+fk-2026-12-27-geraldton-r2-n5-s4,2,5,Rastafari,6.44,17.54,234,14279428,Notification has been sent.
+fk-2026-12-27-townsville-r2-n5-s4,2,5,Corpulent,6.45,17.58,233,14279429,Notification has been scheduled.
+fk-2026-12-27-hobart-r3-n1-s4,3,1,Geegees Missile,5.54,15.10,232,14279430,Notification has been scheduled.
+fk-2026-12-27-hobart-r4-n6-s4,4,6,Auntie Lisa,5.54,15.01,232,14279432,Notification has been scheduled.
+fk-2026-12-27-hobart-r7-n7-s4,7,7,Little El,6.29,17.14,228,14279434,Notification has been scheduled.
+fk-2026-12-27-geraldton-r2-n7-s4,2,7,Bubbles In Rio,5.68,15.01,226,14279436,Notification has been sent.
+fk-2026-12-27-townsville-r5-n13-s3,5,13,Army Green,6.65,18.11,224,14279438,Notification has been scheduled.
+fk-2026-12-27-hobart-r2-n2-s4,2,2,The Trine,6.35,17.30,224,14279439,Notification has been scheduled.
+fk-2026-12-28-stonycreek-r4-n10-s4,4,10,Crush Puppy,6.46,17.60,220,14279440,Notification has been scheduled.
+fk-2026-12-27-geraldton-r7-n1-s3,7,1,De Grandhomme,6.81,15.01,217,14279441,Notification has been scheduled.
+fk-2026-12-27-geraldton-r3-n1-s4,3,1,Life Young Ever,5.50,14.98,214,14279443,Notification has been sent.
+fk-2026-12-27-hobart-r4-n1-s4,4,1,Artemis Lad,6.66,18.14,212,14279444,Notification has been scheduled.
+fk-2026-12-27-townsville-r4-n1-s3,4,1,Heart Of Vienna,7.10,19.35,206,14279445,Notification has been scheduled.
+fk-2026-12-27-geraldton-r5-n3-s3,5,3,Truly Gallant,7.13,19.44,206,14279446,Notification has been sent.
+fk-2026-12-27-townsville-r9-n11-s3,9,11,Mind Over Matter,7.19,15.01,204,14279447,Notification has been scheduled.
+fk-2026-12-27-hobart-r9-n1-s4,9,1,Durazzo,6.99,19.04,199,14279448,Notification has been scheduled.
+fk-2026-12-27-hobart-r9-n4-s4,9,4,Cripps,5.02,13.69,193,14279449,Notification has been scheduled.
+fk-2026-12-27-geraldton-r7-n4-s3,7,4,Southland,7.55,20.56,192,14279451,Notification has been scheduled.
+fk-2026-12-27-hobart-r1-n4-s4,1,4,Fiorente De Legend,7.26,19.78,190,14279452,Notification has been scheduled.
+fk-2026-12-27-townsville-r4-n3-s3,4,3,Stylish Diamond,7.79,21.22,184,14279454,Notification has been scheduled.
+fk-2026-12-27-hobart-r8-n1-s4,8,1,Aristopolos,4.90,13.35,183,14279455,Notification has been scheduled.
+fk-2026-12-27-kerang-r8-n4-s3,8,4,Power Of Time,7.52,15.01,181,14279456,Notification has been scheduled.
+fk-2026-12-27-kerang-r6-n2-s3,6,2,Snappy Beau,7.60,20.72,179,14279459,Notification has been scheduled.
+fk-2026-12-27-townsville-r1-n1-s3,1,1,Andless Love,8.27,22.55,172,14279461,Notification has been scheduled.
+fk-2026-12-27-geraldton-r1-n9-s3,1,9,Jolly Joy,8.24,22.47,172,14279463,Notification has been sent.
+fk-2026-12-27-townsville-r4-n2-s3,4,2,Je Suis Boom,8.42,22.95,168,14279464,Notification has been scheduled.
+fk-2026-12-27-kerang-r2-n5-s3,2,5,From Yesterday,8.15,22.20,164,14279465,Notification has been scheduled.
+fk-2026-12-27-townsville-r8-n8-s3,8,8,Hurkle Durkle,8.63,23.53,163,14279467,Notification has been scheduled.
+fk-2026-12-27-hobart-r10-n1-s3,10,1,Zambezi Blonde,8.53,23.26,156,14279468,Notification has been scheduled.
+fk-2026-12-27-geraldton-r8-n3-s3,8,3,Dirty Habits,8.99,24.51,156,14279470,Notification has been scheduled.
+fk-2026-12-28-stonycreek-r5-n4-s3,5,4,Love Sparkles,8.58,23.40,154,14279471,Notification has been scheduled.
+fk-2026-12-27-geraldton-r8-n1-s3,8,1,Cheyne Bay,9.21,25.09,151,14279472,Notification has been scheduled.
+fk-2026-12-27-geraldton-r6-n1-s3,6,1,Crimmo,9.22,25.14,150,14279473,Notification has been sent.
+fk-2026-12-27-townsville-r1-n2-s3,1,2,Bob's Kokopop,9.72,26.48,142,14279474,Notification has been scheduled.
+fk-2026-12-27-geraldton-r9-n6-s3,9,6,Champeze,9.75,26.56,142,14279476,Notification has been scheduled.
+fk-2026-12-27-townsville-r1-n5-s3,1,5,Shorts Fury,10.01,27.29,137,14279478,Notification has been scheduled.
+fk-2026-12-27-kerang-r4-n4-s3,4,4,Chantra,9.57,26.10,136,14279479,Notification has been scheduled.
+fk-2026-12-27-hobart-r8-n3-s3,8,3,Valley Star,9.72,26.49,133,14279480,Notification has been scheduled.
+fk-2026-12-27-hobart-r3-n3-s3,3,3,Hububbajahn,9.95,15.01,130,14279481,Notification has been scheduled.
+fk-2026-12-27-kerang-r1-n10-s3,1,10,Vain Beauty,9.96,15.01,129,14279483,Notification has been scheduled.
+fk-2026-12-27-kerang-r4-n3-s3,4,3,Surely Special,10.26,27.98,125,14279484,Notification has been scheduled.
+fk-2026-12-28-stonycreek-r3-n9-s3,3,9,Faith In Zadar,10.23,15.01,125,14279485,Notification has been scheduled.
+fk-2026-12-27-kerang-r7-n5-s3,7,5,Caribbean Villa,10.41,28.39,123,14279486,Notification has been scheduled.
+fk-2026-12-27-kerang-r8-n6-s3,8,6,Brazenga,10.42,28.41,123,14279487,Notification has been scheduled.
+fk-2026-12-27-townsville-r8-n9-s3,8,9,Supid Date,11.04,15.01,123,14279488,Notification has been scheduled.
+fk-2026-12-27-hobart-r6-n2-s3,6,2,Jammin Jimmy,10.48,28.58,122,14279489,Notification has been scheduled.
+fk-2026-12-27-hobart-r6-n5-s3,6,5,Accusaient,10.63,28.98,120,14279490,Notification has been scheduled.
+fk-2026-12-27-kerang-r5-n1-s3,5,1,Frederick,10.79,29.41,118,14279491,Notification has been scheduled.
+fk-2026-12-27-hobart-r1-n3-s3,1,3,Elegantly Written,10.75,29.32,118,14279492,Notification has been scheduled.
+fk-2026-12-27-geraldton-r1-n8-s4,1,8,Gold Chantilly,4.42,12.05,118,14279493,Notification has been sent.
+fk-2026-12-27-kerang-r3-n1-s3,3,1,Montoya Mak,11.59,15.01,108,14279494,Notification has been scheduled.
+fk-2026-12-27-hobart-r3-n2-s3,3,2,Buzzoffski,11.53,31.42,108,14279495,Notification has been scheduled.
+fk-2026-12-27-kerang-r3-n10-s3,3,10,Royal Overture,11.76,32.05,106,14279496,Notification has been scheduled.
+fk-2026-12-28-stonycreek-r1-n5-s3,1,5,Royal Business,11.73,31.98,106,14279497,Notification has been scheduled.
+fk-2026-12-27-townsville-r5-n10-s3,5,10,Lieutenant Tambo,12.61,34.37,105,14279498,Notification has been scheduled.
+fk-2026-12-27-geraldton-r4-n3-s3,4,3,Safari Boy,12.58,34.30,105,14279499,Notification has been sent.
+fk-2026-12-28-stonycreek-r6-n11-s3,6,11,Flying Jude,11.87,32.37,105,14279500,Notification has been scheduled.
+fk-2026-12-27-geraldton-r4-n1-s3,4,1,Kentucky Blue,12.82,34.96,103,14279501,Notification has been sent.
+fk-2026-12-27-kerang-r8-n5-s3,8,5,Olatunde,12.14,33.09,102,14279502,Notification has been scheduled.
+fk-2026-12-28-stonycreek-r4-n5-s3,4,5,Khan Capital,12.25,33.39,101,14279503,Notification has been scheduled.
+fk-2026-12-27-townsville-r2-n2-s3,2,2,Artful Persuasion,13.28,36.19,99,14279504,Notification has been scheduled.
+fk-2026-12-27-hobart-r1-n5-s3,1,5,I'm A Machine,12.56,34.23,98,14279505,Notification has been scheduled.
+fk-2026-12-27-townsville-r7-n3-s3,7,3,Keep Safe,13.53,36.87,97,14279506,Notification has been scheduled.
+fk-2026-12-27-geraldton-r4-n9-s3,4,9,Mt Magnet Gold,13.49,36.77,97,14279507,Notification has been sent.
+fk-2026-12-27-geraldton-r9-n8-s3,9,8,Girls On Fire,13.76,37.51,95,14279508,Notification has been scheduled.
+fk-2026-12-28-stonycreek-r2-n11-s3,2,11,Galaxy Grace,13.05,15.01,94,14279509,Notification has been scheduled.
+fk-2026-12-27-hobart-r9-n6-s3,9,6,Just Cruisin',13.20,35.99,93,14279510,Notification has been scheduled.
+fk-2026-12-27-geraldton-r5-n2-s3,5,2,Cantilever,14.51,39.57,90,14279511,Notification has been sent.
+fk-2026-12-27-hobart-r7-n4-s3,7,4,Night Invader,13.79,37.58,88,14279512,Notification has been scheduled.
+fk-2026-12-27-townsville-r7-n6-s3,7,6,Golden Octavian,14.83,40.43,87,14279513,Notification has been scheduled.
+fk-2026-12-27-kerang-r5-n4-s3,5,4,Minesite,14.04,38.29,86,14279514,Notification has been scheduled.
+fk-2026-12-27-townsville-r3-n5-s3,3,5,Khabalov,15.05,41.04,86,14279516,Notification has been scheduled.
+fk-2026-12-27-townsville-r7-n1-s3,7,1,Aqua Storm,15.10,41.18,86,14279518,Notification has been scheduled.
+fk-2026-12-27-geraldton-r4-n7-s3,4,7,Clever Combat,15.10,41.18,86,14279519,Notification has been sent.
+fk-2026-12-27-kerang-r1-n5-s3,1,5,Ninetyfiveinafifty,14.52,39.58,84,14279520,Notification has been scheduled.
+fk-2026-12-27-kerang-r5-n8-s3,5,8,Knock Of Beers,14.35,39.12,84,14279521,Notification has been scheduled.
+fk-2026-12-27-hobart-r7-n3-s3,7,3,Island Warrior,14.76,40.24,82,14279522,Notification has been scheduled.
+fk-2026-12-28-stonycreek-r6-n3-s3,6,3,Dealer Sing,14.92,40.66,81,14279523,Notification has been scheduled.
+fk-2026-12-27-townsville-r6-n2-s3,6,2,Super Freeze,15.97,43.54,80,14279524,Notification has been scheduled.
+fk-2026-12-27-geraldton-r5-n4-s3,5,4,Royal Gap,15.92,43.42,80,14279527,Notification has been sent.
+fk-2026-12-28-stonycreek-r5-n2-s3,5,2,Hard To Go Wrong,15.01,40.93,80,14279529,Notification has been scheduled.
+fk-2026-12-27-kerang-r3-n9-s3,3,9,Reel Raider,15.76,42.97,76,14279530,Notification has been scheduled.
+fk-2026-12-27-kerang-r3-n3-s3,3,3,Water Mill,15.79,43.05,76,14279531,Notification has been scheduled.
+fk-2026-12-27-kerang-r5-n6-s3,5,6,Miss Himalaya,15.69,42.79,76,14279533,Notification has been scheduled.
+fk-2026-12-27-hobart-r6-n7-s3,6,7,Bella Chinkara,15.73,42.89,76,14279534,Notification has been scheduled.
+fk-2026-12-27-hobart-r10-n6-s3,10,6,Geegeeschaser,15.67,42.71,76,14279535,Notification has been scheduled.
+fk-2026-12-27-geraldton-r3-n4-s3,3,4,Written Words,16.66,45.43,76,14279536,Notification has been sent.
+fk-2026-12-27-hobart-r5-n7-s3,5,7,Send Me Gold,15.97,43.54,75,14279537,Notification has been scheduled.
+fk-2026-12-27-kerang-r7-n4-s3,7,4,Packers Journey,16.00,43.62,74,14279538,Notification has been scheduled.
+fk-2026-12-27-kerang-r7-n7-s3,7,7,Super Scholar,16.21,44.20,74,14279539,Notification has been scheduled.
+fk-2026-12-27-townsville-r3-n7-s3,3,7,Deep Stealth,17.28,47.10,74,14279540,Notification has been scheduled.
+fk-2026-12-27-hobart-r3-n4-s3,3,4,The Wizard King,16.15,44.03,74,14279541,Notification has been scheduled.
+fk-2026-12-27-hobart-r5-n5-s3,5,5,Out Of Words,16.04,43.73,74,14279542,Notification has been scheduled.
+fk-2026-12-28-stonycreek-r4-n9-s3,4,9,Vadar,16.27,44.35,74,14279543,Notification has been scheduled.
+fk-2026-12-27-hobart-r1-n1-s3,1,1,Eaglefurther,16.71,45.57,71,14279544,Notification has been scheduled.
+fk-2026-12-27-hobart-r6-n1-s3,6,1,Light Force,16.70,45.53,71,14279545,Notification has been scheduled.
+fk-2026-12-27-kerang-r3-n5-s3,3,5,Cee Rose,16.85,45.93,70,14279546,Notification has been scheduled.
+fk-2026-12-27-hobart-r1-n2-s3,1,2,Goddess Of Rock,16.97,46.28,70,14279547,Notification has been scheduled.
+fk-2026-12-27-kerang-r5-n3-s3,5,3,Densetsu,17.37,47.36,68,14279548,Notification has been scheduled.
+fk-2026-12-28-stonycreek-r1-n8-s3,1,8,Royal Canvas,17.33,47.25,68,14279549,Notification has been scheduled.
+fk-2026-12-28-stonycreek-r2-n7-s3,2,7,Assuringly,17.52,47.77,68,14279550,Notification has been scheduled.
+fk-2026-12-28-stonycreek-r6-n4-s3,6,4,Fam Gorman,17.43,47.52,68,14279551,Notification has been scheduled.
+fk-2026-12-27-hobart-r8-n1-s2,8,1,Aristopolos,3.29,13.35,56,14279552,Notification has been scheduled.
+fk-2026-12-27-hobart-r9-n4-s2,9,4,Cripps,3.38,13.69,55,14279553,Notification has been scheduled.
+fk-2026-12-27-hobart-r3-n1-s2,3,1,Geegees Missile,3.75,15.10,50,14279554,Notification has been scheduled.
+fk-2026-12-27-hobart-r4-n6-s2,4,6,Auntie Lisa,3.75,15.01,50,14279555,Notification has been scheduled.
+fk-2026-12-27-geraldton-r1-n8-s2,1,8,Gold Chantilly,3.26,12.05,44,14279556,Notification has been sent.
+fk-2026-12-27-kerang-r2-n4-s3,2,4,Diesel Desmond,4.25,16.17,40,14279557,Notification has been scheduled.
+fk-2026-12-27-hobart-r2-n2-s3,2,2,The Trine,4.56,17.30,37,14279558,Notification has been scheduled.
+fk-2026-12-27-hobart-r7-n7-s3,7,7,Little El,4.53,17.14,37,14279559,Notification has been scheduled.
+fk-2026-12-27-hobart-r4-n1-s3,4,1,Artemis Lad,4.80,18.14,36,14279560,Notification has been scheduled.
+fk-2026-12-28-stonycreek-r4-n10-s3,4,10,Crush Puppy,4.65,17.60,36,14279561,Notification has been scheduled.
+fk-2026-12-27-hobart-r9-n1-s3,9,1,Durazzo,5.05,19.04,34,14279562,Notification has been scheduled.
+fk-2026-12-27-hobart-r1-n4-s3,1,4,Fiorente De Legend,5.26,19.78,32,14279563,Notification has been scheduled.
+fk-2026-12-27-kerang-r8-n4-s2,8,4,Power Of Time,5.46,15.01,31,14279564,Notification has been scheduled.
+fk-2026-12-27-geraldton-r3-n1-s3,3,1,Life Young Ever,4.34,14.98,31,14279565,Notification has been sent.
+fk-2026-12-27-kerang-r6-n2-s2,6,2,Snappy Beau,5.53,20.72,30,14279566,Notification has been scheduled.
+fk-2026-12-27-geraldton-r2-n7-s3,2,7,Bubbles In Rio,4.49,15.01,30,14279567,Notification has been sent.
+fk-2026-12-27-kerang-r2-n5-s2,2,5,From Yesterday,5.94,22.20,28,14279568,Notification has been scheduled.
+fk-2026-12-27-townsville-r6-n3-s3,6,3,Lim's Teide,5.06,17.36,28,14279569,Notification has been scheduled.
+fk-2026-12-27-townsville-r9-n2-s3,9,2,Metalcraft,5.09,17.44,28,14279570,Notification has been scheduled.
+fk-2026-12-27-hobart-r10-n1-s2,10,1,Zambezi Blonde,6.24,23.26,28,14279571,Notification has been scheduled.
+fk-2026-12-28-stonycreek-r5-n4-s2,5,4,Love Sparkles,6.27,23.40,28,14279572,Notification has been scheduled.
+fk-2026-12-27-townsville-r2-n5-s3,2,5,Corpulent,5.14,17.58,27,14279573,Notification has been scheduled.
+fk-2026-12-27-geraldton-r2-n5-s3,2,5,Rastafari,5.12,17.54,27,14279574,Notification has been sent.
+fk-2026-12-27-townsville-r5-n13-s2,5,13,Army Green,5.30,18.11,26,14279575,Notification has been scheduled.
+fk-2026-12-27-geraldton-r7-n1-s2,7,1,De Grandhomme,5.44,15.01,26,14279576,Notification has been sent.
+fk-2026-12-27-townsville-r4-n1-s2,4,1,Heart Of Vienna,5.67,19.35,25,14279577,Notification has been scheduled.
+fk-2026-12-27-kerang-r4-n4-s2,4,4,Chantra,7.04,26.10,24,14279578,Notification has been scheduled.
+fk-2026-12-27-townsville-r9-n11-s2,9,11,Mind Over Matter,5.76,15.01,24,14279579,Notification has been scheduled.
+fk-2026-12-27-hobart-r3-n3-s2,3,3,Hububbajahn,7.33,15.01,24,14279580,Notification has been scheduled.
+fk-2026-12-27-hobart-r8-n3-s2,8,3,Valley Star,7.15,26.49,24,14279581,Notification has been scheduled.
+fk-2026-12-27-geraldton-r5-n3-s2,5,3,Truly Gallant,5.70,19.44,24,14279582,Notification has been sent.
+fk-2026-12-27-geraldton-r7-n4-s2,7,4,Southland,6.05,20.56,24,14279583,Notification has been sent.
+fk-2026-12-27-kerang-r1-n10-s2,1,10,Vain Beauty,7.34,15.01,23,14279584,Notification has been scheduled.
+fk-2026-12-27-kerang-r4-n3-s2,4,3,Surely Special,7.57,27.98,22,14279585,Notification has been scheduled.
+fk-2026-12-27-kerang-r5-n1-s2,5,1,Frederick,7.97,29.41,22,14279586,Notification has been scheduled.
+fk-2026-12-27-kerang-r7-n5-s2,7,5,Caribbean Villa,7.69,28.39,22,14279587,Notification has been scheduled.
+fk-2026-12-27-kerang-r8-n6-s2,8,6,Brazenga,7.69,28.41,22,14279588,Notification has been scheduled.
+fk-2026-12-27-townsville-r1-n1-s2,1,1,Andless Love,6.67,22.55,22,14279589,Notification has been scheduled.
+fk-2026-12-27-townsville-r4-n3-s2,4,3,Stylish Diamond,6.25,21.22,22,14279590,Notification has been scheduled.
+fk-2026-12-27-hobart-r1-n3-s2,1,3,Elegantly Written,7.95,29.32,22,14279591,Notification has been scheduled.
+fk-2026-12-27-hobart-r6-n5-s2,6,5,Accusaient,7.85,28.98,22,14279593,Notification has been scheduled.
+fk-2026-12-27-hobart-r6-n2-s2,6,2,Jammin Jimmy,7.74,28.58,22,14279594,Notification has been scheduled.
+fk-2026-12-27-geraldton-r1-n9-s2,1,9,Jolly Joy,6.65,22.47,22,14279595,Notification has been sent.
+fk-2026-12-28-stonycreek-r3-n9-s2,3,9,Faith In Zadar,7.55,15.01,22,14279596,Notification has been scheduled.
+fk-2026-12-27-townsville-r4-n2-s2,4,2,Je Suis Boom,6.79,22.95,21,14279597,Notification has been scheduled.
+fk-2026-12-27-kerang-r3-n1-s2,3,1,Montoya Mak,8.60,15.01,20,14279598,Notification has been scheduled.
+fk-2026-12-27-kerang-r3-n10-s2,3,10,Royal Overture,8.74,32.05,20,14279599,Notification has been scheduled.
+fk-2026-12-27-townsville-r8-n8-s2,8,8,Hurkle Durkle,6.97,23.53,20,14279600,Notification has been scheduled.
+fk-2026-12-27-hobart-r3-n2-s2,3,2,Buzzoffski,8.55,31.42,20,14279601,Notification has been scheduled.
+fk-2026-12-27-geraldton-r8-n1-s2,8,1,Cheyne Bay,7.46,25.09,20,14279602,Notification has been sent.
+fk-2026-12-27-geraldton-r8-n3-s2,8,3,Dirty Habits,7.28,24.51,20,14279603,Notification has been sent.
+fk-2026-12-28-stonycreek-r1-n5-s2,1,5,Royal Business,8.71,31.98,20,14279604,Notification has been scheduled.
+fk-2026-12-28-stonycreek-r6-n11-s2,6,11,Flying Jude,8.82,32.37,20,14279605,Notification has been scheduled.
+fk-2026-12-27-kerang-r8-n5-s2,8,5,Olatunde,9.03,33.09,19,14279606,Notification has been scheduled.
+fk-2026-12-27-geraldton-r6-n1-s2,6,1,Crimmo,7.48,25.14,19,14279607,Notification has been sent.
+fk-2026-12-28-stonycreek-r4-n5-s2,4,5,Khan Capital,9.11,33.39,19,14279610,Notification has been scheduled.
+fk-2026-12-27-townsville-r1-n2-s2,1,2,Bob's Kokopop,7.90,26.48,18,14279614,Notification has been scheduled.
+fk-2026-12-27-townsville-r1-n5-s2,1,5,Shorts Fury,8.15,27.29,18,14279615,Notification has been scheduled.
+fk-2026-12-27-hobart-r1-n5-s2,1,5,I'm A Machine,9.36,34.23,18,14279616,Notification has been scheduled.
+fk-2026-12-27-hobart-r9-n6-s2,9,6,Just Cruisin',9.86,35.99,18,14279618,Notification has been scheduled.
+fk-2026-12-27-geraldton-r9-n6-s2,9,6,Champeze,7.92,26.56,18,14279619,Notification has been sent.
+fk-2026-12-28-stonycreek-r2-n11-s2,2,11,Galaxy Grace,9.75,15.01,18,14279620,Notification has been scheduled.
+fk-2026-12-27-kerang-r1-n5-s2,1,5,Ninetyfiveinafifty,10.90,39.58,16,14279621,Notification has been scheduled.
+fk-2026-12-27-kerang-r2-n4-s2,2,4,Diesel Desmond,4.00,16.17,16,14279622,Notification has been scheduled.
+fk-2026-12-27-kerang-r5-n8-s2,5,8,Knock Of Beers,10.76,39.12,16,14279623,Notification has been scheduled.
+fk-2026-12-27-kerang-r5-n4-s2,5,4,Minesite,10.53,38.29,16,14279625,Notification has been scheduled.
+fk-2026-12-27-townsville-r8-n9-s2,8,9,Supid Date,9.04,15.01,16,14279627,Notification has been scheduled.
+fk-2026-12-27-hobart-r7-n4-s2,7,4,Night Invader,10.32,37.58,16,14279629,Notification has been scheduled.
+fk-2026-12-28-stonycreek-r6-n3-s2,6,3,Dealer Sing,11.21,40.66,16,14279630,Notification has been scheduled.
+fk-2026-12-27-hobart-r7-n3-s2,7,3,Island Warrior,11.09,40.24,15,14279631,Notification has been scheduled.
+fk-2026-12-27-hobart-r7-n7-s2,7,7,Little El,4.00,17.14,15,14279634,Notification has been scheduled.
+fk-2026-12-28-stonycreek-r4-n10-s2,4,10,Crush Puppy,4.00,17.60,15,14279635,Notification has been scheduled.
+fk-2026-12-28-stonycreek-r5-n2-s2,5,2,Hard To Go Wrong,11.29,40.93,15,14279636,Notification has been scheduled.
+fk-2026-12-27-kerang-r3-n5-s2,3,5,Cee Rose,12.75,45.93,14,14279637,Notification has been scheduled.
+fk-2026-12-27-kerang-r3-n9-s2,3,9,Reel Raider,11.89,42.97,14,14279638,Notification has been scheduled.
+fk-2026-12-27-kerang-r3-n3-s2,3,3,Water Mill,11.91,43.05,14,14279640,Notification has been scheduled.
+fk-2026-12-27-kerang-r5-n6-s2,5,6,Miss Himalaya,11.84,42.79,14,14279641,Notification has been scheduled.
+fk-2026-12-27-kerang-r7-n4-s2,7,4,Packers Journey,12.07,43.62,14,14279642,Notification has been scheduled.
+fk-2026-12-27-kerang-r7-n7-s2,7,7,Super Scholar,12.25,44.20,14,14279643,Notification has been scheduled.
+fk-2026-12-27-townsville-r2-n2-s2,2,2,Artful Persuasion,10.96,36.19,14,14279644,Notification has been scheduled.
+fk-2026-12-27-townsville-r5-n10-s2,5,10,Lieutenant Tambo,10.39,34.37,14,14279645,Notification has been scheduled.
+fk-2026-12-27-townsville-r7-n3-s2,7,3,Keep Safe,11.19,36.87,14,14279646,Notification has been scheduled.
+fk-2026-12-27-hobart-r1-n1-s2,1,1,Eaglefurther,12.64,45.57,14,14279647,Notification has been scheduled.
+fk-2026-12-27-hobart-r1-n4-s2,1,4,Fiorente De Legend,4.21,19.78,14,14279648,Notification has been scheduled.
+fk-2026-12-27-hobart-r1-n2-s2,1,2,Goddess Of Rock,12.85,46.28,14,14279649,Notification has been scheduled.
+fk-2026-12-27-hobart-r2-n2-s2,2,2,The Trine,4.00,17.30,14,14279650,Notification has been scheduled.
+fk-2026-12-27-hobart-r3-n4-s2,3,4,The Wizard King,12.19,44.03,14,14279651,Notification has been scheduled.
+fk-2026-12-27-hobart-r4-n1-s2,4,1,Artemis Lad,4.00,18.14,14,14279653,Notification has been scheduled.
+fk-2026-12-27-hobart-r5-n5-s2,5,5,Out Of Words,12.10,43.73,14,14279655,Notification has been scheduled.
+fk-2026-12-27-hobart-r5-n7-s2,5,7,Send Me Gold,12.05,43.54,14,14279656,Notification has been scheduled.
+fk-2026-12-27-hobart-r6-n7-s2,6,7,Bella Chinkara,11.86,42.89,14,14279657,Notification has been scheduled.
+fk-2026-12-27-hobart-r6-n1-s2,6,1,Light Force,12.62,45.53,14,14279658,Notification has been scheduled.
+fk-2026-12-27-hobart-r10-n6-s2,10,6,Geegeeschaser,11.81,42.71,14,14279659,Notification has been scheduled.
+fk-2026-12-27-geraldton-r2-n7-s2,2,7,Bubbles In Rio,4.00,15.01,14,14279660,Notification has been sent.
+fk-2026-12-27-geraldton-r4-n1-s2,4,1,Kentucky Blue,10.58,34.96,14,14279661,Notification has been sent.
+fk-2026-12-27-geraldton-r4-n3-s2,4,3,Safari Boy,10.36,34.30,14,14279662,Notification has been sent.
+fk-2026-12-28-stonycreek-r1-n8-s2,1,8,Royal Canvas,13.14,47.25,14,14279663,Notification has been scheduled.
+fk-2026-12-28-stonycreek-r3-n4-s2,3,4,Mr Jameson,11.64,15.01,14,14279664,Notification has been scheduled.
+fk-2026-12-28-stonycreek-r4-n9-s2,4,9,Vadar,12.29,44.35,14,14279665,Notification has been scheduled.
+fk-2026-12-27-kerang-r5-n3-s2,5,3,Densetsu,13.16,47.36,13,14279666,Notification has been scheduled.
+fk-2026-12-27-hobart-r9-n1-s2,9,1,Durazzo,4.04,19.04,13,14279667,Notification has been scheduled.
+fk-2026-12-27-geraldton-r3-n1-s2,3,1,Life Young Ever,4.00,14.98,13,14279668,Notification has been sent.
+fk-2026-12-27-geraldton-r4-n9-s2,4,9,Mt Magnet Gold,11.15,36.77,13,14279669,Notification has been sent.
+fk-2026-12-27-geraldton-r9-n8-s2,9,8,Girls On Fire,11.39,37.51,13,14279671,Notification has been sent.
+fk-2026-12-28-stonycreek-r2-n7-s2,2,7,Assuringly,13.29,47.77,13,14279673,Notification has been scheduled.
+fk-2026-12-28-stonycreek-r3-n5-s2,3,5,Mywifeisnothere,13.46,48.36,13,14279674,Notification has been scheduled.
+fk-2026-12-28-stonycreek-r6-n4-s2,6,4,Fam Gorman,13.21,47.52,13,14279675,Notification has been scheduled.
+fk-2026-12-27-kerang-r2-n7-s2,2,7,Ole Dansker,14.41,51.62,12,14279676,Notification has been scheduled.
+fk-2026-12-27-kerang-r4-n7-s2,4,7,Nightynight,15.01,53.67,12,14279677,Notification has been scheduled.
+fk-2026-12-27-kerang-r6-n3-s2,6,3,Flux,15.04,53.76,12,14279678,Notification has been scheduled.
+fk-2026-12-27-kerang-r7-n3-s2,7,3,Vintell,14.11,50.61,12,14279679,Notification has been scheduled.
+fk-2026-12-27-townsville-r2-n5-s2,2,5,Corpulent,4.11,17.58,12,14279680,Notification has been scheduled.
+fk-2026-12-27-townsville-r3-n5-s2,3,5,Khabalov,12.51,41.04,12,14279681,Notification has been scheduled.
+fk-2026-12-27-townsville-r6-n2-s2,6,2,Super Freeze,13.32,43.54,12,14279682,Notification has been scheduled.
+fk-2026-12-27-townsville-r7-n1-s2,7,1,Aqua Storm,12.56,41.18,12,14279683,Notification has been scheduled.
+fk-2026-12-27-townsville-r7-n6-s2,7,6,Golden Octavian,12.32,40.43,12,14279684,Notification has been scheduled.
+fk-2026-12-27-hobart-r5-n3-s2,5,3,Geegees Avalanche,14.70,52.61,12,14279685,Notification has been scheduled.
+fk-2026-12-27-hobart-r5-n8-s2,5,8,Upheaval,13.65,49.00,12,14279686,Notification has been scheduled.
+fk-2026-12-27-hobart-r7-n1-s2,7,1,Distrustful Award,15.09,53.90,12,14279687,Notification has been scheduled.
+fk-2026-12-27-hobart-r8-n1-s3,8,1,Aristopolos,4.00,13.35,12,14279688,Notification has been scheduled.
+fk-2026-12-27-hobart-r8-n2-s2,8,2,King Candy,14.76,52.80,12,14279691,Notification has been scheduled.
+fk-2026-12-27-hobart-r9-n4-s3,9,4,Cripps,4.00,13.69,12,14279692,Notification has been scheduled.
+fk-2026-12-27-hobart-r10-n3-s2,10,3,Gold Armour,14.79,52.90,12,14279693,Notification has been scheduled.
+fk-2026-12-27-geraldton-r2-n5-s2,2,5,Rastafari,4.10,17.54,12,14279694,Notification has been sent.
+fk-2026-12-27-geraldton-r4-n7-s2,4,7,Clever Combat,12.56,41.18,12,14279695,Notification has been sent.
+fk-2026-12-27-geraldton-r5-n2-s2,5,2,Cantilever,12.05,39.57,12,14279697,Notification has been sent.
+fk-2026-12-28-stonycreek-r3-n8-s2,3,8,Wyandra,14.71,52.63,12,14279698,Notification has been scheduled.
+fk-2026-12-28-stonycreek-r5-n1-s2,5,1,Duke Of Clarence,14.47,51.81,12,14279700,Notification has been scheduled.
+fk-2026-12-27-kerang-r3-n4-s2,3,4,Cosmic Snitz,15.29,54.59,11,14279701,Notification has been scheduled.
+fk-2026-12-27-townsville-r6-n3-s2,6,3,Lim's Teide,4.05,17.36,11,14279702,Notification has been scheduled.
+fk-2026-12-27-townsville-r9-n2-s2,9,2,Metalcraft,4.07,17.44,11,14279703,Notification has been scheduled.
+fk-2026-12-27-geraldton-r5-n4-s2,5,4,Royal Gap,13.27,43.42,11,14279704,Notification has been sent.
+fk-2026-12-27-kerang-r1-n8-s2,1,8,Roar Talent,16.39,58.33,10,14279705,Notification has been scheduled.
+fk-2026-12-27-kerang-r5-n7-s2,5,7,Bokeem,17.66,62.64,10,14279706,Notification has been scheduled.
+fk-2026-12-27-kerang-r7-n2-s2,7,2,Shalailed,18.36,65.00,10,14279707,Notification has been scheduled.
+fk-2026-12-27-kerang-r7-n8-s2,7,8,The Birthday Party,17.45,61.93,10,14279708,Notification has been scheduled.
+fk-2026-12-27-townsville-r3-n7-s2,3,7,Deep Stealth,14.46,47.10,10,14279709,Notification has been scheduled.
+fk-2026-12-27-hobart-r2-n5-s2,2,5,Just A Needs,16.77,59.63,10,14279710,Notification has been scheduled.
+fk-2026-12-27-hobart-r2-n4-s2,2,4,Wolfy,16.51,58.75,10,14279711,Notification has been scheduled.
+fk-2026-12-27-hobart-r3-n1-s3,3,1,Geegees Missile,4.00,15.10,10,14279712,Notification has been scheduled.
+fk-2026-12-27-hobart-r4-n6-s3,4,6,Auntie Lisa,4.00,15.01,10,14279713,Notification has been scheduled.
+fk-2026-12-27-hobart-r4-n8-s2,4,8,Star Of Arizona,16.27,57.96,10,14279714,Notification has been scheduled.
+fk-2026-12-27-hobart-r5-n6-s2,5,6,Pipe Down Ellie,16.38,58.27,10,14279715,Notification has been scheduled.
+fk-2026-12-27-hobart-r6-n8-s2,6,8,April's Dance,16.50,58.69,10,14279716,Notification has been scheduled.
+fk-2026-12-27-geraldton-r3-n7-s2,3,7,Violent,15.53,50.38,10,14279717,Notification has been sent.
+fk-2026-12-27-geraldton-r3-n4-s2,3,4,Written Words,13.93,45.43,10,14279718,Notification has been sent.
+fk-2026-12-27-geraldton-r4-n4-s2,4,4,Allegro Sonata,15.21,49.42,10,14279719,Notification has been sent.
+fk-2026-12-27-geraldton-r8-n12-s2,8,12,Noble Touch,15.26,49.58,10,14279720,Notification has been sent.
+fk-2026-12-28-stonycreek-r4-n3-s2,4,3,Foxalation,18.21,64.48,10,14279724,Notification has been scheduled.
+fk-2026-12-28-stonycreek-r5-n7-s2,5,7,Opus,18.30,64.79,10,14279726,Notification has been scheduled.
+fk-2026-12-27-kerang-r4-n5-s2,4,5,Wambeen,18.41,65.16,9,14279727,Notification has been scheduled.
+fk-2026-12-27-kerang-r7-n1-s2,7,1,Before The War,18.60,65.80,9,14279728,Notification has been scheduled.
+fk-2026-12-27-townsville-r2-n1-s2,2,1,Rashford,16.88,54.55,9,14279729,Notification has been scheduled.
+fk-2026-12-28-stonycreek-r3-n10-s2,3,10,La Velocita,19.35,68.31,9,14279730,Notification has been scheduled.
+fk-2026-12-28-stonycreek-r3-n12-s2,3,12,Sassidora,18.59,65.75,9,14279731,Notification has been scheduled.
+fk-2026-12-27-kerang-r2-n2-s2,2,2,Better Shape Up,22.01,77.24,8,14279732,Notification has been scheduled.
+fk-2026-12-27-kerang-r4-n2-s2,4,2,Red Light Rachel,20.31,71.54,8,14279733,Notification has been scheduled.
+fk-2026-12-27-kerang-r6-n8-s2,6,8,Montrock,20.20,71.16,8,14279734,Notification has been scheduled.
+fk-2026-12-27-townsville-r3-n2-s2,3,2,Surfers Royale,18.73,60.21,8,14279736,Notification has been scheduled.
+fk-2026-12-27-hobart-r2-n1-s2,2,1,Whippin Piccadilly,23.65,82.70,8,14279738,Notification has been scheduled.
+fk-2026-12-27-hobart-r5-n9-s2,5,9,Dream Riot,20.55,72.34,8,14279741,Notification has been scheduled.
+fk-2026-12-27-hobart-r5-n13-s2,5,13,Sandy Encounter,21.81,76.56,8,14279742,Notification has been scheduled.
+fk-2026-12-27-hobart-r5-n14-s2,5,14,Taglow,21.92,76.93,8,14279743,Notification has been scheduled.
+fk-2026-12-27-geraldton-r1-n8-s3,1,8,Gold Chantilly,4.00,12.05,8,14279744,Notification has been sent.
+fk-2026-12-27-geraldton-r1-n6-s2,1,6,Wild Gossip,18.65,59.98,8,14279745,Notification has been sent.
+fk-2026-12-27-geraldton-r3-n2-s2,3,2,She's Capitana,16.94,54.74,8,14279746,Notification has been sent.
+fk-2026-12-27-geraldton-r5-n11-s2,5,11,Mystery Bullet,17.66,56.93,8,14279747,Notification has been sent.
+fk-2026-12-27-geraldton-r5-n6-s2,5,6,Pro Aussie,17.54,56.57,8,14279748,Notification has been sent.
+fk-2026-12-27-geraldton-r6-n4-s2,6,4,Acquired Taste,17.95,57.82,8,14279749,Notification has been sent.
+fk-2026-12-27-geraldton-r6-n14-s2,6,14,Nobildonna,17.12,55.30,8,14279750,Notification has been sent.
+fk-2026-12-27-geraldton-r7-n8-s2,7,8,Lano,18.15,58.44,8,14279751,Notification has been sent.
+fk-2026-12-28-stonycreek-r1-n4-s2,1,4,Maurie's Pride,19.86,70.04,8,14279752,Notification has been scheduled.
+fk-2026-12-28-stonycreek-r4-n2-s2,4,2,Fantastic Beast,22.84,79.98,8,14279753,Notification has been scheduled.
+fk-2026-12-28-stonycreek-r5-n12-s2,5,12,Aberlutely,23.54,82.30,8,14279754,Notification has been scheduled.
+fk-2026-12-28-stonycreek-r5-n10-s2,5,10,Chateau Dancer,20.74,72.97,8,14279755,Notification has been scheduled.
+fk-2026-12-27-kerang-r4-n6-s2,4,6,Apple Eyes,24.10,84.16,7,14279758,Notification has been scheduled.
+fk-2026-12-27-kerang-r4-n1-s2,4,1,Warish,24.11,84.21,7,14279759,Notification has been scheduled.
+fk-2026-12-27-kerang-r6-n6-s2,6,6,Raging Monkey,24.95,87.00,7,14279760,Notification has been scheduled.
+fk-2026-12-27-townsville-r6-n1-s2,6,1,Khumbila,21.12,67.51,7,14279761,Notification has been scheduled.
+fk-2026-12-27-townsville-r7-n11-s2,7,11,Grand Voile,21.01,67.19,7,14279762,Notification has been scheduled.
+fk-2026-12-27-townsville-r8-n3-s2,8,3,Far Beyond,22.21,70.84,7,14279763,Notification has been scheduled.
+fk-2026-12-27-kerang-r1-n7-s2,1,7,Nic The Treasure,30.75,106.13,6,14279764,Notification has been scheduled.
+fk-2026-12-27-kerang-r4-n9-s2,4,9,Jingu Express,28.05,97.25,6,14279765,Notification has been scheduled.
+fk-2026-12-27-kerang-r6-n1-s2,6,1,King's Chamber,26.32,91.54,6,14279766,Notification has been scheduled.
+fk-2026-12-27-kerang-r8-n8-s2,8,8,Bella Pietra,28.52,98.81,6,14279767,Notification has been scheduled.
+fk-2026-12-27-kerang-r8-n7-s2,8,7,Hollerasaurous,29.60,102.37,6,14279768,Notification has been scheduled.
+fk-2026-12-27-townsville-r6-n10-s2,6,10,Coppabella Road,24.40,77.42,6,14279769,Notification has been scheduled.
+fk-2026-12-27-townsville-r6-n12-s2,6,12,She's Speedy,23.88,75.86,6,14279771,Notification has been scheduled.
+fk-2026-12-27-townsville-r8-n13-s2,8,13,Let's Ride,23.99,76.20,6,14279772,Notification has been scheduled.
+fk-2026-12-27-townsville-r8-n1-s2,8,1,Looming One,24.15,76.70,6,14279774,Notification has been scheduled.
+fk-2026-12-27-townsville-r9-n1-s2,9,1,Roweiner's Dance,26.25,83.03,6,14279775,Notification has been scheduled.
+fk-2026-12-27-geraldton-r3-n3-s2,3,3,Beau's A Lad,24.88,78.88,6,14279776,Notification has been sent.
+fk-2026-12-27-geraldton-r4-n8-s2,4,8,Dark Mist,23.95,76.07,6,14279778,Notification has been sent.
+fk-2026-12-27-geraldton-r4-n2-s2,4,2,Sparkle Corner,27.27,86.08,6,14279780,Notification has been sent.
+fk-2026-12-27-geraldton-r6-n2-s2,6,2,Extra Zero,21.85,69.73,6,14279781,Notification has been sent.
+fk-2026-12-27-geraldton-r6-n13-s2,6,13,Lotsamerit,27.68,87.31,6,14279782,Notification has been sent.
+fk-2026-12-27-geraldton-r7-n5-s2,7,5,Collective,22.77,72.52,6,14279783,Notification has been sent.
+fk-2026-12-27-geraldton-r8-n5-s2,8,5,Patchwork,22.04,70.31,6,14279784,Notification has been sent.
+fk-2026-12-27-geraldton-r9-n3-s2,9,3,Deep Discretion,23.80,75.62,6,14279785,Notification has been sent.
+fk-2026-12-27-geraldton-r9-n13-s2,9,13,Pat's Last Bang,24.55,77.89,6,14279786,Notification has been sent.
+fk-2026-12-28-stonycreek-r1-n11-s2,1,11,Hot Spirit,25.76,89.69,6,14279787,Notification has been scheduled.
+fk-2026-12-28-stonycreek-r1-n6-s2,1,6,Shuwaib,30.96,106.81,6,14279788,Notification has been scheduled.
+fk-2026-12-28-stonycreek-r2-n1-s2,2,1,Boridi,25.55,88.98,6,14279789,Notification has been scheduled.
+fk-2026-12-28-stonycreek-r3-n11-s2,3,11,Rockbourg,25.51,88.87,6,14279790,Notification has been scheduled.
+fk-2026-12-28-stonycreek-r4-n8-s2,4,8,The Long Mover,28.84,99.84,6,14279791,Notification has been scheduled.
+fk-2026-12-28-stonycreek-r5-n11-s2,5,11,Kaddari,29.24,101.16,6,14279792,Notification has been scheduled.
+fk-2026-12-28-stonycreek-r5-n8-s2,5,8,Soul Mistress,31.86,109.81,6,14279793,Notification has been scheduled.
+fk-2026-12-27-kerang-r7-n10-s2,7,10,Tesoro Mio,33.05,113.67,5,14279794,Notification has been scheduled.
+fk-2026-12-27-kerang-r8-n10-s2,8,10,Nothin' Surer,32.89,113.13,5,14279795,Notification has been scheduled.
+fk-2026-12-27-townsville-r9-n10-s2,9,10,Octavian Treasure,28.50,89.75,5,14279798,Notification has been scheduled.
+fk-2026-12-28-stonycreek-r6-n8-s2,6,8,Dance Lady,32.85,113.02,5,14279799,Notification has been scheduled.
+fk-2026-12-27-kerang-r3-n6-s2,3,6,Fiore Darancio,38.80,132.41,4,14279800,Notification has been scheduled.
+fk-2026-12-27-kerang-r4-n8-s2,4,8,Holly's Star,50.80,171.12,4,14279801,Notification has been scheduled.
+fk-2026-12-27-kerang-r6-n7-s2,6,7,Dougie's Dream,42.46,144.26,4,14279802,Notification has been scheduled.
+fk-2026-12-27-kerang-r8-n1-s2,8,1,Lim's Ida,45.30,153.42,4,14279803,Notification has been scheduled.
+fk-2026-12-28-stonycreek-r1-n1-s2,1,1,Community Gaz,47.44,160.32,4,14279804,Notification has been scheduled.
+fk-2026-12-28-stonycreek-r1-n12-s2,1,12,Runaway Rose,37.36,127.73,4,14279805,Notification has been scheduled.
+fk-2026-12-28-stonycreek-r2-n4-s2,2,4,Mr Sapphire,41.11,139.92,4,14279806,Notification has been scheduled.
+fk-2026-12-28-stonycreek-r3-n2-s2,3,2,Fram Strait,45.90,155.38,4,14279807,Notification has been scheduled.
+fk-2026-12-28-stonycreek-r4-n1-s2,4,1,Clydebank Robber,43.46,147.50,4,14279808,Notification has been scheduled.
+fk-2026-12-28-stonycreek-r5-n9-s2,5,9,Blanche Bass,51.79,174.25,4,14279809,Notification has been scheduled.
+fk-2026-12-28-stonycreek-r6-n10-s2,6,10,Clinger,36.26,124.18,4,14279811,Notification has been scheduled.
