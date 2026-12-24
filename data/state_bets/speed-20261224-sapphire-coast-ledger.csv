@@ -1,0 +1,56 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-28-sapphirecoast-r2-n2-s1,2,2,Highwire Artist,10.37,46.65,56,14280362,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r8-n2-s1,8,2,Kitty Okay,10.78,48.42,54,14280363,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r5-n10-s1,5,10,Double Rainbow,10.86,48.78,53,14280364,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r3-n2-s1,3,2,Cool As Ted,11.08,49.69,52,14280365,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r5-n6-s1,5,6,Reckless Behaviour,11.44,51.22,50,14280366,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r8-n3-s1,8,3,Girls Weekend,13.32,59.19,43,14280367,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r8-n7-s1,8,7,Casino Shaw,14.44,63.95,40,14280368,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r3-n5-s1,3,5,Curly Bend,14.99,66.27,38,14280369,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r4-n5-s1,4,5,Better Bloom,15.06,66.54,38,14280370,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r4-n2-s1,4,2,Pacific Mick,15.23,67.24,37,14280371,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r8-n5-s1,8,5,Nights Inferno,17.68,77.54,32,14280372,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r4-n6-s1,4,6,Kaihalulu Beach,18.54,81.10,30,14280373,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r7-n5-s1,7,5,Rockabye Roxy,18.37,80.40,30,14280374,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r5-n8-s1,5,8,Colorado Sun,20.36,88.67,28,14280375,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r7-n1-s1,7,1,O'hellyeah,22.19,96.21,25,14280376,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r3-n8-s1,3,8,Hell Of A Show,23.87,103.13,23,14280377,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r5-n5-s1,5,5,Masked Vision,25.72,110.71,22,14280378,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r2-n3-s1,2,3,Reign Above,27.05,116.16,20,14280379,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r7-n7-s1,7,7,Chairman's List,26.68,114.67,20,14280380,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r7-n6-s1,7,6,Edika,39.34,165.88,14,14280381,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r7-n4-s4,7,4,Johntialjo,6.40,17.45,222,14280382,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r3-n3-s3,3,3,Our Lady Peace,8.79,23.97,150,14280383,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r4-n1-s4,4,1,Captain Peacock,4.46,12.15,138,14280384,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r8-n8-s3,8,8,Mandy Canrun,9.62,26.23,134,14280385,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r5-n3-s3,5,3,Comic Culture,12.40,33.80,100,14280386,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r3-n1-s3,3,1,I Show Speed,12.48,34.02,99,14280387,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r2-n2-s3,2,2,Highwire Artist,17.11,46.65,69,14280388,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r4-n1-s2,4,1,Captain Peacock,2.99,12.15,60,14280389,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r7-n4-s3,7,4,Johntialjo,4.61,17.45,37,14280390,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r3-n3-s2,3,3,Our Lady Peace,6.44,23.97,26,14280391,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r8-n8-s2,8,8,Mandy Canrun,7.08,26.23,24,14280392,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r3-n1-s2,3,1,I Show Speed,9.30,34.02,18,14280393,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r5-n3-s2,5,3,Comic Culture,9.24,33.80,18,14280394,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r7-n4-s2,7,4,Johntialjo,4.00,17.45,16,14280395,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r2-n2-s2,2,2,Highwire Artist,12.96,46.65,13,14280396,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r5-n10-s2,5,10,Double Rainbow,13.57,48.78,13,14280397,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r8-n2-s2,8,2,Kitty Okay,13.47,48.42,13,14280398,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r3-n2-s2,3,2,Cool As Ted,13.85,49.69,12,14280399,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r4-n1-s3,4,1,Captain Peacock,4.00,12.15,12,14280400,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r5-n6-s2,5,6,Reckless Behaviour,14.30,51.22,12,14280401,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r3-n5-s2,3,5,Curly Bend,18.74,66.27,10,14280402,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r8-n3-s2,8,3,Girls Weekend,16.65,59.19,10,14280403,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r4-n5-s2,4,5,Better Bloom,18.82,66.54,9,14280404,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r4-n2-s2,4,2,Pacific Mick,19.04,67.24,9,14280405,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r8-n7-s2,8,7,Casino Shaw,18.05,63.95,9,14280406,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r4-n6-s2,4,6,Kaihalulu Beach,23.17,81.10,8,14280407,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r7-n5-s2,7,5,Rockabye Roxy,22.96,80.40,8,14280408,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r8-n5-s2,8,5,Nights Inferno,22.10,77.54,8,14280409,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r3-n8-s2,3,8,Hell Of A Show,29.84,103.13,6,14280410,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r5-n8-s2,5,8,Colorado Sun,25.45,88.67,6,14280411,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r5-n5-s2,5,5,Masked Vision,32.15,110.71,6,14280412,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r7-n7-s2,7,7,Chairman's List,33.35,114.67,6,14280413,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r7-n1-s2,7,1,O'hellyeah,27.74,96.21,6,14280414,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r2-n3-s2,2,3,Reign Above,33.81,116.16,5,14280415,Notification has been scheduled.
+fk-2026-12-28-sapphirecoast-r7-n6-s2,7,6,Edika,49.18,165.88,4,14280416,Notification has been scheduled.
