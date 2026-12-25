@@ -1,7 +1,7 @@
 name: fk betmatic check (sealed)
 
 # Reads the BetMatic account and never bets (17 Dec 2026, founder: "confirming we are sending it to the right betmatic
-# session? And confirm there's over $600 in there"). Checks that BETMATIC_TAB_SESSION, the session the harness bets go
+# session? And confirm there's over $600 in there"). Checks that SESSION, the session the harness bets go
 # to, is a TAB session on this account, whether its bot is running, and its balance. The answer is sealed to
 # research/harness/live_pub.b64 (public key): the log is public, so it shows ciphertext only.
 
@@ -23,7 +23,7 @@ jobs:
     env:
       BETMATIC_EMAIL: ${{ secrets.BETMATIC_EMAIL }}
       BETMATIC_PASSWORD: ${{ secrets.BETMATIC_PASSWORD }}
-      SESSION: ${{ secrets.BETMATIC_TAB_SESSION }}
+      SESSION: '638379'      # the session the harness bets really go to, as in fk-harness-paper.yml. The BETMATIC_TAB_SESSION secret is another, idle TAB session, and gave a false "empty and stopped" on 26 Dec 2026
       HISTORY: ${{ github.event.inputs.history }}
     steps:
       - uses: actions/checkout@v4
