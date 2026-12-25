@@ -26,6 +26,9 @@ on:
       date:
         description: 'mode=price: YYYY-MM-DD to price; blank = tomorrow in Melbourne'
         default: ''
+      later:
+        description: 'mode=price: also this many days after the date (0 to 4); a day with no card yet is passed over (founder, 26 Dec 2026: the 3am send takes later meetings too)'
+        default: '0'
       tracks:
         description: 'mode=price: tracks to seal in full, comma separated (blank = every VIC track)'
         default: ''
@@ -173,9 +176,15 @@ jobs:
             # model does at TAB's open
             [ -d greyhound/cache/betwatch ] && export BETWATCH_DIR="$PWD/greyhound/cache/betwatch"
             [ -d greyhound/cache/sheet-ledger ] && export SHEET_SENT_DIR="$PWD/greyhound/cache/sheet-ledger"
-            PRICE_CARD_DIR="$PWD/greyhound/cache/cards" PRICE_DAY="$DAY" PRICE_TRACK="${{ github.event.inputs.tracks }}" \
-              PRICE_HISTORY_FROM="${{ github.event.inputs.history_from || '2020-01' }}" PRICE_COMPARE_FROM="${{ github.event.inputs.compare_from }}" \
-              python research/greyhound/topaz_price_upcoming.py greyhound/cache/topaz "topaz VIC prices for $DAY"
+            LATER="${{ github.event.inputs.later || '0' }}"; case "$LATER" in [0-4]) ;; *) echo "later must be 0 to 4"; exit 1;; esac
+            FIRST="$DAY"; priced=0
+            for i in $(seq 0 "$LATER"); do
+              DAY=$(date -d "$FIRST + $i day" +%F)
+              if PRICE_CARD_DIR="$PWD/greyhound/cache/cards" PRICE_DAY="$DAY" PRICE_TRACK="${{ github.event.inputs.tracks }}" \
+                PRICE_HISTORY_FROM="${{ github.event.inputs.history_from || '2020-01' }}" PRICE_COMPARE_FROM="${{ github.event.inputs.compare_from }}" \
+                python research/greyhound/topaz_price_upcoming.py greyhound/cache/topaz "topaz VIC prices for $DAY"; then priced=$((priced + 1)); else echo "no card priced for $DAY"; fi
+            done
+            [ "$priced" -gt 0 ] || exit 1
           fi
 
       - name: Train ours with Isolynx and the corrected blend (paper only; never stops the card's model being saved)

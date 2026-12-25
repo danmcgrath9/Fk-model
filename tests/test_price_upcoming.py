@@ -249,10 +249,9 @@ def test_the_card_carries_the_reserve_who_gets_a_run_and_the_scratched_names():
 
 def test_which_races_are_ready_to_go_early(tmp_path, monkeypatch):
     card = pd.DataFrame({"race_id": [1.0, 1.0, 2.0, 2.0, 3.0, 3.0], "track_name": ["Sale"] * 6, "track": ["SAL"] * 6, "race_number": ["1", "1", "2", "2", "3", "3"]})
-    rows = [{"raceId": r, "rating": v} for r, v in ((1, 80), (1, 70), (2, 80), (2, 75), (3, None), (3, 60))]
-    races = [{"raceId": 1, "tip1": 4, "analystComment": "x"}, {"raceId": 2, "tip1": None, "analystComment": "x"}, {"raceId": 3, "tip1": 1, "analystComment": "x"}]
-    for state, want in (("VIC", ["1"]), ("TAS", ["1", "2"])):                    # race 2 has no tip, race 3 is half rated
+    races = [{"raceId": 1, "tip1": 4, "analystComment": "x"}, {"raceId": 2, "tip1": None, "analystComment": "x"}, {"raceId": 3, "tip1": 1, "analystComment": ""}]
+    for state, want in (("VIC", ["1"]), ("TAS", ["1", "2", "3"])):               # GRV tips Victoria only
         monkeypatch.setenv("PRICE_STATE", state)
-        PU.keep_ready(card, rows, races, "2026-12-28", tmp_path)
+        PU.keep_ready(card, races, "2026-12-28", tmp_path)
         got = pd.read_csv(tmp_path / "ready_2026-12-28.csv", dtype=str)
         assert list(got.race) == want and set(got.venue) == {"SALE"}

@@ -49,3 +49,31 @@ def test_a_race_priced_before_the_send_is_not_looked_for():
 def test_the_picture_holds_only_what_tab_took_in_race_order():
     got = G.rows([rec("mount-gambier", 2, 1, "9", "3.8"), rec("healesville", 5, 4, "15", "2.6"), rec("healesville", 5, 5, "9", None, False)], feed())
     assert [(r[1], r[2], r[3], r[5], r[6], r[7], r[8]) for r in got] == [("Healesville", 5, "First Up", "$2.60", "now $2.50", 15.0, False), ("Mount Gambier", 2, "Late One", "$3.80", "now $4", 9.0, True)]
+
+
+def test_a_race_sent_a_day_early_is_ours_when_tab_opens_it_the_afternoon_before():
+    small = [{**fired("Mount Gambier", 2, 1, "LATE ONE", "2026-12-26T06:00:00Z"), "sheet_at": made} for made in
+             ("2026-12-25T12:10:00+00:00", "2026-12-26T12:10:00+00:00")]                  # made 11:10pm Friday, and Saturday
+    assert [G.went(r, SENT).day for r in small] == [26, 27] and G.went(fired("x", 1, 1, "y", None), SENT) == SENT
+    for r, end in zip(small, ("$15", "never sent")):                                     # TAB opened it 5pm Saturday
+        assert G.new_open(feed(small=[r]), {"fired": {}, "open": 1, "told": []}, {}, 15.0, SENT)[-1].endswith(end)
+
+
+def test_a_bet_taken_before_race_day_says_when():
+    a = G.new_bets([rec("mount-gambier", 2, 1, "6", "4.0", at="2026-12-26T17:01:02")], {"dogs": {}, "why": []}, G.card(feed()), "2026-12-27")
+    assert a[0].endswith("jumps 1:10pm, TAKEN EARLIER, 2026-12-26 17:01")
+
+
+def test_later_looks_at_the_days_after_and_says_each_dog_once(monkeypatch, tmp_path, capsys):
+    asked = []
+
+    def run(wf, inputs, allow):
+        asked.append((wf, inputs["day"]))
+        return feed() if wf == "gh-sheet-now.yml" else {"records": [rec("mount-gambier", 2, 1, "6", "4.0")] if inputs["day"] == "2026-12-27" else []}
+    monkeypatch.setattr(G, "run", run)
+    a = type("A", (), {"dir": str(tmp_path), "day": "2026-12-26", "days": 2})
+    G.later(a)
+    assert "2026-12-27: TAKEN: Mount Gambier R2, 1 Late One" in capsys.readouterr().out
+    assert asked == [("gh-taken.yml", "2026-12-27"), ("gh-sheet-now.yml", "2026-12-27"), ("gh-taken.yml", "2026-12-28")]
+    G.later(a)
+    assert capsys.readouterr().out.startswith("0 new lines") and len(asked) == 5

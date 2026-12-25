@@ -178,7 +178,7 @@ jobs:
           case "$A" in
             send)
               case "$LATER" in [0-4]) ;; *) echo "later must be 0 to 4"; exit 1;; esac
-              FIRST="$DAY"
+              FIRST="$DAY"; BAD=0
               for i in $(seq 0 "$LATER"); do
                 DAY=$(date -d "$FIRST + $i day" +%F); echo "== $DAY"
                 F="$RUNNER_TEMP/sheet_${SMALL}${DAY}.csv"; READY=""
@@ -190,7 +190,7 @@ jobs:
                 # a race TAB has already priced is never sent (betmatic/open_now.py): its orders would fire at once
                 rc=0; python betmatic/open_now.py "$F" "$F.closed" --day "$DAY" --states $STATES || rc=$?
                 if [ "$rc" = 3 ]; then echo "Nothing left to send for $DAY"; continue; fi
-                [ "$rc" = 0 ] || exit "$rc"
+                if [ "$rc" != 0 ]; then BAD="$rc"; echo "$DAY not sent"; continue; fi        # the other days still go; the run ends failed
                 F="$F.closed"
                 # the sender writes its ledger beside the order file it reads; a tagged resend gets its own file and ledger
                 # each race once (22 Dec 2026): a race this job has sent is never sent again, whatever the sheet says now.
@@ -203,7 +203,8 @@ jobs:
                 [ "$rc" = 0 ] || exit "$rc"                       # 3 is "nothing left"; anything else is a fault, not a quiet day
                 python betmatic/betmatic_send.py send "$O" --code Greyhounds --quiet --once --mark-sent "$S" --unit "$UNIT" \
                   --session running ${TAG:+--tag "$TAG"} ${ROUND:+--round "$ROUND"} $SEND
-              done ;;
+              done
+              exit "$BAD" ;;
             cancel|cancel-waiting)
               found=""
               for G in "$L"/sheet_"${DAY}"-betmatic*-ledger.csv; do

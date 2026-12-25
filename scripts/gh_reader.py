@@ -53,6 +53,16 @@ def log_lines(text: str) -> list[str]:
     return re.findall(r"(?:^|\s)(SEALED \d+ [0-9a-f]{8} [A-Za-z0-9+/=]+)\s*$", text, re.M)
 
 
+def payloads(lines: list[str]) -> list[list[str]]:
+    """The sealed parts of a log that holds several (a price run of several days seals each day's card), in order."""
+    out: list[list[str]] = []
+    for ln in lines:
+        if ln.split()[1] == "000" or not out:
+            out.append([])
+        out[-1].append(ln)
+    return out
+
+
 def result(b: dict) -> str:
     return "waiting" if not b.get("settled") else "refund" if b.get("refund") else "won" if b.get("won") else "lost"
 
@@ -128,8 +138,10 @@ def main(a: list[str]) -> None:
         bad = sealed.check_lines(lines)
         if not lines or bad:
             raise SystemExit(f"{len(lines)} sealed lines, {len(bad)} damaged")
-        Path(a[2]).write_bytes(sealed.unseal(lines, Path(os.environ["CARD_PRIV"])))
-        print(f"{len(lines)} lines, unsealed")
+        for i, part in enumerate(payloads(lines)):          # the first is OUT.json, the next OUT-2.json, ...
+            f = Path(a[2]) if i == 0 else Path(a[2]).with_name(f"{Path(a[2]).stem}-{i + 1}.json")
+            f.write_bytes(sealed.unseal(part, Path(os.environ["CARD_PRIV"])))
+            print(f"{len(part)} lines, unsealed: {f.name}")
     elif a[:1] == ["day"]:
         print("\n".join(day_lines(json.loads(Path(a[1]).read_text())["ledger"], a[2])))
     elif a[:1] == ["bets"]:

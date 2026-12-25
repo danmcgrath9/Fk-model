@@ -133,4 +133,4 @@ def test_the_first_day_goes_whole_and_later_days_only_when_ready():
     wf = open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), ".github/workflows/gh-betmatic-sheet.yml")).read()
     loop = wf[wf.index("for i in $(seq 0"):wf.index("cancel|cancel-waiting)")]
     assert '[ "$i" = 0 ] || READY="--ready ' in loop and "$READY" in loop and "exit 0" not in loop
-    assert loop.index("open_now.py") < loop.index("sheet_once.py pick") < loop.index("betmatic_send.py send")
+    assert loop.index("python betmatic/open_now.py") < loop.index("sheet_once.py pick") < loop.index("betmatic_send.py send")
