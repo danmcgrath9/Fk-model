@@ -1,0 +1,46 @@
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path[:0] = [str(ROOT / "betmatic"), str(ROOT)]
+import requests         # noqa: E402
+import gh_taken as T    # noqa: E402
+
+
+def rec(lab, took=True, **k):
+    return {"label": lab, "submit_result": "Success" if took else "Failed", "amount": 4, "current_odds": 5.5,
+            "submit_time": "2026-12-25T20:25:09Z", "submit_error": "" if took else "current odds is less than the notification odds", **k}
+
+
+class BM:
+    def __init__(self, *answers):
+        self.answers, self.asked = list(answers), []
+
+    def get_all(self, path, **k):
+        self.asked.append((path, k))
+        a = self.answers.pop(0) if len(self.answers) > 1 else self.answers[0]
+        if isinstance(a, Exception):
+            raise a
+        return a
+
+
+def test_only_the_days_own_dog_orders_are_read():
+    bm = BM([rec("gh-2026-12-26-themeadows-r4-n3-s2"), rec("gh-2026-12-26-cranbourne-r10-n8-s1", took=False),
+             rec("gh-2026-12-27-sale-r1-n1-s1"), rec("fk-2026-12-26-flemington-r1-n1-s1"), rec("")])
+    r = T.records(bm, "2026-12-26")
+    assert [(x["venue"], x["race"], x["n"], x["s"], x["took"]) for x in r] == [("themeadows", 4, 3, 2, True), ("cranbourne", 10, 8, 1, False)]
+    assert r[0]["why"] == "" and "less than" in r[1]["why"]
+    assert bm.asked == [("/bet/", {"date_from": "2026-12-22", "date_to": "2026-12-27", "code": "Greyhounds"})]
+
+
+def test_it_ends_on_a_new_bet_and_takes_the_rest_of_the_race():
+    one, two = rec("gh-2026-12-26-themeadows-r4-n3-s1"), rec("gh-2026-12-26-themeadows-r4-n5-s1")
+    bm, slept = BM([], requests.ConnectionError(), [one], [one, two]), []
+    got = T.wait(bm, "2026-12-26", 0, 8, 6, clock=lambda: sum(slept), sleep=slept.append)
+    assert len(got) == 2 and slept == [6, 6, 5]
+
+
+def test_with_nothing_new_it_ends_on_time_with_what_there_is():
+    one, slept = rec("gh-2026-12-26-themeadows-r4-n3-s1"), []
+    got = T.wait(BM([one]), "2026-12-26", 1, 1, 6, clock=lambda: sum(slept), sleep=slept.append)
+    assert len(got) == 1 and sum(slept) <= 60

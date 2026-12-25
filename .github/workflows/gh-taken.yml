@@ -1,0 +1,43 @@
+name: gh taken
+
+# The dogs' bets TAB has taken, read from BetMatic as they are taken (betmatic/gh_taken.py). READ ONLY: it sends and
+# cancels nothing. Each run ends as soon as there is something new, because a running job's log can't be read.
+on:
+  workflow_dispatch:
+    inputs:
+      day:
+        description: 'the race day, YYYY-MM-DD in Melbourne'
+        required: true
+      known:
+        description: 'how many of the day''s orders were already seen as bet; the run ends when there are more'
+        default: '0'
+      minutes:
+        description: 'end after this many minutes with nothing new'
+        default: '8'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: gh-taken
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    environment: betmatic
+    timeout-minutes: 30
+    env:
+      BETMATIC_EMAIL: ${{ secrets.BETMATIC_EMAIL }}
+      BETMATIC_PASSWORD: ${{ secrets.BETMATIC_PASSWORD }}
+      DAY: ${{ github.event.inputs.day }}
+      KNOWN: ${{ github.event.inputs.known }}
+      MINUTES: ${{ github.event.inputs.minutes }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            betmatic
+            greyhound
+      - run: python3 -c "import requests" || pip install --break-system-packages requests
+      - run: python3 -u betmatic/gh_taken.py "$DAY" --known "$KNOWN" --minutes "$MINUTES"
