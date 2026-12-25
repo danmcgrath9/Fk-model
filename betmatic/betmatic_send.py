@@ -21,6 +21,7 @@ bot_running, if no bot machine is connected, if the TAB balance cannot cover the
 has no saddlecloth number, or if the venue/race is not in BetMatic's race schedule."""
 import argparse, csv, json, os, re, sys, time
 import requests
+from datetime import date, timedelta
 
 API = "https://betmatic.app/api"
 
@@ -123,6 +124,16 @@ def vnorm(s) -> str:
     """A venue as letters only, without a leading 'the' (Topaz's 'The Meadows' against BetMatic's own name) and without a
     code in brackets (Topaz's 'Meadows (MEP)' and 'Sandown (SAP)', the same tracks' midweek meetings)."""
     return re.sub(r"[^a-z]", "", re.sub(r"\([^)]*\)", "", re.sub(r"^\s*the\s+", "", str(s).lower())))
+
+
+def race_day(c: dict, code: str) -> str:
+    """The day a race in BetMatic's schedule belongs to. startTime is Melbourne's clock, and Perth's last dog races jump after
+    midnight there (Mandurah R10 to R12 of Tue 29 Dec 2026: 12:02am to 12:35am Wednesday, 16 orders skipped in a dry run),
+    so a dog race before 6am is the night before's. Every other code keeps the date as BetMatic gives it."""
+    t = str(c.get("startTime", ""))
+    if code == "Greyhounds" and t[11:13].isdigit() and int(t[11:13]) < 6:
+        return str(date.fromisoformat(t[:10]) - timedelta(days=1))
+    return t[:10]
 
 
 # Form King's name for a venue -> the name TAB and BetMatic use (17 Dec 2026: Yarra Valley Fri 18 Dec, the first time the
@@ -291,7 +302,7 @@ def send(a):
     on_day, by_norm = {}, {}
     for c in sched:
         if isinstance(c, dict) and c.get("code") == a.code:
-            k = (int(c.get("event_number", 0)), str(c.get("startTime", ""))[:10])
+            k = (int(c.get("event_number", 0)), race_day(c, a.code))
             on_day[(str(c.get("name", "")).upper(), *k)] = c
             by_norm.setdefault((vnorm(c.get("name", "")), *k), []).append(c)
     norm = name_norm(getattr(a, "code", ""))

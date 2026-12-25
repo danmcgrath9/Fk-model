@@ -134,3 +134,27 @@ def test_the_first_day_goes_whole_and_later_days_only_when_ready():
     loop = wf[wf.index("for i in $(seq 0"):wf.index("cancel|cancel-waiting)")]
     assert '[ "$i" = 0 ] || READY="--ready ' in loop and "$READY" in loop and "exit 0" not in loop
     assert loop.index("python betmatic/open_now.py") < loop.index("sheet_once.py pick") < loop.index("betmatic_send.py send")
+
+
+def test_perths_late_dogs_are_found_on_the_day_they_belong_to(tmp_path, monkeypatch, capsys):
+    """Mandurah R10 of Tuesday jumps at 12:02am Wednesday: the order is dated Tuesday."""
+    def entry(n, start, dog):
+        return {"code": "Greyhounds", "name": "MANDURAH", "event_number": n, "startTime": start, "runners": "1,2", "runner_names": f"{dog}#&#OTHER"}
+
+    class BM:
+        def get_all(self, path, **k):
+            return [entry(9, "2026-12-29T23:47:00+11:00", "A"), entry(10, "2026-12-29T00:02:00+11:00", "MONDAYS DOG"),
+                    entry(10, "2026-12-30T00:02:00+11:00", "B")] if path == "/competition/namecodes/" else []
+    monkeypatch.setattr(S, "BM", BM)
+    monkeypatch.setattr(S, "sessions", lambda bm: [{"id": 1, "bookie": "TAB", "bot_running": True, "balance": 100}])
+    monkeypatch.setattr(S, "readiness", lambda bm: {"bot_session_running": 1, "accounts_running": 1})
+    monkeypatch.setattr(S, "bookie_id", lambda bm, name: 1)
+    f = tmp_path / "o.csv"
+    with open(f, "w", newline="") as fh:
+        w = csv.writer(fh); w.writerow(COLS)
+        w.writerows([["2026-12-29", "MANDURAH", r, 1, d, 1.0, 2.0, 3.0, "WIN"] for r, d in ((9, "A"), (10, "B"))])
+    S.send(types.SimpleNamespace(orders=str(f), code="Greyhounds", unit=8.0, session="running", bookie="TAB", attempts=60, now=False, send=False))
+    out = capsys.readouterr().out
+    assert "dry run, would send: 2" in out and "2026-12-30T00:02:00+11:00" in out and "skipped" not in out
+    late = entry(1, "2026-12-30T00:02:00+11:00", "B")
+    assert S.race_day(late, "Greyhounds") == "2026-12-29" and S.race_day(late, "Harness") == S.race_day(late, "Galloping") == "2026-12-30"
