@@ -12,7 +12,7 @@ priced at TAB's open, beside the corrected blend (topaz_iso), with the same fiel
     priced on inputs built exactly as it was trained on
   - the fit: Test 88's settings (learning rate 0.04, 15 leaves, up to 4,000 rounds, rounds chosen on the winners over
     the last three months), offset TAB's opening book, label BSP corrected (Test 80's label fit)
-  - at TAB's open: the 2-point margin on TAB's first price, our fair price under $15, a quarter of Kelly capped at 5%
+  - at TAB's open: the 2-point margin on TAB's first price, our fair price under $15, a quarter of Kelly, at most 5 units
     of the bank; paper only
 
 GRV's values are personal use: the model and its inputs live in this repository's Actions cache only, never in a log.
@@ -32,12 +32,16 @@ import topaz_v1 as V1             # noqa: E402
 MH = ("tab", "first", "books", "nfl")
 MARGIN = 0.02
 FAIR_UNDER = 15.0
-KELLY, CAP = 0.25, 0.05
+KELLY = 0.25
 # THE UNIT (20 Nov 2026, founder: "do units, I thought we were doing quarter kelly staking"): the stake is a quarter of
 # Kelly as a share of the bank; results are counted in units of the backtest's average quarter-Kelly bet (Test 98's
 # scale in rounds 81 and 82: 1.87% of the bank, $187 on the founder's $10,000), so a big edge stakes 2 or 3 units and a
 # thin one a quarter of a unit, and the paper results read on the same scale as Tests 98 and 101.
 UNIT_SHARE = 0.0187
+# THE MOST ON ONE DOG (26 Dec 2026, founder, told it was 2.67 units: "5u should be max"): 5 units, 9.35% of the bank. It was
+# 5% of the bank to then, and the research rounds up to Test 136 keep that (open_brief.CAP)
+MAX_UNITS = 5.0
+CAP = MAX_UNITS * UNIT_SHARE
 
 
 def units_of(share) -> float:
@@ -97,7 +101,7 @@ def mh_for(keys: pd.DataFrame, hist: pd.DataFrame) -> pd.DataFrame:
 
 
 def kelly(p: np.ndarray, price: np.ndarray) -> np.ndarray:
-    """A quarter of Kelly as a share of the bank, capped: 0.25 (price p - 1) / (price - 1), at most 5%."""
+    """A quarter of Kelly as a share of the bank, capped: 0.25 (price p - 1) / (price - 1), at most CAP."""
     with np.errstate(divide="ignore", invalid="ignore"):
         f = KELLY * (price * p - 1) / (price - 1)
     return np.where(np.isfinite(f), np.clip(f, 0, CAP), 0.0)

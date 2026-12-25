@@ -19,6 +19,8 @@ second for a minute while the price is above it, and stops when it is below. TAB
     ROUND98_REUSE=yes ROUND98_QUEUE=8:1.1,12:1.5 ...           score again from the kept ladder (ladder_r98.npz, which
                                                                   stays in the Actions cache)
 
+    ROUND98_REUSE=yes ROUND98_CAPS=2.6738,4,5,99 ...            only the most on one dog, in units (26 Dec 2026)
+
 Counts, sums and rates only: no race, dog or price is printed.
 """
 from __future__ import annotations
@@ -72,13 +74,14 @@ def ladder(R, X, inv, later, models, lo=OB.SCORE_FROM, hi=OB.HOLDOUT, grid=GRID)
     return out
 
 
-def stakes(P: np.ndarray, ded: np.ndarray, grid=GRID) -> np.ndarray:
+def stakes(P: np.ndarray, ded: np.ndarray, grid=GRID, cap: float = OB.CAP) -> np.ndarray:
     """The live sheet's stake in units at each band (runners x bands), 0 where it has no order: the rule at both ends,
-    each at the price paid there after TAB's deduction, the smaller quarter-Kelly stake (topaz_prize_sheet.sheet_bets)."""
+    each at the price paid there after TAB's deduction, the smaller quarter-Kelly stake (topaz_prize_sheet.sheet_bets).
+    cap: the most of the bank on one dog."""
     got = 1 + (np.asarray(grid)[None, :] - 1) * (1 - ded[:, None])
     with np.errstate(divide="ignore", invalid="ignore"):
         ok = np.isfinite(P) & (P - 1 / got >= OB.MARGIN - 1e-12) & (1 / P < OB.FAIR_MAX)
-        k = np.where(ok, np.nan_to_num(np.clip(OB.KELLY * (got * P - 1) / (got - 1), 0, OB.CAP)) / OB.UNIT, 0.0)
+        k = np.where(ok, np.nan_to_num(np.clip(OB.KELLY * (got * P - 1) / (got - 1), 0, cap)) / OB.UNIT, 0.0)
     return np.where(ok[:, :-1] & ok[:, 1:], np.minimum(k[:, :-1], k[:, 1:]), 0.0)
 
 
@@ -274,6 +277,46 @@ def report(z: dict, queues: list) -> None:
                   + (f" | {twice(o, got[n], first[n], allm):,}" if how else "") + " |")
 
 
+def fall(day: pd.Series) -> float:
+    """The deepest fall of a running total, from the start or its best day."""
+    c = np.concatenate([[0.0], day.sort_index().cumsum().values])
+    return float((np.maximum.accumulate(c) - c).max())
+
+
+def caps(z: dict, tops: list) -> None:
+    """The live sheet with the most on one dog at each of `tops` units (26 Dec 2026, founder: "5u should be max"), at TAB's
+    first price: the whole sheet, then only the dogs the first cap holds back. A quarter of Kelly either way."""
+    race, day = z["race"], z["date"]
+    allm, base, held = np.ones(len(day), bool), None, None
+    halves = [day < np.datetime64(OB.HALF), day >= np.datetime64(OB.HALF)]
+    print("\n### The most on one dog, at TAB's first price\n")
+    print("| sheet | most on one dog | dogs bet | units staked | corrected BSP units | per unit | against the first cap (SE) | each half | "
+          "realised units | deepest fall, realised | most staked in a day | dogs over the first cap | their units staked | "
+          "their corrected BSP units (per unit) | their realised units | their winners |")
+    print("|" + "---|" * 16)
+    for name in ("every band", "small, as built"):
+        base = None
+        for top in tops:
+            s = stakes(z["P"], z["ded"], cap=top * OB.UNIT)
+            s[~np.isfinite(z["pred"])] = 0.0
+            o = orders(bands_as_sent(s) if name == "every band" else O.small(s, z["pred"], race, GRID), race)
+            bet = at_first(o, z["price"])
+            a, h = score(o, bet, z, allm), [score(o, bet, z, m)["units"] for m in halves]
+            row, y = o.row.values, bet[0] & z["full"][o.row.values].astype(bool)
+            on = np.bincount(row[y], weights=o.u.values[y], minlength=len(day))
+            pay = np.where(on > 0, 1 + (z["price"] - 1) * (1 - z["ded"]), 1.0)
+            real = np.where(on > 0, on * np.where(z["won"] == 1, pay - 1, -1.0), 0.0)
+            if base is None:
+                base, held = a["day"], on >= top - 0.051        # an order's step is a tenth of a unit
+            d = a["day"].sub(base, fill_value=0.0)
+            b = held & (on > 0)
+            v = (on * (pay * np.nan_to_num(z["q"]) - 1))[b].sum()
+            print(f"| {name} | {on.max():.2f}u | {a['dogs']:,} | {a['staked']:,.0f} | {a['units']:+,.1f} | {a['units'] / a['staked']:+.1%} | "
+                  f"{d.sum():+,.1f} ({d.std() * np.sqrt(len(d)):.1f}) | {h[0]:+,.1f}, {h[1]:+,.1f} | {a['real']:+,.1f} | "
+                  f"{fall(pd.Series(real).groupby(day).sum()):,.1f} | {pd.Series(on).groupby(day).sum().max():,.1f} | {int(b.sum())} | "
+                  f"{on[b].sum():,.0f} | {v:+,.1f} ({v / max(on[b].sum(), 1e-9):+.1%}) | {real[b].sum():+,.1f} | {int(z['won'][b].sum())} |")
+
+
 def build(d: str, label: str, t0: float) -> dict:
     import topaz_prize as P
     import topaz_prize_sheet as S
@@ -311,6 +354,10 @@ def main(d: str, label: str) -> int:
     y = b & tt.full.values.astype(bool)
     print(f"\nThe open model at TAB's first price, for scale: {int(y.sum()):,} bets, {u[y].sum():,.0f} units staked, "
           f"{(u * (paid * tt.q.values - 1))[y].sum():+,.1f} corrected BSP units")
+    if os.environ.get("ROUND98_CAPS"):                      # the first is the one the others are measured against
+        caps(z, [float(v) for v in os.environ["ROUND98_CAPS"].split(",")])
+        print(f"\n{(time.monotonic() - t0) / 60:.0f} minutes")
+        return 0
     report(z, [tuple(float(v) for v in q.split(":")) for q in QUEUES.split(",")])
     print(f"\n{(time.monotonic() - t0) / 60:.0f} minutes")
     return 0

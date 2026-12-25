@@ -107,3 +107,31 @@ def test_prices_join_on_the_day_and_the_name(tmp_path):
     t = pd.DataFrame({"date": pd.to_datetime(["2026-08-01", "2026-08-02"]), "dog_name": ["A DOG", "A DOG"]})
     p = T.paths(t, str(tmp_path))
     assert np.isclose(p[0][[0, 9, 10]], [4.6, 4.6, 4.2]).all() and np.isnan(p[1]).all()
+
+
+def test_a_higher_cap_only_moves_the_dogs_it_held_back():
+    n = len(T.GRID)
+    P = np.vstack([np.linspace(.95, .75, n), np.linspace(.5, .3, n)])          # a dog far under its price, and an ordinary one
+    five, more = T.stakes(P, np.zeros(2)), T.stakes(P, np.zeros(2), cap=5 * OB.UNIT)
+    assert np.isclose(five.max(), OB.CAP / OB.UNIT) and np.isclose(more.max(), 5)
+    under = five < OB.CAP / OB.UNIT - 1e-9
+    assert np.allclose(five[under], more[under]) and (more >= five).all()
+
+
+def test_the_caps_table_runs_and_the_fall_counts_from_the_start(capsys):
+    assert T.fall(pd.Series([-2.0, 5.0, -1.0, -3.0], index=[1, 2, 3, 4])) == 4 and T.fall(pd.Series([-2.0])) == 2
+    g = np.random.default_rng(6)
+    races, k = 200, 7
+    n = races * k
+    race = np.repeat(np.arange(races), k)
+    q = g.dirichlet(np.ones(k), races).ravel()
+    price = np.round(np.clip(1 / q * g.uniform(.7, 1.6, n), 1.05, 60), 2)
+    P = np.clip(q[:, None] * np.linspace(1.3, .9, len(T.GRID))[None, :], 0, .97)
+    z = {"P": P, "pred": np.clip(price * g.uniform(.8, 1.2, n), 1.05, 60), "race": race, "price": price, "ded": np.zeros(n), "q": q,
+         "won": (np.arange(n) % k == 0).astype(float), "full": np.ones(n), "n_later": np.zeros(n),
+         "date": np.repeat(np.datetime64("2025-10-01") + np.arange(races) * 2, k)}
+    T.caps(z, [OB.CAP / OB.UNIT, 5])
+    rows = [r.split("|") for r in capsys.readouterr().out.splitlines() if r.startswith(("| every", "| small"))]
+    assert len(rows) == 4 and rows[0][2].strip() == "2.67u" and rows[1][2].strip() == "5.00u"
+    assert float(rows[1][4].replace(",", "")) > float(rows[0][4].replace(",", ""))           # more on, on the same dogs
+    assert rows[0][12] == rows[1][12] and int(rows[0][12]) > 0
