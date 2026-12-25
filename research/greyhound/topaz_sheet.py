@@ -14,7 +14,7 @@ seeing TAB's open quickly. This is that sheet, priced on the live models:
     (topaz_best, Test 98) priced over the field at each one
   - a band is the price range between two neighbouring ladder prices. The dog gets an order on a band when the best
     model makes the bet at BOTH its ends (its chance at least 2 points over 1 / price, its fair price under $15), staked
-    at the smaller quarter-Kelly share of the bank of the two ends (capped at 5%, as the morning program stakes). The
+    at the smaller quarter-Kelly share of the bank of the two ends (at most 5 units, as the morning program stakes). The
     bands tile the prices to the cent: a band from $a to $b fires on a TAB first price from a up to one cent under b
   - nothing is known of the dogs scratched after the open, so the price is TAB's as shown (round 82 judged the sheet on
     the price paid after TAB's deduction, which a sheet cannot know; with no scratching after the open they agree)

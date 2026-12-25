@@ -18,7 +18,7 @@ models already on paper are not touched, and nothing here reaches BetMatic.
                      gives. The paper record starts only when it does
   watch, settle      the morning: topaz_morning's own watch, prices, ledger and settling, with this model in place of the
                      other two: our chance MARGIN over what TAB's first price after its deduction needs, our fair price
-                     under $15, a quarter of Kelly capped at 5%
+                     under $15, a quarter of Kelly, at most 5 units
 
     python research/greyhound/topaz_blend.py MODE [DIR]     (BLEND_DAY=YYYY-MM-DD; MODEL_DIR, CARDS_DIR, MORNING_DIR,
                                                              BETWATCH_DIR, BETFAIR_DIR, ISOLYNX_DIR, RACES_DIR)

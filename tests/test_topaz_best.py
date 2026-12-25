@@ -42,7 +42,8 @@ def test_bets_and_kelly_by_hand():
     price = np.array([4.0, 4.0, 20.0, 40.0])
     assert list(B.bets(p, price)) == [True, False, True, False]
     assert np.isclose(B.kelly(p, price)[0], 0.25 * 0.2 / 3)
-    assert B.kelly(np.array([0.9]), np.array([2.0]))[0] == B.CAP           # 0.25 x 0.8 = 0.2, capped at 5%
+    assert B.kelly(np.array([0.9]), np.array([2.0]))[0] == B.CAP           # 0.25 x 0.8 = 0.2, over the cap
+    assert np.isclose(B.units_of(B.CAP), 5) and np.isclose(B.kelly(np.array([0.6]), np.array([2.0]))[0], .05)    # 5 units; under it, untouched
 
 
 def test_at_open_offset_only_when_no_rounds():
