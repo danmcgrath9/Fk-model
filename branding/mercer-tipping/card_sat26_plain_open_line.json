@@ -81,7 +81,7 @@
     },
     {
      "race": 3,
-     "time": "3:12PM",
+     "time": "3:20PM",
      "horse": "Miss Dramatic",
      "price": "$14",
      "units": "1.14u",
@@ -117,15 +117,6 @@
     },
     {
      "race": 4,
-     "time": "3:46PM",
-     "horse": "Super Duck",
-     "price": "$9",
-     "units": "2.08u",
-     "rated": "$5.09",
-     "track": "Warwick (QLD)"
-    },
-    {
-     "race": 4,
      "time": "3:50PM",
      "horse": "Malua Bay",
      "price": "$11",
@@ -143,6 +134,15 @@
      "track": "Newcastle (NSW)"
     },
     {
+     "race": 4,
+     "time": "3:55PM",
+     "horse": "Super Duck",
+     "price": "$9",
+     "units": "2.08u",
+     "rated": "$5.09",
+     "track": "Warwick (QLD)"
+    },
+    {
      "race": 7,
      "time": "4:05PM",
      "horse": "Emalyn",
@@ -150,15 +150,6 @@
      "units": "0.49u",
      "rated": "$16.21",
      "track": "Randwick (NSW)"
-    },
-    {
-     "race": 6,
-     "time": "4:26PM",
-     "horse": "Rubology",
-     "price": "$11",
-     "units": "1.98u",
-     "rated": "$6.01",
-     "track": "Warwick (QLD)"
     },
     {
      "race": 5,
@@ -186,6 +177,15 @@
      "units": "2.35u",
      "rated": "$4.89",
      "track": "Newcastle (NSW)"
+    },
+    {
+     "race": 6,
+     "time": "4:36PM",
+     "horse": "Rubology",
+     "price": "$11",
+     "units": "1.98u",
+     "rated": "$6.01",
+     "track": "Warwick (QLD)"
     },
     {
      "race": 7,
