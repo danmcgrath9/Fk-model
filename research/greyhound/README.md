@@ -11168,7 +11168,11 @@ covers the prices").** The small sheet, live from Sunday 27 December, $15 a unit
   passed over, and one day's trouble does not stop the next. Betwatch lists a day only once a race on it is priced, so an empty later
   day counts as unpriced while today's races are still listed. A race sent early keeps its orders whatever later pricing says, and the live
   watch knows the night it went (`gh_live_morning.went`); `gh_live_morning.py later` looks for bets on the days after.
-  Dry run for 27 to 29 December (gh betmatic sheet run 51860129086): Sunday 258 orders in 42 races, Monday 185 in 27, all matched.
+  Dry runs (gh betmatic sheet runs 51860129086, 51862658089 and 51863488812): Sunday 27 December 258 orders in 42 races, Monday 263 in 40,
+  Tuesday 197 in 35 (Tasmania not priced yet), all matched.
+- **Perth's last races jump after midnight in Melbourne**, so BetMatic lists them under the next day: Mandurah R10 to R12 of
+  Tuesday 29 December, 16 orders, were skipped in the first of Tuesday's dry runs. A dog race before 6am now belongs to the night
+  before (`betmatic_send.race_day`; the other codes are untouched), and the dog's name at its number is still checked.
 - **Do waiting orders slow the bot?** (founder: "Yeah as long as this doesn't slow orders".) No. On 26 December it had a race's first
   order 2.0 to 6.0 seconds after BetMatic handed the race over, with 170 orders waiting (4.5) or 5 (3.6), and on 20 December about 7 with 630 waiting.
   What can hold a race up is another opening in the same few seconds: once in 24 races on 26 December, for 4 seconds. By Betwatch's
