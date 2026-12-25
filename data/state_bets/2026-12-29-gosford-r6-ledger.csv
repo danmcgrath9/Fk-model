@@ -1,0 +1,10 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-29-gosford-r6-n12-s2,6,12,Four Inthe Morning,11.16,40.48,15,14280524,Notification has been scheduled.
+fk-2026-12-29-gosford-r6-n12-s3,6,12,Four Inthe Morning,14.85,40.48,81,14280519,Notification has been scheduled.
+fk-2026-12-29-gosford-r6-n1-s1,6,1,Perfumist,5.73,26.52,109,14277746,Notification has been scheduled.
+fk-2026-12-29-gosford-r6-n2-s1,6,2,Probability Theory,7.52,34.36,80,14277749,Notification has been scheduled.
+fk-2026-12-29-gosford-r6-n12-s1,6,12,Four Inthe Morning,8.93,40.48,66,14280497,Notification has been scheduled.
+fk-2026-12-29-gosford-r6-n1-s3,6,1,Perfumist,9.73,26.52,133,14280517,Notification has been scheduled.
+fk-2026-12-29-gosford-r6-n1-s2,6,1,Perfumist,7.16,26.52,24,14280522,Notification has been scheduled.
+fk-2026-12-29-gosford-r6-n2-s3,6,2,Probability Theory,12.60,34.36,98,14281324,Notification has been scheduled.
+fk-2026-12-29-gosford-r6-n2-s2,6,2,Probability Theory,9.40,34.36,18,14281340,Notification has been scheduled.
