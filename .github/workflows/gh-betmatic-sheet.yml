@@ -37,6 +37,12 @@ on:
         description: 'round every stake to the nearest multiple of this many dollars (eg 5; blank = whole dollars)'
         default: ''
 
+      sheet:
+        description: "which sheet to send: bands (an order a price band, about 28 a race) or small (Test 135: at most 8 a race; paper until the founder picks it)"
+        type: choice
+        options: [bands, small]
+        default: 'bands'
+
 permissions:
   contents: read
 
@@ -59,6 +65,7 @@ jobs:
       TAG: ${{ github.event.inputs.tag }}
       ROUND: ${{ github.event.inputs.round }}
       VENUES: ${{ github.event.inputs.venues }}
+      SHEET: ${{ github.event.inputs.sheet }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -90,19 +97,20 @@ jobs:
           set -e
           [ -n "$BETMATIC_EMAIL" ] && [ -n "$BETMATIC_PASSWORD" ] || { echo "BETMATIC_EMAIL / BETMATIC_PASSWORD are empty: add them under Settings > Environments > betmatic > Environment secrets"; exit 1; }
           DAY="${{ github.event.inputs.day }}"; [ -n "$DAY" ] || DAY=$(TZ=Australia/Melbourne date -d tomorrow +%F)
-          F="greyhound/cache/cards/sheet_${DAY}-betmatic.csv"
+          SMALL=""; [ "$SHEET" = "small" ] && SMALL="small_"
+          F="greyhound/cache/cards/sheet_${SMALL}${DAY}-betmatic.csv"
           L="greyhound/cache/sheet-ledger"
           mkdir -p "$L"
           SEND=""; [ "$DRY" = "yes" ] || SEND="--send"
           case "$A" in
             send)
               [ -f "$F" ] || { echo "No sheet for $DAY in the kept cards: the nightly card makes it (gh topaz nightly, price)"; exit 1; }
-              echo "The sheet for $DAY: $(($(wc -l < "$F") - 1)) orders"
+              echo "The ${SHEET:-bands} sheet for $DAY: $(($(wc -l < "$F") - 1)) orders"
               # the sender writes its ledger beside the order file it reads; a tagged resend gets its own file and ledger
               # each race once (22 Dec 2026): a race this job has sent is never sent again, whatever the sheet says now.
               # It is written down once every check has passed, before its first order, so a send that dies half way is
-              # not repeated either
-              O="$L/sheet_${DAY}-betmatic${TAG:+-$TAG}-${{ github.run_id }}.csv"
+              # not repeated either. The two sheets share that record, so a race sent on one is never sent on the other
+              O="$L/sheet_${DAY}-betmatic${SMALL:+-small}${TAG:+-$TAG}-${{ github.run_id }}.csv"
               S="$L/sent_${DAY}.csv"
               rc=0; python betmatic/sheet_once.py pick "$F" "$S" "$O" --venues "$VENUES" || rc=$?
               if [ "$rc" = 3 ]; then echo "Nothing left to send for $DAY"; exit 0; fi

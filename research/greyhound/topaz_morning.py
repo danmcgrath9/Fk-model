@@ -170,7 +170,7 @@ def sheet_detect(rows: list, races: list, now: datetime, day: str) -> list:
 def recheck_sheet(ledger: list) -> list:
     """Band-sheet rows kept before 21 Nov 2026 were placed even when TAB had opened the market before the sheet was
     made; an unsettled one is re-marked by the same rule as a new one (sheet_detect)."""
-    return [{**b, "placed": not opened_early(b)} if b.get("model") == topaz_sheet.SHEET and not b.get("settled") else b
+    return [{**b, "placed": not opened_early(b)} if b.get("model") in (topaz_sheet.SHEET, topaz_sheet.SMALL) and not b.get("settled") else b
             for b in ledger]
 
 
@@ -393,10 +393,11 @@ def delay_line(lags: list) -> str:
 
 def watch(day: str, cards, bst, meta, until: datetime, every: float, fetch, clock=None, sleep=time.sleep,
           best=None, late: datetime | None = None, after_open: float = 60, fast: float | None = None,
-          fast_for: float = 10, timer=time.monotonic, sheet: pd.DataFrame | None = None, pricer=None) -> tuple:
+          fast_for: float = 10, timer=time.monotonic, sheet: pd.DataFrame | None = None, pricer=None, small: pd.DataFrame | None = None) -> tuple:
     """Poll today's races until `until`, pricing each race the first time TAB has priced its whole field: the corrected
     blend, and the best model when `best` is (booster, meta, Betwatch history). The band sheet's orders (`sheet`, last
-    night's topaz_sheet orders) are read against each race's TAB first price the first time its field is full.
+    night's topaz_sheet orders) and the small sheet's (`small`, paper beside it) are read against each race's TAB first
+    price the first time its field is full.
 
     TAB's open is the bet, whenever it comes (19 Nov 2026: at 8:38am Betwatch showed no price from any bookmaker on 390
     runners, against 338 of 338 by 8am the day before). So when `late` is later than `until`, the watch runs past
@@ -457,7 +458,7 @@ def watch(day: str, cards, bst, meta, until: datetime, every: float, fetch, cloc
         if sheet is not None and len(sheet) and len(facts) and full - sheet_seen:
             sf = facts[facts.bw_race.isin(full - sheet_seen)]
             fs = sheet_detect(topaz_sheet.fired(sheet, sf), races, now, day)
-            bets += fs
+            bets += fs + sheet_detect(topaz_sheet.fired(small, sf, topaz_sheet.SMALL), races, now, day)
             sheet_seen |= set(sf.bw_race.unique())
             if fs:
                 print(f"{now:%H:%M:%S} poll {polls}: {len(fs)} band-sheet order(s) fired at TAB's first price")
@@ -543,7 +544,7 @@ def run_watch(day: str, cards, bst, meta, watch_today: bool = True, pricer=None)
         print(f"{d}: " + by_model(mine) + (f"; {missed_line(mine)}" if missed_line(mine) else ""))
     if ledger:
         print("All days: " + by_model(ledger))
-    best, sheet = None, None
+    best, sheet, small = None, None, None
     if pricer is None:
         bb, bm = topaz_best.load_best()
         bdir = os.environ.get("BETWATCH_DIR", "")
@@ -560,6 +561,9 @@ def run_watch(day: str, cards, bst, meta, watch_today: bool = True, pricer=None)
         sheet = topaz_sheet.load_sheet(os.environ.get("CARDS_DIR", ""), day)
         print(f"The band sheet: {len(sheet)} orders on {sheet.groupby(['race_key', 'dog']).ngroups if len(sheet) else 0} "
               f"dogs" if len(sheet) else f"No band sheet for {day} (sheet_{day}.csv.gz in CARDS_DIR): left out")
+        small = topaz_sheet.load_sheet(os.environ.get("CARDS_DIR", ""), day, topaz_sheet.SMALL)
+        print(f"The small sheet (paper): {len(small)} orders on "
+              f"{small.groupby(['race_key', 'dog']).ngroups if len(small) else 0} dogs")
     hh, mm = (int(v) for v in os.environ.get("MORNING_UNTIL", "08:20").split(":"))
     until = datetime.now(MEL).replace(hour=hh, minute=mm, second=0, microsecond=0)
     every = float(os.environ.get("MORNING_EVERY", "30") or 30)
@@ -584,7 +588,7 @@ def run_watch(day: str, cards, bst, meta, watch_today: bool = True, pricer=None)
             print(f"If TAB has not opened by then, watching on to {late:%H:%M} at the latest")
         today, polls, seen, h = watch(day, cards, bst, meta, until, every,
                                       lambda: [B.compact(r) for r in B.fetch_day(session, day, locations=locations())], best=best, late=late,
-                                      fast=fast, sheet=sheet, pricer=pricer)
+                                      fast=fast, sheet=sheet, pricer=pricer, small=small)
         print(f"{polls} polls, {len(seen)} races priced. {day}: " + by_model(today))
         if missed_card(h, seen):
             print(missed_card(h, seen))

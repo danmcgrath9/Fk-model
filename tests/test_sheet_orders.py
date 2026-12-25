@@ -87,3 +87,19 @@ def test_a_third_order_is_nested_adds_value_and_goes_last():
     assert all(x[0] <= y[0] and x[1] >= y[1] for x, y in zip(r, r[1:]))
     got = O.allot([f, two[0]], np.array([1, 1]), 9)
     assert [x[0] for x in got] == [0, 1, 0, 1, 0] and O.deeper([[]], s, w, GRID) == [[]]
+
+
+def test_the_small_sheet_holds_its_limits_and_rounds_to_tenths():
+    rng = np.random.default_rng(7)
+    grid = np.geomspace(1.15, 41.0, 28)
+    s = np.round(np.clip(np.cumsum(rng.uniform(-.2, .4, (40, 27)), axis=1), 0, 2.67), 3)
+    pred, race = np.exp(rng.uniform(np.log(2), np.log(14), 40)), np.repeat(np.arange(5), 8)
+    got = O.small(s, pred, race, grid)
+    n = np.bincount([race[r] for r, *_ in got])
+    assert n.max() <= 8 and max(np.bincount([r for r, *_ in got])) <= 4
+    assert all(u >= .1 - 1e-9 and np.isclose(u * 10, round(u * 10)) for *_, u in got)
+    for k in range(5):                                                # every dog's first order before any second
+        dogs = [r for r, *_ in got if race[r] == k]
+        assert dogs[:len(set(dogs))] == list(dict.fromkeys(dogs))
+    assert O.small(s, np.full(40, np.nan), race, grid) == []
+    assert O.MISS.shape == (4, 21) and (np.diff(O.MISS, axis=1) > 0).all()

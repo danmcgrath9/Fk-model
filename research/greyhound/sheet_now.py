@@ -39,15 +39,17 @@ def main() -> int:
     now = datetime.now(M.MEL)
     full = M.full_fields(races)
     facts = M.T.open_field(races)
-    rows = []
+    rows, paper = [], []
     if len(facts) and full and len(sheet):
         sf = facts[facts.bw_race.isin(full)]
         rows = M.sheet_detect(M.topaz_sheet.fired(sheet, sf), races, now, day)
+        small = M.topaz_sheet.load_sheet(os.environ.get("CARDS_DIR", ""), day, M.topaz_sheet.SMALL)
+        paper = M.sheet_detect(M.topaz_sheet.fired(small, sf, M.topaz_sheet.SMALL), races, now, day)
     print(f"{day} at {now:%H:%M} Melbourne: {M.health_line(M.feed_health(races))}; {len(full)} fields full; "
           f"{len(rows)} band-sheet orders fired at TAB's first price, {sum(bool(r.get('placed')) for r in rows)} "
-          "after the sheet was made")
+          f"after the sheet was made; the small sheet (paper): {len(paper)} dogs")
     from greyhound import sealed
-    lines, sha = sealed.seal(json.dumps({"day": day, "at": now.isoformat(), "rows": rows, "races": prices_now(day)}, default=str).encode())
+    lines, sha = sealed.seal(json.dumps({"day": day, "at": now.isoformat(), "rows": rows, "small": paper, "races": prices_now(day)}, default=str).encode())
     print(f"sealed, sha256 {sha}")
     print("\n".join(lines))
     return 0

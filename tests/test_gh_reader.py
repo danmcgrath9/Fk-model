@@ -34,6 +34,7 @@ def test_rows_by_result():
     won = {**BET, "settled": True, "won": True, "paid": 4.42, "ded": 0.10, "profit": 3.42, "tab_final": 3.0, "bsp": 3.4}
     gone = {**BET, "settled": True, "won": False, "refund": True, "paid": 4.8, "ded": 0.0, "profit": 0.0}
     rows = R.tracker_rows([won, gone, BET, {**BET, "placed": False}, {**won, "model": "corrected blend", "kelly": None}])
+    assert R.tracker_rows([{**won, "model": "Small sheet"}]) == []             # the band sheet's bets again: not on the page
     assert [r["result"] for r in rows] == ["won", "refund", "waiting", "won"]
     assert (rows[0]["units"], rows[0]["units_won"], rows[0]["deduction_c"], rows[0]["paid_over_bsp"]) == (1.0, 3.42, 10, 1.3)
     assert rows[1]["units_won"] == 0.0 and rows[1]["paid"] is None and rows[2]["units_won"] is None and rows[3]["model"] == "Corrected blend"

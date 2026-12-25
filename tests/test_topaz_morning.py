@@ -331,3 +331,19 @@ def test_a_missed_bet_is_followed_at_tabs_first_price_and_stays_out_of_the_recor
     assert "open_won" not in out[1]
     assert M.missed_line(out).endswith("+3.20 units, 1 won") and "0 placed" in M.summary([out[0]])
     assert M.settle_missed([miss], [{**r, "results": None}]) == [miss]           # no result yet: left for the next time
+
+
+def test_watch_reads_the_small_sheet_beside_the_band_sheet(monkeypatch):
+    from datetime import datetime
+    t = iter([datetime(2026, 12, 26, 7, m, tzinfo=M.MEL) for m in (0, 0, 1, 1, 2, 2, 3)])
+    monkeypatch.setattr(M.T, "open_field", lambda races: pd.DataFrame({"bw_race": [r["id"] for r in races]}))
+    monkeypatch.setattr(M.topaz_iso, "at_open", lambda facts, *a: facts)
+    monkeypatch.setattr(M, "detect", lambda *a: [])
+    monkeypatch.setattr(M.topaz_sheet, "fired", lambda sheet, sf, model=M.topaz_sheet.SHEET: [
+        {"model": model, "kelly": float(sheet.stake.sum()), "bw_race": b} for b in sf.bw_race])
+    monkeypatch.setattr(M, "sheet_detect", lambda rows, races, now, day: rows)
+    feed = [race("a", [[[3.0, "t"]]])]
+    bets, *_ = M.watch("2026-12-26", None, None, None, datetime(2026, 12, 26, 7, 3, tzinfo=M.MEL), 0, lambda: feed,
+                       clock=lambda: next(t), sleep=lambda s: None, sheet=pd.DataFrame({"stake": [.02]}),
+                       small=pd.DataFrame({"stake": [.01, .01]}))
+    assert [b["model"] for b in bets] == ["Band sheet", "Small sheet"]              # once each, on the first poll

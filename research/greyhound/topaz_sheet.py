@@ -24,6 +24,9 @@ seeing TAB's open quickly. This is that sheet, priced on the live models:
                                     only; gh-betmatic-sheet.yml sends it, with the founder's approval) and returned for
                                     the sealed card
     train_tabopen(R, XR, bdir, ...) in the weekly train, after the best model: fit and keep tabopen.txt
+    small_sheet(o)                  the same stakes in at most 8 orders a race (Test 135), kept beside it as
+                                    sheet_small_DAY.csv.gz and sheet_small_DAY-betmatic.csv: paper only, beside the band
+                                    sheet, until the founder picks which one goes live
     fired(sheet, facts, ...)        the morning program: each dog's order that TAB's first price falls in, as a paper bet
 
 GRV's values are personal use: the sheet, the models and their inputs live in this repository's Actions cache only,
@@ -41,6 +44,7 @@ import pandas as pd
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
+import sheet_orders               # noqa: E402
 import topaz_best                 # noqa: E402
 import topaz_v1 as V1             # noqa: E402
 
@@ -52,7 +56,7 @@ PRED_PARAMS = dict(objective="regression", learning_rate=0.05, num_leaves=31, mi
 BOOK_MONTHS = 6
 MIN_BOOK_RACES = 30
 TABOPEN, TABOPEN_META = "tabopen.txt", "tabopen_meta.json"
-SHEET = "Band sheet"
+SHEET, SMALL = "Band sheet", "Small sheet"
 
 
 # ---- the TAB-open model, in the weekly train ------------------------------------------------------------------------
@@ -195,11 +199,12 @@ def bands(P: np.ndarray, grid: np.ndarray = GRID) -> list:
 
 def build(cards: pd.DataFrame, bst, meta: dict, tob, tmeta: dict, mh_tab: pd.DataFrame) -> tuple:
     """The orders for every race on a day's kept card_iso whose every runner has our chance: (orders DataFrame, counts
-    dict). Orders: day, race_key, venue, race_no, box, dog_name, dog, low, high, stake."""
+    dict). Orders: day, race_key, venue, race_no, box, dog_name, dog, low, high, stake, tab_pred (the
+    TAB-open model's price for the dog)."""
     import gbm_v0
     c = cards.copy()
     c = c[c.p_iso.notna().groupby(c.race_key).transform("all").values].reset_index(drop=True)
-    cols_o = ["day", "race_key", "venue", "race_no", "box", "dog_name", "dog", "low", "high", "stake"]
+    cols_o = ["day", "race_key", "venue", "race_no", "box", "dog_name", "dog", "low", "high", "stake", "tab_pred"]
     if c.empty:
         return pd.DataFrame(columns=cols_o), {"races": 0, "dogs": 0, "orders": 0}
     c["p_i_open"] = c.p_iso / c.groupby("race_key").p_iso.transform("sum")
@@ -222,10 +227,34 @@ def build(cards: pd.DataFrame, bst, meta: dict, tob, tmeta: dict, mh_tab: pd.Dat
         P = ladder_race(X.iloc[idx], lp_ours[idx], inv_pred[idx], use, meta["cols"])
         for i, lo, hi, st in bands(P):
             r = c.iloc[idx[i]]
-            rows.append([r.day, r.race_key, r.venue, str(r.race_no), str(r.box), r.dog_name, str(r.dog), lo, hi, st])
+            rows.append([r.day, r.race_key, r.venue, str(r.race_no), str(r.box), r.dog_name, str(r.dog), lo, hi, st,
+                         round(float(1 / inv_pred[idx[i]]), 4)])
     o = pd.DataFrame(rows, columns=cols_o)
     return o, {"races": int(c.race_key.nunique()), "dogs": int(o.groupby(["race_key", "dog"]).ngroups) if len(o) else 0,
                "orders": int(len(o))}
+
+
+def small_sheet(o: pd.DataFrame, grid: np.ndarray = GRID) -> pd.DataFrame:
+    """The band sheet's stakes told in at most 8 orders a race and 4 a dog (Test 135, 25 Dec 2026, founder: "build it and
+    run it on paper"), as nested orders: "this much from $a to $b, this much more from $c to $d inside it". Same columns,
+    a row an order, each race's rows in the order to send them. A sheet kept before the predicted price was on it, or a
+    price off the ladder, gives no order."""
+    if o is None or o.empty or "tab_pred" not in o:
+        return pd.DataFrame(columns=list(o.columns) if o is not None else [])
+    lo, hi = sheet_orders.cents(grid)
+    o = o.reset_index(drop=True)
+    at = np.abs(o.low.values.astype(float)[:, None] - lo[None, :])
+    band = at.argmin(axis=1)
+    if at.min(axis=1).max() > 0.001:
+        raise ValueError("the band sheet's prices are not on the ladder")
+    dogs = o.groupby(["race_key", "dog"], sort=False).ngroup().values
+    first = o.drop_duplicates(["race_key", "dog"]).reset_index(drop=True)
+    s = np.zeros((len(first), len(lo)))
+    s[dogs, band] = o.stake.values.astype(float) / topaz_best.UNIT_SHARE
+    got = sheet_orders.small(s, first.tab_pred.values.astype(float), first.race_key.values, grid)
+    out = first.iloc[[r for r, *_ in got]].reset_index(drop=True)
+    return out.assign(low=[lo[a] for _, a, _, _ in got], high=[hi[b] for _, _, b, _ in got],
+                      stake=[round(u * topaz_best.UNIT_SHARE, 6) for *_, u in got])
 
 
 def betmatic_orders(o: pd.DataFrame) -> pd.DataFrame:
@@ -241,12 +270,12 @@ def betmatic_orders(o: pd.DataFrame) -> pd.DataFrame:
                          "max_odds": o.high.round(2), "bet": "WIN"})
 
 
-def betmatic_path(cards_dir, day: str) -> Path:
-    return Path(cards_dir) / f"sheet_{day}-betmatic.csv"
+def betmatic_path(cards_dir, day: str, which: str = SHEET) -> Path:
+    return Path(cards_dir) / f"sheet_{'small_' if which == SMALL else ''}{day}-betmatic.csv"
 
 
-def sheet_path(cards_dir, day: str) -> Path:
-    return Path(cards_dir) / f"sheet_{day}.csv.gz"
+def sheet_path(cards_dir, day: str, which: str = SHEET) -> Path:
+    return Path(cards_dir) / f"sheet_{'small_' if which == SMALL else ''}{day}.csv.gz"
 
 
 def sent_races(day: str) -> set:
@@ -298,25 +327,47 @@ def sheet_for_day(day: str, cards_dir: str) -> tuple:
     o = keep_sent(o, load_sheet(cards_dir, day), sent)
     o.to_csv(f, index=False, compression="gzip")
     betmatic_orders(o).to_csv(betmatic_path(cards_dir, day), index=False)
+    note = keep_small(o, day, cards_dir, sent)
     rows = [[r.venue, r.race_no, r.box, r.dog_name, float(r.low), float(r.high), float(r.stake)]
             for r in o.itertuples()]
     per = o.groupby(["race_key", "dog"]).size() if len(o) else pd.Series(dtype=int)
     return rows, (f"the band sheet kept (Actions cache only): {f.name}; {n['races']} races priced, {n['dogs']} dogs "
                   f"given orders, {n['orders']} orders (a dog carries a median {int(per.median()) if len(per) else 0}, "
-                  f"at most {int(per.max()) if len(per) else 0}); {len(sent)} races held as already sent; TAB-open model trained {tmeta.get('trained', '?')}")
+                  f"at most {int(per.max()) if len(per) else 0}); {len(sent)} races held as already sent; TAB-open model trained {tmeta.get('trained', '?')}; {note}")
 
 
-def load_sheet(cards_dir: str, day: str) -> pd.DataFrame:
-    f = sheet_path(cards_dir, day) if cards_dir else None
+def keep_small(o: pd.DataFrame, day: str, cards_dir, sent: set) -> str:
+    """The small sheet kept beside the band sheet (Actions cache only); a note for the log, counts only. The band sheet
+    stands whatever happens here."""
+    try:
+        m = keep_sent(small_sheet(o), load_sheet(cards_dir, day, SMALL), sent)
+        m.to_csv(sheet_path(cards_dir, day, SMALL), index=False, compression="gzip")
+        betmatic_orders(m).to_csv(betmatic_path(cards_dir, day, SMALL), index=False)
+        per = m.groupby("race_key").size() if len(m) else pd.Series(dtype=int)
+        return (f"the small sheet (paper): {len(m)} orders in {len(per)} races, a median {int(per.median()) if len(per) else 0} "
+                f"and at most {int(per.max()) if len(per) else 0} a race, on {m.groupby(['race_key', 'dog']).ngroups if len(m) else 0} dogs")
+    except Exception as e:
+        import traceback
+        for f in (sheet_path(cards_dir, day, SMALL), betmatic_path(cards_dir, day, SMALL)):
+            f.unlink(missing_ok=True)                    # no earlier pricing's small sheet beside this band sheet
+        return f"the small sheet failed ({type(e).__name__} at line {traceback.extract_tb(e.__traceback__)[-1].lineno})"
+
+
+def load_sheet(cards_dir: str, day: str, which: str = SHEET) -> pd.DataFrame:
+    f = sheet_path(cards_dir, day, which) if cards_dir else None
     if f is None or not f.exists():
         return pd.DataFrame()
-    return pd.read_csv(f, dtype={"race_no": str, "box": str, "dog": str})
+    try:
+        return pd.read_csv(f, dtype={"race_no": str, "box": str, "dog": str})
+    except pd.errors.EmptyDataError:
+        return pd.DataFrame()
 
 
 # ---- the morning: which order TAB's first price fires ---------------------------------------------------------------
 
-def fired(sheet: pd.DataFrame, facts: pd.DataFrame) -> list:
-    """Each dog on the sheet whose race TAB has priced (facts: TAB's field at its first price, one race per bw_race),
+def fired(sheet: pd.DataFrame, facts: pd.DataFrame, model: str = SHEET) -> list:
+    """One bet a dog. The band sheet's bands never overlap, so one order at most fires; the small sheet's are nested, so
+    every order the price is inside fires and the bet is their sum, in the tightest of their ranges. Each dog on the sheet whose race TAB has priced (facts: TAB's field at its first price, one race per bw_race),
     and the order its first price falls in: [{dog, box, card race, low, high, stake, TAB's first price and when}].
     Matched on the normalised name within the day (a name twice in a day is left out, as the tracker does)."""
     if sheet is None or sheet.empty or facts is None or facts.empty:
@@ -335,9 +386,12 @@ def fired(sheet: pd.DataFrame, facts: pd.DataFrame) -> list:
     x = s.merge(f[["_dn", "price", "tab_first_t", "venue", "race_no", "start", "bw_race"]].rename(
         columns={"venue": "bw_venue", "race_no": "bw_race_no"}), on="_dn", how="inner")
     x = x[(x.price >= x.low - 1e-9) & (x.price <= x.high + 1e-9)]
+    if len(x):
+        x = x.groupby(["bw_race", "_dn"], sort=False, as_index=False).agg(
+            {**{c: "first" for c in x.columns if c not in ("bw_race", "_dn")}, "low": "max", "high": "min", "stake": "sum"})
     out = []
     for r in x.itertuples():
-        out.append({"model": SHEET, "venue": r.bw_venue, "race_no": str(r.bw_race_no), "start": r.start,
+        out.append({"model": model, "venue": r.bw_venue, "race_no": str(r.bw_race_no), "start": r.start,
                     "box": str(r.box), "dog": r.dog_name, "low": float(r.low), "high": float(r.high),
                     "kelly": float(r.stake), "tab_open": float(r.price), "tab_open_at": r.tab_first_t,
                     "bw_race": r.bw_race, **({"sheet_at": r.made_at} if isinstance(getattr(r, "made_at", None), str)

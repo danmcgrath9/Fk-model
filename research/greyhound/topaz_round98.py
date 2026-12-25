@@ -231,6 +231,7 @@ def sheets(z: dict) -> dict:
             name = f"up to {('three', 'four')[most - 3]} a dog, " + (f"{cap} a race" if cap < 99 else "every dog")
             out[name] = four(O.allot(f, race, cap))
             out[name + ", in $5 steps"] = [(r, a, b, round(u * 10) / 10) for r, a, b, u in out[name] if round(u * 10) >= 1]
+    out["the live small sheet, as built"] = O.small(s, z["pred"], race, GRID)        # topaz_sheet.small_sheet, its own miss table
     out["one a dog, 6 a race"] = four(O.allot(ones, race, 6))
     out["our three shortest dogs, up to two each"] = four(O.allot(top3, race, 99))
     return {k: orders(v, race) for k, v in out.items()}
