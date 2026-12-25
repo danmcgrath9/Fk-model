@@ -73,15 +73,6 @@
     {
      "race": 6,
      "time": "3:30PM",
-     "horse": "At Her Mercy",
-     "price": "$31",
-     "units": "0.12u",
-     "track": "Randwick (NSW)",
-     "rated": "$16.31"
-    },
-    {
-     "race": 6,
-     "time": "3:30PM",
      "horse": "She's Assort",
      "price": "$31",
      "units": "0.42u",
@@ -123,24 +114,6 @@
      "units": "1.92u",
      "track": "Newcastle (NSW)",
      "rated": "$4.89"
-    },
-    {
-     "race": 7,
-     "time": "4:37PM",
-     "horse": "Somewhere Soon",
-     "price": "$26",
-     "units": "0.56u",
-     "track": "Morphettville (SA)",
-     "rated": "$14.71"
-    },
-    {
-     "race": 9,
-     "time": "5:20PM",
-     "horse": "Graffiti Tycoon",
-     "price": "$5.00",
-     "units": "6.00u",
-     "track": "Randwick (NSW)",
-     "rated": "$2.72"
     },
     {
      "race": 7,

@@ -107,15 +107,6 @@
      "track": "Nhill"
     },
     {
-     "race": 6,
-     "time": "3:30PM",
-     "horse": "At Her Mercy",
-     "price": "$26",
-     "units": "0.49u",
-     "rated": "$16.31",
-     "track": "Randwick (NSW)"
-    },
-    {
      "race": 5,
      "time": "3:38PM",
      "horse": "Shiny New Deel",
@@ -198,30 +189,12 @@
     },
     {
      "race": 7,
-     "time": "4:37PM",
-     "horse": "Somewhere Soon",
-     "price": "$23",
-     "units": "0.55u",
-     "rated": "$14.71",
-     "track": "Morphettville (SA)"
-    },
-    {
-     "race": 7,
      "time": "4:57PM",
      "horse": "Spicy Angel",
      "price": "$21",
      "units": "0.69u",
      "rated": "$13.48",
      "track": "Eagle Farm (QLD)"
-    },
-    {
-     "race": 9,
-     "time": "5:20PM",
-     "horse": "Graffiti Tycoon",
-     "price": "$4.60",
-     "units": "4.85u",
-     "rated": "$2.72",
-     "track": "Randwick (NSW)"
     },
     {
      "race": 7,
