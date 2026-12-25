@@ -269,3 +269,8 @@ bookie's own first price, full stake, no knock-backs; backtest, not live):
 Sportsbet-only by state: NSW +15%, VIC -8%, QLD +3%, SA 0%, WA +16%. 71% of TAB's opening bets were still a bet at
 Sportsbet's first price in the backtest; this week's NSW sample was 9 of 24. The rule stands: other bookies only on
 horses that were a bet at TAB's open.
+
+### Sat 26 Dec 2026 opens (status reads 9:50am to 10:05am)
+
+- Sunshine Coast (Sat 26 Dec): no opening bet, $0 due, $0 on. The $1.01 "prices" Betwatch showed from 8:07am were placeholders on scratched runners; real prices came up R1 9:17:24, R8 9:20:00, R7 9:20:12, R5 9:20:36, R6 9:20:48, R2 9:24:24, R3 9:26:18, R4 9:27:06. The bot had been polling each selection once a second since about 8:30am (price=0) and checked our orders within 1 to 5 seconds of the first real price, 3 seconds a race (R1 9:17:29 to 9:17:32; R5 9:20:22 to 9:20:25; R6 9:20:20; R7 9:20:12 to 9:20:14; R8 9:20:06 to 9:20:08). R3: all three of ours scratched. FAULT, R4: from 9:19:32 to at least 9:54:58 the bot's log reads "scrapeRacingOdds returned no runners yet" / "Market had not been released yet", 11 attempts an order, while Betwatch has TAB's first price on R4 at 9:27:06 (Cast Party $4.00 against a $8.72 minimum, I'm Nelson $4.80 against $10.01: no bet was lost). Logs: scratch tim/2026-12-26-sunshine-coast.log and -r4.log.
+- Newcastle re-run (Sun 27 Dec, "Beaumont" in Form King; today's meeting was called off about 9:38am): fields seen 9:13am, sent 9:35am, TAB opened R1 9:49, R2 9:51, R3-R7 by 9:55. $115 due, $115 on: Mochima R1 $115 at $5.50 (minimum $5.47), TAB accepted. R1 nine orders worked 9:49:07 to 9:49:13; R2 six orders 9:51:47 to 9:51:53.
