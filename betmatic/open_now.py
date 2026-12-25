@@ -7,6 +7,8 @@ Sunday 27 December's Sale races were priced on the Thursday.
 
 Betwatch says which races have a TAB price. A sheet race is matched to the feed's race holding most of its dogs, by name, so
 neither a track's name nor a renumbered race can hide it. If Betwatch does not answer it stops (exit 1) and nothing goes.
+It lists a day days ahead only once a bookmaker has priced a race on it, so a later day with no race listed has none open,
+as long as it lists today's races; with neither, it is taken as broken.
 A race the feed does not list is kept and counted. Counts and meetings only are printed. Exits 3 when nothing is left.
 """
 from __future__ import annotations
@@ -17,6 +19,8 @@ import os
 import re
 import sys
 from collections import Counter
+from datetime import datetime
+from zoneinfo import ZoneInfo
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path[:0] = [HERE, os.path.dirname(HERE)]
@@ -58,14 +62,21 @@ def main() -> int:
     ap.add_argument("--day", required=True); ap.add_argument("--states", nargs="+", required=True)
     a = ap.parse_args()
     from greyhound import betwatch as B
+    today = datetime.now(ZoneInfo("Australia/Melbourne")).strftime("%Y-%m-%d")
+    later, now = a.day > today, []
     try:
-        feed = [B.compact(r) for r in B.fetch_day(B._session(), a.day, locations=tuple(a.states))]
+        s = B._session()
+        feed = [B.compact(r) for r in B.fetch_day(s, a.day, locations=tuple(a.states))]
+        if later and not feed:
+            now = B.fetch_day(s, today, locations=("VIC", "SA", "WA", "TAS"))
     except Exception as e:                                       # the kind only: the log is public
         print(f"Betwatch did not answer ({type(e).__name__}): which races are open is not known, so nothing goes")
         return 1
     if not feed:
-        print("Betwatch lists no race that day: which races are open is not known, so nothing goes")
-        return 1
+        if not later or not now:
+            print("Betwatch lists no race that day: which races are open is not known, so nothing goes")
+            return 1
+        print(f"Betwatch lists no race that day yet ({len(now)} today): none is priced")
     rows = read(a.sheet)
     gone, unseen = opened(rows, feed)
     left = [o for o in rows if race(o) not in gone]

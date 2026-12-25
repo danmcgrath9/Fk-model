@@ -7,13 +7,17 @@ new: that would put a second set of orders on a dog already bet (18 Dec 2026: a 
 written down as sent BEFORE its first order goes, and is left out of every later send of that day.
 
     python betmatic/sheet_once.py join SHEET.csv VIC=a.csv SA=b.csv ...
-    python betmatic/sheet_once.py pick SHEET.csv SENT.csv OUT.csv [--venues "SANDOWN PARK,THE MEADOWS"]
+    python betmatic/sheet_once.py pick SHEET.csv SENT.csv OUT.csv [--venues "SANDOWN PARK,THE MEADOWS"] [--ready A.csv ...]
     python betmatic/sheet_once.py mark OUT.csv SENT.csv
     python betmatic/sheet_once.py release SENT.csv LEDGER.csv [LEDGER.csv ...] --pending IDS.txt
 
 join puts the states' sheets into one, in the order given (26 Dec 2026, founder: "do all states"); a state with no file did
 not race, or was not priced, and is named. pick writes the sheet's rows for races not in SENT (and, with --venues, only those meetings) and prints counts; it exits
 3 when nothing is left. mark adds OUT's races to SENT. Counts only: no dog or price is printed.
+
+--ready (26 Dec 2026, founder, asked whether each 3am send should take every later meeting that is ready: "Yes ... send all
+to betmatic") keeps only the races those files list: the price run writes one for each day (ready_DAY.csv: fields drawn, and
+in Victoria GRV's tips out). A race in none of them waits for a later night; a missing file lists no race.
 
 release (23 Dec 2026, founder: the dogs' waiting orders were in the way of his horses, "cancel your order and put them in
 at 3am") takes a cancelled day's races off the record so they can go in once more. It runs only after a cancel, on his
@@ -66,7 +70,7 @@ def join(out: str, parts: list) -> int:
     return 0
 
 
-def pick(sheet: str, sent: str, out: str, venues: str = "") -> int:
+def pick(sheet: str, sent: str, out: str, venues: str = "", ready: list | None = None) -> int:
     rows, done = read(sheet), {race(o) for o in read(sent)}
     want = {v.strip().upper() for v in venues.split(",") if v.strip()}
     unknown = want - {race(o)[1] for o in rows}
@@ -74,6 +78,12 @@ def pick(sheet: str, sent: str, out: str, venues: str = "") -> int:
         print("not on the sheet: " + ", ".join(sorted(unknown)))
     left = [o for o in rows if race(o) not in done and (not want or race(o)[1] in want)]
     races = {race(o) for o in rows}
+    if ready is not None:
+        ok = {race(o) for f in ready for o in read(f)}
+        wait = {race(o) for o in left} - ok
+        left = [o for o in left if race(o) in ok]
+        print(f"{len(wait)} races not ready yet, left for a later night"
+              + (": " + ", ".join(sorted({k[1] for k in wait})) if wait else ""))
     print(f"the sheet: {len(races)} races with orders, {len(races & done)} already sent and left out; "
           f"{len({race(o) for o in left})} races and {len(left)} orders to send"
           + (f" at {len(want)} named meeting(s)" if want else ""))
@@ -128,6 +138,7 @@ if __name__ == "__main__":
     for n in ("sheet", "sent", "out"):
         p.add_argument(n)
     p.add_argument("--venues", default="")
+    p.add_argument("--ready", nargs="*", default=None)
     m = sp.add_parser("mark")
     for n in ("out", "sent"):
         m.add_argument(n)
@@ -140,4 +151,4 @@ if __name__ == "__main__":
         sys.exit(join(a.out, a.parts))
     if a.cmd == "release":
         sys.exit(release(a.sent, a.ledgers, a.pending))
-    sys.exit(pick(a.sheet, a.sent, a.out, a.venues) if a.cmd == "pick" else mark(a.out, a.sent))
+    sys.exit(pick(a.sheet, a.sent, a.out, a.venues, a.ready) if a.cmd == "pick" else mark(a.out, a.sent))

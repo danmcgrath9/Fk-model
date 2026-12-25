@@ -447,6 +447,28 @@ def iso_card(cache, rows, races, day, since, keep) -> None:
               "the card is unaffected")
 
 
+def keep_ready(card: pd.DataFrame, rows: list, races: list, day: str, out_dir: Path) -> str:
+    """The day's races that may go to BetMatic before the night before (26 Dec 2026, founder: "send all to betmatic"), as
+    ready_DAY.csv beside the sheets (date, venue, race): betmatic/sheet_once.py pick --ready. Ready = GRV has published
+    what the state's model reads of it: a rating for most of the race's dogs, and in Victoria its tips and its comment on
+    the race too (GRV tips Victoria only; Test 134: waiting for them is worth about 7 units a month). A note, counts only."""
+    has = lambda v: v not in (None, "", 0, "0") and not (isinstance(v, float) and pd.isna(v))          # noqa: E731
+    num = lambda v: str(int(float(v))) if str(v).replace(".", "", 1).isdigit() else str(v)               # noqa: E731
+    tipped = {num(r.get("raceId")) for r in races if has(r.get("tip1")) and has(r.get("analystComment"))}
+    rated: dict = {}
+    for u in rows:
+        rated.setdefault(num(u.get("raceId")), []).append(has(u.get("rating")))
+    out = set()
+    for _, x in card.drop_duplicates("race_id").iterrows():
+        rid = num(x.race_id)
+        ok = sum(rated.get(rid, [])) * 2 > len(rated.get(rid, [])) and (price_state() != "VIC" or rid in tipped)
+        if ok:
+            out.add((day, (txt(x.get("track_name")) or txt(x.track)).upper(), txt(x.get("race_number"))))
+    out_dir.mkdir(parents=True, exist_ok=True)
+    pd.DataFrame(sorted(out), columns=["date", "venue", "race"]).to_csv(out_dir / f"ready_{day}.csv", index=False)
+    return f"{len(out)} of {card.race_id.nunique()} races are ready to go to BetMatic early"
+
+
 def sheet_card(day, keep) -> list:
     """The band sheet (research/greyhound/topaz_sheet.py, Test 101), after the corrected blend's card is
     kept: BetMatic orders for TAB's open, for the sealed card. Anything that goes wrong is reported by kind and place
@@ -547,6 +569,11 @@ def main(d, label):
         import topaz_iso
         topaz_iso.keep_scratched(keep, day, names["scratched"])
         iso_card(cache, rows, races, day, since, keep)
+        try:
+            print(keep_ready(card, rows, races, day, Path(keep)))
+        except Exception as e:                           # no file = nothing goes early; the card stands
+            (Path(keep) / f"ready_{day}.csv").unlink(missing_ok=True)
+            print(f"which races are ready was not worked out ({type(e).__name__})")
         payload["sheet"] = sheet_card(day, keep)        # every approved state's since 26 Dec 2026 (founder: "do all states")
     plain = json.dumps(payload, separators=(",", ":")).encode()
     lines, sha = seal(plain)
