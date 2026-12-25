@@ -33,14 +33,37 @@ jobs:
           python-version: '3.12'
       - run: pip install 'requests>=2.31' pandas numpy lightgbm scikit-learn scipy
 
-      - name: Restore the kept cards (Actions cache, read only; today's sheet)
+      # Each state's cards live in their own cache under the one path, so each is moved aside before the next is restored
+      - name: Restore VIC's kept cards (Actions cache, read only; today's sheet)
         uses: actions/cache/restore@v4
         with:
           path: greyhound/cache/cards
           key: topaz-cards-${{ github.run_id }}
           restore-keys: topaz-cards-
+      - run: mkdir -p greyhound/cache/sheets; if [ -d greyhound/cache/cards ]; then mv greyhound/cache/cards greyhound/cache/sheets/VIC; fi
+      - name: Restore SA's kept cards (Actions cache, read only; today's sheet)
+        uses: actions/cache/restore@v4
+        with:
+          path: greyhound/cache/cards
+          key: state-SA-cards-${{ github.run_id }}
+          restore-keys: state-SA-cards-
+      - run: mkdir -p greyhound/cache/sheets; if [ -d greyhound/cache/cards ]; then mv greyhound/cache/cards greyhound/cache/sheets/SA; fi
+      - name: Restore WA's kept cards (Actions cache, read only; today's sheet)
+        uses: actions/cache/restore@v4
+        with:
+          path: greyhound/cache/cards
+          key: state-WA-cards-${{ github.run_id }}
+          restore-keys: state-WA-cards-
+      - run: mkdir -p greyhound/cache/sheets; if [ -d greyhound/cache/cards ]; then mv greyhound/cache/cards greyhound/cache/sheets/WA; fi
+      - name: Restore TAS's kept cards (Actions cache, read only; today's sheet)
+        uses: actions/cache/restore@v4
+        with:
+          path: greyhound/cache/cards
+          key: state-TAS-cards-${{ github.run_id }}
+          restore-keys: state-TAS-cards-
+      - run: mkdir -p greyhound/cache/sheets; if [ -d greyhound/cache/cards ]; then mv greyhound/cache/cards greyhound/cache/sheets/TAS; fi
 
       - name: The band sheet against TAB's first prices so far (counts only; the rows sealed)
         run: |
-          export CARDS_DIR="$PWD/greyhound/cache/cards" MORNING_DAY="${{ github.event.inputs.day }}"
+          export SHEETS_DIR="$PWD/greyhound/cache/sheets" MORNING_DAY="${{ github.event.inputs.day }}"
           python research/greyhound/sheet_now.py

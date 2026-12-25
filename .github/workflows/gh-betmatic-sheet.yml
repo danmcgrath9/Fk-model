@@ -42,19 +42,43 @@ on:
         type: choice
         options: [bands, small]
         default: 'bands'
+      states:
+        description: 'send: whose sheets, space separated (VIC SA WA TAS, the states GRV approved); one that did not race that day has no sheet and is left out by name'
+        default: 'VIC'
+      at:
+        description: 'send: wait until this Melbourne time first, HH:MM, up to 5 hours ahead (eg 03:00, before TAB opens and after the horses have finished); blank = now'
+        default: ''
 
 permissions:
   contents: read
-
-concurrency:
-  group: gh-betmatic-sheet
-  cancel-in-progress: false
+  actions: read
 
 jobs:
+  # The wait is its own job: it holds no BetMatic login, and a check or a cancel can still run while it sits there. To stop
+  # a send that is waiting, cancel the run.
+  wait:
+    if: github.event.inputs.at != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 320
+    env:
+      AT: ${{ github.event.inputs.at }}
+    steps:
+      - run: |
+          [[ "$AT" =~ ^([01][0-9]|2[0-3]):[0-5][0-9]$ ]] || { echo "at must be HH:MM, Melbourne time"; exit 1; }
+          export TZ=Australia/Melbourne
+          now=$(date +%s); to=$(date -d "$AT" +%s); [ "$to" -gt "$now" ] || to=$(date -d "tomorrow $AT" +%s)
+          s=$((to - now)); [ "$s" -le 18000 ] || { echo "$AT is $((s / 3600)) hours away: start this within five hours of it"; exit 1; }
+          echo "waiting $((s / 60)) minutes, until $(date -d "@$to" '+%a %d %b %H:%M') Melbourne"; sleep "$s"
+
   run:
+    needs: wait
+    if: always() && (needs.wait.result == 'success' || needs.wait.result == 'skipped')
     runs-on: ubuntu-latest
     environment: betmatic
-    timeout-minutes: 90
+    concurrency:
+      group: gh-betmatic-sheet
+      cancel-in-progress: false
+    timeout-minutes: 240
     env:
       BETMATIC_EMAIL: ${{ secrets.BETMATIC_EMAIL }}
       BETMATIC_PASSWORD: ${{ secrets.BETMATIC_PASSWORD }}
@@ -66,6 +90,9 @@ jobs:
       ROUND: ${{ github.event.inputs.round }}
       VENUES: ${{ github.event.inputs.venues }}
       SHEET: ${{ github.event.inputs.sheet }}
+      STATES: ${{ github.event.inputs.states || 'VIC' }}
+      GH_TOKEN: ${{ github.token }}
+      BETWATCH_API_KEY: ${{ secrets.BETWATCH_API_KEY }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -78,12 +105,54 @@ jobs:
         run: echo "a live run must be started on main" && exit 1
       - run: pip install requests
 
-      - name: Restore the kept cards (Actions cache, read only; the night's sheet)
+      # All the codes share one TAB session and one queue (23 Dec 2026), so a send waits for any other BetMatic job to end.
+      - name: One BetMatic job at a time
+        if: github.event.inputs.action == 'send' && github.event.inputs.dry_run != 'yes'
+        run: |
+          ours=$(grep -l "environment: betmatic" .github/workflows/*.yml | sort)
+          for i in $(seq 180); do
+            busy=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?status=in_progress&per_page=100" --jq '.workflow_runs[]|[.id,.path]|@tsv' \
+              | awk -v me="$GITHUB_RUN_ID" '$1 != me {print $2}' | sort -u | grep -Fxf <(echo "$ours") | grep -v gh-taken || true)
+            [ -z "$busy" ] && { echo "no other BetMatic job is running"; exit 0; }
+            [ "$i" = 1 ] && echo "waiting for: $busy"
+            sleep 30
+          done
+          echo "another BetMatic job is still running after 90 minutes: nothing sent"; exit 1
+
+      # Each state's cards live in their own cache under the one path, so each is moved aside before the next is restored
+      - run: 'case "$STATES" in *[!A-Z\ ]*) echo "states: letters and spaces only"; exit 1;; esac; for s in $STATES; do case "$s" in VIC|SA|WA|TAS) ;; *) echo "not an approved state: $s"; exit 1;; esac; done'
+      - name: Restore VIC's kept cards (Actions cache, read only; the night's sheet)
+        if: contains(format(' {0} ', env.STATES), ' VIC ')
         uses: actions/cache/restore@v4
         with:
           path: greyhound/cache/cards
           key: topaz-cards-${{ github.run_id }}
           restore-keys: topaz-cards-
+      - run: mkdir -p greyhound/cache/sheets; if [ -d greyhound/cache/cards ]; then mv greyhound/cache/cards greyhound/cache/sheets/VIC; fi
+      - name: Restore SA's kept cards (Actions cache, read only; the night's sheet)
+        if: contains(format(' {0} ', env.STATES), ' SA ')
+        uses: actions/cache/restore@v4
+        with:
+          path: greyhound/cache/cards
+          key: state-SA-cards-${{ github.run_id }}
+          restore-keys: state-SA-cards-
+      - run: mkdir -p greyhound/cache/sheets; if [ -d greyhound/cache/cards ]; then mv greyhound/cache/cards greyhound/cache/sheets/SA; fi
+      - name: Restore WA's kept cards (Actions cache, read only; the night's sheet)
+        if: contains(format(' {0} ', env.STATES), ' WA ')
+        uses: actions/cache/restore@v4
+        with:
+          path: greyhound/cache/cards
+          key: state-WA-cards-${{ github.run_id }}
+          restore-keys: state-WA-cards-
+      - run: mkdir -p greyhound/cache/sheets; if [ -d greyhound/cache/cards ]; then mv greyhound/cache/cards greyhound/cache/sheets/WA; fi
+      - name: Restore TAS's kept cards (Actions cache, read only; the night's sheet)
+        if: contains(format(' {0} ', env.STATES), ' TAS ')
+        uses: actions/cache/restore@v4
+        with:
+          path: greyhound/cache/cards
+          key: state-TAS-cards-${{ github.run_id }}
+          restore-keys: state-TAS-cards-
+      - run: mkdir -p greyhound/cache/sheets; if [ -d greyhound/cache/cards ]; then mv greyhound/cache/cards greyhound/cache/sheets/TAS; fi
 
       - name: Restore the sheet ledger (Actions cache)
         uses: actions/cache/restore@v4
@@ -98,14 +167,19 @@ jobs:
           [ -n "$BETMATIC_EMAIL" ] && [ -n "$BETMATIC_PASSWORD" ] || { echo "BETMATIC_EMAIL / BETMATIC_PASSWORD are empty: add them under Settings > Environments > betmatic > Environment secrets"; exit 1; }
           DAY="${{ github.event.inputs.day }}"; [ -n "$DAY" ] || DAY=$(TZ=Australia/Melbourne date -d tomorrow +%F)
           SMALL=""; [ "$SHEET" = "small" ] && SMALL="small_"
-          F="greyhound/cache/cards/sheet_${SMALL}${DAY}-betmatic.csv"
+          F="$RUNNER_TEMP/sheet_${SMALL}${DAY}.csv"
           L="greyhound/cache/sheet-ledger"
           mkdir -p "$L"
           SEND=""; [ "$DRY" = "yes" ] || SEND="--send"
           case "$A" in
             send)
-              [ -f "$F" ] || { echo "No sheet for $DAY in the kept cards: the nightly card makes it (gh topaz nightly, price)"; exit 1; }
-              echo "The ${SHEET:-bands} sheet for $DAY: $(($(wc -l < "$F") - 1)) orders"
+              python betmatic/sheet_once.py join "$F" $(for s in $STATES; do echo "$s=greyhound/cache/sheets/$s/sheet_${SMALL}${DAY}-betmatic.csv"; done) \
+                || { echo "No sheet for $DAY in the kept cards: the night's price run makes it (gh topaz nightly, gh topaz state)"; exit 1; }
+              # a race TAB has already priced is never sent (betmatic/open_now.py): its orders would fire at once
+              rc=0; python betmatic/open_now.py "$F" "$F.closed" --day "$DAY" --states $STATES || rc=$?
+              if [ "$rc" = 3 ]; then echo "Nothing left to send for $DAY"; exit 0; fi
+              [ "$rc" = 0 ] || exit "$rc"
+              F="$F.closed"
               # the sender writes its ledger beside the order file it reads; a tagged resend gets its own file and ledger
               # each race once (22 Dec 2026): a race this job has sent is never sent again, whatever the sheet says now.
               # It is written down once every check has passed, before its first order, so a send that dies half way is

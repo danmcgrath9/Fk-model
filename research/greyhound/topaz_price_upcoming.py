@@ -448,7 +448,7 @@ def iso_card(cache, rows, races, day, since, keep) -> None:
 
 
 def sheet_card(day, keep) -> list:
-    """The band sheet (research/greyhound/topaz_sheet.py, Test 101), paper only, after the corrected blend's card is
+    """The band sheet (research/greyhound/topaz_sheet.py, Test 101), after the corrected blend's card is
     kept: BetMatic orders for TAB's open, for the sealed card. Anything that goes wrong is reported by kind and place
     only and never touches the card."""
     try:
@@ -547,8 +547,7 @@ def main(d, label):
         import topaz_iso
         topaz_iso.keep_scratched(keep, day, names["scratched"])
         iso_card(cache, rows, races, day, since, keep)
-        if price_state() == "VIC":                      # the band sheet is Victoria's, the one that goes to BetMatic
-            payload["sheet"] = sheet_card(day, keep)
+        payload["sheet"] = sheet_card(day, keep)        # every approved state's since 26 Dec 2026 (founder: "do all states")
     plain = json.dumps(payload, separators=(",", ":")).encode()
     lines, sha = seal(plain)
     print(f"tonight's card is sealed (GRV's values are personal use and this log is public): {len(payload['races'])} races "

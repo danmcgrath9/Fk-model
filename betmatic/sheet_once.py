@@ -6,11 +6,13 @@ then. The sender's own check is by label, and a sheet priced again can give a do
 new: that would put a second set of orders on a dog already bet (18 Dec 2026: a resend doubled Big Darryl). So a race is
 written down as sent BEFORE its first order goes, and is left out of every later send of that day.
 
+    python betmatic/sheet_once.py join SHEET.csv VIC=a.csv SA=b.csv ...
     python betmatic/sheet_once.py pick SHEET.csv SENT.csv OUT.csv [--venues "SANDOWN PARK,THE MEADOWS"]
     python betmatic/sheet_once.py mark OUT.csv SENT.csv
     python betmatic/sheet_once.py release SENT.csv LEDGER.csv [LEDGER.csv ...] --pending IDS.txt
 
-pick writes the sheet's rows for races not in SENT (and, with --venues, only those meetings) and prints counts; it exits
+join puts the states' sheets into one, in the order given (26 Dec 2026, founder: "do all states"); a state with no file did
+not race, or was not priced, and is named. pick writes the sheet's rows for races not in SENT (and, with --venues, only those meetings) and prints counts; it exits
 3 when nothing is left. mark adds OUT's races to SENT. Counts only: no dog or price is printed.
 
 release (23 Dec 2026, founder: the dogs' waiting orders were in the way of his horses, "cancel your order and put them in
@@ -37,6 +39,31 @@ def read(path: str) -> list:
         return []
     with open(path, newline="") as fh:
         return list(csv.DictReader(fh))
+
+
+def join(out: str, parts: list) -> int:
+    rows, names = [], None
+    for p in parts:
+        state, _, path = p.partition("=")
+        if not os.path.exists(path):
+            print(f"{state}: no sheet that day")
+            continue
+        got = read(path)
+        with open(path, newline="") as fh:
+            head = next(csv.reader(fh), [])
+        if names and head != names:
+            print(f"{state}: its sheet has other columns: nothing joined")
+            return 1
+        names = head
+        print(f"{state}: {len({race(o) for o in got})} races, {len(got)} orders")
+        rows += got
+    if not names:
+        return 1
+    with open(out, "w", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=names)
+        w.writeheader()
+        w.writerows(rows)
+    return 0
 
 
 def pick(sheet: str, sent: str, out: str, venues: str = "") -> int:
@@ -94,6 +121,9 @@ def release(sent: str, ledgers: list, pending: str) -> int:
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     sp = ap.add_subparsers(dest="cmd", required=True)
+    j = sp.add_parser("join")
+    j.add_argument("out")
+    j.add_argument("parts", nargs="+")
     p = sp.add_parser("pick")
     for n in ("sheet", "sent", "out"):
         p.add_argument(n)
@@ -106,6 +136,8 @@ if __name__ == "__main__":
     r.add_argument("ledgers", nargs="+")
     r.add_argument("--pending", required=True)
     a = ap.parse_args()
+    if a.cmd == "join":
+        sys.exit(join(a.out, a.parts))
     if a.cmd == "release":
         sys.exit(release(a.sent, a.ledgers, a.pending))
     sys.exit(pick(a.sheet, a.sent, a.out, a.venues) if a.cmd == "pick" else mark(a.out, a.sent))

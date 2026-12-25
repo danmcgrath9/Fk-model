@@ -11136,6 +11136,27 @@ stakes in at most 8 orders a race and 4 a dog (Test 135), as nested orders in $5
 - `gh-betmatic-sheet.yml` can send it (`sheet=small`); the default stays `bands`, and neither goes until the founder says
   it is live. The two share the day's record of sent races, so a race sent on one is never sent on the other.
 
+**All four states, at 3am (26 Dec 2026, founder: "I want you to do all states starting tomorrow morning at 3am if that
+covers the prices").** The small sheet, live from Sunday 27 December, $15 a unit.
+- **Does 3am cover the prices?** (`opens_early.py`, gh betwatch run 51853250836.) From 1 Aug to 24 Dec 2026 TAB had
+  priced 229 of 9,415 races before 3am on race day (2.4%): 144 of 5,779 in Victoria, 46 of 1,746 in SA, 30 of 1,280 in
+  WA, 9 of 610 in Tasmania. The rest opened from about 6am, the middle race at about 7:35am. What 3am misses is mostly city
+  meetings TAB opens two or three days ahead: Sandown Park on a Saturday (23 of 33 races), Angle Park on a Thursday (33
+  of 237), Sandown on a Thursday (25 of 202), Cannington on a Saturday (23 of 213). It is growing: 19 races in August,
+  61 in November, 77 to 24 December.
+- **Each state's own sheet.** SA, WA and Tasmania have had the open model and the TAB-open model since 21 December (Test
+  113); their price runs now keep both sheets, as Victoria's does, and their morning watches score them on paper.
+- **One send.** `gh-betmatic-sheet.yml` takes `states` ("VIC SA WA TAS") and joins their sheets (`sheet_once.py join`). A
+  state that did not race has none and is named. `at` (HH:MM Melbourne) makes the run wait for that time first, up to five
+  hours, in a job of its own, so a check or a cancel can run meanwhile. A live send also waits for any other BetMatic job
+  to end, up to 90 minutes, then gives up and sends nothing. The day's record of sent races is shared by every state.
+- **A race TAB has already priced is never sent** (`betmatic/open_now.py`). Its orders would fire at once at whatever the price
+  is by then. TAB had opened four of Sunday's Sale races on the Thursday. The send asks Betwatch, matching races by their
+  dogs, and sends nothing at all if Betwatch does not answer.
+- `gh-sheet-now.yml` reads all four states' sheets against TAB's first prices.
+- **Checked before it went live**: SA's sheet for Sunday 27 December as a dry run (run 51854190172), 113 orders in 22 races
+  at Gawler and Mount Gambier, every race and dog matched on BetMatic. WA and Tasmania did not race.
+
 **Reserves and scratchings (23 Dec 2026, gh topaz runs 51178490440, 51180104935 and 51181688647,
 `topaz_reserves_probe.py`).** TAB opened eight races that morning that our cards could not price: seven of Victoria's 52
 and one of SA's 12. In six of the Victorian ones TAB still had a dog GRV had scratched the evening before; in three of
@@ -11707,3 +11728,39 @@ The founder, told the most on one dog was 2.67 units (5% of the bank): "5u shoul
 
 Live from 26 December's evening pricing (`topaz_best.MAX_UNITS`), on every sheet and paper model that stakes by it. The
 small sheet's rounding could add up to 5.1 units; it is held to 5.
+
+## Test 137: how fast BetMatic got the bets on, and whether the small sheet worked (26 Dec 2026, `betmatic/gh_taken.py --logs all`, gh taken run 51852964862)
+
+Founder: "can you do an audit of the times of how Betmatic got our bet on, and if it worked the sheet". The first live
+morning of the small sheet: 170 orders, 24 races, 60 dogs, sent at 6:05am. The bot's own log was read for every order.
+
+| what | time |
+|---|---|
+| BetMatic hands a race to the bot, before TAB prices it | 21 to 51 seconds, middle race 38 |
+| the bot asks TAB for the price while it waits | about once a second, every order at once |
+| the first order acted on, after the price appears | 0 to 1 second, 4 in one race (the race before it was still going) |
+| each order after it | 0.6 seconds |
+| the last order of a race | middle race 4 seconds, slowest 8 |
+| TAB's receipt, after the bet goes in | 1 to 2 seconds |
+
+- **The bot was in place before TAB in every race, and all 170 orders were worked.** 135 were acted on within three
+  seconds of the price and 161 within five.
+- **The sheet made the right call on 58 of 60 dogs.** Four were bet, in six orders, each at the price first seen. I'm
+  Fabulous (Cranbourne R5) was $3.60 when the bot looked and $2.50 when the bet reached TAB in the same second, under our
+  minimum, so it was refused. Yale Dean (The Meadows R12) was $4.40, where the band sheet had 0.44 units and the
+  small sheet's first order starts higher: the small sheet's known cost, seen once.
+- **An order gets one go.** `max_attempts` covers the wait for a price, not a price that comes back: once TAB answers
+  under the minimum the order is finished.
+- **Betwatch is not a clock for this.** Its first price came before the bot saw one in 8 races, by up to 25 seconds, and after it in 16,
+  by up to 86. The bot's first price was the feed's first on 41 of 60 dogs, higher on some and lower on others.
+- **Test 135 assumed a much slower bot** (8 to 12 seconds to the first order, 0.4 to 1.6 for each one after). At the speed
+  measured here, 0 or 1 second and 0.55 for each order after (gh topaz run 51853688048, the same 19 months, the cap it was
+  first run at):
+
+  | sheet | orders a race | corrected BSP units | realised units | dogs with more on than asked |
+  |---|---|---|---|---|
+  | band | 28 | +305.4 | +235.6 | 44 |
+  | small, as built | 8 | +287.2 | +228.0 | 0 |
+
+  The small sheet gives up 18.2 units (SE 7.5), 6%, about one a month; realised results are level. The band sheet's extra comes
+  from its lower bands catching a price that drops in the first seconds, as Yale Dean's would have.

@@ -162,6 +162,14 @@ jobs:
           path: greyhound/cache/walk
           key: ${{ github.event.inputs.walk_key || 'walk-50706757890' }}
 
+      - name: Restore the record of the races already sent to BetMatic (Actions cache, read only)
+        if: env.MODE == 'price'
+        uses: actions/cache/restore@v4
+        with:
+          path: greyhound/cache/sheet-ledger
+          key: gh-sheet-ledger-x${{ github.run_id }}
+          restore-keys: gh-sheet-ledger-
+
       - name: Train, or price tomorrow's card
         if: env.MODE == 'train' || env.MODE == 'price'
         run: |
@@ -179,6 +187,7 @@ jobs:
           else
             DAY="${{ github.event.inputs.day }}"; [ -n "$DAY" ] || DAY=$(TZ=Australia/Melbourne date -d tomorrow +%F)
             export WALK_LEAD_MODEL="$PWD/greyhound/cache/model/lead.txt"
+            [ -d greyhound/cache/sheet-ledger ] && export SHEET_SENT_DIR="$PWD/greyhound/cache/sheet-ledger"
             PRICE_CARD_DIR="$PWD/greyhound/cache/cards" PRICE_DAY="$DAY" PRICE_TRACK="" PRICE_HISTORY_FROM="2020-01" \
               python research/greyhound/topaz_price_upcoming.py greyhound/cache/topaz "topaz $STATE prices for $DAY"
           fi
