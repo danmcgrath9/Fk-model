@@ -25,9 +25,12 @@ on:
       inputs_days:
         description: 'YYYY-MM-DD,YYYY-MM-DD: count what GRV has published for those days (price, rating, tips, weights) and stop'
         default: ''
+      state:
+        description: 'inputs_days: whose races, one state GRV approved (VIC SA WA TAS)'
+        default: 'VIC'
 
 concurrency:
-  group: gh-topaz-fields${{ github.event.inputs.wait_day && '-wait' || github.event.inputs.inputs_days && '-inputs' || '' }}
+  group: gh-topaz-fields${{ github.event.inputs.wait_day && '-wait' || github.event.inputs.inputs_days && format('-inputs-{0}', github.event.inputs.state) || '' }}
   cancel-in-progress: false
 
 permissions:
@@ -68,6 +71,7 @@ jobs:
         if: github.event.inputs.inputs_days != ''
         env:
           FIELDS_INPUTS: ${{ github.event.inputs.inputs_days }}
+          FIELDS_STATE: ${{ github.event.inputs.state }}
         run: |
           set -o pipefail
           python research/greyhound/topaz_fields_ready.py greyhound/cache/topaz inputs | tee -a "$GITHUB_STEP_SUMMARY"

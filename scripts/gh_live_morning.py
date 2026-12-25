@@ -6,6 +6,9 @@ workflows (gh-taken, gh-sheet-now) over and over and opens what they seal; it se
         writes DIR/events.txt, one line an event: TAKEN / MORE ON (a dog, its orders added up), SHEET (what TAB's first price
         should have fired), NOT TAKEN (fired on the sheet, no bet from TAB after 3 minutes), REFUSED (a reason not seen
         before today), OPEN (how many races are priced), PROBLEM, WATCH ENDED. Start it again and it carries on.
+    CARD_PRIV=KEY.pem python3 scripts/gh_live_morning.py later DIR --day 2026-12-27 --days 3
+        one look at the days AFTER --day, for meetings TAB opens days ahead (they are sent early, 26 Dec 2026): prints each
+        dog taken since the last look (DIR/later_state.json), or that there is nothing new.
     python3 scripts/gh_live_morning.py picture DIR OUT.png --day 2026-12-27 [--unit 15]
         his card style: race-time order, units, the price we got big, TAB's price at the last look small. Needs the font:
         npm pack @fontsource/barlow-condensed@5.3.1, unpacked into DIR/font (DIR/font/package/files/...).
@@ -64,8 +67,9 @@ def by_dog(records: list) -> dict:
     return out
 
 
-def new_bets(records: list, seen: dict, races: dict) -> list:
-    """The lines to say since the last look; seen is kept up to date."""
+def new_bets(records: list, seen: dict, races: dict, day: str = "") -> list:
+    """The lines to say since the last look; seen is kept up to date. A bet taken before race day (`day`) says when: it was
+    most likely told then."""
     out = []
     for k, d in sorted(by_dog(records).items(), key=lambda kv: kv[1]["at"]):
         old = seen["dogs"].get(k)
@@ -74,7 +78,8 @@ def new_bets(records: list, seen: dict, races: dict) -> list:
         v, race, n = k.split("|")
         t, start, dogs = races.get((v, int(race)), (v, None, {}))
         out.append(f'{"MORE ON" if old else "TAKEN"}: {t} R{race}, {n} {dogs.get(int(n), "(name not in the feed)")}, price ${d["pay"] / d["amt"]:.2f}, '
-                   f'total ${d["amt"]:.0f} in {d["orders"]} orders' + (f", jumps {clock(start)}" if start else "") + (f', was ${old["amt"]:.0f}' if old else ""))
+                   f'total ${d["amt"]:.0f} in {d["orders"]} orders' + (f", jumps {clock(start)}" if start else "")
+                   + (f", TAKEN EARLIER, {d['at'][:16].replace('T', ' ')}" if day and d["at"][:10] < day else "") + (f', was ${old["amt"]:.0f}' if old else ""))
         seen["dogs"][k] = d
     for r in records:
         w = re.sub(r"\d+(\.\d+)?", "#", r["why"])
@@ -84,9 +89,19 @@ def new_bets(records: list, seen: dict, races: dict) -> list:
     return out
 
 
+def went(r: dict, sent: datetime) -> datetime:
+    """When the row's race went to BetMatic: the first nightly send after its sheet was made. A race sent early keeps the
+    sheet it was sent with (topaz_sheet.keep_sent), so its row says so; a race with no time takes the day's own send."""
+    if not r.get("sheet_at"):
+        return sent
+    made = mel(r["sheet_at"])
+    t = made.replace(hour=sent.hour, minute=sent.minute, second=0, microsecond=0)
+    return min(t if t >= made else t + timedelta(days=1), sent)
+
+
 def new_open(feed: dict, seen: dict, took: dict, unit: float, sent: datetime) -> list:
     """How far TAB's open has got, what the small sheet says should have fired, and what of it TAB has not taken. A race
-    priced before the send was never sent (betmatic/open_now.py), so its dogs are not looked for."""
+    TAB priced before its send was never sent (betmatic/open_now.py), so its dogs are not looked for."""
     out, at = [], mel(feed["at"])
     n = sum(sum(bool(x.get("tab_open")) for x in r["dogs"] if not x["out"]) >= max(3, sum(not x["out"] and not x["res"] for x in r["dogs"]) - 1) for r in feed["races"])
     if n != seen["open"]:
@@ -97,7 +112,7 @@ def new_open(feed: dict, seen: dict, took: dict, unit: float, sent: datetime) ->
         k = f'{key(r["venue"])}|{int(float(r["race_no"]))}|{int(float(r["box"]))}'
         if k in seen["fired"]:
             continue
-        ours = bool(r.get("placed")) and not (r.get("tab_open_at") and mel(r["tab_open_at"]) < sent)
+        ours = bool(r.get("placed")) and not (r.get("tab_open_at") and mel(r["tab_open_at"]) < went(r, sent))
         seen["fired"][k] = {"at": at.isoformat(), "dog": r["dog"], "open": r["tab_open"], "ours": ours}
         u = r["kelly"] / .0187
         out.append(f'SHEET: {r["venue"]} R{r["race_no"]} {r["dog"]} box {r["box"]} at ${r["tab_open"]}, {u:.2f}u, ${u * unit:.0f}' + ("" if ours else ", PRICED BEFORE THE SEND, never sent"))
@@ -173,7 +188,7 @@ def watch(a) -> int:
             time.sleep(5)
         seen = load(d / "taken_state.json", {"dogs": {}, "why": []})
         got = run("gh-taken.yml", {"day": a.day, "known": sum(x["orders"] for x in seen["dogs"].values()), "minutes": 6}, 600)
-        out = new_bets(got["records"], seen, card(load(d / "open.json", {})))
+        out = new_bets(got["records"], seen, card(load(d / "open.json", {})), a.day)
         (d / "taken.json").write_text(json.dumps(got)); (d / "taken_state.json").write_text(json.dumps(seen))
         return out
 
@@ -191,6 +206,21 @@ def watch(a) -> int:
     for t in ts:
         t.join()
     say([f"WATCH ENDED at {a.until}"])
+    return 0
+
+
+def later(a) -> int:
+    d = Path(a.dir); d.mkdir(parents=True, exist_ok=True)
+    state, said = load(d / "later_state.json", {}), 0
+    for i in range(1, a.days + 1):
+        day = (datetime.strptime(a.day, "%Y-%m-%d") + timedelta(days=i)).strftime("%Y-%m-%d")
+        seen = state.setdefault(day, {"dogs": {}, "why": []})
+        got = run("gh-taken.yml", {"day": day, "known": 0, "minutes": 0}, 300)["records"]
+        fresh = [r for r in got if r["took"]] and by_dog(got) != seen["dogs"]
+        for x in new_bets(got, seen, card(run("gh-sheet-now.yml", {"day": day}, 300)) if fresh else {}):
+            print(f"{day}: {x}"); said += 1
+        (d / "later_state.json").write_text(json.dumps(state))
+    print(f"{said} new lines for the {a.days} days after {a.day}")
     return 0
 
 
@@ -240,10 +270,11 @@ def main() -> int:
     ap = argparse.ArgumentParser(); sub = ap.add_subparsers(dest="cmd", required=True)
     w = sub.add_parser("watch"); w.add_argument("dir"); w.add_argument("--until", default="10:00"); w.add_argument("--sent", default="03:00")
     p = sub.add_parser("picture"); p.add_argument("dir"); p.add_argument("out")
-    for x in (w, p):
+    n = sub.add_parser("later"); n.add_argument("dir"); n.add_argument("--days", type=int, default=3)
+    for x in (w, p, n):
         x.add_argument("--day", required=True); x.add_argument("--unit", type=float, default=15.0)
     a = ap.parse_args()
-    return watch(a) if a.cmd == "watch" else picture(a)
+    return {"watch": watch, "later": later, "picture": picture}[a.cmd](a)
 
 
 if __name__ == "__main__":

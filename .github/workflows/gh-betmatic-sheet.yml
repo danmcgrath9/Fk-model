@@ -45,6 +45,9 @@ on:
       states:
         description: 'send: whose sheets, space separated (VIC SA WA TAS, the states GRV approved); one that did not race that day has no sheet and is left out by name'
         default: 'VIC'
+      later:
+        description: 'send: also this many days after the day (0 to 4), only their races the price run called ready (fields drawn and rated, and in Victoria tipped), so a meeting TAB opens days ahead is not missed (founder, 26 Dec 2026)'
+        default: '0'
       at:
         description: 'send: wait until this Melbourne time first, HH:MM, up to 5 hours ahead (eg 03:00, before TAB opens and after the horses have finished); blank = now'
         default: ''
@@ -91,6 +94,7 @@ jobs:
       VENUES: ${{ github.event.inputs.venues }}
       SHEET: ${{ github.event.inputs.sheet }}
       STATES: ${{ github.event.inputs.states || 'VIC' }}
+      LATER: ${{ github.event.inputs.later || '0' }}
       GH_TOKEN: ${{ github.token }}
       BETWATCH_API_KEY: ${{ secrets.BETWATCH_API_KEY }}
     steps:
@@ -173,24 +177,34 @@ jobs:
           SEND=""; [ "$DRY" = "yes" ] || SEND="--send"
           case "$A" in
             send)
-              python betmatic/sheet_once.py join "$F" $(for s in $STATES; do echo "$s=greyhound/cache/sheets/$s/sheet_${SMALL}${DAY}-betmatic.csv"; done) \
-                || { echo "No sheet for $DAY in the kept cards: the night's price run makes it (gh topaz nightly, gh topaz state)"; exit 1; }
-              # a race TAB has already priced is never sent (betmatic/open_now.py): its orders would fire at once
-              rc=0; python betmatic/open_now.py "$F" "$F.closed" --day "$DAY" --states $STATES || rc=$?
-              if [ "$rc" = 3 ]; then echo "Nothing left to send for $DAY"; exit 0; fi
-              [ "$rc" = 0 ] || exit "$rc"
-              F="$F.closed"
-              # the sender writes its ledger beside the order file it reads; a tagged resend gets its own file and ledger
-              # each race once (22 Dec 2026): a race this job has sent is never sent again, whatever the sheet says now.
-              # It is written down once every check has passed, before its first order, so a send that dies half way is
-              # not repeated either. The two sheets share that record, so a race sent on one is never sent on the other
-              O="$L/sheet_${DAY}-betmatic${SMALL:+-small}${TAG:+-$TAG}-${{ github.run_id }}.csv"
-              S="$L/sent_${DAY}.csv"
-              rc=0; python betmatic/sheet_once.py pick "$F" "$S" "$O" --venues "$VENUES" || rc=$?
-              if [ "$rc" = 3 ]; then echo "Nothing left to send for $DAY"; exit 0; fi
-              [ "$rc" = 0 ] || exit "$rc"                       # 3 is "nothing left"; anything else is a fault, not a quiet day
-              python betmatic/betmatic_send.py send "$O" --code Greyhounds --quiet --once --mark-sent "$S" --unit "$UNIT" \
-                --session running ${TAG:+--tag "$TAG"} ${ROUND:+--round "$ROUND"} $SEND ;;
+              case "$LATER" in [0-4]) ;; *) echo "later must be 0 to 4"; exit 1;; esac
+              FIRST="$DAY"; BAD=0
+              for i in $(seq 0 "$LATER"); do
+                DAY=$(date -d "$FIRST + $i day" +%F); echo "== $DAY"
+                F="$RUNNER_TEMP/sheet_${SMALL}${DAY}.csv"; READY=""
+                [ "$i" = 0 ] || READY="--ready $(for s in $STATES; do echo "greyhound/cache/sheets/$s/ready_${DAY}.csv"; done)"
+                if ! python betmatic/sheet_once.py join "$F" $(for s in $STATES; do echo "$s=greyhound/cache/sheets/$s/sheet_${SMALL}${DAY}-betmatic.csv"; done); then
+                  [ "$LATER" = 0 ] || { echo "no sheet for that day"; continue; }        # a day with no racing does not stop the later ones
+                  echo "No sheet for $DAY in the kept cards: the night's price run makes it (gh topaz nightly, gh topaz state)"; exit 1
+                fi
+                # a race TAB has already priced is never sent (betmatic/open_now.py): its orders would fire at once
+                rc=0; python betmatic/open_now.py "$F" "$F.closed" --day "$DAY" --states $STATES || rc=$?
+                if [ "$rc" = 3 ]; then echo "Nothing left to send for $DAY"; continue; fi
+                if [ "$rc" != 0 ]; then BAD="$rc"; echo "$DAY not sent"; continue; fi        # the other days still go; the run ends failed
+                F="$F.closed"
+                # the sender writes its ledger beside the order file it reads; a tagged resend gets its own file and ledger
+                # each race once (22 Dec 2026): a race this job has sent is never sent again, whatever the sheet says now.
+                # It is written down once every check has passed, before its first order, so a send that dies half way is
+                # not repeated either. The two sheets share that record, so a race sent on one is never sent on the other
+                O="$L/sheet_${DAY}-betmatic${SMALL:+-small}${TAG:+-$TAG}-${{ github.run_id }}.csv"
+                S="$L/sent_${DAY}.csv"
+                rc=0; python betmatic/sheet_once.py pick "$F" "$S" "$O" --venues "$VENUES" $READY || rc=$?
+                if [ "$rc" = 3 ]; then echo "Nothing left to send for $DAY"; continue; fi
+                [ "$rc" = 0 ] || exit "$rc"                       # 3 is "nothing left"; anything else is a fault, not a quiet day
+                python betmatic/betmatic_send.py send "$O" --code Greyhounds --quiet --once --mark-sent "$S" --unit "$UNIT" \
+                  --session running ${TAG:+--tag "$TAG"} ${ROUND:+--round "$ROUND"} $SEND
+              done
+              exit "$BAD" ;;
             cancel|cancel-waiting)
               found=""
               for G in "$L"/sheet_"${DAY}"-betmatic*-ledger.csv; do

@@ -114,3 +114,23 @@ def test_a_live_send_waits_for_the_horses_and_takes_approved_states_only():
     assert names.index("Real orders go from main only") < names.index("One BetMatic job at a time") < names.index("BetMatic (counts only)")
     assert any("VIC|SA|WA|TAS)" in s.get("run", "") for s in run["steps"])
     assert d[True]["workflow_dispatch"]["inputs"]["dry_run"]["default"] == "yes"
+
+
+def test_a_later_day_sends_only_the_races_that_are_ready(tmp_path, capsys):
+    cols = ["date", "venue", "race", "number", "horse", "stake_units", "min_odds", "max_odds", "bet"]
+    sheet, sent, out, ok = (tmp_path / n for n in ("s.csv", "sent.csv", "o.csv", "ready.csv"))
+    row = lambda v, r: ["2026-12-28", v, r, "1", "DOG", "1", "2", "3", "WIN"]                       # noqa: E731
+    sheet.write_text("\n".join(",".join(x) for x in [cols, row("SHEPPARTON", "1"), row("SHEPPARTON", "2"), row("BALLARAT", "1")]) + "\n")
+    ok.write_text("date,venue,race\n2026-12-28,SHEPPARTON,1\n2026-12-28,SHEPPARTON,2\n")
+    sent.write_text("date,venue,race,sent_at\n2026-12-28,SHEPPARTON,2,x\n")
+    assert O.pick(str(sheet), str(sent), str(out), ready=[str(ok), str(tmp_path / "none.csv")]) == 0
+    assert [(r["venue"], r["race"]) for r in O.read(str(out))] == [("SHEPPARTON", "1")]
+    assert "1 races not ready yet, left for a later night: BALLARAT" in capsys.readouterr().out
+    assert O.pick(str(sheet), str(sent), str(out), ready=[str(tmp_path / "none.csv")]) == 3          # no list = nothing goes early
+
+
+def test_the_first_day_goes_whole_and_later_days_only_when_ready():
+    wf = open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), ".github/workflows/gh-betmatic-sheet.yml")).read()
+    loop = wf[wf.index("for i in $(seq 0"):wf.index("cancel|cancel-waiting)")]
+    assert '[ "$i" = 0 ] || READY="--ready ' in loop and "$READY" in loop and "exit 0" not in loop
+    assert loop.index("python betmatic/open_now.py") < loop.index("sheet_once.py pick") < loop.index("betmatic_send.py send")

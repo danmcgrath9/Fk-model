@@ -51,3 +51,12 @@ def test_card_file_keeps_the_old_days_and_adds_the_new():
     assert rows[0] == old and len(rows) == 3
     assert (rows[1]["dog"], rows[1]["our_price"], rows[1]["still_1_3x"], rows[1]["units_won"]) == ("Big Dog", 4.0, "yes", 6.84)
     assert (rows[2]["way"], rows[2]["result"], rows[2]["units_won"]) == ("Corrected blend 1.1x", "waiting", None)
+
+
+def test_a_log_with_several_days_cards_is_read_part_by_part():
+    one, two = (sealed_lines(n) for n in (3, 2))
+    assert R.payloads(one + two) == [one, two] and R.payloads([]) == []
+
+
+def sealed_lines(n):
+    return [f"SEALED {i:03d} 00000000 AAAA" for i in range(n)]

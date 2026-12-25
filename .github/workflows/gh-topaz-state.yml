@@ -34,6 +34,9 @@ on:
       day:
         description: 'mode=price: YYYY-MM-DD to price (blank = tomorrow in Melbourne); mode=watch/settle: the day (blank = today)'
         default: ''
+      later:
+        description: 'mode=price: also this many days after the day (0 to 4); a day with no card yet is passed over (founder, 26 Dec 2026: the 3am send takes later meetings too)'
+        default: '0'
       until:
         description: 'mode=watch: watch until HH:MM Melbourne (blank = 08:20). A later time runs the watch after TAB has opened: every race is read at its TAB first price, and a bet counts as placed only if the price is still there'
         default: ''
@@ -188,8 +191,14 @@ jobs:
             DAY="${{ github.event.inputs.day }}"; [ -n "$DAY" ] || DAY=$(TZ=Australia/Melbourne date -d tomorrow +%F)
             export WALK_LEAD_MODEL="$PWD/greyhound/cache/model/lead.txt"
             [ -d greyhound/cache/sheet-ledger ] && export SHEET_SENT_DIR="$PWD/greyhound/cache/sheet-ledger"
-            PRICE_CARD_DIR="$PWD/greyhound/cache/cards" PRICE_DAY="$DAY" PRICE_TRACK="" PRICE_HISTORY_FROM="2020-01" \
-              python research/greyhound/topaz_price_upcoming.py greyhound/cache/topaz "topaz $STATE prices for $DAY"
+            LATER="${{ github.event.inputs.later || '0' }}"; case "$LATER" in [0-4]) ;; *) echo "later must be 0 to 4"; exit 1;; esac
+            FIRST="$DAY"; priced=0
+            for i in $(seq 0 "$LATER"); do
+              DAY=$(date -d "$FIRST + $i day" +%F)
+              if PRICE_CARD_DIR="$PWD/greyhound/cache/cards" PRICE_DAY="$DAY" PRICE_TRACK="" PRICE_HISTORY_FROM="2020-01" \
+                python research/greyhound/topaz_price_upcoming.py greyhound/cache/topaz "topaz $STATE prices for $DAY"; then priced=$((priced + 1)); else echo "no card priced for $DAY"; fi
+            done
+            [ "$priced" -gt 0 ] || exit 1
           fi
 
       - name: Keep the card (Actions cache)

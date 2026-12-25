@@ -245,3 +245,13 @@ def test_the_card_carries_the_reserve_who_gets_a_run_and_the_scratched_names():
     assert sorted((r["dogName"], r["boxNumber"]) for r in rows) == [("D2", 2), ("D3", 3), ("D4", 4), ("D5", 5), ("D6", 6),
                                                                    ("D7", 7), ("D8", 8), ("D9", 1)]
     assert names["reserves_in"] == 1 and names["scratched"] == ["D1"]
+
+
+def test_which_races_are_ready_to_go_early(tmp_path, monkeypatch):
+    card = pd.DataFrame({"race_id": [1.0, 1.0, 2.0, 2.0, 3.0, 3.0], "track_name": ["Sale"] * 6, "track": ["SAL"] * 6, "race_number": ["1", "1", "2", "2", "3", "3"]})
+    races = [{"raceId": 1, "tip1": 4, "analystComment": "x"}, {"raceId": 2, "tip1": None, "analystComment": "x"}, {"raceId": 3, "tip1": 1, "analystComment": ""}]
+    for state, want in (("VIC", ["1"]), ("TAS", ["1", "2", "3"])):               # GRV tips Victoria only
+        monkeypatch.setenv("PRICE_STATE", state)
+        PU.keep_ready(card, races, "2026-12-28", tmp_path)
+        got = pd.read_csv(tmp_path / "ready_2026-12-28.csv", dtype=str)
+        assert list(got.race) == want and set(got.venue) == {"SALE"}

@@ -50,6 +50,18 @@ def early(x: pd.DataFrame, at: float = 3) -> pd.DataFrame:
     return x
 
 
+def clashes(x: pd.DataFrame, busy: float = 4) -> tuple:
+    """(races, races that find the bot still on another, median and longest wait in seconds) when it works one race at a time,
+    `busy` seconds each, in the order TAB prices them (26 Dec 2026: a race's 8 orders took it 4 seconds)."""
+    free, waits = None, []
+    for t in x.tab.dropna().sort_values():
+        w = max(0.0, (free - t).total_seconds()) if free is not None else 0.0
+        waits.append(w)
+        free = t + pd.Timedelta(seconds=w + busy)
+    late = pd.Series([w for w in waits if w > 0], dtype=float)
+    return len(waits), len(late), float(late.median()) if len(late) else 0.0, float(late.max()) if len(late) else 0.0
+
+
 def clock(h: float, at: float) -> str:
     m = round((h + at) * 60)
     return f"{m // 60}:{m % 60:02d}"
@@ -77,6 +89,10 @@ def main() -> int:
     for (s, t, w), g in x.groupby(["state", "track", "weekday"]):
         if g.missed.sum() > max(2, .05 * len(g)):
             print(f"| {s} | {t} | {w} | {len(g):,} | {g.missed.sum():,} | {-g[g.missed].hours.median():.0f} |")
+    print("\n| priced together | races | find the bot on another race | their wait, middle and longest, seconds |\n|---|---|---|---|")
+    for name, g in (("Victoria alone", x[x.state == "VIC"]), ("all four states", x)):
+        n, late, mid, top = clashes(g)
+        print(f"| {name} | {n:,} | {late:,} ({late / max(n, 1):.1%}) | {mid:.0f}, {top:.0f} |")
     m = x[x.missed]
     print("\nBefore the send, by month: " + ", ".join(f"{k} {v}" for k, v in m.groupby(m.start.dt.strftime("%b %Y"), sort=False).size().items()))
     return 0

@@ -65,3 +65,18 @@ def test_the_rest_of_the_sheet_goes_as_it_was(monkeypatch, tmp_path):
 def test_a_live_send_goes_through_the_block():
     wf = (ROOT / ".github/workflows/gh-betmatic-sheet.yml").read_text()
     assert wf.index("open_now.py \"$F\"") < wf.index("sheet_once.py pick") < wf.index("betmatic_send.py send") and "BETWATCH_API_KEY: ${{ secrets" in wf
+
+
+def test_a_later_day_with_nothing_listed_goes_only_if_the_feed_is_alive(monkeypatch, tmp_path):
+    sheet = rows(("SALE", 4, ["A"]))
+    for r in sheet:
+        r["date"] = "2099-01-01"
+    f, out = tmp_path / "s.csv", tmp_path / "o.csv"
+    with open(f, "w", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=COL); w.writeheader(); w.writerows(sheet)
+    monkeypatch.setattr(B, "_session", lambda: None); monkeypatch.setattr(B, "compact", lambda r: r)
+    monkeypatch.setattr(sys, "argv", ["x", str(f), str(out), "--day", "2099-01-01", "--states", "VIC"])
+    monkeypatch.setattr(B, "fetch_day", lambda s, d, locations=(): [])
+    assert O.main() == 1 and not out.exists()
+    monkeypatch.setattr(B, "fetch_day", lambda s, d, locations=(): [] if d == "2099-01-01" else [feed("Sale", 1, ["Z"], True)])
+    assert O.main() == 0 and list(csv.DictReader(open(out))) == sheet
