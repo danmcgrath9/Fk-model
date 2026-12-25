@@ -11681,3 +11681,29 @@ staked and -47.54 won (-6.4%, -7.4% flat). The corrected blend has 90 bets at 1.
 +16.00), Holly Hook still open in both.
 
 Results go here as they come in.
+
+## Test 136: 5 units as the most on one dog (26 Dec 2026, gh topaz run 51840523262, `topaz_round98.py` with `ROUND98_CAPS`)
+
+The founder, told the most on one dog was 2.67 units (5% of the bank): "5u should be max". Test 135's kept backtest
+(Victoria, Feb 2025 to Aug 2026), a quarter of Kelly as always, with only the cap moved, at TAB's first price:
+
+| sheet | cap | dogs bet | units staked | corrected BSP units | per unit | more than the old cap (SE) | each half | realised units | deepest fall, realised | most staked in a day |
+|---|---|---|---|---|---|---|---|---|---|---|
+| band | 2.67 | 2,630 | 2,724 | +296.5 | +10.9% | | +191.2, +105.3 | +235.3 | 55.8 | 15.4 |
+| band | 3.5 | 2,630 | 2,807 | +321.3 | +11.4% | +24.8 (3.7) | +207.5, +113.8 | +244.7 | 57.4 | 16.4 |
+| band | 5 | 2,630 | 2,850 | +340.2 | +11.9% | +43.7 (7.6) | +219.6, +120.6 | +247.9 | 58.7 | 17.7 |
+| band | none | 2,630 | 2,857 | +344.1 | +12.0% | +47.6 (8.8) | +223.0, +121.1 | +252.9 | 58.7 | 17.7 |
+| small | 2.67 | 2,622 | 2,757 | +293.9 | +10.7% | | +189.6, +104.3 | +225.4 | 55.5 | 15.9 |
+| small | 3.5 | 2,622 | 2,847 | +319.2 | +11.2% | +25.3 (3.8) | +206.3, +113.0 | +234.1 | 56.4 | 16.7 |
+| small | 5 | 2,622 | 2,895 | +339.2 | +11.7% | +45.3 (7.8) | +219.9, +119.4 | +236.4 | 58.1 | 17.6 |
+| small | none | 2,622 | 2,903 | +342.5 | +11.8% | +48.6 (8.6) | +222.2, +120.3 | +240.5 | 57.9 | 17.9 |
+
+- **5 units is better than 2.67**: 5% more staked for 15% more corrected BSP units, in both halves. The dogs the old cap
+  held back are the best the sheet has (+27% to +29% a unit).
+- **What they really paid is behind that**: the band sheet's 157 capped dogs made +36.6 units on 420 (+8.7%) at the old cap
+  and +49.2 on 546 (+9.0%) at 5. So the extra 126 units staked won 12.6 (10%), against 43.7 by corrected BSP.
+- Almost nothing is left above 5: the largest quarter-Kelly stake in 19 months was 7.17 units.
+- The deepest fall is 3 units longer. A 5-unit dog that loses costs 9.35% of the bank, against 5%.
+
+Live from 26 December's evening pricing (`topaz_best.MAX_UNITS`), on every sheet and paper model that stakes by it. The
+small sheet's rounding could add up to 5.1 units; it is held to 5.

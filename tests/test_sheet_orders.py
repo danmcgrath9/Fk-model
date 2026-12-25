@@ -103,3 +103,13 @@ def test_the_small_sheet_holds_its_limits_and_rounds_to_tenths():
         assert dogs[:len(set(dogs))] == list(dict.fromkeys(dogs))
     assert O.small(s, np.full(40, np.nan), race, grid) == []
     assert O.MISS.shape == (4, 21) and (np.diff(O.MISS, axis=1) > 0).all()
+
+
+def test_the_small_sheet_never_passes_the_most_on_one_dog():
+    rng, grid = np.random.default_rng(3), np.geomspace(1.15, 41.0, 28)
+    s = np.round(np.clip(np.cumsum(rng.uniform(-.2, .6, (60, 27)), axis=1), 0, 5), 3)
+    pred, race = np.exp(rng.uniform(np.log(1.8), np.log(20), 60)), np.arange(60) // 6
+    free, held = O.small(s, pred, race, grid), O.small(s, pred, race, grid, top=4.0)
+    most = lambda o: max(sum(x[3] for x in o if x[0] == r) for r in {x[0] for x in o})      # noqa: E731
+    assert most(free) > 4.5 and np.isclose(most(held), 4)                   # the last orders in give way
+    assert {x[:3] for x in held} <= {x[:3] for x in free}

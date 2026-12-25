@@ -193,11 +193,18 @@ def allot(fits: list, race: np.ndarray, cap: int, floor: float = 0.0) -> list:
 
 
 def small(s: np.ndarray, pred: np.ndarray, race: np.ndarray, grid: np.ndarray, miss: np.ndarray = MISS, most: int = A_DOG,
-          cap: int = A_RACE, step: float = STEP) -> list:
+          cap: int = A_RACE, step: float = STEP, top: float = np.inf) -> list:
     """The small sheet (Test 135's "up to four a dog, 8 a race, in $5 steps"): [(row, first band, last band, stake in
     units)] in the order to send them, every dog's first order before any second. s: each runner's stake in units at each
-    band; pred: the TAB-open model's price for it (nan: no order). An order that rounds to nothing is left out."""
+    band; pred: the TAB-open model's price for it (nan: no order). An order that rounds to nothing is left out.
+    top: the most on one dog, which four rounded orders can add up to a little over; the last ones in give way."""
     s = np.where(np.isfinite(np.asarray(pred, float))[:, None], np.asarray(s, float), 0.0)
     w = landing(pred, miss, grid)
     got = allot(deeper(fit(s, w, grid, 2), s, w, grid, most), race, cap)
-    return [(r, a, b, round(round(u / step) * step, 6)) for r, a, b, u, _ in got if round(u / step) >= 1]
+    out, on = [], {}
+    for r, a, b, u, _ in got:
+        u = round(min(round(u / step) * step, top - on.get(r, 0.0)), 6)
+        if u >= step - 1e-9:
+            out.append((r, a, b, u))
+            on[r] = on.get(r, 0.0) + u
+    return out
