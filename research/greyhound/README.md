@@ -11130,6 +11130,9 @@ stakes in at most 8 orders a race and 4 a dog (Test 135), as nested orders in $5
   the price is inside fires, and the bet is their sum. That is the band sheet's own footing, so the two compare directly.
   It does not show what BetMatic's queue does to either.
 - It is left off the tracker page, whose bottom row adds the models up: these are the band sheet's bets again.
+- **Checked the same morning.** The live code scored in Test 135's queue (gh topaz run 51691017197): +281.3, +277.3 and
+  +270.6 corrected BSP units at the three speeds, against today's +298.3, +282.4 and +282.9. Saturday 26 Dec's card as a
+  trial (gh topaz nightly run 51691020232): 169 orders for the band sheet's 664, on the same 59 dogs, at most 8 a race.
 - `gh-betmatic-sheet.yml` can send it (`sheet=small`); the default stays `bands`, and neither goes until the founder says
   it is live. The two share the day's record of sent races, so a race sent on one is never sent on the other.
 
