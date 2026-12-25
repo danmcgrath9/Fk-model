@@ -1,7 +1,7 @@
 name: fk harness paper
 
 # The BSP-taught harness model on PAPER, live beside the real run (22 Dec 2026; Tests 23 and 25; standing rule: paper before
-# live). The live picks are never bet. The bet sheet is only CHECKED with BetMatic, except on LIVE_DAY below, when it is sent (bw_send.py). research/harness/bw_paper.py builds the model once, reads TAB's prices from
+# live). The live picks are never bet. The bet sheet is only CHECKED with BetMatic, except while live_switch.json says the day is live, when it is sent (bw_send.py). research/harness/bw_paper.py builds the model once, reads TAB's prices from
 # Betwatch every 30 seconds, and seals its price and TAB's for every runner, plus its paper picks, to the harness-paper branch: one
 # file a run, all kept. Public log: counts only.
 
@@ -32,7 +32,7 @@ on:
         default: ''
 
 concurrency:
-  group: ${{ (github.event.inputs.selftest != '' || github.event.inputs.look != '' || github.event.inputs.sheet_only != '') && github.event_name == 'workflow_dispatch' && 'fk-harness-paper-test' || 'fk-harness-paper' }}
+  group: ${{ (github.event.inputs.selftest != '' || github.event.inputs.look != '' || github.event.inputs.sheet_only != '') && github.event_name == 'workflow_dispatch' && 'fk-harness-paper-test' || 'fk-harness-paper-2' }}
   cancel-in-progress: false
 
 permissions:
@@ -44,11 +44,8 @@ env:
   LOOK: ${{ github.event.inputs.look }}
   HARNESS_KEY: ${{ github.event.inputs.horse_key || 'name' }}      # by name since 25 Dec 2026 (Test 29)
   SHEET_ONLY: ${{ github.event.inputs.sheet_only }}
-  # REAL MONEY: ON FOR 26 DEC 2026 ONLY, $25 a bet. Founder, 26 Dec, 5am, told the day's runs were on paper: "Do $25 bets on betmatic". Any other day, or
-  # empty = nothing is ever sent, the sheet is only checked. A live day needs his own words, for that day.
-  LIVE_DAY: '2026-12-26'
-  LIVE_UNIT: '25'
-  LIVE_STATES: VIC,QLD,NSW,TAS      # every state the 2026 backtest made money in (founder, 23 Dec: "All states have positive ROI so probably should just do all of them?"); WA and SA lost
+  # REAL MONEY is switched in research/harness/live_switch.json on main, not here: the run reads it every poll, so on, off and the stake take effect without a
+  # restart (26 Dec 2026). It names one day, a stake and the states; any other day the sheet is only checked. Changed only on the founder's own words.
   SESSION: '638379'      # the harness TAB session, as in fk-harness-fast.yml: only asked whether it is running
 
 jobs:
@@ -119,7 +116,7 @@ jobs:
         if: steps.t.outputs.go == 'yes'
         env:
           PUSH_TOKEN: ${{ github.token }}
-          BETMATIC_EMAIL: ${{ secrets.BETMATIC_EMAIL }}            # the sheet: checked every day, sent only on LIVE_DAY
+          BETMATIC_EMAIL: ${{ secrets.BETMATIC_EMAIL }}            # the sheet: checked every day, sent only while live_switch.json says so
           BETMATIC_PASSWORD: ${{ secrets.BETMATIC_PASSWORD }}
         run: |
           mkdir -p "$RUNNER_TEMP/paper"; F="$RUNNER_TEMP/paper/paper_$(TZ=Australia/Sydney date +%F_%H%M).sealed"
@@ -132,13 +129,12 @@ jobs:
           git push -qf "$U" HEAD:refs/heads/harness-paper; rm -rf "$W"
           SH
           python -W ignore research/harness/bw_paper.py bf betwatch-cache/Harness --td tas-data --rq rq-cache --pub "$(cat research/harness/live_pub.b64)" \
-            --session "$SESSION" --live-day "$LIVE_DAY" --unit "$LIVE_UNIT" --live-states "$LIVE_STATES" ${SHEET_ONLY:+--sheet-only} --until "$UNTIL" --state "$F" --publish "bash $RUNNER_TEMP/publish.sh" ${SELFTEST:+--selftest "$SELFTEST"} ${LOOK:+--look "$LOOK"}
+            --session "$SESSION" --live ${SHEET_ONLY:+--sheet-only} --until "$UNTIL" --state "$F" --publish "bash $RUNNER_TEMP/publish.sh" ${SELFTEST:+--selftest "$SELFTEST"} ${LOOK:+--look "$LOOK"}
       - name: No live order left waiting, however the run ended (stopped, crashed or done)
         if: always() && steps.t.outputs.go == 'yes'
         env:
           BETMATIC_EMAIL: ${{ secrets.BETMATIC_EMAIL }}
           BETMATIC_PASSWORD: ${{ secrets.BETMATIC_PASSWORD }}
         run: |
-          [ "$(TZ=Australia/Sydney date +%F)" = "$LIVE_DAY" ] || { echo "not a live day"; exit 0; }
           [ -z "$SELFTEST$LOOK$SHEET_ONLY" ] || { echo "a test run: it sends nothing, so it clears nothing"; exit 0; }
-          python research/harness/bw_send.py clear "$LIVE_DAY"
+          python research/harness/bw_send.py clear "$(TZ=Australia/Sydney date +%F)"      # every day: a paper day has none

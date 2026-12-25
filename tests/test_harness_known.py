@@ -34,3 +34,11 @@ def test_minimum_bet_moments():
     m = moments(s("2026-12-24 09:00"), s("2026-12-24 18:30")); assert m["ten"] == s("2026-12-24 10:01") and m["hour"] == s("2026-12-24 17:31")
     assert moments(s("2026-12-24 11:00"), s("2026-12-24 18:30"))["ten"] is None and moments(s("2026-12-23 16:00"), s("2026-12-24 09:30"))["ten"] is None
     assert moments(s("2026-12-24 18:00"), s("2026-12-24 18:30"))["hour"] is None
+
+
+def test_a_lone_placeholder_is_not_an_open():
+    """26 Dec 2026: one horse at $1.01 in an unopened race got real orders cancelled."""
+    from bw_paper import is_open
+    n = float("nan"); f = lambda *x: is_open(pd.Series(x, dtype=float))
+    assert not f(n, n, 1.01, n, n, n) and not f(n, n) and not f(1.01, n) and not f(1.01) and not f(1.01, 3.0, n, n, n, n)
+    assert f(2.0, 3.0, 5.0, 9.0) and f(2.0, 3.0, n, 9.0) and f(2.0, 3.0)

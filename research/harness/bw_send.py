@@ -1,6 +1,6 @@
 """The harness bet sheet as real Market Open orders on BetMatic (23 Dec 2026, founder: "That's fine, send them at $50 a bet live", for 24 Dec).
 
-bw_paper.py makes the sheet and calls this only on the day named by --live-day. Rules, all tested in test_bw_send.py:
+bw_paper.py makes the sheet and calls this only while live_switch.json on main says the day is live (read every poll, so no restart). Rules, all tested in test_bw_send.py:
 - a horse has ONE label for the day (hn-DAY-venue-rR-nN-s1), and betmatic_send.py refuses a label BetMatic already holds uncancelled, so no horse
   can have two orders, whatever restarts or timeouts happen;
 - when a race's card changes before TAB opens, the orders that changed are cancelled first; an order that will not cancel is left as it is and
@@ -9,7 +9,7 @@ bw_paper.py makes the sheet and calls this only on the day named by --live-day. 
 - an order still waiting 3 minutes after its race opened is cancelled, and so is everything still waiting when the run stops or restarts: no order
   is left with nobody watching the card.
 Every BetMatic check (session, machine, schedule, number, name) is betmatic_send.py's own. The public log gets counts only."""
-import csv, os, subprocess, sys, tempfile, time
+import csv, json, os, subprocess, sys, tempfile, time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -19,7 +19,30 @@ import betmatic_send as S
 COLS = ["date", "venue", "race", "number", "horse", "min_odds", "max_odds", "stake_units", "bet"]
 WAIT, RETRY, PER_RACE = 180, 240, 6.0      # seconds after the open; seconds before a refused order is tried again; more orders a race than this is a fault (the by-name sheet averages 3.4, Test 30)
 
+MOST = 200                                 # dollars a bet: a switch asking for more is taken as a typing slip and changes nothing
+
 TOO_MANY = "far more orders than races, nothing sent"
+
+
+def wanted(text, day):
+    """The live switch (live_switch.json on main), read every poll: (dollars a bet, states) if it is on for this day, or None. A switch that cannot be
+    understood raises, and the caller leaves things as they are. day = the one day it is on, or "every" (only on the founder's own words)."""
+    w = json.loads(text)
+    if w["day"] not in (str(day), "every"):
+        return None
+    unit, states = w["unit"], sorted(x.strip() for x in w["states"].split(",") if x.strip())
+    if isinstance(unit, bool) or not isinstance(unit, (int, float)) or not 1 <= unit <= MOST or not states or not set(states) <= {"VIC", "NSW", "QLD", "TAS", "SA", "WA"}:
+        raise ValueError("the switch's stake or states make no sense")
+    return unit, states
+
+
+def read_switch():
+    """The switch as it is on GitHub's main branch now, so the founder's yes reaches a run already going (26 Dec 2026: the first live day cost a 20 minute
+    rebuild because the run only looked when it started)."""
+    import requests
+    r = requests.get(f"https://api.github.com/repos/{os.environ['GITHUB_REPOSITORY']}/contents/research/harness/live_switch.json", params={"ref": "main"}, timeout=8,
+                     headers={"Authorization": f"Bearer {os.environ['PUSH_TOKEN']}", "Accept": "application/vnd.github.raw+json"})
+    r.raise_for_status(); return r.text
 
 
 def run_send(fn, unit, session):
@@ -31,7 +54,7 @@ def run_send(fn, unit, session):
 class Sender:
     def __init__(self, day, unit, session, states, bm=S.BM, send=run_send, clock=time.time):
         self.day, self.unit, self.session, self.states, self.bm, self.send, self.clock = str(day), unit, session, set(states), bm, send, clock
-        self.on, self.log, self.tried, self.opened, self.problem = {}, [], {}, {}, ""; self.ready = False      # on: (race, number) -> its live order
+        self.on, self.log, self.tried, self.opened, self.problem = {}, [], {}, {}, ""; self.ready, self.asked = False, -1e9      # on: (race, number) -> its live order
 
     def note(self, what, **k):
         self.log.append({"at": time.strftime("%H:%M:%S", time.gmtime(self.clock())) + " UTC", "what": what, **k})
@@ -54,8 +77,27 @@ class Sender:
                 done = self.cancel(bm, n.get("id")); ok += done; bad += not done
         self.note(f"cleared, {why}", cancelled=ok, failed=bad); return ok, bad
 
+    def turn(self, want):
+        """The switch moved: want = (dollars a bet, states), or None for off. What is waiting at the old setting is cancelled first; the next sync sends the
+        sheet at the new one. An order that will not cancel (it may be firing) is kept, so its horse is never sent again. True if anything changed."""
+        unit, states = want or (0, [])
+        if (unit, set(states)) == (self.unit, self.states if self.unit else set()):
+            return False
+        if self.unit and self.ready:
+            bm = self.bm()
+            for q, x in list(self.on.items()):
+                if "end" not in x and self.cancel(bm, x["id"]):
+                    self.on.pop(q)
+        self.unit, self.states = unit, set(states); self.tried, self.asked = {}, self.clock()
+        self.note(f"switched to ${unit} a bet, {', '.join(sorted(states))}" if unit else "switched off", still_on=len(self.on)); return True
+
     def sync(self, orders):
         """Make BetMatic hold exactly the sheet for the races not yet open. orders: bw_paper's {race: {track, state, race, orders, open_by?}}."""
+        if not self.unit:                                                  # off: anything that would not cancel is asked again until its race opens
+            left = [q for q, x in self.on.items() if "end" not in x and "open_by" not in orders.get(q[0], {})]
+            if left and self.clock() - self.asked > RETRY:
+                bm = self.bm(); self.asked = self.clock(); [self.on.pop(q) for q in left if self.cancel(bm, self.on[q]["id"])]
+            return None
         live = {k: b for k, b in orders.items() if b["state"] in self.states and "open_by" not in b}
         want = {(k, o[0]): (b, o) for k, b in live.items() for o in b["orders"]}
         if len(live) >= 10 and len(want) > PER_RACE * len(live):
@@ -117,7 +159,7 @@ class Sender:
             if n and not (n.get("is_triggered") or n.get("triggered_at")):
                 x["end"] = "still waiting after the open: " + ("cancelled" if self.cancel(bm, x["id"]) else "would not cancel")
             else:
-                x["end"] = "fired"
+                x["end"] = "fired" if n else "not found on BetMatic"
             x["bets"] = self.bets(bm, x["id"])
         return len(due)
 

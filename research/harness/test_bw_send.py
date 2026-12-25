@@ -15,14 +15,14 @@ class BM:
         if n["is_triggered"] or n["id"] in STUCK: return 400, ""
         n["is_canceled"] = True; return 200, "OK"
 def send(fn, unit, session):
-    assert unit == 50 and session == "638379"
+    assert unit in (50, 25) and session == "638379"
     if MODE["rc"]: return 1, "session is not running"
     out = []
     for r in csv.DictReader(open(fn)):
         l = L.S.label(r, 1, "", "Harness")
         if r["horse"] in REFUSE: out.append([l, "", "SKIPPED: not in schedule"]); continue
         if any(n["label"] == l and not n["is_canceled"] for n in DB): continue          # betmatic_send's own rule
-        DB.append({"id": str(len(DB) + 1), "label": l, "is_canceled": False, "is_triggered": False, "lo": r["min_odds"]}); out.append([l, DB[-1]["id"], ""])
+        DB.append({"id": str(len(DB) + 1), "label": l, "is_canceled": False, "is_triggered": False, "lo": r["min_odds"], "unit": unit}); out.append([l, DB[-1]["id"], ""])
     if MODE["deaf"]: raise L.subprocess.TimeoutExpired("x", 1)
     with open(fn.replace(".csv", "-ledger.csv"), "w", newline="") as fh:
         w = csv.writer(fh); w.writerow(["label", "notification_ids", "message"]); w.writerows(out)
@@ -54,4 +54,24 @@ assert ("melton-r1-n1-s1", "2.20") in live()
 z.clear("end"); MODE["rc"] = 1; y = new(); r = y.sync(O); assert r["sent"] in (0, 1) and y.problem == "session is not running"; MODE["rc"] = 0; T[0] += 241; assert y.sync(O)["sent"] >= 3 and not y.problem; one_each()
 # far too many orders: a fault, nothing sent
 n = len(DB); y = new(); assert y.sync({i: R("MELTON", i, "VIC", *[(j, f"X{i}{j}", 2.0, 30.5) for j in range(1, 9)]) for i in range(20, 31)}) is None and len(DB) == n and "nothing sent" in y.problem
+# the switch, read every poll (26 Dec 2026)
+W = lambda **k: L.json.dumps({"day": "2026-12-26", "unit": 25, "states": "VIC, NSW", **k}); D = "2026-12-26"
+assert L.wanted(W(), D) == (25, ["NSW", "VIC"]) and L.wanted(W(), "2026-12-27") is None and L.wanted(W(day=""), D) is None and L.wanted(W(day="every"), "2027-01-03") == (25, ["NSW", "VIC"])
+for bad in (W(unit=2500), W(unit=0), W(unit="25"), W(unit=True), W(states=""), W(states="VIC,XX"), "{", "{}", ""):
+    try: L.wanted(bad, D); raise SystemExit(f"took a bad switch: {bad}")
+    except (ValueError, KeyError): pass
+DB.clear(); STUCK.clear(); O = {"a": R("MELTON", 1, "VIC", (1, "A", 2.0, 30.5), (4, "D", 5.0, 30.5)), "b": R("PENRITH", 2, "NSW", (3, "C", 3.0, 30.5))}
+units = lambda: sorted((n["label"].split("2026-12-24-")[1], n["unit"]) for n in DB if not n["is_canceled"])
+s = L.Sender("2026-12-24", 25, "638379", ["VIC"], BM, send, lambda: T[0]); s.clear("start"); s.ready = True
+assert s.sync(O)["sent"] == 2 and not s.turn((25, ["VIC"])) and len(live()) == 2                                             # the same switch: nothing moves
+assert s.turn((50, ["VIC", "NSW"])) and not live() and s.sync(O)["sent"] == 3 and {u for _, u in units()} == {50}; one_each()   # new stake and state: at once
+STUCK.add(s.on[("a", 1)]["id"]); assert s.turn(None) and [x[0] for x in live()] == ["melton-r1-n1-s1"] and s.sync(O) is None     # off: one will not cancel, and is kept
+assert s.turn((25, ["VIC", "NSW"])) and s.sync(O)["sent"] == 2; one_each(); assert ("melton-r1-n1-s1", 50) in units()             # on again: that horse is not sent twice
+s.turn(None); STUCK.clear(); T[0] += 241; assert s.sync(O) is None and not live() and s.sync(O) is None and not s.on               # off: asked again until it goes
+class Down(BM):
+    def post(self, *a, **k): raise TimeoutError
+s.turn((25, ["VIC"])); s.sync(O); s.bm = Down
+try: s.turn(None); raise SystemExit("off without cancelling")
+except TimeoutError: assert s.unit == 25 and len(s.on) == 2                                                                     # BetMatic away: still on, still watched, tried again
+s.bm = BM; assert s.turn(None) and not live()
 print("all passed")

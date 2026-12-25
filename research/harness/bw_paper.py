@@ -1,5 +1,5 @@
 """The BSP-taught model on paper, live (22 Dec 2026; Tests 23 and 25). It places nothing, except the bet
-sheet on the one day named by --live-day (bw_send.py); on every other day BetMatic is only asked to CHECK it (sheet_check).
+sheet while live_switch.json on main says the day is live (bw_send.py); on every other day BetMatic is only asked to CHECK it (sheet_check).
 
     python research/harness/bw_paper.py BETFAIR_DIR BETWATCH_DIR --td tas-data --rq rq-cache --pub PUBKEY_B64 --state FILE --publish CMD
     ... --selftest YYYY-MM-DD       a past day, priced from the card alone and the full way, compared; then stop
@@ -13,7 +13,7 @@ then. The log shows counts only; everything else is sealed. On start it re-score
 THE SHEET (23 Dec 2026, founder: "When I say bet sheet I mean sent to betmatic", "Yes" to building it in check mode first; Test 27). Before
 TAB opens, each race's orders: a horse, the lowest and highest TAB price that clear a 10% edge, worked out from our own price alone. Made
 again when a race's card changes, frozen when TAB prices its first runner, and checked against BetMatic's own race schedule by
-betmatic_send.py's dry run. LIVE only on --live-day, and only if the self-test and the 2026 re-score pass (23 Dec 2026, founder: "That's fine,
+betmatic_send.py's dry run. LIVE only while live_switch.json says so (read every poll with --live), and only if the self-test and the 2026 re-score pass (23 Dec 2026, founder: "That's fine,
 send them at $50 a bet live", for 24 Dec; VIC and QLD first, as agreed on 22 Dec). The live picks stay on paper either way.
     ... --sheet-only     today's sheet from the card as it stands, checked and sealed; then stop
 """
@@ -122,6 +122,28 @@ def rescore(m, bw_dir):
         print(f"{e:.0%} edge: {len(b):,} bets, {int(b.won.sum())} winners, {r.mean():+.1%} ({r.sum():+.1f} units); $15 or less {(~big).sum():,}, {int(b.won[~big].sum())} winners, {r[~big].mean():+.1%} ({r[~big].sum():+.1f}); "
               f"over $15 {big.sum()}, {int(b.won[big].sum())} winners ({r[big].sum():+.1f}); five biggest wins {top.round(1).tolist()}", flush=True)
     return ll(p.p_s2, p)
+
+
+def is_open(prices):
+    """TAB is up on a race once at least half its field, and two horses, have a price. On 26 Dec 2026 Betwatch showed ONE horse at $1.01 in three races TAB had
+    not opened (Melton R3 and R8, Globe Derby R3); any price at all used to count, so the orders waiting on them were cancelled as missed."""
+    return int(prices.notna().sum()) >= max(2, math.ceil(len(prices) / 2))
+
+
+def switched(live, make, read=bw_send.read_switch):
+    """The live sheet as the switch on GitHub says now: (Sender or None). A switch that cannot be read or understood changes nothing: off stays off, and
+    orders already on stay on and watched."""
+    try:
+        want = bw_send.wanted(read(), make(0, []).day)
+        if live is None:
+            live = make(*want) if want else None; moved = bool(want)
+        else:
+            moved = live.turn(want)
+        if moved:
+            print(f"LIVE sheet: {f'ON, ${live.unit} a bet, ' + ','.join(sorted(live.states)) if live.unit else 'OFF'}", flush=True)
+    except Exception as e:                                    # noqa: BLE001
+        print(f"LIVE switch: {type(e).__name__}, left as it was", flush=True)
+    return live
 
 
 def live_step(live, orders, tested):
@@ -233,7 +255,7 @@ def card_test(m, races, session):
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("bf"); ap.add_argument("cache"); ap.add_argument("--td", required=True); ap.add_argument("--rq", required=True); ap.add_argument("--pub", required=True)
-    ap.add_argument("--until", default="10:50"); ap.add_argument("--every", type=float, default=30); ap.add_argument("--state", default=""); ap.add_argument("--publish", default=""); ap.add_argument("--session", default=""); ap.add_argument("--sheet-only", action="store_true"); ap.add_argument("--live-day", default=""); ap.add_argument("--unit", type=int, default=0); ap.add_argument("--live-states", default=""); ap.add_argument("--selftest", default=""); ap.add_argument("--look", default="", help="a day: price its whole card at TAB's first prices, sealed with the results; then stop")
+    ap.add_argument("--until", default="10:50"); ap.add_argument("--every", type=float, default=30); ap.add_argument("--state", default=""); ap.add_argument("--publish", default=""); ap.add_argument("--session", default=""); ap.add_argument("--sheet-only", action="store_true"); ap.add_argument("--live", action="store_true"); ap.add_argument("--selftest", default=""); ap.add_argument("--look", default="", help="a day: price its whole card at TAB's first prices, sealed with the results; then stop")
     a = ap.parse_args()
     from greyhound import betwatch as B, sealed
     now = lambda: datetime.now(SYD); today = date.fromisoformat(a.selftest or a.look) if a.selftest or a.look else now().date(); t0 = time.time()
@@ -259,13 +281,9 @@ def main():
             q = x[x.race == k].iloc[0]; orders[k] = {"track": q.TRACK, "state": str(q.state), "race": int(q.race_number), "start": str(q.start), "made": f"{now():%H:%M:%S}", "orders": o}
         check = sheet_check(today, orders, a.session) if a.session else None; n = sum(len(b["orders"]) for b in orders.values())
         lines, _ = sealed.seal(json.dumps({"day": str(today), "orders": list(orders.values()), "check": check}).encode(), pk); print("\n".join(lines)); print(f"sheet for {today}: {len(orders)} races, {n} orders; BetMatic check: {check and check[0]}"); return
-    live = None
-    if a.live_day == str(today):
-        if a.unit < 1 or not a.session or not a.live_states or abs(fit - TEST25) > .01:
-            print(f"LIVE sheet: OFF (stake, session or states missing, or the model is not Test 25's: {fit:.4f})", flush=True)
-        else:
-            live = bw_send.Sender(today, a.unit, a.session, a.live_states.split(",")); signal.signal(signal.SIGTERM, lambda *_: sys.exit("stopped from outside"))    # so the finally below still runs
-            print(f"LIVE sheet: ON for {today}, ${a.unit} a bet, {a.live_states}", flush=True)
+    live = None; sure = a.live and bool(a.session) and abs(fit - TEST25) <= .01; make = lambda unit, states: bw_send.Sender(today, unit, a.session, states)
+    signal.signal(signal.SIGTERM, lambda *_: sys.exit("stopped from outside"))                    # so the finally below still runs
+    print(f"LIVE switch: {'watched every poll' if sure else f'not watched, nothing can be sent (no session, or the model is not the tested one: {fit:.4f})'}", flush=True)
     try:
         while (now().hour, now().minute) < (hh, mm):
             t = time.time()
@@ -290,15 +308,15 @@ def main():
                     x = m.inputs(rows[rows.bw_race.isin(ch)])
                     for k in ch:
                         form[k], sig[k] = x[x.race == k], new[k]
-                    # the sheet: races where TAB has priced no runner yet, made again whenever their card changes
-                    wait = rows.groupby("bw_race").tab_open.apply(lambda z: z.isna().all()); x = x[x.race.isin([k for k in ch if wait[k] and k not in sheet])]
+                    # the sheet: races TAB has not opened yet, made again whenever their card changes
+                    wait = ~rows.groupby("bw_race").tab_open.apply(is_open).astype(bool); x = x[x.race.isin([k for k in ch if wait[k] and k not in sheet])]
                     for k, o in sheet_orders(m, x).items():
                         q = x[x.race == k].iloc[0]; was = orders.get(k); b = {"track": q.TRACK, "state": str(q.state), "race": int(q.race_number), "start": str(q.start), "made": f"{now():%H:%M:%S}", "orders": o}
                         orders[k] = dict(b, first=was["first"], changes=was["changes"] + 1) if was else dict(b, first=o, changes=0)
                 for k in orders:
-                    if "open_by" not in orders[k] and k in new and rows.loc[rows.bw_race == k, "tab_open"].notna().any():
-                        orders[k]["open_by"] = f"{now():%H:%M:%S}"                                  # TAB has priced a runner: the orders stand as they were
-                live_step(live, orders, tested)
+                    if "open_by" not in orders[k] and k in new and is_open(rows.loc[rows.bw_race == k, "tab_open"]):
+                        orders[k]["open_by"] = f"{now():%H:%M:%S}"                                  # TAB is up: the orders stand as they were
+                live = switched(live, make) if sure and tested else live; live_step(live, orders, tested)
                 todo = {k: b for k, b in orders.items() if "open_by" not in b and k in new and b["orders"]}; key = json.dumps({k: b["orders"] for k, b in todo.items()}, sort_keys=True)
                 if a.session and todo and (key != checked and time.time() - check_at > 300 or time.time() - check_at > 1800):
                     check, checked, check_at = [f"{now():%H:%M:%S}", *sheet_check(today, todo, a.session)], key, time.time()
