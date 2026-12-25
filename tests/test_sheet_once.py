@@ -88,3 +88,29 @@ def test_betmatic_is_asked_too_on_every_box():
                                           ("Sandown (SAP)", "Sandown"), ("Sandown Park", "SANDOWN PARK")])
 def test_a_midweek_meetings_code_does_not_hide_the_track(ours, theirs):
     assert S.vnorm(ours) == S.vnorm(theirs)
+
+
+def test_the_states_sheets_go_as_one(tmp_path, capsys):
+    a = sheet(tmp_path / "vic.csv", [("SALE", 1, 3, "A", 2), ("SALE", 1, 4, "B", 2)])
+    b = sheet(tmp_path / "sa.csv", [("ANGLE PARK", 1, 3, "C", 2)])
+    f, out, sent = (str(tmp_path / n) for n in ("all.csv", "out.csv", "sent.csv"))
+    assert O.join(f, [f"VIC={a}", f"SA={b}", f"TAS={tmp_path / 'none.csv'}"]) == 0
+    assert "TAS: no sheet that day" in capsys.readouterr().out
+    assert O.pick(f, sent, out) == 0 and [r["horse"] for r in O.read(out)] == ["A", "B", "C"]
+    O.mark(b, sent)                                            # SA went earlier: only Victoria is left
+    assert O.pick(f, sent, out) == 0 and races(out) == [("SALE", "1")]
+    assert O.join(f, [f"TAS={tmp_path / 'none.csv'}"]) == 1
+    (tmp_path / "odd.csv").write_text("date,venue\n")
+    assert O.join(f, [f"VIC={a}", f"WA={tmp_path / 'odd.csv'}"]) == 1
+
+
+def test_a_live_send_waits_for_the_horses_and_takes_approved_states_only():
+    import yaml
+    from pathlib import Path
+    d = yaml.safe_load((Path(__file__).resolve().parents[1] / ".github/workflows/gh-betmatic-sheet.yml").read_text())
+    run = d["jobs"]["run"]
+    assert "environment" not in d["jobs"]["wait"] and run["concurrency"]["cancel-in-progress"] is False
+    names = [s.get("name", "") for s in run["steps"]]
+    assert names.index("Real orders go from main only") < names.index("One BetMatic job at a time") < names.index("BetMatic (counts only)")
+    assert any("VIC|SA|WA|TAS)" in s.get("run", "") for s in run["steps"])
+    assert d[True]["workflow_dispatch"]["inputs"]["dry_run"]["default"] == "yes"

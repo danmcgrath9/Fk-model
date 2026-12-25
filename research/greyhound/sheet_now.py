@@ -16,11 +16,14 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import topaz_morning as M   # noqa: E402  (sets the repository root on sys.path too)
 
 
+STATES = ("VIC", "SA", "WA", "TAS")          # the states GRV approved
+
+
 def prices_now(day: str) -> list:
     """Every approved state's races today with each dog's prices now: what a bet of this morning's would get at this
     minute, and which dogs of a race our card does not have (reserves, scratchings)."""
     out = []
-    for r in (M.B.compact(x) for x in M.B.fetch_day(M.B._session(), day, locations=("VIC", "SA", "WA", "TAS"))):
+    for r in (M.B.compact(x) for x in M.B.fetch_day(M.B._session(), day, locations=STATES)):
         out.append({"track": r["track"], "state": r["location"], "race": r["number"], "start": r["start"], "status": r["status"],
                     "results": r["results"],
                     "dogs": [{"n": d["number"], "box": d["barrier"], "dog": d["name"], "res": d["emergency"], "out": d["scratched"],
@@ -32,22 +35,25 @@ def prices_now(day: str) -> list:
 
 def main() -> int:
     day = os.environ.get("MORNING_DAY", "").strip() or datetime.now(M.MEL).strftime("%Y-%m-%d")
-    sheet = M.topaz_sheet.load_sheet(os.environ.get("CARDS_DIR", ""), day)
-    if sheet.empty:                                      # the races and their prices are still sealed
-        print(f"No band sheet for {day} in CARDS_DIR")
-    races = [M.B.compact(r) for r in M.B.fetch_day(M.B._session(), day)]
     now = datetime.now(M.MEL)
-    full = M.full_fields(races)
-    facts = M.T.open_field(races)
-    rows, paper = [], []
-    if len(facts) and full and len(sheet):
-        sf = facts[facts.bw_race.isin(full)]
-        rows = M.sheet_detect(M.topaz_sheet.fired(sheet, sf), races, now, day)
-        small = M.topaz_sheet.load_sheet(os.environ.get("CARDS_DIR", ""), day, M.topaz_sheet.SMALL)
-        paper = M.sheet_detect(M.topaz_sheet.fired(small, sf, M.topaz_sheet.SMALL), races, now, day)
+    rows, paper, races, full = [], [], [], set()
+    for state in STATES:                                 # each state's own sheet against its own races
+        cards = os.path.join(os.environ.get("SHEETS_DIR", ""), state)
+        sheet = M.topaz_sheet.load_sheet(cards, day)
+        if sheet.empty:                                  # the races and their prices are still sealed
+            print(f"{state}: no band sheet for {day}")
+        here = [M.B.compact(r) for r in M.B.fetch_day(M.B._session(), day, locations=(state,))]
+        there = M.full_fields(here)
+        facts = M.T.open_field(here)
+        races, full = races + here, full | set(there)
+        if len(facts) and there and len(sheet):
+            sf = facts[facts.bw_race.isin(there)]
+            small = M.topaz_sheet.load_sheet(cards, day, M.topaz_sheet.SMALL)
+            rows += [{**b, "state": state} for b in M.sheet_detect(M.topaz_sheet.fired(sheet, sf), here, now, day)]
+            paper += [{**b, "state": state} for b in M.sheet_detect(M.topaz_sheet.fired(small, sf, M.topaz_sheet.SMALL), here, now, day)]
     print(f"{day} at {now:%H:%M} Melbourne: {M.health_line(M.feed_health(races))}; {len(full)} fields full; "
           f"{len(rows)} band-sheet orders fired at TAB's first price, {sum(bool(r.get('placed')) for r in rows)} "
-          f"after the sheet was made; the small sheet (paper): {len(paper)} dogs")
+          f"after the sheet was made; the small sheet: {len(paper)} dogs")
     from greyhound import sealed
     lines, sha = sealed.seal(json.dumps({"day": day, "at": now.isoformat(), "rows": rows, "small": paper, "races": prices_now(day)}, default=str).encode())
     print(f"sealed, sha256 {sha}")
