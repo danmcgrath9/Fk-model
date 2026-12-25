@@ -6,10 +6,11 @@ bw_paper.py makes the sheet and calls this only while live_switch.json on main s
 - when a race's card changes before TAB opens, the orders that changed are cancelled first; an order that will not cancel is left as it is and
   that horse is not sent again (it may already be bet);
 - nothing is sent for a race TAB has begun to price, or for a state not on the list;
-- an order still waiting 3 minutes after its race opened is cancelled, and so is everything still waiting when the run stops or restarts: no order
-  is left with nobody watching the card.
+- an order still waiting 3 minutes after its race opened is cancelled, and so is everything still waiting when the morning run stops or restarts.
+  bw_ahead.py (26 Dec 2026, founder: "Send all to betmatic when fields come out") sends days ahead and leaves its orders waiting; the morning run cancels
+  those of its own day when it starts and sends the full card's sheet in their place.
 Every BetMatic check (session, machine, schedule, number, name) is betmatic_send.py's own. The public log gets counts only."""
-import csv, json, os, subprocess, sys, tempfile, time
+import csv, json, os, re, subprocess, sys, tempfile, time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -51,8 +52,20 @@ def run_send(fn, unit, session):
     return p.returncode, (p.stdout + "\n" + p.stderr).strip()
 
 
+norm = S.name_norm("Harness")
+
+
+def runner(comp, no):
+    """The horse BetMatic has at this number in the race an order is on, or None if it does not say (or no longer runs that number)."""
+    if not isinstance(comp, dict) or not comp.get("runners"):
+        return None
+    nums, names = str(comp["runners"]).split(","), str(comp.get("runner_names") or "").split("#&#")
+    return dict(zip([x.strip() for x in nums], names)).get(str(no), "(not running)") if len(nums) == len(names) else None
+
+
 class Sender:
-    def __init__(self, day, unit, session, states, bm=S.BM, send=run_send, clock=time.time):
+    def __init__(self, day, unit, session, states, bm=S.BM, send=run_send, clock=time.time, slack=0.0):
+        self.slack = slack                                                 # a lowest price that moves by less than this share leaves the order alone (bw_ahead.py)
         self.day, self.unit, self.session, self.states, self.bm, self.send, self.clock = str(day), unit, session, set(states), bm, send, clock
         self.on, self.log, self.tried, self.opened, self.problem = {}, [], {}, {}, ""; self.ready, self.asked = False, -1e9      # on: (race, number) -> its live order
 
@@ -66,14 +79,36 @@ class Sender:
         """BetMatic's own uncancelled order under this exact label, or None."""
         return next((n for n in S.results(bm.get("/notification/", label=label, page_size=100)) if isinstance(n, dict) and n.get("label") == label and not n.get("is_canceled")), None)
 
+    def held(self, bm):
+        """Every uncancelled order of this day on BetMatic, however long ago it was sent, found by the start of its label (26 Dec 2026: bw_ahead.py sends days
+        ahead, and BetMatic's own list of waiting orders is only said to go back 24 hours)."""
+        q, page, out = f"hn-{self.day}-", 1, {}
+        while True:
+            got = bm.get("/notification/", label=q, page=page, page_size=100)
+            out.update({n["id"]: n for n in S.results(got) if isinstance(n, dict) and str(n.get("label") or "").startswith(q) and not n.get("is_canceled")})
+            if not isinstance(got, dict) or page >= int(got.get("total_pages") or 1):
+                return list(out.values())
+            page += 1
+
+    def adopt(self, keys):
+        """Take over what BetMatic already holds for the day. keys: (track as in the label, race) -> the sheet's race. A fired order is kept as ended, so its
+        horse is never sent again."""
+        for n in self.held(self.bm()):
+            m = re.match(rf"hn-{self.day}-(.+)-r(\d+)-n(\d+)-s1$", str(n["label"])); k = m and keys.get((m[1], int(m[2]))); t = n.get("tip") or {}
+            if k:
+                x = {"label": n["label"], "id": str(n["id"]), "track": m[1], "race": int(m[2]), "no": int(m[3]), "horse": runner(t.get("competition"), m[3]), "lo": float(t.get("odds") or 0), "hi": float(t.get("max_odds") or 0), "stake": float(n.get("stake") or 0)}
+                if n.get("is_triggered") or n.get("triggered_at"):
+                    x.update(end="fired", stuck=True)
+                self.on[(k, x["no"])] = x
+
     def cancel(self, bm, ids):
         return all(bm.post(f"/notification/{i}/cancel/")[0] == 200 for i in str(ids).split("&") if i)
 
     def clear(self, why):
         """Cancel every order of this day still waiting on BetMatic, known to this run or not. An order that has fired is not touched."""
-        bm = self.bm(); got = bm.get("/notification/scheduled/"); got = got if isinstance(got, list) else S.results(got); ok = bad = 0
-        for n in got:
-            if isinstance(n, dict) and str(n.get("label") or "").startswith(f"hn-{self.day}-") and not (n.get("is_canceled") or n.get("is_triggered") or n.get("triggered_at")):
+        bm = self.bm(); ok = bad = 0
+        for n in self.held(bm):
+            if not (n.get("is_triggered") or n.get("triggered_at")):
                 done = self.cancel(bm, n.get("id")); ok += done; bad += not done
         self.note(f"cleared, {why}", cancelled=ok, failed=bad); return ok, bad
 
@@ -105,7 +140,7 @@ class Sender:
                 self.problem = TOO_MANY; self.note(TOO_MANY, orders=len(want), races=len(live)); print(f"LIVE sheet: {TOO_MANY}", flush=True)
             return None
         self.problem = "" if self.problem == TOO_MANY else self.problem
-        same = lambda x, o: x["horse"] == o[1] and x["lo"] == o[2] and x["hi"] == o[3]
+        same = lambda x, o: (x["horse"] is None or norm(x["horse"]) == norm(o[1])) and x["stake"] == self.unit and abs(x["lo"] - o[2]) <= self.slack * o[2] + 1e-9 and abs(x["hi"] - o[3]) <= self.slack * o[3] + 1e-9
         drop = [q for q, x in self.on.items() if q[0] in live and not x.get("stuck") and not (q in want and same(x, want[q][1]))]
         add = [q for q in want if (q not in self.on or q in drop) and self.clock() - self.tried.get((q, tuple(want[q][1])), -1e9) > RETRY]
         if not drop and not add:

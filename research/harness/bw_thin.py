@@ -20,6 +20,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from bw_live import class_top, SYD
 
 AHEAD, CUT, LIVE = 3, .10, ("VIC", "NSW", "QLD", "TAS")
+THIN_OK = False          # may bw_ahead.py send a sheet made this way? Set from rule 2 below, only once Test 35 is in
 
 
 def thin(rows, hist):
