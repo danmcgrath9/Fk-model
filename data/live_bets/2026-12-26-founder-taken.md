@@ -41,3 +41,5 @@ the TAB balance on BetMatic went from $0.05 to $62.05. Pending is now 37 bets, $
 Fri 25 Dec, 11:25am: Ballina (Sat 26 Dec) was abandoned (founder, 11:35am). TAB refunded his five Ballina bets, $438
 (Antonucci $112 and $25, Ignatius $206, Imarealamerican $57, Dellucy $38): the TAB balance on BetMatic went from $62.05
 to $500.05. Pending is now 32 bets, $2,308 at TAB, $2,608 with Graffiti Tycoon. Saturday is 23 bets, $2,047.
+
+Fri 25 Dec, 7:27pm: Express Star (Warwick R3) was scratched at about 7:03pm (Betwatch) and TAB refunded his three bets on it, $334 ($146 at $7, $167 at $9, $21 at $9): the TAB balance on BetMatic went from $587.05 to $921.05. Pending is now 29 bets, $1,974 at TAB, $2,274 with Graffiti Tycoon. Saturday is 20 bets, $1,713. Warwick is down to two bets, $91 (Carat King $34 at $31, Miss Dramatic $57 at $14); both races have had runners scratched since the bets were taken (three in R1, four with a TAB price in R3), so TAB's deductions apply if either wins. Betwatch shows Murwillumbah (Sun 27 Dec) with its markets closed; no refund has landed for his four bets there ($170), so it is not confirmed off.
