@@ -11,6 +11,9 @@ RULES, WRITTEN BEFORE ANY RESULT WAS SEEN
 2. Bets are the sheet's own: our four states, 10% edge, at TAB's first price. The thin sheet is worth sending if its bets are worth at least two thirds of
    the usual sheet's at BSP, and at least +10%, and its units at BSP are at least half. Units won and lost on so few days are mostly luck and decide nothing.
 Counts and scores only.
+
+TEST 36 (written before its results): the same days with the missing details put back a group at a time (KEEP). A card with a group back is worth sending on
+rule 2's own terms; the smallest such group says what has to be found ahead of time.
 """
 import multiprocessing as mp, os, sys, time
 from datetime import timedelta
@@ -20,10 +23,12 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from bw_live import class_top, SYD
 
 AHEAD, CUT, LIVE = 3, .10, ("VIC", "NSW", "QLD", "TAS")
-THIN_OK = False          # may bw_ahead.py send a sheet made this way? Set from rule 2 below, only once Test 35 is in
+THIN_OK = False          # may bw_ahead.py send a sheet made this way? NO: Test 35 failed (26 Dec 2026, run 51858168457: -0.9% at BSP against +16.9% as tested)
+WHO, RACE = ("driver", "trainer"), ("race_name", "class", "bw_distance")
+KEEP = {"thin card": (), "thin + driver, trainer": WHO, "thin + race details": RACE, "thin + both": WHO + RACE, "thin + both + handicap": WHO + RACE + ("barrier",)}      # Test 36: which missing details matter
 
 
-def thin(rows, hist):
+def thin(rows, hist, real=()):
     """The card as BetMatic's schedule gives it (track, state, race, start, number, name), the rest guessed from past runs: driver and trainer as the horse
     last raced, trot or pace and class as most of the field last raced, the track's usual distance and condition, no handicap."""
     keep = ["bw_race", "horse_name", "bw_date", "bw_start", "bw_track", "race_number", "bw_state", "number", "scratched"]
@@ -37,6 +42,8 @@ def thin(rows, hist):
     r = h[h.bw_start >= h.bw_start.max() - pd.Timedelta(days=365)].drop_duplicates("bw_race", keep="last"); r = r.assign(t=trot(r.race_name)); dist = r.groupby(["bw_track", "t"]).bw_distance.agg(most).to_dict(); track = r.groupby("bw_track").bw_distance.agg(most).to_dict()
     out["bw_distance"] = [dist.get((a, b == "TROT")) or track.get(a) for a, b in zip(out.bw_track, out.race_name)]; out["track_condition"] = out.bw_track.map(r.groupby("bw_track").track_condition.last())
     out["barrier"] = 0
+    for c in real:                                    # Test 36: these as they really were
+        out[c] = rows[c]
     for c in ("bw_distance", "barrier", "tab_open", "tab_last", "tab_now", "horse_bw", "scr_first"):
         if c in out:
             out[c] = pd.to_numeric(out[c], errors="coerce")
@@ -54,7 +61,7 @@ def one(day):
     from bw_paper import Paper, same_day_blind
     from bw_fast import fill_today
     BW, td, rq = G; dt = pd.to_datetime(BW.bw_date).dt.date; m = Paper(BW[dt < day - timedelta(days=AHEAD - 1)], day, td, rq, None, train=False)
-    rows = same_day_blind(fill_today(BW[dt == day])).assign(horse_bw=np.nan); out = {"old form": m.inputs(rows), "thin card": m.inputs(thin(rows, m.hist))}
+    rows = same_day_blind(fill_today(BW[dt == day])).assign(horse_bw=np.nan); out = {"old form": m.inputs(rows), **{k: m.inputs(thin(rows, m.hist, r)) for k, r in KEEP.items()}}
     print(f"{day}: {rows.bw_race.nunique()} races", flush=True); return day, out
 
 
@@ -74,11 +81,12 @@ def main(bf_dir, bw_dir, label):
     from bw_ratings import ll
     m = Paper(BW, max(dt) + timedelta(days=1), td, rq, load_bf(bf_dir)); te = m.te.assign(p_model=m.chances(m.te)); te = te[pd.to_datetime(te.date).dt.date.isin(D)]
     base = te.merge(bw_scr.read(bw_dir, TEST_START[:7]), on=["race", "number"], how="left"); base["bt"] = (1 / base.tab_open).groupby(base.race).transform("sum") + base.late_first; V = {"as tested": base}
-    for k in ("old form", "thin card"):
+    for k in ("old form", *KEEP):
         a = pd.concat([o[k].assign(p_model=m.chances(o[k]))[["race", "number", "p_model"]] for o in got.values()]); b = base.drop(columns="p_model").merge(a, on=["race", "number"], how="left"); V[k] = b
     ok = ~pd.concat([b.set_index(["race", "number"]).p_model.isna() for b in V.values()], axis=1).any(axis=1).groupby(level=0).any(); keep = set(ok.index[ok]); print(f"{len(keep):,} races priced every way {clock()}\n")
     f = V["as tested"].set_index(["race", "number"]).p_model; B = {}
     print("| card | log loss, no TAB price | correlation with as tested | bets, winners | units | return | worth at BSP | units at BSP | bets shared with as tested |\n|---|---|---|---|---|---|---|---|---|")
+    yes = {}
     for sat in (None, True, False):
         for k, b in V.items():
             b = b[b.race.isin(keep)]; w = pd.to_datetime(b.date).dt.weekday == 5; b = b if sat is None else b[w == sat]; x = usable(b); lo, hi = ranges(x, m.w, FOLLOW, BOOK)[CUT].T
@@ -86,9 +94,9 @@ def main(bf_dir, bw_dir, label):
             print(f"| {'all days' if sat is None else 'Saturdays' if sat else 'other days'}: {k} | {ll(b.p_model, b):.4f} | {np.corrcoef(np.log(i), np.log(f.reindex(i.index)))[0, 1]:.3f} | {len(z)}, {int(z.won.sum())} | {r.sum():+.1f} | {r.mean():+.1%} | {np.nanmean(v):+.1%} | {np.nansum(v):+.1f} | {len(B[(sat, k)] & B[(sat, 'as tested')])} |")
             if sat is None and k == "as tested":
                 need = np.nanmean(v), np.nansum(v)
-            if sat is None and k == "thin card":
-                yes = np.nanmean(v) >= max(.10, need[0] * 2 / 3) and np.nansum(v) >= need[1] / 2; print(f"<!-- rule 2: {'SEND' if yes else 'do not send'} -->")
-    print(f"\nRule 2: the thin sheet is {'good enough to send' if yes else 'NOT good enough to send'} {clock()}")
+            if sat is None and k != "as tested":
+                yes[k] = bool(np.nanmean(v) >= max(.10, need[0] * 2 / 3) and np.nansum(v) >= need[1] / 2)
+    print(f"\nRule 2, good enough to send: {yes} {clock()}")
 
 
 if __name__ == "__main__":
