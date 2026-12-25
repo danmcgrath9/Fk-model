@@ -60,11 +60,18 @@ METRO = {"flemington", "caulfield", "moonee valley", "sandown"}
 # prices. Metro fix bets at $12+ won 4 where the fix expected 9 (-24u); under $12 they won 23 against 24.5, as calibrated as
 # provincial (196 v 197). Capped at $12 and back to full stakes: holdout +86u at +35.6% (halves +32% / +42%), worst
 # drawdown 31u, against +62u at +19.6% uncapped.
-METRO_MAX_OPEN = 12.0
+# 26 Dec 2026 (founder: "Lift it"): THE $12 METRO CAP IS OFF. It rested on that one stretch of 4 winners against 9 expected.
+# Re-run at TAB's first price (Betwatch) on every Melbourne metro race, Jul 2025 to 19 Dec 2026, own-state Victorian
+# out-of-fold chances through the metro fix (scratch t_metro12_check.py): would-be bets at $12+ won 44 against 39.8
+# expected (Betfair expected 45.2), +35% at flat stakes on 620; in the cap's own Jun-Oct window 13 against 10.2; under
+# $12, 111 against 89.7, +39% on 430. Since the cap (1 Nov) it blocked 38: 2 won against 2.3 expected. Not yet re-run
+# on the live model's own holdout (t_metro_fix.py is not in the repo). The metro fix itself (the 20% lean to the
+# market) stays. FK_METRO_MAX_OPEN=12 puts the cap back.
+METRO_MAX_OPEN = float(os.environ.get("FK_METRO_MAX_OPEN", "1e9"))
 # The longest price we bet at (founder, 21 Dec 2026: "Yep add them to Vic and NSW"): $30 in Victoria and NSW, $15 in
 # every other state. The $15-$30 horses re-run at TAB's first price, 2026 (t_state_tabfirst_check.py): VIC country +98u
 # made / +152u expected at Betfair SP on 358u, NSW +249u / +207u on 483u; thin or negative elsewhere. Metro meetings
-# never reach it (an open over $12 is no bet there). pipeline/price_state.sh sets FK_MAX_OURS=15 for every state but NSW.
+# reach it too since the $12 metro cap came off (26 Dec 2026). pipeline/price_state.sh sets FK_MAX_OURS=15 for every state but NSW.
 MAX_OURS = float(os.environ.get("FK_MAX_OURS", "30"))
 # 24 Dec 2026 (founder: "Yes cancel and re send"): orders for our TOP_N shortest-rated runners a race only. BetMatic
 # works a race's orders one at a time, so 15 to 20 orders a race reached the bot 10 to 11 seconds after the open and the
@@ -147,7 +154,7 @@ def live_minimum(pm, blk, first_starter, is_metro):
         out.update(cap=min(cap, METRO_MAX_OPEN), min_odds=round(SHADE * (1.2 / k_) ** ex_, 2),
                    min_short=round(SHADE * (SHORT_EDGE / k_) ** ex_, 2),
                    chance_at=lambda t, pm=pm: (METRO_C * pm ** METRO_W * t ** -(1 - METRO_W)) ** 0.82 * t ** -0.22,
-                   note=(note + "; " if note else "") + "metro fix, no bet at $12+")
+                   note=(note + "; " if note else "") + ("metro fix, no bet at $%g+" % METRO_MAX_OPEN if METRO_MAX_OPEN < 1e8 else "metro fix"))
     else:
         out.update(cap=cap, min_odds=round(SHADE * (1.2 / pm ** 0.82) ** (1 / 0.78), 2),
                    min_short=round(SHADE * (SHORT_EDGE / pm ** 0.82) ** (1 / 0.78), 2),

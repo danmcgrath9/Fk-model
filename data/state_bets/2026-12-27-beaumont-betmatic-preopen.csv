@@ -1,0 +1,53 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2026-12-27,Beaumont,1,,1,Mochima,WIN,5.47,25.39,2.30,115,1 of 3,2.30u,4.23,
+2026-12-27,Beaumont,1,,1,Mochima,WIN,6.84,25.39,0.50,25,2 of 3,2.80u,4.23,
+2026-12-27,Beaumont,1,,1,Mochima,WIN,9.31,25.39,2.80,140,3 of 3,5.60u,4.23,opens $9.31+ (2.2x ours): stake doubled
+2026-12-27,Beaumont,1,,2,Nearest,WIN,4.35,20.41,3.03,152,1 of 3,3.03u,3.40,
+2026-12-27,Beaumont,1,,2,Nearest,WIN,5.44,20.41,0.62,31,2 of 3,3.65u,3.40,
+2026-12-27,Beaumont,1,,2,Nearest,WIN,7.49,20.41,3.65,182,3 of 3,7.30u,3.40,opens $7.49+ (2.2x ours): stake doubled
+2026-12-27,Beaumont,1,,11,Shocair,WIN,7.32,33.49,1.65,82,1 of 3,1.65u,5.58,
+2026-12-27,Beaumont,1,,11,Shocair,WIN,9.15,33.49,0.37,18,2 of 3,2.02u,5.58,
+2026-12-27,Beaumont,1,,11,Shocair,WIN,12.28,33.49,2.02,101,3 of 3,4.04u,5.58,opens $12.28+ (2.2x ours): stake doubled
+2026-12-27,Beaumont,2,,9,Lady Lieutenant,WIN,4.58,15.01,2.83,142,1 of 3,2.83u,3.57,EARLY: $15 or shorter only
+2026-12-27,Beaumont,2,,9,Lady Lieutenant,WIN,5.72,15.01,0.60,30,2 of 3,3.43u,3.57,EARLY: $15 or shorter only
+2026-12-27,Beaumont,2,,9,Lady Lieutenant,WIN,7.87,15.01,3.43,172,3 of 3,6.86u,3.57,EARLY: $15 or shorter only; opens $7.87+ (2.2x ours): stake doubled
+2026-12-27,Beaumont,2,,11,Skyrise,WIN,10.35,15.01,1.12,56,1 of 1,1.12u,7.77,EARLY: $15 or shorter only
+2026-12-27,Beaumont,2,,12,Wave Blaster,WIN,12.76,56.83,0.90,45,1 of 2,0.90u,9.47,
+2026-12-27,Beaumont,2,,12,Wave Blaster,WIN,15.95,56.83,0.21,10,2 of 2,1.11u,9.47,
+2026-12-27,Beaumont,3,,7,Hellflight,WIN,34.68,147.14,0.32,16,1 of 2,0.32u,24.52,
+2026-12-27,Beaumont,3,,7,Hellflight,WIN,43.35,147.14,0.07,4,2 of 2,0.39u,24.52,
+2026-12-27,Beaumont,3,,8,Jungle Whisper,WIN,14.54,15.01,0.43,22,1 of 1,0.43u,10.73,EARLY: $15 or shorter only
+2026-12-27,Beaumont,3,,12,Woodenbridge,WIN,10.56,47.50,1.10,55,1 of 3,1.10u,7.92,
+2026-12-27,Beaumont,3,,12,Woodenbridge,WIN,13.20,47.50,0.26,13,2 of 3,1.36u,7.92,
+2026-12-27,Beaumont,3,,12,Woodenbridge,WIN,17.42,47.50,1.36,68,3 of 3,2.72u,7.92,opens $17.42+ (2.2x ours): stake doubled
+2026-12-27,Beaumont,4,,5,Malua Bay,WIN,8.28,15.01,1.43,72,1 of 3,1.43u,6.28,EARLY: $15 or shorter only
+2026-12-27,Beaumont,4,,5,Malua Bay,WIN,10.35,15.01,0.33,16,2 of 3,1.76u,6.28,EARLY: $15 or shorter only
+2026-12-27,Beaumont,4,,5,Malua Bay,WIN,13.82,15.01,1.76,88,3 of 3,3.52u,6.28,EARLY: $15 or shorter only; opens $13.82+ (2.2x ours): stake doubled
+2026-12-27,Beaumont,4,,7,On The Fritz,WIN,9.75,15.01,1.20,60,1 of 2,1.20u,7.34,EARLY: $15 or shorter only
+2026-12-27,Beaumont,4,,7,On The Fritz,WIN,12.19,15.01,0.28,14,2 of 2,1.48u,7.34,EARLY: $15 or shorter only
+2026-12-27,Beaumont,4,,10,Sardar,WIN,9.10,41.22,1.29,64,1 of 3,1.29u,6.87,
+2026-12-27,Beaumont,4,,10,Sardar,WIN,11.38,41.22,0.30,15,2 of 3,1.59u,6.87,
+2026-12-27,Beaumont,4,,10,Sardar,WIN,15.12,41.22,1.59,80,3 of 3,3.18u,6.87,opens $15.12+ (2.2x ours): stake doubled
+2026-12-27,Beaumont,5,,14,Bella Joy Joy,WIN,12.52,15.01,0.50,25,1 of 1,0.50u,9.30,EARLY: $15 or shorter only
+2026-12-27,Beaumont,5,,5,Crimson Wings,WIN,9.33,15.01,1.25,62,1 of 2,1.25u,7.04,EARLY: $15 or shorter only
+2026-12-27,Beaumont,5,,5,Crimson Wings,WIN,11.66,15.01,0.30,15,2 of 2,1.55u,7.04,EARLY: $15 or shorter only
+2026-12-27,Beaumont,5,,6,Oakfield Virginia,WIN,7.33,33.54,1.64,82,1 of 3,1.64u,5.59,
+2026-12-27,Beaumont,5,,6,Oakfield Virginia,WIN,9.16,33.54,0.38,19,2 of 3,2.02u,5.59,
+2026-12-27,Beaumont,5,,6,Oakfield Virginia,WIN,12.30,33.54,2.02,101,3 of 3,4.04u,5.59,opens $12.30+ (2.2x ours): stake doubled
+2026-12-27,Beaumont,6,,13,Baylie's Folly,WIN,11.47,51.36,1.00,50,1 of 2,1.00u,8.56,
+2026-12-27,Beaumont,6,,13,Baylie's Folly,WIN,14.34,51.36,0.24,12,2 of 2,1.24u,8.56,
+2026-12-27,Beaumont,6,,14,Stonecrest,WIN,7.54,34.47,1.59,80,1 of 3,1.59u,5.75,
+2026-12-27,Beaumont,6,,14,Stonecrest,WIN,9.43,34.47,0.36,18,2 of 3,1.95u,5.75,
+2026-12-27,Beaumont,6,,14,Stonecrest,WIN,12.64,34.47,1.95,98,3 of 3,3.90u,5.75,opens $12.64+ (2.2x ours): stake doubled
+2026-12-27,Beaumont,6,,5,War King,WIN,6.84,15.01,1.78,89,1 of 3,1.78u,5.23,EARLY: $15 or shorter only
+2026-12-27,Beaumont,6,,5,War King,WIN,8.55,15.01,0.40,20,2 of 3,2.18u,5.23,EARLY: $15 or shorter only
+2026-12-27,Beaumont,6,,5,War King,WIN,11.52,15.01,2.18,109,3 of 3,4.36u,5.23,EARLY: $15 or shorter only; opens $11.52+ (2.2x ours): stake doubled
+2026-12-27,Beaumont,7,,6,Captivating Tycoon,WIN,10.33,46.51,1.12,56,1 of 3,1.12u,7.75,
+2026-12-27,Beaumont,7,,6,Captivating Tycoon,WIN,12.91,46.51,0.27,14,2 of 3,1.39u,7.75,
+2026-12-27,Beaumont,7,,6,Captivating Tycoon,WIN,17.06,46.51,1.39,70,3 of 3,2.78u,7.75,opens $17.06+ (2.2x ours): stake doubled
+2026-12-27,Beaumont,7,,2,Diva Rouge,WIN,7.14,32.70,1.69,84,1 of 3,1.69u,5.45,
+2026-12-27,Beaumont,7,,2,Diva Rouge,WIN,8.92,32.70,0.39,20,2 of 3,2.08u,5.45,
+2026-12-27,Beaumont,7,,2,Diva Rouge,WIN,12.00,32.70,2.08,104,3 of 3,4.16u,5.45,opens $12.00+ (2.2x ours): stake doubled
+2026-12-27,Beaumont,7,,4,Vexxy,WIN,5.64,26.13,2.22,111,1 of 3,2.22u,4.35,
+2026-12-27,Beaumont,7,,4,Vexxy,WIN,7.05,26.13,0.48,24,2 of 3,2.70u,4.35,
+2026-12-27,Beaumont,7,,4,Vexxy,WIN,9.58,26.13,2.70,135,3 of 3,5.40u,4.35,opens $9.58+ (2.2x ours): stake doubled

@@ -1186,3 +1186,22 @@ fail the 2025 test. The chances are too high at the top (said 48%, fired 34%). N
 - **The real gap: 8 of the 41 races in our four states opened on Tuesday night, three and a half days early, before we had any order in.**
 
 This corrects what was said earlier the same morning, that BetMatic was slow and that fewer orders would fix it.
+
+## Test 34: races TAB opens before race morning (26 Dec 2026, bw_early.py, run 51855582607)
+
+The sheet is made on race morning and is in by about 5:45am. Every backtest up to here counted every race as if we could have had its opening price.
+
+15,912 races in our four states since July 2025: 94% open on race morning (18% of those in the 6am hour, 71% in the 7am hour), 5% more than two days before. It is a Saturday thing: 35% of Saturday's
+races open more than two days early, nearly all on the Tuesday between 3pm and 11pm; on every other day it is 0% to 3%.
+
+| 2026, the sheet's bets by when the race opened | bets, winners | units | return | worth at BSP | deepest fall |
+|---|---|---|---|---|---|
+| any time (Tests 30, 32 and 33) | 2,952, 871 | +702 | +23.8% (+/-9%) | +27.3% | 140 |
+| **race morning: what the live sheet can get** | 2,690, 782 | +559 | +20.8% (+/-9%) | +25.4% | 145 |
+| early | 262, 89 | +143 | +54.6% (+/-39%) | +47.4% | 13 |
+
+Jul to Dec 2025: race morning 1,616 bets, +351 units, +21.7%, worth +35.7%; early 113 bets, +33 units, +29.0%, worth +51.2%.
+
+**Reading.** Quote the race-morning row for the live sheet: earlier totals were about a quarter too high in units (702 against 559). The early races are 9% of the bets and 20% of the profit; both
+periods rate them better than the rest, on few bets. Only one of the 262 horses ran between the open and race day, so newer form is not what makes them look good. To get them the Saturday sheet
+has to be in by about 2:30pm on the Tuesday. Not live.

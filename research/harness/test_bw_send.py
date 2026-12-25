@@ -6,7 +6,7 @@ import bw_send as L
 DB, T, REFUSE, STUCK, MODE = [], [0.0], set(), set(), {"rc": 0, "deaf": False}
 class BM:
     def get(self, p, **k):
-        if p == "/notification/": return {"results": [n for n in DB if n["label"] == k["label"]]}
+        if p == "/notification/": return {"results": [n for n in DB if n["label"].startswith(k["label"])][(k.get("page", 1) - 1) * 2:k.get("page", 1) * 2] if "page" in k else [n for n in DB if n["label"] == k["label"]], "total_pages": 1 + sum(n["label"].startswith(k["label"]) for n in DB) // 2}
         if p == "/notification/scheduled/": return [n for n in DB if not n["is_canceled"] and not n["is_triggered"]]
         i = p.split("/")[3]; n = next(n for n in DB if n["id"] == i)
         return {"bets": [{"amount": "50", "current_odds": 3.0, "submit_result": "Success", "status": ""}] if n["is_triggered"] else []}
@@ -22,7 +22,7 @@ def send(fn, unit, session):
         l = L.S.label(r, 1, "", "Harness")
         if r["horse"] in REFUSE: out.append([l, "", "SKIPPED: not in schedule"]); continue
         if any(n["label"] == l and not n["is_canceled"] for n in DB): continue          # betmatic_send's own rule
-        DB.append({"id": str(len(DB) + 1), "label": l, "is_canceled": False, "is_triggered": False, "lo": r["min_odds"], "unit": unit}); out.append([l, DB[-1]["id"], ""])
+        DB.append({"id": str(len(DB) + 1), "label": l, "is_canceled": False, "is_triggered": False, "lo": r["min_odds"], "unit": unit, "stake": unit, "tip": {"odds": float(r["min_odds"]), "max_odds": float(r["max_odds"])}}); out.append([l, DB[-1]["id"], ""])
     if MODE["deaf"]: raise L.subprocess.TimeoutExpired("x", 1)
     with open(fn.replace(".csv", "-ledger.csv"), "w", newline="") as fh:
         w = csv.writer(fh); w.writerow(["label", "notification_ids", "message"]); w.writerows(out)
@@ -74,4 +74,12 @@ s.turn((25, ["VIC"])); s.sync(O); s.bm = Down
 try: s.turn(None); raise SystemExit("off without cancelling")
 except TimeoutError: assert s.unit == 25 and len(s.on) == 2                                                                     # BetMatic away: still on, still watched, tried again
 s.bm = BM; assert s.turn(None) and not live()
+# sent days ahead, then taken over by another run (bw_ahead.py): small moves leave an order alone, a real one replaces it, a fired one is never sent again
+DB.clear(); O = {"MELTON|1": R("MELTON", 1, "VIC", (1, "A", 2.0, 30.5), (4, "D", 5.0, 30.5), (5, "E", 6.0, 30.5)), "MELTON|2": R("MELTON", 2, "VIC", (2, "F", 4.0, 30.5))}
+keys = {("melton", 1): "MELTON|1", ("melton", 2): "MELTON|2"}; a = L.Sender("2026-12-24", 25, "638379", ["VIC"], BM, send, lambda: T[0], slack=.03); a.adopt(keys); assert not a.on and a.sync(O)["sent"] == 4
+DB[2]["is_triggered"] = True; b = L.Sender("2026-12-24", 25, "638379", ["VIC"], BM, send, lambda: T[0], slack=.03); b.adopt(keys); assert len(b.on) == 4 and b.sync(O) is None
+O["MELTON|1"]["orders"] = [[1, "A", 2.05, 30.5], [4, "D", 5.5, 30.5], [5, "E", 7.0, 30.5]]; r = b.sync(O); assert (r["cancelled"], r["sent"]) == (1, 1), r; one_each()
+assert live() == [("melton-r1-n1-s1", "2.00"), ("melton-r1-n4-s1", "5.50"), ("melton-r1-n5-s1", "6.00"), ("melton-r2-n2-s1", "4.00")], live()
+c = L.Sender("2026-12-24", 50, "638379", ["VIC"], BM, send, lambda: T[0], slack=.03); c.adopt(keys); c.sync(O); one_each(); assert ("melton-r1-n5-s1", 25) in units() and sum(u == 50 for _, u in units()) == 3      # a new stake replaces what is waiting
+z = L.Sender("2026-12-24", 0, "", [], BM, send, lambda: T[0]); assert z.clear("the morning run")[0] == 3 and [x[0] for x in live()] == ["melton-r1-n5-s1"]
 print("all passed")

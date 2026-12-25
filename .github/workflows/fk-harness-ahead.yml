@@ -1,0 +1,128 @@
+name: fk harness ahead
+
+# The harness bet sheet sent DAYS AHEAD (26 Dec 2026, founder: "Send all to betmatic when fields come out as long as the send is quick from betmatic to fab").
+# research/harness/bw_ahead.py builds the model once, then every 3 minutes looks at tomorrow and the five days after: BetMatic's fields, our prices, and
+# BetMatic made to hold the same sheet race morning would send. Real money only while research/harness/live_switch.json says that race's day is live. Its orders
+# stay waiting when a run ends; the next run takes them over and the morning run (fk-harness-paper.yml) replaces them on the day. Public log: counts only.
+#   clear = yes: cancel every waiting harness order from tomorrow on, at once (no model). dry = yes: one look, each sheet only checked with BetMatic.
+
+on:
+  schedule:                  # Sydney in daylight time: 11:07am, 1:07pm, 4:47pm, 5:37pm, 7:37pm (one runs, one waits its turn)
+    - cron: '7 0 * * *'
+    - cron: '7 2 * * *'
+    - cron: '47 5 * * *'
+    - cron: '37 6 * * *'
+    - cron: '37 8 * * *'
+  workflow_dispatch:
+    inputs:
+      dry:
+        description: 'yes = one look, nothing sent'
+        default: ''
+      clear:
+        description: 'yes = cancel every waiting harness order from tomorrow on; then stop'
+        default: ''
+
+concurrency:
+  group: ${{ (github.event.inputs.dry != '' || github.event.inputs.clear != '') && 'fk-harness-ahead-test' || 'fk-harness-ahead' }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write      # only to add the sealed file to the harness-ahead branch
+
+env:
+  HARNESS_KEY: name
+  DRY: ${{ github.event.inputs.dry }}
+  CLEAR: ${{ github.event.inputs.clear }}
+  SESSION: '638379'      # the harness TAB session, as in fk-harness-paper.yml
+
+jobs:
+  ahead:
+    runs-on: ubuntu-latest
+    environment: betmatic
+    timeout-minutes: 355
+    env:
+      PYTHONUNBUFFERED: '1'
+      BETWATCH_API_KEY: ${{ secrets.BETWATCH_API_KEY }}
+    steps:
+      - name: Is there time left today in Sydney?
+        id: t
+        run: |
+          N=$(TZ=Australia/Sydney date +%H%M); go=yes
+          [ -z "$DRY$CLEAR" ] && { [ "$N" -ge 2245 ] || [ "$N" -lt 0500 ]; } && go=no
+          [ -n "$CLEAR" ] && go=clear
+          echo "go=$go" >> "$GITHUB_OUTPUT"; echo "Sydney $N: go=$go"
+      - uses: actions/checkout@v4
+        if: steps.t.outputs.go == 'clear'
+      - name: Cancel every waiting harness order from tomorrow on
+        if: steps.t.outputs.go == 'clear'
+        env:
+          BETMATIC_EMAIL: ${{ secrets.BETMATIC_EMAIL }}
+          BETMATIC_PASSWORD: ${{ secrets.BETMATIC_PASSWORD }}
+        run: pip install -q 'requests>=2.31' pandas && python research/harness/bw_ahead.py --clear
+      - uses: actions/checkout@v4
+        if: steps.t.outputs.go == 'yes'
+      - uses: actions/setup-python@v5
+        if: steps.t.outputs.go == 'yes'
+        with:
+          python-version: '3.12'
+      - if: steps.t.outputs.go == 'yes'
+        run: pip install -q 'requests>=2.31' pandas pyarrow lightgbm scikit-learn
+      - name: Restore the pulled months (Actions cache; the real run saves it, not this one)
+        if: steps.t.outputs.go == 'yes'
+        uses: actions/cache/restore@v4
+        with:
+          path: betwatch-cache/Harness
+          key: betwatch-AU-v2-Harness-none
+          restore-keys: betwatch-AU-v2-Harness-
+      - name: Bring the pulled months up to yesterday (counts only)
+        if: steps.t.outputs.go == 'yes'
+        run: |
+          [ "$(ls betwatch-cache/Harness 2>/dev/null | wc -l)" -ge 40 ] || { echo "the stored history is missing"; exit 1; }
+          python -m greyhound.betwatch pull --type Harness --locations Australia --from "$(TZ=Australia/Sydney date -d yesterday +%Y-%m)" \
+            --to "$(TZ=Australia/Sydney date +%Y-%m)" --dir betwatch-cache/Harness --max-minutes 60
+      - name: Restore Racing Queensland's sectionals (Actions cache, personal use)
+        if: steps.t.outputs.go == 'yes'
+        uses: actions/cache/restore@v4
+        with:
+          path: rq-cache
+          key: rq-sectionals-none
+          restore-keys: rq-sectionals-
+      - name: Racing Queensland's new sectional files (counts only)
+        if: steps.t.outputs.go == 'yes'
+        run: python research/harness/rq_sectionals.py pull rq-cache --max-minutes 15
+      - name: Tasmania's and Victoria's sectionals (private repository, personal use)
+        if: steps.t.outputs.go == 'yes'
+        uses: actions/checkout@v4
+        with:
+          repository: danmcgrath9/harness-data
+          token: ${{ secrets.HARNESS_DATA_TOKEN }}
+          path: tas-data
+          sparse-checkout: |
+            data
+            vic/data
+          persist-credentials: false
+      - name: Betfair's free harness files (starting prices to learn from)
+        if: steps.t.outputs.go == 'yes'
+        run: |
+          mkdir -p bf
+          for y in 2022 2023 2024 2025; do
+            curl -fsSL --retry 3 -o "bf/ANZ_Harness_$y.zip" "https://betfair-datascientists.github.io/data/assets/ANZ_Harness_$y.zip"
+          done
+      - name: Build once, then watch the days ahead (counts only; the sheets sealed)
+        if: steps.t.outputs.go == 'yes'
+        env:
+          PUSH_TOKEN: ${{ github.token }}
+          BETMATIC_EMAIL: ${{ secrets.BETMATIC_EMAIL }}
+          BETMATIC_PASSWORD: ${{ secrets.BETMATIC_PASSWORD }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/ahead"; F="$RUNNER_TEMP/ahead/ahead_$(TZ=Australia/Sydney date +%F_%H%M).sealed"
+          cat > "$RUNNER_TEMP/publish.sh" <<'SH'
+          set -e
+          U="https://x-access-token:$PUSH_TOKEN@github.com/$GITHUB_REPOSITORY"; W=$(mktemp -d); cd "$W"; git init -q
+          if git ls-remote --exit-code "$U" refs/heads/harness-ahead >/dev/null; then git fetch -q --depth 1 "$U" harness-ahead; git checkout -q FETCH_HEAD -- .; fi
+          cp "$RUNNER_TEMP"/ahead/*.sealed .; git add -A
+          git -c user.name=harness -c user.email=noreply@github.com commit -qm "sealed days-ahead records"
+          git push -qf "$U" HEAD:refs/heads/harness-ahead; rm -rf "$W"
+          SH
+          python -W ignore research/harness/bw_ahead.py bf betwatch-cache/Harness --td tas-data --rq rq-cache --pub "$(cat research/harness/live_pub.b64)" \
+            --session "$SESSION" --state "$F" --publish "bash $RUNNER_TEMP/publish.sh" ${DRY:+--dry}
