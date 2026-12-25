@@ -11154,6 +11154,8 @@ covers the prices").** The small sheet, live from Sunday 27 December, $15 a unit
   is by then. TAB had opened four of Sunday's Sale races on the Thursday. The send asks Betwatch, matching races by their
   dogs, and sends nothing at all if Betwatch does not answer.
 - `gh-sheet-now.yml` reads all four states' sheets against TAB's first prices.
+- `scripts/gh_live_morning.py` says each bet as TAB takes it, and what the sheet should have fired that TAB has not taken, for any
+  day and state, then draws the day's picture. Read only. Replayed on 26 December's records it gives the same four bets, $67.
 - **Checked before it went live**: SA's sheet for Sunday 27 December as a dry run (run 51854190172), 113 orders in 22 races
   at Gawler and Mount Gambier, every race and dog matched on BetMatic. WA and Tasmania did not race.
 
