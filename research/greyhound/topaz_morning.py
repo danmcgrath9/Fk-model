@@ -393,7 +393,8 @@ def delay_line(lags: list) -> str:
 
 def watch(day: str, cards, bst, meta, until: datetime, every: float, fetch, clock=None, sleep=time.sleep,
           best=None, late: datetime | None = None, after_open: float = 60, fast: float | None = None,
-          fast_for: float = 10, timer=time.monotonic, sheet: pd.DataFrame | None = None, pricer=None, small: pd.DataFrame | None = None) -> tuple:
+          fast_for: float = 10, timer=time.monotonic, sheet: pd.DataFrame | None = None, pricer=None, small: pd.DataFrame | None = None,
+          expect: int = 0) -> tuple:
     """Poll today's races until `until`, pricing each race the first time TAB has priced its whole field: the corrected
     blend, and the best model when `best` is (booster, meta, Betwatch history). The band sheet's orders (`sheet`, last
     night's topaz_sheet orders) and the small sheet's (`small`, paper beside it) are read against each race's TAB first
@@ -411,7 +412,9 @@ def watch(day: str, cards, bst, meta, until: datetime, every: float, fetch, cloc
     apart (19 Nov: a 45-second wait AFTER each poll's fetch and pricing made 50 to 62 seconds), and `fast` seconds
     apart for `fast_for` minutes after a poll that saw a race newly priced by TAB or newly full, while any race is
     still to price. pricer(facts, races, now) -> (the runners priced, the bets), when given, prices the races in place
-    of the two models (topaz_blend.py: the new blend, on its own card and ledger)."""
+    of the two models (topaz_blend.py: the new blend, on its own card and ledger); that watch ends once every race is
+    priced: every race in the feed, and no fewer than the `expect` races on the card (26 Dec 2026: at 6:02am the feed
+    listed 3 of the day's 36, all priced, and the watch ended there)."""
     clock = clock or (lambda: datetime.now(MEL))
     began = None                          # the first poll: a race TAB opened well before it is not a delay of ours
     seen, bets, polls, sheet_seen = set(), [], 0, set()
@@ -479,7 +482,7 @@ def watch(day: str, cards, bst, meta, until: datetime, every: float, fetch, cloc
                 seen |= done
                 print(f"{now:%H:%M:%S} poll {polls}: {len(set(x.bw_race.unique()))} race(s) priced, {len(new)} bet(s) "
                       f"({sum(b['placed'] for b in new)} still at the price); {len(seen)} races priced today")
-        if pricer is not None and 0 < h["races"] <= len(seen):
+        if pricer is not None and 0 < max(h["races"], expect) <= len(seen):
             break                             # every race priced: nothing left to wait for
         quick = (fast is not None and moved is not None and now < moved + timedelta(minutes=fast_for)
                  and len(seen) < h.get("races", 0))
@@ -588,7 +591,8 @@ def run_watch(day: str, cards, bst, meta, watch_today: bool = True, pricer=None)
             print(f"If TAB has not opened by then, watching on to {late:%H:%M} at the latest")
         today, polls, seen, h = watch(day, cards, bst, meta, until, every,
                                       lambda: [B.compact(r) for r in B.fetch_day(session, day, locations=locations())], best=best, late=late,
-                                      fast=fast, sheet=sheet, pricer=pricer, small=small)
+                                      fast=fast, sheet=sheet, pricer=pricer, small=small,
+                                      expect=cards.race_key.nunique() if pricer is not None else 0)
         print(f"{polls} polls, {len(seen)} races priced. {day}: " + by_model(today))
         if missed_card(h, seen):
             print(missed_card(h, seen))

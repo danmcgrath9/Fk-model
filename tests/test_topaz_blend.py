@@ -122,6 +122,24 @@ def test_the_watch_prices_with_the_blend_alone_and_stops_when_every_race_is_pric
     assert asked == [4] and polls == 1 and seen == {"r1"} and bets == [{"model": "new blend", "placed": True}]
 
 
+def test_the_watch_waits_for_the_card_when_the_feed_lists_only_some_races(monkeypatch):
+    """26 Dec 2026: at 6:02am the feed listed 3 of the day's 36 races, all priced, and the watch ended there."""
+    def race(k):
+        return {"id": k, "date": "2026-12-26", "track": "P", "number": 1, "start": "2026-12-26T03:00:00Z", "runners": [
+            {"id": f"{k}{i}", "number": i, "name": f"DOG {k}{i}", "scratched": None,
+             "books": {"Tab": {"flucs": [[3.0 + i, "2026-12-25T18:00:00Z"]], "last": [3.0 + i, "2026-12-25T18:00:00Z"]}}}
+            for i in range(1, 5)]}
+    now = [datetime(2026, 12, 25, 19, 2, tzinfo=timezone.utc)]
+
+    def sleep(s):
+        now[0] += timedelta(seconds=s)
+    feeds = [[race("a")], [race("a")], [race("a"), race("b")]]
+    left = list(feeds)
+    _, polls, seen, _ = M.watch("2026-12-26", None, None, None, now[0] + timedelta(hours=3), 30, lambda: left.pop(0),
+                                clock=lambda: now[0], sleep=sleep, pricer=lambda f, r, at: (f, []), expect=2)
+    assert polls == 3 and seen == {"a", "b"}
+
+
 def test_a_past_day_is_carded_as_the_night_before_had_it(tmp_path):
     def rows(day, rid):
         return [{"raceId": rid, "meetingDate": day + "T00:00:00", "dogId": i, "place": i, "resultTime": 23.1, "startPrice": 4.0,
