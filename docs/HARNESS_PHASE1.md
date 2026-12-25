@@ -1126,3 +1126,31 @@ it knocks back the best ones the return falls too, and no price history can show
 taken at $2.50 and lost. The $50 of 18 Dec and the two of $100 on 19 Dec have NO bet record at all: nothing was staked. That is not a refusal by TAB, which would leave a record with
 its message; BetMatic's notes say an empty record means no TAB session received the order. So the real harness loss is **$1, not the $151 reported before**, and
 TAB has never yet been asked to take a harness bet above $1.
+
+## Test 32: unit sizes (26 Dec 2026, bw_units.py, run 51848720565)
+
+Founder: "do testing on different unit sizes". The bet sheet's own bets, VIC, NSW, QLD and TAS, 10% edge, TAB's first price; every plan stakes the same total. The rules (what
+replaces flat, how a bank goes bust) were in the script before the run.
+
+| 2026, 2,952 bets, 871 winners | units | return | worth at BSP | deepest fall | profit per unit of fall | worst month |
+|---|---|---|---|---|---|---|
+| flat (now) | +702 | +23.8% | +27.3% | 140 | 5.0 | -63 |
+| to win a set amount | +680 | +23.0% | +21.6% | 55 | 12.3 | -11 |
+| by our own chance (set before the open) | +770 | +26.1% | +26.9% | 99 | 7.8 | -40 |
+| half stake over $10 | +697 | +23.6% | +26.5% | 124 | 5.6 | -48 |
+| a win capped at 10 units | +702 | +23.8% | +26.4% | 128 | 5.5 | -54 |
+| **by edge, to 50%** | +1,012 | +34.3% | +35.9% | 146 | 6.9 | -61 |
+| **Kelly's shape** | +884 | +30.0% | +29.2% | 74 | 11.9 | -25 |
+
+By edge and Kelly's shape beat flat on profit and on profit per unit of fall in Jul to Dec 2025 and in both halves of 2026, and pass the rule. Both need TAB's price to set the stake,
+and the sheet goes in before there is one, so neither can be sent as it stands (Test 33). Only by edge is clear of flat beyond luck in 2026 (+5.1% to +16.3%); Kelly's shape is
+-0.5% to +12.7%. By our own chance passes both profit tests but misses on worth by 0.5%: no.
+
+By price, flat: under $8 is 72% of the bets and 80% of the profit. $1 to $3 +25.9% (667 bets), $3 to $5 +12.0% (773), $5 to $8 +43.5% (678), $8 to $12 +6.4% (377), $12 to $20 +24.3%
+(341), $20 to $31 +29.9% (116).
+
+The bank, flat, in units for a year: 44 for a 5% chance of not covering a day, 65 for 1%, at the tested return; 80 and 114 at half of it; 253 and 320 with no edge. **These are too kind.**
+Days are drawn at random, which gives a 1 in 20 fall of 75, and the real order of 2026 had one of 140, all in the second half (+14.0% against +33.4% in the first). Bad days come together.
+Use 140 units until there is a longer live record. A race day is a middle 8 bets, 1 day in 20 over 15, at most 26, all staked before a result. Longest run of losers: 30.
+
+**Reading.** Flat stays for now. Size: 140 units is $3,500 at $25, $7,000 at $50, $14,000 at $100. What TAB does with bigger bets is not in here. Live on 26 Dec: 13 of 13 at $25 taken in full.
