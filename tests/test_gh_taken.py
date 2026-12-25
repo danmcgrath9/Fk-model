@@ -44,3 +44,23 @@ def test_with_nothing_new_it_ends_on_time_with_what_there_is():
     one, slept = rec("gh-2026-12-26-themeadows-r4-n3-s1"), []
     got = T.wait(BM([one]), "2026-12-26", 1, 1, 6, clock=lambda: sum(slept), sleep=slept.append)
     assert len(got) == 1 and sum(slept) <= 60
+
+
+def test_the_bots_log_of_one_race_only():
+    held = [{"id": 1, "label": "gh-2026-12-26-cranbourne-r1-n1-s1"}, {"id": 5, "label": "gh-2026-12-26-cranbourne-r11-n1-s1"},
+            {"id": 7, "label": "gh-2026-12-26-cranbourne-r11-n2-s1"}]
+    asked = []
+
+    class B:
+        def get_all(self, path, **k):
+            return held
+
+        def get(self, path):
+            asked.append(path)
+            if path.endswith("/7/"):
+                raise requests.ConnectionError()
+            return {"bets": [{"submit_result": "Success", "amount": 4, "display_name": "someone"}]} if "/bet/" in path else [{"logs": []}]
+    got = T.logs(B(), "2026-12-26", "cranbourne-r1")
+    assert [g["label"] for g in got] == [held[0]["label"]] and asked == ["/bot/logs/1/", "/bet/notification/1/"]
+    assert got[0]["bets"][0]["amount"] == 4 and "display_name" not in got[0]["bets"][0]
+    assert [g["bets"] for g in T.logs(B(), "2026-12-26", "cranbourne-r11")][1] == []

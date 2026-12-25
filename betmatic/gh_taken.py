@@ -2,6 +2,7 @@
 it asks BetMatic for the day's bet records and sends, changes and cancels nothing.
 
     python betmatic/gh_taken.py 2026-12-26 --known 3 [--minutes 8] [--every 6]
+    python betmatic/gh_taken.py 2026-12-26 --logs cranbourne-r5       the bot's own log of each order in that race
 
 It waits until more than `known` of the day's orders have been bet, gives the race's other orders a few seconds, then
 seals the day's records to the card key and stops (a running job's log can't be read, so it ends to say so). With
@@ -42,6 +43,27 @@ def records(bm, day: str) -> list:
     return out
 
 
+def logs(bm, day: str, race: str) -> list:
+    """The bot's log of each of the day's orders in one race (venue-rN): [{label, fired, odds, max_odds, log, bets}]."""
+    d = date.fromisoformat(day)
+    out = []
+    for n in bm.get_all("/notification/", date_from=str(d - timedelta(days=4)), date_to=str(d + timedelta(days=1)), code="Greyhounds"):
+        if not isinstance(n, dict) or not str(n.get("label") or "").startswith(f"gh-{day}-{race}-n"):
+            continue
+        got = {}
+        for k, path in (("log", f"/bot/logs/{n['id']}/"), ("bets", f"/bet/notification/{n['id']}/")):
+            try:
+                got[k] = bm.get(path)
+            except requests.RequestException as e:
+                got[k] = type(e).__name__
+        rows = got["bets"].get("bets", []) if isinstance(got["bets"], dict) else got["bets"]
+        out.append({"label": n["label"], "fired": n.get("triggered_at"), "attempts": n.get("max_attempts"),
+                    "delay": n.get("delay_between_attempts"), "odds": n.get("odds"), "max_odds": n.get("max_odds"), "log": got["log"],
+                    "bets": [{k: b.get(k) for k in ("amount", "current_odds", "submit_result", "submit_error", "submit_time", "created_at")}
+                             for b in rows if isinstance(b, dict)]})
+    return out
+
+
 def wait(bm, day: str, known: int, minutes: float, every: float, clock=time.monotonic, sleep=time.sleep, settle: float = 5) -> list:
     """The day's records once more than `known` orders have been bet, or as they stand after `minutes`."""
     end, got = clock() + 60 * minutes, []
@@ -68,8 +90,14 @@ def main() -> int:
     ap.add_argument("--known", type=int, default=0)
     ap.add_argument("--minutes", type=float, default=8)
     ap.add_argument("--every", type=float, default=6)
+    ap.add_argument("--logs", default="", help="venue-rN: that race's orders in the bot's own log, sealed")
     a = ap.parse_args()
     from betmatic_send import BM
+    if a.logs:
+        got = logs(BM(), a.day, a.logs)
+        print(f"{a.day}: the bot's log of {len(got)} orders in one race")
+        print("\n".join(sealed.seal(json.dumps({"day": a.day, "logs": got}).encode())[0]))
+        return 0
     got = wait(BM(), a.day, a.known, a.minutes, a.every)
     took = [r for r in got if r["took"]]
     print(f"{a.day}: {len(took)} orders bet ({a.known} known before), {len(got) - len(took)} tried and not taken, "
