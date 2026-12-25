@@ -270,7 +270,7 @@ def main():
             time.sleep(a.every); continue
         errs = 0; polls += 1
         if len(rows):
-            rows = fill_today(rows)
+            rows = fill_today(rows.drop_duplicates(["bw_race", "number"], keep="last"))      # a runner listed twice ended the 26 Dec 2026 run
             new = {k: hash(tuple(map(str, g[SIG].to_numpy().ravel()))) for k, g in rows.groupby("bw_race")}
             ch = [k for k in new if sig.get(k) != new[k]]
             if ch:
