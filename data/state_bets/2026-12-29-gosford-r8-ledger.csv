@@ -1,0 +1,9 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-29-gosford-r8-n11-s1,8,11,Bivouella,4.41,15.01,148,14277768,Notification has been scheduled.
+fk-2026-12-29-gosford-r8-n1-s1,8,1,Hy,4.56,21.36,142,14277773,Notification has been scheduled.
+fk-2026-12-29-gosford-r8-n6-s1,8,6,Song For Rosie,15.13,66.85,38,14277778,Notification has been scheduled.
+fk-2026-12-29-gosford-r8-n6-s2,8,6,Song For Rosie,18.91,66.85,9,14277779,Notification has been scheduled.
+fk-2026-12-29-gosford-r8-n11-s3,8,11,Bivouella,7.59,15.01,180,14280516,Notification has been scheduled.
+fk-2026-12-29-gosford-r8-n11-s2,8,11,Bivouella,5.51,15.01,31,14280521,Notification has been scheduled.
+fk-2026-12-29-gosford-r8-n1-s3,8,1,Hy,7.84,21.36,172,14281316,Notification has been scheduled.
+fk-2026-12-29-gosford-r8-n1-s2,8,1,Hy,5.70,21.36,30,14281332,Notification has been scheduled.
