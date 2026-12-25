@@ -35,15 +35,6 @@
      "track": "Randwick (NSW)"
     },
     {
-     "race": 1,
-     "time": "2:05PM",
-     "horse": "Shocair",
-     "price": "$8",
-     "units": "2.41u",
-     "rated": "$4.80",
-     "track": "Newcastle (NSW)"
-    },
-    {
      "race": 2,
      "time": "2:16PM",
      "horse": "Champagne Sabre",
@@ -51,15 +42,6 @@
      "units": "3.29u",
      "rated": "$2.98",
      "track": "Nhill"
-    },
-    {
-     "race": 2,
-     "time": "2:40PM",
-     "horse": "The Autumn Choice",
-     "price": "$51",
-     "units": "0.57u",
-     "rated": "$17.32",
-     "track": "Newcastle (NSW)"
     },
     {
      "race": 4,
@@ -117,24 +99,6 @@
     },
     {
      "race": 4,
-     "time": "3:50PM",
-     "horse": "Malua Bay",
-     "price": "$11",
-     "units": "1.26u",
-     "rated": "$7.02",
-     "track": "Newcastle (NSW)"
-    },
-    {
-     "race": 4,
-     "time": "3:50PM",
-     "horse": "Sardar",
-     "price": "$8",
-     "units": "2.46u",
-     "rated": "$4.71",
-     "track": "Newcastle (NSW)"
-    },
-    {
-     "race": 4,
      "time": "3:55PM",
      "horse": "Super Duck",
      "price": "$9",
@@ -150,33 +114,6 @@
      "units": "0.49u",
      "rated": "$16.21",
      "track": "Randwick (NSW)"
-    },
-    {
-     "race": 5,
-     "time": "4:30PM",
-     "horse": "Bella Joy Joy",
-     "price": "$15",
-     "units": "0.51u",
-     "rated": "$9.10",
-     "track": "Newcastle (NSW)"
-    },
-    {
-     "race": 5,
-     "time": "4:30PM",
-     "horse": "Crime Of Passion",
-     "price": "$26",
-     "units": "0.43u",
-     "rated": "$18.41",
-     "track": "Newcastle (NSW)"
-    },
-    {
-     "race": 5,
-     "time": "4:30PM",
-     "horse": "Oakfield Virginia",
-     "price": "$8",
-     "units": "2.35u",
-     "rated": "$4.89",
-     "track": "Newcastle (NSW)"
     },
     {
      "race": 6,
@@ -195,24 +132,6 @@
      "units": "0.69u",
      "rated": "$13.48",
      "track": "Eagle Farm (QLD)"
-    },
-    {
-     "race": 7,
-     "time": "5:45PM",
-     "horse": "Captivating Tycoon",
-     "price": "$11",
-     "units": "1.21u",
-     "rated": "$7.25",
-     "track": "Newcastle (NSW)"
-    },
-    {
-     "race": 7,
-     "time": "5:45PM",
-     "horse": "Making News",
-     "price": "$26",
-     "units": "0.45u",
-     "rated": "$17.54",
-     "track": "Newcastle (NSW)"
     },
     {
      "race": 10,

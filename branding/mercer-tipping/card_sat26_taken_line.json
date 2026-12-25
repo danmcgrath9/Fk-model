@@ -35,15 +35,6 @@
      "rated": "$2.98"
     },
     {
-     "race": 2,
-     "time": "2:40PM",
-     "horse": "The Autumn Choice",
-     "price": "$34",
-     "units": "0.12u",
-     "track": "Newcastle (NSW)",
-     "rated": "$17.32"
-    },
-    {
      "race": 3,
      "time": "2:51PM",
      "horse": "Fox Man",
@@ -78,51 +69,6 @@
      "units": "0.42u",
      "track": "Randwick (NSW)",
      "rated": "$18.80"
-    },
-    {
-     "race": 4,
-     "time": "3:50PM",
-     "horse": "Malua Bay",
-     "price": "$12",
-     "units": "1.26u",
-     "track": "Newcastle (NSW)",
-     "rated": "$7.02"
-    },
-    {
-     "race": 4,
-     "time": "3:50PM",
-     "horse": "Malua Bay",
-     "price": "$8.50",
-     "units": "1.26u",
-     "track": "Newcastle (NSW)",
-     "rated": "$7.02"
-    },
-    {
-     "race": 5,
-     "time": "4:30PM",
-     "horse": "Crime Of Passion",
-     "price": "$31",
-     "units": "0.44u",
-     "track": "Newcastle (NSW)",
-     "rated": "$18.41"
-    },
-    {
-     "race": 5,
-     "time": "4:30PM",
-     "horse": "Oakfield Virginia",
-     "price": "$7.00",
-     "units": "1.92u",
-     "track": "Newcastle (NSW)",
-     "rated": "$4.89"
-    },
-    {
-     "race": 7,
-     "time": "5:45PM",
-     "horse": "Making News",
-     "price": "$26",
-     "units": "0.44u",
-     "track": "Newcastle (NSW)",
-     "rated": "$17.54"
     },
     {
      "race": 9,
