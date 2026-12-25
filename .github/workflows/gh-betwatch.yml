@@ -52,7 +52,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install 'requests>=2.31'
-      - if: github.event.inputs.mode == 'states'
+      - if: github.event.inputs.mode == 'states' || github.event.inputs.mode == 'early'
         run: pip install 'pandas>=2.2' 'numpy>=1.26'
 
       - name: Schema (Betwatch's field names only, no data)
