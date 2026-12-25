@@ -203,6 +203,13 @@ def inputs_main(days: list) -> int:
             runs[r.get("raceId")] = [{**form.get(u.get("dogId"), {}), **{k: v for k, v in u.items() if v not in (None, "")}} for u in x]
             name = next((str(u.get("trackName") or u.get("track")) for u in x if u.get("trackName") or u.get("track")), "?")
             meet.setdefault(name, []).append(r)
+        if state == "VIC":                               # the card is priced from whichever of the two lists is fuller
+            up = {r.get("raceId"): r for r in (client._get("race/upcoming", params={"from": f"{day} 00:00"}) or []) if isinstance(r, dict)}
+            has = lambda r, k: r.get(k) not in (None, "", 0, "0")                                        # noqa: E731
+            both = [(r, up[r.get("raceId")]) for r in races if r.get("raceId") in up]
+            print(f"<!-- {day}: {len(both)} races on /race/upcoming too; " + ", ".join(
+                f"{k} here only {sum(has(a, k) and not has(b, k) for a, b in both)}, there only {sum(has(b, k) and not has(a, k) for a, b in both)}"
+                for k in ("tip1", "tip2", "tip3", "tip4", "analystComment")) + " -->")
         for name, rs in sorted(meet.items()):
             t = said(rs, runs)
             print(f"| {day} | {name} | " + " | ".join(str(t[c]) for c in cols) + " |")
