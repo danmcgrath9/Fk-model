@@ -251,7 +251,7 @@ def small_sheet(o: pd.DataFrame, grid: np.ndarray = GRID) -> pd.DataFrame:
     first = o.drop_duplicates(["race_key", "dog"]).reset_index(drop=True)
     s = np.zeros((len(first), len(lo)))
     s[dogs, band] = o.stake.values.astype(float) / topaz_best.UNIT_SHARE
-    got = sheet_orders.small(s, first.tab_pred.values.astype(float), first.race_key.values, grid)
+    got = sheet_orders.small(s, first.tab_pred.values.astype(float), first.race_key.values, grid, top=topaz_best.MAX_UNITS)
     out = first.iloc[[r for r, *_ in got]].reset_index(drop=True)
     return out.assign(low=[lo[a] for _, a, _, _ in got], high=[hi[b] for _, _, b, _ in got],
                       stake=[round(u * topaz_best.UNIT_SHARE, 6) for *_, u in got])
