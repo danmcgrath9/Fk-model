@@ -1,0 +1,16 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-27-beaumont-r1-n2-s1,1,2,Nearest,4.35,20.41,152,14284383,Notification has been scheduled.
+fk-2026-12-27-beaumont-r2-n9-s1,2,9,Lady Lieutenant,4.58,15.01,142,14284384,Notification has been scheduled.
+fk-2026-12-27-beaumont-r1-n1-s1,1,1,Mochima,5.47,25.39,115,14284385,Notification has been scheduled.
+fk-2026-12-27-beaumont-r1-n11-s1,1,11,Shocair,7.32,33.49,82,14284389,Notification has been scheduled.
+fk-2026-12-27-beaumont-r2-n11-s1,2,11,Skyrise,10.35,15.01,56,14284396,Notification has been scheduled.
+fk-2026-12-27-beaumont-r2-n12-s1,2,12,Wave Blaster,12.76,56.83,45,14284400,Notification has been scheduled.
+fk-2026-12-27-beaumont-r1-n2-s3,1,2,Nearest,7.49,20.41,182,14284404,Notification has been scheduled.
+fk-2026-12-27-beaumont-r2-n9-s3,2,9,Lady Lieutenant,7.87,15.01,172,14284405,Notification has been scheduled.
+fk-2026-12-27-beaumont-r1-n1-s3,1,1,Mochima,9.31,25.39,140,14284406,Notification has been scheduled.
+fk-2026-12-27-beaumont-r1-n11-s3,1,11,Shocair,12.28,33.49,101,14284410,Notification has been scheduled.
+fk-2026-12-27-beaumont-r1-n2-s2,1,2,Nearest,5.44,20.41,31,14284417,Notification has been scheduled.
+fk-2026-12-27-beaumont-r2-n9-s2,2,9,Lady Lieutenant,5.72,15.01,30,14284418,Notification has been scheduled.
+fk-2026-12-27-beaumont-r1-n1-s2,1,1,Mochima,6.84,25.39,25,14284419,Notification has been scheduled.
+fk-2026-12-27-beaumont-r1-n11-s2,1,11,Shocair,9.15,33.49,18,14284424,Notification has been scheduled.
+fk-2026-12-27-beaumont-r2-n12-s2,2,12,Wave Blaster,15.95,56.83,10,14284433,Notification has been scheduled.
