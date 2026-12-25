@@ -96,6 +96,12 @@ jobs:
                   d = str(t0 + timedelta(days=i)); rs = [W.compact(r) for r in W.fetch_day(ss, d, ("Harness",), W.AU_STATES)]
                   out["ahead"][d] = [[c["track"], c["location"], c["number"], c["status"], c["start"], len(c["runners"]), sum(bool(r["scratched"]) for r in c["runners"]), {k: sum(bool((r["books"].get(k) or {}).get("flucs") or ((r["books"].get(k) or {}).get("last") or [None])[0]) for r in c["runners"]) for k in {b for r in c["runners"] for b in r["books"]}}] for c in rs]
               hs = [c for c in bm.get_all("/competition/namecodes/") if isinstance(c, dict) and c.get("code") == "Harness"]
+              look = {}                          # can a day's orders be found by the start of their label? (the waiting list only goes back 24 hours)
+              for q in (f"hn-{t0}-", f"hn-{t0}-melton-r1-n2-s1"):
+                  g = bm.get("/notification/", label=q, page_size=100); look[q] = [g.get("count"), g.get("total_pages"), sorted({str(x.get("label"))[:13] for x in B.results(g)})[:5], len(B.results(g))]
+              w = bm.get("/notification/scheduled/"); w = w if isinstance(w, list) else B.results(w)
+              out["look"] = look; out["one"] = next((x for x in B.results(bm.get("/notification/", label=f"hn-{t0}-melton-r1-n2-s1")) if isinstance(x, dict)), None)
+              out["waiting"] = [[str(x.get("label"))[:13], str(x.get("created_at"))[:16], str((x.get("tip") or {}).get("start_time") or (x.get("tip") or {}).get("event_time"))[:16]] for x in w if isinstance(x, dict) and not x.get("is_canceled")]
               out["entries"] = [c for c in hs if str(c.get("startTime"))[:10] > str(t0) and str(c.get("name")).upper() in ("CHARLTON", "MAITLAND", "CARRICK", "ALBION PARK", "NEWCASTLE")][:60]
               out["schedule"] = [[c.get("name"), c.get("event_number"), c.get("startTime"), len([x for x in str(c.get("runners", "")).split(",") if x.strip()])] for c in hs]
           out["other_orders"] = {"read": len(other), "taken": sum(other)}; out["pages"] = page; out["queue"] = queue
