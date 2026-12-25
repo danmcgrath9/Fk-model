@@ -14,6 +14,9 @@ on:
       minutes:
         description: 'end after this many minutes with nothing new'
         default: '8'
+      logs:
+        description: 'venue-rN (eg cranbourne-r5): the bot''s own log of that race''s orders instead, sealed'
+        default: ''
 
 permissions:
   contents: read
@@ -33,6 +36,7 @@ jobs:
       DAY: ${{ github.event.inputs.day }}
       KNOWN: ${{ github.event.inputs.known }}
       MINUTES: ${{ github.event.inputs.minutes }}
+      LOGS: ${{ github.event.inputs.logs }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -40,4 +44,4 @@ jobs:
             betmatic
             greyhound
       - run: python3 -c "import requests" || pip install --break-system-packages requests
-      - run: python3 -u betmatic/gh_taken.py "$DAY" --known "$KNOWN" --minutes "$MINUTES"
+      - run: python3 -u betmatic/gh_taken.py "$DAY" --known "$KNOWN" --minutes "$MINUTES" --logs "$LOGS"
