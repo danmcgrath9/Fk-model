@@ -1,0 +1,283 @@
+{
+ "day": "Saturday",
+ "date": "26 Dec",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "",
+   "note": "",
+   "bets": [
+    {
+     "race": 2,
+     "time": "1:36PM",
+     "horse": "Holmes",
+     "price": "$9.50",
+     "units": "1.24u",
+     "rated": "$7.12",
+     "track": "Morphettville (SA)"
+    },
+    {
+     "race": 1,
+     "time": "1:40PM",
+     "horse": "Thekingspalace",
+     "price": "$15",
+     "units": "4.86u",
+     "rated": "$4.76",
+     "track": "Nhill"
+    },
+    {
+     "race": 3,
+     "time": "1:45PM",
+     "horse": "Master Yoda",
+     "price": "$11",
+     "units": "1.11u",
+     "rated": "$7.84",
+     "track": "Randwick (NSW)"
+    },
+    {
+     "race": 1,
+     "time": "2:05PM",
+     "horse": "Shocair",
+     "price": "$8",
+     "units": "2.41u",
+     "rated": "$4.80",
+     "track": "Newcastle (NSW)"
+    },
+    {
+     "race": 2,
+     "time": "2:16PM",
+     "horse": "Champagne Sabre",
+     "price": "$3.70",
+     "units": "3.29u",
+     "rated": "$2.98",
+     "track": "Nhill"
+    },
+    {
+     "race": 2,
+     "time": "2:40PM",
+     "horse": "The Autumn Choice",
+     "price": "$51",
+     "units": "0.57u",
+     "rated": "$17.32",
+     "track": "Newcastle (NSW)"
+    },
+    {
+     "race": 4,
+     "time": "2:47PM",
+     "horse": "Sir Castleton",
+     "price": "$17",
+     "units": "0.76u",
+     "rated": "$10.93",
+     "track": "Morphettville (SA)"
+    },
+    {
+     "race": 3,
+     "time": "2:51PM",
+     "horse": "Fox Man",
+     "price": "$7.50",
+     "units": "1.66u",
+     "rated": "$5.53",
+     "track": "Nhill"
+    },
+    {
+     "race": 3,
+     "time": "3:12PM",
+     "horse": "Miss Dramatic",
+     "price": "$14",
+     "units": "1.14u",
+     "rated": "$8.61",
+     "track": "Warwick (QLD)"
+    },
+    {
+     "race": 4,
+     "time": "3:26PM",
+     "horse": "Drink Then Kiss",
+     "price": "$19",
+     "units": "1.19u",
+     "rated": "$8.89",
+     "track": "Nhill"
+    },
+    {
+     "race": 4,
+     "time": "3:26PM",
+     "horse": "Whistler Girl",
+     "price": "$11",
+     "units": "1.09u",
+     "rated": "$7.99",
+     "track": "Nhill"
+    },
+    {
+     "race": 6,
+     "time": "3:30PM",
+     "horse": "At Her Mercy",
+     "price": "$26",
+     "units": "0.49u",
+     "rated": "$16.31",
+     "track": "Randwick (NSW)"
+    },
+    {
+     "race": 5,
+     "time": "3:38PM",
+     "horse": "Shiny New Deel",
+     "price": "$10",
+     "units": "5.56u",
+     "rated": "$4.49",
+     "track": "Eagle Farm (QLD)"
+    },
+    {
+     "race": 4,
+     "time": "3:46PM",
+     "horse": "Super Duck",
+     "price": "$9",
+     "units": "2.08u",
+     "rated": "$5.09",
+     "track": "Warwick (QLD)"
+    },
+    {
+     "race": 4,
+     "time": "3:50PM",
+     "horse": "Malua Bay",
+     "price": "$11",
+     "units": "1.26u",
+     "rated": "$7.02",
+     "track": "Newcastle (NSW)"
+    },
+    {
+     "race": 4,
+     "time": "3:50PM",
+     "horse": "Sardar",
+     "price": "$8",
+     "units": "2.46u",
+     "rated": "$4.71",
+     "track": "Newcastle (NSW)"
+    },
+    {
+     "race": 7,
+     "time": "4:05PM",
+     "horse": "Emalyn",
+     "price": "$26",
+     "units": "0.49u",
+     "rated": "$16.21",
+     "track": "Randwick (NSW)"
+    },
+    {
+     "race": 6,
+     "time": "4:26PM",
+     "horse": "Rubology",
+     "price": "$11",
+     "units": "1.98u",
+     "rated": "$6.01",
+     "track": "Warwick (QLD)"
+    },
+    {
+     "race": 5,
+     "time": "4:30PM",
+     "horse": "Bella Joy Joy",
+     "price": "$15",
+     "units": "0.51u",
+     "rated": "$9.10",
+     "track": "Newcastle (NSW)"
+    },
+    {
+     "race": 5,
+     "time": "4:30PM",
+     "horse": "Crime Of Passion",
+     "price": "$26",
+     "units": "0.43u",
+     "rated": "$18.41",
+     "track": "Newcastle (NSW)"
+    },
+    {
+     "race": 5,
+     "time": "4:30PM",
+     "horse": "Oakfield Virginia",
+     "price": "$8",
+     "units": "2.35u",
+     "rated": "$4.89",
+     "track": "Newcastle (NSW)"
+    },
+    {
+     "race": 7,
+     "time": "4:37PM",
+     "horse": "Somewhere Soon",
+     "price": "$23",
+     "units": "0.55u",
+     "rated": "$14.71",
+     "track": "Morphettville (SA)"
+    },
+    {
+     "race": 7,
+     "time": "4:57PM",
+     "horse": "Spicy Angel",
+     "price": "$21",
+     "units": "0.69u",
+     "rated": "$13.48",
+     "track": "Eagle Farm (QLD)"
+    },
+    {
+     "race": 9,
+     "time": "5:20PM",
+     "horse": "Graffiti Tycoon",
+     "price": "$4.60",
+     "units": "4.85u",
+     "rated": "$2.72",
+     "track": "Randwick (NSW)"
+    },
+    {
+     "race": 7,
+     "time": "5:45PM",
+     "horse": "Captivating Tycoon",
+     "price": "$11",
+     "units": "1.21u",
+     "rated": "$7.25",
+     "track": "Newcastle (NSW)"
+    },
+    {
+     "race": 7,
+     "time": "5:45PM",
+     "horse": "Making News",
+     "price": "$26",
+     "units": "0.45u",
+     "rated": "$17.54",
+     "track": "Newcastle (NSW)"
+    },
+    {
+     "race": 10,
+     "time": "5:55PM",
+     "horse": "Better Late",
+     "price": "$11",
+     "units": "1.17u",
+     "rated": "$7.50",
+     "track": "Randwick (NSW)"
+    },
+    {
+     "race": 9,
+     "time": "6:00PM",
+     "horse": "Shystar",
+     "price": "$9.50",
+     "units": "1.28u",
+     "rated": "$6.93",
+     "track": "Morphettville (SA)"
+    },
+    {
+     "race": 4,
+     "time": "8:25PM",
+     "horse": "Beelzie",
+     "price": "$7.50",
+     "units": "2.48u",
+     "rated": "$4.40",
+     "track": "Toowoomba (QLD)"
+    },
+    {
+     "race": 6,
+     "time": "9:32PM",
+     "horse": "Showbiz Vega",
+     "price": "$9.50",
+     "units": "1.79u",
+     "rated": "$5.79",
+     "track": "Toowoomba (QLD)"
+    }
+   ]
+  }
+ ]
+}
