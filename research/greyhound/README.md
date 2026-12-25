@@ -11203,6 +11203,11 @@ The 52nd race was Ballarat 2: one of its reserves runs in Ballarat 1, so matched
 two cards. From 24 December a reserve whose card race is not its field's (`topaz_iso.elsewhere`) is read as a reserve,
 and a runner that is also a reserve elsewhere keeps its band-sheet order when the sheet is scored.
 
+On 26 December one race in 24, The Meadows R12, was still missed on paper by the open model, the corrected blend and the
+new blend: a dog GRV had scratched from it was on our card as R10's reserve with a run, so TAB's R12 field looked like two
+races in one. Such a dog now counts as scratched in the race it left (`topaz_iso.at_open`, days from 26 December). The band
+and small sheets, and the live orders, price a race dog by dog and were not touched.
+
 SA's card is not helped: Topaz had not marked SA's scratched dogs by the next morning. Orders on a reserve are still
 skipped by the sender, whose number check expects the box.
 

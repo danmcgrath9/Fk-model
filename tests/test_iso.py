@@ -236,3 +236,25 @@ def test_a_reserve_that_runs_in_another_race_is_a_reserve_here(monkeypatch):
     assert np.allclose(x.res_ded, 0.10) and (x.n_bet == 5).all()                     # a reserve like any other
     # not flagged a reserve, the two fields are still mixed: left alone
     assert I.at_open(f.assign(emergency=False), cards, None, {"rounds": 0}).empty
+
+
+def test_a_dog_scratched_here_and_given_a_reserves_run_in_another_race(tmp_path, monkeypatch):
+    """26 Dec 2026, The Meadows: Little Bont, scratched from R12, was on our card as R10's reserve with a run, so R12 seemed
+    to hold two cards and was not priced."""
+    for k in ("RESERVES_FROM", "ELSEWHERE_FROM"):
+        monkeypatch.setattr(I, k, "2026-11-10")
+    monkeypatch.setenv("CARDS_DIR", str(tmp_path))
+    I.keep_scratched(tmp_path, "2026-11-10", ["DOG A"])
+    first = iso_card(dogs=("Dog A", "Dog B", "Dog C", "Dog D")).assign(race_key="r1", race_no="1")
+    cards = pd.concat([first, iso_card()], ignore_index=True)
+    here = pd.concat([facts().assign(emergency=False), pd.DataFrame([{**fact("Dog A", 10.0), "emergency": False}])],
+                     ignore_index=True)
+    assert I.SCRATCHED_ELSEWHERE_FROM == "2026-12-26" and I.at_open(here, cards, None, {"rounds": 0}).empty    # before it
+    monkeypatch.setattr(I, "SCRATCHED_ELSEWHERE_FROM", "2026-11-10")
+    x, y = I.at_open(here, cards, None, {"rounds": 0}), I.at_open(facts(), cards, None, {"rounds": 0})
+    assert sorted(x.dog_name) == ["Dog E", "Dog F", "Dog G", "Dog H"] and np.allclose(x.p_corr, y.p_corr)
+    assert np.allclose(x.res_ded, 0.10)
+    # in the race where it does run it is priced like any other dog
+    there = pd.DataFrame([{**fact(f"Dog {k}", 4.0), "bw_race": "w1", "emergency": k == "A"} for k in "ABCD"])
+    z = I.at_open(pd.concat([here, there], ignore_index=True), cards, None, {"rounds": 0})
+    assert sorted(z[z.bw_race == "w1"].dog_name) == ["Dog A", "Dog B", "Dog C", "Dog D"] and len(z) == 8

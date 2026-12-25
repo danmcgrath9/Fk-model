@@ -304,6 +304,7 @@ def iso_cards(d: str) -> pd.DataFrame:
 # so an earlier day's races, unpriced at the time, would come back as bets made with hindsight.
 RESERVES_FROM = "2026-12-22"
 ELSEWHERE_FROM = "2026-12-24"     # a reserve that runs in another race that day (elsewhere): earlier days keep their record
+SCRATCHED_ELSEWHERE_FROM = "2026-12-26"     # the same for a dog scratched here and running as a reserve there
 
 
 def keep_scratched(cards_dir, day: str, names: list) -> None:
@@ -374,13 +375,18 @@ def at_open(facts: pd.DataFrame, cards: pd.DataFrame, bst, meta: dict) -> pd.Dat
     c = cards.assign(_dn=norm(cards.dog_name)).rename(columns={"day": "date", "dog_name": "card_dog", "venue": "card_venue",
                                                                "race_no": "card_race_no", "box": "card_box"})
     c = c.drop_duplicates(["date", "_dn"], keep=False)
-    x = elsewhere(f.merge(c, on=["date", "_dn"], how="left"), [k for k in c if k not in f])
+    x = f.merge(c, on=["date", "_dn"], how="left")
     # TAB can open with a dog GRV scratched the day before (23 Dec 2026: six Victorian races, none priced): it is not on
-    # the card, will not run, and its deduction comes off what we are paid, exactly as a reserve's does
+    # the card, will not run, and its deduction comes off what we are paid, exactly as a reserve's does. The same dog can
+    # have a reserve's run in another race that day, so it is flagged before elsewhere looks (26 Dec 2026: The Meadows R12)
     gone = known_out(os.environ.get("CARDS_DIR", ""), x.date.unique())
+    out = np.array([k in gone for k in zip(x.date.astype(str), x._dn)], dtype=bool)
     if gone:
         was = x.emergency.fillna(False).astype(bool).values if "emergency" in x else np.zeros(len(x), bool)
-        x["emergency"] = was | np.array([k in gone for k in zip(x.date.astype(str), x._dn)], dtype=bool)
+        x["emergency"] = was | (out & (x.date.astype(str) >= SCRATCHED_ELSEWHERE_FROM).values)
+    x = elsewhere(x, [k for k in c if k not in f])
+    if gone:
+        x["emergency"] = x.emergency.values | out
     x = reserves_out(x, c.groupby("race_key").size())
     if x.empty:
         return x
