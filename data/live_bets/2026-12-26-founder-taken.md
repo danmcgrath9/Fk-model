@@ -37,3 +37,7 @@ two hours after TAB opened it, so TAB refunded the $99. At Her Mercy $25 at $26 
 
 Fri 25 Dec, 10:20am: Worthy Shot (Warwick R1, $62 at $14) was scratched at about 9:57am (Betwatch) and TAB refunded it:
 the TAB balance on BetMatic went from $0.05 to $62.05. Pending is now 37 bets, $2,746 at TAB, $3,046 with Graffiti Tycoon.
+
+Fri 25 Dec, 11:25am: Ballina (Sat 26 Dec) was abandoned (founder, 11:35am). TAB refunded his five Ballina bets, $438
+(Antonucci $112 and $25, Ignatius $206, Imarealamerican $57, Dellucy $38): the TAB balance on BetMatic went from $62.05
+to $500.05. Pending is now 32 bets, $2,308 at TAB, $2,608 with Graffiti Tycoon. Saturday is 23 bets, $2,047.
