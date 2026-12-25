@@ -4,6 +4,7 @@
 
 After Test 32: Kelly's shape and staking by edge beat a flat stake, but both need TAB's price, and a sheet order is sent before there is one. And on the
 first real day BetMatic took 30 to 75 seconds to get to a bet, with 77 of 90 orders coming to nothing: a horse at $2.60 was $2.20 by the time its turn came.
+(Corrected the same morning from the bot's own log: those seconds were TAB's page still showing no price, not a queue. See the audit in docs/HARNESS_PHASE1.md.)
 
 RULES, WRITTEN BEFORE ANY RESULT WAS SEEN
 1. Everything fitted (the stake's shape, how far TAB's open strays from its usual price) is fitted on Jul to Dec 2025 and judged on 2026 only.

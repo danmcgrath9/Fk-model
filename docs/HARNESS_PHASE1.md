@@ -1154,3 +1154,35 @@ Days are drawn at random, which gives a 1 in 20 fall of 75, and the real order o
 Use 140 units until there is a longer live record. A race day is a middle 8 bets, 1 day in 20 over 15, at most 26, all staked before a result. Longest run of losers: 30.
 
 **Reading.** Flat stays for now. Size: 140 units is $3,500 at $25, $7,000 at $50, $14,000 at $100. What TAB does with bigger bets is not in here. Live on 26 Dec: 13 of 13 at $25 taken in full.
+
+## Test 33: stakes set before the open, and fewer orders (26 Dec 2026, bw_orders.py, run 51850647192)
+
+Follows Test 32. Fitted on Jul to Dec 2025, judged on 2026 (2,952 bets), rules in the script before the run.
+
+| stake | units | return | minus flat (95%) | worth at BSP | deepest fall | worst month |
+|---|---|---|---|---|---|---|
+| flat (now) | +702 | +23.8% | | +27.3% | 140 | -63 |
+| Kelly, guessed before the open | +770 | +26.1% | -4.7% to +9.4% | +26.4% | 72 | -25 |
+| edge, guessed before the open | +724 | +24.5% | -0.1% to +1.5% | +27.3% | 135 | -59 |
+| by our chance | +770 | +26.1% | -1.8% to +6.3% | +26.9% | 99 | -40 |
+| to win a set amount at the lowest price | +789 | +26.7% | -3.7% to +9.5% | +25.9% | 66 | -19 |
+
+No stake that can be sent before the open passes: each made a little more in both halves, none is clear of luck, and all are a touch below flat on worth at BSP, which the rule
+does not allow. Flat stays. "To win a set amount" halves the deepest fall (140 to 66), so it is the one to come back to if the size of a losing run matters more than the return.
+
+Leaving out orders with under a 1% chance of firing (the rule's pick) takes orders a race from 3.4 to 2.8, bets from 2,952 to 2,931 and profit from +702 to +723. Deeper cuts
+fail the 2025 test. The chances are too high at the top (said 48%, fired 34%). Not live: the audit below shows the number of orders is not what we wait for.
+
+## Audit of the first real morning, 26 Dec 2026 (BetMatic's own log, runs 51848775383 and 51852612512, reads only)
+
+- 90 orders, 33 races, all four states. All in by 6:56:49am; the first race fired at 7:02:46. The least time an order had been waiting was 7 min 51 s.
+- All 33 races fired and every order was looked at. 13 taken in full at $25, $325 in all; 77 were under our lowest price. No doubles, no knock-backs, no cuts. All 90 decisions agree with the sheet.
+- **What we wait for is TAB's page.** BetMatic had each order within 4 s of firing (middle 2) and then found no price on TAB for a middle 30 s, 20 to 66. It looked about once a second.
+  Once the price showed it decided in a middle 4 s (90% within 10, worst 22); the 13 bets took 2 to 10.
+- It saw a price before Betwatch did in 27 of 33 races, by a middle 15 s an order. While Dubbo, Leeton and Albion Park opened together (7:35 to 7:43) that lead shrank from 23 to 8 s, and in
+  six races Betwatch had the price first, by up to 27 s (Dubbo R1). So the blank ran longer when it was busy; the log does not say whether that is TAB or BetMatic.
+- The one miss (Albion Park R2): Betwatch had the opening price at 7:42:00 and BetMatic's first price, at 7:42:12, was already the shorter one.
+- The 13 bets against TAB's price about 8:50am: 10 shorter now, 2 longer, 1 the same; the price taken is an average 48% above it. The 77 not taken: 10%. Some of that is TAB moving because we bet.
+- **The real gap: 8 of the 41 races in our four states opened on Tuesday night, three and a half days early, before we had any order in.**
+
+This corrects what was said earlier the same morning, that BetMatic was slow and that fewer orders would fix it.
