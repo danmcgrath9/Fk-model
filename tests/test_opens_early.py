@@ -23,3 +23,11 @@ def test_a_race_priced_before_three_on_race_day_is_missed(tmp_path):
     x = E.early(E.races(str(tmp_path), "2026-08"))
     assert list(x.missed) == [False, True, True] and abs(x.hours.iloc[2] + 1 / 60) < 0.001 and len(E.races(str(tmp_path), "2027-01")) == 0
     assert abs(x.hours.iloc[0] - 4.9) < 0.01 and E.clock(x.hours.iloc[0], 3) == "7:54"
+
+
+def test_a_race_priced_while_the_bot_is_on_another_waits_its_turn():
+    import pandas as pd
+    t = pd.Timestamp("2026-12-27 07:35:00", tz=E.MEL)
+    x = pd.DataFrame({"tab": [t, t + pd.Timedelta(seconds=1), t + pd.Timedelta(seconds=6), t + pd.Timedelta(seconds=60), pd.NaT]})
+    # the second waits 3 of the first's 4 seconds and ends at 8, so the third, priced at 6, waits 2
+    assert E.clashes(x) == (4, 2, 2.5, 3.0)
