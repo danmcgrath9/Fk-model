@@ -1,0 +1,53 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-27-beaumont-r1-n2-s1,1,2,Nearest,4.35,20.41,152,14284383,Notification has been scheduled.
+fk-2026-12-27-beaumont-r2-n9-s1,2,9,Lady Lieutenant,4.58,15.01,142,14284384,Notification has been scheduled.
+fk-2026-12-27-beaumont-r1-n1-s1,1,1,Mochima,5.47,25.39,115,14284385,Notification has been scheduled.
+fk-2026-12-27-beaumont-r7-n4-s1,7,4,Vexxy,5.64,26.13,111,14284386,Notification has been scheduled.
+fk-2026-12-27-beaumont-r6-n5-s1,6,5,War King,6.84,15.01,89,14284387,Notification has been scheduled.
+fk-2026-12-27-beaumont-r7-n2-s1,7,2,Diva Rouge,7.14,32.70,84,14284388,Notification has been scheduled.
+fk-2026-12-27-beaumont-r1-n11-s1,1,11,Shocair,7.32,33.49,82,14284389,Notification has been scheduled.
+fk-2026-12-27-beaumont-r5-n6-s1,5,6,Oakfield Virginia,7.33,33.54,82,14284390,Notification has been scheduled.
+fk-2026-12-27-beaumont-r6-n14-s1,6,14,Stonecrest,7.54,34.47,80,14284391,Notification has been scheduled.
+fk-2026-12-27-beaumont-r4-n5-s1,4,5,Malua Bay,8.28,15.01,72,14284392,Notification has been scheduled.
+fk-2026-12-27-beaumont-r4-n10-s1,4,10,Sardar,9.10,41.22,64,14284393,Notification has been scheduled.
+fk-2026-12-27-beaumont-r5-n5-s1,5,5,Crimson Wings,9.33,15.01,62,14284394,Notification has been scheduled.
+fk-2026-12-27-beaumont-r4-n7-s1,4,7,On The Fritz,9.75,15.01,60,14284395,Notification has been scheduled.
+fk-2026-12-27-beaumont-r2-n11-s1,2,11,Skyrise,10.35,15.01,56,14284396,Notification has been scheduled.
+fk-2026-12-27-beaumont-r7-n6-s1,7,6,Captivating Tycoon,10.33,46.51,56,14284397,Notification has been scheduled.
+fk-2026-12-27-beaumont-r3-n12-s1,3,12,Woodenbridge,10.56,47.50,55,14284398,Notification has been scheduled.
+fk-2026-12-27-beaumont-r6-n13-s1,6,13,Baylie's Folly,11.47,51.36,50,14284399,Notification has been scheduled.
+fk-2026-12-27-beaumont-r2-n12-s1,2,12,Wave Blaster,12.76,56.83,45,14284400,Notification has been scheduled.
+fk-2026-12-27-beaumont-r5-n14-s1,5,14,Bella Joy Joy,12.52,15.01,25,14284401,Notification has been scheduled.
+fk-2026-12-27-beaumont-r3-n8-s1,3,8,Jungle Whisper,14.54,15.01,22,14284402,Notification has been scheduled.
+fk-2026-12-27-beaumont-r3-n7-s1,3,7,Hellflight,34.68,147.14,16,14284403,Notification has been scheduled.
+fk-2026-12-27-beaumont-r1-n2-s3,1,2,Nearest,7.49,20.41,182,14284404,Notification has been scheduled.
+fk-2026-12-27-beaumont-r2-n9-s3,2,9,Lady Lieutenant,7.87,15.01,172,14284405,Notification has been scheduled.
+fk-2026-12-27-beaumont-r1-n1-s3,1,1,Mochima,9.31,25.39,140,14284406,Notification has been scheduled.
+fk-2026-12-27-beaumont-r7-n4-s3,7,4,Vexxy,9.58,26.13,135,14284407,Notification has been scheduled.
+fk-2026-12-27-beaumont-r6-n5-s3,6,5,War King,11.52,15.01,109,14284408,Notification has been scheduled.
+fk-2026-12-27-beaumont-r7-n2-s3,7,2,Diva Rouge,12.00,32.70,104,14284409,Notification has been scheduled.
+fk-2026-12-27-beaumont-r1-n11-s3,1,11,Shocair,12.28,33.49,101,14284410,Notification has been scheduled.
+fk-2026-12-27-beaumont-r5-n6-s3,5,6,Oakfield Virginia,12.30,33.54,101,14284411,Notification has been scheduled.
+fk-2026-12-27-beaumont-r6-n14-s3,6,14,Stonecrest,12.64,34.47,98,14284412,Notification has been scheduled.
+fk-2026-12-27-beaumont-r4-n5-s3,4,5,Malua Bay,13.82,15.01,88,14284413,Notification has been scheduled.
+fk-2026-12-27-beaumont-r4-n10-s3,4,10,Sardar,15.12,41.22,80,14284414,Notification has been scheduled.
+fk-2026-12-27-beaumont-r7-n6-s3,7,6,Captivating Tycoon,17.06,46.51,70,14284415,Notification has been scheduled.
+fk-2026-12-27-beaumont-r3-n12-s3,3,12,Woodenbridge,17.42,47.50,68,14284416,Notification has been scheduled.
+fk-2026-12-27-beaumont-r1-n2-s2,1,2,Nearest,5.44,20.41,31,14284417,Notification has been scheduled.
+fk-2026-12-27-beaumont-r2-n9-s2,2,9,Lady Lieutenant,5.72,15.01,30,14284418,Notification has been scheduled.
+fk-2026-12-27-beaumont-r1-n1-s2,1,1,Mochima,6.84,25.39,25,14284419,Notification has been scheduled.
+fk-2026-12-27-beaumont-r7-n4-s2,7,4,Vexxy,7.05,26.13,24,14284420,Notification has been scheduled.
+fk-2026-12-27-beaumont-r6-n5-s2,6,5,War King,8.55,15.01,20,14284421,Notification has been scheduled.
+fk-2026-12-27-beaumont-r7-n2-s2,7,2,Diva Rouge,8.92,32.70,20,14284422,Notification has been scheduled.
+fk-2026-12-27-beaumont-r5-n6-s2,5,6,Oakfield Virginia,9.16,33.54,19,14284423,Notification has been scheduled.
+fk-2026-12-27-beaumont-r1-n11-s2,1,11,Shocair,9.15,33.49,18,14284424,Notification has been scheduled.
+fk-2026-12-27-beaumont-r6-n14-s2,6,14,Stonecrest,9.43,34.47,18,14284425,Notification has been scheduled.
+fk-2026-12-27-beaumont-r4-n5-s2,4,5,Malua Bay,10.35,15.01,16,14284426,Notification has been scheduled.
+fk-2026-12-27-beaumont-r4-n10-s2,4,10,Sardar,11.38,41.22,15,14284427,Notification has been scheduled.
+fk-2026-12-27-beaumont-r5-n5-s2,5,5,Crimson Wings,11.66,15.01,15,14284428,Notification has been scheduled.
+fk-2026-12-27-beaumont-r4-n7-s2,4,7,On The Fritz,12.19,15.01,14,14284429,Notification has been scheduled.
+fk-2026-12-27-beaumont-r7-n6-s2,7,6,Captivating Tycoon,12.91,46.51,14,14284430,Notification has been scheduled.
+fk-2026-12-27-beaumont-r3-n12-s2,3,12,Woodenbridge,13.20,47.50,13,14284431,Notification has been scheduled.
+fk-2026-12-27-beaumont-r6-n13-s2,6,13,Baylie's Folly,14.34,51.36,12,14284432,Notification has been scheduled.
+fk-2026-12-27-beaumont-r2-n12-s2,2,12,Wave Blaster,15.95,56.83,10,14284433,Notification has been scheduled.
+fk-2026-12-27-beaumont-r3-n7-s2,3,7,Hellflight,43.35,147.14,4,14284434,Notification has been scheduled.
