@@ -11160,6 +11160,21 @@ covers the prices").** The small sheet, live from Sunday 27 December, $15 a unit
   at Gawler and Mount Gambier, every race and dog matched on BetMatic. WA and Tasmania did not race.
   Victoria and SA together (run 51855989528): 288 orders built, the four priced Sale races left out, 258 orders in 42 races
   to go, all matched.
+- **Later meetings go in too** (founder, asked whether to add every later meeting that is ready to the 3am send: "Yes as long as the
+  timing worked, send all to betmatic"). `later` (0 to 4 days) on the two price workflows prices the days after in one job, and on
+  the send takes their races that are ready: `ready_DAY.csv`, kept with the sheets. Victoria's are ready once GRV's tips and
+  race comment are out (Test 134). GRV tips no other state, and its card there is close to a race-day one two to four days out (dogs with a rating:
+  Tasmania 94% to 98% ahead and 98% to 100% on the day, SA 36% to 58% and 45% to 85%, WA 13% to 17% and 16% to 31%), so a drawn and priced race is ready. A day with no racing or no card is
+  passed over, and one day's trouble does not stop the next. Betwatch lists a day only once a race on it is priced, so an empty later
+  day counts as unpriced while today's races are still listed. A race sent early keeps its orders whatever later pricing says, and the live
+  watch knows the night it went (`gh_live_morning.went`); `gh_live_morning.py later` looks for bets on the days after.
+  Dry run for 27 to 29 December (gh betmatic sheet run 51860129086): Sunday 258 orders in 42 races, Monday 185 in 27, all matched.
+- **Do waiting orders slow the bot?** (founder: "Yeah as long as this doesn't slow orders".) No. On 26 December it had a race's first
+  order 2.0 to 6.0 seconds after BetMatic handed the race over, with 170 orders waiting (4.5) or 5 (3.6), and on 20 December about 7 with 630 waiting.
+  What can hold a race up is another opening in the same few seconds: once in 24 races on 26 December, for 4 seconds. By Betwatch's
+  times, which bunch races together, all four states make that about a quarter likelier than Victoria alone (37.7% of races against
+  30.6%, gh betwatch early run, `opens_early.clashes`). A few seconds cost little: Test 135's slower bot, 8 to 12
+  seconds to the first order and up to 1.6 for each after it, still kept 92% to 96% of the small sheet's profit.
 - **The four Sale races cost no bet.** We had orders on 13 dogs in them and TAB opened every one shorter than our price. GRV
   had the fields out that Thursday morning, before TAB opened at 3:33pm; the card is normally built the night before a meeting.
 
