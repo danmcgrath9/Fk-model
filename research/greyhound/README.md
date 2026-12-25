@@ -11120,6 +11120,22 @@ live models. It is paper only until the founder says otherwise.
   Geelong R1's eight market-open orders at TAB's open on 27 Oct, but the bot skipped them because the TAB account held
   under $1.
 
+**The small sheet, on paper beside it (25 Dec 2026, founder: "Yep build it and run it on paper").** The band sheet's own
+stakes in at most 8 orders a race and 4 a dog (Test 135), as nested orders in $5 steps at $50 a unit.
+- Every pricing of a Victorian day keeps it as `sheet_small_DAY.csv.gz`, with BetMatic's order file
+  `sheet_small_DAY-betmatic.csv` (Actions cache only). It is worked out from the band sheet's rows
+  (`topaz_sheet.small_sheet`, `sheet_orders.small`), so the two always hold the same dogs' stakes. If it fails, the band
+  sheet stands.
+- The morning watch scores it as the "Small sheet" paper model at TAB's first price, one bet a dog: every nested order
+  the price is inside fires, and the bet is their sum. That is the band sheet's own footing, so the two compare directly.
+  It does not show what BetMatic's queue does to either.
+- It is left off the tracker page, whose bottom row adds the models up: these are the band sheet's bets again.
+- **Checked the same morning.** The live code scored in Test 135's queue (gh topaz run 51691017197): +281.3, +277.3 and
+  +270.6 corrected BSP units at the three speeds, against today's +298.3, +282.4 and +282.9. Saturday 26 Dec's card as a
+  trial (gh topaz nightly run 51691020232): 169 orders for the band sheet's 664, on the same 59 dogs, at most 8 a race.
+- `gh-betmatic-sheet.yml` can send it (`sheet=small`); the default stays `bands`, and neither goes until the founder says
+  it is live. The two share the day's record of sent races, so a race sent on one is never sent on the other.
+
 **Reserves and scratchings (23 Dec 2026, gh topaz runs 51178490440, 51180104935 and 51181688647,
 `topaz_reserves_probe.py`).** TAB opened eight races that morning that our cards could not price: seven of Victoria's 52
 and one of SA's 12. In six of the Victorian ones TAB still had a dog GRV had scratched the evening before; in three of

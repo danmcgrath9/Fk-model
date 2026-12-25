@@ -174,3 +174,56 @@ def test_fired_reads_a_runner_that_is_a_reserve_in_another_race():
     assert len(f) == 1 and f[0]["bw_race"] == "r1" and f[0]["tab_open"] == 2.40
     assert S.fired(sheet, facts.assign(emergency=False)) == []                       # two runners of one name: left out
     assert S.fired(sheet, facts.assign(date="2026-12-23")) == []                     # earlier days keep their record
+
+
+def band_sheet(pred=6.0):
+    """Two dogs of one race, stakes at every band from $4 up, one step in the first dog's."""
+    P = np.where(S.GRID >= 3.9, 0.30, 0.0)
+    rows = []
+    for name, p, k in (("DOG A", P, 1.0), ("DOG B", P * 0.9, 1.0)):
+        for _, lo, hi, st in S.bands(p[None, :]):
+            rows.append(["2026-12-26", "k1", "Cranbourne", "3", "4", name, name[-1], lo, hi, round(st * k, 4), pred])
+    return pd.DataFrame(rows, columns=["day", "race_key", "venue", "race_no", "box", "dog_name", "dog", "low", "high", "stake", "tab_pred"])
+
+
+def test_the_small_sheet_is_few_nested_orders_on_the_same_dogs():
+    o = band_sheet()
+    m = S.small_sheet(o)
+    assert len(m) <= 8 and m.groupby("dog").size().max() <= 4 and set(m.dog) == {"A", "B"} and list(m.columns) == list(o.columns)
+    assert list(m.dog)[:2] in (["A", "B"], ["B", "A"])                # each dog's first order before any second
+    for _, g in m.groupby("dog", sort=False):                         # each order inside the one before it
+        assert all(a.low <= b.low and a.high >= b.high for a, b in zip(g.itertuples(), list(g.itertuples())[1:]))
+        assert g.low.min() >= o.low.min() and g.high.max() <= o.high.max()
+    u = m.stake / S.topaz_best.UNIT_SHARE * 10
+    assert np.allclose(u, u.round(), atol=1e-2)                       # $5 steps at $50 a unit
+    b = S.betmatic_orders(m)
+    assert ((b.stake_units * 26.74 / 5).round() * 5 > 0).all() and np.allclose(
+        (b.stake_units * 26.74 / 5).round() * 5, (u.round() * 5).values)          # the sender's rounding gives those dollars
+    assert S.small_sheet(o.drop(columns="tab_pred")).empty and S.small_sheet(o.iloc[:0]).empty
+
+
+def test_the_small_sheet_bets_a_dog_once_at_the_sum_of_its_orders():
+    m = S.small_sheet(band_sheet())
+    a = m[m.dog == "A"]
+    price = float(a.low.max())                                        # inside every one of dog A's orders
+    facts = pd.DataFrame({"date": pd.to_datetime(["2026-12-26"]), "dog_name": ["Dog A"], "price": [price],
+                          "tab_first_t": "2026-12-25T20:10:35Z", "venue": "Cranbourne", "race_no": "3",
+                          "start": "2026-12-26T08:19:00Z", "bw_race": "r1"})
+    f = S.fired(m, facts, S.SMALL)
+    assert len(f) == 1 and f[0]["model"] == "Small sheet" and np.isclose(f[0]["kelly"], a.stake.sum())
+    assert f[0]["low"] == price and f[0]["high"] == a.high.min()
+    assert S.fired(m, facts.assign(price=1.5), S.SMALL) == [] and S.fired(None, facts, S.SMALL) == []
+
+
+def test_the_small_sheet_is_kept_beside_the_band_sheet_and_never_blocks_it(tmp_path):
+    o = band_sheet()
+    note = S.keep_small(o, "2026-12-26", tmp_path, set())
+    assert note.startswith("the small sheet (paper):") and "DOG" not in note
+    kept = S.load_sheet(str(tmp_path), "2026-12-26", S.SMALL)
+    assert len(kept) == len(S.small_sheet(o)) and S.betmatic_path(tmp_path, "2026-12-26", S.SMALL).name == "sheet_small_2026-12-26-betmatic.csv"
+    # a race already sent keeps the orders it went with
+    S.keep_small(o.assign(stake=0.05), "2026-12-26", tmp_path, {("CRANBOURNE", "3")})
+    assert np.allclose(S.load_sheet(str(tmp_path), "2026-12-26", S.SMALL).stake, kept.stake)
+    # prices off the ladder: a note, no file from an earlier pricing left behind
+    assert "failed (ValueError" in S.keep_small(o.assign(low=o.low + .5), "2026-12-26", tmp_path, set())
+    assert S.load_sheet(str(tmp_path), "2026-12-26", S.SMALL).empty

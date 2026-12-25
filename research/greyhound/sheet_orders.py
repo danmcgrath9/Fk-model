@@ -22,6 +22,18 @@ from functools import lru_cache
 import numpy as np
 
 MISS_EDGES = (3.0, 6.0, 12.0)                # the size of the predicted price: under $3, $3 to $6, $6 to $12, over
+# log(TAB's first price / the predicted price) at every 20th of the way from the least to the most, a row a bucket: Test 135,
+# Victoria, Feb 2025 to Aug 2026 (gh topaz run 51683607144). What the live sheet weighs a price by
+MISS = np.array([
+    [-0.755, -0.330, -0.263, -0.216, -0.178, -0.142, -0.111, -0.084, -0.056, -0.027, 0.000, 0.026, 0.054, 0.085, 0.117, 0.155,
+     0.199, 0.255, 0.328, 0.445, 2.202],
+    [-1.169, -0.468, -0.369, -0.301, -0.244, -0.194, -0.153, -0.111, -0.069, -0.031, 0.009, 0.049, 0.091, 0.135, 0.180, 0.231,
+     0.289, 0.359, 0.457, 0.599, 1.800],
+    [-1.521, -0.554, -0.429, -0.340, -0.271, -0.209, -0.151, -0.100, -0.047, 0.001, 0.048, 0.096, 0.143, 0.194, 0.249, 0.309,
+     0.374, 0.449, 0.541, 0.690, 2.384],
+    [-2.486, -0.589, -0.434, -0.333, -0.257, -0.192, -0.134, -0.082, -0.027, 0.022, 0.069, 0.118, 0.167, 0.219, 0.275, 0.336,
+     0.401, 0.481, 0.592, 0.758, 1.916]])
+A_DOG, A_RACE, STEP = 4, 8, 0.1             # the small sheet: orders a dog, orders a race, stakes in tenths of a unit ($5 at $50)
 
 
 def cents(grid: np.ndarray) -> tuple:
@@ -178,3 +190,14 @@ def allot(fits: list, race: np.ndarray, cap: int, floor: float = 0.0) -> list:
             send += [(r, *fits[r][n[r] - 1][1][k], 0.0) for r in firsts if n[r] > k]
         out += send
     return out
+
+
+def small(s: np.ndarray, pred: np.ndarray, race: np.ndarray, grid: np.ndarray, miss: np.ndarray = MISS, most: int = A_DOG,
+          cap: int = A_RACE, step: float = STEP) -> list:
+    """The small sheet (Test 135's "up to four a dog, 8 a race, in $5 steps"): [(row, first band, last band, stake in
+    units)] in the order to send them, every dog's first order before any second. s: each runner's stake in units at each
+    band; pred: the TAB-open model's price for it (nan: no order). An order that rounds to nothing is left out."""
+    s = np.where(np.isfinite(np.asarray(pred, float))[:, None], np.asarray(s, float), 0.0)
+    w = landing(pred, miss, grid)
+    got = allot(deeper(fit(s, w, grid, 2), s, w, grid, most), race, cap)
+    return [(r, a, b, round(round(u / step) * step, 6)) for r, a, b, u, _ in got if round(u / step) >= 1]

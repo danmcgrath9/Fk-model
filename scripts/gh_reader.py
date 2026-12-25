@@ -27,6 +27,8 @@ from greyhound import sealed  # noqa: E402
 
 UNIT_SHARE = 0.0187                                         # research/greyhound/topaz_best.UNIT_SHARE
 NAMES = {"open model": "Open model", "Band sheet": "Band sheet (live)", "corrected blend": "Corrected blend"}
+BESIDE = {"Small sheet"}                                    # the band sheet's own bets in fewer orders (Test 135): on the
+                                                            # tracker page, which adds the models up, they would count twice
 
 
 def units(b: dict) -> float:
@@ -59,7 +61,7 @@ def tracker_rows(ledger: list) -> list[dict]:
     """Every placed bet as the tracker page shows it, in the ledger's order."""
     out = []
     for b in ledger:
-        if b.get("placed"):
+        if b.get("placed") and b.get("model") not in BESIDE:
             name = NAMES[b.get("model", "corrected blend")]
             u, res = units(b), result(b)
             paid = None if res == "refund" else b.get("paid")
