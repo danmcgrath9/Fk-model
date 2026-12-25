@@ -2,7 +2,7 @@
 it asks BetMatic for the day's bet records and sends, changes and cancels nothing.
 
     python betmatic/gh_taken.py 2026-12-26 --known 3 [--minutes 8] [--every 6]
-    python betmatic/gh_taken.py 2026-12-26 --logs cranbourne-r5       the bot's own log of each order in that race
+    python betmatic/gh_taken.py 2026-12-26 --logs cranbourne-r5       the bot's own log of each order in that race (all = every race)
 
 It waits until more than `known` of the day's orders have been bet, gives the race's other orders a few seconds, then
 seals the day's records to the card key and stops (a running job's log can't be read, so it ends to say so). With
@@ -17,6 +17,7 @@ import os
 import re
 import sys
 import time
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date, timedelta
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -44,12 +45,14 @@ def records(bm, day: str) -> list:
 
 
 def logs(bm, day: str, race: str) -> list:
-    """The bot's log of each of the day's orders in one race (venue-rN): [{label, fired, odds, max_odds, log, bets}]."""
+    """The bot's log of each of the day's orders in one race (venue-rN), or in every race ("all"):
+    [{label, made, fired, odds, max_odds, log, bets}]."""
     d = date.fromisoformat(day)
-    out = []
-    for n in bm.get_all("/notification/", date_from=str(d - timedelta(days=4)), date_to=str(d + timedelta(days=1)), code="Greyhounds"):
-        if not isinstance(n, dict) or not str(n.get("label") or "").startswith(f"gh-{day}-{race}-n"):
-            continue
+    want = f"gh-{day}-" if race == "all" else f"gh-{day}-{race}-n"
+    held = [n for n in bm.get_all("/notification/", date_from=str(d - timedelta(days=4)), date_to=str(d + timedelta(days=1)), code="Greyhounds")
+            if isinstance(n, dict) and str(n.get("label") or "").startswith(want)]
+
+    def one(n):
         got = {}
         for k, path in (("log", f"/bot/logs/{n['id']}/"), ("bets", f"/bet/notification/{n['id']}/")):
             try:
@@ -57,11 +60,12 @@ def logs(bm, day: str, race: str) -> list:
             except requests.RequestException as e:
                 got[k] = type(e).__name__
         rows = got["bets"].get("bets", []) if isinstance(got["bets"], dict) else got["bets"]
-        out.append({"label": n["label"], "fired": n.get("triggered_at"), "attempts": n.get("max_attempts"),
-                    "delay": n.get("delay_between_attempts"), "odds": n.get("odds"), "max_odds": n.get("max_odds"), "log": got["log"],
-                    "bets": [{k: b.get(k) for k in ("amount", "current_odds", "submit_result", "submit_error", "submit_time", "created_at")}
-                             for b in rows if isinstance(b, dict)]})
-    return out
+        return {"label": n["label"], "made": n.get("created_at"), "fired": n.get("triggered_at"), "attempts": n.get("max_attempts"),
+                "delay": n.get("delay_between_attempts"), "odds": n.get("odds"), "max_odds": n.get("max_odds"), "log": got["log"],
+                "bets": [{k: b.get(k) for k in ("amount", "current_odds", "submit_result", "submit_error", "submit_time", "created_at")}
+                         for b in rows if isinstance(b, dict)]}
+    with ThreadPoolExecutor(4) as ex:                # reads only, as gh_timing.py does
+        return list(ex.map(one, held))
 
 
 def wait(bm, day: str, known: int, minutes: float, every: float, clock=time.monotonic, sleep=time.sleep, settle: float = 5) -> list:
@@ -90,12 +94,12 @@ def main() -> int:
     ap.add_argument("--known", type=int, default=0)
     ap.add_argument("--minutes", type=float, default=8)
     ap.add_argument("--every", type=float, default=6)
-    ap.add_argument("--logs", default="", help="venue-rN: that race's orders in the bot's own log, sealed")
+    ap.add_argument("--logs", default="", help="venue-rN (or all): those orders in the bot's own log, sealed")
     a = ap.parse_args()
     from betmatic_send import BM
     if a.logs:
         got = logs(BM(), a.day, a.logs)
-        print(f"{a.day}: the bot's log of {len(got)} orders in one race")
+        print(f"{a.day}: the bot's log of {len(got)} orders ({a.logs if a.logs == 'all' else 'one race'})")
         print("\n".join(sealed.seal(json.dumps({"day": a.day, "logs": got}).encode())[0]))
         return 0
     got = wait(BM(), a.day, a.known, a.minutes, a.every)

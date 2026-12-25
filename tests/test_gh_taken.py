@@ -62,5 +62,6 @@ def test_the_bots_log_of_one_race_only():
             return {"bets": [{"submit_result": "Success", "amount": 4, "display_name": "someone"}]} if "/bet/" in path else [{"logs": []}]
     got = T.logs(B(), "2026-12-26", "cranbourne-r1")
     assert [g["label"] for g in got] == [held[0]["label"]] and asked == ["/bot/logs/1/", "/bet/notification/1/"]
+    assert len(T.logs(B(), "2026-12-26", "all")) == 3 and T.logs(B(), "2026-12-25", "all") == []
     assert got[0]["bets"][0]["amount"] == 4 and "display_name" not in got[0]["bets"][0]
     assert [g["bets"] for g in T.logs(B(), "2026-12-26", "cranbourne-r11")][1] == []

@@ -99,7 +99,7 @@ jobs:
       # every state's TAB first price against Betfair's BSP, no model. Reads the locations=Australia pull and Betfair's
       # free ANZ files (terms read 25 Oct 2026); prints counts, rates and sums only.
       - name: Restore every state's pulled months (Actions cache, this repository only)
-        if: github.event.inputs.mode == 'states'
+        if: github.event.inputs.mode == 'states' || github.event.inputs.mode == 'early'
         uses: actions/cache/restore@v4
         with:
           path: greyhound/cache/betwatch
@@ -122,3 +122,11 @@ jobs:
           T="${{ github.event.inputs.to }}"
           python research/greyhound/states_open.py greyhound/cache/betwatch bf --from "${{ github.event.inputs.from }}" \
             ${T:+--to "$T"} | tee -a "$GITHUB_STEP_SUMMARY"
+
+      # mode=early (26 Dec 2026, founder: "do all states starting tomorrow morning at 3am if that covers the prices"):
+      # the races TAB had priced before 3am on race day, by state and track. Counts and times only.
+      - name: What a 3am send would miss (counts and times only)
+        if: github.event.inputs.mode == 'early'
+        run: |
+          set -o pipefail
+          python research/greyhound/opens_early.py greyhound/cache/betwatch --from "${{ github.event.inputs.from }}" | tee -a "$GITHUB_STEP_SUMMARY"
