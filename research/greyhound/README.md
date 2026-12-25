@@ -11150,7 +11150,12 @@ covers the prices").** The small sheet, live from Sunday 27 December, $15 a unit
   state that did not race has none and is named. `at` (HH:MM Melbourne) makes the run wait for that time first, up to five
   hours, in a job of its own, so a check or a cancel can run meanwhile. A live send also waits for any other BetMatic job
   to end, up to 90 minutes, then gives up and sends nothing. The day's record of sent races is shared by every state.
+- **A race TAB has already priced is never sent** (`betmatic/open_now.py`). Its orders would fire at once at whatever the price
+  is by then. TAB had opened four of Sunday's Sale races on the Thursday. The send asks Betwatch, matching races by their
+  dogs, and sends nothing at all if Betwatch does not answer.
 - `gh-sheet-now.yml` reads all four states' sheets against TAB's first prices.
+- **Checked before it went live**: SA's sheet for Sunday 27 December as a dry run (run 51854190172), 113 orders in 22 races
+  at Gawler and Mount Gambier, every race and dog matched on BetMatic. WA and Tasmania did not race.
 
 **Reserves and scratchings (23 Dec 2026, gh topaz runs 51178490440, 51180104935 and 51181688647,
 `topaz_reserves_probe.py`).** TAB opened eight races that morning that our cards could not price: seven of Victoria's 52
@@ -11748,4 +11753,14 @@ morning of the small sheet: 170 orders, 24 races, 60 dogs, sent at 6:05am. The b
   under the minimum the order is finished.
 - **Betwatch is not a clock for this.** Its first price came before the bot saw one in 8 races, by up to 25 seconds, and after it in 16,
   by up to 86. The bot's first price was the feed's first on 41 of 60 dogs, higher on some and lower on others.
-- **Test 135 assumed a much slower bot** (8 to 12 seconds to the first order, 0.4 to 1.6 for each one after).
+- **Test 135 assumed a much slower bot** (8 to 12 seconds to the first order, 0.4 to 1.6 for each one after). At the speed
+  measured here, 0 or 1 second and 0.55 for each order after (gh topaz run 51853688048, the same 19 months, the cap it was
+  first run at):
+
+  | sheet | orders a race | corrected BSP units | realised units | dogs with more on than asked |
+  |---|---|---|---|---|
+  | band | 28 | +305.4 | +235.6 | 44 |
+  | small, as built | 8 | +287.2 | +228.0 | 0 |
+
+  The small sheet gives up 18.2 units (SE 7.5), 6%, about one a month; realised results are level. The band sheet's extra comes
+  from its lower bands catching a price that drops in the first seconds, as Yale Dean's would have.
