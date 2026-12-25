@@ -11158,6 +11158,10 @@ covers the prices").** The small sheet, live from Sunday 27 December, $15 a unit
   day and state, then draws the day's picture. Read only. Replayed on 26 December's records it gives the same four bets, $67.
 - **Checked before it went live**: SA's sheet for Sunday 27 December as a dry run (run 51854190172), 113 orders in 22 races
   at Gawler and Mount Gambier, every race and dog matched on BetMatic. WA and Tasmania did not race.
+  Victoria and SA together (run 51855989528): 288 orders built, the four priced Sale races left out, 258 orders in 42 races
+  to go, all matched.
+- **The four Sale races cost no bet.** We had orders on 13 dogs in them and TAB opened every one shorter than our price. GRV
+  had the fields out that Thursday morning, before TAB opened at 3:33pm; the card is normally built the night before a meeting.
 
 **Reserves and scratchings (23 Dec 2026, gh topaz runs 51178490440, 51180104935 and 51181688647,
 `topaz_reserves_probe.py`).** TAB opened eight races that morning that our cards could not price: seven of Victoria's 52
