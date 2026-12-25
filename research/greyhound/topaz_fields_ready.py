@@ -179,15 +179,20 @@ def said(races: list, runs: dict) -> dict:
 
 
 def inputs_main(days: list) -> int:
-    """FIELDS_INPUTS=day,day: how much of what our model reads has GRV published, meeting by meeting. Counts only."""
+    """FIELDS_INPUTS=day,day: how much of what our model reads has GRV published, meeting by meeting. Counts only.
+    FIELDS_STATE picks the state, one GRV approved (VIC when blank)."""
     import topaz_price_upcoming as P
     from greyhound.topaz import TopazClient
+    state = (os.environ.get("FIELDS_STATE", "") or "VIC").strip().upper()
+    if state not in ("VIC", "SA", "WA", "TAS"):
+        print(f"not an approved state: {state}")
+        return 1
     client = TopazClient(max_per_minute=45)
     cols = ["races", "dogs", *GRV_SAYS, "tip1", "analystComment"]
     print("| day | meeting | " + " | ".join(cols) + " |\n|" + "---|" * (len(cols) + 2))
     for day in days:
-        races = [r for r in (client.races("VIC", day, day) or []) if isinstance(r, dict)]
-        races, _ = P.state_races(P._on_day(races, day), "VIC")
+        races = [r for r in (client.races(state, day, day) or []) if isinstance(r, dict)]
+        races, _ = P.state_races(P._on_day(races, day), state)
         with ThreadPoolExecutor(max_workers=8) as ex:
             a = list(ex.map(lambda r: client._get(f"race/{r.get('raceId')}/runs") or [], races))
             b = list(ex.map(lambda r: client._get(f"race/{r.get('raceId')}/runs/form") or [], races))
