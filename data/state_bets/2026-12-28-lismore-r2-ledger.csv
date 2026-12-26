@@ -1,0 +1,10 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-28-lismore-r2-n4-s1,2,4,Maurraqa,5.83,26.97,106,14282124,Notification has been scheduled.
+fk-2026-12-28-lismore-r2-n7-s1,2,7,Down Under Stunnah,6.32,29.15,97,14282127,Notification has been scheduled.
+fk-2026-12-28-lismore-r2-n6-s1,2,6,Launcher,9.86,44.50,59,14282133,Notification has been scheduled.
+fk-2026-12-28-lismore-r2-n4-s3,2,4,Maurraqa,9.89,26.97,130,14282145,Notification has been scheduled.
+fk-2026-12-28-lismore-r2-n7-s3,2,7,Down Under Stunnah,10.69,29.15,118,14282148,Notification has been scheduled.
+fk-2026-12-28-lismore-r2-n6-s3,2,6,Launcher,16.32,44.50,73,14282154,Notification has been scheduled.
+fk-2026-12-28-lismore-r2-n4-s2,2,4,Maurraqa,7.29,26.97,24,14282162,Notification has been scheduled.
+fk-2026-12-28-lismore-r2-n7-s2,2,7,Down Under Stunnah,7.90,29.15,22,14282164,Notification has been scheduled.
+fk-2026-12-28-lismore-r2-n6-s2,2,6,Launcher,12.32,44.50,14,14282172,Notification has been scheduled.
