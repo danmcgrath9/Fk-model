@@ -1,0 +1,22 @@
+# Sunday 27 Dec 2026: bets the founder took by hand (TAB, from his own screenshots)
+
+Carried into today from earlier in the week: see the 8:30am list (8 bets, $594).
+
+## Taken 9:30am to 9:39am, Sun 27 Dec (TAB balance $1,141.47 before, $311.47 after; $830 staked)
+
+Singles:
+- 9:32am Hurkle Durkle, Townsville R8 (6:00pm): $185 at $5.50 (pumped from $5.00). Sheet minimum $5.58.
+- 9:34am Call The Option, Orange R7 (5:36pm): $118 at $6.05 (pumped from $5.50). Sheet minimum $5.34.
+
+Multis, each with Red Rocquette (Orange R1, 1:51pm) as the other leg:
+- 9:30am $194 at $6.33 (pumped from $5.76): Red Rocquette $1.60 x Insolence (Seymour R3) $3.60. Collect $1,229.18.
+- 9:32am $176 at $4.02: Kennedy Compound (Orange R5) $2.00 x Gold Chantilly (Geraldton R1) $1.65 x Red Rocquette $1.22. Collect $707.52.
+- 9:35am $57 at $8.00: Romuald (Seymour R6) $5.00 x Red Rocquette $1.60. Collect $456.00.
+- 9:37am $52 at $9.60: Red Rocquette $1.60 x Foray (Orange R6) $6.00. Collect $499.20.
+- 9:38am $26 at $7.68: Bella Joy Joy (Newcastle R5) $4.80 x Red Rocquette $1.60. Collect $199.68.
+- 9:39am $22 at $8.25: Red Rocquette $1.65 x Oakfield Virginia (Newcastle R5) $5.00. Collect $181.50.
+
+$527 across the six multis depends on Red Rocquette (our price $2.03).
+Not taken: Sardar (Newcastle R4), his call: he already has Malua Bay in that race.
+Sardar was missed on Wed 23 Dec, when Newcastle's Saturday market first opened ($8.00 open, $123 due, $0 on):
+BetMatic's server update that afternoon; their support has Newcastle R2 to R7 still open as a fault.
