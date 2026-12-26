@@ -78,3 +78,5 @@ Sat 26 Dec, 12:03pm: MISSED FOR NO FUNDS, VICTORIA. Yarra Valley (Tue 29 Dec) st
 Also 12:00pm: founder asked about a Bet365 boost, Sunshineinmypocket Sandown R6 at $3.00 (market $2.00 to $2.15, rated $2.83 on the provisional sheet, rule minimum $3.68): told him yes as a promo bet at the boost's max stake, not a model bet.
 
 Sat 26 Dec, 12:59pm: River Of Rome WON Randwick R1 (Betwatch result; started $1.65). $300 at $2.50. The TAB balance on BetMatic went from $0.05 (11:24am) to $622.55 (12:58pm), a rise of $622.50 = $750 less a 17c in the dollar deduction for the late scratchings. Profit $322.50, to be confirmed against TAB's reported deduction at the settle. The bot has funds again from here.
+
+Sat 26 Dec, 1:48pm: Thekingspalace WON Nhill R1 (Betwatch result). $100 at $7.50 = $750 back before any deduction (profit $650). Two bets run today, two winners (River Of Rome, Thekingspalace).
