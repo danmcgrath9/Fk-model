@@ -16,7 +16,9 @@ Settled results are added by the 5:14am results routine once the race is run.
 | Mon 28 Dec | Lismore | 2 | Down Under Stunnah (7) | $6.50 at 11:15am | $6.32 | $97 | $0 | $97 | no funds | still $6.50 at 11:21am |
 | Tue 29 Dec | Yarra Valley | 1 | Monumentum (5) | $4.80 at 11:57am | $4.25 | $156 | $0 | $156 | no funds (skipped 11:57:11) | $3.30 by 12:01pm |
 | Tue 29 Dec | Yarra Valley | 4 | Lilac Storm (10) | $5.50 at 11:59am | $4.44 | $148 | $0 | $148 | no funds (skipped 11:59:11) | $4.00 by 12:01pm |
-| Tue 29 Dec | Yarra Valley | 8 | Hustle In Heels (5) | $19.00 at 11:59am | $7.64 | $192 | $0 | $192 | no funds (skipped 12:00:03) | $12.00 at 12:01pm: still a bet for $96 ($9.55+) |
+| Tue 29 Dec | Yarra Valley | 8 | Hustle In Heels (5) | $19.00 at 11:59am | $7.64 | $192 | $0 | $192 | no funds (skipped 12:00:03) | $9.00 at 12:04pm: still a bet for $78 ($7.64+) |
+| Tue 29 Dec | Yarra Valley | 6 | Couldthisbetheone (1) | $12.00 at 12:03pm | $11.52 | $50 | $0 | $50 | no funds | $13.00 at 12:04pm: still a bet |
+| Tue 29 Dec | Yarra Valley | 6 | Cashemcowboy (7) | $11.00 at 12:03pm | $10.72 | $54 | $0 | $54 | no funds | $12.00 at 12:04pm: still a bet |
 
-Missed at the open: $1,033 (20.7u). Recovered by hand: $189. Still missed: $844 (16.9u).
+Missed at the open: $1,137 (22.7u). Recovered by hand: $189. Still missed: $948 (19.0u).
 Founder, 11:25am: "The rest I'll get on tomorrow" (only where the price is back at or above the minimum).
