@@ -59,6 +59,10 @@ jobs:
         if: github.event.inputs.mode == 'schema'
         run: python -m greyhound.betwatch schema | tee -a "$GITHUB_STEP_SUMMARY"
 
+      - name: Harness, when each race first appears against TAB's open (counts only)
+        if: github.event.inputs.mode == 'created'
+        run: python research/harness/bw_created.py
+
       - name: Probe (counts only)
         if: github.event.inputs.mode == 'probe'
         run: |
