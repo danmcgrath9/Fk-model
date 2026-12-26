@@ -9,14 +9,13 @@ Betwatch says which races have a TAB price. A sheet race is matched to the feed'
 neither a track's name nor a renumbered race can hide it. If Betwatch does not answer it stops (exit 1) and nothing goes.
 It lists a day days ahead only once a bookmaker has priced a race on it, so a later day with no race listed has none open,
 as long as it lists today's races; with neither, it is taken as broken.
-A race the feed does not list is kept and counted. Counts and meetings only are printed. Exits 3 when nothing is left.
+An order on a dog the feed has scratched is left out too. A race the feed does not list is kept and counted. Counts and meetings only are printed. Exits 3 when nothing is left.
 """
 from __future__ import annotations
 
 import argparse
 import csv
 import os
-import re
 import sys
 from collections import Counter
 from datetime import datetime
@@ -27,33 +26,28 @@ sys.path[:0] = [HERE, os.path.dirname(HERE)]
 from sheet_once import race, read          # noqa: E402
 
 
-def norm(s) -> str:
-    return re.sub(r"[^A-Z0-9]", "", str(s).upper())
+def by_race(rows: list) -> dict:
+    out: dict = {}
+    for o in rows:
+        out.setdefault(race(o), (set(), race(o)[2]))[0].add(o["horse"])
+    return out
 
 
 def opened(rows: list, feed: list) -> tuple:
     """(the sheet's races TAB has priced, the sheet's races the feed does not list). feed: betwatch.compact races."""
-    from greyhound.betwatch import first_price
-    where, priced = {}, {}
-    for i, r in enumerate(feed):
-        priced[i] = any(first_price(ru) for ru in r.get("runners") or [])
-        for ru in r.get("runners") or []:
-            where.setdefault(norm(ru.get("name")), []).append(i)
-    out, unseen = set(), set()
-    dogs: dict = {}
-    for o in rows:
-        dogs.setdefault(race(o), set()).add(norm(o["horse"]))
-    for k, names in dogs.items():
-        hits = Counter(i for n in names for i in where.get(n, []))
-        if not hits:
-            unseen.add(k)
-            continue
-        most = max(hits.values())
-        tied = [i for i, c in hits.items() if c == most]       # a dog that is also a reserve elsewhere: its race number decides
-        same = [i for i in tied if str(feed[i].get("number")) == k[2]] or tied
-        if any(priced[i] for i in same):
-            out.add(k)
-    return out, unseen
+    from greyhound.betwatch import first_price, same_race
+    races = by_race(rows)
+    at = same_race(races, feed)
+    priced = [any(first_price(ru) for ru in r.get("runners") or []) for r in feed]
+    return {k for k, v in at.items() if any(priced[i] for i in v)}, set(races) - set(at)
+
+
+def out_of_it(rows: list, feed: list) -> list:
+    """The sheet's orders on a dog Betwatch has scratched (27 Dec 2026): the bot tries such an order again and again while
+    the race's other orders, and the next race's, wait for it."""
+    from greyhound.betwatch import dog_key, scratched_in
+    gone = scratched_in(by_race(rows), feed)
+    return [o for o in rows if dog_key(o["horse"]) in gone.get(race(o), ())]
 
 
 def main() -> int:
@@ -84,6 +78,10 @@ def main() -> int:
     print(f"{len(gone)} race(s) TAB has already priced are left out" + (": " + ", ".join(f"{v} {n}" for v, n in sorted(by.items())) if by else "")
           + f"; {len({race(o) for o in left})} races and {len(left)} orders to go"
           + (f"; {len(unseen)} of them not in Betwatch's list" if unseen else ""))
+    dead = out_of_it(left, feed)
+    if dead:
+        print(f"{len(dead)} orders on {len({(race(o), o['horse']) for o in dead})} scratched dog(s) are left out")
+        left = [o for o in left if o not in dead]
     if not left:
         return 3
     with open(a.out, "w", newline="") as fh:

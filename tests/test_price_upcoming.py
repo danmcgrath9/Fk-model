@@ -247,6 +247,51 @@ def test_the_card_carries_the_reserve_who_gets_a_run_and_the_scratched_names():
     assert names["reserves_in"] == 1 and names["scratched"] == ["D1"]
 
 
+def sa_card(monkeypatch, feed, key="k", n=8):
+    """One SA race of n dogs and two reserves as GRV's record has it (nobody marked scratched), through the whole fetch."""
+    from greyhound import betwatch as B
+    from greyhound.topaz import TopazClient
+    sys.path.insert(0, os.path.dirname(__file__))
+    from test_topaz import Resp
+    race = {"raceId": 1, "raceNumber": 4, "meetingDate": "2026-12-27", "owningAuthorityCode": "SA", "distance": 512}
+    runs = [{"runId": i, "dogId": i, "dogName": f"D{i}'s", "rugNumber": i, "boxNumber": i if i <= n else None} for i in [*range(1, n + 1), 9, 10]]
+
+    class S:
+        def get(self, url, headers=None, params=None, timeout=None):
+            return Resp(200, [race] if url.rstrip("/").endswith("/race") else [dict(r) for r in runs])
+
+    def day(s, d, locations=()):
+        assert (d, locations) == ("2026-12-27", ("SA",))
+        if isinstance(feed, Exception):
+            raise feed
+        return feed
+    monkeypatch.setenv("PRICE_STATE", "SA")
+    monkeypatch.setenv("BETWATCH_API_KEY", key)
+    monkeypatch.setattr(B, "_session", lambda: None)
+    monkeypatch.setattr(B, "compact", lambda r: r)
+    monkeypatch.setattr(B, "fetch_day", day)
+    rows, _, names = PU.fetch_day(TopazClient("k", session=S(), sleep=lambda _: None, max_per_minute=100000), "2026-12-27")
+    return {r["dogName"]: r["boxNumber"] for r in rows}, names
+
+
+def fed(out, n=10, number=4):
+    return {"number": number, "runners": [{"name": f"D{i}S", "scratched": "2026-12-26T05:21:00Z" if i in out else None} for i in range(1, n + 1)]}
+
+
+def test_a_dog_betwatch_has_scratched_comes_off_another_states_card(monkeypatch, capsys):
+    whole = {f"D{i}'s": i for i in range(1, 9)}
+    got, names = sa_card(monkeypatch, [fed({4, 10}), {"number": 5, "runners": [{"name": "D5S", "scratched": "x"}]}])
+    assert got == {**{k: v for k, v in whole.items() if v != 4}, "D9's": 4}          # the first reserve has its box
+    assert "D4's" in names["scratched"] and names["reserves_in"] == 1
+    out = capsys.readouterr().out
+    assert "lists 1 of the 1 races and has 2 more dogs scratched, in 1 of them" in out and "D4" not in out
+    assert sa_card(monkeypatch, [])[0] == whole                                      # not listed yet
+    assert sa_card(monkeypatch, [fed({4})], key="")[0] == whole                      # no key
+    assert sa_card(monkeypatch, RuntimeError("D4 secret"))[0] == whole               # no answer: the card goes on
+    assert "secret" not in capsys.readouterr().out
+    assert sa_card(monkeypatch, [fed({1, 2, 3, 4, 5})])[0] == whole                  # a feed that empties a race is not believed
+
+
 def test_which_races_are_ready_to_go_early(tmp_path, monkeypatch):
     card = pd.DataFrame({"race_id": [1.0, 1.0, 2.0, 2.0, 3.0, 3.0], "track_name": ["Sale"] * 6, "track": ["SAL"] * 6, "race_number": ["1", "1", "2", "2", "3", "3"]})
     races = [{"raceId": 1, "tip1": 4, "analystComment": "x"}, {"raceId": 2, "tip1": None, "analystComment": "x"}, {"raceId": 3, "tip1": 1, "analystComment": ""}]

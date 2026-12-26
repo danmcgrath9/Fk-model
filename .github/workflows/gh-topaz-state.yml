@@ -29,7 +29,7 @@ on:
         description: 'SA, WA or TAS (the authorities GRV approved on 21 Dec 2026)'
         default: 'SA'
       mode:
-        description: 'train, price, watch or settle'
+        description: 'train, price, watch, settle, or check (the card is fetched and only counted: races, runners, dogs scratched by GRV and by Betwatch)'
         default: 'price'
       day:
         description: 'mode=price: YYYY-MM-DD to price (blank = tomorrow in Melbourne); mode=watch/settle: the day (blank = today)'
@@ -69,7 +69,7 @@ jobs:
       - name: Only the states GRV approved
         run: |
           case "$STATE" in SA|WA|TAS) echo "state $STATE, mode $MODE";; *) echo "not an approved state: $STATE"; exit 1;; esac
-          case "$MODE" in train|price|watch|settle) ;; *) echo "unknown mode: $MODE"; exit 1;; esac
+          case "$MODE" in train|price|watch|settle|check) ;; *) echo "unknown mode: $MODE"; exit 1;; esac
 
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -200,6 +200,15 @@ jobs:
             done
             [ "$priced" -gt 0 ] || exit 1
           fi
+
+      - name: Count tomorrow's card without pricing it
+        if: env.MODE == 'check'
+        run: |
+          DAY="${{ github.event.inputs.day }}"; [ -n "$DAY" ] || DAY=$(TZ=Australia/Melbourne date -d tomorrow +%F)
+          LATER="${{ github.event.inputs.later || '0' }}"; case "$LATER" in [0-4]) ;; *) echo "later must be 0 to 4"; exit 1;; esac
+          for i in $(seq 0 "$LATER"); do
+            PRICE_STATE="$STATE" python research/greyhound/topaz_price_upcoming.py count "$(date -d "$DAY + $i day" +%F)"
+          done
 
       - name: Keep the card (Actions cache)
         if: env.MODE == 'price' && hashFiles('greyhound/cache/cards/*') != ''
