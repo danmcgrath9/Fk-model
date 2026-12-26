@@ -80,3 +80,5 @@ Also 12:00pm: founder asked about a Bet365 boost, Sunshineinmypocket Sandown R6 
 Sat 26 Dec, 12:59pm: River Of Rome WON Randwick R1 (Betwatch result; started $1.65). $300 at $2.50. The TAB balance on BetMatic went from $0.05 (11:24am) to $622.55 (12:58pm), a rise of $622.50 = $750 less a 17c in the dollar deduction for the late scratchings. Profit $322.50, to be confirmed against TAB's reported deduction at the settle. The bot has funds again from here.
 
 Sat 26 Dec, 1:48pm: Thekingspalace WON Nhill R1 (Betwatch result). $100 at $7.50 = $750 back before any deduction (profit $650). Two bets run today, two winners (River Of Rome, Thekingspalace).
+
+Sat 26 Dec, 2:45pm: Champagne Sabre ran 3rd, Nhill R2 ($179 at $4.20 lost; winner Engineering Marvel $2.15). Three run today: two winners, one loss.
