@@ -8,33 +8,6 @@
    "note": "",
    "bets": [
     {
-     "race": 1,
-     "time": "1:20PM",
-     "horse": "Theycallmethunder",
-     "price": "$14",
-     "units": "0.97u",
-     "rated": "$8.78",
-     "track": "Kerang"
-    },
-    {
-     "race": 1,
-     "time": "1:30PM",
-     "horse": "Mochima",
-     "price": "$5.50",
-     "units": "2.30u",
-     "rated": "$4.23",
-     "track": "Newcastle (NSW)"
-    },
-    {
-     "race": 1,
-     "time": "1:30PM",
-     "horse": "Shocair",
-     "price": "$8",
-     "units": "2.41u",
-     "rated": "$4.80",
-     "track": "Newcastle (NSW)"
-    },
-    {
      "race": 2,
      "time": "1:55PM",
      "horse": "Diesel Desmond",
@@ -100,15 +73,6 @@
     {
      "race": 5,
      "time": "3:55PM",
-     "horse": "Crime Of Passion",
-     "price": "$26",
-     "units": "0.43u",
-     "rated": "$18.41",
-     "track": "Newcastle (NSW)"
-    },
-    {
-     "race": 5,
-     "time": "3:55PM",
      "horse": "Oakfield Virginia",
      "price": "$8",
      "units": "2.35u",
@@ -134,15 +98,6 @@
      "track": "Orange (NSW)"
     },
     {
-     "race": 5,
-     "time": "4:20PM",
-     "horse": "Portsmouth",
-     "price": "$9.50",
-     "units": "1.37u",
-     "rated": "$6.53",
-     "track": "Orange (NSW)"
-    },
-    {
      "race": 6,
      "time": "5:00PM",
      "horse": "Foray",
@@ -150,24 +105,6 @@
      "units": "1.04u",
      "rated": "$8.30",
      "track": "Orange (NSW)"
-    },
-    {
-     "race": 7,
-     "time": "5:15PM",
-     "horse": "Captivating Tycoon",
-     "price": "$11",
-     "units": "1.21u",
-     "rated": "$7.25",
-     "track": "Newcastle (NSW)"
-    },
-    {
-     "race": 7,
-     "time": "5:15PM",
-     "horse": "Making News",
-     "price": "$26",
-     "units": "0.45u",
-     "rated": "$17.54",
-     "track": "Newcastle (NSW)"
     },
     {
      "race": 7,

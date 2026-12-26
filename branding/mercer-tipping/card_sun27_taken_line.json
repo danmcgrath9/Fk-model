@@ -1,0 +1,85 @@
+{
+ "day": "Sunday",
+ "date": "27 Dec",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "",
+   "note": "",
+   "bets": [
+    {
+     "race": 2,
+     "time": "1:55PM",
+     "horse": "Diesel Desmond",
+     "price": "$3.20",
+     "units": "3.78u",
+     "track": "Kerang",
+     "rated": "$2.70"
+    },
+    {
+     "race": 2,
+     "time": "2:05PM",
+     "horse": "The Autumn Choice",
+     "price": "$34",
+     "units": "0.12u",
+     "track": "Newcastle (NSW)",
+     "rated": "$17.32"
+    },
+    {
+     "race": 3,
+     "time": "2:10PM",
+     "horse": "Insolence",
+     "price": "$6.00",
+     "units": "0.32u",
+     "track": "Seymour",
+     "rated": "$3.04"
+    },
+    {
+     "race": 4,
+     "time": "3:15PM",
+     "horse": "Malua Bay",
+     "price": "$12",
+     "units": "1.26u",
+     "track": "Newcastle (NSW)",
+     "rated": "$7.02"
+    },
+    {
+     "race": 4,
+     "time": "3:15PM",
+     "horse": "Malua Bay",
+     "price": "$8.50",
+     "units": "1.26u",
+     "track": "Newcastle (NSW)",
+     "rated": "$7.02"
+    },
+    {
+     "race": 5,
+     "time": "3:20PM",
+     "horse": "Too Big",
+     "price": "$21",
+     "units": "0.58u",
+     "track": "Seymour",
+     "rated": "$14.10"
+    },
+    {
+     "race": 5,
+     "time": "3:55PM",
+     "horse": "Oakfield Virginia",
+     "price": "$7.00",
+     "units": "1.92u",
+     "track": "Newcastle (NSW)",
+     "rated": "$4.89"
+    },
+    {
+     "race": 6,
+     "time": "6:59PM",
+     "horse": "Crimmo",
+     "price": "$6.05",
+     "units": "2.64u",
+     "track": "Geraldton (WA)",
+     "rated": "$4.19"
+    }
+   ]
+  }
+ ]
+}

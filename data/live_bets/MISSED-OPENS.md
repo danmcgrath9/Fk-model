@@ -22,3 +22,16 @@ Settled results are added by the 5:14am results routine once the race is run.
 
 Missed at the open: $1,137 (22.7u). Recovered by hand: $189. Still missed: $948 (19.0u).
 Founder, 11:25am: "The rest I'll get on tomorrow" (only where the price is back at or above the minimum).
+
+### Sun 27 Dec, 8:35am check (TAB fixed win unless a bookie is named)
+
+| Horse | Minimum | Now | Still a bet? |
+|---|---|---|---|
+| Hustle In Heels (Yarra Valley R8, Tue) | $7.64 | $8.50 TAB, $8.50 Sportsbet | yes, $78 |
+| Couldthisbetheone (Yarra Valley R6, Tue) | $11.52 | $15.00 TAB, $14.00 Sportsbet | yes, $50 ($62 at $14.40 or better) |
+| Cashemcowboy (Yarra Valley R6, Tue) | $10.72 | $10.00 | no |
+| Down Under Stunnah (Lismore R2, Mon) | $6.32 | $6.00 | no |
+| Hurkle Durkle (Townsville R8, today) | $5.58 | $5.00 TAB, $5.50 Neds | no |
+| Monumentum (Yarra Valley R1, Tue) | $4.25 | $3.40 | no |
+| Lilac Storm (Yarra Valley R4, Tue) | $4.44 | $3.80 | no |
+| Theycallmethunder (Kerang R1, today) | $11.78 | scratched | no |
