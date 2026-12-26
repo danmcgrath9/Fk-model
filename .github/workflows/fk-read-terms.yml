@@ -10,6 +10,9 @@ on:
       urls:
         description: 'pages to read, space separated'
         required: true
+      links:
+        description: 'also list links whose address matches this pattern'
+        default: ''
 
 permissions:
   contents: read
@@ -25,6 +28,7 @@ jobs:
       - name: Read
         env:
           URLS: ${{ github.event.inputs.urls }}
+          LINKS: ${{ github.event.inputs.links }}
         run: |
           python - <<'PY'
           import html, os, re, urllib.request
@@ -56,7 +60,7 @@ jobs:
               print(body if url.lower().endswith(".json") else text[:60000])
               print(f"\n----- links on {url}:")
               for h in p.links:
-                  if re.search(r"(term|condition|licen|legal|privacy|\.csv|\.zip|\.bz2|\.tar)", h, re.I): print(h)
+                  if re.search(r"(term|condition|licen|legal|privacy|\.csv|\.zip|\.bz2|\.tar)", h, re.I) or os.environ.get("LINKS") and re.search(os.environ["LINKS"], h, re.I): print(h)
               # contact addresses: mailto links, and Cloudflare's hidden ones (data-cfemail / email-protection#hex:
               # the first byte is the key, every later byte XOR the key is a character)
               def cf(hexs):
