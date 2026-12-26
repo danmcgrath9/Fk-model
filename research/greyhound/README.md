@@ -11173,8 +11173,11 @@ covers the prices").** The small sheet, live from Sunday 27 December, $15 a unit
 - **Perth's last races jump after midnight in Melbourne**, so BetMatic lists them under the next day: Mandurah R10 to R12 of
   Tuesday 29 December, 16 orders, were skipped in the first of Tuesday's dry runs. A dog race before 6am now belongs to the night
   before (`betmatic_send.race_day`; the other codes are untouched), and the dog's name at its number is still checked.
-- **Do waiting orders slow the bot?** (founder: "Yeah as long as this doesn't slow orders".) No. On 26 December it had a race's first
-  order 2.0 to 6.0 seconds after BetMatic handed the race over, with 170 orders waiting (4.5) or 5 (3.6), and on 20 December about 7 with 630 waiting.
+- **Do waiting orders slow the bot?** (founder: "Yeah as long as this doesn't slow orders".) No. From the bot's own log of every
+  order: on 20 December a race's first order reached it 6.8 seconds after BetMatic handed the race over with 630 waiting and 6.8
+  with 17, a median 6.7 in the 12 races with the most waiting and 6.7 in the 12 with the fewest. On 26 December, 2 to 5 seconds, a mean
+  of 3.6 with more than 100 waiting and 3.3 with fewer than 60. (Why the 20th was slower all day is not known.) Nothing over
+  630 has been measured; the first four-day send, for 27 to 30 December, is 989 orders.
   What can hold a race up is another opening in the same few seconds: once in 24 races on 26 December, for 4 seconds. By Betwatch's
   times, which bunch races together, all four states make that about a quarter likelier than Victoria alone (37.7% of races against
   30.6%, gh betwatch early run, `opens_early.clashes`). A few seconds cost little: Test 135's slower bot, 8 to 12
@@ -11353,6 +11356,7 @@ published November, so there is no BSP yet.
 | 21 Dec | 50630892270 | 48 | 48 | 39 | 3 | 3 | 3 | 1.61 | 8.64 | +7.34 | 0 | 0 | 3, 1, -0.30 (-10.0%) | 0 |
 | 23 Dec | 51047881427 | 52 | 52 | 32 | 7 | 7 | 1 | 2.58 | 15.40 | -13.66 | 1 | 0 | 7, 1, +0.50 (+10.0%) | 3, 1, +3.50 (+175.0%) |
 | 24 Dec | 51322571311 | 51 | 51 | 32 | 10 | 10 | 4 | 3.52 | 28.62 | +5.04 | 1 | 0 | 5, 1, -1.73 (-34.5%) | 0 |
+| 26 Dec | 51779664146 | 24 | 24 | 4 | 2 | 2 | 1 | 0.66 | 5.30 | +2.99 | 0 | 0 | 0 | 0 |
 
 All four 15 Nov bets opened shorter on TAB than GRV's evening price (TAB at 24% to 49% of it) and below the card's own
 blended price, the same pattern as the first nine nights. Two won, at TAB's first price less the deduction: +5.77
@@ -11727,8 +11731,11 @@ Ten 24 Dec bets on the card as sent, four won: +5.04 units on 28.62 staked. Mind
 (Warrnambool R2) also won. Devil Storm (Sale R3), still 1.3x at TAB's open, lost. The corrected blend's five at 1.1x had
 one winner, Stilton Sydney (Warrnambool R1), -1.73.
 
-To 24 Dec the card as sent has 334 bets, 331 settled, 121 winners against 132.00 expected (A/E 0.92), 747.28 units
-staked and -47.54 won (-6.4%, -7.4% flat). The corrected blend has 90 bets at 1.1x (22 won, +33.27) and 33 at 1.2x (8 won,
+Two 26 Dec bets on the card as sent, one won: +2.99 units on 5.30 staked. Paw Harkonnen (The Meadows R2) won at TAB's
+first $2.60 less a 33c deduction for two reserves; Implicit Mikado (Cranbourne R3) lost. The corrected blend had none.
+
+To 26 Dec the card as sent has 336 bets, 333 settled, 122 winners against 132.66 expected (A/E 0.92), 752.58 units
+staked and -44.55 won (-5.9%, -7.3% flat). The corrected blend has 90 bets at 1.1x (22 won, +33.27) and 33 at 1.2x (8 won,
 +16.00), Holly Hook still open in both.
 
 Results go here as they come in.
