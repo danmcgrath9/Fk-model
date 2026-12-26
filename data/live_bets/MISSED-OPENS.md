@@ -14,6 +14,9 @@ Settled results are added by the 5:14am results routine once the race is run.
 | Sun 27 Dec | Kerang | 1 | Theycallmethunder (2) | $14.00 at 10:46am | $11.78 | $48 | $0 | $48 | no funds | $10.00 best at 11:21am |
 | Sun 27 Dec | Kerang | 2 | Diesel Desmond (4) | $3.30 at 10:46am | $3.22 | $189 | $0 | $189 | no funds | TAKEN BY HAND: $189 at $3.20, TAB, about 11:24am |
 | Mon 28 Dec | Lismore | 2 | Down Under Stunnah (7) | $6.50 at 11:15am | $6.32 | $97 | $0 | $97 | no funds | still $6.50 at 11:21am |
+| Tue 29 Dec | Yarra Valley | 1 | Monumentum (5) | $4.80 at 11:57am | $4.25 | $156 | $0 | $156 | no funds (skipped 11:57:11) | $3.30 by 12:01pm |
+| Tue 29 Dec | Yarra Valley | 4 | Lilac Storm (10) | $5.50 at 11:59am | $4.44 | $148 | $0 | $148 | no funds (skipped 11:59:11) | $4.00 by 12:01pm |
+| Tue 29 Dec | Yarra Valley | 8 | Hustle In Heels (5) | $19.00 at 11:59am | $7.64 | $192 | $0 | $192 | no funds (skipped 12:00:03) | $12.00 at 12:01pm: still a bet for $96 ($9.55+) |
 
-Missed at the open: $537 (10.7u). Recovered by hand: $189. Still missed: $348 (7.0u).
+Missed at the open: $1,033 (20.7u). Recovered by hand: $189. Still missed: $844 (16.9u).
 Founder, 11:25am: "The rest I'll get on tomorrow" (only where the price is back at or above the minimum).
