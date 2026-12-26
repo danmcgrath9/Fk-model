@@ -31,9 +31,11 @@ import argparse
 import gzip
 import json
 import os
+import re
 import statistics
 import sys
 import time
+from collections import Counter
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -198,6 +200,37 @@ def first_price(runner: dict, bookie: str = "Tab"):
     """(price, time) of the bookmaker's first recorded fluc, or None."""
     fl = ((runner.get("books") or {}).get(bookie) or {}).get("flucs") or []
     return (fl[0][0], fl[0][1]) if fl else None
+
+
+def dog_key(s) -> str:
+    return re.sub(r"[^A-Z0-9]", "", str(s).upper())
+
+
+def same_race(races: dict, feed: list[dict]) -> dict:
+    """{race: the places in feed (compact races) of the one holding most of its dogs, by name}, a race the feed does not
+    list left out. races: {race: (dogs' names, race number)}. Neither a track's name nor a renumbered race can hide one; a
+    tie (a dog that is also a reserve elsewhere) goes to the race number, and more than one place means it still ties."""
+    where, out = {}, {}
+    for i, r in enumerate(feed):
+        for ru in r.get("runners") or []:
+            where.setdefault(dog_key(ru.get("name")), []).append(i)
+    for k, (names, number) in races.items():
+        hits = Counter(i for n in {dog_key(n) for n in names} for i in where.get(n, []))
+        if hits:
+            most = max(hits.values())
+            tied = [i for i, c in hits.items() if c == most]
+            out[k] = [i for i in tied if str(feed[i].get("number")) == str(number)] or tied
+    return out
+
+
+def scratched_in(races: dict, feed: list[dict]) -> dict:
+    """{race: the dog_keys Betwatch has scratched in it}, for every race it lists (27 Dec 2026: GRV's record of an SA race
+    does not mark a scratched dog, so six dogs scratched at 4:21pm were still on the card priced at 10:40pm)."""
+    out = {}
+    for k, at in same_race(races, feed).items():
+        gone = [{dog_key(ru.get("name")) for ru in feed[i].get("runners") or [] if ru.get("scratched")} for i in at]
+        out[k] = set.intersection(*gone) & {dog_key(n) for n in races[k][0]}
+    return out
 
 
 def day_counts(races: list[dict]) -> dict:

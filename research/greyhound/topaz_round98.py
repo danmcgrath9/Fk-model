@@ -19,6 +19,7 @@ second for a minute while the price is above it, and stops when it is below. TAB
     ROUND98_REUSE=yes ROUND98_QUEUE=8:1.1,12:1.5 ...           score again from the kept ladder (ladder_r98.npz, which
                                                                   stays in the Actions cache)
 
+    ROUND98_REUSE=yes ROUND98_TRIES=60,20,10,5,2,0 ...         only how long an order over its ceiling keeps looking (27 Dec 2026)
     ROUND98_REUSE=yes ROUND98_CAPS=2.6738,4,5,99 ...            only the most on one dog, in units (26 Dec 2026)
 
 Counts, sums and rates only: no race, dog or price is printed.
@@ -161,22 +162,22 @@ def at_first(o: pd.DataFrame, first: np.ndarray) -> tuple:
     return (p >= o.lo.values - 1e-9) & (p <= o.hi.values + 1e-9), p
 
 
-def in_queue(o: pd.DataFrame, path: np.ndarray, first_s: float, each_s: float, chunk: int = 100_000) -> tuple:
+def in_queue(o: pd.DataFrame, path: np.ndarray, first_s: float, each_s: float, chunk: int = 100_000, looks: int = LOOKS) -> tuple:
     """(orders that bet, the price each bets at) when the kth order of a race is looked at first_s + (k - 1) each_s seconds
-    after the open."""
+    after the open, and an order over its ceiling is looked at again for `looks` seconds more."""
     hit, at = np.zeros(len(o), bool), np.full(len(o), np.nan)
     start = np.rint(first_s + each_s * o.place.values).astype(int)
     row, lo, hi = o.row.values, o.lo.values, o.hi.values
     for i in range(0, len(o), chunk):
         x = slice(i, i + chunk)
-        when = np.minimum(start[x, None] + np.arange(LOOKS + 1)[None, :], path.shape[1] - 1)
+        when = np.minimum(start[x, None] + np.arange(looks + 1)[None, :], path.shape[1] - 1)
         P = path[row[x, None], when]
         with np.errstate(invalid="ignore"):
             under, inside = P < lo[x, None] - 1e-6, (P >= lo[x, None] - 1e-6) & (P <= hi[x, None] + 1e-6)
-        end = np.where(under.any(axis=1), under.argmax(axis=1), LOOKS + 1)
-        f = np.where(inside.any(axis=1), inside.argmax(axis=1), LOOKS + 1)
+        end = np.where(under.any(axis=1), under.argmax(axis=1), looks + 1)
+        f = np.where(inside.any(axis=1), inside.argmax(axis=1), looks + 1)
         hit[x] = f < end
-        at[x] = P[np.arange(len(P)), np.minimum(f, LOOKS)]
+        at[x] = P[np.arange(len(P)), np.minimum(f, looks)]
     return hit, at
 
 
@@ -339,6 +340,32 @@ def build(d: str, label: str, t0: float) -> dict:
     return z
 
 
+def tries(z: dict, seconds: list, queues: list) -> None:
+    """The live small sheet with an order over its ceiling looked at again for each of `seconds` (27 Dec 2026: one such order
+    held the shared session for 95 seconds while the next races' orders waited). The first is the one the others are measured
+    against. The hold itself is not in here: each order is timed as if no other were repeating."""
+    o, day, allm = sheets(z)["the live small sheet, as built"], z["date"], np.ones(len(z["date"]), bool)
+    halves = [day < np.datetime64(OB.HALF), day >= np.datetime64(OB.HALF)]
+    print("\n### How long an order over its ceiling keeps looking, the live small sheet\n")
+    print("| first order, each after it | seconds | dogs bet | units staked | corrected BSP units | per unit | against the first (SE) | "
+          "each half | realised units | orders that bet after their first look | orders over their ceiling at the first look |")
+    print("|" + "---|" * 11)
+    for q in queues:
+        base, once = None, in_queue(o, z["path"], *q, looks=0)
+        start = np.minimum(np.rint(q[0] + q[1] * o.place.values).astype(int), z["path"].shape[1] - 1)
+        with np.errstate(invalid="ignore"):
+            over = z["path"][o.row.values, start] > o.hi.values + 1e-6
+        for n in seconds:
+            bet = in_queue(o, z["path"], *q, looks=int(n))
+            a = score(o, bet, z, allm)
+            base = a["day"] if base is None else base
+            d = a["day"].sub(base, fill_value=0.0)
+            print(f"| {q[0]:g} s, {q[1]:g} s | {int(n)} | {a['dogs']:,} | {a['staked']:,.0f} | {a['units']:+,.1f} | "
+                  f"{a['units'] / max(a['staked'], 1e-9):+.1%} | {d.sum():+,.1f} ({d.std() * np.sqrt(len(d)):.1f}) | "
+                  + ", ".join(f"{score(o, bet, z, h)['units']:+,.1f}" for h in halves)
+                  + f" | {a['real']:+,.1f} | {int((bet[0] & ~once[0]).sum()):,} | {int(over.sum()):,} of {len(o):,} |")
+
+
 def main(d: str, label: str) -> int:
     t0 = time.monotonic()
     keep = Path(os.environ.get("WALK_CACHE_DIR", ".")) / KEPT
@@ -354,6 +381,10 @@ def main(d: str, label: str) -> int:
     y = b & tt.full.values.astype(bool)
     print(f"\nThe open model at TAB's first price, for scale: {int(y.sum()):,} bets, {u[y].sum():,.0f} units staked, "
           f"{(u * (paid * tt.q.values - 1))[y].sum():+,.1f} corrected BSP units")
+    if os.environ.get("ROUND98_TRIES"):                     # seconds an order over its ceiling keeps looking
+        tries(z, [int(v) for v in os.environ["ROUND98_TRIES"].split(",")], [tuple(float(v) for v in q.split(":")) for q in QUEUES.split(",")])
+        print(f"\n{(time.monotonic() - t0) / 60:.0f} minutes")
+        return 0
     if os.environ.get("ROUND98_CAPS"):                      # the first is the one the others are measured against
         caps(z, [float(v) for v in os.environ["ROUND98_CAPS"].split(",")])
         print(f"\n{(time.monotonic() - t0) / 60:.0f} minutes")

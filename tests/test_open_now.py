@@ -62,8 +62,22 @@ def test_the_rest_of_the_sheet_goes_as_it_was(monkeypatch, tmp_path):
     assert run(monkeypatch, tmp_path, sheet[:1], day)[0] == 3
 
 
+def test_orders_on_a_scratched_dog_are_left_out(monkeypatch, tmp_path, capsys):
+    sheet = rows(("MOUNT GAMBIER", 4, ["Got To", "Got To", "Mate"]), ("MOUNT GAMBIER", 5, ["Got To", "Pal"]), ("GAWLER", 1, ["Got To"]))
+    a, b = feed("Mount Gambier", 4, ["Got To", "Mate", "X"], False), feed("Mount Gambier", 5, ["GOT TO", "Pal"], False)
+    a["runners"][0]["scratched"] = "2026-12-26T05:21:00Z"
+    b["runners"][1]["scratched"] = None
+    rc, out = run(monkeypatch, tmp_path, sheet, lambda *x, **k: [a, b])
+    # the same name is a runner in race 5, and at Gawler (not listed) its race number matches neither, so both stay
+    assert rc == 0 and [(o["venue"], o["race"], o["horse"]) for o in out] == [("MOUNT GAMBIER", "4", "Mate"), ("MOUNT GAMBIER", "5", "Got To"),
+                                                                              ("MOUNT GAMBIER", "5", "Pal"), ("GAWLER", "1", "Got To")]
+    said = capsys.readouterr().out
+    assert "2 orders on 1 scratched dog(s) are left out" in said and "GOT TO" not in said.upper()
+
+
 def test_a_live_send_goes_through_the_block():
     wf = (ROOT / ".github/workflows/gh-betmatic-sheet.yml").read_text()
+    assert "--attempts 8 --session running" in wf          # 60 tries on one dead order held the shared session for 95 seconds
     assert wf.index("open_now.py \"$F\"") < wf.index("sheet_once.py pick") < wf.index("betmatic_send.py send") and "BETWATCH_API_KEY: ${{ secrets" in wf
 
 

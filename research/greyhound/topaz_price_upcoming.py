@@ -255,6 +255,37 @@ def reserves_in(runs: list) -> dict:
     return {u["dogId"]: b for u, b in zip(waiting, empty)}
 
 
+def feed_scratched(races: list, got: dict, day: str) -> int:
+    """Marks in `got` the dogs Betwatch has scratched that GRV's record does not; how many. SA's race records do not mark a
+    scratched dog (27 Dec 2026: six scratched at 4:21pm on Saturday were priced as runners at 10:40pm, which made every
+    other dog in five races look longer than it was). Betwatch lists a race once a bookmaker has priced it, so the night
+    before it covers part of a card. It never stops the card: with no key or no answer nothing is marked and it says so.
+    A race it would leave with fewer than four dogs is not touched. Counts only are printed: the log is public."""
+    from greyhound import betwatch as B
+    if not os.environ.get("BETWATCH_API_KEY"):
+        return 0
+    try:
+        feed = [B.compact(r) for r in B.fetch_day(B._session(), day, locations=(price_state(),))]
+    except Exception as e:                                       # the kind only
+        print(f"Betwatch did not answer ({type(e).__name__}): its scratchings are not on the card")
+        return 0
+    runs = {r.get("raceId"): [u for p in ("runs", "runs/form") for u in got[f"race/{r.get('raceId')}/{p}"] if isinstance(u, dict)] for r in races}
+    ask = {r.get("raceId"): ({u.get("dogName") for u in runs[r.get("raceId")] if u.get("dogName")}, pick(r, RACE_ALIASES["raceNumber"])) for r in races}
+    gone, n, hit = B.scratched_in(ask, feed), 0, 0
+    for rid, names in gone.items():
+        live = {B.dog_key(u.get("dogName")) for u in runs[rid] if u.get("dogName") and u.get("scratched") is not True
+                and u.get("boxNumber") not in (None, "")}
+        if not names or len(live - names) < 4:
+            continue
+        more = {B.dog_key(u.get("dogName")) for u in runs[rid] if u.get("dogName") and u.get("scratched") is not True} & names
+        for u in runs[rid]:
+            if B.dog_key(u.get("dogName")) in names:
+                u["scratched"] = True
+        n, hit = n + len(more), hit + bool(more)
+    print(f"Betwatch lists {len(gone)} of the {len(races)} races and has {n} more dogs scratched, in {hit} of them")
+    return n
+
+
 def fetch_day(client: TopazClient, day: str, workers: int = 8):
     """Tonight's runs in the bulk feed's shape, plus the race records, plus the field names seen; the state's races
     only (PRICE_STATE), one record a race. The races dropped as another state's are counted in names["other_states"],
@@ -282,6 +313,8 @@ def fetch_day(client: TopazClient, day: str, workers: int = 8):
     paths = [p for r in races for p in (f"race/{r.get('raceId')}/runs", f"race/{r.get('raceId')}/runs/form")]
     with ThreadPoolExecutor(max_workers=workers) as ex:
         got = dict(zip(paths, ex.map(lambda p: client._get(p) or [], paths)))
+    if price_state() != "VIC":
+        feed_scratched(races, got, day)
     dogs, out_names, filled = {}, set(), 0
     for r in races:
         rid = r.get("raceId")
@@ -480,7 +513,17 @@ def sheet_card(day, keep) -> list:
         return []
 
 
+def count(day: str) -> int:
+    """What the day's card would hold, without pricing it: counts only."""
+    rows, races, names = fetch_day(TopazClient(max_per_minute=float(os.environ.get("TOPAZ_PER_MINUTE", "72") or 72)), day)
+    print(f"{price_state()} {day}: {len(races)} races, {len(rows)} runners, {names['reserves_in']} reserves in a scratched dog's box, "
+          f"{len(names['scratched'])} dogs scratched in all")
+    return 0
+
+
 def main(d, label):
+    if d == "count":
+        return count(label)
     mode = os.environ.get("PRICE_MODE", "").strip().lower()
     if mode == "train":
         return train(d, label)
