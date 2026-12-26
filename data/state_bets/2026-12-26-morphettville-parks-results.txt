@@ -1,0 +1,114 @@
+## morphettville-parks-20261226: 113 entries
+R1 Lunetta                  finish 1  SP 3.4  BSP 4.41
+R1 Blue Spanish Sky         finish 2  SP 4.4  BSP 5.0
+R1 Andshelovesyou           finish 3  SP 2.5  BSP 3.1
+R1 The Muscle               finish 4  SP 31  BSP 55.0
+R1 Sheezon                  finish 5  SP 151  BSP 441.92
+R1 Love Trap                finish 6  SP 19  BSP 26.64
+R1 I Am Speed               finish 7  SP 8  BSP 9.4
+R1 Auristella               finish 8  SP 101  BSP 280.0
+R1 Pelting Reign            finish 9  SP 61  BSP 130.0
+R1 Storm Royale             finish 10  SP 61  BSP 118.41
+R1 Stormforge               finish 11  SP 61  BSP 90.0
+R1 Queen Dassie             finish 12  SP 101  BSP 296.01
+R1 Foxy Flipper             finish 13  SP 41  BSP 74.39
+R2 Tiptop Tori              finish 1  SP 4  BSP 4.0
+R2 Dartboard                finish 2  SP 7  BSP 8.43
+R2 Rousing Refrain          finish 3  SP 7.5  BSP 11.0
+R2 Holmes                   finish 4  SP 7.5  BSP 7.85
+R2 Skytalker                finish 5  SP 51  BSP 85.0
+R2 Flaming Navy             finish 6  SP 12  BSP 17.0
+R2 Yarrawizardharry         finish 7  SP 31  BSP 40.22
+R2 Bargain Boy              finish 8  SP 4  BSP 5.86
+R2 Nunya                    finish 9  SP 8.5  BSP 9.5
+R2 Celtic Maley             finish 10  SP 41  BSP 103.28
+R2 Savsonic                 finish 11  SP 21  BSP 32.0
+R3 Blanc Visage             finish 1  SP 9.5  BSP 9.53
+R3 Brave Action             finish 2  SP 7  BSP 5.9
+R3 Bjarne                   finish 3  SP 61  BSP 150.0
+R3 La Roux                  finish 4  SP 2.45  BSP 2.76
+R3 Sharendipity             finish 5  SP 41  BSP 96.53
+R3 The Magistrate           finish 6  SP 41  BSP 58.79
+R3 What Once Was            finish 7  SP 8  BSP 10.5
+R3 So Polite                finish 8  SP 26  BSP 50.0
+R3 Rubiquity                finish 9  SP 61  BSP 110.0
+R3 She's Xtravagant         finish 10  SP 14  BSP 19.28
+R3 The Big Wheel            finish 11  SP 31  BSP 45.84
+R3 Mercury Eight            finish 12  SP 8.5  BSP 12.0
+R3 Brighella                finish 13  SP 101  BSP 319.16
+R3 Been Our Angel           finish 14  SP 10  BSP 17.42
+R4 Little Rocket            finish 1  SP 10  BSP 10.53
+R4 Magic Mariner            finish 2  SP 10  BSP 13.0
+R4 Mean Mazzle              finish 3  SP 14  BSP 14.0
+R4 The Jazz Furrier         finish 4  SP 17  BSP 23.0
+R4 Morgana                  finish 5  SP 5.5  BSP 6.0
+R4 Sir Castleton            finish 6  SP 7  BSP 6.92
+R4 Took Gardner             finish 7  SP 6  BSP 9.04
+R4 Precipice                finish 8  SP 2.9  BSP 4.2
+R4 Mahsay                   finish 9  SP 151  BSP 480.0
+R4 Let It Ride              finish 10  SP 201  BSP 660.0
+R4 Brand Her Bold           finish 11  SP 31  BSP 44.0
+R4 Compressing              finish 12  SP 151  BSP 290.75
+R5 Hidden Witness           finish 1  SP 14  BSP 17.47
+R5 Wine Barron              finish 2  SP 9.5  BSP 11.0
+R5 Rikki Rikkardo           finish 3  SP 41  BSP 59.73
+R5 Explicable               finish 4  SP 7.5  BSP 11.0
+R5 Arcturus Star            finish 5  SP 7.5  BSP 8.7
+R5 Sassy Sophie             finish 6  SP 15  BSP 18.23
+R5 Frontpoint               finish 7  SP 10  BSP 12.0
+R5 Dazelles                 finish 8  SP 4.4  BSP 4.85
+R5 Taking Omaha             finish 9  SP 6.5  BSP 6.4
+R5 Win To Retire            finish 10  SP 31  BSP 42.0
+R5 Kamikaze Fighter         finish 11  SP 41  BSP 88.79
+R5 Latibulate               finish 12  SP 10  BSP 12.73
+R5 Cyclone Harmony          finish 13  SP 21  BSP 38.0
+R6 Metal Man                finish 1  SP 4.2  BSP 3.5
+R6 Mesrour                  finish 2  SP 13  BSP 21.18
+R6 Light Filled             finish 3  SP 7.5  BSP 9.2
+R6 Kayla Kruzen             finish 4  SP 21  BSP 26.46
+R6 Olivia Marie             finish 5  SP 3.1  BSP 2.92
+R6 Dancingonmyown           finish 6  SP 71  BSP 145.93
+R6 Blandford Baron          finish 7  SP 17  BSP 23.56
+R6 Bel Ragazzo              finish 8  SP 14  BSP 17.5
+R6 Act Of Treachery         finish 9  SP 8.5  BSP 11.1
+R6 Power Dancer             finish 10  SP 17  BSP 26.19
+R6 Belle Montagne           finish 11  SP 41  BSP 85.0
+R6 Firerated                finish 12  SP 21  BSP 33.31
+R7 Tropical House           finish 1  SP 2.9  BSP 3.05
+R7 Midlife Crisis           finish 2  SP 5.5  BSP 5.06
+R7 Teardrop Rotation        finish 3  SP 6  BSP 8.64
+R7 Talisay                  finish 4  SP 16  BSP 22.64
+R7 Silvaloa                 finish 5  SP 12  BSP 15.82
+R7 Harsh                    finish 6  SP 61  BSP 141.92
+R7 Nicish                   finish 7  SP 19  BSP 31.99
+R7 Big Brute                finish 8  SP 17  BSP 22.0
+R7 Andrew's Memory          finish 9  SP 61  BSP 139.71
+R7 Dubai Focus              finish 10  SP 5  BSP 6.6
+R7 Ichibansan               finish 11  SP 101  BSP 335.24
+R7 Flash Feeling            finish 12  SP 151  BSP 356.71
+R8 Sghirripa                finish 1  SP 8.5  BSP 9.2
+R8 Sir Sway                 finish 2  SP 17  BSP 20.0
+R8 Great Maximus            finish 3  SP 5.5  BSP 7.4
+R8 Streetcar Apollo         finish 4  SP 26  BSP 32.0
+R8 Power Beau               finish 5  SP 5  BSP 5.7
+R8 Marble Nine              finish 6  SP 5.5  BSP 6.4
+R8 Mystic Wonder            finish 7  SP 7.5  BSP 8.8
+R8 Holy Racket              finish 8  SP 26  BSP 26.57
+R8 Stormageddon             finish 9  SP 31  BSP 48.0
+R8 Violet Lovebug           finish 10  SP 17  BSP 25.19
+R8 The Stalker              finish 11  SP 31  BSP 43.99
+R8 Fine Future              finish 12  SP 14  BSP 21.11
+R8 You Sexy Thing           finish 13  SP 11  BSP 14.0
+R8 Vexatious Dancer         finish None  SP None  BSP None
+R9 Meg's Magic              finish 1  SP 5.5  BSP 6.59
+R9 Shystar                  finish 2  SP 8  BSP 11.25
+R9 Delightful Shecky        finish 3  SP 7.5  BSP 9.46
+R9 More Than Hope           finish 4  SP 6  BSP 6.39
+R9 Brave Apache             finish 5  SP 61  BSP 130.0
+R9 Bohemian Angel           finish 6  SP 2.9  BSP 3.29
+R9 Sir Myka                 finish 7  SP 10  BSP 13.5
+R9 Zatanna                  finish 8  SP 31  BSP 50.0
+R9 Santastico               finish 9  SP 21  BSP 30.09
+R9 Attain                   finish 10  SP 91  BSP 184.41
+R9 O'tycoon                 finish 11  SP 101  BSP 298.48
+R9 Flashing Steel           finish 12  SP 20  BSP 19.35

@@ -52,9 +52,15 @@ rule counts in that state only, and a rule and its filtered copy count as one be
 |---|---|---|---|---|
 | Wed 23 Dec 2026 | -7.78u (17 bets, 5 won) | +6.28u (31 bets, 1 won) | -24.22u (11 bets, 1 won) | -25.72u |
 | Thu 24 Dec 2026 | +1.48u (5 bets, 1 won) | +17.36u (16 bets, 1 won) | +3.68u (4 bets, 0 won) | +22.52u |
-| Since 21 Dec 2026 | +22.62u (67 bets, 14 won) | +23.96u (69 bets, 3 won) | -19.94u (24 bets, 1 won) | +26.64u |
+| Sat 26 Dec 2026 | -20.41u (19 bets, 3 won) | +35.77u (77 bets, 4 won) | -34.60u (20 bets, 2 won) | -19.25u |
+| Since 21 Dec 2026 | +2.21u (86 bets, 17 won) | +59.73u (146 bets, 7 won) | -54.54u (44 bets, 3 won) | +7.39u |
 
 Wed 23 Dec: three lays were beaten by winners (NSW $12-$15 drifter -12.85u, SA $15-$40 -13.04u, WA's own $25-$40 rule
 -22.98u).
 
 Thu 24 Dec: no lay was beaten by a winner in the other states (Wagga and Beaudesert only).
+
+Sat 26 Dec: four lays were beaten by winners (Pinjarra R8 Manhattan Strip, a $25-$40 lay, -24.00u, counted once in the
+seven and once in WA's own rules; Eagle Farm R7 Spicy Angel $15-$40 -17.20u and R8 Cosmic Fire, Queensland's own
+$8-$12 rule, -7.96u; Warwick R3 Flying Vision $15-$40 -16.50u). By state: NSW +3.28u, QLD -13.36u, SA +18.24u, WA
+-27.40u.

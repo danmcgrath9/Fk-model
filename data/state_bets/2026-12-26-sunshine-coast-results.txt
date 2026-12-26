@@ -1,0 +1,64 @@
+## sunshine-coast-20261226: 63 entries
+R1 Venetian Saint           finish 1  SP 2.1  BSP 2.2
+R1 Caption This             finish 2  SP 7.5  BSP 7.8
+R1 Zous A Chance            finish 3  SP 5.5  BSP 8.2
+R1 Boom Chika Wow           finish 4  SP 3.8  BSP 4.58
+R1 Ranger's Dream           finish 5  SP 31  BSP 80.0
+R1 Too Darn Smart           finish 6  SP 61  BSP 110.0
+R1 Seaphira                 finish 7  SP 10  BSP 15.0
+R2 Pretty Smashing          finish 1  SP 3.6  BSP 4.47
+R2 Melodrama Miss           finish 2  SP 21  BSP 38.9
+R2 Starafy                  finish 3  SP 51  BSP 84.83
+R2 Torque To Blondie        finish 4  SP 4.8  BSP 5.2
+R2 Hen's Night              finish 5  SP 8  BSP 11.58
+R2 Wild Lass                finish 6  SP 3  BSP 3.45
+R2 Bellatrix Boom           finish 7  SP 7.5  BSP 9.2
+R2 Perfect Charm            finish 8  SP 51  BSP 110.44
+R2 Wild Butterfly           finish 9  SP 21  BSP 30.0
+R3 Bound For Moscow         finish 1  SP 10  BSP 14.76
+R3 Stop It Oli              finish 2  SP 2.3  BSP 2.84
+R3 Saint Vin Rouge          finish 3  SP 6  BSP 5.21
+R3 Urban Reality            finish 4  SP 7.5  BSP 9.89
+R3 Vickers Vimy             finish 5  SP 4.4  BSP 5.49
+R3 Weatherfordrinking       finish 6  SP 13  BSP 17.5
+R3 Mishani Adios            finish 7  SP 21  BSP 49.93
+R3 Bold Rupert              finish 8  SP 26  BSP 44.0
+R4 Cast Party               finish 1  SP 3.7  BSP 4.41
+R4 Benzino                  finish 2  SP 11  BSP 13.68
+R4 Tap High                 finish 3  SP 5.5  BSP 6.2
+R4 I'm Nelson               finish 4  SP 4.8  BSP 6.1
+R4 Misting                  finish 5  SP 6  BSP 7.66
+R4 Via Flaminia             finish 6  SP 8.5  BSP 12.22
+R4 In Society               finish 7  SP 41  BSP 55.76
+R4 Knee Deep                finish 8  SP 20  BSP 28.71
+R4 Chance De Lune           finish 9  SP 9.5  BSP 14.07
+R4 Blueprint                finish 10  SP 91  BSP 145.03
+R5 Better Blitzem           finish 1  SP 7  BSP 6.6
+R5 Zia Maria                finish 2  SP 8.5  BSP 10.5
+R5 Areprice                 finish 3  SP 1.7  BSP 2.02
+R5 Warrego River            finish 4  SP 8.5  BSP 14.04
+R5 Mynemesis                finish 5  SP 4.6  BSP 6.49
+R6 Satisfied Mugs           finish 1  SP 5  BSP 6.0
+R6 Jimmy's Brother          finish 2  SP 1.24  BSP 1.36
+R6 Saxon King               finish 3  SP 71  BSP 230.0
+R6 Wax On Wax Off           finish 4  SP 11  BSP 16.7
+R6 Super Daisy              finish 5  SP 13  BSP 20.44
+R7 Triple Spirit            finish 1  SP 10  BSP 9.4
+R7 Conformity               finish 2  SP 3.3  BSP 4.1
+R7 Miss Deceiver            finish 3  SP 9  BSP 13.5
+R7 The Aviator              finish 4  SP 11  BSP 18.79
+R7 Hidden Whisper           finish 5  SP 13  BSP 19.5
+R7 Pretty Dubious           finish 6  SP 31  BSP 55.74
+R7 Winnie Fortune           finish 7  SP 14  BSP 15.82
+R7 Montagnola               finish 8  SP 3.6  BSP 4.42
+R7 Not Telling              finish 9  SP 6.5  BSP 7.18
+R7 Kahlua Girl              finish 10  SP 81  BSP 106.24
+R8 Aliquam                  finish 1  SP 7  BSP 9.16
+R8 So D'oro                 finish 2  SP 10  BSP 15.0
+R8 San Gabriel              finish 3  SP 12  BSP 14.25
+R8 Mayfair                  finish 4  SP 2.1  BSP 2.55
+R8 Herman Said              finish 5  SP 13  BSP 14.0
+R8 Urban Lad                finish 6  SP 3.9  BSP 4.32
+R8 Bit Of Grunt             finish 7  SP 18  BSP 33.86
+R8 Crown Guinea             finish 8  SP 61  BSP 114.06
+R8 Gulf Of Saros            finish 9  SP 201  BSP 541.58

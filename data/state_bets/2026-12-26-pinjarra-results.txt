@@ -1,0 +1,77 @@
+## pinjarra-20261226: 76 entries
+R1 Dark Avalanche           finish 1  SP 4.4  BSP 5.1
+R1 Jolson Al                finish 2  SP 3.8  BSP 3.95
+R1 Solar Crest              finish 3  SP 6.5  BSP 8.2
+R1 Hidden Jewels            finish 4  SP 26  BSP 31.84
+R1 Zippy Zany               finish 5  SP 10  BSP 13.5
+R1 Intimidation Time        finish 6  SP 10  BSP 12.5
+R1 London's Rascal          finish 7  SP 5.5  BSP 6.78
+R1 I'm A Soulman            finish 8  SP 8.5  BSP 10.5
+R1 Leg Godt                 finish 9  SP 21  BSP 37.75
+R2 Luna Will Do             finish 1  SP 2.25  BSP 2.76
+R2 Axopar                   finish 2  SP 12  BSP 18.5
+R2 Optimus Prime            finish 3  SP 2.3  BSP 2.42
+R2 Da Hinchi Belle          finish 4  SP 10  BSP 15.18
+R2 Alot Of Grace            finish 5  SP 31  BSP 54.82
+R2 Heza Hellraiser          finish 6  SP 11  BSP 17.28
+R2 Blue Haven               finish 7  SP 51  BSP 94.75
+R2 Miss Korbut              finish 8  SP 61  BSP 120.0
+R3 Funky Boy                finish 1  SP 11  BSP 16.12
+R3 Perfectly Proper         finish 2  SP 5  BSP 6.9
+R3 Fairy Bread              finish 3  SP 4  BSP 3.95
+R3 Kazzamatazz              finish 4  SP 11  BSP 14.1
+R3 Awesome Dreams           finish 5  SP 31  BSP 46.0
+R3 Queen's First            finish 6  SP 41  BSP 75.13
+R3 Awesome Wind Up          finish 7  SP 19  BSP 30.0
+R3 Oscars No Grouch         finish 8  SP 3.9  BSP 4.4
+R3 Neubronner               finish 9  SP 31  BSP 34.0
+R3 Rhaenya                  finish 10  SP 151  BSP 332.82
+R3 Passionenuff             finish 11  SP 7  BSP 8.4
+R3 Fried Rice               finish 12  SP 41  BSP 56.78
+R3 Winning Shoooz           finish 13  SP 61  BSP 95.98
+R3 Tin Soldier              finish 14  SP 41  BSP 75.0
+R4 Super Sentai             finish 1  SP 3.8  BSP 5.15
+R4 Final Flush              finish 2  SP 3.7  BSP 4.64
+R4 Hanselle                 finish 3  SP 11  BSP 14.73
+R4 Blue Tang                finish 4  SP 3  BSP 3.6
+R4 Jesa Lupa                finish 5  SP 6  BSP 8.62
+R4 O'so Demanding           finish 6  SP 17  BSP 26.32
+R4 Le Troy                  finish 7  SP 21  BSP 33.83
+R5 Gangster Goddess         finish 1  SP 5.5  BSP 6.36
+R5 Mighty Hosanna           finish 2  SP 4.8  BSP 6.48
+R5 Superb Vintage           finish 3  SP 3.9  BSP 4.29
+R5 Riva Aquarama            finish 4  SP 3.6  BSP 4.2
+R5 Rising Fame              finish 5  SP 12  BSP 15.0
+R5 Short Straw              finish 6  SP 17  BSP 28.0
+R5 Pure Silver              finish 7  SP 14  BSP 19.06
+R5 Amarlime                 finish 8  SP 12  BSP 14.0
+R5 Novatorio                finish 9  SP 101  BSP 377.35
+R6 Belaura Star             finish 1  SP 4  BSP 4.96
+R6 Jazalot                  finish 2  SP 13  BSP 22.14
+R6 Bonditram                finish 3  SP 8.5  BSP 10.5
+R6 Uxorious                 finish 4  SP 1.85  BSP 2.06
+R6 Beyond A Doubt           finish 5  SP 8.5  BSP 11.0
+R6 Masterly                 finish 6  SP 31  BSP 48.0
+R6 Deeply Rooted            finish 7  SP 31  BSP 75.0
+R6 Yamashita's Gold         finish 8  SP 26  BSP 65.0
+R6 Lash Out                 finish 9  SP 31  BSP 70.78
+R6 Cryptic Joy              finish 10  SP 51  BSP 140.0
+R7 Hurricane Harley         finish 1  SP 4.8  BSP 5.7
+R7 Fast Flicker             finish 2  SP 13  BSP 15.79
+R7 Platinum Shot            finish 3  SP 6  BSP 7.4
+R7 Charino                  finish 4  SP 13  BSP 18.0
+R7 Black Ora                finish 5  SP 4.6  BSP 5.4
+R7 Wubin Gold               finish 6  SP 12  BSP 14.92
+R7 Too Darn Stormy          finish 7  SP 4.6  BSP 5.84
+R7 Thermosphere Lad         finish 8  SP 8  BSP 8.0
+R7 Capper Thirtynine        finish 9  SP 16  BSP 24.0
+R8 Manhattan Strip          finish 1  SP 19  BSP 25.0
+R8 Conchetta's Dream        finish 2  SP 5  BSP 5.53
+R8 Lien Hyphen              finish 3  SP 19  BSP 27.0
+R8 Bondi's Future           finish 4  SP 5  BSP 5.4
+R8 Macciateau               finish 5  SP 7.5  BSP 9.91
+R8 Belvedere Rock           finish 6  SP 5.5  BSP 6.8
+R8 Forgotten Son            finish 7  SP 6  BSP 6.73
+R8 Amamus                   finish 8  SP 21  BSP 36.0
+R8 Madame Magic             finish 9  SP 7  BSP 9.0
+R8 Starating                finish 10  SP 26  BSP 33.54
