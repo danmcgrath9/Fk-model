@@ -90,3 +90,5 @@ Sat 26 Dec, 3:34pm: Miss Dramatic unplaced, Warwick R3 ($57 at $14 lost; winner 
 Sat 26 Dec, 3:50pm: Whistler Girl ran 3rd, Nhill R4 ($55 at $12 lost; winner Drink Then Kiss $12). She's Assort ran 4th, Randwick R6 ($21 at $31 lost; winner Tuscany $3.50). Seven run today: two winners, five losses.
 
 Sat 26 Dec, 6:14pm: Shystar ran 2nd, Morphettville R9 ($64 at $9.50 lost; winner Meg's Magic $5.50; interim result). Eight run today: two winners, six losses.
+
+Sat 26 Dec, 8:40pm: BEELZIE WON Toowoomba R4 ($124 at $7.50 returns $930, profit $806 before any TAB deduction; started $2.30). Shystar's 2nd is now official. Nine run today: three winners, six losses. Showbiz Vega (Toowoomba R6, 9:32pm) still to run.
