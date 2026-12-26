@@ -11356,6 +11356,7 @@ published November, so there is no BSP yet.
 | 21 Dec | 50630892270 | 48 | 48 | 39 | 3 | 3 | 3 | 1.61 | 8.64 | +7.34 | 0 | 0 | 3, 1, -0.30 (-10.0%) | 0 |
 | 23 Dec | 51047881427 | 52 | 52 | 32 | 7 | 7 | 1 | 2.58 | 15.40 | -13.66 | 1 | 0 | 7, 1, +0.50 (+10.0%) | 3, 1, +3.50 (+175.0%) |
 | 24 Dec | 51322571311 | 51 | 51 | 32 | 10 | 10 | 4 | 3.52 | 28.62 | +5.04 | 1 | 0 | 5, 1, -1.73 (-34.5%) | 0 |
+| 26 Dec | 51779664146 | 24 | 24 | 4 | 2 | 2 | 1 | 0.66 | 5.30 | +2.99 | 0 | 0 | 0 | 0 |
 
 All four 15 Nov bets opened shorter on TAB than GRV's evening price (TAB at 24% to 49% of it) and below the card's own
 blended price, the same pattern as the first nine nights. Two won, at TAB's first price less the deduction: +5.77
@@ -11730,8 +11731,11 @@ Ten 24 Dec bets on the card as sent, four won: +5.04 units on 28.62 staked. Mind
 (Warrnambool R2) also won. Devil Storm (Sale R3), still 1.3x at TAB's open, lost. The corrected blend's five at 1.1x had
 one winner, Stilton Sydney (Warrnambool R1), -1.73.
 
-To 24 Dec the card as sent has 334 bets, 331 settled, 121 winners against 132.00 expected (A/E 0.92), 747.28 units
-staked and -47.54 won (-6.4%, -7.4% flat). The corrected blend has 90 bets at 1.1x (22 won, +33.27) and 33 at 1.2x (8 won,
+Two 26 Dec bets on the card as sent, one won: +2.99 units on 5.30 staked. Paw Harkonnen (The Meadows R2) won at TAB's
+first $2.60 less a 33c deduction for two reserves; Implicit Mikado (Cranbourne R3) lost. The corrected blend had none.
+
+To 26 Dec the card as sent has 336 bets, 333 settled, 122 winners against 132.66 expected (A/E 0.92), 752.58 units
+staked and -44.55 won (-5.9%, -7.3% flat). The corrected blend has 90 bets at 1.1x (22 won, +33.27) and 33 at 1.2x (8 won,
 +16.00), Holly Hook still open in both.
 
 Results go here as they come in.
