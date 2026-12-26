@@ -1,0 +1,31 @@
+{
+ "day": "Tuesday",
+ "date": "29 Dec",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "",
+   "note": "",
+   "bets": [
+    {
+     "race": 6,
+     "time": "4:20PM",
+     "horse": "Four Inthe Morning",
+     "price": "$11",
+     "units": "1.32u",
+     "rated": "$6.75",
+     "track": "Gosford (NSW)"
+    },
+    {
+     "race": 8,
+     "time": "5:30PM",
+     "horse": "Bivouella",
+     "price": "$6.50",
+     "units": "3.59u",
+     "rated": "$3.45",
+     "track": "Gosford (NSW)"
+    }
+   ]
+  }
+ ]
+}

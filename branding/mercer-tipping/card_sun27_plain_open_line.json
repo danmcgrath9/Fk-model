@@ -1,0 +1,202 @@
+{
+ "day": "Sunday",
+ "date": "27 Dec",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "",
+   "note": "",
+   "bets": [
+    {
+     "race": 1,
+     "time": "1:20PM",
+     "horse": "Theycallmethunder",
+     "price": "$14",
+     "units": "0.97u",
+     "rated": "$8.78",
+     "track": "Kerang"
+    },
+    {
+     "race": 1,
+     "time": "1:30PM",
+     "horse": "Mochima",
+     "price": "$5.50",
+     "units": "2.30u",
+     "rated": "$4.23",
+     "track": "Newcastle (NSW)"
+    },
+    {
+     "race": 1,
+     "time": "1:30PM",
+     "horse": "Shocair",
+     "price": "$8",
+     "units": "2.41u",
+     "rated": "$4.80",
+     "track": "Newcastle (NSW)"
+    },
+    {
+     "race": 2,
+     "time": "1:55PM",
+     "horse": "Diesel Desmond",
+     "price": "$3.30",
+     "units": "3.78u",
+     "rated": "$2.70",
+     "track": "Kerang"
+    },
+    {
+     "race": 2,
+     "time": "2:05PM",
+     "horse": "The Autumn Choice",
+     "price": "$51",
+     "units": "0.57u",
+     "rated": "$17.32",
+     "track": "Newcastle (NSW)"
+    },
+    {
+     "race": 3,
+     "time": "2:10PM",
+     "horse": "Insolence",
+     "price": "$6",
+     "units": "4.20u",
+     "rated": "$3.04",
+     "track": "Seymour"
+    },
+    {
+     "race": 4,
+     "time": "3:15PM",
+     "horse": "Malua Bay",
+     "price": "$11",
+     "units": "1.26u",
+     "rated": "$7.02",
+     "track": "Newcastle (NSW)"
+    },
+    {
+     "race": 4,
+     "time": "3:15PM",
+     "horse": "Sardar",
+     "price": "$8",
+     "units": "2.46u",
+     "rated": "$4.71",
+     "track": "Newcastle (NSW)"
+    },
+    {
+     "race": 5,
+     "time": "3:20PM",
+     "horse": "Too Big",
+     "price": "$26",
+     "units": "0.72u",
+     "rated": "$14.10",
+     "track": "Seymour"
+    },
+    {
+     "race": 5,
+     "time": "3:55PM",
+     "horse": "Bella Joy Joy",
+     "price": "$15",
+     "units": "0.51u",
+     "rated": "$9.10",
+     "track": "Newcastle (NSW)"
+    },
+    {
+     "race": 5,
+     "time": "3:55PM",
+     "horse": "Crime Of Passion",
+     "price": "$26",
+     "units": "0.43u",
+     "rated": "$18.41",
+     "track": "Newcastle (NSW)"
+    },
+    {
+     "race": 5,
+     "time": "3:55PM",
+     "horse": "Oakfield Virginia",
+     "price": "$8",
+     "units": "2.35u",
+     "rated": "$4.89",
+     "track": "Newcastle (NSW)"
+    },
+    {
+     "race": 6,
+     "time": "4:00PM",
+     "horse": "Romuald",
+     "price": "$11",
+     "units": "1.15u",
+     "rated": "$7.61",
+     "track": "Seymour"
+    },
+    {
+     "race": 5,
+     "time": "4:20PM",
+     "horse": "Kennedy Compound",
+     "price": "$4",
+     "units": "3.52u",
+     "rated": "$3.03",
+     "track": "Orange (NSW)"
+    },
+    {
+     "race": 5,
+     "time": "4:20PM",
+     "horse": "Portsmouth",
+     "price": "$9.50",
+     "units": "1.37u",
+     "rated": "$6.53",
+     "track": "Orange (NSW)"
+    },
+    {
+     "race": 6,
+     "time": "5:00PM",
+     "horse": "Foray",
+     "price": "$12",
+     "units": "1.04u",
+     "rated": "$8.30",
+     "track": "Orange (NSW)"
+    },
+    {
+     "race": 7,
+     "time": "5:15PM",
+     "horse": "Captivating Tycoon",
+     "price": "$11",
+     "units": "1.21u",
+     "rated": "$7.25",
+     "track": "Newcastle (NSW)"
+    },
+    {
+     "race": 7,
+     "time": "5:15PM",
+     "horse": "Making News",
+     "price": "$26",
+     "units": "0.45u",
+     "rated": "$17.54",
+     "track": "Newcastle (NSW)"
+    },
+    {
+     "race": 7,
+     "time": "5:36PM",
+     "horse": "Call The Option",
+     "price": "$6",
+     "units": "2.36u",
+     "rated": "$4.13",
+     "track": "Orange (NSW)"
+    },
+    {
+     "race": 8,
+     "time": "6:00PM",
+     "horse": "Hurkle Durkle",
+     "price": "$7",
+     "units": "3.26u",
+     "rated": "$3.92",
+     "track": "Townsville (QLD)"
+    },
+    {
+     "race": 6,
+     "time": "6:59PM",
+     "horse": "Crimmo",
+     "price": "$6.50",
+     "units": "2.63u",
+     "rated": "$4.19",
+     "track": "Geraldton (WA)"
+    }
+   ]
+  }
+ ]
+}
