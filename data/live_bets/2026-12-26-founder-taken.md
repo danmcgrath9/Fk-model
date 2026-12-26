@@ -86,3 +86,5 @@ Sat 26 Dec, 2:45pm: Champagne Sabre ran 3rd, Nhill R2 ($179 at $4.20 lost; winne
 Sat 26 Dec, 3:01pm: Fox Man unplaced, Nhill R3 ($83 at $8 lost; winner Frose $2.60). Four run today: two winners, two losses.
 
 Sat 26 Dec, 3:34pm: Miss Dramatic unplaced, Warwick R3 ($57 at $14 lost; winner Flying Vision $10). Five run today: two winners, three losses.
+
+Sat 26 Dec, 3:50pm: Whistler Girl ran 3rd, Nhill R4 ($55 at $12 lost; winner Drink Then Kiss $12). She's Assort ran 4th, Randwick R6 ($21 at $31 lost; winner Tuscany $3.50). Seven run today: two winners, five losses.
