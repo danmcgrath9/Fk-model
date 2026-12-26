@@ -77,6 +77,7 @@ def test_orders_on_a_scratched_dog_are_left_out(monkeypatch, tmp_path, capsys):
 
 def test_a_live_send_goes_through_the_block():
     wf = (ROOT / ".github/workflows/gh-betmatic-sheet.yml").read_text()
+    assert "--attempts 8 --session running" in wf          # 60 tries on one dead order held the shared session for 95 seconds
     assert wf.index("open_now.py \"$F\"") < wf.index("sheet_once.py pick") < wf.index("betmatic_send.py send") and "BETWATCH_API_KEY: ${{ secrets" in wf
 
 

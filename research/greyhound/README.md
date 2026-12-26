@@ -11789,8 +11789,8 @@ morning of the small sheet: 170 orders, 24 races, 60 dogs, sent at 6:05am. The b
   Fabulous (Cranbourne R5) was $3.60 when the bot looked and $2.50 when the bet reached TAB in the same second, under our
   minimum, so it was refused. Yale Dean (The Meadows R12) was $4.40, where the band sheet had 0.44 units and the
   small sheet's first order starts higher: the small sheet's known cost, seen once.
-- **An order gets one go.** `max_attempts` covers the wait for a price, not a price that comes back: once TAB answers
-  under the minimum the order is finished.
+- **An order gets one go.** Once TAB answers under the minimum the order is finished; a price that comes back is not taken.
+  (`max_attempts` does not cover the wait for a price either, as first written here: see Test 138.)
 - **Betwatch is not a clock for this.** Its first price came before the bot saw one in 8 races, by up to 25 seconds, and after it in 16,
   by up to 86. The bot's first price was the feed's first on 41 of 60 dogs, higher on some and lower on others.
 - **Test 135 assumed a much slower bot** (8 to 12 seconds to the first order, 0.4 to 1.6 for each one after). At the speed
@@ -11804,3 +11804,51 @@ morning of the small sheet: 170 orders, 24 races, 60 dogs, sent at 6:05am. The b
 
   The small sheet gives up 18.2 units (SE 7.5), 6%, about one a month; realised results are level. The band sheet's extra comes
   from its lower bands catching a price that drops in the first seconds, as Yale Dean's would have.
+## Test 138: 989 orders waiting, scratched dogs, and how often an order should try again (27 Dec 2026, `betmatic/gh_taken.py --logs all`, gh taken run 52015207578, gh topaz run 52016300756)
+
+Sunday 27 December was the first morning with later days' orders waiting as well: 989 sent at 3am, 257 of them for the day's
+42 races. Founder: "Yeah as long as this doesn't slow orders". The bot's own log, every order, against 26 December's 170:
+
+| | 26 Dec, 5 to 170 waiting | 27 Dec, 733 to 989 waiting |
+|---|---|---|
+| BetMatic hands a race to the bot | middle race 5 seconds, slowest 7 | 6, slowest 8 |
+| TAB's price, after BetMatic fires the race | 22 to 52 seconds | 12 to 51 |
+| acted on within 3 seconds of the price | 85% of orders | 85% |
+| within 5 seconds | 96% | 98% |
+
+Three Sale races (27 orders) are not in the last two rows: they were held up, as below, and the price was already there.
+
+- **The waiting orders did not slow a bet.** The bot was in place before the price every time it was free. The extra second
+  does not follow the number waiting: Healesville (916 to 989) took 6 to 8, Mount Gambier (856 to 908) 3 to 5, Sale (796 to
+  851) 6 to 7, Gawler (733 to 789) 3 to 6.
+- **Orders that keep trying did.** An order that TAB answers "scratched", or "over the notification odds", is put back and
+  tried again up to `max_attempts` times, and each try takes the one shared session. Four orders on one scratched dog were tried
+  240 times over three minutes (Mount Gambier R4): the race's one other order waited 73 seconds after the price. One order over its
+  ceiling was tried 60 times over 95 seconds (Sale R3): Sale R8's orders were looked at 75 seconds after they arrived. The wait
+  for a price uses no tries at all (up to 42 looks inside the first). No bet of the two days needed a second try.
+- **Why orders were on a scratched dog.** GRV's record of an SA race does not mark a scratched dog; Victoria's does. Six
+  dogs scratched at 4:21pm on Saturday were priced as runners at 10:40pm, in five races, so every other dog there was priced
+  against dogs that were not running: too long, so bets could be missed, not made wrongly.
+
+What changed:
+
+1. **SA, WA and Tasmania's cards drop the dogs Betwatch has scratched** (`feed_scratched`), matched by their dogs' names
+   within the race; a waiting reserve takes the box, as in Victoria. Betwatch lists a race once a bookmaker has priced it, so
+   the night before it covers part of a card (28 of Sunday's 46 races). Checked on Sunday's SA card at
+   9:14am: 7 dogs in 6 races, none of them marked by GRV.
+2. **The 3am send leaves out orders on scratched dogs** (`betmatic/open_now.py`), whatever the card said.
+3. **8 tries for the dogs' orders, not 60.** What the later tries are worth, for an order over its ceiling waiting for the
+   price to come down (the live small sheet, 19 months of prices by the second, first look 1 second after the price, 0.55 for
+   each order after it):
+
+   | keeps looking for | corrected BSP units | against 60 seconds (SE) |
+   |---|---|---|
+   | 60 seconds | +287.2 | |
+   | 15 | +287.8 | +0.6 (0.4) |
+   | 8 | +286.6 | -0.6 (1.3) |
+   | 5 or less | +281.1 | -6.2 (4.9) |
+
+   Eight orders in 19 months were ever bet by waiting. Eight tries is about 11 seconds.
+
+A dog scratched after the send still has its orders: they now cost about 11 seconds each instead of 90.
+
