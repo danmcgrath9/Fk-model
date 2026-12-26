@@ -15,6 +15,14 @@ reported. Totals only; no per-runner market data is kept here.
 | Thu 24 Dec 2026 | NSW | Wagga | 7 | 2 | 19.76u | +18.68u | 6 of 7 |
 | Thu 24 Dec 2026 | QLD | Beaudesert | 2 | 0 | 8.80u | -8.80u | 2 of 2 |
 | **Thu 24 Dec 2026** | **All other states** | | **9** | **2** | **28.56u** | **+9.88u (+$494)** | **8 of 9** |
+| Sat 26 Dec 2026 | NSW | Randwick | 3 | 1 | 2.77u | +10.10u | 1 of 3 |
+| Sat 26 Dec 2026 | QLD | Eagle Farm | 2 | 2 | 6.25u | +63.84u | 2 of 2 |
+| Sat 26 Dec 2026 | QLD | Toowoomba | 2 | 1 | 4.27u | +14.33u | 1 of 2 |
+| Sat 26 Dec 2026 | QLD | Warwick | 2 | 0 | 3.22u | -3.22u | 2 of 2 |
+| Sat 26 Dec 2026 | QLD | Sunshine Coast | 0 | 0 | 0.00u | 0.00u | |
+| Sat 26 Dec 2026 | SA | Morphettville Parks | 3 | 0 | 3.28u | -3.28u | 2 of 3 |
+| Sat 26 Dec 2026 | WA | Albany, Esperance, Pinjarra | 0 | 0 | 0.00u | 0.00u | |
+| **Sat 26 Dec 2026** | **All other states** | | **12** | **4** | **19.79u** | **+81.77u (+$4,089)** | **8 of 12** |
 
 Wed 23 Dec notes: two opening bets were scratched and are void (Canterbury R2, Ipswich R5). The Canterbury R2 winner's
 payout is before the deduction for that scratching. BetMatic placed nothing on these meetings (they opened before the
@@ -25,6 +33,15 @@ ran in races with a scratching, so their payouts are before that deduction. BetM
 (no orders for them were on BetMatic at their opens; there is no ledger). With Victoria (Werribee: 4 bets, 1 won, 10.72u, +1.89u) the country
 was 13 bets, 3 won, 39.28u staked, +11.77u (+$588). Since 23 Dec the other states are 21 bets, 5 won, 57.46u staked,
 +41.14u (+$2,057).
+
+Sat 26 Dec notes: seven opening bets were scratched and are void (Randwick R6 and R9, Warwick R1 twice, R3 and R6,
+Morphettville Parks R7). All four winners (Randwick R10, Eagle Farm R5 and R7, Toowoomba R4) ran in races with a
+scratching, so their payouts are before that deduction. Ballina was abandoned and Beaumont was put back to Sun 27 Dec
+(its opening bets stand and settle with Sunday). No opening bet at Sunshine Coast (about 40 scratchings on a heavy
+track), Albany, Esperance or Pinjarra. Queanbeyan, Quirindi, Wellington, Tumut, Wauchope and Mareeba had no TAB market
+in the price feed, so no opening bet is counted there. With Victoria (Nhill: 5 bets, 2 won, 12.09u, +83.42u; Sandown:
+none) the country was 17 bets, 6 won, 31.88u staked, +165.19u (+$8,260). Since 23 Dec the other states are 33 bets, 9
+won, 77.25u staked, +122.91u (+$6,146).
 
 ## Betfair rules (paper, at Betfair SP), other states, day by day
 
