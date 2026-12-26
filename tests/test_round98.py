@@ -112,11 +112,11 @@ def test_the_retry_table_runs(capsys):
     race = np.repeat(np.arange(races), k)
     q = g.dirichlet(np.ones(k) * 2, races).ravel()
     price = np.round(np.clip(1 / q * g.uniform(.8, 1.5, n), 1.05, 60), 2)
-    P = np.clip(q[:, None] * np.linspace(1.3, .9, len(T.GRID))[None, :], 0, .97)
-    later = np.arange(T.SECONDS + 1)[None, :] >= 15                    # every price a tenth shorter from the 15th second
+    P = np.clip(q[:, None] * np.linspace(1.6, .1, len(T.GRID))[None, :], 0, .97)
+    later = np.arange(T.SECONDS + 1)[None, :] >= 15                    # every dog at $41 to begin with, its price from the 15th second
     z = {"P": P, "pred": np.clip(price * g.uniform(.8, 1.2, n), 1.05, 60), "race": race, "price": price, "ded": np.zeros(n), "q": q,
          "won": (np.arange(n) % k == 0).astype(float), "full": np.ones(n), "n_later": np.zeros(n), "ours": np.log(q),
-         "path": np.where(later, .9 * price[:, None], price[:, None]).astype(np.float32),
+         "path": np.where(later, price[:, None], 41.0).astype(np.float32),
          "date": np.repeat(np.datetime64("2025-10-01") + np.arange(races) * 2, k)}
     T.tries(z, [60, 5, 0], [(0, .5)])
     out = [x.split(" | ") for x in capsys.readouterr().out.splitlines() if x.startswith("| 0 s")]
