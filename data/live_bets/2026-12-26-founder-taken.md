@@ -68,7 +68,7 @@ Sat 26 Dec, 10:58am: MISSED FOR NO FUNDS, found late. Kerang (Sun 27 Dec) R1 The
 
 Sat 26 Dec, 11:20am: MISSED FOR NO FUNDS. Lismore (Mon 28 Dec) R2 Down Under Stunnah (no. 7): opened $6.50 at 11:15:48am, rated $4.86, minimum $6.32, $97 due (1.94u). The bot logged "Skipped - Account balance is below Min Stake" at 11:15:17 and 11:15:18; nothing placed. Still $6.50 at TAB at 11:18am, no other bookie priced; the founder was told at once. Missed for no funds today: $537 (Bivouella $41, Hurkle Durkle $162, Diesel Desmond $189, Theycallmethunder $48, Down Under Stunnah $97).
 
-Sat 26 Dec, 11:27am, from the founder:
+Sat 26 Dec, 11:25am, from the founder:
 - HAND BET: Kerang (Sun 27 Dec) R2 Diesel Desmond $189 at $3.20, TAB (minimum was $3.22; opened $3.30).
 - NEWCASTLE BETS STAND. TAB is keeping the six Newcastle bets for the meeting now run on Sun 27 Dec: The Autumn Choice R2 $6 at $34, Malua Bay R4 $63 at $12 and $63 at $8.50, Oakfield Virginia R5 $96 at $7, Crime Of Passion R5 $22 at $31, Making News R7 $22 at $26 ($272). No refund is coming; they settle with Sunday. With Mochima R1 $115 at $5.50 that is seven bets, $387, at Newcastle on Sunday.
 - "The rest I'll get on tomorrow": the other missed bets (Hurkle Durkle, Theycallmethunder, Bivouella top-up, Down Under Stunnah). Running record of misses: data/live_bets/MISSED-OPENS.md.
