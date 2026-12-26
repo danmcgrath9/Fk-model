@@ -1,0 +1,41 @@
+## drouin-20261226: 40 entries
+R1 Silver Maid              finish 1  SP 7.0  BSP 0.0
+R1 Princess Virginia        finish 2  SP 3.4  BSP 0.0
+R1 Miss Lil                 finish 3  SP 3.6  BSP 0.0
+R1 Assertive Sway           finish 4  SP 4.8  BSP 0.0
+R1 Graceful Mist            finish 5  SP 7.0  BSP 0.0
+R1 The Dorkstar             finish 6  SP 18.0  BSP 0.0
+R1 Leelamon                 finish 7  SP 10.0  BSP 0.0
+R1 Station Road             finish 8  SP 16.0  BSP 0.0
+R2 Kahungunu                finish 1  SP 10.0  BSP 0.0
+R2 Tartan Queen             finish 2  SP 3.8  BSP 0.0
+R2 Flower Gallery           finish 3  SP 3.2  BSP 0.0
+R2 Duel Missile             finish 4  SP 4.0  BSP 0.0
+R2 Enough War               finish 5  SP 14.0  BSP 0.0
+R2 Annoy'en One             finish 6  SP 4.4  BSP 0.0
+R2 Persuasive Star          finish 7  SP 8.0  BSP 0.0
+R2 A Beautiful Noise        finish 8  SP 15.0  BSP 0.0
+R3 Crying Cougar            finish 1  SP 2.8  BSP 0.0
+R3 Peintre's Pride          finish 2  SP 4.2  BSP 0.0
+R3 Kyokushin                finish 3  SP 11.0  BSP 0.0
+R3 Midivani                 finish 4  SP 5.0  BSP 0.0
+R3 Rebillyous               finish 5  SP 12.0  BSP 0.0
+R3 Foggy Bottom             finish 6  SP 5.0  BSP 0.0
+R3 Shahin                   finish 7  SP 7.0  BSP 0.0
+R3 Rock Glory               finish 8  SP 12.0  BSP 0.0
+R4 Nic Says No              finish 1  SP 3.1  BSP 0.0
+R4 Understated              finish 2  SP 4.6  BSP 0.0
+R4 Little Richie Turf       finish 3  SP 5.5  BSP 0.0
+R4 Anything But             finish 4  SP 13.0  BSP 0.0
+R4 Red Stiletto             finish 5  SP 7.0  BSP 0.0
+R4 Eight Shout's            finish 6  SP 7.0  BSP 0.0
+R4 Testing The Cugat        finish 7  SP 10.0  BSP 0.0
+R4 In Your Hands            finish 8  SP 8.0  BSP 0.0
+R5 Knight Wink              finish 1  SP 2.5  BSP 0.0
+R5 Billie Stardom           finish 2  SP 3.2  BSP 0.0
+R5 Ghazi                    finish 3  SP 2.0  BSP 0.0
+R6 Everett                  finish 1  SP 3.5  BSP 0.0
+R6 Shintaro Samurai         finish 2  SP 2.0  BSP 0.0
+R6 Pubsmiriclescript        finish 3  SP 4.4  BSP 0.0
+R6 Mogao                    finish 4  SP 7.0  BSP 0.0
+R6 Lord Chapel              finish 5  SP 7.0  BSP 0.0

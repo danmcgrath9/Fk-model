@@ -1801,3 +1801,23 @@ Sat 14 Nov is priced by the model with no hand shade for the leader bias.
 - Rules (paper at Betfair SP) on the day, in the 20 Dec split: held -0.80u (20 bets, 0 won); didn't hold -11.91u (9
   bets, 1 won; one $15-$40 lay won, Meisho R8, -19.27u). Since live (9 Oct) the open book is 355 bets, 75 won, 726.24u
   staked, +591.52u (+$29,576), ROI +81%.
+
+## Saturday 26 Dec Nhill, Sandown, Drouin settled (Form King results, Sun 27 Dec 5:14am)
+- Open book: 5 bets, 2 won, 12.09u staked, +83.42u (+$4,171 at $50), 3 of 5 beat Betfair SP (price/BSP 1.74x). All at
+  Nhill (sheet of record): R1 Thekingspalace $15 (BSP $3.52) WON, +68.04u; R4 Drink Then Kiss $19 (BSP $18.50) WON,
+  +21.42u, before the deduction for R4's scratchings; R2 Champagne Sabre $3.70 (BSP $4.50) 3rd, -3.29u; R3 Fox Man
+  $7.50 (BSP $6.20) 7th, -1.66u; R4 Whistler Girl $11 (BSP $11.67) 3rd, -1.09u. Sandown: no opening bet. Drouin: no TAB
+  market and no Betfair SP, nothing to settle.
+- BetMatic: Nhill 119 orders sent, status read for all, 3 confirmed placed ($238): Thekingspalace $100 at $7.50 WON
+  (+$650), Fox Man $83 at $8 lost, Whistler Girl $55 at $12 lost. Net from the bot at Nhill +$512. Sandown was not sent
+  a bet at its open; Drouin is not in BetMatic's schedule.
+- The founder's real money for the day, every state (BetMatic's confirmed bets and his own, at the prices taken): 10
+  bets, 3 won, staked $1,073, returned $2,302.50, profit +$1,229.50. Winners: River Of Rome (Randwick R1) $300 at $2.50
+  less TAB's 17c deduction, +$322.50; Thekingspalace +$650; Beelzie (Toowoomba R4) $124 at $7.50, +$806 before the
+  deduction for that race's scratchings (not reported yet). Refunds $1,202: six scratched bets $764 and Ballina
+  (abandoned) $438. Newcastle's bets run on Sun 27 Dec.
+- Cards: no-Mercer (the opening bets, every state) 17 bets after scratchings, 6 won, 31.88u staked, +165.19u.
+- Back book (Sandown r12221223): R5 Gwen's Girl (BSP fav $4.10) 5th, -1.00u. Nhill and Drouin: no backs.
+- Rules (paper at Betfair SP) on the day, in the 20 Dec split: held +5.70u (2 bets, 1 won); didn't hold -22.10u (22
+  bets, 2 won; two $15-$40 lays won). Since live (9 Oct) the open book is 360 bets, 77 won, 738.33u staked, +674.94u
+  (+$33,747), ROI +91%.
