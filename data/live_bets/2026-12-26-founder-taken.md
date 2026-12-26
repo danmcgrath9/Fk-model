@@ -84,3 +84,5 @@ Sat 26 Dec, 1:48pm: Thekingspalace WON Nhill R1 (Betwatch result). $100 at $7.50
 Sat 26 Dec, 2:45pm: Champagne Sabre ran 3rd, Nhill R2 ($179 at $4.20 lost; winner Engineering Marvel $2.15). Three run today: two winners, one loss.
 
 Sat 26 Dec, 3:01pm: Fox Man unplaced, Nhill R3 ($83 at $8 lost; winner Frose $2.60). Four run today: two winners, two losses.
+
+Sat 26 Dec, 3:34pm: Miss Dramatic unplaced, Warwick R3 ($57 at $14 lost; winner Flying Vision $10). Five run today: two winners, three losses.
