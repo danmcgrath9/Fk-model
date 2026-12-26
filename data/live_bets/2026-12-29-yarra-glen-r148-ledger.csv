@@ -1,0 +1,10 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-29-yarraglen-r1-n5-s1,1,5,Monumentum,4.25,19.96,156,14277968,Notification has been scheduled.
+fk-2026-12-29-yarraglen-r4-n10-s1,4,10,Lilac Storm,4.44,20.82,148,14277995,Notification has been scheduled.
+fk-2026-12-29-yarraglen-r4-n10-s2,4,10,Lilac Storm,5.55,20.82,30,14280476,Notification has been scheduled.
+fk-2026-12-29-yarraglen-r4-n10-s3,4,10,Lilac Storm,7.64,20.82,178,14280470,Notification has been scheduled.
+fk-2026-12-29-yarraglen-r8-n5-s1,8,5,Hustle In Heels,7.64,34.90,78,14278073,Notification has been scheduled.
+fk-2026-12-29-yarraglen-r1-n5-s3,1,5,Monumentum,7.32,19.96,188,14280642,Notification has been scheduled.
+fk-2026-12-29-yarraglen-r8-n5-s3,8,5,Hustle In Heels,12.80,34.90,96,14280658,Notification has been scheduled.
+fk-2026-12-29-yarraglen-r1-n5-s2,1,5,Monumentum,5.31,19.96,32,14280681,Notification has been scheduled.
+fk-2026-12-29-yarraglen-r8-n5-s2,8,5,Hustle In Heels,9.55,34.90,18,14280697,Notification has been scheduled.
