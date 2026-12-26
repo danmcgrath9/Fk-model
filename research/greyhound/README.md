@@ -11173,11 +11173,14 @@ covers the prices").** The small sheet, live from Sunday 27 December, $15 a unit
 - **Perth's last races jump after midnight in Melbourne**, so BetMatic lists them under the next day: Mandurah R10 to R12 of
   Tuesday 29 December, 16 orders, were skipped in the first of Tuesday's dry runs. A dog race before 6am now belongs to the night
   before (`betmatic_send.race_day`; the other codes are untouched), and the dog's name at its number is still checked.
-- **Do waiting orders slow the bot?** (founder: "Yeah as long as this doesn't slow orders".) No. From the bot's own log of every
-  order: on 20 December a race's first order reached it 6.8 seconds after BetMatic handed the race over with 630 waiting and 6.8
-  with 17, a median 6.7 in the 12 races with the most waiting and 6.7 in the 12 with the fewest. On 26 December, 2 to 5 seconds, a mean
-  of 3.6 with more than 100 waiting and 3.3 with fewer than 60. (Why the 20th was slower all day is not known.) Nothing over
-  630 has been measured; the first four-day send, for 27 to 30 December, is 989 orders.
+- **Do waiting orders slow the bot?** (founder: "Yeah as long as this doesn't slow orders".) Nothing measured says so. An order sits
+  at BetMatic and first shows in the bot's log once BetMatic hands its race over, so there are two times to look at.
+  **Reaching the bot:** on 20 December a race's first order took 6.8 seconds with 630 waiting and 6.8 with 17, a median 6.7 in
+  both halves of the day; on 26 December 2 to 5 seconds, a mean of 3.6 with more than 100 waiting and 3.3 with fewer than 60.
+  **Working a race's orders:** only 26 December can say. From handover to the last line for the race was a median 43 seconds in
+  the 12 races with the most waiting (91 to 170) and 42 in the 12 with the fewest (5 to 83). On 20 December the bot skipped all
+  630 orders (balance under the minimum stake), so that day shows orders arriving, not bets going on. Betting with more than
+  170 waiting is not yet measured; the first four-day send, for 27 to 30 December, is 989 orders.
   What can hold a race up is another opening in the same few seconds: once in 24 races on 26 December, for 4 seconds. By Betwatch's
   times, which bunch races together, all four states make that about a quarter likelier than Victoria alone (37.7% of races against
   30.6%, gh betwatch early run, `opens_early.clashes`). A few seconds cost little: Test 135's slower bot, 8 to 12
