@@ -14,9 +14,9 @@ on:
   workflow_dispatch:
     inputs:
       action:
-        description: 'send (the sheet as Market Open bets), cancel (every order this job sent for the day), cancel-waiting (the same, only the ones BetMatic still lists as waiting: seconds, for what a cancel left behind), release (after a cancel, on the founder''s word: the day''s races may be sent once more; refused while any of their orders is still waiting), timing (read only: how many seconds after the open the bot had each order, on a few races of each race day, for orders made in the three days up to the day given; seconds and counts only), or check (read only: the balance and whether the bot is running)'
+        description: 'send (the sheet as Market Open bets), cancel (every order this job sent for the day), cancel-waiting (the same, only the ones BetMatic still lists as waiting: seconds, for what a cancel left behind), cancel-scratched (only the orders on dogs scratched since they were sent, for the day and `later` days after), release (after a cancel, on the founder''s word: the day''s races may be sent once more; refused while any of their orders is still waiting), timing (read only: how many seconds after the open the bot had each order, on a few races of each race day, for orders made in the three days up to the day given; seconds and counts only), or check (read only: the balance and whether the bot is running)'
         type: choice
-        options: [send, cancel, cancel-waiting, release, timing, check]
+        options: [send, cancel, cancel-waiting, cancel-scratched, release, timing, check]
         default: 'send'
       day:
         description: 'the race day, YYYY-MM-DD in Melbourne (blank = tomorrow)'
@@ -215,6 +215,22 @@ jobs:
                 python betmatic/betmatic_send.py cancel "$G" $([ "$A" = cancel-waiting ] && echo --waiting) $SEND
               done
               [ -n "$found" ] || { echo "No ledger for $DAY: nothing this job sent to cancel"; exit 1; } ;;
+            cancel-scratched)
+              # 27 Dec 2026: only the orders on dogs scratched since the send (betmatic/out_orders.py), for the day and `later` more
+              case "$LATER" in [0-4]) ;; *) echo "later must be 0 to 4"; exit 1;; esac
+              set -o pipefail; BAD=0
+              for k in $(seq 0 "$LATER"); do
+                D=$(date -d "$DAY + $k day" +%F)
+                for G in "$L"/sheet_"${D}"-betmatic*-ledger.csv; do
+                  [ -f "$G" ] || continue
+                  rc=0; python betmatic/out_orders.py "$G" "$RUNNER_TEMP/out.csv" --day "$D" --states $STATES || rc=$?
+                  [ "$rc" = 3 ] && continue
+                  if [ "$rc" != 0 ]; then BAD="$rc"; continue; fi
+                  # BetMatic's answers by their code only
+                  python betmatic/betmatic_send.py cancel "$RUNNER_TEMP/out.csv" $SEND | sed -E 's/^[0-9]+ ([0-9]{3}) .*/answered \1/; s/^DRY RUN.*/dry run: nothing cancelled/' | sort | uniq -c
+                done
+              done
+              exit "$BAD" ;;
             release)
               # 23 Dec 2026, founder: "cancel your order and put them in at 3am". The record is cleared only once BetMatic
               # lists none of the day's orders as waiting; the sender still asks BetMatic race by race before it sends
