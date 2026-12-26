@@ -11828,7 +11828,8 @@ Three Sale races (27 orders) are not in the last two rows: they were held up, as
   for a price uses no tries at all (up to 42 looks inside the first). No bet of the two days needed a second try.
 - **Why orders were on a scratched dog.** GRV's record of an SA race does not mark a scratched dog; Victoria's does. Six
   dogs scratched at 4:21pm on Saturday were priced as runners at 10:40pm, in five races, so every other dog there was priced
-  against dogs that were not running: too long, so bets could be missed, not made wrongly.
+  against dogs that were not running: too long, so bets could be missed, not made wrongly. In one of the five (Mount Gambier R5)
+  a reserve had the scratched dog's box and was not on the card, so the SA and new-blend paper watches could not price that race.
 
 What changed:
 
