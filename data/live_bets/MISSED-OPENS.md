@@ -35,3 +35,21 @@ Founder, 11:25am: "The rest I'll get on tomorrow" (only where the price is back 
 | Monumentum (Yarra Valley R1, Tue) | $4.25 | $3.40 | no |
 | Lilac Storm (Yarra Valley R4, Tue) | $4.44 | $3.80 | no |
 | Theycallmethunder (Kerang R1, today) | $11.78 | scratched | no |
+
+### Sun 27 Dec race day, 9:02am: opening bets not on in full (all meetings, from the sheets of record)
+
+| Race | Horse | Opened | Due | On | Short | Minimum | Now (TAB / best other) |
+|---|---|---|---|---|---|---|---|
+| Seymour R3 | Insolence | $6.00 | $210 | $16 | $194 | $3.65 | $3.60 / $3.50 |
+| Orange R5 | Kennedy Compound | $4.00 | $176 | $0 | $176 | $3.65 | $2.30 / $2.30 |
+| Townsville R8 | Hurkle Durkle | $7.00 | $162 | $0 | $162 | $5.58 | $5.00 / $6.00 Ladbrokes, Neds: still a bet for $142 |
+| Newcastle R4 | Sardar | $8.00 | $123 | $0 | $123 | $6.12 | $2.70 / $2.80 |
+| Orange R7 | Call The Option | $6.00 | $118 | $0 | $118 | $5.34 | $5.00 / $4.80 |
+| Seymour R6 | Romuald | $11.00 | $57 | $0 | $57 | $10.13 | $5.00 / $5.50 |
+| Orange R6 | Foray | $12.00 | $52 | $0 | $52 | $11.10 | $5.50 / $6.00 |
+| Newcastle R5 | Bella Joy Joy | $15.00 | $26 | $0 | $26 | $12.23 | $6.50 / $6.50 |
+| Newcastle R2 | The Autumn Choice | $51.00 | $29 | $6 | $23 | $24.07 | $9.00 / $9.00 |
+| Newcastle R5 | Oakfield Virginia | $8.00 | $118 | $96 | $22 | $6.37 | $4.80 / $4.80 |
+| Seymour R5 | Too Big | $26.00 | $36 | $29 | $7 | $19.38 | $10.00 / $11.00 |
+
+Short at the open for today's races: $960 (19.2u). Hurkle Durkle moved back to $6.00 at Ladbrokes and Neds after the 8:35am check.
