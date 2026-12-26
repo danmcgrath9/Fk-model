@@ -11850,5 +11850,7 @@ What changed:
 
    Eight orders in 19 months were ever bet by waiting. Eight tries is about 11 seconds.
 
-A dog scratched after the send still has its orders: they now cost about 11 seconds each instead of 90.
+A dog scratched after the send still has its orders: they now cost about 11 seconds each instead of 90. `gh-betmatic-sheet.yml`
+action=cancel-scratched (`betmatic/out_orders.py`) takes only those orders out, for a day and the days after it, before TAB
+prices their race. It is run by hand, and for real only on the founder's word.
 
