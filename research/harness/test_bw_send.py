@@ -82,4 +82,8 @@ O["MELTON|1"]["orders"] = [[1, "A", 2.05, 30.5], [4, "D", 5.5, 30.5], [5, "E", 7
 assert live() == [("melton-r1-n1-s1", "2.00"), ("melton-r1-n4-s1", "5.50"), ("melton-r1-n5-s1", "6.00"), ("melton-r2-n2-s1", "4.00")], live()
 c = L.Sender("2026-12-24", 50, "638379", ["VIC"], BM, send, lambda: T[0], slack=.03); c.adopt(keys); c.sync(O); one_each(); assert ("melton-r1-n5-s1", 25) in units() and sum(u == 50 for _, u in units()) == 3      # a new stake replaces what is waiting
 z = L.Sender("2026-12-24", 0, "", [], BM, send, lambda: T[0]); assert z.clear("the morning run")[0] == 3 and [x[0] for x in live()] == ["melton-r1-n5-s1"]
+# a second run for one track sees, sends and clears only that track (27 Dec 2026)
+DB.clear(); O = {"a": R("MELTON", 1, "VIC", (1, "A", 2.0, 30.5)), "b": R("CARRICK", 1, "TAS", (3, "C", 3.0, 30.5))}; L.Sender("2026-12-24", 25, "638379", ["VIC"], BM, send, lambda: T[0]).sync(O)
+c = L.Sender("2026-12-24", 25, "638379", ["VIC", "TAS"], BM, send, lambda: T[0], only=["CARRICK"]); assert c.clear("start") == (0, 0) and c.sync(O)["sent"] == 1 and len(live()) == 2
+assert c.clear("end") == (1, 0) and [x[0] for x in live()] == ["melton-r1-n1-s1"]
 print("all passed")

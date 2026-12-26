@@ -256,6 +256,7 @@ def card_test(m, races, session):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("bf"); ap.add_argument("cache"); ap.add_argument("--td", required=True); ap.add_argument("--rq", required=True); ap.add_argument("--pub", required=True)
     ap.add_argument("--until", default="10:50"); ap.add_argument("--every", type=float, default=30); ap.add_argument("--state", default=""); ap.add_argument("--publish", default=""); ap.add_argument("--session", default=""); ap.add_argument("--sheet-only", action="store_true"); ap.add_argument("--live", action="store_true"); ap.add_argument("--selftest", default=""); ap.add_argument("--look", default="", help="a day: price its whole card at TAB's first prices, sealed with the results; then stop")
+    ap.add_argument("--only", default="", help="look after these tracks and no others (comma separated): a second run beside the morning's (27 Dec 2026)")
     a = ap.parse_args()
     from greyhound import betwatch as B, sealed
     now = lambda: datetime.now(SYD); today = date.fromisoformat(a.selftest or a.look) if a.selftest or a.look else now().date(); t0 = time.time()
@@ -281,7 +282,7 @@ def main():
             q = x[x.race == k].iloc[0]; orders[k] = {"track": q.TRACK, "state": str(q.state), "race": int(q.race_number), "start": str(q.start), "made": f"{now():%H:%M:%S}", "orders": o}
         check = sheet_check(today, orders, a.session) if a.session else None; n = sum(len(b["orders"]) for b in orders.values())
         lines, _ = sealed.seal(json.dumps({"day": str(today), "orders": list(orders.values()), "check": check}).encode(), pk); print("\n".join(lines)); print(f"sheet for {today}: {len(orders)} races, {n} orders; BetMatic check: {check and check[0]}"); return
-    live = None; sure = a.live and bool(a.session) and abs(fit - TEST25) <= .01; make = lambda unit, states: bw_send.Sender(today, unit, a.session, states)
+    live = None; sure = a.live and bool(a.session) and abs(fit - TEST25) <= .01; only = [t.strip().upper() for t in a.only.split(",") if t.strip()]; make = lambda unit, states: bw_send.Sender(today, unit, a.session, states, only=only)
     signal.signal(signal.SIGTERM, lambda *_: sys.exit("stopped from outside"))                    # so the finally below still runs
     print(f"LIVE switch: {'watched every poll' if sure else f'not watched, nothing can be sent (no session, or the model is not the tested one: {fit:.4f})'}", flush=True)
     try:
@@ -299,6 +300,7 @@ def main():
                 rows = fill_today(rows.drop_duplicates(["bw_race", "number"], keep="last"))
                 # a race that already has its result is over: its card can wait for the settle
                 rows = rows[~rows.bw_has_results.astype(bool)]
+                rows = rows[rows.bw_track.isin(only)] if only else rows
             if len(rows):
                 new = {k: hash(tuple(map(str, g[SIG].to_numpy().ravel()))) for k, g in rows.groupby("bw_race")}; ch = [k for k in new if sig.get(k) != new[k]]
                 if tested is None:

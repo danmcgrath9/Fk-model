@@ -64,7 +64,8 @@ def runner(comp, no):
 
 
 class Sender:
-    def __init__(self, day, unit, session, states, bm=S.BM, send=run_send, clock=time.time, slack=0.0):
+    def __init__(self, day, unit, session, states, bm=S.BM, send=run_send, clock=time.time, slack=0.0, only=()):
+        self.only = {t: self.slug(day, t) for t in only}                    # tracks this one looks after; blank = all. It never sees, or cancels, another track's orders
         self.slack = slack                                                 # a lowest price that moves by less than this share leaves the order alone (bw_ahead.py)
         self.day, self.unit, self.session, self.states, self.bm, self.send, self.clock = str(day), unit, session, set(states), bm, send, clock
         self.on, self.log, self.tried, self.opened, self.problem = {}, [], {}, {}, ""; self.ready, self.asked = False, -1e9      # on: (race, number) -> its live order
@@ -79,6 +80,10 @@ class Sender:
         """BetMatic's own uncancelled order under this exact label, or None."""
         return next((n for n in S.results(bm.get("/notification/", label=label, page_size=100)) if isinstance(n, dict) and n.get("label") == label and not n.get("is_canceled")), None)
 
+    @staticmethod
+    def slug(day, track):
+        return re.match(rf"hn-{day}-(.+)-r1-n1-s1$", S.label({"date": str(day), "venue": track, "race": 1, "number": 1}, 1, "", "Harness"))[1]
+
     def held(self, bm):
         """Every uncancelled order of this day on BetMatic, however long ago it was sent, found by the start of its label (26 Dec 2026: bw_ahead.py sends days
         ahead, and BetMatic's own list of waiting orders is only said to go back 24 hours)."""
@@ -87,7 +92,7 @@ class Sender:
             got = bm.get("/notification/", label=q, page=page, page_size=100)
             out.update({n["id"]: n for n in S.results(got) if isinstance(n, dict) and str(n.get("label") or "").startswith(q) and not n.get("is_canceled")})
             if not isinstance(got, dict) or page >= int(got.get("total_pages") or 1):
-                return list(out.values())
+                return [n for n in out.values() if not self.only or any(str(n["label"]).startswith(f"{q}{t}-r") for t in self.only.values())]
             page += 1
 
     def adopt(self, keys):
@@ -133,7 +138,7 @@ class Sender:
             if left and self.clock() - self.asked > RETRY:
                 bm = self.bm(); self.asked = self.clock(); [self.on.pop(q) for q in left if self.cancel(bm, self.on[q]["id"])]
             return None
-        live = {k: b for k, b in orders.items() if b["state"] in self.states and "open_by" not in b}
+        live = {k: b for k, b in orders.items() if b["state"] in self.states and "open_by" not in b and (not self.only or b["track"] in self.only)}
         want = {(k, o[0]): (b, o) for k, b in live.items() for o in b["orders"]}
         if len(live) >= 10 and len(want) > PER_RACE * len(live):
             if self.problem != TOO_MANY:

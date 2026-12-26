@@ -74,6 +74,11 @@ def _ts(s):
     return pd.Timestamp(t if t.tzinfo else t.replace(tzinfo=timezone.utc))
 
 
+# One track, two names on Betwatch (27 Dec 2026: Tasmania's Carrick came up as CARRICK PARK, so BetMatic, which says CARRICK, refused all its orders, and the
+# model did not know the track). One name for history, card and orders alike.
+ONE_NAME = {"CARRICK PARK": "CARRICK"}
+
+
 def runner_rows(race):
     """One compacted Betwatch race (greyhound/betwatch.compact) as runner rows."""
     st = _ts(race.get("start"))
@@ -88,7 +93,7 @@ def runner_rows(race):
             "bw_race": race.get("id"), "race_bw_bf": bf_market(race.get("betfair_win")),
             "horse_bw": as_int(ru.get("betfair_id")), "horse_name": (ru.get("name") or "").strip().upper() or None,
             "bw_date": race.get("date"), "bw_start": st,
-            "bw_track": (race.get("track") or "").upper(), "race_name": race.get("name"),
+            "bw_track": ONE_NAME.get((race.get("track") or "").strip().upper(), (race.get("track") or "").upper()), "race_name": race.get("name"),
             "race_number": as_int(race.get("number")), "bw_state": race.get("location"),
             "bw_distance": as_int(race.get("distance")), "class": race.get("class"),
             "track_condition": race.get("track_condition"), "number": num, "barrier": as_int(ru.get("barrier")),
