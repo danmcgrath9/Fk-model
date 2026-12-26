@@ -65,6 +65,14 @@ def test_the_queue_looks_waits_and_stops():
     assert list(on) == [True, True, True, False, True]
 
 
+def test_an_order_over_its_ceiling_looks_for_the_seconds_asked():
+    lo = band(3.6)
+    P = np.stack([path((0, 4.6), (12, 3.6)), path((0, 3.6))])
+    o = one([(0, lo, lo, .8), (1, lo, lo, .8)])                       # the price comes down to dog 0's band 4 seconds after the look
+    for n, want in ((0, [False, True]), (3, [False, True]), (4, [True, True]), (60, [True, True])):
+        assert list(T.in_queue(o, P, 8, 0, looks=n)[0]) == want
+
+
 def test_nested_orders_do_not_double():
     hi, lo = band(4.6), band(3.6)
     o = one([(0, lo, hi, .8), (0, hi, hi, .2)], race=(1,))
@@ -95,6 +103,25 @@ def test_the_report_runs_on_made_up_races(capsys):
     T.report(z, [(8, 1.1)])
     out = capsys.readouterr().out
     assert out.count("| today: every band, as sent |") == 2 and "nan" not in out
+
+
+def test_the_retry_table_runs(capsys):
+    g = np.random.default_rng(7)
+    races, k = 200, 7
+    n = races * k
+    race = np.repeat(np.arange(races), k)
+    q = g.dirichlet(np.ones(k) * 2, races).ravel()
+    price = np.round(np.clip(1 / q * g.uniform(.8, 1.5, n), 1.05, 60), 2)
+    P = np.clip(q[:, None] * np.linspace(1.3, .9, len(T.GRID))[None, :], 0, .97)
+    later = np.arange(T.SECONDS + 1)[None, :] >= 15                    # every price a tenth shorter from the 15th second
+    z = {"P": P, "pred": np.clip(price * g.uniform(.8, 1.2, n), 1.05, 60), "race": race, "price": price, "ded": np.zeros(n), "q": q,
+         "won": (np.arange(n) % k == 0).astype(float), "full": np.ones(n), "n_later": np.zeros(n), "ours": np.log(q),
+         "path": np.where(later, .9 * price[:, None], price[:, None]).astype(np.float32),
+         "date": np.repeat(np.datetime64("2025-10-01") + np.arange(races) * 2, k)}
+    T.tries(z, [60, 5, 0], [(0, .5)])
+    out = [x.split(" | ") for x in capsys.readouterr().out.splitlines() if x.startswith("| 0 s")]
+    more = [int(x[9].replace(",", "")) for x in out]
+    assert [x[1] for x in out] == ["60", "5", "0"] and more[0] >= more[1] >= more[2] == 0 and more[0] > 0
 
 
 def test_prices_join_on_the_day_and_the_name(tmp_path):
