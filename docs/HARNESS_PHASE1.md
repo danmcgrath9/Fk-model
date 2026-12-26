@@ -1205,3 +1205,29 @@ Jul to Dec 2025: race morning 1,616 bets, +351 units, +21.7%, worth +35.7%; earl
 **Reading.** Quote the race-morning row for the live sheet: earlier totals were about a quarter too high in units (702 against 559). The early races are 9% of the bets and 20% of the profit; both
 periods rate them better than the rest, on few bets. Only one of the 262 horses ran between the open and race day, so newer form is not what makes them look good. To get them the Saturday sheet
 has to be in by about 2:30pm on the Tuesday. Not live.
+
+## Sending days ahead: Tests 35 and 36 (26 Dec 2026)
+
+Founder: "Send all to betmatic when fields come out as long as the send is quick from betmatic to fab". The send is quick: that morning's 13 bets were on
+2 to 10 seconds after BetMatic could see a price. The card is the hard part. BetMatic's schedule has the fields about three days ahead but only track, race, start,
+number and name; everything else was filled in from past runs (bw_thin.py). 662 races on 18 days of 2026, rules written first, bets at TAB's first price, our four states:
+
+| card | bets | return | worth at BSP | good enough (rule 2) |
+|---|---|---|---|---|
+| as tested (full card, form to the day before) | 128 | -31.7% | +16.8% | |
+| full card, form three days old | 126 | -33.3% | +19.1% | yes |
+| BetMatic's fields only | 183 | -20.3% | -0.0% | **no** |
+| + race name, class, distance | 175 | -25.2% | +0.8% | **no** |
+| + driver and trainer | 131 | -5.1% | +17.2% | yes |
+| + both | 125 | -32.8% | +19.0% | yes |
+
+Every card lost money on these 18 days; at about 130 bets that says nothing either way, which is why the rule judges on BSP. (Test 35, the first run, gave the
+same answer: -0.9% at BSP for BetMatic's fields, +16.9% as tested.) **Only the driver and trainer are missing.** So THIN_OK stays False and bw_ahead.py
+(fk-harness-ahead.yml, every 3 minutes from late morning) sends only races Betwatch has a full, unpriced card for.
+
+How often is that (bw_created.py, run 51867876081, ten weeks of Saturdays and Tuesdays)? Races TAB opens on race day: Betwatch had 100% of Saturday's (made a day
+ahead, middle) and 96% of Tuesday's before the open. Races TAB opens DAYS ahead: 0 of 117. Betwatch makes those races at the moment TAB opens them, so its card can never be in time.
+
+Other sources of drivers looked at: TAB's site refuses GitHub's runners (403 and 500; not worked around); harness.org.au needs approval; Racing Queensland's meeting pages
+exist days ahead, but the runners on them come from a licensed form company's widget and the form guide links to harness.org.au. None is used. Open: permission from
+harness.org.au's owners, or Betwatch loading harness cards when fields are released.
