@@ -20,3 +20,23 @@ $527 across the six multis depends on Red Rocquette (our price $2.03).
 Not taken: Sardar (Newcastle R4), his call: he already has Malua Bay in that race.
 Sardar was missed on Wed 23 Dec, when Newcastle's Saturday market first opened ($8.00 open, $123 due, $0 on):
 BetMatic's server update that afternoon; their support has Newcastle R2 to R7 still open as a fault.
+
+## Results as they come (Betwatch placings; deductions not included until TAB reports them)
+- Red Rocquette Orange R1: WON (BSP 1.47). All six multis alive.
+- Diesel Desmond Kerang R2, $189 at $3.20: 4th (BSP 3.05), winner From Yesterday. -$189.
+- Insolence Seymour R3: WON (BSP 3.45). Multi $194 at $6.33 collects $1,229.18 (+$1,035.18). Single $16 at $6.00 collects $96 (+$80) before any deduction.
+- The Autumn Choice Newcastle R2, $6 at $34: unplaced (BSP 9.28), winner Pay Attention. -$6.
+- Malua Bay Newcastle R4, $63 at $12 and $63 at $8.50: 4th (BSP 3.00), winner Quadria. -$126.
+- Too Big Seymour R5, $29 at $21: unplaced (BSP 26.41), winner Mercurial Boy. -$29.
+- Gold Chantilly Geraldton R1: WON (interim, BSP 2.15). The $176 multi at $4.02 ($707.52) now needs Kennedy Compound only.
+- Newcastle R5 (interim, winner Dawn Or Dusk): Oakfield Virginia 4th (BSP 6.41), single $96 at $7 and multi $22 lost; Bella Joy Joy 2nd (BSP 7.38), multi $26 lost. -$144.
+- Romuald Seymour R6: WON (BSP 4.44). The $57 multi at $8.00 collects $456 (+$399).
+- Kennedy Compound Orange R5: WON (BSP 2.10). The $176 multi at $4.02 collects $707.52 (+$531.52).
+- Foray Orange R6: unplaced (BSP 4.50, interim), winner Whittello Sun. The $52 multi lost. -$52.
+- Call The Option Orange R7, $118 at $6.05: unplaced (BSP 9.30), winner Grande Diablo. -$118.
+- Hurkle Durkle Townsville R8, $185 at $5.50: unplaced (BSP 7.80, interim), winner Dub Stepping. -$185.
+- Crimmo Geraldton R6, $132 at $6.05: WON (BSP 8.73). Collects $798.60 (+$666.60).
+
+**Day total, real money, before any deductions: $1,424 staked, $3,287.30 back, +$1,863.30 (+131%).** Winners: Insolence single and
+multi, Kennedy Compound/Gold Chantilly multi, Romuald multi, Crimmo. Scratched and refunded, not counted: Mochima, Crime Of Passion,
+Making News. Murwillumbah (4 bets, $170) still shows closed: refund not confirmed.
