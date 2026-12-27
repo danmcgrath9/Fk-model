@@ -25,4 +25,4 @@ BetMatic's server update that afternoon; their support has Newcastle R2 to R7 st
 - Red Rocquette Orange R1: WON (BSP 1.47). All six multis alive.
 - Diesel Desmond Kerang R2, $189 at $3.20: 4th (BSP 3.05), winner From Yesterday. -$189.
 - Insolence Seymour R3: WON (BSP 3.45). Multi $194 at $6.33 collects $1,229.18 (+$1,035.18). Single $16 at $6.00 collects $96 (+$80) before any deduction.
-- The Autumn Choice Newcastle R2, $6 at $34: unplaced (BSP 9.28), winner College Boy. -$6.
+- The Autumn Choice Newcastle R2, $6 at $34: unplaced (BSP 9.28), winner Pay Attention. -$6.
