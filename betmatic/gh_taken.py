@@ -30,8 +30,8 @@ LABEL = re.compile(r"^gh-(\d{4}-\d\d-\d\d)-(.+?)-r(\d+)-n(\d+)-s(\d+)")
 
 
 def deduction(bm, x: dict):
-    """TAB's deduction on a bet for dogs scratched after it, as BetMatic holds it, or None. BetMatic's own `profit` leaves it
-    out (Sat 26 Dec 2026: three winners paid in full there, each with a late scratching), so a settled winner's is asked for."""
+    """The deduction BetMatic holds for a settled winner, or None. It has been 0% on every bet ever read, and BetMatic's
+    profit is the full price, so a 0% does not say TAB took nothing (28 Dec 2026)."""
     n = x.get("notification")                              # the order the bet came from: its id, or the order itself
     n = n.get("id") if isinstance(n, dict) else n
     if x.get("status") != "Won" or not n:
@@ -46,7 +46,7 @@ def deduction(bm, x: dict):
 def records(bm, day: str) -> list:
     """The day's orders that BetMatic has tried: [{venue, race, n, s, took, amount, odds, at, why, status, profit,
     deduction, fields}]. status is BetMatic's own result once TAB has settled the bet: Won, Lost or Refund ("" until
-    then); profit is BetMatic's dollars, before TAB's deduction for a late scratching, which is beside it. fields are the names of what BetMatic holds on the record, never the values."""
+    then); profit is BetMatic's dollars at the full price. fields are the names of what BetMatic holds on the record, never the values."""
     d = date.fromisoformat(day)
     out = []
     # an order can be made and bet up to four days before the race (Saturday's city meeting opens on the Wednesday)

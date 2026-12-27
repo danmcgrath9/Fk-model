@@ -247,11 +247,13 @@ def share_off(v) -> float:
 def settled(records: list, feed: dict) -> list:
     """Each dog TAB took with BetMatic's own result, in race order: {start, track, race, box, dog, amt, price, status,
     profit, ded}. Its orders are added up. status is "waiting" until every one of them is settled, and "check" if
-    BetMatic gives them different results. BetMatic's profit on a winner is BEFORE TAB's deduction for a dog scratched after
-    the bet (seen on Sat 26 Dec's three winners), so the deduction it holds beside the bet is taken off here; ded is the
-    share that came off (None on any other result)."""
-    races, box, out = card(feed), {}, []
+    BetMatic gives them different results. BetMatic's profit on a winner is the full price, and the deduction it holds
+    beside a bet has been 0% on every bet ever read, even with a dog scratched after the bet (Sat 26 Dec's three winners),
+    so neither says whether TAB took one. Any it does hold comes off here (ded, None on any other result), and late names
+    the dogs scratched after the bet, so a winner's payout can be checked on TAB."""
+    races, box, gone, out = card(feed), {}, {}, []
     for r in feed["races"]:
+        gone[raced(r["track"], r["race"])] = [(x["dog"], x["out"]) for x in r["dogs"] if x.get("out") and x.get("tab_open")]
         box.update({(*raced(r["track"], r["race"]), int(x["n"])): int(x["box"] or x["n"]) for x in r["dogs"]})
     for k, b in by_dog(records).items():
         v, race, n = k.split("|")
@@ -264,7 +266,8 @@ def settled(records: list, feed: dict) -> list:
         full = b["pay"] - b["amt"]
         ded = round(1 - profit / full, 3) if status == "Won" and full > 0 else None
         out.append({"start": start.isoformat() if start else "", "track": t, "race": int(race), "box": box.get((v, int(race), int(n)), int(n)),
-                    "dog": dogs.get(int(n), f"runner {n}"), "amt": b["amt"], "price": b["pay"] / b["amt"], "status": status, "profit": profit, "ded": ded})
+                    "dog": dogs.get(int(n), f"runner {n}"), "amt": b["amt"], "price": b["pay"] / b["amt"], "status": status, "profit": profit, "ded": ded,
+                    "late": [dog for dog, at in gone.get((v, int(race)), []) if mel(at) > mel(b["at"])]})
     return sorted(out, key=lambda r: (r["start"], r["track"], r["race"], r["dog"]))
 
 
@@ -279,6 +282,8 @@ def result_lines(rs: list) -> list:
         out.append(f'{len(bets)} bets, {len(done)} settled, {sum(r["status"] == "Won" for r in done)} won, ${sum(r["amt"] for r in done):.0f} staked on the settled, net {money(sum(r["profit"] for r in done))}')
     out += [f'REFUND: {r["track"]} R{r["race"]} {r["dog"]} ${r["amt"]:.0f}' for r in back]
     out += [f'NOT SETTLED YET: {r["track"]} R{r["race"]} {r["dog"]} ${r["amt"]:.0f}' for r in bets if r["status"] == "waiting"]
+    out += [f'CHECK THE PAYOUT ON TAB: {r["track"]} R{r["race"]} {r["dog"]} won ${r["profit"]:.2f} at the full price, but {" and ".join(r["late"])} came out after the bet'
+            for r in done if r["status"] == "Won" and r.get("late") and not r["ded"]]
     return out + [f'CHECK, BetMatic gives this dog two results: {r["track"]} R{r["race"]} {r["dog"]}' for r in bets if r["status"] == "check"]
 
 

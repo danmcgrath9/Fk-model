@@ -106,3 +106,10 @@ def test_betmatics_own_result_is_the_result():
     assert a[4] == "| Mount Gambier | R2 | 1 | Late One | $15 | $4.00 | 10% | Won | +$40.50 |"
     assert a[5] == "3 bets, 2 settled, 1 won, $23 staked on the settled, net +$32.50" and a[6] == "REFUND: Healesville R5 D $6" and a[7].startswith("NOT SETTLED YET: Healesville R5 E")
     assert G.settled([won[0], {**won[1], "status": "Lost", "profit": -5}], f)[0]["status"] == "check" and G.result_lines([]) == ["no bets"]
+    plain = [{**r, "deduction": "0%"} for r in won]                                  # what BetMatic really sends
+    out = next(x for q in f["races"] if q["track"] == "Mount Gambier" and q["race"] == 2 for x in q["dogs"] if x["n"] != 1)
+    out["tab_open"], out["out"] = out.get("tab_open") or [5.0, "2026-12-26T20:00:00Z"], "2099-01-01T00:00:00Z"
+    b = G.result_lines(G.settled(plain, f))
+    assert b[-1] == f"CHECK THE PAYOUT ON TAB: Mount Gambier R2 Late One won $45.00 at the full price, but {out['dog']} came out after the bet"
+    out["out"] = "2020-01-01T00:00:00Z"
+    assert not any("CHECK" in x for x in G.result_lines(G.settled(plain, f)))         # out before the bet: no deduction to look for
