@@ -1,0 +1,186 @@
+"""Test 141: the thoroughbreds' way of staking and laddering, on the dogs (28 Dec 2026).
+
+The founder passed on how the thoroughbred model stakes and places its orders. The dogs already ladder their orders, send before the
+open and cap a dog at 5 units. Not yet tried here:
+
+  1. the stake's shape: k = (sqrt(chance x price) - 1) / (price - 1), and the family it sits in, edge^g / (price - 1), each at the
+     live sheet's total stake, so only who gets the money changes
+  2. the chance pulled towards the market before staking, fitted here (each half's stakes use the other half's fit)
+  3. the stake doubled when TAB opens far over our price
+  4. more or less of Kelly
+  5. one ceiling for every order on a dog, so a price that moves cannot fall between two orders
+
+Who is bet never changes: the live rule. Scored on Test 135's kept ladder as BetMatic bets it (first look 1 second after the price, 0.55 for
+each order after it), paid the price shown and the price TAB's feed shows 40 seconds later (Test 139).
+
+    BSP_STATE=VIC WALK_ALSO=... python research/greyhound/topaz_round100.py DIR LABEL         (WALK_CACHE_DIR)
+
+growth: what the bets add to the log of a bank of 53.5 units if the corrected BSP is right, in hundredths; it is the measure Kelly
+stakes for, and it takes back what a too-large bet risks. Counts, sums and rates only.
+"""
+from __future__ import annotations
+
+import os
+import sys
+import time
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
+import open_brief as OB            # noqa: E402
+import sheet_orders as O           # noqa: E402
+import topaz_round98 as R98        # noqa: E402
+import topaz_round99 as R99        # noqa: E402
+
+GRID = np.asarray(R98.GRID, float)
+TOP = 5.0
+LAGS = (0, 40)
+
+
+def rule(z: dict) -> tuple:
+    """(allowed at each ladder price, the price paid there, our chance there)."""
+    P = z["P"].astype(float)
+    got = 1 + (GRID[None, :] - 1) * (1 - z["ded"][:, None])
+    with np.errstate(divide="ignore", invalid="ignore"):
+        ok = np.isfinite(P) & (P - 1 / got >= OB.MARGIN - 1e-12) & (1 / P < OB.FAIR_MAX) & np.isfinite(z["pred"])[:, None]
+    return ok, got, P
+
+
+def banded(k: np.ndarray, ok: np.ndarray, top: float = TOP) -> np.ndarray:
+    """Units at each band: the smaller of its two ends, 0 unless the rule holds at both."""
+    k = np.where(ok, np.clip(np.nan_to_num(k), 0, top), 0.0)
+    return np.where(ok[:, :-1] & ok[:, 1:], np.minimum(k[:, :-1], k[:, 1:]), 0.0)
+
+
+def expected(s: np.ndarray, z: dict) -> float:
+    """Units the band stakes put on at TAB's first price."""
+    lo, hi = O.cents(GRID)
+    p = z["price"][:, None]
+    return float(s[(p >= lo - 1e-9) & (p <= hi + 1e-9) & z["full"][:, None].astype(bool)].sum())
+
+
+def to_stake(k: np.ndarray, ok: np.ndarray, z: dict, want: float) -> np.ndarray:
+    """k scaled until the sheet stakes `want` units, the cap still on. No result is read."""
+    lo, hi = 0.0, 1.0
+    while expected(banded(k * hi, ok), z) < want and hi < 1e6:
+        hi *= 2
+    for _ in range(40):
+        mid = (lo + hi) / 2
+        lo, hi = (mid, hi) if expected(banded(k * mid, ok), z) < want else (lo, mid)
+    return banded(k * hi, ok)
+
+
+def pull(P: np.ndarray, t: np.ndarray, q: np.ndarray, m: np.ndarray, steps: int = 50) -> np.ndarray:
+    """(c, a, b) of chance = exp(c) P^a t^-b, least squares on BSP's chance weighted by 1 / chance."""
+    X = np.c_[np.ones(m.sum()), np.log(P[m]), -np.log(t[m])]
+    y, w = q[m], np.array([0.0, 1.0, 0.0])
+    for _ in range(steps):
+        mu = np.exp(np.clip(X @ w, -10, 0))
+        d = np.linalg.solve(X.T @ (X * mu[:, None]) + 1e-9 * np.eye(3), X.T @ (y - mu))
+        w = w + d
+        if np.abs(d).max() < 1e-10:
+            break
+    return w
+
+
+def outcome(o: pd.DataFrame, bet: tuple, z: dict) -> dict:
+    """Test 135's score, and the growth and the falls of the bank, a dog's orders together."""
+    a = R98.score(o, bet, z, np.ones(len(z["date"]), bool))
+    row, u, n = o.row.values, o.u.values, len(z["date"])
+    y = bet[0] & z["full"][row].astype(bool)
+    paid = 1 + (np.where(y, bet[1], 1.0) - 1) * (1 - z["ded"][row])
+    on, win = (np.bincount(row, weights=np.where(y, v, 0.0), minlength=n) for v in (u, u * (paid - 1)))
+    q = np.clip(np.nan_to_num(z["q"]), 0, 1)
+    a["growth"] = float(100 * (q * np.log1p(win * OB.UNIT) + (1 - q) * np.log1p(-on * OB.UNIT)).sum())
+    real = pd.Series(np.where(on > 0, np.where(z["won"] == 1, win, -on), 0.0)).groupby(z["date"]).sum()
+    a["fall"], a["most"] = R98.fall(real), float(on.max())
+    return a
+
+
+def table(title: str, which: dict, z: dict, base: str) -> None:
+    halves = [z["date"] < np.datetime64(OB.HALF), z["date"] >= np.datetime64(OB.HALF)]
+    for lag in LAGS:
+        print(f"\n### {title}, paid the price shown {'at the time' if not lag else f'{lag} seconds later'}\n")
+        print("| sheet | dogs bet | units staked | corrected BSP units | per unit | against live (SE) | each half | growth | realised units | "
+              "deepest fall, realised | most on a dog |\n" + "|---" * 11 + "|")
+        ref = outcome(which[base], R99.as_given(which[base], z["path"], 1, 0.55, lag), z)["day"]
+        for name, o in which.items():
+            bet = R99.as_given(o, z["path"], 1, 0.55, lag)
+            a, d = outcome(o, bet, z), None
+            d = a["day"].sub(ref, fill_value=0.0)
+            print(f"| {name} | {a['dogs']:,} | {a['staked']:,.0f} | {a['units']:+,.1f} | {a['units'] / max(a['staked'], 1e-9):+.1%} | "
+                  f"{d.sum():+,.1f} ({d.std() * np.sqrt(len(d)):.1f}) | " + ", ".join(f"{R98.score(o, bet, z, h)['units']:+,.1f}" for h in halves)
+                  + f" | {a['growth']:.1f} | {a['real']:+,.1f} | {a['fall']:.1f} | {a['most']:.1f} |", flush=True)
+
+
+def main(d: str, label: str) -> int:
+    t0 = time.monotonic()
+    print(f"# {label}")
+    z = dict(np.load(Path(os.environ["WALK_CACHE_DIR"]) / R98.KEPT, allow_pickle=False))
+    race = z["race"]
+    ok, got, P = rule(z)
+    with np.errstate(divide="ignore", invalid="ignore"):
+        edge = np.where(ok, got * P - 1, 0.0)
+        quarter = OB.KELLY * edge / (got - 1) / OB.UNIT
+        own = 1 / np.exp(z["ours"])[:, None]                       # our price with no market in it
+    make = lambda s: R98.orders(O.small(s, z["pred"], race, GRID, top=TOP), race)                 # noqa: E731
+    live = banded(quarter, ok)
+    want = expected(live, z)
+    base = "live: a quarter of Kelly"
+    liveo = make(live)
+    print(f"\nthe live sheet stakes {want:,.0f} units at TAB's first price; the rows of parts 1 and 2 are scaled to that")
+
+    a = {base: liveo, "the thoroughbreds' shape, sqrt(chance x price) - 1": make(to_stake((np.sqrt(1 + edge) - 1) / (got - 1), ok, z, want))}
+    for g in (0.5, 0.75, 1.25, 1.5):
+        a[f"edge to the power {g}"] = make(to_stake(edge ** g / (got - 1), ok, z, want))
+    a["the same to win on every dog"] = make(to_stake(ok / (got - 1), ok, z, want))
+    a["the same stake on every dog"] = make(to_stake(ok * 1.0, ok, z, want))
+    table("1. The stake's shape", a, z, base)
+
+    first = z["price"]
+    paid = 1 + (first - 1) * (1 - z["ded"])
+    p1 = z["open"].astype(float)
+    with np.errstate(divide="ignore", invalid="ignore"):
+        m = np.isfinite(p1) & (p1 > 0) & (first > 1) & (p1 - 1 / paid >= OB.MARGIN) & (1 / p1 < OB.FAIR_MAX) & z["full"].astype(bool) & np.isfinite(z["q"])
+    early = z["date"] < np.datetime64(OB.HALF)
+    c = np.zeros_like(P)
+    for name, here, there in (("Feb 2025 to Jan 2026", early, ~early), ("Feb to Aug 2026", ~early, early)):
+        w = pull(p1, paid, z["q"], m & there)
+        print(f"\nthe pull used in {name}, fitted on the other half's {int((m & there).sum()):,} bets: chance = {np.exp(w[0]):.3f} x p^{w[1]:.3f} x t^-{w[2]:.3f}")
+        with np.errstate(divide="ignore", invalid="ignore"):
+            c[here] = np.where(ok[here], np.exp(w[0] + w[1] * np.log(P[here]) - w[2] * np.log(got[here])), 0.0)
+    with np.errstate(divide="ignore", invalid="ignore"):
+        e2 = np.clip(np.where(ok, got * c - 1, 0.0), 0, None)
+    b = {base: liveo, "Kelly on the pulled chance": make(to_stake(e2 / (got - 1), ok, z, want)),
+         "sqrt shape on the pulled chance": make(to_stake((np.sqrt(1 + e2) - 1) / (got - 1), ok, z, want))}
+    table("2. The chance pulled towards the market", b, z, base)
+
+    with np.errstate(divide="ignore", invalid="ignore"):
+        fair = np.where(ok, 1 / P, np.inf)
+        x = {base: liveo}
+        for t in (1.3, 1.5):
+            x[f"doubled at {t}x the open model's price"] = make(banded(quarter * (1 + (got >= t * fair) * (fair < 8)), ok))
+        for t in (1.5, 2.2):
+            x[f"doubled at {t}x our own price"] = make(banded(quarter * (1 + (GRID[None, :] >= t * own) * (own < 8)), ok))
+    table("3. Doubled on the big overlays", x, z, base)
+
+    k = {base: liveo}
+    for f in (0.30, 0.35, 0.5):
+        k[f"{f:.0%} of Kelly, at most 5 units"] = make(banded(quarter * f / OB.KELLY, ok))
+    k["35% of Kelly, at most 10 units"] = R98.orders(O.small(banded(quarter * 0.35 / OB.KELLY, ok, 10.0), z["pred"], race, GRID, top=10.0), race)
+    table("4. More of Kelly", k, z, base)
+
+    same = liveo.assign(hi=liveo.groupby("row").hi.transform("max"))
+    top = float(O.cents(GRID)[1][-1])
+    inner = int((liveo.hi < liveo.groupby("row").hi.transform("max") - 1e-9).sum())
+    print(f"\n{inner:,} of the live sheet's {len(liveo):,} orders have a lower ceiling than their dog's widest order")
+    table("5. The ceilings", {base: liveo, "every order to its dog's highest ceiling": same, f"every order to ${top:g}": liveo.assign(hi=top)}, z, base)
+    print(f"\n{(time.monotonic() - t0) / 60:.0f} minutes")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else "Test 141: the thoroughbreds' staking on the dogs"))
