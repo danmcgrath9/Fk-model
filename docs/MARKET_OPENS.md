@@ -285,3 +285,9 @@ horses that were a bet at TAB's open.
 - Yarra Valley R5-R7 opened 12:03pm: R6 Couldthisbetheone $12 (min $11.52, $50 due) and Cashemcowboy $11 (min $10.72, $54 due), $0 on, no funds. Yarra Valley fully open: $600 due, $0 on.
 - Bunbury (Mon 28 Dec) opened R1 to R7 between 1:37pm and 1:45pm Sun 27 Dec: no opening bet, $0 due. Every top-3 horse opened under its minimum; closest were Grey Ol' Day R5 $4.20 (min $4.91) and Buster Biff R7 $6.50 (min $7.55).
 - Naracoorte (Mon 28 Dec, SA) R1, R2 and R7 opened 8:20am to 8:21am Mon 28 Dec, R3 by 8:24am: $37 due (Bolshoi Babe R7, $17 against $15.32), $0 on. The bot sent $37 at $18 at 8:20:59 and TAB rejected it by 8:21:30.
+- Naracoorte R5 opened 8:26:18 Mon 28 Dec, R4 8:26:42, R6 about 8:30: Ratnaraj R5 $16 against $14.30, $40 due, $0 on. Naracoorte fully open: $77 due, $0 on.
+- CAUSE FOUND (28 Dec): an order left on a horse scratched BEFORE the open is retried by the bot 60 times (about one a second), and nothing else
+  is tried meanwhile. At Naracoorte three scratched horses (Celtic Maley R3, Shaddap R4, Liberty Rae R5) made 428 of the bot's 469 tries and
+  held it from 8:22:28 to 8:29:35, so Ratnaraj was first tried 3m20s after its open. The same fault shows at Randwick on 23 Dec (353 tries,
+  12:43pm to 1:43pm, 3 horses), Toowoomba 23 Dec (60) and Dunkeld 14 Nov (1,215). FIX: cancel the orders on scratched horses before a market
+  opens. Waiting on the founder's word (cancelling live orders needs it).

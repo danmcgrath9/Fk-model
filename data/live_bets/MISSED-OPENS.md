@@ -82,3 +82,4 @@ shortfall was made back. Diesel Desmond (Kerang R2, on by hand) was 4th; Theycal
 | Race day | Meeting | Race | Horse | Opened | Minimum | Due | On | Missed | Why | After |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Mon 28 Dec | Naracoorte (SA) | 7 | Bolshoi Babe (13) | $17 at 8:21am | $15.32 | $37 | $0 | $37 | TAB rejected it (bot sent $37 at $18 at 8:20:59, knocked back by 8:21:30) | $15 at TAB by 8:25am, under the minimum; $11 or less elsewhere |
+| Mon 28 Dec | Naracoorte (SA) | 5 | Ratnaraj (8) | $16 at 8:26:18am | $14.30 | $40 | $0 | $40 | bot late: first try 8:29:38, when it was $10 (it was retrying orders on scratched horses in R3 and R4) | $8.50 at 8:34am |
