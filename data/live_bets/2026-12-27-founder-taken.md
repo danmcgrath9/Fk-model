@@ -26,3 +26,5 @@ BetMatic's server update that afternoon; their support has Newcastle R2 to R7 st
 - Diesel Desmond Kerang R2, $189 at $3.20: 4th (BSP 3.05), winner From Yesterday. -$189.
 - Insolence Seymour R3: WON (BSP 3.45). Multi $194 at $6.33 collects $1,229.18 (+$1,035.18). Single $16 at $6.00 collects $96 (+$80) before any deduction.
 - The Autumn Choice Newcastle R2, $6 at $34: unplaced (BSP 9.28), winner Pay Attention. -$6.
+- Malua Bay Newcastle R4, $63 at $12 and $63 at $8.50: 4th (BSP 3.00), winner Quadria. -$126.
+- Too Big Seymour R5, $29 at $21: unplaced (BSP 26.41), winner Mercurial Boy. -$29.
