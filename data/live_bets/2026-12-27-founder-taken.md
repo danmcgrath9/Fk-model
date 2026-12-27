@@ -32,3 +32,4 @@ BetMatic's server update that afternoon; their support has Newcastle R2 to R7 st
 - Newcastle R5 (interim, winner Dawn Or Dusk): Oakfield Virginia 4th (BSP 6.41), single $96 at $7 and multi $22 lost; Bella Joy Joy 2nd (BSP 7.38), multi $26 lost. -$144.
 - Romuald Seymour R6: WON (BSP 4.44). The $57 multi at $8.00 collects $456 (+$399).
 - Kennedy Compound Orange R5: WON (BSP 2.10). The $176 multi at $4.02 collects $707.52 (+$531.52).
+- Foray Orange R6: unplaced (BSP 4.50, interim), winner Whittello Sun. The $52 multi lost. -$52.
