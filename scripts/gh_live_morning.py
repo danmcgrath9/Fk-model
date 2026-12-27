@@ -238,11 +238,18 @@ def later(a) -> int:
     return 0
 
 
+def share_off(v) -> float:
+    """BetMatic's deduction ("38%", 38, None) as a share of the winnings."""
+    t = str(v if v is not None else "0").strip().rstrip("%")
+    return min(max(float(t) / 100, 0), 1) if re.fullmatch(r"\d+(\.\d+)?", t) else 0.0
+
+
 def settled(records: list, feed: dict) -> list:
     """Each dog TAB took with BetMatic's own result, in race order: {start, track, race, box, dog, amt, price, status,
     profit, ded}. Its orders are added up. status is "waiting" until every one of them is settled, and "check" if
-    BetMatic gives them different results. The profit already has TAB's deduction in it; ded is what that must have
-    been, from a winner's profit (None on any other result)."""
+    BetMatic gives them different results. BetMatic's profit on a winner is BEFORE TAB's deduction for a dog scratched after
+    the bet (seen on Sat 26 Dec's three winners), so the deduction it holds beside the bet is taken off here; ded is the
+    share that came off (None on any other result)."""
     races, box, out = card(feed), {}, []
     for r in feed["races"]:
         box.update({(*raced(r["track"], r["race"]), int(x["n"])): int(x["box"] or x["n"]) for x in r["dogs"]})
@@ -252,7 +259,8 @@ def settled(records: list, feed: dict) -> list:
         t, start, dogs = races.get((v, int(race)), (v, None, {}))
         kinds = {str(r.get("status") or "") for r in mine}
         status = "waiting" if "" in kinds or any(r.get("profit") is None for r in mine) else kinds.pop() if len(kinds) == 1 else "check"
-        profit = None if status == "waiting" else round(sum(float(r["profit"]) for r in mine), 2)
+        net = lambda r: float(r["profit"]) * (1 - share_off(r.get("deduction")) if r["status"] == "Won" else 1)
+        profit = None if status == "waiting" else round(sum(map(net, mine)), 2)
         full = b["pay"] - b["amt"]
         ded = round(1 - profit / full, 3) if status == "Won" and full > 0 else None
         out.append({"start": start.isoformat() if start else "", "track": t, "race": int(race), "box": box.get((v, int(race), int(n)), int(n)),
