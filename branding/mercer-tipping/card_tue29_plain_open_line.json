@@ -8,6 +8,24 @@
    "note": "",
    "bets": [
     {
+     "race": 6,
+     "time": "12:30PM",
+     "horse": "Couldthisbetheone",
+     "price": "$12",
+     "units": "1.00u",
+     "rated": "$8.59",
+     "track": "Yarra Valley"
+    },
+    {
+     "race": 8,
+     "time": "1:30PM",
+     "horse": "Hustle In Heels",
+     "price": "$19",
+     "units": "3.84u",
+     "rated": "$5.82",
+     "track": "Yarra Valley"
+    },
+    {
      "race": 1,
      "time": "1:30PM",
      "horse": "Monumentum",
@@ -26,13 +44,13 @@
      "track": "Corowa (NSW)"
     },
     {
-     "race": 6,
-     "time": "4:00PM",
-     "horse": "Couldthisbetheone",
-     "price": "$12",
-     "units": "1.00u",
-     "rated": "$8.59",
-     "track": "Yarra Valley"
+     "race": 4,
+     "time": "3:47PM",
+     "horse": "Egotistic",
+     "price": "$4.60",
+     "units": "2.90u",
+     "rated": "$3.51",
+     "track": "Bowraville (NSW)"
     },
     {
      "race": 6,
@@ -42,15 +60,6 @@
      "units": "1.32u",
      "rated": "$6.75",
      "track": "Gosford (NSW)"
-    },
-    {
-     "race": 8,
-     "time": "5:00PM",
-     "horse": "Hustle In Heels",
-     "price": "$19",
-     "units": "3.84u",
-     "rated": "$5.82",
-     "track": "Yarra Valley"
     },
     {
      "race": 8,

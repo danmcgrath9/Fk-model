@@ -294,3 +294,4 @@ horses that were a bet at TAB's open.
 - Corowa (Tue 29 Dec, NSW) R1 opened 10:17am Mon 28 Dec: Silver Serenade $3.10 against $2.67, $245 due, $245 on (TAB accepted in full). BetMatic fired at 10:17:31, the bot first checked at 10:17:39 and the bet was placed at 10:18:27, 56 seconds after the fire. First open after the scratched horses' orders were cancelled.
 - Corowa (Tue 29 Dec) R2 to R7 opened 10:20am to 10:31am Mon 28 Dec with no opening bet; closest was Aerialize R2 at $8.00 against $8.41. Corowa in full: $245 due, $245 on. Silver Serenade was $2.25 at TAB by 10:34am.
 - Bowraville (Tue 29 Dec, NSW) R1 to R4 opened 10:39am to 10:44am Mon 28 Dec: Egotistic R4 $4.60 against $4.49, $145 due, $145 on (TAB accepted in full). Fired 10:42:50, bot first checked 10:42:55, placed 10:43:54, 64 seconds after the fire. Nothing due in R1 to R3.
+- Bowraville R5 opened 10:45am Mon 28 Dec, no opening bet. Bowraville in full: $145 due, $145 on. Every Tuesday market is open.
