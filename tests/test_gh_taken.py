@@ -34,8 +34,9 @@ def test_only_the_days_own_dog_orders_are_read():
 
 
 def test_betmatics_own_result_comes_with_each_bet():
-    bm = BM([rec("gh-2026-12-26-themeadows-r4-n3-s1", status="Won", profit="18.00", display_name="someone", average_deduction_percentage="8%"),
+    bm = BM([rec("gh-2026-12-26-themeadows-r4-n3-s1", status="Won", profit="18.00", display_name="someone", notification=7),
              rec("gh-2026-12-26-themeadows-r5-n1-s1", status="")])
+    bm.get = lambda path: {"average_deduction_percentage": "8%"} if path == "/bet/notification/7/" else 1 / 0       # winners only
     won, waiting = T.records(bm, "2026-12-26")
     assert (won["status"], won["profit"], won["deduction"]) == ("Won", "18.00", "8%")
     assert (waiting["status"], waiting["profit"], waiting["deduction"]) == ("", None, None)

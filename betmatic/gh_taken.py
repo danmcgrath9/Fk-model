@@ -29,10 +29,22 @@ from greyhound import sealed               # noqa: E402
 LABEL = re.compile(r"^gh-(\d{4}-\d\d-\d\d)-(.+?)-r(\d+)-n(\d+)-s(\d+)")
 
 
+def deduction(bm, x: dict):
+    """TAB's deduction on a bet for dogs scratched after it, as BetMatic holds it, or None. BetMatic's own `profit` leaves it
+    out (Sat 26 Dec 2026: three winners paid in full there, each with a late scratching), so a settled winner's is asked for."""
+    if x.get("status") != "Won" or not x.get("notification"):
+        return None
+    try:
+        got = bm.get(f"/bet/notification/{x['notification']}/")
+    except requests.RequestException:
+        return "not read"
+    return got.get("average_deduction_percentage") if isinstance(got, dict) else None
+
+
 def records(bm, day: str) -> list:
     """The day's orders that BetMatic has tried: [{venue, race, n, s, took, amount, odds, at, why, status, profit,
     deduction, fields}]. status is BetMatic's own result once TAB has settled the bet: Won, Lost or Refund ("" until
-    then); profit is BetMatic's dollars. fields are the names of what BetMatic holds on the record, never the values."""
+    then); profit is BetMatic's dollars, before TAB's deduction for a late scratching, which is beside it. fields are the names of what BetMatic holds on the record, never the values."""
     d = date.fromisoformat(day)
     out = []
     # an order can be made and bet up to four days before the race (Saturday's city meeting opens on the Wednesday)
@@ -45,7 +57,7 @@ def records(bm, day: str) -> list:
                     "amount": x.get("amount"), "odds": x.get("current_odds"), "at": x.get("submit_time") or x.get("created_at"),
                     "why": "" if took else str(x.get("submit_error") or x.get("submit_result") or "")[:120],
                     "status": str(x.get("status") or ""), "profit": x.get("profit"), "fields": sorted(x),
-                    "deduction": next((v for k, v in x.items() if "deduction" in k), None)})
+                    "deduction": deduction(bm, x) if took else None})
     return out
 
 
@@ -106,7 +118,7 @@ def between(bm, first: str, last: str) -> list:
         r = re.match(r"(.+?)-r(\d+)-n(\d+)", m[2])
         out.append({"day": m[1], "venue": r[1] if r else "", "race": int(r[2]) if r else 0, "n": int(r[3]) if r else 0, "label": lab,
                     "amount": x.get("amount"), "odds": x.get("current_odds"), "at": x.get("submit_time") or x.get("created_at"),
-                    "status": str(x.get("status") or ""), "profit": x.get("profit")})
+                    "status": str(x.get("status") or ""), "profit": x.get("profit"), "deduction": deduction(bm, x)})
     return out
 
 

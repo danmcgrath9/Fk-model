@@ -96,8 +96,9 @@ def test_a_track_has_one_name_and_races_13_and_on_are_found():
 def test_betmatics_own_result_is_the_result():
     done = lambda r, status, profit: {**r, "status": status, "profit": profit}
     f = feed()
-    won = [done(rec("mount-gambier", 2, 1, "10", "4.0"), "Won", "27.00"), done(rec("mount-gambier", 2, 1, "5", "4.0"), "Won", "13.50")]   # 30 and 15 less TAB's 10%
+    won = [done(rec("mount-gambier", 2, 1, "10", "4.0"), "Won", "30.00"), done(rec("mount-gambier", 2, 1, "5", "4.0"), "Won", "15")]   # before TAB's 10%
     lost, back = done(rec("healesville", 5, 4, "8", "2.5"), "Lost", -8), done(rec("healesville", 5, 5, "6", "9.0"), "Refund", 0)
+    won = [{**r, "deduction": d} for r, d in zip(won, ("10%", 10.0))]
     wait, no = done(rec("healesville", 5, 6, "4", "9.0"), "", None), done(rec("mount-gambier", 2, 3, "4", None, False, "x"), "", None)
     rs = G.settled(won + [lost, back, wait, no], f)
     assert [(r["dog"], r["status"], r["profit"], r["ded"]) for r in rs] == [("D", "Refund", 0.0, None), ("E", "waiting", None, None), ("First Up", "Lost", -8.0, None), ("Late One", "Won", 40.5, .1)]
