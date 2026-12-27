@@ -1,0 +1,22 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-26-nhill-r1-n4-s1,1,4,Thekingspalace,6.19,28.57,100,14266794,Notification has been sent.
+fk-2026-12-26-nhill-r3-n3-s1,3,3,Fox Man,7.25,33.20,83,14266840,Notification has been sent.
+fk-2026-12-26-nhill-r4-n4-s1,4,4,Whistler Girl,10.67,47.95,55,14266917,Notification has been sent.
+fk-2026-12-26-ballina-r1-n6-s1,1,6,Antonucci,5.60,15.01,112,14268110,Notification has been sent.
+fk-2026-12-26-ballina-r3-n3-s1,3,3,Ignatius,3.04,3.99,206,14268166,Notification has been sent.
+fk-2026-12-26-ballina-r5-n5-s1,5,5,Imarealamerican,10.16,45.78,57,14268225,Notification has been sent.
+fk-2026-12-26-ballina-r6-n8-s1,6,8,Dellucy,14.95,66.11,38,14268291,Notification has been sent.
+fk-2026-12-26-morphettvilleparks-r7-n11-s1,7,11,Somewhere Soon,20.26,88.25,28,14266137,Notification has been scheduled.
+fk-2026-12-26-morphettvilleparks-r9-n10-s1,9,10,Shystar,9.18,41.55,64,14266181,Notification has been scheduled.
+fk-2026-12-26-randwick-r6-n10-s2,6,10,At Her Mercy,28.22,97.84,6,14268827,Notification has been scheduled.
+fk-2026-12-26-randwick-r6-n7-s1,6,7,She's Assort,26.23,112.81,21,14268841,Notification has been scheduled.
+fk-2026-12-26-toowoomba-r4-n10-s1,4,10,Beelzie,6.29,26.38,124,14265714,rebuilt
+fk-2026-12-26-toowoomba-r6-n3-s1,6,3,Showbiz Vega,8.41,34.75,90,14265890,rebuilt
+fk-2026-12-26-warwick-r1-n1-s1,1,1,Carat King,21.03,83.12,34,14265465,rebuilt
+fk-2026-12-26-warwick-r1-n5-s1,1,5,Worthy Shot,11.86,48.21,62,14265507,rebuilt
+fk-2026-12-26-warwick-r3-n2-s1,3,2,Express Star,5.46,23.05,146,14265605,rebuilt
+fk-2026-12-26-warwick-r3-n2-s2,3,2,Express Star,6.83,23.05,21,14265612,rebuilt
+fk-2026-12-26-warwick-r3-n2-s3,3,2,Express Star,8.46,23.05,167,14265618,rebuilt
+fk-2026-12-26-warwick-r3-n11-s1,3,11,Miss Dramatic,12.76,51.67,57,14265623,rebuilt
+fk-2026-12-26-warwick-r6-n1-s1,6,1,Rubology,8.75,36.09,86,14265905,rebuilt
+fk-2026-12-26-warwick-r6-n1-s2,6,1,Rubology,10.94,36.09,13,14265910,rebuilt

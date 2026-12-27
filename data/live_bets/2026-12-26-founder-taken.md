@@ -92,3 +92,6 @@ Sat 26 Dec, 3:50pm: Whistler Girl ran 3rd, Nhill R4 ($55 at $12 lost; winner Dri
 Sat 26 Dec, 6:14pm: Shystar ran 2nd, Morphettville R9 ($64 at $9.50 lost; winner Meg's Magic $5.50; interim result). Eight run today: two winners, six losses.
 
 Sat 26 Dec, 8:40pm: BEELZIE WON Toowoomba R4 ($124 at $7.50 returns $930, profit $806 before any TAB deduction; started $2.30). Shystar's 2nd is now official. Nine run today: three winners, six losses. Showbiz Vega (Toowoomba R6, 9:32pm) still to run.
+
+Mon 28 Dec, 7:35am, from BetMatic's own settled results: Beelzie paid +$796.70 (1% deduction), Showbiz Vega lost $90. The
+day's real money is 10 bets, 3 won, $1,073 staked, $2,293.20 back, +$1,220.20 (was +$1,229.50).

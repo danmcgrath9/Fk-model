@@ -39,4 +39,4 @@ BetMatic's server update that afternoon; their support has Newcastle R2 to R7 st
 
 **Day total, real money, before any deductions: $1,424 staked, $3,287.30 back, +$1,863.30 (+131%).** Winners: Insolence single and
 multi, Kennedy Compound/Gold Chantilly multi, Romuald multi, Crimmo. Scratched and refunded, not counted: Mochima, Crime Of Passion,
-Making News. Murwillumbah (4 bets, $170) still shows closed: refund not confirmed.
+Making News. Murwillumbah (4 bets, $170) was abandoned: BetMatic shows Boom Boom Bowie's $32 refunded; the other three ($138) were hand bets.

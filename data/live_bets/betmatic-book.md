@@ -1812,9 +1812,9 @@ Sat 14 Nov is priced by the model with no hand shade for the leader bias.
   (+$650), Fox Man $83 at $8 lost, Whistler Girl $55 at $12 lost. Net from the bot at Nhill +$512. Sandown was not sent
   a bet at its open; Drouin is not in BetMatic's schedule.
 - The founder's real money for the day, every state (BetMatic's confirmed bets and his own, at the prices taken): 10
-  bets, 3 won, staked $1,073, returned $2,302.50, profit +$1,229.50. Winners: River Of Rome (Randwick R1) $300 at $2.50
-  less TAB's 17c deduction, +$322.50; Thekingspalace +$650; Beelzie (Toowoomba R4) $124 at $7.50, +$806 before the
-  deduction for that race's scratchings (not reported yet). Refunds $1,202: six scratched bets $764 and Ballina
+  bets, 3 won, staked $1,073, returned $2,293.20, profit +$1,220.20 (corrected 28 Dec from BetMatic's settled results). Winners: River Of Rome (Randwick R1) $300 at $2.50
+  less TAB's 17c deduction, +$322.50; Thekingspalace +$650; Beelzie (Toowoomba R4) $124 at $7.50, +$796.70 after a
+  1% deduction (BetMatic). Refunds $1,202: six scratched bets $764 and Ballina
   (abandoned) $438. Newcastle's bets run on Sun 27 Dec.
 - Cards: no-Mercer (the opening bets, every state) 17 bets after scratchings, 6 won, 31.88u staked, +165.19u.
 - Back book (Sandown r12221223): R5 Gwen's Girl (BSP fav $4.10) 5th, -1.00u. Nhill and Drouin: no backs.
@@ -1833,7 +1833,8 @@ Sat 14 Nov is priced by the model with no hand shade for the leader bias.
 - The founder's own bets, every state, at the prices taken, before any deduction: 16 bets, 5 won, staked $1,424, returned
   $3,287.30, profit +$1,863.30. Winners: Red Rocquette multis with Insolence (+$1,035.18), with Kennedy Compound and Gold
   Chantilly (+$531.52) and with Romuald (+$399); Crimmo (Geraldton R6) $132 at $6.05 (+$666.60); Insolence $16 at $6
-  (+$80). Refunds $159 (Mochima, Crime Of Passion, Making News scratched); Murwillumbah $170 not confirmed.
+  (+$80). Refunds $159 (Mochima, Crime Of Passion, Making News scratched); Murwillumbah $170 (abandoned; BetMatic
+  confirms the refund of Boom Boom Bowie $32, the other three were hand bets).
 - Cards: no-Mercer (the opening bets, every state) 14 bets after scratchings, 4 won, 29.81u staked, +39.21u.
 - Back book: Seymour (r12231553) R6 Romuald (BSP fav $4.44) WON, +3.16u; Kerang no backs.
 - Rules (paper at Betfair SP) on the day, in the 20 Dec split: held -32.08u (4 bets, 1 won; one $25-$40 lay won); didn't
