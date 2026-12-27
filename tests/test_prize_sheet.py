@@ -121,3 +121,16 @@ def test_the_card_before_the_tips_are_out_reads_as_the_test_has_it():
     r = pd.DataFrame({"race_id": [1], "tips": [[]], "analyst_len": [0], "has_suggested": [0.]})
     out, cols = tip_features(d, r)
     assert set(cols) == set(S.P.TIPS) and (out[cols] == 0).all().all()
+
+
+def test_a_race_grv_has_put_nothing_out_for():
+    import pytest
+    import topaz_prize as P
+    df = pd.DataFrame({"pv_len": [5.0], "pv_bestbet": [1.0], "pv_WIN": [1.0], "tip_rank": [1.0], "race_tips": [4.0], "analyst_len": [9.0],
+                       "has_suggested": [1.0], "tip_top": [1.0], "grv_rating": [88.0], "elo": [1500.0], P.PRIZE: [7.0]})
+    b = P.without(df, "grv")
+    assert np.isnan(b.grv_rating[0]) and b.elo[0] == 1500 and b[P.PRIZE][0] == 7
+    assert (b[[c for c in df if c.startswith("pv_") or c in P.TIPS]] == 0).all().all() and df.grv_rating[0] == 88
+    assert P.without(df, "preview").grv_rating[0] == 88                  # Test 134 left the rating in
+    with pytest.raises(ValueError, match="rating"):
+        P.without(df.drop(columns="grv_rating"), "grv")
