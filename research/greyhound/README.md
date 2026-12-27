@@ -11855,3 +11855,56 @@ A dog scratched after the send still has its orders: they now cost about 11 seco
 action=cancel-scratched (`betmatic/out_orders.py`) takes only those orders out, for a day and the days after it, before TAB
 prices their race. It is run by hand, and for real only on the founder's word.
 
+
+## Test 139: the price TAB gives at the open is not the one it shows (27 Dec 2026, `topaz_round99.py`, gh topaz runs 52104452010 and 52106921931, `betmatic/gh_taken.py --logs all`)
+
+The bot's own log for 26 and 27 December. It looked at a dog, saw a price, placed the bet in the same second, and TAB answered
+"odds changed to" another one. Sixteen dogs got as far as a bet:
+
+| | dogs |
+|---|---|
+| TAB gave the price it showed | 5 |
+| gave less | 8 (8% to 31% less) |
+| gave more | 3 (3% to 10% more) |
+| so refused, under our minimum | 4 |
+
+Over the 16 the price given was 0.92 of the price shown. TAB's prices in Betwatch say why: the price given is the one the feed shows
+**30 to 40 seconds later**. TAB's display, and every feed read from it, is that far behind the price TAB bets at. Every backtest and
+paper bet here has been paid the first price shown.
+
+**How often it matters has changed.** Victoria, every runner under $15 at the first price, the share still at that price 40 seconds
+on: 93% to 99% through 2025, 98% to 100% from May to October 2026, **88% in November and 77% in December**
+(to the 26th). The earlier low months are April 2024 (86%) and April 2026 (82%).
+
+**The paper bets since 20 November**, those found in the feed (404 of the three models'; 27 December not yet in it), re-marked at
+the price 40 seconds after TAB's first, taking every bet:
+
+| | bets | at the price shown | 40 seconds on |
+|---|---|---|---|
+| open model | 126 | +30.2 units, +23.4% | +20.2, +15.7% |
+| band sheet | 207 | +55.8, +25.6% | +33.8, +15.5% |
+| corrected blend | 71 | +16.3, +23.0% | +6.0, +8.4% |
+| all three | 404 | +102.3, +24.5% | +60.0, +14.4% |
+
+**The sheets on Test 135's 19 months** (first look 1 second after the price, 0.55 for each order after it), an order let in on the
+price shown and paid the later one, refused outside its range:
+
+| sheet | feed behind by | dogs bet | corrected BSP units | per unit | realised units |
+|---|---|---|---|---|---|
+| small (live) | nothing | 2,590 | +286.6 | +10.5% | +228.4 |
+| small (live) | 40 seconds | 2,528 | +242.6 | +9.1% | +197.6 |
+| band | nothing | 2,598 | +288.9 | +10.7% | +238.7 |
+| band | 40 seconds | 2,477 | +232.8 | +9.1% | +224.2 |
+
+On only the dogs whose price had moved by then, which is what December looks like: the small sheet gets on 82 of 138 (+15.6% a unit,
++33.1% at the price shown) and the band sheet on 34 (+12.9%).
+
+- **The live edge is smaller than the paper said, and still there**: about a seventh of the units in the quiet 19 months, more in a
+  month that moves like this one.
+- **The live small sheet is the right one of the two for this.** Its orders are open upwards, so a price that moves inside the range is
+  still bet; a band sheet's order is refused as soon as the price leaves its band.
+- **No bet goes on under our minimum**: BetMatic checks TAB's answer against it, and refused four of the sixteen.
+- Test 137 said each of 26 December's bets was struck at the price first seen. One was not (shown $7, given $7.50).
+
+From 28 December each settled paper bet also carries `tab_given` (the feed's price 40 seconds after the race's first), whether it would
+have got on, and the result at it (`topaz_morning.add_given`). The record at the price shown is kept beside it.
