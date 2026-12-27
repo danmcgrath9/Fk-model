@@ -288,6 +288,6 @@ horses that were a bet at TAB's open.
 - Naracoorte R5 opened 8:26:18 Mon 28 Dec, R4 8:26:42, R6 about 8:30: Ratnaraj R5 $16 against $14.30, $40 due, $0 on. Naracoorte fully open: $77 due, $0 on.
 - CAUSE FOUND (28 Dec): an order left on a horse scratched BEFORE the open is retried by the bot 60 times (about one a second), and nothing else
   is tried meanwhile. At Naracoorte three scratched horses (Celtic Maley R3, Shaddap R4, Liberty Rae R5) made 428 of the bot's 469 tries and
-  held it from 8:22:28 to 8:29:35, so Ratnaraj was first tried 3m20s after its open. The same fault shows at Randwick on 23 Dec (353 tries,
+  held it up between races, so Ratnaraj was first checked at 8:27:36 by the bot's own log, 1m18s after its open (record created_at times run later than the bot; do not time from them). The same fault shows at Randwick on 23 Dec (353 tries,
   12:43pm to 1:43pm, 3 horses), Toowoomba 23 Dec (60) and Dunkeld 14 Nov (1,215). FIX: cancel the orders on scratched horses before a market
-  opens. Waiting on the founder's word (cancelling live orders needs it).
+  opens. APPROVED by the founder 28 Dec, 8:50am ("Yep you can"): scripts/scratched_orders.py lists them (horse, race and meeting must all match, race not open yet), then fk-betmatic cancel. First run: 8 Corowa orders cancelled, confirmed by BetMatic; Bowraville needed none (Sweet Disposition and Songbird Yessiree are out of other races only).

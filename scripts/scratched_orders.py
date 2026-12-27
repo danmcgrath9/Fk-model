@@ -2,7 +2,7 @@
 
 Founder, 28 Dec 2026: "Yep you can" (cancel orders on scratched horses before every market opens). The bot retries an
 order on a scratched horse about 60 times and tries nothing else meanwhile, so one left in place makes it late to the
-next open (Naracoorte R5 Ratnaraj, 28 Dec, 3m20s late; Randwick, 23 Dec).
+next open (Naracoorte R5 Ratnaraj, 28 Dec, 1m18s late; Randwick, 23 Dec).
 
   python3.13 scripts/scratched_orders.py BETWATCH.md OUT-ledger.csv LEDGER.csv ...
 Then commit, push and run fk-betmatic `cancel` on OUT. Rows already listed in data/state_bets/scratched-cancelled.txt
