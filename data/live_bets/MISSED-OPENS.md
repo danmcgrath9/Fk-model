@@ -92,3 +92,4 @@ shortfall was made back. Diesel Desmond (Kerang R2, on by hand) was 4th; Theycal
 Monday in all, with Down Under Stunnah ($97, Saturday's table): $464 missed of $810 due.
 
 Mon 28 Dec, 9:49 to 9:55am: he put all eight of Monday's missed horses on by hand, one single and seven multis ($498; see 2026-12-28-founder-taken.md).
+Mon 28 Dec, 9:58am: Tuesday's missed Monumentum ($156) and Bivouella's missing $41 also put on by hand, each in a multi with Tomba.

@@ -4,3 +4,8 @@
 
 Placed by the bot on Sat 26 Dec: Bivouella (Gosford R8) $138 at $6.00, Four Inthe Morning (Gosford R6) $66 at $11.00.
 Lilac Storm (Yarra Valley R4) and Cashemcowboy (Yarra Valley R6) are scratched.
+
+Mon 28 Dec, 9:58am and 9:59am (his TAB receipts), two multis, $197, first leg today:
+- $156 at $4.76: Tomba (Lismore R1, Mon) $1.40 x Monumentum (Yarra Valley R1, Tue) $3.40. Collect $742.56.
+- $41 at $5.88: Tomba (Lismore R1, Mon) $1.40 x Bivouella (Gosford R8, Tue) $4.20. Collect $241.08.
+Tuesday so far: 5 bets, $451. TAB balance $3,930.83 at 9:59am.
