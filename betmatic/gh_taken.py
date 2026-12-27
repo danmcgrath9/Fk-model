@@ -3,6 +3,7 @@ it asks BetMatic for the day's bet records and sends, changes and cancels nothin
 
     python betmatic/gh_taken.py 2026-12-26 --known 3 [--minutes 8] [--every 6]
     python betmatic/gh_taken.py 2026-12-26 --logs cranbourne-r5       the bot's own log of each order in that race (all = every race)
+    python betmatic/gh_taken.py 2026-12-15..2026-12-27                every day between, once: what TAB took and BetMatic's own result
 
 It waits until more than `known` of the day's orders have been bet, gives the race's other orders a few seconds, then
 seals the day's records to the card key and stops (a running job's log can't be read, so it ends to say so). With
@@ -92,6 +93,23 @@ def wait(bm, day: str, known: int, minutes: float, every: float, clock=time.mono
         sleep(every)
 
 
+def between(bm, first: str, last: str) -> list:
+    """The orders TAB took on races from first to last, each with its race day (founder, 28 Dec 2026: "What's the ROI on all
+    3 since live"). An order is bet up to four days before its race, so the look starts that much earlier."""
+    a, b = date.fromisoformat(first), date.fromisoformat(last)
+    out = []
+    for x in bm.get_all("/bet/", date_from=str(a - timedelta(days=4)), date_to=str(b + timedelta(days=1)), code="Greyhounds"):
+        lab = str(x.get("label") or "") if isinstance(x, dict) else ""
+        m = re.match(r"^gh-(\d{4}-\d\d-\d\d)-(.*)$", lab)
+        if not m or not first <= m[1] <= last or x.get("submit_result") != "Success":
+            continue
+        r = re.match(r"(.+?)-r(\d+)-n(\d+)", m[2])
+        out.append({"day": m[1], "venue": r[1] if r else "", "race": int(r[2]) if r else 0, "n": int(r[3]) if r else 0, "label": lab,
+                    "amount": x.get("amount"), "odds": x.get("current_odds"), "at": x.get("submit_time") or x.get("created_at"),
+                    "status": str(x.get("status") or ""), "profit": x.get("profit")})
+    return out
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("day")
@@ -101,6 +119,12 @@ def main() -> int:
     ap.add_argument("--logs", default="", help="venue-rN (or all): those orders in the bot's own log, sealed")
     a = ap.parse_args()
     from betmatic_send import BM
+    if ".." in a.day:
+        got = between(BM(), *a.day.split(".."))
+        print(f"{a.day}: {len(got)} orders bet, {sum(bool(r['status']) for r in got)} settled, on {len({(r['day'], r['venue'], r['race'], r['n']) for r in got})} dogs "
+              f"over {len({r['day'] for r in got})} days")
+        print("\n".join(sealed.seal(json.dumps({"between": a.day, "bets": got}).encode())[0]))
+        return 0
     if a.logs:
         got = logs(BM(), a.day, a.logs)
         print(f"{a.day}: the bot's log of {len(got)} orders ({a.logs if a.logs == 'all' else 'one race'})")
