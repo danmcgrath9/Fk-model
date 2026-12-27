@@ -251,15 +251,15 @@ GIVEN_AFTER = 40.0
 
 
 def given_price(race: dict, number, after: float = GIVEN_AFTER) -> float | None:
-    """TAB's price for the runner in the feed `after` seconds after the race's first TAB price (27 Dec 2026, Test 139: the
-    bot saw $3.60, bet in the same second, and TAB gave $3.00, which the feed showed 40 seconds later). None when the dog
-    had no price by then."""
-    t0 = race_opened_at(race)
+    """TAB's price for the runner in the feed `after` seconds after its own first TAB price (27 Dec 2026, Test 139: the
+    bot saw $3.60, bet in the same second, and TAB gave $3.00, which the feed showed 40 seconds later). Its own, not the
+    race's: TAB can price another dog of the race minutes before (Healesville R12, 13 Dec 2026). None when the feed has
+    no price for it."""
     for ru in race.get("runners", []):
-        if str(ru.get("number")) == str(number) and t0 is not None:
+        if str(ru.get("number")) == str(number):
             fl = sorted(((B._ts(f[1]), f[0]) for f in ((ru.get("books") or {}).get("Tab") or {}).get("flucs") or []
                          if f and len(f) > 1 and B._ts(f[1]) is not None), key=lambda f: f[0])
-            had = [p for t, p in fl if (t - t0).total_seconds() <= after]
+            had = [p for t, p in fl if (t - fl[0][0]).total_seconds() <= after]
             return float(had[-1]) if had else None
     return None
 
@@ -273,7 +273,7 @@ def add_given(rows: list, races: list) -> list:
     out = []
     for b in rows:
         r = byid.get(b.get("bw_race"))
-        if not b.get("placed") or not b.get("settled") or b.get("refund") or "tab_given" in b:
+        if not b.get("placed") or not b.get("settled") or b.get("refund") or b.get("given_checked"):
             out.append(b)
             continue
         g = given_price(r, b.get("number")) if r else None          # None: not known, and left out of given_clause
@@ -281,7 +281,7 @@ def add_given(rows: list, races: list) -> list:
         ceil = float(b["high"]) if b.get("high") else float("inf")
         ok = g is not None and floor - 1e-9 <= g <= ceil + 1e-9
         paid = 1 + (g - 1) * (1 - float(b.get("ded") or 0)) if g is not None else None
-        out.append({**b, "tab_given": g, "given_ok": ok,
+        out.append({**b, "tab_given": g, "given_checked": True, "given_ok": ok,
                     "given_profit": 0.0 if not ok else round(paid - 1, 4) if b.get("won") else -1.0})
     return out
 
@@ -592,7 +592,7 @@ def run_watch(day: str, cards, bst, meta, watch_today: bool = True, pricer=None)
         rest = [b for b in ledger if b["day"] != d]
         ledger = rest + refund_scratched(mine, races)
     for d in sorted({b["day"] for b in ledger if b.get("placed") and b.get("settled") and not b.get("refund")
-                     and "tab_given" not in b and b["day"] < day})[-60:]:
+                     and not b.get("given_checked") and b["day"] < day})[-60:]:
         races = [B.compact(r) for r in B.fetch_day(session, d, locations=locations())]
         if races:                                         # an empty answer is tried again tomorrow, not written down
             ledger = [b for b in ledger if b["day"] != d] + add_given([b for b in ledger if b["day"] == d], races)

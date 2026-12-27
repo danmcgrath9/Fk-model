@@ -392,3 +392,10 @@ def test_given_clause_counts_the_bets_that_get_on():
     race = _opening([(3.6, 0), (3.0, 40)])
     rows = M.add_given([_bet(), _bet(need=3.2)], [race])
     assert M.given_clause(rows, [2.0, 1.0]) == "; at the price TAB gave, 1 of 2 get on, +4.00 units on 2.00 staked (+200.0%)"
+
+
+def test_the_given_price_counts_from_the_dog_s_own_first_price():
+    race = _opening([(4.2, 70), (3.8, 75), (3.0, 100), (2.5, 111)])     # the rival was priced 70 seconds before
+    assert M.given_price(race, "7") == 3.0
+    first = M.add_given([_bet()], [race])[0]
+    assert first["given_checked"] and M.add_given([first], []) == [first]      # looked up once, then left
