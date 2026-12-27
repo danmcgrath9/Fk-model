@@ -30,3 +30,4 @@ BetMatic's server update that afternoon; their support has Newcastle R2 to R7 st
 - Too Big Seymour R5, $29 at $21: unplaced (BSP 26.41), winner Mercurial Boy. -$29.
 - Gold Chantilly Geraldton R1: WON (interim, BSP 2.15). The $176 multi at $4.02 ($707.52) now needs Kennedy Compound only.
 - Newcastle R5 (interim, winner Dawn Or Dusk): Oakfield Virginia 4th (BSP 6.41), single $96 at $7 and multi $22 lost; Bella Joy Joy 2nd (BSP 7.38), multi $26 lost. -$144.
+- Romuald Seymour R6: WON (BSP 4.44). The $57 multi at $8.00 collects $456 (+$399).

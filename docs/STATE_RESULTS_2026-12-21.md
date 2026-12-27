@@ -493,3 +493,13 @@ The one thing that holds in every state and every period: bets where the open is
   Eagle Farm's races 9 and 10 leaked into the Sunshine Coast sheet (24 orders, no saddlecloth numbers). price_state.sh now cuts
   each meeting's races out of the export first. The Sunshine Coast sheet had those 24 orders removed (75 orders left); prices
   for its own 8 races are unchanged because each race is normalised on its own.
+
+## TAB and the 8 big bookmakers, re-run Sun 27 Dec 2026 (founder: "Give me backtest for TAB and the 8 big bookies" / "And since we've been live")
+Top 3 rated a race, no metro cap, current state models, other bookmakers only on TAB-filled horses at their own first price, $50 a unit.
+2026 (to mid December): $2,838,015 on $7,813,081, +36%; every month up; held to the MBL in VIC/NSW/QLD only, $2,151,383 on $6,604,245, +33%.
+TAB $609,511 +47%, Sportsbet $336,927 +38%, BetDeluxe $293,927 +34%, PointsBet $285,422 +34%, Ladbrokes $278,321 +33%, Neds $277,398 +33%,
+Unibet $274,398 +34%, Palmerbet $243,570 +36%, Betr $238,540 +32%. (t_big9_months_top3.py, t_big9_table.py; run states one at a time, memory.)
+Since live (VIC 9 Oct, other states 23 Dec, to 26 Dec), the live record's own bets: TAB 393 bets, 815.58u, +797.85u, +98%. The other eight
+694.0u on 1,991.7u, +35%: Neds +121.9u, Ladbrokes +121.5u, Sportsbet +117.1u, BetDeluxe +103.5u, Unibet +93.2u, PointsBet +88.6u,
+Palmerbet +30.6u, Betr +17.6u. October's other-bookmaker figures rest on 90 of the 112 bets that could be rebuilt; BetDeluxe has no prices
+for the other states. Only about a third of TAB's bets were still in price at another bookmaker. (t_big9_since_live.py.)
