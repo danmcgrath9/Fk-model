@@ -18,7 +18,7 @@ from bw_data import ONE_NAME, runner_rows
 BSP = """
 query GetRaces($limit: Int, $offset: Int, $types: [RaceType!], $locations: [String!], $dateFrom: String!, $dateTo: String!) {
   races(limit: $limit, offset: $offset, types: $types, locations: $locations, dateFrom: $dateFrom, dateTo: $dateTo) {
-    number betfairMapping { win } meeting { track } runners { number betfairMarkets { marketId sp lastPriceTraded marketTotalMatched } }
+    id number betfairMapping { win } meeting { id track } runners { id number betfairMarkets { id marketId sp lastPriceTraded marketTotalMatched } }
   }
 }"""
 
