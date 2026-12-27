@@ -35,3 +35,8 @@ BetMatic's server update that afternoon; their support has Newcastle R2 to R7 st
 - Foray Orange R6: unplaced (BSP 4.50, interim), winner Whittello Sun. The $52 multi lost. -$52.
 - Call The Option Orange R7, $118 at $6.05: unplaced (BSP 9.30), winner Grande Diablo. -$118.
 - Hurkle Durkle Townsville R8, $185 at $5.50: unplaced (BSP 7.80, interim), winner Dub Stepping. -$185.
+- Crimmo Geraldton R6, $132 at $6.05: WON (BSP 8.73). Collects $798.60 (+$666.60).
+
+**Day total, real money, before any deductions: $1,424 staked, $3,287.30 back, +$1,863.30 (+131%).** Winners: Insolence single and
+multi, Kennedy Compound/Gold Chantilly multi, Romuald multi, Crimmo. Scratched and refunded, not counted: Mochima, Crime Of Passion,
+Making News. Murwillumbah (4 bets, $170) still shows closed: refund not confirmed.
