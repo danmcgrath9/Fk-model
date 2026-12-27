@@ -9,3 +9,6 @@ Mon 28 Dec, 9:58am and 9:59am (his TAB receipts), two multis, $197, first leg to
 - $156 at $4.76: Tomba (Lismore R1, Mon) $1.40 x Monumentum (Yarra Valley R1, Tue) $3.40. Collect $742.56.
 - $41 at $5.88: Tomba (Lismore R1, Mon) $1.40 x Bivouella (Gosford R8, Tue) $4.20. Collect $241.08.
 Tuesday so far: 5 bets, $451. TAB balance $3,930.83 at 9:59am.
+
+Mon 28 Dec, 10:01am (his TAB receipt): Hustle In Heels (Yarra Valley R8, no. 5) $192 at $8.50, TAB. Collect $1,632. The full stake that was due at the $19
+open; the rule's stake at $8.50 is $78 (minimum $7.64). TAB showed $7.00 straight after. Tuesday so far: 6 bets, $643. TAB balance $3,738.83.
