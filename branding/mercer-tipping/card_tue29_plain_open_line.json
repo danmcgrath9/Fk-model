@@ -8,6 +8,15 @@
    "note": "",
    "bets": [
     {
+     "race": 1,
+     "time": "10:00AM",
+     "horse": "Monumentum",
+     "price": "$4.80",
+     "units": "3.11u",
+     "rated": "$3.33",
+     "track": "Yarra Valley"
+    },
+    {
      "race": 6,
      "time": "12:30PM",
      "horse": "Couldthisbetheone",
@@ -23,15 +32,6 @@
      "price": "$19",
      "units": "3.84u",
      "rated": "$5.82",
-     "track": "Yarra Valley"
-    },
-    {
-     "race": 1,
-     "time": "1:30PM",
-     "horse": "Monumentum",
-     "price": "$4.80",
-     "units": "3.11u",
-     "rated": "$3.33",
      "track": "Yarra Valley"
     },
     {
