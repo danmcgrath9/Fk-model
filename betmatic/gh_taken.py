@@ -29,7 +29,9 @@ LABEL = re.compile(r"^gh-(\d{4}-\d\d-\d\d)-(.+?)-r(\d+)-n(\d+)-s(\d+)")
 
 
 def records(bm, day: str) -> list:
-    """The day's orders that BetMatic has tried: [{venue, race, n, s, took, amount, odds, at, why}]."""
+    """The day's orders that BetMatic has tried: [{venue, race, n, s, took, amount, odds, at, why, status, profit,
+    deduction, fields}]. status is BetMatic's own result once TAB has settled the bet: Won, Lost or Refund ("" until
+    then); profit is BetMatic's dollars. fields are the names of what BetMatic holds on the record, never the values."""
     d = date.fromisoformat(day)
     out = []
     # an order can be made and bet up to four days before the race (Saturday's city meeting opens on the Wednesday)
@@ -40,7 +42,9 @@ def records(bm, day: str) -> list:
         took = x.get("submit_result") == "Success"
         out.append({"venue": m[2], "race": int(m[3]), "n": int(m[4]), "s": int(m[5]), "took": took,
                     "amount": x.get("amount"), "odds": x.get("current_odds"), "at": x.get("submit_time") or x.get("created_at"),
-                    "why": "" if took else str(x.get("submit_error") or x.get("submit_result") or "")[:120]})
+                    "why": "" if took else str(x.get("submit_error") or x.get("submit_result") or "")[:120],
+                    "status": str(x.get("status") or ""), "profit": x.get("profit"), "fields": sorted(x),
+                    "deduction": next((v for k, v in x.items() if "deduction" in k), None)})
     return out
 
 
@@ -105,7 +109,8 @@ def main() -> int:
     got = wait(BM(), a.day, a.known, a.minutes, a.every)
     took = [r for r in got if r["took"]]
     print(f"{a.day}: {len(took)} orders bet ({a.known} known before), {len(got) - len(took)} tried and not taken, "
-          f"on {len({(r['venue'], r['race'], r['n']) for r in took})} dogs in {len({(r['venue'], r['race']) for r in took})} races")
+          f"on {len({(r['venue'], r['race'], r['n']) for r in took})} dogs in {len({(r['venue'], r['race']) for r in took})} races; "
+          f"{sum(bool(r['status']) for r in took)} of those orders settled")
     lines, _ = sealed.seal(json.dumps({"day": a.day, "records": got}).encode())
     print("\n".join(lines))
     return 0
