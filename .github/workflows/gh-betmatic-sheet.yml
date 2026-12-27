@@ -14,9 +14,9 @@ on:
   workflow_dispatch:
     inputs:
       action:
-        description: 'send (the sheet as Market Open bets), cancel (every order this job sent for the day), cancel-waiting (the same, only the ones BetMatic still lists as waiting: seconds, for what a cancel left behind), cancel-scratched (only the orders on dogs scratched since they were sent, for the day and `later` days after), release (after a cancel, on the founder''s word: the day''s races may be sent once more; refused while any of their orders is still waiting), timing (read only: how many seconds after the open the bot had each order, on a few races of each race day, for orders made in the three days up to the day given; seconds and counts only), or check (read only: the balance and whether the bot is running)'
+        description: 'send (the sheet as Market Open bets), cancel (every order this job sent for the day), cancel-waiting (the same, only the ones BetMatic still lists as waiting: seconds, for what a cancel left behind), cancel-scratched (only the orders on dogs scratched since they were sent, for the day and `later` days after), again (on the founder''s word: takes the waiting orders of the day and `later` days after off BetMatic, race by race, and lets each race BetMatic shows as cleared be sent once more; betmatic/again.py), release (after a cancel, on the founder''s word: the day''s races may be sent once more; refused while any of their orders is still waiting), timing (read only: how many seconds after the open the bot had each order, on a few races of each race day, for orders made in the three days up to the day given; seconds and counts only), or check (read only: the balance and whether the bot is running)'
         type: choice
-        options: [send, cancel, cancel-waiting, cancel-scratched, release, timing, check]
+        options: [send, cancel, cancel-waiting, cancel-scratched, again, release, timing, check]
         default: 'send'
       day:
         description: 'the race day, YYYY-MM-DD in Melbourne (blank = tomorrow)'
@@ -111,7 +111,7 @@ jobs:
 
       # All the codes share one TAB session and one queue (23 Dec 2026), so a send waits for any other BetMatic job to end.
       - name: One BetMatic job at a time
-        if: github.event.inputs.action == 'send' && github.event.inputs.dry_run != 'yes'
+        if: (github.event.inputs.action == 'send' || github.event.inputs.action == 'again') && github.event.inputs.dry_run != 'yes'
         run: |
           ours=$(grep -l "environment: betmatic" .github/workflows/*.yml | sort)
           for i in $(seq 180); do
@@ -229,6 +229,16 @@ jobs:
                   # BetMatic's answers by their code only
                   python betmatic/betmatic_send.py cancel "$RUNNER_TEMP/out.csv" $SEND | sed -E 's/^[0-9]+ ([0-9]{3}) .*/answered \1/; s/^DRY RUN.*/dry run: nothing cancelled/' | sort | uniq -c
                 done
+              done
+              exit "$BAD" ;;
+            again)
+              # 28 Dec 2026, founder: "Cancel them and make them $50". A race TAB has priced, or with an order that fired, is left
+              case "$LATER" in [0-4]) ;; *) echo "later must be 0 to 4"; exit 1;; esac
+              BAD=0
+              for k in $(seq 0 "$LATER"); do
+                D=$(date -d "$DAY + $k day" +%F)
+                ls "$L"/sheet_"${D}"-betmatic*-ledger.csv >/dev/null 2>&1 || { echo "$D: nothing sent"; continue; }
+                python betmatic/again.py "$L/sent_${D}.csv" "$L"/sheet_"${D}"-betmatic*-ledger.csv --day "$D" --states $STATES $SEND || BAD=1
               done
               exit "$BAD" ;;
             release)
