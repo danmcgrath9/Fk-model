@@ -1,7 +1,0 @@
-label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
-fk-2026-12-29-bowraville-r3-n7-s1,3,7,Songbird Yessiree,7.94,36.22,75,14277930,Notification has been scheduled.
-fk-2026-12-29-bowraville-r1-n4-s1,1,4,Sweet Disposition,9.80,44.24,60,14280594,Notification has been scheduled.
-fk-2026-12-29-bowraville-r1-n4-s3,1,4,Sweet Disposition,16.22,44.24,74,14280612,Notification has been scheduled.
-fk-2026-12-29-bowraville-r1-n4-s2,1,4,Sweet Disposition,12.25,44.24,14,14280621,Notification has been scheduled.
-fk-2026-12-29-bowraville-r3-n7-s3,3,7,Songbird Yessiree,13.29,36.22,92,14281326,Notification has been scheduled.
-fk-2026-12-29-bowraville-r3-n7-s2,3,7,Songbird Yessiree,9.93,36.22,17,14281343,Notification has been scheduled.
