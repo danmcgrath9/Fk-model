@@ -1,0 +1,22 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-10-15-warrnambool-r3-n7-s1,3,7,Who I Think I Am,2.00,,1,13921037,Notification has been sent.
+fk-2026-10-21-geelong-r5-n7-s1,5,7,Murshidi,4.89,11.42,66,13959428,Notification has been scheduled.
+fk-2026-10-21-geelong-r5-n7-s2,5,7,Murshidi,6.11,11.42,60,13959429,Notification has been scheduled.
+fk-2026-10-21-geelong-r6-n12-s1,6,12,Jenni You Think,11.71,26.19,49,13959434,Notification has been scheduled.
+fk-2026-10-23-cranbourne-r6-n2-s1,6,2,Castellar,14.80,37.22,18,13965503,Notification has been scheduled.
+fk-2026-10-23-cranbourne-r2-n5-s1-ao,2,5,Eye For An Eye,16.33,39.67,73,13967988,Notification has been sent.
+fk-2026-10-23-cranbourne-r2-n5-s2-ao,2,5,Eye For An Eye,20.41,39.67,22,13967989,Notification has been sent.
+fk-2026-10-23-cranbourne-r2-n11-s1-ao,2,11,Superstock,12.84,31.18,98,13967990,Notification has been sent.
+fk-2026-10-23-cranbourne-r6-n2-s1-tp,6,2,Castellar,11.00,37.22,17,13968264,Notification has been sent.
+fk-2026-10-24-flemington-r2-n9-s1-ao,2,9,Turbo Saint,14.76,36.90,26,13967866,Notification has been sent.
+fk-2026-10-24-flemington-r9-n14-s1-ao,9,14,Classic Gem,8.80,21.99,44,13967877,Notification has been sent.
+fk-2026-10-24-flemington-r9-n3-s1-ao,9,3,Shockletz,9.72,24.30,40,13967884,Notification has been sent.
+fk-2026-10-31-doomben-r5-n-s1-don,5,1,Kick Up Rocky,3.10,9.90,250,14025325,Notification has been sent.
+fk-2026-10-31-newcastle-r5-n7-s1-don2,5,7,Bundy Belle,3.10,11.40,200,14025328,Notification has been sent.
+fk-2026-10-31-doomben-r6-n15-s1-don2,6,15,Vintage Vibes,4.60,18.00,100,14025329,Notification has been sent.
+fk-2026-10-31-doomben-r6-n15-s1-don3,6,15,Vintage Vibes,1.50,6.00,100,14025368,Notification has been sent.
+fk-2026-11-02-ballarat-r4-n-s1-now,4,1,Best Terms,2.60,5.46,331,14024783,Notification has been sent.
+fk-2026-11-14-dunkeld-r2-n4-s1,2,4,Cracked It,2.61,3.99,126,14102307,Notification has been scheduled.
+fk-2026-11-14-dunkeld-r2-n4-s2,2,4,Cracked It,3.26,3.99,29,14102308,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r5-n4-s1,5,4,Excelamidas,7.87,15.01,76,14219099,Notification has been scheduled.
+fk-2026-12-18-cranbourne-r9-n6-s1,9,6,Brickendon,15.44,68.15,36,14219146,Notification has been scheduled.
