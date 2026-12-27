@@ -71,6 +71,15 @@
      "track": "Sapphire Coast (NSW)"
     },
     {
+     "race": 7,
+     "time": "5:40PM",
+     "horse": "Bolshoi Babe",
+     "price": "$17",
+     "units": "0.74u",
+     "rated": "$11.27",
+     "track": "Naracoorte (SA)"
+    },
+    {
      "race": 8,
      "time": "5:50PM",
      "horse": "Mandy Canrun",
