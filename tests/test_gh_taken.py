@@ -74,3 +74,11 @@ def test_the_bots_log_of_one_race_only():
     assert len(T.logs(B(), "2026-12-26", "all")) == 3 and T.logs(B(), "2026-12-25", "all") == []
     assert got[0]["bets"][0]["amount"] == 4 and "display_name" not in got[0]["bets"][0]
     assert [g["bets"] for g in T.logs(B(), "2026-12-26", "cranbourne-r11")][1] == []
+
+
+def test_every_real_bet_between_two_days_with_betmatics_result():
+    bm = BM([rec("gh-2026-12-17-healesville-r4-n7-b12", status="Lost", profit="-4.00"), rec("gh-2026-12-26-themeadows-r2-n1-s1-x", status="Won", profit=18),
+             rec("gh-2026-12-20-sale-r1-n2-s1", took=False), rec("gh-2026-12-14-sale-r1-n2-s1", status="Won", profit=9), rec("fk-2026-12-20-flemington-r1-n1-s1", status="Won", profit=9)])
+    got = T.between(bm, "2026-12-15", "2026-12-27")
+    assert [(g["day"], g["venue"], g["race"], g["n"], g["status"]) for g in got] == [("2026-12-17", "healesville", 4, 7, "Lost"), ("2026-12-26", "themeadows", 2, 1, "Won")]
+    assert bm.asked == [("/bet/", {"date_from": "2026-12-11", "date_to": "2026-12-28", "code": "Greyhounds"})]
