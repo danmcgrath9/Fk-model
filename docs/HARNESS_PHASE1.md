@@ -1231,3 +1231,8 @@ ahead, middle) and 96% of Tuesday's before the open. Races TAB opens DAYS ahead:
 Other sources of drivers looked at: TAB's site refuses GitHub's runners (403 and 500; not worked around); harness.org.au needs approval; Racing Queensland's meeting pages
 exist days ahead, but the runners on them come from a licensed form company's widget and the form guide links to harness.org.au. None is used. Open: permission from
 harness.org.au's owners, or Betwatch loading harness cards when fields are released.
+
+**All states and $100 a bet, 28 December 2026.** WA and SA had been left out on Test 25 (the old model: WA -9.5%, SA -18.0% on 17 bets), which the new model made out of date: its
+sheet returned +8.7% in WA (619 bets) and +30.9% in SA (153). Told that, and advised to add SA but keep WA on paper as the weakest state, the founder chose: "Nope add all, and also $100
+units". The switch is $100 a bet in VIC, QLD, NSW, TAS, SA and WA, every day, from the races of 29 December (every race of the 28th had opened). Real bets so far were 19 settled at $25: 6
+winners, +$127.00, +26.7%; the earlier plan was to look at a bigger stake after 50.
