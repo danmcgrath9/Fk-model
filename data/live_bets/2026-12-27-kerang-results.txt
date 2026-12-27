@@ -1,0 +1,74 @@
+## kerang-20261227: 73 entries
+R1 Vain Beauty              finish 1  SP 3.0  BSP 3.39
+R1 At The Buffet            finish 2  SP 11.0  BSP 15.0
+R1 Makati                   finish 3  SP 9.5  BSP 12.5
+R1 Ironbox                  finish 4  SP 61.0  BSP 105.74
+R1 Ninetyfiveinafifty       finish 5  SP 4.6  BSP 5.8
+R1 Wanted Enuff             finish 6  SP 4.4  BSP 4.64
+R1 Manhattan Darling        finish 7  SP 11.0  BSP 11.5
+R1 Gravitational Girl       finish 8  SP 15.0  BSP 19.5
+R1 Nectarous Prince         finish 9  SP 15.0  BSP 20.91
+R2 From Yesterday           finish 1  SP 3.1  BSP 3.2
+R2 Ole Dansker              finish 2  SP 4.8  BSP 5.35
+R2 Empathetic               finish 3  SP 17.0  BSP 20.9
+R2 Diesel Desmond           finish 4  SP 2.5  BSP 3.05
+R2 Better Shape Up          finish 5  SP 11.0  BSP 15.0
+R2 Makeshift                finish 6  SP 13.0  BSP 18.6
+R2 Tilly Faith              finish 7  SP 61.0  BSP 140.0
+R2 Bushell                  finish 8  SP 61.0  BSP 113.93
+R2 Anastasios               finish 9  SP 101.0  BSP 180.0
+R2 Tennessee Sheriff        finish 10  SP 51.0  BSP 190.0
+R3 Royal Overture           finish 1  SP 2.7  BSP 3.39
+R3 Cee Rose                 finish 2  SP 5.5  BSP 7.2
+R3 Shades Of Sheriff        finish 3  SP 71.0  BSP 85.0
+R3 Water Mill               finish 4  SP 6.0  BSP 7.63
+R3 Ruby From Zadar          finish 5  SP 7.0  BSP 8.03
+R3 Fiore Darancio           finish 6  SP 11.0  BSP 13.5
+R3 Cosmic Snitz             finish 7  SP 11.0  BSP 12.51
+R3 Reel Raider              finish 8  SP 8.5  BSP 11.32
+R3 Norfolk Victory          finish 9  SP 41.0  BSP 77.34
+R3 La Shadow                finish 10  SP 31.0  BSP 56.87
+R4 Chantra                  finish 1  SP 1.6  BSP 1.71
+R4 Eight Under              finish 2  SP 26.0  BSP 44.33
+R4 Wambeen                  finish 3  SP 10.0  BSP 12.0
+R4 Surely Special           finish 4  SP 7.5  BSP 7.98
+R4 Red Light Rachel         finish 5  SP 8.5  BSP 12.76
+R4 The Comanche             finish 6  SP 61.0  BSP 189.42
+R4 Holly's Star             finish 7  SP 19.0  BSP 31.81
+R4 Jingu Express            finish 8  SP 14.0  BSP 23.71
+R4 Ruscello                 finish 9  SP 41.0  BSP 78.82
+R4 Apple Eyes               finish 10  SP 21.0  BSP 38.0
+R5 Roughnut                 finish 1  SP 31.0  BSP 61.71
+R5 Minesite                 finish 2  SP 8.0  BSP 11.94
+R5 Densetsu                 finish 3  SP 7.0  BSP 6.3
+R5 Bokeem                   finish 4  SP 4.0  BSP 4.4
+R5 Frederick                finish 5  SP 2.9  BSP 3.53
+R5 Cortain                  finish 6  SP 21.0  BSP 33.53
+R5 Miss Himalaya            finish 7  SP 4.8  BSP 6.55
+R5 Hillbily Kynection       finish 8  SP 16.0  BSP 16.59
+R5 Snow On Her              finish 9  SP 81.0  BSP 190.0
+R6 Snappy Beau              finish 1  SP 3.0  BSP 2.99
+R6 Cool Charlie             finish 2  SP 6.0  BSP 8.44
+R6 Dougie's Dream           finish 3  SP 14.0  BSP 20.33
+R6 Flux                     finish 4  SP 9.5  BSP 13.0
+R6 Poetic Storm             finish 5  SP 2.7  BSP 3.15
+R6 King's Chamber           finish 6  SP 26.0  BSP 40.0
+R6 Raging Monkey            finish 7  SP 9.0  BSP 11.82
+R6 Mexican Moon             finish 8  SP 81.0  BSP 220.0
+R6 Gypsy King               finish 9  SP 101.0  BSP 279.65
+R7 Before The War           finish 1  SP 9.0  BSP 10.0
+R7 Vintell                  finish 2  SP 4.6  BSP 4.51
+R7 Please Me Do             finish 3  SP 4.4  BSP 6.4
+R7 Jailhouse                finish 4  SP 26.0  BSP 37.37
+R7 Packers Journey          finish 5  SP 8.0  BSP 10.25
+R7 El Salto                 finish 6  SP 21.0  BSP 40.0
+R7 Caribbean Villa          finish 7  SP 3.5  BSP 4.41
+R7 The Birthday Party       finish 8  SP 10.0  BSP 11.5
+R7 Shalailed                finish 9  SP 12.0  BSP 15.06
+R8 Brazenga                 finish 1  SP 1.5  BSP 1.57
+R8 Lim's Ida                finish 2  SP 7.5  BSP 11.48
+R8 Nothin' Surer            finish 3  SP 8.5  BSP 12.82
+R8 Mukatila                 finish 4  SP 12.0  BSP 17.38
+R8 Hollerasaurous           finish 5  SP 12.0  BSP 19.0
+R8 Ollandia Beach           finish 6  SP 10.0  BSP 16.5
+R8 The Maggstar             finish 7  SP 26.0  BSP 44.34
