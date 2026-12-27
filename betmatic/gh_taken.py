@@ -30,21 +30,23 @@ LABEL = re.compile(r"^gh-(\d{4}-\d\d-\d\d)-(.+?)-r(\d+)-n(\d+)-s(\d+)")
 
 
 def deduction(bm, x: dict):
-    """TAB's deduction on a bet for dogs scratched after it, as BetMatic holds it, or None. BetMatic's own `profit` leaves it
-    out (Sat 26 Dec 2026: three winners paid in full there, each with a late scratching), so a settled winner's is asked for."""
-    if x.get("status") != "Won" or not x.get("notification"):
+    """The deduction BetMatic holds for a settled winner, or None. It has been 0% on every bet ever read, and BetMatic's
+    profit is the full price, so a 0% does not say TAB took nothing (28 Dec 2026)."""
+    n = x.get("notification")                              # the order the bet came from: its id, or the order itself
+    n = n.get("id") if isinstance(n, dict) else n
+    if x.get("status") != "Won" or not n:
         return None
     try:
-        got = bm.get(f"/bet/notification/{x['notification']}/")
-    except requests.RequestException:
-        return "not read"
+        got = bm.get(f"/bet/notification/{n}/")
+    except requests.RequestException as e:
+        return f"not read: {getattr(e.response, 'status_code', type(e).__name__)}, a {type(x['notification']).__name__}"
     return got.get("average_deduction_percentage") if isinstance(got, dict) else None
 
 
 def records(bm, day: str) -> list:
     """The day's orders that BetMatic has tried: [{venue, race, n, s, took, amount, odds, at, why, status, profit,
     deduction, fields}]. status is BetMatic's own result once TAB has settled the bet: Won, Lost or Refund ("" until
-    then); profit is BetMatic's dollars, before TAB's deduction for a late scratching, which is beside it. fields are the names of what BetMatic holds on the record, never the values."""
+    then); profit is BetMatic's dollars at the full price. fields are the names of what BetMatic holds on the record, never the values."""
     d = date.fromisoformat(day)
     out = []
     # an order can be made and bet up to four days before the race (Saturday's city meeting opens on the Wednesday)
@@ -113,10 +115,12 @@ def between(bm, first: str, last: str) -> list:
     for x in bm.get_all("/bet/", date_from=str(a - timedelta(days=4)), date_to=str(b + timedelta(days=1)), code="Greyhounds"):
         lab = str(x.get("label") or "") if isinstance(x, dict) else ""
         m = re.match(r"^gh-(\d{4}-\d\d-\d\d)-(.*)$", lab)
-        if not m or not first <= m[1] <= last or x.get("submit_result") != "Success":
+        # a dog bet under any other label (sent by hand through BetMatic) is kept too, on the day it was bet
+        when = m[1] if m else str(x.get("submit_time") or x.get("created_at") or "")[:10] if isinstance(x, dict) else ""
+        if not first <= when <= last or x.get("submit_result") != "Success" or lab.startswith(("fk-", "hr-")):
             continue
-        r = re.match(r"(.+?)-r(\d+)-n(\d+)", m[2])
-        out.append({"day": m[1], "venue": r[1] if r else "", "race": int(r[2]) if r else 0, "n": int(r[3]) if r else 0, "label": lab,
+        r = re.match(r"(.+?)-r(\d+)-n(\d+)", m[2] if m else lab)
+        out.append({"day": when, "venue": r[1] if r else "", "race": int(r[2]) if r else 0, "n": int(r[3]) if r else 0, "label": lab,
                     "amount": x.get("amount"), "odds": x.get("current_odds"), "at": x.get("submit_time") or x.get("created_at"),
                     "status": str(x.get("status") or ""), "profit": x.get("profit"), "deduction": deduction(bm, x)})
     return out
