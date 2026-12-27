@@ -347,3 +347,48 @@ def test_watch_reads_the_small_sheet_beside_the_band_sheet(monkeypatch):
                        clock=lambda: next(t), sleep=lambda s: None, sheet=pd.DataFrame({"stake": [.02]}),
                        small=pd.DataFrame({"stake": [.01, .01]}))
     assert [b["model"] for b in bets] == ["Band sheet", "Small sheet"]              # once each, on the first poll
+
+
+def _opening(flucs, rid="r1", number="7"):
+    """A race whose dog has these [price, seconds after TAB's first price] flucs, and a rival priced throughout."""
+    at = lambda s: f"2026-12-26T21:18:{51 + s:02d}.000Z" if s < 9 else f"2026-12-26T21:{19 + (s - 9) // 60:02d}:{(s - 9) % 60:02d}.000Z"
+    return {"id": rid, "results": [["7"]], "runners": [
+        {"number": number, "books": {"Tab": {"flucs": [[p, at(s)] for p, s in flucs]}}},
+        {"number": "1", "books": {"Tab": {"flucs": [[2.0, at(0)]]}}}]}
+
+
+def _bet(**k):
+    return {"model": "open model", "day": "2026-12-27", "number": "7", "bw_race": "r1", "placed": True, "settled": True,
+            "won": True, "ded": 0.0, "profit": 2.6, "need": 2.9, **k}
+
+
+def test_the_price_tab_gave_is_the_feed_s_forty_seconds_on():
+    race = _opening([(3.6, 0), (3.0, 40), (2.5, 80)])                  # Gawler R1, 27 Dec 2026
+    assert M.given_price(race, "7") == 3.0
+    b = M.add_given([_bet()], [race])[0]
+    assert b["tab_given"] == 3.0 and b["given_ok"] and b["given_profit"] == 2.0 and b["profit"] == 2.6
+    assert M.add_given([_bet(won=False)], [race])[0]["given_profit"] == -1.0
+    assert M.add_given([_bet(ded=0.1)], [race])[0]["given_profit"] == 1.8         # 10c in the dollar off the winnings
+
+
+def test_a_price_under_the_minimum_or_outside_the_order_is_refused():
+    race = _opening([(3.6, 0), (3.0, 40)])
+    b = M.add_given([_bet(need=3.2)], [race])[0]
+    assert not b["given_ok"] and b["given_profit"] == 0.0
+    up = _opening([(3.6, 0), (4.0, 30)])
+    assert M.add_given([_bet(need=None, low=3.32, high=3.78)], [up])[0]["given_ok"] is False
+    assert M.add_given([_bet()], [up])[0]["given_ok"] is True
+
+
+def test_given_leaves_refunds_unsettled_and_unknown_alone():
+    race = _opening([(3.6, 0)])
+    for b in (_bet(refund=True), _bet(settled=False), _bet(placed=False)):
+        assert M.add_given([b], [race]) == [b]
+    unknown = M.add_given([_bet(bw_race="other")], [race])[0]
+    assert unknown["tab_given"] is None and M.given_clause([unknown], [1.0]) == ""
+
+
+def test_given_clause_counts_the_bets_that_get_on():
+    race = _opening([(3.6, 0), (3.0, 40)])
+    rows = M.add_given([_bet(), _bet(need=3.2)], [race])
+    assert M.given_clause(rows, [2.0, 1.0]) == "; at the price TAB gave, 1 of 2 get on, +4.00 units on 2.00 staked (+200.0%)"

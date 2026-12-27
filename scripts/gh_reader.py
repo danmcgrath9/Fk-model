@@ -123,10 +123,16 @@ def day_lines(ledger: list, day: str) -> list[str]:
             got = "" if not b.get("placed") else f"{float(b.get('profit') or 0) * units(b):+.2f}u" if b.get("settled") else ""
             out.append(f"{b['venue']} R{b['race_no']} box {b.get('box')} {b['dog']} open {b.get('tab_open')} "
                        f"{units(b):.2f}u {'' if b.get('placed') else 'MISSED '}{result(b)} {got} "
-                       f"paid {b.get('paid')} final {b.get('tab_final')}")
+                       f"paid {b.get('paid')} final {b.get('tab_final')}"
+                       + (f" given {b['tab_given']}{'' if b.get('given_ok') else ' (refused)'}" if b.get("tab_given") else ""))
         st = [b for b in rows if b.get("placed") and b.get("settled") and not b.get("refund")]
         out.append(f"{m}: {len(st)} settled, {sum(bool(b['won']) for b in st)} won, {sum(units(b) for b in st):.2f}u staked, "
                    f"{sum(float(b['profit']) * units(b) for b in st):+.2f}u")
+        g = [b for b in st if b.get("tab_given")]           # the price TAB gave, not the one it showed (Test 139)
+        if g:
+            on = [b for b in g if b["given_ok"]]
+            out.append(f"{m} at the price TAB gave: {len(on)} of {len(g)} on, {sum(bool(b['won']) for b in on)} won, "
+                       f"{sum(units(b) for b in on):.2f}u staked, {sum(float(b['given_profit']) * units(b) for b in on):+.2f}u")
     return out
 
 
