@@ -74,14 +74,14 @@ def main(bf_dir, bw_dir, label):
             l, h = gap(b, z["s"]); print(f"| {n} | {z['u']:+,.0f} | {z['roi']:+.1%} | {l:+.1%} to {h:+.1%} | {z['worth']:+.1%} | {z['down']:.0f} | {z['per']:.1f} | {z['month']:+.0f} | {z['big']:.1f} |")
     print("\n## Rule 3\n"); parts = ("Jul to Dec 2025", "2026, first half", "2026, second half"); ok = []
     for n in STEPS:
-        u, d = (sum(Z[k][n][m] > Z[k][flat][m] for k in parts) for m in ("u", "per")); g = Z["2026"][n]["worth"] - Z["2026"][flat]["worth"]; yes = u == d == 3 and g >= 0; ok += [n] * yes
+        u, d = (sum(Z[k][n][m] > Z[k][flat][m] for k in parts) for m in ("u", "per")); g = Z["2026"][n]["worth"] - Z["2026"][flat]["worth"]; yes = u == d == 3 and g >= 0; ok += [n] if yes else []
         print(f"- {n}: more profit in {u} of 3, more per unit of fall in {d} of 3, worth {g:+.1%}: {'YES' if yes else 'no'}")
     x, E = O["2026"]; lo, hi = spot(x.lo), spot(x.hi); races = x.race.nunique(); print(f"\n## What it takes, 2026\n\nnow: {len(x) / races:.1f} orders a race\n")
     for n, (f, cuts, pay) in STEPS.items():
         many = [orders(l, h, f(E[i], GRID), cuts) for i, (l, h) in enumerate(zip(lo, hi))]; s = PLANS[n](a); k = len(a) / s.sum()
         print(f"- {n}: {sum(many) / races:.1f} orders a race, at most {max(many)} a horse; stakes at $100 a bet on average: " + ", ".join(f"${100 * k * p:.0f} ({(s == p).mean():.0%} of bets)" for p in pay))
     best = max(ok, key=lambda n: Z["2026"][n]["per"]) if ok else None; print(f"\nchosen: {best or 'none, flat stays'}")
-    shown = [flat] + [n for n in (best or "Kelly, 3 steps",)]
+    shown = [flat] + (ok or ["Kelly, 3 steps"])
     print("\n| 2026 by state | bets, winners | " + " | ".join(f"{n}: units, return" for n in shown) + " |\n|---|---|" + "---|" * len(shown)); r = returns(a)[0]
     for s in SIX:
         m = a.state.astype(str).eq(s).to_numpy(); print(f"| {s} | {m.sum()}, {int(a.won[m].sum())} | " + " | ".join((lambda q: f"{(q * r)[m].sum():+.0f}, {(q * r)[m].sum() / q[m].sum():+.1%}")(Z["2026"][n]["s"]) for n in shown) + " |")
