@@ -16,6 +16,8 @@ t = open(bwf).read()
 a, b = t.find("CSV-BEGIN") + len("CSV-BEGIN"), t.find("CSV-END")
 first = {}   # (date, track, race, name) -> TAB first price
 for r in csv.DictReader(io.StringIO(t[a:b].strip())):
+    if r["track"].endswith(" T"):   # "Geraldton T" is Betwatch's second copy of the same meeting
+        continue
     v = (r.get("tab_first") or "").split(":")[0]
     try:
         v = float(v)

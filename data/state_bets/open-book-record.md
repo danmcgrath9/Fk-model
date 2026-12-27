@@ -23,6 +23,12 @@ reported. Totals only; no per-runner market data is kept here.
 | Sat 26 Dec 2026 | SA | Morphettville Parks | 3 | 0 | 3.28u | -3.28u | 2 of 3 |
 | Sat 26 Dec 2026 | WA | Albany, Esperance, Pinjarra | 0 | 0 | 0.00u | 0.00u | |
 | **Sat 26 Dec 2026** | **All other states** | | **12** | **4** | **19.79u** | **+81.77u (+$4,089)** | **8 of 12** |
+| Sun 27 Dec 2026 | NSW | Newcastle (Beaumont, put back from Sat 26 Dec) | 5 | 0 | 7.15u | -7.15u | 5 of 5 |
+| Sun 27 Dec 2026 | NSW | Orange | 3 | 1 | 6.92u | +7.16u | 2 of 3 |
+| Sun 27 Dec 2026 | QLD | Townsville | 1 | 0 | 3.26u | -3.26u | 0 of 1 |
+| Sun 27 Dec 2026 | WA | Geraldton | 1 | 1 | 2.63u | +14.46u | 0 of 1 |
+| Sun 27 Dec 2026 | TAS | Hobart | 0 | 0 | 0.00u | 0.00u | |
+| **Sun 27 Dec 2026** | **All other states** | | **10** | **2** | **19.96u** | **+11.21u (+$561)** | **7 of 10** |
 
 Wed 23 Dec notes: two opening bets were scratched and are void (Canterbury R2, Ipswich R5). The Canterbury R2 winner's
 payout is before the deduction for that scratching. BetMatic placed nothing on these meetings (they opened before the
@@ -42,6 +48,13 @@ track), Albany, Esperance or Pinjarra. Queanbeyan, Quirindi, Wellington, Tumut, 
 in the price feed, so no opening bet is counted there. With Victoria (Nhill: 5 bets, 2 won, 12.09u, +83.42u; Sandown:
 none) the country was 17 bets, 6 won, 31.88u staked, +165.19u (+$8,260). Since 23 Dec the other states are 33 bets, 9
 won, 77.25u staked, +122.91u (+$6,146).
+
+Sun 27 Dec notes: Newcastle was bet at the original open (its bets stood when the meeting was put back a day). Six opening
+bets were scratched and are void (Newcastle R1 twice, R5, R7 twice; Orange R5). Both winners (Orange R5 Kennedy Compound,
+Geraldton R6 Crimmo) ran in races with a scratching, so their payouts are before that deduction. Murwillumbah was closed
+before it was run, so its five opening bets are void. No opening bet at Hobart. With Victoria (Seymour: 3 bets, 2 won,
+6.07u, +31.78u; Kerang: 1 bet, 0 won, 3.78u, -3.78u) the country was 14 bets, 4 won, 29.81u staked, +39.21u (+$1,960).
+Since 23 Dec the other states are 43 bets, 11 won, 97.21u staked, +134.12u (+$6,706).
 
 ## Betfair rules (paper, at Betfair SP), other states, day by day
 

@@ -1,92 +1,92 @@
 # Orange (NSW) Sun 27 Dec, Dead, final fields; NSW's own model; PAPER ONLY
-1, Rutley Exceeds, 0, 0
-1, Long Live, 0, 0
-1, Cabaret Queen, 0, 0
-1, Prizing, 0, 0
-1, Hot Chocks, 0, 0
-1, Tass Mon, 0, 0
-1, Cleansing Aura, 0, 0
-1, Red Rocquette, 0, 0
-2, Will To Excel, 0, 0
-2, Semper Fortis, 0, 0
-2, Shadow Shot, 0, 0
-2, Minister Garrett, 0, 0
-2, Queen Tavane, 0, 0
-2, Anladio, 0, 0
-2, Kurithea, 0, 0
-3, Nightwalker, 0, 0
-3, Miss Maverick, 0, 0
-3, Pluck 'n' Spy, 0, 0
-3, Master Psychic, 0, 0
-3, Hallowedismyname, 0, 0
-3, Moon Fragment, 0, 0
-3, Silent Uprising, 0, 0
-3, Another Mission, 0, 0
-3, Segreto, 0, 0
-3, Bogey Free, 0, 0
-3, Blazing Courage, 0, 0
-3, Malua Bay, 0, 0
-3, Wichipu, 0, 0
-3, Lord Bassett, 0, 0
-4, Knife's Edge, 0, 0
-4, Philipsburg, 0, 0
-4, Macleay, 0, 0
-4, How's It Kev, 0, 0
-4, Deep Snow, 0, 0
-4, All In The Mind, 0, 0
-4, Sebilla, 0, 0
-4, Maracaibo Sun, 0, 0
+1, Rutley Exceeds, 0, 0, tab_open 19
+1, Long Live, 0, 0, tab_open 11
+1, Cabaret Queen, 0, 0, tab_open 11
+1, Prizing, 0, 0, tab_open 51
+1, Hot Chocks, 0, 0, tab_open 4.6
+1, Tass Mon, 0, 0, tab_open 26
+1, Cleansing Aura, 0, 0, tab_open 4.6
+1, Red Rocquette, 0, 0, tab_open 1.65
+2, Will To Excel, 0, 0, tab_open 3.8
+2, Semper Fortis, 0, 0, tab_open 4.6
+2, Shadow Shot, 0, 0, tab_open 16
+2, Minister Garrett, 0, 0, tab_open 6.5
+2, Queen Tavane, 0, 0, tab_open 11
+2, Anladio, 0, 0, tab_open 3.8
+2, Kurithea, 0, 0, tab_open 3.8
+3, Nightwalker, 0, 0, tab_open 17
+3, Miss Maverick, 0, 0, tab_open 17
+3, Pluck 'n' Spy, 0, 0, tab_open 51
+3, Master Psychic, 0, 0, tab_open 23
+3, Hallowedismyname, 0, 0, tab_open 81
+3, Moon Fragment, 0, 0, tab_open 18
+3, Silent Uprising, 0, 0, tab_open 41
+3, Another Mission, 0, 0, tab_open 61
+3, Segreto, 0, 0, tab_open 7.5
+3, Bogey Free, 0, 0, tab_open 3.7
+3, Blazing Courage, 0, 0, tab_open 71
+3, Malua Bay, 0, 0, tab_open 2.3
+3, Wichipu, 0, 0, tab_open 41
+3, Lord Bassett, 0, 0, tab_open 6.5
+4, Knife's Edge, 0, 0, tab_open 18
+4, Philipsburg, 0, 0, tab_open 31
+4, Macleay, 0, 0, tab_open 6
+4, How's It Kev, 0, 0, tab_open 7
+4, Deep Snow, 0, 0, tab_open 31
+4, All In The Mind, 0, 0, tab_open 31
+4, Sebilla, 0, 0, tab_open 19
+4, Maracaibo Sun, 0, 0, tab_open 15
 4, Johnny Smash, SCR
-4, The Stars Align, 0, 0
-4, Deepwater Artist, 0, 0
-4, Senjutsu, 0, 0
-4, Hip Hip Ole, 0, 0
-5, Dark Thinker, 0, 0
+4, The Stars Align, 0, 0, tab_open 15
+4, Deepwater Artist, 0, 0, tab_open 6.5
+4, Senjutsu, 0, 0, tab_open 3.5
+4, Hip Hip Ole, 0, 0, tab_open 4.2
+5, Dark Thinker, 0, 0, tab_open 6.5
 5, Queen Kicker, SCR
-5, Portsmouth, 0, 0
-5, Highland Lad, 0, 0
+5, Portsmouth, 0, 0, tab_open 9.5
+5, Highland Lad, 0, 0, tab_open 26
 5, Bull Rush Boy, SCR
-5, The Beast, 0, 0
+5, The Beast, 0, 0, tab_open 14
 5, Spanish Night, SCR
-5, Good Hotspur, 0, 0
-5, Allusive Intent, 0, 0
-5, Allusive Shadow, 0, 0
+5, Good Hotspur, 0, 0, tab_open 4.6
+5, Allusive Intent, 0, 0, tab_open 21
+5, Allusive Shadow, 0, 0, tab_open 26
 5, Balmain Warrior, SCR
-5, Malietoa, 0, 0
-5, Kennedy Compound, 0, 0
+5, Malietoa, 0, 0, tab_open 34
+5, Kennedy Compound, 0, 0, tab_open 4
 5, Propane, SCR
 5, Gittya Own, SCR
-5, Termeilian, 0, 0
-5, Mr Bohemian, 0, 0
-5, Above Board, 0, 0
-6, Flying Corsair, 0, 0
-6, Houdini Spirit, 0, 0
-6, Elderberry Wine, 0, 0
-6, Magic Forest, 0, 0
-6, Head Capitalist, 0, 0
-6, Cool As Ted, 0, 0
-6, Missile Mo, 0, 0
-6, Our Lady Peace, 0, 0
-6, Chappolicious, 0, 0
-6, Whittello Sun, 0, 0
-6, Zealands Princess, 0, 0
-6, Foray, 0, 0
-6, Forjori, 0, 0
-6, Wild Bombshell, 0, 0
-7, Street Swagger, 0, 0
+5, Termeilian, 0, 0, tab_open 14
+5, Mr Bohemian, 0, 0, tab_open 4
+5, Above Board, 0, 0, tab_open 18
+6, Flying Corsair, 0, 0, tab_open 17
+6, Houdini Spirit, 0, 0, tab_open 21
+6, Elderberry Wine, 0, 0, tab_open 13
+6, Magic Forest, 0, 0, tab_open 51
+6, Head Capitalist, 0, 0, tab_open 18
+6, Cool As Ted, 0, 0, tab_open 6
+6, Missile Mo, 0, 0, tab_open 12
+6, Our Lady Peace, 0, 0, tab_open 4.6
+6, Chappolicious, 0, 0, tab_open 7.5
+6, Whittello Sun, 0, 0, tab_open 17
+6, Zealands Princess, 0, 0, tab_open 51
+6, Foray, 0, 0, tab_open 12
+6, Forjori, 0, 0, tab_open 12
+6, Wild Bombshell, 0, 0, tab_open 4.2
+7, Street Swagger, 0, 0, tab_open 15
 7, Extreme Merger, SCR
 7, Bushwalker, SCR
-7, Divine Conclusion, 0, 0
-7, Mariota, 0, 0
-7, Johnny Boz, 0, 0
-7, King Edward, 0, 0
-7, Coyote, 0, 0
-7, Chebici, 0, 0
-7, So You Ready, 0, 0
-7, Call The Option, 0, 0
-7, Borjnord, 0, 0
-7, Grande Diablo, 0, 0
-7, Gittya Own, 0, 0
-7, Hailstones, 0, 0
+7, Divine Conclusion, 0, 0, tab_open 12
+7, Mariota, 0, 0, tab_open 11
+7, Johnny Boz, 0, 0, tab_open 17
+7, King Edward, 0, 0, tab_open 71
+7, Coyote, 0, 0, tab_open 15
+7, Chebici, 0, 0, tab_open 34
+7, So You Ready, 0, 0, tab_open 41
+7, Call The Option, 0, 0, tab_open 6
+7, Borjnord, 0, 0, tab_open 19
+7, Grande Diablo, 0, 0, tab_open 13
+7, Gittya Own, 0, 0, tab_open 4.2
+7, Hailstones, 0, 0, tab_open 6
 7, Messy Star, SCR
-7, Tassorts Pride, 0, 0
+7, Tassorts Pride, 0, 0, tab_open 4.6
