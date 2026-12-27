@@ -20,3 +20,8 @@ $527 across the six multis depends on Red Rocquette (our price $2.03).
 Not taken: Sardar (Newcastle R4), his call: he already has Malua Bay in that race.
 Sardar was missed on Wed 23 Dec, when Newcastle's Saturday market first opened ($8.00 open, $123 due, $0 on):
 BetMatic's server update that afternoon; their support has Newcastle R2 to R7 still open as a fault.
+
+## Results as they come (Betwatch placings; deductions not included until TAB reports them)
+- Red Rocquette Orange R1: WON (BSP 1.47). All six multis alive.
+- Diesel Desmond Kerang R2, $189 at $3.20: 4th (BSP 3.05), winner From Yesterday. -$189.
+- Insolence Seymour R3: WON (BSP 3.45). Multi $194 at $6.33 collects $1,229.18 (+$1,035.18). Single $16 at $6.00 collects $96 (+$80) before any deduction.
