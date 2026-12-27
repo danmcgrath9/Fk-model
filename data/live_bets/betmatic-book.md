@@ -1852,3 +1852,4 @@ Sat 14 Nov is priced by the model with no hand shade for the leader bias.
 - Against Betfair SP: 28 of 49 beat it, 1.36x on average (each bet equal), 1.11x median, 1.28x weighted by stake. Singles 25 of 43, 1.41x;
   multis 3 of 6, 1.02x (legs' BSPs multiplied). TAB's deduction is known for 9 of the 43 singles only.
 - No recorded stake, not counted: Aethelwulf and Cosmic Crusader (Sat 24 Oct). Bets of 5 to 17 Oct not counted (some never confirmed).
+- CORRECTION (Mon 28 Dec, 9:35am): Murwillumbah's meeting (Sun 27 Dec) is being run at Lismore on Mon 28 Dec, so those bets ($170) were not all refunds. See 2026-12-28-founder-taken.md; settle Amazigh Torque $78 at $8 (and Boom Boom Bowie $32 at $6 if TAB kept it) with Monday.
