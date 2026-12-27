@@ -9,6 +9,9 @@ workflows (gh-taken, gh-sheet-now) over and over and opens what they seal; it se
     CARD_PRIV=KEY.pem python3 scripts/gh_live_morning.py later DIR --day 2026-12-27 --days 3
         one look at the days AFTER --day, for meetings TAB opens days ahead (they are sent early, 26 Dec 2026): prints each
         dog taken since the last look (DIR/later_state.json), or that there is nothing new.
+    CARD_PRIV=KEY.pem python3 scripts/gh_live_morning.py results DIR --day 2026-12-27
+        the day's real bets with BetMatic's OWN result and profit (28 Dec 2026, founder: "they should be able to pull actual
+        results from betmatic"): a table row a dog, the totals, refunds apart, and what TAB has not settled yet.
     python3 scripts/gh_live_morning.py picture DIR OUT.png --day 2026-12-27 [--unit 15]
         his card style: race-time order, units, the price we got big, TAB's price at the last look small. Needs the font:
         npm pack @fontsource/barlow-condensed@5.3.1, unpacked into DIR/font (DIR/font/package/files/...).
@@ -36,7 +39,10 @@ REPO = "repos/danmcgrath9/Fk-model"
 
 
 def key(v) -> str:
-    return re.sub(r"[^a-z]", "", str(v).lower())
+    """One name a track: our orders say "Sandown (SAP)" and "Meadows (MEP)" where the price feed says "Sandown Park" and
+    "The Meadows" (28 Dec 2026: a Sandown bet TAB took came out with no name and would have been called missed)."""
+    k = re.sub(r"[^a-z]", "", re.sub(r"\(.*?\)", "", str(v).lower()))
+    return {"sandownpark": "sandown", "themeadows": "meadows"}.get(k, k)
 
 
 def mel(t) -> datetime:
@@ -51,9 +57,17 @@ def load(p: Path, empty):
     return json.loads(p.read_text()) if p.exists() else empty
 
 
+def raced(track, race) -> tuple:
+    """(track's one name, race number) as our orders have them: the feed lists a meeting's races 13 and on as "Shepparton
+    Extra" 1, 2, and our orders call them Shepparton 13, 14."""
+    name, more = re.subn(r"\s+Extra$", "", str(track))
+    return key(name), int(float(race)) + 12 * more
+
+
 def card(feed: dict) -> dict:
     """{(track, race): (its name, its start, {number: dog})} from the prices the sheet check sealed."""
-    return {(key(r["track"]), int(r["race"])): (r["track"], mel(r["start"]), {int(d["n"]): d["dog"] for d in r["dogs"]}) for r in feed.get("races", [])}
+    return {raced(r["track"], r["race"]): (re.sub(r"\s+Extra$", "", r["track"]), mel(r["start"]), {int(d["n"]): d["dog"] for d in r["dogs"]})
+            for r in feed.get("races", [])}
 
 
 def by_dog(records: list) -> dict:
@@ -61,7 +75,7 @@ def by_dog(records: list) -> dict:
     out: dict = {}
     for r in records:
         if r["took"]:
-            d = out.setdefault(f'{key(r["venue"])}|{r["race"]}|{r["n"]}', {"amt": 0.0, "pay": 0.0, "orders": 0, "at": r["at"]})
+            d = out.setdefault("{}|{}|{}".format(*raced(r["venue"], r["race"]), r["n"]), {"amt": 0.0, "pay": 0.0, "orders": 0, "at": r["at"]})
             d["amt"] += float(r["amount"]); d["pay"] += float(r["amount"]) * float(r["odds"]); d["orders"] += 1
             d["at"] = min(d["at"], r["at"])
     return out
@@ -109,7 +123,7 @@ def new_open(feed: dict, seen: dict, took: dict, unit: float, sent: datetime) ->
             out.append(f'OPEN: TAB has {n} of {len(feed["races"])} races priced at {clock(at)}')
         seen["open"] = n
     for r in feed["small"]:
-        k = f'{key(r["venue"])}|{int(float(r["race_no"]))}|{int(float(r["box"]))}'
+        k = "{}|{}|".format(*raced(r["venue"], r["race_no"])) + str(int(float(r["box"])))
         if k in seen["fired"]:
             continue
         ours = bool(r.get("placed")) and not (r.get("tab_open_at") and mel(r["tab_open_at"]) < went(r, sent))
@@ -224,6 +238,51 @@ def later(a) -> int:
     return 0
 
 
+def settled(records: list, feed: dict) -> list:
+    """Each dog TAB took with BetMatic's own result, in race order: {start, track, race, box, dog, amt, price, status,
+    profit, ded}. Its orders are added up. status is "waiting" until every one of them is settled, and "check" if
+    BetMatic gives them different results. The profit already has TAB's deduction in it; ded is what that must have
+    been, from a winner's profit (None on any other result)."""
+    races, box, out = card(feed), {}, []
+    for r in feed["races"]:
+        box.update({(*raced(r["track"], r["race"]), int(x["n"])): int(x["box"] or x["n"]) for x in r["dogs"]})
+    for k, b in by_dog(records).items():
+        v, race, n = k.split("|")
+        mine = [r for r in records if r["took"] and (*raced(r["venue"], r["race"]), r["n"]) == (v, int(race), int(n))]
+        t, start, dogs = races.get((v, int(race)), (v, None, {}))
+        kinds = {str(r.get("status") or "") for r in mine}
+        status = "waiting" if "" in kinds or any(r.get("profit") is None for r in mine) else kinds.pop() if len(kinds) == 1 else "check"
+        profit = None if status == "waiting" else round(sum(float(r["profit"]) for r in mine), 2)
+        full = b["pay"] - b["amt"]
+        ded = round(1 - profit / full, 3) if status == "Won" and full > 0 else None
+        out.append({"start": start.isoformat() if start else "", "track": t, "race": int(race), "box": box.get((v, int(race), int(n)), int(n)),
+                    "dog": dogs.get(int(n), f"runner {n}"), "amt": b["amt"], "price": b["pay"] / b["amt"], "status": status, "profit": profit, "ded": ded})
+    return sorted(out, key=lambda r: (r["start"], r["track"], r["race"], r["dog"]))
+
+
+def result_lines(rs: list) -> list:
+    """The table, a row a dog, then the totals. Refunds are not bets: they are listed apart."""
+    money = lambda x: f"{'-' if x < 0 else '+'}${abs(x):.2f}"
+    row = lambda r: (f'| {r["track"]} | R{r["race"]} | {r["box"]} | {r["dog"]} | ${r["amt"]:.0f} | ${r["price"]:.2f} | '
+                     f'{f"{r["ded"]:.0%}" if r["ded"] else "none" if r["status"] == "Won" else "-"} | {r["status"]} | {"" if r["profit"] is None else money(r["profit"])} |')
+    bets = [r for r in rs if r["status"] != "Refund"]; done = [r for r in bets if r["status"] != "waiting"]; back = [r for r in rs if r["status"] == "Refund"]
+    out = ["| Meeting | Race | Box | Dog | Stake | Price | Deduction | Result | Profit |", "|---|---|---|---|---|---|---|---|---|", *map(row, bets)] if bets else ["no bets"]
+    if bets:
+        out.append(f'{len(bets)} bets, {len(done)} settled, {sum(r["status"] == "Won" for r in done)} won, ${sum(r["amt"] for r in done):.0f} staked on the settled, net {money(sum(r["profit"] for r in done))}')
+    out += [f'REFUND: {r["track"]} R{r["race"]} {r["dog"]} ${r["amt"]:.0f}' for r in back]
+    out += [f'NOT SETTLED YET: {r["track"]} R{r["race"]} {r["dog"]} ${r["amt"]:.0f}' for r in bets if r["status"] == "waiting"]
+    return out + [f'CHECK, BetMatic gives this dog two results: {r["track"]} R{r["race"]} {r["dog"]}' for r in bets if r["status"] == "check"]
+
+
+def results(a) -> int:
+    d = Path(a.dir); d.mkdir(parents=True, exist_ok=True)
+    got = run("gh-taken.yml", {"day": a.day, "known": 0, "minutes": 0}, 900)["records"]
+    rs = settled(got, run("gh-sheet-now.yml", {"day": a.day}, 300)) if any(r["took"] for r in got) else []
+    (d / f"results_{a.day}.json").write_text(json.dumps(rs))
+    print("\n".join(result_lines(rs)))
+    return 0
+
+
 CSS = """*{margin:0;padding:0;box-sizing:border-box;font-style:normal}body{width:1080px;background:#14233a;color:#fff;font-family:BC;padding:52px 72px}
 h1{font-weight:800;font-size:92px;line-height:.95}.dt{display:flex;justify-content:space-between;color:#8f9ebb;font-weight:500;font-size:32px;letter-spacing:4px;margin-top:2px}
 .bar{height:6px;background:#dfb04a;margin:10px 0 4px}.r{display:flex;align-items:center;height:88px;border-bottom:2px solid #2a3a56}.l{width:96px;text-align:center}.l b{display:block;background:#dfb04a;color:#14233a;border-radius:8px;font-weight:700;font-size:28px;line-height:36px}.l i{font-weight:500;font-size:20px;color:#9aa8c4;letter-spacing:1px;line-height:24px;display:block}
@@ -236,7 +295,7 @@ SHOT = """const {chromium}=require('playwright');(async()=>{const b=await chromi
 def rows(records: list, feed: dict) -> list:
     """The bets TAB took, in race-time order: (start, track, race, dog, box, price, note, dollars, green)."""
     races, at, out = card(feed), mel(feed["at"]), []
-    live = {(key(r["track"]), int(r["race"])): {int(x["n"]): x for x in r["dogs"]} for r in feed["races"]}
+    live = {raced(r["track"], r["race"]): {int(x["n"]): x for x in r["dogs"]} for r in feed["races"]}
     money = lambda p: "$" + (f"{p:.2f}" if round(p, 2) % 1 else f"{int(round(p))}")
     for k, b in by_dog(records).items():
         v, race, n = k.split("|")
@@ -271,10 +330,11 @@ def main() -> int:
     w = sub.add_parser("watch"); w.add_argument("dir"); w.add_argument("--until", default="10:00"); w.add_argument("--sent", default="03:00")
     p = sub.add_parser("picture"); p.add_argument("dir"); p.add_argument("out")
     n = sub.add_parser("later"); n.add_argument("dir"); n.add_argument("--days", type=int, default=3)
-    for x in (w, p, n):
+    q = sub.add_parser("results"); q.add_argument("dir")
+    for x in (w, p, n, q):
         x.add_argument("--day", required=True); x.add_argument("--unit", type=float, default=15.0)
     a = ap.parse_args()
-    return {"watch": watch, "later": later, "picture": picture}[a.cmd](a)
+    return {"watch": watch, "later": later, "picture": picture, "results": results}[a.cmd](a)
 
 
 if __name__ == "__main__":
