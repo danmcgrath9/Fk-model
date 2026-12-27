@@ -33,6 +33,15 @@ def test_only_the_days_own_dog_orders_are_read():
     assert bm.asked == [("/bet/", {"date_from": "2026-12-22", "date_to": "2026-12-27", "code": "Greyhounds"})]
 
 
+def test_betmatics_own_result_comes_with_each_bet():
+    bm = BM([rec("gh-2026-12-26-themeadows-r4-n3-s1", status="Won", profit="18.00", display_name="someone", average_deduction_percentage="8%"),
+             rec("gh-2026-12-26-themeadows-r5-n1-s1", status="")])
+    won, waiting = T.records(bm, "2026-12-26")
+    assert (won["status"], won["profit"], won["deduction"]) == ("Won", "18.00", "8%")
+    assert (waiting["status"], waiting["profit"], waiting["deduction"]) == ("", None, None)
+    assert "display_name" in won["fields"] and "someone" not in str(won)
+
+
 def test_it_ends_on_a_new_bet_and_takes_the_rest_of_the_race():
     one, two = rec("gh-2026-12-26-themeadows-r4-n3-s1"), rec("gh-2026-12-26-themeadows-r4-n5-s1")
     bm, slept = BM([], requests.ConnectionError(), [one], [one, two]), []
