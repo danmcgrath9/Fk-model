@@ -83,3 +83,10 @@ shortfall was made back. Diesel Desmond (Kerang R2, on by hand) was 4th; Theycal
 |---|---|---|---|---|---|---|---|---|---|---|
 | Mon 28 Dec | Naracoorte (SA) | 7 | Bolshoi Babe (13) | $17 at 8:21am | $15.32 | $37 | $0 | $37 | TAB rejected it (bot sent $37 at $18 at 8:20:59, knocked back by 8:21:30) | $15 at TAB by 8:25am, under the minimum; $11 or less elsewhere |
 | Mon 28 Dec | Naracoorte (SA) | 5 | Ratnaraj (8) | $16 at 8:26:18am | $14.30 | $40 | $0 | $40 | bot late: its own log shows the first price check at 8:27:36, when it was $10 (it was busy with race 4, retrying orders on Shaddap, already scratched) | $8.50 at 8:34am |
+| Mon 28 Dec | Sapphire Coast (NSW) | 2 | Setta Icon (1) | $16 | $10.51 | $68 | $13 at $17 | $55 | not on in full (24 Dec) | $6.50 at 9:30am |
+| Mon 28 Dec | Sapphire Coast (NSW) | 7 | Johntialjo (4) | $4.80 | $3.49 | $223 | $170 at $4.20 | $53 | not on in full (24 Dec) | $3.30 at 9:30am |
+| Mon 28 Dec | Stony Creek | 3 | Mywifeisnothere (5) | $13 | $10.77 | $54 | $0 | $54 | no funds (24 Dec) | $5.50 at 9:30am |
+| Mon 28 Dec | Stony Creek | 4 | Khan Capital (5) | $7.50 | $7.29 | $82 | $0 | $82 | no funds (24 Dec) | $6.50 at 9:30am |
+| Mon 28 Dec | Stony Creek | 7 | Mordialloc Beach (8) | $15 | $12.31 | $46 | $0 | $46 | no funds (24 Dec) | $4.60 at 9:30am |
+
+Monday in all, with Down Under Stunnah ($97, Saturday's table): $464 missed of $810 due.

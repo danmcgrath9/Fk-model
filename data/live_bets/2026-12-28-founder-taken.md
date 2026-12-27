@@ -6,7 +6,7 @@ CORRECTION: the four bets ($170) were written up as abandoned and refunded. BetM
 
 | Race | Horse | Stake | Price | State at 9:30am |
 |---|---|---|---|---|
-| Lismore R3 (2:57pm) | Boom Boom Bowie (5) | $32 | $6.00 | $2.50 at TAB; BetMatic says voided, to be confirmed from his TAB list |
-| Lismore R5 (4:10pm) | Amazigh Torque (6) | $78 | $8.00 | $3.80 at TAB; pending at TAB |
+| Lismore R3 (2:57pm) | Boom Boom Bowie (5) | $32 | $6.00 | $2.50 at TAB; pending at TAB (founder, 9:35am), so it stands although BetMatic shows it voided |
+| Lismore R5 (4:10pm) | Amazigh Torque (6) | $78 | $8.00 | $3.80 at TAB; pending at TAB (founder, 9:35am) |
 | Lismore R6 | Venom Rush (4) | $38 | $15.00 | scratched, refund |
 | Lismore R7 | Flying Scarlett (11) | $22 | $26.00 | scratched, refund |
