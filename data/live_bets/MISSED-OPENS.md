@@ -57,3 +57,22 @@ Short at the open for today's races: $960 (19.2u). Hurkle Durkle moved back to $
 Taken by hand 9:30am to 9:39am Sun 27 Dec (TAB): Hurkle Durkle $185 at $5.50, Call The Option $118 at $6.05 as singles;
 Insolence $194, Kennedy Compound $176, Romuald $57, Foray $52, Bella Joy Joy $26 and Oakfield Virginia $22 as multis with
 Red Rocquette (Orange R1). Sardar left out by choice. Detail in 2026-12-27-founder-taken.md.
+
+### Sun 27 Dec, results of the bets that were short at the open (settled Mon 28 Dec, 5:14am; before deductions)
+
+| Race | Horse | Short | Opened | Result | The missing money would have made |
+|---|---|---|---|---|---|
+| Seymour R3 | Insolence | $194 | $6.00 | WON | +$970 |
+| Seymour R6 | Romuald | $57 | $11.00 | WON | +$570 |
+| Orange R5 | Kennedy Compound | $176 | $4.00 | WON | +$528 |
+| Townsville R8 | Hurkle Durkle | $162 | $7.00 | unplaced | -$162 |
+| Newcastle R4 | Sardar | $123 | $8.00 | 2nd | -$123 |
+| Orange R7 | Call The Option | $118 | $6.00 | unplaced | -$118 |
+| Orange R6 | Foray | $52 | $12.00 | unplaced | -$52 |
+| Newcastle R5 | Bella Joy Joy | $26 | $15.00 | 2nd | -$26 |
+| Newcastle R2 | The Autumn Choice | $23 | $51.00 | unplaced | -$23 |
+| Newcastle R5 | Oakfield Virginia | $22 | $8.00 | 4th | -$22 |
+| Seymour R5 | Too Big | $7 | $26.00 | unplaced | -$7 |
+
+Missing money: +$1,535. What he did by hand instead on those horses (two singles, six multis): +$1,562.70, so the day's
+shortfall was made back. Diesel Desmond (Kerang R2, on by hand) was 4th; Theycallmethunder (Kerang R1) was scratched.
