@@ -115,10 +115,12 @@ def between(bm, first: str, last: str) -> list:
     for x in bm.get_all("/bet/", date_from=str(a - timedelta(days=4)), date_to=str(b + timedelta(days=1)), code="Greyhounds"):
         lab = str(x.get("label") or "") if isinstance(x, dict) else ""
         m = re.match(r"^gh-(\d{4}-\d\d-\d\d)-(.*)$", lab)
-        if not m or not first <= m[1] <= last or x.get("submit_result") != "Success":
+        # a dog bet under any other label (sent by hand through BetMatic) is kept too, on the day it was bet
+        when = m[1] if m else str(x.get("submit_time") or x.get("created_at") or "")[:10] if isinstance(x, dict) else ""
+        if not first <= when <= last or x.get("submit_result") != "Success" or lab.startswith(("fk-", "hr-")):
             continue
-        r = re.match(r"(.+?)-r(\d+)-n(\d+)", m[2])
-        out.append({"day": m[1], "venue": r[1] if r else "", "race": int(r[2]) if r else 0, "n": int(r[3]) if r else 0, "label": lab,
+        r = re.match(r"(.+?)-r(\d+)-n(\d+)", m[2] if m else lab)
+        out.append({"day": when, "venue": r[1] if r else "", "race": int(r[2]) if r else 0, "n": int(r[3]) if r else 0, "label": lab,
                     "amount": x.get("amount"), "odds": x.get("current_odds"), "at": x.get("submit_time") or x.get("created_at"),
                     "status": str(x.get("status") or ""), "profit": x.get("profit"), "deduction": deduction(bm, x)})
     return out
