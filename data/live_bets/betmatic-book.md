@@ -1821,3 +1821,21 @@ Sat 14 Nov is priced by the model with no hand shade for the leader bias.
 - Rules (paper at Betfair SP) on the day, in the 20 Dec split: held +5.70u (2 bets, 1 won); didn't hold -22.10u (22
   bets, 2 won; two $15-$40 lays won). Since live (9 Oct) the open book is 360 bets, 77 won, 738.33u staked, +674.94u
   (+$33,747), ROI +91%.
+
+## Sunday 27 Dec Kerang, Seymour settled (Form King results, Mon 28 Dec 5:14am)
+- Open book: 4 bets, 2 won, 9.85u staked, +28.00u (+$1,400 at $50), 3 of 4 beat Betfair SP (price/BSP 1.45x). Seymour:
+  R3 Insolence $6 (BSP $3.45) WON, +21.00u, and R6 Romuald $11 (BSP $4.44) WON, +11.50u, both before the deductions for
+  their races' scratchings; R5 Too Big $26 (BSP $26.41) 14th, -0.72u. Kerang: R2 Diesel Desmond $3.30 (BSP $3.05) 4th,
+  -3.78u; R1 Theycallmethunder scratched, void.
+- BetMatic: Kerang 67 orders sent, status read for all, $0 placed (TAB balance was empty at its open). Seymour 103 orders
+  sent, status read for all, $0 placed. Nothing from the bot ran on the day anywhere (Mochima, Newcastle R1, $115
+  confirmed, was scratched).
+- The founder's own bets, every state, at the prices taken, before any deduction: 16 bets, 5 won, staked $1,424, returned
+  $3,287.30, profit +$1,863.30. Winners: Red Rocquette multis with Insolence (+$1,035.18), with Kennedy Compound and Gold
+  Chantilly (+$531.52) and with Romuald (+$399); Crimmo (Geraldton R6) $132 at $6.05 (+$666.60); Insolence $16 at $6
+  (+$80). Refunds $159 (Mochima, Crime Of Passion, Making News scratched); Murwillumbah $170 not confirmed.
+- Cards: no-Mercer (the opening bets, every state) 14 bets after scratchings, 4 won, 29.81u staked, +39.21u.
+- Back book: Seymour (r12231553) R6 Romuald (BSP fav $4.44) WON, +3.16u; Kerang no backs.
+- Rules (paper at Betfair SP) on the day, in the 20 Dec split: held -32.08u (4 bets, 1 won; one $25-$40 lay won); didn't
+  hold +4.93u (18 bets, 1 won). Since live (9 Oct) the open book is 364 bets, 79 won, 748.18u staked, +702.94u
+  (+$35,147), ROI +94%.
