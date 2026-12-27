@@ -247,6 +247,56 @@ def settle(rows: list, races: list) -> list:
     return out
 
 
+GIVEN_AFTER = 40.0
+
+
+def given_price(race: dict, number, after: float = GIVEN_AFTER) -> float | None:
+    """TAB's price for the runner in the feed `after` seconds after the race's first TAB price (27 Dec 2026, Test 139: the
+    bot saw $3.60, bet in the same second, and TAB gave $3.00, which the feed showed 40 seconds later). None when the dog
+    had no price by then."""
+    t0 = race_opened_at(race)
+    for ru in race.get("runners", []):
+        if str(ru.get("number")) == str(number) and t0 is not None:
+            fl = sorted(((B._ts(f[1]), f[0]) for f in ((ru.get("books") or {}).get("Tab") or {}).get("flucs") or []
+                         if f and len(f) > 1 and B._ts(f[1]) is not None), key=lambda f: f[0])
+            had = [p for t, p in fl if (t - t0).total_seconds() <= after]
+            return float(had[-1]) if had else None
+    return None
+
+
+def add_given(rows: list, races: list) -> list:
+    """The price TAB gave beside the price it showed, on each settled paper bet that has none: tab_given, and given_profit,
+    a unit's result at it after the race's deduction. A bet TAB gave less than the model's minimum for is refused
+    (given_ok False, nothing staked), as BetMatic refuses it; so is a sheet's order given a price outside its range. The
+    record at the price shown (profit) is left as it was."""
+    byid = {r.get("id"): r for r in races}
+    out = []
+    for b in rows:
+        r = byid.get(b.get("bw_race"))
+        if not b.get("placed") or not b.get("settled") or b.get("refund") or "tab_given" in b:
+            out.append(b)
+            continue
+        g = given_price(r, b.get("number")) if r else None          # None: not known, and left out of given_clause
+        floor = next((float(b[k]) for k in ("need", "need_11", "low") if b.get(k)), 0.0)
+        ceil = float(b["high"]) if b.get("high") else float("inf")
+        ok = g is not None and floor - 1e-9 <= g <= ceil + 1e-9
+        paid = 1 + (g - 1) * (1 - float(b.get("ded") or 0)) if g is not None else None
+        out.append({**b, "tab_given": g, "given_ok": ok,
+                    "given_profit": 0.0 if not ok else round(paid - 1, 4) if b.get("won") else -1.0})
+    return out
+
+
+def given_clause(st: list, stake: list) -> str:
+    """The settled bets at the price TAB gave: how many it would have taken, and their units."""
+    have = [(b, u) for b, u in zip(st, stake) if b.get("tab_given")]
+    if not have:
+        return ""
+    on = [(b, u) for b, u in have if b["given_ok"]]
+    staked, won = sum(u for _, u in on), sum(b["given_profit"] * u for b, u in on)
+    return (f"; at the price TAB gave, {len(on)} of {len(have)} get on, {won:+.2f} units on {staked:.2f} staked "
+            f"({won / staked if staked else 0:+.1%})")
+
+
 MISSED_FROM = "2026-12-22"
 
 
@@ -353,7 +403,7 @@ def summary(rows: list) -> str:
     return (f"{len(rows)} bets seen, {len(placed)} placed ({len(rows) - len(placed)} missed: {missed}), {len(st)} settled"
             + (f" ({refunded} refunded: the dog was scratched after the bet)" if refunded else "")
             + f", {sum(b['won'] for b in st)} won, {units:+.2f} units on "
-            f"{staked:.2f} staked ({units / staked if staked else 0:+.1%}){beat}{bsp_clause(st, stake)}" if st else
+            f"{staked:.2f} staked ({units / staked if staked else 0:+.1%}){beat}{given_clause(st, stake)}{bsp_clause(st, stake)}" if st else
             f"{len(rows)} bets seen, {len(placed)} placed" + (f" ({early} missed: {why_early})" if early else "")
             + ", none settled yet")
 
@@ -541,6 +591,11 @@ def run_watch(day: str, cards, bst, meta, watch_today: bool = True, pricer=None)
         mine = [b for b in ledger if b["day"] == d]
         rest = [b for b in ledger if b["day"] != d]
         ledger = rest + refund_scratched(mine, races)
+    for d in sorted({b["day"] for b in ledger if b.get("placed") and b.get("settled") and not b.get("refund")
+                     and "tab_given" not in b and b["day"] < day})[-60:]:
+        races = [B.compact(r) for r in B.fetch_day(session, d, locations=locations())]
+        if races:                                         # an empty answer is tried again tomorrow, not written down
+            ledger = [b for b in ledger if b["day"] != d] + add_given([b for b in ledger if b["day"] == d], races)
     ledger = add_bsp(ledger, os.environ.get("BETFAIR_DIR", ""))
     for d in sorted({b["day"] for b in ledger})[-14:]:
         mine = [b for b in ledger if b["day"] == d]

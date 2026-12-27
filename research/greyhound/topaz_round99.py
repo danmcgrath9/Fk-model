@@ -116,17 +116,29 @@ def on_the_sheet(z: dict) -> None:
     halves = [day < np.datetime64(OB.HALF), day >= np.datetime64(OB.HALF)]
     print("\n## The live small sheet when TAB gives the price its feed shows later (Test 135's 19 months, first look 1 second "
           "after the price, 0.55 for each order after it)\n")
-    print("| seconds the feed is behind | dogs bet | units staked | corrected BSP units | per unit | against none (SE) | each half | realised units |\n"
-          + "|---|---|---|---|---|---|---|---|")
-    o, base = R98.sheets(z)["the live small sheet, as built"], None
-    for lag in LAGS:
-        bet = as_given(o, z["path"], 1, 0.55, lag)
-        a = R98.score(o, bet, z, allm)
-        base = a["day"] if base is None else base
-        d = a["day"].sub(base, fill_value=0.0)
-        print(f"| {lag} | {a['dogs']:,} | {a['staked']:,.0f} | {a['units']:+,.1f} | {a['units'] / max(a['staked'], 1e-9):+.1%} | "
-              f"{d.sum():+,.1f} ({d.std() * np.sqrt(len(d)):.1f}) | "
-              + ", ".join(f"{R98.score(o, bet, z, h)['units']:+,.1f}" for h in halves) + f" | {a['real']:+,.1f} |", flush=True)
+    print("| sheet | seconds the feed is behind | dogs bet | units staked | corrected BSP units | per unit | against none (SE) | each half | realised units |\n"
+          + "|---|---|---|---|---|---|---|---|---|")
+    every, moved_dogs = R98.sheets(z), None
+    for nm, name in (("small", "the live small sheet, as built"), ("band", "today: every band, as sent")):
+        o, base = every[name], None
+        for lag in LAGS:
+            bet = as_given(o, z["path"], 1, 0.55, lag)
+            a = R98.score(o, bet, z, allm)
+            base = a["day"] if base is None else base
+            d = a["day"].sub(base, fill_value=0.0)
+            print(f"| {nm} | {lag} | {a['dogs']:,} | {a['staked']:,.0f} | {a['units']:+,.1f} | {a['units'] / max(a['staked'], 1e-9):+.1%} | "
+                  f"{d.sum():+,.1f} ({d.std() * np.sqrt(len(d)):.1f}) | "
+                  + ", ".join(f"{R98.score(o, bet, z, h)['units']:+,.1f}" for h in halves) + f" | {a['real']:+,.1f} |", flush=True)
+    # November and December 2026 move far more often than these 19 months: the same, on only the dogs whose price moved
+    p0, p40 = z["path"][:, 0], z["path"][:, 40]
+    with np.errstate(invalid="ignore"):
+        moved_dogs = np.isfinite(p0) & np.isfinite(p40) & ~np.isclose(p0, p40)
+    print(f"\n### Only the {int(moved_dogs.sum()):,} dogs whose price had changed 40 seconds on\n\n| sheet | seconds | dogs bet | units staked | "
+          "corrected BSP units | per unit | realised units |\n|---|---|---|---|---|---|---|")
+    for nm, name in (("small", "the live small sheet, as built"), ("band", "today: every band, as sent")):
+        for lag in (0, 40):
+            a = R98.score(every[name], as_given(every[name], z["path"], 1, 0.55, lag), z, moved_dogs)
+            print(f"| {nm} | {lag} | {a['dogs']:,} | {a['staked']:,.0f} | {a['units']:+,.1f} | {a['units'] / max(a['staked'], 1e-9):+.1%} | {a['real']:+,.1f} |")
     tt = pd.DataFrame({c: z[c] for c in R98.COLS})
     b, _, u = OB.bets(tt, z["open"])
     y = b & tt.full.values.astype(bool)
