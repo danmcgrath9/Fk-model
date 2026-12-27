@@ -11911,3 +11911,30 @@ From 28 December each settled paper bet also carries `tab_given` (the feed's pri
 count of those under their minimum; the small sheet, which is what BetMatic holds, takes or refuses each of its orders by its own range. A
 dog's lower order still goes on when its higher one is refused: on 27 December TAB gave four of South Australia's five dogs less than
 their highest order asked, and all five went on.
+
+## Test 140: a meeting GRV has put nothing out for (28 Dec 2026, gh topaz runs 52168112397 and 52168127683, `topaz_prize_sheet.py` with `BLANK=grv`)
+
+Ballarat's 14 races on Monday 28 December had no live orders: GRV had no price, rating, tip or comment out for them by 7am, and TAB
+opened them at 7:24am. A race with no GRV price is left off the card. What would betting such a meeting without them earn? As Test 134,
+with GRV's rating blank too: today's model with all of it missing, and a model fitted without any of it from the start. Victoria,
+February 2025 to August 2026, at TAB's first price shown; its own fit, so "as now" is a little off Test 134's row.
+
+| band sheet, all 19 months | bets | units staked | corrected BSP per unit | corrected BSP units | realised units |
+|---|---|---|---|---|---|
+| as now, GRV's figures in | 2,678 | 2,768 | +10.4% | +288.2 | +245.6 |
+| a model that never had them | 2,694 | 2,898 | +7.1% | +205.4 | +222.1 |
+| today's model, all left blank | 2,435 | 1,918 | +6.9% | +133.1 | +137.1 |
+
+| open model, all 19 months | bets | units staked | corrected BSP per unit | corrected BSP units | realised units |
+|---|---|---|---|---|---|
+| as now, GRV's figures in | 2,224 | 2,216 | +13.9% | +308.3 | +207.1 |
+| a model that never had them | 1,952 | 2,014 | +11.6% | +234.1 | +228.0 |
+| today's model, all left blank | 1,888 | 1,472 | +12.1% | +178.6 | +183.2 |
+
+- **It still pays, a third less a unit,** in both halves (band sheet, blank: +6.8% and +7.2%; never had them: +7.3% and +6.8%).
+- **It almost never happens.** From 20 November to 28 December the nightly card priced 1,451 of the 1,470 races drawn: Ballarat's 14
+  and five single races are all it missed.
+- **So it is worth very little:** the 205.4 units come from about 12,500 races, 0.23 of a unit for a 14-race meeting, and 0.15 with
+  today's model blank, before the price TAB gives falls short of the one it shows (Test 139).
+- **Nothing live changes.** A second model would need its own weekly fit for about one meeting in six weeks. Look again if GRV starts
+  leaving meetings out regularly.
