@@ -1,0 +1,49 @@
+{
+ "day": "Monday",
+ "date": "28 Dec",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "",
+   "note": "",
+   "bets": [
+    {
+     "race": 2,
+     "time": "2:05PM",
+     "horse": "Setta Icon",
+     "price": "$17",
+     "units": "0.26u",
+     "rated": "$7.88",
+     "track": "Sapphire Coast (NSW)"
+    },
+    {
+     "race": 5,
+     "time": "3:50PM",
+     "horse": "Double Rainbow",
+     "price": "$13",
+     "units": "1.06u",
+     "rated": "$8.13",
+     "track": "Sapphire Coast (NSW)"
+    },
+    {
+     "race": 7,
+     "time": "5:10PM",
+     "horse": "Johntialjo",
+     "price": "$4.20",
+     "units": "3.40u",
+     "rated": "$2.91",
+     "track": "Sapphire Coast (NSW)"
+    },
+    {
+     "race": 8,
+     "time": "5:50PM",
+     "horse": "Mandy Canrun",
+     "price": "$6.50",
+     "units": "2.20u",
+     "rated": "$4.37",
+     "track": "Sapphire Coast (NSW)"
+    }
+   ]
+  }
+ ]
+}
