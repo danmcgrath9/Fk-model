@@ -19,6 +19,9 @@ and its best bet a day or so before the race, and TAB can open a Saturday city m
 input built from them at 0, as the card has them before they are out. NEVER=yes takes them away from the first fit on, so
 both columns are a model that has never had them.
 
+BLANK=grv takes GRV's rating away as well (28 Dec 2026): Ballarat's 14 races that day had no live orders because GRV had
+put nothing out for them by 7am, and TAB opened them at 7:24am.
+
 Counts, sums and rates only: no race, dog or price is printed.
 """
 from __future__ import annotations
@@ -47,18 +50,22 @@ import topaz_walk as W             # noqa: E402
 PRIZE = "race_prize_log"
 LEAD = ("p_lead", "lead_rank")
 TIPS = ("tip_rank", "race_tips", "analyst_len", "has_suggested", "tip_top")
-WHAT = os.environ.get("BLANK", "").strip().lower() or "prize"          # what is taken away: prize, or preview
+WHAT = os.environ.get("BLANK", "").strip().lower() or "prize"          # what is taken away: prize, preview or grv
 NEVER = os.environ.get("NEVER", "").strip().lower() == "yes"
 
 
 def without(df: pd.DataFrame, what: str = "") -> pd.DataFrame:
     """The same rows as the card has them before GRV publishes `what`: the prize missing; or, for the preview, no tips
-    in the race, no comment (so no word of one and no length) and no best bet, which the build reads as 0."""
+    in the race, no comment (so no word of one and no length) and no best bet, which the build reads as 0; for grv, that and no rating either."""
     what = what or WHAT
     if what == "prize":
         return df.assign(**{PRIZE: np.nan})
+    if what == "grv":
+        if "grv_rating" not in df:
+            raise ValueError("the build has no rating to take away (WALK_GRV_RATING=yes?)")
+        return without(df, "preview").assign(grv_rating=np.nan)
     if what != "preview":
-        raise ValueError(f"BLANK is prize or preview, not {what}")
+        raise ValueError(f"BLANK is prize, preview or grv, not {what}")
     cols = [c for c in df.columns if c.startswith("pv_") or c in TIPS]
     if not {"pv_len", "pv_bestbet", *TIPS} <= set(cols):
         raise ValueError("the build has no preview inputs to take away (RACES_DIR?)")
