@@ -1,0 +1,85 @@
+## hobart-20261227: 84 entries
+R1 Goddess Of Rock          finish 1  SP 4.2  BSP 4.1
+R1 Elegantly Written        finish 2  SP 6  BSP 7.77
+R1 Eaglefurther             finish 3  SP 4.8  BSP 6.4
+R1 Fiorente De Legend       finish 4  SP 2.45  BSP 2.94
+R1 I'm A Machine            finish 5  SP 6  BSP 8.4
+R2 Just A Needs             finish 1  SP 6.5  BSP 7.93
+R2 The Trine                finish 2  SP 2.9  BSP 3.4
+R2 Whippin Piccadilly       finish 3  SP 6.5  BSP 7.41
+R2 Wolfy                    finish 4  SP 5  BSP 6.0
+R2 Alpine Fury              finish 5  SP 3.1  BSP 3.85
+R2 Royal Dispatch           finish 6  SP 26  BSP 35.14
+R3 Geegees Missile          finish 1  SP 1.7  BSP 2.01
+R3 The Wizard King          finish 2  SP 6.5  BSP 6.8
+R3 Buzzoffski               finish 3  SP 3.9  BSP 4.4
+R3 Hububbajahn              finish 4  SP 6  BSP 8.0
+R3 Volkanovski              finish 5  SP 51  BSP 60.0
+R4 Artemis Lad              finish 1  SP 2.4  BSP 3.19
+R4 Star Of Arizona          finish 2  SP 13  BSP 14.14
+R4 Auntie Lisa              finish 3  SP 1.95  BSP 2.15
+R4 Black Coffee             finish 4  SP 10  BSP 12.28
+R4 Full Flight              finish 5  SP 19  BSP 30.0
+R4 Zero Valley              finish 6  SP 61  BSP 73.53
+R4 The Dual                 finish 7  SP 31  BSP 62.71
+R4 Clover King              finish 8  SP 71  BSP 180.0
+R5 Upheaval                 finish 1  SP 5.5  BSP 6.8
+R5 Pipe Down Ellie          finish 2  SP 11  BSP 11.0
+R5 Geegees Avalanche        finish 3  SP 9  BSP 11.0
+R5 Send Me Gold             finish 4  SP 5  BSP 6.2
+R5 Courting Emily           finish 5  SP 26  BSP 46.3
+R5 Alpine Alfie             finish 6  SP 41  BSP 48.31
+R5 Taglow                   finish 7  SP 10  BSP 14.47
+R5 Global Miracle           finish 8  SP 9  BSP 12.2
+R5 Out Of Words             finish 9  SP 8.5  BSP 11.5
+R5 Sandy Encounter          finish 10  SP 10  BSP 12.48
+R5 Dream Riot               finish 11  SP 7.5  BSP 7.39
+R5 Lady Chara               finish 12  SP 71  BSP 130.0
+R5 Egyptian For Gold        finish 13  SP 91  BSP 130.0
+R5 Eucumbene                finish 14  SP 101  BSP 212.24
+R6 Sh'bourne Hiflyer        finish 1  SP 13  BSP 17.69
+R6 Accusaient               finish 2  SP 3.2  BSP 4.79
+R6 Bella Chinkara           finish 3  SP 5.5  BSP 7.17
+R6 Seditious Award          finish 4  SP 13  BSP 17.5
+R6 Unfiltered               finish 5  SP 11  BSP 14.91
+R6 Mateus                   finish 6  SP 31  BSP 58.89
+R6 Jammin Jimmy             finish 7  SP 5  BSP 4.8
+R6 April's Dance            finish 8  SP 7  BSP 9.2
+R6 Light Force              finish 9  SP 10  BSP 15.94
+R6 Ice Crystal              finish 10  SP 31  BSP 29.68
+R7 Georgaroni               finish 1  SP 12  BSP 13.5
+R7 Distrustful Award        finish 2  SP 5.5  BSP 7.27
+R7 Zulu Angel               finish 3  SP 7  BSP 7.1
+R7 Sir Jag                  finish 4  SP 10  BSP 14.0
+R7 Little El                finish 5  SP 4  BSP 4.1
+R7 Happy Clan               finish 6  SP 10  BSP 10.14
+R7 Florence Glass           finish 7  SP 51  BSP 61.71
+R7 Night Invader            finish 8  SP 3.2  BSP 4.9
+R7 Miles 'n' Miles          finish 9  SP 31  BSP 50.0
+R8 Valley Star              finish 1  SP 5.5  BSP 7.2
+R8 Copper Reign             finish 2  SP 20  BSP 31.34
+R8 All Intrique             finish 3  SP 16  BSP 17.56
+R8 Romantic Eye             finish 4  SP 10  BSP 15.1
+R8 Aristopolos              finish 5  SP 1.85  BSP 2.2
+R8 Bohemian Boy             finish 6  SP 9.5  BSP 9.0
+R8 Myrtle                   finish 7  SP 61  BSP 140.75
+R8 Zumumba                  finish 8  SP 26  BSP 46.0
+R8 Day Nor The Hour         finish 9  SP 51  BSP 90.3
+R8 King Candy               finish 10  SP 9  BSP 13.5
+R8 Bewicked                 finish 11  SP 61  BSP 150.0
+R9 Just Cruisin'            finish 1  SP 5.5  BSP 7.6
+R9 Durazzo                  finish 2  SP 2.7  BSP 3.7
+R9 Cripps                   finish 3  SP 1.95  BSP 2.06
+R9 Rubbleonthedouble        finish 4  SP 21  BSP 37.3
+R9 Vino Novello             finish 5  SP 18  BSP 23.97
+R9 Indispensable            finish 6  SP 26  BSP 38.0
+R9 Asva                     finish 7  SP 31  BSP 47.35
+R10 Outbush                  finish 1  SP 12  BSP 16.87
+R10 Zambezi Blonde           finish 2  SP 2.4  BSP 2.54
+R10 Rare Oro                 finish 3  SP 26  BSP 41.83
+R10 Onlyforaminute           finish 4  SP 4.4  BSP 5.3
+R10 The Pirate Queen         finish 5  SP 41  BSP 75.0
+R10 Geegeehailstorm          finish 6  SP 11  BSP 13.5
+R10 Gold Armour              finish 7  SP 5  BSP 6.6
+R10 Geegeeschaser            finish 8  SP 10  BSP 15.0
+R10 Crystal Moonbeam         finish 9  SP 16  BSP 19.0

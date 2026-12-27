@@ -1,0 +1,106 @@
+## geraldton-20261227: 105 entries
+R1 Gold Chantilly           finish 1  SP 1.8  BSP 2.15
+R1 Jolly Joy                finish 2  SP 2.7  BSP 2.92
+R1 Auburn                   finish 3  SP 13  BSP 20.0
+R1 Dakinis                  finish 4  SP 71  BSP 199.98
+R1 Jet Power                finish 5  SP 81  BSP 210.0
+R1 Wild Gossip              finish 6  SP 10  BSP 16.0
+R1 Mahoney's Machine        finish 7  SP 51  BSP 130.0
+R1 Chasin' The Kiss         finish 8  SP 81  BSP 240.0
+R1 Gigi Gogo                finish 9  SP 17  BSP 32.0
+R2 Rastafari                finish 1  SP 1.75  BSP 2.1
+R2 Bubbles In Rio           finish 2  SP 3.4  BSP 3.5
+R2 Bahnbougle Baby          finish 3  SP 31  BSP 65.0
+R2 Ma Dame                  finish 4  SP 15  BSP 20.67
+R2 Wyangle Ruby             finish 5  SP 101  BSP 400.0
+R2 Alittle Scooner          finish 6  SP 16  BSP 20.0
+R2 God's Dunwell            finish 7  SP 71  BSP 280.0
+R2 Splinterfly              finish 8  SP 12  BSP 14.0
+R2 Blind Shot               finish 9  SP 41  BSP 88.51
+R2 Flick'n Rubies           finish 10  SP 31  BSP 46.0
+R2 Tedeschi                 finish 11  SP 101  BSP 257.59
+R2 Kallahti                 finish 11  SP 81  BSP 221.65
+R2 Rule The Realm           finish 13  SP 51  BSP 120.0
+R2 Heartstopper             finish 14  SP 81  BSP 210.0
+R3 She's Capitana           finish 1  SP 9.5  BSP 10.5
+R3 Life Young Ever          finish 2  SP 1.8  BSP 2.38
+R3 Written Words            finish 3  SP 4.8  BSP 5.3
+R3 Beau's A Lad             finish 4  SP 9  BSP 13.95
+R3 Himizu                   finish 5  SP 9  BSP 8.92
+R3 Weaponize                finish 6  SP 61  BSP 130.0
+R3 Inspirational Mac        finish 7  SP 51  BSP 74.2
+R3 Aces To Win              finish 8  SP 61  BSP 120.29
+R3 Violent                  finish 9  SP 14  BSP 16.92
+R3 Jewel Of Zavala          finish 10  SP 51  BSP 70.0
+R3 Purple Circle            finish 11  SP 101  BSP 305.94
+R4 Clever Combat            finish 1  SP 3.7  BSP 3.9
+R4 Dark Mist                finish 2  SP 11  BSP 15.5
+R4 Safari Boy               finish 3  SP 3.7  BSP 4.3
+R4 Allegro Sonata           finish 4  SP 7.5  BSP 9.6
+R4 Kentucky Blue            finish 5  SP 7.5  BSP 11.0
+R4 Black Sands              finish 6  SP 31  BSP 60.82
+R4 Cateran                  finish 7  SP 14  BSP 16.0
+R4 Sparkle Corner           finish 8  SP 21  BSP 34.43
+R4 Mt Magnet Gold           finish 9  SP 5.5  BSP 6.8
+R5 Truly Gallant            finish 1  SP 2.9  BSP 3.52
+R5 Royal Gap                finish 2  SP 4  BSP 5.0
+R5 Hot Puddin               finish 3  SP 11  BSP 12.0
+R5 Cantilever               finish 4  SP 4.8  BSP 6.35
+R5 Desert Sleeve            finish 5  SP 91  BSP 135.06
+R5 Pro Aussie               finish 6  SP 9.5  BSP 12.11
+R5 Secret Identity          finish 7  SP 31  BSP 48.0
+R5 Now Showing              finish 8  SP 71  BSP 160.0
+R5 Caleb                    finish 9  SP 31  BSP 48.0
+R5 High Pressure            finish 10  SP 61  BSP 140.0
+R5 Mystery Bullet           finish 11  SP 8  BSP 10.0
+R5 All Our Faith            finish 12  SP 61  BSP 140.0
+R6 Crimmo                   finish 1  SP 7  BSP 8.73
+R6 Extra Zero               finish 2  SP 11  BSP 11.5
+R6 Kinky Boots              finish 3  SP 41  BSP 50.0
+R6 Blood Saint              finish 4  SP 19  BSP 21.0
+R6 Nobildonna               finish 5  SP 6  BSP 7.16
+R6 Lady Enfield             finish 6  SP 41  BSP 60.87
+R6 Hillside Horace          finish 7  SP 16  BSP 24.38
+R6 Crampin' My Style        finish 8  SP 2.9  BSP 3.15
+R6 Lotsamerit               finish 9  SP 9.5  BSP 12.5
+R6 Truly Supreme            finish 10  SP 19  BSP 30.0
+R6 Swishgobango             finish 11  SP 41  BSP 70.0
+R6 Best Result              finish 12  SP 81  BSP 155.5
+R6 Jet Planes               finish 13  SP 61  BSP 133.65
+R6 Acquired Taste           finish 14  SP 7.5  BSP 10.03
+R7 De Grandhomme            finish 1  SP 4.2  BSP 4.5
+R7 Lano                     finish 2  SP 4.4  BSP 5.8
+R7 Touretto                 finish 3  SP 21  BSP 23.12
+R7 Oceans Above             finish 4  SP 31  BSP 48.0
+R7 Collective               finish 5  SP 11  BSP 15.0
+R7 Leonardo Da Grey         finish 6  SP 11  BSP 13.0
+R7 Be Seated                finish 7  SP 41  BSP 70.97
+R7 Divine Inanna            finish 8  SP 6  BSP 7.6
+R7 Archenemy                finish 9  SP 21  BSP 32.15
+R7 Southland                finish 10  SP 3.5  BSP 4.37
+R8 Cheyne Bay               finish 1  SP 3.4  BSP 3.79
+R8 Patchwork                finish 2  SP 12  BSP 15.3
+R8 Vivarok                  finish 3  SP 26  BSP 33.35
+R8 Heavenly Rapture         finish 4  SP 61  BSP 98.12
+R8 Knockoneback             finish 5  SP 17  BSP 20.35
+R8 Hard Questions           finish 6  SP 21  BSP 28.23
+R8 Truevinsky               finish 7  SP 14  BSP 19.31
+R8 Noble Touch              finish 8  SP 10  BSP 11.25
+R8 Dirty Habits             finish 9  SP 2.8  BSP 3.05
+R8 Let'sdeal                finish 10  SP 15  BSP 18.96
+R8 Ana Carolina             finish 11  SP 61  BSP 67.23
+R8 Miff Muffered Moof       finish 12  SP 9.5  BSP 12.1
+R9 Swexan                   finish 1  SP 6  BSP 7.2
+R9 Tango Rhythm             finish 2  SP 61  BSP 103.81
+R9 Battle On Battler        finish 3  SP 31  BSP 47.99
+R9 Where's My Lunch         finish 4  SP 41  BSP 65.0
+R9 Champeze                 finish 5  SP 4.4  BSP 5.22
+R9 Just Walter John         finish 6  SP 2.3  BSP 2.84
+R9 Deep Discretion          finish 7  SP 14  BSP 23.0
+R9 Girls On Fire            finish 8  SP 15  BSP 19.98
+R9 Gold Keeper              finish 9  SP 26  BSP 46.0
+R9 Snippy Sean              finish 10  SP 41  BSP 70.0
+R9 The Rush                 finish 11  SP 51  BSP 95.0
+R9 Spirit Man               finish 12  SP 41  BSP 75.78
+R9 Pat's Last Bang          finish 13  SP 14  BSP 22.0
+R9 Delicate Ruler           finish 14  SP 21  BSP 26.6
