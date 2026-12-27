@@ -1840,3 +1840,15 @@ Sat 14 Nov is priced by the model with no hand shade for the leader bias.
 - Rules (paper at Betfair SP) on the day, in the 20 Dec split: held -32.08u (4 bets, 1 won; one $25-$40 lay won); didn't
   hold +4.93u (18 bets, 1 won). Since live (9 Oct) the open book is 364 bets, 79 won, 748.18u staked, +702.94u
   (+$35,147), ROI +94%.
+
+## Real money since live, all in one place (worked out Mon 28 Dec 2026)
+- 21 Oct to Sun 27 Dec: 49 bets, 14 won, $5,639.50 staked, +$5,730.24, ROI +102%. Refunds, $1 tests and the four Don copies (31 Oct,
+  +$810 on $650) left out; River Of Rome (his own pick, +$322.50) left in. Hand bets are before TAB deductions not yet reported.
+- Placed by the bot, confirmed by BetMatic: 18 bets, 3 won, $1,623 staked, +$1,433.70 (+88%). October and November re-read from
+  BetMatic's settled results on 28 Dec: same to the dollar as this book.
+- Everything else: 31 bets, 11 won, $4,016.50 staked, +$4,296.54 (+107%), mostly placed by hand. CORRECTION: Sunday's 16 were all called
+  hand bets; six singles ($273: The Autumn Choice, Malua Bay x2, Oakfield Virginia, Insolence, Too Big) carry the bot's order stakes,
+  but BetMatic holds no record of placing them, so who placed them is not settled.
+- Against Betfair SP: 28 of 49 beat it, 1.36x on average (each bet equal), 1.11x median, 1.28x weighted by stake. Singles 25 of 43, 1.41x;
+  multis 3 of 6, 1.02x (legs' BSPs multiplied). TAB's deduction is known for 9 of the 43 singles only.
+- No recorded stake, not counted: Aethelwulf and Cosmic Crusader (Sat 24 Oct). Bets of 5 to 17 Oct not counted (some never confirmed).

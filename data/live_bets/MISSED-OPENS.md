@@ -76,3 +76,9 @@ Red Rocquette (Orange R1). Sardar left out by choice. Detail in 2026-12-27-found
 
 Missing money: +$1,535. What he did by hand instead on those horses (two singles, six multis): +$1,562.70, so the day's
 shortfall was made back. Diesel Desmond (Kerang R2, on by hand) was 4th; Theycallmethunder (Kerang R1) was scratched.
+
+## Mon 28 Dec 2026
+
+| Race day | Meeting | Race | Horse | Opened | Minimum | Due | On | Missed | Why | After |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Mon 28 Dec | Naracoorte (SA) | 7 | Bolshoi Babe (13) | $17 at 8:21am | $15.32 | $37 | $0 | $37 | TAB rejected it (bot sent $37 at $18 at 8:20:59, knocked back by 8:21:30) | $15 at TAB by 8:25am, under the minimum; $11 or less elsewhere |
