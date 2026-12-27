@@ -11906,5 +11906,8 @@ On only the dogs whose price had moved by then, which is what December looks lik
 - **No bet goes on under our minimum**: BetMatic checks TAB's answer against it, and refused four of the sixteen.
 - Test 137 said each of 26 December's bets was struck at the price first seen. One was not (shown $7, given $7.50).
 
-From 28 December each settled paper bet also carries `tab_given` (the feed's price 40 seconds after the dog's first), whether it would
-have got on, and the result at it (`topaz_morning.add_given`). The record at the price shown is kept beside it.
+From 28 December each settled paper bet also carries `tab_given` (the feed's price 40 seconds after the dog's first) and the result at it
+(`topaz_morning.add_given`), beside the record at the price shown. The models' bets and the band sheet are paid whatever TAB gave, with a
+count of those under their minimum; the small sheet, which is what BetMatic holds, takes or refuses each of its orders by its own range. A
+dog's lower order still goes on when its higher one is refused: on 27 December TAB gave four of South Australia's five dogs less than
+their highest order asked, and all five went on.
