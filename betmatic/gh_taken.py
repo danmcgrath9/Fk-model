@@ -32,12 +32,14 @@ LABEL = re.compile(r"^gh-(\d{4}-\d\d-\d\d)-(.+?)-r(\d+)-n(\d+)-s(\d+)")
 def deduction(bm, x: dict):
     """TAB's deduction on a bet for dogs scratched after it, as BetMatic holds it, or None. BetMatic's own `profit` leaves it
     out (Sat 26 Dec 2026: three winners paid in full there, each with a late scratching), so a settled winner's is asked for."""
-    if x.get("status") != "Won" or not x.get("notification"):
+    n = x.get("notification")                              # the order the bet came from: its id, or the order itself
+    n = n.get("id") if isinstance(n, dict) else n
+    if x.get("status") != "Won" or not n:
         return None
     try:
-        got = bm.get(f"/bet/notification/{x['notification']}/")
-    except requests.RequestException:
-        return "not read"
+        got = bm.get(f"/bet/notification/{n}/")
+    except requests.RequestException as e:
+        return f"not read: {getattr(e.response, 'status_code', type(e).__name__)}, a {type(x['notification']).__name__}"
     return got.get("average_deduction_percentage") if isinstance(got, dict) else None
 
 

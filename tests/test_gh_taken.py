@@ -40,6 +40,7 @@ def test_betmatics_own_result_comes_with_each_bet():
     won, waiting = T.records(bm, "2026-12-26")
     assert (won["status"], won["profit"], won["deduction"]) == ("Won", "18.00", "8%")
     assert (waiting["status"], waiting["profit"], waiting["deduction"]) == ("", None, None)
+    assert T.deduction(bm, {"status": "Won", "notification": {"id": 7, "label": "x"}}) == "8%" and T.deduction(bm, {"status": "Lost", "notification": 7}) is None
     assert "display_name" in won["fields"] and "someone" not in str(won)
 
 
