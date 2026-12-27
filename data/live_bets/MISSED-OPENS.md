@@ -53,3 +53,7 @@ Founder, 11:25am: "The rest I'll get on tomorrow" (only where the price is back 
 | Seymour R5 | Too Big | $26.00 | $36 | $29 | $7 | $19.38 | $10.00 / $11.00 |
 
 Short at the open for today's races: $960 (19.2u). Hurkle Durkle moved back to $6.00 at Ladbrokes and Neds after the 8:35am check.
+
+Taken by hand 9:30am to 9:39am Sun 27 Dec (TAB): Hurkle Durkle $185 at $5.50, Call The Option $118 at $6.05 as singles;
+Insolence $194, Kennedy Compound $176, Romuald $57, Foray $52, Bella Joy Joy $26 and Oakfield Virginia $22 as multis with
+Red Rocquette (Orange R1). Sardar left out by choice. Detail in 2026-12-27-founder-taken.md.
