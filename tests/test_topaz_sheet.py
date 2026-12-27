@@ -80,6 +80,7 @@ def test_fired_takes_the_band_tab_s_first_price_is_in():
                           "race_no": "2", "start": "2026-11-21T08:19:00Z", "bw_race": "r1"})
     f = S.fired(sheet, facts)
     assert len(f) == 1 and f[0]["low"] == 2.40 and f[0]["kelly"] == 0.031 and f[0]["tab_open"] == 2.40
+    assert f[0]["orders"] == [[2.40, 2.74, 0.031]]
     # a first price outside every band fires nothing
     assert S.fired(sheet, facts.assign(price=[2.80, 3.4])) == []
 
@@ -227,3 +228,15 @@ def test_the_small_sheet_is_kept_beside_the_band_sheet_and_never_blocks_it(tmp_p
     # prices off the ladder: a note, no file from an earlier pricing left behind
     assert "failed (ValueError" in S.keep_small(o.assign(low=o.low + .5), "2026-12-26", tmp_path, set())
     assert S.load_sheet(str(tmp_path), "2026-12-26", S.SMALL).empty
+
+
+def test_the_small_sheet_s_row_keeps_each_order_that_fired():
+    sheet = pd.DataFrame({"day": "2026-12-27", "race_key": "2026-12-27|Mount Gambier|2", "venue": "Mount Gambier", "race_no": "2",
+                          "box": "1", "dog_name": "STATUE OF TIME", "dog": "1", "low": [2.55, 2.91, 4.0], "high": [16.23] * 3,
+                          "stake": [0.015, 0.005, 0.01]})
+    facts = pd.DataFrame({"date": pd.to_datetime(["2026-12-27"]), "dog_name": ["Statue Of Time"], "price": [3.6],
+                          "tab_first_t": "2026-12-26T21:10:35Z", "venue": "Mount Gambier", "race_no": "2",
+                          "start": "2026-12-27T05:19:00Z", "bw_race": "r1"})
+    f = S.fired(sheet, facts, S.SMALL)
+    assert len(f) == 1 and f[0]["orders"] == [[2.55, 16.23, 0.015], [2.91, 16.23, 0.005]]
+    assert f[0]["low"] == 2.91 and np.isclose(f[0]["kelly"], 0.02)

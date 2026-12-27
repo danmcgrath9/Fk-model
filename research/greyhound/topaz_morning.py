@@ -264,37 +264,45 @@ def given_price(race: dict, number, after: float = GIVEN_AFTER) -> float | None:
     return None
 
 
+GIVEN_RULE = 2                                     # bumped when the rule changes, so every row is marked once more by it
+
+
 def add_given(rows: list, races: list) -> list:
-    """The price TAB gave beside the price it showed, on each settled paper bet that has none: tab_given, and given_profit,
-    a unit's result at it after the race's deduction. A bet TAB gave less than the model's minimum for is refused
-    (given_ok False, nothing staked), as BetMatic refuses it; so is a sheet's order given a price outside its range. The
-    record at the price shown (profit) is left as it was."""
+    """The price TAB gave beside the price it showed, on each settled paper bet: tab_given; given_profit, a unit's result at
+    it after the race's deduction; and given_share, the part of the stake it takes. The models' bets and the band sheet
+    are taken whole at whatever TAB gave (given_under marks one under its minimum). The small sheet is what BetMatic
+    holds, so each of its orders is taken or refused by its own range: a dog's lower order still goes on when its higher
+    one is refused (Statue Of Time, 27 Dec 2026: shown $3.60, given $2.60). Its rows kept before the orders were (27 Dec
+    2026) get no share, and BetMatic's own record stands for them. The record at the price shown (profit) is untouched."""
     byid = {r.get("id"): r for r in races}
     out = []
     for b in rows:
-        r = byid.get(b.get("bw_race"))
-        if not b.get("placed") or not b.get("settled") or b.get("refund") or b.get("given_checked"):
+        if not b.get("placed") or not b.get("settled") or b.get("refund") or b.get("given_rule") == GIVEN_RULE:
             out.append(b)
             continue
+        r = byid.get(b.get("bw_race"))
         g = given_price(r, b.get("number")) if r else None          # None: not known, and left out of given_clause
+        share = None if g is None else 1.0
+        if g is not None and b.get("model") == topaz_sheet.SMALL:
+            o = b.get("orders") or []
+            share = sum(k for lo, hi, k in o if lo - 1e-9 <= g <= hi + 1e-9) / sum(k for _, _, k in o) if o else None
         floor = next((float(b[k]) for k in ("need", "need_11", "low") if b.get(k)), 0.0)
-        ceil = float(b["high"]) if b.get("high") else float("inf")
-        ok = g is not None and floor - 1e-9 <= g <= ceil + 1e-9
         paid = 1 + (g - 1) * (1 - float(b.get("ded") or 0)) if g is not None else None
-        out.append({**b, "tab_given": g, "given_checked": True, "given_ok": ok,
-                    "given_profit": 0.0 if not ok else round(paid - 1, 4) if b.get("won") else -1.0})
+        b = {k: v for k, v in b.items() if k not in ("given_ok", "given_checked")}
+        out.append({**b, "tab_given": g, "given_rule": GIVEN_RULE, "given_share": share,
+                    "given_under": g is not None and g < floor - 1e-9,
+                    "given_profit": None if g is None else round(paid - 1, 4) if b.get("won") else -1.0})
     return out
 
 
 def given_clause(st: list, stake: list) -> str:
-    """The settled bets at the price TAB gave: how many it would have taken, and their units."""
-    have = [(b, u) for b, u in zip(st, stake) if b.get("tab_given")]
+    """The settled bets at the price TAB gave: the units staked and won, and how many it gave under the minimum."""
+    have = [(b, u * b["given_share"]) for b, u in zip(st, stake) if b.get("given_share") is not None]
     if not have:
         return ""
-    on = [(b, u) for b, u in have if b["given_ok"]]
-    staked, won = sum(u for _, u in on), sum(b["given_profit"] * u for b, u in on)
-    return (f"; at the price TAB gave, {len(on)} of {len(have)} get on, {won:+.2f} units on {staked:.2f} staked "
-            f"({won / staked if staked else 0:+.1%})")
+    staked, won = sum(u for _, u in have), sum(b["given_profit"] * u for b, u in have)
+    return (f"; at the price TAB gave ({len(have)} known), {won:+.2f} units on {staked:.2f} staked "
+            f"({won / staked if staked else 0:+.1%}), {sum(bool(b['given_under']) for b, _ in have)} under the minimum")
 
 
 MISSED_FROM = "2026-12-22"
@@ -592,7 +600,7 @@ def run_watch(day: str, cards, bst, meta, watch_today: bool = True, pricer=None)
         rest = [b for b in ledger if b["day"] != d]
         ledger = rest + refund_scratched(mine, races)
     for d in sorted({b["day"] for b in ledger if b.get("placed") and b.get("settled") and not b.get("refund")
-                     and not b.get("given_checked") and b["day"] < day})[-60:]:
+                     and b.get("given_rule") != GIVEN_RULE and b["day"] < day})[-60:]:
         races = [B.compact(r) for r in B.fetch_day(session, d, locations=locations())]
         if races:                                         # an empty answer is tried again tomorrow, not written down
             ledger = [b for b in ledger if b["day"] != d] + add_given([b for b in ledger if b["day"] == d], races)

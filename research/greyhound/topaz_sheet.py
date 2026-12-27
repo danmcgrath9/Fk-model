@@ -386,14 +386,17 @@ def fired(sheet: pd.DataFrame, facts: pd.DataFrame, model: str = SHEET) -> list:
     x = s.merge(f[["_dn", "price", "tab_first_t", "venue", "race_no", "start", "bw_race"]].rename(
         columns={"venue": "bw_venue", "race_no": "bw_race_no"}), on="_dn", how="inner")
     x = x[(x.price >= x.low - 1e-9) & (x.price <= x.high + 1e-9)]
+    each = {k: [[float(a), float(b), float(c)] for a, b, c in zip(g.low, g.high, g.stake)]
+            for k, g in x.groupby(["bw_race", "_dn"], sort=False)} if len(x) else {}
     if len(x):
         x = x.groupby(["bw_race", "_dn"], sort=False, as_index=False).agg(
             {**{c: "first" for c in x.columns if c not in ("bw_race", "_dn")}, "low": "max", "high": "min", "stake": "sum"})
+        x = x.rename(columns={"_dn": "dn"})
     out = []
     for r in x.itertuples():
         out.append({"model": model, "venue": r.bw_venue, "race_no": str(r.bw_race_no), "start": r.start,
                     "box": str(r.box), "dog": r.dog_name, "low": float(r.low), "high": float(r.high),
                     "kelly": float(r.stake), "tab_open": float(r.price), "tab_open_at": r.tab_first_t,
-                    "bw_race": r.bw_race, **({"sheet_at": r.made_at} if isinstance(getattr(r, "made_at", None), str)
+                    "bw_race": r.bw_race, "orders": each[(r.bw_race, r.dn)], **({"sheet_at": r.made_at} if isinstance(getattr(r, "made_at", None), str)
                                              else {})})
     return sorted(out, key=lambda b: str(b["start"]))

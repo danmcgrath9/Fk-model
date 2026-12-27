@@ -3,6 +3,7 @@ import sys
 
 import numpy as np
 import pandas as pd
+import pytest
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "research", "greyhound"))
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
@@ -366,18 +367,20 @@ def test_the_price_tab_gave_is_the_feed_s_forty_seconds_on():
     race = _opening([(3.6, 0), (3.0, 40), (2.5, 80)])                  # Gawler R1, 27 Dec 2026
     assert M.given_price(race, "7") == 3.0
     b = M.add_given([_bet()], [race])[0]
-    assert b["tab_given"] == 3.0 and b["given_ok"] and b["given_profit"] == 2.0 and b["profit"] == 2.6
+    assert b["tab_given"] == 3.0 and b["given_share"] == 1.0 and b["given_profit"] == 2.0 and b["profit"] == 2.6
+    assert not b["given_under"] and M.add_given([_bet(need=3.2)], [race])[0]["given_under"]
     assert M.add_given([_bet(won=False)], [race])[0]["given_profit"] == -1.0
     assert M.add_given([_bet(ded=0.1)], [race])[0]["given_profit"] == 1.8         # 10c in the dollar off the winnings
 
 
-def test_a_price_under_the_minimum_or_outside_the_order_is_refused():
-    race = _opening([(3.6, 0), (3.0, 40)])
-    b = M.add_given([_bet(need=3.2)], [race])[0]
-    assert not b["given_ok"] and b["given_profit"] == 0.0
-    up = _opening([(3.6, 0), (4.0, 30)])
-    assert M.add_given([_bet(need=None, low=3.32, high=3.78)], [up])[0]["given_ok"] is False
-    assert M.add_given([_bet()], [up])[0]["given_ok"] is True
+def test_the_small_sheet_s_orders_are_each_taken_or_refused():
+    race = _opening([(3.6, 0), (2.6, 40)])                             # Statue Of Time, 27 Dec 2026
+    small = _bet(model="Small sheet", need=None, low=2.91, high=16.23, kelly=0.02,
+                 orders=[[2.91, 16.23, 0.005], [2.55, 16.23, 0.015]])
+    assert M.add_given([small], [race])[0]["given_share"] == pytest.approx(0.75)
+    kept_before = {k: v for k, v in small.items() if k != "orders"}
+    b = M.add_given([kept_before], [race])[0]
+    assert b["given_share"] is None and b["tab_given"] == 2.6 and M.given_clause([b], [1.0]) == ""
 
 
 def test_given_leaves_refunds_unsettled_and_unknown_alone():
@@ -388,14 +391,17 @@ def test_given_leaves_refunds_unsettled_and_unknown_alone():
     assert unknown["tab_given"] is None and M.given_clause([unknown], [1.0]) == ""
 
 
-def test_given_clause_counts_the_bets_that_get_on():
+def test_given_clause_counts_the_units_at_the_price_given():
     race = _opening([(3.6, 0), (3.0, 40)])
-    rows = M.add_given([_bet(), _bet(need=3.2)], [race])
-    assert M.given_clause(rows, [2.0, 1.0]) == "; at the price TAB gave, 1 of 2 get on, +4.00 units on 2.00 staked (+200.0%)"
+    rows = M.add_given([_bet(), _bet(need=3.2, won=False)], [race])
+    assert M.given_clause(rows, [2.0, 1.0]) == ("; at the price TAB gave (2 known), +3.00 units on 3.00 staked (+100.0%), "
+                                                "1 under the minimum")
 
 
 def test_the_given_price_counts_from_the_dog_s_own_first_price():
     race = _opening([(4.2, 70), (3.8, 75), (3.0, 100), (2.5, 111)])     # the rival was priced 70 seconds before
     assert M.given_price(race, "7") == 3.0
     first = M.add_given([_bet()], [race])[0]
-    assert first["given_checked"] and M.add_given([first], []) == [first]      # looked up once, then left
+    assert M.add_given([first], []) == [first]                          # looked up once, then left
+    old = M.add_given([{**_bet(), "tab_given": 9.9, "given_checked": True, "given_ok": True}], [race])[0]
+    assert old["tab_given"] == 3.0 and "given_ok" not in old            # marked by the first rule: once more by this one
