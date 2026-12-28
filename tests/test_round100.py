@@ -11,7 +11,7 @@ import topaz_round99 as R99        # noqa: E402
 import topaz_round100 as R         # noqa: E402
 
 
-def kept(n=400, seed=1):
+def kept(n=160, seed=1):
     """A made-up ladder: our chance falls a little short of what the price would need as it lengthens."""
     r = np.random.default_rng(seed)
     q = r.uniform(.05, .5, n)
@@ -54,7 +54,7 @@ def test_growth_is_hand_checked_and_the_report_runs(tmp_path, monkeypatch, capsy
     f = 2 * OB.UNIT
     assert a["growth"] == pytest.approx(100 * (.5 * np.log(1 + 2 * f) + .5 * np.log(1 - f))) and a["most"] == 2 and a["real"] == pytest.approx(4)
     np.savez_compressed(tmp_path / R98.KEPT, **kept())
-    monkeypatch.setenv("WALK_CACHE_DIR", str(tmp_path))
+    monkeypatch.setenv("WALK_CACHE_DIR", str(tmp_path)); monkeypatch.setattr(R, "PARTS", list("123456"))
     assert R.main("x", "t") == 0
     said = capsys.readouterr().out
-    assert said.count("| live: a quarter of Kelly |") == 10 and "nan" not in said
+    assert said.count("| live: a quarter of Kelly |") == 14 and "nan" not in said

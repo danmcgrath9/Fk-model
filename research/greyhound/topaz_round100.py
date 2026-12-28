@@ -10,6 +10,9 @@ open and cap a dog at 5 units. Not yet tried here:
   4. more or less of Kelly
   5. one ceiling for every order on a dog, so a price that moves cannot fall between two orders
 
+ROUND100_PARTS=6 then asks how far to go the other way (part 1 found the money belongs further up the edge, not flatter): higher powers, our
+chance cut before Kelly, and Kelly on the edge BSP says a bet is worth, each half's line fitted on the other half.
+
 Who is bet never changes: the live rule. Scored on Test 135's kept ladder as BetMatic bets it (first look 1 second after the price, 0.55 for
 each order after it), paid the price shown and the price TAB's feed shows 40 seconds later (Test 139).
 
@@ -37,6 +40,7 @@ import topaz_round99 as R99        # noqa: E402
 
 GRID = np.asarray(R98.GRID, float)
 TOP = 5.0
+PARTS = os.environ.get("ROUND100_PARTS", "1,2,3,4,5").split(",")
 LAGS = (0, 40)
 
 
@@ -62,15 +66,15 @@ def expected(s: np.ndarray, z: dict) -> float:
     return float(s[(p >= lo - 1e-9) & (p <= hi + 1e-9) & z["full"][:, None].astype(bool)].sum())
 
 
-def to_stake(k: np.ndarray, ok: np.ndarray, z: dict, want: float) -> np.ndarray:
+def to_stake(k: np.ndarray, ok: np.ndarray, z: dict, want: float, top: float = TOP) -> np.ndarray:
     """k scaled until the sheet stakes `want` units, the cap still on. No result is read."""
     lo, hi = 0.0, 1.0
-    while expected(banded(k * hi, ok), z) < want and hi < 1e6:
+    while expected(banded(k * hi, ok, top), z) < want and hi < 1e6:
         hi *= 2
     for _ in range(40):
         mid = (lo + hi) / 2
-        lo, hi = (mid, hi) if expected(banded(k * mid, ok), z) < want else (lo, mid)
-    return banded(k * hi, ok)
+        lo, hi = (mid, hi) if expected(banded(k * mid, ok, top), z) < want else (lo, mid)
+    return banded(k * hi, ok, top)
 
 
 def pull(P: np.ndarray, t: np.ndarray, q: np.ndarray, m: np.ndarray, steps: int = 50) -> np.ndarray:
@@ -133,12 +137,13 @@ def main(d: str, label: str) -> int:
     liveo = make(live)
     print(f"\nthe live sheet stakes {want:,.0f} units at TAB's first price; the rows of parts 1 and 2 are scaled to that")
 
-    a = {base: liveo, "the thoroughbreds' shape, sqrt(chance x price) - 1": make(to_stake((np.sqrt(1 + edge) - 1) / (got - 1), ok, z, want))}
-    for g in (0.5, 0.75, 1.25, 1.5):
-        a[f"edge to the power {g}"] = make(to_stake(edge ** g / (got - 1), ok, z, want))
-    a["the same to win on every dog"] = make(to_stake(ok / (got - 1), ok, z, want))
-    a["the same stake on every dog"] = make(to_stake(ok * 1.0, ok, z, want))
-    table("1. The stake's shape", a, z, base)
+    if "1" in PARTS:
+        a = {base: liveo, "the thoroughbreds' shape, sqrt(chance x price) - 1": make(to_stake((np.sqrt(1 + edge) - 1) / (got - 1), ok, z, want))}
+        for g in (0.5, 0.75, 1.25, 1.5):
+            a[f"edge to the power {g}"] = make(to_stake(edge ** g / (got - 1), ok, z, want))
+        a["the same to win on every dog"] = make(to_stake(ok / (got - 1), ok, z, want))
+        a["the same stake on every dog"] = make(to_stake(ok * 1.0, ok, z, want))
+        table("1. The stake's shape", a, z, base)
 
     first = z["price"]
     paid = 1 + (first - 1) * (1 - z["ded"])
@@ -146,38 +151,68 @@ def main(d: str, label: str) -> int:
     with np.errstate(divide="ignore", invalid="ignore"):
         m = np.isfinite(p1) & (p1 > 0) & (first > 1) & (p1 - 1 / paid >= OB.MARGIN) & (1 / p1 < OB.FAIR_MAX) & z["full"].astype(bool) & np.isfinite(z["q"])
     early = z["date"] < np.datetime64(OB.HALF)
-    c = np.zeros_like(P)
-    for name, here, there in (("Feb 2025 to Jan 2026", early, ~early), ("Feb to Aug 2026", ~early, early)):
-        w = pull(p1, paid, z["q"], m & there)
-        print(f"\nthe pull used in {name}, fitted on the other half's {int((m & there).sum()):,} bets: chance = {np.exp(w[0]):.3f} x p^{w[1]:.3f} x t^-{w[2]:.3f}")
+    if "2" in PARTS:
+        c = np.zeros_like(P)
+        for name, here, there in (("Feb 2025 to Jan 2026", early, ~early), ("Feb to Aug 2026", ~early, early)):
+            w = pull(p1, paid, z["q"], m & there)
+            print(f"\nthe pull used in {name}, fitted on the other half's {int((m & there).sum()):,} bets: chance = {np.exp(w[0]):.3f} x p^{w[1]:.3f} x t^-{w[2]:.3f}")
+            with np.errstate(divide="ignore", invalid="ignore"):
+                c[here] = np.where(ok[here], np.exp(w[0] + w[1] * np.log(P[here]) - w[2] * np.log(got[here])), 0.0)
         with np.errstate(divide="ignore", invalid="ignore"):
-            c[here] = np.where(ok[here], np.exp(w[0] + w[1] * np.log(P[here]) - w[2] * np.log(got[here])), 0.0)
-    with np.errstate(divide="ignore", invalid="ignore"):
-        e2 = np.clip(np.where(ok, got * c - 1, 0.0), 0, None)
-    b = {base: liveo, "Kelly on the pulled chance": make(to_stake(e2 / (got - 1), ok, z, want)),
-         "sqrt shape on the pulled chance": make(to_stake((np.sqrt(1 + e2) - 1) / (got - 1), ok, z, want))}
-    table("2. The chance pulled towards the market", b, z, base)
+            e2 = np.clip(np.where(ok, got * c - 1, 0.0), 0, None)
+        b = {base: liveo, "Kelly on the pulled chance": make(to_stake(e2 / (got - 1), ok, z, want)),
+             "sqrt shape on the pulled chance": make(to_stake((np.sqrt(1 + e2) - 1) / (got - 1), ok, z, want))}
+        table("2. The chance pulled towards the market", b, z, base)
 
-    with np.errstate(divide="ignore", invalid="ignore"):
-        fair = np.where(ok, 1 / P, np.inf)
-        x = {base: liveo}
-        for t in (1.3, 1.5):
-            x[f"doubled at {t}x the open model's price"] = make(banded(quarter * (1 + (got >= t * fair) * (fair < 8)), ok))
-        for t in (1.5, 2.2):
-            x[f"doubled at {t}x our own price"] = make(banded(quarter * (1 + (GRID[None, :] >= t * own) * (own < 8)), ok))
-    table("3. Doubled on the big overlays", x, z, base)
+    if "3" in PARTS:
+        with np.errstate(divide="ignore", invalid="ignore"):
+            fair = np.where(ok, 1 / P, np.inf)
+            x = {base: liveo}
+            for t in (1.3, 1.5):
+                x[f"doubled at {t}x the open model's price"] = make(banded(quarter * (1 + (got >= t * fair) * (fair < 8)), ok))
+            for t in (1.5, 2.2):
+                x[f"doubled at {t}x our own price"] = make(banded(quarter * (1 + (GRID[None, :] >= t * own) * (own < 8)), ok))
+        table("3. Doubled on the big overlays", x, z, base)
 
-    k = {base: liveo}
-    for f in (0.30, 0.35, 0.5):
-        k[f"{f:.0%} of Kelly, at most 5 units"] = make(banded(quarter * f / OB.KELLY, ok))
-    k["35% of Kelly, at most 10 units"] = R98.orders(O.small(banded(quarter * 0.35 / OB.KELLY, ok, 10.0), z["pred"], race, GRID, top=10.0), race)
-    table("4. More of Kelly", k, z, base)
+    if "4" in PARTS:
+        k = {base: liveo}
+        for f in (0.30, 0.35, 0.5):
+            k[f"{f:.0%} of Kelly, at most 5 units"] = make(banded(quarter * f / OB.KELLY, ok))
+        k["35% of Kelly, at most 10 units"] = R98.orders(O.small(banded(quarter * 0.35 / OB.KELLY, ok, 10.0), z["pred"], race, GRID, top=10.0), race)
+        table("4. More of Kelly", k, z, base)
 
-    same = liveo.assign(hi=liveo.groupby("row").hi.transform("max"))
-    top = float(O.cents(GRID)[1][-1])
-    inner = int((liveo.hi < liveo.groupby("row").hi.transform("max") - 1e-9).sum())
-    print(f"\n{inner:,} of the live sheet's {len(liveo):,} orders have a lower ceiling than their dog's widest order")
-    table("5. The ceilings", {base: liveo, "every order to its dog's highest ceiling": same, f"every order to ${top:g}": liveo.assign(hi=top)}, z, base)
+    if "5" in PARTS:
+        same = liveo.assign(hi=liveo.groupby("row").hi.transform("max"))
+        top = float(O.cents(GRID)[1][-1])
+        inner = int((liveo.hi < liveo.groupby("row").hi.transform("max") - 1e-9).sum())
+        print(f"\n{inner:,} of the live sheet's {len(liveo):,} orders have a lower ceiling than their dog's widest order")
+        table("5. The ceilings", {base: liveo, "every order to its dog's highest ceiling": same, f"every order to ${top:g}": liveo.assign(hi=top)}, z, base)
+    if "6" in PARTS:
+        with np.errstate(divide="ignore", invalid="ignore"):
+            e1, v1 = paid * p1 - 1, paid * z["q"] - 1
+        print("\n### What a bet is worth by corrected BSP, against the edge we claimed, at TAB's first price\n\n| our edge | bets | our edge, average | corrected BSP's | "
+              "Feb 2025 to Jan 2026 | Feb to Aug 2026 |\n|---|---|---|---|---|---|")
+        for lo, hi in ((0, .05), (.05, .1), (.1, .15), (.15, .2), (.2, .3), (.3, 9)):
+            y = m & (e1 >= lo) & (e1 < hi)
+            print(f"| {lo:.0%} to {hi:.0%} | {int(y.sum()):,} | " + " | ".join(f"{v[at].mean():+.1%}" if at.any() else "" for v, at in (
+                (e1, y), (v1, y), (v1, y & early), (v1, y & ~early))) + " |")
+        real = np.zeros_like(edge)
+        for name, here, there in (("Feb 2025 to Jan 2026", early, ~early), ("Feb to Aug 2026", ~early, early)):
+            y = m & there
+            wt = 1 / np.clip(paid[y] - 1, .2, None)                  # a long shot's worth is the noisier
+            slope, zero = np.polyfit(e1[y], v1[y], 1, w=wt)
+            print(f"\nthe line used in {name}, fitted on the other half: worth = {zero:+.3f} + {slope:.3f} x our edge")
+            real[here] = np.where(ok[here], np.clip(zero + slope * edge[here], 0, None), 0.0)
+        g = {base: liveo}
+        for n in (1.5, 1.75, 2.0, 2.5):
+            g[f"edge to the power {n:g}"] = make(to_stake(edge ** n / (got - 1), ok, z, want))
+        for cut in (.02, .04, .06):
+            g[f"our chance cut {cut:.0%}, then Kelly"] = make(to_stake(np.where(ok, np.clip(got * P * (1 - cut) - 1, 0, None), 0.0) / (got - 1), ok, z, want))
+        g["Kelly on what BSP says the edge is worth"] = make(to_stake(real / (got - 1), ok, z, want))
+        table("6. More on the big edges, the same money in all", g, z, base)
+        ten = lambda k: R98.orders(O.small(to_stake(k, ok, z, want, 10.0), z["pred"], race, GRID, top=10.0), race)          # noqa: E731
+        table("7. The same with at most 10 units on a dog", {base: liveo, "a quarter of Kelly": ten(quarter), "edge to the power 1.5": ten(edge ** 1.5 / (got - 1)),
+              "edge to the power 2": ten(edge ** 2 / (got - 1)), "Kelly on what BSP says the edge is worth": ten(real / (got - 1))}, z, base)
     print(f"\n{(time.monotonic() - t0) / 60:.0f} minutes")
     return 0
 
