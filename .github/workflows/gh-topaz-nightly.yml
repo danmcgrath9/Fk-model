@@ -175,7 +175,7 @@ jobs:
             # the band sheet (Test 101, paper only) reads each dog's earlier runs in the Betwatch history, as the best
             # model does at TAB's open
             [ -d greyhound/cache/betwatch ] && export BETWATCH_DIR="$PWD/greyhound/cache/betwatch"
-            [ -d greyhound/cache/sheet-ledger ] && export SHEET_SENT_DIR="$PWD/greyhound/cache/sheet-ledger"
+            true   # practice: nothing held as sent
             LATER="${{ github.event.inputs.later || '0' }}"; case "$LATER" in [0-4]) ;; *) echo "later must be 0 to 4"; exit 1;; esac
             FIRST="$DAY"; priced=0
             for i in $(seq 0 "$LATER"); do
