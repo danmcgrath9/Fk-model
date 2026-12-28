@@ -17,6 +17,15 @@
      "track": "Yarra Valley"
     },
     {
+     "race": 1,
+     "time": "11:10AM",
+     "horse": "Silver Serenade",
+     "price": "$3.10",
+     "units": "4.90u",
+     "rated": "$2.26",
+     "track": "Corowa (NSW)"
+    },
+    {
      "race": 6,
      "time": "12:30PM",
      "horse": "Couldthisbetheone",
@@ -35,17 +44,8 @@
      "track": "Yarra Valley"
     },
     {
-     "race": 1,
-     "time": "2:10PM",
-     "horse": "Silver Serenade",
-     "price": "$3.10",
-     "units": "4.90u",
-     "rated": "$2.26",
-     "track": "Corowa (NSW)"
-    },
-    {
      "race": 4,
-     "time": "3:47PM",
+     "time": "3:56PM",
      "horse": "Egotistic",
      "price": "$4.60",
      "units": "2.90u",

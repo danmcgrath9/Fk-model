@@ -26,3 +26,9 @@ Multis (seven, $401; six of them, $361, need Tomba in Lismore R1, 1:45pm):
 
 Johntialjo in the Ratnaraj multi is a PLACE leg. TAB balance $4,127.83 at 9:55am. Greyhound and harness bets on the same list are not recorded here.
 Day so far: 14 bets, $954 (Sapphire Coast 4, $346; Lismore's two from Murwillumbah, $110; these 8, $498).
+
+## Results, Mon 28 Dec (feed results; what TAB paid where he gave it)
+14 bets, $954 staked, 4 won, $1,909.04 back, **+$955.04**.
+- Won: Down Under Stunnah $97 ($394.79); Tomba x Mywifeisnothere $54 ($405.00); Tomba x Mordialloc Beach $80 ($487.20); Mandy Canrun $110 at $6.50, **TAB paid $622.05 after deductions** (founder).
+- Lost: Setta Icon $13, Double Rainbow $53, Johntialjo $170, Boom Boom Bowie $32, Amazigh Torque $78; multis with Setta Icon $55, Khan Capital $82, Johntialjo $53, Bolshoi Babe $37, Ratnaraj (won) x Johntialjo place $40.
+- Tomba won, so the Monumentum $156 and Bivouella $41 multis carry to Tuesday. Venom Rush $38 and Flying Scarlett $22 refunded.

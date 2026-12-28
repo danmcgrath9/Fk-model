@@ -94,3 +94,13 @@ Monday in all, with Down Under Stunnah ($97, Saturday's table): $464 missed of $
 Mon 28 Dec, 9:49 to 9:55am: he put all eight of Monday's missed horses on by hand, one single and seven multis ($498; see 2026-12-28-founder-taken.md).
 Mon 28 Dec, 9:58am: Tuesday's missed Monumentum ($156) and Bivouella's missing $41 also put on by hand, each in a multi with Tomba.
 Mon 28 Dec, 10:01am: Hustle In Heels taken by hand, $192 at $8.50, TAB. Every missed Tuesday horse still running is now on.
+
+### Wednesday 30 Dec
+
+| Race day | Meeting | Race | Horse | Opened | Minimum | Due | On | Missed | Why | After |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Wed 30 Dec | Bendigo | 5 | Courvet (2) | $4.40 at 3:52:18pm Mon | $2.96 | $272 | $0 | $272 | TAB rejected the $212 order ("not accepted") at 3:52:58pm: the bot fired at 3:52:25, saw $3.90 at 3:52:50, and TAB moved it to $3.50 as the bet went in; the other $60 of orders needed $3.70 or more | $3.50 at 3:54pm, $2.70 at 3:57pm; Sportsbet, Ladbrokes and Neds opened $2.60: too short to take |
+| Wed 30 Dec | Ipswich (QLD) | 1 | Arctic Bright (2) | $7.00 at 4:08:24pm Mon | $5.25 | $175 | $153 at $5.50 | $22 | the price fell from $7.00 to $5.50 before the bot's first look 20 seconds after the open; TAB took all that was still due at $5.50 | $5.00 at 4:10pm |
+| Wed 30 Dec | Ipswich (QLD) | 5 | Facundo (2) | $11 at about 4:15:50pm Mon | $10.45 | $70 | $0 | $70 | TAB rejected it ("not accepted") at 4:16:06pm at a STEADY $11: fired 4:15:47, bot had the price at 4:15:57, bet in at 4:15:59 | $11 at 4:17pm, $7.50 at TAB and Sportsbet by 4:20pm: too short to take |
+| Wed 30 Dec | Coffs Harbour (NSW) | 1 | Nordic Star (6) | $4.40 at 4:27:36pm Mon | $3.22 | $246 | $190 at $3.90 | $56 | price already $3.80 at the bot's first look, 15 seconds after the open; the last $56 needed $4.00 and $4.25 | $3.90 at 4:30pm |
+| Wed 30 Dec | Coffs Harbour (NSW) | 3 | Sneaky (8) | $6.00 at about 4:36:35pm Mon | $5.22 | $121 | $0 | $121 | TAB rejected it ("not accepted") at 4:36:58pm at a steady $6.00; NSW, where the minimum bet rule does not cover the open until 1 Feb | $6.00 at 4:37pm, $4.60 at TAB and $3.50 at Sportsbet by 4:40pm: too short to take |

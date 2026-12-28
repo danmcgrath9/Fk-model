@@ -1,0 +1,5 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-30-bendigo-r5-n2-s1,5,2,Courvet,2.96,14.92,212,14294443,Notification has been scheduled.
+fk-2026-12-30-bendigo-r5-n2-s4,5,2,Courvet,5.48,14.92,227,14294465,Notification has been scheduled.
+fk-2026-12-30-bendigo-r5-n2-s2,5,2,Courvet,3.70,14.92,50,14294481,Notification has been scheduled.
+fk-2026-12-30-bendigo-r5-n2-s3,5,2,Courvet,4.00,14.92,10,14294501,Notification has been scheduled.

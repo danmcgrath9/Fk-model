@@ -31,3 +31,7 @@ Tuesday 29 Dec is the test day.
 | Tue 29 Dec (test, 12:45pm Mon) | TAB | 7 | $1,034 | $1,034 | to come |
 | Tue 29 Dec (test, 12:45pm Mon) | Sportsbet | 3 | $373 | $373 | to come |
 | Tue 29 Dec (test, 12:45pm Mon) | PointsBet, Neds, Ladbrokes, Unibet, Betr | 2 each | $128 each | $128 each | to come |
+| Wed 30 Dec (4:47pm Mon, Pinjarra not open) | TAB | 7 | $1,103 | $1,103 | to come |
+| Wed 30 Dec (4:47pm Mon, Pinjarra not open) | Sportsbet, Neds, Ladbrokes | 2 each | $343 each | $343 each | to come |
+| Wed 30 Dec (4:47pm Mon, Pinjarra not open) | PointsBet, Unibet | 1 each | $190 each | $190 each | to come |
+| Wed 30 Dec (4:47pm Mon, Pinjarra not open) | the other 13 opened accounts | not open yet | | | |
