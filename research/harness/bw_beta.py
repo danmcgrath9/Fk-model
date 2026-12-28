@@ -33,8 +33,11 @@ def get(s, path, tries=4, **q):
 def pages(s, path, **q):
     out, cur = [], None
     while True:
-        g = get(s, path, limit=100, **q, **({"cursor": cur} if cur else {})); out += g.get("items") or []; cur = g.get("nextCursor") or (g.get("page") or {}).get("nextCursor")
-        if not cur:
+        g = get(s, path, limit=100, **q, **({"after": cur} if cur else {})); it = g.get("items") or []; out += it; more = {**g, **(g.get("page") or {}), **(g.get("pagination") or {})}
+        cur = next((more[k] for k in ("next", "nextCursor", "after", "endCursor", "cursor") if isinstance(more.get(k), str) and more[k]), None)
+        if len(it) == 100 and not cur:
+            raise RuntimeError(f"beta feed {path}: a full page and no way to the next; it has {sorted(more)}")          # never a day cut short in silence
+        if not cur or not it:
             return out
 
 
