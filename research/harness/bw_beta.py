@@ -82,11 +82,12 @@ def compare(days):
         rows = lambda q: {(x["race_number"], x["horse_name"]): x for r in q for x in runner_rows(B.compact(r))}
         a, b = rows(new), rows(was); both = set(a) & set(b)
         print(f"\n{day}: beta {len(new)} races, {len(a)} runners ({t:.0f}s); the first feed {len(was)} races, {len(b)} runners; the same horse in the same race number: {len(both)}")
-        fine = lambda v: re.sub(r"(?<![A-Z])[A-Z](?![A-Z])", "i", re.sub(r"[A-Z]{2,}", "A", str(v)))
         for c in ("driver", "trainer"):
-            q = [(a[k][c], b[k][c]) for k in both if a[k][c] and b[k][c]]; n = max(len(q), 1)
-            bad = collections.Counter((fine(x), fine(y)) for x, y in q if person(x) != y); worse = collections.Counter((fine(x), fine(y)) for x, y in q if loose(x) != loose(y))
-            print(f"  {c} once rewritten: {sum(person(x) == y for x, y in q) / n:.1%} exactly the first feed's spelling, {sum(loose(x) == loose(y) for x, y in q) / n:.1%} by initial and surname; {len({y for _, y in q})} people, {len({loose(y) for _, y in q})} by initial and surname; exact misses {bad.most_common(6)}; the rest {worse.most_common(5)}")
+            q = [(k, a[k][c], b[k][c]) for k in both if a[k][c] and b[k][c]]; n = max(len(q), 1); bad = [(k, x, y) for k, x, y in q if loose(x) != loose(y)]; kind = collections.Counter(); seen = {loose(y) for _, _, y in q}
+            for k, x, y in bad:                                  # which part differs, never the name
+                (i, w), (j, z) = (loose(v) if len(loose(v)) > 1 else ("", v) for v in (x, y))
+                kind["the surname is the same, the initial not" if w == z else "one surname holds the other" if w and z and (w in z or z in w) else "another person" + (" who also drives that day" if loose(x) in seen else "") + (", horse scratched" if b[k]["scratched"] else "")] += 1
+            print(f"  {c} once rewritten: {sum(person(x) == y for _, x, y in q) / n:.1%} exactly the first feed's spelling, {1 - len(bad) / n:.1%} by initial and surname; the first feed has a bracket on {sum('(' in y for _, _, y in q)}, the beta on {sum('(' in x for _, x, _ in q)}; {len(bad)} differ: {dict(kind)}")
         for c, f in (("class", "raceClass"), ("race_name", "classConditions")):
             z = {(x["race_number"], x["horse_name"]): r.get(f) for r in new for x in runner_rows(B.compact(r))}; print(f"  {c} against the beta's {f}: {sum(str(z[k]).upper() == str(b[k][c]).upper() for k in both)} of {len(both)}; shapes {collections.Counter((shape(z[k]), shape(b[k][c])) for k in both).most_common(3)}")
         print(f"  the first feed's barrier: {collections.Counter(b[k]['barrier'] for k in both).most_common(4)}; the beta's: {collections.Counter(a[k]['barrier'] for k in both).most_common(4)}")
