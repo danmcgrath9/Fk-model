@@ -18,3 +18,7 @@ FOUND LATE (Mon 28 Dec, 7:48pm, from his TAB pending list, then BetMatic's log):
 under the $8.81 minimum, so the 28 Dec open report, the "8 bets, $1,033" total and the Tuesday card all left it out.
 **Tuesday: 9 bets, $1,100.** Settle Legin at $10.00 from BetMatic's own record, not from the feed's first price.
 Pending list at 7:46pm: cash $4,082.27; pending $2,007 (Tuesday gallops $1,100, Wednesday gallops $560, Geelong greyhounds Tue $323, greyhounds Mon night $24).
+
+Tue 29 Dec, 7:20am: SCRATCHED (Betwatch): Hustle In Heels (Yarra Valley R8, 4:33am) $192 and Legin (Bowraville R2, 7:13am) $67, both refunds, $259.
+**Tuesday is now 7 bets, $841,** collect $4,714.14 if all win, before deductions. Late scratchings after his bets in Yarra Valley R1 (Monumentum) and R6
+(Couldthisbetheone): expect deductions there.
