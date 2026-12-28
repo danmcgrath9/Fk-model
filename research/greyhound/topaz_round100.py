@@ -225,6 +225,9 @@ def main(d: str, label: str) -> int:
         way = {base: liveo, "edge to the power 2, that scale": make(banded(two * h, ok))}
         for r in (float(v) for v in os.environ.get("ROUND100_LEAN", "").split(",") if v):
             way[f"edge to the power 2, {r:g} of the bank"] = make(banded(two * r / OB.UNIT, ok))
+        for w in (float(v) for v in os.environ.get("ROUND100_TOWIN", "").split(",") if v):     # a book that lets a bet win only so much
+            for name, k in ((base, quarter), ("edge to the power 2, 1.21 of the bank", two * 1.21 / OB.UNIT)):
+                way[f"{name}, at most {w:g} units to win"] = make(banded(np.minimum(np.nan_to_num(k), w / (got - 1)), ok))
         table("8. The live constant", way, z, base)
         print("\n| sheet | orders a race that has any | dogs at 5 units | at 3 or more | at 1 or more | under half a unit |\n|---|---|---|---|---|---|")
         for name, o in way.items():
