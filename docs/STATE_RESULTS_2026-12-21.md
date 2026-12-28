@@ -503,3 +503,9 @@ Since live (VIC 9 Oct, other states 23 Dec, to 26 Dec), the live record's own be
 694.0u on 1,991.7u, +35%: Neds +121.9u, Ladbrokes +121.5u, Sportsbet +117.1u, BetDeluxe +103.5u, Unibet +93.2u, PointsBet +88.6u,
 Palmerbet +30.6u, Betr +17.6u. October's other-bookmaker figures rest on 90 of the 112 bets that could be rebuilt; BetDeluxe has no prices
 for the other states. Only about a third of TAB's bets were still in price at another bookmaker. (t_big9_since_live.py.)
+
+## TAB and the 8 big bookmakers since live, re-run Tue 29 Dec 2026 to Mon 28 Dec (founder: "Surely there's more than that we have on file since live")
+TAB (the record): 417 bets, 95 won, 861.59u, +886.47u, +103%. The other eight at their own first prices, on TAB's opening bets still in price, paper: 2,074u, +734.8u, +35%:
+Neds +130.4u, Ladbrokes +130.1u, Sportsbet +118.3u, BetDeluxe +103.5u, PointsBet +98.3u, Unibet +96.2u, Palmerbet +33.6u, Betr +24.4u.
+Since 28 Nov: TAB +426.5u on 370.2u; the other eight +600.4u on 816.8u, +74%. October rests on 90 of its 112 bets. (t_big9_since_live.py; needs FK_SCRATCH.)
+Smaller bookmakers (EliteBet, BetRight and the rest) have no history before Mon 28 Dec.

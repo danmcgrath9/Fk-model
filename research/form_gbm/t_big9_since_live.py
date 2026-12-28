@@ -12,7 +12,7 @@ for (d,s,tr,rc,h),v in B.items():
     if d>="2026-10-09": px[(d,int(float(rc)),h)]=v if (d,int(float(rc)),h) not in px else px[(d,int(float(rc)),h)]
 del B
 BW={}
-for d in ("1223","1224","1226"):
+for d in ("1223","1224","1226","1227","1228"):
     t=open(S+f"bw-settle-{d}.md").read(); a=t.find("CSV-BEGIN")+9
     for r in csv.DictReader(io.StringIO(t[a:t.find("CSV-END")].strip())):
         v={}
@@ -49,9 +49,9 @@ for f in sorted(glob.glob(DATA+"live_bets/2026-10-*-betmatic-preopen.csv")+glob.
         u=units(st,p)
         if u: dd=ded.get(rc,0.); R.append(("OCT",d,rc,h,u,u*(p-1)*(1-dd) if fi==1 else -u,fi==1,dd,st))
 O=R[o0:]; print("Oct rebuilt",len(O),sum(x[6] for x in O),round(sum(x[4] for x in O),2),round(sum(x[5] for x in O),2),"| book: 112, 25 won, 238.83u, +217.67u")
-o1=len(R)
-TR={"ascot":"Ascot","canterbury":"Canterbury","hobart":"Hobart","ipswich":"Ipswich","wagga":"Wagga","beaudesert":"Beaudesert","randwick":"Randwick","eagle-farm":"Eagle Farm","toowoomba":"Toowoomba","warwick":"Warwick","morphettville-parks":"Morphettville"}
-for f in sorted(glob.glob(DATA+"state_bets/2026-12-2[346]-*-betmatic-preopen.csv")):
+o1=len(R); KNOWN={("2026-12-28","mandycanrun"):.13}   # TAB deduction BetMatic confirmed
+TR={"orange":"Orange","townsville":"Townsville","geraldton":"Geraldton","beaumont":"Newcastle","lismore":"Lismore","naracoorte":"Naracoorte","sapphire-coast":"Sapphire Coast","bunbury":"Bunbury","ascot":"Ascot","canterbury":"Canterbury","hobart":"Hobart","ipswich":"Ipswich","wagga":"Wagga","beaudesert":"Beaudesert","randwick":"Randwick","eagle-farm":"Eagle Farm","toowoomba":"Toowoomba","warwick":"Warwick","morphettville-parks":"Morphettville"}
+for f in sorted(glob.glob(DATA+"state_bets/2026-12-2[34678]-*-betmatic-preopen.csv")):
     P=os.path.basename(f)[:-len("-betmatic-preopen.csv")]; d=P[:10]; v=P[11:]
     if v not in TR: continue
     bets,_,_=so.fills(Path(DATA+"state_bets"),P); st0=steps(f)
@@ -59,11 +59,12 @@ for f in sorted(glob.glob(DATA+"state_bets/2026-12-2[346]-*-betmatic-preopen.csv
         e=BW.get((d,TR[v],int(x["race"]),nm(x["horse"])))
         if not e: print("missing",P,x["horse"]); continue
         r=e[1]
+        if P=="2026-12-26-beaumont": r=BW[("2026-12-27","Newcastle",int(x["race"]),nm(x["horse"]))][1]   # put back a day: bet at the 26 Dec open, run on the 27th
         if not r["bsp"] and r["pos"] in ("","0"): continue
-        u=float(x["units"]); w=r["pos"]=="1"; R.append(("OTHER",d,int(x["race"]),nm(x["horse"]),u,u*(float(x["open"])-1) if w else -u,w,0.,st0[(int(x["race"]),nm(x["horse"]))]))
-O=R[o1:]; print("Other states",len(O),sum(x[6] for x in O),round(sum(x[4] for x in O),2),round(sum(x[5] for x in O),2),"| record: 33, 9 won, 77.25u, +122.91u")
-def tab(sel,lab):
-    print("\n"+lab); X=[x for x in R if x[0] in sel]; T=[0,0,0.,0.]
+        u=float(x["units"]); w=r["pos"]=="1"; dd=KNOWN.get((d,nm(x["horse"])),0.); R.append(("OTHER",d,int(x["race"]),nm(x["horse"]),u,u*(float(x["open"])*(1-dd)-1) if w else -u,w,0.,st0[(int(x["race"]),nm(x["horse"]))]))
+O=R[o1:]; print("Other states",len(O),sum(x[6] for x in O),round(sum(x[4] for x in O),2),round(sum(x[5] for x in O),2),"| record: 50, 14 won, 109.76u, +159.31u")
+def tab(sel,lab,lo="",hi="9"):
+    print("\n"+lab); X=[x for x in R if x[0] in sel and lo<=x[1]<=hi]; T=[0,0,0.,0.]
     print(f"tab {len(X)} bets {sum(x[6] for x in X)} won {sum(x[4] for x in X):.1f}u {sum(x[5] for x in X):+.1f}u")
     for bk in BIG:
         n=w=0; s=p=0.; pr=0
@@ -74,3 +75,6 @@ def tab(sel,lab):
             if y: n+=1; w+=won; s+=y; p+=y*(q-1)*(1-dd) if won else -y
         print(f"{bk} priced {pr} | {n} bets {w} won {s:.1f}u {p:+.1f}u ROI {p/max(s,1e-9):+.0%} ${p*50:+,.0f}")
 tab(("VIC",),"VIC since 2 Nov"); tab(("OCT",),"VIC 9 Oct-1 Nov"); tab(("OTHER",),"other states since 23 Dec"); tab(("VIC","OCT","OTHER"),"ALL SINCE LIVE")
+A=("VIC","OCT","OTHER")
+tab(A,"LAST MONTH (28 Nov on)","2026-11-28")
+for lab,lo,hi in (("9-31 Oct","2026-10-09","2026-10-31"),("Nov","2026-11-01","2026-11-30"),("Dec","2026-12-01","2026-12-31")): tab(A,lab,lo,hi)
