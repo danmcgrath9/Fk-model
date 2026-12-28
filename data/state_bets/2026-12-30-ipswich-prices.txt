@@ -1,0 +1,99 @@
+# Ipswich (QLD) Wed 30 Dec, Dead, final fields; QLD's own model; PAPER ONLY
+1, Lake Of Fire, 0, 0
+1, You Drive Me Crazy, 0, 0
+1, Dragon Lilly, 0, 0
+1, Arctic Bright, 0, 0
+1, Arcelia, 0, 0
+1, Insain Lady, 0, 0
+1, Dellagraff, 0, 0
+1, Half A Ton Of Fun, 0, 0
+1, Tempting Conza, 0, 0
+1, Posh Pommery, 0, 0
+1, I Am That Girl, 0, 0
+1, Good Profit, 0, 0
+1, Beluga Barbie, 0, 0
+1, Torn Trophy, 0, 0
+1, In Advance, 0, 0
+1, My Queen, 0, 0
+2, Vessey, 0, 0
+2, Mr Hilton, 0, 0
+2, Treasury Lane, 0, 0
+2, Geryon, 0, 0
+2, Yotei, 0, 0
+2, Benefit Of Doubt, 0, 0
+2, Crypto Boom, 0, 0
+2, Preempted, 0, 0
+2, Hot Sun, 0, 0
+2, Lawn Derby, 0, 0
+2, Catfish, 0, 0
+2, Metal Boss, 0, 0
+2, Storm Of Minto, 0, 0
+2, Slickas, 0, 0
+2, Prophet Rising, 0, 0
+2, Divine Offering, 0, 0
+3, Te Pani, 0, 0
+3, Slippin' Jimmy, 0, 0
+3, Medals, 0, 0
+3, Oochie Magucchee, 0, 0
+3, Chandon Star, 0, 0
+3, Gin A Tonic, 0, 0
+3, Thundering Soul, 0, 0
+3, State In Texas, 0, 0
+3, I Am A Winner, 0, 0
+4, Smiling Zac, 0, 0
+4, Lumens Lenny, 0, 0
+4, Greyzous, 0, 0
+4, Eagle's Fire, 0, 0
+4, Watertight, 0, 0
+4, Boss Mode, 0, 0
+4, Frostnip, 0, 0
+4, Over Spray, 0, 0
+4, Life After Love, 0, 0
+4, Zavega, 0, 0
+4, Kirksville, 0, 0
+4, Whispering Rogue, 0, 0
+4, Pyrolysis, 0, 0
+5, Capital Heart, 0, 0
+5, Termagant, 0, 0
+5, Shako, 0, 0
+5, Electric Arrow, 0, 0
+5, Neil, 0, 0
+5, Facundo, 0, 0
+5, Divine Source, 0, 0
+5, Imperial Force, 0, 0
+5, Mercurial Lady, 0, 0
+5, Venom Rush, 0, 0
+6, Climb The Ladder, 0, 0
+6, Mingardos, 0, 0
+6, Comin'hometoyou, 0, 0
+6, Speedy Crown, 0, 0
+6, Running On Empty, 0, 0
+6, Problematical, 0, 0
+6, Piggietales, 0, 0
+6, Disparate, 0, 0
+6, Toobloos, 0, 0
+6, Enterprise Giselle, 0, 0
+6, I Am Louie, 0, 0
+6, Argyle Gold, 0, 0
+6, Bring It On Sal, SCR
+6, Rarotonga, 0, 0
+6, Hide The Pierata, 0, 0
+6, Saxon Spirit, 0, 0
+6, Duke Of Albemarle, 0, 0
+7, The Catch, 0, 0
+7, Koruto, 0, 0
+7, Johnny Dash, 0, 0
+7, Sir Beveridge, 0, 0
+7, Exceed Speed, 0, 0
+7, October, 0, 0
+7, Laridae, 0, 0
+7, Techna, SCR
+7, Till Dusk, 0, 0
+7, Sarah's Sonnets, 0, 0
+7, Ikasara, 0, 0
+7, Piston Rebel, SCR
+7, Entrusting, 0, 0
+7, Swanfels, 0, 0
+7, Outta Reef, 0, 0
+7, Golden Eyes, 0, 0
+7, Special Artist, 0, 0

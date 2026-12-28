@@ -1,0 +1,63 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-30-coffsharbour-r1-n6-s1,1,6,Nordic Star,3.22,16.14,190,14294193,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r4-n6-s1,4,6,Lunaite,3.57,17.81,166,14294194,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r6-n1-s1,6,1,Eco Force,4.30,20.20,153,14294196,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r4-n1-s1,4,1,Kingdom Undersiege,3.82,19.01,152,14294200,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r7-n1-s1,7,1,Hey Daisy,4.33,20.34,152,14294203,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r1-n2-s1,1,2,Dream Invader,5.15,24.00,123,14294204,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r3-n8-s1,3,8,Sneaky,5.22,15.01,121,14294206,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r5-n5-s1,5,5,Monsieur Wolf,6.14,28.33,100,14294207,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r7-n5-s1,7,5,Kuldar,6.55,30.13,94,14294209,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r4-n5-s1,4,5,Fasvara,6.57,15.01,92,14294211,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r3-n4-s1,3,4,Bullemor,7.89,35.98,76,14294212,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r2-n6-s1,2,6,Vroom Bloom,7.94,36.20,75,14294213,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r5-n6-s1,5,6,Highland Hustle,8.33,37.90,71,14294214,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r3-n12-s1,3,12,Bollente Bella,8.80,15.01,67,14294216,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r6-n4-s1,6,4,Real Mccoy,9.18,41.57,64,14294217,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r5-n1-s1,5,1,Zou Big Boy,9.45,42.70,62,14294218,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r2-n9-s1,2,9,Kahina,10.64,47.83,55,14294219,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r2-n1-s1,2,1,Habib Albi,10.94,49.10,53,14294220,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r7-n9-s1,7,9,Plume,11.13,49.90,52,14294221,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r1-n5-s1,1,5,Another Bling,11.51,51.54,50,14294222,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r6-n11-s1,6,11,G'day Ausbred,12.56,55.98,46,14294223,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r1-n6-s4,1,6,Nordic Star,5.92,16.14,246,14294224,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r4-n6-s4,4,6,Lunaite,6.53,17.81,217,14294226,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r4-n1-s4,4,1,Kingdom Undersiege,6.98,19.01,200,14294227,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r6-n1-s3,6,1,Eco Force,7.41,20.20,184,14294228,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r7-n1-s3,7,1,Hey Daisy,7.46,20.34,183,14294230,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r1-n2-s3,1,2,Dream Invader,8.80,24.00,150,14294231,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r3-n8-s3,3,8,Sneaky,8.91,15.01,148,14294232,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r5-n5-s3,5,5,Monsieur Wolf,10.39,28.33,123,14294233,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r4-n5-s3,4,5,Fasvara,11.10,15.01,114,14294234,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r7-n5-s3,7,5,Kuldar,11.05,30.13,114,14294236,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r3-n4-s3,3,4,Bullemor,13.20,35.98,93,14294238,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r2-n6-s3,2,6,Vroom Bloom,13.28,36.20,92,14294240,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r5-n6-s3,5,6,Highland Hustle,13.90,37.90,88,14294242,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r3-n12-s3,3,12,Bollente Bella,14.64,15.01,82,14294243,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r6-n4-s3,6,4,Real Mccoy,15.25,41.57,79,14294244,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r5-n1-s3,5,1,Zou Big Boy,15.66,42.70,76,14294245,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r2-n9-s3,2,9,Kahina,17.54,47.83,68,14294246,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r1-n6-s3,1,6,Nordic Star,4.25,16.14,40,14294247,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r4-n6-s3,4,6,Lunaite,4.71,17.81,36,14294249,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r4-n1-s3,4,1,Kingdom Undersiege,5.05,19.01,34,14294252,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r6-n1-s2,6,1,Eco Force,5.38,20.20,32,14294254,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r7-n1-s2,7,1,Hey Daisy,5.41,20.34,32,14294256,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r1-n2-s2,1,2,Dream Invader,6.44,24.00,26,14294257,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r3-n8-s2,3,8,Sneaky,6.52,15.01,26,14294259,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r5-n5-s2,5,5,Monsieur Wolf,7.67,28.33,22,14294260,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r4-n5-s2,4,5,Fasvara,8.21,15.01,21,14294261,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r7-n5-s2,7,5,Kuldar,8.19,30.13,20,14294262,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r2-n6-s2,2,6,Vroom Bloom,9.93,36.20,18,14294263,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r3-n4-s2,3,4,Bullemor,9.86,35.98,18,14294264,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r1-n6-s2,1,6,Nordic Star,4.00,16.14,16,14294265,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r3-n12-s2,3,12,Bollente Bella,11.00,15.01,16,14294266,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r5-n6-s2,5,6,Highland Hustle,10.41,37.90,16,14294267,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r6-n4-s2,6,4,Real Mccoy,11.47,41.57,15,14294269,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r4-n1-s2,4,1,Kingdom Undersiege,4.04,19.01,14,14294270,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r4-n6-s2,4,6,Lunaite,4.00,17.81,14,14294271,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r5-n1-s2,5,1,Zou Big Boy,11.81,42.70,14,14294272,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r2-n9-s2,2,9,Kahina,13.30,47.83,13,14294273,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r1-n5-s2,1,5,Another Bling,14.39,51.54,12,14294274,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r2-n1-s2,2,1,Habib Albi,13.67,49.10,12,14294275,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r7-n9-s2,7,9,Plume,13.91,49.90,12,14294276,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r6-n11-s2,6,11,G'day Ausbred,15.70,55.98,11,14294277,Notification has been scheduled.

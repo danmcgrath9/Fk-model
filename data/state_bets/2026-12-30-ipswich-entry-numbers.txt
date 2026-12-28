@@ -1,0 +1,98 @@
+1|5|Lake Of Fire|False|False
+1|6|You Drive Me Crazy|False|False
+1|3|Dragon Lilly|False|False
+1|2|Arctic Bright|False|False
+1|1|Arcelia|False|False
+1|4|Insain Lady|False|False
+1|8|Dellagraff|False|False
+1|10|Half A Ton Of Fun|False|False
+1|15|Tempting Conza|False|False
+1|14|Posh Pommery|False|False
+1|11|I Am That Girl|False|False
+1|9|Good Profit|False|False
+1|7|Beluga Barbie|False|False
+1|16|Torn Trophy|False|False
+1|12|In Advance|False|False
+1|13|My Queen|False|False
+2|2|Vessey|False|False
+2|1|Mr Hilton|False|False
+2|15|Treasury Lane|False|False
+2|7|Geryon|False|False
+2|16|Yotei|False|False
+2|3|Benefit Of Doubt|False|False
+2|5|Crypto Boom|False|False
+2|11|Preempted|False|False
+2|8|Hot Sun|False|False
+2|9|Lawn Derby|False|False
+2|4|Catfish|False|False
+2|10|Metal Boss|False|False
+2|14|Storm Of Minto|False|False
+2|13|Slickas|False|False
+2|12|Prophet Rising|False|False
+2|6|Divine Offering|False|False
+3|6|Te Pani|False|False
+3|2|Slippin' Jimmy|False|False
+3|4|Medals|False|False
+3|9|Oochie Magucchee|False|False
+3|7|Chandon Star|False|False
+3|1|Gin A Tonic|False|False
+3|3|Thundering Soul|False|False
+3|5|State In Texas|False|False
+3|8|I Am A Winner|False|False
+4|2|Smiling Zac|False|False
+4|4|Lumens Lenny|False|False
+4|5|Greyzous|False|False
+4|9|Eagle's Fire|False|False
+4|12|Watertight|False|False
+4|3|Boss Mode|False|False
+4|8|Frostnip|False|False
+4|10|Over Spray|False|False
+4|13|Life After Love|False|False
+4|7|Zavega|False|False
+4|1|Kirksville|False|False
+4|6|Whispering Rogue|False|False
+4|11|Pyrolysis|False|False
+5|9|Capital Heart|False|False
+5|6|Termagant|False|False
+5|4|Shako|False|False
+5|7|Electric Arrow|False|False
+5|5|Neil|False|False
+5|2|Facundo|False|False
+5|8|Divine Source|False|False
+5|1|Imperial Force|False|False
+5|3|Mercurial Lady|False|False
+5|10|Venom Rush|False|False
+6|2|Climb The Ladder|False|False
+6|6|Mingardos|False|False
+6|3|Comin'hometoyou|False|False
+6|9|Speedy Crown|False|False
+6|8|Running On Empty|False|False
+6|7|Problematical|False|False
+6|13|Piggietales|False|False
+6|4|Disparate|False|False
+6|14|Toobloos|False|False
+6|12|Enterprise Giselle|False|False
+6|5|I Am Louie|False|False
+6|1|Argyle Gold|False|False
+6|17|Bring It On Sal|True|False
+6|11|Rarotonga|False|False
+6|15|Hide The Pierata|False|False
+6|16|Saxon Spirit|False|False
+6|10|Duke Of Albemarle|False|False
+7|7|The Catch|False|False
+7|5|Koruto|False|False
+7|3|Johnny Dash|False|False
+7|9|Sir Beveridge|False|False
+7|4|Exceed Speed|False|False
+7|2|October|False|False
+7|8|Laridae|False|False
+7|16|Techna|True|False
+7|13|Till Dusk|False|False
+7|15|Sarah's Sonnets|False|False
+7|1|Ikasara|False|False
+7|17|Piston Rebel|True|False
+7|6|Entrusting|False|False
+7|12|Swanfels|False|False
+7|14|Outta Reef|False|False
+7|11|Golden Eyes|False|False
+7|10|Special Artist|False|False

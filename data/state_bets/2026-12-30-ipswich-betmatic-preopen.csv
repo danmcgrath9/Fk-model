@@ -1,0 +1,60 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2026-12-30,Ipswich,1,,2,Arctic Bright,WIN,5.25,15.01,3.06,153,1 of 3,3.06u,3.70,EARLY: $15 or shorter only
+2026-12-30,Ipswich,1,,2,Arctic Bright,WIN,6.56,15.01,0.44,22,2 of 3,3.50u,3.70,EARLY: $15 or shorter only
+2026-12-30,Ipswich,1,,2,Arctic Bright,WIN,8.14,15.01,3.50,175,3 of 3,7.00u,3.70,EARLY: $15 or shorter only; opens $8.14+ (2.2x ours): stake doubled
+2026-12-30,Ipswich,1,,11,I Am That Girl,WIN,18.03,71.82,0.79,40,1 of 2,0.79u,11.97,
+2026-12-30,Ipswich,1,,11,I Am That Girl,WIN,22.54,71.82,0.13,6,2 of 2,0.92u,11.97,
+2026-12-30,Ipswich,1,,13,My Queen,WIN,9.34,38.42,1.59,80,1 of 3,1.59u,6.40,
+2026-12-30,Ipswich,1,,13,My Queen,WIN,11.68,38.42,0.26,13,2 of 3,1.85u,6.40,
+2026-12-30,Ipswich,1,,13,My Queen,WIN,14.09,38.42,1.85,92,3 of 3,3.70u,6.40,opens $14.09+ (2.2x ours): stake doubled
+2026-12-30,Ipswich,2,,10,Metal Boss,WIN,7.72,32.06,1.97,98,1 of 3,1.97u,5.34,
+2026-12-30,Ipswich,2,,10,Metal Boss,WIN,9.65,32.06,0.30,15,2 of 3,2.27u,5.34,
+2026-12-30,Ipswich,2,,10,Metal Boss,WIN,11.76,32.06,2.27,114,3 of 3,4.54u,5.34,opens $11.76+ (2.2x ours): stake doubled
+2026-12-30,Ipswich,2,,14,Storm Of Minto,WIN,20.11,79.65,0.71,36,1 of 2,0.71u,13.28,
+2026-12-30,Ipswich,2,,14,Storm Of Minto,WIN,25.14,79.65,0.11,6,2 of 2,0.82u,13.28,
+2026-12-30,Ipswich,2,,16,Yotei,WIN,4.41,18.82,3.77,188,1 of 3,3.77u,3.14,
+2026-12-30,Ipswich,2,,16,Yotei,WIN,5.51,18.82,0.51,26,2 of 3,4.28u,3.14,
+2026-12-30,Ipswich,2,,16,Yotei,WIN,6.91,18.82,4.28,214,3 of 3,8.56u,3.14,opens $6.91+ (2.2x ours): stake doubled
+2026-12-30,Ipswich,3,,4,Medals,WIN,10.17,41.64,1.45,72,1 of 3,1.45u,6.94,
+2026-12-30,Ipswich,3,,4,Medals,WIN,12.71,41.64,0.24,12,2 of 3,1.69u,6.94,
+2026-12-30,Ipswich,3,,4,Medals,WIN,15.27,41.64,1.69,84,3 of 3,3.38u,6.94,opens $15.27+ (2.2x ours): stake doubled
+2026-12-30,Ipswich,3,,5,State In Texas,WIN,8.05,33.35,1.88,94,1 of 3,1.88u,5.56,
+2026-12-30,Ipswich,3,,5,State In Texas,WIN,10.06,33.35,0.29,14,2 of 3,2.17u,5.56,
+2026-12-30,Ipswich,3,,5,State In Texas,WIN,12.23,33.35,2.17,108,3 of 3,4.34u,5.56,opens $12.23+ (2.2x ours): stake doubled
+2026-12-30,Ipswich,3,,3,Thundering Soul,WIN,7.76,32.21,1.96,98,1 of 3,1.96u,5.37,
+2026-12-30,Ipswich,3,,3,Thundering Soul,WIN,9.70,32.21,0.30,15,2 of 3,2.26u,5.37,
+2026-12-30,Ipswich,3,,3,Thundering Soul,WIN,11.82,32.21,2.26,113,3 of 3,4.52u,5.37,opens $11.82+ (2.2x ours): stake doubled
+2026-12-30,Ipswich,4,,3,Boss Mode,WIN,12.63,51.18,1.15,57,1 of 2,1.15u,8.53,
+2026-12-30,Ipswich,4,,3,Boss Mode,WIN,15.79,51.18,0.19,10,2 of 2,1.34u,8.53,
+2026-12-30,Ipswich,4,,13,Life After Love,WIN,9.64,39.60,1.54,77,1 of 3,1.54u,6.60,
+2026-12-30,Ipswich,4,,13,Life After Love,WIN,12.05,39.60,0.24,12,2 of 3,1.78u,6.60,
+2026-12-30,Ipswich,4,,13,Life After Love,WIN,14.52,39.60,1.78,89,3 of 3,3.56u,6.60,opens $14.52+ (2.2x ours): stake doubled
+2026-12-30,Ipswich,4,,11,Pyrolysis,WIN,12.71,51.50,1.14,57,1 of 2,1.14u,8.58,
+2026-12-30,Ipswich,4,,11,Pyrolysis,WIN,15.89,51.50,0.19,10,2 of 2,1.33u,8.58,
+2026-12-30,Ipswich,5,,8,Divine Source,WIN,5.25,22.20,3.06,153,1 of 3,3.06u,3.70,
+2026-12-30,Ipswich,5,,8,Divine Source,WIN,6.56,22.20,0.44,22,2 of 3,3.50u,3.70,
+2026-12-30,Ipswich,5,,8,Divine Source,WIN,8.15,22.20,3.50,175,3 of 3,7.00u,3.70,opens $8.15+ (2.2x ours): stake doubled
+2026-12-30,Ipswich,5,,2,Facundo,WIN,10.45,42.76,1.41,70,1 of 3,1.41u,7.13,
+2026-12-30,Ipswich,5,,2,Facundo,WIN,13.06,42.76,0.23,12,2 of 3,1.64u,7.13,
+2026-12-30,Ipswich,5,,2,Facundo,WIN,15.68,42.76,1.64,82,3 of 3,3.28u,7.13,opens $15.68+ (2.2x ours): stake doubled
+2026-12-30,Ipswich,5,,5,Neil,WIN,8.03,15.01,1.89,94,1 of 3,1.89u,5.54,EARLY: $15 or shorter only
+2026-12-30,Ipswich,5,,5,Neil,WIN,10.04,15.01,0.29,14,2 of 3,2.18u,5.54,EARLY: $15 or shorter only
+2026-12-30,Ipswich,5,,5,Neil,WIN,12.20,15.01,2.18,109,3 of 3,4.36u,5.54,EARLY: $15 or shorter only; opens $12.20+ (2.2x ours): stake doubled
+2026-12-30,Ipswich,6,,2,Climb The Ladder,WIN,8.32,34.42,1.81,90,1 of 3,1.81u,5.74,
+2026-12-30,Ipswich,6,,2,Climb The Ladder,WIN,10.40,34.42,0.28,14,2 of 3,2.09u,5.74,
+2026-12-30,Ipswich,6,,2,Climb The Ladder,WIN,12.63,34.42,2.09,104,3 of 3,4.18u,5.74,opens $12.63+ (2.2x ours): stake doubled
+2026-12-30,Ipswich,6,,4,Disparate,WIN,11.06,45.12,1.33,66,1 of 3,1.33u,7.52,
+2026-12-30,Ipswich,6,,4,Disparate,WIN,13.83,45.12,0.21,10,2 of 3,1.54u,7.52,
+2026-12-30,Ipswich,6,,4,Disparate,WIN,16.55,45.12,1.54,77,3 of 3,3.08u,7.52,opens $16.55+ (2.2x ours): stake doubled
+2026-12-30,Ipswich,6,,16,Saxon Spirit,WIN,6.29,26.36,2.48,124,1 of 3,2.48u,4.39,
+2026-12-30,Ipswich,6,,16,Saxon Spirit,WIN,7.86,26.36,0.37,18,2 of 3,2.85u,4.39,
+2026-12-30,Ipswich,6,,16,Saxon Spirit,WIN,9.67,26.36,2.85,142,3 of 3,5.70u,4.39,opens $9.67+ (2.2x ours): stake doubled
+2026-12-30,Ipswich,7,,11,Golden Eyes,WIN,3.58,15.01,4.31,215,1 of 4,4.31u,2.71,EARLY: $15 or shorter only; opens under $4: edge 1.15
+2026-12-30,Ipswich,7,,11,Golden Eyes,WIN,4.00,15.01,0.25,12,2 of 4,4.56u,2.71,EARLY: $15 or shorter only
+2026-12-30,Ipswich,7,,11,Golden Eyes,WIN,4.72,15.01,0.58,29,3 of 4,5.14u,2.71,EARLY: $15 or shorter only
+2026-12-30,Ipswich,7,,11,Golden Eyes,WIN,5.97,15.01,4.86,243,4 of 4,10.00u,2.71,EARLY: $15 or shorter only; opens $5.97+ (2.2x ours): stake doubled
+2026-12-30,Ipswich,7,,12,Swanfels,WIN,10.76,43.95,1.37,68,1 of 3,1.37u,7.33,
+2026-12-30,Ipswich,7,,12,Swanfels,WIN,13.45,43.95,0.22,11,2 of 3,1.59u,7.33,
+2026-12-30,Ipswich,7,,12,Swanfels,WIN,16.12,43.95,1.59,80,3 of 3,3.18u,7.33,opens $16.12+ (2.2x ours): stake doubled
+2026-12-30,Ipswich,7,,13,Till Dusk,WIN,16.28,65.17,0.88,44,1 of 2,0.88u,10.86,
+2026-12-30,Ipswich,7,,13,Till Dusk,WIN,20.35,65.17,0.15,8,2 of 2,1.03u,10.86,

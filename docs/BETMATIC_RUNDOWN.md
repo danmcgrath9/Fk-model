@@ -3,6 +3,7 @@
 For the greyhound and harness sessions. This is what the thoroughbred side learned on 23 and 24 Dec 2026, when most
 opening bets were missed for two days and then got on. The detail and the working are in `docs/MARKET_OPENS.md` and
 `data/live_bets/SENDING_RULES.md`; BetMatic's API notes are in `betmatic/API_NOTES.md`.
+How the stakes and the order ladder are worked out: `docs/STAKING_AND_ORDERS.md`.
 
 ## The short version
 
@@ -41,7 +42,8 @@ From BetMatic support (24 Dec) and the bot's logs for 43 races:
 - An order is retried only while the price is still at or above its minimum. Once the price drops below the minimum
   (or goes "In Review") it stops after one try, whatever `max_attempts` says.
 - Three kinds of order loop 60 times a second apart (about 95 seconds): a scratched runner, an order the account
-  cannot fund, and a price over the order's ceiling. They do not hold up the other orders in the race.
+  cannot fund, and a price over the order's ceiling. They do not hold up the other orders in the race. They can hold up
+  the NEXT race to open (Naracoorte, 28 Dec: a missed price), so cancel a scratched runner's orders before the open.
 - An order that has triggered cannot be cancelled through the API (400 "already triggered"). An order that never
   reached the bot will not fire later.
 - A BetMatic server update restarts the websocket. Orders pushed during the reconnect are lost: the bot does not

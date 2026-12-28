@@ -8,6 +8,51 @@
    "note": "",
    "bets": [
     {
+     "race": 1,
+     "time": "10:00AM",
+     "horse": "Monumentum",
+     "price": "$4.80",
+     "units": "3.11u",
+     "rated": "$3.33",
+     "track": "Yarra Valley"
+    },
+    {
+     "race": 6,
+     "time": "12:30PM",
+     "horse": "Couldthisbetheone",
+     "price": "$12",
+     "units": "1.00u",
+     "rated": "$8.59",
+     "track": "Yarra Valley"
+    },
+    {
+     "race": 8,
+     "time": "1:30PM",
+     "horse": "Hustle In Heels",
+     "price": "$19",
+     "units": "3.84u",
+     "rated": "$5.82",
+     "track": "Yarra Valley"
+    },
+    {
+     "race": 1,
+     "time": "2:10PM",
+     "horse": "Silver Serenade",
+     "price": "$3.10",
+     "units": "4.90u",
+     "rated": "$2.26",
+     "track": "Corowa (NSW)"
+    },
+    {
+     "race": 4,
+     "time": "3:47PM",
+     "horse": "Egotistic",
+     "price": "$4.60",
+     "units": "2.90u",
+     "rated": "$3.51",
+     "track": "Bowraville (NSW)"
+    },
+    {
      "race": 6,
      "time": "4:20PM",
      "horse": "Four Inthe Morning",

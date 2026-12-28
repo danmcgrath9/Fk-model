@@ -75,7 +75,7 @@ class Day:
     def __init__(self, day):
         self.day, self.sig, self.tested, self.orders, self.live, self.said = day, None, None, {}, None, None
 
-    def sheet(self, m, rows, opened, selftest, make):
+    def sheet(self, m, rows, opened, selftest, make, steps):
         """The day's orders, made again whenever its card changes. A race TAB has opened stands as it was."""
         for k in opened:
             t, r = k.rsplit("|", 1); self.orders.setdefault(k, {"track": t, "state": "", "race": int(r), "orders": []}).setdefault("open_by", time.strftime("%H:%M:%S"))
@@ -87,9 +87,9 @@ class Day:
             self.tested = selftest(m, rows)
         now = {}
         if len(rows):
-            x = m.inputs(rows)
+            x = m.inputs(rows); L = steps(m, x)
             for k, o in make(m, x).items():
-                q = x[x.race == k].iloc[0]; now[k] = {"track": q.TRACK, "state": str(q.state), "race": int(q.race_number), "start": str(q.start), "orders": o}
+                q = x[x.race == k].iloc[0]; now[k] = {"track": q.TRACK, "state": str(q.state), "race": int(q.race_number), "start": str(q.start), "orders": o, "ladder": L[k]}
         self.orders = {**{k: b for k, b in self.orders.items() if "open_by" in b}, **{k: b for k, b in now.items() if k not in opened}}; self.sig = sig; return True
 
     def send(self, want, make):
@@ -127,7 +127,7 @@ def main():
     if a.clear:
         sys.exit(1 if clear_ahead(now().date()) else 0)
     from greyhound import betwatch as B, sealed
-    from bw_paper import Paper, rescore, selftest, sheet_orders, sheet_check, is_open, same_day_blind, TEST25, load_bf
+    from bw_paper import Paper, rescore, selftest, sheet_orders, ladders, sheet_check, is_open, same_day_blind, TEST25, load_bf
     from bw_data import load_betwatch, runner_rows
     from bw_live import fetch_recent
     from bw_fast import fill_today
@@ -139,7 +139,7 @@ def main():
     print(f"ready in {(time.time() - t0) / 60:.1f} minutes at {now():%H:%M:%S}; " + ("dry run: nothing is sent" if a.dry else "sends while the switch is on" if sure else f"nothing can be sent (no session, or the model is not the tested one: {fit:.4f})"), flush=True)
     with tempfile.NamedTemporaryFile("wb", suffix=".pem", delete=False) as fh:
         fh.write(base64.b64decode(a.pub)); pk = Path(fh.name)
-    where, known, s = places(m.hist), names(m.hist), B._session(); D, errs, lines, looks = {}, 0, [], 0; make = lambda d, unit, states: Sender(d, unit, a.session, states, slack=SLACK)
+    where, known, s = places(m.hist), names(m.hist), B._session(); D, errs, lines, looks = {}, 0, [], 0; make = lambda d, unit, states, plan="flat": Sender(d, unit, a.session, states, slack=SLACK, plan=plan)
     while time.time() - t0 < a.hours * 3600 and (now().hour, now().minute) < LAST and now().date() == today:
         t = time.time(); looks += 1; moved = False
         try:
@@ -154,8 +154,8 @@ def main():
             try:
                 f, strange = schedule_rows(sched, day, where, known); got = [x for r in B.fetch_day(s, day.isoformat(), ("Harness",), B.AU_STATES) for x in runner_rows(B.compact(r))]
                 full = same_day_blind(fill_today(pd.DataFrame(got).drop_duplicates(["bw_race", "number"], keep="last"))) if got else pd.DataFrame()
-                rows, opened = cards(f, full, THIN_OK or a.dry, lambda q: thin(q.reindex(columns=m.hist.columns), m.hist), is_open); ch = w.sheet(m, rows, opened, selftest, sheet_orders)
-                n = sum(len(b["orders"]) for b in w.orders.values() if "open_by" not in b); r = None
+                rows, opened = cards(f, full, THIN_OK or a.dry, lambda q: thin(q.reindex(columns=m.hist.columns), m.hist), is_open); ch = w.sheet(m, rows, opened, selftest, sheet_orders, ladders)
+                n = sum(len(b.get("ladder", ())) for b in w.orders.values() if "open_by" not in b); r = None
                 if a.dry and ch and n:
                     r = {"BetMatic check": sheet_check(day, {k: b for k, b in w.orders.items() if "open_by" not in b}, a.session)[0]}
                 elif sure and not a.dry and (w.tested or not n):

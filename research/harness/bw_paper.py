@@ -39,11 +39,14 @@ from vic_join import load_vic
 from hx_ratings import prepare, ratings, ahead, price, add_inputs, last_chance, TUNED, TUNED_MARKET
 from hx_times import times, figures, add_figures, FIG
 from bw_sheet import ranges
+from bw_ladder import known
+from bw_ladder2 import ladder, SHAPES as STAKES, STEPS
 import bw_send
 
 SEEDS, LOW, HIGH, MIN_TRAIN = 2, .05, .10, 20000
 FOLLOW, BOOK = (.70 if os.environ.get("HARNESS_KEY") == "name" else .75), 1.37          # Tests 30 and 27, fitted on Jul to Dec 2025: TAB's opening share ~ our price to this power, and TAB's usual opening book
 TEST25 = 1.6549 if os.environ.get("HARNESS_KEY") == "name" else 1.6771     # 2026 log loss with TAB (Test 29 by name, Test 25 by id): a model far from this is not the tested one, and may not bet
+UNIT, TOP, LEAST = 3.46, 3, .05    # Test 38: units = 3.46 x our edge (to 50%), so the average bet is 1 unit (3.4632 in run 52194891069; its cap was never reached); only our 3 shortest runners; an extra under 0.05 units waits for the next step
 STAKE = 100                       # dollars an order: only what the dry run is told
 
 
@@ -140,7 +143,7 @@ def switched(live, make, read=bw_send.read_switch):
         else:
             moved = live.turn(want)
         if moved:
-            print(f"LIVE sheet: {f'ON, ${live.unit} a bet, ' + ','.join(sorted(live.states)) if live.unit else 'OFF'}", flush=True)
+            print(f"LIVE sheet: {f'ON, ${live.unit} a bet, {live.plan}, ' + ','.join(sorted(live.states)) if live.unit else 'OFF'}", flush=True)
     except Exception as e:                                    # noqa: BLE001
         print(f"LIVE switch: {type(e).__name__}, left as it was", flush=True)
     return live
@@ -190,15 +193,31 @@ def sheet_orders(m, d):
     return out
 
 
-def sheet_check(day, book, session):
+def ladders(m, d):
+    """{race: [[number, horse, lowest, highest price, units, step], ...]}: Test 38's edge ladder for races not yet priced. The same range as sheet_orders, cut at 1, 1.25, 1.5
+    and 2 times the lowest price; what should be on at each step is worked out by the backtest's own functions, and each order carries only what the ones before it have not."""
+    d = d[d.groupby("race").race.transform("size") >= 4]
+    if not len(d):
+        return {}
+    x = d.assign(gone=0.0, p0=d.p_model, grp=np.where(~d.covered.astype(bool), "none", np.where(d.state.astype(str).eq("VIC"), "VIC", "covered")))
+    lo, hi = ranges(x, m.w, FOLLOW, BOOK)[HIGH].T; due = UNIT * ladder(lo, hi, known(x, m.w, FOLLOW, BOOK), STAKES["edge"]); short = x.groupby("race").p0.rank(ascending=False, method="first").to_numpy(); out = {k: [] for k in x.race.unique()}
+    for i, q in enumerate(x.itertuples()):
+        on = 0.0
+        for s in range(len(STEPS)) if lo[i] == lo[i] and short[i] <= TOP else ():
+            if due[i, s] - on >= LEAST:                                    # not so for a step past the highest price (nan)
+                out[q.race].append([int(q.number), q.horse_name, round(float(lo[i] * STEPS[s]), 2), round(float(hi[i]), 2), round(float(due[i, s] - on), 3), s + 1]); on = due[i, s]
+    return out
+
+
+def sheet_check(day, book, session, unit=STAKE):
     """The sheet through betmatic_send.py's DRY RUN: every order matched to BetMatic's schedule (venue, race, number, name). --send is never passed,
     so nothing can be placed. Returns (counts, which name no runner; the skipped orders, for the sealed record only)."""
     with tempfile.TemporaryDirectory() as f:
         fn = os.path.join(f, "sheet.csv")
         with open(fn, "w", newline="") as fh:
-            w = csv.writer(fh); w.writerow(ORDER_COLS); w.writerows([str(day), b["track"], b["race"], n, h, f"{lo:.2f}", f"{hi:.2f}", 1, "WIN"] for b in book.values() for n, h, lo, hi in b["orders"])
+            w = csv.writer(fh); w.writerow([*ORDER_COLS, "step"]); w.writerows([str(day), b["track"], b["race"], n, h, f"{lo:.2f}", f"{hi:.2f}", u, "WIN", s] for b in book.values() for n, h, lo, hi, u, s in b["ladder"])
         try:
-            p = subprocess.run([sys.executable, str(ROOT / "betmatic/betmatic_send.py"), "send", fn, "--unit", str(STAKE), "--session", session, "--bookie", "TAB", "--code", "Harness"], capture_output=True, text=True, timeout=75)
+            p = subprocess.run([sys.executable, str(ROOT / "betmatic/betmatic_send.py"), "send", fn, "--unit", str(unit), "--session", session, "--bookie", "TAB", "--code", "Harness"], capture_output=True, text=True, timeout=120)
         except subprocess.TimeoutExpired:
             return "BetMatic did not answer in 75 seconds", []
     out = (p.stdout + "\n" + p.stderr).strip().splitlines(); skips = [l[:220] for l in out if l.startswith("SKIP")]
@@ -278,11 +297,12 @@ def main():
     s = B._session(); hh, mm = map(int, a.until.split(":")); form, sig, picks, sheet, orders, checked, check_at, check = {}, {}, {}, {}, {}, None, 0, None; tested, polls, errs, shown, last, line, lines, body = None, 0, 0, None, 0, 0, [], None
     if a.sheet_only:
         rows = fill_today(pd.DataFrame([x for r in B.fetch_day(s, today.isoformat(), ("Harness",), B.AU_STATES) for x in runner_rows(B.compact(r))]).drop_duplicates(["bw_race", "number"], keep="last")); x = m.inputs(rows)
+        steps = ladders(m, x)
         for k, o in sheet_orders(m, x).items():
-            q = x[x.race == k].iloc[0]; orders[k] = {"track": q.TRACK, "state": str(q.state), "race": int(q.race_number), "start": str(q.start), "made": f"{now():%H:%M:%S}", "orders": o}
+            q = x[x.race == k].iloc[0]; orders[k] = {"ladder": steps[k], "track": q.TRACK, "state": str(q.state), "race": int(q.race_number), "start": str(q.start), "made": f"{now():%H:%M:%S}", "orders": o}
         check = sheet_check(today, orders, a.session) if a.session else None; n = sum(len(b["orders"]) for b in orders.values())
-        lines, _ = sealed.seal(json.dumps({"day": str(today), "orders": list(orders.values()), "check": check}).encode(), pk); print("\n".join(lines)); print(f"sheet for {today}: {len(orders)} races, {n} orders; BetMatic check: {check and check[0]}"); return
-    live = None; sure = a.live and bool(a.session) and abs(fit - TEST25) <= .01; only = [t.strip().upper() for t in a.only.split(",") if t.strip()]; make = lambda unit, states: bw_send.Sender(today, unit, a.session, states, only=only)
+        lines, _ = sealed.seal(json.dumps({"day": str(today), "orders": list(orders.values()), "check": check}).encode(), pk); print("\n".join(lines)); print(f"sheet for {today}: {len(orders)} races, {n} orders flat, {sum(len(b['ladder']) for b in orders.values())} in ladders; BetMatic check: {check and check[0]}"); return
+    live = None; sure = a.live and bool(a.session) and abs(fit - TEST25) <= .01; only = [t.strip().upper() for t in a.only.split(",") if t.strip()]; make = lambda unit, states, plan="flat": bw_send.Sender(today, unit, a.session, states, only=only, plan=plan)
     signal.signal(signal.SIGTERM, lambda *_: sys.exit("stopped from outside"))                    # so the finally below still runs
     print(f"LIVE switch: {'watched every poll' if sure else f'not watched, nothing can be sent (no session, or the model is not the tested one: {fit:.4f})'}", flush=True)
     try:
@@ -312,17 +332,18 @@ def main():
                         form[k], sig[k] = x[x.race == k], new[k]
                     # the sheet: races TAB has not opened yet, made again whenever their card changes
                     wait = ~rows.groupby("bw_race").tab_open.apply(is_open).astype(bool); x = x[x.race.isin([k for k in ch if wait[k] and k not in sheet])]
+                    steps = ladders(m, x)
                     for k, o in sheet_orders(m, x).items():
-                        q = x[x.race == k].iloc[0]; was = orders.get(k); b = {"track": q.TRACK, "state": str(q.state), "race": int(q.race_number), "start": str(q.start), "made": f"{now():%H:%M:%S}", "orders": o}
+                        q = x[x.race == k].iloc[0]; was = orders.get(k); b = {"ladder": steps[k], "track": q.TRACK, "state": str(q.state), "race": int(q.race_number), "start": str(q.start), "made": f"{now():%H:%M:%S}", "orders": o}
                         orders[k] = dict(b, first=was["first"], changes=was["changes"] + 1) if was else dict(b, first=o, changes=0)
                 for k in orders:
                     if "open_by" not in orders[k] and k in new and is_open(rows.loc[rows.bw_race == k, "tab_open"]):
                         orders[k]["open_by"] = f"{now():%H:%M:%S}"                                  # TAB is up: the orders stand as they were
                 live = switched(live, make) if sure and tested else live; live_step(live, orders, tested)
-                todo = {k: b for k, b in orders.items() if "open_by" not in b and k in new and b["orders"]}; key = json.dumps({k: b["orders"] for k, b in todo.items()}, sort_keys=True)
+                todo = {k: b for k, b in orders.items() if "open_by" not in b and k in new and b["orders"]}; key = json.dumps({k: b["ladder"] for k, b in todo.items()}, sort_keys=True)
                 if a.session and todo and (key != checked and time.time() - check_at > 300 or time.time() - check_at > 1800):
                     check, checked, check_at = [f"{now():%H:%M:%S}", *sheet_check(today, todo, a.session)], key, time.time()
-                    print(f"{check[0]} sheet: {len(todo)} races, {sum(len(b['orders']) for b in todo.values())} orders waiting (none sent); BetMatic check: {check[1]}", flush=True)
+                    print(f"{check[0]} sheet: {len(todo)} races, {sum(len(b['ladder']) for b in todo.values())} ladder orders (this is a check, none sent by it); BetMatic check: {check[1]}", flush=True)
                 have = [form[k] for k in new if len(form.get(k, ()))]; cur = pd.concat(have) if have else pd.DataFrame()
                 if len(cur):
                     px = rows.set_index(["bw_race", "number"])[["tab_open", "tab_last", "tab_open_hours"]]; i = pd.MultiIndex.from_arrays([cur.race, cur.number])

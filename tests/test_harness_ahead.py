@@ -41,17 +41,20 @@ def test_day_sends_leaves_and_hands_over():
     def send(fn, unit, session):
         import csv
         for r in csv.DictReader(open(fn)):
-            l = bw_send.S.label(r, 1, "", "Harness"); assert not any(n["label"] == l and not n["is_canceled"] for n in db)
-            db.append({"id": len(db) + 1, "label": l, "is_canceled": False, "is_triggered": False, "stake": unit, "tip": {"odds": float(r["min_odds"]), "max_odds": float(r["max_odds"]), "competition": {"runners": "1,2", "runner_names": "A NZ#&#B"}}})
+            l = bw_send.S.label(r, int(r["step"]), "", "Harness"); assert not any(n["label"] == l and not n["is_canceled"] for n in db)
+            db.append({"id": len(db) + 1, "label": l, "is_canceled": False, "is_triggered": False, "stake": bw_send.S.whole_stake(unit * float(r["stake_units"])), "tip": {"odds": float(r["min_odds"]), "max_odds": float(r["max_odds"]), "competition": {"runners": "1,2", "runner_names": "A NZ#&#B"}}})
         return 0, "ok"
-    make = lambda d, u, s: bw_send.Sender(d, u, "638379", s, BM, send, lambda: 0.0, slack=.03); lo = {"A": 2.0, "B": 5.0}; mk = lambda m, x: {k: [[int(q.number), q.horse_name, lo[q.horse_name], 30.5] for q in g.itertuples()] for k, g in x.groupby("race")}
+    make = lambda d, u, s, plan="flat": bw_send.Sender(d, u, "638379", s, BM, send, lambda: 0.0, slack=.03, plan=plan); st = lambda m, x: {k: [[int(q.number), q.horse_name, lo[q.horse_name] * f, 30.5, z, i] for q in g.itertuples() for i, f, z in ((1, 1, .7), (2, 1.25, .4))] for k, g in x.groupby("race")}; lo = {"A": 2.0, "B": 5.0}; mk = lambda m, x: {k: [[int(q.number), q.horse_name, lo[q.horse_name], 30.5] for q in g.itertuples()] for k, g in x.groupby("race")}
     card = lambda b="B", drv="D": pd.DataFrame([{"bw_race": "MELTON|1", "bw_track": "MELTON", "race_number": 1, "number": n, "horse_name": h, "scratched": False, "driver": drv, "trainer": "T", "barrier": 0, "class": "C", "bw_distance": 1720} for n, h in ((1, "A"), (2, b))])
     ok = lambda m, r: log.append(m.today) or True; live = lambda: sorted((n["label"].split("29-")[1], n["tip"]["odds"], n["stake"]) for n in db if not n["is_canceled"]); on = (25, ["VIC"])
-    w = A.Day(D); assert w.sheet(M(), card(), set(), ok, mk) and log == [D] and w.send(on, make)["sent"] == 2 and not w.sheet(M(), card(), set(), ok, mk) and w.send(on, make) is None
-    z = A.Day(D); z.sheet(M(), card(), set(), ok, mk); assert z.send(on, make) is None and len(z.live.on) == 2                       # the next run takes them over: nothing is sent again
-    lo["C"] = 5.0; z.sheet(M(), card("C"), set(), ok, mk); r = z.send(on, make); assert (r["cancelled"], r["sent"]) == (1, 1)            # another horse at number 2, at the very same price: replaced
-    y = A.Day(D); y.sheet(M(), card("C"), set(), ok, mk); y.live = None; assert y.send(on, make)["cancelled"] == 1                        # BetMatic still names the old one there: not trusted by number alone
-    y.sheet(M(), pd.DataFrame(), {"MELTON|1"}, ok, mk); assert "open_by" in y.orders["MELTON|1"] and y.send(on, make) is None and len(live()) == 2   # TAB is up: left alone
-    v = A.Day(D); v.sheet(M(), card("C"), set(), ok, mk); v.send((25, ["NSW"]), make); assert not live()                                 # the state came off the switch between runs
-    v = A.Day(D); v.sheet(M(), card(), set(), ok, mk); assert v.send(on, make)["sent"] == 2 and v.send((50, ["VIC"]), make)["sent"] == 2 and {x[2] for x in live()} == {50}      # a new stake
+    w = A.Day(D); assert w.sheet(M(), card(), set(), ok, mk, st) and log == [D] and w.send(on, make)["sent"] == 2 and not w.sheet(M(), card(), set(), ok, mk, st) and w.send(on, make) is None
+    z = A.Day(D); z.sheet(M(), card(), set(), ok, mk, st); assert z.send(on, make) is None and len(z.live.on) == 2                       # the next run takes them over: nothing is sent again
+    lo["C"] = 5.0; z.sheet(M(), card("C"), set(), ok, mk, st); r = z.send(on, make); assert (r["cancelled"], r["sent"]) == (1, 1)            # another horse at number 2, at the very same price: replaced
+    y = A.Day(D); y.sheet(M(), card("C"), set(), ok, mk, st); y.live = None; assert y.send(on, make)["cancelled"] == 1                        # BetMatic still names the old one there: not trusted by number alone
+    y.sheet(M(), pd.DataFrame(), {"MELTON|1"}, ok, mk, st); assert "open_by" in y.orders["MELTON|1"] and y.send(on, make) is None and len(live()) == 2   # TAB is up: left alone
+    v = A.Day(D); v.sheet(M(), card("C"), set(), ok, mk, st); v.send((25, ["NSW"]), make); assert not live()                                 # the state came off the switch between runs
+    v = A.Day(D); v.sheet(M(), card(), set(), ok, mk, st); assert v.send(on, make)["sent"] == 2 and v.send((50, ["VIC"]), make)["sent"] == 2 and {x[2] for x in live()} == {50}      # a new stake
     assert A.Day(D).send(None, make) == {"cancelled": 2, "would not cancel": 0} and not live() and A.Day(D).send(None, make) is None       # off: that day's waiting orders go
+    v = A.Day(D); v.sheet(M(), card(), set(), ok, mk, st); flat = v.send(on, make); assert flat["sent"] == 2                                # then the ladder is switched on: the flat orders go, the ladder comes
+    t = (100, ["VIC"], "ladder"); r = v.send(t, make); assert r["sent"] == 4 and sorted(x[2] for x in live()) == [40, 40, 70, 70] and v.send(t, make) is None
+    u = A.Day(D); u.sheet(M(), card(), set(), ok, mk, st); assert u.send(t, make) is None and len(u.live.on) == 4                          # the next run takes every step over: none sent again

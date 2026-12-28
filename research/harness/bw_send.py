@@ -9,6 +9,9 @@ bw_paper.py makes the sheet and calls this only while live_switch.json on main s
 - an order still waiting 3 minutes after its race opened is cancelled, and so is everything still waiting when the morning run stops or restarts.
   bw_ahead.py (26 Dec 2026, founder: "Send all to betmatic when fields come out") sends days ahead and leaves its orders waiting; the morning run cancels
   those of its own day when it starts and sends the full card's sheet in their place.
+THE LADDER (28 Dec 2026, Test 38, founder: "Yes build and send to betmatic"): with "stakes": "ladder" in the switch a horse has up to four orders, steps 1 to 4 (labels ending
+-s1 to -s4), all with the same highest price, each carrying only the extra stake its lowest price has earned. The rules above then hold for each step, and: once any order of a
+horse has fired or would not cancel, nothing more is sent for that horse; every horse's first order goes before any second one, biggest first, BATCH at a time.
 Every BetMatic check (session, machine, schedule, number, name) is betmatic_send.py's own. The public log gets counts only."""
 import csv, json, os, re, subprocess, sys, tempfile, time
 from pathlib import Path
@@ -17,9 +20,10 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "betmatic"))
 import betmatic_send as S
 
-COLS = ["date", "venue", "race", "number", "horse", "min_odds", "max_odds", "stake_units", "bet"]
+COLS = ["date", "venue", "race", "number", "horse", "min_odds", "max_odds", "stake_units", "bet", "step"]
 WAIT, RETRY, PER_RACE = 180, 240, 6.0      # seconds after the open; seconds before a refused order is tried again; more orders a race than this is a fault (the by-name sheet averages 3.4, Test 30)
 
+LADDER_RACE, HORSES, STEPS, TOTAL, BATCH = 10.5, 3, 4, 1.8, 60      # the ladder: orders a race on average (Test 38: 7.7), horses a race, orders a horse, units a horse; orders sent in one go (about 1.9 s each)
 MOST = 200                                 # dollars a bet: a switch asking for more is taken as a typing slip and changes nothing
 
 TOO_MANY = "far more orders than races, nothing sent"
@@ -34,7 +38,10 @@ def wanted(text, day):
     unit, states = w["unit"], sorted(x.strip() for x in w["states"].split(",") if x.strip())
     if isinstance(unit, bool) or not isinstance(unit, (int, float)) or not 1 <= unit <= MOST or not states or not set(states) <= {"VIC", "NSW", "QLD", "TAS", "SA", "WA"}:
         raise ValueError("the switch's stake or states make no sense")
-    return unit, states
+    plan = w.get("stakes", "flat")
+    if plan not in ("flat", "ladder"):
+        raise ValueError("the switch's stakes are neither flat nor ladder")
+    return (unit, states) if plan == "flat" else (unit, states, plan)
 
 
 def read_switch():
@@ -64,7 +71,8 @@ def runner(comp, no):
 
 
 class Sender:
-    def __init__(self, day, unit, session, states, bm=S.BM, send=run_send, clock=time.time, slack=0.0, only=()):
+    def __init__(self, day, unit, session, states, bm=S.BM, send=run_send, clock=time.time, slack=0.0, only=(), plan="flat"):
+        self.plan, self.done = plan, set()                                 # done: horses (track as in the label, race, number) that already had an order fire today
         self.only = {t: self.slug(day, t) for t in only}                    # tracks this one looks after; blank = all. It never sees, or cancels, another track's orders
         self.slack = slack                                                 # a lowest price that moves by less than this share leaves the order alone (bw_ahead.py)
         self.day, self.unit, self.session, self.states, self.bm, self.send, self.clock = str(day), unit, session, set(states), bm, send, clock
@@ -73,8 +81,26 @@ class Sender:
     def note(self, what, **k):
         self.log.append({"at": time.strftime("%H:%M:%S", time.gmtime(self.clock())) + " UTC", "what": what, **k})
 
-    def lab(self, b, n):
-        return S.label({"date": self.day, "venue": b["track"], "race": b["race"], "number": n}, 1, "", "Harness")
+    def lab(self, b, n, step=1):
+        return S.label({"date": self.day, "venue": b["track"], "race": b["race"], "number": n}, step, "", "Harness")
+
+    def sheet(self, b):
+        """A race's orders under the plan in force: [number, horse, lowest, highest price, units, step]."""
+        return [[*o[:4], 1, 1] for o in b["orders"]] if self.plan == "flat" else b["ladder"]
+
+    def dollars(self, o):
+        return S.whole_stake(o[4] * self.unit)
+
+    def fault(self, live, want):
+        """What is wrong with the sheet as a whole, or "": a sheet like that is not sent at all."""
+        if len(live) >= 10 and len(want) > (PER_RACE if self.plan == "flat" else LADDER_RACE) * len(live):
+            return TOO_MANY
+        if self.plan == "ladder":
+            for k, b in live.items():
+                h = {}; [h.setdefault(o[0], []).append(o) for o in b["ladder"]]
+                if len(h) > HORSES or any(len(v) > STEPS or len({o[5] for o in v}) < len(v) or len({o[3] for o in v}) > 1 or min(o[4] for o in v) <= 0 or sum(o[4] for o in v) > TOTAL for v in h.values()):
+                    return "a ladder that breaks its own limits, nothing sent"
+        return ""
 
     def find(self, bm, label):
         """BetMatic's own uncancelled order under this exact label, or None."""
@@ -99,12 +125,12 @@ class Sender:
         """Take over what BetMatic already holds for the day. keys: (track as in the label, race) -> the sheet's race. A fired order is kept as ended, so its
         horse is never sent again."""
         for n in self.held(self.bm()):
-            m = re.match(rf"hn-{self.day}-(.+)-r(\d+)-n(\d+)-s1$", str(n["label"])); k = m and keys.get((m[1], int(m[2]))); t = n.get("tip") or {}
+            m = re.match(rf"hn-{self.day}-(.+)-r(\d+)-n(\d+)-s(\d)$", str(n["label"])); k = m and keys.get((m[1], int(m[2]))); t = n.get("tip") or {}
             if k:
-                x = {"label": n["label"], "id": str(n["id"]), "track": m[1], "race": int(m[2]), "no": int(m[3]), "horse": runner(t.get("competition"), m[3]), "lo": float(t.get("odds") or 0), "hi": float(t.get("max_odds") or 0), "stake": float(n.get("stake") or 0)}
+                x = {"label": n["label"], "id": str(n["id"]), "track": m[1], "race": int(m[2]), "no": int(m[3]), "step": int(m[4]), "horse": runner(t.get("competition"), m[3]), "lo": float(t.get("odds") or 0), "hi": float(t.get("max_odds") or 0), "stake": float(n.get("stake") or 0)}
                 if n.get("is_triggered") or n.get("triggered_at"):
                     x.update(end="fired", stuck=True)
-                self.on[(k, x["no"])] = x
+                self.on[(k, x["no"], x["step"])] = x
 
     def cancel(self, bm, ids):
         return all(bm.post(f"/notification/{i}/cancel/")[0] == 200 for i in str(ids).split("&") if i)
@@ -115,21 +141,23 @@ class Sender:
         for n in self.held(bm):
             if not (n.get("is_triggered") or n.get("triggered_at")):
                 done = self.cancel(bm, n.get("id")); ok += done; bad += not done
+            elif m := re.match(rf"hn-{self.day}-(.+)-r(\d+)-n(\d+)-s\d$", str(n["label"])):
+                self.done.add((m[1], int(m[2]), int(m[3])))
         self.note(f"cleared, {why}", cancelled=ok, failed=bad); return ok, bad
 
     def turn(self, want):
         """The switch moved: want = (dollars a bet, states), or None for off. What is waiting at the old setting is cancelled first; the next sync sends the
         sheet at the new one. An order that will not cancel (it may be firing) is kept, so its horse is never sent again. True if anything changed."""
-        unit, states = want or (0, [])
-        if (unit, set(states)) == (self.unit, self.states if self.unit else set()):
+        unit, states, plan = (*want, "flat")[:3] if want else (0, [], self.plan)
+        if (unit, set(states), plan) == (self.unit, self.states if self.unit else set(), self.plan):
             return False
         if self.unit and self.ready:
             bm = self.bm()
             for q, x in list(self.on.items()):
                 if "end" not in x and self.cancel(bm, x["id"]):
                     self.on.pop(q)
-        self.unit, self.states = unit, set(states); self.tried, self.asked = {}, self.clock()
-        self.note(f"switched to ${unit} a bet, {', '.join(sorted(states))}" if unit else "switched off", still_on=len(self.on)); return True
+        self.unit, self.states, self.plan = unit, set(states), plan; self.tried, self.asked = {}, self.clock()
+        self.note(f"switched to ${unit} a bet, {plan}, {', '.join(sorted(states))}" if unit else "switched off", still_on=len(self.on)); return True
 
     def sync(self, orders):
         """Make BetMatic hold exactly the sheet for the races not yet open. orders: bw_paper's {race: {track, state, race, orders, open_by?}}."""
@@ -139,15 +167,17 @@ class Sender:
                 bm = self.bm(); self.asked = self.clock(); [self.on.pop(q) for q in left if self.cancel(bm, self.on[q]["id"])]
             return None
         live = {k: b for k, b in orders.items() if b["state"] in self.states and "open_by" not in b and (not self.only or b["track"] in self.only)}
-        want = {(k, o[0]): (b, o) for k, b in live.items() for o in b["orders"]}
-        if len(live) >= 10 and len(want) > PER_RACE * len(live):
-            if self.problem != TOO_MANY:
-                self.problem = TOO_MANY; self.note(TOO_MANY, orders=len(want), races=len(live)); print(f"LIVE sheet: {TOO_MANY}", flush=True)
+        want = {(k, o[0], o[5]): (b, o) for k, b in live.items() for o in self.sheet(b)}; bad = self.fault(live, want)
+        if bad:
+            if self.problem != bad:
+                self.problem = bad; self.note(bad, orders=len(want), races=len(live)); print(f"LIVE sheet: {bad}", flush=True)
             return None
-        self.problem = "" if self.problem == TOO_MANY else self.problem
-        same = lambda x, o: (x["horse"] is None or norm(x["horse"]) == norm(o[1])) and x["stake"] == self.unit and abs(x["lo"] - o[2]) <= self.slack * o[2] + 1e-9 and abs(x["hi"] - o[3]) <= self.slack * o[3] + 1e-9
-        drop = [q for q, x in self.on.items() if q[0] in live and not x.get("stuck") and not (q in want and same(x, want[q][1]))]
-        add = [q for q in want if (q not in self.on or q in drop) and self.clock() - self.tried.get((q, tuple(want[q][1])), -1e9) > RETRY]
+        self.problem = "" if self.problem.endswith("nothing sent") else self.problem
+        same = lambda x, o: (x["horse"] is None or norm(x["horse"]) == norm(o[1])) and abs(x["stake"] - self.dollars(o)) <= 4 * self.slack * self.dollars(o) + 1e-9 and abs(x["lo"] - o[2]) <= self.slack * o[2] + 1e-9 and abs(x["hi"] - o[3]) <= self.slack * o[3] + 1e-9
+        left = lambda: {q[:2] for q, x in self.on.items() if x.get("stuck") or "end" in x}; keep = left()                       # one order fired or stuck: the horse is left alone, whole
+        gone = {(k, o[0]) for k, b in live.items() for o in self.sheet(b) if (self.slug(self.day, b["track"]), b["race"], o[0]) in self.done}
+        drop = [q for q, x in self.on.items() if q[0] in live and q[:2] not in keep and not (q in want and same(x, want[q][1]))]
+        add = [q for q in want if q[:2] not in keep | gone and (q not in self.on or q in drop) and self.clock() - self.tried.get((q, tuple(want[q][1])), -1e9) > RETRY]
         if not drop and not add:
             return None
         bm = self.bm(); c = 0
@@ -156,14 +186,14 @@ class Sender:
                 self.note("cancelled", **self.on.pop(q)); c += 1
             else:
                 self.on[q]["stuck"] = True; self.note("would not cancel, left as it is", **self.on[q])
-        add = [q for q in add if q not in self.on]; n = self.place(bm, [(q, *want[q]) for q in add]) if add else 0
+        keep = left(); add = sorted((q for q in add if q not in self.on and q[:2] not in keep), key=lambda q: (q[2] > 1, -want[q][1][4]))[:BATCH]; n = self.place(bm, [(q, *want[q]) for q in add]) if add else 0
         return {"cancelled": c, "sent": n, "refused": len(add) - n, "waiting": sum(q[0] in live for q in self.on)}
 
     def place(self, bm, rows):
         with tempfile.TemporaryDirectory() as f:
             fn = os.path.join(f, "live.csv"); led = fn.replace(".csv", "-ledger.csv")
             with open(fn, "w", newline="") as fh:
-                w = csv.writer(fh); w.writerow(COLS); w.writerows([self.day, b["track"], b["race"], o[0], o[1], f"{o[2]:.2f}", f"{o[3]:.2f}", 1, "WIN"] for _, b, o in rows)
+                w = csv.writer(fh); w.writerow(COLS); w.writerows([self.day, b["track"], b["race"], o[0], o[1], f"{o[2]:.2f}", f"{o[3]:.2f}", o[4], "WIN", o[5]] for _, b, o in rows)
             for q, b, o in rows:
                 self.tried[(q, tuple(o))] = self.clock()
             try:
@@ -175,13 +205,13 @@ class Sender:
         if rc:
             self.note("send failed", why=self.problem)
         for q, b, o in rows:
-            l = self.lab(b, o[0]); r = got.get(l, {}); i = r.get("notification_ids", "")
+            l = self.lab(b, o[0], o[5]); r = got.get(l, {}); i = r.get("notification_ids", "")
             if not i:                                                      # refused, or sent without us hearing back: BetMatic is asked
                 try:
                     i = (self.find(bm, l) or {}).get("id", "")
                 except Exception as e:                                     # noqa: BLE001 (not known: the label stops a second one)
                     self.note("could not ask BetMatic", label=l, why=type(e).__name__)
-            x = {"label": l, "id": str(i or ""), "track": b["track"], "race": b["race"], "no": o[0], "horse": o[1], "lo": o[2], "hi": o[3], "stake": self.unit}
+            x = {"label": l, "id": str(i or ""), "track": b["track"], "race": b["race"], "no": o[0], "step": o[5], "horse": o[1], "lo": o[2], "hi": o[3], "stake": self.dollars(o)}
             if i:
                 self.on[q] = x; n += 1; self.note("sent", **x)
             else:
@@ -215,7 +245,7 @@ class Sender:
         return f"{len(self.on)} orders on BetMatic, {len(took)} bets taken by TAB, ${sum(float(b['amount'] or 0) for b in took):,.0f}"
 
     def record(self):
-        return {"unit": self.unit, "states": sorted(self.states), "problem": self.problem, "orders": list(self.on.values()), "log": self.log}
+        return {"unit": self.unit, "plan": self.plan, "states": sorted(self.states), "problem": self.problem, "orders": list(self.on.values()), "log": self.log}
 
 
 if __name__ == "__main__":
