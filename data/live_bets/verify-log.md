@@ -2,7 +2,7 @@
 
 research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop the send or the message once the gate enforces; CHECK = read it; INFO = a note.
 
-## 2026-12-28 11:27 (observe), from 2026-12-28: 0 would block, 3 to check, 8 notes
+## 2026-12-29 05:30 (observe), from 2026-12-29: 0 would block, 3 to check, 8 notes
 - CHECK betmatic 2026-12-26-drouin-betmatic-preopen: 0 orders sent and BetMatic's status never read back: nothing is confirmed placed
 - CHECK betmatic 2026-12-28-alexandra-betmatic-preopen: 0 orders sent and BetMatic's status never read back: nothing is confirmed placed
 - CHECK betmatic 2026-12-30-bendigo-betmatic-preopen: 64 orders sent and BetMatic's status never read back: nothing is confirmed placed
@@ -27,6 +27,21 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 - INFO betmatic 2026-12-29-yarra-glen-betmatic-preopen: 62 orders sent, status read for 62, 0 confirmed placed ($0)
 - INFO betmatic 2026-12-29-yarra-glen-r148: 9 orders sent, status read for 9, 0 confirmed placed ($0)
 - INFO betmatic 2026-12-29-yarra-glen-r6: 4 orders sent, status read for 4, 0 confirmed placed ($0)
+
+
+## 2026-12-28 11:27 (observe), from 2026-12-28: 0 would block, 3 to check, 8 notes
+- CHECK betmatic 2026-12-26-drouin-betmatic-preopen: 0 orders sent and BetMatic's status never read back: nothing is confirmed placed
+- CHECK betmatic 2026-12-28-alexandra-betmatic-preopen: 0 orders sent and BetMatic's status never read back: nothing is confirmed placed
+- CHECK betmatic 2026-12-30-bendigo-betmatic-preopen: 64 orders sent and BetMatic's status never read back: nothing is confirmed placed
+- INFO betmatic 2026-12-26-nhill-betmatic-preopen: 119 orders sent, status read for 119, 3 confirmed placed ($238)
+- INFO betmatic 2026-12-27-kerang-betmatic-preopen: 67 orders sent, status read for 67, 0 confirmed placed ($0)
+- INFO betmatic 2026-12-27-kerang-r2: 9 orders sent, status read for 9, 0 confirmed placed ($0)
+- INFO betmatic 2026-12-27-seymour-betmatic-preopen: 103 orders sent, status read for 103, 0 confirmed placed ($0)
+- INFO betmatic 2026-12-28-stony-creek-betmatic-preopen: 141 orders sent, status read for 141, 0 confirmed placed ($0)
+- INFO betmatic 2026-12-29-yarra-glen-betmatic-preopen: 62 orders sent, status read for 62, 0 confirmed placed ($0)
+- INFO betmatic 2026-12-29-yarra-glen-r148: 9 orders sent, status read for 9, 0 confirmed placed ($0)
+- INFO betmatic 2026-12-29-yarra-glen-r6: 4 orders sent, status read for 4, 0 confirmed placed ($0)
+
 
 
 ## 2026-12-28 05:32 (observe), from 2026-12-28: 0 would block, 4 to check, 6 notes
@@ -40,6 +55,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 - INFO betmatic 2026-12-27-seymour-betmatic-preopen: 103 orders sent, status read for 103, 0 confirmed placed ($0)
 - INFO betmatic 2026-12-29-yarra-glen-r148: 9 orders sent, status read for 9, 0 confirmed placed ($0)
 - INFO betmatic 2026-12-29-yarra-glen-r6: 4 orders sent, status read for 4, 0 confirmed placed ($0)
+
 
 
 
@@ -58,6 +74,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-25 05:29 (observe), from 2026-12-25: 0 would block, 5 to check, 2 notes
 - CHECK betmatic 2026-12-26-drouin-betmatic-preopen: 0 orders sent and BetMatic's status never read back: nothing is confirmed placed
 - CHECK betmatic 2026-12-27-kerang-betmatic-preopen: 67 orders sent and BetMatic's status never read back: nothing is confirmed placed
@@ -66,6 +83,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 - CHECK betmatic 2026-12-29-yarra-glen-betmatic-preopen: 62 orders sent and BetMatic's status never read back: nothing is confirmed placed
 - INFO betmatic 2026-12-26-nhill-betmatic-preopen: 119 orders sent, status read for 119, 3 confirmed placed ($238)
 - INFO betmatic 2026-12-27-seymour-betmatic-preopen: 103 orders sent, status read for 103, 0 confirmed placed ($0)
+
 
 
 
@@ -85,11 +103,13 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-24 05:35 (observe), from 2026-12-24: 0 would block, 2 to check, 2 notes
 - CHECK betmatic 2026-12-26-drouin-betmatic-preopen: 0 orders sent and BetMatic's status never read back: nothing is confirmed placed
 - CHECK betmatic 2026-12-27-kerang-betmatic-preopen: 127 orders sent and BetMatic's status never read back: nothing is confirmed placed
 - INFO betmatic 2026-12-26-nhill-betmatic-preopen: 119 orders sent, status read for 119, 3 confirmed placed ($238)
 - INFO betmatic 2026-12-27-seymour-betmatic-preopen: 103 orders sent, status read for 103, 0 confirmed placed ($0)
+
 
 
 
@@ -103,6 +123,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 - INFO betmatic 2026-12-20-horsham-betmatic-preopen: 86 orders sent, status read for 86, 0 confirmed placed ($0)
 - INFO betmatic 2026-12-20-moe-betmatic-preopen: 96 orders sent, status read for 96, 0 confirmed placed ($0)
 - INFO betmatic 2026-12-26-nhill-betmatic-preopen: 119 orders sent, status read for 119, 3 confirmed placed ($238)
+
 
 
 
@@ -126,10 +147,12 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-23 08:40 (observe), from 2026-12-23: 0 would block, 1 to check, 2 notes
 - CHECK 9am 2026-12-23-wangaratta: R6: the prices add to 1.08 of a book (usual 1.23 or more): they may pre-date a scratching, and a bet at them would carry the deduction
 - INFO betmatic 2026-12-20-horsham-betmatic-preopen: 86 orders sent, status read for 86, 0 confirmed placed ($0)
 - INFO betmatic 2026-12-20-moe-betmatic-preopen: 96 orders sent, status read for 96, 0 confirmed placed ($0)
+
 
 
 
@@ -157,12 +180,14 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-22 12:32 (observe), from 2026-12-22: 0 would block, 1 to check, 4 notes
 - CHECK betmatic 2026-12-19-woolamai-betmatic-preopen: 0 orders sent and BetMatic's status never read back: nothing is confirmed placed
 - INFO betmatic 2026-12-19-colac-betmatic-preopen: 82 orders sent, status read for 82, 0 confirmed placed ($0)
 - INFO betmatic 2026-12-19-sandown-betmatic-preopen: 52 orders sent, status read for 52, 0 confirmed placed ($0)
 - INFO betmatic 2026-12-20-horsham-betmatic-preopen: 86 orders sent, status read for 86, 0 confirmed placed ($0)
 - INFO betmatic 2026-12-20-moe-betmatic-preopen: 96 orders sent, status read for 96, 0 confirmed placed ($0)
+
 
 
 
@@ -194,12 +219,14 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-22 11:29 (observe), from 2026-12-22: 0 would block, 1 to check, 4 notes
 - CHECK betmatic 2026-12-19-woolamai-betmatic-preopen: 0 orders sent and BetMatic's status never read back: nothing is confirmed placed
 - INFO betmatic 2026-12-19-colac-betmatic-preopen: 82 orders sent, status read for 82, 0 confirmed placed ($0)
 - INFO betmatic 2026-12-19-sandown-betmatic-preopen: 52 orders sent, status read for 52, 0 confirmed placed ($0)
 - INFO betmatic 2026-12-20-horsham-betmatic-preopen: 86 orders sent, status read for 86, 0 confirmed placed ($0)
 - INFO betmatic 2026-12-20-moe-betmatic-preopen: 96 orders sent, status read for 96, 0 confirmed placed ($0)
+
 
 
 
@@ -237,6 +264,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-21 13:34 (observe), from 2026-12-21: 0 would block, 1 to check, 6 notes
 - CHECK betmatic 2026-12-19-woolamai-betmatic-preopen: 0 orders sent and BetMatic's status never read back: nothing is confirmed placed
 - INFO betmatic 2026-12-18-cranbourne-betmatic-preopen: 103 orders sent, status read for 103, 4 confirmed placed ($228)
@@ -245,6 +273,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 - INFO betmatic 2026-12-19-sandown-betmatic-preopen: 52 orders sent, status read for 52, 0 confirmed placed ($0)
 - INFO betmatic 2026-12-20-horsham-betmatic-preopen: 86 orders sent, status read for 86, 0 confirmed placed ($0)
 - INFO betmatic 2026-12-20-moe-betmatic-preopen: 96 orders sent, status read for 96, 0 confirmed placed ($0)
+
 
 
 
@@ -287,6 +316,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-21 05:32 (observe), from 2026-12-21: 0 would block, 2 to check, 6 notes
 - CHECK betmatic 2026-12-19-woolamai-betmatic-preopen: 0 orders sent and BetMatic's status never read back: nothing is confirmed placed
 - CHECK betmatic 2026-12-22-wangaratta-betmatic-preopen: 100 orders sent and BetMatic's status never read back: nothing is confirmed placed
@@ -296,6 +326,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 - INFO betmatic 2026-12-19-sandown-betmatic-preopen: 52 orders sent, status read for 52, 0 confirmed placed ($0)
 - INFO betmatic 2026-12-20-horsham-betmatic-preopen: 86 orders sent, status read for 86, 0 confirmed placed ($0)
 - INFO betmatic 2026-12-20-moe-betmatic-preopen: 96 orders sent, status read for 96, 0 confirmed placed ($0)
+
 
 
 
@@ -346,6 +377,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-20 05:34 (observe), from 2026-12-20: 0 would block, 3 to check, 6 notes
 - CHECK betmatic 2026-12-19-woolamai-betmatic-preopen: 0 orders sent and BetMatic's status never read back: nothing is confirmed placed
 - CHECK betmatic 2026-12-20-horsham-betmatic-preopen: 86 orders sent and BetMatic's status never read back: nothing is confirmed placed
@@ -376,6 +408,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-19 08:39 (observe), from 2026-12-19: 0 would block, 3 to check, 6 notes
 - CHECK betmatic 2026-12-19-woolamai-betmatic-preopen: 0 orders sent and BetMatic's status never read back: nothing is confirmed placed
 - CHECK betmatic 2026-12-20-horsham-betmatic-preopen: 86 orders sent and BetMatic's status never read back: nothing is confirmed placed
@@ -386,6 +419,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 - INFO betmatic 2026-12-19-colac-betmatic-preopen: 82 orders sent, status read for 82, 0 confirmed placed ($0)
 - INFO betmatic 2026-12-19-sandown-betmatic-preopen: 52 orders sent, status read for 52, 0 confirmed placed ($0)
 - INFO betmatic 2026-12-20-moe-betmatic-preopen: 96 orders sent, status read for 96, 0 confirmed placed ($0)
+
 
 
 
@@ -443,6 +477,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-18 12:47 (observe), from 2026-12-18: 0 would block, 3 to check, 6 notes
 - CHECK betmatic 2026-12-19-woolamai-betmatic-preopen: 0 orders sent and BetMatic's status never read back: nothing is confirmed placed
 - CHECK betmatic 2026-12-20-horsham-betmatic-preopen: 84 orders sent and BetMatic's status never read back: nothing is confirmed placed
@@ -476,6 +511,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-18 08:39 (observe), from 2026-12-18: 0 would block, 3 to check, 5 notes
 - CHECK betmatic 2026-12-19-colac-betmatic-preopen: 82 orders sent and BetMatic's status never read back: nothing is confirmed placed
 - CHECK betmatic 2026-12-19-woolamai-betmatic-preopen: 0 orders sent and BetMatic's status never read back: nothing is confirmed placed
@@ -485,6 +521,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 - INFO betmatic 2026-12-18-yarra-glen-betmatic-preopen: 108 orders sent, status read for 108, 0 confirmed placed ($0)
 - INFO betmatic 2026-12-19-sandown-betmatic-preopen: 52 orders sent, status read for 52, 0 confirmed placed ($0)
 - INFO betmatic 2026-12-20-moe-betmatic-preopen: 96 orders sent, status read for 96, 0 confirmed placed ($0)
+
 
 
 
@@ -545,6 +582,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-17 16:54 (observe), from 2026-12-17: 0 would block, 0 to check, 5 notes
 - INFO betmatic 2026-12-17-seymour-betmatic-preopen: 71 orders sent, status read for 144, 0 confirmed placed ($0)
 - INFO betmatic 2026-12-18-cranbourne-betmatic-preopen: 103 orders sent, status read for 103, 2 confirmed placed ($114)
@@ -577,12 +615,14 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-17 16:45 (observe), from 2026-12-17: 0 would block, 1 to check, 4 notes
 - CHECK betmatic 2026-12-20-moe-betmatic-preopen: 96 orders sent and BetMatic's status never read back: nothing is confirmed placed
 - INFO betmatic 2026-12-17-seymour-betmatic-preopen: 71 orders sent, status read for 144, 0 confirmed placed ($0)
 - INFO betmatic 2026-12-18-cranbourne-betmatic-preopen: 103 orders sent, status read for 103, 2 confirmed placed ($114)
 - INFO betmatic 2026-12-18-yarra-glen-betmatic-preopen: 108 orders sent, status read for 108, 0 confirmed placed ($0)
 - INFO betmatic 2026-12-19-sandown-betmatic-preopen: 52 orders sent, status read for 52, 0 confirmed placed ($0)
+
 
 
 
@@ -644,12 +684,14 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-17 14:30 (observe), from 2026-12-17: 0 would block, 1 to check, 4 notes
 - CHECK betmatic 2026-12-20-moe-betmatic-preopen: 97 orders sent and BetMatic's status never read back: nothing is confirmed placed
 - INFO betmatic 2026-12-17-seymour-betmatic-preopen: 71 orders sent, status read for 144, 0 confirmed placed ($0)
 - INFO betmatic 2026-12-18-cranbourne-betmatic-preopen: 103 orders sent, status read for 103, 2 confirmed placed ($114)
 - INFO betmatic 2026-12-18-yarra-glen-betmatic-preopen: 108 orders sent, status read for 108, 0 confirmed placed ($0)
 - INFO betmatic 2026-12-19-sandown-betmatic-preopen: 52 orders sent, status read for 52, 0 confirmed placed ($0)
+
 
 
 
@@ -714,11 +756,13 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-17 12:34 (observe), from 2026-12-17: 0 would block, 0 to check, 4 notes
 - INFO betmatic 2026-12-17-seymour-betmatic-preopen: 71 orders sent, status read for 144, 0 confirmed placed ($0)
 - INFO betmatic 2026-12-18-cranbourne-betmatic-preopen: 103 orders sent, status read for 103, 2 confirmed placed ($114)
 - INFO betmatic 2026-12-18-yarra-glen-betmatic-preopen: 108 orders sent, status read for 108, 0 confirmed placed ($0)
 - INFO betmatic 2026-12-19-sandown-betmatic-preopen: 52 orders sent, status read for 52, 0 confirmed placed ($0)
+
 
 
 
@@ -787,10 +831,12 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-17 08:40 (observe), from 2026-12-17: 0 would block, 0 to check, 3 notes
 - INFO betmatic 2026-12-17-seymour-betmatic-preopen: 71 orders sent, status read for 144, 0 confirmed placed ($0)
 - INFO betmatic 2026-12-18-cranbourne-betmatic-preopen: 103 orders sent, status read for 103, 2 confirmed placed ($114)
 - INFO betmatic 2026-12-19-sandown-betmatic-preopen: 52 orders sent, status read for 52, 0 confirmed placed ($0)
+
 
 
 
@@ -867,6 +913,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-16 15:28 (observe), from 2026-12-16: 0 would block, 2 to check, 2 notes
 - CHECK sheet 2026-12-16-mornington: the sheet has no orders
 - CHECK betmatic 2026-12-18-cranbourne-betmatic-preopen: 103 orders sent and BetMatic's status never read back: nothing is confirmed placed
@@ -907,11 +954,13 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-16 14:40 (observe), from 2026-12-16: 0 would block, 2 to check, 2 notes
 - CHECK sheet 2026-12-16-mornington: the sheet has no orders
 - CHECK betmatic 2026-12-18-cranbourne-betmatic-preopen: 103 orders sent and BetMatic's status never read back: nothing is confirmed placed
 - INFO betmatic 2026-12-17-seymour-betmatic-preopen: 71 orders sent, status read for 144, 0 confirmed placed ($0)
 - INFO betmatic 2026-12-19-sandown-betmatic-preopen: 52 orders sent, status read for 52, 0 confirmed placed ($0)
+
 
 
 
@@ -990,9 +1039,11 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-16 12:31 (observe), from 2026-12-16: 0 would block, 1 to check, 1 notes
 - CHECK sheet 2026-12-16-mornington: the sheet has no orders
 - INFO betmatic 2026-12-17-seymour-betmatic-preopen: 71 orders sent, status read for 144, 0 confirmed placed ($0)
+
 
 
 
@@ -1073,9 +1124,11 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-16 08:39 (observe), from 2026-12-16: 0 would block, 1 to check, 1 notes
 - CHECK sheet 2026-12-16-mornington: the sheet has no orders
 - INFO betmatic 2026-12-17-seymour-betmatic-preopen: 71 orders sent, status read for 144, 0 confirmed placed ($0)
+
 
 
 
@@ -1165,9 +1218,11 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-15 13:32 (observe), from 2026-12-15: 0 would block, 1 to check, 1 notes
 - CHECK sheet 2026-12-16-mornington: the sheet has no orders
 - INFO betmatic 2026-12-17-seymour-betmatic-preopen: 71 orders sent, status read for 73, 0 confirmed placed ($0)
+
 
 
 
@@ -1255,8 +1310,10 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-15 08:38 (observe), from 2026-12-15: 0 would block, 1 to check, 0 notes
 - CHECK sheet 2026-12-16-mornington: the sheet has no orders
+
 
 
 
@@ -1353,8 +1410,10 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-14 22:07 (observe), from 2026-12-14: 0 would block, 1 to check, 0 notes
 - CHECK sheet 2026-12-16-mornington: the sheet has no orders
+
 
 
 
@@ -1454,10 +1513,12 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-12 08:40 (observe), from 2026-12-12: 0 would block, 3 to check, 0 notes
 - CHECK card card_sat12_mercer_now.json: prices are 2535 minutes old: pull again before it is posted
 - CHECK 9am 2026-12-12-pakenham: R3: the prices add to 1.04 of a book (usual 1.23 or more): they may pre-date a scratching, and a bet at them would carry the deduction
 - CHECK 9am 2026-12-12-pakenham: R10: the prices add to 0.76 of a book (usual 1.23 or more): they may pre-date a scratching, and a bet at them would carry the deduction
+
 
 
 
@@ -1512,6 +1573,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 - CHECK card card_sat12_mercer_now.json: prices are 2534 minutes old: pull again before it is posted
 - CHECK 9am 2026-12-12-pakenham: R3: the prices add to 1.04 of a book (usual 1.23 or more): they may pre-date a scratching, and a bet at them would carry the deduction
 - CHECK 9am 2026-12-12-pakenham: R10: the prices add to 0.76 of a book (usual 1.23 or more): they may pre-date a scratching, and a bet at them would carry the deduction
+
 
 
 
@@ -1619,6 +1681,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-11 12:30 (observe), from 2026-12-11: 0 would block, 7 to check, 0 notes
 - CHECK card card_fri11_mercer_now.json: prices are 1324 minutes old: pull again before it is posted
 - CHECK card card_fri11_mercer_now.json: Cranbourne R8 Hustle In Heels 0.70u is an open-book bet and is not on the card
@@ -1627,6 +1690,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 - CHECK card card_sat12_mercer_now.json: prices are 1324 minutes old: pull again before it is posted
 - CHECK 9am 2026-12-11-cranbourne: R3: the prices add to 1.05 of a book (usual 1.23 or more): they may pre-date a scratching, and a bet at them would carry the deduction
 - CHECK 9am 2026-12-11-geelong: R4: the prices add to 1.02 of a book (usual 1.23 or more): they may pre-date a scratching, and a bet at them would carry the deduction
+
 
 
 
@@ -1738,6 +1802,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-11 11:35 (observe), from 2026-12-11: 1 would block, 7 to check, 0 notes
 - BLOCK card card_fri11_plain_open.json: Geelong R7 Male Model: card $9, Form King's open $9.5
 - CHECK card card_fri11_mercer_now.json: prices are 1269 minutes old: pull again before it is posted
@@ -1747,6 +1812,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 - CHECK card card_sat12_mercer_now.json: prices are 1269 minutes old: pull again before it is posted
 - CHECK 9am 2026-12-11-cranbourne: R3: the prices add to 1.05 of a book (usual 1.23 or more): they may pre-date a scratching, and a bet at them would carry the deduction
 - CHECK 9am 2026-12-11-geelong: R4: the prices add to 1.02 of a book (usual 1.23 or more): they may pre-date a scratching, and a bet at them would carry the deduction
+
 
 
 
@@ -1863,9 +1929,11 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-11 05:26 (observe), from 2026-12-11: 0 would block, 2 to check, 0 notes
 - CHECK card card_fri11_mercer_now.json: prices are 900 minutes old: pull again before it is posted
 - CHECK card card_sat12_mercer_now.json: prices are 900 minutes old: pull again before it is posted
+
 
 
 
@@ -1926,6 +1994,7 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 - CHECK card card_sat12_mercer_now.json: prices are 127 minutes old: pull again before it is posted
 - CHECK card card_thu10_mercer_now.json: prices are 127 minutes old: pull again before it is posted
 - CHECK card card_thu10_mercer_now.json: Kyneton R7 Pacific Glamour: card $19 against $17 at the last pull
+
 
 
 
@@ -2044,8 +2113,10 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 
 
 
+
 ## 2026-12-10 14:28 (observe), from 2026-12-10: 0 would block, 1 to check, 0 notes
 - CHECK card card_thu10_mercer_now.json: Kyneton R7 Pacific Glamour: card $19 against $17 at the last pull
+
 
 
 
@@ -2107,71 +2178,6 @@ research/form_gbm/verify.py, newest first, the last 60 runs. BLOCK = would stop 
 ## 2026-12-10 13:30 (observe), from 2026-12-10: 0 would block, 5 to check, 0 notes
 - CHECK card card_sat12_mercer_now.json: prices are 1323 minutes old: pull again before it is posted
 - CHECK card card_thu10_mercer_now.json: prices are 2546 minutes old: pull again before it is posted
-- CHECK card card_thu10_mercer_now.json: Kyneton R7 Stormbourg: card $9 against $6.5 at the last pull
-- CHECK card card_thu10_mercer_now.json: Kyneton R7 Please Me Do: card $8.5 against $5.5 at the last pull
-- CHECK card card_thu10_mercer_now.json: Kyneton R7 Pacific Glamour: card $21 against $17 at the last pull
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-## 2026-12-10 12:30 (observe), from 2026-12-10: 0 would block, 5 to check, 0 notes
-- CHECK card card_sat12_mercer_now.json: prices are 1262 minutes old: pull again before it is posted
-- CHECK card card_thu10_mercer_now.json: prices are 2485 minutes old: pull again before it is posted
 - CHECK card card_thu10_mercer_now.json: Kyneton R7 Stormbourg: card $9 against $6.5 at the last pull
 - CHECK card card_thu10_mercer_now.json: Kyneton R7 Please Me Do: card $8.5 against $5.5 at the last pull
 - CHECK card card_thu10_mercer_now.json: Kyneton R7 Pacific Glamour: card $21 against $17 at the last pull
