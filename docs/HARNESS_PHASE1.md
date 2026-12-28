@@ -1275,5 +1275,19 @@ orders a race against 3.4, too many for the bot; **with only our 3 shortest runn
 Our chances are honest, which staking by edge needs (docs/STAKING_AND_ORDERS.md, section 6): said 7.4 / 15.0 / 24.7 / 34.6 / 44.6 / 61.9%, won 7.9 / 15.2 / 24.2 / 32.8 / 45.1 / 61.5%.
 
 **What it does not do:** make the losing runs shorter (110 units against 108: about $11,000 at $100). Nor can it see TAB cutting a bigger bet, or a second order getting a worse price than the first.
-Not live: the founder decides.
+
+### The ladder in the live sender (28 Dec 2026): built, NOT switched on yet
+
+To be switched on for the races of 29 December once run 52194891069 confirms the scale (3.46, so far worked back from Test 38's biggest bet) and a practice sheet passes BetMatic's check. Until then: flat $100.
+
+Asked "Do you want me to switch the real harness bets from flat $100 to the edge ladder, averaging $100 a bet, from tomorrow's races?", the founder said: "Yes build and send to betmatic".
+
+- **The sheet** (`bw_paper.ladders`): the flat sheet's own price range for each horse, only our 3 shortest runners a race, cut at 1, 1.25, 1.5 and 2 times the lowest price. What should be on at each
+  step comes from the backtest's own functions (`known`, `ladder`), in units = 3.46 x edge, the edge counted to 50%. Each order carries only what the ones before it have not; an extra under 0.05 units
+  waits for the next step. `test_bw_ladder.py`: over 70,091 opening prices on made-up races, live and backtest are never more than 0.027 units apart.
+- **The sender** (`bw_send.py`): up to four orders a horse, labels ending -s1 to -s4, one highest price. A step is replaced only when it moves. Once any order of a horse has fired or will not cancel,
+  that horse gets nothing more. Every horse's first order goes before any second one, biggest first, 60 at a time. A sheet over 10.5 orders a race, over 3 horses a race, over 1.8 units a horse, or with
+  two highest prices on a horse is not sent at all.
+- **The switch** (`live_switch.json`): `"stakes": "ladder"`, read every poll. Take it out, or write "flat", and what is waiting is cancelled and flat $100 goes back on.
+- The days-ahead run and the morning run use the same ladder, and each takes over or replaces the other's orders step by step.
 

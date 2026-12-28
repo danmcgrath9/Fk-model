@@ -216,7 +216,8 @@ def send(a):
         stake = whole_stake(float(o["stake_units"]) * a.unit, getattr(a, "round_to", 0))
         if stake < 1:
             continue
-        bets.append((label(o, step[k], getattr(a, "tag", ""), a.code), o, {
+        # a sheet may name the step itself (harness, 28 Dec 2026: part of a horse's ladder is sent again when its card changes, and must keep its labels)
+        bets.append((label(o, int(o.get("step") or step[k]), getattr(a, "tag", ""), a.code), o, {
             "type": "Fixed Wager", "sports": "RACING", "competition": o["venue"].upper(), "code": a.code,
             "event_number": int(o["race"]), "market": "Fixed Place" if str(o.get("bet", "WIN")).upper() == "PLACE" else "Fixed Win",  # PLACE rows: each-way copies (31 Oct 2026)
             "selection": str(o["number"]), "stake": stake,
