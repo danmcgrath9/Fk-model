@@ -1,0 +1,82 @@
+# Pinjarra (WA) Wed 30 Dec, Unknown, final fields; WA's own model; PAPER ONLY
+1, Deel The Cards, 0, 0
+1, Like A Rock, 0, 0
+1, Ready To Smash, 0, 0
+1, Little Rantanen, 0, 0
+1, Winter Bloom, 0, 0
+1, Rocky Beach, 0, 0
+1, Chanturia, 0, 0
+1, Buckshot Bandit, 0, 0
+1, Li'l Snip, 0, 0
+1, Gemolition, 0, 0
+1, What Have You Done, 0, 0
+2, Wego One Wego All, 0, 0
+2, Bold Alliance, 0, 0
+2, Tijola, 0, 0
+2, Palacio, 0, 0
+2, Miss Patronic, 0, 0
+2, Finitto Web, 0, 0
+2, Kapsura, 0, 0
+2, Majestic View, 0, 0
+2, Celebrity Angel, 0, 0
+2, Moons Echo, 0, 0
+2, Manhattan Squeeze, 0, 0
+2, Run Rupert Run, 0, 0
+3, Hard To Top, 0, 0
+3, Luna Ascending, 0, 0
+3, Show On The Road, 0, 0
+3, Mystacheeno, 0, 0
+3, Kat Five, 0, 0
+3, Mystic Chaos, 0, 0
+3, Cryptomania, 0, 0
+3, Manhattan Rhythm, 0, 0
+4, Artie's Affair, 0, 0
+4, Bradbury's Moment, 0, 0
+4, Watto's Warrior, 0, 0
+4, She's Da Val, 0, 0
+4, Sin City Boy, 0, 0
+4, Greyt Ruby, 0, 0
+4, Pride Of Omaha, 0, 0
+4, Jousting Sticks, 0, 0
+4, Batcity, 0, 0
+4, Arno River, 0, 0
+4, New York Groove, 0, 0
+4, Baby Chino, 0, 0
+5, Invasore, 0, 0
+5, Wrexham, 0, 0
+5, Pearl Of Wisdom, 0, 0
+5, Badger Bob, 0, 0
+5, Sir Windsalot, 0, 0
+5, Our Naughty Rock, 0, 0
+5, Brutal Comeback, 0, 0
+5, Tikaram, 0, 0
+5, Lucky Eighty Eight, 0, 0
+5, Waites For No One, 0, 0
+5, Funky Time, 0, 0
+5, Magic Swoop, 0, 0
+5, Slaters Legacy, 0, 0
+6, Starring Knight, 0, 0
+6, Mia Gusto, 0, 0
+6, My Lovely Pet, 0, 0
+6, Village Girl, 0, 0
+6, Good Vibes, 0, 0
+6, Run Pattie Run, 0, 0
+6, Mortgage Man, 0, 0
+6, Drag Machine, 0, 0
+6, Gingerbread Girl, 0, 0
+6, Traded My Shoes, 0, 0
+6, Setagaya, 0, 0
+7, Cavallo Red, 0, 0
+7, Sir Duskin, 0, 0
+7, Be My Belle, 0, 0
+7, Shaula, 0, 0
+7, Ranyx, 0, 0
+7, Showlas, 0, 0
+7, Hope To Rule, 0, 0
+7, Rocking In Broome, 0, 0
+7, Dominatus, 0, 0
+7, Western Ace, 0, 0
+7, Big Kay Dog, 0, 0
+7, Chino Bay, 0, 0
+7, A Summer Fling, 0, 0
+7, They'reallsisters, 0, 0

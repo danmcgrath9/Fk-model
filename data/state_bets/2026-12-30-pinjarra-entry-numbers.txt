@@ -1,0 +1,81 @@
+1|10|Deel The Cards|False|False
+1|1|Like A Rock|False|False
+1|2|Ready To Smash|False|False
+1|11|Little Rantanen|False|False
+1|6|Winter Bloom|False|False
+1|8|Rocky Beach|False|False
+1|7|Chanturia|False|False
+1|9|Buckshot Bandit|False|False
+1|3|Li'l Snip|False|False
+1|4|Gemolition|False|False
+1|5|What Have You Done|False|False
+2|9|Wego One Wego All|False|False
+2|5|Bold Alliance|False|False
+2|2|Tijola|False|False
+2|7|Palacio|False|False
+2|10|Miss Patronic|False|False
+2|1|Finitto Web|False|False
+2|8|Kapsura|False|False
+2|6|Majestic View|False|False
+2|4|Celebrity Angel|False|False
+2|12|Moons Echo|False|False
+2|11|Manhattan Squeeze|False|False
+2|3|Run Rupert Run|False|False
+3|7|Hard To Top|False|False
+3|8|Luna Ascending|False|False
+3|4|Show On The Road|False|False
+3|1|Mystacheeno|False|False
+3|3|Kat Five|False|False
+3|6|Mystic Chaos|False|False
+3|2|Cryptomania|False|False
+3|5|Manhattan Rhythm|False|False
+4|7|Artie's Affair|False|False
+4|2|Bradbury's Moment|False|False
+4|1|Watto's Warrior|False|False
+4|9|She's Da Val|False|False
+4|3|Sin City Boy|False|False
+4|8|Greyt Ruby|False|False
+4|4|Pride Of Omaha|False|False
+4|10|Jousting Sticks|False|False
+4|6|Batcity|False|False
+4|5|Arno River|False|False
+4|11|New York Groove|False|False
+4|12|Baby Chino|False|False
+5|1|Invasore|False|False
+5|2|Wrexham|False|False
+5|10|Pearl Of Wisdom|False|False
+5|3|Badger Bob|False|False
+5|7|Sir Windsalot|False|False
+5|13|Our Naughty Rock|False|False
+5|8|Brutal Comeback|False|False
+5|12|Tikaram|False|False
+5|6|Lucky Eighty Eight|False|False
+5|9|Waites For No One|False|False
+5|5|Funky Time|False|False
+5|4|Magic Swoop|False|False
+5|11|Slaters Legacy|False|False
+6|3|Starring Knight|False|False
+6|6|Mia Gusto|False|False
+6|10|My Lovely Pet|False|False
+6|4|Village Girl|False|False
+6|1|Good Vibes|False|False
+6|2|Run Pattie Run|False|False
+6|9|Mortgage Man|False|False
+6|5|Drag Machine|False|False
+6|8|Gingerbread Girl|False|False
+6|7|Traded My Shoes|False|False
+6|11|Setagaya|False|False
+7|7|Cavallo Red|False|False
+7|5|Sir Duskin|False|False
+7|14|Be My Belle|False|False
+7|13|Shaula|False|False
+7|2|Ranyx|False|False
+7|11|Showlas|False|False
+7|9|Hope To Rule|False|False
+7|8|Rocking In Broome|False|False
+7|4|Dominatus|False|False
+7|3|Western Ace|False|False
+7|12|Big Kay Dog|False|False
+7|10|Chino Bay|False|False
+7|1|A Summer Fling|False|False
+7|6|They'reallsisters|False|False
