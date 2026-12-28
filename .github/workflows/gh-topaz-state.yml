@@ -190,7 +190,7 @@ jobs:
           else
             DAY="${{ github.event.inputs.day }}"; [ -n "$DAY" ] || DAY=$(TZ=Australia/Melbourne date -d tomorrow +%F)
             export WALK_LEAD_MODEL="$PWD/greyhound/cache/model/lead.txt"
-            true   # practice: nothing held as sent
+            [ -d greyhound/cache/sheet-ledger ] && export SHEET_SENT_DIR="$PWD/greyhound/cache/sheet-ledger"
             LATER="${{ github.event.inputs.later || '0' }}"; case "$LATER" in [0-4]) ;; *) echo "later must be 0 to 4"; exit 1;; esac
             FIRST="$DAY"; priced=0
             for i in $(seq 0 "$LATER"); do
