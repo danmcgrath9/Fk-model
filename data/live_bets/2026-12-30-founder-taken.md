@@ -2,3 +2,6 @@
 - Told Mon 28 Dec about 8:15pm: Courvet (Bendigo R5, no. 2), a bet that makes $756 profit if it wins. Stake, price and site NOT KNOWN YET. (TAB had knocked back the
   bot's $212 at $3.50; $272 was due at the $4.40 open, $925 profit; minimum $2.96; TAB $2.40 at 7:54pm.)
 - Told Mon 28 Dec about 8:28pm: "another 119 on for win". Taken as a second Courvet win bet, $119 staked (his words don't name the horse). Price and site NOT KNOWN YET.
+- **HOW TO BOOK COURVET (founder, 28 Dec 8:31pm: "Just do the open price and the units to get that profit"):** $4.40, 5.43u ($271.35), profit $922.60 if it wins.
+  That is $756 from the first bet plus $166.60 from the $119 at TAB's last seen $2.40 (assumed). His real stake is not known and is probably larger, so a loss
+  booked this way is smaller than the real one. Mark it "booked at the open price" in the real-money table.
