@@ -1236,3 +1236,44 @@ harness.org.au's owners, or Betwatch loading harness cards when fields are relea
 sheet returned +8.7% in WA (619 bets) and +30.9% in SA (153). Told that, and advised to add SA but keep WA on paper as the weakest state, the founder chose: "Nope add all, and also $100
 units". The switch is $100 a bet in VIC, QLD, NSW, TAS, SA and WA, every day, from the races of 29 December (every race of the 28th had opened). Real bets so far were 19 settled at $25: 6
 winners, +$127.00, +26.7%; the earlier plan was to look at a bigger stake after 50.
+
+## Test 37: Kelly before the open, in price steps (28 Dec 2026, bw_ladder.py, runs 52189257615 and 52191073459)
+
+Founder: "Im surprised different Kelly stakings don't help us get a better ROI". Test 32 had said they do, and Test 33 that none could be sent before the open. An order carries a lowest and a
+highest price, so a horse can have several orders, one for each step of price with its own stake. Six live states, races opened on race morning, steps fitted on Jul to Dec 2025, same total staked.
+(The first run printed the main table and then stopped on a slip in the ending; the second, with the slip fixed and nothing else changed, gave the same table and the rest.)
+
+| 2026, 3,443 bets, 973 winners | units | return | minus flat (95%) | worth at BSP | deepest fall |
+|---|---|---|---|---|---|
+| flat (now) | +753 | +21.9% | | +22.5% | 108 |
+| Kelly, 3 steps | +819 | +23.8% | -4.3% to +7.9% | +23.0% | 73 |
+| edge, 3 steps | +950 | +27.6% | +1.9% to +9.8% | +28.2% | 115 |
+
+All four step plans passed Test 32's rule. Not used as it stands: BetMatic keeps retrying an order whose price is over its ceiling (docs/BETMATIC_RUNDOWN.md), so a price moving between two steps
+could bet a horse twice or not at all.
+
+## Test 38: the thoroughbreds' ladder with harness's own numbers (28 Dec 2026, bw_ladder2.py, run 52191443963)
+
+From docs/STAKING_AND_ORDERS.md: every order on a horse has the same highest price and carries only the extra stake its lowest price has earned, at 1, 1.25, 1.5 and 2 times the horse's lowest
+price. No horse over 3 times the average stake. Rules in the script before the run.
+
+| | units | return | minus flat (95%) | worth at BSP | deepest fall | biggest bet |
+|---|---|---|---|---|---|---|
+| Jul to Dec 2025 (1,990 bets), flat | +486 | +24.4% | | +32.4% | 39 | 1.0 |
+| - edge ladder | +553 | +27.8% | -1.3% to +8.1% | +37.3% | 42 | 1.7 |
+| 2026 (3,443 bets), flat | +753 | +21.9% | | +22.5% | 108 | 1.0 |
+| - Kelly ladder | +831 | +24.1% | -3.8% to +8.3% | +22.3% | 81 | 2.6 |
+| - root ladder (the thoroughbreds' shape) | +822 | +23.9% | -4.1% to +8.0% | +22.1% | 80 | 2.5 |
+| **- edge ladder** | **+920** | **+26.7%** | +1.5% to +8.1% | +26.7% | 110 | 1.8 |
+
+**The edge ladder passes and is the one chosen**: more profit and more per unit of fall in all three periods, worth at BSP +4.3%. Kelly's and the root shape pass on profit but not on worth (-0.2% and
+-0.4%). Every state is better than flat: VIC +38.0% (from +30.8%), NSW +37.4% (+32.3%), QLD +15.3% (+11.5%), TAS +12.2% (+5.8%), SA +44.3% (+37.4%), WA +7.7% (+6.9%).
+
+At $100 on average: 1 bet in 10 under $68, middle $81, 1 in 10 over $160, most $173; a day's stakes middle $845, 1 day in 20 over $1,821, most $3,178 (flat: $900, $1,900, $3,200). It takes 9.1
+orders a race against 3.4, too many for the bot; **with only our 3 shortest runners it is 7.7, 1 race in 20 over 9, and nothing is lost**: 3,358 of the 3,443 bets, +27.5%, 101% of the profit.
+
+Our chances are honest, which staking by edge needs (docs/STAKING_AND_ORDERS.md, section 6): said 7.4 / 15.0 / 24.7 / 34.6 / 44.6 / 61.9%, won 7.9 / 15.2 / 24.2 / 32.8 / 45.1 / 61.5%.
+
+**What it does not do:** make the losing runs shorter (110 units against 108: about $11,000 at $100). Nor can it see TAB cutting a bigger bet, or a second order getting a worse price than the first.
+Not live: the founder decides.
+
