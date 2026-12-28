@@ -2,21 +2,26 @@
 founder: "Can we pull drivers and trainers from somewhere else"). Read-only, own use: this log is public, so it prints
 counts and field NAMES only, never a horse, a person or a price. Key from BETWATCH_BETA_API_KEY, never printed.
     python scripts/betwatch_beta_harness.py [YYYY-MM-DD ...]   (default: yesterday to three days on)"""
-import collections, datetime as dt, json, os, sys, urllib.error, urllib.parse, urllib.request
+import collections, datetime as dt, gzip, json, os, sys, urllib.error, urllib.parse, urllib.request
 from zoneinfo import ZoneInfo
 
 KEY = os.environ["BETWATCH_BETA_API_KEY"].strip()
-UA = {"User-Agent": "fk-model/1.0", "X-API-Key": KEY, "Accept": "application/json"}
+UA = {"User-Agent": "fk-model/1.0", "X-API-Key": KEY, "Accept": "application/json", "Accept-Encoding": "gzip"}
 Z = ZoneInfo("Australia/Sydney")
+
+
+def body(r):
+    b = r.read()
+    return gzip.decompress(b) if b[:2] == b"\x1f\x8b" else b
 
 
 def api(path, **q):
     url = "https://api-beta.betwatch.com/v2" + path + ("?" + urllib.parse.urlencode(q, doseq=True) if q else "")
     try:
         with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=40) as r:
-            return r.status, json.loads(r.read() or b"null")
+            return r.status, json.loads(body(r) or b"null")
     except urllib.error.HTTPError as e:
-        return e.code, e.read(400).decode("utf-8", "replace").replace(KEY, "<KEY>")
+        return e.code, body(e)[:400].decode("utf-8", "replace").replace(KEY, "<KEY>")
     except Exception as e:
         return None, type(e).__name__
 
@@ -52,4 +57,8 @@ for sport in ("harness", "thoroughbred"):
         if not ev: continue
         st, one = api("/events/" + urllib.parse.quote(str(ev[len(ev) // 2]["id"]), safe=""))
         c = paths(one if isinstance(one, dict) else {})
+        for path, q in (("/entrants", {"event": ev[len(ev) // 2]["id"], "limit": 100}), ("/meetings/" + str((ev[0].get("racing") or {}).get("meetingId") or ev[0].get("meetingId") or ""), {})):
+            if path == "/meetings/": continue
+            s2, g2 = api(path, **q); c2 = paths(g2 if isinstance(g2, dict) else {})
+            print(f"  {path.split('/')[1]}: status {s2};", g2[:200] if isinstance(g2, str) else ", ".join(f"{k} x{n}" for k, n in sorted(c2.items()))[:2000])
         print(f"  one race in full: status {st}; fields that hold something:", ", ".join(f"{k} x{n}" for k, n in sorted(c.items()))[:2500])
