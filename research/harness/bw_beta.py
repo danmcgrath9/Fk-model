@@ -59,6 +59,17 @@ def fetch_day(s, day, sport="harness", states=None):
     return out
 
 
+def person(x):
+    """A driver or trainer as the first feed writes them: the beta feed gives first names in full and a claim in brackets, the first feed an initial."""
+    x = re.sub(r"\([^)]*\)", " ", str(x or "")).upper(); w = [a for a in re.split(r"[^A-Z'\-]+", x.split(",")[0].split("&")[0]) if a]
+    return None if not w else w[0] if len(w) == 1 else f"{w[0][0]} {' '.join(w[1:])}"
+
+
+def loose(x):
+    """The same person however each feed spells them: initial and last word of the surname, letters only."""
+    p = person(x); w = (p or "").split(); return (w[0][0], re.sub(r"[^A-Z]", "", w[-1])) if len(w) > 1 else (p,)
+
+
 def compare(days):
     from greyhound import betwatch as B
     from bw_data import runner_rows
@@ -71,6 +82,14 @@ def compare(days):
         rows = lambda q: {(x["race_number"], x["horse_name"]): x for r in q for x in runner_rows(B.compact(r))}
         a, b = rows(new), rows(was); both = set(a) & set(b)
         print(f"\n{day}: beta {len(new)} races, {len(a)} runners ({t:.0f}s); the first feed {len(was)} races, {len(b)} runners; the same horse in the same race number: {len(both)}")
+        fine = lambda v: re.sub(r"(?<![A-Z])[A-Z](?![A-Z])", "i", re.sub(r"[A-Z]{2,}", "A", str(v)))
+        for c in ("driver", "trainer"):
+            q = [(a[k][c], b[k][c]) for k in both if a[k][c] and b[k][c]]; n = max(len(q), 1)
+            bad = collections.Counter((fine(x), fine(y)) for x, y in q if person(x) != y); worse = collections.Counter((fine(x), fine(y)) for x, y in q if loose(x) != loose(y))
+            print(f"  {c} once rewritten: {sum(person(x) == y for x, y in q) / n:.1%} exactly the first feed's spelling, {sum(loose(x) == loose(y) for x, y in q) / n:.1%} by initial and surname; {len({y for _, y in q})} people, {len({loose(y) for _, y in q})} by initial and surname; exact misses {bad.most_common(6)}; the rest {worse.most_common(5)}")
+        for c, f in (("class", "raceClass"), ("race_name", "classConditions")):
+            z = {(x["race_number"], x["horse_name"]): r.get(f) for r in new for x in runner_rows(B.compact(r))}; print(f"  {c} against the beta's {f}: {sum(str(z[k]).upper() == str(b[k][c]).upper() for k in both)} of {len(both)}; shapes {collections.Counter((shape(z[k]), shape(b[k][c])) for k in both).most_common(3)}")
+        print(f"  the first feed's barrier: {collections.Counter(b[k]['barrier'] for k in both).most_common(4)}; the beta's: {collections.Counter(a[k]['barrier'] for k in both).most_common(4)}")
         for c in ("bw_track", "bw_state", "bw_start", "bw_distance", "class", "track_condition", "race_name", "number", "barrier", "scratched", "emergency", "driver", "trainer"):
             miss = [(a[k][c], b[k][c]) for k in both if not (a[k][c] == b[k][c] or (a[k][c] != a[k][c] and b[k][c] != b[k][c]))]; blank = sum(x is None or x == "" for x, _ in miss), sum(y is None or y == "" for _, y in miss)
             how = collections.Counter((shape(x), shape(y)) for x, y in miss).most_common(3)
