@@ -1,0 +1,83 @@
+"""Betwatch's beta feed as a second source of harness cards (29 Dec 2026, founder: "Can we pull drivers and trainers from somewhere else").
+
+The feed the model learned from (greyhound/betwatch.py) often has no harness card until race morning. The beta feed, same company, has fields with drivers and
+trainers days ahead. fetch_day() returns its races in the shape of the first feed's, so greyhound.betwatch.compact and bw_data.runner_rows read both alike.
+Prices are not read here: a race from this feed says nothing about whether TAB is up.
+Own use only, never stored or shared; nothing here prints a horse, a person or a price. Key: BETWATCH_BETA_API_KEY.
+
+    python research/harness/bw_beta.py YYYY-MM-DD ...      how closely the two feeds agree on those days, counts only
+"""
+import collections, datetime as dt, os, re, sys, time
+from concurrent.futures import ThreadPoolExecutor
+from zoneinfo import ZoneInfo
+import requests
+
+URL, Z = "https://api-beta.betwatch.com/v2", ZoneInfo("Australia/Sydney")
+
+
+def session():
+    s = requests.Session(); s.headers.update({"User-Agent": "fk-model (python-requests)", "X-API-Key": os.environ["BETWATCH_BETA_API_KEY"].strip(), "Accept": "application/json", "Accept-Encoding": "gzip"}); return s
+
+
+def get(s, path, tries=4, **q):
+    for i in range(tries):
+        r = s.get(URL + path, params=q, timeout=30)
+        if r.status_code == 200:
+            return r.json()
+        if r.status_code != 429 and r.status_code < 500:
+            break
+        time.sleep(2 * 2 ** i)
+    raise RuntimeError(f"beta feed {path.split('/')[1]}: HTTP {r.status_code}")
+
+
+def pages(s, path, **q):
+    out, cur = [], None
+    while True:
+        g = get(s, path, limit=100, **q, **({"cursor": cur} if cur else {})); out += g.get("items") or []; cur = g.get("nextCursor") or (g.get("page") or {}).get("nextCursor")
+        if not cur:
+            return out
+
+
+def fetch_day(s, day, sport="harness", states=None):
+    """Every Australian harness race of one day, as greyhound.betwatch.fetch_day gives them (no prices, no Betfair ids)."""
+    a = dt.datetime.fromisoformat(str(day)).replace(tzinfo=Z); ev = pages(s, "/events", sport=sport, country="AU", startFrom=a.isoformat(), startTo=(a + dt.timedelta(hours=23, minutes=59, seconds=59)).isoformat())
+    states = {} if states is None else states
+    for v in {e["venueId"] for e in ev if e.get("venueId")} - set(states):
+        states[v] = get(s, f"/venues/{v}")
+    with ThreadPoolExecutor(4) as ex:
+        who = list(ex.map(lambda e: pages(s, "/entrants", event=e["id"]), ev))
+    out = []
+    for e, en in zip(ev, who):
+        r, v = e.get("racing") or {}, states.get(e.get("venueId")) or {}
+        out.append({"id": f"beta-{e['id']}", "name": e.get("name"), "number": r.get("raceNumber"), "status": e.get("status"), "startTime": e.get("scheduledStartAt"), "distance": r.get("distanceMeters"), "classConditions": r.get("classConditions"),
+                    "raceClass": r.get("raceClass"), "trackCondition": r.get("trackCondition"), "meeting": {"id": e.get("meetingId"), "date": str(day), "track": v.get("name"), "location": v.get("state") or v.get("region") or v.get("subdivision"), "type": "Harness"},
+                    "runners": [{"id": x.get("id"), "name": x.get("name"), "number": (x.get("racing") or {}).get("number"), "barrier": (x.get("racing") or {}).get("barrier"), "scratchedTime": (x.get("racing") or {}).get("scratchedAt") or (x.get("updatedAt") if x.get("scratched") else None),
+                                 "emergency": bool((x.get("racing") or {}).get("emergency")), "trainerName": (((x.get("racing") or {}).get("trainer")) or {}).get("name"), "riderName": (((x.get("racing") or {}).get("rider")) or {}).get("name")} for x in en if not x.get("vacant")]})
+    return out
+
+
+def compare(days):
+    from greyhound import betwatch as B
+    from bw_data import runner_rows
+    shape = lambda v: re.sub(r"[a-z]+", "a", re.sub(r"[A-Z]+", "A", re.sub(r"\d+", "9", str(v))))
+    s, old, st = session(), B._session(), {}
+    for day in days:
+        t = time.time(); new = fetch_day(s, day, states=st); t = time.time() - t; was = B.fetch_day(old, day, ("Harness",), B.AU_STATES)
+        if st and day == days[0]:
+            v = next(iter(st.values())); print("a venue holds:", ", ".join(f"{k}={shape(x)}" for k, x in v.items() if not isinstance(x, (dict, list))))
+        rows = lambda q: {(x["race_number"], x["horse_name"]): x for r in q for x in runner_rows(B.compact(r))}
+        a, b = rows(new), rows(was); both = set(a) & set(b)
+        print(f"\n{day}: beta {len(new)} races, {len(a)} runners ({t:.0f}s); the first feed {len(was)} races, {len(b)} runners; the same horse in the same race number: {len(both)}")
+        for c in ("bw_track", "bw_state", "bw_start", "bw_distance", "class", "track_condition", "race_name", "number", "barrier", "scratched", "emergency", "driver", "trainer"):
+            miss = [(a[k][c], b[k][c]) for k in both if not (a[k][c] == b[k][c] or (a[k][c] != a[k][c] and b[k][c] != b[k][c]))]; blank = sum(x is None or x == "" for x, _ in miss), sum(y is None or y == "" for _, y in miss)
+            how = collections.Counter((shape(x), shape(y)) for x, y in miss).most_common(3)
+            print(f"  {c}: {len(both) - len(miss)} of {len(both)} the same" + (f"; blank in beta {blank[0]}, in the first {blank[1]}; shapes (beta, first): {how}" if miss else ""))
+
+
+if __name__ == "__main__":
+    from pathlib import Path
+    sys.path[:0] = [str(Path(__file__).resolve().parents[2]), str(Path(__file__).resolve().parent)]
+    s = requests.get("https://beta.betwatch.com/api/openapi.json", timeout=30).json()
+    for p in ("/events", "/entrants", "/venues", "/odds"):
+        print(p, "takes", [x.get("name") or x.get("$ref", "").split("/")[-1] for x in s["paths"][p]["get"].get("parameters", [])])
+    compare(sys.argv[1:])
