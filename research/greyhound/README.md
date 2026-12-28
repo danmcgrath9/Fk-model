@@ -12000,3 +12000,16 @@ model at TAB's first price, single stakes and not the sheet's orders, so the lev
 
 A bigger constant earns more by staking more, with a deeper fall: 1.4 made +479.6 on 2,906 units with a fall of 101.4, 1.6 +512.0 on 3,283 with
 107.4.
+
+**If TAB limits what a dog may win** (gh topaz run 52254331023). On 28 December, by hand and the evening before the race, TAB took $75 of about
+$140 at $15: a win of $1,050. One bet does not prove a limit. The same orders, 40 seconds after the first price, each dog cut to the limit:
+
+| the most a dog may win, at $50 a unit | a quarter of Kelly | edge squared, 1.21 | more than a quarter of Kelly (SE) | its deepest fall |
+|---|---|---|---|---|
+| no limit | +277.2 | +442.2 | +165.0 (34.1) | 88.9 |
+| $1,500 | +277.0 | +404.3 | +127.3 | 79.8 |
+| **$1,000** | +275.1 | +372.8 | +97.7 | 75.4 |
+| $500 | +256.7 | +299.3 | +42.6 | 64.1 |
+
+The new stakes stay ahead at every limit. This assumes TAB takes the part of a bet it allows. If it turns a big order down whole, more is lost, and
+a dog's stake being spread over up to four orders is the only cushion. The powers were chosen on these races, so the levels are flattered.

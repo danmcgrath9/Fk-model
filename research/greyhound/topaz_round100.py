@@ -109,6 +109,13 @@ def outcome(o: pd.DataFrame, bet: tuple, z: dict) -> dict:
     return a
 
 
+def limited(o: pd.DataFrame, bet: tuple, z: dict, most: float) -> pd.DataFrame:
+    """The same orders at a book that lets each dog win at most `most` units: a bigger bet is cut to that, the orders unchanged."""
+    row, n = o.row.values, len(z["date"])
+    win = np.bincount(row, weights=np.where(bet[0], o.u.values * (np.where(bet[0], bet[1], 1.0) - 1), 0.0), minlength=n)
+    return o.assign(u=o.u.values * np.minimum(1.0, most / np.maximum(win, 1e-9))[row])
+
+
 def table(title: str, which: dict, z: dict, base: str) -> None:
     halves = [z["date"] < np.datetime64(OB.HALF), z["date"] >= np.datetime64(OB.HALF)]
     for lag in LAGS:
@@ -117,7 +124,9 @@ def table(title: str, which: dict, z: dict, base: str) -> None:
               "deepest fall, realised | most on a dog |\n" + "|---" * 11 + "|")
         ref = outcome(which[base], R99.as_given(which[base], z["path"], 1, 0.55, lag), z)["day"]
         for name, o in which.items():
+            o, most = o if isinstance(o, tuple) else (o, None)
             bet = R99.as_given(o, z["path"], 1, 0.55, lag)
+            o = o if most is None else limited(o, bet, z, most)
             a, d = outcome(o, bet, z), None
             d = a["day"].sub(ref, fill_value=0.0)
             print(f"| {name} | {a['dogs']:,} | {a['staked']:,.0f} | {a['units']:+,.1f} | {a['units'] / max(a['staked'], 1e-9):+.1%} | "
@@ -225,10 +234,15 @@ def main(d: str, label: str) -> int:
         way = {base: liveo, "edge to the power 2, that scale": make(banded(two * h, ok))}
         for r in (float(v) for v in os.environ.get("ROUND100_LEAN", "").split(",") if v):
             way[f"edge to the power 2, {r:g} of the bank"] = make(banded(two * r / OB.UNIT, ok))
+        for w in (float(v) for v in os.environ.get("ROUND100_TOWIN", "").split(",") if v):     # a book that lets a bet win only so much
+            for name in (base, "edge to the power 2, 1.21 of the bank"):
+                way[f"{name}, TAB lets a dog win {w:g} units"] = (way[name], w)
         table("8. The live constant", way, z, base)
         print("\n| sheet | orders a race that has any | dogs at 5 units | at 3 or more | at 1 or more | under half a unit |\n|---|---|---|---|---|---|")
         for name, o in way.items():
+            o, most = o if isinstance(o, tuple) else (o, None)
             bet = R99.as_given(o, z["path"], 1, 0.55, 40)
+            o = o if most is None else limited(o, bet, z, most)
             on = np.bincount(o.row.values, weights=np.where(bet[0], o.u.values, 0.0), minlength=len(z["date"]))
             on = on[on > 0]
             print(f"| {name} | {len(o) / len(np.unique(race[o.row.values])):.1f} | " + " | ".join(f"{int(v.sum()):,} ({v.mean():.0%})" for v in (

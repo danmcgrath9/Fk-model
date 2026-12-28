@@ -58,3 +58,10 @@ def test_growth_is_hand_checked_and_the_report_runs(tmp_path, monkeypatch, capsy
     assert R.main("x", "t") == 0
     said = capsys.readouterr().out
     assert said.count("| live: a quarter of Kelly |") == 17 and "nan" not in said
+
+
+def test_a_book_that_limits_the_win_cuts_only_the_bets_that_would_win_more():
+    o = R.pd.DataFrame({"row": [0, 0, 1, 2], "u": [2.0, 1.0, 2.0, 4.0]})
+    bet = (np.array([True, True, True, False]), np.array([15.0, 15.0, 6.0, 20.0]))
+    c = R.limited(o, bet, {"date": np.zeros(3)}, 21.0)
+    assert np.allclose(c.u, [1.0, 0.5, 2.0, 4.0]) and list(o.u) == [2.0, 1.0, 2.0, 4.0]          # 3 units at $15 would win 42; $6 wins 10; the last was not taken
