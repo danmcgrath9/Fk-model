@@ -50,3 +50,5 @@ figures, deductions off. Hand bets use what he says TAB paid, otherwise the pric
 **BETMATIC IS THE RECORD OF WHAT WAS TAKEN (founder, 28 Dec 2026: "Why don't you check Betmatic for what was actually taken"):** any list or total of bets
 that are on comes from BetMatic's own status on EVERY order of the meeting, plus his hand bets. Never from the price feed. After each open, read every order in
 the race, not only the ones the feed says are due.
+
+**LEAVE HIS TAB BALANCE ALONE (founder, 28 Dec 2026: "leave my balance alone it's me"):** never mention or question the TAB balance or a change in it unless he asks. He moves money and bets there himself.
