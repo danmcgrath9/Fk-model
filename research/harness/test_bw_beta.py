@@ -16,7 +16,7 @@ assert over == {"MILDURA|1"} and set(rows.bw_race) == {"MILDURA|2", "MILDURA|3"}
 assert bw_beta.card(none, none, same, up)[0].empty and bw_beta.person("JANE VAN DYK (C 3)") == "J VAN DYK"
 
 class Feed(bw_beta.Cards):                                     # the morning run and the days-ahead sender: the usual card wins wherever it has drivers
-    def __init__(self, d): self.d = bw_beta.tag(d)
+    def __init__(self, d, seen=None): self.d, self.seen = bw_beta.tag(d), seen or {}
     def day(self, day): return self.d
     def thin(self, d): return d.assign(filled=True)
 f = Feed(pd.concat([race(n, f"b{n}") for n in (1, 2, 3, 4)] + [race(5, "b5", driver=None)])); old = pd.concat([race(1, "x1"), race(2, "x2", 3.0, None), race(3, "x3", driver=None)])
@@ -24,8 +24,16 @@ rows, use = f.fill(old, "d", up); assert use == {"MILDURA|3", "MILDURA|4"} and r
 assert set(rows[rows.filled.eq(True)].bw_race) == use and f.fill(none, "d", up)[1] == {f"MILDURA|{n}" for n in (1, 2, 3, 4)}
 assert Feed(none).fill(none, "d", up)[0].empty and Feed(none).fill(old, "d", up)[0].bw_race.nunique() == 3
 from bw_ahead import cards
-rows, opened = cards(none, old, False, None, up, (f.day("d"), f.thin)); assert opened == {"MILDURA|2"} and set(rows.bw_race) == {"MILDURA|1", "MILDURA|3", "MILDURA|4"} and set(rows[rows.filled.eq(True)].bw_race) == use
+rows, opened = cards(none, old, False, None, up, (f.day("d"), f.thin, {})); assert opened == {"MILDURA|2"} and set(rows.bw_race) == {"MILDURA|1", "MILDURA|3", "MILDURA|4"} and set(rows[rows.filled.eq(True)].bw_race) == use
 assert set(cards(none, old, False, None, up)[0].bw_race) == {"MILDURA|1"}                             # without the beta feed, as before
+
+# one meeting listed under two track names: its horses are ordered once, under the name the usual feed or the history uses
+under = lambda d, t: d.assign(bw_track=t, bw_race=d.bw_race + t)
+two = pd.concat([race(1, "b1"), under(race(1, "b1"), "NEWCASTLE"), race(2, "b2"), under(race(2, "b2"), "NEWCASTLE").assign(scratched=[False, False, True])]); both = {"MILDURA|1", "MILDURA|2"}
+assert Feed(two).fill(race(1, "x1"), "d", up)[1] == {"MILDURA|2"} and Feed(two).fill(under(race(1, "x1"), "NEWCASTLE"), "d", up)[1] == {"MILDURA|2"}         # the usual card has the race under either name
+assert Feed(two, {"MILDURA": 9}).fill(none, "d", up)[1] == both and Feed(two, {"NEWCASTLE": 9}).fill(none, "d", up)[1] == {"NEWCASTLE|1", "NEWCASTLE|2"}
+g = Feed(two, {"MILDURA": 9}); rows, _ = cards(none, none, False, None, up, (g.day("d"), g.thin, g.seen)); assert set(rows.bw_race) == both and not rows.duplicated(["race_number", "horse_name"]).any()
+rows, opened = cards(none, race(1, "x1", 3.0), False, None, up, (g.day("d"), g.thin, {"NEWCASTLE": 9})); assert opened == {"MILDURA|1"} and "NEWCASTLE|1" not in set(rows.bw_race) and rows.bw_race.nunique() == 1       # open under one name: not ordered under the other
 
 class BM:
     """Enough of BetMatic: orders by label, cancel, bets."""

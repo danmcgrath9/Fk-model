@@ -90,10 +90,27 @@ def named(d):
     return {k for k, g in d.groupby("bw_race") if g.driver[~g.scratched].notna().mean() >= .75} if len(d) else set()
 
 
+def repeats(d, taken, seen=None):
+    """Races of d that are another race under a second track name: half or more of the runners still in are also in a race of `taken`, or in one of d's own whose track the
+    history knows better. (29 Dec 2026: today's Maitland meeting is listed again as Newcastle, and each horse would have been ordered twice.)"""
+    if not len(d):
+        return set()
+    held = lambda g: set(g.horse_name[~g.scratched.astype(bool)].dropna()); n = seen if seen is not None else {}
+    kept = {k: held(g) for k, g in taken.groupby("bw_race")} if len(taken) else {}; out = set()
+    R = sorted(((k, g.bw_track.iloc[0], held(g)) for k, g in d.groupby("bw_race")), key=lambda x: (-n.get(x[1], 0), x[1], x[0]))
+    for k, _, h in R:
+        if h and any(j != k and len(h & o) >= .5 * min(len(h), len(o)) for j, o in kept.items() if o):
+            out.add(k)
+        else:
+            kept[k] = h
+    return out
+
+
 class Cards:
     """The beta feed's cards for any day, in the history's own spelling, looked at again every `every` seconds; a failed look leaves the last card standing."""
     def __init__(self, hist, every=120, s=None):
         self.hist, self.book, self.every, self.s, self.venues, self.got = hist, spelling(hist), every, s or session(), {}, {}
+        self.seen = hist.drop_duplicates("bw_race").bw_track.value_counts().to_dict()
 
     def day(self, day):
         """Every runner the beta feed lists that day, races as track|number."""
@@ -120,7 +137,7 @@ class Cards:
     def fill(self, old, day, is_open):
         """The usual feed's card for the day with the beta card in place of each race it does not list, or lists unpriced and without drivers."""
         import pandas as pd
-        old, b = tag(old), self.day(day); up = {k for k, g in old.groupby("bw_race") if is_open(g.tab_open)} if len(old) else set(); use = named(b) - named(old) - up
+        old, b = tag(old), self.day(day); up = {k for k, g in old.groupby("bw_race") if is_open(g.tab_open)} if len(old) else set(); use = named(b) - named(old) - up; use -= repeats(b[b.bw_race.isin(use)], old, self.seen) if use else set()
         return pd.concat(([old[~old.bw_race.isin(use)]] if len(old) else []) + ([self.thin(b[b.bw_race.isin(use)])] if use else []), ignore_index=True) if len(old) or use else pd.DataFrame(), use
 
 

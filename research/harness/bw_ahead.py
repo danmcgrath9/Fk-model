@@ -20,7 +20,7 @@ import numpy as np, pandas as pd
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import bw_send
 from bw_send import S, Sender
-from bw_beta import Cards, named
+from bw_beta import Cards, named, repeats
 
 DAYS, SLACK, LAST = 6, .03, (23, 50)      # days ahead looked at; a lowest price that moves by less than this leaves its order alone; the last look of a day
 norm = S.name_norm("Harness")
@@ -67,7 +67,7 @@ def cards(sched, bw, thin_ok, fill, is_open, beta=None):
             full.add(k)
     parts = [bw[bw.bw_race.isin(full)]] if full else []
     if beta is not None and len(beta[0]):                       # Test 39: Betwatch's beta feed, for races the usual one has no drivers for
-        use = named(beta[0]) - full - opened; full |= use; parts += [beta[1](beta[0][beta[0].bw_race.isin(use)])] if use else []
+        use = named(beta[0]) - full - opened; use -= repeats(beta[0][beta[0].bw_race.isin(use)], bw, beta[2]) if use else set(); full |= use; parts += [beta[1](beta[0][beta[0].bw_race.isin(use)])] if use else []
     if thin_ok and len(sched):
         t = sched[~sched.bw_race.isin(full | opened)]; parts += [fill(t)] if len(t) else []
     return (pd.concat(parts, ignore_index=True) if parts else pd.DataFrame()), opened
@@ -158,7 +158,7 @@ def main():
             try:
                 f, strange = schedule_rows(sched, day, where, known); got = [x for r in B.fetch_day(s, day.isoformat(), ("Harness",), B.AU_STATES) for x in runner_rows(B.compact(r))]
                 full = same_day_blind(fill_today(pd.DataFrame(got).drop_duplicates(["bw_race", "number"], keep="last"))) if got else pd.DataFrame()
-                rows, opened = cards(f, full, THIN_OK or a.dry and not a.beta, lambda q: thin(q.reindex(columns=m.hist.columns), m.hist), is_open, (more.day(day), more.thin) if more else None); ch = w.sheet(m, rows, opened, selftest, sheet_orders, ladders)
+                rows, opened = cards(f, full, THIN_OK or a.dry and not a.beta, lambda q: thin(q.reindex(columns=m.hist.columns), m.hist), is_open, (more.day(day), more.thin, more.seen) if more else None); ch = w.sheet(m, rows, opened, selftest, sheet_orders, ladders)
                 n = sum(len(b.get("ladder", ())) for b in w.orders.values() if "open_by" not in b); r = None
                 if a.dry and ch and n:
                     r = {"BetMatic check": sheet_check(day, {k: b for k, b in w.orders.items() if "open_by" not in b}, a.session)[0]}
