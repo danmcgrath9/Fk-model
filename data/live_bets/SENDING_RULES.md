@@ -46,3 +46,7 @@ and he sees the final wording before it goes. If support writes to us first, tel
 
 **ALWAYS WHAT WAS ACTUALLY PAID (founder, 28 Dec 2026; "just from now on and use betmatic"):** from Mon 28 Dec, real-money results use BetMatic's own settled
 figures, deductions off. Hand bets use what he says TAB paid, otherwise the price, marked "price only". Never ask him for payouts. Earlier days stay as recorded.
+
+**BETMATIC IS THE RECORD OF WHAT WAS TAKEN (founder, 28 Dec 2026: "Why don't you check Betmatic for what was actually taken"):** any list or total of bets
+that are on comes from BetMatic's own status on EVERY order of the meeting, plus his hand bets. Never from the price feed. After each open, read every order in
+the race, not only the ones the feed says are due.
