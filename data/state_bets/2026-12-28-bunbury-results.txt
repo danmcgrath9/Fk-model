@@ -1,0 +1,74 @@
+## bunbury-20261228: 73 entries
+R1 Heaps 'n' Heaps          finish 1  SP 3.2  BSP 3.87
+R1 Malolo                   finish 2  SP 7.5  BSP 9.0
+R1 Coracao                  finish 3  SP 21  BSP 30.0
+R1 Ash Warrior              finish 4  SP 8  BSP 11.04
+R1 Run Yogi Run             finish 5  SP 41  BSP 65.0
+R1 Rockstar Lady            finish 6  SP 21  BSP 40.0
+R1 Findout                  finish 7  SP 101  BSP 230.0
+R1 All Blonde               finish 8  SP 2.7  BSP 2.97
+R1 First Gear               finish 9  SP 61  BSP 118.07
+R1 Hot Like Wasabi          finish 10  SP 41  BSP 60.0
+R1 Onto It                  finish 11  SP 101  BSP 200.0
+R1 Perry Perfect            finish 12  SP 10  BSP 13.0
+R1 Salve Regina             finish 13  SP 51  BSP 75.0
+R2 Nakila                   finish 1  SP 2.7  BSP 2.94
+R2 Ginger Glitz             finish 2  SP 5.5  BSP 6.08
+R2 Stepanenko               finish 3  SP 4.4  BSP 5.3
+R2 Lucky Lea                finish 4  SP 10  BSP 15.0
+R2 Rossini Magic            finish 5  SP 10  BSP 12.8
+R2 Cedarhurst               finish 6  SP 61  BSP 120.0
+R2 Chantintune              finish 7  SP 61  BSP 120.0
+R2 Just Petty Cash          finish 8  SP 21  BSP 40.0
+R2 Serenity Point           finish 9  SP 21  BSP 46.0
+R2 Rock'n'jean              finish 10  SP 8.5  BSP 9.2
+R3 Raptor Not               finish 1  SP 3.7  BSP 4.47
+R3 Kashmira                 finish 2  SP 3.7  BSP 3.7
+R3 My Breanna               finish 3  SP 7  BSP 7.68
+R3 On The Fence             finish 4  SP 21  BSP 28.0
+R3 Bazaactly                finish 5  SP 3.8  BSP 5.42
+R3 Lexan'ruby               finish 6  SP 16  BSP 23.0
+R3 Wallenberg               finish 7  SP 31  BSP 55.0
+R3 Banffshire               finish 8  SP 12  BSP 15.0
+R3 Ain'tnocureforlove       finish 9  SP 101  BSP 317.26
+R3 Air Horse One            finish 10  SP 61  BSP 100.0
+R3 Onyaken                  finish 11  SP 91  BSP 208.03
+R3 Huons Choice             finish 12  SP 101  BSP 350.0
+R4 Ihtsaking                finish 1  SP 2.9  BSP 3.2
+R4 Free To Fly              finish 2  SP 7.5  BSP 8.4
+R4 Cherokee Miss            finish 3  SP 9.5  BSP 12.94
+R4 Tosen Impact             finish 4  SP 7.5  BSP 11.0
+R4 Milly's Clever Too       finish 5  SP 5  BSP 5.86
+R4 Moriah                   finish 6  SP 12  BSP 18.0
+R4 Hot Chatter              finish 7  SP 21  BSP 30.05
+R4 Beejay Boy               finish 7  SP 6  BSP 7.88
+R5 Saigon Dancer            finish 1  SP 1.5  BSP 1.51
+R5 Mystic Empress           finish 2  SP 26  BSP 44.0
+R5 Grey Ol' Day             finish 3  SP 4.4  BSP 6.8
+R5 Extronize                finish 4  SP 10  BSP 16.0
+R5 Universal Hotness        finish 5  SP 10  BSP 16.5
+R5 Pretty Dandy             finish 6  SP 51  BSP 140.0
+R5 Cryptic Gem              finish 7  SP 21  BSP 37.83
+R5 Helixion                 finish 8  SP 91  BSP 220.0
+R5 I'm That Girl            finish 9  SP 71  BSP 223.2
+R6 Harbour Rise             finish 1  SP 3.5  BSP 4.44
+R6 Return Of The Mach       finish 2  SP 3.9  BSP 4.31
+R6 Great Edition            finish 3  SP 6.5  BSP 8.0
+R6 Mangifera                finish 4  SP 9.5  BSP 15.16
+R6 Almaya                   finish 5  SP 31  BSP 60.0
+R6 Gi Gi Pops               finish 6  SP 3.4  BSP 3.31
+R6 Zouconi                  finish 7  SP 15  BSP 20.0
+R6 Magali Magic             finish 8  SP 31  BSP 60.0
+R6 Who By Fire              finish 9  SP 151  BSP 667.59
+R7 Neap Tide                finish 1  SP 14  BSP 20.0
+R7 War Trail                finish 2  SP 5.5  BSP 5.59
+R7 Buster Biff              finish 3  SP 5  BSP 4.98
+R7 Savorski                 finish 4  SP 13  BSP 18.73
+R7 Point Of Luck            finish 5  SP 15  BSP 22.35
+R7 Long Genes               finish 6  SP 15  BSP 16.61
+R7 Keggs Later              finish 7  SP 41  BSP 50.78
+R7 Lordgivemestrength       finish 8  SP 31  BSP 36.0
+R7 Arizona Sky              finish 9  SP 3.2  BSP 3.65
+R7 Sunday Mass              finish 10  SP 8  BSP 8.64
+R7 Stylax                   finish 11  SP 21  BSP 30.32
+R7 Warralea Diamond         finish 12  SP 101  BSP 316.54

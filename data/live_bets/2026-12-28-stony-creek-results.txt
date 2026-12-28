@@ -1,0 +1,82 @@
+## stony-creek-20261228: 81 entries
+R1 Royal Canvas             finish 1  SP 5.5  BSP 5.5
+R1 Shuwaib                  finish 2  SP 13.0  BSP 16.0
+R1 Community Gaz            finish 2  SP 17.0  BSP 19.5
+R1 Maurie's Pride           finish 4  SP 8.5  BSP 10.36
+R1 Hot Spirit               finish 5  SP 10.0  BSP 14.16
+R1 Theatric Story           finish 6  SP 3.2  BSP 3.45
+R1 Royal Business           finish 7  SP 5.5  BSP 7.2
+R1 Runaway Rose             finish 8  SP 21.0  BSP 36.75
+R1 Gold Nugget              finish 9  SP 21.0  BSP 38.0
+R1 Market Warrior           finish 10  SP 26.0  BSP 40.7
+R1 Hot Defense              finish 11  SP 26.0  BSP 40.0
+R1 Dexter                   finish 12  SP 51.0  BSP 83.86
+R2 Havingaverygoodday       finish 1  SP 1.95  BSP 2.27
+R2 Mr Sapphire              finish 2  SP 7.0  BSP 9.0
+R2 Bella Cugina             finish 3  SP 3.9  BSP 4.8
+R2 Boridi                   finish 4  SP 6.5  BSP 8.93
+R2 Stingray Barb            finish 5  SP 71.0  BSP 140.0
+R2 I Love To Run            finish 6  SP 21.0  BSP 41.37
+R3 Mywifeisnothere          finish 1  SP 4.4  BSP 5.43
+R3 Now Hear This            finish 2  SP 13.0  BSP 19.51
+R3 La Velocita              finish 3  SP 7.5  BSP 9.6
+R3 Sassidora                finish 4  SP 8.5  BSP 10.88
+R3 Mr Jameson               finish 5  SP 5.0  BSP 7.4
+R3 Faith In Zadar           finish 6  SP 3.6  BSP 3.84
+R3 Rockbourg                finish 7  SP 13.0  BSP 15.0
+R3 Fram Strait              finish 8  SP 21.0  BSP 27.0
+R3 Highland Diva            finish 9  SP 31.0  BSP 42.0
+R3 Black On Black           finish 10  SP 51.0  BSP 60.0
+R3 Son Of Magnus            finish 11  SP 101.0  BSP 223.72
+R3 Golden Zou               finish 12  SP 91.0  BSP 140.0
+R4 Fantastic Beast          finish 1  SP 13.0  BSP 19.0
+R4 Hansard                  finish 2  SP 71.0  BSP 120.0
+R4 Vadar                    finish 3  SP 6.0  BSP 7.6
+R4 Khan Capital             finish 4  SP 7.0  BSP 7.9
+R4 Clydebank Robber         finish 5  SP 12.0  BSP 17.0
+R4 The Long Mover           finish 6  SP 12.0  BSP 17.0
+R4 Crush Puppy              finish 7  SP 2.05  BSP 2.46
+R4 Ranselot                 finish 8  SP 31.0  BSP 32.0
+R4 Noble Falcon             finish 9  SP 41.0  BSP 75.0
+R4 Mr Myrtlevale            finish 10  SP 21.0  BSP 27.0
+R4 Foxalation               finish 11  SP 12.0  BSP 12.66
+R5 Aberlutely               finish 1  SP 15.0  BSP 19.24
+R5 Kaddari                  finish 2  SP 19.0  BSP 23.13
+R5 Love Sparkles            finish 3  SP 2.45  BSP 2.65
+R5 Chateau Dancer           finish 4  SP 12.0  BSP 17.0
+R5 Blanche Bass             finish 5  SP 11.0  BSP 13.0
+R5 Jazzanski                finish 6  SP 31.0  BSP 48.0
+R5 Sinhalese                finish 7  SP 26.0  BSP 34.0
+R5 Warrandyte Road          finish 8  SP 11.0  BSP 15.45
+R5 Opus                     finish 9  SP 21.0  BSP 46.0
+R5 Chaussette               finish 10  SP 31.0  BSP 38.74
+R5 Hard To Go Wrong         finish 11  SP 3.9  BSP 4.5
+R5 Soul Mistress            finish 12  SP 26.0  BSP 28.0
+R6 Flying Jude              finish 1  SP 3.2  BSP 3.61
+R6 Fam Gorman               finish 2  SP 7.0  BSP 10.5
+R6 She Nailed It            finish 3  SP 17.0  BSP 22.0
+R6 Ricky Runs               finish 4  SP 21.0  BSP 24.56
+R6 Sabeeria                 finish 5  SP 3.5  BSP 3.87
+R6 Chambers Bay             finish 6  SP 26.0  BSP 39.42
+R6 Dance Lady               finish 7  SP 14.0  BSP 19.26
+R6 Queensbury               finish 8  SP 4.8  BSP 5.9
+R6 Squid Pro Quo            finish 9  SP 71.0  BSP 170.0
+R6 King Tagaloa             finish 10  SP 21.0  BSP 36.0
+R7 Mordialloc Beach         finish 1  SP 4.6  BSP 5.2
+R7 Time Bandit              finish 2  SP 3.4  BSP 4.78
+R7 Reelness                 finish 3  SP 51.0  BSP 85.0
+R7 Laura's Gold             finish 4  SP 10.0  BSP 13.0
+R7 Inner Thoughts           finish 5  SP 6.5  BSP 7.0
+R7 She's Loaded             finish 6  SP 2.5  BSP 3.2
+R7 Capital Grace            finish 7  SP 26.0  BSP 44.0
+R8 Midnight Devil           finish 1  SP 2.3  BSP 2.96
+R8 Diamond Mila             finish 2  SP 26.0  BSP 42.0
+R8 Irresistible Sir         finish 3  SP 14.0  BSP 21.0
+R8 It's Gnarly              finish 4  SP 5.0  BSP 5.8
+R8 Mont Saint Michel        finish 5  SP 31.0  BSP 38.0
+R8 Stewart                  finish 6  SP 18.0  BSP 20.48
+R8 Affirmative Lad          finish 7  SP 7.5  BSP 10.78
+R8 Triple Salute            finish 8  SP 31.0  BSP 49.13
+R8 O'mosa                   finish 9  SP 16.0  BSP 18.6
+R8 Heartattack Jack         finish 10  SP 61.0  BSP 130.0
+R8 Yeah Right               finish 11  SP 6.0  BSP 6.05

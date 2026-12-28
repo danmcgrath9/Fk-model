@@ -63,6 +63,7 @@ Since 23 Dec the other states are 43 bets, 11 won, 97.21u staked, +134.12u (+$6,
 
 Mon 28 Dec notes: all three winners ran in races scratched after TAB opened. Mandy Canrun is at TAB's real payout (13% off, confirmed by BetMatic: $6.50 paid $5.655); Down Under
 Stunnah and Ratnaraj are before any deduction. Since 23 Dec the other states are 50 bets, 14 won, 109.76u staked, +159.31u (+$7,966).
+With Victoria (Stony Creek: 3 bets, 2 won, 3.65u, +24.21u, before deductions) the country was 10 bets, 5 won, 16.20u staked, +49.40u (+$2,470).
 
 ## Betfair rules (paper, at Betfair SP), other states, day by day
 
@@ -75,7 +76,8 @@ rule counts in that state only, and a rule and its filtered copy count as one be
 | Thu 24 Dec 2026 | +1.48u (5 bets, 1 won) | +17.36u (16 bets, 1 won) | +3.68u (4 bets, 0 won) | +22.52u |
 | Sat 26 Dec 2026 | -20.41u (19 bets, 3 won) | +35.77u (77 bets, 4 won) | -34.60u (20 bets, 2 won) | -19.25u |
 | Sun 27 Dec 2026 | +13.13u (9 bets, 3 won) | +4.01u (35 bets, 2 won) | +2.68u (5 bets, 0 won) | +19.82u |
-| Since 21 Dec 2026 | +15.34u (95 bets, 20 won) | +63.74u (181 bets, 9 won) | -51.86u (49 bets, 3 won) | +27.22u |
+| Mon 28 Dec 2026 | +2.25u (7 bets, 1 won) | -30.02u (20 bets, 2 won) | +0.76u (5 bets, 0 won) | -27.01u |
+| Since 21 Dec 2026 | +17.59u (102 bets, 21 won) | +33.72u (201 bets, 11 won) | -51.10u (54 bets, 3 won) | +0.20u |
 
 Wed 23 Dec: three lays were beaten by winners (NSW $12-$15 drifter -12.85u, SA $15-$40 -13.04u, WA's own $25-$40 rule
 -22.98u).
@@ -89,3 +91,6 @@ $8-$12 rule, -7.96u; Warwick R3 Flying Vision $15-$40 -16.50u). By state: NSW +3
 
 Sun 27 Dec: two lays were beaten by winners (Orange R7 Grande Diablo $15-$40 -18.62u, Geraldton R6 Crimmo $8-$12 -7.73u).
 By state: NSW +1.02u, QLD +13.80u, TAS +5.53u, WA -0.53u.
+
+Mon 28 Dec: two lays were beaten by winners (Sapphire Coast R4 Kaihalulu Beach $15-$40 -27.58u, Bunbury R7 Neap Tide $15-$40 -19.00u).
+By state: NSW -20.38u, SA +12.52u, WA -19.16u.
