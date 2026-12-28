@@ -10,6 +10,7 @@ No account, session or contact names in this file (the repo is public).
 |---|---|---|---|---|---|---|---|---|---|---|
 | Wed 30 Dec | Bendigo R5 | Courvet | 3:52:18pm Mon 28 | 7 | 6 | 19 | 2 | 6 | 40 | rejected; $4.40 was $3.90 at the first price seen, then $3.50 |
 | Wed 30 Dec | Ipswich R1 | Arctic Bright | 4:08:24pm Mon 28 | 3 | 5 | 12 | 2 | 11 | 33 | $153 on at $5.50; opened $7.00 |
+| Wed 30 Dec | Ipswich R5 | Facundo | fired 4:15:47pm Mon 28 | - | 6 | 4 | 2 | 7 | 19 from the fire | rejected by TAB at a steady $11 |
 
 Before these, timed from BetMatic firing: Corowa R1 56 seconds, Bowraville R4 64 seconds (both Tue 29 Dec races, placed Mon 28 Dec, bot version before 1.2.74).
 
