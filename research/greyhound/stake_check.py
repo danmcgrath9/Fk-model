@@ -4,6 +4,10 @@ Test 141 asked how the live sheet's stakes should be shared out, on Victoria, Fe
 is fitted on those races only, then used as it stands on South Australia, Western Australia and Tasmania over the same months. The
 locked months (1 September 2026 on) stay locked: they were spent on Test 130, and a later change is judged on races from 22 December on.
 
+THE CHOICE, written down before the other states were read (28 Dec 2026): the edge to the power 1.5. On Victoria its growth is within
+1% of the best (1.75) at the price 40 seconds later, and 2 and 2.5 earn more only with deeper falls and less growth. It passes if, on SA,
+WA and Tasmania together, it makes more a unit than live over the whole period and in both halves. The other rows are for the picture.
+
 The open model's chances at TAB's first price, the live rule for who is bet, at most 5 units on a dog. Counts and rates only.
 
     python research/greyhound/stake_check.py
