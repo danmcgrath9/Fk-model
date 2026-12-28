@@ -11989,4 +11989,14 @@ model at TAB's first price, single stakes and not the sheet's orders, so the lev
   are what count: power 2 has about 80% of what 2.5 adds, with a shallower fall in both sets.
 - **What it cannot say:** the powers were picked from many versions on Victoria, whose own gains are therefore flattered, and nothing here
   knows whether TAB takes a bigger bet at the open. The most on a dog stays 5 units.
-- **Nothing live changes without the founder's yes.**
+- **LIVE from the races of 29 December 2026** (founder, 28 December: "Yep do it"): the small sheet stakes 1.21 x edge^2 / (price - 1) of the
+  bank, at most 5 units on a dog (`topaz_sheet.LEAN`, gh topaz run 52217249027). That constant stakes a quarter of Kelly's total on Victoria, and
+  gives the power 2 row above. The band sheet, on paper, stays at a quarter of Kelly, so the two can be compared.
+
+| small sheet, Victoria, 40 seconds after the first price | dogs at 5 units | at 3 or more | at 1 or more | under half a unit | orders a race |
+|---|---|---|---|---|---|
+| a quarter of Kelly | 8 (0%) | 108 (4%) | 1,078 (42%) | 291 (11%) | 7.2 |
+| edge squared, 1.21 | 82 (4%) | 227 (12%) | 862 (46%) | 434 (23%) | 7.3 |
+
+A bigger constant earns more by staking more, with a deeper fall: 1.4 made +479.6 on 2,906 units with a fall of 101.4, 1.6 +512.0 on 3,283 with
+107.4.
