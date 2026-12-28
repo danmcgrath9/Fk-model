@@ -1276,9 +1276,10 @@ Our chances are honest, which staking by edge needs (docs/STAKING_AND_ORDERS.md,
 
 **What it does not do:** make the losing runs shorter (110 units against 108: about $11,000 at $100). Nor can it see TAB cutting a bigger bet, or a second order getting a worse price than the first.
 
-### The ladder in the live sender (28 Dec 2026): built, NOT switched on yet
+### The ladder in the live sender: LIVE since 28 Dec 2026, about noon, for the races of 29 December on
 
-To be switched on for the races of 29 December once a practice sheet passes BetMatic's check. Until then: flat $100.
+Then: "Yep so next Betmatic orders and any live ones are ladder". Before the switch, practice sheets with nothing sent (runs 52196593550 and 52196596305): BetMatic's check accepted all 790 ladder
+orders (28 Dec 175, 29 Dec 294, 30 Dec 321), 6.7 to 7.0 orders a race, at most 9, never over 3 horses a race or 1.73 units a horse; the 2026 re-score was 1.6546 against the tested 1.6549.
 
 **Test 38 run again to print the scale (run 52194891069): 3.4632, the cap never reached (0 of 2,025 bets).** The table came out a little different, because five more Tasmanian races of sectionals had
 arrived and the run was on another kind of machine, so the model was not built quite the same. 2026: flat +20.1% (+688 units, fall 116), edge ladder **+24.9%** (+852 units, fall 114, worth at BSP

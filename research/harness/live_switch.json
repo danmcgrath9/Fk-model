@@ -1,6 +1,7 @@
 {
  "day": "every",
  "unit": 100,
+ "stakes": "ladder",
  "states": "VIC,QLD,NSW,TAS,SA,WA",
- "why": "founder, 28 Dec 2026, asked whether to add SA and leave WA on paper: \"Nope add all, and also $100 units\". Before that, 26 Dec: $25 a bet, \"tomorrow not paper we are live\""
+ "why": "founder, 28 Dec 2026, asked to switch from flat $100 to the edge ladder averaging $100 a bet: \"Yes build and send to betmatic\", then \"Yep so next Betmatic orders and any live ones are ladder\". States and the $100, same day: \"Nope add all, and also $100 units\". Every day since 26 Dec: \"tomorrow not paper we are live\". Take out \"stakes\" for flat."
 }
