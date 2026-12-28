@@ -7,6 +7,7 @@ name: gh open brief
 #           forward and scored on February 2025 to August 2026; its chances kept in the Actions cache for mixes
 #   mix     averages of saved tries: `mixes` as NAME=TRY+TRY, space separated ("open" is the open model)
 #   late    pricing BSP 120, 60, 30 and 10 minutes before the jump, one job a moment (open_brief_late.py)
+#   stake   Test 141's stake shares, fitted on Victoria, on SA, WA and Tasmania (stake_check.py; the search table only)
 #   final   the one method in open_brief_final.json on the locked races, once. The only step that restores the vault; it
 #           stops when open_brief_opened.json is in the repository
 #
@@ -17,7 +18,7 @@ on:
   workflow_dispatch:
     inputs:
       what:
-        description: 'try, mix, late or final'
+        description: 'try, mix, late, final or stake (Test 141 on the other states, set=ALL4, the search table only)'
         default: 'try'
       methods:
         description: 'what=try: methods, comma separated (open_brief_methods.ABOUT)'
@@ -125,6 +126,24 @@ jobs:
         with:
           path: greyhound/cache/open_brief_preds
           key: open-brief-preds-late${{ matrix.minutes }}-${{ github.run_id }}
+
+  stake:
+    if: github.event.inputs.what == 'stake'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas numpy 'requests>=2.31'
+      - name: Restore the search table (Actions cache, this repository only)
+        uses: actions/cache/restore@v4
+        with:
+          path: greyhound/cache/open_brief/search
+          key: ${{ env.OB }}-search-${{ github.run_id }}
+          restore-keys: ${{ env.OB }}-search-
+      - run: python research/greyhound/stake_check.py | tee -a "$GITHUB_STEP_SUMMARY"
 
   read:
     if: github.event.inputs.what == 'mix' || github.event.inputs.what == 'final'
