@@ -25,3 +25,5 @@ Before these, timed from BetMatic firing: Corowa R1 56 seconds, Bowraville R4 64
 2. Orders on a horse scratched before the open are retried about 60 times, one a second, and hold up everything behind them (Naracoorte, 28 Dec).
    Worked around by cancelling those orders before each open.
 3. The remote Update button does not work on a Mac yet. Support said on 28 Dec they would check whether it can be added.
+- **Remote update on Mac (Mon 28 Dec, about 10:26pm):** the remote upgrade to 1.2.75-beta01 was sent from the website and showed as sent. Nine minutes later (10:35pm) the bot was still on the old
+  version, running and logged in, and BetMatic still said "The bot is outdated". Does a Mac need someone at the machine for it to install?
