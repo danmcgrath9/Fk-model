@@ -146,6 +146,10 @@ def compare(days):
         rows = lambda q: {(x["race_number"], x["horse_name"]): x for r in q for x in runner_rows(B.compact(r))}
         a, b = rows(new), rows(was); both = set(a) & set(b)
         print(f"\n{day}: beta {len(new)} races, {len(a)} runners ({t:.0f}s); the first feed {len(was)} races, {len(b)} runners; the same horse in the same race number: {len(both)}")
+        at = lambda q: {(x["bw_track"], x["race_number"], x["number"]): x["horse_name"] or "" for x in q.values()}; i, j = at(a), at(b); off = [(i[k], j[k]) for k in set(i) & set(j) if i[k] != j[k]]; why = collections.Counter()
+        for x, y in off:                                     # how a horse's name differs, never the name: what one has at the end that the other has not
+            l = re.sub(r"[^A-Z0-9]", "", x), re.sub(r"[^A-Z0-9]", "", y); why["spaces or marks only" if l[0] == l[1] else f"the first feed ends in {y[len(x):].strip()!r}" if y.startswith(x) and len(y) - len(x) <= 6 else f"the beta ends in {x[len(y):].strip()!r}" if x.startswith(y) and len(x) - len(y) <= 6 else "another horse at that number"] += 1
+        print(f"  horse names: {len(set(i) & set(j)) - len(off)} of {len(set(i) & set(j))} at the same number the same; the rest {dict(why)}")
         for c in ("driver", "trainer"):
             q = [(k, a[k][c], b[k][c]) for k in both if a[k][c] and b[k][c]]; n = max(len(q), 1); bad = [(k, x, y) for k, x, y in q if loose(x) != loose(y)]; kind = collections.Counter(); seen = {loose(y) for _, _, y in q}
             for k, x, y in bad:                                  # which part differs, never the name
