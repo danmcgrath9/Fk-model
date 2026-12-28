@@ -44,5 +44,5 @@ roughly breaks even. The first practice sheets (an order on every top-3 horse, 2
 timings go in data/live_bets/BETMATIC-SAVED-UP.md as they happen. Do not offer or draft an email each time. When he asks, one email covers the lot,
 and he sees the final wording before it goes. If support writes to us first, tell him; a reply to that is still drafted for him.
 
-**ALWAYS WHAT WAS ACTUALLY PAID (founder, 28 Dec 2026):** real-money results use the dollars TAB paid after deductions, never stake times price. A winner
-whose payout is not known yet is marked "to confirm", and so is any total it sits in. The full order of sources is in docs/routines/results-0514.md.
+**ALWAYS WHAT WAS ACTUALLY PAID (founder, 28 Dec 2026; "just from now on and use betmatic"):** from Mon 28 Dec, real-money results use BetMatic's own settled
+figures, deductions off. Hand bets use what he says TAB paid, otherwise the price, marked "price only". Never ask him for payouts. Earlier days stay as recorded.
