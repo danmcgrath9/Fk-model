@@ -11938,3 +11938,55 @@ February 2025 to August 2026, at TAB's first price shown; its own fit, so "as no
   today's model blank, before the price TAB gives falls short of the one it shows (Test 139).
 - **Nothing live changes.** A second model would need its own weekly fit for about one meeting in six weeks. Look again if GRV starts
   leaving meetings out regularly.
+
+## Test 141: how the stakes are shared out (28 Dec 2026, gh topaz runs 52191591858 and 52193599097, `topaz_round100.py`; gh open brief run 52216684142, `stake_check.py`)
+
+The founder sent the thoroughbred model's staking and orders document. Each part of it the dogs had not tried was put on the live small
+sheet: who is bet never changes and at most 5 units go on a dog. The shapes stake the same total before the sheet's rounding (doubling and 35% of
+Kelly stake more). Victoria,
+February 2025 to August 2026, paid the price shown 40 seconds after the first (Test 139). The fall is the deepest of the realised units.
+
+| small sheet, Victoria | dogs | units staked | corrected BSP units | per unit | more than live (SE) | realised units | deepest fall |
+|---|---|---|---|---|---|---|---|
+| **live: a quarter of Kelly** | 2,528 | 2,782 | +277.2 | +10.0% | | +206.1 | 60.9 |
+| the thoroughbreds' square root | 2,534 | 2,772 | +266.0 | +9.6% | -11.2 (3.4) | +206.8 | 59.3 |
+| our chance pulled to the market | 2,185 | 2,754 | +284.6 | +10.3% | +7.3 (6.1) | +260.9 | 63.9 |
+| doubled when TAB opens at 1.3 times our price | 2,521 | 3,233 | +381.5 | +11.8% | +104.3 (16.8) | +302.3 | 78.4 |
+| 35% of Kelly | 2,528 | 3,843 | +373.0 | +9.7% | +95.8 (11.0) | +293.3 | 82.2 |
+| one ceiling for all of a dog's orders | 2,528 | 2,784 | +279.5 | +10.0% | +2.3 (2.0) | +203.8 | 61.2 |
+| edge to the power 1.25 | 2,411 | 2,702 | +321.6 | +11.9% | +44.3 (8.7) | +254.8 | 69.4 |
+| edge to the power 1.5 | 2,180 | 2,606 | +362.9 | +13.9% | +85.7 (16.7) | +292.5 | 79.6 |
+| edge to the power 2 | 1,850 | 2,535 | +441.4 | +17.4% | +164.1 (33.7) | +414.3 | 88.9 |
+| edge to the power 2.5 | 1,728 | 2,560 | +486.2 | +19.0% | +209.0 (39.4) | +492.7 | 105.6 |
+
+"Edge to the power n" stakes edge^n / (price - 1), scaled to the same total: Kelly is n = 1, and a higher n moves money from the small edges
+to the big ones. It pays because the edges are real nearly in proportion (corrected BSP against the edge claimed, at the first price):
+
+| our edge | bets | claimed | corrected BSP's |
+|---|---|---|---|
+| up to 5% | 134 | +4.1% | +1.6% |
+| 5% to 10% | 677 | +7.5% | +4.0% |
+| 10% to 15% | 491 | +12.3% | +5.6% |
+| 15% to 20% | 298 | +17.3% | +11.0% |
+| 20% to 30% | 327 | +24.3% | +14.6% |
+| over 30% | 340 | +48.2% | +29.5% |
+
+**The check on races not used to choose it.** The scales were fitted on Victoria, the power 1.5 was written down as the choice (commit of
+28 December, before the run), and both were used as they stood on South Australia, Western Australia and Tasmania: 1,618 bets of the open
+model at TAB's first price, single stakes and not the sheet's orders, so the levels sit above the live sheet's and only the gaps matter.
+
+| SA, WA and Tasmania | units staked | corrected BSP units | per unit | more a unit than live (SE) | each half | realised units | deepest fall |
+|---|---|---|---|---|---|---|---|
+| live: a quarter of Kelly | 2,183 | +320.8 | +14.7% | | | +407.4 | 27.3 |
+| **power 1.5, the choice** | 1,954 | +395.8 | +20.3% | **+5.6% (1.2%)** | +3.9%, +8.0% | +485.5 | 26.3 |
+| power 2 | 1,758 | +441.8 | +25.1% | +10.4% (2.2%) | +7.9%, +14.1% | +530.0 | 23.6 |
+| power 2.5 | 1,607 | +464.0 | +28.9% | +14.2% (3.0%) | +11.4%, +18.1% | +563.4 | 31.1 |
+
+- **It passed,** in both halves and in each of the three states. Tasmania is 101 bets.
+- **The thoroughbreds' formula is a little worse here,** in both halves: it spreads money more evenly and the dogs' big edges deserve more.
+- **Doubling and 35% of Kelly earn more by staking more.** The powers earn more on the same money or less.
+- **The growth of a bank whose unit moves with it is best near 1.75.** The founder stakes a fixed $50, where the profit and the deepest fall
+  are what count: power 2 has about 80% of what 2.5 adds, with a shallower fall in both sets.
+- **What it cannot say:** the powers were picked from many versions on Victoria, whose own gains are therefore flattered, and nothing here
+  knows whether TAB takes a bigger bet at the open. The most on a dog stays 5 units.
+- **Nothing live changes without the founder's yes.**
