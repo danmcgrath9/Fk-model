@@ -35,7 +35,7 @@ on:
         default: ''
 
       beta:
-        description: "yes, with only = price those tracks from Betwatch's beta feed while the usual one has no card (founder, 29 Dec 2026)"
+        description: "yes = Betwatch's beta feed for races the usual one has no card for yet (Test 39; founder, 29 Dec 2026)"
         default: ''
 
 concurrency:

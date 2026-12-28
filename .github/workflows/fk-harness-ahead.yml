@@ -15,6 +15,9 @@ on:
     - cron: '37 8 * * *'
   workflow_dispatch:
     inputs:
+      beta:
+        description: "yes = Betwatch's beta feed for races the usual one has no card for (Test 39)"
+        default: ''
       dry:
         description: 'yes = one look, nothing sent'
         default: ''
@@ -32,6 +35,7 @@ permissions:
 env:
   HARNESS_KEY: name
   DRY: ${{ github.event.inputs.dry }}
+  BETA: ${{ github.event.inputs.beta }}      # Betwatch's beta feed where the usual one has no card (Test 39)
   CLEAR: ${{ github.event.inputs.clear }}
   SESSION: '638379'      # the harness TAB session, as in fk-harness-paper.yml
 
@@ -43,6 +47,7 @@ jobs:
     env:
       PYTHONUNBUFFERED: '1'
       BETWATCH_API_KEY: ${{ secrets.BETWATCH_API_KEY }}
+      BETWATCH_BETA_API_KEY: ${{ secrets.BETWATCH_BETA_API_KEY }}
     steps:
       - name: Is there time left today in Sydney?
         id: t
@@ -125,4 +130,4 @@ jobs:
           git push -qf "$U" HEAD:refs/heads/harness-ahead; rm -rf "$W"
           SH
           python -W ignore research/harness/bw_ahead.py bf betwatch-cache/Harness --td tas-data --rq rq-cache --pub "$(cat research/harness/live_pub.b64)" \
-            --session "$SESSION" --state "$F" --publish "bash $RUNNER_TEMP/publish.sh" ${DRY:+--dry}
+            --session "$SESSION" --state "$F" --publish "bash $RUNNER_TEMP/publish.sh" ${DRY:+--dry} ${BETA:+--beta}

@@ -80,15 +80,57 @@ def as_history(x, book):
     by, all_ = book; p = person(x); return p if p in all_ else by.get(loose(x), p)
 
 
+def tag(d):
+    """Races known as track|number, the same in either feed."""
+    return d.assign(bw_race=d.bw_track.astype(str) + "|" + d.race_number.astype(int).astype(str)) if len(d) else d
+
+
+def named(d):
+    """The races of a card with a driver on at least three quarters of the runners still in."""
+    return {k for k, g in d.groupby("bw_race") if g.driver[~g.scratched].notna().mean() >= .75} if len(d) else set()
+
+
+class Cards:
+    """The beta feed's cards for any day, in the history's own spelling, looked at again every `every` seconds; a failed look leaves the last card standing."""
+    def __init__(self, hist, every=120, s=None):
+        self.hist, self.book, self.every, self.s, self.venues, self.got = hist, spelling(hist), every, s or session(), {}, {}
+
+    def day(self, day):
+        """Every runner the beta feed lists that day, races as track|number."""
+        import pandas as pd
+        from greyhound.betwatch import compact
+        from bw_data import runner_rows
+        at, d = self.got.get(str(day), (-1e9, pd.DataFrame()))
+        if time.time() - at > self.every:
+            try:
+                z = pd.DataFrame([x for r in fetch_day(self.s, day, states=self.venues) for x in runner_rows(compact(r))])
+                for c in ("driver", "trainer") if len(z) else ():
+                    z[c] = [as_history(v, self.book[c]) for v in z[c]]
+                d = tag(z.drop_duplicates(["bw_track", "race_number", "number"], keep="last").assign(bw_state=z.bw_state.astype(str).str.split("-").str[-1].str.upper())) if len(z) else z
+            except Exception as e:                                # noqa: BLE001
+                print(f"beta feed, {day}: {type(e).__name__}", flush=True)
+            self.got[str(day)] = (time.time(), d)
+        return d
+
+    def thin(self, d):
+        """Beta runners as a card the model can price: the feed's driver, trainer and distance, the rest guessed from past runs (Test 39)."""
+        from bw_thin import thin
+        return thin(d.reindex(columns=self.hist.columns), self.hist, ("driver", "trainer", "bw_distance"))
+
+    def fill(self, old, day, is_open):
+        """The usual feed's card for the day with the beta card in place of each race it does not list, or lists unpriced and without drivers."""
+        import pandas as pd
+        old, b = tag(old), self.day(day); up = {k for k, g in old.groupby("bw_race") if is_open(g.tab_open)} if len(old) else set(); use = named(b) - named(old) - up
+        return pd.concat(([old[~old.bw_race.isin(use)]] if len(old) else []) + ([self.thin(b[b.bw_race.isin(use)])] if use else []), ignore_index=True) if len(old) or use else pd.DataFrame(), use
+
+
 def card(old, beta, thin, is_open):
     """What a beta run looks after, from the usual feed's rows and the beta feed's, races known as track|number in both. Returns (rows, handed over):
     a race the usual feed does not list is priced from the beta card, its missing details guessed by thin(); one it lists and TAB has priced is over to the
     usual feed's prices, our orders standing; one it lists unpriced is the morning run's own, so it is handed over and never on two sheets."""
     import pandas as pd
-    tag = lambda d: d.assign(bw_race=d.bw_track.astype(str) + "|" + d.race_number.astype(int).astype(str)) if len(d) else d
     old, beta = tag(old), tag(beta); known = set(old.bw_race) if len(old) else set(); up = {k for k, g in old.groupby("bw_race") if is_open(g.tab_open)} if len(old) else set()
-    named = {k for k, g in beta.groupby("bw_race") if g.driver[~g.scratched].notna().mean() >= .75 and k not in known} if len(beta) else set()
-    parts = ([old[old.bw_race.isin(up)]] if up else []) + ([thin(beta[beta.bw_race.isin(named)])] if named else [])
+    use = named(beta) - known; parts = ([old[old.bw_race.isin(up)]] if up else []) + ([thin(beta[beta.bw_race.isin(use)])] if use else [])
     return (pd.concat(parts, ignore_index=True) if parts else pd.DataFrame()), known - up
 
 

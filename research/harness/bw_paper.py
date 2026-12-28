@@ -276,10 +276,8 @@ def main():
     ap = argparse.ArgumentParser(); ap.add_argument("bf"); ap.add_argument("cache"); ap.add_argument("--td", required=True); ap.add_argument("--rq", required=True); ap.add_argument("--pub", required=True)
     ap.add_argument("--until", default="10:50"); ap.add_argument("--every", type=float, default=30); ap.add_argument("--state", default=""); ap.add_argument("--publish", default=""); ap.add_argument("--session", default=""); ap.add_argument("--sheet-only", action="store_true"); ap.add_argument("--live", action="store_true"); ap.add_argument("--selftest", default=""); ap.add_argument("--look", default="", help="a day: price its whole card at TAB's first prices, sealed with the results; then stop")
     ap.add_argument("--only", default="", help="look after these tracks and no others (comma separated): a second run beside the morning's (27 Dec 2026)")
-    ap.add_argument("--beta", action="store_true", help="with --only: cards from Betwatch's beta feed while the usual one has none (29 Dec 2026, founder: \"Use the beta feed for Mildura\")")
+    ap.add_argument("--beta", action="store_true", help="cards from Betwatch's beta feed for races the usual one does not list yet (29 Dec 2026, founder; Test 39)")
     a = ap.parse_args()
-    if a.beta and not a.only:
-        sys.exit("--beta is for named tracks only, beside the morning run")
     from greyhound import betwatch as B, sealed
     now = lambda: datetime.now(SYD); today = date.fromisoformat(a.selftest or a.look) if a.selftest or a.look else now().date(); t0 = time.time()
     bw = load_betwatch(a.cache).drop_duplicates(["bw_race", "number"], keep="last"); day = lambda d: pd.to_datetime(d.bw_date).dt.date
@@ -299,15 +297,18 @@ def main():
         print(f"{today}: {len({(x['track'], x['race']) for x in o})} races priced, {len({(x['track'], x['race']) for x in o if x['done']})} run; {sum(x['edge'] >= HIGH for x in o)} at 10%, {sum(x['edge'] >= LOW for x in o)} at 5%"); return
     s = B._session(); hh, mm = map(int, a.until.split(":")); form, sig, picks, sheet, orders, checked, check_at, check = {}, {}, {}, {}, {}, None, 0, None; tested, polls, errs, shown, last, line, lines, body = None, 0, 0, None, 0, 0, [], None
     if a.sheet_only:
-        rows = fill_today(pd.DataFrame([x for r in B.fetch_day(s, today.isoformat(), ("Harness",), B.AU_STATES) for x in runner_rows(B.compact(r))]).drop_duplicates(["bw_race", "number"], keep="last")); x = m.inputs(rows)
-        steps = ladders(m, x)
+        rows = fill_today(pd.DataFrame([x for r in B.fetch_day(s, today.isoformat(), ("Harness",), B.AU_STATES) for x in runner_rows(B.compact(r))]).drop_duplicates(["bw_race", "number"], keep="last")) if not a.beta else None
+        if a.beta:                                                    # the same card the morning run would use
+            import bw_beta; got = pd.DataFrame([x for r in B.fetch_day(s, today.isoformat(), ("Harness",), B.AU_STATES) for x in runner_rows(B.compact(r))])
+            rows, use = bw_beta.Cards(m.hist).fill(fill_today(got.drop_duplicates(["bw_race", "number"], keep="last")) if len(got) else got, today, is_open); print(f"{len(use)} of {rows.bw_race.nunique()} races on the beta feed's card; self-test {selftest(m, rows)}", flush=True)
+        x = m.inputs(rows); steps = ladders(m, x)
         for k, o in sheet_orders(m, x).items():
             q = x[x.race == k].iloc[0]; orders[k] = {"ladder": steps[k], "track": q.TRACK, "state": str(q.state), "race": int(q.race_number), "start": str(q.start), "made": f"{now():%H:%M:%S}", "orders": o}
         check = sheet_check(today, orders, a.session) if a.session else None; n = sum(len(b["orders"]) for b in orders.values())
         lines, _ = sealed.seal(json.dumps({"day": str(today), "orders": list(orders.values()), "check": check}).encode(), pk); print("\n".join(lines)); print(f"sheet for {today}: {len(orders)} races, {n} orders flat, {sum(len(b['ladder']) for b in orders.values())} in ladders; BetMatic check: {check and check[0]}"); return
-    live = None; sure = a.live and bool(a.session) and abs(fit - TEST25) <= .01; only = [t.strip().upper() for t in a.only.split(",") if t.strip()]; make = lambda unit, states, plan="flat": bw_send.Sender(today, unit, a.session, states, only=only, plan=plan, shift=4 if a.beta else 0)
+    live = None; sure = a.live and bool(a.session) and abs(fit - TEST25) <= .01; only = [t.strip().upper() for t in a.only.split(",") if t.strip()]; make = lambda unit, states, plan="flat": bw_send.Sender(today, unit, a.session, states, only=only, plan=plan, shift=4 if a.beta and only else 0)
     if a.beta:
-        import bw_beta; from bw_thin import thin; bs, venues, book, bcard, bat = bw_beta.session(), {}, bw_beta.spelling(m.hist), pd.DataFrame(), -1e9
+        import bw_beta; beta, told = bw_beta.Cards(m.hist), None
     signal.signal(signal.SIGTERM, lambda *_: sys.exit("stopped from outside"))                    # so the finally below still runs
     print(f"LIVE switch: {'watched every poll' if sure else f'not watched, nothing can be sent (no session, or the model is not the tested one: {fit:.4f})'}", flush=True)
     try:
@@ -321,17 +322,13 @@ def main():
                     sys.exit("30 polls failed in a row")
                 time.sleep(120); continue
             errs = 0; polls += 1
-            if a.beta:
-                try:
-                    if time.time() - bat > 120:
-                        z = pd.DataFrame([x for r in bw_beta.fetch_day(bs, today.isoformat(), states=venues) for x in runner_rows(B.compact(r))]); bat = time.time()
-                        for c in ("driver", "trainer") if len(z) else ():
-                            z[c] = [bw_beta.as_history(v, book[c]) for v in z[c]]
-                        bcard = z[z.bw_track.isin(only)].drop_duplicates(["bw_track", "race_number", "number"], keep="last").assign(bw_state=lambda d: d.bw_state.astype(str).str.split("-").str[-1].str.upper()) if len(z) else z
-                except Exception as e:                            # noqa: BLE001 (the last beta card stands)
-                    print(f"{now():%H:%M:%S} beta feed: {type(e).__name__}", flush=True)
-                mine = fill_today(rows[rows.bw_track.isin(only)].drop_duplicates(["bw_race", "number"], keep="last")) if len(rows) and rows.bw_track.isin(only).any() else pd.DataFrame()
-                rows, over = bw_beta.card(mine, bcard, lambda q: thin(q.reindex(columns=m.hist.columns), m.hist, ("driver", "trainer", "bw_distance")), is_open)
+            if a.beta and not only:                               # the morning run itself: the beta card stands in for each race the usual feed does not have yet
+                rows, use = beta.fill(fill_today(rows.drop_duplicates(["bw_race", "number"], keep="last")) if len(rows) else rows, today, is_open)
+                if len(use) != told:
+                    told = len(use); print(f"{now():%H:%M:%S} {told} races on the beta feed's card, {rows.bw_race.nunique() - told if len(rows) else 0} on the usual one", flush=True)
+            elif a.beta:                                          # named tracks, beside a morning run that does not use the beta feed
+                z = beta.day(today); mine = fill_today(rows[rows.bw_track.isin(only)].drop_duplicates(["bw_race", "number"], keep="last")) if len(rows) and rows.bw_track.isin(only).any() else pd.DataFrame()
+                rows, over = bw_beta.card(mine, z[z.bw_track.isin(only)] if len(z) else z, beta.thin, is_open)
                 for k in over & set(orders):
                     orders.pop(k)
                 try:

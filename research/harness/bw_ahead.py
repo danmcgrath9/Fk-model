@@ -20,6 +20,7 @@ import numpy as np, pandas as pd
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import bw_send
 from bw_send import S, Sender
+from bw_beta import Cards, named
 
 DAYS, SLACK, LAST = 6, .03, (23, 50)      # days ahead looked at; a lowest price that moves by less than this leaves its order alone; the last look of a day
 norm = S.name_norm("Harness")
@@ -55,7 +56,7 @@ def schedule_rows(entries, day, where, known):
     return pd.DataFrame(out), strange
 
 
-def cards(sched, bw, thin_ok, fill, is_open):
+def cards(sched, bw, thin_ok, fill, is_open, beta=None):
     """One day's card: BetMatic's fields, with Betwatch's own card in their place where it has one with drivers on it. fill = bw_thin.thin with the history.
     Returns (rows, the races TAB has opened)."""
     bw = bw.assign(bw_race=bw.bw_track.astype(str) + "|" + bw.race_number.astype(int).astype(str)) if len(bw) else bw; opened, full = set(), set()
@@ -65,6 +66,8 @@ def cards(sched, bw, thin_ok, fill, is_open):
         elif g.driver[~g.scratched].notna().mean() >= .5:
             full.add(k)
     parts = [bw[bw.bw_race.isin(full)]] if full else []
+    if beta is not None and len(beta[0]):                       # Test 39: Betwatch's beta feed, for races the usual one has no drivers for
+        use = named(beta[0]) - full - opened; full |= use; parts += [beta[1](beta[0][beta[0].bw_race.isin(use)])] if use else []
     if thin_ok and len(sched):
         t = sched[~sched.bw_race.isin(full | opened)]; parts += [fill(t)] if len(t) else []
     return (pd.concat(parts, ignore_index=True) if parts else pd.DataFrame()), opened
@@ -121,7 +124,7 @@ def clear_ahead(today):
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("bf", nargs="?"); ap.add_argument("cache", nargs="?"); ap.add_argument("--td"); ap.add_argument("--rq"); ap.add_argument("--pub"); ap.add_argument("--session", default="")
-    ap.add_argument("--hours", type=float, default=5.3); ap.add_argument("--every", type=float, default=180); ap.add_argument("--state", default=""); ap.add_argument("--publish", default=""); ap.add_argument("--dry", action="store_true"); ap.add_argument("--clear", action="store_true")
+    ap.add_argument("--hours", type=float, default=5.3); ap.add_argument("--every", type=float, default=180); ap.add_argument("--state", default=""); ap.add_argument("--publish", default=""); ap.add_argument("--dry", action="store_true"); ap.add_argument("--clear", action="store_true"); ap.add_argument("--beta", action="store_true", help="cards from Betwatch's beta feed where the usual one has none (Test 39)")
     a = ap.parse_args(); t0 = time.time(); from zoneinfo import ZoneInfo
     now = lambda: datetime.now(ZoneInfo("Australia/Sydney"))
     if a.clear:
@@ -140,6 +143,7 @@ def main():
     with tempfile.NamedTemporaryFile("wb", suffix=".pem", delete=False) as fh:
         fh.write(base64.b64decode(a.pub)); pk = Path(fh.name)
     where, known, s = places(m.hist), names(m.hist), B._session(); D, errs, lines, looks = {}, 0, [], 0; make = lambda d, unit, states, plan="flat": Sender(d, unit, a.session, states, slack=SLACK, plan=plan)
+    more = Cards(m.hist, every=max(a.every, 300)) if a.beta else None
     while time.time() - t0 < a.hours * 3600 and (now().hour, now().minute) < LAST and now().date() == today:
         t = time.time(); looks += 1; moved = False
         try:
@@ -154,7 +158,7 @@ def main():
             try:
                 f, strange = schedule_rows(sched, day, where, known); got = [x for r in B.fetch_day(s, day.isoformat(), ("Harness",), B.AU_STATES) for x in runner_rows(B.compact(r))]
                 full = same_day_blind(fill_today(pd.DataFrame(got).drop_duplicates(["bw_race", "number"], keep="last"))) if got else pd.DataFrame()
-                rows, opened = cards(f, full, THIN_OK or a.dry, lambda q: thin(q.reindex(columns=m.hist.columns), m.hist), is_open); ch = w.sheet(m, rows, opened, selftest, sheet_orders, ladders)
+                rows, opened = cards(f, full, THIN_OK or a.dry and not a.beta, lambda q: thin(q.reindex(columns=m.hist.columns), m.hist), is_open, (more.day(day), more.thin) if more else None); ch = w.sheet(m, rows, opened, selftest, sheet_orders, ladders)
                 n = sum(len(b.get("ladder", ())) for b in w.orders.values() if "open_by" not in b); r = None
                 if a.dry and ch and n:
                     r = {"BetMatic check": sheet_check(day, {k: b for k, b in w.orders.items() if "open_by" not in b}, a.session)[0]}

@@ -15,6 +15,18 @@ rows, over = bw_beta.card(pd.concat([race(1, "x1"), race(2, "x2", 3.0)]), pd.con
 assert over == {"MILDURA|1"} and set(rows.bw_race) == {"MILDURA|2", "MILDURA|3"} and rows[rows.bw_race == "MILDURA|2"].tab_open.eq(3).all()      # 1 is the morning run's, 2 is open, 3 is ours
 assert bw_beta.card(none, none, same, up)[0].empty and bw_beta.person("JANE VAN DYK (C 3)") == "J VAN DYK"
 
+class Feed(bw_beta.Cards):                                     # the morning run and the days-ahead sender: the usual card wins wherever it has drivers
+    def __init__(self, d): self.d = bw_beta.tag(d)
+    def day(self, day): return self.d
+    def thin(self, d): return d.assign(filled=True)
+f = Feed(pd.concat([race(n, f"b{n}") for n in (1, 2, 3, 4)] + [race(5, "b5", driver=None)])); old = pd.concat([race(1, "x1"), race(2, "x2", 3.0, None), race(3, "x3", driver=None)])
+rows, use = f.fill(old, "d", up); assert use == {"MILDURA|3", "MILDURA|4"} and rows.bw_race.nunique() == 4 and not rows.duplicated(["bw_race", "number"]).any()      # 1 usual, 2 open, 3 no drivers there, 4 not listed there, 5 nobody has drivers
+assert set(rows[rows.filled.eq(True)].bw_race) == use and f.fill(none, "d", up)[1] == {f"MILDURA|{n}" for n in (1, 2, 3, 4)}
+assert Feed(none).fill(none, "d", up)[0].empty and Feed(none).fill(old, "d", up)[0].bw_race.nunique() == 3
+from bw_ahead import cards
+rows, opened = cards(none, old, False, None, up, (f.day("d"), f.thin)); assert opened == {"MILDURA|2"} and set(rows.bw_race) == {"MILDURA|1", "MILDURA|3", "MILDURA|4"} and set(rows[rows.filled.eq(True)].bw_race) == use
+assert set(cards(none, old, False, None, up)[0].bw_race) == {"MILDURA|1"}                             # without the beta feed, as before
+
 class BM:
     """Enough of BetMatic: orders by label, cancel, bets."""
     held = {}; stuck = set()
