@@ -44,6 +44,15 @@
      "track": "Yarra Valley"
     },
     {
+     "race": 2,
+     "time": "2:41PM",
+     "horse": "Legin",
+     "price": "$10",
+     "units": "1.34u",
+     "rated": "$6.66",
+     "track": "Bowraville (NSW)"
+    },
+    {
      "race": 4,
      "time": "3:56PM",
      "horse": "Egotistic",

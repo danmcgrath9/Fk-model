@@ -12,3 +12,9 @@ Tuesday so far: 5 bets, $451. TAB balance $3,930.83 at 9:59am.
 
 Mon 28 Dec, 10:01am (his TAB receipt): Hustle In Heels (Yarra Valley R8, no. 5) $192 at $8.50, TAB. Collect $1,632. The full stake that was due at the $19
 open; the rule's stake at $8.50 is $78 (minimum $7.64). TAB showed $7.00 straight after. Tuesday so far: 6 bets, $643. TAB balance $3,738.83.
+
+FOUND LATE (Mon 28 Dec, 7:48pm, from his TAB pending list, then BetMatic's log): Legin (Bowraville R2, no. 1) $67 at $10.00, placed by the bot at 10:38:41am Mon,
+48 seconds after its order fired. It was an opening bet: the bot saw $10 at 10:38:26, and our price feed only picked the market up about a minute later at $8.50,
+under the $8.81 minimum, so the 28 Dec open report, the "8 bets, $1,033" total and the Tuesday card all left it out.
+**Tuesday: 9 bets, $1,100.** Settle Legin at $10.00 from BetMatic's own record, not from the feed's first price.
+Pending list at 7:46pm: cash $4,082.27; pending $2,007 (Tuesday gallops $1,100, Wednesday gallops $560, Geelong greyhounds Tue $323, greyhounds Mon night $24).
