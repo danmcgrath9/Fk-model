@@ -94,3 +94,9 @@ Monday in all, with Down Under Stunnah ($97, Saturday's table): $464 missed of $
 Mon 28 Dec, 9:49 to 9:55am: he put all eight of Monday's missed horses on by hand, one single and seven multis ($498; see 2026-12-28-founder-taken.md).
 Mon 28 Dec, 9:58am: Tuesday's missed Monumentum ($156) and Bivouella's missing $41 also put on by hand, each in a multi with Tomba.
 Mon 28 Dec, 10:01am: Hustle In Heels taken by hand, $192 at $8.50, TAB. Every missed Tuesday horse still running is now on.
+
+### Wednesday 30 Dec
+
+| Race day | Meeting | Race | Horse | Opened | Minimum | Due | On | Missed | Why | After |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Wed 30 Dec | Bendigo | 5 | Courvet (2) | $4.40 at 3:52:18pm Mon | $2.96 | $272 | $0 | $272 | TAB rejected the $212 order ("not accepted") at 3:52:58pm: the bot fired at 3:52:25, saw $3.90 at 3:52:50, and TAB moved it to $3.50 as the bet went in; the other $60 of orders needed $3.70 or more | $3.50 at 3:54pm |
