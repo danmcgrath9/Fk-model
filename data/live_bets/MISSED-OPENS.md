@@ -100,3 +100,4 @@ Mon 28 Dec, 10:01am: Hustle In Heels taken by hand, $192 at $8.50, TAB. Every mi
 | Race day | Meeting | Race | Horse | Opened | Minimum | Due | On | Missed | Why | After |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Wed 30 Dec | Bendigo | 5 | Courvet (2) | $4.40 at 3:52:18pm Mon | $2.96 | $272 | $0 | $272 | TAB rejected the $212 order ("not accepted") at 3:52:58pm: the bot fired at 3:52:25, saw $3.90 at 3:52:50, and TAB moved it to $3.50 as the bet went in; the other $60 of orders needed $3.70 or more | $3.50 at 3:54pm, $2.70 at 3:57pm; Sportsbet, Ladbrokes and Neds opened $2.60: too short to take |
+| Wed 30 Dec | Ipswich (QLD) | 1 | Arctic Bright (2) | $7.00 at 4:08:24pm Mon | $5.25 | $175 | $153 at $5.50 | $22 | the price fell from $7.00 to $5.50 before the bot's first look 20 seconds after the open; TAB took all that was still due at $5.50 | $5.00 at 4:10pm |
