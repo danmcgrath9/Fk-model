@@ -110,13 +110,15 @@ jobs:
       - run: pip install requests
 
       # All the codes share one TAB session and one queue (23 Dec 2026), so a send waits for any other BetMatic job to end.
+      # This workflow's own runs are left out: the concurrency group above already lets one of its "run" jobs go at a time, and
+      # a send asleep until 3am counted as running (29 Dec 2026: the swap to $50 waited 90 minutes on our own sleeping send).
       - name: One BetMatic job at a time
         if: (github.event.inputs.action == 'send' || github.event.inputs.action == 'again') && github.event.inputs.dry_run != 'yes'
         run: |
           ours=$(grep -l "environment: betmatic" .github/workflows/*.yml | sort)
           for i in $(seq 180); do
             busy=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?status=in_progress&per_page=100" --jq '.workflow_runs[]|[.id,.path]|@tsv' \
-              | awk -v me="$GITHUB_RUN_ID" '$1 != me {print $2}' | sort -u | grep -Fxf <(echo "$ours") | grep -v gh-taken || true)
+              | awk -v me="$GITHUB_RUN_ID" '$1 != me {print $2}' | sort -u | grep -Fxf <(echo "$ours") | grep -vE 'gh-taken|gh-betmatic-sheet' || true)
             [ -z "$busy" ] && { echo "no other BetMatic job is running"; exit 0; }
             [ "$i" = 1 ] && echo "waiting for: $busy"
             sleep 30
