@@ -1860,3 +1860,21 @@ Sat 14 Nov is priced by the model with no hand shade for the leader bias.
   -$13, Double Rainbow -$53, Johntialjo -$170, Mandy Canrun +$512.05 after 13%); hand bets at the price taken, "price only".
 - Refunds: Venom Rush $38, Flying Scarlett $22 (scratched). Boom Boom Bowie $32: BetMatic says voided, TAB had it pending on race day, counted lost.
 - 21 Oct to Mon 28 Dec: 63 bets, 18 won, $6,593.50 staked, +$6,685.28, ROI +101%.
+
+## Real money by bookie, 21 Oct to Mon 28 Dec 2026 (worked out Tue 29 Dec)
+
+| Bookie | Bets | Won | Staked | Profit |
+|---|---|---|---|---|
+| TAB | 52 | 13 | $4,797.00 | +$4,078.54 |
+| EliteBet (Tallingas Immortal) | 1 | 1 | $350.00 | +$980.00 |
+| BetNation (Rostislav; he typed "negation", our reading) | 1 | 1 | $292.00 | +$788.40 |
+| Bet365 (Storm Seeker, Five Of A Kind) | 2 | 1 | $213.00 | +$492.00 |
+| GoldBet (Stratojack) | 1 | 0 | $73.00 | -$73.00 |
+| Betr (Snakeinthegrass) | 1 | 0 | $76.00 | -$76.00 |
+| Sportsbet (Pierro Lad) | 1 | 0 | $97.00 | -$97.00 |
+| Unibet (Favourite Deputy) | 1 | 0 | $191.00 | -$191.00 |
+| Not recorded (Winner Dragon, Lord Timo, Dealer Sing) | 3 | 2 | $504.50 | +$783.34 |
+| Total | 63 | 18 | $6,593.50 | +$6,685.28 |
+
+TAB is the rest of the total: the bot's bets, TAB's own pending lists and his TAB receipts. The "bk" field in the scratch bet file is the best price at
+the time, not where the bet was placed: never use it for this.
