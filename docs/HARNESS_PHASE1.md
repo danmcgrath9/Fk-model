@@ -1297,3 +1297,18 @@ Asked "Do you want me to switch the real harness bets from flat $100 to the edge
 - **The switch** (`live_switch.json`): `"stakes": "ladder"`, read every poll. Take it out, or write "flat", and what is waiting is cancelled and flat $100 goes back on.
 - The days-ahead run and the morning run use the same ladder, and each takes over or replaces the other's orders step by step.
 
+## Test 39: drivers and trainers from Betwatch's beta feed (29 Dec 2026)
+
+Founder, waiting for the morning's cards: "Can we pull drivers and trainers from somewhere else". Betwatch's beta feed (same company, the founder's own key, own use) had them
+all along: at 6:19am on 29 Dec it held all 44 of the day's harness races, 44 for the next day, 19 and 6 for the two after, with drivers and trainers; the feed the
+model uses held none of them. It writes the details its own way, so they were compared before anything else (bw_beta.py, counts only):
+
+| day | horses in both | driver the same person | trainer the same person | of the drivers that differ |
+|---|---|---|---|---|
+| 28 Dec | 254 | 87.0% | 98.8% | 15 of 33 on scratched horses |
+| 26 Dec | 488 | 94.3% | 99.8% | 28 of 28 on scratched horses |
+| 12 Sep | 415 | 81.9% | 97.8% | 22 of 75 on scratched horses |
+
+Track, number, distance, start and scratchings agree. First names are in full (the first feed has an initial), the barrier is the gate and not the handicap, and the race's name and
+class are written another way, so only driver, trainer and distance are taken. Its history has nothing for May or January 2026.
+Rules for the test are at the top of research/harness/bw_beta_test.py, written before any result. Nothing is sent from this feed unless it passes.

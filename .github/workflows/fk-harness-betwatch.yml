@@ -68,6 +68,7 @@ jobs:
     env:
       PYTHONUNBUFFERED: '1'
       BETWATCH_API_KEY: ${{ secrets.BETWATCH_API_KEY }}
+      BETWATCH_BETA_API_KEY: ${{ secrets.BETWATCH_BETA_API_KEY }}    # Test 39: drivers and trainers days ahead
       TYPE: ${{ github.event.inputs.type }}
     steps:
       - uses: actions/checkout@v4

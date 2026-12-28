@@ -70,6 +70,16 @@ def loose(x):
     p = person(x); w = (p or "").split(); return (w[0][0], re.sub(r"[^A-Z]", "", w[-1])) if len(w) > 1 else (p,)
 
 
+def spelling(hist):
+    """How the history spells each driver and trainer: {column: {loose name: its latest spelling}}, and every spelling it holds."""
+    h = hist.sort_values("bw_start", kind="stable"); return {c: ({loose(n): n for n in h[c].dropna()}, set(h[c].dropna())) for c in ("driver", "trainer")}
+
+
+def as_history(x, book):
+    """One name from the beta feed as the history spells it, so the model knows who it is; a person it has never seen keeps the first feed's style."""
+    by, all_ = book; p = person(x); return p if p in all_ else by.get(loose(x), p)
+
+
 def compare(days):
     from greyhound import betwatch as B
     from bw_data import runner_rows
