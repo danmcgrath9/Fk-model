@@ -10,3 +10,24 @@ Tuesday 29 Dec is the test day.
 - Script: scripts/book_tracker.py on a betwatch_national.py pull made with --all (free). Prices by horse stay out of the repo; totals only.
 - When: after the last open of the day (or the 9pm check), and again in the 5:14am results once the races are run.
 
+## When they open (Mon 28 Dec's races)
+- Sportsbet, PointsBet, Neds and Ladbrokes: 2 to 5 minutes after TAB. Unibet about 5 minutes, sometimes a day. Betr hours later on some meetings.
+- Palmerbet: often the next morning. EliteBet: about the day before. BetRight, Swiftbet, PicnicBet, Crownbet, Colossalbet: about 7pm the night
+  before. RealBookie, PuntX, Upyago: about 9pm the night before. WishBet, ChaseBet, PonyBet, Upcoz: race morning.
+- So a day is only complete on race morning: pull at the 9pm check AND after the 8:30am scratchings.
+- Noisy, Pulsebet, Surge, BetDeluxe and BetNation (one platform): Betwatch has had no prices for them since 20 Dec, so they can't be tracked for now.
+
+## Totals ($50 units, settled later)
+| Race day | Bookie | Bets | $ on | Account needed | Profit |
+|---|---|---|---|---|---|
+| Mon 28 Dec (test) | TAB | 10 | $809 | $809 | to come |
+| Mon 28 Dec (test) | Sportsbet | 4 | $331 | $331 | to come |
+| Mon 28 Dec (test) | Neds, Ladbrokes, Betr, Palmerbet | 2 each | $223 each | $223 each | to come |
+| Mon 28 Dec (test) | BetRight | 2 | $207 | $207 | to come |
+| Mon 28 Dec (test) | PointsBet, Unibet | 1 each | $186 each | $186 each | to come |
+| Mon 28 Dec (test) | EliteBet | 2 | $77 | $77 | to come |
+| Mon 28 Dec (test) | Colossalbet | 1 | $37 | $37 | to come |
+| Mon 28 Dec (test) | Swiftbet, WishBet, PicnicBet, Crownbet, RealBookie and the rest | 0 | $0 | $0 | |
+| Tue 29 Dec (test, 12:45pm Mon) | TAB | 7 | $1,034 | $1,034 | to come |
+| Tue 29 Dec (test, 12:45pm Mon) | Sportsbet | 3 | $373 | $373 | to come |
+| Tue 29 Dec (test, 12:45pm Mon) | PointsBet, Neds, Ladbrokes, Unibet, Betr | 2 each | $128 each | $128 each | to come |
