@@ -1,0 +1,22 @@
+{
+ "day": "Wednesday",
+ "date": "30 Dec",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "",
+   "note": "",
+   "bets": [
+    {
+     "race": 5,
+     "time": "3:55PM",
+     "horse": "Courvet",
+     "price": "$4.40",
+     "units": "5.46u",
+     "rated": "$2.49",
+     "track": "Bendigo"
+    }
+   ]
+  }
+ ]
+}
