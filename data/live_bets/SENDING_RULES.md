@@ -38,3 +38,4 @@ roughly breaks even. The first practice sheets (an order on every top-3 horse, 2
 - Not sent until BetMatic shows a Sportsbet session with its bot running (the send refuses otherwise, and that refusal is
   not bypassed).
 - Ladbrokes has no session on BetMatic, so there is no practice there. Real stakes at Sportsbet need the founder's word.
+- **EMAILS AND MESSAGES (founder, 28 Dec 2026: "Don't send ever again until I see final draft"):** nothing goes to anyone until he has seen the final wording in full and said send. If he asks for any change, however small, even with a "yeah", show the whole new version and wait for a yes to that version.
