@@ -1278,7 +1278,12 @@ Our chances are honest, which staking by edge needs (docs/STAKING_AND_ORDERS.md,
 
 ### The ladder in the live sender (28 Dec 2026): built, NOT switched on yet
 
-To be switched on for the races of 29 December once run 52194891069 confirms the scale (3.46, so far worked back from Test 38's biggest bet) and a practice sheet passes BetMatic's check. Until then: flat $100.
+To be switched on for the races of 29 December once a practice sheet passes BetMatic's check. Until then: flat $100.
+
+**Test 38 run again to print the scale (run 52194891069): 3.4632, the cap never reached (0 of 2,025 bets).** The table came out a little different, because five more Tasmanian races of sectionals had
+arrived and the run was on another kind of machine, so the model was not built quite the same. 2026: flat +20.1% (+688 units, fall 116), edge ladder **+24.9%** (+852 units, fall 114, worth at BSP
++27.1% against +22.8%, 95% gain +1.7% to +8.0%); only our 3 shortest +26.6%. The gain over flat is 4.8 points both times and all three periods pass again. Expect the lower figures: a rebuild moves
+the return by a couple of points either way.
 
 Asked "Do you want me to switch the real harness bets from flat $100 to the edge ladder, averaging $100 a bet, from tomorrow's races?", the founder said: "Yes build and send to betmatic".
 
