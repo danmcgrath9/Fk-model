@@ -20,14 +20,15 @@ Tuesday 29 Dec is the test day.
 ## Totals ($50 units, settled later)
 | Race day | Bookie | Bets | $ on | Account needed | Profit |
 |---|---|---|---|---|---|
-| Mon 28 Dec (test) | TAB | 10 | $809 | $809 | to come |
-| Mon 28 Dec (test) | Sportsbet | 4 | $331 | $331 | to come |
-| Mon 28 Dec (test) | Neds, Ladbrokes, Betr, Palmerbet | 2 each | $223 each | $223 each | to come |
-| Mon 28 Dec (test) | BetRight | 2 | $207 | $207 | to come |
-| Mon 28 Dec (test) | PointsBet, Unibet | 1 each | $186 each | $186 each | to come |
-| Mon 28 Dec (test) | EliteBet | 2 | $77 | $77 | to come |
-| Mon 28 Dec (test) | Colossalbet | 1 | $37 | $37 | to come |
+| Mon 28 Dec (test) | TAB | 10 | $809 | $809 | +$2,568 |
+| Mon 28 Dec (test) | Sportsbet | 4 | $331 | $331 | -$331 |
+| Mon 28 Dec (test) | Neds, Ladbrokes, Betr, Palmerbet | 2 each | $223 each | $223 each | -$223 each |
+| Mon 28 Dec (test) | BetRight | 2 | $207 | $207 | -$207 |
+| Mon 28 Dec (test) | PointsBet, Unibet | 1 each | $186 each | $186 each | -$186 each |
+| Mon 28 Dec (test) | EliteBet | 2 | $77 | $77 | +$563 |
+| Mon 28 Dec (test) | Colossalbet | 1 | $37 | $37 | -$37 |
 | Mon 28 Dec (test) | Swiftbet, WishBet, PicnicBet, Crownbet, RealBookie and the rest | 0 | $0 | $0 | |
+| **Mon 28 Dec (settled)** | **All nine opened accounts, on top of TAB** | **18** | **$1,879** | | **-$1,239** |
 | Tue 29 Dec (test, 12:45pm Mon) | TAB | 7 | $1,034 | $1,034 | to come |
 | Tue 29 Dec (test, 12:45pm Mon) | Sportsbet | 3 | $373 | $373 | to come |
 | Tue 29 Dec (test, 12:45pm Mon) | PointsBet, Neds, Ladbrokes, Unibet, Betr | 2 each | $128 each | $128 each | to come |
