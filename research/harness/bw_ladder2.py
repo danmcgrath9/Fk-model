@@ -73,7 +73,10 @@ def main(bf_dir, bw_dir, label):
             u, d = (sum(Z[k][n][m] > Z[k][flat][m] for k in parts) for m in ("u", "per")); g = Z["2026"][n]["worth"] - Z["2026"][flat]["worth"]; yes = bool(u == d == 3 and g >= 0); ok += [n] if yes else []
             print(f"- {n}: more profit in {u} of 3, more per unit of fall in {d} of 3, worth {g:+.1%}: {'YES' if yes else 'no'}")
     best = max(ok, key=lambda n: Z[five][n]["worth"]) if ok else None; print(f"\nchosen: {best or 'none, flat stays'}")
-    x, E = O["2026"]; races = x.race.nunique(); k5 = {n: len(B[five]) / PLANS[n](B[five]).sum() for n in PLANS}; print(f"\n## What it takes, 2026\n\nnow: {len(x) / races:.1f} orders a race, at most {x.groupby('race').size().max()}\n")
+    x, E = O["2026"]; races = x.race.nunique(); k5 = {n: len(B[five]) / PLANS[n](B[five]).sum() for n in PLANS}
+    for n in SHAPES:                                              # what the live sheet needs: dollars = unit x scale x min(shape, cap), both set on Jul to Dec 2025 alone
+        z = B[five][f"s_{n}"].to_numpy(); print(f"- live, {n}: scale {k5[f'{n} ladder']:.4f}, cap {caps[n]:.4f} (highest seen {z.max():.4f}, average before scaling {z.mean():.4f}, {(z > caps[n]).sum()} of {len(z)} cut by the cap)")
+    print(f"\n## What it takes, 2026\n\nnow: {len(x) / races:.1f} orders a race, at most {x.groupby('race').size().max()}\n")
     for n, f in SHAPES.items():
         L = np.minimum(ladder(x.lo, x.hi, E, f), caps[n]) * k5[f"{n} ladder"]; add = np.diff(np.column_stack([np.zeros(len(L)), L]), axis=1); real = np.nan_to_num(add) >= SMALL; m = pd.Series(real.sum(1)).groupby(x.race.to_numpy()).sum(); three = pd.Series(real.sum(1) * (x["rank"].to_numpy() <= 3)).groupby(x.race.to_numpy()).sum()
         s = 100 * k5[f"{n} ladder"] * PLANS[f"{n} ladder"](a); day = pd.Series(s).groupby(a.date.to_numpy()).sum()
