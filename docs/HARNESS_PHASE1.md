@@ -1312,3 +1312,16 @@ model uses held none of them. It writes the details its own way, so they were co
 Track, number, distance, start and scratchings agree. First names are in full (the first feed has an initial), the barrier is the gate and not the handicap, and the race's name and
 class are written another way, so only driver, trainer and distance are taken. Its history has nothing for May or January 2026.
 Rules for the test are at the top of research/harness/bw_beta_test.py, written before any result. Nothing is sent from this feed unless it passes.
+
+**Result (run 52368869568): it passes rule 2.** The beta feed held 15 of the 18 days picked (29 Aug to 21 Dec 2026; 10 Saturdays), 583 races priced every way, flat stakes, all six states:
+
+| card | bets, winners | units | return at TAB's first price | worth at BSP | units at BSP | bets shared with as tested |
+|---|---|---|---|---|---|---|
+| as tested (full card) | 162, 44 | +15.1 | +9.3% | +27.6% | +31.8 | 162 |
+| beta card | 159, 44 | +8.3 | +5.2% | +23.1% | +26.6 | 127 |
+| thin card, the usual feed's drivers and trainers | 149, 40 | +8.6 | +5.8% | +26.6% | +28.4 | 134 |
+
+Needed: at least +18.4% at BSP and +15.9 units; it had +23.1% and +26.6. It is a little worse than the full card (log loss 1.7493 against 1.7238), so the usual card is used wherever
+it is there in time. Not tested: a driver changed between the days-ahead card and the race (the beta's history shows each race as it ended up), and the ladder's stakes.
+Mildura, 29 Dec: the founder asked for it from the beta feed at 6:48am, then stopped it at about 6:55am until the test was in; that run was cancelled while building and sent nothing.
+Nothing is sent from this feed without his yes.
