@@ -219,6 +219,9 @@ def test_the_lean_stake_is_the_edge_squared_and_only_moves_the_money():
     assert (m.groupby("dog").stake.sum() <= S.topaz_best.CAP + 1e-6).all() and not np.allclose(m.stake.sum(), old.stake.sum())
     # the band sheet's own stakes are not touched, and a race held from before the change keeps the stakes it went with
     assert S.small_sheet(o.assign(lean=np.nan)).equals(old)
+    # what it stakes if TAB opens each dog where it is expected to: dog A's first two orders are the ones $6 is inside
+    x = pd.DataFrame({"race_key": "k", "dog": ["A", "A", "A", "B"], "low": [4, 5, 7, 9.], "high": [20, 20, 20, 20.], "tab_pred": 6.0, "stake": np.array([1, 2, .5, 1]) * S.topaz_best.UNIT_SHARE})
+    assert np.allclose(S.would_stake(x), (3.0, 1, 3.5))
 
 
 def test_build_puts_the_lean_stake_beside_each_band(monkeypatch):
@@ -253,7 +256,7 @@ def test_the_small_sheet_bets_a_dog_once_at_the_sum_of_its_orders():
 def test_the_small_sheet_is_kept_beside_the_band_sheet_and_never_blocks_it(tmp_path):
     o = band_sheet()
     note = S.keep_small(o, "2026-12-26", tmp_path, set())
-    assert note.startswith("the small sheet (live):") and "DOG" not in note
+    assert "the small sheet (live):" in note and "DOG" not in note
     kept = S.load_sheet(str(tmp_path), "2026-12-26", S.SMALL)
     assert len(kept) == len(S.small_sheet(o)) and S.betmatic_path(tmp_path, "2026-12-26", S.SMALL).name == "sheet_small_2026-12-26-betmatic.csv"
     # a race already sent keeps the orders it went with

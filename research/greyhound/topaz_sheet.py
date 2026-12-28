@@ -59,8 +59,8 @@ TABOPEN, TABOPEN_META = "tabopen.txt", "tabopen_meta.json"
 SHEET, SMALL = "Band sheet", "Small sheet"
 # The small sheet's stakes from the races of 29 December 2026 (Test 141, the founder's yes on 28 Dec: "Yep do it"): LEAN x edge^2 /
 # (price - 1) as a share of the bank, where a quarter of Kelly is 0.25 x edge / (price - 1). The constant is what makes the two stake the
-# same total on Victoria, February 2025 to August 2026. The band sheet, on paper, stays at a quarter of Kelly.
-LEAN = 1.5
+# same total on Victoria, February 2025 to August 2026 (gh topaz run 52217249027). The band sheet, on paper, stays at a quarter of Kelly.
+LEAN = 1.21
 
 
 # ---- the TAB-open model, in the weekly train ------------------------------------------------------------------------
@@ -353,6 +353,15 @@ def sheet_for_day(day: str, cards_dir: str) -> tuple:
                   f"at most {int(per.max()) if len(per) else 0}); {len(sent)} races held as already sent; TAB-open model trained {tmeta.get('trained', '?')}; {note}")
 
 
+def would_stake(o: pd.DataFrame) -> tuple:
+    """(units an order sheet puts on if TAB opens every dog at its predicted price, dogs bet, the most units one dog can carry)."""
+    if o.empty:
+        return 0.0, 0, 0.0
+    u, who = o.stake.astype(float) / topaz_best.UNIT_SHARE, [o.race_key, o.dog]
+    on = u.where((o.tab_pred >= o.low - 0.005) & (o.tab_pred <= o.high + 0.005), 0.0).groupby(who).sum()
+    return float(on.sum()), int((on > 0).sum()), float(u.groupby(who).sum().max())
+
+
 def keep_small(o: pd.DataFrame, day: str, cards_dir, sent: set) -> str:
     """The small sheet kept beside the band sheet (Actions cache only); a note for the log, counts only. The band sheet
     stands whatever happens here."""
@@ -361,7 +370,9 @@ def keep_small(o: pd.DataFrame, day: str, cards_dir, sent: set) -> str:
         m.to_csv(sheet_path(cards_dir, day, SMALL), index=False, compression="gzip")
         betmatic_orders(m).to_csv(betmatic_path(cards_dir, day, SMALL), index=False)
         per = m.groupby("race_key").size() if len(m) else pd.Series(dtype=int)
-        return (f"the small sheet (live): {len(m)} orders in {len(per)} races, a median {int(per.median()) if len(per) else 0} "
+        (now, dogs, most), (quarter, before, _) = would_stake(m), would_stake(small_sheet(o.drop(columns="lean", errors="ignore")))
+        return (f"at the prices TAB is expected to open, the small sheet stakes {now:.1f} units on {dogs} dogs, at most {most:.1f} on one at any price (a quarter "
+                f"of Kelly would stake {quarter:.1f} on {before}); the small sheet (live): {len(m)} orders in {len(per)} races, a median {int(per.median()) if len(per) else 0} "
                 f"and at most {int(per.max()) if len(per) else 0} a race, on {m.groupby(['race_key', 'dog']).ngroups if len(m) else 0} dogs")
     except Exception as e:
         import traceback
