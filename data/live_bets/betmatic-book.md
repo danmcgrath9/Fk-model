@@ -1853,3 +1853,10 @@ Sat 14 Nov is priced by the model with no hand shade for the leader bias.
   multis 3 of 6, 1.02x (legs' BSPs multiplied). TAB's deduction is known for 9 of the 43 singles only.
 - No recorded stake, not counted: Aethelwulf and Cosmic Crusader (Sat 24 Oct). Bets of 5 to 17 Oct not counted (some never confirmed).
 - CORRECTION (Mon 28 Dec, 9:35am): Murwillumbah's meeting (Sun 27 Dec) is being run at Lismore on Mon 28 Dec, so those bets ($170) were not all refunds. See 2026-12-28-founder-taken.md; settle Amazigh Torque $78 at $8 (and Boom Boom Bowie $32 at $6 if TAB kept it) with Monday.
+
+## Monday 28 Dec settled (Tue 29 Dec, 5:20am)
+
+- Real money: 14 bets, 4 won, $954.00 staked, $1,909.04 back, **+$955.04**. BetMatic's own figures for the four it placed that ran (Setta Icon
+  -$13, Double Rainbow -$53, Johntialjo -$170, Mandy Canrun +$512.05 after 13%); hand bets at the price taken, "price only".
+- Refunds: Venom Rush $38, Flying Scarlett $22 (scratched). Boom Boom Bowie $32: BetMatic says voided, TAB had it pending on race day, counted lost.
+- 21 Oct to Mon 28 Dec: 63 bets, 18 won, $6,593.50 staked, +$6,685.28, ROI +101%.

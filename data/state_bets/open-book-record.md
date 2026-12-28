@@ -29,6 +29,11 @@ reported. Totals only; no per-runner market data is kept here.
 | Sun 27 Dec 2026 | WA | Geraldton | 1 | 1 | 2.63u | +14.46u | 0 of 1 |
 | Sun 27 Dec 2026 | TAS | Hobart | 0 | 0 | 0.00u | 0.00u | |
 | **Sun 27 Dec 2026** | **All other states** | | **10** | **2** | **19.96u** | **+11.21u (+$561)** | **7 of 10** |
+| Mon 28 Dec 2026 | NSW | Lismore (Murwillumbah, moved) | 1 | 1 | 1.94u | +10.67u | 1 of 1 |
+| Mon 28 Dec 2026 | NSW | Sapphire Coast | 4 | 1 | 9.08u | +3.41u | 4 of 4 |
+| Mon 28 Dec 2026 | SA | Naracoorte | 2 | 1 | 1.53u | +11.11u | 2 of 2 |
+| Mon 28 Dec 2026 | WA | Bunbury | 0 | 0 | 0.00u | 0.00u | |
+| **Mon 28 Dec 2026** | **All other states** | | **7** | **3** | **12.55u** | **+25.19u (+$1,260)** | **7 of 7** |
 
 Wed 23 Dec notes: two opening bets were scratched and are void (Canterbury R2, Ipswich R5). The Canterbury R2 winner's
 payout is before the deduction for that scratching. BetMatic placed nothing on these meetings (they opened before the
@@ -55,6 +60,9 @@ Geraldton R6 Crimmo) ran in races with a scratching, so their payouts are before
 before it was run, so its five opening bets are void. No opening bet at Hobart. With Victoria (Seymour: 3 bets, 2 won,
 6.07u, +31.78u; Kerang: 1 bet, 0 won, 3.78u, -3.78u) the country was 14 bets, 4 won, 29.81u staked, +39.21u (+$1,960).
 Since 23 Dec the other states are 43 bets, 11 won, 97.21u staked, +134.12u (+$6,706).
+
+Mon 28 Dec notes: all three winners ran in races scratched after TAB opened. Mandy Canrun is at TAB's real payout (13% off, confirmed by BetMatic: $6.50 paid $5.655); Down Under
+Stunnah and Ratnaraj are before any deduction. Since 23 Dec the other states are 50 bets, 14 won, 109.76u staked, +159.31u (+$7,966).
 
 ## Betfair rules (paper, at Betfair SP), other states, day by day
 
