@@ -9,6 +9,42 @@
    "bets": [
     {
      "race": 1,
+     "time": "1:25PM",
+     "horse": "Dream Invader",
+     "price": "$8",
+     "units": "2.99u",
+     "rated": "$4.00",
+     "track": "Coffs Harbour (NSW)"
+    },
+    {
+     "race": 1,
+     "time": "1:25PM",
+     "horse": "Nordic Star",
+     "price": "$4.40",
+     "units": "4.92u",
+     "rated": "$2.69",
+     "track": "Coffs Harbour (NSW)"
+    },
+    {
+     "race": 2,
+     "time": "2:00PM",
+     "horse": "Kahina",
+     "price": "$15",
+     "units": "1.35u",
+     "rated": "$7.97",
+     "track": "Coffs Harbour (NSW)"
+    },
+    {
+     "race": 3,
+     "time": "2:35PM",
+     "horse": "Sneaky",
+     "price": "$6",
+     "units": "2.42u",
+     "rated": "$4.05",
+     "track": "Coffs Harbour (NSW)"
+    },
+    {
+     "race": 1,
      "time": "2:49PM",
      "horse": "Arctic Bright",
      "price": "$7",
