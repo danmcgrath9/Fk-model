@@ -52,7 +52,7 @@ env:
   HARNESS_KEY: ${{ github.event.inputs.horse_key || 'name' }}      # by name since 25 Dec 2026 (Test 29)
   SHEET_ONLY: ${{ github.event.inputs.sheet_only }}
   ONLY: ${{ github.event.inputs.only }}
-  BETA: ${{ github.event.inputs.beta }}
+  BETA: ${{ github.event.inputs.beta || (github.event.inputs.only && 'no' || 'yes') }}      # on since 29 Dec 2026 (founder's yes, Test 39): fills in only races the usual feed has no card for; beta=no turns it off
   # REAL MONEY is switched in research/harness/live_switch.json on main, not here: the run reads it every poll, so on, off and the stake take effect without a
   # restart (26 Dec 2026). It names one day, a stake and the states; any other day the sheet is only checked. Changed only on the founder's own words.
   SESSION: '638379'      # the harness TAB session, as in fk-harness-fast.yml: only asked whether it is running
@@ -140,7 +140,7 @@ jobs:
           SH
           [ -z "$ONLY" ] || F="$RUNNER_TEMP/paper/only_$(TZ=Australia/Sydney date +%F_%H%M).sealed"      # its own record, never taken for the morning's
           python -W ignore research/harness/bw_paper.py bf betwatch-cache/Harness --td tas-data --rq rq-cache --pub "$(cat research/harness/live_pub.b64)" \
-            --session "$SESSION" --live ${SHEET_ONLY:+--sheet-only} --until "$UNTIL" --state "$F" --publish "bash $RUNNER_TEMP/publish.sh" ${ONLY:+--only "$ONLY"} ${BETA:+--beta} ${SELFTEST:+--selftest "$SELFTEST"} ${LOOK:+--look "$LOOK"}
+            --session "$SESSION" --live ${SHEET_ONLY:+--sheet-only} --until "$UNTIL" --state "$F" --publish "bash $RUNNER_TEMP/publish.sh" ${ONLY:+--only "$ONLY"} $([ "$BETA" = yes ] && echo --beta) ${SELFTEST:+--selftest "$SELFTEST"} ${LOOK:+--look "$LOOK"}
       - name: No live order left waiting, however the run ended (stopped, crashed or done)
         if: always() && steps.t.outputs.go == 'yes'
         env:

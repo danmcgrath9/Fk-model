@@ -1325,3 +1325,8 @@ Needed: at least +18.4% at BSP and +15.9 units; it had +23.1% and +26.6. It is a
 it is there in time. Not tested: a driver changed between the days-ahead card and the race (the beta's history shows each race as it ended up), and the ladder's stakes.
 Mildura, 29 Dec: the founder asked for it from the beta feed at 6:48am, then stopped it at about 6:55am until the test was in; that run was cancelled while building and sent nothing.
 Nothing is sent from this feed without his yes.
+
+**Switched on, 29 Dec 2026.** Told the result, the founder said yes to two things: Mildura that day from the beta feed (78 orders on by 7:22am), and the days-ahead sender from it once a practice run
+was clean. The first practice of the morning run was not: the beta feed lists the Maitland meeting a second time as Newcastle, so 9 races would have been ordered twice, and its self-test failed. A
+meeting listed under two names is now used once. The second practices were clean: today 10 of 35 races on the beta card, self-test agrees; tomorrow 312 orders, 31 Dec 114, 1 Jan 33, all accepted by
+BetMatic's check. It is on in the morning run too, which clears and sends each day's orders again. A day whose self-test fails is not sent.
