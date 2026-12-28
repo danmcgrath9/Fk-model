@@ -1,0 +1,60 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-30-pinjarra-r2-n11-s1,2,11,Manhattan Squeeze,4.30,15.01,195,14294838,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r3-n2-s1,3,2,Cryptomania,5.16,21.86,156,14294839,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r3-n6-s1,3,6,Mystic Chaos,6.06,25.46,130,14294840,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r4-n6-s1,4,6,Batcity,6.44,15.01,120,14294841,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r7-n1-s1,7,1,A Summer Fling,6.78,28.34,114,14294842,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r6-n4-s1,6,4,Village Girl,7.80,32.35,98,14294843,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r6-n8-s1,6,8,Gingerbread Girl,8.31,34.38,90,14294844,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r6-n2-s1,6,2,Run Pattie Run,8.46,34.96,89,14294845,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r4-n1-s1,4,1,Watto's Warrior,8.53,35.22,88,14294846,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r3-n3-s1,3,3,Kat Five,8.63,35.62,87,14294847,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r4-n4-s1,4,4,Pride Of Omaha,9.09,15.01,82,14294848,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r7-n9-s1,7,9,Hope To Rule,9.73,39.92,76,14294849,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r1-n9-s1,1,9,Buckshot Bandit,10.41,42.60,71,14294850,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r1-n6-s1,1,6,Winter Bloom,10.43,42.65,71,14294851,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r5-n6-s1,5,6,Lucky Eighty Eight,10.90,44.49,68,14294852,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r1-n1-s1,1,1,Like A Rock,11.19,45.62,66,14294853,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r5-n11-s1,5,11,Slaters Legacy,11.64,47.34,63,14294854,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r2-n12-s1,2,12,Moons Echo,12.06,48.96,60,14294855,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r2-n2-s1,2,2,Tijola,14.24,57.35,50,14294856,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r7-n2-s1,7,2,Ranyx,14.46,58.23,50,14294857,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r5-n4-s1,5,4,Magic Swoop,14.96,60.14,48,14294858,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r2-n11-s3,2,11,Manhattan Squeeze,6.73,15.01,221,14294859,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r3-n2-s3,3,2,Cryptomania,8.02,21.86,178,14294860,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r3-n6-s3,3,6,Mystic Chaos,9.34,25.46,148,14294861,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r4-n6-s3,4,6,Batcity,9.90,15.01,138,14294862,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r7-n1-s3,7,1,A Summer Fling,10.40,28.34,131,14294863,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r6-n4-s3,6,4,Village Girl,11.87,32.35,112,14294864,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r6-n8-s3,6,8,Gingerbread Girl,12.61,34.38,105,14294865,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r6-n2-s3,6,2,Run Pattie Run,12.82,34.96,103,14294866,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r4-n1-s3,4,1,Watto's Warrior,12.92,35.22,102,14294867,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r3-n3-s3,3,3,Kat Five,13.07,35.62,100,14294868,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r4-n4-s3,4,4,Pride Of Omaha,13.73,15.01,95,14294869,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r7-n9-s3,7,9,Hope To Rule,14.64,39.92,88,14294870,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r1-n9-s3,1,9,Buckshot Bandit,15.62,42.60,82,14294871,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r1-n6-s3,1,6,Winter Bloom,15.64,42.65,82,14294872,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r5-n6-s3,5,6,Lucky Eighty Eight,16.32,44.49,78,14294873,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r1-n1-s3,1,1,Like A Rock,16.73,45.62,76,14294874,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r5-n11-s3,5,11,Slaters Legacy,17.36,47.34,73,14294875,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r2-n11-s2,2,11,Manhattan Squeeze,5.38,15.01,26,14294876,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r3-n2-s2,3,2,Cryptomania,6.45,21.86,22,14294877,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r3-n6-s2,3,6,Mystic Chaos,7.57,25.46,19,14294878,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r4-n6-s2,4,6,Batcity,8.05,15.01,18,14294879,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r7-n1-s2,7,1,A Summer Fling,8.47,28.34,18,14294880,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r6-n4-s2,6,4,Village Girl,9.75,32.35,15,14294881,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r3-n3-s2,3,3,Kat Five,10.79,35.62,14,14294882,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r4-n1-s2,4,1,Watto's Warrior,10.66,35.22,14,14294883,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r6-n8-s2,6,8,Gingerbread Girl,10.39,34.38,14,14294884,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r6-n2-s2,6,2,Run Pattie Run,10.58,34.96,14,14294885,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r4-n4-s2,4,4,Pride Of Omaha,11.36,15.01,13,14294886,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r7-n9-s2,7,9,Hope To Rule,12.16,39.92,12,14294887,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r1-n9-s2,1,9,Buckshot Bandit,13.01,42.60,11,14294888,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r1-n6-s2,1,6,Winter Bloom,13.04,42.65,11,14294889,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r5-n6-s2,5,6,Lucky Eighty Eight,13.62,44.49,11,14294890,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r1-n1-s2,1,1,Like A Rock,13.99,45.62,10,14294891,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r2-n12-s2,2,12,Moons Echo,15.08,48.96,10,14294892,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r5-n11-s2,5,11,Slaters Legacy,14.55,47.34,10,14294893,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r2-n2-s2,2,2,Tijola,17.80,57.35,8,14294894,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r5-n4-s2,5,4,Magic Swoop,18.70,60.14,8,14294895,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r7-n2-s2,7,2,Ranyx,18.08,58.23,8,14294896,Notification has been scheduled.
