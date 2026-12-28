@@ -13,6 +13,8 @@ No account, session or contact names in this file (the repo is public).
 | Wed 30 Dec | Ipswich R5 | Facundo | fired 4:15:47pm Mon 28 | - | 6 | 4 | 2 | 7 | 19 from the fire | rejected by TAB at a steady $11 |
 | Wed 30 Dec | Coffs Harbour R1 | Dream Invader | 4:27:36pm Mon 28 | 5 | 6 | 3 | 1 to 4 | up to 19 | 37 at most, both parts | $149 on in full: $26 at $8.50, $123 at $6.00; opened $8.00 |
 | Wed 30 Dec | Coffs Harbour R1 | Nordic Star | 4:27:36pm Mon 28 | 5 | 9 | 1 | 3 | up to 19 | 37 at most | $190 on at $3.90; opened $4.40 |
+| Wed 30 Dec | Coffs Harbour R2 | Kahina | fired 4:35:06pm Mon 28 | - | 5 | 16 | 1 | up to 11 | 34 from the fire | $68 on in full at $16; opened $15 |
+| Wed 30 Dec | Coffs Harbour R3 | Sneaky | fired 4:36:35pm Mon 28 | - | 6 | 9 | 2 | 6 | 23 from the fire | rejected by TAB at a steady $6.00 |
 
 Before these, timed from BetMatic firing: Corowa R1 56 seconds, Bowraville R4 64 seconds (both Tue 29 Dec races, placed Mon 28 Dec, bot version before 1.2.74).
 
