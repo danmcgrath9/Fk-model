@@ -24,9 +24,9 @@ seeing TAB's open quickly. This is that sheet, priced on the live models:
                                     only; gh-betmatic-sheet.yml sends it, with the founder's approval) and returned for
                                     the sealed card
     train_tabopen(R, XR, bdir, ...) in the weekly train, after the best model: fit and keep tabopen.txt
-    small_sheet(o)                  the same stakes in at most 8 orders a race (Test 135), kept beside it as
-                                    sheet_small_DAY.csv.gz and sheet_small_DAY-betmatic.csv: paper only, beside the band
-                                    sheet, until the founder picks which one goes live
+    small_sheet(o)                  the live sheet (26 Dec 2026): the same dogs in at most 8 orders a race (Test 135), staked
+                                    on the edge squared (Test 141), kept beside it as sheet_small_DAY.csv.gz and
+                                    sheet_small_DAY-betmatic.csv
     fired(sheet, facts, ...)        the morning program: each dog's order that TAB's first price falls in, as a paper bet
 
 GRV's values are personal use: the sheet, the models and their inputs live in this repository's Actions cache only,
@@ -57,6 +57,10 @@ BOOK_MONTHS = 6
 MIN_BOOK_RACES = 30
 TABOPEN, TABOPEN_META = "tabopen.txt", "tabopen_meta.json"
 SHEET, SMALL = "Band sheet", "Small sheet"
+# The small sheet's stakes from the races of 29 December 2026 (Test 141, the founder's yes on 28 Dec: "Yep do it"): LEAN x edge^2 /
+# (price - 1) as a share of the bank, where a quarter of Kelly is 0.25 x edge / (price - 1). The constant is what makes the two stake the
+# same total on Victoria, February 2025 to August 2026. The band sheet, on paper, stays at a quarter of Kelly.
+LEAN = 1.5
 
 
 # ---- the TAB-open model, in the weekly train ------------------------------------------------------------------------
@@ -197,14 +201,22 @@ def bands(P: np.ndarray, grid: np.ndarray = GRID) -> list:
     return out
 
 
+def lean(P: np.ndarray, grid: np.ndarray = GRID) -> np.ndarray:
+    """The small sheet's stake for each runner at each band (runners x prices - 1), a share of the bank: LEAN x edge^2 / (price - 1) at
+    the smaller of the band's two ends, at most topaz_best.CAP. Which bands are bet is bands()' rule, not this."""
+    g = np.asarray(grid, float)[None, :]
+    k = np.clip(LEAN * np.clip(g * np.nan_to_num(P) - 1, 0, None) ** 2 / (g - 1), 0, topaz_best.CAP)
+    return np.minimum(k[:, :-1], k[:, 1:])
+
+
 def build(cards: pd.DataFrame, bst, meta: dict, tob, tmeta: dict, mh_tab: pd.DataFrame) -> tuple:
     """The orders for every race on a day's kept card_iso whose every runner has our chance: (orders DataFrame, counts
     dict). Orders: day, race_key, venue, race_no, box, dog_name, dog, low, high, stake, tab_pred (the
-    TAB-open model's price for the dog)."""
+    TAB-open model's price for the dog), lean (the small sheet's stake on the band)."""
     import gbm_v0
     c = cards.copy()
     c = c[c.p_iso.notna().groupby(c.race_key).transform("all").values].reset_index(drop=True)
-    cols_o = ["day", "race_key", "venue", "race_no", "box", "dog_name", "dog", "low", "high", "stake", "tab_pred"]
+    cols_o = ["day", "race_key", "venue", "race_no", "box", "dog_name", "dog", "low", "high", "stake", "tab_pred", "lean"]
     if c.empty:
         return pd.DataFrame(columns=cols_o), {"races": 0, "dogs": 0, "orders": 0}
     c["p_i_open"] = c.p_iso / c.groupby("race_key").p_iso.transform("sum")
@@ -225,10 +237,11 @@ def build(cards: pd.DataFrame, bst, meta: dict, tob, tmeta: dict, mh_tab: pd.Dat
         if not np.isfinite(inv_pred[idx]).all():
             continue
         P = ladder_race(X.iloc[idx], lp_ours[idx], inv_pred[idx], use, meta["cols"])
+        L, at = lean(P), {v: j for j, v in enumerate(sheet_orders.cents(GRID)[0])}
         for i, lo, hi, st in bands(P):
             r = c.iloc[idx[i]]
             rows.append([r.day, r.race_key, r.venue, str(r.race_no), str(r.box), r.dog_name, str(r.dog), lo, hi, st,
-                         round(float(1 / inv_pred[idx[i]]), 4)])
+                         round(float(1 / inv_pred[idx[i]]), 4), round(float(L[i, at[lo]]), 6)])
     o = pd.DataFrame(rows, columns=cols_o)
     return o, {"races": int(c.race_key.nunique()), "dogs": int(o.groupby(["race_key", "dog"]).ngroups) if len(o) else 0,
                "orders": int(len(o))}
@@ -237,7 +250,8 @@ def build(cards: pd.DataFrame, bst, meta: dict, tob, tmeta: dict, mh_tab: pd.Dat
 def small_sheet(o: pd.DataFrame, grid: np.ndarray = GRID) -> pd.DataFrame:
     """The band sheet's stakes told in at most 8 orders a race and 4 a dog (Test 135, 25 Dec 2026, founder: "build it and
     run it on paper"), as nested orders: "this much from $a to $b, this much more from $c to $d inside it". Same columns,
-    a row an order, each race's rows in the order to send them. A sheet kept before the predicted price was on it, or a
+    a row an order, each race's rows in the order to send them. From 28 Dec 2026 the stakes are the sheet's lean column (Test 141); a race
+    held from before it has none and keeps its quarter of Kelly. A sheet kept before the predicted price was on it, or a
     price off the ladder, gives no order."""
     if o is None or o.empty or "tab_pred" not in o:
         return pd.DataFrame(columns=list(o.columns) if o is not None else [])
@@ -250,9 +264,12 @@ def small_sheet(o: pd.DataFrame, grid: np.ndarray = GRID) -> pd.DataFrame:
     dogs = o.groupby(["race_key", "dog"], sort=False).ngroup().values
     first = o.drop_duplicates(["race_key", "dog"]).reset_index(drop=True)
     s = np.zeros((len(first), len(lo)))
-    s[dogs, band] = o.stake.values.astype(float) / topaz_best.UNIT_SHARE
+    stake = o.stake.astype(float)
+    if "lean" in o:
+        stake = o["lean"].astype(float).where(o["lean"].notna(), stake)
+    s[dogs, band] = stake.values / topaz_best.UNIT_SHARE
     got = sheet_orders.small(s, first.tab_pred.values.astype(float), first.race_key.values, grid, top=topaz_best.MAX_UNITS)
-    out = first.iloc[[r for r, *_ in got]].reset_index(drop=True)
+    out = first.iloc[[r for r, *_ in got]].reset_index(drop=True).drop(columns="lean", errors="ignore")
     return out.assign(low=[lo[a] for _, a, _, _ in got], high=[hi[b] for _, _, b, _ in got],
                       stake=[round(u * topaz_best.UNIT_SHARE, 6) for *_, u in got])
 
@@ -344,7 +361,7 @@ def keep_small(o: pd.DataFrame, day: str, cards_dir, sent: set) -> str:
         m.to_csv(sheet_path(cards_dir, day, SMALL), index=False, compression="gzip")
         betmatic_orders(m).to_csv(betmatic_path(cards_dir, day, SMALL), index=False)
         per = m.groupby("race_key").size() if len(m) else pd.Series(dtype=int)
-        return (f"the small sheet (paper): {len(m)} orders in {len(per)} races, a median {int(per.median()) if len(per) else 0} "
+        return (f"the small sheet (live): {len(m)} orders in {len(per)} races, a median {int(per.median()) if len(per) else 0} "
                 f"and at most {int(per.max()) if len(per) else 0} a race, on {m.groupby(['race_key', 'dog']).ngroups if len(m) else 0} dogs")
     except Exception as e:
         import traceback

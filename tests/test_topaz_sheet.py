@@ -203,6 +203,40 @@ def test_the_small_sheet_is_few_nested_orders_on_the_same_dogs():
     assert S.small_sheet(o.drop(columns="tab_pred")).empty and S.small_sheet(o.iloc[:0]).empty
 
 
+def test_the_lean_stake_is_the_edge_squared_and_only_moves_the_money():
+    # by hand: a 30% dog at $4 is a 20% edge: LEAN x 0.04 / 3; the smaller end of the band is the one that counts
+    g = np.array([4.0, 5.0, 60.0])
+    k = S.lean(np.array([[0.30, 0.30, 0.30], [np.nan, 0.1, 0.1]]), g)
+    assert np.isclose(k[0, 0], S.LEAN * 0.04 / 3) and np.isclose(k[0, 1], S.topaz_best.CAP if S.LEAN * 0.25 / 4 > S.topaz_best.CAP else S.LEAN * 0.25 / 4)
+    assert k[1, 0] == 0 and (k <= S.topaz_best.CAP).all()
+    o = band_sheet()
+    P = np.where(S.GRID >= 3.9, 0.30, 0.0)
+    at = {v: j for j, v in enumerate(S.sheet_orders.cents(S.GRID)[0])}
+    L = {"A": S.lean(P[None, :])[0], "B": S.lean(P[None, :] * 0.9)[0]}
+    o["lean"] = [round(float(L[d][at[a]]), 6) for d, a in zip(o.dog, o.low)]
+    m, old = S.small_sheet(o), S.small_sheet(o.drop(columns="lean"))
+    assert set(m.dog) == set(old.dog) and list(m.columns) == list(old.columns) and len(m) <= 8
+    assert (m.groupby("dog").stake.sum() <= S.topaz_best.CAP + 1e-6).all() and not np.allclose(m.stake.sum(), old.stake.sum())
+    # the band sheet's own stakes are not touched, and a race held from before the change keeps the stakes it went with
+    assert S.small_sheet(o.assign(lean=np.nan)).equals(old)
+
+
+def test_build_puts_the_lean_stake_beside_each_band(monkeypatch):
+    class Tab:
+        def predict(self, T):
+            return np.log([.4, .3, .2, .1])
+    class Best:
+        def predict(self, Z, raw_score=True):
+            return 0.6 * Z.gap.values
+    monkeypatch.setattr(S.topaz_best, "mh_for", lambda k, h: pd.DataFrame(index=k.index))
+    c = pd.DataFrame({"day": "2026-12-29", "race_key": "k", "venue": "Sale", "race_no": "1", "box": ["1", "2", "3", "4"], "dog_name": list("ABCD"),
+                      "dog": list("1234"), "p_iso": [.25, .25, .25, .25]})
+    o, n = S.build(c, Best(), {"cols": ["lp_ours", "lp_tab", "gap", "tab_book"], "rounds": 1}, Tab(), {"cols": ["lp_ours"], "book": {"all": 1.2, "by_n": {}}}, None)
+    assert n["orders"] == len(o) > 4 and (o["lean"] > 0).any() and (o["lean"] <= S.topaz_best.CAP).all()
+    m = S.small_sheet(o)
+    assert len(m) and "lean" not in m and len(m) <= 8
+
+
 def test_the_small_sheet_bets_a_dog_once_at_the_sum_of_its_orders():
     m = S.small_sheet(band_sheet())
     a = m[m.dog == "A"]
@@ -219,7 +253,7 @@ def test_the_small_sheet_bets_a_dog_once_at_the_sum_of_its_orders():
 def test_the_small_sheet_is_kept_beside_the_band_sheet_and_never_blocks_it(tmp_path):
     o = band_sheet()
     note = S.keep_small(o, "2026-12-26", tmp_path, set())
-    assert note.startswith("the small sheet (paper):") and "DOG" not in note
+    assert note.startswith("the small sheet (live):") and "DOG" not in note
     kept = S.load_sheet(str(tmp_path), "2026-12-26", S.SMALL)
     assert len(kept) == len(S.small_sheet(o)) and S.betmatic_path(tmp_path, "2026-12-26", S.SMALL).name == "sheet_small_2026-12-26-betmatic.csv"
     # a race already sent keeps the orders it went with
