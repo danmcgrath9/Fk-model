@@ -11,7 +11,8 @@ open and cap a dog at 5 units. Not yet tried here:
   5. one ceiling for every order on a dog, so a price that moves cannot fall between two orders
 
 ROUND100_PARTS=6 then asks how far to go the other way (part 1 found the money belongs further up the edge, not flatter): higher powers, our
-chance cut before Kelly, and Kelly on the edge BSP says a bet is worth, each half's line fitted on the other half.
+chance cut before Kelly, and Kelly on the edge BSP says a bet is worth, each half's line fitted on the other half. ROUND100_PARTS=7 finds
+the constant the live sheet uses for the edge squared (his yes, 28 Dec) and reads the sheet at the ones in ROUND100_LEAN.
 
 Who is bet never changes: the live rule. Scored on Test 135's kept ladder as BetMatic bets it (first look 1 second after the price, 0.55 for
 each order after it), paid the price shown and the price TAB's feed shows 40 seconds later (Test 139).
@@ -66,15 +67,19 @@ def expected(s: np.ndarray, z: dict) -> float:
     return float(s[(p >= lo - 1e-9) & (p <= hi + 1e-9) & z["full"][:, None].astype(bool)].sum())
 
 
-def to_stake(k: np.ndarray, ok: np.ndarray, z: dict, want: float, top: float = TOP) -> np.ndarray:
-    """k scaled until the sheet stakes `want` units, the cap still on. No result is read."""
+def scaled(k: np.ndarray, ok: np.ndarray, z: dict, want: float, top: float = TOP) -> float:
+    """What k is multiplied by for the sheet to stake `want` units, the cap still on. No result is read."""
     lo, hi = 0.0, 1.0
     while expected(banded(k * hi, ok, top), z) < want and hi < 1e6:
         hi *= 2
     for _ in range(40):
         mid = (lo + hi) / 2
         lo, hi = (mid, hi) if expected(banded(k * mid, ok, top), z) < want else (lo, mid)
-    return banded(k * hi, ok, top)
+    return hi
+
+
+def to_stake(k: np.ndarray, ok: np.ndarray, z: dict, want: float, top: float = TOP) -> np.ndarray:
+    return banded(k * scaled(k, ok, z, want, top), ok, top)
 
 
 def pull(P: np.ndarray, t: np.ndarray, q: np.ndarray, m: np.ndarray, steps: int = 50) -> np.ndarray:
@@ -213,6 +218,21 @@ def main(d: str, label: str) -> int:
         ten = lambda k: R98.orders(O.small(to_stake(k, ok, z, want, 10.0), z["pred"], race, GRID, top=10.0), race)          # noqa: E731
         table("7. The same with at most 10 units on a dog", {base: liveo, "a quarter of Kelly": ten(quarter), "edge to the power 1.5": ten(edge ** 1.5 / (got - 1)),
               "edge to the power 2": ten(edge ** 2 / (got - 1)), "Kelly on what BSP says the edge is worth": ten(real / (got - 1))}, z, base)
+    if "7" in PARTS:                                             # the live constant (topaz_sheet.LEAN), 28 Dec 2026
+        two = np.nan_to_num(edge ** 2 / (got - 1))
+        h = scaled(two, ok, z, want)
+        print(f"\nedge squared: scale {h:.2f} units, {h * OB.UNIT:.4f} of the bank")
+        way = {base: liveo, "edge to the power 2, that scale": make(banded(two * h, ok))}
+        for r in (float(v) for v in os.environ.get("ROUND100_LEAN", "").split(",") if v):
+            way[f"edge to the power 2, {r:g} of the bank"] = make(banded(two * r / OB.UNIT, ok))
+        table("8. The live constant", way, z, base)
+        print("\n| sheet | orders a race that has any | dogs at 5 units | at 3 or more | at 1 or more | under half a unit |\n|---|---|---|---|---|---|")
+        for name, o in way.items():
+            bet = R99.as_given(o, z["path"], 1, 0.55, 40)
+            on = np.bincount(o.row.values, weights=np.where(bet[0], o.u.values, 0.0), minlength=len(z["date"]))
+            on = on[on > 0]
+            print(f"| {name} | {len(o) / len(np.unique(race[o.row.values])):.1f} | " + " | ".join(f"{int(v.sum()):,} ({v.mean():.0%})" for v in (
+                on >= 4.95, on >= 2.95, on >= 0.95, on < 0.45)) + " |")
     print(f"\n{(time.monotonic() - t0) / 60:.0f} minutes")
     return 0
 
