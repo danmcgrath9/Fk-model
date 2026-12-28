@@ -80,6 +80,18 @@ def as_history(x, book):
     by, all_ = book; p = person(x); return p if p in all_ else by.get(loose(x), p)
 
 
+def card(old, beta, thin, is_open):
+    """What a beta run looks after, from the usual feed's rows and the beta feed's, races known as track|number in both. Returns (rows, handed over):
+    a race the usual feed does not list is priced from the beta card, its missing details guessed by thin(); one it lists and TAB has priced is over to the
+    usual feed's prices, our orders standing; one it lists unpriced is the morning run's own, so it is handed over and never on two sheets."""
+    import pandas as pd
+    tag = lambda d: d.assign(bw_race=d.bw_track.astype(str) + "|" + d.race_number.astype(int).astype(str)) if len(d) else d
+    old, beta = tag(old), tag(beta); known = set(old.bw_race) if len(old) else set(); up = {k for k, g in old.groupby("bw_race") if is_open(g.tab_open)} if len(old) else set()
+    named = {k for k, g in beta.groupby("bw_race") if g.driver[~g.scratched].notna().mean() >= .75 and k not in known} if len(beta) else set()
+    parts = ([old[old.bw_race.isin(up)]] if up else []) + ([thin(beta[beta.bw_race.isin(named)])] if named else [])
+    return (pd.concat(parts, ignore_index=True) if parts else pd.DataFrame()), known - up
+
+
 def compare(days):
     from greyhound import betwatch as B
     from bw_data import runner_rows

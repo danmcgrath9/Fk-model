@@ -71,7 +71,8 @@ def runner(comp, no):
 
 
 class Sender:
-    def __init__(self, day, unit, session, states, bm=S.BM, send=run_send, clock=time.time, slack=0.0, only=(), plan="flat"):
+    def __init__(self, day, unit, session, states, bm=S.BM, send=run_send, clock=time.time, slack=0.0, only=(), plan="flat", shift=0):
+        self.shift = shift                                                 # 4 = the beta feed's orders (29 Dec 2026): labels -s5 to -s8, so they are never taken for the morning run's, and neither run touches the other's
         self.plan, self.done = plan, set()                                 # done: horses (track as in the label, race, number) that already had an order fire today
         self.only = {t: self.slug(day, t) for t in only}                    # tracks this one looks after; blank = all. It never sees, or cancels, another track's orders
         self.slack = slack                                                 # a lowest price that moves by less than this share leaves the order alone (bw_ahead.py)
@@ -82,7 +83,7 @@ class Sender:
         self.log.append({"at": time.strftime("%H:%M:%S", time.gmtime(self.clock())) + " UTC", "what": what, **k})
 
     def lab(self, b, n, step=1):
-        return S.label({"date": self.day, "venue": b["track"], "race": b["race"], "number": n}, step, "", "Harness")
+        return S.label({"date": self.day, "venue": b["track"], "race": b["race"], "number": n}, step + self.shift, "", "Harness")
 
     def sheet(self, b):
         """A race's orders under the plan in force: [number, horse, lowest, highest price, units, step]."""
@@ -118,7 +119,7 @@ class Sender:
             got = bm.get("/notification/", label=q, page=page, page_size=100)
             out.update({n["id"]: n for n in S.results(got) if isinstance(n, dict) and str(n.get("label") or "").startswith(q) and not n.get("is_canceled")})
             if not isinstance(got, dict) or page >= int(got.get("total_pages") or 1):
-                return [n for n in out.values() if not self.only or any(str(n["label"]).startswith(f"{q}{t}-r") for t in self.only.values())]
+                return [n for n in out.values() if (not self.only or any(str(n["label"]).startswith(f"{q}{t}-r") for t in self.only.values())) and (not self.only or (int(str(n["label"])[-1]) > STEPS) == bool(self.shift))]
             page += 1
 
     def adopt(self, keys):
@@ -189,11 +190,24 @@ class Sender:
         keep = left(); add = sorted((q for q in add if q not in self.on and q[:2] not in keep), key=lambda q: (q[2] > 1, -want[q][1][4]))[:BATCH]; n = self.place(bm, [(q, *want[q]) for q in add]) if add else 0
         return {"cancelled": c, "sent": n, "refused": len(add) - n, "waiting": sum(q[0] in live for q in self.on)}
 
+    def release(self, races):
+        """These races are another run's from now on (the usual feed has their card): cancel what this one has waiting there. What has fired stays, and is said."""
+        mine = [q for q, x in self.on.items() if q[0] in races and "end" not in x and not x.get("stuck")]
+        if not mine:
+            return None
+        bm, c, bad = self.bm(), 0, 0
+        for q in mine:
+            if self.cancel(bm, self.on[q]["id"]):
+                self.note("handed over, cancelled", **self.on.pop(q)); c += 1
+            else:
+                self.on[q]["stuck"] = True; bad += 1; self.note("handed over, but it would not cancel (it may be a bet)", **self.on[q])
+        return {"handed over": c, "would not cancel": bad}
+
     def place(self, bm, rows):
         with tempfile.TemporaryDirectory() as f:
             fn = os.path.join(f, "live.csv"); led = fn.replace(".csv", "-ledger.csv")
             with open(fn, "w", newline="") as fh:
-                w = csv.writer(fh); w.writerow(COLS); w.writerows([self.day, b["track"], b["race"], o[0], o[1], f"{o[2]:.2f}", f"{o[3]:.2f}", o[4], "WIN", o[5]] for _, b, o in rows)
+                w = csv.writer(fh); w.writerow(COLS); w.writerows([self.day, b["track"], b["race"], o[0], o[1], f"{o[2]:.2f}", f"{o[3]:.2f}", o[4], "WIN", o[5] + self.shift] for _, b, o in rows)
             for q, b, o in rows:
                 self.tried[(q, tuple(o))] = self.clock()
             try:
