@@ -1,0 +1,102 @@
+1|4|Star Of Tennyson|False|False
+1|9|Wavelets|False|False
+1|8|Seminyak Sunrise|False|False
+1|11|Lord Lonny|True|False
+1|6|Ambisaam|False|False
+1|14|Tycoon Iggy|True|False
+1|1|Jakbe Nimble|False|False
+1|3|Montoya Mak|False|False
+1|7|Helichrysum|False|False
+1|12|Upcoming|True|False
+1|13|Cirque|True|False
+1|2|Lakes Entrance|False|False
+1|10|La Dupeur|False|False
+1|5|Street Smart Boy|False|False
+2|6|The Lady Venus|False|False
+2|1|Baroness Du Lac|False|False
+2|2|Cracked It|False|False
+2|13|Perlage|True|False
+2|3|Naughty Jamie|False|False
+2|4|Nine Sisters|False|False
+2|5|Ole She Goes|False|False
+2|12|Big Fin|True|False
+2|11|Postcards|True|False
+2|10|She's Too Hard|False|False
+2|9|Eagles Whisper|False|False
+2|7|Brazen Madonna|False|False
+2|8|Chestnut Teal|False|False
+2|14|Ricky Stanicky|True|False
+3|5|Frosted Amber|False|False
+3|12|What About Junior|True|False
+3|11|Hellica|True|False
+3|2|Sibun|False|False
+3|10|Scusies|True|False
+3|9|My Infinity|True|False
+3|1|Bold Amore|False|False
+3|7|Miss Verona|False|False
+3|6|Impede No Moor|False|False
+3|3|Levrier|False|False
+3|8|Soleil D'automne|False|False
+3|4|Xtravalon|False|False
+4|4|Fiorensact|False|False
+4|5|Take The Prize|False|False
+4|1|Spinhof|False|False
+4|3|Whiskey And Beer|False|False
+4|9|Count Of Anjou|True|False
+4|2|Savethebesttillast|False|False
+4|7|Glorious Machine|False|False
+4|11|Stormyfriendship|True|False
+4|12|Koyuga Breeze|True|False
+4|8|Hide Your Assets|False|False
+4|10|Ashen Glow|True|False
+4|6|Foxiet|False|False
+5|9|Adki|True|False
+5|11|Ask For More|True|False
+5|5|Dissalto|False|False
+5|4|Iliad|False|False
+5|10|Kilmister|True|False
+5|6|Amore Lunare|False|False
+5|7|Enigmatise|False|False
+5|3|All In Vain|False|False
+5|12|Immortal Justice|True|False
+5|8|Sweet City Dancer|False|False
+5|2|High Class Roller|False|False
+5|1|Titus Augustus|False|False
+6|1|Royal Infantry|False|False
+6|5|Flying Capital|False|False
+6|9|Alpine Fox|True|False
+6|6|Keep Thinking|False|False
+6|7|Black Aces|False|False
+6|8|Blaze Away|False|False
+6|10|Hellish Lee|True|False
+6|2|Tempt The Gods|False|False
+6|4|French Reign|False|False
+6|3|Tacitly|False|False
+7|5|Fierce Flight|False|False
+7|2|New York Hurricane|False|False
+7|10|Scalextrics|False|False
+7|14|Switch Hit|True|False
+7|11|Our Smokeshow|True|False
+7|4|Rich Champagne|False|False
+7|8|Regal Surge|False|False
+7|7|Bergasun|False|False
+7|1|Chief Little Rock|False|False
+7|12|Ryanman|True|False
+7|9|Happiness|False|False
+7|13|Positivo|True|False
+7|3|Grecian Destiny|False|False
+7|6|Azazel|False|False
+8|12|Kamchatka|True|False
+8|11|Monsoon Reins|True|False
+8|5|Emerald Court|False|False
+8|9|Alpinova|False|False
+8|1|Rain Lord|False|False
+8|6|Roar Hide|False|False
+8|8|Dougie's Dream|False|False
+8|10|Smashing Ruby|False|False
+8|2|Boltonova|False|False
+8|3|Derelict|False|False
+8|14|Boudica Warrior|True|False
+8|13|Ellie's Song|True|False
+8|4|The Crusader|False|False
+8|7|Wild Roses Grow|False|False

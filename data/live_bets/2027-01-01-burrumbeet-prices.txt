@@ -1,0 +1,103 @@
+# Burrumbeet Fri 1 Jan, official going (RAIN UNKNOWN: every weather source failed), final fields; no market yet; PROVISIONAL: 15 runners without a rider; NEW VENUE, SENT (the model has 8 races at this venue, 0 since the 3 Jun holdout)
+1, Star Of Tennyson, 0, 0
+1, Wavelets, 0, 0
+1, Seminyak Sunrise, 0, 0
+1, Lord Lonny, SCR
+1, Ambisaam, 0, 0
+1, Tycoon Iggy, SCR
+1, Jakbe Nimble, 0, 0
+1, Montoya Mak, 0, 0
+1, Helichrysum, 0, 0
+1, Upcoming, SCR
+1, Cirque, SCR
+1, Lakes Entrance, 0, 0
+1, La Dupeur, 0, 0
+1, Street Smart Boy, 0, 0
+2, The Lady Venus, 0, 0
+2, Baroness Du Lac, 0, 0
+2, Cracked It, 0, 0
+2, Perlage, SCR
+2, Naughty Jamie, 0, 0
+2, Nine Sisters, 0, 0
+2, Ole She Goes, 0, 0
+2, Big Fin, SCR
+2, Postcards, SCR
+2, She's Too Hard, 0, 0
+2, Eagles Whisper, 0, 0
+2, Brazen Madonna, 0, 0
+2, Chestnut Teal, 0, 0
+2, Ricky Stanicky, SCR
+3, Frosted Amber, 0, 0
+3, What About Junior, SCR
+3, Hellica, SCR
+3, Sibun, 0, 0
+3, Scusies, SCR
+3, My Infinity, SCR
+3, Bold Amore, 0, 0
+3, Miss Verona, 0, 0
+3, Impede No Moor, 0, 0
+3, Levrier, 0, 0
+3, Soleil D'automne, 0, 0
+3, Xtravalon, 0, 0
+4, Fiorensact, 0, 0
+4, Take The Prize, 0, 0
+4, Spinhof, 0, 0
+4, Whiskey And Beer, 0, 0
+4, Count Of Anjou, SCR
+4, Savethebesttillast, 0, 0
+4, Glorious Machine, 0, 0
+4, Stormyfriendship, SCR
+4, Koyuga Breeze, SCR
+4, Hide Your Assets, 0, 0
+4, Ashen Glow, SCR
+4, Foxiet, 0, 0
+5, Adki, SCR
+5, Ask For More, SCR
+5, Dissalto, 0, 0
+5, Iliad, 0, 0
+5, Kilmister, SCR
+5, Amore Lunare, 0, 0
+5, Enigmatise, 0, 0
+5, All In Vain, 0, 0
+5, Immortal Justice, SCR
+5, Sweet City Dancer, 0, 0
+5, High Class Roller, 0, 0
+5, Titus Augustus, 0, 0
+6, Royal Infantry, 0, 0
+6, Flying Capital, 0, 0
+6, Alpine Fox, SCR
+6, Keep Thinking, 0, 0
+6, Black Aces, 0, 0
+6, Blaze Away, 0, 0
+6, Hellish Lee, SCR
+6, Tempt The Gods, 0, 0
+6, French Reign, 0, 0
+6, Tacitly, 0, 0
+7, Fierce Flight, 0, 0
+7, New York Hurricane, 0, 0
+7, Scalextrics, 0, 0
+7, Switch Hit, SCR
+7, Our Smokeshow, SCR
+7, Rich Champagne, 0, 0
+7, Regal Surge, 0, 0
+7, Bergasun, 0, 0
+7, Chief Little Rock, 0, 0
+7, Ryanman, SCR
+7, Happiness, 0, 0
+7, Positivo, SCR
+7, Grecian Destiny, 0, 0
+7, Azazel, 0, 0
+8, Kamchatka, SCR
+8, Monsoon Reins, SCR
+8, Emerald Court, 0, 0
+8, Alpinova, 0, 0
+8, Rain Lord, 0, 0
+8, Roar Hide, 0, 0
+8, Dougie's Dream, 0, 0
+8, Smashing Ruby, 0, 0
+8, Boltonova, 0, 0
+8, Derelict, 0, 0
+8, Boudica Warrior, SCR
+8, Ellie's Song, SCR
+8, The Crusader, 0, 0
+8, Wild Roses Grow, 0, 0
