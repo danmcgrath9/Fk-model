@@ -1338,3 +1338,7 @@ several run in turn from 5:12am to 10:45pm: each one ends with its orders still 
 Orders are cleared only once every race that day has opened or started, or at 10:45pm. An order still waiting three minutes after its own race opened
 is cancelled, as before. Checked with a pretend BetMatic (6 orders handed over: none cancelled, none doubled) and a practice that sent
 nothing (35 races, 25 already open and 10 still shut; self-test agrees; 13 polls). The first practice crashed on a name clash; fixed.
+
+**A moved meeting (29 Dec 2026).** Mildura was moved from Tuesday evening to Wednesday afternoon for the heat (HRV, 27 Dec). The usual feed was right to
+leave it out on Tuesday; the beta feed listed it on both days, so orders sat on a meeting that was not being run (none could fire). A beta race that one of
+the next three days lists again, same track and half the horses or more, is now left out of the earlier day.

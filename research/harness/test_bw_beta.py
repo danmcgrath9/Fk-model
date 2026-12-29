@@ -35,6 +35,15 @@ assert Feed(two, {"MILDURA": 9}).fill(none, "d", up)[1] == both and Feed(two, {"
 g = Feed(two, {"MILDURA": 9}); rows, _ = cards(none, none, False, None, up, (g.day("d"), g.thin, g.seen)); assert set(rows.bw_race) == both and not rows.duplicated(["race_number", "horse_name"]).any()
 rows, opened = cards(none, race(1, "x1", 3.0), False, None, up, (g.day("d"), g.thin, {"NEWCASTLE": 9})); assert opened == {"MILDURA|1"} and "NEWCASTLE|1" not in set(rows.bw_race) and rows.bw_race.nunique() == 1       # open under one name: not ordered under the other
 
+# a meeting moved to the next day and still listed on both: the later card stands; another track, or a few shared horses, moves nothing
+import pandas as pd, bw_beta as Z
+mv = lambda t, r, hs: pd.DataFrame({"bw_race": f"{t}|{r}", "bw_track": t, "horse_name": hs, "scratched": [False] * len(hs)})
+tue = pd.concat([mv("MILDURA", 1, ["A", "B", "C", "D"]), mv("MILDURA", 2, ["E", "F", "G", "H"]), mv("BENDIGO", 1, ["I", "J", "K"])])
+assert Z.moved(tue, [mv("MILDURA", 3, ["A", "B", "C", "X"]), mv("MILDURA", 2, ["E", "Y", "Z", "W"]), mv("MELTON", 1, ["I", "J", "K"])]) == {"MILDURA|1"} and Z.moved(tue, [pd.DataFrame()]) == set()
+c = Z.Cards.__new__(Z.Cards); c.gone = {}; c.listed = lambda d, every=0: tue if str(d) == "2026-12-29" else mv("MILDURA", 1, ["A", "B", "C", "D"]) if str(d) == "2026-12-30" else pd.DataFrame()
+assert set(c.day("2026-12-29").bw_race) == {"MILDURA|2", "BENDIGO|1"} and set(c.day("2026-12-30").bw_race) == {"MILDURA|1"}
+
+
 class BM:
     """Enough of BetMatic: orders by label, cancel, bets."""
     held = {}; stuck = set()

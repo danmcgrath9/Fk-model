@@ -106,19 +106,35 @@ def repeats(d, taken, seen=None):
     return out
 
 
+def moved(d, later):
+    """Races of d that a later day lists again: the same track, half or more of the same horses. (29 Dec 2026: Mildura was moved from Tuesday evening to Wednesday
+    afternoon for the heat, the feed went on listing both, and orders sat on a meeting that was not going to be run.) The later card is the one that stands."""
+    held = lambda x: {k: (g.bw_track.iloc[0], set(g.horse_name[~g.scratched.astype(bool)].dropna())) for k, g in x.groupby("bw_race")} if len(x) else {}
+    after = [v for x in later for v in held(x).values() if v[1]]
+    return {k for k, (t, h) in held(d).items() if h and any(t == u and len(h & o) >= .5 * min(len(h), len(o)) for u, o in after)}
+
+
 class Cards:
     """The beta feed's cards for any day, in the history's own spelling, looked at again every `every` seconds; a failed look leaves the last card standing."""
     def __init__(self, hist, every=120, s=None):
-        self.hist, self.book, self.every, self.s, self.venues, self.got = hist, spelling(hist), every, s or session(), {}, {}
+        self.hist, self.book, self.every, self.s, self.venues, self.got = hist, spelling(hist), every, s or session(), {}, {}; self.gone = {}
         self.seen = hist.drop_duplicates("bw_race").bw_track.value_counts().to_dict()
 
     def day(self, day):
-        """Every runner the beta feed lists that day, races as track|number."""
+        """Every runner the beta feed lists that day, races as track|number, without the races it lists again on one of the next three days."""
+        from datetime import date, timedelta
+        d = self.listed(day); out = moved(d, [self.listed(date.fromisoformat(str(day)) + timedelta(days=i), 1800) for i in (1, 2, 3)]) if len(d) else set()
+        if out != self.gone.get(str(day), set()):
+            self.gone[str(day)] = out; print(f"beta feed, {day}: {len(out)} races are listed again on a later day and left out", flush=True)
+        return d[~d.bw_race.isin(out)] if out else d
+
+    def listed(self, day, every=0):
+        """Every runner the beta feed lists that day, as it stands."""
         import pandas as pd
         from greyhound.betwatch import compact
         from bw_data import runner_rows
         at, d = self.got.get(str(day), (-1e9, pd.DataFrame()))
-        if time.time() - at > self.every:
+        if time.time() - at > max(self.every, every):
             try:
                 z = pd.DataFrame([x for r in fetch_day(self.s, day, states=self.venues) for x in runner_rows(compact(r))])
                 for c in ("driver", "trainer") if len(z) else ():
