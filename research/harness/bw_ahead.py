@@ -118,7 +118,15 @@ class Day:
 def clear_ahead(today):
     bad = 0
     for i in range(1, DAYS + 1):
-        d = today + timedelta(days=i); r = Sender(d, 0, "", []).clear("asked"); bad += r[1]; print(f"harness orders of {d}: {r[0]} still waiting cancelled, {r[1]} would not cancel", flush=True)
+        d = today + timedelta(days=i); r = None
+        for go in range(8):                                        # BetMatic can take over 30s to answer (29 Dec 2026: it stopped a clear half way); what is left is asked again
+            try:
+                r = Sender(d, 0, "", []).clear("asked"); break
+            except Exception as e:                                 # noqa: BLE001
+                print(f"harness orders of {d}: {type(e).__name__}, asking again", flush=True); time.sleep(10)
+        if r is None:
+            bad += 1; print(f"harness orders of {d}: COULD NOT CLEAR", flush=True); continue
+        bad += r[1]; print(f"harness orders of {d}: {r[0]} still waiting cancelled, {r[1]} would not cancel", flush=True)
     return bad
 
 
