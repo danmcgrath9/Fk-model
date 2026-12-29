@@ -43,3 +43,25 @@ def test_a_500_is_tried_again(monkeypatch, tmp_path, capsys):
     run(monkeypatch, tmp_path, f, waiting=False)
     assert f.asked == ["11"] + ["12"] * 3 + ["13"] * 4
     assert "1 NOT CANCELLED" in capsys.readouterr().out
+
+
+def test_a_cancel_betmatic_does_not_answer_is_tried_again_and_the_rest_still_go(tmp_path, monkeypatch, capsys):
+    # 29 Dec 2026: one read timeout ended the run with 184 of 418 orders still on
+    import argparse, requests
+    from betmatic import betmatic_send as B
+    led = tmp_path / "l.csv"
+    led.write_text("race,number,label,notification_ids\n1,1,a,11\n1,2,b,12&13\n")
+    asked = []
+
+    class Slow:
+        def post(self, path, body=None):
+            i = path.split("/")[2]; asked.append(i)
+            if i == "13" or (i == "11" and asked.count("11") == 1):
+                raise requests.exceptions.ReadTimeout("slow")
+            return 200, "OK"
+
+    monkeypatch.setattr(B, "BM", Slow); monkeypatch.setattr(B.time, "sleep", lambda s: None)
+    B.cancel(argparse.Namespace(ledger=str(led), race="", number="", send=True, waiting=False))
+    out = capsys.readouterr().out
+    assert asked == ["11", "11", "12", "13", "13", "13", "13"]
+    assert "11 200 OK" in out and "12 200 OK" in out and "1 NOT CANCELLED" in out

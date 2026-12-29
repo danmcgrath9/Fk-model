@@ -405,14 +405,19 @@ def cancel(a):
     left = 0
     for i in ids:
         for k in range(4):
-            code, resp = bm.post(f"/notification/{i}/cancel/")
+            # 29 Dec 2026: one cancel took over 30s to answer and the run died with 184 of 418 orders still on. Cancelling
+            # an order twice is harmless (the second answers 400), so no answer is tried again like a 5xx
+            try:
+                code, resp = bm.post(f"/notification/{i}/cancel/")
+            except (requests.exceptions.Timeout, requests.exceptions.ConnectionError):
+                code, resp = 599, "no answer"
             if code < 500:
                 break
             time.sleep(2 * (k + 1))
         print(i, code, resp)
         left += code >= 500
     if left:
-        print(f"{left} NOT CANCELLED: BetMatic answered 5xx four times; run it again")
+        print(f"{left} NOT CANCELLED: BetMatic answered 5xx, or not at all, four times; run it again")
 
 
 def pending(a):
