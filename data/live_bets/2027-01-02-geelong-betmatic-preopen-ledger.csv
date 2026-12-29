@@ -1,0 +1,81 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-02-geelong-r10-n11-s1,10,11,Mathematician,2.20,11.26,326,14303231,Notification has been scheduled.
+fk-2027-01-02-geelong-r1-n1-s1,1,1,Carriedo,2.66,13.47,248,14303233,Notification has been scheduled.
+fk-2027-01-02-geelong-r9-n8-s1,9,8,Hankee Alpha,3.57,17.81,166,14303236,Notification has been scheduled.
+fk-2027-01-02-geelong-r2-n5-s1,2,5,Sodapop,5.29,15.01,119,14303239,Notification has been scheduled.
+fk-2027-01-02-geelong-r4-n4-s1,4,4,Catch The Moon,5.47,25.41,114,14303241,Notification has been scheduled.
+fk-2027-01-02-geelong-r2-n2-s1,2,2,Luna Vega,5.62,26.06,111,14303244,Notification has been scheduled.
+fk-2027-01-02-geelong-r8-n8-s1,8,8,Guerite,6.01,27.76,103,14303247,Notification has been scheduled.
+fk-2027-01-02-geelong-r8-n11-s1,8,11,Test Of Love,5.97,27.62,103,14303249,Notification has been scheduled.
+fk-2027-01-02-geelong-r7-n7-s1,7,7,Jackpot Park,6.59,30.32,92,14303252,Notification has been scheduled.
+fk-2027-01-02-geelong-r2-n1-s1,2,1,Running Rich,6.87,31.56,88,14303255,Notification has been scheduled.
+fk-2027-01-02-geelong-r6-n8-s1,6,8,Arcandam,7.10,32.54,85,14303257,Notification has been scheduled.
+fk-2027-01-02-geelong-r7-n3-s1,7,3,Lofty Thoughts,7.64,34.90,78,14303260,Notification has been scheduled.
+fk-2027-01-02-geelong-r1-n5-s1,1,5,Escarpa,8.40,38.21,70,14303263,Notification has been scheduled.
+fk-2027-01-02-geelong-r9-n1-s1,9,1,She's Got Pizzazz,8.43,38.31,70,14303265,Notification has been scheduled.
+fk-2027-01-02-geelong-r5-n8-s1,5,8,Orovero,8.56,38.87,69,14303268,Notification has been scheduled.
+fk-2027-01-02-geelong-r6-n9-s1,6,9,Everain,8.56,38.89,69,14303271,Notification has been scheduled.
+fk-2027-01-02-geelong-r1-n4-s1,1,4,Sussex Duchess,8.65,39.26,68,14303273,Notification has been scheduled.
+fk-2027-01-02-geelong-r6-n2-s1,6,2,Laa De Sha,8.84,40.08,66,14303276,Notification has been scheduled.
+fk-2027-01-02-geelong-r5-n9-s1,5,9,Dame Of Dubai,9.05,40.98,65,14303278,Notification has been scheduled.
+fk-2027-01-02-geelong-r5-n3-s1,5,3,Harbour Town,9.03,40.92,65,14303281,Notification has been scheduled.
+fk-2027-01-02-geelong-r4-n3-s1,4,3,Bold Strike,9.53,43.06,62,14303283,Notification has been scheduled.
+fk-2027-01-02-geelong-r3-n1-s1,3,1,The Ecstacy,9.91,15.01,59,14303286,Notification has been scheduled.
+fk-2027-01-02-geelong-r4-n10-s1,4,10,Royal Emblem,11.02,49.43,52,14303289,Notification has been scheduled.
+fk-2027-01-02-geelong-r8-n3-s1,8,3,Presser,12.12,54.11,48,14303292,Notification has been scheduled.
+fk-2027-01-02-geelong-r9-n13-s1,9,13,Kokako,12.23,54.59,47,14303295,Notification has been scheduled.
+fk-2027-01-02-geelong-r7-n6-s1,7,6,Heiwana Tamashi,12.57,56.04,46,14303298,Notification has been scheduled.
+fk-2027-01-02-geelong-r10-n3-s1,10,3,Stoli Bolli,12.29,54.83,46,14303301,Notification has been scheduled.
+fk-2027-01-02-geelong-r10-n8-s1,10,8,Verdoux,17.14,75.25,33,14303303,Notification has been scheduled.
+fk-2027-01-02-geelong-r9-n8-s4,9,8,Hankee Alpha,6.53,17.81,217,14303306,Notification has been scheduled.
+fk-2027-01-02-geelong-r1-n1-s4,1,1,Carriedo,4.94,13.47,186,14303309,Notification has been scheduled.
+fk-2027-01-02-geelong-r2-n5-s3,2,5,Sodapop,9.03,15.01,145,14303311,Notification has been scheduled.
+fk-2027-01-02-geelong-r4-n4-s3,4,4,Catch The Moon,9.32,25.41,140,14303314,Notification has been scheduled.
+fk-2027-01-02-geelong-r2-n2-s3,2,2,Luna Vega,9.56,26.06,136,14303317,Notification has been scheduled.
+fk-2027-01-02-geelong-r8-n8-s3,8,8,Guerite,10.18,27.76,126,14303320,Notification has been scheduled.
+fk-2027-01-02-geelong-r8-n11-s3,8,11,Test Of Love,10.13,27.62,126,14303323,Notification has been scheduled.
+fk-2027-01-02-geelong-r7-n7-s3,7,7,Jackpot Park,11.12,30.32,114,14303325,Notification has been scheduled.
+fk-2027-01-02-geelong-r2-n1-s3,2,1,Running Rich,11.58,31.56,108,14303328,Notification has been scheduled.
+fk-2027-01-02-geelong-r6-n8-s3,6,8,Arcandam,11.94,32.54,104,14303331,Notification has been scheduled.
+fk-2027-01-02-geelong-r7-n3-s3,7,3,Lofty Thoughts,12.80,34.90,96,14303334,Notification has been scheduled.
+fk-2027-01-02-geelong-r10-n11-s4,10,11,Mathematician,4.13,11.26,95,14303337,Notification has been scheduled.
+fk-2027-01-02-geelong-r1-n5-s3,1,5,Escarpa,14.01,38.21,86,14303339,Notification has been scheduled.
+fk-2027-01-02-geelong-r9-n1-s3,9,1,She's Got Pizzazz,14.05,38.31,86,14303342,Notification has been scheduled.
+fk-2027-01-02-geelong-r5-n8-s3,5,8,Orovero,14.26,38.87,85,14303344,Notification has been scheduled.
+fk-2027-01-02-geelong-r6-n9-s3,6,9,Everain,14.26,38.89,85,14303347,Notification has been scheduled.
+fk-2027-01-02-geelong-r1-n4-s3,1,4,Sussex Duchess,14.40,39.26,84,14303350,Notification has been scheduled.
+fk-2027-01-02-geelong-r6-n2-s3,6,2,Laa De Sha,14.70,40.08,82,14303352,Notification has been scheduled.
+fk-2027-01-02-geelong-r5-n9-s3,5,9,Dame Of Dubai,15.03,40.98,80,14303355,Notification has been scheduled.
+fk-2027-01-02-geelong-r5-n3-s3,5,3,Harbour Town,15.01,40.92,80,14303357,Notification has been scheduled.
+fk-2027-01-02-geelong-r4-n3-s3,4,3,Bold Strike,15.80,43.06,76,14303360,Notification has been scheduled.
+fk-2027-01-02-geelong-r10-n11-s2,10,11,Mathematician,2.75,11.26,66,14303363,Notification has been scheduled.
+fk-2027-01-02-geelong-r1-n1-s2,1,1,Carriedo,3.33,13.47,55,14303366,Notification has been scheduled.
+fk-2027-01-02-geelong-r9-n8-s3,9,8,Hankee Alpha,4.71,17.81,36,14303369,Notification has been scheduled.
+fk-2027-01-02-geelong-r2-n5-s2,2,5,Sodapop,6.61,15.01,26,14303371,Notification has been scheduled.
+fk-2027-01-02-geelong-r4-n4-s2,4,4,Catch The Moon,6.84,25.41,25,14303374,Notification has been scheduled.
+fk-2027-01-02-geelong-r2-n2-s2,2,2,Luna Vega,7.03,26.06,24,14303377,Notification has been scheduled.
+fk-2027-01-02-geelong-r8-n8-s2,8,8,Guerite,7.51,27.76,23,14303379,Notification has been scheduled.
+fk-2027-01-02-geelong-r8-n11-s2,8,11,Test Of Love,7.46,27.62,23,14303382,Notification has been scheduled.
+fk-2027-01-02-geelong-r7-n7-s2,7,7,Jackpot Park,8.24,30.32,21,14303384,Notification has been scheduled.
+fk-2027-01-02-geelong-r2-n1-s2,2,1,Running Rich,8.59,31.56,20,14303387,Notification has been scheduled.
+fk-2027-01-02-geelong-r6-n8-s2,6,8,Arcandam,8.88,32.54,20,14303390,Notification has been scheduled.
+fk-2027-01-02-geelong-r7-n3-s2,7,3,Lofty Thoughts,9.55,34.90,18,14303392,Notification has been scheduled.
+fk-2027-01-02-geelong-r1-n5-s2,1,5,Escarpa,10.50,38.21,16,14303395,Notification has been scheduled.
+fk-2027-01-02-geelong-r1-n4-s2,1,4,Sussex Duchess,10.81,39.26,16,14303397,Notification has been scheduled.
+fk-2027-01-02-geelong-r5-n8-s2,5,8,Orovero,10.70,38.87,16,14303400,Notification has been scheduled.
+fk-2027-01-02-geelong-r6-n9-s2,6,9,Everain,10.70,38.89,16,14303403,Notification has been scheduled.
+fk-2027-01-02-geelong-r6-n2-s2,6,2,Laa De Sha,11.05,40.08,16,14303405,Notification has been scheduled.
+fk-2027-01-02-geelong-r9-n1-s2,9,1,She's Got Pizzazz,10.54,38.31,16,14303408,Notification has been scheduled.
+fk-2027-01-02-geelong-r5-n9-s2,5,9,Dame Of Dubai,11.31,40.98,15,14303411,Notification has been scheduled.
+fk-2027-01-02-geelong-r5-n3-s2,5,3,Harbour Town,11.29,40.92,15,14303413,Notification has been scheduled.
+fk-2027-01-02-geelong-r3-n1-s2,3,1,The Ecstacy,12.39,15.01,14,14303416,Notification has been scheduled.
+fk-2027-01-02-geelong-r4-n3-s2,4,3,Bold Strike,11.91,43.06,14,14303419,Notification has been scheduled.
+fk-2027-01-02-geelong-r9-n8-s2,9,8,Hankee Alpha,4.00,17.81,14,14303422,Notification has been scheduled.
+fk-2027-01-02-geelong-r10-n11-s3,10,11,Mathematician,4.00,11.26,13,14303424,Notification has been scheduled.
+fk-2027-01-02-geelong-r4-n10-s2,4,10,Royal Emblem,13.77,49.43,12,14303427,Notification has been scheduled.
+fk-2027-01-02-geelong-r10-n3-s2,10,3,Stoli Bolli,15.36,54.83,12,14303430,Notification has been scheduled.
+fk-2027-01-02-geelong-r1-n1-s3,1,1,Carriedo,4.00,13.47,11,14303433,Notification has been scheduled.
+fk-2027-01-02-geelong-r7-n6-s2,7,6,Heiwana Tamashi,15.71,56.04,11,14303435,Notification has been scheduled.
+fk-2027-01-02-geelong-r8-n3-s2,8,3,Presser,15.15,54.11,11,14303438,Notification has been scheduled.
+fk-2027-01-02-geelong-r9-n13-s2,9,13,Kokako,15.29,54.59,11,14303442,Notification has been scheduled.
+fk-2027-01-02-geelong-r10-n8-s2,10,8,Verdoux,21.43,75.25,8,14303445,Notification has been scheduled.
