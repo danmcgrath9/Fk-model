@@ -96,17 +96,17 @@ def test_a_track_has_one_name_and_races_13_and_on_are_found():
 def test_betmatics_own_result_is_the_result():
     done = lambda r, status, profit: {**r, "status": status, "profit": profit}
     f = feed()
-    won = [done(rec("mount-gambier", 2, 1, "10", "4.0"), "Won", "30.00"), done(rec("mount-gambier", 2, 1, "5", "4.0"), "Won", "15")]   # before TAB's 10%
+    won = [done(rec("mount-gambier", 2, 1, "10", "4.0"), "Won", "29.20"), done(rec("mount-gambier", 2, 1, "5", "4.0"), "Won", "14.6")]   # as BetMatic has it, 2% already off
     lost, back = done(rec("healesville", 5, 4, "8", "2.5"), "Lost", -8), done(rec("healesville", 5, 5, "6", "9.0"), "Refund", 0)
-    won = [{**r, "deduction": d} for r, d in zip(won, ("10%", 10.0))]
+    won = [{**r, "deduction": d} for r, d in zip(won, ("2.000%", 2.0))]
     wait, no = done(rec("healesville", 5, 6, "4", "9.0"), "", None), done(rec("mount-gambier", 2, 3, "4", None, False, "x"), "", None)
     rs = G.settled(won + [lost, back, wait, no], f)
-    assert [(r["dog"], r["status"], r["profit"], r["ded"]) for r in rs] == [("D", "Refund", 0.0, None), ("E", "waiting", None, None), ("First Up", "Lost", -8.0, None), ("Late One", "Won", 40.5, .1)]
+    assert [(r["dog"], r["status"], r["profit"], r["ded"]) for r in rs] == [("D", "Refund", 0.0, None), ("E", "waiting", None, None), ("First Up", "Lost", -8.0, None), ("Late One", "Won", 43.8, .02)]
     a = G.result_lines(rs)
-    assert a[4] == "| Mount Gambier | R2 | 1 | Late One | $15 | $4.00 | 10% | Won | +$40.50 |"
-    assert a[5] == "3 bets, 2 settled, 1 won, $23 staked on the settled, net +$32.50" and a[6] == "REFUND: Healesville R5 D $6" and a[7].startswith("NOT SETTLED YET: Healesville R5 E")
+    assert a[4] == "| Mount Gambier | R2 | 1 | Late One | $15 | $4.00 | 2% | Won | +$43.80 |"
+    assert a[5] == "3 bets, 2 settled, 1 won, $23 staked on the settled, net +$35.80" and a[6] == "REFUND: Healesville R5 D $6" and a[7].startswith("NOT SETTLED YET: Healesville R5 E")
     assert G.settled([won[0], {**won[1], "status": "Lost", "profit": -5}], f)[0]["status"] == "check" and G.result_lines([]) == ["no bets"]
-    plain = [{**r, "deduction": "0%"} for r in won]                                  # what BetMatic really sends
+    plain = [{**r, "deduction": "0%", "profit": p} for r, p in zip(won, ("30.00", "15"))]        # its record of a bet with none
     out = next(x for q in f["races"] if q["track"] == "Mount Gambier" and q["race"] == 2 for x in q["dogs"] if x["n"] != 1)
     out["tab_open"], out["out"] = out.get("tab_open") or [5.0, "2026-12-26T20:00:00Z"], "2099-01-01T00:00:00Z"
     b = G.result_lines(G.settled(plain, f))
