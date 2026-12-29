@@ -303,3 +303,4 @@ horses that were a bet at TAB's open.
 - Flemington (Thu 31 Dec, VIC metro) R3 opened 11:50am Tue 29 Dec, on its own, 36 minutes after final fields: Everain $15 against $11.57, $53 due, $45 on at $15; TAB rejected the $8 second order. Our orders went in at 11:27am. Bot had a price 5 seconds after the fire.
 - Flemington (Thu 31 Dec) R4 opened 11:55:48am Tue 29 Dec: Inevitable Award $6.00 against $4.92, $118 due, $0 on: "not accepted" 12 seconds into review while the price fell to $3.90 (inside 96 seconds of the open). Founder: a fast price move, not a rejection.
 - Flemington (Thu 31 Dec) R2 opened 12:05pm Tue 29 Dec: Maisy $9.00 against $8.42, $64 due, $64 on at $9.50 (TAB accepted in full, 12:06:11pm, 13 seconds in review).
+- Flemington (Thu 31 Dec) R1 opened 12:12pm, R5 12:42pm and R6 1:11pm Tue 29 Dec: nothing due, every top-3 horse opened below our minimum (closest: R5 Royal Flare $7.50 against $7.73).
