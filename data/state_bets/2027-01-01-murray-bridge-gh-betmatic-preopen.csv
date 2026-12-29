@@ -1,0 +1,69 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2027-01-01,Murray Bridge Gh,1,,1,By Hand,WIN,5.79,26.80,2.15,108,1 of 3,2.15u,4.47,
+2027-01-01,Murray Bridge Gh,1,,1,By Hand,WIN,7.24,26.80,0.47,24,2 of 3,2.62u,4.47,
+2027-01-01,Murray Bridge Gh,1,,1,By Hand,WIN,9.83,26.80,2.62,131,3 of 3,5.24u,4.47,opens $9.83+ (2.2x ours): stake doubled
+2027-01-01,Murray Bridge Gh,1,,11,Secret Alliance,WIN,8.37,15.01,1.41,70,1 of 3,1.41u,6.35,EARLY: $15 or shorter only
+2027-01-01,Murray Bridge Gh,1,,11,Secret Alliance,WIN,10.46,15.01,0.33,16,2 of 3,1.74u,6.35,EARLY: $15 or shorter only
+2027-01-01,Murray Bridge Gh,1,,11,Secret Alliance,WIN,13.97,15.01,1.74,87,3 of 3,3.48u,6.35,EARLY: $15 or shorter only; opens $13.97+ (2.2x ours): stake doubled
+2027-01-01,Murray Bridge Gh,1,,4,Street Legal,WIN,7.34,33.61,1.64,82,1 of 3,1.64u,5.60,
+2027-01-01,Murray Bridge Gh,1,,4,Street Legal,WIN,9.18,33.61,0.37,18,2 of 3,2.01u,5.60,
+2027-01-01,Murray Bridge Gh,1,,4,Street Legal,WIN,12.33,33.61,2.01,100,3 of 3,4.02u,5.60,opens $12.33+ (2.2x ours): stake doubled
+2027-01-01,Murray Bridge Gh,2,,4,Favourite Chair,WIN,5.51,25.56,2.28,114,1 of 3,2.28u,4.26,
+2027-01-01,Murray Bridge Gh,2,,4,Favourite Chair,WIN,6.89,25.56,0.50,25,2 of 3,2.78u,4.26,
+2027-01-01,Murray Bridge Gh,2,,4,Favourite Chair,WIN,9.38,25.56,2.78,139,3 of 3,5.56u,4.26,opens $9.38+ (2.2x ours): stake doubled
+2027-01-01,Murray Bridge Gh,2,,6,Pure Crown,WIN,3.99,19.82,2.87,144,1 of 4,2.87u,3.30,opens under $4: edge 1.15
+2027-01-01,Murray Bridge Gh,2,,6,Pure Crown,WIN,4.22,19.82,0.27,14,2 of 4,3.14u,3.30,
+2027-01-01,Murray Bridge Gh,2,,6,Pure Crown,WIN,5.27,19.82,0.64,32,3 of 4,3.78u,3.30,
+2027-01-01,Murray Bridge Gh,2,,6,Pure Crown,WIN,7.27,19.82,3.78,189,4 of 4,7.56u,3.30,opens $7.27+ (2.2x ours): stake doubled
+2027-01-01,Murray Bridge Gh,3,,13,Flaming Phoenix,WIN,5.31,24.70,2.37,118,1 of 3,2.37u,4.12,
+2027-01-01,Murray Bridge Gh,3,,13,Flaming Phoenix,WIN,6.64,24.70,0.52,26,2 of 3,2.89u,4.12,
+2027-01-01,Murray Bridge Gh,3,,13,Flaming Phoenix,WIN,9.06,24.70,2.89,144,3 of 3,5.78u,4.12,opens $9.06+ (2.2x ours): stake doubled
+2027-01-01,Murray Bridge Gh,3,,4,Swiss Maximus,WIN,8.69,15.01,1.36,68,1 of 3,1.36u,6.57,EARLY: $15 or shorter only
+2027-01-01,Murray Bridge Gh,3,,4,Swiss Maximus,WIN,10.86,15.01,0.31,16,2 of 3,1.67u,6.57,EARLY: $15 or shorter only
+2027-01-01,Murray Bridge Gh,3,,4,Swiss Maximus,WIN,14.47,15.01,1.67,84,3 of 3,3.34u,6.57,EARLY: $15 or shorter only; opens $14.47+ (2.2x ours): stake doubled
+2027-01-01,Murray Bridge Gh,3,,9,Zeus Lightning,WIN,3.96,15.01,2.89,144,1 of 4,2.89u,3.28,EARLY: $15 or shorter only; opens under $4: edge 1.15
+2027-01-01,Murray Bridge Gh,3,,9,Zeus Lightning,WIN,4.19,15.01,0.28,14,2 of 4,3.17u,3.28,EARLY: $15 or shorter only
+2027-01-01,Murray Bridge Gh,3,,9,Zeus Lightning,WIN,5.24,15.01,0.65,32,3 of 4,3.82u,3.28,EARLY: $15 or shorter only
+2027-01-01,Murray Bridge Gh,3,,9,Zeus Lightning,WIN,7.23,15.01,3.82,191,4 of 4,7.64u,3.28,EARLY: $15 or shorter only; opens $7.23+ (2.2x ours): stake doubled
+2027-01-01,Murray Bridge Gh,4,,2,Sungazer,WIN,4.62,15.01,2.81,140,1 of 3,2.81u,3.60,EARLY: $15 or shorter only
+2027-01-01,Murray Bridge Gh,4,,2,Sungazer,WIN,5.78,15.01,0.59,30,2 of 3,3.40u,3.60,EARLY: $15 or shorter only
+2027-01-01,Murray Bridge Gh,4,,2,Sungazer,WIN,7.93,15.01,3.40,170,3 of 3,6.80u,3.60,EARLY: $15 or shorter only; opens $7.93+ (2.2x ours): stake doubled
+2027-01-01,Murray Bridge Gh,4,,3,Thinkimacelebrity,WIN,10.12,45.59,1.15,57,1 of 3,1.15u,7.60,
+2027-01-01,Murray Bridge Gh,4,,3,Thinkimacelebrity,WIN,12.65,45.59,0.27,14,2 of 3,1.42u,7.60,
+2027-01-01,Murray Bridge Gh,4,,3,Thinkimacelebrity,WIN,16.72,45.59,1.42,71,3 of 3,2.84u,7.60,opens $16.72+ (2.2x ours): stake doubled
+2027-01-01,Murray Bridge Gh,4,,13,Vega Now,WIN,3.96,19.65,2.91,146,1 of 4,2.91u,3.28,opens under $4: edge 1.15
+2027-01-01,Murray Bridge Gh,4,,13,Vega Now,WIN,4.18,19.65,0.26,13,2 of 4,3.17u,3.28,
+2027-01-01,Murray Bridge Gh,4,,13,Vega Now,WIN,5.22,19.65,0.65,32,3 of 4,3.82u,3.28,
+2027-01-01,Murray Bridge Gh,4,,13,Vega Now,WIN,7.21,19.65,3.82,191,4 of 4,7.64u,3.28,opens $7.21+ (2.2x ours): stake doubled
+2027-01-01,Murray Bridge Gh,5,,5,Crossoverkid,WIN,7.49,34.24,1.60,80,1 of 3,1.60u,5.71,
+2027-01-01,Murray Bridge Gh,5,,5,Crossoverkid,WIN,9.36,34.24,0.37,18,2 of 3,1.97u,5.71,
+2027-01-01,Murray Bridge Gh,5,,5,Crossoverkid,WIN,12.56,34.24,1.97,98,3 of 3,3.94u,5.71,opens $12.56+ (2.2x ours): stake doubled
+2027-01-01,Murray Bridge Gh,5,,1,Flaming Navy,WIN,7.05,32.32,1.71,86,1 of 3,1.71u,5.39,
+2027-01-01,Murray Bridge Gh,5,,1,Flaming Navy,WIN,8.81,32.32,0.39,20,2 of 3,2.10u,5.39,
+2027-01-01,Murray Bridge Gh,5,,1,Flaming Navy,WIN,11.86,32.32,2.10,105,3 of 3,4.20u,5.39,opens $11.86+ (2.2x ours): stake doubled
+2027-01-01,Murray Bridge Gh,5,,3,Sandastan,WIN,7.73,35.30,1.54,77,1 of 3,1.54u,5.88,
+2027-01-01,Murray Bridge Gh,5,,3,Sandastan,WIN,9.66,35.30,0.36,18,2 of 3,1.90u,5.88,
+2027-01-01,Murray Bridge Gh,5,,3,Sandastan,WIN,12.95,35.30,1.90,95,3 of 3,3.80u,5.88,opens $12.95+ (2.2x ours): stake doubled
+2027-01-01,Murray Bridge Gh,6,,5,Chilli Crab,WIN,6.80,31.22,1.79,90,1 of 3,1.79u,5.20,
+2027-01-01,Murray Bridge Gh,6,,5,Chilli Crab,WIN,8.50,31.22,0.40,20,2 of 3,2.19u,5.20,
+2027-01-01,Murray Bridge Gh,6,,5,Chilli Crab,WIN,11.45,31.22,2.19,110,3 of 3,4.38u,5.20,opens $11.45+ (2.2x ours): stake doubled
+2027-01-01,Murray Bridge Gh,6,,6,De Luca,WIN,10.23,46.07,1.14,57,1 of 3,1.14u,7.68,
+2027-01-01,Murray Bridge Gh,6,,6,De Luca,WIN,12.79,46.07,0.26,13,2 of 3,1.40u,7.68,
+2027-01-01,Murray Bridge Gh,6,,6,De Luca,WIN,16.90,46.07,1.40,70,3 of 3,2.80u,7.68,opens $16.90+ (2.2x ours): stake doubled
+2027-01-01,Murray Bridge Gh,6,,2,Smashing Nova,WIN,11.31,50.68,1.02,51,1 of 2,1.02u,8.45,
+2027-01-01,Murray Bridge Gh,6,,2,Smashing Nova,WIN,14.14,50.68,0.24,12,2 of 2,1.26u,8.45,
+2027-01-01,Murray Bridge Gh,7,,8,Carnival Riches,WIN,6.68,30.72,1.82,91,1 of 3,1.82u,5.12,
+2027-01-01,Murray Bridge Gh,7,,8,Carnival Riches,WIN,8.35,30.72,0.41,20,2 of 3,2.23u,5.12,
+2027-01-01,Murray Bridge Gh,7,,8,Carnival Riches,WIN,11.27,30.72,2.23,112,3 of 3,4.46u,5.12,opens $11.27+ (2.2x ours): stake doubled
+2027-01-01,Murray Bridge Gh,7,,10,Greatestofease,WIN,12.23,54.58,0.94,47,1 of 2,0.94u,9.10,
+2027-01-01,Murray Bridge Gh,7,,10,Greatestofease,WIN,15.29,54.58,0.22,11,2 of 2,1.16u,9.10,
+2027-01-01,Murray Bridge Gh,7,,6,Jack Rabbit,WIN,9.52,43.00,1.23,62,1 of 3,1.23u,7.17,
+2027-01-01,Murray Bridge Gh,7,,6,Jack Rabbit,WIN,11.90,43.00,0.29,14,2 of 3,1.52u,7.17,
+2027-01-01,Murray Bridge Gh,7,,6,Jack Rabbit,WIN,15.77,43.00,1.52,76,3 of 3,3.04u,7.17,opens $15.77+ (2.2x ours): stake doubled
+2027-01-01,Murray Bridge Gh,8,,7,Dampen,WIN,10.77,48.36,1.07,54,1 of 2,1.07u,8.06,
+2027-01-01,Murray Bridge Gh,8,,7,Dampen,WIN,13.46,48.36,0.26,13,2 of 2,1.33u,8.06,
+2027-01-01,Murray Bridge Gh,8,,14,Oak Park Molly,WIN,10.93,49.05,1.06,53,1 of 2,1.06u,8.18,
+2027-01-01,Murray Bridge Gh,8,,14,Oak Park Molly,WIN,13.66,49.05,0.25,12,2 of 2,1.31u,8.18,
+2027-01-01,Murray Bridge Gh,8,,11,Sweet Talkin Gal,WIN,8.07,15.01,1.47,74,1 of 3,1.47u,6.13,EARLY: $15 or shorter only
+2027-01-01,Murray Bridge Gh,8,,11,Sweet Talkin Gal,WIN,10.09,15.01,0.34,17,2 of 3,1.81u,6.13,EARLY: $15 or shorter only
+2027-01-01,Murray Bridge Gh,8,,11,Sweet Talkin Gal,WIN,13.48,15.01,1.81,90,3 of 3,3.62u,6.13,EARLY: $15 or shorter only; opens $13.48+ (2.2x ours): stake doubled

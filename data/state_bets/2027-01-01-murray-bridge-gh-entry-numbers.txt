@@ -1,0 +1,118 @@
+1|8|Runaway Love|False|False
+1|1|By Hand|False|False
+1|16|Champagne Ladies|True|False
+1|7|Gin Explosion|False|False
+1|4|Street Legal|False|False
+1|3|Snobz|False|False
+1|2|Danseur Noble|False|False
+1|12|Tai Po Jewel|False|False
+1|6|The Muscle|False|False
+1|14|Richmond Lass|True|False
+1|11|Secret Alliance|False|False
+1|10|Dancing Voyage|False|False
+1|5|Reason Rules|False|False
+1|9|Coming To America|False|False
+1|13|Doorway|True|False
+1|15|Let Me Be|True|False
+2|8|Fabulous One|False|False
+2|16|The Eight Ball|True|False
+2|2|Cavaliere Carmelo|False|False
+2|13|Front Bar Filly|True|False
+2|1|Balouchi|False|False
+2|9|Lady Of Mercia|False|False
+2|10|Minya Murra|False|False
+2|11|Star Serpent|False|False
+2|14|Rondouillet|True|False
+2|12|Written By Betsy|False|False
+2|3|Crashedachevy|False|False
+2|4|Favourite Chair|False|False
+2|6|Pure Crown|False|False
+2|15|Eternally Rich|True|False
+2|7|The Pagan Wizard|False|False
+2|5|Kasukabe|False|False
+3|1|Danny's Dilemma|False|False
+3|12|Twilight Tango|False|False
+3|10|Beleetta Belle|False|False
+3|11|Lady Biv|False|False
+3|4|Swiss Maximus|False|False
+3|3|Snow Doubt|False|False
+3|2|Headline Act|False|False
+3|5|Zander Ryker|False|False
+3|7|Fo'castle|False|False
+3|9|Zeus Lightning|False|False
+3|13|Flaming Phoenix|False|False
+3|6|Ambuick|False|False
+3|14|Mac Girl|False|False
+3|8|Victorium|False|False
+4|10|Infected|False|False
+4|5|Wealthy Winston|False|False
+4|1|Gwyllgi|False|False
+4|4|Ullrich|False|False
+4|3|Thinkimacelebrity|False|False
+4|2|Sungazer|False|False
+4|8|Felicity Start|False|False
+4|13|Vega Now|False|False
+4|9|Oops I Peltzed|False|False
+4|7|Charles Bridge|False|False
+4|12|Tagalong Miss|False|False
+4|11|Lady Titan|False|False
+4|6|Autumn Chaos|False|False
+5|10|Easy Beast|False|False
+5|3|Sandastan|False|False
+5|8|Roll Start|False|False
+5|6|Deficit|False|False
+5|2|Surfy Pete|False|False
+5|5|Crossoverkid|False|False
+5|7|Empress Of Soul|False|False
+5|11|Betterthantheother|False|False
+5|1|Flaming Navy|False|False
+5|4|Iron Legacy|False|False
+5|9|Belfast Boy|False|False
+6|3|Manage The Cycle|False|False
+6|7|Redwinelover|False|False
+6|8|Dancing Man|False|False
+6|11|Kindra Park|False|False
+6|9|Reine Of Nine|False|False
+6|6|De Luca|False|False
+6|1|Dunreal|False|False
+6|10|I Am Piki|False|False
+6|12|Magic Princess|False|False
+6|4|Prancethrulife|False|False
+6|5|Chilli Crab|False|False
+6|2|Smashing Nova|False|False
+7|13|The True Believer|False|False
+7|17|The Ice Cutter|True|False
+7|18|Ambitious Creek|True|False
+7|1|Bolted In|False|False
+7|6|Jack Rabbit|False|False
+7|15|Enciphering|True|False
+7|3|Nasho|False|False
+7|10|Greatestofease|False|False
+7|4|Hawkins|False|False
+7|14|Miss Trombari|False|False
+7|12|Sahha Sweetie|False|False
+7|16|Ekanite|True|False
+7|9|Mandarin|False|False
+7|11|Saint Boom|False|False
+7|7|Apadana|False|False
+7|5|Expecto Patronum|False|False
+7|2|Lollie's Galore|False|False
+7|8|Carnival Riches|False|False
+8|3|Classy Kenny|False|False
+8|16|Captain Joolian|True|False
+8|2|Attain|False|False
+8|4|Jewels Captain|False|False
+8|8|Garcon Renard|False|False
+8|9|Holder Maid|False|False
+8|15|Noah's Ark|True|False
+8|13|Serilo|False|False
+8|1|All Shot|False|False
+8|11|Sweet Talkin Gal|False|False
+8|18|Et Tu Kirkliston|True|False
+8|12|Aliandra|False|False
+8|7|Dampen|False|False
+8|6|Veestar|False|False
+8|17|Make Me A Star|True|False
+8|5|Safe Bet|False|False
+8|14|Oak Park Molly|False|False
+8|10|Mayfair Street|False|False

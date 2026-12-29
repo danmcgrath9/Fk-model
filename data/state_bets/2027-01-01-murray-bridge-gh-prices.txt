@@ -1,0 +1,119 @@
+# Murray Bridge GH (SA) Fri 1 Jan, Dead, final fields; SA's own model; PAPER ONLY
+1, Runaway Love, 0, 0
+1, By Hand, 0, 0
+1, Champagne Ladies, SCR
+1, Gin Explosion, 0, 0
+1, Street Legal, 0, 0
+1, Snobz, 0, 0
+1, Danseur Noble, 0, 0
+1, Tai Po Jewel, 0, 0
+1, The Muscle, 0, 0
+1, Richmond Lass, SCR
+1, Secret Alliance, 0, 0
+1, Dancing Voyage, 0, 0
+1, Reason Rules, 0, 0
+1, Coming To America, 0, 0
+1, Doorway, SCR
+1, Let Me Be, SCR
+2, Fabulous One, 0, 0
+2, The Eight Ball, SCR
+2, Cavaliere Carmelo, 0, 0
+2, Front Bar Filly, SCR
+2, Balouchi, 0, 0
+2, Lady Of Mercia, 0, 0
+2, Minya Murra, 0, 0
+2, Star Serpent, 0, 0
+2, Rondouillet, SCR
+2, Written By Betsy, 0, 0
+2, Crashedachevy, 0, 0
+2, Favourite Chair, 0, 0
+2, Pure Crown, 0, 0
+2, Eternally Rich, SCR
+2, The Pagan Wizard, 0, 0
+2, Kasukabe, 0, 0
+3, Danny's Dilemma, 0, 0
+3, Twilight Tango, 0, 0
+3, Beleetta Belle, 0, 0
+3, Lady Biv, 0, 0
+3, Swiss Maximus, 0, 0
+3, Snow Doubt, 0, 0
+3, Headline Act, 0, 0
+3, Zander Ryker, 0, 0
+3, Fo'castle, 0, 0
+3, Zeus Lightning, 0, 0
+3, Flaming Phoenix, 0, 0
+3, Ambuick, 0, 0
+3, Mac Girl, 0, 0
+3, Victorium, 0, 0
+4, Infected, 0, 0
+4, Wealthy Winston, 0, 0
+4, Gwyllgi, 0, 0
+4, Ullrich, 0, 0
+4, Thinkimacelebrity, 0, 0
+4, Sungazer, 0, 0
+4, Felicity Start, 0, 0
+4, Vega Now, 0, 0
+4, Oops I Peltzed, 0, 0
+4, Charles Bridge, 0, 0
+4, Tagalong Miss, 0, 0
+4, Lady Titan, 0, 0
+4, Autumn Chaos, 0, 0
+5, Easy Beast, 0, 0
+5, Sandastan, 0, 0
+5, Roll Start, 0, 0
+5, Deficit, 0, 0
+5, Surfy Pete, 0, 0
+5, Crossoverkid, 0, 0
+5, Empress Of Soul, 0, 0
+5, Betterthantheother, 0, 0
+5, Flaming Navy, 0, 0
+5, Iron Legacy, 0, 0
+5, Belfast Boy, 0, 0
+6, Manage The Cycle, 0, 0
+6, Redwinelover, 0, 0
+6, Dancing Man, 0, 0
+6, Kindra Park, 0, 0
+6, Reine Of Nine, 0, 0
+6, De Luca, 0, 0
+6, Dunreal, 0, 0
+6, I Am Piki, 0, 0
+6, Magic Princess, 0, 0
+6, Prancethrulife, 0, 0
+6, Chilli Crab, 0, 0
+6, Smashing Nova, 0, 0
+7, The True Believer, 0, 0
+7, The Ice Cutter, SCR
+7, Ambitious Creek, SCR
+7, Bolted In, 0, 0
+7, Jack Rabbit, 0, 0
+7, Enciphering, SCR
+7, Nasho, 0, 0
+7, Greatestofease, 0, 0
+7, Hawkins, 0, 0
+7, Miss Trombari, 0, 0
+7, Sahha Sweetie, 0, 0
+7, Ekanite, SCR
+7, Mandarin, 0, 0
+7, Saint Boom, 0, 0
+7, Apadana, 0, 0
+7, Expecto Patronum, 0, 0
+7, Lollie's Galore, 0, 0
+7, Carnival Riches, 0, 0
+8, Classy Kenny, 0, 0
+8, Captain Joolian, SCR
+8, Attain, 0, 0
+8, Jewels Captain, 0, 0
+8, Garcon Renard, 0, 0
+8, Holder Maid, 0, 0
+8, Noah's Ark, SCR
+8, Serilo, 0, 0
+8, All Shot, 0, 0
+8, Sweet Talkin Gal, 0, 0
+8, Et Tu Kirkliston, SCR
+8, Aliandra, 0, 0
+8, Dampen, 0, 0
+8, Veestar, 0, 0
+8, Make Me A Star, SCR
+8, Safe Bet, 0, 0
+8, Oak Park Molly, 0, 0
+8, Mayfair Street, 0, 0
