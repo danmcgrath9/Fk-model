@@ -1,0 +1,8 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-31-flemington-r5-n4-s1,5,4,Royal Flare,7.73,15.01,70,14300893,Notification has been scheduled.
+fk-2026-12-31-flemington-r5-n15-s1,5,15,Spirit Of Wealth,19.29,75.45,26,14300914,Notification has been scheduled.
+fk-2026-12-31-flemington-r5-n10-s1,5,10,Prestar,24.61,94.84,20,14300917,Notification has been scheduled.
+fk-2026-12-31-flemington-r5-n4-s3,5,4,Royal Flare,11.72,15.01,82,14300924,Notification has been scheduled.
+fk-2026-12-31-flemington-r5-n4-s2,5,4,Royal Flare,9.66,15.01,12,14300949,Notification has been scheduled.
+fk-2026-12-31-flemington-r5-n15-s2,5,15,Spirit Of Wealth,24.11,75.45,5,14300969,Notification has been scheduled.
+fk-2026-12-31-flemington-r5-n10-s2,5,10,Prestar,30.76,94.84,4,14300976,Notification has been scheduled.
