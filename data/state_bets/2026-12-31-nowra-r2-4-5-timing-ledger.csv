@@ -1,0 +1,7 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-31-nowra-r2-n6-s1,2,6,La Pelago,11.13,49.89,52,14301284,Notification has been scheduled.
+fk-2026-12-31-nowra-r5-n9-s1,5,9,Gunfighter Road,11.24,50.40,52,14301285,Notification has been scheduled.
+fk-2026-12-31-nowra-r4-n10-s1,4,10,Spring Ruler,22.90,99.14,24,14301288,Notification has been scheduled.
+fk-2026-12-31-nowra-r2-n6-s2,2,6,La Pelago,13.91,49.89,12,14301315,Notification has been scheduled.
+fk-2026-12-31-nowra-r5-n9-s2,5,9,Gunfighter Road,14.05,50.40,12,14301316,Notification has been scheduled.
+fk-2026-12-31-nowra-r4-n10-s2,4,10,Spring Ruler,28.62,99.14,6,14301318,Notification has been scheduled.
