@@ -1,0 +1,11 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-31-nowra-r6-n8-s1,6,8,Virtuoso,3.28,16.46,184,14301273,Notification has been scheduled.
+fk-2026-12-31-nowra-r6-n9-s1,6,9,Let's Be Honest,7.96,36.31,74,14301280,Notification has been scheduled.
+fk-2026-12-31-nowra-r6-n10-s1,6,10,Tokoriki,9.89,44.62,59,14301282,Notification has been scheduled.
+fk-2026-12-31-nowra-r6-n8-s4,6,8,Virtuoso,6.04,16.46,240,14301291,Notification has been scheduled.
+fk-2026-12-31-nowra-r6-n9-s3,6,9,Let's Be Honest,13.32,36.31,92,14301299,Notification has been scheduled.
+fk-2026-12-31-nowra-r6-n10-s3,6,10,Tokoriki,16.37,44.62,72,14301302,Notification has been scheduled.
+fk-2026-12-31-nowra-r6-n8-s3,6,8,Virtuoso,4.34,16.46,39,14301303,Notification has been scheduled.
+fk-2026-12-31-nowra-r6-n9-s2,6,9,Let's Be Honest,9.95,36.31,18,14301310,Notification has been scheduled.
+fk-2026-12-31-nowra-r6-n8-s2,6,8,Virtuoso,4.00,16.46,16,14301312,Notification has been scheduled.
+fk-2026-12-31-nowra-r6-n10-s2,6,10,Tokoriki,12.36,44.62,14,14301314,Notification has been scheduled.
