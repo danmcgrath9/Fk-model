@@ -1,0 +1,76 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-31-portlincoln-r5-n6-s1,5,6,Lumber Dream,2.86,14.43,222,14302401,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r1-n12-s1,1,12,Hammertime,3.16,15.88,194,14302402,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r6-n4-s1,6,4,Lapilli,4.53,21.24,144,14302403,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r4-n5-s1,4,5,Utah,4.94,23.03,130,14302404,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r3-n1-s1,3,1,I Need A Drink,5.22,24.30,121,14302405,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r8-n6-s1,8,6,Gatsby Crown,5.62,26.06,111,14302406,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r3-n3-s1,3,3,I'm A Dexstar,5.69,26.35,110,14302407,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r5-n1-s1,5,1,Toorak Blaze,5.73,26.56,108,14302408,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r4-n1-s1,4,1,Over Yonder,5.87,27.15,106,14302409,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r7-n11-s1,7,11,Lady Memphis,6.20,28.62,99,14302410,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r9-n1-s1,9,1,Russian Bobshark,7.49,34.24,80,14302411,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r3-n6-s1,3,6,Everlasting Kiss,8.20,37.31,72,14302412,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r8-n5-s1,8,5,Broadway Lane,9.00,40.78,66,14302413,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r9-n4-s1,9,4,Shuttle Run,8.98,40.72,66,14302414,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r7-n6-s1,7,6,Kublai,9.16,41.47,64,14302415,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r9-n9-s1,9,9,Welcome Gypsy,9.08,41.14,64,14302416,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r6-n2-s1,6,2,Initially,10.22,46.03,57,14302418,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r7-n9-s1,7,9,Ze Birds'n'zebees,10.15,45.73,57,14302419,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r1-n7-s1,1,7,Fear The Zou,10.55,47.44,55,14302420,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r6-n8-s1,6,8,Ilovenews,11.28,50.56,51,14302421,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r2-n12-s1,2,12,Diamond Dawn,11.37,50.95,50,14302422,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r8-n3-s1,8,3,Prescient,11.59,51.89,50,14302423,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r4-n7-s1,4,7,The Last Dance,11.69,52.29,49,14302424,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r1-n8-s1,1,8,Here She Is,14.83,65.60,38,14302425,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r5-n7-s1,5,7,Georgiegina,14.99,66.26,38,14302426,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r2-n4-s1,2,4,Vaulted,17.13,75.23,33,14302427,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r2-n6-s1,2,6,Alabama Award,18.53,81.07,30,14302428,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r1-n12-s4,1,12,Hammertime,5.83,15.88,249,14302429,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r5-n6-s4,5,6,Lumber Dream,5.29,14.43,214,14302430,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r6-n4-s3,6,4,Lapilli,7.79,21.24,174,14302431,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r4-n5-s3,4,5,Utah,8.45,23.03,158,14302432,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r3-n1-s3,3,1,I Need A Drink,8.92,24.30,147,14302433,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r8-n6-s3,8,6,Gatsby Crown,9.56,26.06,136,14302434,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r3-n3-s3,3,3,I'm A Dexstar,9.67,26.35,134,14302435,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r5-n1-s3,5,1,Toorak Blaze,9.74,26.56,132,14302436,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r4-n1-s3,4,1,Over Yonder,9.96,27.15,129,14302437,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r7-n11-s3,7,11,Lady Memphis,10.50,28.62,121,14302438,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r9-n1-s3,9,1,Russian Bobshark,12.56,34.24,98,14302439,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r3-n6-s3,3,6,Everlasting Kiss,13.68,37.31,89,14302440,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r8-n5-s3,8,5,Broadway Lane,14.96,40.78,80,14302441,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r9-n4-s3,9,4,Shuttle Run,14.93,40.72,80,14302442,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r9-n9-s3,9,9,Welcome Gypsy,15.09,41.14,80,14302443,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r7-n6-s3,7,6,Kublai,15.21,41.47,79,14302444,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r7-n9-s3,7,9,Ze Birds'n'zebees,16.77,45.73,71,14302445,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r6-n2-s3,6,2,Initially,16.88,46.03,70,14302446,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r1-n7-s3,1,7,Fear The Zou,17.40,47.44,68,14302447,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r5-n6-s2,5,6,Lumber Dream,3.57,14.43,52,14302448,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r1-n12-s2,1,12,Hammertime,3.95,15.88,48,14302449,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r6-n4-s2,6,4,Lapilli,5.66,21.24,30,14302450,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r4-n5-s2,4,5,Utah,6.18,23.03,28,14302451,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r3-n1-s2,3,1,I Need A Drink,6.52,24.30,26,14302452,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r3-n3-s2,3,3,I'm A Dexstar,7.11,26.35,24,14302453,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r4-n1-s2,4,1,Over Yonder,7.34,27.15,24,14302454,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r5-n1-s2,5,1,Toorak Blaze,7.16,26.56,24,14302455,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r8-n6-s2,8,6,Gatsby Crown,7.03,26.06,24,14302456,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r7-n11-s2,7,11,Lady Memphis,7.75,28.62,22,14302457,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r9-n1-s2,9,1,Russian Bobshark,9.36,34.24,18,14302459,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r3-n6-s2,3,6,Everlasting Kiss,10.25,37.31,16,14302461,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r7-n6-s2,7,6,Kublai,11.45,41.47,15,14302464,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r8-n5-s2,8,5,Broadway Lane,11.25,40.78,15,14302467,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r9-n4-s2,9,4,Shuttle Run,11.23,40.72,15,14302471,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r9-n9-s2,9,9,Welcome Gypsy,11.35,41.14,15,14302474,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r7-n9-s2,7,9,Ze Birds'n'zebees,12.69,45.73,14,14302478,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r1-n7-s2,1,7,Fear The Zou,13.19,47.44,13,14302481,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r6-n2-s2,6,2,Initially,12.78,46.03,13,14302484,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r2-n12-s2,2,12,Diamond Dawn,14.21,50.95,12,14302487,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r4-n7-s2,4,7,The Last Dance,14.61,52.29,12,14302488,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r6-n8-s2,6,8,Ilovenews,14.10,50.56,12,14302491,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r8-n3-s2,8,3,Prescient,14.49,51.89,12,14302494,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r1-n12-s3,1,12,Hammertime,4.17,15.88,10,14302497,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r1-n8-s2,1,8,Here She Is,18.54,65.60,10,14302501,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r5-n7-s2,5,7,Georgiegina,18.74,66.26,10,14302504,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r5-n6-s3,5,6,Lumber Dream,4.00,14.43,10,14302507,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r2-n6-s2,2,6,Alabama Award,23.16,81.07,8,14302510,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r2-n4-s2,2,4,Vaulted,21.41,75.23,8,14302514,Notification has been scheduled.
