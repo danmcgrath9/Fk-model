@@ -32,3 +32,4 @@ Before these, timed from BetMatic firing: Corowa R1 56 seconds, Bowraville R4 64
 - **Flemington R4 (Thu 31 Dec), opened 11:55:48am Tue 29 Dec, Inevitable Award $6.00:** fired 11:55:50, reached the bot 11:55:53, first price 11:55:58, in review 11:55:59, "not accepted" ($118) at 11:56:11.
   The bot was quick (8 seconds from fire to bet). The price was on its way from $6.00 to $3.90; most likely it moved during the 12-second review (founder's reading).
 - **Flemington R2 (Thu 31 Dec), opened 12:05:42pm Tue 29 Dec, Maisy $9:** reached the bot 12:05:50, first price 12:05:56, placing 12:05:58, accepted 12:06:11 at $9.50, $64 in full.
+- **Eagle Farm R5 (Sat 2 Jan), opened about 1:30:00pm Tue 29 Dec, Ted Lasso $11:** fired 1:30:02, first price 1:30:08, in review 1:30:09, accepted 1:30:15, $79 in full.

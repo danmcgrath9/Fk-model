@@ -304,3 +304,5 @@ horses that were a bet at TAB's open.
 - Flemington (Thu 31 Dec) R4 opened 11:55:48am Tue 29 Dec: Inevitable Award $6.00 against $4.92, $118 due, $0 on: "not accepted" 12 seconds into review while the price fell to $3.90 (inside 96 seconds of the open). Founder: a fast price move, not a rejection.
 - Flemington (Thu 31 Dec) R2 opened 12:05pm Tue 29 Dec: Maisy $9.00 against $8.42, $64 due, $64 on at $9.50 (TAB accepted in full, 12:06:11pm, 13 seconds in review).
 - Flemington (Thu 31 Dec) R1 opened 12:12pm, R5 12:42pm and R6 1:11pm Tue 29 Dec: nothing due, every top-3 horse opened below our minimum (closest: R5 Royal Flare $7.50 against $7.73).
+- Flemington (Thu 31 Dec) R7 opened 1:26pm Tue 29 Dec: nothing due.
+- Eagle Farm (Sat 2 Jan, QLD metro) R5 to R8 opened 1:30pm Tue 29 Dec, 26 minutes after our orders went on: R5 Ted Lasso $11 against $9.44, $79 due, $79 on at $11 (TAB accepted in full, 13 seconds after the open); R6, R7, R8 nothing due.
