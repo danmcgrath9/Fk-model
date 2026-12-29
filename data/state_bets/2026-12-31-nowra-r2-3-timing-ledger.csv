@@ -1,0 +1,6 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-31-nowra-r3-n2-s1,3,2,Royal Memory,6.01,27.77,103,14301278,Notification has been scheduled.
+fk-2026-12-31-nowra-r2-n6-s1,2,6,La Pelago,11.13,49.89,52,14301284,Notification has been scheduled.
+fk-2026-12-31-nowra-r3-n2-s3,3,2,Royal Memory,10.19,27.77,125,14301297,Notification has been scheduled.
+fk-2026-12-31-nowra-r3-n2-s2,3,2,Royal Memory,7.51,27.77,22,14301308,Notification has been scheduled.
+fk-2026-12-31-nowra-r2-n6-s2,2,6,La Pelago,13.91,49.89,12,14301315,Notification has been scheduled.
