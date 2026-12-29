@@ -9,6 +9,15 @@
    "bets": [
     {
      "race": 2,
+     "time": "12:50PM",
+     "horse": "Running Rich",
+     "price": "$7",
+     "units": "1.76u",
+     "rated": "$5.26",
+     "track": "Geelong"
+    },
+    {
+     "race": 2,
      "time": "1:53PM",
      "horse": "Yoyo Yeezy",
      "price": "$3.60",
@@ -33,6 +42,15 @@
      "units": "1.58u",
      "rated": "$6.47",
      "track": "Eagle Farm (QLD)"
+    },
+    {
+     "race": 7,
+     "time": "3:45PM",
+     "horse": "Jackpot Park",
+     "price": "$7",
+     "units": "1.85u",
+     "rated": "$5.05",
+     "track": "Geelong"
     },
     {
      "race": 9,
