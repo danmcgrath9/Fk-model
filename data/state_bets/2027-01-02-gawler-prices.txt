@@ -1,0 +1,114 @@
+# Gawler (SA) Sat 2 Jan, Dead, final fields; SA's own model; PAPER ONLY
+1, Arugamama, 0, 0
+1, Unseen Ruler, 0, 0
+1, Akitu, 0, 0
+1, Rich Champagne, 0, 0
+1, Blackhill Boy, 0, 0
+1, Party Crasher, 0, 0
+1, Reciprocal, 0, 0
+2, Fabulous One, 0, 0
+2, Cavaliere Carmelo, 0, 0
+2, Wings Of Destiny, 0, 0
+2, Wheres My Milo, SCR
+2, Balouchi, 0, 0
+2, Ullrich, SCR
+2, Czech Republic, 0, 0
+2, Princess Of Smiles, 0, 0
+2, Starberg, 0, 0
+2, Solar Flare, 0, 0
+2, Crashedachevy, 0, 0
+2, Zeus Lightning, 0, 0
+2, Favourite Chair, 0, 0
+2, Everyday Elvis, 0, 0
+2, Pure Crown, 0, 0
+2, The Pagan Wizard, 0, 0
+3, Magnetic Edge, 0, 0
+3, Fox Gem, 0, 0
+3, Back Me Up Benny, 0, 0
+3, Greatestofease, 0, 0
+3, Starscream, 0, 0
+3, Empirestateofmind, 0, 0
+3, Rousing Refrain, 0, 0
+3, Orlova, 0, 0
+3, Pretty Perky, 0, 0
+4, Chix Diggus, 0, 0
+4, Barghest, 0, 0
+4, Morlock, 0, 0
+4, Portarlington, 0, 0
+4, Dancing Voyage, 0, 0
+4, Caduceus, 0, 0
+4, Bang On Buck, 0, 0
+4, Zouwin, 0, 0
+5, Wichitall, 0, 0
+5, Blakmax, 0, 0
+5, Annihilate, 0, 0
+5, Ghemme, 0, 0
+5, Head Of The Herd, 0, 0
+5, Spangled Sipper, 0, 0
+5, Truly Elsa, SCR
+5, Causeweluvadelaide, 0, 0
+5, Noah's Ark, 0, 0
+5, Sweet Talkin Gal, 0, 0
+5, Et Tu Kirkliston, 0, 0
+5, Camooweal Girl, 0, 0
+5, Paringa, 0, 0
+5, Regimented, 0, 0
+5, Backflips, SCR
+6, Limbering, SCR
+6, Bit Of A Rebel, 0, 0
+6, Exonumia, 0, 0
+6, Lichester, SCR
+6, Gruelling, 0, 0
+6, Dolcemente, 0, 0
+6, I Am Ralph, 0, 0
+6, Shalhavmusik, 0, 0
+6, All Shot, 0, 0
+6, Dazelles, 0, 0
+6, Aliandra, 0, 0
+6, Make Me A Star, 0, 0
+6, Oui Oui Ma Cherie, 0, 0
+6, Oak Park Molly, 0, 0
+6, The Jazz Furrier, 0, 0
+7, Wine Barron, 0, 0
+7, Explicable, 0, 0
+7, Longer Route, 0, 0
+7, Percidian, 0, 0
+7, Mrs Penny Cracker, 0, 0
+7, Somewhere Soon, 0, 0
+7, Conni Island, 0, 0
+7, Taking Omaha, 0, 0
+7, Arcturus Star, SCR
+7, Silent Legacy, 0, 0
+7, Silvaloa, 0, 0
+8, Mckeever, 0, 0
+8, Yuri Royale, SCR
+8, Declared, 0, 0
+8, Mt Niseko, 0, 0
+8, Clarence, 0, 0
+8, Vexatious Dancer, 0, 0
+8, High On Sugar, 0, 0
+8, Blanc Visage, 0, 0
+8, Zanthron, SCR
+8, Miss Slipstream, 0, 0
+8, Zatanna, 0, 0
+8, Omaha Dawn, 0, 0
+8, Oak Park Maddison, 0, 0
+8, Captain Happy, 0, 0
+9, Classy Kenny, SCR
+9, Hooked On Wealth, 0, 0
+9, Three Rings, 0, 0
+9, Extra Hot, 0, 0
+9, Acappella Moon, 0, 0
+9, Heaven Rocks, 0, 0
+9, Fluttering Ruby, 0, 0
+9, Wild Winner, 0, 0
+9, Zerealm, 0, 0
+9, Craig The Clown, SCR
+9, Maysoonfly, 0, 0
+9, Miss Chevalier, 0, 0
+9, Minimise, 0, 0
+9, Stylish Flipper, SCR
+9, Tagamate, 0, 0
+9, Uptown Monk, 0, 0
+9, Volkano, SCR
+9, Golden Guru, 0, 0

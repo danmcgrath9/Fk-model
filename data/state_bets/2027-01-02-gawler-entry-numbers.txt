@@ -1,0 +1,113 @@
+1|4|Arugamama|False|False
+1|3|Unseen Ruler|False|False
+1|7|Akitu|False|False
+1|1|Rich Champagne|False|False
+1|6|Blackhill Boy|False|False
+1|2|Party Crasher|False|False
+1|5|Reciprocal|False|False
+2|11|Fabulous One|False|False
+2|2|Cavaliere Carmelo|False|False
+2|14|Wings Of Destiny|False|False
+2|15|Wheres My Milo|True|False
+2|1|Balouchi|False|False
+2|16|Ullrich|True|False
+2|3|Czech Republic|False|False
+2|12|Princess Of Smiles|False|False
+2|13|Starberg|False|False
+2|8|Solar Flare|False|False
+2|4|Crashedachevy|False|False
+2|10|Zeus Lightning|False|False
+2|6|Favourite Chair|False|False
+2|5|Everyday Elvis|False|False
+2|7|Pure Crown|False|False
+2|9|The Pagan Wizard|False|False
+3|4|Magnetic Edge|False|False
+3|1|Fox Gem|False|False
+3|8|Back Me Up Benny|False|False
+3|9|Greatestofease|False|False
+3|2|Starscream|False|False
+3|3|Empirestateofmind|False|False
+3|7|Rousing Refrain|False|False
+3|5|Orlova|False|False
+3|6|Pretty Perky|False|False
+4|6|Chix Diggus|False|False
+4|1|Barghest|False|False
+4|4|Morlock|False|False
+4|3|Portarlington|False|False
+4|8|Dancing Voyage|False|False
+4|2|Caduceus|False|False
+4|5|Bang On Buck|False|False
+4|7|Zouwin|False|False
+5|3|Wichitall|False|False
+5|5|Blakmax|False|False
+5|1|Annihilate|False|False
+5|10|Ghemme|False|False
+5|2|Head Of The Herd|False|False
+5|13|Spangled Sipper|False|False
+5|14|Truly Elsa|True|False
+5|11|Causeweluvadelaide|False|False
+5|6|Noah's Ark|False|False
+5|9|Sweet Talkin Gal|False|False
+5|8|Et Tu Kirkliston|False|False
+5|7|Camooweal Girl|False|False
+5|12|Paringa|False|False
+5|4|Regimented|False|False
+5|15|Backflips|True|False
+6|14|Limbering|True|False
+6|4|Bit Of A Rebel|False|False
+6|1|Exonumia|False|False
+6|15|Lichester|True|False
+6|5|Gruelling|False|False
+6|11|Dolcemente|False|False
+6|2|I Am Ralph|False|False
+6|6|Shalhavmusik|False|False
+6|3|All Shot|False|False
+6|7|Dazelles|False|False
+6|10|Aliandra|False|False
+6|12|Make Me A Star|False|False
+6|8|Oui Oui Ma Cherie|False|False
+6|13|Oak Park Molly|False|False
+6|9|The Jazz Furrier|False|False
+7|8|Wine Barron|False|False
+7|7|Explicable|False|False
+7|1|Longer Route|False|False
+7|9|Percidian|False|False
+7|10|Mrs Penny Cracker|False|False
+7|5|Somewhere Soon|False|False
+7|4|Conni Island|False|False
+7|6|Taking Omaha|False|False
+7|11|Arcturus Star|True|False
+7|2|Silent Legacy|False|False
+7|3|Silvaloa|False|False
+8|4|Mckeever|False|False
+8|14|Yuri Royale|True|False
+8|5|Declared|False|False
+8|1|Mt Niseko|False|False
+8|8|Clarence|False|False
+8|2|Vexatious Dancer|False|False
+8|3|High On Sugar|False|False
+8|11|Blanc Visage|False|False
+8|13|Zanthron|True|False
+8|10|Miss Slipstream|False|False
+8|12|Zatanna|False|False
+8|6|Omaha Dawn|False|False
+8|9|Oak Park Maddison|False|False
+8|7|Captain Happy|False|False
+9|15|Classy Kenny|True|False
+9|2|Hooked On Wealth|False|False
+9|4|Three Rings|False|False
+9|11|Extra Hot|False|False
+9|8|Acappella Moon|False|False
+9|5|Heaven Rocks|False|False
+9|12|Fluttering Ruby|False|False
+9|10|Wild Winner|False|False
+9|7|Zerealm|False|False
+9|18|Craig The Clown|True|False
+9|9|Maysoonfly|False|False
+9|14|Miss Chevalier|False|False
+9|13|Minimise|False|False
+9|17|Stylish Flipper|True|False
+9|3|Tagamate|False|False
+9|6|Uptown Monk|False|False
+9|16|Volkano|True|False
+9|1|Golden Guru|False|False
