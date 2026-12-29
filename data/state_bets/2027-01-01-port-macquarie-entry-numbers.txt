@@ -1,0 +1,71 @@
+1|1|Macc|False|False
+1|6|Cherry Dream|False|False
+1|3|Winterwinds|False|False
+1|7|Just A Sister|False|False
+1|5|Busy Bee|False|False
+1|8|Oakfield Kansas|False|False
+1|9|Peroxide|False|False
+1|2|Prince Of Poetry|False|False
+1|10|Fierce Star|False|False
+1|4|Terrawatt|False|False
+2|1|Cassini|False|False
+2|6|Miss Exceptional|False|False
+2|5|Linda Jane|False|False
+2|4|Escalera Al Cielo|False|False
+2|7|Songbird Yessiree|False|False
+2|2|Final Gift|False|False
+2|11|La Seeker|True|False
+2|10|Womensworld|False|False
+2|8|Simple Pleasures|False|False
+2|9|Sparrow|False|False
+2|3|Probing|False|False
+3|2|Buffett|False|False
+3|4|Einstein's Theory|False|False
+3|5|Prince Of Wants|False|False
+3|8|Mission Strike|False|False
+3|3|Dundee Tales|False|False
+3|6|Saturn Rising|False|False
+3|11|Oakfield Kansas|True|False
+3|1|Bobbiwaa|False|False
+3|10|Eldarous|False|False
+3|7|Ghayoor|False|False
+3|9|Tibetan Power|False|False
+4|1|Strobing|False|False
+4|2|Final Chapter|False|False
+4|7|Bianco Nero|False|False
+4|5|Farraige|False|False
+4|12|Snitzenegger|True|False
+4|9|Killimicat|False|False
+4|3|Disgruntled|False|False
+4|11|Elphaba|True|False
+4|4|Devilish Sun|False|False
+4|6|Highwire Girl|False|False
+4|8|Son Sillage|False|False
+4|10|Sweet Enchantress|False|False
+5|6|Flycatcher|False|False
+5|13|Dartbrook|True|False
+5|11|Legsliketwiggy|True|False
+5|3|Aye Aye Skipper|False|False
+5|12|Gold Melody|True|False
+5|5|Executive Decision|False|False
+5|15|Evil Lover|True|False
+5|10|Rainbow Lass|False|False
+5|7|King Soleil|False|False
+5|1|Aerofoil|False|False
+5|2|Narukami|False|False
+5|14|Stratton|True|False
+5|9|Fashion Spree|False|False
+5|8|Cook My Goose|False|False
+5|4|The Crusher|False|False
+6|1|Telegraph|False|False
+6|11|Seeni|True|False
+6|9|Blue Dane|False|False
+6|2|Fancy Shoulder|False|False
+6|5|Under Twenty Two|False|False
+6|4|Egotistic|False|False
+6|12|Executive Decision|True|False
+6|10|Evil Lover|False|False
+6|3|Star Prediction|False|False
+6|7|Savvyrocker|False|False
+6|8|Stormfield|False|False
+6|6|Thunder Lights|False|False
