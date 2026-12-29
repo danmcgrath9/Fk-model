@@ -337,3 +337,18 @@ Every price range (founder, 3:15pm: "Do all the testing for others as well"; t_s
 
 Picking each range's best setting on Jan-Jun and scoring it on Jul-Dec loses 44u on 845u. Only $3 to $4 holds in both halves (254 bets,
 +72u, +20%), so the "under $5" version above is withdrawn. Raising the minimum gives up profit in nearly every range. Not live: waiting on his word.
+
+Against Betfair SP (founder: "What about versus bsp"; t_short_minimum_bsp.py). Value = the bet at TAB's open if each horse's true chance is its
+Betfair SP chance, after the usual 16% allowance:
+
+| our minimum | extra bets, 5% lower | opened over BSP | value after 16% | the bets we make now |
+|---|---|---|---|---|
+| under $3 | 159 | 62% | +0.5% | +42% |
+| $3 to $4 | 254 | 71% | +3.1% | +37% |
+| $4 to $5 | 195 | 65% | +0.5% | +43% |
+| $5 to $6 | 168 | 65% | +2.2% | +41% |
+| $6 to $7.50 | 288 | 64% | +5.4% | +43% |
+| $7.50 to $10 | 347 | 61% | +4.6% | +40% |
+
+So the extra bets beat BSP but only just cover the deductions, and most of the +20% on $3 to $4 was luck (won 39.8%, BSP said 33.9%): worth
+about 11u a year, not 72u. Verdict given to the founder: leave the minimum alone and work on the bot's speed.
