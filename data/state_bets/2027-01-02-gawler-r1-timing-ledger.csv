@@ -1,0 +1,4 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-02-gawler-r1-n5-s1,1,5,Reciprocal,4.28,20.09,154,14303538,Notification has been scheduled.
+fk-2027-01-02-gawler-r1-n5-s3,1,5,Reciprocal,7.37,20.09,186,14303574,Notification has been scheduled.
+fk-2027-01-02-gawler-r1-n5-s2,1,5,Reciprocal,5.35,20.09,32,14303596,Notification has been scheduled.
