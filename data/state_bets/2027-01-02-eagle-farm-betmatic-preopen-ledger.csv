@@ -1,0 +1,84 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-02-eaglefarm-r2-n11-s1,2,11,Yoyo Yeezy,3.48,15.01,224,14302891,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r3-n6-s1,3,6,Happy Masters,4.73,15.01,174,14302892,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r6-n3-s1,6,3,Daggers,4.70,20.01,174,14302893,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r5-n3-s1,5,3,Miss Black Betty,4.86,20.64,168,14302894,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r9-n7-s1,9,7,Private Legacy,5.09,21.58,158,14302895,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r1-n14-s1,1,14,Tempranillo,5.94,24.99,132,14302896,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r8-n11-s1,8,11,Spicy Miss,6.68,27.91,116,14302897,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r4-n6-s1,4,6,Without Parallel,6.75,15.01,114,14302898,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r3-n3-s1,3,3,Berkshire,6.90,15.01,112,14302899,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r10-n11-s1,10,11,Noble Decree,7.69,31.92,99,14302900,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r8-n5-s1,8,5,Legality,8.39,15.01,90,14302901,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r4-n15-s1,4,15,Better Not Slip,8.70,35.89,86,14302902,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r2-n8-s1,2,8,Benzou,8.98,36.99,84,14302903,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r5-n4-s1,5,4,Ted Lasso,9.44,38.81,79,14302904,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r3-n5-s1,3,5,Crescendoed,9.61,39.47,78,14302905,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r4-n8-s1,4,8,Military Tycoon,9.56,39.26,78,14302906,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r1-n1-s1,1,1,Shiny New Deel,9.66,39.64,77,14302907,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r9-n9-s1,9,9,Diamond Epic,9.63,39.55,77,14302908,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r8-n1-s1,8,1,Kickup Rocky,9.91,40.64,75,14302909,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r7-n9-s1,7,9,Sword Of Legacy,9.97,15.01,74,14302910,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r10-n7-s1,10,7,Ten Deep,10.41,42.57,71,14302911,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r10-n4-s1,10,4,Tasoraay,10.99,44.86,67,14302912,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r6-n6-s1,6,6,Restonica,11.93,48.49,61,14302913,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r5-n1-s1,5,1,Mr Bohemian,12.24,49.69,60,14302914,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r1-n2-s1,1,2,Trevenson,12.73,51.55,57,14302915,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r7-n2-s1,7,2,Spiethtacular,12.88,52.14,56,14302916,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r6-n13-s1,6,13,Scheherazade,13.29,53.71,55,14302917,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r2-n4-s1,2,4,Vintage Vibes,13.41,54.18,54,14302918,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r9-n11-s1,9,11,Draw Attention,13.55,54.73,54,14302919,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r7-n5-s1,7,5,Nepo Baby,20.39,80.72,35,14302920,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r2-n11-s4,2,11,Yoyo Yeezy,5.81,15.01,234,14302921,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r3-n6-s3,3,6,Happy Masters,7.37,15.01,198,14302922,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r6-n3-s3,6,3,Daggers,7.34,20.01,198,14302923,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r5-n3-s3,5,3,Miss Black Betty,7.57,20.64,191,14302924,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r9-n7-s3,9,7,Private Legacy,7.92,21.58,181,14302925,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r1-n14-s3,1,14,Tempranillo,9.17,24.99,152,14302926,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r8-n11-s3,8,11,Spicy Miss,10.24,27.91,134,14302927,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r4-n6-s3,4,6,Without Parallel,10.34,15.01,132,14302928,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r3-n3-s3,3,3,Berkshire,10.57,15.01,128,14302929,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r10-n11-s3,10,11,Noble Decree,11.71,31.92,114,14302930,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r8-n5-s3,8,5,Legality,12.72,15.01,104,14302931,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r4-n15-s3,4,15,Better Not Slip,13.16,35.89,100,14302932,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r2-n8-s3,2,8,Benzou,13.57,36.99,96,14302933,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r5-n4-s3,5,4,Ted Lasso,14.24,38.81,92,14302934,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r3-n5-s3,3,5,Crescendoed,14.48,39.47,90,14302935,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r4-n8-s3,4,8,Military Tycoon,14.40,39.26,90,14302936,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r9-n9-s3,9,9,Diamond Epic,14.51,39.55,90,14302937,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r1-n1-s3,1,1,Shiny New Deel,14.54,39.64,89,14302938,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r7-n9-s3,7,9,Sword Of Legacy,14.98,15.01,86,14302939,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r8-n1-s3,8,1,Kickup Rocky,14.91,40.64,86,14302940,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r10-n7-s3,10,7,Ten Deep,15.61,42.57,82,14302941,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r10-n4-s3,10,4,Tasoraay,16.45,44.86,78,14302942,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r2-n11-s3,2,11,Yoyo Yeezy,4.60,15.01,29,14302943,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r3-n6-s2,3,6,Happy Masters,5.91,15.01,24,14302944,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r6-n3-s2,6,3,Daggers,5.88,20.01,24,14302945,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r5-n3-s2,5,3,Miss Black Betty,6.08,20.64,23,14302946,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r9-n7-s2,9,7,Private Legacy,6.36,21.58,22,14302947,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r1-n14-s2,1,14,Tempranillo,7.43,24.99,20,14302948,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r4-n6-s2,4,6,Without Parallel,8.44,15.01,18,14302949,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r8-n11-s2,8,11,Spicy Miss,8.35,27.91,18,14302950,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r3-n3-s2,3,3,Berkshire,8.62,15.01,17,14302951,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r10-n11-s2,10,11,Noble Decree,9.61,31.92,15,14302953,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r4-n15-s2,4,15,Better Not Slip,10.88,35.89,14,14302956,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r8-n5-s2,8,5,Legality,10.49,15.01,14,14302959,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r2-n8-s2,2,8,Benzou,11.23,36.99,13,14302962,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r2-n11-s2,2,11,Yoyo Yeezy,4.00,15.01,13,14302965,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r1-n1-s2,1,1,Shiny New Deel,12.07,39.64,12,14302968,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r3-n5-s2,3,5,Crescendoed,12.01,39.47,12,14302971,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r4-n8-s2,4,8,Military Tycoon,11.95,39.26,12,14302973,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r5-n4-s2,5,4,Ted Lasso,11.80,38.81,12,14302976,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r7-n9-s2,7,9,Sword Of Legacy,12.46,15.01,12,14302979,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r8-n1-s2,8,1,Kickup Rocky,12.39,40.64,12,14302982,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r9-n9-s2,9,9,Diamond Epic,12.04,39.55,12,14302985,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r10-n7-s2,10,7,Ten Deep,13.01,42.57,12,14302988,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r1-n2-s2,1,2,Trevenson,15.91,51.55,10,14302991,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r5-n1-s2,5,1,Mr Bohemian,15.30,49.69,10,14302993,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r6-n6-s2,6,6,Restonica,14.91,48.49,10,14302996,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r10-n4-s2,10,4,Tasoraay,13.74,44.86,10,14302999,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r2-n4-s2,2,4,Vintage Vibes,16.76,54.18,9,14303002,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r6-n13-s2,6,13,Scheherazade,16.61,53.71,9,14303005,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r7-n2-s2,7,2,Spiethtacular,16.10,52.14,9,14303008,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r9-n11-s2,9,11,Draw Attention,16.94,54.73,8,14303011,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r7-n5-s2,7,5,Nepo Baby,25.49,80.72,6,14303014,Notification has been scheduled.
