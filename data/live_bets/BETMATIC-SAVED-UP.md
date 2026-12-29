@@ -37,3 +37,4 @@ Before these, timed from BetMatic firing: Corowa R1 56 seconds, Bowraville R4 64
 - **Eagle Farm R4 (Sat 2 Jan), opened about 2:13:23pm Tue 29 Dec, Better Not Slip $9:** reached the bot 2:13:23, placing 2:13:42, in review 2:13:43, accepted 2:13:49, $86 in full (19 seconds from reaching the bot to placing, slower than the others).
 - **Geelong R9 (Sat 2 Jan), opened 1:54:24pm Tue 29 Dec, Hankee Alpha $4.40:** fired 1:54:25, first price 1:54:39 ($4.00, already cut), accepted 1:54:41, $166; the $14 second step was too late at $3.90 (1:54:43).
 - **Geelong R10 (Sat 2 Jan), opened about 2:00:05pm Tue 29 Dec, Mathematician $2.50:** fired 2:00:05, placing 2:00:12, accepted 2:00:13 at $2.40, $326 in full.
+- **Mornington R4 (Fri 1 Jan), opened 2:36:42pm Tue 29 Dec, Viasain $7:** reached the bot 2:36:56, first price 2:36:57 ($5.50, under our $6.07), nothing placed, $101 missed.
