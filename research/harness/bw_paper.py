@@ -133,7 +133,7 @@ def is_open(prices):
     return int(prices.notna().sum()) >= max(2, math.ceil(len(prices) / 2))
 
 
-def over(new, orders, opened, starts, utc):
+def day_done(new, orders, opened, starts, utc):
     """The day is done once every race still without a result has been open 10 minutes or has started."""
     return all(starts[k] <= utc or k in opened and (utc - opened[k]).total_seconds() > 600 for k in new)
 
@@ -422,7 +422,7 @@ def main():
                                 print("state not published", flush=True)
                 if ch or time.time() - line > 600:
                     print(f"{now():%H:%M:%S} poll {polls}: {len(new)} races, {len(sheet)} priced so far, {sum(p['edge'] >= HIGH for p in picks.values())} paper picks at 10%, {len(picks)} at 5%; {len(ch)} rebuilt; {time.time() - t:.1f}s", flush=True); line = time.time()
-                if tested and (now().hour, now().minute) >= (10, 50) and over(new, orders, opened, {k: pd.Timestamp(form[k].start.iloc[0]) if len(form.get(k, ())) else utc for k in new}, utc):
+                if tested and (now().hour, now().minute) >= (10, 50) and day_done(new, orders, opened, {k: pd.Timestamp(form[k].start.iloc[0]) if len(form.get(k, ())) else utc for k in new}, utc):
                     final = True; print(f"{now():%H:%M:%S} every race today has opened or started", flush=True)
             time.sleep(max(1, a.every * (2 if (now().hour, now().minute) >= (10, 50) else 1) - (time.time() - t)))
     finally:

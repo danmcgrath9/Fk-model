@@ -130,5 +130,5 @@ for shift in (0, 4):
     T[0] += 200; P.live_step(b, O, True, True); assert sum(x["is_canceled"] for x in DB) == 2 and len(DB) == n           # A's other two steps go 3 minutes on; the races still to open keep theirs
     c = mk(); P.live_step(c, O, True); assert all(x["is_canceled"] or x["is_triggered"] for x in DB[:n])                   # a first run of the day still starts afresh
 u = pd.Timestamp("2026-12-29 02:00"); m = lambda k: u + pd.Timedelta(minutes=k)
-assert not P.over(["x", "y"], {}, {"x": m(-20)}, {"x": m(60), "y": m(60)}, u) and P.over(["x", "y"], {}, {"x": m(-20)}, {"x": m(60), "y": m(-1)}, u) and not P.over(["x"], {}, {"x": m(-5)}, {"x": m(60)}, u)
+assert not P.day_done(["x", "y"], {}, {"x": m(-20)}, {"x": m(60), "y": m(60)}, u) and P.day_done(["x", "y"], {}, {"x": m(-20)}, {"x": m(60), "y": m(-1)}, u) and not P.day_done(["x"], {}, {"x": m(-5)}, {"x": m(60)}, u)
 print("all passed")
