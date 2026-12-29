@@ -1,0 +1,7 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-02-gawler-r4-n7-s1,4,7,Zouwin,5.88,27.19,106,14303553,Notification has been scheduled.
+fk-2027-01-02-gawler-r5-n6-s1,5,6,Noah's Ark,10.64,47.80,55,14303569,Notification has been scheduled.
+fk-2027-01-02-gawler-r4-n7-s3,4,7,Zouwin,9.97,27.19,129,14303580,Notification has been scheduled.
+fk-2027-01-02-gawler-r5-n6-s3,5,6,Noah's Ark,17.53,47.80,68,14303594,Notification has been scheduled.
+fk-2027-01-02-gawler-r4-n7-s2,4,7,Zouwin,7.35,27.19,24,14303601,Notification has been scheduled.
+fk-2027-01-02-gawler-r5-n6-s2,5,6,Noah's Ark,13.30,47.80,13,14303618,Notification has been scheduled.
