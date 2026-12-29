@@ -1,0 +1,18 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-02-eaglefarm-r2-n11-s1,2,11,Yoyo Yeezy,3.48,15.01,224,14302891,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r1-n14-s1,1,14,Tempranillo,5.94,24.99,132,14302896,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r2-n8-s1,2,8,Benzou,8.98,36.99,84,14302903,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r1-n1-s1,1,1,Shiny New Deel,9.66,39.64,77,14302907,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r1-n2-s1,1,2,Trevenson,12.73,51.55,57,14302915,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r2-n4-s1,2,4,Vintage Vibes,13.41,54.18,54,14302918,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r2-n11-s4,2,11,Yoyo Yeezy,5.81,15.01,234,14302921,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r1-n14-s3,1,14,Tempranillo,9.17,24.99,152,14302926,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r2-n8-s3,2,8,Benzou,13.57,36.99,96,14302933,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r1-n1-s3,1,1,Shiny New Deel,14.54,39.64,89,14302938,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r2-n11-s3,2,11,Yoyo Yeezy,4.60,15.01,29,14302943,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r1-n14-s2,1,14,Tempranillo,7.43,24.99,20,14302948,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r2-n8-s2,2,8,Benzou,11.23,36.99,13,14302962,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r2-n11-s2,2,11,Yoyo Yeezy,4.00,15.01,13,14302965,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r1-n1-s2,1,1,Shiny New Deel,12.07,39.64,12,14302968,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r1-n2-s2,1,2,Trevenson,15.91,51.55,10,14302991,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r2-n4-s2,2,4,Vintage Vibes,16.76,54.18,9,14303002,Notification has been scheduled.
