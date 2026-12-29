@@ -1,0 +1,53 @@
+1|11|Spokan|True|False
+1|3|It Sure Does|False|False
+1|1|Excelaot|False|False
+1|2|Highlight Reel|False|False
+1|5|Manhattan Darling|False|False
+1|10|Haunted Kynexion|True|False
+1|9|Bambu Babe|True|False
+1|6|Swift Rosette|False|False
+1|4|Western Edge|False|False
+1|8|Laytoon|False|False
+1|7|Bim's Lizzy|False|False
+2|2|Gamadale Indi|False|False
+2|8|So Beautiful Story|False|False
+2|5|Royal Summer|False|False
+2|1|Sparkingly|False|False
+2|9|Popes Can Talk|True|False
+2|6|Cavascot|False|False
+2|3|Duel Missile|False|False
+2|4|Coachella Lass|False|False
+2|7|Fervi|False|False
+3|1|Lika Mosh|False|False
+3|7|Incantata|False|False
+3|9|Persuasive Star|True|False
+3|2|Machinegun Krelley|False|False
+3|6|Zartamay|False|False
+3|4|See You Then|False|False
+3|3|Nuggies|False|False
+3|5|Oriental Dane|False|False
+3|8|Smart Asset|False|False
+4|5|Graceful Mist|False|False
+4|7|Triple Match|False|False
+4|4|Couldbetracy|False|False
+4|1|Doumo|False|False
+4|2|Highly Regarded|False|False
+4|6|Money Bags|False|False
+4|3|Opinion Leader|False|False
+5|3|Understated|False|False
+5|8|Anything But|False|False
+5|1|Red Stiletto|False|False
+5|5|Testing The Cugat|False|False
+5|6|Mallee Maid|False|False
+5|4|Everett|False|False
+5|2|Rule Of Salex|False|False
+5|7|Ares Flight|False|False
+5|9|Artie Lady|True|False
+6|1|Kahungunu|False|False
+6|8|Nasrin|False|False
+6|5|Snow On Her|False|False
+6|2|First Tosen|False|False
+6|3|Enough War|False|False
+6|4|Stormyfriendship|False|False
+6|7|Pubsmiriclescript|False|False
+6|6|Mogao|False|False

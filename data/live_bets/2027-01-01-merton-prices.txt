@@ -1,0 +1,54 @@
+# Merton Fri 1 Jan, official going (RAIN UNKNOWN: every weather source failed), final fields; no market yet; PROVISIONAL: 17 runners without a rider; NEW VENUE, SENT (the model has 0 races at this venue, 0 since the 3 Jun holdout)
+1, Spokan, SCR
+1, It Sure Does, 0, 0
+1, Excelaot, 0, 0
+1, Highlight Reel, 0, 0
+1, Manhattan Darling, 0, 0
+1, Haunted Kynexion, SCR
+1, Bambu Babe, SCR
+1, Swift Rosette, 0, 0
+1, Western Edge, 0, 0
+1, Laytoon, 0, 0
+1, Bim's Lizzy, 0, 0
+2, Gamadale Indi, 0, 0
+2, So Beautiful Story, 0, 0
+2, Royal Summer, 0, 0
+2, Sparkingly, 0, 0
+2, Popes Can Talk, SCR
+2, Cavascot, 0, 0
+2, Duel Missile, 0, 0
+2, Coachella Lass, 0, 0
+2, Fervi, 0, 0
+3, Lika Mosh, 0, 0
+3, Incantata, 0, 0
+3, Persuasive Star, SCR
+3, Machinegun Krelley, 0, 0
+3, Zartamay, 0, 0
+3, See You Then, 0, 0
+3, Nuggies, 0, 0
+3, Oriental Dane, 0, 0
+3, Smart Asset, 0, 0
+4, Graceful Mist, 0, 0
+4, Triple Match, 0, 0
+4, Couldbetracy, 0, 0
+4, Doumo, 0, 0
+4, Highly Regarded, 0, 0
+4, Money Bags, 0, 0
+4, Opinion Leader, 0, 0
+5, Understated, 0, 0
+5, Anything But, 0, 0
+5, Red Stiletto, 0, 0
+5, Testing The Cugat, 0, 0
+5, Mallee Maid, 0, 0
+5, Everett, 0, 0
+5, Rule Of Salex, 0, 0
+5, Ares Flight, 0, 0
+5, Artie Lady, SCR
+6, Kahungunu, 0, 0
+6, Nasrin, 0, 0
+6, Snow On Her, 0, 0
+6, First Tosen, 0, 0
+6, Enough War, 0, 0
+6, Stormyfriendship, 0, 0
+6, Pubsmiriclescript, 0, 0
+6, Mogao, 0, 0
