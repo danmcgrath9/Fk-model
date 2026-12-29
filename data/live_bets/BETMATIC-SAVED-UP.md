@@ -48,3 +48,4 @@ runners", or does it sit on the page it first loaded? Can it reload after 2 seco
 - **Geelong R2 (Sat 2 Jan), opened 3:22:54pm Tue 29 Dec, Running Rich $7:** fired 3:22:58, reached the bot 3:23:03, first price 3:23:07 ($7), in review 3:23:10, "not accepted" ($88) 3:23:26. Quick by the bot; lost in the 16-second review.
 - **Gosford R4 (Thu 31 Dec), opened 3:30:24pm Tue 29 Dec, The Pacific $26:** fired 3:30:30, reached the bot 3:30:36, first price 3:30:53 (17 seconds waiting), accepted 3:31:17 at $34, $24 in full.
 - **Geelong R7 (Sat 2 Jan), opened about 3:42:25pm Tue 29 Dec, Jackpot Park $7:** fired 3:42:17, reached the bot 3:42:21, first price 3:42:23, in review 3:42:25, "not accepted" ($92) 3:42:31. The bot was as quick as it gets.
+- **Gosford R6 (Thu 31 Dec), opened 4:04:48pm Tue 29 Dec, Adeleke $13:** fired 4:04:53, reached the bot 4:05:01, placing 4:05:07 at $14, in review 4:05:08, "not accepted" ($50) 4:05:14. TAB had it at $8 by 4:05:36.
