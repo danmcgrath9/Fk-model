@@ -20,6 +20,11 @@ Before these, timed from BetMatic firing: Corowa R1 56 seconds, Bowraville R4 64
 
 ## To raise
 
+**TOP ITEM, SPEED (29 Dec, 60 races opened since Monday):** the bot is on the race page about 8 seconds after TAB opens, then finds no prices for a
+median 8 seconds more, 15 or more in 9 of 32 races and 35 at worst (Eagle Farm R7: on the page 1:30:20pm, first price 1:30:55pm; Eagle Farm R2:
+3:05:19pm to 3:05:37pm; Geelong R4: 3:10:30pm to 3:10:49pm). ASK: does the bot reload the page or ask TAB for the prices again while it says "returned no
+runners", or does it sit on the page it first loaded? Can it reload after 2 seconds? Does the newest version or a faster computer change this?
+
 1. The bot waits 12 to 19 seconds for a price after the order reaches it. TAB already has prices up, but the bot looks about once a second and
    its log says "scrapeRacingOdds returned no runners" each time. This is the biggest single delay.
 2. Orders on a horse scratched before the open are retried about 60 times, one a second, and hold up everything behind them (Naracoorte, 28 Dec).
@@ -40,3 +45,4 @@ Before these, timed from BetMatic firing: Corowa R1 56 seconds, Bowraville R4 64
 - **Mornington R4 (Fri 1 Jan), opened 2:36:42pm Tue 29 Dec, Viasain $7:** reached the bot 2:36:56, first price 2:36:57 ($5.50, under our $6.07), nothing placed, $101 missed.
 - **Mornington R6 (Fri 1 Jan), opened 2:43:54pm Tue 29 Dec, Can't Be Reel $9:** reached the bot 2:44:05, placing 2:44:06, $96 accepted 2:44:16; the $22 step placed 2:44:09, "not accepted" 2:44:16.
 - **Eagle Farm R2 (Sat 2 Jan), opened 3:05:06pm Tue 29 Dec, Yoyo Yeezy $3.60:** fired 3:05:09, reached the bot 3:05:17, FIRST PRICE NOT UNTIL 3:05:37 ($3.40, 8c under our $3.48), nothing placed, $224 missed. R1 opened the same second, so up to 17 orders arrived together. ASK: why 20 seconds between the task arriving and the first price?
+- **Geelong R2 (Sat 2 Jan), opened 3:22:54pm Tue 29 Dec, Running Rich $7:** fired 3:22:58, reached the bot 3:23:03, first price 3:23:07 ($7), in review 3:23:10, "not accepted" ($88) 3:23:26. Quick by the bot; lost in the 16-second review.

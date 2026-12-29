@@ -307,7 +307,7 @@ horses that were a bet at TAB's open.
 - Flemington (Thu 31 Dec) R7 opened 1:26pm Tue 29 Dec: nothing due.
 - Flemington (Thu 31 Dec) R8 opened 1:46pm Tue 29 Dec: nothing due. Meeting complete: $235 due, $109 on.
 - Eagle Farm (Sat 2 Jan, QLD metro) R5 to R8 opened 1:30pm Tue 29 Dec, 26 minutes after our orders went on: R5 Ted Lasso $11 against $9.44, $79 due, $79 on at $11 (TAB accepted in full, 13 seconds after the open); R6, R7, R8 nothing due. R9 opened 1:31pm: Diamond Epic $10 against $9.63, $77 due, $77 on at $10. R4 opened 2:13pm: Better Not Slip $9 against $8.70, $86 due, $86 on; R10 opened 2:13pm, nothing due. R1 and R2 opened together at 3:05:06pm: R2 Yoyo Yeezy $3.60 against $3.48, $224 due, $0 on ($3.40 by the bot's first look, 31 seconds after the open); R1 nothing due. R3 opened 3:06:48pm, nothing due. Meeting complete: $466 due, $242 on.
-- Geelong (Sat 2 Jan, VIC) R8 and R9 opened 1:54pm and R10 2:00pm Tue 29 Dec, 44 minutes after our orders went on: R9 Hankee Alpha $4.40 against $3.57, $180 due, $166 on at $4.00 (the $14 second step needed $4.00 and TAB had cut it to $3.90); R10 Mathematician $2.50 against $2.20, $326 due, $326 on at $2.40; R8 nothing due. R6 opened 2:17pm and R1 2:19pm, nothing due (R1 Carriedo $2.40 against $2.66). R3 opened 2:45pm, nothing due.
+- Geelong (Sat 2 Jan, VIC) R8 and R9 opened 1:54pm and R10 2:00pm Tue 29 Dec, 44 minutes after our orders went on: R9 Hankee Alpha $4.40 against $3.57, $180 due, $166 on at $4.00 (the $14 second step needed $4.00 and TAB had cut it to $3.90); R10 Mathematician $2.50 against $2.20, $326 due, $326 on at $2.40; R8 nothing due. R6 opened 2:17pm and R1 2:19pm, nothing due (R1 Carriedo $2.40 against $2.66). R3 opened 2:45pm, nothing due. R4 opened 3:10pm and R5 3:18pm, nothing due. R2 opened 3:22:54pm: Running Rich $7 against $6.87, $88 due, $0 on ("not accepted" after a 16-second review). Mornington R7 and Gosford (Thu) R1 opened by 3:30pm, nothing due.
 - Mornington (Fri 1 Jan, VIC) R2 and R8 opened 2:23pm Tue 29 Dec, nothing due (R2 Cosmic Awe $2.50 against $3.37). R4 opened 2:36:42pm: Viasain $7 against $6.07, $101 due, $0 on (already $5.50 at the bot's first look, 15 seconds later). R6 opened 2:43:54pm: Can't Be Reel $9 against $6.33, $118 due, $96 on at $9. R1 open by 2:47pm, nothing due. R3 opened 2:57pm and R5 3:06pm, nothing due.
 
 ## A lower minimum on the short ones only, 29 Dec 2026 (founder: "can we lower it a little on these sub $5 or sub $7.50 horses")
@@ -352,3 +352,24 @@ Betfair SP chance, after the usual 16% allowance:
 
 So the extra bets beat BSP but only just cover the deductions, and most of the +20% on $3 to $4 was luck (won 39.8%, BSP said 33.9%): worth
 about 11u a year, not 72u. Verdict given to the founder: leave the minimum alone and work on the bot's speed.
+
+## Where the seconds go at an open, 29 Dec 2026
+
+Founder, 3:20pm: "Okay leave minimum, work on speed". The bot's own log for all 60 races opened since Monday (t_open_speed.py). The 32 with a
+usable TAB open time from Betwatch, Pinjarra left out:
+
+| step | median seconds |
+|---|---|
+| TAB opens to BetMatic firing | 3 |
+| to the bot on the race page | 5 |
+| the race page blank, no prices | 8 |
+| all up, open to first price | 15 |
+| then placing | 1 to 2 |
+| then TAB's review | 6 to 16 |
+
+- The blank page is the biggest and least steady part: under 5 seconds in 11 races, 15 seconds or more in 9, worst 35 (Eagle Farm R7).
+- The number of orders in a race makes no difference to it (correlation -0.14), so cutting orders would not help.
+- With another race at the meeting opening within 20 seconds, open to first price is 18.5 seconds against 14.5 on its own.
+- While blank the log says "scrapeRacingOdds returned no runners", "not found" or "price=0" once a second, then every horse is priced at once.
+  Betwatch already had prices in most of those races, so they were on TAB somewhere. Betwatch's times can be out by up to about 30 seconds, and the
+  log does not show whether the page itself or the bot's reading of it was behind. That is the question for BetMatic.

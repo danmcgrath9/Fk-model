@@ -1,0 +1,31 @@
+{
+ "day": "Friday",
+ "date": "1 Jan",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "",
+   "note": "",
+   "bets": [
+    {
+     "race": 4,
+     "time": "3:00PM",
+     "horse": "Viasain",
+     "price": "$7",
+     "units": "2.03u",
+     "rated": "$4.67",
+     "track": "Mornington"
+    },
+    {
+     "race": 6,
+     "time": "4:20PM",
+     "horse": "Can't Be Reel",
+     "price": "$9",
+     "units": "2.37u",
+     "rated": "$4.87",
+     "track": "Mornington"
+    }
+   ]
+  }
+ ]
+}
