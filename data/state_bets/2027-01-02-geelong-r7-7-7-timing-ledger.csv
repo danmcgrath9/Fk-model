@@ -1,0 +1,9 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-02-geelong-r7-n7-s1,7,7,Jackpot Park,6.59,30.32,92,14303252,Notification has been scheduled.
+fk-2027-01-02-geelong-r7-n3-s1,7,3,Lofty Thoughts,7.64,34.90,78,14303260,Notification has been scheduled.
+fk-2027-01-02-geelong-r7-n6-s1,7,6,Heiwana Tamashi,12.57,56.04,46,14303298,Notification has been scheduled.
+fk-2027-01-02-geelong-r7-n7-s3,7,7,Jackpot Park,11.12,30.32,114,14303325,Notification has been scheduled.
+fk-2027-01-02-geelong-r7-n3-s3,7,3,Lofty Thoughts,12.80,34.90,96,14303334,Notification has been scheduled.
+fk-2027-01-02-geelong-r7-n7-s2,7,7,Jackpot Park,8.24,30.32,21,14303384,Notification has been scheduled.
+fk-2027-01-02-geelong-r7-n3-s2,7,3,Lofty Thoughts,9.55,34.90,18,14303392,Notification has been scheduled.
+fk-2027-01-02-geelong-r7-n6-s2,7,6,Heiwana Tamashi,15.71,56.04,11,14303435,Notification has been scheduled.
