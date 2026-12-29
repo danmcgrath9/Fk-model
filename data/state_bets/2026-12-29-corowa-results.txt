@@ -1,0 +1,63 @@
+## corowa-20261229: 62 entries
+R1 Silver Serenade          finish 1  SP 2.1  BSP 1.98
+R1 Tully's Bell             finish 2  SP 16  BSP 25.0
+R1 Howie Do It              finish 3  SP 2.7  BSP 5.95
+R1 Blessing Season          finish 4  SP 151  BSP 425.11
+R1 Our Lady Peace           finish 5  SP 3.9  BSP 5.3
+R2 Theladylovescash         finish 1  SP 2.15  BSP 2.81
+R2 Our Last Award           finish 2  SP 3.8  BSP 4.9
+R2 Commedia                 finish 3  SP 9  BSP 10.31
+R2 Coral Jet                finish 4  SP 51  BSP 83.79
+R2 Midleton Babe            finish 5  SP 5.5  BSP 7.02
+R2 Regal Belle              finish 6  SP 101  BSP 176.61
+R2 Actually Romantic        finish 7  SP 14  BSP 14.5
+R2 City Dollar              finish 8  SP 151  BSP 1000.0
+R2 Magnificent Gem          finish 9  SP 21  BSP 22.76
+R2 Ever Brazen              finish 10  SP 101  BSP 37.92
+R2 Mojo Junior              finish 11  SP 41  BSP 51.58
+R2 Smalltown Lilly          finish 12  SP 151  BSP 1000.0
+R3 Sunlightreflection       finish 1  SP 3.7  BSP 3.9
+R3 Love Dad                 finish 2  SP 19  BSP 26.0
+R3 Samaka                   finish 3  SP 2.45  BSP 6.8
+R3 Phenomenorm              finish 4  SP 15  BSP 15.5
+R3 Tallingas Rocky          finish 5  SP 6  BSP 6.2
+R3 Conmark                  finish 6  SP 151  BSP 263.86
+R3 Impenetrable             finish 7  SP 14  BSP 12.45
+R3 Tease The Breeze         finish 8  SP 41  BSP 65.0
+R3 Pobear                   finish 9  SP 31  BSP 38.41
+R3 Comanche Fire            finish 10  SP 8.5  BSP 9.6
+R4 Asami                    finish 1  SP 2.6  BSP 2.96
+R4 Legal Size               finish 2  SP 2.15  BSP 2.35
+R4 Babushka's Pride         finish 3  SP 8.5  BSP 11.51
+R4 Rose Diamond             finish 4  SP 17  BSP 20.0
+R4 No Worries               finish 5  SP 14  BSP 16.84
+R4 Sensesational Star       finish 6  SP 12  BSP 20.0
+R4 My Boy Grunt             finish 7  SP 101  BSP 793.32
+R5 Mr Crafty                finish 1  SP 6  BSP 7.2
+R5 Divazou                  finish 2  SP 4.6  BSP 5.0
+R5 Yes Maxi                 finish 3  SP 4.6  BSP 5.6
+R5 Adki                     finish 4  SP 15  BSP 18.0
+R5 Sundrop                  finish 5  SP 11  BSP 16.0
+R5 Savahay                  finish 6  SP 3.5  BSP 3.85
+R5 Gobbo's Mate             finish 7  SP 41  BSP 85.0
+R5 Regal Reggie             finish 8  SP 8.5  BSP 9.69
+R5 King Edward              finish 9  SP 51  BSP 120.0
+R6 Hellberg                 finish 1  SP 3  BSP 3.07
+R6 Sweet Treats             finish 2  SP 4.2  BSP 5.8
+R6 Rutilant                 finish 3  SP 81  BSP 120.0
+R6 Three Musketeers         finish 4  SP 5.5  BSP 7.23
+R6 Isdell                   finish 5  SP 19  BSP 19.29
+R6 Black Adam               finish 6  SP 5  BSP 5.86
+R6 Brutal Eyes              finish 7  SP 14  BSP 13.37
+R6 Bar La La                finish 8  SP 12  BSP 16.5
+R6 Wannabeapoodle           finish 9  SP 21  BSP 32.8
+R7 Fourthtimelucky          finish 1  SP 21  BSP 26.0
+R7 Homeward                 finish 2  SP 11  BSP 14.58
+R7 Rosie's Prophecy         finish 3  SP 2.1  BSP 2.1
+R7 Magna Mak                finish 4  SP 13  BSP 16.0
+R7 King Incanto             finish 5  SP 7.5  BSP 11.5
+R7 Brutal Bowler            finish 6  SP 12  BSP 19.5
+R7 Dolly                    finish 7  SP 26  BSP 46.4
+R7 Queue Jumper             finish 8  SP 31  BSP 55.0
+R7 Foreman's Gully          finish 9  SP 6.5  BSP 6.69
+R7 Ponte Arcobaleno         finish 10  SP 15  BSP 19.5

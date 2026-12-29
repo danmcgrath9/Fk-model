@@ -85,7 +85,8 @@ rule counts in that state only, and a rule and its filtered copy count as one be
 | Sat 26 Dec 2026 | -20.41u (19 bets, 3 won) | +35.77u (77 bets, 4 won) | -34.60u (20 bets, 2 won) | -19.25u |
 | Sun 27 Dec 2026 | +13.13u (9 bets, 3 won) | +4.01u (35 bets, 2 won) | +2.68u (5 bets, 0 won) | +19.82u |
 | Mon 28 Dec 2026 | +2.25u (7 bets, 1 won) | -30.02u (20 bets, 2 won) | +0.76u (5 bets, 0 won) | -27.01u |
-| Since 21 Dec 2026 | +17.59u (102 bets, 21 won) | +33.72u (201 bets, 11 won) | -51.10u (54 bets, 3 won) | +0.20u |
+| Tue 29 Dec 2026 | -0.08u (2 bets, 0 won) | +5.52u (6 bets, 0 won) | 0.00u (0 bets) | +5.44u |
+| Since 21 Dec 2026 | +17.51u (104 bets, 21 won) | +39.24u (207 bets, 11 won) | -51.10u (54 bets, 3 won) | +5.64u |
 
 Wed 23 Dec: three lays were beaten by winners (NSW $12-$15 drifter -12.85u, SA $15-$40 -13.04u, WA's own $25-$40 rule
 -22.98u).
@@ -102,3 +103,5 @@ By state: NSW +1.02u, QLD +13.80u, TAS +5.53u, WA -0.53u.
 
 Mon 28 Dec: two lays were beaten by winners (Sapphire Coast R4 Kaihalulu Beach $15-$40 -27.58u, Bunbury R7 Neap Tide $15-$40 -19.00u).
 By state: NSW -20.38u, SA +12.52u, WA -19.16u.
+
+Tue 29 Dec: no lay was beaten by a winner in the other states. By state: NSW +5.44u (Corowa, Gosford, Bowraville R1-R2; abandoned from R3).

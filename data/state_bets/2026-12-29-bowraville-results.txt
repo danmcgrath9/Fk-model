@@ -1,0 +1,29 @@
+## bowraville-20261229: 28 entries
+R1 Sweet Disposition        finish 1  SP 6.5  BSP 6.8
+R1 Secret Encounter         finish 2  SP 3.2  BSP 3.96
+R1 Taverna                  finish 3  SP 2.8  BSP 2.97
+R1 Rebellious Dream         finish 4  SP 3.1  BSP 4.1
+R1 Nomorecloudydays         finish 5  SP 31  BSP 70.0
+R2 Tickle My Tosen          finish 1  SP 2  BSP 2.26
+R2 Montgomery               finish 2  SP 7  BSP 6.8
+R2 Green Meadows            finish 3  SP 10  BSP 13.5
+R2 Cassie's Lad             finish 4  SP 4.6  BSP 6.0
+R2 Finding Elle             finish 5  SP 11  BSP 14.5
+R2 Winters Ending           finish 6  SP 7.5  BSP 11.43
+R2 Pongola                  finish 7  SP 41  BSP 130.99
+R3 Miss Gerti               finish None  SP None  BSP None
+R3 Regnier                  finish None  SP None  BSP None
+R3 Mini Magna               finish None  SP None  BSP None
+R3 Choosy                   finish None  SP None  BSP None
+R3 Rebel Blaze              finish None  SP None  BSP None
+R3 Grace's Stinger          finish None  SP None  BSP None
+R4 Super Freds              finish None  SP None  BSP None
+R4 Are Ee Que               finish None  SP None  BSP None
+R4 Egotistic                finish None  SP None  BSP None
+R4 She's A Wild One         finish None  SP None  BSP None
+R4 Bullion Hunter           finish None  SP None  BSP None
+R5 Carbrook                 finish None  SP None  BSP None
+R5 Clan D'oro               finish None  SP None  BSP None
+R5 Helen's Crown            finish None  SP None  BSP None
+R5 Enzoni                   finish None  SP None  BSP None
+R5 Barsandbi                finish None  SP None  BSP None

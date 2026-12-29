@@ -49,3 +49,8 @@ to the founder carries any new line. Started 9 Dec 2026 (routine audit, docs/ROU
 - **29 Dec 2026, settle note:** Bowraville abandoned from R3 (founder, 5:02pm). Egotistic (R4, $145) is a refund: no result will ever appear in Betwatch, so do not book it as a loss.
 
 - **29 Dec 2026, 5:12pm to now: Ascot (Sun 3 Jan) stuck behind the weekly fk-backtest job.** That job (schedule, Monday 22:30 UTC, but GitHub started it at 3:20pm Tue) shares the fk-daily-pull queue with fk-allstates, and it runs 2 hours 18 minutes at best, usually to its 3-hour limit (cut off there in 3 of the last 5 weeks). Founder asked whether to cancel it; it hit its own 3-hour limit at 6:20pm first. Ascot was priced 6:27pm and its 85 orders sent 6:31pm, 79 minutes after the fields were seen. TO FIX (his word): take the weekly refit off the schedule or give it its own queue, since the live models do not use it.
+
+- 30 Dec, 5:20am: Form King had results for only R1 and R2 of Yarra Glen (Tue 29 Dec), and no Betfair SP for any race there. Couldthisbetheone (R6) is marked "finish 99" in
+  the results file until R3-R8 land (Betwatch: ran unplaced). Fetch again about 6am; Victoria's Betfair rules for the day wait for it.
+- 30 Dec, 5:28am: FIXED: the meeting page and day page counted a horse scratched after the open as a loss (Yarra Glen showed 5 bets, -11.98u; right is 2 bets, -4.11u).
+  betmatic_html.py and day_page.py now mark it VOID and leave it out of the stake. running_record.py already did. Earlier settled pages may carry the same error.

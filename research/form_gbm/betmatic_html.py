@@ -36,11 +36,14 @@ def main():
             scr = pa[2].upper().startswith("SCR")
             fk, tab = (None, None) if scr else parse_opens(", ".join(pa[3:]))
             px[(int(pa[0]), norm(pa[1]))] = (None if scr else float(pa[2]), book_open(fk, tab), scr)
-    won = {}
+    won, void = {}, set()   # void: a horse with no finish and no SP was scratched after the open, so its bet is refunded, not lost (30 Dec 2026)
     if a.results:
         for l in open(a.results):
             m = re.match(r"R(\d+) (.+?)\s+finish (\S+)", l)
-            if m: won[(int(m[1]), norm(m[2]))] = m[3] == "1"
+            if m and re.search(r"finish None\s+SP None", l): void.add((int(m[1]), norm(m[2])))
+            elif m: won[(int(m[1]), norm(m[2]))] = m[3] == "1"
+        ran = {k[0] for k in won}
+        void = {k for k in void if k[0] in ran}   # a race with no result yet has no finishes at all: pending, not void
     ded = {}   # deductions scrapped (founder, 1 Nov 2026: "Just completely scrap the deduction pay"): settle at the price taken
     by = collections.OrderedDict(); counts = collections.Counter()
     for o in csv.DictReader(open(a.orders)):
@@ -99,8 +102,11 @@ def main():
         if rc in late:
             dtxt += ("+" if d is not None else "")
         eff = 1 + (price - 1) * (1 - d) if d else price
-        tot += st
         res = ""
+        if k in void:
+            res = "<b>VOID</b>"
+        else:
+            tot += st
         if k in won:
             p = st * (eff - 1) if won[k] else -st; pl += p
             res = f"<b style='color:{'#1b5e20' if won[k] else '#b71c1c'}'>{p:+.2f}u</b>"
@@ -110,7 +116,7 @@ def main():
                      f"<td>{res or (money(now) if now else 'SCR')}</td>", res))
     anyres = any(r for _, r in rows)
     rows = [h + "</tr>" for h, r in rows]   # a settled race shows its P/L in the last column instead of the price now
-    nbet = len(rows)
+    nbet = len(rows) - sum("VOID" in h for h in rows)
     if rows:
         rows.append(f"<tr><td><b>Total</b></td><td><b>{tot:.2f}u</b></td><td colspan='3'></td><td>"
                     + (f"<b>{pl:+.2f}u</b>" if anyres else "") + "</td></tr>")

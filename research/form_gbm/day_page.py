@@ -63,7 +63,7 @@ for name, slug, s in mtgs:
     trs = re.findall(r"<tr[^>]*>(.*?)</tr>", box, re.S)
     if trs and head is None:
         head = trs[0]
-    mine = []
+    mine, nvoid = [], 0
     for tr in trs[1:]:
         if "<b>Total</b>" in tr:
             continue
@@ -71,18 +71,20 @@ for name, slug, s in mtgs:
         if not cells:
             continue
         u = re.search(r"([\d.]+)u", tr)
-        total_u += float(u.group(1)) if u else 0.0
+        void = "<b>VOID</b>" in tr   # scratched after the open: refunded, so not a bet and not staked
+        total_u += float(u.group(1)) if u and not void else 0.0
         # once the meeting page carries results (betmatic_html.py --results) its last column is the P&L: the day's
         # total carries it too (7 Nov 2026, the first day settled on one page)
         pl = re.search(r"([+-][\d.]+)u", re.sub(r"<[^>]+>", "", cells[-1]))
         if pl:
             total_pl += float(pl.group(1)); settled += 1
+        nvoid += void
         mine.append(f"<tr>{prefix(''.join(cells), slug)}</tr>")
     # a heading row per meeting instead of a Meeting column: the six columns of the meeting pages fit a 390px phone,
     # a seventh pushed the prices off the side (5 Nov 2026, screenshot)
     rows.append(f"<tr><td colspan='6' style='padding-top:10px'><b><a href='#{slug}'>{html.escape(name)}</a></b>"
                 + ("" if mine else " <span class='note'>nothing taken at the open</span>") + "</td></tr>")
-    rows += mine; nbets += len(mine)
+    rows += mine; nbets += len(mine) - nvoid; nvoid = 0
 
 # the day's game day: every meeting's race blocks (lay_sheet.py's own blocks, ids prefixed) in jump order
 blocks, rule = [], ""
