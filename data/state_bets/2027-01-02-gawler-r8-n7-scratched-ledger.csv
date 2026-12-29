@@ -1,0 +1,4 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-02-gawler-r8-n7-s1,8,7,Captain Happy,6.28,28.97,98,14303556,Notification has been scheduled.
+fk-2027-01-02-gawler-r8-n7-s3,8,7,Captain Happy,10.63,28.97,120,14303583,Notification has been scheduled.
+fk-2027-01-02-gawler-r8-n7-s2,8,7,Captain Happy,7.85,28.97,22,14303604,Notification has been scheduled.
