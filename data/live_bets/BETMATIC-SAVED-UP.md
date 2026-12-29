@@ -55,3 +55,6 @@ runners", or does it sit on the page it first loaded? Can it reload after 2 seco
 - **Scratched horse again:** Captain Happy (Gawler R8) was tried 60 times on 29 Dec.
 - **Gawler R4/R5:** Zouwin fired 4:35:22, reached the bot 4:35:28, in review 4:35:32, accepted 4:36:16. Noah's Ark fired 4:35:47, reached the bot 4:35:53, first look 4:37:08 (75 seconds queued), accepted 4:37:16.
 - **Gawler R4/R5, Wed 30 Dec 7:25am:** he sees both bets at TAB, so both are on, but BetMatic still shows "no placement yet" for them (last read 5:19am, over 12 hours later). Ask why, and will they settle on BetMatic?
+- **Nowra (Thu 31 Dec), opened Wed 30 Dec:** R2 La Pelago fired 9:49:15, reached the bot 9:49:22, page blank until 9:49:58 (36 seconds), accepted 9:50:12.
+  R4 Spring Ruler fired 9:51:53, bot 9:52:00, page blank until 9:52:19 (19 seconds), in review 9:52:20, not accepted 9:52:42. R5 Gunfighter Road fired 9:53:54,
+  bot 9:54:03, first price 9:54:11, accepted 9:54:27.
