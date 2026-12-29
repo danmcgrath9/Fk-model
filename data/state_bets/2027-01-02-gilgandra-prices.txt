@@ -1,0 +1,76 @@
+# Gilgandra (NSW) Sat 2 Jan, Dead, final fields; NSW's own model; PAPER ONLY
+1, Ridgeback, 0, 0
+1, Miss Peony, 0, 0
+1, Don't Share Shamus, 0, 0
+1, The Batavia, 0, 0
+1, Ona Bivvy, 0, 0
+1, Military Ice, 0, 0
+1, Nanotaq, 0, 0
+1, Miss Strategic, 0, 0
+1, Riga, 0, 0
+1, Smokin' Genie, 0, 0
+1, Corky, 0, 0
+1, Smidgen, 0, 0
+2, Majestic Roca, 0, 0
+2, Sugar And Spice, SCR
+2, Show Us Ya Texts, 0, 0
+2, The Beast, 0, 0
+2, Vidacii, 0, 0
+2, Stolen Stock, 0, 0
+2, Zoysia, 0, 0
+2, Rubyregis, 0, 0
+2, Jet's Gift, 0, 0
+2, Oakfield Nevada, 0, 0
+2, Life Statement, 0, 0
+2, Silent Uprising, 0, 0
+2, Valzeera, 0, 0
+3, Calmundi, 0, 0
+3, Erion, 0, 0
+3, Annyanme, 0, 0
+3, Trumpty Dumpty, 0, 0
+3, Cool Space, SCR
+3, Best Defence, 0, 0
+3, Callie Cool, 0, 0
+3, Andale, 0, 0
+3, Chicken Legs, 0, 0
+3, Ruby Harmony, 0, 0
+3, Invincible Phantom, 0, 0
+4, Ms Reeves, 0, 0
+4, Firestorm Boy, 0, 0
+4, Pickaxe, 0, 0
+4, Bobotov, SCR
+4, Sellinya, 0, 0
+4, Polens, SCR
+4, Way To Divine, 0, 0
+4, Mariota, 0, 0
+4, Kiltiki, 0, 0
+4, Flee With Me, 0, 0
+4, Giovanna Star, 0, 0
+4, Elite Power, 0, 0
+4, Spicy Wings, 0, 0
+4, Cool Nanczye, 0, 0
+5, Belrose Express, 0, 0
+5, Ultra White, 0, 0
+5, Adviser, 0, 0
+5, Yael's Delight, 0, 0
+5, Divine Sinner, 0, 0
+5, Friskee Frog, 0, 0
+5, Notleanormean, 0, 0
+5, Eddie's Charm, 0, 0
+5, Tomoe Gozen, 0, 0
+5, Vivek, SCR
+5, Houdini Spirit, 0, 0
+5, Excuseme Mrofficer, 0, 0
+5, Tassalina, 0, 0
+6, Let Rip, 0, 0
+6, Smart Lily, 0, 0
+6, Legsliketwiggy, 0, 0
+6, Vivek, 0, 0
+6, Shadow Storm, 0, 0
+6, Street Legend, 0, 0
+6, Houdini Spirit, 0, 0
+6, Blackfish, 0, 0
+6, De Joker, 0, 0
+6, Tucklan, 0, 0
+6, On Me, 0, 0
+6, Zous Apollo, 0, 0

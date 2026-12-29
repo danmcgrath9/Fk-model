@@ -1,0 +1,50 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2027-01-02,Gilgandra,1,,1,Corky,WIN,5.64,26.17,2.21,110,1 of 3,2.21u,4.36,
+2027-01-02,Gilgandra,1,,1,Corky,WIN,7.05,26.17,0.48,24,2 of 3,2.69u,4.36,
+2027-01-02,Gilgandra,1,,1,Corky,WIN,9.60,26.17,2.69,134,3 of 3,5.38u,4.36,opens $9.60+ (2.2x ours): stake doubled
+2027-01-02,Gilgandra,1,,6,Riga,WIN,8.14,37.08,1.46,73,1 of 3,1.46u,6.18,
+2027-01-02,Gilgandra,1,,6,Riga,WIN,10.18,37.08,0.33,16,2 of 3,1.79u,6.18,
+2027-01-02,Gilgandra,1,,6,Riga,WIN,13.60,37.08,1.79,90,3 of 3,3.58u,6.18,opens $13.60+ (2.2x ours): stake doubled
+2027-01-02,Gilgandra,1,,7,The Batavia,WIN,9.14,41.37,1.29,64,1 of 3,1.29u,6.90,
+2027-01-02,Gilgandra,1,,7,The Batavia,WIN,11.43,41.37,0.30,15,2 of 3,1.59u,6.90,
+2027-01-02,Gilgandra,1,,7,The Batavia,WIN,15.17,41.37,1.59,80,3 of 3,3.18u,6.90,opens $15.17+ (2.2x ours): stake doubled
+2027-01-02,Gilgandra,2,,6,Oakfield Nevada,WIN,7.86,35.83,1.52,76,1 of 3,1.52u,5.97,
+2027-01-02,Gilgandra,2,,6,Oakfield Nevada,WIN,9.83,35.83,0.35,18,2 of 3,1.87u,5.97,
+2027-01-02,Gilgandra,2,,6,Oakfield Nevada,WIN,13.14,35.83,1.87,94,3 of 3,3.74u,5.97,opens $13.14+ (2.2x ours): stake doubled
+2027-01-02,Gilgandra,2,,9,Silent Uprising,WIN,9.45,42.71,1.24,62,1 of 3,1.24u,7.12,
+2027-01-02,Gilgandra,2,,9,Silent Uprising,WIN,11.81,42.71,0.29,14,2 of 3,1.53u,7.12,
+2027-01-02,Gilgandra,2,,9,Silent Uprising,WIN,15.67,42.71,1.53,76,3 of 3,3.06u,7.12,opens $15.67+ (2.2x ours): stake doubled
+2027-01-02,Gilgandra,2,,2,The Beast,WIN,5.50,25.54,2.28,114,1 of 3,2.28u,4.26,
+2027-01-02,Gilgandra,2,,2,The Beast,WIN,6.88,25.54,0.49,24,2 of 3,2.77u,4.26,
+2027-01-02,Gilgandra,2,,2,The Beast,WIN,9.37,25.54,2.77,138,3 of 3,5.54u,4.26,opens $9.37+ (2.2x ours): stake doubled
+2027-01-02,Gilgandra,3,,3,Annyanme,WIN,12.63,56.29,0.91,46,1 of 2,0.91u,9.38,
+2027-01-02,Gilgandra,3,,3,Annyanme,WIN,15.79,56.29,0.21,10,2 of 2,1.12u,9.38,
+2027-01-02,Gilgandra,3,,1,Chicken Legs,WIN,3.24,16.25,3.76,188,1 of 4,3.76u,2.71,opens under $4: edge 1.15
+2027-01-02,Gilgandra,3,,1,Chicken Legs,WIN,4.00,16.25,0.33,16,2 of 4,4.09u,2.71,
+2027-01-02,Gilgandra,3,,1,Chicken Legs,WIN,4.28,16.25,0.78,39,3 of 4,4.87u,2.71,
+2027-01-02,Gilgandra,3,,1,Chicken Legs,WIN,5.97,16.25,4.87,244,4 of 4,9.74u,2.71,opens $5.97+ (2.2x ours): stake doubled
+2027-01-02,Gilgandra,3,,10,Ruby Harmony,WIN,11.09,49.74,1.04,52,1 of 2,1.04u,8.29,
+2027-01-02,Gilgandra,3,,10,Ruby Harmony,WIN,13.86,49.74,0.25,12,2 of 2,1.29u,8.29,
+2027-01-02,Gilgandra,4,,4,Firestorm Boy,WIN,11.16,50.05,1.03,52,1 of 2,1.03u,8.34,
+2027-01-02,Gilgandra,4,,4,Firestorm Boy,WIN,13.95,50.05,0.25,12,2 of 2,1.28u,8.34,
+2027-01-02,Gilgandra,4,,1,Mariota,WIN,9.64,43.54,1.21,60,1 of 3,1.21u,7.26,
+2027-01-02,Gilgandra,4,,1,Mariota,WIN,12.05,43.54,0.29,14,2 of 3,1.50u,7.26,
+2027-01-02,Gilgandra,4,,1,Mariota,WIN,15.97,43.54,1.50,75,3 of 3,3.00u,7.26,opens $15.97+ (2.2x ours): stake doubled
+2027-01-02,Gilgandra,4,,5,Spicy Wings,WIN,11.10,49.78,1.04,52,1 of 2,1.04u,8.30,
+2027-01-02,Gilgandra,4,,5,Spicy Wings,WIN,13.88,49.78,0.25,12,2 of 2,1.29u,8.30,
+2027-01-02,Gilgandra,5,,1,Divine Sinner,WIN,8.34,37.92,1.42,71,1 of 3,1.42u,6.32,
+2027-01-02,Gilgandra,5,,1,Divine Sinner,WIN,10.43,37.92,0.33,16,2 of 3,1.75u,6.32,
+2027-01-02,Gilgandra,5,,1,Divine Sinner,WIN,13.91,37.92,1.75,88,3 of 3,3.50u,6.32,opens $13.91+ (2.2x ours): stake doubled
+2027-01-02,Gilgandra,5,,8,Houdini Spirit,WIN,8.78,39.85,1.34,67,1 of 3,1.34u,6.64,
+2027-01-02,Gilgandra,5,,8,Houdini Spirit,WIN,10.97,39.85,0.31,16,2 of 3,1.65u,6.64,
+2027-01-02,Gilgandra,5,,8,Houdini Spirit,WIN,14.62,39.85,1.65,82,3 of 3,3.30u,6.64,opens $14.62+ (2.2x ours): stake doubled
+2027-01-02,Gilgandra,5,,10,Yael's Delight,WIN,9.96,44.89,1.17,58,1 of 3,1.17u,7.48,
+2027-01-02,Gilgandra,5,,10,Yael's Delight,WIN,12.45,44.89,0.28,14,2 of 3,1.45u,7.48,
+2027-01-02,Gilgandra,5,,10,Yael's Delight,WIN,16.47,44.89,1.45,72,3 of 3,2.90u,7.48,opens $16.47+ (2.2x ours): stake doubled
+2027-01-02,Gilgandra,6,,1,De Joker,WIN,3.34,16.75,3.59,180,1 of 4,3.59u,2.79,opens under $4: edge 1.15
+2027-01-02,Gilgandra,6,,1,De Joker,WIN,4.00,16.75,0.33,16,2 of 4,3.92u,2.79,
+2027-01-02,Gilgandra,6,,1,De Joker,WIN,4.41,16.75,0.76,38,3 of 4,4.68u,2.79,
+2027-01-02,Gilgandra,6,,1,De Joker,WIN,6.15,16.75,4.68,234,4 of 4,9.36u,2.79,opens $6.15+ (2.2x ours): stake doubled
+2027-01-02,Gilgandra,6,,5,Houdini Spirit,WIN,13.00,57.85,0.88,44,1 of 2,0.88u,9.64,
+2027-01-02,Gilgandra,6,,5,Houdini Spirit,WIN,16.25,57.85,0.21,10,2 of 2,1.09u,9.64,
+2027-01-02,Gilgandra,6,,7,Shadow Storm,WIN,13.45,15.01,0.46,23,1 of 1,0.46u,9.96,EARLY: $15 or shorter only

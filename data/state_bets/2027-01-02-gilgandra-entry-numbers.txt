@@ -1,0 +1,75 @@
+1|5|Ridgeback|False|False
+1|9|Miss Peony|False|False
+1|2|Don't Share Shamus|False|False
+1|7|The Batavia|False|False
+1|4|Ona Bivvy|False|False
+1|8|Military Ice|False|False
+1|3|Nanotaq|False|False
+1|10|Miss Strategic|False|False
+1|6|Riga|False|False
+1|11|Smokin' Genie|False|False
+1|1|Corky|False|False
+1|12|Smidgen|False|False
+2|5|Majestic Roca|False|False
+2|13|Sugar And Spice|True|False
+2|8|Show Us Ya Texts|False|False
+2|2|The Beast|False|False
+2|12|Vidacii|False|False
+2|10|Stolen Stock|False|False
+2|3|Zoysia|False|False
+2|7|Rubyregis|False|False
+2|1|Jet's Gift|False|False
+2|6|Oakfield Nevada|False|False
+2|4|Life Statement|False|False
+2|9|Silent Uprising|False|False
+2|11|Valzeera|False|False
+3|2|Calmundi|False|False
+3|4|Erion|False|False
+3|3|Annyanme|False|False
+3|8|Trumpty Dumpty|False|False
+3|11|Cool Space|True|False
+3|6|Best Defence|False|False
+3|9|Callie Cool|False|False
+3|5|Andale|False|False
+3|1|Chicken Legs|False|False
+3|10|Ruby Harmony|False|False
+3|7|Invincible Phantom|False|False
+4|10|Ms Reeves|False|False
+4|4|Firestorm Boy|False|False
+4|8|Pickaxe|False|False
+4|14|Bobotov|True|False
+4|12|Sellinya|False|False
+4|13|Polens|True|False
+4|3|Way To Divine|False|False
+4|1|Mariota|False|False
+4|9|Kiltiki|False|False
+4|11|Flee With Me|False|False
+4|7|Giovanna Star|False|False
+4|2|Elite Power|False|False
+4|5|Spicy Wings|False|False
+4|6|Cool Nanczye|False|False
+5|12|Belrose Express|False|False
+5|11|Ultra White|False|False
+5|5|Adviser|False|False
+5|10|Yael's Delight|False|False
+5|1|Divine Sinner|False|False
+5|6|Friskee Frog|False|False
+5|3|Notleanormean|False|False
+5|7|Eddie's Charm|False|False
+5|9|Tomoe Gozen|False|False
+5|13|Vivek|True|False
+5|8|Houdini Spirit|False|False
+5|2|Excuseme Mrofficer|False|False
+5|4|Tassalina|False|False
+6|12|Let Rip|False|False
+6|8|Smart Lily|False|False
+6|6|Legsliketwiggy|False|False
+6|10|Vivek|False|False
+6|7|Shadow Storm|False|False
+6|2|Street Legend|False|False
+6|5|Houdini Spirit|False|False
+6|3|Blackfish|False|False
+6|1|De Joker|False|False
+6|9|Tucklan|False|False
+6|4|On Me|False|False
+6|11|Zous Apollo|False|False
