@@ -1,0 +1,10 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-31-flemington-r3-n2-s1,3,2,Run Harry Run,5.89,24.75,95,14300886,Notification has been scheduled.
+fk-2026-12-31-flemington-r3-n4-s1,3,4,Zou Sensation,7.52,31.15,72,14300891,Notification has been scheduled.
+fk-2026-12-31-flemington-r3-n8-s1,3,8,Everain,11.57,46.68,45,14300905,Notification has been scheduled.
+fk-2026-12-31-flemington-r3-n2-s3,3,2,Run Harry Run,9.08,24.75,110,14300919,Notification has been scheduled.
+fk-2026-12-31-flemington-r3-n4-s3,3,4,Zou Sensation,11.43,31.15,84,14300923,Notification has been scheduled.
+fk-2026-12-31-flemington-r3-n8-s3,3,8,Everain,17.12,46.68,53,14300933,Notification has been scheduled.
+fk-2026-12-31-flemington-r3-n2-s2,3,2,Run Harry Run,7.36,24.75,16,14300945,Notification has been scheduled.
+fk-2026-12-31-flemington-r3-n4-s2,3,4,Zou Sensation,9.40,31.15,12,14300948,Notification has been scheduled.
+fk-2026-12-31-flemington-r3-n8-s2,3,8,Everain,14.46,46.68,8,14300958,Notification has been scheduled.
