@@ -1,0 +1,86 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-03-ascot-r8-n8-s1,8,8,Don't Declare,2.92,13.39,283,14306891,Notification has been scheduled.
+fk-2027-01-03-ascot-r10-n14-s1,10,14,Westbound,3.30,15.03,240,14306892,Notification has been scheduled.
+fk-2027-01-03-ascot-r9-n3-s1,9,3,Cinque Stelle,3.57,16.21,216,14306893,Notification has been scheduled.
+fk-2027-01-03-ascot-r2-n1-s1,2,1,Act Of Defiance,4.44,15.01,188,14306894,Notification has been scheduled.
+fk-2027-01-03-ascot-r10-n15-s1,10,15,Western Lady,5.42,22.88,148,14306895,Notification has been scheduled.
+fk-2027-01-03-ascot-r9-n6-s1,9,6,Like Clockwork,5.51,23.24,145,14306896,Notification has been scheduled.
+fk-2027-01-03-ascot-r1-n2-s1,1,2,Hansadios,5.68,23.92,140,14306897,Notification has been scheduled.
+fk-2027-01-03-ascot-r8-n11-s1,8,11,One Last Resort,6.38,26.73,122,14306898,Notification has been scheduled.
+fk-2027-01-03-ascot-r6-n11-s1,6,11,Shimonoseki,6.45,27.01,120,14306899,Notification has been scheduled.
+fk-2027-01-03-ascot-r3-n4-s1,3,4,Peaceful Ruler,6.91,28.82,112,14306900,Notification has been scheduled.
+fk-2027-01-03-ascot-r11-n9-s1,11,9,Boy Crush,7.20,29.99,106,14306901,Notification has been scheduled.
+fk-2027-01-03-ascot-r7-n6-s1,7,6,Hoya Destroyer,7.46,31.02,102,14306902,Notification has been scheduled.
+fk-2027-01-03-ascot-r5-n7-s1,5,7,Dark Ambition,7.96,32.98,95,14306903,Notification has been scheduled.
+fk-2027-01-03-ascot-r6-n8-s1,6,8,I Love Ya Money,7.95,32.96,95,14306904,Notification has been scheduled.
+fk-2027-01-03-ascot-r9-n1-s1,9,1,Ladies Pro,8.50,35.12,88,14306905,Notification has been scheduled.
+fk-2027-01-03-ascot-r10-n1-s1,10,1,Plymouth,8.56,35.34,88,14306906,Notification has been scheduled.
+fk-2027-01-03-ascot-r4-n7-s1,4,7,Playin'it Sweet,9.83,40.31,76,14306907,Notification has been scheduled.
+fk-2027-01-03-ascot-r7-n8-s1,7,8,Properata,10.49,42.90,70,14306909,Notification has been scheduled.
+fk-2027-01-03-ascot-r11-n10-s1,11,10,Perfect Chant,10.78,44.03,68,14306911,Notification has been scheduled.
+fk-2027-01-03-ascot-r1-n5-s1,1,5,Luminous Lil,11.51,46.86,64,14306913,Notification has been scheduled.
+fk-2027-01-03-ascot-r11-n6-s1,11,6,Shmoov Moova,11.75,47.78,62,14306915,Notification has been scheduled.
+fk-2027-01-03-ascot-r3-n1-s1,3,1,History Won't Care,12.34,50.08,59,14306917,Notification has been scheduled.
+fk-2027-01-03-ascot-r3-n2-s1,3,2,Articole,12.45,50.48,58,14306919,Notification has been scheduled.
+fk-2027-01-03-ascot-r6-n2-s1,6,2,Decoration,12.42,50.35,58,14306921,Notification has been scheduled.
+fk-2027-01-03-ascot-r4-n3-s1,4,3,Keep Reading,13.70,55.30,53,14306923,Notification has been scheduled.
+fk-2027-01-03-ascot-r4-n6-s1,4,6,Maria Lucia,15.45,61.98,46,14306925,Notification has been scheduled.
+fk-2027-01-03-ascot-r5-n11-s1,5,11,Great Emotion,16.01,64.14,45,14306927,Notification has been scheduled.
+fk-2027-01-03-ascot-r5-n1-s1,5,1,Hezangelic,16.00,64.09,45,14306929,Notification has been scheduled.
+fk-2027-01-03-ascot-r7-n2-s1,7,2,Esta Mirando,12.46,15.01,40,14306931,Notification has been scheduled.
+fk-2027-01-03-ascot-r1-n7-s1,1,7,Fallen City,18.50,73.58,38,14306933,Notification has been scheduled.
+fk-2027-01-03-ascot-r8-n4-s1,8,4,Timeless Gem,22.06,87.00,32,14306935,Notification has been scheduled.
+fk-2027-01-03-ascot-r9-n3-s4,9,3,Cinque Stelle,5.95,16.21,242,14306937,Notification has been scheduled.
+fk-2027-01-03-ascot-r10-n14-s4,10,14,Westbound,5.52,15.03,215,14306939,Notification has been scheduled.
+fk-2027-01-03-ascot-r2-n1-s3,2,1,Act Of Defiance,6.95,15.01,212,14306941,Notification has been scheduled.
+fk-2027-01-03-ascot-r10-n15-s3,10,15,Western Lady,8.39,22.88,169,14306943,Notification has been scheduled.
+fk-2027-01-03-ascot-r8-n8-s4,8,8,Don't Declare,4.92,13.39,168,14306945,Notification has been scheduled.
+fk-2027-01-03-ascot-r9-n6-s3,9,6,Like Clockwork,8.53,23.24,166,14306947,Notification has been scheduled.
+fk-2027-01-03-ascot-r1-n2-s3,1,2,Hansadios,8.78,23.92,160,14306949,Notification has been scheduled.
+fk-2027-01-03-ascot-r8-n11-s3,8,11,One Last Resort,9.81,26.73,140,14306950,Notification has been scheduled.
+fk-2027-01-03-ascot-r6-n11-s3,6,11,Shimonoseki,9.91,27.01,138,14306952,Notification has been scheduled.
+fk-2027-01-03-ascot-r3-n4-s3,3,4,Peaceful Ruler,10.57,28.82,128,14306954,Notification has been scheduled.
+fk-2027-01-03-ascot-r11-n9-s3,11,9,Boy Crush,11.00,29.99,123,14306956,Notification has been scheduled.
+fk-2027-01-03-ascot-r7-n6-s3,7,6,Hoya Destroyer,11.38,31.02,118,14306958,Notification has been scheduled.
+fk-2027-01-03-ascot-r5-n7-s3,5,7,Dark Ambition,12.10,32.98,110,14306960,Notification has been scheduled.
+fk-2027-01-03-ascot-r6-n8-s3,6,8,I Love Ya Money,12.09,32.96,110,14306962,Notification has been scheduled.
+fk-2027-01-03-ascot-r9-n1-s3,9,1,Ladies Pro,12.88,35.12,102,14306964,Notification has been scheduled.
+fk-2027-01-03-ascot-r10-n1-s3,10,1,Plymouth,12.96,35.34,101,14306966,Notification has been scheduled.
+fk-2027-01-03-ascot-r4-n7-s3,4,7,Playin'it Sweet,14.79,40.31,88,14306968,Notification has been scheduled.
+fk-2027-01-03-ascot-r7-n8-s3,7,8,Properata,15.73,42.90,82,14306970,Notification has been scheduled.
+fk-2027-01-03-ascot-r11-n10-s3,11,10,Perfect Chant,16.15,44.03,79,14306972,Notification has been scheduled.
+fk-2027-01-03-ascot-r1-n5-s3,1,5,Luminous Lil,17.19,46.86,74,14306974,Notification has been scheduled.
+fk-2027-01-03-ascot-r11-n6-s3,11,6,Shmoov Moova,17.52,47.78,72,14306976,Notification has been scheduled.
+fk-2027-01-03-ascot-r8-n8-s2,8,8,Don't Declare,3.65,13.39,40,14306978,Notification has been scheduled.
+fk-2027-01-03-ascot-r10-n14-s3,10,14,Westbound,4.35,15.03,31,14306980,Notification has been scheduled.
+fk-2027-01-03-ascot-r9-n3-s3,9,3,Cinque Stelle,4.71,16.21,29,14306982,Notification has been scheduled.
+fk-2027-01-03-ascot-r2-n1-s2,2,1,Act Of Defiance,5.55,15.01,25,14306984,Notification has been scheduled.
+fk-2027-01-03-ascot-r10-n15-s2,10,15,Western Lady,6.78,22.88,21,14306986,Notification has been scheduled.
+fk-2027-01-03-ascot-r1-n2-s2,1,2,Hansadios,7.10,23.92,20,14306988,Notification has been scheduled.
+fk-2027-01-03-ascot-r9-n6-s2,9,6,Like Clockwork,6.89,23.24,20,14306990,Notification has been scheduled.
+fk-2027-01-03-ascot-r6-n11-s2,6,11,Shimonoseki,8.06,27.01,18,14306991,Notification has been scheduled.
+fk-2027-01-03-ascot-r8-n11-s2,8,11,One Last Resort,7.97,26.73,18,14306993,Notification has been scheduled.
+fk-2027-01-03-ascot-r3-n4-s2,3,4,Peaceful Ruler,8.64,28.82,17,14306995,Notification has been scheduled.
+fk-2027-01-03-ascot-r7-n6-s2,7,6,Hoya Destroyer,9.32,31.02,16,14306998,Notification has been scheduled.
+fk-2027-01-03-ascot-r11-n9-s2,11,9,Boy Crush,9.00,29.99,16,14307000,Notification has been scheduled.
+fk-2027-01-03-ascot-r5-n7-s2,5,7,Dark Ambition,9.95,32.98,15,14307001,Notification has been scheduled.
+fk-2027-01-03-ascot-r6-n8-s2,6,8,I Love Ya Money,9.94,32.96,15,14307002,Notification has been scheduled.
+fk-2027-01-03-ascot-r9-n1-s2,9,1,Ladies Pro,10.62,35.12,14,14307003,Notification has been scheduled.
+fk-2027-01-03-ascot-r10-n1-s2,10,1,Plymouth,10.70,35.34,14,14307004,Notification has been scheduled.
+fk-2027-01-03-ascot-r10-n14-s2,10,14,Westbound,4.00,15.03,13,14307005,Notification has been scheduled.
+fk-2027-01-03-ascot-r4-n7-s2,4,7,Playin'it Sweet,12.29,40.31,12,14307006,Notification has been scheduled.
+fk-2027-01-03-ascot-r9-n3-s2,9,3,Cinque Stelle,4.00,16.21,12,14307007,Notification has been scheduled.
+fk-2027-01-03-ascot-r7-n8-s2,7,8,Properata,13.11,42.90,11,14307008,Notification has been scheduled.
+fk-2027-01-03-ascot-r11-n10-s2,11,10,Perfect Chant,13.47,44.03,11,14307009,Notification has been scheduled.
+fk-2027-01-03-ascot-r1-n5-s2,1,5,Luminous Lil,14.39,46.86,10,14307010,Notification has been scheduled.
+fk-2027-01-03-ascot-r3-n2-s2,3,2,Articole,15.56,50.48,10,14307011,Notification has been scheduled.
+fk-2027-01-03-ascot-r3-n1-s2,3,1,History Won't Care,15.43,50.08,10,14307012,Notification has been scheduled.
+fk-2027-01-03-ascot-r6-n2-s2,6,2,Decoration,15.53,50.35,10,14307014,Notification has been scheduled.
+fk-2027-01-03-ascot-r11-n6-s2,11,6,Shmoov Moova,14.69,47.78,10,14307016,Notification has been scheduled.
+fk-2027-01-03-ascot-r4-n3-s2,4,3,Keep Reading,17.12,55.30,8,14307018,Notification has been scheduled.
+fk-2027-01-03-ascot-r4-n6-s2,4,6,Maria Lucia,19.31,61.98,8,14307020,Notification has been scheduled.
+fk-2027-01-03-ascot-r5-n1-s2,5,1,Hezangelic,20.00,64.09,8,14307022,Notification has been scheduled.
+fk-2027-01-03-ascot-r8-n8-s3,8,8,Don't Declare,4.00,13.39,8,14307024,Notification has been scheduled.
+fk-2027-01-03-ascot-r5-n11-s2,5,11,Great Emotion,20.01,64.14,7,14307026,Notification has been scheduled.
+fk-2027-01-03-ascot-r1-n7-s2,1,7,Fallen City,23.12,73.58,6,14307028,Notification has been scheduled.
+fk-2027-01-03-ascot-r8-n4-s2,8,4,Timeless Gem,27.57,87.00,6,14307030,Notification has been scheduled.
