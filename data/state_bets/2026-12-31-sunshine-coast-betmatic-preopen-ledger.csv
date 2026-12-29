@@ -1,0 +1,65 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-31-sunshinecoast-r2-n2-s1,2,2,Prize Witness,2.47,11.40,362,14301473,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r7-n15-s1,7,15,Star Of The Bar,3.70,16.76,207,14301474,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r3-n15-s1,3,15,Pasadena Slip,4.31,15.01,194,14301475,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r1-n6-s1,1,6,Little Bit Spicy,6.06,15.01,130,14301476,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r6-n7-s1,6,7,Tiz Worthy,7.27,15.01,105,14301477,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r4-n9-s1,4,9,Seven Oceans,8.42,34.82,90,14301478,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r6-n8-s1,6,8,Oohlalouvre,8.53,35.23,88,14301479,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r3-n3-s1,3,3,Baciami,8.78,36.23,86,14301480,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r4-n2-s1,4,2,Watertight,9.31,15.01,80,14301481,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r7-n12-s1,7,12,Trevatt Court,9.25,38.07,80,14301482,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r5-n2-s1,5,2,Col Burn,9.54,39.18,78,14301483,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r5-n10-s1,5,10,Davikar,9.56,39.26,78,14301484,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r6-n1-s1,6,1,Codigo,10.36,42.38,72,14301485,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r8-n3-s1,8,3,Till Dusk,10.20,41.77,72,14301487,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r3-n6-s1,3,6,Force Felt,10.69,43.68,69,14301488,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r8-n6-s1,8,6,Sheraquay,11.02,15.01,66,14301489,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r5-n1-s1,5,1,Ramp It Up,12.15,49.34,60,14301490,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r1-n3-s1,1,3,Mr Showtime,13.51,54.57,54,14301491,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r2-n3-s1,2,3,Kawerau,13.64,55.08,53,14301492,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r1-n4-s1,1,4,Better Than Barty,13.77,55.55,52,14301493,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r2-n1-s1,2,1,Maritimo,15.32,61.49,47,14301494,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r4-n6-s1,4,6,Varejao,16.82,67.23,42,14301495,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r7-n14-s1,7,14,Elusive Domina,18.52,73.64,38,14301496,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r8-n12-s1,8,12,Techna,21.31,84.16,33,14301497,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r7-n15-s4,7,15,Star Of The Bar,6.15,16.76,248,14301498,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r3-n15-s3,3,15,Pasadena Slip,6.75,15.01,220,14301499,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r1-n6-s3,1,6,Little Bit Spicy,9.34,15.01,148,14301500,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r6-n7-s3,6,7,Tiz Worthy,11.11,15.01,121,14301501,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r4-n9-s3,4,9,Seven Oceans,12.77,34.82,103,14301502,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r6-n8-s3,6,8,Oohlalouvre,12.92,35.23,102,14301503,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r3-n3-s3,3,3,Baciami,13.29,36.23,98,14301504,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r7-n12-s3,7,12,Trevatt Court,13.96,38.07,94,14301505,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r4-n2-s3,4,2,Watertight,14.05,15.01,92,14301506,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r5-n2-s3,5,2,Col Burn,14.37,39.18,90,14301507,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r5-n10-s3,5,10,Davikar,14.40,39.26,90,14301508,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r2-n2-s4,2,2,Prize Witness,4.19,11.40,86,14301509,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r8-n3-s3,8,3,Till Dusk,15.32,41.77,84,14301510,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r6-n1-s3,6,1,Codigo,15.54,42.38,82,14301511,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r3-n6-s3,3,6,Force Felt,16.02,43.68,80,14301512,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r2-n2-s2,2,2,Prize Witness,3.09,11.40,44,14301513,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r7-n15-s3,7,15,Star Of The Bar,4.89,16.76,28,14301514,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r3-n15-s2,3,15,Pasadena Slip,5.39,15.01,26,14301515,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r1-n6-s2,1,6,Little Bit Spicy,7.57,15.01,19,14301516,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r6-n7-s2,6,7,Tiz Worthy,9.09,15.01,16,14301517,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r4-n9-s2,4,9,Seven Oceans,10.53,34.82,14,14301518,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r6-n8-s2,6,8,Oohlalouvre,10.66,35.23,14,14301519,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r3-n3-s2,3,3,Baciami,10.97,36.23,13,14301520,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r7-n12-s2,7,12,Trevatt Court,11.56,38.07,13,14301521,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r4-n2-s2,4,2,Watertight,11.64,15.01,12,14301522,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r5-n2-s2,5,2,Col Burn,11.92,39.18,12,14301523,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r5-n10-s2,5,10,Davikar,11.95,39.26,12,14301524,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r7-n15-s2,7,15,Star Of The Bar,4.00,16.76,12,14301525,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r8-n3-s2,8,3,Till Dusk,12.75,41.77,12,14301526,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r3-n6-s2,3,6,Force Felt,13.36,43.68,11,14301527,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r6-n1-s2,6,1,Codigo,12.95,42.38,11,14301528,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r5-n1-s2,5,1,Ramp It Up,15.19,49.34,10,14301529,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r1-n3-s2,1,3,Mr Showtime,16.89,54.57,9,14301530,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r2-n3-s2,2,3,Kawerau,17.05,55.08,9,14301531,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r1-n4-s2,1,4,Better Than Barty,17.21,55.55,8,14301532,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r2-n1-s2,2,1,Maritimo,19.15,61.49,8,14301533,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r2-n2-s3,2,2,Prize Witness,4.00,11.40,8,14301534,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r4-n6-s2,4,6,Varejao,21.02,67.23,7,14301535,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r7-n14-s2,7,14,Elusive Domina,23.15,73.64,6,14301536,Notification has been scheduled.
+fk-2026-12-31-sunshinecoast-r8-n12-s2,8,12,Techna,26.64,84.16,6,14301537,Notification has been scheduled.
