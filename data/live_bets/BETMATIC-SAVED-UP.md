@@ -50,3 +50,4 @@ runners", or does it sit on the page it first loaded? Can it reload after 2 seco
 - **Geelong R7 (Sat 2 Jan), opened about 3:42:25pm Tue 29 Dec, Jackpot Park $7:** fired 3:42:17, reached the bot 3:42:21, first price 3:42:23, in review 3:42:25, "not accepted" ($92) 3:42:31. The bot was as quick as it gets.
 - **Gosford R6 (Thu 31 Dec), opened 4:04:48pm Tue 29 Dec, Adeleke $13:** fired 4:04:53, reached the bot 4:05:01, placing 4:05:07 at $14, in review 4:05:08, "not accepted" ($50) 4:05:14. TAB had it at $8 by 4:05:36.
 - **Gosford R7 (Thu 31 Dec), opened 4:06:06pm Tue 29 Dec, Crimean General $4.80:** reached the bot 4:06:15, first price 4:06:21 ($4.20, over our $3.90), "Placing the bet" 4:06:23 by when it was $3.70, nothing placed, $162 missed.
+- **Gawler R1 (Sat 2 Jan), opened 4:32:00pm Tue 29 Dec, Reciprocal $4.80:** reached the bot 4:32:04, first price 4:32:18 (14 seconds waiting), in review 4:32:20, $154 on in full.
