@@ -1,0 +1,107 @@
+# Gosford (NSW) Thu 31 Dec, Dead, final fields; NSW's own model; PAPER ONLY
+1, Mildrith, 0, 0
+1, Danke Schoen, 0, 0
+1, Perla Iberica, 0, 0
+1, Broadway Affairs, 0, 0
+1, Cold Front, 0, 0
+1, Hysteria, 0, 0
+1, Yepstaa, 0, 0
+1, Yuwin, 0, 0
+1, Remember The Time, 0, 0
+2, Zecchini, SCR
+2, Thinkshe's Ausbred, SCR
+2, My Ju Ju, 0, 0
+2, Cafe Reine, 0, 0
+2, Eilymac, SCR
+2, Saltbush Belle, 0, 0
+2, Jeroboam, 0, 0
+2, Quick Dip, SCR
+2, Thronebound, 0, 0
+2, Like An Eagle, SCR
+2, Situationship, 0, 0
+2, Heir Dancer, 0, 0
+2, Mens Rea, 0, 0
+2, Lipika, 0, 0
+2, Etiquette, 0, 0
+2, Handsome Teddy, 0, 0
+2, La Folle, SCR
+2, Vatican, 0, 0
+3, Cathedral Cove, SCR
+3, Autafinna, 0, 0
+3, Master Of War, 0, 0
+3, Lady Winston, SCR
+3, Aida, 0, 0
+3, Werewolf Of London, SCR
+3, Meshach, 0, 0
+3, Bureau, 0, 0
+3, Ole Olive, 0, 0
+3, Queen Of Saxons, SCR
+3, Snitzel A'la Rouge, 0, 0
+3, Bronze Cavalla, 0, 0
+3, Virtuoso, 0, 0
+3, Voler, 0, 0
+3, Scorch Fire, 0, 0
+3, Dashing Triple, 0, 0
+3, Imperial Spirit, SCR
+3, Velastra, 0, 0
+3, Royal Wootton, 0, 0
+3, Milele, SCR
+4, The Pacific, 0, 0
+4, Showtime Shadow, 0, 0
+4, Firework, 0, 0
+4, Le Smoke, 0, 0
+4, Seven Days, 0, 0
+4, Gaelic Gem, 0, 0
+4, Frosty Bangers, 0, 0
+4, Bobby, 0, 0
+4, Salma's Star, 0, 0
+4, Mr Cornstar, 0, 0
+4, Aurora Storm, 0, 0
+4, Master Zous, 0, 0
+4, Algorithmic, 0, 0
+4, Sandbi, 0, 0
+4, Secret Emperor, 0, 0
+5, Danish Fortune, 0, 0
+5, Mediaro, 0, 0
+5, In Iso, 0, 0
+5, Aussie Nation, 0, 0
+5, Renoir, 0, 0
+5, Humanity, 0, 0
+5, Roses Imminente, 0, 0
+5, Kosuke, 0, 0
+5, Admire Me, 0, 0
+5, Glastonbury Girl, 0, 0
+5, Siccius, 0, 0
+6, Lunaite, 0, 0
+6, Hannah's Bridge, 0, 0
+6, Shoutaboutit, 0, 0
+6, Myalaby, 0, 0
+6, Antilocapra, 0, 0
+6, Mane Character, 0, 0
+6, Divine Timing, 0, 0
+6, Cosmic Eagle, 0, 0
+6, Take Flight, 0, 0
+6, Dingle Grey, 0, 0
+6, Miss Supernova, 0, 0
+6, Salma's Star, 0, 0
+6, Kiss Goodnight, 0, 0
+6, Adeleke, 0, 0
+6, Helldeeva, 0, 0
+7, Who Ever Thought, 0, 0
+7, Senshi, 0, 0
+7, Tenderize, 0, 0
+7, Kadall, 0, 0
+7, Prince Harrison, 0, 0
+7, Mr Trackside, SCR
+7, Jonson, 0, 0
+7, Red Spector, 0, 0
+7, Alfred, 0, 0
+7, Ritzsun, 0, 0
+7, Spiv, 0, 0
+7, Whispering Rupert, 0, 0
+7, Swag, 0, 0
+7, Noble Pride, 0, 0
+7, Marchon, 0, 0
+7, Bonfire Star, 0, 0
+7, Crimean General, 0, 0
+7, Sandbi, SCR

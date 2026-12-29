@@ -1,0 +1,53 @@
+1|5|Edorado|False|False
+1|7|Tormanzor|False|False
+1|8|Lindos|False|False
+1|1|Dezignation|False|False
+1|6|Irish Pete|False|False
+1|2|Mochima|False|False
+1|4|Autumn Surf|False|False
+1|3|Leica Fox|False|False
+2|8|William|False|False
+2|7|Seal Team Six|False|False
+2|5|Sneaky Rich|False|False
+2|6|La Pelago|False|False
+2|3|Flying Corsair|False|False
+2|1|Boom Break|False|False
+2|2|Terra Lumina|False|False
+2|4|Sweet Rose|False|False
+3|8|Jackets|False|False
+3|7|Ample Time|False|False
+3|1|Human Shield|False|False
+3|3|Cosmic Attraction|False|False
+3|6|Maritime Express|False|False
+3|2|Royal Memory|False|False
+3|5|Lavender Rose|False|False
+3|4|Folsomprisonhooves|False|False
+4|1|Full Astern|False|False
+4|9|Athena Zosteria|False|False
+4|4|Artistic Lady|False|False
+4|5|El Cool Gee|False|False
+4|6|Cool Ledger|False|False
+4|8|Saltbush Belle|False|False
+4|3|Thronebound|False|False
+4|7|Lipika|False|False
+4|2|November Story|False|False
+4|10|Spring Ruler|False|False
+5|8|Ulysses Blue|False|False
+5|6|More Mischief|False|False
+5|1|Snowy|False|False
+5|5|Ivy Legend|False|False
+5|7|Wish You Were Here|False|False
+5|9|Gunfighter Road|False|False
+5|2|Dynast King|False|False
+5|4|Brundee Tom|False|False
+5|3|Six Kings|False|False
+6|1|Cathedral Cove|False|False
+6|2|Rawano|False|False
+6|9|Let's Be Honest|False|False
+6|4|Farnanaway|False|False
+6|6|Restart|False|False
+6|8|Virtuoso|False|False
+6|5|Renowned|False|False
+6|7|Scorch Fire|False|False
+6|3|Beyond Rogue|False|False
+6|10|Tokoriki|False|False

@@ -1,0 +1,53 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2026-12-31,Gosford,1,,4,Broadway Affairs,WIN,7.42,33.92,1.62,81,1 of 3,1.62u,5.65,
+2026-12-31,Gosford,1,,4,Broadway Affairs,WIN,9.28,33.92,0.37,18,2 of 3,1.99u,5.65,
+2026-12-31,Gosford,1,,4,Broadway Affairs,WIN,12.44,33.92,1.99,100,3 of 3,3.98u,5.65,opens $12.44+ (2.2x ours): stake doubled
+2026-12-31,Gosford,1,,8,Perla Iberica,WIN,33.20,141.16,0.33,16,1 of 2,0.33u,23.53,
+2026-12-31,Gosford,1,,8,Perla Iberica,WIN,41.50,141.16,0.08,4,2 of 2,0.41u,23.53,
+2026-12-31,Gosford,1,,2,Remember The Time,WIN,18.70,81.78,0.60,30,1 of 2,0.60u,13.63,
+2026-12-31,Gosford,1,,2,Remember The Time,WIN,23.38,81.78,0.14,7,2 of 2,0.74u,13.63,
+2026-12-31,Gosford,2,,11,Jeroboam,WIN,6.31,15.01,1.95,98,1 of 3,1.95u,4.85,EARLY: $15 or shorter only
+2026-12-31,Gosford,2,,11,Jeroboam,WIN,7.89,15.01,0.43,22,2 of 3,2.38u,4.85,EARLY: $15 or shorter only
+2026-12-31,Gosford,2,,11,Jeroboam,WIN,10.67,15.01,2.38,119,3 of 3,4.76u,4.85,EARLY: $15 or shorter only; opens $10.67+ (2.2x ours): stake doubled
+2026-12-31,Gosford,2,,1,Mens Rea,WIN,11.95,53.39,0.96,48,1 of 2,0.96u,8.90,
+2026-12-31,Gosford,2,,1,Mens Rea,WIN,14.94,53.39,0.23,12,2 of 2,1.19u,8.90,
+2026-12-31,Gosford,2,,3,Vatican,WIN,14.69,64.97,0.77,38,1 of 2,0.77u,10.83,
+2026-12-31,Gosford,2,,3,Vatican,WIN,18.36,64.97,0.19,10,2 of 2,0.96u,10.83,
+2026-12-31,Gosford,3,,13,Ole Olive,WIN,16.58,72.90,0.68,34,1 of 2,0.68u,12.15,
+2026-12-31,Gosford,3,,13,Ole Olive,WIN,20.72,72.90,0.16,8,2 of 2,0.84u,12.15,
+2026-12-31,Gosford,3,,6,Royal Wootton,WIN,12.08,15.01,0.52,26,1 of 1,0.52u,8.99,EARLY: $15 or shorter only
+2026-12-31,Gosford,3,,9,Virtuoso,WIN,7.77,35.46,1.54,77,1 of 3,1.54u,5.91,
+2026-12-31,Gosford,3,,9,Virtuoso,WIN,9.71,35.46,0.35,18,2 of 3,1.89u,5.91,
+2026-12-31,Gosford,3,,9,Virtuoso,WIN,13.01,35.46,1.89,94,3 of 3,3.78u,5.91,opens $13.01+ (2.2x ours): stake doubled
+2026-12-31,Gosford,4,,6,Sandbi,WIN,28.59,122.44,0.39,20,1 of 2,0.39u,20.41,
+2026-12-31,Gosford,4,,6,Sandbi,WIN,35.74,122.44,0.09,4,2 of 2,0.48u,20.41,
+2026-12-31,Gosford,4,,2,Secret Emperor,WIN,3.22,16.17,3.79,190,1 of 4,3.79u,2.69,opens under $4: edge 1.15
+2026-12-31,Gosford,4,,2,Secret Emperor,WIN,4.00,16.17,0.32,16,2 of 4,4.11u,2.69,
+2026-12-31,Gosford,4,,2,Secret Emperor,WIN,4.25,16.17,0.79,40,3 of 4,4.90u,2.69,
+2026-12-31,Gosford,4,,2,Secret Emperor,WIN,5.93,16.17,4.90,245,4 of 4,9.80u,2.69,opens $5.93+ (2.2x ours): stake doubled
+2026-12-31,Gosford,4,,10,The Pacific,WIN,23.60,102.05,0.47,24,1 of 2,0.47u,17.01,
+2026-12-31,Gosford,4,,10,The Pacific,WIN,29.50,102.05,0.12,6,2 of 2,0.59u,17.01,
+2026-12-31,Gosford,5,,4,Admire Me,WIN,7.06,32.36,1.71,86,1 of 3,1.71u,5.39,
+2026-12-31,Gosford,5,,4,Admire Me,WIN,8.82,32.36,0.39,20,2 of 3,2.10u,5.39,
+2026-12-31,Gosford,5,,4,Admire Me,WIN,11.87,32.36,2.10,105,3 of 3,4.20u,5.39,opens $11.87+ (2.2x ours): stake doubled
+2026-12-31,Gosford,5,,5,Glastonbury Girl,WIN,6.17,28.50,1.99,100,1 of 3,1.99u,4.75,
+2026-12-31,Gosford,5,,5,Glastonbury Girl,WIN,7.71,28.50,0.44,22,2 of 3,2.43u,4.75,
+2026-12-31,Gosford,5,,5,Glastonbury Girl,WIN,10.45,28.50,2.43,122,3 of 3,4.86u,4.75,opens $10.45+ (2.2x ours): stake doubled
+2026-12-31,Gosford,5,,1,Humanity,WIN,7.41,33.89,1.62,81,1 of 3,1.62u,5.65,
+2026-12-31,Gosford,5,,1,Humanity,WIN,9.26,33.89,0.37,18,2 of 3,1.99u,5.65,
+2026-12-31,Gosford,5,,1,Humanity,WIN,12.43,33.89,1.99,100,3 of 3,3.98u,5.65,opens $12.43+ (2.2x ours): stake doubled
+2026-12-31,Gosford,6,,11,Adeleke,WIN,11.46,15.01,1.01,50,1 of 1,1.01u,8.55,EARLY: $15 or shorter only
+2026-12-31,Gosford,6,,4,Dingle Grey,WIN,13.13,58.39,0.87,44,1 of 2,0.87u,9.73,
+2026-12-31,Gosford,6,,4,Dingle Grey,WIN,16.41,58.39,0.21,10,2 of 2,1.08u,9.73,
+2026-12-31,Gosford,6,,9,Take Flight,WIN,13.11,58.32,0.87,44,1 of 2,0.87u,9.72,
+2026-12-31,Gosford,6,,9,Take Flight,WIN,16.39,58.32,0.21,10,2 of 2,1.08u,9.72,
+2026-12-31,Gosford,7,,14,Crimean General,WIN,3.90,15.01,2.95,148,1 of 4,2.95u,3.23,EARLY: $15 or shorter only; opens under $4: edge 1.15
+2026-12-31,Gosford,7,,14,Crimean General,WIN,4.12,15.01,0.27,14,2 of 4,3.22u,3.23,EARLY: $15 or shorter only
+2026-12-31,Gosford,7,,14,Crimean General,WIN,5.15,15.01,0.66,33,3 of 4,3.88u,3.23,EARLY: $15 or shorter only
+2026-12-31,Gosford,7,,14,Crimean General,WIN,7.12,15.01,3.88,194,4 of 4,7.76u,3.23,EARLY: $15 or shorter only; opens $7.12+ (2.2x ours): stake doubled
+2026-12-31,Gosford,7,,1,Jonson,WIN,19.93,86.87,0.56,28,1 of 2,0.56u,14.48,
+2026-12-31,Gosford,7,,1,Jonson,WIN,24.91,86.87,0.14,7,2 of 2,0.70u,14.48,
+2026-12-31,Gosford,7,,4,Noble Pride,WIN,3.54,15.01,3.35,168,1 of 4,3.35u,2.95,EARLY: $15 or shorter only; opens under $4: edge 1.15
+2026-12-31,Gosford,7,,4,Noble Pride,WIN,4.00,15.01,0.31,16,2 of 4,3.66u,2.95,EARLY: $15 or shorter only
+2026-12-31,Gosford,7,,4,Noble Pride,WIN,4.68,15.01,0.72,36,3 of 4,4.38u,2.95,EARLY: $15 or shorter only
+2026-12-31,Gosford,7,,4,Noble Pride,WIN,6.48,15.01,4.38,219,4 of 4,8.76u,2.95,EARLY: $15 or shorter only; opens $6.48+ (2.2x ours): stake doubled
