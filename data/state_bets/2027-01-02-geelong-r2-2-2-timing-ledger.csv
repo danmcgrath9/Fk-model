@@ -1,0 +1,10 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-02-geelong-r2-n5-s1,2,5,Sodapop,5.29,15.01,119,14303239,Notification has been scheduled.
+fk-2027-01-02-geelong-r2-n2-s1,2,2,Luna Vega,5.62,26.06,111,14303244,Notification has been scheduled.
+fk-2027-01-02-geelong-r2-n1-s1,2,1,Running Rich,6.87,31.56,88,14303255,Notification has been scheduled.
+fk-2027-01-02-geelong-r2-n5-s3,2,5,Sodapop,9.03,15.01,145,14303311,Notification has been scheduled.
+fk-2027-01-02-geelong-r2-n2-s3,2,2,Luna Vega,9.56,26.06,136,14303317,Notification has been scheduled.
+fk-2027-01-02-geelong-r2-n1-s3,2,1,Running Rich,11.58,31.56,108,14303328,Notification has been scheduled.
+fk-2027-01-02-geelong-r2-n5-s2,2,5,Sodapop,6.61,15.01,26,14303371,Notification has been scheduled.
+fk-2027-01-02-geelong-r2-n2-s2,2,2,Luna Vega,7.03,26.06,24,14303377,Notification has been scheduled.
+fk-2027-01-02-geelong-r2-n1-s2,2,1,Running Rich,8.59,31.56,20,14303387,Notification has been scheduled.
