@@ -13,7 +13,7 @@ so nothing here is an edge.**
 | 1. Projection | snaps x opportunities per snap x yield per opportunity, plus a direct model, walk-forward by season | done: `docs/STEP1_RESULTS.md` |
 | 2. Probabilities | spread of outcomes taken from earlier out-of-sample projections, calibration checked | done: `docs/STEP2_RESULTS.md` |
 | 3. Backtest against real lines, Benter blend, closing-line value | **not started: no prop prices exist in any free source.** Costed below, nothing bought |
-| 4. Australian books vs US | not started: needs the same paid history (AU region) or BetMatic going forward |
+| 4. Australian books vs US | not started: needs the same paid history (AU region), or OddsMatic recording going forward (paid, NFL coverage unconfirmed) |
 | 5. Paper season | script, scorer and workflow built and tested; **the schedule is off** until the workflow file is on `main` |
 
 ## The data can be trusted
@@ -117,10 +117,23 @@ region, per market, per game, per snapshot. 1,095 games played since then.
 | US books, four prices a game (open, after the report, after inactives, close) | 176,295 | US$119 (5,000,000) |
 | US and AU books, four prices a game | 351,495 | US$119 (5,000,000) |
 
-One month of the US$119 plan covers steps 3 and 4 in full, then it can be cancelled. Other
-options: **DunkAPI** is basketball only on the one listing found (no NFL); **BetMatic / OddsMatic**
-is free to us and Australian, but only from the day a recorder starts, so it cannot answer the
-historical question. GitHub Actions minutes are free on this repo (it is public).
+One month of the US$119 plan covers steps 3 and 4 in full, then it can be cancelled. GitHub Actions
+minutes are free on this repo (it is public).
+
+Other options:
+
+- **DunkAPI**: basketball only on the one listing found (no NFL).
+- **OddsMatic** (oddsmatic.app, BetMatic's separate odds WebSocket): **not free.** `docs/BETMATIC_RUNDOWN.md`
+  on `main` records $2,995 a month, first month $1,500, not bought. It streams prices from when markets
+  open, so it holds no history: it cannot run step 3 on past seasons, only record from the day it is
+  switched on (32 regular-season games are left in 2026, plus 13 playoff games if the format matches
+  2023-2025, which are not in the schedule file yet). Whether it carries
+  NFL player props is **not known**: no OddsMatic documentation is in this repo.
+- **BetMatic's own odds request** (prices read by our bot from our logged-in bookmaker sessions): free,
+  but documented for racing only. The NBA probe of 14 Dec 2026 read BetMatic's schedule: 1,128 rows,
+  all racing, none for any sport. No sports endpoint has been given to us and none is guessed here.
+
+An earlier version of this file called BetMatic / OddsMatic "free to us". That was wrong for OddsMatic.
 
 ## Running it
 
