@@ -1,0 +1,9 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-02-eaglefarm-r9-n7-s1,9,7,Private Legacy,5.09,21.58,158,14302895,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r9-n9-s1,9,9,Diamond Epic,9.63,39.55,77,14302908,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r9-n11-s1,9,11,Draw Attention,13.55,54.73,54,14302919,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r9-n7-s3,9,7,Private Legacy,7.92,21.58,181,14302925,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r9-n9-s3,9,9,Diamond Epic,14.51,39.55,90,14302937,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r9-n7-s2,9,7,Private Legacy,6.36,21.58,22,14302947,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r9-n9-s2,9,9,Diamond Epic,12.04,39.55,12,14302985,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r9-n11-s2,9,11,Draw Attention,16.94,54.73,8,14303011,Notification has been scheduled.
