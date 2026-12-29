@@ -1,0 +1,50 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-02-gilgandra-r3-n1-s1,3,1,Chicken Legs,3.24,16.25,188,14314240,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r6-n1-s1,6,1,De Joker,3.34,16.75,180,14314241,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r2-n2-s1,2,2,The Beast,5.50,25.54,114,14314242,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r1-n1-s1,1,1,Corky,5.64,26.17,110,14314243,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r2-n6-s1,2,6,Oakfield Nevada,7.86,35.83,76,14314244,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r1-n6-s1,1,6,Riga,8.14,37.08,73,14314245,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r5-n1-s1,5,1,Divine Sinner,8.34,37.92,71,14314246,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r5-n8-s1,5,8,Houdini Spirit,8.78,39.85,67,14314247,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r1-n7-s1,1,7,The Batavia,9.14,41.37,64,14314251,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r2-n9-s1,2,9,Silent Uprising,9.45,42.71,62,14314252,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r4-n1-s1,4,1,Mariota,9.64,43.54,60,14314253,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r5-n10-s1,5,10,Yael's Delight,9.96,44.89,58,14314254,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r3-n10-s1,3,10,Ruby Harmony,11.09,49.74,52,14314255,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r4-n4-s1,4,4,Firestorm Boy,11.16,50.05,52,14314256,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r4-n5-s1,4,5,Spicy Wings,11.10,49.78,52,14314257,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r3-n3-s1,3,3,Annyanme,12.63,56.29,46,14314258,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r6-n5-s1,6,5,Houdini Spirit,13.00,57.85,44,14314259,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r6-n7-s1,6,7,Shadow Storm,13.45,15.01,23,14314260,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r3-n1-s4,3,1,Chicken Legs,5.97,16.25,244,14314261,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r6-n1-s4,6,1,De Joker,6.15,16.75,234,14314262,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r2-n2-s3,2,2,The Beast,9.37,25.54,138,14314263,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r1-n1-s3,1,1,Corky,9.60,26.17,134,14314264,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r2-n6-s3,2,6,Oakfield Nevada,13.14,35.83,94,14314265,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r1-n6-s3,1,6,Riga,13.60,37.08,90,14314266,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r5-n1-s3,5,1,Divine Sinner,13.91,37.92,88,14314267,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r5-n8-s3,5,8,Houdini Spirit,14.62,39.85,82,14314268,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r1-n7-s3,1,7,The Batavia,15.17,41.37,80,14314269,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r2-n9-s3,2,9,Silent Uprising,15.67,42.71,76,14314270,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r4-n1-s3,4,1,Mariota,15.97,43.54,75,14314271,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r5-n10-s3,5,10,Yael's Delight,16.47,44.89,72,14314272,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r3-n1-s3,3,1,Chicken Legs,4.28,16.25,39,14314273,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r6-n1-s3,6,1,De Joker,4.41,16.75,38,14314275,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r1-n1-s2,1,1,Corky,7.05,26.17,24,14314277,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r2-n2-s2,2,2,The Beast,6.88,25.54,24,14314278,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r2-n6-s2,2,6,Oakfield Nevada,9.83,35.83,18,14314279,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r1-n6-s2,1,6,Riga,10.18,37.08,16,14314280,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r3-n1-s2,3,1,Chicken Legs,4.00,16.25,16,14314281,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r5-n1-s2,5,1,Divine Sinner,10.43,37.92,16,14314282,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r5-n8-s2,5,8,Houdini Spirit,10.97,39.85,16,14314283,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r6-n1-s2,6,1,De Joker,4.00,16.75,16,14314284,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r1-n7-s2,1,7,The Batavia,11.43,41.37,15,14314285,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r2-n9-s2,2,9,Silent Uprising,11.81,42.71,14,14314286,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r4-n1-s2,4,1,Mariota,12.05,43.54,14,14314287,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r5-n10-s2,5,10,Yael's Delight,12.45,44.89,14,14314288,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r3-n10-s2,3,10,Ruby Harmony,13.86,49.74,12,14314289,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r4-n4-s2,4,4,Firestorm Boy,13.95,50.05,12,14314290,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r4-n5-s2,4,5,Spicy Wings,13.88,49.78,12,14314291,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r3-n3-s2,3,3,Annyanme,15.79,56.29,10,14314292,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r6-n5-s2,6,5,Houdini Spirit,16.25,57.85,10,14314293,Notification has been scheduled.
