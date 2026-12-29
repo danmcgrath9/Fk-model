@@ -1,0 +1,99 @@
+# Mornington Fri 1 Jan, official going, final fields; no market yet; PROVISIONAL: 10 runners without a rider
+1, Dame Clara, 0, 0
+1, Avari, 0, 0
+1, Cherokee Woman, 0, 0
+1, Little Impact, SCR
+1, Golden Gossip, 0, 0
+1, Epponnee Rae, SCR
+1, Roselight, SCR
+1, Look No More, 0, 0
+1, On A Journey, SCR
+1, Lifetime Ban, 0, 0
+1, Dolfina San, 0, 0
+1, Mighty Empress, 0, 0
+1, Peachy Keen, 0, 0
+2, Hayai Tsuru, 0, 0
+2, All Chips In, SCR
+2, Mumbai Maharani, 0, 0
+2, Sweet Champagne, 0, 0
+2, Just Basil, 0, 0
+2, Helter Peltzer, SCR
+2, Pierrobid, 0, 0
+2, Thinkyahot, 0, 0
+2, Kadesh, 0, 0
+2, Chocolate Freckles, 0, 0
+2, Mooz 'n' Steeny, 0, 0
+2, Henley, 0, 0
+2, Cosmic Snitz, SCR
+2, Cosmic Awe, 0, 0
+2, Brandon Bay, 0, 0
+3, Pjanoo, SCR
+3, Help Her Wedgey, SCR
+3, Hair Toss, 0, 0
+3, Sihaya, 0, 0
+3, Fire Of Kumari, 0, 0
+3, Purposeful Peg, 0, 0
+3, Lucy's Lightning, 0, 0
+3, Kensington, 0, 0
+3, Li'l Tugs, SCR
+3, Chalamet, SCR
+3, Pitlochry, 0, 0
+3, Talladega Rose, 0, 0
+3, Toronia, 0, 0
+3, Aerial Icon, 0, 0
+3, Bossy Babe, 0, 0
+3, Written Wand, 0, 0
+4, Citaleon, 0, 0
+4, The Gov, 0, 0
+4, Normandy Lass, SCR
+4, Pantoja, 0, 0
+4, Bring Me Power, 0, 0
+4, Viasain, 0, 0
+4, Killiana, 0, 0
+4, Xuxa Kiss, 0, 0
+4, Anyways, 0, 0
+4, Queen's English, 0, 0
+5, Haaland, 0, 0
+5, Callawadda, 0, 0
+5, Up And Under, 0, 0
+5, Nicoffhome, 0, 0
+5, Grey Sabre, 0, 0
+5, Guthrie, 0, 0
+5, Zeffirelli, 0, 0
+5, Birdie Time, 0, 0
+5, Helioson, 0, 0
+6, Unriddle, 0, 0
+6, Efferato, 0, 0
+6, Big Big Knight, 0, 0
+6, Somethingsostrong, 0, 0
+6, Salarae, 0, 0
+6, Mighty Mystic, 0, 0
+6, Can't Be Reel, 0, 0
+6, Announced Speed, 0, 0
+6, Tauto Bar, 0, 0
+6, Plinian, 0, 0
+6, Silent Devotion, 0, 0
+7, Masterful, 0, 0
+7, Empressive Enuff, 0, 0
+7, Street Conqueror, 0, 0
+7, Bencouver, 0, 0
+7, Kakia, 0, 0
+7, Brutal World, 0, 0
+7, Marilyn's Edge, 0, 0
+7, Regal Secret, 0, 0
+7, Presscode, 0, 0
+7, Papal Army, 0, 0
+7, Big Kapow, 0, 0
+7, Outer Banks, 0, 0
+8, Diamanda, 0, 0
+8, Confrontational, 0, 0
+8, Lottaroc, 0, 0
+8, Williamstown, 0, 0
+8, Foggy Bottom, 0, 0
+8, Seethru, 0, 0
+8, Launceston, 0, 0
+8, Sacro Catino, 0, 0
+8, Surperb Frost, 0, 0
+8, Il Cielo, 0, 0
+8, Fatty Finn, 0, 0
+8, Interrogate, 0, 0

@@ -1,0 +1,8 @@
+race,race_id,horse,plan,price,price_now,open,fk_open,tab_open,model_price,value,angles,stake,hurdle,result,returned
+2,MORN_010127_2,Cosmic Awe,top_pick,0.0,0.0,0.0,,,2.81,-1.0,Beaten by the pace last start; EARLY ONLY: bet near the open,1.0,no,,
+3,MORN_010127_3,Lucy's Lightning,top_pick,0.0,0.0,0.0,,,3.68,-1.0,Already run to today's class; Class drop (rating); EARLY ONLY: bet near the open,1.0,no,,
+4,MORN_010127_4,Anyways,top_pick,0.0,0.0,0.0,,,4.32,-1.0,"New career-best last start; Third-up, improving",1.0,no,,
+5,MORN_010127_5,Haaland,top_pick,0.0,0.0,0.0,,,3.69,-1.0,Already run to today's class,1.0,no,,
+6,MORN_010127_6,Can't Be Reel,top_pick,0.0,0.0,0.0,,,4.87,-1.0,"Third-up, improving",1.0,no,,
+7,MORN_010127_7,Presscode,top_pick,0.0,0.0,0.0,,,5.55,-1.0,Already run to today's class; Well backed before a bad last run; Class drop (rating),1.0,no,,
+8,MORN_010127_8,Surperb Frost,top_pick,0.0,0.0,0.0,,,4.33,-1.0,Late 600 beyond the tempo,1.0,no,,
