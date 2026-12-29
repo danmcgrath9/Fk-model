@@ -1,0 +1,12 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-29-bowraville-r4-n6-s1,4,6,Egotistic,4.49,15.01,145,14277938,Notification has been scheduled.
+fk-2026-12-29-bowraville-r2-n1-s1,2,1,Legin,8.81,39.97,67,14280592,Notification has been scheduled.
+fk-2026-12-29-corowa-r1-n2-s1,1,2,Silver Serenade,2.67,13.53,245,14277788,Notification has been scheduled.
+fk-2026-12-29-gosford-r8-n11-s1,8,11,Bivouella,4.41,15.01,148,14277768,Notification has been scheduled.
+fk-2026-12-29-gosford-r6-n12-s1,6,12,Four Inthe Morning,8.93,40.48,66,14280497,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r1-n6-s1,1,6,Nordic Star,3.22,16.14,190,14294193,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r1-n2-s1,1,2,Dream Invader,5.15,24.00,123,14294204,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r2-n9-s1,2,9,Kahina,10.64,47.83,55,14294219,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r1-n2-s2,1,2,Dream Invader,6.44,24.00,26,14294257,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r2-n9-s2,2,9,Kahina,13.30,47.83,13,14294273,Notification has been scheduled.
+fk-2026-12-30-ipswich-r1-n2-s1,1,2,Arctic Bright,5.25,15.01,153,14294510,Notification has been scheduled.
