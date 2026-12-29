@@ -1,0 +1,77 @@
+LOWER: the extra bets, whole year
+| our minimum | 2% lower | 3% lower | 5% lower | 8% lower | 10% lower |
+|---|---|---|---|---|---|
+| under $3 | 63 bets -2u (-1%) | 99 bets +14u (+5%) | 159 bets +16u (+5%) | 267 bets +2u (+0%) | 345 bets -4u (-1%) |
+| $3 to $4 | 112 bets +68u (+34%) | 152 bets +64u (+25%) | 254 bets +72u (+20%) | 436 bets +31u (+7%) | 558 bets +23u (+6%) |
+| $4 to $5 | 75 bets +6u (+5%) | 116 bets +15u (+8%) | 195 bets +12u (+4%) | 322 bets -28u (-7%) | 399 bets +10u (+3%) |
+| $5 to $6 | 58 bets +13u (+15%) | 87 bets +35u (+29%) | 168 bets +84u (+42%) | 317 bets +65u (+21%) | 425 bets +54u (+16%) |
+| $6 to $7.5 | 104 bets -10u (-9%) | 156 bets -23u (-15%) | 288 bets -29u (-11%) | 472 bets -61u (-18%) | 605 bets -70u (-19%) |
+| $7.5 to $10 | 123 bets -0u (-0%) | 191 bets -7u (-5%) | 347 bets +5u (+2%) | 612 bets -45u (-13%) | 802 bets -45u (-12%) |
+| $10 to $15 | 75 bets -10u (-21%) | 125 bets -17u (-23%) | 212 bets -7u (-7%) | 347 bets +12u (+8%) | 444 bets +25u (+16%) |
+| $15 to $20 | 13 bets -0u (-3%) | 22 bets +1u (+15%) | 34 bets +10u (+87%) | 49 bets +16u (+113%) | 61 bets +16u (+114%) |
+| $20 to $60 | 0 | 2 bets -0u (-100%) | 5 bets -1u (-100%) | 10 bets +3u (+158%) | 14 bets +3u (+131%) |
+
+LOWER: Jan-Jun then Jul-Dec
+| our minimum | 3% Jan-Jun | 3% Jul-Dec | 5% Jan-Jun | 5% Jul-Dec |
+|---|---|---|---|---|
+| under $3 | 49 bets +9u (+7%) | 50 bets +5u (+4%) | 80 bets +16u (+9%) | 79 bets +0u (+0%) |
+| $3 to $4 | 83 bets +30u (+22%) | 69 bets +34u (+29%) | 135 bets +51u (+27%) | 119 bets +21u (+13%) |
+| $4 to $5 | 60 bets +12u (+12%) | 56 bets +3u (+3%) | 101 bets +24u (+17%) | 94 bets -12u (-9%) |
+| $5 to $6 | 52 bets +41u (+57%) | 35 bets -6u (-14%) | 103 bets +82u (+67%) | 65 bets +2u (+3%) |
+| $6 to $7.5 | 82 bets -6u (-6%) | 74 bets -18u (-25%) | 154 bets -15u (-10%) | 134 bets -15u (-12%) |
+| $7.5 to $10 | 99 bets +26u (+34%) | 92 bets -34u (-48%) | 176 bets +38u (+31%) | 171 bets -34u (-28%) |
+| $10 to $15 | 71 bets +1u (+2%) | 54 bets -17u (-58%) | 120 bets +11u (+19%) | 92 bets -18u (-41%) |
+| $15 to $20 | 8 bets +1u (+42%) | 14 bets -0u (-3%) | 11 bets +0u (+3%) | 23 bets +10u (+128%) |
+| $20 to $60 | 0 | 2 bets -0u (-100%) | 1 bets -0u (-100%) | 4 bets -1u (-100%) |
+
+RAISE: bets just over the minimum that a higher minimum would DROP
+| our minimum | up to 5% over | up to 10% over | 5% Jan-Jun | 5% Jul-Dec |
+|---|---|---|---|---|
+| under $3 | 155 bets +104u (+12%) | 274 bets +249u (+16%) | 78 bets +76u (+17%) | 77 bets +28u (+6%) |
+| $3 to $4 | 200 bets +16u (+2%) | 375 bets +146u (+11%) | 100 bets +22u (+6%) | 100 bets -6u (-2%) |
+| $4 to $5 | 162 bets +100u (+21%) | 258 bets +164u (+21%) | 87 bets +65u (+25%) | 75 bets +35u (+15%) |
+| $5 to $6 | 179 bets -20u (-5%) | 345 bets +63u (+8%) | 103 bets -16u (-7%) | 76 bets -4u (-3%) |
+| $6 to $7.5 | 197 bets +69u (+18%) | 406 bets +83u (+11%) | 87 bets +44u (+27%) | 110 bets +25u (+12%) |
+| $7.5 to $10 | 315 bets +142u (+30%) | 504 bets +222u (+29%) | 165 bets +73u (+30%) | 150 bets +69u (+30%) |
+| $10 to $15 | 130 bets +65u (+48%) | 283 bets +125u (+41%) | 58 bets +15u (+24%) | 72 bets +50u (+67%) |
+| $15 to $20 | 13 bets +10u (+104%) | 29 bets -2u (-10%) | 10 bets +2u (+32%) | 3 bets +8u (+361%) |
+| $20 to $60 | 9 bets +5u (+137%) | 15 bets +2u (+31%) | 5 bets +7u (+346%) | 4 bets -2u (-100%) |
+
+BY STATE, 5% lower
+| state | min under $5 | Jul-Dec | $5 to $7.50 | Jul-Dec | $7.50 to $15 | Jul-Dec | $15+ | Jul-Dec |
+|---|---|---|---|---|---|---|---|---|
+| VIC | 143 bets +7u (+4%) | 62 bets -16u (-20%) | 133 bets -9u (-8%) | 53 bets -14u (-32%) | 153 bets -15u (-18%) | 69 bets -12u (-33%) | 12 bets +1u (+19%) | 8 bets +2u (+80%) |
+| NSW | 249 bets +53u (+17%) | 127 bets +23u (+14%) | 164 bets +9u (+6%) | 79 bets +10u (+15%) | 193 bets -6u (-6%) | 99 bets -28u (-53%) | 16 bets -0u (-9%) | 13 bets -3u (-100%) |
+| QLD | 89 bets +9u (+4%) | 52 bets +11u (+9%) | 62 bets +29u (+29%) | 26 bets -9u (-22%) | 95 bets +6u (+6%) | 44 bets -20u (-48%) | 4 bets +5u (+235%) | 3 bets +5u (+333%) |
+| WA | 53 bets +26u (+18%) | 17 bets -12u (-25%) | 27 bets +6u (+16%) | 11 bets -9u (-55%) | 40 bets -1u (-2%) | 20 bets +3u (+14%) | 6 bets +4u (+146%) | 3 bets +5u (+378%) |
+| SA | 42 bets -3u (-5%) | 18 bets +0u (+1%) | 40 bets +19u (+54%) | 17 bets +8u (+53%) | 59 bets +16u (+55%) | 22 bets +6u (+56%) | 0 | 0 |
+| TAS | 18 bets -0u (-0%) | 6 bets -1u (-10%) | 14 bets +1u (+8%) | 6 bets -1u (-14%) | 9 bets -1u (-15%) | 4 bets +2u (+68%) | 1 bets -0u (-100%) | 0 |
+| NT | 14 bets +9u (+53%) | 10 bets +4u (+31%) | 16 bets -0u (-3%) | 7 bets +3u (+50%) | 10 bets -1u (-24%) | 5 bets -3u (-100%) | 0 | 0 |
+
+HONEST TEST: pick each range's best setting on Jan-Jun, score it on Jul-Dec
+  under $3: picked 8%, then 136 bets -14u (-7%)
+  $3 to $4: picked 5%, then 119 bets +21u (+13%)
+  $4 to $5: picked 5%, then 94 bets -12u (-9%)
+  $5 to $6: picked 5%, then 65 bets +2u (+3%)
+  $6 to $7.5: picked 2%, then 48 bets -19u (-38%)
+  $7.5 to $10: picked 5%, then 171 bets -34u (-28%)
+  $10 to $15: picked 10%, then 202 bets +0u (+0%)
+  $15 to $20: picked 8%, then 31 bets +12u (+143%)
+  $20 to $60: picked 8%, then 8 bets -2u (-100%)
+  total Jul-Dec -44u on 845u
+  the other way (pick on Jul-Dec, score on Jan-Jun) +108u on 603u
+
+$3 to $4 only, 5% lower, by state and quarter
+| | bets | won | staked | profit | ROI | flat ROI |
+|---|---|---|---|---|---|---|
+| VIC | 52 | 20 | 54u | +9u | +17% | +14% ± 20% |
+| NSW | 99 | 39 | 99u | +20u | +21% | +21% ± 15% |
+| QLD | 42 | 16 | 104u | +15u | +15% | +12% ± 22% |
+| WA | 28 | 11 | 65u | +15u | +23% | +19% ± 28% |
+| SA | 18 | 7 | 18u | +3u | +17% | +16% ± 35% |
+| TAS | 8 | 3 | 8u | +1u | +16% | +17% ± 54% |
+| NT | 7 | 5 | 7u | +8u | +113% | +120% ± 53% |
+| Jan-Mar | 66 | 25 | 89u | +13u | +15% | +16% ± 18% |
+| Apr-Jun | 69 | 30 | 98u | +38u | +38% | +30% ± 18% |
+| Jul-Sep | 59 | 27 | 86u | +29u | +34% | +38% ± 20% |
+| Oct-Dec | 60 | 19 | 83u | -8u | -9% | -4% ± 18% |

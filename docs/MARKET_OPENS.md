@@ -322,4 +322,18 @@ Victorian metro fix is not in it). One extra order 5% under today's minimum, tod
 | under $5, lowered 8% | 1,025 | 362 | 1,251u | +5u | 0% |
 
 Under $5 by quarter: +45u, +46u, +33u, -23u (Oct to Dec). A miss saved at 2.5% under is worth about +2%, at 5% under about nothing.
-Not live: waiting on his word.
+
+Every price range (founder, 3:15pm: "Do all the testing for others as well"; t_short_minimum_all.py). Extra bets from a 5% lower minimum:
+
+| our minimum | Jan-Jun | Jul-Dec |
+|---|---|---|
+| under $3 | +16u | 0u |
+| $3 to $4 | +51u (+27%) | +21u (+13%) |
+| $4 to $5 | +24u | -12u |
+| $5 to $6 | +82u | +2u |
+| $6 to $7.50 | -15u | -15u |
+| $7.50 to $10 | +38u | -34u |
+| $10 to $15 | +11u | -18u |
+
+Picking each range's best setting on Jan-Jun and scoring it on Jul-Dec loses 44u on 845u. Only $3 to $4 holds in both halves (254 bets,
++72u, +20%), so the "under $5" version above is withdrawn. Raising the minimum gives up profit in nearly every range. Not live: waiting on his word.
