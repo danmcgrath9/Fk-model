@@ -1,0 +1,62 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-31-flemington-r4-n11-s1,4,11,Inevitable Award,4.92,20.90,118,14300884,Notification has been scheduled.
+fk-2026-12-31-flemington-r3-n2-s1,3,2,Run Harry Run,5.89,24.75,95,14300886,Notification has been scheduled.
+fk-2026-12-31-flemington-r2-n6-s1,2,6,Overcast,7.05,29.33,78,14300888,Notification has been scheduled.
+fk-2026-12-31-flemington-r3-n4-s1,3,4,Zou Sensation,7.52,31.15,72,14300891,Notification has been scheduled.
+fk-2026-12-31-flemington-r5-n4-s1,5,4,Royal Flare,7.73,15.01,70,14300893,Notification has been scheduled.
+fk-2026-12-31-flemington-r2-n7-s1,2,7,Maisy,8.42,34.66,64,14300894,Notification has been scheduled.
+fk-2026-12-31-flemington-r2-n3-s1,2,3,Harbour Town,8.72,35.79,61,14300895,Notification has been scheduled.
+fk-2026-12-31-flemington-r1-n4-s1,1,4,Mount Sabyinyo,9.09,37.21,58,14300896,Notification has been scheduled.
+fk-2026-12-31-flemington-r8-n8-s1,8,8,Rubare,9.42,38.48,56,14300898,Notification has been scheduled.
+fk-2026-12-31-flemington-r1-n5-s1,1,5,Vim Vitae,9.60,39.18,55,14300899,Notification has been scheduled.
+fk-2026-12-31-flemington-r4-n1-s1,4,1,Goldenstatewarrior,10.39,42.22,50,14300900,Notification has been scheduled.
+fk-2026-12-31-flemington-r8-n1-s1,8,1,I'm Foxing,11.14,45.05,47,14300901,Notification has been scheduled.
+fk-2026-12-31-flemington-r7-n12-s1,7,12,Set Me Loose,11.22,45.37,46,14300902,Notification has been scheduled.
+fk-2026-12-31-flemington-r3-n8-s1,3,8,Everain,11.57,46.68,45,14300905,Notification has been scheduled.
+fk-2026-12-31-flemington-r7-n2-s1,7,2,Farcited,12.07,48.57,43,14300907,Notification has been scheduled.
+fk-2026-12-31-flemington-r8-n2-s1,8,2,Bardigrub,12.07,48.58,43,14300908,Notification has been scheduled.
+fk-2026-12-31-flemington-r4-n9-s1,4,9,Silvasista,12.65,50.76,41,14300909,Notification has been scheduled.
+fk-2026-12-31-flemington-r1-n1-s1,1,1,Silver Bullet,12.96,51.95,40,14300910,Notification has been scheduled.
+fk-2026-12-31-flemington-r6-n18-s1,6,18,Pray Tell,14.18,56.52,36,14300911,Notification has been scheduled.
+fk-2026-12-31-flemington-r7-n3-s1,7,3,Tallingas Immortal,14.14,56.36,36,14300912,Notification has been scheduled.
+fk-2026-12-31-flemington-r6-n12-s1,6,12,Bad Blood,17.07,67.28,30,14300913,Notification has been scheduled.
+fk-2026-12-31-flemington-r5-n15-s1,5,15,Spirit Of Wealth,19.29,75.45,26,14300914,Notification has been scheduled.
+fk-2026-12-31-flemington-r6-n4-s1,6,4,Barari,14.35,15.01,23,14300915,Notification has been scheduled.
+fk-2026-12-31-flemington-r5-n10-s1,5,10,Prestar,24.61,94.84,20,14300917,Notification has been scheduled.
+fk-2026-12-31-flemington-r4-n11-s3,4,11,Inevitable Award,7.67,20.90,136,14300918,Notification has been scheduled.
+fk-2026-12-31-flemington-r3-n2-s3,3,2,Run Harry Run,9.08,24.75,110,14300919,Notification has been scheduled.
+fk-2026-12-31-flemington-r2-n6-s3,2,6,Overcast,10.76,29.33,90,14300922,Notification has been scheduled.
+fk-2026-12-31-flemington-r3-n4-s3,3,4,Zou Sensation,11.43,31.15,84,14300923,Notification has been scheduled.
+fk-2026-12-31-flemington-r5-n4-s3,5,4,Royal Flare,11.72,15.01,82,14300924,Notification has been scheduled.
+fk-2026-12-31-flemington-r2-n7-s3,2,7,Maisy,12.71,34.66,74,14300925,Notification has been scheduled.
+fk-2026-12-31-flemington-r2-n3-s3,2,3,Harbour Town,13.13,35.79,72,14300926,Notification has been scheduled.
+fk-2026-12-31-flemington-r1-n4-s3,1,4,Mount Sabyinyo,13.65,37.21,68,14300927,Notification has been scheduled.
+fk-2026-12-31-flemington-r8-n8-s3,8,8,Rubare,14.11,38.48,66,14300928,Notification has been scheduled.
+fk-2026-12-31-flemington-r1-n5-s3,1,5,Vim Vitae,14.37,39.18,64,14300929,Notification has been scheduled.
+fk-2026-12-31-flemington-r4-n1-s3,4,1,Goldenstatewarrior,15.48,42.22,60,14300930,Notification has been scheduled.
+fk-2026-12-31-flemington-r7-n12-s3,7,12,Set Me Loose,16.64,45.37,55,14300931,Notification has been scheduled.
+fk-2026-12-31-flemington-r8-n1-s3,8,1,I'm Foxing,16.52,45.05,55,14300932,Notification has been scheduled.
+fk-2026-12-31-flemington-r3-n8-s3,3,8,Everain,17.12,46.68,53,14300933,Notification has been scheduled.
+fk-2026-12-31-flemington-r4-n11-s2,4,11,Inevitable Award,6.15,20.90,18,14300939,Notification has been scheduled.
+fk-2026-12-31-flemington-r3-n2-s2,3,2,Run Harry Run,7.36,24.75,16,14300945,Notification has been scheduled.
+fk-2026-12-31-flemington-r2-n6-s2,2,6,Overcast,8.81,29.33,13,14300946,Notification has been scheduled.
+fk-2026-12-31-flemington-r3-n4-s2,3,4,Zou Sensation,9.40,31.15,12,14300948,Notification has been scheduled.
+fk-2026-12-31-flemington-r5-n4-s2,5,4,Royal Flare,9.66,15.01,12,14300949,Notification has been scheduled.
+fk-2026-12-31-flemington-r2-n7-s2,2,7,Maisy,10.53,34.66,11,14300950,Notification has been scheduled.
+fk-2026-12-31-flemington-r1-n4-s2,1,4,Mount Sabyinyo,11.36,37.21,10,14300952,Notification has been scheduled.
+fk-2026-12-31-flemington-r1-n5-s2,1,5,Vim Vitae,12.00,39.18,10,14300954,Notification has been scheduled.
+fk-2026-12-31-flemington-r2-n3-s2,2,3,Harbour Town,10.90,35.79,10,14300955,Notification has been scheduled.
+fk-2026-12-31-flemington-r8-n8-s2,8,8,Rubare,11.78,38.48,10,14300956,Notification has been scheduled.
+fk-2026-12-31-flemington-r4-n1-s2,4,1,Goldenstatewarrior,12.99,42.22,9,14300957,Notification has been scheduled.
+fk-2026-12-31-flemington-r3-n8-s2,3,8,Everain,14.46,46.68,8,14300958,Notification has been scheduled.
+fk-2026-12-31-flemington-r7-n2-s2,7,2,Farcited,15.09,48.57,8,14300959,Notification has been scheduled.
+fk-2026-12-31-flemington-r7-n12-s2,7,12,Set Me Loose,14.03,45.37,8,14300960,Notification has been scheduled.
+fk-2026-12-31-flemington-r8-n2-s2,8,2,Bardigrub,15.09,48.58,8,14300961,Notification has been scheduled.
+fk-2026-12-31-flemington-r8-n1-s2,8,1,I'm Foxing,13.93,45.05,8,14300962,Notification has been scheduled.
+fk-2026-12-31-flemington-r1-n1-s2,1,1,Silver Bullet,16.20,51.95,7,14300963,Notification has been scheduled.
+fk-2026-12-31-flemington-r4-n9-s2,4,9,Silvasista,15.81,50.76,7,14300964,Notification has been scheduled.
+fk-2026-12-31-flemington-r6-n18-s2,6,18,Pray Tell,17.73,56.52,6,14300965,Notification has been scheduled.
+fk-2026-12-31-flemington-r7-n3-s2,7,3,Tallingas Immortal,17.68,56.36,6,14300967,Notification has been scheduled.
+fk-2026-12-31-flemington-r5-n15-s2,5,15,Spirit Of Wealth,24.11,75.45,5,14300969,Notification has been scheduled.
+fk-2026-12-31-flemington-r6-n12-s2,6,12,Bad Blood,21.34,67.28,5,14300973,Notification has been scheduled.
+fk-2026-12-31-flemington-r5-n10-s2,5,10,Prestar,30.76,94.84,4,14300976,Notification has been scheduled.
