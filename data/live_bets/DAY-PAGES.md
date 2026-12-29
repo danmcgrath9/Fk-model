@@ -64,3 +64,4 @@ re-price, settling). A meeting the rules keep on paper is named so, e.g. "Balnar
 | Wed 30 Dec | https://claude.ai/artifact/Su4nJW4rsC6yCgbjQ6jzrm | Bendigo (provisional) 2wwndhhuXFM28Yfovf4r5V |
 | Thu 31 Dec | https://claude.ai/artifact/FzELpvbkBWeFfpo6cgeh2A | Flemington (provisional) 93cLdt3RSTnvCraToyCGDw, Warrnambool (provisional) G8ihmk24qdtY4oZouXooJS |
 | Fri 1 Jan | https://claude.ai/artifact/SDc2XjQTogXdnFVex2zKFL | Mornington (provisional) Uf677XWDyhv8aoHLi62FiY, Burrumbeet (provisional) UooLKwVyLXhNTNXo4n7VT6, Hanging Rock (provisional) LPJBnbULru3QJMiAVLZEoE |
+| Sat 2 Jan | https://claude.ai/artifact/JbTYe4hGdsVa9GGHuRCkz5 | Geelong (provisional) Eyqfvmi8MXSqFftfpNpryh |
