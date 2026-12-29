@@ -1,0 +1,67 @@
+{
+ "day": "Saturday",
+ "date": "2 Jan",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "",
+   "note": "",
+   "bets": [
+    {
+     "race": 2,
+     "time": "1:53PM",
+     "horse": "Yoyo Yeezy",
+     "price": "$3.60",
+     "units": "4.48u",
+     "rated": "$2.64",
+     "track": "Eagle Farm (QLD)"
+    },
+    {
+     "race": 4,
+     "time": "3:03PM",
+     "horse": "Better Not Slip",
+     "price": "$9",
+     "units": "1.73u",
+     "rated": "$5.98",
+     "track": "Eagle Farm (QLD)"
+    },
+    {
+     "race": 5,
+     "time": "3:38PM",
+     "horse": "Ted Lasso",
+     "price": "$11",
+     "units": "1.58u",
+     "rated": "$6.47",
+     "track": "Eagle Farm (QLD)"
+    },
+    {
+     "race": 9,
+     "time": "5:05PM",
+     "horse": "Hankee Alpha",
+     "price": "$4.40",
+     "units": "3.61u",
+     "rated": "$2.97",
+     "track": "Geelong"
+    },
+    {
+     "race": 10,
+     "time": "5:40PM",
+     "horse": "Mathematician",
+     "price": "$2.50",
+     "units": "6.53u",
+     "rated": "$1.88",
+     "track": "Geelong"
+    },
+    {
+     "race": 9,
+     "time": "6:15PM",
+     "horse": "Diamond Epic",
+     "price": "$10",
+     "units": "1.54u",
+     "rated": "$6.59",
+     "track": "Eagle Farm (QLD)"
+    }
+   ]
+  }
+ ]
+}
