@@ -1,0 +1,53 @@
+By OUR MINIMUM (what an order can see): extra bets only
+| | bets | won | staked | profit | ROI | flat ROI |
+|---|---|---|---|---|---|---|
+| minimum $0-$3, lowered 3% | 99 | 46 | 259u | +14u | +5% | +4% ± 11% |
+| minimum $0-$3, lowered 5% | 159 | 75 | 345u | +16u | +5% | +6% ± 9% |
+| minimum $0-$3, lowered 8% | 267 | 123 | 426u | +2u | +0% | +2% ± 7% |
+| minimum $3-$4, lowered 3% | 152 | 62 | 257u | +64u | +25% | +24% ± 12% |
+| minimum $3-$4, lowered 5% | 254 | 101 | 356u | +72u | +20% | +20% ± 9% |
+| minimum $3-$4, lowered 8% | 436 | 161 | 447u | +31u | +7% | +11% ± 7% |
+| minimum $4-$5, lowered 3% | 116 | 31 | 185u | +15u | +8% | +6% ± 16% |
+| minimum $4-$5, lowered 5% | 195 | 53 | 280u | +12u | +4% | +7% ± 13% |
+| minimum $4-$5, lowered 8% | 322 | 78 | 378u | -28u | -7% | -6% ± 9% |
+| minimum $5-$7.5, lowered 3% | 243 | 50 | 277u | +11u | +4% | +4% ± 13% |
+| minimum $5-$7.5, lowered 5% | 456 | 98 | 459u | +55u | +12% | +8% ± 10% |
+| minimum $5-$7.5, lowered 8% | 789 | 159 | 655u | +4u | +1% | +0% ± 7% |
+| minimum $7.5-$99, lowered 3% | 340 | 37 | 226u | -23u | -10% | -14% ± 14% |
+| minimum $7.5-$99, lowered 5% | 598 | 74 | 359u | +7u | +2% | -1% ± 11% |
+| minimum $7.5-$99, lowered 8% | 1018 | 126 | 512u | -14u | -3% | +1% ± 9% |
+
+Minimum under $5, lowered 5%: by state
+| | bets | won | staked | profit | ROI | flat ROI |
+|---|---|---|---|---|---|---|
+| VIC | 143 | 51 | 189u | +7u | +4% | +4% ± 12% |
+| NSW | 249 | 98 | 320u | +53u | +17% | +21% ± 10% |
+| QLD | 89 | 30 | 234u | +9u | +4% | +1% ± 15% |
+| WA | 53 | 21 | 143u | +26u | +18% | +14% ± 20% |
+| SA | 42 | 15 | 55u | -3u | -5% | -3% ± 21% |
+| TAS | 18 | 6 | 22u | -0u | -0% | +7% ± 36% |
+| NT | 14 | 8 | 17u | +9u | +53% | +60% ± 38% |
+
+Minimum under $5, lowered 5%: by quarter
+| | bets | won | staked | profit | ROI | flat ROI |
+|---|---|---|---|---|---|---|
+| Jan-Mar | 163 | 63 | 263u | +45u | +17% | +16% ± 12% |
+| Apr-Jun | 153 | 63 | 252u | +46u | +18% | +24% ± 12% |
+| Jul-Sep | 142 | 55 | 227u | +33u | +15% | +20% ± 13% |
+| Oct-Dec | 150 | 48 | 239u | -23u | -10% | -11% ± 11% |
+
+Minimum $5-$7.50, lowered 5%: by quarter
+| | bets | won | staked | profit | ROI | flat ROI |
+|---|---|---|---|---|---|---|
+| Jan-Mar | 141 | 35 | 139u | +49u | +35% | +23% ± 18% |
+| Apr-Jun | 116 | 25 | 122u | +18u | +15% | +6% ± 19% |
+| Jul-Sep | 108 | 19 | 109u | -14u | -13% | -13% ± 18% |
+| Oct-Dec | 91 | 19 | 88u | +1u | +1% | +13% ± 23% |
+
+Saved misses: opening bets with a minimum under $5, taken at 2.5% / 5% under it, first-step stake
+| | bets | won | staked | profit | ROI | flat ROI |
+|---|---|---|---|---|---|---|
+| min $0-$5, taken 2.5% under | 3540 | 1252 | 5409u | +119u | +2% | +2% ± 2% |
+| min $0-$5, taken 5.0% under | 3540 | 1252 | 5409u | -14u | -0% | -0% ± 2% |
+| min $5-$7.5, taken 2.5% under | 2963 | 585 | 2893u | +63u | +2% | +2% ± 4% |
+| min $5-$7.5, taken 5.0% under | 2963 | 585 | 2893u | -11u | -0% | -0% ± 4% |

@@ -309,3 +309,17 @@ horses that were a bet at TAB's open.
 - Eagle Farm (Sat 2 Jan, QLD metro) R5 to R8 opened 1:30pm Tue 29 Dec, 26 minutes after our orders went on: R5 Ted Lasso $11 against $9.44, $79 due, $79 on at $11 (TAB accepted in full, 13 seconds after the open); R6, R7, R8 nothing due. R9 opened 1:31pm: Diamond Epic $10 against $9.63, $77 due, $77 on at $10. R4 opened 2:13pm: Better Not Slip $9 against $8.70, $86 due, $86 on; R10 opened 2:13pm, nothing due. R1 and R2 opened together at 3:05:06pm: R2 Yoyo Yeezy $3.60 against $3.48, $224 due, $0 on ($3.40 by the bot's first look, 31 seconds after the open); R1 nothing due. R3 opened 3:06:48pm, nothing due. Meeting complete: $466 due, $242 on.
 - Geelong (Sat 2 Jan, VIC) R8 and R9 opened 1:54pm and R10 2:00pm Tue 29 Dec, 44 minutes after our orders went on: R9 Hankee Alpha $4.40 against $3.57, $180 due, $166 on at $4.00 (the $14 second step needed $4.00 and TAB had cut it to $3.90); R10 Mathematician $2.50 against $2.20, $326 due, $326 on at $2.40; R8 nothing due. R6 opened 2:17pm and R1 2:19pm, nothing due (R1 Carriedo $2.40 against $2.66). R3 opened 2:45pm, nothing due.
 - Mornington (Fri 1 Jan, VIC) R2 and R8 opened 2:23pm Tue 29 Dec, nothing due (R2 Cosmic Awe $2.50 against $3.37). R4 opened 2:36:42pm: Viasain $7 against $6.07, $101 due, $0 on (already $5.50 at the bot's first look, 15 seconds later). R6 opened 2:43:54pm: Can't Be Reel $9 against $6.33, $118 due, $96 on at $9. R1 open by 2:47pm, nothing due. R3 opened 2:57pm and R5 3:06pm, nothing due.
+
+## A lower minimum on the short ones only, 29 Dec 2026 (founder: "can we lower it a little on these sub $5 or sub $7.50 horses")
+
+Top 3 rated a race, 2026, every state, TAB first price, paper, 16% allowance off winnings (research/form_gbm/t_short_minimum*.py; the
+Victorian metro fix is not in it). One extra order 5% under today's minimum, today's steps untouched, so these are only the bets it ADDS:
+
+| our minimum now | extra bets | won | staked | profit | ROI |
+|---|---|---|---|---|---|
+| under $5, lowered 5% | 608 | 229 | 981u | +100u | +10% |
+| $5 to $7.50, lowered 5% | 456 | 98 | 459u | +55u | +12% (July on: -13u on 197u) |
+| under $5, lowered 8% | 1,025 | 362 | 1,251u | +5u | 0% |
+
+Under $5 by quarter: +45u, +46u, +33u, -23u (Oct to Dec). A miss saved at 2.5% under is worth about +2%, at 5% under about nothing.
+Not live: waiting on his word.
