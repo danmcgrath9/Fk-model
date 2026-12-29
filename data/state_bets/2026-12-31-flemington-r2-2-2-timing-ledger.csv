@@ -1,0 +1,10 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-31-flemington-r2-n6-s1,2,6,Overcast,7.05,29.33,78,14300888,Notification has been scheduled.
+fk-2026-12-31-flemington-r2-n7-s1,2,7,Maisy,8.42,34.66,64,14300894,Notification has been scheduled.
+fk-2026-12-31-flemington-r2-n3-s1,2,3,Harbour Town,8.72,35.79,61,14300895,Notification has been scheduled.
+fk-2026-12-31-flemington-r2-n6-s3,2,6,Overcast,10.76,29.33,90,14300922,Notification has been scheduled.
+fk-2026-12-31-flemington-r2-n7-s3,2,7,Maisy,12.71,34.66,74,14300925,Notification has been scheduled.
+fk-2026-12-31-flemington-r2-n3-s3,2,3,Harbour Town,13.13,35.79,72,14300926,Notification has been scheduled.
+fk-2026-12-31-flemington-r2-n6-s2,2,6,Overcast,8.81,29.33,13,14300946,Notification has been scheduled.
+fk-2026-12-31-flemington-r2-n7-s2,2,7,Maisy,10.53,34.66,11,14300950,Notification has been scheduled.
+fk-2026-12-31-flemington-r2-n3-s2,2,3,Harbour Town,10.90,35.79,10,14300955,Notification has been scheduled.
