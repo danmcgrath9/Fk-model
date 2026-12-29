@@ -1,0 +1,178 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-30-bendigo-r4-n6-s1,4,6,Joking,2.14,10.98,341,14294442,Notification has been scheduled.
+fk-2026-12-30-bendigo-r5-n2-s1,5,2,Courvet,2.96,14.92,212,14294443,Notification has been scheduled.
+fk-2026-12-30-bendigo-r7-n3-s1,7,3,Blue Light Disco,3.70,18.44,158,14294444,Notification has been scheduled.
+fk-2026-12-30-bendigo-r8-n4-s1,8,4,Pray Tell,3.78,18.81,154,14294445,Notification has been scheduled.
+fk-2026-12-30-bendigo-r6-n6-s1,6,6,Spark,5.07,15.01,125,14294446,Notification has been scheduled.
+fk-2026-12-30-bendigo-r3-n13-s1,3,13,Cosmic Awe,5.22,15.01,121,14294447,Notification has been scheduled.
+fk-2026-12-30-bendigo-r3-n3-s1,3,3,Brandon Bay,5.69,15.01,110,14294448,Notification has been scheduled.
+fk-2026-12-30-bendigo-r6-n1-s1,6,1,Yuuki,5.89,27.24,106,14294449,Notification has been scheduled.
+fk-2026-12-30-bendigo-r1-n6-s1,1,6,Piperine,7.48,15.01,80,14294450,Notification has been scheduled.
+fk-2026-12-30-bendigo-r3-n11-s1,3,11,Kokeshi,7.84,35.75,76,14294451,Notification has been scheduled.
+fk-2026-12-30-bendigo-r5-n7-s1,5,7,Pinamilloy,8.08,36.82,74,14294452,Notification has been scheduled.
+fk-2026-12-30-bendigo-r7-n1-s1,7,1,Gunz,8.06,36.74,74,14294453,Notification has been scheduled.
+fk-2026-12-30-bendigo-r5-n1-s1,5,1,Upolu,9.06,41.04,65,14294454,Notification has been scheduled.
+fk-2026-12-30-bendigo-r1-n12-s1,1,12,On A Journey,9.88,44.55,59,14294455,Notification has been scheduled.
+fk-2026-12-30-bendigo-r2-n8-s1,2,8,Reign Capital,10.51,47.27,55,14294456,Notification has been scheduled.
+fk-2026-12-30-bendigo-r4-n8-s1,4,8,Prolific Angel,11.65,52.12,50,14294457,Notification has been scheduled.
+fk-2026-12-30-bendigo-r8-n7-s1,8,7,Power Of Time,11.89,15.01,48,14294458,Notification has been scheduled.
+fk-2026-12-30-bendigo-r8-n14-s1,8,14,Perfect Night,12.27,54.77,46,14294459,Notification has been scheduled.
+fk-2026-12-30-bendigo-r7-n12-s1,7,12,Alzaro,13.82,61.32,41,14294460,Notification has been scheduled.
+fk-2026-12-30-bendigo-r1-n8-s1,1,8,All That And More,14.16,62.76,40,14294461,Notification has been scheduled.
+fk-2026-12-30-bendigo-r4-n13-s1,4,13,Vespers,17.74,77.76,32,14294462,Notification has been scheduled.
+fk-2026-12-30-bendigo-r6-n5-s1,6,5,Snapshot,20.38,88.73,28,14294463,Notification has been scheduled.
+fk-2026-12-30-bendigo-r2-n2-s1,2,2,Big Storm,27.69,118.78,20,14294464,Notification has been scheduled.
+fk-2026-12-31-flemington-r4-n11-s1,4,11,Inevitable Award,4.92,20.90,118,14300884,Notification has been scheduled.
+fk-2026-12-31-flemington-r3-n2-s1,3,2,Run Harry Run,5.89,24.75,95,14300886,Notification has been scheduled.
+fk-2026-12-31-flemington-r2-n6-s1,2,6,Overcast,7.05,29.33,78,14300888,Notification has been scheduled.
+fk-2026-12-31-flemington-r3-n4-s1,3,4,Zou Sensation,7.52,31.15,72,14300891,Notification has been scheduled.
+fk-2026-12-31-flemington-r5-n4-s1,5,4,Royal Flare,7.73,15.01,70,14300893,Notification has been scheduled.
+fk-2026-12-31-flemington-r2-n7-s1,2,7,Maisy,8.42,34.66,64,14300894,Notification has been scheduled.
+fk-2026-12-31-flemington-r2-n3-s1,2,3,Harbour Town,8.72,35.79,61,14300895,Notification has been scheduled.
+fk-2026-12-31-flemington-r1-n4-s1,1,4,Mount Sabyinyo,9.09,37.21,58,14300896,Notification has been scheduled.
+fk-2026-12-31-flemington-r8-n8-s1,8,8,Rubare,9.42,38.48,56,14300898,Notification has been scheduled.
+fk-2026-12-31-flemington-r1-n5-s1,1,5,Vim Vitae,9.60,39.18,55,14300899,Notification has been scheduled.
+fk-2026-12-31-flemington-r4-n1-s1,4,1,Goldenstatewarrior,10.39,42.22,50,14300900,Notification has been scheduled.
+fk-2026-12-31-flemington-r8-n1-s1,8,1,I'm Foxing,11.14,45.05,47,14300901,Notification has been scheduled.
+fk-2026-12-31-flemington-r7-n12-s1,7,12,Set Me Loose,11.22,45.37,46,14300902,Notification has been scheduled.
+fk-2026-12-31-flemington-r3-n8-s1,3,8,Everain,11.57,46.68,45,14300905,Notification has been scheduled.
+fk-2026-12-31-flemington-r7-n2-s1,7,2,Farcited,12.07,48.57,43,14300907,Notification has been scheduled.
+fk-2026-12-31-flemington-r8-n2-s1,8,2,Bardigrub,12.07,48.58,43,14300908,Notification has been scheduled.
+fk-2026-12-31-flemington-r4-n9-s1,4,9,Silvasista,12.65,50.76,41,14300909,Notification has been scheduled.
+fk-2026-12-31-flemington-r1-n1-s1,1,1,Silver Bullet,12.96,51.95,40,14300910,Notification has been scheduled.
+fk-2026-12-31-flemington-r6-n18-s1,6,18,Pray Tell,14.18,56.52,36,14300911,Notification has been scheduled.
+fk-2026-12-31-flemington-r7-n3-s1,7,3,Tallingas Immortal,14.14,56.36,36,14300912,Notification has been scheduled.
+fk-2026-12-31-flemington-r6-n12-s1,6,12,Bad Blood,17.07,67.28,30,14300913,Notification has been scheduled.
+fk-2026-12-31-flemington-r5-n15-s1,5,15,Spirit Of Wealth,19.29,75.45,26,14300914,Notification has been scheduled.
+fk-2026-12-31-flemington-r6-n4-s1,6,4,Barari,14.35,15.01,23,14300915,Notification has been scheduled.
+fk-2026-12-31-flemington-r5-n10-s1,5,10,Prestar,24.61,94.84,20,14300917,Notification has been scheduled.
+fk-2027-01-01-mornington-r2-n12-s1,2,12,Cosmic Awe,3.37,15.01,178,14301387,Notification has been scheduled.
+fk-2027-01-01-mornington-r3-n7-s1,3,7,Lucy's Lightning,4.72,15.01,137,14301390,Notification has been scheduled.
+fk-2027-01-01-mornington-r5-n1-s1,5,1,Haaland,4.73,22.12,136,14301392,Notification has been scheduled.
+fk-2027-01-01-mornington-r4-n4-s1,4,4,Anyways,5.59,25.93,112,14301394,Notification has been scheduled.
+fk-2027-01-01-mornington-r8-n4-s1,8,4,Surperb Frost,5.61,26.01,112,14301396,Notification has been scheduled.
+fk-2027-01-01-mornington-r4-n3-s1,4,3,Viasain,6.07,28.04,101,14301399,Notification has been scheduled.
+fk-2027-01-01-mornington-r6-n3-s1,6,3,Can't Be Reel,6.33,29.19,96,14301401,Notification has been scheduled.
+fk-2027-01-01-mornington-r2-n4-s1,2,4,Brandon Bay,6.57,15.01,93,14301403,Notification has been scheduled.
+fk-2027-01-01-mornington-r5-n5-s1,5,5,Zeffirelli,6.79,31.20,90,14301405,Notification has been scheduled.
+fk-2027-01-01-mornington-r8-n1-s1,8,1,Seethru,6.84,31.42,88,14301407,Notification has been scheduled.
+fk-2027-01-01-mornington-r4-n7-s1,4,7,Xuxa Kiss,9.14,15.01,64,14301412,Notification has been scheduled.
+fk-2027-01-01-mornington-r6-n1-s1,6,1,Big Big Knight,9.30,15.01,63,14301413,Notification has been scheduled.
+fk-2027-01-01-mornington-r2-n3-s1,2,3,Thinkyahot,9.33,42.21,62,14301414,Notification has been scheduled.
+fk-2027-01-01-mornington-r8-n5-s1,8,5,Interrogate,9.61,43.42,60,14301415,Notification has been scheduled.
+fk-2027-01-01-mornington-r5-n4-s1,5,4,Up And Under,11.30,50.63,51,14301417,Notification has been scheduled.
+fk-2027-01-01-mornington-r3-n4-s1,3,4,Bossy Babe,12.41,55.38,46,14301418,Notification has been scheduled.
+fk-2027-01-01-mornington-r6-n8-s1,6,8,Unriddle,12.70,56.58,45,14301419,Notification has been scheduled.
+fk-2027-01-01-mornington-r3-n3-s1,3,3,Aerial Icon,16.75,73.62,34,14301420,Notification has been scheduled.
+fk-2027-01-02-geelong-r10-n11-s1,10,11,Mathematician,2.20,11.26,326,14303231,Notification has been scheduled.
+fk-2027-01-02-geelong-r1-n1-s1,1,1,Carriedo,2.66,13.47,248,14303233,Notification has been scheduled.
+fk-2027-01-02-geelong-r9-n8-s1,9,8,Hankee Alpha,3.57,17.81,166,14303236,Notification has been scheduled.
+fk-2027-01-02-geelong-r4-n4-s1,4,4,Catch The Moon,5.47,25.41,114,14303241,Notification has been scheduled.
+fk-2027-01-02-geelong-r8-n8-s1,8,8,Guerite,6.01,27.76,103,14303247,Notification has been scheduled.
+fk-2027-01-02-geelong-r8-n11-s1,8,11,Test Of Love,5.97,27.62,103,14303249,Notification has been scheduled.
+fk-2027-01-02-geelong-r6-n8-s1,6,8,Arcandam,7.10,32.54,85,14303257,Notification has been scheduled.
+fk-2027-01-02-geelong-r1-n5-s1,1,5,Escarpa,8.40,38.21,70,14303263,Notification has been scheduled.
+fk-2027-01-02-geelong-r9-n1-s1,9,1,She's Got Pizzazz,8.43,38.31,70,14303265,Notification has been scheduled.
+fk-2027-01-02-geelong-r6-n9-s1,6,9,Everain,8.56,38.89,69,14303271,Notification has been scheduled.
+fk-2027-01-02-geelong-r1-n4-s1,1,4,Sussex Duchess,8.65,39.26,68,14303273,Notification has been scheduled.
+fk-2027-01-02-geelong-r6-n2-s1,6,2,Laa De Sha,8.84,40.08,66,14303276,Notification has been scheduled.
+fk-2027-01-02-geelong-r4-n3-s1,4,3,Bold Strike,9.53,43.06,62,14303283,Notification has been scheduled.
+fk-2027-01-02-geelong-r3-n1-s1,3,1,The Ecstacy,9.91,15.01,59,14303286,Notification has been scheduled.
+fk-2027-01-02-geelong-r4-n10-s1,4,10,Royal Emblem,11.02,49.43,52,14303289,Notification has been scheduled.
+fk-2027-01-02-geelong-r8-n3-s1,8,3,Presser,12.12,54.11,48,14303292,Notification has been scheduled.
+fk-2027-01-02-geelong-r9-n13-s1,9,13,Kokako,12.23,54.59,47,14303295,Notification has been scheduled.
+fk-2027-01-02-geelong-r10-n3-s1,10,3,Stoli Bolli,12.29,54.83,46,14303301,Notification has been scheduled.
+fk-2027-01-02-geelong-r10-n8-s1,10,8,Verdoux,17.14,75.25,33,14303303,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r1-n6-s1,1,6,Nordic Star,3.22,16.14,190,14294193,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r4-n6-s1,4,6,Lunaite,3.57,17.81,166,14294194,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r6-n1-s1,6,1,Eco Force,4.30,20.20,153,14294196,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r4-n1-s1,4,1,Kingdom Undersiege,3.82,19.01,152,14294200,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r7-n1-s1,7,1,Hey Daisy,4.33,20.34,152,14294203,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r1-n2-s1,1,2,Dream Invader,5.15,24.00,123,14294204,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r3-n8-s1,3,8,Sneaky,5.22,15.01,121,14294206,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r5-n5-s1,5,5,Monsieur Wolf,6.14,28.33,100,14294207,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r7-n5-s1,7,5,Kuldar,6.55,30.13,94,14294209,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r4-n5-s1,4,5,Fasvara,6.57,15.01,92,14294211,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r3-n4-s1,3,4,Bullemor,7.89,35.98,76,14294212,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r2-n6-s1,2,6,Vroom Bloom,7.94,36.20,75,14294213,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r5-n6-s1,5,6,Highland Hustle,8.33,37.90,71,14294214,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r3-n12-s1,3,12,Bollente Bella,8.80,15.01,67,14294216,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r6-n4-s1,6,4,Real Mccoy,9.18,41.57,64,14294217,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r5-n1-s1,5,1,Zou Big Boy,9.45,42.70,62,14294218,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r2-n9-s1,2,9,Kahina,10.64,47.83,55,14294219,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r2-n1-s1,2,1,Habib Albi,10.94,49.10,53,14294220,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r7-n9-s1,7,9,Plume,11.13,49.90,52,14294221,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r1-n5-s1,1,5,Another Bling,11.51,51.54,50,14294222,Notification has been scheduled.
+fk-2026-12-30-coffsharbour-r6-n11-s1,6,11,G'day Ausbred,12.56,55.98,46,14294223,Notification has been scheduled.
+fk-2026-12-30-ipswich-r7-n11-s1,7,11,Golden Eyes,3.58,15.01,215,14294508,Notification has been scheduled.
+fk-2026-12-30-ipswich-r2-n16-s1,2,16,Yotei,4.41,18.82,188,14294509,Notification has been scheduled.
+fk-2026-12-30-ipswich-r1-n2-s1,1,2,Arctic Bright,5.25,15.01,153,14294510,Notification has been scheduled.
+fk-2026-12-30-ipswich-r5-n8-s1,5,8,Divine Source,5.25,22.20,153,14294511,Notification has been scheduled.
+fk-2026-12-30-ipswich-r6-n16-s1,6,16,Saxon Spirit,6.29,26.36,124,14294512,Notification has been scheduled.
+fk-2026-12-30-ipswich-r2-n10-s1,2,10,Metal Boss,7.72,32.06,98,14294513,Notification has been scheduled.
+fk-2026-12-30-ipswich-r3-n3-s1,3,3,Thundering Soul,7.76,32.21,98,14294514,Notification has been scheduled.
+fk-2026-12-30-ipswich-r3-n5-s1,3,5,State In Texas,8.05,33.35,94,14294515,Notification has been scheduled.
+fk-2026-12-30-ipswich-r5-n5-s1,5,5,Neil,8.03,15.01,94,14294516,Notification has been scheduled.
+fk-2026-12-30-ipswich-r6-n2-s1,6,2,Climb The Ladder,8.32,34.42,90,14294517,Notification has been scheduled.
+fk-2026-12-30-ipswich-r1-n13-s1,1,13,My Queen,9.34,38.42,80,14294518,Notification has been scheduled.
+fk-2026-12-30-ipswich-r4-n13-s1,4,13,Life After Love,9.64,39.60,77,14294519,Notification has been scheduled.
+fk-2026-12-30-ipswich-r3-n4-s1,3,4,Medals,10.17,41.64,72,14294520,Notification has been scheduled.
+fk-2026-12-30-ipswich-r5-n2-s1,5,2,Facundo,10.45,42.76,70,14294521,Notification has been scheduled.
+fk-2026-12-30-ipswich-r7-n12-s1,7,12,Swanfels,10.76,43.95,68,14294522,Notification has been scheduled.
+fk-2026-12-30-ipswich-r6-n4-s1,6,4,Disparate,11.06,45.12,66,14294523,Notification has been scheduled.
+fk-2026-12-30-ipswich-r4-n3-s1,4,3,Boss Mode,12.63,51.18,57,14294524,Notification has been scheduled.
+fk-2026-12-30-ipswich-r4-n11-s1,4,11,Pyrolysis,12.71,51.50,57,14294525,Notification has been scheduled.
+fk-2026-12-30-ipswich-r7-n13-s1,7,13,Till Dusk,16.28,65.17,44,14294526,Notification has been scheduled.
+fk-2026-12-30-ipswich-r1-n11-s1,1,11,I Am That Girl,18.03,71.82,40,14294527,Notification has been scheduled.
+fk-2026-12-30-ipswich-r2-n14-s1,2,14,Storm Of Minto,20.11,79.65,36,14294528,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r2-n11-s1,2,11,Manhattan Squeeze,4.30,15.01,195,14294838,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r3-n2-s1,3,2,Cryptomania,5.16,21.86,156,14294839,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r3-n6-s1,3,6,Mystic Chaos,6.06,25.46,130,14294840,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r4-n6-s1,4,6,Batcity,6.44,15.01,120,14294841,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r7-n1-s1,7,1,A Summer Fling,6.78,28.34,114,14294842,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r6-n4-s1,6,4,Village Girl,7.80,32.35,98,14294843,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r6-n8-s1,6,8,Gingerbread Girl,8.31,34.38,90,14294844,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r6-n2-s1,6,2,Run Pattie Run,8.46,34.96,89,14294845,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r4-n1-s1,4,1,Watto's Warrior,8.53,35.22,88,14294846,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r3-n3-s1,3,3,Kat Five,8.63,35.62,87,14294847,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r4-n4-s1,4,4,Pride Of Omaha,9.09,15.01,82,14294848,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r7-n9-s1,7,9,Hope To Rule,9.73,39.92,76,14294849,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r1-n9-s1,1,9,Buckshot Bandit,10.41,42.60,71,14294850,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r1-n6-s1,1,6,Winter Bloom,10.43,42.65,71,14294851,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r5-n6-s1,5,6,Lucky Eighty Eight,10.90,44.49,68,14294852,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r1-n1-s1,1,1,Like A Rock,11.19,45.62,66,14294853,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r5-n11-s1,5,11,Slaters Legacy,11.64,47.34,63,14294854,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r2-n12-s1,2,12,Moons Echo,12.06,48.96,60,14294855,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r2-n2-s1,2,2,Tijola,14.24,57.35,50,14294856,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r7-n2-s1,7,2,Ranyx,14.46,58.23,50,14294857,Notification has been scheduled.
+fk-2026-12-30-pinjarra-r5-n4-s1,5,4,Magic Swoop,14.96,60.14,48,14294858,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r2-n11-s1,2,11,Yoyo Yeezy,3.48,15.01,224,14302891,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r3-n6-s1,3,6,Happy Masters,4.73,15.01,174,14302892,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r6-n3-s1,6,3,Daggers,4.70,20.01,174,14302893,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r5-n3-s1,5,3,Miss Black Betty,4.86,20.64,168,14302894,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r9-n7-s1,9,7,Private Legacy,5.09,21.58,158,14302895,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r1-n14-s1,1,14,Tempranillo,5.94,24.99,132,14302896,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r8-n11-s1,8,11,Spicy Miss,6.68,27.91,116,14302897,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r4-n6-s1,4,6,Without Parallel,6.75,15.01,114,14302898,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r3-n3-s1,3,3,Berkshire,6.90,15.01,112,14302899,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r10-n11-s1,10,11,Noble Decree,7.69,31.92,99,14302900,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r8-n5-s1,8,5,Legality,8.39,15.01,90,14302901,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r4-n15-s1,4,15,Better Not Slip,8.70,35.89,86,14302902,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r2-n8-s1,2,8,Benzou,8.98,36.99,84,14302903,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r5-n4-s1,5,4,Ted Lasso,9.44,38.81,79,14302904,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r3-n5-s1,3,5,Crescendoed,9.61,39.47,78,14302905,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r4-n8-s1,4,8,Military Tycoon,9.56,39.26,78,14302906,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r1-n1-s1,1,1,Shiny New Deel,9.66,39.64,77,14302907,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r9-n9-s1,9,9,Diamond Epic,9.63,39.55,77,14302908,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r8-n1-s1,8,1,Kickup Rocky,9.91,40.64,75,14302909,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r7-n9-s1,7,9,Sword Of Legacy,9.97,15.01,74,14302910,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r10-n7-s1,10,7,Ten Deep,10.41,42.57,71,14302911,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r10-n4-s1,10,4,Tasoraay,10.99,44.86,67,14302912,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r6-n6-s1,6,6,Restonica,11.93,48.49,61,14302913,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r5-n1-s1,5,1,Mr Bohemian,12.24,49.69,60,14302914,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r1-n2-s1,1,2,Trevenson,12.73,51.55,57,14302915,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r7-n2-s1,7,2,Spiethtacular,12.88,52.14,56,14302916,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r6-n13-s1,6,13,Scheherazade,13.29,53.71,55,14302917,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r2-n4-s1,2,4,Vintage Vibes,13.41,54.18,54,14302918,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r9-n11-s1,9,11,Draw Attention,13.55,54.73,54,14302919,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r7-n5-s1,7,5,Nepo Baby,20.39,80.72,35,14302920,Notification has been scheduled.
