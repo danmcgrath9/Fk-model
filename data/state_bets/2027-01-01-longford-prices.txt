@@ -1,0 +1,56 @@
+# Longford (TAS) Fri 1 Jan, Unknown, final fields; TAS's own model; PAPER ONLY
+1, Geegees Big Bird, 0, 0
+1, Midnight Wanderer, 0, 0
+1, Eucumbene, 0, 0
+1, Rousing Levi, 0, 0
+1, Stratovision, 0, 0
+1, Offa More, 0, 0
+2, Alpine Whiskey, 0, 0
+2, Boss Bundle, 0, 0
+2, Sorell Eagles, 0, 0
+2, Worthy Dash, 0, 0
+2, Flying Further, 0, 0
+2, Dream Riot, 0, 0
+2, Egyptian For Gold, 0, 0
+2, One More Rozeay, 0, 0
+3, The Wizard King, 0, 0
+3, Volkanovski, SCR
+3, Zulu Fields, 0, 0
+3, Rubble 'n' Fudd, 0, 0
+3, Popilita, 0, 0
+3, Ms Tasmania, 0, 0
+3, Fluffy's Girl, 0, 0
+3, Gladding, 0, 0
+4, Coastal Strike, 0, 0
+4, Al Maximus, 0, 0
+4, Within Sight, 0, 0
+4, Star Walkin', 0, 0
+4, Baybougg, 0, 0
+4, Honest Warrior, 0, 0
+4, I'm Chev, SCR
+4, Alla Rustica, 0, 0
+4, Warrior Smile, 0, 0
+5, Belpine Miss, 0, 0
+5, Mateus, SCR
+5, Dancing Wolf, 0, 0
+5, Alpine Honey, 0, 0
+5, Sky Eagle, 0, 0
+5, Wild Nights, 0, 0
+5, Alpine Ruby, 0, 0
+5, The Pirate Queen, 0, 0
+5, Pacific Witness, 0, 0
+6, Sushi Express, 0, 0
+6, Zewinna, 0, 0
+6, Zurich, 0, 0
+6, Wineglass Bay, 0, 0
+6, Zulu Angel, 0, 0
+6, Fiorente De Legend, 0, 0
+6, Miles 'n' Miles, 0, 0
+6, Night People, 0, 0
+6, Native Clan, 0, 0
+7, Montezulu, 0, 0
+7, Bulbuk, 0, 0
+7, Opensea, 0, 0
+7, Star Performer, 0, 0
+7, Pitman, 0, 0
+7, Time For Snow, 0, 0

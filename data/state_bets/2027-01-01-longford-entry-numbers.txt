@@ -1,0 +1,55 @@
+1|2|Geegees Big Bird|False|False
+1|3|Midnight Wanderer|False|False
+1|1|Eucumbene|False|False
+1|4|Rousing Levi|False|False
+1|5|Stratovision|False|False
+1|6|Offa More|False|False
+2|1|Alpine Whiskey|False|False
+2|2|Boss Bundle|False|False
+2|3|Sorell Eagles|False|False
+2|4|Worthy Dash|False|False
+2|7|Flying Further|False|False
+2|5|Dream Riot|False|False
+2|6|Egyptian For Gold|False|False
+2|8|One More Rozeay|False|False
+3|7|The Wizard King|False|False
+3|9|Volkanovski|True|False
+3|8|Zulu Fields|False|False
+3|2|Rubble 'n' Fudd|False|False
+3|4|Popilita|False|False
+3|1|Ms Tasmania|False|False
+3|5|Fluffy's Girl|False|False
+3|3|Gladding|False|False
+4|1|Coastal Strike|False|False
+4|6|Al Maximus|False|False
+4|4|Within Sight|False|False
+4|3|Star Walkin'|False|False
+4|8|Baybougg|False|False
+4|2|Honest Warrior|False|False
+4|9|I'm Chev|True|False
+4|5|Alla Rustica|False|False
+4|7|Warrior Smile|False|False
+5|7|Belpine Miss|False|False
+5|9|Mateus|True|False
+5|4|Dancing Wolf|False|False
+5|3|Alpine Honey|False|False
+5|6|Sky Eagle|False|False
+5|2|Wild Nights|False|False
+5|1|Alpine Ruby|False|False
+5|8|The Pirate Queen|False|False
+5|5|Pacific Witness|False|False
+6|1|Sushi Express|False|False
+6|5|Zewinna|False|False
+6|8|Zurich|False|False
+6|2|Wineglass Bay|False|False
+6|3|Zulu Angel|False|False
+6|9|Fiorente De Legend|False|False
+6|7|Miles 'n' Miles|False|False
+6|4|Night People|False|False
+6|6|Native Clan|False|False
+7|2|Montezulu|False|False
+7|4|Bulbuk|False|False
+7|5|Opensea|False|False
+7|3|Star Performer|False|False
+7|1|Pitman|False|False
+7|6|Time For Snow|False|False
