@@ -1,0 +1,9 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-31-gosford-r4-n2-s1,4,2,Secret Emperor,3.22,16.17,190,14301219,Notification has been scheduled.
+fk-2026-12-31-gosford-r4-n10-s1,4,10,The Pacific,23.60,102.05,24,14301237,Notification has been scheduled.
+fk-2026-12-31-gosford-r4-n6-s1,4,6,Sandbi,28.59,122.44,20,14301238,Notification has been scheduled.
+fk-2026-12-31-gosford-r4-n2-s4,4,2,Secret Emperor,5.93,16.17,245,14301240,Notification has been scheduled.
+fk-2026-12-31-gosford-r4-n2-s3,4,2,Secret Emperor,4.25,16.17,40,14301249,Notification has been scheduled.
+fk-2026-12-31-gosford-r4-n2-s2,4,2,Secret Emperor,4.00,16.17,16,14301258,Notification has been scheduled.
+fk-2026-12-31-gosford-r4-n10-s2,4,10,The Pacific,29.50,102.05,6,14301268,Notification has been scheduled.
+fk-2026-12-31-gosford-r4-n6-s2,4,6,Sandbi,35.74,122.44,4,14301271,Notification has been scheduled.
