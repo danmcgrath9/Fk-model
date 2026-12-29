@@ -124,3 +124,4 @@ Mon 28 Dec, 10:01am: Hustle In Heels taken by hand, $192 at $8.50, TAB. Every mi
 | Race day | Meeting | Race | Horse | Opened | Minimum | Due | On | Missed | Why | After |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Sat 2 Jan | Geelong | 9 | Hankee Alpha (8) | $4.40 at 1:54:24pm Tue | $3.57 | $180 | $166 at $4.00 | $14 | TAB moved the price before the second step went through: it needs $4.00 and TAB was at $3.90 by 1:54:43pm | $3.40 at TAB by 2:04pm |
+| Sat 2 Jan | Eagle Farm | 2 | Yoyo Yeezy (11) | $3.60 at 3:05:06pm Tue | $3.48 | $224 | $0 | $224 | the order reached the bot at 3:05:17pm but its first look at the price was 3:05:37pm, 20 seconds later; TAB was at $3.40 by then, 8c under our minimum, so no bet went in | $2.80 at TAB by 3:09pm |

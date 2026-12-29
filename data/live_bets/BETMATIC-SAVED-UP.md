@@ -39,3 +39,4 @@ Before these, timed from BetMatic firing: Corowa R1 56 seconds, Bowraville R4 64
 - **Geelong R10 (Sat 2 Jan), opened about 2:00:05pm Tue 29 Dec, Mathematician $2.50:** fired 2:00:05, placing 2:00:12, accepted 2:00:13 at $2.40, $326 in full.
 - **Mornington R4 (Fri 1 Jan), opened 2:36:42pm Tue 29 Dec, Viasain $7:** reached the bot 2:36:56, first price 2:36:57 ($5.50, under our $6.07), nothing placed, $101 missed.
 - **Mornington R6 (Fri 1 Jan), opened 2:43:54pm Tue 29 Dec, Can't Be Reel $9:** reached the bot 2:44:05, placing 2:44:06, $96 accepted 2:44:16; the $22 step placed 2:44:09, "not accepted" 2:44:16.
+- **Eagle Farm R2 (Sat 2 Jan), opened 3:05:06pm Tue 29 Dec, Yoyo Yeezy $3.60:** fired 3:05:09, reached the bot 3:05:17, FIRST PRICE NOT UNTIL 3:05:37 ($3.40, 8c under our $3.48), nothing placed, $224 missed. R1 opened the same second, so eight or more orders arrived together. ASK: why 20 seconds between the task arriving and the first price?
