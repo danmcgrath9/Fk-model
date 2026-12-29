@@ -81,9 +81,10 @@ jobs:
               from greyhound import betwatch as W
               out["tab"] = [{"track": c["track"], "race": c["number"], "start": c["start"], "runners": [[r["number"], r["scratched"], ((r["books"].get("Tab") or {}).get("flucs") or [])] for r in c["runners"]]}
                             for c in map(W.compact, W.fetch_day(W._session(), day, ("Harness",), W.AU_STATES))]
-          for i, n in list(seen.items())[:200]:
-              if n.get("is_canceled") and not n.get("triggered_at"):
-                  continue
+          # orders for later days are created today too (hundreds since 29 Dec 2026): only the asked day's own, or any that fired, are read one by one
+          keep = [(i, n) for i, n in seen.items() if (n.get("triggered_at") or not n.get("is_canceled")) and (n.get("triggered_at") or f"hn-{day}-" in str(n.get("label")))]
+          keep.sort(key=lambda z: (f"hn-{day}-" not in str(z[1].get("label")), not z[1].get("triggered_at")))
+          for i, n in keep[:300]:
               b = bm.get(f"/bet/notification/{i}/"); ded = b.get("average_deduction_percentage") if isinstance(b, dict) else None; b = b.get("bets", []) if isinstance(b, dict) else b
               out["harness"].append({**{k: n.get(k) for k in ("label", "stake", "min_odds", "max_odds", "created_at", "triggered_at", "is_canceled", "total_accepted")},
                                      "steps": steps(i) if os.environ.get("LOGS") == "yes" else [], "deduction": ded, "bets": [{k: x.get(k) for k in ("amount", "current_odds", "submit_result", "submit_error", "status", "created_at", "updated_at", "submitted_at", "profit")} for x in b if isinstance(x, dict)]})
