@@ -112,6 +112,7 @@ Mon 28 Dec, 10:01am: Hustle In Heels taken by hand, $192 at $8.50, TAB. Every mi
 | Thu 31 Dec | Flemington | 3 | Everain (8) | $15 at 11:50:24am Tue | $11.57 | $53 | $45 at $15 | $8 | TAB took the $45 order and rejected the separate $8 one ("not accepted") at 11:50:50am, both at a steady $15 | $9.00 at TAB by 11:54am |
 | Thu 31 Dec | Flemington | 4 | Inevitable Award (11) | $6.00 at 11:55:48am Tue | $4.92 | $118 | $0 | $118 | came back "not accepted" at 11:56:11am, 12 seconds after the bet went in at $6.00. Founder, 12:13pm: "I think it's when they move the price so quick, not a rejection"; the price fell to $3.90 within 96 seconds, so counted as a price move, not a refusal | $3.90 at TAB by 11:58am |
 | Thu 31 Dec | Gosford (NSW) | 6 | Adeleke (11) | $13 at 4:04:48pm Tue | $11.46 | $50 | $0 | $50 | bet in at $14 at 4:05:08pm, 20 seconds after the open; TAB came back "not accepted" at 4:05:14pm and had the price at $8 by 4:05:36pm. NSW, where the minimum bet rule does not cover the open until 1 Feb | $8 at TAB by 4:05pm |
+| Thu 31 Dec | Gosford (NSW) | 7 | Crimean General (14) | $4.80 at 4:06:06pm Tue | $3.90 | $162 | $0 | $162 | the price fell faster than the bot could bet: $4.80 at the open, $4.20 at the bot's first look (4:06:21pm), $3.70 when it went to place (4:06:23pm), 20c under our minimum | $3.10 at TAB by 4:09pm |
 
 ### Friday 1 Jan
 
