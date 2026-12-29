@@ -1330,3 +1330,11 @@ Nothing is sent from this feed without his yes.
 was clean. The first practice of the morning run was not: the beta feed lists the Maitland meeting a second time as Newcastle, so 9 races would have been ordered twice, and its self-test failed. A
 meeting listed under two names is now used once. The second practices were clean: today 10 of 35 races on the beta card, self-test agrees; tomorrow 312 orders, 31 Dec 114, 1 Jan 33, all accepted by
 BetMatic's check. It is on in the morning run too, which clears and sends each day's orders again. A day whose self-test fails is not sent.
+
+## Orders stay on until each market opens, 29 Dec 2026
+
+The founder: "keep orders open if the market hasn't opened". There is no 10:50am cut-off any more. A run lasts under six hours, so
+several run in turn from 5:12am to 10:45pm: each one ends with its orders still waiting and the next takes them over as they stand.
+Orders are cleared only once every race that day has opened or started, or at 10:45pm. An order still waiting three minutes after its own race opened
+is cancelled, as before. Checked with a pretend BetMatic (6 orders handed over: none cancelled, none doubled) and a practice that sent
+nothing (35 races, 25 already open and 10 still shut; self-test agrees; 13 polls). The first practice crashed on a name clash; fixed.
