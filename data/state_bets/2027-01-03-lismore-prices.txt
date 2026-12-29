@@ -1,0 +1,94 @@
+# Lismore (NSW) Sun 3 Jan, Dead, final fields; NSW's own model; PAPER ONLY
+1, Dellucy, 0, 0
+1, Washik, 0, 0
+1, Royston, 0, 0
+1, Arabian Legacy, 0, 0
+1, Tendue's Spirit, 0, 0
+1, Limbazi, 0, 0
+1, Rushki, 0, 0
+1, Sailhant, 0, 0
+1, Le Starcell, 0, 0
+2, Termite, 0, 0
+2, Purposely, 0, 0
+2, Silvertail, 0, 0
+2, China Sea, 0, 0
+2, Rainey, 0, 0
+2, Righteous Legend, 0, 0
+2, Rita's Pearl, 0, 0
+2, Rainbow Glitter, 0, 0
+2, Our Grecia Girl, 0, 0
+2, Hopeful Cause, 0, 0
+3, Little Bit Crypto, 0, 0
+3, Mini Magna, SCR
+3, Vengeful Lass, 0, 0
+3, Ex Bomb, 0, 0
+3, Cosmic Sash, 0, 0
+3, Lady Soprano, SCR
+3, Harmonious Stride, 0, 0
+3, Choc Boss, SCR
+3, Amarillo Sky, SCR
+3, Little Loose, 0, 0
+3, Sovereign Style, 0, 0
+3, Pierabella, 0, 0
+3, Dingle Red, 0, 0
+3, Parole Denied, 0, 0
+3, Belle Reine, 0, 0
+3, Primal Attraction, 0, 0
+4, Bourne, 0, 0
+4, Poppy Day, SCR
+4, Macau Prince, 0, 0
+4, Lucky Crimson, 0, 0
+4, Grunt 'n' Groan, 0, 0
+4, Miss Firestar, 0, 0
+4, Astropartical, 0, 0
+4, Takes Two, 0, 0
+4, Voltessa, 0, 0
+4, Amarillo Sky, 0, 0
+4, If She Dares, 0, 0
+4, Vroom Bloom, 0, 0
+4, My Influence, 0, 0
+4, Prestige Vincent, 0, 0
+4, Prophet Rising, 0, 0
+5, Stoinka, 0, 0
+5, Rephrase, 0, 0
+5, Gaming, 0, 0
+5, Lady Alabama, 0, 0
+5, Alabama Girl, 0, 0
+5, Master Artist, 0, 0
+5, Whiskey Miss, 0, 0
+5, Mahuika Maroi, 0, 0
+5, Dazzling Peace, 0, 0
+5, Latin Lights, 0, 0
+5, Naystar, 0, 0
+5, Tomoyuki, 0, 0
+6, Miss Cartel, 0, 0
+6, Kalumburu, 0, 0
+6, Mofeed, 0, 0
+6, Picasso's Dream, 0, 0
+6, Hot Wings, 0, 0
+6, Pressalong, 0, 0
+6, Jewels Statement, 0, 0
+6, Are Ee Que, 0, 0
+6, Enhance, 0, 0
+6, Thunderous, 0, 0
+6, Airhawk, 0, 0
+6, Toroness, 0, 0
+6, Dreamwriter, 0, 0
+6, Zouslayer, SCR
+6, Whispering Rogue, 0, 0
+7, Hare Street, SCR
+7, On My Command, 0, 0
+7, City Gold Field, 0, 0
+7, Perfect Beth, SCR
+7, Parting The Seas, 0, 0
+7, Gee Pee Jay Aye, 0, 0
+7, So Sain, SCR
+7, Farnished, 0, 0
+7, Silver Spoon, SCR
+7, Trumper, 0, 0
+7, Prestige Ice, 0, 0
+7, Arctic Whisper, 0, 0
+7, Testimony, 0, 0
+7, Prestige Special, 0, 0
+7, Profit In Paradise, 0, 0
+7, Hand In Hand, 0, 0

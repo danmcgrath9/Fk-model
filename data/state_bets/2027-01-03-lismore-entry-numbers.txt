@@ -1,0 +1,93 @@
+1|5|Dellucy|False|False
+1|9|Washik|False|False
+1|6|Royston|False|False
+1|4|Arabian Legacy|False|False
+1|8|Tendue's Spirit|False|False
+1|2|Limbazi|False|False
+1|7|Rushki|False|False
+1|3|Sailhant|False|False
+1|1|Le Starcell|False|False
+2|5|Termite|False|False
+2|3|Purposely|False|False
+2|9|Silvertail|False|False
+2|1|China Sea|False|False
+2|10|Rainey|False|False
+2|4|Righteous Legend|False|False
+2|8|Rita's Pearl|False|False
+2|7|Rainbow Glitter|False|False
+2|6|Our Grecia Girl|False|False
+2|2|Hopeful Cause|False|False
+3|6|Little Bit Crypto|False|False
+3|14|Mini Magna|True|False
+3|7|Vengeful Lass|False|False
+3|1|Ex Bomb|False|False
+3|5|Cosmic Sash|False|False
+3|15|Lady Soprano|True|False
+3|2|Harmonious Stride|False|False
+3|13|Choc Boss|True|False
+3|16|Amarillo Sky|True|False
+3|9|Little Loose|False|False
+3|12|Sovereign Style|False|False
+3|11|Pierabella|False|False
+3|3|Dingle Red|False|False
+3|10|Parole Denied|False|False
+3|8|Belle Reine|False|False
+3|4|Primal Attraction|False|False
+4|2|Bourne|False|False
+4|15|Poppy Day|True|False
+4|5|Macau Prince|False|False
+4|4|Lucky Crimson|False|False
+4|3|Grunt 'n' Groan|False|False
+4|11|Miss Firestar|False|False
+4|10|Astropartical|False|False
+4|12|Takes Two|False|False
+4|13|Voltessa|False|False
+4|1|Amarillo Sky|False|False
+4|14|If She Dares|False|False
+4|9|Vroom Bloom|False|False
+4|6|My Influence|False|False
+4|7|Prestige Vincent|False|False
+4|8|Prophet Rising|False|False
+5|11|Stoinka|False|False
+5|12|Rephrase|False|False
+5|8|Gaming|False|False
+5|2|Lady Alabama|False|False
+5|5|Alabama Girl|False|False
+5|1|Master Artist|False|False
+5|4|Whiskey Miss|False|False
+5|7|Mahuika Maroi|False|False
+5|10|Dazzling Peace|False|False
+5|3|Latin Lights|False|False
+5|9|Naystar|False|False
+5|6|Tomoyuki|False|False
+6|9|Miss Cartel|False|False
+6|3|Kalumburu|False|False
+6|11|Mofeed|False|False
+6|14|Picasso's Dream|False|False
+6|8|Hot Wings|False|False
+6|2|Pressalong|False|False
+6|6|Jewels Statement|False|False
+6|1|Are Ee Que|False|False
+6|5|Enhance|False|False
+6|10|Thunderous|False|False
+6|4|Airhawk|False|False
+6|13|Toroness|False|False
+6|12|Dreamwriter|False|False
+6|15|Zouslayer|True|False
+6|7|Whispering Rogue|False|False
+7|16|Hare Street|True|False
+7|11|On My Command|False|False
+7|2|City Gold Field|False|False
+7|15|Perfect Beth|True|False
+7|6|Parting The Seas|False|False
+7|10|Gee Pee Jay Aye|False|False
+7|14|So Sain|True|False
+7|3|Farnished|False|False
+7|13|Silver Spoon|True|False
+7|5|Trumper|False|False
+7|7|Prestige Ice|False|False
+7|8|Arctic Whisper|False|False
+7|12|Testimony|False|False
+7|9|Prestige Special|False|False
+7|4|Profit In Paradise|False|False
+7|1|Hand In Hand|False|False
