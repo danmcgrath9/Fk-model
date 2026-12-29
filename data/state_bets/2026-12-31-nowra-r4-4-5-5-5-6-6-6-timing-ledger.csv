@@ -1,0 +1,23 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-31-nowra-r6-n8-s1,6,8,Virtuoso,3.28,16.46,184,14301273,Notification has been scheduled.
+fk-2026-12-31-nowra-r5-n2-s1,5,2,Dynast King,4.90,22.85,131,14301277,Notification has been scheduled.
+fk-2026-12-31-nowra-r6-n9-s1,6,9,Let's Be Honest,7.96,36.31,74,14301280,Notification has been scheduled.
+fk-2026-12-31-nowra-r5-n1-s1,5,1,Snowy,8.48,38.53,70,14301281,Notification has been scheduled.
+fk-2026-12-31-nowra-r6-n10-s1,6,10,Tokoriki,9.89,44.62,59,14301282,Notification has been scheduled.
+fk-2026-12-31-nowra-r5-n9-s1,5,9,Gunfighter Road,11.24,50.40,52,14301285,Notification has been scheduled.
+fk-2026-12-31-nowra-r4-n2-s1,4,2,November Story,17.83,78.14,32,14301287,Notification has been scheduled.
+fk-2026-12-31-nowra-r4-n10-s1,4,10,Spring Ruler,22.90,99.14,24,14301288,Notification has been scheduled.
+fk-2026-12-31-nowra-r6-n8-s4,6,8,Virtuoso,6.04,16.46,240,14301291,Notification has been scheduled.
+fk-2026-12-31-nowra-r5-n2-s3,5,2,Dynast King,8.38,22.85,159,14301296,Notification has been scheduled.
+fk-2026-12-31-nowra-r6-n9-s3,6,9,Let's Be Honest,13.32,36.31,92,14301299,Notification has been scheduled.
+fk-2026-12-31-nowra-r5-n1-s3,5,1,Snowy,14.13,38.53,86,14301300,Notification has been scheduled.
+fk-2026-12-31-nowra-r6-n10-s3,6,10,Tokoriki,16.37,44.62,72,14301302,Notification has been scheduled.
+fk-2026-12-31-nowra-r6-n8-s3,6,8,Virtuoso,4.34,16.46,39,14301303,Notification has been scheduled.
+fk-2026-12-31-nowra-r5-n2-s2,5,2,Dynast King,6.12,22.85,28,14301307,Notification has been scheduled.
+fk-2026-12-31-nowra-r6-n9-s2,6,9,Let's Be Honest,9.95,36.31,18,14301310,Notification has been scheduled.
+fk-2026-12-31-nowra-r5-n1-s2,5,1,Snowy,10.60,38.53,16,14301311,Notification has been scheduled.
+fk-2026-12-31-nowra-r6-n8-s2,6,8,Virtuoso,4.00,16.46,16,14301312,Notification has been scheduled.
+fk-2026-12-31-nowra-r6-n10-s2,6,10,Tokoriki,12.36,44.62,14,14301314,Notification has been scheduled.
+fk-2026-12-31-nowra-r5-n9-s2,5,9,Gunfighter Road,14.05,50.40,12,14301316,Notification has been scheduled.
+fk-2026-12-31-nowra-r4-n2-s2,4,2,November Story,22.29,78.14,8,14301317,Notification has been scheduled.
+fk-2026-12-31-nowra-r4-n10-s2,4,10,Spring Ruler,28.62,99.14,6,14301318,Notification has been scheduled.
