@@ -1,0 +1,63 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-31-warrnambool-r4-n6-s1,4,6,Haiiro,4.77,22.31,134,14301005,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r2-n13-s1,2,13,Balgownie Miss,5.41,25.12,116,14301008,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r3-n10-s1,3,10,Doubella,5.81,26.92,106,14301010,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r1-n5-s1,1,5,El Dudar,6.07,15.01,101,14301012,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r5-n5-s1,5,5,Bazzar,7.01,15.01,86,14301014,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r5-n6-s1,5,6,Celibate,7.21,15.01,84,14301016,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r5-n11-s1,5,11,Thaimor,7.37,33.72,82,14301018,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r7-n5-s1,7,5,Foujita San,7.41,33.88,81,14301022,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r8-n7-s1,8,7,Celestial Splendor,7.42,33.96,81,14301024,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r3-n2-s1,3,2,Call Me Charlie,7.85,15.01,76,14301026,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r6-n3-s1,6,3,Le Beau Gosse,7.84,15.01,76,14301028,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r4-n1-s1,4,1,No Rumours,8.29,37.71,72,14301030,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r3-n13-s1,3,13,She Excels,10.06,45.34,58,14301032,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r7-n10-s1,7,10,Flying Valley,10.17,45.82,57,14301034,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r7-n8-s1,7,8,Taung,10.46,47.06,56,14301036,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r8-n8-s1,8,8,Normandy Peace,10.60,47.65,55,14301038,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r6-n1-s1,6,1,Brave Mission,10.97,15.01,52,14301040,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r6-n11-s1,6,11,One Bound,11.37,50.93,50,14301042,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r1-n8-s1,1,8,Superwill,11.70,52.36,49,14301044,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r8-n3-s1,8,3,Epoch,11.71,15.01,49,14301046,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r1-n1-s1,1,1,Bjorson,12.53,55.87,46,14301048,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r2-n5-s1,2,5,Chancellor,13.29,59.10,43,14301050,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r2-n7-s1,2,7,Wookeeta,14.96,66.13,38,14301052,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r4-n12-s1,4,12,Crossoverkid,15.21,67.20,37,14301054,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r4-n6-s3,4,6,Haiiro,8.18,22.31,164,14301056,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r2-n13-s3,2,13,Balgownie Miss,9.22,25.12,142,14301058,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r3-n10-s3,3,10,Doubella,9.87,26.92,130,14301060,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r1-n5-s3,1,5,El Dudar,10.29,15.01,124,14301063,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r5-n5-s3,5,5,Bazzar,11.80,15.01,106,14301065,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r5-n6-s3,5,6,Celibate,12.11,15.01,102,14301067,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r5-n11-s3,5,11,Thaimor,12.37,33.72,100,14301069,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r7-n5-s3,7,5,Foujita San,12.43,33.88,100,14301072,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r8-n7-s3,8,7,Celestial Splendor,12.46,33.96,100,14301074,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r3-n2-s3,3,2,Call Me Charlie,13.14,15.01,94,14301076,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r6-n3-s3,6,3,Le Beau Gosse,13.12,15.01,94,14301077,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r4-n1-s3,4,1,No Rumours,13.83,37.71,88,14301078,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r3-n13-s3,3,13,She Excels,16.63,45.34,72,14301079,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r7-n10-s3,7,10,Flying Valley,16.81,45.82,70,14301080,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r7-n8-s3,7,8,Taung,17.26,47.06,68,14301081,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r8-n8-s3,8,8,Normandy Peace,17.48,47.65,68,14301082,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r4-n6-s2,4,6,Haiiro,5.96,22.31,29,14301084,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r2-n13-s2,2,13,Balgownie Miss,6.76,25.12,25,14301085,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r3-n10-s2,3,10,Doubella,7.26,26.92,24,14301087,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r1-n5-s2,1,5,El Dudar,7.59,15.01,22,14301088,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r5-n5-s2,5,5,Bazzar,8.76,15.01,20,14301089,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r5-n6-s2,5,6,Celibate,9.01,15.01,19,14301090,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r3-n2-s2,3,2,Call Me Charlie,9.81,15.01,18,14301091,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r5-n11-s2,5,11,Thaimor,9.21,33.72,18,14301092,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r6-n3-s2,6,3,Le Beau Gosse,9.80,15.01,18,14301094,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r7-n5-s2,7,5,Foujita San,9.26,33.88,18,14301096,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r8-n7-s2,8,7,Celestial Splendor,9.28,33.96,18,14301098,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r4-n1-s2,4,1,No Rumours,10.36,37.71,16,14301100,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r3-n13-s2,3,13,She Excels,12.58,45.34,14,14301102,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r7-n10-s2,7,10,Flying Valley,12.71,45.82,14,14301105,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r7-n8-s2,7,8,Taung,13.08,47.06,13,14301106,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r8-n8-s2,8,8,Normandy Peace,13.25,47.65,13,14301107,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r1-n8-s2,1,8,Superwill,14.62,52.36,12,14301108,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r6-n11-s2,6,11,One Bound,14.21,50.93,12,14301109,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r1-n1-s2,1,1,Bjorson,15.66,55.87,11,14301110,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r2-n5-s2,2,5,Chancellor,16.61,59.10,10,14301111,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r2-n7-s2,2,7,Wookeeta,18.70,66.13,9,14301112,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r4-n12-s2,4,12,Crossoverkid,19.01,67.20,9,14301113,Notification has been scheduled.
