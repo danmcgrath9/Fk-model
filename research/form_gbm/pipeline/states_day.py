@@ -30,7 +30,7 @@ METRO = {"randwick", "royalrandwick", "rosehill", "rosehillgardens", "canterbury
          "kensington", "eaglefarm", "doomben", "sunshinecoast", "goldcoast", "morphettville", "morphettvilleparks",
          "ascot", "belmont", "belmontpark", "hobart", "launceston", "darwin", "fanniebay"}
 
-def run_workflow(wf, inputs):
+def run_workflow(wf, inputs, again=False):
     t0 = dt.datetime.now(dt.timezone.utc) - dt.timedelta(seconds=5)
     price_run.gh(f"/actions/workflows/{wf}/dispatches", {"ref": "main", "inputs": inputs})
     run = None
@@ -41,6 +41,12 @@ def run_workflow(wf, inputs):
     while True:
         r = price_run.gh(f"/actions/runs/{run}")
         if r["status"] == "completed": break
+        # 29 Dec 2026: two dispatches sat "queued" with no job for 10+ minutes while newer runs went straight through.
+        # A run with no job after 4 minutes is dispatched once more and that run is followed instead.
+        if r["status"] == "queued" and not again and dt.datetime.now(dt.timezone.utc) - t0 > dt.timedelta(minutes=4) \
+                and not price_run.gh(f"/actions/runs/{run}/jobs").get("jobs"):
+            price_run.log(f"{wf} run {run} never started; dispatching it again")
+            return run_workflow(wf, inputs, again=True)
         time.sleep(15)
     price_run.log(f"{wf} {inputs} run {run}: {r['conclusion']}")
     return r["conclusion"]
