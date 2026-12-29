@@ -109,4 +109,5 @@ Mon 28 Dec, 10:01am: Hustle In Heels taken by hand, $192 at $8.50, TAB. Every mi
 
 | Race day | Meeting | Race | Horse | Opened | Minimum | Due | On | Missed | Why | After |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Thu 31 Dec | Flemington | 3 | Everain (8) | $15 at 11:50:24am Tue | $11.57 | $53 | $45 at $15 | $8 | TAB took the $45 order and rejected the separate $8 one ("not accepted") at 11:50:50am, both at a steady $15 | |
+| Thu 31 Dec | Flemington | 3 | Everain (8) | $15 at 11:50:24am Tue | $11.57 | $53 | $45 at $15 | $8 | TAB took the $45 order and rejected the separate $8 one ("not accepted") at 11:50:50am, both at a steady $15 | $9.00 at TAB by 11:54am |
+| Thu 31 Dec | Flemington | 4 | Inevitable Award (11) | $6.00 at 11:55:48am Tue | $4.92 | $118 | $0 | $118 | TAB rejected it ("not accepted") at 11:56:11am, 12 seconds after the bet went in for review at $6.00. A win was worth $590, well inside the $2,000 metro minimum bet limit | $3.90 at TAB by 11:58am |
