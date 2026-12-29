@@ -1,0 +1,114 @@
+# Sunshine Coast (QLD) Thu 31 Dec, Dead, final fields; QLD's own model; PAPER ONLY
+1, Gracie's Choice, 0, 0
+1, Better Than Barty, 0, 0
+1, Little Bit Spicy, 0, 0
+1, Mr Showtime, 0, 0
+1, No Saga, 0, 0
+1, Singing Sammy, 0, 0
+1, Weona Diva, 0, 0
+1, Grey Expectations, 0, 0
+1, Mishani Nitro, 0, 0
+2, Mister Blaze, 0, 0
+2, Tappy's Star, 0, 0
+2, Radiograph, 0, 0
+2, Meaner Than Most, 0, 0
+2, Maritimo, 0, 0
+2, Oh My Oh My, 0, 0
+2, Prize Witness, 0, 0
+2, Alarmed, 0, 0
+2, Kawerau, 0, 0
+2, Violaceous, 0, 0
+2, Viva Estella, 0, 0
+2, Last Of The Magic, 0, 0
+2, Mysticise, 0, 0
+3, Speegle, 0, 0
+3, Symmetrique, 0, 0
+3, Queen Of Aces, 0, 0
+3, Majestic Morn, 0, 0
+3, Barossa Valley, 0, 0
+3, Baciami, 0, 0
+3, Boon's Deal, 0, 0
+3, Miss Kit Kat, 0, 0
+3, My Chevalier, 0, 0
+3, Clagiraba, 0, 0
+3, Motivating, 0, 0
+3, Pasadena Slip, 0, 0
+3, Force Felt, 0, 0
+3, Divine Offering, 0, 0
+4, River Ribble, 0, 0
+4, Dranitzelle, 0, 0
+4, Decorative, 0, 0
+4, Watertight, 0, 0
+4, Varejao, 0, 0
+4, Vein Girl, 0, 0
+4, Seven Oceans, 0, 0
+4, Jada Rose, 0, 0
+4, Fort Tenedos, 0, 0
+4, Toro Chase, 0, 0
+4, Watchman, 0, 0
+5, Ready Azz Eva, 0, 0
+5, Rose Of Shiraz, 0, 0
+5, Bews, 0, 0
+5, King Kryptos, 0, 0
+5, Capital Heart, 0, 0
+5, Bright Blonde, 0, 0
+5, Out Of Turn, 0, 0
+5, Superhero, 0, 0
+5, Davikar, 0, 0
+5, Resolute Lady, 0, 0
+5, Ramp It Up, 0, 0
+5, Gagnante Enchere, 0, 0
+5, Col Burn, 0, 0
+6, Codigo, 0, 0
+6, Addriel, 0, 0
+6, King Of The Jungle, 0, 0
+6, Spirit Of Brodie, 0, 0
+6, Colleano, 0, 0
+6, Joy A Plenty, 0, 0
+6, King Spirit, 0, 0
+6, Click Click Boom, 0, 0
+6, Oohlalouvre, 0, 0
+6, Casino Bay, 0, 0
+6, Tiz Worthy, 0, 0
+6, Snitzstream, 0, 0
+7, Prime Asset, 0, 0
+7, Ready Azz Eva, 0, 0
+7, Rose Of Shiraz, SCR
+7, Fighting Idol, 0, 0
+7, Holy Flash, 0, 0
+7, Diana's Affair, 0, 0
+7, Billionair Baby, 0, 0
+7, Inca Trail, 0, 0
+7, Outakandy, 0, 0
+7, Trapedo, 0, 0
+7, Superhero, 0, 0
+7, Davikar, 0, 0
+7, Tenbury Wells, 0, 0
+7, Trevatt Court, 0, 0
+7, Bold Artic, 0, 0
+7, Don't Doubt Missy, SCR
+7, Elusive Domina, 0, 0
+7, Urban Lad, SCR
+7, Quit 'n' Tap, SCR
+7, Star Of The Bar, 0, 0
+7, Iransofar, SCR
+8, Chance With Wolves, SCR
+8, Holy Flash, 0, 0
+8, Ole Bazzle, SCR
+8, Water Lad, 0, 0
+8, Golden Mikki, 0, 0
+8, Canadian Fling, 0, 0
+8, Techna, 0, 0
+8, Double Whammy, 0, 0
+8, Till Dusk, 0, 0
+8, Sarah's Sonnets, 0, 0
+8, Kemal, SCR
+8, The Big Blue, 0, 0
+8, Big Tech, SCR
+8, Sheraquay, 0, 0
+8, Kickuphigh, 0, 0
+8, Cirque De La Vie, 0, 0
+8, African Evening, 0, 0
+8, Contingency, 0, 0
+8, Summation, 0, 0
+8, She Can Soar, SCR

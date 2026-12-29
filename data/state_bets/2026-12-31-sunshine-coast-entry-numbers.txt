@@ -1,0 +1,113 @@
+1|5|Gracie's Choice|False|False
+1|4|Better Than Barty|False|False
+1|6|Little Bit Spicy|False|False
+1|3|Mr Showtime|False|False
+1|7|No Saga|False|False
+1|8|Singing Sammy|False|False
+1|9|Weona Diva|False|False
+1|1|Grey Expectations|False|False
+1|2|Mishani Nitro|False|False
+2|8|Mister Blaze|False|False
+2|12|Tappy's Star|False|False
+2|5|Radiograph|False|False
+2|6|Meaner Than Most|False|False
+2|1|Maritimo|False|False
+2|9|Oh My Oh My|False|False
+2|2|Prize Witness|False|False
+2|11|Alarmed|False|False
+2|3|Kawerau|False|False
+2|13|Violaceous|False|False
+2|7|Viva Estella|False|False
+2|10|Last Of The Magic|False|False
+2|4|Mysticise|False|False
+3|12|Speegle|False|False
+3|2|Symmetrique|False|False
+3|11|Queen Of Aces|False|False
+3|10|Majestic Morn|False|False
+3|1|Barossa Valley|False|False
+3|3|Baciami|False|False
+3|13|Boon's Deal|False|False
+3|14|Miss Kit Kat|False|False
+3|8|My Chevalier|False|False
+3|4|Clagiraba|False|False
+3|7|Motivating|False|False
+3|15|Pasadena Slip|False|False
+3|6|Force Felt|False|False
+3|5|Divine Offering|False|False
+4|4|River Ribble|False|False
+4|8|Dranitzelle|False|False
+4|11|Decorative|False|False
+4|2|Watertight|False|False
+4|6|Varejao|False|False
+4|1|Vein Girl|False|False
+4|9|Seven Oceans|False|False
+4|10|Jada Rose|False|False
+4|3|Fort Tenedos|False|False
+4|5|Toro Chase|False|False
+4|7|Watchman|False|False
+5|9|Ready Azz Eva|False|False
+5|11|Rose Of Shiraz|False|False
+5|4|Bews|False|False
+5|8|King Kryptos|False|False
+5|6|Capital Heart|False|False
+5|7|Bright Blonde|False|False
+5|3|Out Of Turn|False|False
+5|5|Superhero|False|False
+5|10|Davikar|False|False
+5|13|Resolute Lady|False|False
+5|1|Ramp It Up|False|False
+5|12|Gagnante Enchere|False|False
+5|2|Col Burn|False|False
+6|1|Codigo|False|False
+6|3|Addriel|False|False
+6|10|King Of The Jungle|False|False
+6|2|Spirit Of Brodie|False|False
+6|5|Colleano|False|False
+6|9|Joy A Plenty|False|False
+6|6|King Spirit|False|False
+6|4|Click Click Boom|False|False
+6|8|Oohlalouvre|False|False
+6|11|Casino Bay|False|False
+6|7|Tiz Worthy|False|False
+6|12|Snitzstream|False|False
+7|7|Prime Asset|False|False
+7|10|Ready Azz Eva|False|False
+7|17|Rose Of Shiraz|True|False
+7|8|Fighting Idol|False|False
+7|9|Holy Flash|False|False
+7|3|Diana's Affair|False|False
+7|4|Billionair Baby|False|False
+7|1|Inca Trail|False|False
+7|2|Outakandy|False|False
+7|16|Trapedo|False|False
+7|5|Superhero|False|False
+7|13|Davikar|False|False
+7|11|Tenbury Wells|False|False
+7|12|Trevatt Court|False|False
+7|6|Bold Artic|False|False
+7|18|Don't Doubt Missy|True|False
+7|14|Elusive Domina|False|False
+7|21|Urban Lad|True|False
+7|20|Quit 'n' Tap|True|False
+7|15|Star Of The Bar|False|False
+7|19|Iransofar|True|False
+8|21|Chance With Wolves|True|False
+8|2|Holy Flash|False|False
+8|17|Ole Bazzle|True|False
+8|7|Water Lad|False|False
+8|4|Golden Mikki|False|False
+8|11|Canadian Fling|False|False
+8|12|Techna|False|False
+8|9|Double Whammy|False|False
+8|3|Till Dusk|False|False
+8|5|Sarah's Sonnets|False|False
+8|20|Kemal|True|False
+8|13|The Big Blue|False|False
+8|19|Big Tech|True|False
+8|6|Sheraquay|False|False
+8|15|Kickuphigh|False|False
+8|16|Cirque De La Vie|False|False
+8|8|African Evening|False|False
+8|1|Contingency|False|False
+8|10|Summation|False|False
+8|18|She Can Soar|True|False
