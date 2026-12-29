@@ -133,6 +133,11 @@ def is_open(prices):
     return int(prices.notna().sum()) >= max(2, math.ceil(len(prices) / 2))
 
 
+def over(new, orders, opened, starts, utc):
+    """The day is done once every race still without a result has been open 10 minutes or has started."""
+    return all(starts[k] <= utc or k in opened and (utc - opened[k]).total_seconds() > 600 for k in new)
+
+
 def switched(live, make, read=bw_send.read_switch):
     """The live sheet as the switch on GitHub says now: (Sender or None). A switch that cannot be read or understood changes nothing: off stays off, and
     orders already on stay on and watched."""
@@ -149,13 +154,20 @@ def switched(live, make, read=bw_send.read_switch):
     return live
 
 
-def live_step(live, orders, tested):
+def live_step(live, orders, tested, take=False):
     """One pass of the live sheet. A fault never ends the run and never sends: it is said, and tried again next time. Nothing is sent until any
-    orders left by an earlier run are cancelled and the self-test has passed."""
+    orders left by an earlier run are cancelled and the self-test has passed. take: the earlier run was today's own, so its orders are taken over as they
+    stand instead (29 Dec 2026, founder: "keep orders open if the market hasn't opened")."""
     if not live or not tested:
         return
     def fresh():
-        if not live.ready:
+        if not live.ready and take:
+            live.adopt({(live.slug(live.day, b["track"]), b["race"]): k for k, b in orders.items()}); bm = live.bm(); live.ready = True
+            for x in live.on.values():
+                if x.get("end") == "fired":
+                    x["bets"] = live.bets(bm, x["id"])
+            print(f"LIVE sheet: took over {len(live.on)} orders from the run before", flush=True)
+        elif not live.ready:
             ok, bad = live.clear("a fresh start"); live.ready = True; print(f"LIVE sheet: ready; {ok} old orders cancelled, {bad} would not cancel", flush=True)
     for step in (fresh, lambda: live.sync(orders) if live.ready else None, lambda: live.after_open(orders)):
         try:
@@ -274,7 +286,7 @@ def card_test(m, races, session):
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("bf"); ap.add_argument("cache"); ap.add_argument("--td", required=True); ap.add_argument("--rq", required=True); ap.add_argument("--pub", required=True)
-    ap.add_argument("--until", default="10:50"); ap.add_argument("--every", type=float, default=30); ap.add_argument("--state", default=""); ap.add_argument("--publish", default=""); ap.add_argument("--session", default=""); ap.add_argument("--sheet-only", action="store_true"); ap.add_argument("--live", action="store_true"); ap.add_argument("--selftest", default=""); ap.add_argument("--look", default="", help="a day: price its whole card at TAB's first prices, sealed with the results; then stop")
+    ap.add_argument("--until", default="22:45"); ap.add_argument("--hours", type=float, default=5.65, help="this run stops after so long, leaves its orders waiting, and the next one takes them over"); ap.add_argument("--every", type=float, default=30); ap.add_argument("--state", default=""); ap.add_argument("--publish", default=""); ap.add_argument("--session", default=""); ap.add_argument("--sheet-only", action="store_true"); ap.add_argument("--live", action="store_true"); ap.add_argument("--selftest", default=""); ap.add_argument("--look", default="", help="a day: price its whole card at TAB's first prices, sealed with the results; then stop")
     ap.add_argument("--only", default="", help="look after these tracks and no others (comma separated): a second run beside the morning's (27 Dec 2026)")
     ap.add_argument("--beta", action="store_true", help="cards from Betwatch's beta feed for races the usual one does not list yet (29 Dec 2026, founder; Test 39)")
     a = ap.parse_args()
@@ -306,13 +318,16 @@ def main():
             q = x[x.race == k].iloc[0]; orders[k] = {"ladder": steps[k], "track": q.TRACK, "state": str(q.state), "race": int(q.race_number), "start": str(q.start), "made": f"{now():%H:%M:%S}", "orders": o}
         check = sheet_check(today, orders, a.session) if a.session else None; n = sum(len(b["orders"]) for b in orders.values())
         lines, _ = sealed.seal(json.dumps({"day": str(today), "orders": list(orders.values()), "check": check}).encode(), pk); print("\n".join(lines)); print(f"sheet for {today}: {len(orders)} races, {n} orders flat, {sum(len(b['ladder']) for b in orders.values())} in ladders; BetMatic check: {check and check[0]}"); return
-    live = None; sure = a.live and bool(a.session) and abs(fit - TEST25) <= .01; only = [t.strip().upper() for t in a.only.split(",") if t.strip()]; make = lambda unit, states, plan="flat": bw_send.Sender(today, unit, a.session, states, only=only, plan=plan, shift=4 if a.beta and only else 0)
+    take, final, opened = now().hour >= 7, False, {}; began = pd.Timestamp.now(tz="UTC").tz_localize(None) - pd.Timedelta(seconds=time.time() - t0) - pd.Timedelta(minutes=8)      # take: a run that starts this late follows another of today's
+    live = None; sure = a.live and bool(a.session) and abs(fit - TEST25) <= .01; only = [t.strip().upper() for t in a.only.split(",") if t.strip()]; make = lambda unit, states, plan="flat": bw_send.Sender(today, unit, a.session, states, only=only, plan=plan, shift=4 if a.beta and only else 0, slack=.01 if take else 0.0)
     if a.beta:
         import bw_beta; beta, told = bw_beta.Cards(m.hist), None
     signal.signal(signal.SIGTERM, lambda *_: sys.exit("stopped from outside"))                    # so the finally below still runs
     print(f"LIVE switch: {'watched every poll' if sure else f'not watched, nothing can be sent (no session, or the model is not the tested one: {fit:.4f})'}", flush=True)
     try:
-        while (now().hour, now().minute) < (hh, mm):
+        while not final and time.time() - t0 < a.hours * 3600:
+            if (now().hour, now().minute) >= (hh, mm):
+                final = True; break
             t = time.time()
             try:
                 races = B.fetch_day(s, today.isoformat(), ("Harness",), B.AU_STATES); rows = pd.DataFrame([x for r in races for x in runner_rows(B.compact(r))])
@@ -358,7 +373,13 @@ def main():
                 for k in orders:
                     if "open_by" not in orders[k] and k in new and is_open(rows.loc[rows.bw_race == k, "tab_open"]):
                         orders[k]["open_by"] = f"{now():%H:%M:%S}"                                  # TAB is up: the orders stand as they were
-                live = switched(live, make) if sure and tested else live; live_step(live, orders, tested)
+                utc = pd.Timestamp.now(tz="UTC").tz_localize(None); g0 = rows.drop_duplicates("bw_race").set_index("bw_race")
+                for k in new:
+                    if k not in opened and is_open(rows.loc[rows.bw_race == k, "tab_open"]):
+                        opened[k] = utc
+                        if take and k not in orders and k in form and len(form[k]):                          # it opened under the run before: what still waits there is cancelled, what fired is recorded
+                            q = form[k].iloc[0]; orders[k] = {"ladder": [], "orders": [], "first": [], "changes": 0, "track": q.TRACK, "state": str(q.state), "race": int(q.race_number), "start": str(q.start), "made": f"{now():%H:%M:%S}", "open_by": f"{now():%H:%M:%S}", "before": True}
+                live = switched(live, make) if sure and tested else live; live_step(live, orders, tested, take)
                 todo = {k: b for k, b in orders.items() if "open_by" not in b and k in new and b["orders"]}; key = json.dumps({k: b["ladder"] for k, b in todo.items()}, sort_keys=True)
                 if a.session and todo and (key != checked and time.time() - check_at > 300 or time.time() - check_at > 1800):
                     check, checked, check_at = [f"{now():%H:%M:%S}", *sheet_check(today, todo, a.session)], key, time.time()
@@ -371,6 +392,8 @@ def main():
                     cur["tab_seen"] = pd.to_numeric(rows.set_index(["bw_race", "number"]).tab_now, errors="coerce").reindex(i).fillna(cur.tab_last.set_axis(i)).to_numpy()
                     d = m.price(cur, late_share(rows)); d = d[d.book_first >= 1]; utc = pd.Timestamp.now(tz="UTC").tz_localize(None); d = d[d.start > utc + pd.Timedelta(minutes=2)]
                     num = lambda v, n: None if v != v else round(float(v), n)
+                    if take:                                                   # races that opened before this run are in the record of the one before
+                        d = d[~((d.start - pd.to_timedelta(d.tab_open_hours, unit="h")).groupby(d.race).transform("max") < began)]
                     for k, g in d.groupby("race"):
                         if k not in sheet:
                             r = g.iloc[0]; sheet[k] = {"track": r.TRACK, "state": str(r.state), "race": int(r.race_number), "start": str(r.start), "seen": f"{now():%H:%M:%S}", "book": num(r.book_first, 3),
@@ -399,10 +422,14 @@ def main():
                                 print("state not published", flush=True)
                 if ch or time.time() - line > 600:
                     print(f"{now():%H:%M:%S} poll {polls}: {len(new)} races, {len(sheet)} priced so far, {sum(p['edge'] >= HIGH for p in picks.values())} paper picks at 10%, {len(picks)} at 5%; {len(ch)} rebuilt; {time.time() - t:.1f}s", flush=True); line = time.time()
-            time.sleep(max(1, a.every - (time.time() - t)))
+                if tested and (now().hour, now().minute) >= (10, 50) and over(new, orders, opened, {k: pd.Timestamp(form[k].start.iloc[0]) if len(form.get(k, ())) else utc for k in new}, utc):
+                    final = True; print(f"{now():%H:%M:%S} every race today has opened or started", flush=True)
+            time.sleep(max(1, a.every * (2 if (now().hour, now().minute) >= (10, 50) else 1) - (time.time() - t)))
     finally:
         if live:
-            for i in range(3):                                # nobody watches the card after this, so no order may be left waiting
+            if not final:                                     # markets still to open keep their orders; the next run takes them over
+                print(f"LIVE sheet: this run is ending, its orders stay on for the next one; {live.counts()}", flush=True)
+            for i in range(3 if final else 0):                # the day is done: nothing may be left waiting
                 try:
                     ok, bad = live.clear("the run is ending"); print(f"LIVE sheet: ended, {ok} still waiting cancelled, {bad} would not cancel; {live.counts()}", flush=True); break
                 except Exception as e:                        # noqa: BLE001

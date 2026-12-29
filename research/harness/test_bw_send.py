@@ -116,4 +116,19 @@ for bad in (H(1, "A", 2.0, .5) + H(2, "B", 2.0, .5) + H(3, "C", 2.0, .5) + H(4, 
     DB.clear(); s = lad(); assert s.sync({"a": dict(O["a"], ladder=bad)}) is None and not DB and "nothing sent" in s.problem and s.sync({"b": O["b"]})["sent"] == 3 and not s.problem
 # a big card goes in batches, every first order before any second
 DB.clear(); s = lad(); O = {i: RL("MELTON", i, "VIC", *[H(j, f"X{i}{j}", 2.0, .6, .2, .2) for j in (1, 2, 3)]) for i in range(1, 13)}; got = [s.sync(O)["sent"] for _ in range(2)]; assert got == [60, 48] and s.sync(O) is None and all(n["label"].endswith("s1") for n in DB[:36]) and len(DB) == 108; one_each()
+# a later run of the same day takes the orders over as they stand (29 Dec 2026): nothing cancelled, nothing doubled; what opened in between is tidied up
+import bw_paper as P, pandas as pd
+for shift in (0, 4):
+    DB.clear(); STUCK.clear(); T[0] += 9999; mk = lambda: L.Sender("2026-12-24", 100, "638379", ["VIC"], BM, send, lambda: T[0], plan="ladder", only=["MELTON"] if shift else (), shift=shift, slack=.01)
+    O = {"a": RL("MELTON", 1, "VIC", H(1, "A", 3.0, .8, .4, .3)), "b": RL("MELTON", 2, "VIC", H(2, "F", 4.0, .5, .5)), "c": RL("MELTON", 3, "VIC", H(3, "G", 5.0, .6))}
+    a = mk(); a.ready = True
+    while a.sync(O): pass
+    n = len(DB); assert n == 6, n
+    DB[0]["is_triggered"] = True                                                                                     # A's first order fired while nobody watched
+    O["a"].update(open_by="11:00:00", ladder=[], orders=[]); b = mk(); P.live_step(b, O, True, True)
+    assert b.ready and len(DB) == n and not any(x["is_canceled"] for x in DB) and len(b.on) == 6 and [x["bets"] for x in b.on.values() if x.get("end") == "fired"][0], (len(DB), len(b.on))
+    T[0] += 200; P.live_step(b, O, True, True); assert sum(x["is_canceled"] for x in DB) == 2 and len(DB) == n           # A's other two steps go 3 minutes on; the races still to open keep theirs
+    c = mk(); P.live_step(c, O, True); assert all(x["is_canceled"] or x["is_triggered"] for x in DB[:n])                   # a first run of the day still starts afresh
+u = pd.Timestamp("2026-12-29 02:00"); m = lambda k: u + pd.Timedelta(minutes=k)
+assert not P.over(["x", "y"], {}, {"x": m(-20)}, {"x": m(60), "y": m(60)}, u) and P.over(["x", "y"], {}, {"x": m(-20)}, {"x": m(60), "y": m(-1)}, u) and not P.over(["x"], {}, {"x": m(-5)}, {"x": m(60)}, u)
 print("all passed")

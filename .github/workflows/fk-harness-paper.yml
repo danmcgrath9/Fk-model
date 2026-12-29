@@ -13,11 +13,16 @@ on:
     - cron: '12 19 * * *'
     - cron: '12 20 * * *'
     - cron: '12 21 * * *'
+    # The rest of the day (29 Dec 2026, founder: "keep orders open if the market hasn't opened"): a run lasts under six hours, so the one waiting here takes over its orders.
+    - cron: '12 1 * * *'
+    - cron: '12 3 * * *'
+    - cron: '12 7 * * *'
+    - cron: '12 9 * * *'
   workflow_dispatch:
     inputs:
       until:
         description: 'stop at this Sydney time'
-        default: '10:50'
+        default: '22:45'
       selftest:
         description: 'a past day (YYYY-MM-DD): price it from the card alone and the full way, compare, stop'
         default: ''
@@ -34,24 +39,28 @@ on:
         description: "look after these tracks only (comma separated, Betwatch's names), beside the morning's run; never touches another track's orders"
         default: ''
 
+      dry:
+        description: 'hours (such as 0.4): a practice of the whole run for so long, nothing sent'
+        default: ''
       beta:
         description: "yes = Betwatch's beta feed for races the usual one has no card for yet (Test 39; founder, 29 Dec 2026)"
         default: ''
 
 concurrency:
-  group: ${{ github.event.inputs.only != '' && 'fk-harness-paper-only' || (github.event.inputs.selftest != '' || github.event.inputs.look != '' || github.event.inputs.sheet_only != '') && github.event_name == 'workflow_dispatch' && 'fk-harness-paper-test' || 'fk-harness-paper-2' }}
+  group: ${{ github.event.inputs.only != '' && 'fk-harness-paper-only' || (github.event.inputs.selftest != '' || github.event.inputs.look != '' || github.event.inputs.sheet_only != '' || github.event.inputs.dry != '') && github.event_name == 'workflow_dispatch' && 'fk-harness-paper-test' || 'fk-harness-paper-2' }}
   cancel-in-progress: false
 
 permissions:
   contents: write      # only to add the sealed file to the harness-paper branch
 
 env:
-  UNTIL: ${{ github.event.inputs.until || '10:50' }}
+  UNTIL: ${{ github.event.inputs.until || '22:45' }}
   SELFTEST: ${{ github.event.inputs.selftest }}
   LOOK: ${{ github.event.inputs.look }}
   HARNESS_KEY: ${{ github.event.inputs.horse_key || 'name' }}      # by name since 25 Dec 2026 (Test 29)
   SHEET_ONLY: ${{ github.event.inputs.sheet_only }}
   ONLY: ${{ github.event.inputs.only }}
+  DRY: ${{ github.event.inputs.dry }}
   BETA: ${{ github.event.inputs.beta || (github.event.inputs.only && 'no' || 'yes') }}      # on since 29 Dec 2026 (founder's yes, Test 39): fills in only races the usual feed has no card for; beta=no turns it off
   # REAL MONEY is switched in research/harness/live_switch.json on main, not here: the run reads it every poll, so on, off and the stake take effect without a
   # restart (26 Dec 2026). It names one day, a stake and the states; any other day the sheet is only checked. Changed only on the founder's own words.
@@ -61,7 +70,7 @@ jobs:
   paper:
     runs-on: ubuntu-latest
     environment: betmatic      # for the login the sheet's check needs
-    timeout-minutes: 355
+    timeout-minutes: 360
     env:
       PYTHONUNBUFFERED: '1'
       BETWATCH_API_KEY: ${{ secrets.BETWATCH_API_KEY }}
@@ -139,8 +148,9 @@ jobs:
           git push -qf "$U" HEAD:refs/heads/harness-paper; rm -rf "$W"
           SH
           [ -z "$ONLY" ] || F="$RUNNER_TEMP/paper/only_$(TZ=Australia/Sydney date +%F_%H%M).sealed"      # its own record, never taken for the morning's
+          [ -z "$DRY" ] || F="$RUNNER_TEMP/paper/dry_$(TZ=Australia/Sydney date +%F_%H%M).sealed"
           python -W ignore research/harness/bw_paper.py bf betwatch-cache/Harness --td tas-data --rq rq-cache --pub "$(cat research/harness/live_pub.b64)" \
-            --session "$SESSION" --live ${SHEET_ONLY:+--sheet-only} --until "$UNTIL" --state "$F" --publish "bash $RUNNER_TEMP/publish.sh" ${ONLY:+--only "$ONLY"} $([ "$BETA" = yes ] && echo --beta) ${SELFTEST:+--selftest "$SELFTEST"} ${LOOK:+--look "$LOOK"}
+            --session "$SESSION" $([ -z "$DRY" ] && echo --live || echo "--hours $DRY") ${SHEET_ONLY:+--sheet-only} --until "$UNTIL" --state "$F" --publish "bash $RUNNER_TEMP/publish.sh" ${ONLY:+--only "$ONLY"} $([ "$BETA" = yes ] && echo --beta) ${SELFTEST:+--selftest "$SELFTEST"} ${LOOK:+--look "$LOOK"}
       - name: No live order left waiting, however the run ended (stopped, crashed or done)
         if: always() && steps.t.outputs.go == 'yes'
         env:
@@ -148,5 +158,6 @@ jobs:
           BETMATIC_PASSWORD: ${{ secrets.BETMATIC_PASSWORD }}
         run: |
           [ -z "$ONLY" ] || { echo "a one-track run clears its own as it ends"; exit 0; }
-          [ -z "$SELFTEST$LOOK$SHEET_ONLY" ] || { echo "a test run: it sends nothing, so it clears nothing"; exit 0; }
+          [ -z "$SELFTEST$LOOK$SHEET_ONLY$DRY" ] || { echo "a test run: it sends nothing, so it clears nothing"; exit 0; }
+          [ "$(TZ=Australia/Sydney date +%H%M)" -ge "${UNTIL/:/}" ] || { echo "before the end of the day: orders for markets still to open stay on, and the next run takes them over"; exit 0; }
           python research/harness/bw_send.py clear "$(TZ=Australia/Sydney date +%F)"      # every day: a paper day has none

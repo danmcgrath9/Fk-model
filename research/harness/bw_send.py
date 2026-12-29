@@ -127,8 +127,8 @@ class Sender:
         horse is never sent again."""
         for n in self.held(self.bm()):
             m = re.match(rf"hn-{self.day}-(.+)-r(\d+)-n(\d+)-s(\d)$", str(n["label"])); k = m and keys.get((m[1], int(m[2]))); t = n.get("tip") or {}
-            if k:
-                x = {"label": n["label"], "id": str(n["id"]), "track": m[1], "race": int(m[2]), "no": int(m[3]), "step": int(m[4]), "horse": runner(t.get("competition"), m[3]), "lo": float(t.get("odds") or 0), "hi": float(t.get("max_odds") or 0), "stake": float(n.get("stake") or 0)}
+            if k and 1 <= int(m[4]) - self.shift <= STEPS:
+                x = {"label": n["label"], "id": str(n["id"]), "track": m[1], "race": int(m[2]), "no": int(m[3]), "step": int(m[4]) - self.shift, "horse": runner(t.get("competition"), m[3]), "lo": float(t.get("odds") or 0), "hi": float(t.get("max_odds") or 0), "stake": float(n.get("stake") or 0)}
                 if n.get("is_triggered") or n.get("triggered_at"):
                     x.update(end="fired", stuck=True)
                 self.on[(k, x["no"], x["step"])] = x
