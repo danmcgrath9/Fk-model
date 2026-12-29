@@ -1,0 +1,40 @@
+{
+ "day": "Thursday",
+ "date": "31 Dec",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "",
+   "note": "",
+   "bets": [
+    {
+     "race": 2,
+     "time": "4:50PM",
+     "horse": "Maisy",
+     "price": "$9",
+     "units": "1.27u",
+     "rated": "$5.78",
+     "track": "Flemington"
+    },
+    {
+     "race": 3,
+     "time": "5:25PM",
+     "horse": "Everain",
+     "price": "$15",
+     "units": "1.06u",
+     "rated": "$7.78",
+     "track": "Flemington"
+    },
+    {
+     "race": 4,
+     "time": "6:00PM",
+     "horse": "Inevitable Award",
+     "price": "$6",
+     "units": "2.36u",
+     "rated": "$3.48",
+     "track": "Flemington"
+    }
+   ]
+  }
+ ]
+}
