@@ -1,0 +1,9 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-31-flemington-r4-n11-s1,4,11,Inevitable Award,4.92,20.90,118,14300884,Notification has been scheduled.
+fk-2026-12-31-flemington-r4-n1-s1,4,1,Goldenstatewarrior,10.39,42.22,50,14300900,Notification has been scheduled.
+fk-2026-12-31-flemington-r4-n9-s1,4,9,Silvasista,12.65,50.76,41,14300909,Notification has been scheduled.
+fk-2026-12-31-flemington-r4-n11-s3,4,11,Inevitable Award,7.67,20.90,136,14300918,Notification has been scheduled.
+fk-2026-12-31-flemington-r4-n1-s3,4,1,Goldenstatewarrior,15.48,42.22,60,14300930,Notification has been scheduled.
+fk-2026-12-31-flemington-r4-n11-s2,4,11,Inevitable Award,6.15,20.90,18,14300939,Notification has been scheduled.
+fk-2026-12-31-flemington-r4-n1-s2,4,1,Goldenstatewarrior,12.99,42.22,9,14300957,Notification has been scheduled.
+fk-2026-12-31-flemington-r4-n9-s2,4,9,Silvasista,15.81,50.76,7,14300964,Notification has been scheduled.
