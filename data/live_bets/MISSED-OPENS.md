@@ -116,7 +116,7 @@ Mon 28 Dec, 10:01am: Hustle In Heels taken by hand, $192 at $8.50, TAB. Every mi
 
 | Race day | Meeting | Race | Horse | Opened | Minimum | Due | On | Missed | Why | After |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Fri 1 Jan | Mornington | 4 | Viasain (3) | $7 at 2:36:42pm Tue | $6.07 | $101 | $0 | $101 | TAB had cut it to $5.50 by the bot's first look at 2:36:57pm, 15 seconds after the open, so no bet went in | $5.50 at TAB by 2:39pm |
+| Fri 1 Jan | Mornington | 4 | Viasain (3) | $7 at 2:36:42pm Tue | $6.07 | $101 | $0 | $101 | TAB had cut it to $5.50 by the bot's first look at 2:36:57pm, 15 seconds after the open, so no bet went in | $5.50 at TAB by 2:39pm, $5 by 3:33pm. Founder put $101 on by hand at TAB at $7.50 (his word, 3:36pm) |
 | Fri 1 Jan | Mornington | 6 | Can't Be Reel (3) | $9 at 2:43:54pm Tue | $6.33 | $118 | $96 at $9 | $22 | TAB took the $96 order; the $22 one came back "not accepted" the same second (2:44:16pm). The price was $6 by our 2:48pm pull | $6 at TAB by 2:48pm |
 
 ### Saturday 2 Jan
