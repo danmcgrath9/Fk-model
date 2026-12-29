@@ -1,0 +1,55 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-01-portmacquarie-r2-n9-s1,2,9,Sparrow,3.59,15.01,164,14314008,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r3-n5-s1,3,5,Prince Of Wants,4.83,22.56,133,14314009,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r3-n1-s1,3,1,Bobbiwaa,5.28,24.57,120,14314010,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r1-n4-s1,1,4,Terrawatt,5.42,25.18,116,14314011,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r1-n5-s1,1,5,Busy Bee,5.49,25.47,114,14314012,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r5-n3-s1,5,3,Aye Aye Skipper,5.61,26.00,112,14314013,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r5-n1-s1,5,1,Aerofoil,6.02,27.83,102,14314014,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r6-n2-s1,6,2,Fancy Shoulder,6.12,28.25,100,14314015,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r4-n6-s1,4,6,Highwire Girl,6.28,28.97,98,14314016,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r6-n4-s1,6,4,Egotistic,6.96,15.01,87,14314017,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r2-n10-s1,2,10,Womensworld,7.59,34.69,79,14314018,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r1-n8-s1,1,8,Oakfield Kansas,7.70,35.14,78,14314019,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r3-n8-s1,3,8,Mission Strike,7.69,35.10,78,14314020,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r4-n8-s1,4,8,Son Sillage,7.73,35.28,78,14314023,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r4-n7-s1,4,7,Bianco Nero,7.96,36.27,75,14314026,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r2-n8-s1,2,8,Simple Pleasures,10.15,45.70,57,14314030,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r6-n9-s1,6,9,Blue Dane,10.30,46.36,56,14314034,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r5-n4-s1,5,4,The Crusher,14.78,65.36,38,14314039,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r2-n9-s4,2,9,Sparrow,6.58,15.01,214,14314043,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r3-n5-s3,3,5,Prince Of Wants,8.28,22.56,161,14314047,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r3-n1-s3,3,1,Bobbiwaa,9.01,24.57,146,14314051,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r1-n4-s3,1,4,Terrawatt,9.24,25.18,141,14314055,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r1-n5-s3,1,5,Busy Bee,9.35,25.47,139,14314059,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r5-n3-s3,5,3,Aye Aye Skipper,9.54,26.00,136,14314063,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r5-n1-s3,5,1,Aerofoil,10.21,27.83,125,14314066,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r6-n2-s3,6,2,Fancy Shoulder,10.36,28.25,123,14314070,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r4-n6-s3,4,6,Highwire Girl,10.63,28.97,120,14314073,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r6-n4-s3,6,4,Egotistic,11.71,15.01,107,14314077,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r2-n10-s3,2,10,Womensworld,12.72,34.69,97,14314081,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r1-n8-s3,1,8,Oakfield Kansas,12.89,35.14,96,14314083,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r3-n8-s3,3,8,Mission Strike,12.88,35.10,96,14314084,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r4-n8-s3,4,8,Son Sillage,12.94,35.28,95,14314085,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r4-n7-s3,4,7,Bianco Nero,13.30,36.27,92,14314086,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r2-n8-s3,2,8,Simple Pleasures,16.76,45.70,71,14314087,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r6-n9-s3,6,9,Blue Dane,17.00,46.36,70,14314088,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r2-n9-s3,2,9,Sparrow,4.74,15.01,36,14314089,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r3-n5-s2,3,5,Prince Of Wants,6.04,22.56,28,14314090,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r3-n1-s2,3,1,Bobbiwaa,6.60,24.57,26,14314091,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r1-n4-s2,1,4,Terrawatt,6.78,25.18,25,14314092,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r1-n5-s2,1,5,Busy Bee,6.86,25.47,24,14314093,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r5-n3-s2,5,3,Aye Aye Skipper,7.01,26.00,24,14314094,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r5-n1-s2,5,1,Aerofoil,7.52,27.83,23,14314095,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r4-n6-s2,4,6,Highwire Girl,7.85,28.97,22,14314096,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r6-n2-s2,6,2,Fancy Shoulder,7.65,28.25,22,14314097,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r6-n4-s2,6,4,Egotistic,8.70,15.01,20,14314098,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r1-n8-s2,1,8,Oakfield Kansas,9.62,35.14,18,14314099,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r2-n10-s2,2,10,Womensworld,9.49,34.69,18,14314100,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r3-n8-s2,3,8,Mission Strike,9.61,35.10,18,14314101,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r4-n8-s2,4,8,Son Sillage,9.66,35.28,18,14314102,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r4-n7-s2,4,7,Bianco Nero,9.95,36.27,17,14314103,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r2-n9-s2,2,9,Sparrow,4.00,15.01,15,14314104,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r2-n8-s2,2,8,Simple Pleasures,12.69,45.70,14,14314105,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r6-n9-s2,6,9,Blue Dane,12.88,46.36,13,14314106,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r5-n4-s2,5,4,The Crusher,18.47,65.36,9,14314107,Notification has been scheduled.
