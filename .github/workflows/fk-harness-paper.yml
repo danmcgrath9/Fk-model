@@ -39,6 +39,9 @@ on:
         description: "look after these tracks only (comma separated, Betwatch's names), beside the morning's run; never touches another track's orders"
         default: ''
 
+      clear:
+        description: "yes = cancel every waiting harness order of today, at once; then stop. Other days, and what has fired, are not touched"
+        default: ''
       dry:
         description: 'hours (such as 0.4): a practice of the whole run for so long, nothing sent'
         default: ''
@@ -47,7 +50,7 @@ on:
         default: ''
 
 concurrency:
-  group: ${{ github.event.inputs.only != '' && 'fk-harness-paper-only' || (github.event.inputs.selftest != '' || github.event.inputs.look != '' || github.event.inputs.sheet_only != '' || github.event.inputs.dry != '') && github.event_name == 'workflow_dispatch' && 'fk-harness-paper-test' || 'fk-harness-paper-2' }}
+  group: ${{ github.event.inputs.clear != '' && 'fk-harness-paper-clear' || github.event.inputs.only != '' && 'fk-harness-paper-only' || (github.event.inputs.selftest != '' || github.event.inputs.look != '' || github.event.inputs.sheet_only != '' || github.event.inputs.dry != '') && github.event_name == 'workflow_dispatch' && 'fk-harness-paper-test' || 'fk-harness-paper-2' }}
   cancel-in-progress: false
 
 permissions:
@@ -60,6 +63,7 @@ env:
   HARNESS_KEY: ${{ github.event.inputs.horse_key || 'name' }}      # by name since 25 Dec 2026 (Test 29)
   SHEET_ONLY: ${{ github.event.inputs.sheet_only }}
   ONLY: ${{ github.event.inputs.only }}
+  CLEAR: ${{ github.event.inputs.clear }}
   DRY: ${{ github.event.inputs.dry }}
   BETA: ${{ github.event.inputs.beta || (github.event.inputs.only && 'no' || 'yes') }}      # on since 29 Dec 2026 (founder's yes, Test 39): fills in only races the usual feed has no card for; beta=no turns it off
   # REAL MONEY is switched in research/harness/live_switch.json on main, not here: the run reads it every poll, so on, off and the stake take effect without a
@@ -81,9 +85,16 @@ jobs:
         run: |
           N=$(TZ=Australia/Sydney date +%H%M); go=yes
           [ -z "$SELFTEST$LOOK$SHEET_ONLY" ] && { [ "$N" -ge "${UNTIL/:/}" ] || [ "$N" -lt 0500 ]; } && go=no
+          [ -n "$CLEAR" ] && go=clear
           echo "go=$go" >> "$GITHUB_OUTPUT"; echo "Sydney $N, until $UNTIL: go=$go"
       - uses: actions/checkout@v4
-        if: steps.t.outputs.go == 'yes'
+        if: steps.t.outputs.go != 'no'
+      - name: Cancel today's waiting harness orders
+        if: steps.t.outputs.go == 'clear'
+        env:
+          BETMATIC_EMAIL: ${{ secrets.BETMATIC_EMAIL }}
+          BETMATIC_PASSWORD: ${{ secrets.BETMATIC_PASSWORD }}
+        run: pip install -q 'requests>=2.31' pandas numpy && python research/harness/bw_send.py clear "$(TZ=Australia/Sydney date +%F)"
       - uses: actions/setup-python@v5
         if: steps.t.outputs.go == 'yes'
         with:
