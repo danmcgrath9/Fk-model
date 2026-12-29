@@ -1,0 +1,59 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-01-mornington-r2-n12-s1,2,12,Cosmic Awe,3.37,15.01,178,14301387,Notification has been scheduled.
+fk-2027-01-01-mornington-r3-n7-s1,3,7,Lucy's Lightning,4.72,15.01,137,14301390,Notification has been scheduled.
+fk-2027-01-01-mornington-r5-n1-s1,5,1,Haaland,4.73,22.12,136,14301392,Notification has been scheduled.
+fk-2027-01-01-mornington-r4-n4-s1,4,4,Anyways,5.59,25.93,112,14301394,Notification has been scheduled.
+fk-2027-01-01-mornington-r8-n4-s1,8,4,Surperb Frost,5.61,26.01,112,14301396,Notification has been scheduled.
+fk-2027-01-01-mornington-r4-n3-s1,4,3,Viasain,6.07,28.04,101,14301399,Notification has been scheduled.
+fk-2027-01-01-mornington-r6-n3-s1,6,3,Can't Be Reel,6.33,29.19,96,14301401,Notification has been scheduled.
+fk-2027-01-01-mornington-r2-n4-s1,2,4,Brandon Bay,6.57,15.01,93,14301403,Notification has been scheduled.
+fk-2027-01-01-mornington-r5-n5-s1,5,5,Zeffirelli,6.79,31.20,90,14301405,Notification has been scheduled.
+fk-2027-01-01-mornington-r8-n1-s1,8,1,Seethru,6.84,31.42,88,14301407,Notification has been scheduled.
+fk-2027-01-01-mornington-r7-n2-s1,7,2,Presscode,7.27,33.30,82,14301409,Notification has been scheduled.
+fk-2027-01-01-mornington-r7-n11-s1,7,11,Big Kapow,8.74,39.67,68,14301411,Notification has been scheduled.
+fk-2027-01-01-mornington-r4-n7-s1,4,7,Xuxa Kiss,9.14,15.01,64,14301412,Notification has been scheduled.
+fk-2027-01-01-mornington-r6-n1-s1,6,1,Big Big Knight,9.30,15.01,63,14301413,Notification has been scheduled.
+fk-2027-01-01-mornington-r2-n3-s1,2,3,Thinkyahot,9.33,42.21,62,14301414,Notification has been scheduled.
+fk-2027-01-01-mornington-r8-n5-s1,8,5,Interrogate,9.61,43.42,60,14301415,Notification has been scheduled.
+fk-2027-01-01-mornington-r7-n6-s1,7,6,Outer Banks,10.56,47.47,55,14301416,Notification has been scheduled.
+fk-2027-01-01-mornington-r5-n4-s1,5,4,Up And Under,11.30,50.63,51,14301417,Notification has been scheduled.
+fk-2027-01-01-mornington-r3-n4-s1,3,4,Bossy Babe,12.41,55.38,46,14301418,Notification has been scheduled.
+fk-2027-01-01-mornington-r6-n8-s1,6,8,Unriddle,12.70,56.58,45,14301419,Notification has been scheduled.
+fk-2027-01-01-mornington-r3-n3-s1,3,3,Aerial Icon,16.75,73.62,34,14301420,Notification has been scheduled.
+fk-2027-01-01-mornington-r2-n12-s4,2,12,Cosmic Awe,6.19,15.01,232,14301421,Notification has been scheduled.
+fk-2027-01-01-mornington-r3-n7-s3,3,7,Lucy's Lightning,8.09,15.01,166,14301422,Notification has been scheduled.
+fk-2027-01-01-mornington-r5-n1-s3,5,1,Haaland,8.12,22.12,165,14301423,Notification has been scheduled.
+fk-2027-01-01-mornington-r4-n4-s3,4,4,Anyways,9.51,25.93,136,14301424,Notification has been scheduled.
+fk-2027-01-01-mornington-r8-n4-s3,8,4,Surperb Frost,9.54,26.01,136,14301425,Notification has been scheduled.
+fk-2027-01-01-mornington-r4-n3-s3,4,3,Viasain,10.29,28.04,125,14301426,Notification has been scheduled.
+fk-2027-01-01-mornington-r6-n3-s3,6,3,Can't Be Reel,10.71,29.19,118,14301427,Notification has been scheduled.
+fk-2027-01-01-mornington-r2-n4-s3,2,4,Brandon Bay,11.09,15.01,114,14301428,Notification has been scheduled.
+fk-2027-01-01-mornington-r5-n5-s3,5,5,Zeffirelli,11.45,31.20,110,14301429,Notification has been scheduled.
+fk-2027-01-01-mornington-r8-n1-s3,8,1,Seethru,11.52,31.42,108,14301430,Notification has been scheduled.
+fk-2027-01-01-mornington-r7-n2-s3,7,2,Presscode,12.22,33.30,101,14301431,Notification has been scheduled.
+fk-2027-01-01-mornington-r7-n11-s3,7,11,Big Kapow,14.55,39.67,83,14301432,Notification has been scheduled.
+fk-2027-01-01-mornington-r2-n3-s3,2,3,Thinkyahot,15.48,42.21,78,14301433,Notification has been scheduled.
+fk-2027-01-01-mornington-r8-n5-s3,8,5,Interrogate,15.93,43.42,75,14301434,Notification has been scheduled.
+fk-2027-01-01-mornington-r7-n6-s3,7,6,Outer Banks,17.41,47.47,68,14301435,Notification has been scheduled.
+fk-2027-01-01-mornington-r2-n12-s3,2,12,Cosmic Awe,4.45,15.01,38,14301436,Notification has been scheduled.
+fk-2027-01-01-mornington-r5-n1-s2,5,1,Haaland,5.91,22.12,29,14301437,Notification has been scheduled.
+fk-2027-01-01-mornington-r3-n7-s2,3,7,Lucy's Lightning,5.90,15.01,28,14301438,Notification has been scheduled.
+fk-2027-01-01-mornington-r4-n4-s2,4,4,Anyways,6.99,25.93,24,14301439,Notification has been scheduled.
+fk-2027-01-01-mornington-r8-n4-s2,8,4,Surperb Frost,7.01,26.01,24,14301440,Notification has been scheduled.
+fk-2027-01-01-mornington-r4-n3-s2,4,3,Viasain,7.59,28.04,23,14301441,Notification has been scheduled.
+fk-2027-01-01-mornington-r6-n3-s2,6,3,Can't Be Reel,7.91,29.19,22,14301442,Notification has been scheduled.
+fk-2027-01-01-mornington-r2-n4-s2,2,4,Brandon Bay,8.21,15.01,21,14301443,Notification has been scheduled.
+fk-2027-01-01-mornington-r5-n5-s2,5,5,Zeffirelli,8.49,31.20,20,14301445,Notification has been scheduled.
+fk-2027-01-01-mornington-r8-n1-s2,8,1,Seethru,8.55,31.42,20,14301446,Notification has been scheduled.
+fk-2027-01-01-mornington-r7-n2-s2,7,2,Presscode,9.09,33.30,19,14301447,Notification has been scheduled.
+fk-2027-01-01-mornington-r2-n12-s2,2,12,Cosmic Awe,4.00,15.01,16,14301448,Notification has been scheduled.
+fk-2027-01-01-mornington-r7-n11-s2,7,11,Big Kapow,10.93,39.67,16,14301449,Notification has been scheduled.
+fk-2027-01-01-mornington-r2-n3-s2,2,3,Thinkyahot,11.66,42.21,15,14301450,Notification has been scheduled.
+fk-2027-01-01-mornington-r4-n7-s2,4,7,Xuxa Kiss,11.43,15.01,14,14301451,Notification has been scheduled.
+fk-2027-01-01-mornington-r6-n1-s2,6,1,Big Big Knight,11.62,15.01,14,14301452,Notification has been scheduled.
+fk-2027-01-01-mornington-r8-n5-s2,8,5,Interrogate,12.01,43.42,14,14301453,Notification has been scheduled.
+fk-2027-01-01-mornington-r7-n6-s2,7,6,Outer Banks,13.20,47.47,13,14301454,Notification has been scheduled.
+fk-2027-01-01-mornington-r5-n4-s2,5,4,Up And Under,14.12,50.63,12,14301455,Notification has been scheduled.
+fk-2027-01-01-mornington-r3-n4-s2,3,4,Bossy Babe,15.51,55.38,11,14301456,Notification has been scheduled.
+fk-2027-01-01-mornington-r6-n8-s2,6,8,Unriddle,15.88,56.58,11,14301457,Notification has been scheduled.
+fk-2027-01-01-mornington-r3-n3-s2,3,3,Aerial Icon,20.94,73.62,8,14301458,Notification has been scheduled.
