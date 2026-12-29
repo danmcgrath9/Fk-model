@@ -1,0 +1,9 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-02-eaglefarm-r5-n3-s1,5,3,Miss Black Betty,4.86,20.64,168,14302894,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r5-n4-s1,5,4,Ted Lasso,9.44,38.81,79,14302904,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r5-n1-s1,5,1,Mr Bohemian,12.24,49.69,60,14302914,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r5-n3-s3,5,3,Miss Black Betty,7.57,20.64,191,14302924,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r5-n4-s3,5,4,Ted Lasso,14.24,38.81,92,14302934,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r5-n3-s2,5,3,Miss Black Betty,6.08,20.64,23,14302946,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r5-n4-s2,5,4,Ted Lasso,11.80,38.81,12,14302976,Notification has been scheduled.
+fk-2027-01-02-eaglefarm-r5-n1-s2,5,1,Mr Bohemian,15.30,49.69,10,14302993,Notification has been scheduled.
