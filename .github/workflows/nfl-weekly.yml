@@ -1,0 +1,67 @@
+name: nfl weekly projections
+
+# NFL only, paper only. Every few hours: refresh the season's nflverse files, and for any game
+# kicking off within 40 hours whose teams have an injury report on file, project every player a
+# book would post a line for and commit nfl/live/projections/<season>_wk<week>_<UTC stamp>.csv
+# BEFORE kick-off, then score earlier weeks against what happened. Nothing is bet or sent anywhere,
+# no secrets are read, and no paid API is called.
+#
+# It goes RED on purpose (exit code 2) when a game is due and there is no injury report to read,
+# or when the data cannot be downloaded: that is the bot telling you it stopped rather than
+# treating everyone as available. The reason is in nfl/live/STATUS.md on the claude/nfl-props branch.
+#
+# Own concurrency group: never queues behind or blocks the fk-* racing pulls or BetMatic orders.
+# Scheduled runs only fire from the default branch, so this file does nothing on a schedule until
+# it is also on main; until then it runs only when started by hand (Actions > nfl weekly projections).
+
+on:
+  schedule:                  # UTC, odd minute: GitHub delays runs queued on the hour
+    - cron: '23 */4 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: nfl-weekly
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  project:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: claude/nfl-props
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: nfl/requirements.txt
+      - run: pip install -r nfl/requirements.txt
+      - name: Download nflverse data
+        run: python nfl/fetch_data.py
+      - name: Project games about to kick off
+        id: project
+        run: python nfl/live/weekly.py
+        continue-on-error: true
+      - name: Score earlier weeks
+        run: python nfl/live/score.py
+      - name: Commit
+        run: |
+          git config user.name "nfl weekly"
+          git config user.email "actions@users.noreply.github.com"
+          git add nfl/live/projections nfl/live/STATUS.md nfl/live/SCORECARD.md 2>/dev/null || true
+          git add nfl/live/scorecard.csv 2>/dev/null || true
+          git diff --cached --quiet && { echo "nothing new"; exit 0; }
+          git commit -m "NFL: paper projections $(date -u '+%Y-%m-%d %H:%M') UTC (workflow run ${{ github.run_id }})"
+          for i in 1 2 3; do git pull --rebase -q origin claude/nfl-props && git push -q origin HEAD:claude/nfl-props && exit 0; sleep 5; done
+          exit 1
+      - name: Fail loudly if the projection step refused or stopped
+        if: steps.project.outcome == 'failure'
+        run: |
+          cat nfl/live/STATUS.md
+          exit 1
