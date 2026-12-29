@@ -111,3 +111,9 @@ Mon 28 Dec, 10:01am: Hustle In Heels taken by hand, $192 at $8.50, TAB. Every mi
 |---|---|---|---|---|---|---|---|---|---|---|
 | Thu 31 Dec | Flemington | 3 | Everain (8) | $15 at 11:50:24am Tue | $11.57 | $53 | $45 at $15 | $8 | TAB took the $45 order and rejected the separate $8 one ("not accepted") at 11:50:50am, both at a steady $15 | $9.00 at TAB by 11:54am |
 | Thu 31 Dec | Flemington | 4 | Inevitable Award (11) | $6.00 at 11:55:48am Tue | $4.92 | $118 | $0 | $118 | came back "not accepted" at 11:56:11am, 12 seconds after the bet went in at $6.00. Founder, 12:13pm: "I think it's when they move the price so quick, not a rejection"; the price fell to $3.90 within 96 seconds, so counted as a price move, not a refusal | $3.90 at TAB by 11:58am |
+
+### Saturday 2 Jan
+
+| Race day | Meeting | Race | Horse | Opened | Minimum | Due | On | Missed | Why | After |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Sat 2 Jan | Geelong | 9 | Hankee Alpha (8) | $4.40 at 1:54:24pm Tue | $3.57 | $180 | $166 at $4.00 | $14 | TAB moved the price before the second step went through: it needs $4.00 and TAB was at $3.90 by 1:54:43pm | $3.40 at TAB by 2:04pm |

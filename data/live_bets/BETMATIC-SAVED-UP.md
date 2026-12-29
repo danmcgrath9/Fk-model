@@ -33,3 +33,6 @@ Before these, timed from BetMatic firing: Corowa R1 56 seconds, Bowraville R4 64
   The bot was quick (8 seconds from fire to bet). The price was on its way from $6.00 to $3.90; most likely it moved during the 12-second review (founder's reading).
 - **Flemington R2 (Thu 31 Dec), opened 12:05:42pm Tue 29 Dec, Maisy $9:** reached the bot 12:05:50, first price 12:05:56, placing 12:05:58, accepted 12:06:11 at $9.50, $64 in full.
 - **Eagle Farm R5 (Sat 2 Jan), opened about 1:30:00pm Tue 29 Dec, Ted Lasso $11:** fired 1:30:02, first price 1:30:08, in review 1:30:09, accepted 1:30:15, $79 in full.
+- **Eagle Farm R9 (Sat 2 Jan), opened 1:31:24pm Tue 29 Dec, Diamond Epic $10:** fired 1:31:26, placing 1:31:31, accepted 1:31:44, $77 in full.
+- **Geelong R9 (Sat 2 Jan), opened 1:54:24pm Tue 29 Dec, Hankee Alpha $4.40:** fired 1:54:25, first price 1:54:39 ($4.00, already cut), accepted 1:54:41, $166; the $14 second step was too late at $3.90 (1:54:43).
+- **Geelong R10 (Sat 2 Jan), opened about 2:00:05pm Tue 29 Dec, Mathematician $2.50:** fired 2:00:05, placing 2:00:12, accepted 2:00:13 at $2.40, $326 in full.

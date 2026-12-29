@@ -306,4 +306,5 @@ horses that were a bet at TAB's open.
 - Flemington (Thu 31 Dec) R1 opened 12:12pm, R5 12:42pm and R6 1:11pm Tue 29 Dec: nothing due, every top-3 horse opened below our minimum (closest: R5 Royal Flare $7.50 against $7.73).
 - Flemington (Thu 31 Dec) R7 opened 1:26pm Tue 29 Dec: nothing due.
 - Flemington (Thu 31 Dec) R8 opened 1:46pm Tue 29 Dec: nothing due. Meeting complete: $235 due, $109 on.
-- Eagle Farm (Sat 2 Jan, QLD metro) R5 to R8 opened 1:30pm Tue 29 Dec, 26 minutes after our orders went on: R5 Ted Lasso $11 against $9.44, $79 due, $79 on at $11 (TAB accepted in full, 13 seconds after the open); R6, R7, R8 nothing due.
+- Eagle Farm (Sat 2 Jan, QLD metro) R5 to R8 opened 1:30pm Tue 29 Dec, 26 minutes after our orders went on: R5 Ted Lasso $11 against $9.44, $79 due, $79 on at $11 (TAB accepted in full, 13 seconds after the open); R6, R7, R8 nothing due. R9 opened 1:31pm: Diamond Epic $10 against $9.63, $77 due, $77 on at $10.
+- Geelong (Sat 2 Jan, VIC) R8 and R9 opened 1:54pm and R10 2:00pm Tue 29 Dec, 44 minutes after our orders went on: R9 Hankee Alpha $4.40 against $3.57, $180 due, $166 on at $4.00 (the $14 second step needed $4.00 and TAB had cut it to $3.90); R10 Mathematician $2.50 against $2.20, $326 due, $326 on at $2.40; R8 nothing due.
