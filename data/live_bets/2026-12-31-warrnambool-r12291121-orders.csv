@@ -1,0 +1,63 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2026-12-31,Warrnambool,1,,1,Bjorson,WIN,12.53,55.87,0.91,46,1 of 2,0.91u,9.31,
+2026-12-31,Warrnambool,1,,1,Bjorson,WIN,15.66,55.87,0.22,11,2 of 2,1.13u,9.31,
+2026-12-31,Warrnambool,1,,5,El Dudar,WIN,6.07,15.01,2.03,101,1 of 3,2.03u,4.68,EARLY: $15 or shorter only
+2026-12-31,Warrnambool,1,,5,El Dudar,WIN,7.59,15.01,0.45,22,2 of 3,2.48u,4.68,EARLY: $15 or shorter only
+2026-12-31,Warrnambool,1,,5,El Dudar,WIN,10.29,15.01,2.48,124,3 of 3,4.96u,4.68,EARLY: $15 or shorter only; opens $10.29+ (2.2x ours): stake doubled
+2026-12-31,Warrnambool,1,,8,Superwill,WIN,11.70,52.36,0.98,49,1 of 2,0.98u,8.73,
+2026-12-31,Warrnambool,1,,8,Superwill,WIN,14.62,52.36,0.24,12,2 of 2,1.22u,8.73,
+2026-12-31,Warrnambool,2,,13,Balgownie Miss,WIN,5.41,25.12,2.33,116,1 of 3,2.33u,4.19,
+2026-12-31,Warrnambool,2,,13,Balgownie Miss,WIN,6.76,25.12,0.50,25,2 of 3,2.83u,4.19,
+2026-12-31,Warrnambool,2,,13,Balgownie Miss,WIN,9.22,25.12,2.83,142,3 of 3,5.66u,4.19,opens $9.22+ (2.2x ours): stake doubled
+2026-12-31,Warrnambool,2,,5,Chancellor,WIN,13.29,59.10,0.86,43,1 of 2,0.86u,9.85,
+2026-12-31,Warrnambool,2,,5,Chancellor,WIN,16.61,59.10,0.20,10,2 of 2,1.06u,9.85,
+2026-12-31,Warrnambool,2,,7,Wookeeta,WIN,14.96,66.13,0.76,38,1 of 2,0.76u,11.02,
+2026-12-31,Warrnambool,2,,7,Wookeeta,WIN,18.70,66.13,0.18,9,2 of 2,0.94u,11.02,
+2026-12-31,Warrnambool,3,,2,Call Me Charlie,WIN,7.85,15.01,1.52,76,1 of 3,1.52u,5.97,EARLY: $15 or shorter only
+2026-12-31,Warrnambool,3,,2,Call Me Charlie,WIN,9.81,15.01,0.35,18,2 of 3,1.87u,5.97,EARLY: $15 or shorter only
+2026-12-31,Warrnambool,3,,2,Call Me Charlie,WIN,13.14,15.01,1.87,94,3 of 3,3.74u,5.97,EARLY: $15 or shorter only; opens $13.14+ (2.2x ours): stake doubled
+2026-12-31,Warrnambool,3,,10,Doubella,WIN,5.81,26.92,2.13,106,1 of 3,2.13u,4.49,
+2026-12-31,Warrnambool,3,,10,Doubella,WIN,7.26,26.92,0.47,24,2 of 3,2.60u,4.49,
+2026-12-31,Warrnambool,3,,10,Doubella,WIN,9.87,26.92,2.60,130,3 of 3,5.20u,4.49,opens $9.87+ (2.2x ours): stake doubled
+2026-12-31,Warrnambool,3,,13,She Excels,WIN,10.06,45.34,1.16,58,1 of 3,1.16u,7.56,
+2026-12-31,Warrnambool,3,,13,She Excels,WIN,12.58,45.34,0.27,14,2 of 3,1.43u,7.56,
+2026-12-31,Warrnambool,3,,13,She Excels,WIN,16.63,45.34,1.43,72,3 of 3,2.86u,7.56,opens $16.63+ (2.2x ours): stake doubled
+2026-12-31,Warrnambool,4,,12,Crossoverkid,WIN,15.21,67.20,0.74,37,1 of 2,0.74u,11.20,
+2026-12-31,Warrnambool,4,,12,Crossoverkid,WIN,19.01,67.20,0.18,9,2 of 2,0.92u,11.20,
+2026-12-31,Warrnambool,4,,6,Haiiro,WIN,4.77,22.31,2.69,134,1 of 3,2.69u,3.72,
+2026-12-31,Warrnambool,4,,6,Haiiro,WIN,5.96,22.31,0.58,29,2 of 3,3.27u,3.72,
+2026-12-31,Warrnambool,4,,6,Haiiro,WIN,8.18,22.31,3.27,164,3 of 3,6.54u,3.72,opens $8.18+ (2.2x ours): stake doubled
+2026-12-31,Warrnambool,4,,1,No Rumours,WIN,8.29,37.71,1.43,72,1 of 3,1.43u,6.29,
+2026-12-31,Warrnambool,4,,1,No Rumours,WIN,10.36,37.71,0.33,16,2 of 3,1.76u,6.29,
+2026-12-31,Warrnambool,4,,1,No Rumours,WIN,13.83,37.71,1.76,88,3 of 3,3.52u,6.29,opens $13.83+ (2.2x ours): stake doubled
+2026-12-31,Warrnambool,5,,5,Bazzar,WIN,7.01,15.01,1.72,86,1 of 3,1.72u,5.36,EARLY: $15 or shorter only
+2026-12-31,Warrnambool,5,,5,Bazzar,WIN,8.76,15.01,0.40,20,2 of 3,2.12u,5.36,EARLY: $15 or shorter only
+2026-12-31,Warrnambool,5,,5,Bazzar,WIN,11.80,15.01,2.12,106,3 of 3,4.24u,5.36,EARLY: $15 or shorter only; opens $11.80+ (2.2x ours): stake doubled
+2026-12-31,Warrnambool,5,,6,Celibate,WIN,7.21,15.01,1.67,84,1 of 3,1.67u,5.50,EARLY: $15 or shorter only
+2026-12-31,Warrnambool,5,,6,Celibate,WIN,9.01,15.01,0.38,19,2 of 3,2.05u,5.50,EARLY: $15 or shorter only
+2026-12-31,Warrnambool,5,,6,Celibate,WIN,12.11,15.01,2.05,102,3 of 3,4.10u,5.50,EARLY: $15 or shorter only; opens $12.11+ (2.2x ours): stake doubled
+2026-12-31,Warrnambool,5,,11,Thaimor,WIN,7.37,33.72,1.63,82,1 of 3,1.63u,5.62,
+2026-12-31,Warrnambool,5,,11,Thaimor,WIN,9.21,33.72,0.37,18,2 of 3,2.00u,5.62,
+2026-12-31,Warrnambool,5,,11,Thaimor,WIN,12.37,33.72,2.00,100,3 of 3,4.00u,5.62,opens $12.37+ (2.2x ours): stake doubled
+2026-12-31,Warrnambool,6,,1,Brave Mission,WIN,10.97,15.01,1.05,52,1 of 1,1.05u,8.20,EARLY: $15 or shorter only
+2026-12-31,Warrnambool,6,,3,Le Beau Gosse,WIN,7.84,15.01,1.52,76,1 of 3,1.52u,5.96,EARLY: $15 or shorter only
+2026-12-31,Warrnambool,6,,3,Le Beau Gosse,WIN,9.80,15.01,0.35,18,2 of 3,1.87u,5.96,EARLY: $15 or shorter only
+2026-12-31,Warrnambool,6,,3,Le Beau Gosse,WIN,13.12,15.01,1.87,94,3 of 3,3.74u,5.96,EARLY: $15 or shorter only; opens $13.12+ (2.2x ours): stake doubled
+2026-12-31,Warrnambool,6,,11,One Bound,WIN,11.37,50.93,1.01,50,1 of 2,1.01u,8.49,
+2026-12-31,Warrnambool,6,,11,One Bound,WIN,14.21,50.93,0.24,12,2 of 2,1.25u,8.49,
+2026-12-31,Warrnambool,7,,10,Flying Valley,WIN,10.17,45.82,1.14,57,1 of 3,1.14u,7.64,
+2026-12-31,Warrnambool,7,,10,Flying Valley,WIN,12.71,45.82,0.27,14,2 of 3,1.41u,7.64,
+2026-12-31,Warrnambool,7,,10,Flying Valley,WIN,16.81,45.82,1.41,70,3 of 3,2.82u,7.64,opens $16.81+ (2.2x ours): stake doubled
+2026-12-31,Warrnambool,7,,5,Foujita San,WIN,7.41,33.88,1.62,81,1 of 3,1.62u,5.65,
+2026-12-31,Warrnambool,7,,5,Foujita San,WIN,9.26,33.88,0.37,18,2 of 3,1.99u,5.65,
+2026-12-31,Warrnambool,7,,5,Foujita San,WIN,12.43,33.88,1.99,100,3 of 3,3.98u,5.65,opens $12.43+ (2.2x ours): stake doubled
+2026-12-31,Warrnambool,7,,8,Taung,WIN,10.46,47.06,1.11,56,1 of 3,1.11u,7.84,
+2026-12-31,Warrnambool,7,,8,Taung,WIN,13.08,47.06,0.26,13,2 of 3,1.37u,7.84,
+2026-12-31,Warrnambool,7,,8,Taung,WIN,17.26,47.06,1.37,68,3 of 3,2.74u,7.84,opens $17.26+ (2.2x ours): stake doubled
+2026-12-31,Warrnambool,8,,7,Celestial Splendor,WIN,7.42,33.96,1.62,81,1 of 3,1.62u,5.66,
+2026-12-31,Warrnambool,8,,7,Celestial Splendor,WIN,9.28,33.96,0.37,18,2 of 3,1.99u,5.66,
+2026-12-31,Warrnambool,8,,7,Celestial Splendor,WIN,12.46,33.96,1.99,100,3 of 3,3.98u,5.66,opens $12.46+ (2.2x ours): stake doubled
+2026-12-31,Warrnambool,8,,3,Epoch,WIN,11.71,15.01,0.98,49,1 of 1,0.98u,8.73,EARLY: $15 or shorter only
+2026-12-31,Warrnambool,8,,8,Normandy Peace,WIN,10.60,47.65,1.09,55,1 of 3,1.09u,7.94,
+2026-12-31,Warrnambool,8,,8,Normandy Peace,WIN,13.25,47.65,0.26,13,2 of 3,1.35u,7.94,
+2026-12-31,Warrnambool,8,,8,Normandy Peace,WIN,17.48,47.65,1.35,68,3 of 3,2.70u,7.94,opens $17.48+ (2.2x ours): stake doubled

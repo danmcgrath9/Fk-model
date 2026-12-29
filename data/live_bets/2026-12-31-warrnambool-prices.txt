@@ -1,0 +1,118 @@
+# Warrnambool Thu 31 Dec, official going, final fields; no market yet; PROVISIONAL: 22 runners without a rider
+1, Dunleer Lad, 0, 0
+1, Cowarrie, 0, 0
+1, Bjorson, 0, 0
+1, Maggie Moo, 0, 0
+1, Catch A Princess, 0, 0
+1, Moab, 0, 0
+1, Enzo Charley, 0, 0
+1, El Dudar, 0, 0
+1, Slivi Heaven, 0, 0
+1, Masbah, 0, 0
+1, Pistolero Pete, 0, 0
+1, Take Cover, 0, 0
+1, Superwill, 0, 0
+1, Our Zina, 0, 0
+2, Hughie's Spirit, 0, 0
+2, Blues Jazz, SCR
+2, Miss Delightful, 0, 0
+2, Jack Will, 0, 0
+2, Choice Encounter, 0, 0
+2, Holler's Vision, 0, 0
+2, Buchan Outkast, SCR
+2, Philly Idol, 0, 0
+2, Elusive Trinity, 0, 0
+2, Chancellor, 0, 0
+2, Workmate, 0, 0
+2, The Mad King, SCR
+2, On Her Own, 0, 0
+2, World Title, 0, 0
+2, Balgownie Miss, 0, 0
+2, Istvan, 0, 0
+2, The Manipulator, SCR
+2, Wookeeta, 0, 0
+3, It Sure Does, SCR
+3, Brutus Junius, 0, 0
+3, Set Boom, 0, 0
+3, Call Me Charlie, 0, 0
+3, Pacific Pixie, SCR
+3, Superior Dame, SCR
+3, Marcel, 0, 0
+3, Total Love, 0, 0
+3, Tikiela, 0, 0
+3, Stormy Reign, 0, 0
+3, Redfern Express, 0, 0
+3, Capital Heir, 0, 0
+3, Doubella, 0, 0
+3, She Excels, 0, 0
+3, Essence Of Irish, 0, 0
+3, East Indies, 0, 0
+3, She's Got Milliens, 0, 0
+4, Port Philip, 0, 0
+4, Lightning Express, 0, 0
+4, Last Raider, 0, 0
+4, Crossoverkid, 0, 0
+4, Dschingis Prestige, 0, 0
+4, No Rumours, 0, 0
+4, Pee Bee Noir, 0, 0
+4, Heidi High, 0, 0
+4, High Heeled, 0, 0
+4, Iron Legacy, 0, 0
+4, Te Taniwha, 0, 0
+4, Lord Timo, 0, 0
+4, I'mnodrummerboy, 0, 0
+4, Haiiro, 0, 0
+5, Lethal Thoughts, 0, 0
+5, Crafty Boss, 0, 0
+5, The Kill Club, 0, 0
+5, Ravenclaw, 0, 0
+5, Southern Crescent, 0, 0
+5, Thaimor, 0, 0
+5, Spiritualistic, 0, 0
+5, My Zephyr, 0, 0
+5, Wolf Twenty One, 0, 0
+5, Peace Centre, 0, 0
+5, Celibate, 0, 0
+5, Nightime Star, 0, 0
+5, Bazzar, 0, 0
+6, Hay Joe, 0, 0
+6, Thailess, 0, 0
+6, Life Sentence, 0, 0
+6, She's Impeccable, 0, 0
+6, Move The Torana, 0, 0
+6, Corro, 0, 0
+6, Brave Mission, 0, 0
+6, One Bound, 0, 0
+6, Komito, 0, 0
+6, Le Beau Gosse, 0, 0
+6, Lantana, 0, 0
+6, Zetheros, 0, 0
+6, Crickwood, 0, 0
+7, Ocean Beyond, 0, 0
+7, Van Roy, 0, 0
+7, Gregolimo, 0, 0
+7, Kisses From Kelly, 0, 0
+7, Foujita San, 0, 0
+7, Stonecoat, 0, 0
+7, Dashing Duchess, 0, 0
+7, Bullets High, 0, 0
+7, Tuff Tu Mus, 0, 0
+7, Flying Valley, 0, 0
+7, Amizetta, 0, 0
+7, Active Duty, 0, 0
+7, Think Like Paddy, 0, 0
+7, Taung, 0, 0
+7, King Leonidas, SCR
+8, Spanish Snitzel, 0, 0
+8, Rose Velvet, 0, 0
+8, Granite Hill, 0, 0
+8, The Daily Planet, 0, 0
+8, Epoch, 0, 0
+8, Celestial Splendor, 0, 0
+8, Contours, 0, 0
+8, Symphony Sista, 0, 0
+8, Gas Pocket, 0, 0
+8, Sadlers Symphony, 0, 0
+8, Shades Of Stardom, 0, 0
+8, Sophia's Legacy, 0, 0
+8, Normandy Peace, 0, 0

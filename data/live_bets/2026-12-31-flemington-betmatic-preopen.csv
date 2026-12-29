@@ -1,0 +1,62 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2026-12-31,Flemington,1,,4,Mount Sabyinyo,WIN,9.09,37.21,1.17,58,1 of 3,1.17u,6.20,metro fix
+2026-12-31,Flemington,1,,4,Mount Sabyinyo,WIN,11.36,37.21,0.20,10,2 of 3,1.37u,6.20,metro fix
+2026-12-31,Flemington,1,,4,Mount Sabyinyo,WIN,13.65,37.21,1.37,68,3 of 3,2.74u,6.20,metro fix; opens $13.65+ (2.2x ours): stake doubled
+2026-12-31,Flemington,1,,1,Silver Bullet,WIN,12.96,51.95,0.80,40,1 of 2,0.80u,8.66,metro fix
+2026-12-31,Flemington,1,,1,Silver Bullet,WIN,16.20,51.95,0.14,7,2 of 2,0.94u,8.66,metro fix
+2026-12-31,Flemington,1,,5,Vim Vitae,WIN,9.60,39.18,1.10,55,1 of 3,1.10u,6.53,metro fix
+2026-12-31,Flemington,1,,5,Vim Vitae,WIN,12.00,39.18,0.19,10,2 of 3,1.29u,6.53,metro fix
+2026-12-31,Flemington,1,,5,Vim Vitae,WIN,14.37,39.18,1.29,64,3 of 3,2.58u,6.53,metro fix; opens $14.37+ (2.2x ours): stake doubled
+2026-12-31,Flemington,2,,3,Harbour Town,WIN,8.72,35.79,1.22,61,1 of 3,1.22u,5.96,metro fix
+2026-12-31,Flemington,2,,3,Harbour Town,WIN,10.90,35.79,0.21,10,2 of 3,1.43u,5.96,metro fix
+2026-12-31,Flemington,2,,3,Harbour Town,WIN,13.13,35.79,1.43,72,3 of 3,2.86u,5.96,metro fix; opens $13.13+ (2.2x ours): stake doubled
+2026-12-31,Flemington,2,,7,Maisy,WIN,8.42,34.66,1.27,64,1 of 3,1.27u,5.78,metro fix
+2026-12-31,Flemington,2,,7,Maisy,WIN,10.53,34.66,0.22,11,2 of 3,1.49u,5.78,metro fix
+2026-12-31,Flemington,2,,7,Maisy,WIN,12.71,34.66,1.49,74,3 of 3,2.98u,5.78,metro fix; opens $12.71+ (2.2x ours): stake doubled
+2026-12-31,Flemington,2,,6,Overcast,WIN,7.05,29.33,1.55,78,1 of 3,1.55u,4.89,metro fix
+2026-12-31,Flemington,2,,6,Overcast,WIN,8.81,29.33,0.26,13,2 of 3,1.81u,4.89,metro fix
+2026-12-31,Flemington,2,,6,Overcast,WIN,10.76,29.33,1.81,90,3 of 3,3.62u,4.89,metro fix; opens $10.76+ (2.2x ours): stake doubled
+2026-12-31,Flemington,3,,8,Everain,WIN,11.57,46.68,0.90,45,1 of 3,0.90u,7.78,metro fix
+2026-12-31,Flemington,3,,8,Everain,WIN,14.46,46.68,0.16,8,2 of 3,1.06u,7.78,metro fix
+2026-12-31,Flemington,3,,8,Everain,WIN,17.12,46.68,1.06,53,3 of 3,2.12u,7.78,metro fix; opens $17.12+ (2.2x ours): stake doubled
+2026-12-31,Flemington,3,,2,Run Harry Run,WIN,5.89,24.75,1.90,95,1 of 3,1.90u,4.13,metro fix
+2026-12-31,Flemington,3,,2,Run Harry Run,WIN,7.36,24.75,0.31,16,2 of 3,2.21u,4.13,metro fix
+2026-12-31,Flemington,3,,2,Run Harry Run,WIN,9.08,24.75,2.21,110,3 of 3,4.42u,4.13,metro fix; opens $9.08+ (2.2x ours): stake doubled
+2026-12-31,Flemington,3,,4,Zou Sensation,WIN,7.52,31.15,1.44,72,1 of 3,1.44u,5.19,metro fix
+2026-12-31,Flemington,3,,4,Zou Sensation,WIN,9.40,31.15,0.25,12,2 of 3,1.69u,5.19,metro fix
+2026-12-31,Flemington,3,,4,Zou Sensation,WIN,11.43,31.15,1.69,84,3 of 3,3.38u,5.19,metro fix; opens $11.43+ (2.2x ours): stake doubled
+2026-12-31,Flemington,4,,1,Goldenstatewarrior,WIN,10.39,42.22,1.01,50,1 of 3,1.01u,7.04,metro fix
+2026-12-31,Flemington,4,,1,Goldenstatewarrior,WIN,12.99,42.22,0.18,9,2 of 3,1.19u,7.04,metro fix
+2026-12-31,Flemington,4,,1,Goldenstatewarrior,WIN,15.48,42.22,1.19,60,3 of 3,2.38u,7.04,metro fix; opens $15.48+ (2.2x ours): stake doubled
+2026-12-31,Flemington,4,,11,Inevitable Award,WIN,4.92,20.90,2.36,118,1 of 3,2.36u,3.48,metro fix
+2026-12-31,Flemington,4,,11,Inevitable Award,WIN,6.15,20.90,0.36,18,2 of 3,2.72u,3.48,metro fix
+2026-12-31,Flemington,4,,11,Inevitable Award,WIN,7.67,20.90,2.72,136,3 of 3,5.44u,3.48,metro fix; opens $7.67+ (2.2x ours): stake doubled
+2026-12-31,Flemington,4,,9,Silvasista,WIN,12.65,50.76,0.82,41,1 of 2,0.82u,8.46,metro fix
+2026-12-31,Flemington,4,,9,Silvasista,WIN,15.81,50.76,0.14,7,2 of 2,0.96u,8.46,metro fix
+2026-12-31,Flemington,5,,10,Prestar,WIN,24.61,94.84,0.41,20,1 of 2,0.41u,15.81,metro fix
+2026-12-31,Flemington,5,,10,Prestar,WIN,30.76,94.84,0.07,4,2 of 2,0.48u,15.81,metro fix
+2026-12-31,Flemington,5,,4,Royal Flare,WIN,7.73,15.01,1.40,70,1 of 3,1.40u,5.33,EARLY: $15 or shorter only; metro fix
+2026-12-31,Flemington,5,,4,Royal Flare,WIN,9.66,15.01,0.24,12,2 of 3,1.64u,5.33,EARLY: $15 or shorter only; metro fix
+2026-12-31,Flemington,5,,4,Royal Flare,WIN,11.72,15.01,1.64,82,3 of 3,3.28u,5.33,EARLY: $15 or shorter only; metro fix; opens $11.72+ (2.2x ours): stake doubled
+2026-12-31,Flemington,5,,15,Spirit Of Wealth,WIN,19.29,75.45,0.52,26,1 of 2,0.52u,12.58,metro fix
+2026-12-31,Flemington,5,,15,Spirit Of Wealth,WIN,24.11,75.45,0.10,5,2 of 2,0.62u,12.58,metro fix
+2026-12-31,Flemington,6,,12,Bad Blood,WIN,17.07,67.28,0.60,30,1 of 2,0.60u,11.21,metro fix
+2026-12-31,Flemington,6,,12,Bad Blood,WIN,21.34,67.28,0.10,5,2 of 2,0.70u,11.21,metro fix
+2026-12-31,Flemington,6,,4,Barari,WIN,14.35,15.01,0.46,23,1 of 1,0.46u,9.52,EARLY: $15 or shorter only; metro fix
+2026-12-31,Flemington,6,,18,Pray Tell,WIN,14.18,56.52,0.72,36,1 of 2,0.72u,9.42,metro fix
+2026-12-31,Flemington,6,,18,Pray Tell,WIN,17.73,56.52,0.13,6,2 of 2,0.85u,9.42,metro fix
+2026-12-31,Flemington,7,,2,Farcited,WIN,12.07,48.57,0.86,43,1 of 2,0.86u,8.10,metro fix
+2026-12-31,Flemington,7,,2,Farcited,WIN,15.09,48.57,0.15,8,2 of 2,1.01u,8.10,metro fix
+2026-12-31,Flemington,7,,12,Set Me Loose,WIN,11.22,45.37,0.93,46,1 of 3,0.93u,7.56,metro fix
+2026-12-31,Flemington,7,,12,Set Me Loose,WIN,14.03,45.37,0.16,8,2 of 3,1.09u,7.56,metro fix
+2026-12-31,Flemington,7,,12,Set Me Loose,WIN,16.64,45.37,1.09,55,3 of 3,2.18u,7.56,metro fix; opens $16.64+ (2.2x ours): stake doubled
+2026-12-31,Flemington,7,,3,Tallingas Immortal,WIN,14.14,56.36,0.73,36,1 of 2,0.73u,9.39,metro fix
+2026-12-31,Flemington,7,,3,Tallingas Immortal,WIN,17.68,56.36,0.13,6,2 of 2,0.86u,9.39,metro fix
+2026-12-31,Flemington,8,,2,Bardigrub,WIN,12.07,48.58,0.86,43,1 of 2,0.86u,8.10,metro fix
+2026-12-31,Flemington,8,,2,Bardigrub,WIN,15.09,48.58,0.15,8,2 of 2,1.01u,8.10,metro fix
+2026-12-31,Flemington,8,,1,I'm Foxing,WIN,11.14,45.05,0.94,47,1 of 3,0.94u,7.51,metro fix
+2026-12-31,Flemington,8,,1,I'm Foxing,WIN,13.93,45.05,0.16,8,2 of 3,1.10u,7.51,metro fix
+2026-12-31,Flemington,8,,1,I'm Foxing,WIN,16.52,45.05,1.10,55,3 of 3,2.20u,7.51,metro fix; opens $16.52+ (2.2x ours): stake doubled
+2026-12-31,Flemington,8,,8,Rubare,WIN,9.42,38.48,1.13,56,1 of 3,1.13u,6.41,metro fix
+2026-12-31,Flemington,8,,8,Rubare,WIN,11.78,38.48,0.19,10,2 of 3,1.32u,6.41,metro fix
+2026-12-31,Flemington,8,,8,Rubare,WIN,14.11,38.48,1.32,66,3 of 3,2.64u,6.41,metro fix; opens $14.11+ (2.2x ours): stake doubled
