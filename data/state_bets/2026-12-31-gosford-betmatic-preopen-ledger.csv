@@ -1,0 +1,53 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-31-gosford-r4-n2-s1,4,2,Secret Emperor,3.22,16.17,190,14301219,Notification has been scheduled.
+fk-2026-12-31-gosford-r7-n4-s1,7,4,Noble Pride,3.54,15.01,168,14301220,Notification has been scheduled.
+fk-2026-12-31-gosford-r7-n14-s1,7,14,Crimean General,3.90,15.01,148,14301221,Notification has been scheduled.
+fk-2026-12-31-gosford-r5-n5-s1,5,5,Glastonbury Girl,6.17,28.50,100,14301222,Notification has been scheduled.
+fk-2026-12-31-gosford-r2-n11-s1,2,11,Jeroboam,6.31,15.01,98,14301223,Notification has been scheduled.
+fk-2026-12-31-gosford-r5-n4-s1,5,4,Admire Me,7.06,32.36,86,14301224,Notification has been scheduled.
+fk-2026-12-31-gosford-r1-n4-s1,1,4,Broadway Affairs,7.42,33.92,81,14301225,Notification has been scheduled.
+fk-2026-12-31-gosford-r5-n1-s1,5,1,Humanity,7.41,33.89,81,14301226,Notification has been scheduled.
+fk-2026-12-31-gosford-r3-n9-s1,3,9,Virtuoso,7.77,35.46,77,14301227,Notification has been scheduled.
+fk-2026-12-31-gosford-r6-n11-s1,6,11,Adeleke,11.46,15.01,50,14301228,Notification has been scheduled.
+fk-2026-12-31-gosford-r2-n1-s1,2,1,Mens Rea,11.95,53.39,48,14301229,Notification has been scheduled.
+fk-2026-12-31-gosford-r6-n4-s1,6,4,Dingle Grey,13.13,58.39,44,14301230,Notification has been scheduled.
+fk-2026-12-31-gosford-r6-n9-s1,6,9,Take Flight,13.11,58.32,44,14301231,Notification has been scheduled.
+fk-2026-12-31-gosford-r2-n3-s1,2,3,Vatican,14.69,64.97,38,14301232,Notification has been scheduled.
+fk-2026-12-31-gosford-r3-n13-s1,3,13,Ole Olive,16.58,72.90,34,14301233,Notification has been scheduled.
+fk-2026-12-31-gosford-r1-n2-s1,1,2,Remember The Time,18.70,81.78,30,14301234,Notification has been scheduled.
+fk-2026-12-31-gosford-r7-n1-s1,7,1,Jonson,19.93,86.87,28,14301235,Notification has been scheduled.
+fk-2026-12-31-gosford-r3-n6-s1,3,6,Royal Wootton,12.08,15.01,26,14301236,Notification has been scheduled.
+fk-2026-12-31-gosford-r4-n10-s1,4,10,The Pacific,23.60,102.05,24,14301237,Notification has been scheduled.
+fk-2026-12-31-gosford-r4-n6-s1,4,6,Sandbi,28.59,122.44,20,14301238,Notification has been scheduled.
+fk-2026-12-31-gosford-r1-n8-s1,1,8,Perla Iberica,33.20,141.16,16,14301239,Notification has been scheduled.
+fk-2026-12-31-gosford-r4-n2-s4,4,2,Secret Emperor,5.93,16.17,245,14301240,Notification has been scheduled.
+fk-2026-12-31-gosford-r7-n4-s4,7,4,Noble Pride,6.48,15.01,219,14301241,Notification has been scheduled.
+fk-2026-12-31-gosford-r7-n14-s4,7,14,Crimean General,7.12,15.01,194,14301242,Notification has been scheduled.
+fk-2026-12-31-gosford-r5-n5-s3,5,5,Glastonbury Girl,10.45,28.50,122,14301243,Notification has been scheduled.
+fk-2026-12-31-gosford-r2-n11-s3,2,11,Jeroboam,10.67,15.01,119,14301244,Notification has been scheduled.
+fk-2026-12-31-gosford-r5-n4-s3,5,4,Admire Me,11.87,32.36,105,14301245,Notification has been scheduled.
+fk-2026-12-31-gosford-r1-n4-s3,1,4,Broadway Affairs,12.44,33.92,100,14301246,Notification has been scheduled.
+fk-2026-12-31-gosford-r5-n1-s3,5,1,Humanity,12.43,33.89,100,14301247,Notification has been scheduled.
+fk-2026-12-31-gosford-r3-n9-s3,3,9,Virtuoso,13.01,35.46,94,14301248,Notification has been scheduled.
+fk-2026-12-31-gosford-r4-n2-s3,4,2,Secret Emperor,4.25,16.17,40,14301249,Notification has been scheduled.
+fk-2026-12-31-gosford-r7-n4-s3,7,4,Noble Pride,4.68,15.01,36,14301250,Notification has been scheduled.
+fk-2026-12-31-gosford-r7-n14-s3,7,14,Crimean General,5.15,15.01,33,14301251,Notification has been scheduled.
+fk-2026-12-31-gosford-r2-n11-s2,2,11,Jeroboam,7.89,15.01,22,14301252,Notification has been scheduled.
+fk-2026-12-31-gosford-r5-n5-s2,5,5,Glastonbury Girl,7.71,28.50,22,14301253,Notification has been scheduled.
+fk-2026-12-31-gosford-r5-n4-s2,5,4,Admire Me,8.82,32.36,20,14301254,Notification has been scheduled.
+fk-2026-12-31-gosford-r1-n4-s2,1,4,Broadway Affairs,9.28,33.92,18,14301255,Notification has been scheduled.
+fk-2026-12-31-gosford-r3-n9-s2,3,9,Virtuoso,9.71,35.46,18,14301256,Notification has been scheduled.
+fk-2026-12-31-gosford-r5-n1-s2,5,1,Humanity,9.26,33.89,18,14301257,Notification has been scheduled.
+fk-2026-12-31-gosford-r4-n2-s2,4,2,Secret Emperor,4.00,16.17,16,14301258,Notification has been scheduled.
+fk-2026-12-31-gosford-r7-n4-s2,7,4,Noble Pride,4.00,15.01,16,14301259,Notification has been scheduled.
+fk-2026-12-31-gosford-r7-n14-s2,7,14,Crimean General,4.12,15.01,14,14301260,Notification has been scheduled.
+fk-2026-12-31-gosford-r2-n1-s2,2,1,Mens Rea,14.94,53.39,12,14301261,Notification has been scheduled.
+fk-2026-12-31-gosford-r2-n3-s2,2,3,Vatican,18.36,64.97,10,14301262,Notification has been scheduled.
+fk-2026-12-31-gosford-r6-n4-s2,6,4,Dingle Grey,16.41,58.39,10,14301263,Notification has been scheduled.
+fk-2026-12-31-gosford-r6-n9-s2,6,9,Take Flight,16.39,58.32,10,14301264,Notification has been scheduled.
+fk-2026-12-31-gosford-r3-n13-s2,3,13,Ole Olive,20.72,72.90,8,14301265,Notification has been scheduled.
+fk-2026-12-31-gosford-r1-n2-s2,1,2,Remember The Time,23.38,81.78,7,14301266,Notification has been scheduled.
+fk-2026-12-31-gosford-r7-n1-s2,7,1,Jonson,24.91,86.87,7,14301267,Notification has been scheduled.
+fk-2026-12-31-gosford-r4-n10-s2,4,10,The Pacific,29.50,102.05,6,14301268,Notification has been scheduled.
+fk-2026-12-31-gosford-r1-n8-s2,1,8,Perla Iberica,41.50,141.16,4,14301269,Notification has been scheduled.
+fk-2026-12-31-gosford-r4-n6-s2,4,6,Sandbi,35.74,122.44,4,14301271,Notification has been scheduled.
