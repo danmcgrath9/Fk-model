@@ -1,0 +1,84 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2027-01-02,Eagle Farm,1,,1,Shiny New Deel,WIN,9.66,39.64,1.54,77,1 of 3,1.54u,6.61,
+2027-01-02,Eagle Farm,1,,1,Shiny New Deel,WIN,12.07,39.64,0.24,12,2 of 3,1.78u,6.61,
+2027-01-02,Eagle Farm,1,,1,Shiny New Deel,WIN,14.54,39.64,1.78,89,3 of 3,3.56u,6.61,opens $14.54+ (2.2x ours): stake doubled
+2027-01-02,Eagle Farm,1,,14,Tempranillo,WIN,5.94,24.99,2.65,132,1 of 3,2.65u,4.17,
+2027-01-02,Eagle Farm,1,,14,Tempranillo,WIN,7.43,24.99,0.39,20,2 of 3,3.04u,4.17,
+2027-01-02,Eagle Farm,1,,14,Tempranillo,WIN,9.17,24.99,3.04,152,3 of 3,6.08u,4.17,opens $9.17+ (2.2x ours): stake doubled
+2027-01-02,Eagle Farm,1,,2,Trevenson,WIN,12.73,51.55,1.14,57,1 of 2,1.14u,8.59,
+2027-01-02,Eagle Farm,1,,2,Trevenson,WIN,15.91,51.55,0.19,10,2 of 2,1.33u,8.59,
+2027-01-02,Eagle Farm,2,,8,Benzou,WIN,8.98,36.99,1.67,84,1 of 3,1.67u,6.16,
+2027-01-02,Eagle Farm,2,,8,Benzou,WIN,11.23,36.99,0.26,13,2 of 3,1.93u,6.16,
+2027-01-02,Eagle Farm,2,,8,Benzou,WIN,13.57,36.99,1.93,96,3 of 3,3.86u,6.16,opens $13.57+ (2.2x ours): stake doubled
+2027-01-02,Eagle Farm,2,,4,Vintage Vibes,WIN,13.41,54.18,1.08,54,1 of 2,1.08u,9.03,
+2027-01-02,Eagle Farm,2,,4,Vintage Vibes,WIN,16.76,54.18,0.18,9,2 of 2,1.26u,9.03,
+2027-01-02,Eagle Farm,2,,11,Yoyo Yeezy,WIN,3.48,15.01,4.48,224,1 of 4,4.48u,2.64,EARLY: $15 or shorter only; opens under $4: edge 1.15
+2027-01-02,Eagle Farm,2,,11,Yoyo Yeezy,WIN,4.00,15.01,0.26,13,2 of 4,4.74u,2.64,EARLY: $15 or shorter only
+2027-01-02,Eagle Farm,2,,11,Yoyo Yeezy,WIN,4.60,15.01,0.58,29,3 of 4,5.32u,2.64,EARLY: $15 or shorter only
+2027-01-02,Eagle Farm,2,,11,Yoyo Yeezy,WIN,5.81,15.01,4.68,234,4 of 4,10.00u,2.64,EARLY: $15 or shorter only; opens $5.81+ (2.2x ours): stake doubled
+2027-01-02,Eagle Farm,3,,3,Berkshire,WIN,6.90,15.01,2.23,112,1 of 3,2.23u,4.80,EARLY: $15 or shorter only
+2027-01-02,Eagle Farm,3,,3,Berkshire,WIN,8.62,15.01,0.34,17,2 of 3,2.57u,4.80,EARLY: $15 or shorter only
+2027-01-02,Eagle Farm,3,,3,Berkshire,WIN,10.57,15.01,2.57,128,3 of 3,5.14u,4.80,EARLY: $15 or shorter only; opens $10.57+ (2.2x ours): stake doubled
+2027-01-02,Eagle Farm,3,,5,Crescendoed,WIN,9.61,39.47,1.55,78,1 of 3,1.55u,6.58,
+2027-01-02,Eagle Farm,3,,5,Crescendoed,WIN,12.01,39.47,0.24,12,2 of 3,1.79u,6.58,
+2027-01-02,Eagle Farm,3,,5,Crescendoed,WIN,14.48,39.47,1.79,90,3 of 3,3.58u,6.58,opens $14.48+ (2.2x ours): stake doubled
+2027-01-02,Eagle Farm,3,,6,Happy Masters,WIN,4.73,15.01,3.47,174,1 of 3,3.47u,3.35,EARLY: $15 or shorter only
+2027-01-02,Eagle Farm,3,,6,Happy Masters,WIN,5.91,15.01,0.48,24,2 of 3,3.95u,3.35,EARLY: $15 or shorter only
+2027-01-02,Eagle Farm,3,,6,Happy Masters,WIN,7.37,15.01,3.95,198,3 of 3,7.90u,3.35,EARLY: $15 or shorter only; opens $7.37+ (2.2x ours): stake doubled
+2027-01-02,Eagle Farm,4,,15,Better Not Slip,WIN,8.70,35.89,1.73,86,1 of 3,1.73u,5.98,
+2027-01-02,Eagle Farm,4,,15,Better Not Slip,WIN,10.88,35.89,0.27,14,2 of 3,2.00u,5.98,
+2027-01-02,Eagle Farm,4,,15,Better Not Slip,WIN,13.16,35.89,2.00,100,3 of 3,4.00u,5.98,opens $13.16+ (2.2x ours): stake doubled
+2027-01-02,Eagle Farm,4,,8,Military Tycoon,WIN,9.56,39.26,1.56,78,1 of 3,1.56u,6.54,
+2027-01-02,Eagle Farm,4,,8,Military Tycoon,WIN,11.95,39.26,0.24,12,2 of 3,1.80u,6.54,
+2027-01-02,Eagle Farm,4,,8,Military Tycoon,WIN,14.40,39.26,1.80,90,3 of 3,3.60u,6.54,opens $14.40+ (2.2x ours): stake doubled
+2027-01-02,Eagle Farm,4,,6,Without Parallel,WIN,6.75,15.01,2.29,114,1 of 3,2.29u,4.70,EARLY: $15 or shorter only
+2027-01-02,Eagle Farm,4,,6,Without Parallel,WIN,8.44,15.01,0.35,18,2 of 3,2.64u,4.70,EARLY: $15 or shorter only
+2027-01-02,Eagle Farm,4,,6,Without Parallel,WIN,10.34,15.01,2.64,132,3 of 3,5.28u,4.70,EARLY: $15 or shorter only; opens $10.34+ (2.2x ours): stake doubled
+2027-01-02,Eagle Farm,5,,3,Miss Black Betty,WIN,4.86,20.64,3.36,168,1 of 3,3.36u,3.44,
+2027-01-02,Eagle Farm,5,,3,Miss Black Betty,WIN,6.08,20.64,0.46,23,2 of 3,3.82u,3.44,
+2027-01-02,Eagle Farm,5,,3,Miss Black Betty,WIN,7.57,20.64,3.82,191,3 of 3,7.64u,3.44,opens $7.57+ (2.2x ours): stake doubled
+2027-01-02,Eagle Farm,5,,1,Mr Bohemian,WIN,12.24,49.69,1.19,60,1 of 2,1.19u,8.28,
+2027-01-02,Eagle Farm,5,,1,Mr Bohemian,WIN,15.30,49.69,0.19,10,2 of 2,1.38u,8.28,
+2027-01-02,Eagle Farm,5,,4,Ted Lasso,WIN,9.44,38.81,1.58,79,1 of 3,1.58u,6.47,
+2027-01-02,Eagle Farm,5,,4,Ted Lasso,WIN,11.80,38.81,0.25,12,2 of 3,1.83u,6.47,
+2027-01-02,Eagle Farm,5,,4,Ted Lasso,WIN,14.24,38.81,1.83,92,3 of 3,3.66u,6.47,opens $14.24+ (2.2x ours): stake doubled
+2027-01-02,Eagle Farm,6,,3,Daggers,WIN,4.70,20.01,3.49,174,1 of 3,3.49u,3.33,
+2027-01-02,Eagle Farm,6,,3,Daggers,WIN,5.88,20.01,0.48,24,2 of 3,3.97u,3.33,
+2027-01-02,Eagle Farm,6,,3,Daggers,WIN,7.34,20.01,3.97,198,3 of 3,7.94u,3.33,opens $7.34+ (2.2x ours): stake doubled
+2027-01-02,Eagle Farm,6,,6,Restonica,WIN,11.93,48.49,1.22,61,1 of 2,1.22u,8.08,
+2027-01-02,Eagle Farm,6,,6,Restonica,WIN,14.91,48.49,0.20,10,2 of 2,1.42u,8.08,
+2027-01-02,Eagle Farm,6,,13,Scheherazade,WIN,13.29,53.71,1.09,55,1 of 2,1.09u,8.95,
+2027-01-02,Eagle Farm,6,,13,Scheherazade,WIN,16.61,53.71,0.18,9,2 of 2,1.27u,8.95,
+2027-01-02,Eagle Farm,7,,5,Nepo Baby,WIN,20.39,80.72,0.70,35,1 of 2,0.70u,13.45,
+2027-01-02,Eagle Farm,7,,5,Nepo Baby,WIN,25.49,80.72,0.11,6,2 of 2,0.81u,13.45,
+2027-01-02,Eagle Farm,7,,2,Spiethtacular,WIN,12.88,52.14,1.13,56,1 of 2,1.13u,8.69,
+2027-01-02,Eagle Farm,7,,2,Spiethtacular,WIN,16.10,52.14,0.18,9,2 of 2,1.31u,8.69,
+2027-01-02,Eagle Farm,7,,9,Sword Of Legacy,WIN,9.97,15.01,1.49,74,1 of 3,1.49u,6.81,EARLY: $15 or shorter only
+2027-01-02,Eagle Farm,7,,9,Sword Of Legacy,WIN,12.46,15.01,0.23,12,2 of 3,1.72u,6.81,EARLY: $15 or shorter only
+2027-01-02,Eagle Farm,7,,9,Sword Of Legacy,WIN,14.98,15.01,1.72,86,3 of 3,3.44u,6.81,EARLY: $15 or shorter only; opens $14.98+ (2.2x ours): stake doubled
+2027-01-02,Eagle Farm,8,,1,Kickup Rocky,WIN,9.91,40.64,1.50,75,1 of 3,1.50u,6.77,
+2027-01-02,Eagle Farm,8,,1,Kickup Rocky,WIN,12.39,40.64,0.23,12,2 of 3,1.73u,6.77,
+2027-01-02,Eagle Farm,8,,1,Kickup Rocky,WIN,14.91,40.64,1.73,86,3 of 3,3.46u,6.77,opens $14.91+ (2.2x ours): stake doubled
+2027-01-02,Eagle Farm,8,,5,Legality,WIN,8.39,15.01,1.80,90,1 of 3,1.80u,5.78,EARLY: $15 or shorter only
+2027-01-02,Eagle Farm,8,,5,Legality,WIN,10.49,15.01,0.28,14,2 of 3,2.08u,5.78,EARLY: $15 or shorter only
+2027-01-02,Eagle Farm,8,,5,Legality,WIN,12.72,15.01,2.08,104,3 of 3,4.16u,5.78,EARLY: $15 or shorter only; opens $12.72+ (2.2x ours): stake doubled
+2027-01-02,Eagle Farm,8,,11,Spicy Miss,WIN,6.68,27.91,2.32,116,1 of 3,2.32u,4.65,
+2027-01-02,Eagle Farm,8,,11,Spicy Miss,WIN,8.35,27.91,0.35,18,2 of 3,2.67u,4.65,
+2027-01-02,Eagle Farm,8,,11,Spicy Miss,WIN,10.24,27.91,2.67,134,3 of 3,5.34u,4.65,opens $10.24+ (2.2x ours): stake doubled
+2027-01-02,Eagle Farm,9,,9,Diamond Epic,WIN,9.63,39.55,1.54,77,1 of 3,1.54u,6.59,
+2027-01-02,Eagle Farm,9,,9,Diamond Epic,WIN,12.04,39.55,0.25,12,2 of 3,1.79u,6.59,
+2027-01-02,Eagle Farm,9,,9,Diamond Epic,WIN,14.51,39.55,1.79,90,3 of 3,3.58u,6.59,opens $14.51+ (2.2x ours): stake doubled
+2027-01-02,Eagle Farm,9,,11,Draw Attention,WIN,13.55,54.73,1.07,54,1 of 2,1.07u,9.12,
+2027-01-02,Eagle Farm,9,,11,Draw Attention,WIN,16.94,54.73,0.17,8,2 of 2,1.24u,9.12,
+2027-01-02,Eagle Farm,9,,7,Private Legacy,WIN,5.09,21.58,3.17,158,1 of 3,3.17u,3.60,
+2027-01-02,Eagle Farm,9,,7,Private Legacy,WIN,6.36,21.58,0.45,22,2 of 3,3.62u,3.60,
+2027-01-02,Eagle Farm,9,,7,Private Legacy,WIN,7.92,21.58,3.62,181,3 of 3,7.24u,3.60,opens $7.92+ (2.2x ours): stake doubled
+2027-01-02,Eagle Farm,10,,11,Noble Decree,WIN,7.69,31.92,1.98,99,1 of 3,1.98u,5.32,
+2027-01-02,Eagle Farm,10,,11,Noble Decree,WIN,9.61,31.92,0.30,15,2 of 3,2.28u,5.32,
+2027-01-02,Eagle Farm,10,,11,Noble Decree,WIN,11.71,31.92,2.28,114,3 of 3,4.56u,5.32,opens $11.71+ (2.2x ours): stake doubled
+2027-01-02,Eagle Farm,10,,4,Tasoraay,WIN,10.99,44.86,1.34,67,1 of 3,1.34u,7.48,
+2027-01-02,Eagle Farm,10,,4,Tasoraay,WIN,13.74,44.86,0.21,10,2 of 3,1.55u,7.48,
+2027-01-02,Eagle Farm,10,,4,Tasoraay,WIN,16.45,44.86,1.55,78,3 of 3,3.10u,7.48,opens $16.45+ (2.2x ours): stake doubled
+2027-01-02,Eagle Farm,10,,7,Ten Deep,WIN,10.41,42.57,1.42,71,1 of 3,1.42u,7.09,
+2027-01-02,Eagle Farm,10,,7,Ten Deep,WIN,13.01,42.57,0.23,12,2 of 3,1.65u,7.09,
+2027-01-02,Eagle Farm,10,,7,Ten Deep,WIN,15.61,42.57,1.65,82,3 of 3,3.30u,7.09,opens $15.61+ (2.2x ours): stake doubled

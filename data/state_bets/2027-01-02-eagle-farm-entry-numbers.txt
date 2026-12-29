@@ -1,0 +1,151 @@
+1|15|Koruto|True|False
+1|3|Harbourmaster|False|False
+1|19|Fagin|True|False
+1|16|Kapakiri|True|False
+1|5|Pulveriser|False|False
+1|4|Luskaire|False|False
+1|12|Ready For The Trip|False|False
+1|1|Shiny New Deel|False|False
+1|2|Trevenson|False|False
+1|10|October|False|False
+1|7|Lupine|False|False
+1|6|Easy Love|False|False
+1|14|Tempranillo|False|False
+1|18|Angel Feet|True|False
+1|9|Cobra Club|False|False
+1|11|Swing State|False|False
+1|17|Golden Eyes|True|False
+1|13|Mr Worthington|False|False
+1|8|The Wheelbarrow|False|False
+2|3|Generous Harry|False|False
+2|13|Bring Me Saki|True|False
+2|10|Thankyou Henry|False|False
+2|1|Celui|False|False
+2|2|Shirvington|False|False
+2|6|Surprise Honey|False|False
+2|5|Heart And Spirit|False|False
+2|11|Yoyo Yeezy|False|False
+2|8|Benzou|False|False
+2|9|Sea Admiral|False|False
+2|7|Zavega|False|False
+2|4|Vintage Vibes|False|False
+2|12|High Prophet|False|False
+3|1|Iconic Scenes|False|False
+3|8|Better Be Done|False|False
+3|5|Crescendoed|False|False
+3|7|Venus Invicta|False|False
+3|4|Cool Doodie|False|False
+3|6|Happy Masters|False|False
+3|2|Chayse 'n' Mishani|False|False
+3|3|Berkshire|False|False
+4|11|Termagant|False|False
+4|7|Fragile Love|False|False
+4|10|Pipistrelle|False|False
+4|9|Neil|False|False
+4|13|Kingdom Undersiege|False|False
+4|21|Ramp It Up|True|False
+4|12|Cutepi|False|False
+4|6|Without Parallel|False|False
+4|4|Grammar Lad|False|False
+4|15|Better Not Slip|False|False
+4|5|Impervious|False|False
+4|16|Kujenga|False|False
+4|19|Luva Flutta|True|False
+4|17|Millennium Blade|True|False
+4|14|Keep It Real|False|False
+4|1|Call Da Vinci|False|False
+4|8|Military Tycoon|False|False
+4|20|Shady Road|True|False
+4|3|Vintage Vibes|False|False
+4|18|Satomi|True|False
+5|12|Paula|False|False
+5|7|Spirit Of Torque|False|False
+5|6|King's Coin|False|False
+5|11|Vela Fortune|False|False
+5|10|Dance Day|False|False
+5|1|Mr Bohemian|False|False
+5|13|Opulent Legacy|False|False
+5|9|Alto Luna|False|False
+5|3|Miss Black Betty|False|False
+5|4|Ted Lasso|False|False
+5|8|I Really Think So|False|False
+5|2|Flying Forward|False|False
+5|5|The Autumn Affair|False|False
+6|10|Eye Of The Eagle|False|False
+6|5|Robusto|False|False
+6|12|Liberty Steps|False|False
+6|8|Battlefield|False|False
+6|2|Tavs|False|False
+6|6|Restonica|False|False
+6|1|Kintyre|False|False
+6|7|Lord Penman|False|False
+6|3|Daggers|False|False
+6|4|King Of Minto|False|False
+6|13|Scheherazade|False|False
+6|9|Metaphorically|False|False
+6|11|Little Fella|False|False
+7|3|Wanda Rox|False|False
+7|15|Fragile Love|False|False
+7|4|Poster Girl|False|False
+7|1|Savagery Vibe|False|False
+7|10|Balance The Books|False|False
+7|18|Trafalgar Square|False|False
+7|12|Acapulco Girl|False|False
+7|7|Surprise Honey|False|False
+7|6|Just Precious|False|False
+7|16|Jellicious|False|False
+7|2|Spiethtacular|False|False
+7|14|Without Parallel|False|False
+7|13|Chix|False|False
+7|11|Ernaux|False|False
+7|8|Sylph|False|False
+7|5|Nepo Baby|False|False
+7|9|Sword Of Legacy|False|False
+7|17|Shady Road|False|False
+8|9|Legenderry|False|False
+8|14|Star Of The Bar|False|False
+8|1|Kickup Rocky|False|False
+8|8|Harry's Back|False|False
+8|13|Dream Roca|False|False
+8|7|Acacia Ridge|False|False
+8|12|Beautiful You|False|False
+8|10|Cherry Bomshell|False|False
+8|6|Submarine Mission|False|False
+8|15|Satomi|False|False
+8|5|Legality|False|False
+8|2|Martist|False|False
+8|11|Spicy Miss|False|False
+8|4|Cool Gent|False|False
+8|3|Boomtowns|False|False
+9|3|Our Anchorage|False|False
+9|2|Fawkner Park|False|False
+9|10|Fortune|False|False
+9|1|Etna Rosso|False|False
+9|7|Private Legacy|False|False
+9|9|Diamond Epic|False|False
+9|13|Prince Levi|False|False
+9|12|Leg Drive|False|False
+9|5|You Wahng|False|False
+9|8|Sun Worshipper|False|False
+9|11|Draw Attention|False|False
+9|4|Kaluakoi|False|False
+9|14|Highgrove Rose|False|False
+9|6|Viking Invasion|False|False
+10|10|Eye Of The Eagle|False|False
+10|12|Shihab|False|False
+10|1|Blazing Harry|False|False
+10|9|Aberlour|False|False
+10|14|Just Flying|False|False
+10|5|Jonny Da Wolf|False|False
+10|2|Thunderlips|False|False
+10|16|Heavenly Impact|False|False
+10|11|Noble Decree|False|False
+10|15|Chief In Charge|False|False
+10|4|Tasoraay|False|False
+10|7|Ten Deep|False|False
+10|18|Little Fella|True|False
+10|13|Highvol|False|False
+10|6|Kohler Kid|False|False
+10|3|Call Da Vinci|False|False
+10|17|Worthy Enuff|True|False
+10|8|Hillier|False|False
