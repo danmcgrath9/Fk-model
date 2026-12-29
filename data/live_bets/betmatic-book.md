@@ -1878,3 +1878,10 @@ Sat 14 Nov is priced by the model with no hand shade for the leader bias.
 
 TAB is the rest of the total: the bot's bets, TAB's own pending lists and his TAB receipts. The "bk" field in the scratch bet file is the best price at
 the time, not where the bet was placed: never use it for this.
+
+## Tuesday 29 Dec settled (Wed 30 Dec, 5:20am)
+
+- Real money: 6 bets, 1 won, $696.00 staked, $713.93 back, **+$17.93**. BetMatic's own figures for the three it placed that ran (Silver Serenade
+  +$468.93 after 6%, Bivouella -$138, Four Inthe Morning -$66); hand bets: Couldthisbetheone -$50, the two multis -$156 and -$41.
+- Refunds, $404: Legin $67 (scratched) and Egotistic $145 (Bowraville abandoned), both "Voided" on BetMatic; Hustle In Heels $192 (hand bet, scratched).
+- 21 Oct to Tue 29 Dec: 69 bets, 19 won, $7,289.50 staked, +$6,703.21, ROI +92%. TAB: 58 bets, 14 won, $5,493.00 staked, +$4,096.47.

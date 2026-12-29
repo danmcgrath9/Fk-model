@@ -22,3 +22,6 @@ Pending list at 7:46pm: cash $4,082.27; pending $2,007 (Tuesday gallops $1,100, 
 Tue 29 Dec, 7:20am: SCRATCHED (Betwatch): Hustle In Heels (Yarra Valley R8, 4:33am) $192 and Legin (Bowraville R2, 7:13am) $67, both refunds, $259.
 **Tuesday is now 7 bets, $841,** collect $4,714.14 if all win, before deductions. Late scratchings after his bets in Yarra Valley R1 (Monumentum) and R6
 (Couldthisbetheone): expect deductions there.
+
+SETTLED (Wed 30 Dec, 5:20am): 6 bets, 1 won, $696 staked, **+$17.93**. Silver Serenade (Corowa R1, bot) $245 at $3.10 paid $713.93 after 6%; Bivouella -$138, Four
+Inthe Morning -$66, Couldthisbetheone -$50, multis -$156 and -$41. Refunds $404: Hustle In Heels $192, Legin $67, Egotistic $145.

@@ -34,6 +34,10 @@ reported. Totals only; no per-runner market data is kept here.
 | Mon 28 Dec 2026 | SA | Naracoorte | 2 | 1 | 1.53u | +11.11u | 2 of 2 |
 | Mon 28 Dec 2026 | WA | Bunbury | 0 | 0 | 0.00u | 0.00u | |
 | **Mon 28 Dec 2026** | **All other states** | | **7** | **3** | **12.55u** | **+25.19u (+$1,260)** | **7 of 7** |
+| Tue 29 Dec 2026 | NSW | Corowa | 1 | 1 | 4.90u | +9.38u | 1 of 1 |
+| Tue 29 Dec 2026 | NSW | Gosford | 2 | 0 | 4.91u | -4.91u | 1 of 2 |
+| Tue 29 Dec 2026 | NSW | Bowraville (abandoned from R3) | 0 | 0 | 0.00u | 0.00u | |
+| **Tue 29 Dec 2026** | **All other states** | | **3** | **1** | **9.81u** | **+4.47u (+$224)** | **2 of 3** |
 
 Wed 23 Dec notes: two opening bets were scratched and are void (Canterbury R2, Ipswich R5). The Canterbury R2 winner's
 payout is before the deduction for that scratching. BetMatic placed nothing on these meetings (they opened before the
@@ -64,6 +68,10 @@ Since 23 Dec the other states are 43 bets, 11 won, 97.21u staked, +134.12u (+$6,
 Mon 28 Dec notes: all three winners ran in races scratched after TAB opened. Mandy Canrun is at TAB's real payout (13% off, confirmed by BetMatic: $6.50 paid $5.655); Down Under
 Stunnah and Ratnaraj are before any deduction. Since 23 Dec the other states are 50 bets, 14 won, 109.76u staked, +159.31u (+$7,966).
 With Victoria (Stony Creek: 3 bets, 2 won, 3.65u, +24.21u, before deductions) the country was 10 bets, 5 won, 16.20u staked, +49.40u (+$2,470).
+
+Tue 29 Dec notes: Silver Serenade is at TAB's real payout (6% off, confirmed by BetMatic: $3.10 paid $2.914). Egotistic (Bowraville R4) is void: the meeting was
+abandoned from R3. Since 23 Dec the other states are 53 bets, 15 won, 119.57u staked, +163.78u (+$8,189). With Victoria (Yarra Glen: 2 bets, 0 won, 4.11u,
+-4.11u; three opening bets scratched and void) the country was 5 bets, 1 won, 13.92u staked, +0.36u (+$18).
 
 ## Betfair rules (paper, at Betfair SP), other states, day by day
 
