@@ -29,6 +29,6 @@ Before these, timed from BetMatic firing: Corowa R1 56 seconds, Bowraville R4 64
   version, running and logged in, and BetMatic still said "The bot is outdated". Does a Mac need someone at the machine for it to install?
 - **Flemington R3 (Thu 31 Dec), opened 11:50:24am Tue 29 Dec, Everain $15:** orders fired 11:50:28, reached the bot 11:50:31, first price 11:50:33 (2 seconds, against 12 to 19 on Monday), placing 11:50:35, TAB
   accepted $45 at 11:50:50. The second order on the same horse ($8, placing 11:50:38) was rejected at the same second as the first was accepted.
-- **Flemington R4 (Thu 31 Dec), opened 11:55:48am Tue 29 Dec, Inevitable Award $6.00:** fired 11:55:50, reached the bot 11:55:53, first price 11:55:58, in review 11:55:59, TAB rejected $118 at 11:56:11.
-  The bot was quick (8 seconds from fire to bet); the loss was TAB's decision, not the bot's.
+- **Flemington R4 (Thu 31 Dec), opened 11:55:48am Tue 29 Dec, Inevitable Award $6.00:** fired 11:55:50, reached the bot 11:55:53, first price 11:55:58, in review 11:55:59, "not accepted" ($118) at 11:56:11.
+  The bot was quick (8 seconds from fire to bet). The price was on its way from $6.00 to $3.90; most likely it moved during the 12-second review (founder's reading).
 - **Flemington R2 (Thu 31 Dec), opened 12:05:42pm Tue 29 Dec, Maisy $9:** reached the bot 12:05:50, first price 12:05:56, placing 12:05:58, accepted 12:06:11 at $9.50, $64 in full.

@@ -18,7 +18,7 @@ OPENED = ["sportsbet", "noisy", "pulsebet", "surge", "betdeluxe", "betnation", "
           "palmerbet", "elitebet", "betright", "swiftbet", "wishbet", "picnicbet", "crownbet", "realbookie"]
 TO_OPEN = ["colossalbet", "ponybet", "upcoz", "puntx", "fatbet", "upyago", "chasebet", "starsports"]
 MAJ = ["tab", "sportsbet", "ladbrokes", "neds", "pointsbet", "unibet", "betr"]
-ALIAS = {"newcastle": "beaumont", "morphettville": "morphettvilleparks", "yarravalley": "yarraglen", "geraldtont": "geraldton"}
+ALIAS = {"newcastle": "beaumont", "morphettville": "morphettvilleparks", "yarravalley": "yarraglen", "geraldtont": "geraldton", "murraybridge": "murraybridgegh"}
 norm = lambda s: re.sub(r"[^a-z0-9]", "", re.sub(r"\s*\(\d+e\)\s*$", "", s).lower())
 
 

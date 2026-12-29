@@ -56,3 +56,7 @@ the race, not only the ones the feed says are due.
 **KEEP ORDERS OPEN UNTIL THE MARKET OPENS (founder, 29 Dec 2026, 11:23am, to all the models: "Tell all models to keep orders open if the market hasn't opened"):**
 an order waiting on a market that has not opened stays on, however late the open is. Our orders carry no end time and nothing cancels them on a
 timer; keep it that way. The only cancel before an open is an order on a scratched horse (his 28 Dec rule).
+
+**"NOT ACCEPTED" USUALLY MEANS THE PRICE MOVED (founder, 29 Dec 2026, 12:13pm: "I think it's when they move the price so quick, not a rejection"):** BetMatic shows the same "Bet Rejected (Your bet
+has not been accepted.)" for a price that moved during TAB's review and for a real refusal. Check how the price moved straight after the open first. If it moved, say "TAB moved the price before it went through"; call it a refusal,
+or raise the minimum bet rule, only when the price held steady.
