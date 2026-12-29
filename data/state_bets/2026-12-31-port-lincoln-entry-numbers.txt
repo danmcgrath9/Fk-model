@@ -1,0 +1,128 @@
+1|2|Great City|False|False
+1|6|Crimson Waltz|False|False
+1|10|Social Dancer|False|False
+1|4|Social Storm|False|False
+1|14|La Perentie|True|False
+1|1|Chappa|False|False
+1|11|Velocity Rose|False|False
+1|13|Fomenter|True|False
+1|9|Queen's Counsel|False|False
+1|8|Here She Is|False|False
+1|5|Artful Flojo|False|False
+1|3|Sauntering|False|False
+1|7|Fear The Zou|False|False
+1|12|Hammertime|False|False
+2|13|Defiant Caesour|True|False
+2|2|Uncle Tedda|False|False
+2|11|Toast For Becky|False|False
+2|15|Gerace|True|False
+2|6|Alabama Award|False|False
+2|14|Penny Pedrille|True|False
+2|8|Justa Voucher|False|False
+2|7|Artful Miss|False|False
+2|9|Silent Echo|False|False
+2|10|Spreadsheets|False|False
+2|1|I Am Ole|False|False
+2|4|Vaulted|False|False
+2|3|End In Tears|False|False
+2|12|Diamond Dawn|False|False
+2|5|Zen Rebel|False|False
+3|2|My Mate Sonny|False|False
+3|5|Ichibansan|False|False
+3|7|Cleitus|False|False
+3|1|I Need A Drink|False|False
+3|4|Flash Feeling|False|False
+3|3|I'm A Dexstar|False|False
+3|11|My Mate Cobber|False|False
+3|9|Jamrock|False|False
+3|6|Everlasting Kiss|False|False
+3|10|Unisphere|False|False
+3|8|It's A Solid Deel|False|False
+4|8|Evening Bride|False|False
+4|11|Oriedos|False|False
+4|4|Sino Witness|False|False
+4|12|Maheno|False|False
+4|7|The Last Dance|False|False
+4|1|Over Yonder|False|False
+4|9|I'm A Hottie|False|False
+4|10|Allouvre|False|False
+4|5|Utah|False|False
+4|6|Power Primo|False|False
+4|2|Pick 'n' Mix|False|False
+4|3|Talent Scout|False|False
+4|13|Me Name's Kenny|True|False
+5|6|Lumber Dream|False|False
+5|12|Retrospection|False|False
+5|9|Noyers|False|False
+5|2|Kokoro|False|False
+5|3|Super Valentine|False|False
+5|1|Toorak Blaze|False|False
+5|5|Cullen Skink|False|False
+5|8|Fortis In Armis|False|False
+5|10|Divine Fire|False|False
+5|14|Lion's Instinct|True|False
+5|13|Cut No Ice|False|False
+5|15|Bona Fide Star|True|False
+5|4|Burlington Gate|False|False
+5|7|Georgiegina|False|False
+5|11|Largs Legacy|False|False
+6|16|Flying Step|True|False
+6|8|Ilovenews|False|False
+6|7|Agreeance|False|False
+6|13|Eire To The Jungle|True|False
+6|1|There Goes My Hero|False|False
+6|12|Artful Tawny|False|False
+6|9|Sir Panama|False|False
+6|6|Star Bling|False|False
+6|4|Lapilli|False|False
+6|11|Midnight Ruler|False|False
+6|10|Tiddy Widdy|False|False
+6|5|Sea Roads|False|False
+6|15|Diadochos|True|False
+6|14|Queenoftheair|True|False
+6|2|Initially|False|False
+6|3|Uniquely Famous|False|False
+7|6|Kublai|False|False
+7|13|Sports Choice|True|False
+7|10|Utilitarian|False|False
+7|3|Chesteray|False|False
+7|1|Cyclone Rupert|False|False
+7|9|Ze Birds'n'zebees|False|False
+7|2|Equine Headline|False|False
+7|14|Gingermac|True|False
+7|5|Never Surrender|False|False
+7|7|Renegade Chief|False|False
+7|11|Lady Memphis|False|False
+7|12|Balistique|False|False
+7|4|Offa's Dyke|False|False
+8|14|He's Abel|True|False
+8|3|Prescient|False|False
+8|9|The Hass|False|False
+8|5|Broadway Lane|False|False
+8|4|The Guava|False|False
+8|2|Lava Lad|False|False
+8|7|Game Over|False|False
+8|15|Howaboutthis|True|False
+8|13|Belle Inferno|True|False
+8|12|Zenacity|False|False
+8|1|Following Sea|False|False
+8|10|Grinzinger Gold|False|False
+8|6|Gatsby Crown|False|False
+8|8|Go Ask Alice|False|False
+8|11|Another Bride|False|False
+9|9|Welcome Gypsy|False|False
+9|16|Spiritual Gal|True|False
+9|6|Tenterk|False|False
+9|10|Opportune Chance|False|False
+9|4|Shuttle Run|False|False
+9|7|Samanth|False|False
+9|1|Russian Bobshark|False|False
+9|11|Mood Killer|False|False
+9|15|Solar Gaze|True|False
+9|14|Bending Away|True|False
+9|2|Written Gold|False|False
+9|12|Skating On By|False|False
+9|8|Honey Mars|False|False
+9|5|Sassy For Sure|False|False
+9|13|Lyra Star|True|False
+9|3|Dashing Red Star|False|False
