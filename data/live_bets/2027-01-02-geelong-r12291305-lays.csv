@@ -1,0 +1,109 @@
+race,horse,ours,lay_if_bsp_at_least,lay_if_bsp_at_most,price_now,note,band
+1,Carriedo,2.24,8.00,12,0,,8-12
+1,Carriedo,2.24,15.00,40,0,,15-40
+1,Escarpa,6.37,10.19,12,0,,8-12
+1,Escarpa,6.37,15.00,40,0,,15-40
+1,Sussex Duchess,6.54,10.47,12,0,,8-12
+1,Sussex Duchess,6.54,15.00,40,0,,15-40
+1,Lady Sadler,8.37,15.00,40,0,,15-40
+1,Flowerdale,12.59,18.89,40,0,,15-40
+1,Claymore Mine,21.86,32.79,40,0,,15-40
+2,Sodapop,4.10,8.00,12,0,,8-12
+2,Sodapop,4.10,15.00,40,0,,15-40
+2,Luna Vega,4.34,8.00,12,0,,8-12
+2,Luna Vega,4.34,15.00,40,0,,15-40
+2,Running Rich,5.26,8.42,12,0,,8-12
+2,Running Rich,5.26,15.00,40,0,,15-40
+2,Iron Tycoon,5.59,8.94,12,0,,8-12
+2,Iron Tycoon,5.59,15.00,40,0,,15-40
+2,Amber Queen,17.61,26.41,40,0,,15-40
+2,Put To The Sword,18.86,28.30,40,0,,15-40
+3,Full Banter,4.37,8.00,12,0,first starter: excluded,8-12
+3,Full Banter,4.37,15.00,40,0,first starter: excluded,15-40
+3,Ezzahra,7.44,11.90,12,0,first starter: excluded,8-12
+3,Ezzahra,7.44,15.00,40,0,first starter: excluded,15-40
+3,The Ecstacy,7.45,11.92,12,0,,8-12
+3,The Ecstacy,7.45,15.00,40,0,,15-40
+3,The Prince,8.58,15.00,40,0,first starter: excluded,15-40
+3,Chartrons,8.69,15.00,40,0,first starter: excluded,15-40
+3,Capstone,13.11,19.66,40,0,first starter: excluded,15-40
+3,Volcannon,17.30,25.95,40,0,first starter: excluded,15-40
+3,Evermill,18.29,27.44,40,0,first starter: excluded,15-40
+3,Lightbringer,24.18,36.26,40,0,first starter: excluded,15-40
+4,Catch The Moon,4.23,8.00,12,0,,8-12
+4,Catch The Moon,4.23,15.00,40,0,,15-40
+4,Bold Strike,7.18,11.48,12,0,,8-12
+4,Bold Strike,7.18,15.00,40,0,,15-40
+4,Royal Emblem,8.24,15.00,40,0,,15-40
+4,Al's Diemen,13.21,19.82,40,0,,15-40
+4,Kurakka,13.44,20.16,40,0,,15-40
+4,So Brave,16.08,24.12,40,0,,15-40
+4,Maputo,18.84,28.26,40,0,,15-40
+4,Sarapo,18.91,28.37,40,0,,15-40
+4,Durham,23.34,35.01,40,0,,15-40
+4,My Rosalie,24.63,36.94,40,0,,15-40
+4,Slane,24.74,37.11,40,0,,15-40
+5,Orovero,6.48,10.36,12,0,,8-12
+5,Orovero,6.48,15.00,40,0,,15-40
+5,Harbour Town,6.82,10.91,12,0,,8-12
+5,Harbour Town,6.82,15.00,40,0,,15-40
+5,Dame Of Dubai,6.83,10.93,12,0,,8-12
+5,Dame Of Dubai,6.83,15.00,40,0,,15-40
+5,Nothin' Wong Here,6.94,11.11,12,0,,8-12
+5,Nothin' Wong Here,6.94,15.00,40,0,,15-40
+5,Desert Anthem,11.58,17.36,40,0,,15-40
+5,Lario,12.05,18.07,40,0,,15-40
+5,Overactive,14.99,22.48,40,0,,15-40
+5,Tanganyika,19.78,29.68,40,0,,15-40
+5,Albanian I Am,21.31,31.97,40,0,,15-40
+6,Arcandam,5.42,8.68,12,0,,8-12
+6,Arcandam,5.42,15.00,40,0,,15-40
+6,Everain,6.48,10.37,12,0,,8-12
+6,Everain,6.48,15.00,40,0,,15-40
+6,Laa De Sha,6.68,10.69,12,0,,8-12
+6,Laa De Sha,6.68,15.00,40,0,,15-40
+6,Porter,8.32,15.00,40,0,,15-40
+6,Sergeant Major,9.30,15.00,40,0,,15-40
+6,Keep Your Cool,12.05,18.08,40,0,,15-40
+6,Princess Que,13.75,20.62,40,0,,15-40
+6,Taung,17.07,25.60,40,0,,15-40
+6,Brave Miss,18.56,27.84,40,0,,15-40
+7,Jackpot Park,5.05,8.08,12,0,,8-12
+7,Jackpot Park,5.05,15.00,40,0,,15-40
+7,Lofty Thoughts,5.82,9.31,12,0,,8-12
+7,Lofty Thoughts,5.82,15.00,40,0,,15-40
+7,Heiwana Tamashi,9.34,15.00,40,0,,15-40
+7,Vivacissimo,10.73,16.10,40,0,,15-40
+7,It's A Yes,11.32,16.98,40,0,,15-40
+7,Dramaticus,11.41,17.11,40,0,,15-40
+7,Ultra Blue,12.70,19.06,40,0,,15-40
+7,Santa Ana Moon,20.53,30.79,40,0,,15-40
+7,White Hot Mama,21.88,32.82,40,0,,15-40
+7,Sought After,25.49,38.24,40,0,,15-40
+8,Test Of Love,4.60,8.00,12,0,,8-12
+8,Test Of Love,4.60,15.00,40,0,,15-40
+8,Guerite,4.63,8.00,12,0,,8-12
+8,Guerite,4.63,15.00,40,0,,15-40
+8,Presser,9.02,15.00,40,0,,15-40
+8,Aftermath,13.23,19.84,40,0,,15-40
+8,Roadcone,13.34,20.01,40,0,,15-40
+8,Holymanz,15.37,23.05,40,0,,15-40
+8,Enxuto,18.87,28.30,40,0,,15-40
+8,Bullets High,19.31,28.97,40,0,,15-40
+8,Roulette King,21.63,32.45,40,0,,15-40
+9,Hankee Alpha,2.97,8.00,12,0,,8-12
+9,Hankee Alpha,2.97,15.00,40,0,,15-40
+9,She's Got Pizzazz,6.39,10.22,12,0,,8-12
+9,She's Got Pizzazz,6.39,15.00,40,0,,15-40
+9,Kokako,9.10,15.00,40,0,,15-40
+9,Fieldelo,11.70,17.55,40,0,,15-40
+9,Immortal Star,21.92,32.88,40,0,,15-40
+9,Luna Cat,23.18,34.77,40,0,,15-40
+9,Beyond Mysti,24.63,36.94,40,0,,15-40
+10,Mathematician,1.88,8.00,12,0,,8-12
+10,Mathematician,1.88,15.00,40,0,,15-40
+10,Stoli Bolli,9.14,15.00,40,0,,15-40
+10,Verdoux,12.54,18.81,40,0,,15-40
+10,Sweethearted,20.38,30.57,40,0,,15-40
+10,Wintery,21.68,32.53,40,0,,15-40
+10,Chinqui,25.75,38.62,40,0,,15-40

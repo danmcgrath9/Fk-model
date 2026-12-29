@@ -1,0 +1,112 @@
+1|3|Claymore Mine|False|False
+1|5|Escarpa|False|False
+1|4|Sussex Duchess|False|False
+1|2|Lady Sadler|False|False
+1|6|Flowerdale|False|False
+1|1|Carriedo|False|False
+2|8|Celestial Honor|False|False
+2|5|Sodapop|False|False
+2|2|Luna Vega|False|False
+2|6|Plinian|False|False
+2|1|Running Rich|False|False
+2|3|Put To The Sword|False|False
+2|7|Amber Queen|False|False
+2|4|Iron Tycoon|False|False
+3|2|Capstone|False|False
+3|11|Rippling River|False|False
+3|9|Evermill|False|False
+3|4|Full Banter|False|False
+3|7|The Prince|False|False
+3|8|Volcannon|False|False
+3|3|Chartrons|False|False
+3|5|Lightbringer|False|False
+3|6|Secret Weapon|False|False
+3|10|Ezzahra|False|False
+3|1|The Ecstacy|False|False
+4|2|Slane|False|False
+4|6|Catani Gardens|False|False
+4|12|Maputo|False|False
+4|8|So Brave|False|False
+4|3|Bold Strike|False|False
+4|9|Al's Diemen|False|False
+4|11|Kazaru|False|False
+4|7|Sarapo|False|False
+4|5|Durham|False|False
+4|1|Kurakka|False|False
+4|4|Catch The Moon|False|False
+4|13|My Rosalie|False|False
+4|10|Royal Emblem|False|False
+5|7|Albanian I Am|False|False
+5|2|Tanganyika|False|False
+5|6|Overactive|False|False
+5|5|Desert Anthem|False|False
+5|11|Winston|False|False
+5|10|Nothin' Wong Here|False|False
+5|4|Lario|False|False
+5|12|Fearless Monarch|False|False
+5|8|Orovero|False|False
+5|1|Dubai Watch|False|False
+5|3|Harbour Town|False|False
+5|9|Dame Of Dubai|False|False
+6|6|Brave Miss|False|False
+6|3|Keep Your Cool|False|False
+6|2|Laa De Sha|False|False
+6|4|Porter|False|False
+6|9|Everain|False|False
+6|8|Arcandam|False|False
+6|10|Sergeant Major|False|False
+6|1|Stylish Secret|False|False
+6|5|Princess Que|False|False
+6|7|Taung|False|False
+7|5|Dramaticus|False|False
+7|8|Caracas|False|False
+7|1|Ultra Blue|False|False
+7|11|Vivacissimo|False|False
+7|10|Santa Ana Moon|False|False
+7|4|Sought After|False|False
+7|9|It's A Yes|False|False
+7|2|Zourain|False|False
+7|7|Jackpot Park|False|False
+7|3|Lofty Thoughts|False|False
+7|6|Heiwana Tamashi|False|False
+7|12|White Hot Mama|False|False
+8|6|Charterhouse|False|False
+8|13|Gregolimo|False|False
+8|3|Presser|False|False
+8|1|Holymanz|False|False
+8|4|Precious Charm|False|False
+8|5|Aftermath|False|False
+8|12|Bullets High|False|False
+8|9|Roadcone|False|False
+8|2|Enxuto|False|False
+8|14|Haaracaine|False|False
+8|7|Statuario|False|False
+8|8|Guerite|False|False
+8|11|Test Of Love|False|False
+8|10|Roulette King|False|False
+9|3|Luna Cat|False|False
+9|6|Quiseen|False|False
+9|13|Kokako|False|False
+9|10|Southern Crescent|False|False
+9|5|Husk|False|False
+9|11|Fieldelo|False|False
+9|4|Immortal Star|False|False
+9|9|Silent Shares|False|False
+9|8|Hankee Alpha|False|False
+9|7|Sister Shay|False|False
+9|2|Jenni The Fox|False|False
+9|1|She's Got Pizzazz|False|False
+9|12|Beyond Mysti|False|False
+10|2|Press Down|False|False
+10|7|Port Albert|False|False
+10|5|Philosopher|False|False
+10|12|Gracie's Rain|False|False
+10|1|Fleetwood|False|False
+10|10|Chinqui|False|False
+10|8|Verdoux|False|False
+10|9|Sweethearted|False|False
+10|6|Sunrise|False|False
+10|3|Stoli Bolli|False|False
+10|4|Goodlucktome|False|False
+10|13|Wintery|False|False
+10|11|Mathematician|False|False

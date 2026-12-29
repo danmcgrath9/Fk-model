@@ -1,0 +1,113 @@
+# Geelong Sat 2 Jan, official going, final fields; no market yet; PROVISIONAL: 8 runners without a rider
+1, Claymore Mine, 0, 0
+1, Escarpa, 0, 0
+1, Sussex Duchess, 0, 0
+1, Lady Sadler, 0, 0
+1, Flowerdale, 0, 0
+1, Carriedo, 0, 0
+2, Celestial Honor, 0, 0
+2, Sodapop, 0, 0
+2, Luna Vega, 0, 0
+2, Plinian, 0, 0
+2, Running Rich, 0, 0
+2, Put To The Sword, 0, 0
+2, Amber Queen, 0, 0
+2, Iron Tycoon, 0, 0
+3, Capstone, 0, 0
+3, Rippling River, 0, 0
+3, Evermill, 0, 0
+3, Full Banter, 0, 0
+3, The Prince, 0, 0
+3, Volcannon, 0, 0
+3, Chartrons, 0, 0
+3, Lightbringer, 0, 0
+3, Secret Weapon, 0, 0
+3, Ezzahra, 0, 0
+3, The Ecstacy, 0, 0
+4, Slane, 0, 0
+4, Catani Gardens, 0, 0
+4, Maputo, 0, 0
+4, So Brave, 0, 0
+4, Bold Strike, 0, 0
+4, Al's Diemen, 0, 0
+4, Kazaru, 0, 0
+4, Sarapo, 0, 0
+4, Durham, 0, 0
+4, Kurakka, 0, 0
+4, Catch The Moon, 0, 0
+4, My Rosalie, 0, 0
+4, Royal Emblem, 0, 0
+5, Albanian I Am, 0, 0
+5, Tanganyika, 0, 0
+5, Overactive, 0, 0
+5, Desert Anthem, 0, 0
+5, Winston, 0, 0
+5, Nothin' Wong Here, 0, 0
+5, Lario, 0, 0
+5, Fearless Monarch, 0, 0
+5, Orovero, 0, 0
+5, Dubai Watch, 0, 0
+5, Harbour Town, 0, 0
+5, Dame Of Dubai, 0, 0
+6, Brave Miss, 0, 0
+6, Keep Your Cool, 0, 0
+6, Laa De Sha, 0, 0
+6, Porter, 0, 0
+6, Everain, 0, 0
+6, Arcandam, 0, 0
+6, Sergeant Major, 0, 0
+6, Stylish Secret, 0, 0
+6, Princess Que, 0, 0
+6, Taung, 0, 0
+7, Dramaticus, 0, 0
+7, Caracas, 0, 0
+7, Ultra Blue, 0, 0
+7, Vivacissimo, 0, 0
+7, Santa Ana Moon, 0, 0
+7, Sought After, 0, 0
+7, It's A Yes, 0, 0
+7, Zourain, 0, 0
+7, Jackpot Park, 0, 0
+7, Lofty Thoughts, 0, 0
+7, Heiwana Tamashi, 0, 0
+7, White Hot Mama, 0, 0
+8, Charterhouse, 0, 0
+8, Gregolimo, 0, 0
+8, Presser, 0, 0
+8, Holymanz, 0, 0
+8, Precious Charm, 0, 0
+8, Aftermath, 0, 0
+8, Bullets High, 0, 0
+8, Roadcone, 0, 0
+8, Enxuto, 0, 0
+8, Haaracaine, 0, 0
+8, Statuario, 0, 0
+8, Guerite, 0, 0
+8, Test Of Love, 0, 0
+8, Roulette King, 0, 0
+9, Luna Cat, 0, 0
+9, Quiseen, 0, 0
+9, Kokako, 0, 0
+9, Southern Crescent, 0, 0
+9, Husk, 0, 0
+9, Fieldelo, 0, 0
+9, Immortal Star, 0, 0
+9, Silent Shares, 0, 0
+9, Hankee Alpha, 0, 0
+9, Sister Shay, 0, 0
+9, Jenni The Fox, 0, 0
+9, She's Got Pizzazz, 0, 0
+9, Beyond Mysti, 0, 0
+10, Press Down, 0, 0
+10, Port Albert, 0, 0
+10, Philosopher, 0, 0
+10, Gracie's Rain, 0, 0
+10, Fleetwood, 0, 0
+10, Chinqui, 0, 0
+10, Verdoux, 0, 0
+10, Sweethearted, 0, 0
+10, Sunrise, 0, 0
+10, Stoli Bolli, 0, 0
+10, Goodlucktome, 0, 0
+10, Wintery, 0, 0
+10, Mathematician, 0, 0
