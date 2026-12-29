@@ -1,0 +1,64 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-04-moruya-r7-n1-s1,7,1,Graffiti Tycoon,2.58,13.09,258,14314443,Notification has been scheduled.
+fk-2027-01-04-moruya-r2-n8-s1,2,8,Nightingale Lass,3.25,16.29,188,14314444,Notification has been scheduled.
+fk-2027-01-04-moruya-r1-n6-s1,1,6,Southern Grace,4.26,20.04,154,14314445,Notification has been scheduled.
+fk-2027-01-04-moruya-r4-n1-s1,4,1,Dartanu,4.48,21.01,146,14314446,Notification has been scheduled.
+fk-2027-01-04-moruya-r3-n3-s1,3,3,Navajo Code,5.14,23.96,123,14314447,Notification has been scheduled.
+fk-2027-01-04-moruya-r3-n2-s1,3,2,Wear The Crown,5.49,25.50,114,14314448,Notification has been scheduled.
+fk-2027-01-04-moruya-r5-n7-s1,5,7,Restless Spirit,5.77,15.01,108,14314449,Notification has been scheduled.
+fk-2027-01-04-moruya-r5-n3-s1,5,3,Will The Thinker,5.82,26.92,107,14314450,Notification has been scheduled.
+fk-2027-01-04-moruya-r2-n3-s1,2,3,Rogue Nation,7.01,32.17,86,14314451,Notification has been scheduled.
+fk-2027-01-04-moruya-r4-n10-s1,4,10,Who's Cooking,7.58,15.01,79,14314452,Notification has been scheduled.
+fk-2027-01-04-moruya-r1-n1-s1,1,1,Bosco,8.85,40.15,66,14314453,Notification has been scheduled.
+fk-2027-01-04-moruya-r1-n8-s1,1,8,Slay Queen,9.20,41.64,64,14314454,Notification has been scheduled.
+fk-2027-01-04-moruya-r5-n4-s1,5,4,Ain't Seen Mars,9.65,43.60,60,14314455,Notification has been scheduled.
+fk-2027-01-04-moruya-r6-n9-s1,6,9,Dumebi,10.20,45.92,57,14314456,Notification has been scheduled.
+fk-2027-01-04-moruya-r6-n5-s1,6,5,Everido,11.45,15.01,50,14314457,Notification has been scheduled.
+fk-2027-01-04-moruya-r2-n12-s1,2,12,Jenni Moo Moo,12.02,53.70,48,14314458,Notification has been scheduled.
+fk-2027-01-04-moruya-r7-n8-s1,7,8,Peleus,12.22,54.54,47,14314459,Notification has been scheduled.
+fk-2027-01-04-moruya-r4-n5-s1,4,5,Ballet Noir,12.97,57.73,44,14314460,Notification has been scheduled.
+fk-2027-01-04-moruya-r6-n12-s1,6,12,Atmospheric Rock,12.91,57.48,44,14314461,Notification has been scheduled.
+fk-2027-01-04-moruya-r7-n5-s1,7,5,Magical Moments,13.84,61.43,41,14314462,Notification has been scheduled.
+fk-2027-01-04-moruya-r3-n8-s1,3,8,Bourbon Queen,21.06,91.57,26,14314463,Notification has been scheduled.
+fk-2027-01-04-moruya-r8-n8-s1,8,8,Graynita,23.16,100.23,24,14314464,Notification has been scheduled.
+fk-2027-01-04-moruya-r8-n1-s1,8,1,Look Here,32.44,138.08,17,14314465,Notification has been scheduled.
+fk-2027-01-04-moruya-r8-n5-s1,8,5,Gunfighter Road,40.58,170.86,14,14314466,Notification has been scheduled.
+fk-2027-01-04-moruya-r2-n8-s4,2,8,Nightingale Lass,5.98,16.29,243,14314467,Notification has been scheduled.
+fk-2027-01-04-moruya-r1-n6-s3,1,6,Southern Grace,7.35,20.04,186,14314468,Notification has been scheduled.
+fk-2027-01-04-moruya-r4-n1-s3,4,1,Dartanu,7.71,21.01,176,14314469,Notification has been scheduled.
+fk-2027-01-04-moruya-r7-n1-s4,7,1,Graffiti Tycoon,4.81,13.09,174,14314470,Notification has been scheduled.
+fk-2027-01-04-moruya-r3-n3-s3,3,3,Navajo Code,8.79,23.96,150,14314471,Notification has been scheduled.
+fk-2027-01-04-moruya-r3-n2-s3,3,2,Wear The Crown,9.35,25.50,139,14314472,Notification has been scheduled.
+fk-2027-01-04-moruya-r5-n7-s3,5,7,Restless Spirit,9.81,15.01,132,14314473,Notification has been scheduled.
+fk-2027-01-04-moruya-r5-n3-s3,5,3,Will The Thinker,9.88,26.92,130,14314474,Notification has been scheduled.
+fk-2027-01-04-moruya-r2-n3-s3,2,3,Rogue Nation,11.80,32.17,106,14314475,Notification has been scheduled.
+fk-2027-01-04-moruya-r4-n10-s3,4,10,Who's Cooking,12.70,15.01,97,14314476,Notification has been scheduled.
+fk-2027-01-04-moruya-r1-n1-s3,1,1,Bosco,14.73,40.15,82,14314477,Notification has been scheduled.
+fk-2027-01-04-moruya-r1-n8-s3,1,8,Slay Queen,15.27,41.64,78,14314478,Notification has been scheduled.
+fk-2027-01-04-moruya-r5-n4-s3,5,4,Ain't Seen Mars,15.99,43.60,74,14314479,Notification has been scheduled.
+fk-2027-01-04-moruya-r6-n9-s3,6,9,Dumebi,16.84,45.92,70,14314480,Notification has been scheduled.
+fk-2027-01-04-moruya-r7-n1-s2,7,1,Graffiti Tycoon,3.23,13.09,56,14314481,Notification has been scheduled.
+fk-2027-01-04-moruya-r2-n8-s3,2,8,Nightingale Lass,4.29,16.29,39,14314482,Notification has been scheduled.
+fk-2027-01-04-moruya-r1-n6-s2,1,6,Southern Grace,5.32,20.04,32,14314484,Notification has been scheduled.
+fk-2027-01-04-moruya-r4-n1-s2,4,1,Dartanu,5.60,21.01,30,14314489,Notification has been scheduled.
+fk-2027-01-04-moruya-r3-n3-s2,3,3,Navajo Code,6.42,23.96,27,14314490,Notification has been scheduled.
+fk-2027-01-04-moruya-r3-n2-s2,3,2,Wear The Crown,6.86,25.50,25,14314491,Notification has been scheduled.
+fk-2027-01-04-moruya-r5-n7-s2,5,7,Restless Spirit,7.21,15.01,24,14314492,Notification has been scheduled.
+fk-2027-01-04-moruya-r5-n3-s2,5,3,Will The Thinker,7.28,26.92,24,14314493,Notification has been scheduled.
+fk-2027-01-04-moruya-r2-n3-s2,2,3,Rogue Nation,8.76,32.17,20,14314494,Notification has been scheduled.
+fk-2027-01-04-moruya-r4-n10-s2,4,10,Who's Cooking,9.47,15.01,18,14314495,Notification has been scheduled.
+fk-2027-01-04-moruya-r1-n1-s2,1,1,Bosco,11.06,40.15,16,14314496,Notification has been scheduled.
+fk-2027-01-04-moruya-r2-n8-s2,2,8,Nightingale Lass,4.00,16.29,16,14314497,Notification has been scheduled.
+fk-2027-01-04-moruya-r1-n8-s2,1,8,Slay Queen,11.50,41.64,14,14314498,Notification has been scheduled.
+fk-2027-01-04-moruya-r5-n4-s2,5,4,Ain't Seen Mars,12.06,43.60,14,14314500,Notification has been scheduled.
+fk-2027-01-04-moruya-r6-n9-s2,6,9,Dumebi,12.75,45.92,14,14314501,Notification has been scheduled.
+fk-2027-01-04-moruya-r2-n12-s2,2,12,Jenni Moo Moo,15.02,53.70,12,14314503,Notification has been scheduled.
+fk-2027-01-04-moruya-r7-n1-s3,7,1,Graffiti Tycoon,4.00,13.09,12,14314504,Notification has been scheduled.
+fk-2027-01-04-moruya-r6-n12-s2,6,12,Atmospheric Rock,16.14,57.48,11,14314505,Notification has been scheduled.
+fk-2027-01-04-moruya-r7-n8-s2,7,8,Peleus,15.28,54.54,11,14314507,Notification has been scheduled.
+fk-2027-01-04-moruya-r4-n5-s2,4,5,Ballet Noir,16.21,57.73,10,14314508,Notification has been scheduled.
+fk-2027-01-04-moruya-r7-n5-s2,7,5,Magical Moments,17.30,61.43,10,14314509,Notification has been scheduled.
+fk-2027-01-04-moruya-r3-n8-s2,3,8,Bourbon Queen,26.32,91.57,6,14314511,Notification has been scheduled.
+fk-2027-01-04-moruya-r8-n8-s2,8,8,Graynita,28.95,100.23,6,14314513,Notification has been scheduled.
+fk-2027-01-04-moruya-r8-n5-s2,8,5,Gunfighter Road,50.72,170.86,4,14314515,Notification has been scheduled.
+fk-2027-01-04-moruya-r8-n1-s2,8,1,Look Here,40.55,138.08,4,14314516,Notification has been scheduled.
