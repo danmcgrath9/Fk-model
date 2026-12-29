@@ -31,3 +31,4 @@ Before these, timed from BetMatic firing: Corowa R1 56 seconds, Bowraville R4 64
   accepted $45 at 11:50:50. The second order on the same horse ($8, placing 11:50:38) was rejected at the same second as the first was accepted.
 - **Flemington R4 (Thu 31 Dec), opened 11:55:48am Tue 29 Dec, Inevitable Award $6.00:** fired 11:55:50, reached the bot 11:55:53, first price 11:55:58, in review 11:55:59, TAB rejected $118 at 11:56:11.
   The bot was quick (8 seconds from fire to bet); the loss was TAB's decision, not the bot's.
+- **Flemington R2 (Thu 31 Dec), opened 12:05:42pm Tue 29 Dec, Maisy $9:** reached the bot 12:05:50, first price 12:05:56, placing 12:05:58, accepted 12:06:11 at $9.50, $64 in full.

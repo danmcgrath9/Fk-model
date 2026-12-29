@@ -142,6 +142,7 @@ def race_day(c: dict, code: str) -> str:
 # Sandown Park's dogs (Thu 24 Dec 2026, the first Sandown greyhound sheet sent) are SANDOWN on BetMatic: 348 orders skipped in the dry run.
 VENUE_ALIASES = {"yarraglen": "yarravalley", "sandown": "sandownpark", "sandownpark": "sandown",
                  "morphettvilleparks": "morphettville",
+                 "murraybridgegh": "murraybridge",   # Form King's "GH" is Gifford Hill (29 Dec 2026: all 68 orders skipped)
                  "beaumont": "newcastle"}   # Beaumont is Newcastle's second track; BetMatic lists it as NEWCASTLE
 
 
