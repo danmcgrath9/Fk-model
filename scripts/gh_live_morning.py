@@ -238,19 +238,13 @@ def later(a) -> int:
     return 0
 
 
-def share_off(v) -> float:
-    """BetMatic's deduction ("38%", 38, None) as a share of the winnings."""
-    t = str(v if v is not None else "0").strip().rstrip("%")
-    return min(max(float(t) / 100, 0), 1) if re.fullmatch(r"\d+(\.\d+)?", t) else 0.0
-
-
 def settled(records: list, feed: dict) -> list:
     """Each dog TAB took with BetMatic's own result, in race order: {start, track, race, box, dog, amt, price, status,
     profit, ded}. Its orders are added up. status is "waiting" until every one of them is settled, and "check" if
-    BetMatic gives them different results. BetMatic's profit on a winner is the full price, and the deduction it holds
-    beside a bet has been 0% on every bet ever read, even with a dog scratched after the bet (Sat 26 Dec's three winners),
-    so neither says whether TAB took one. Any it does hold comes off here (ded, None on any other result), and late names
-    the dogs scratched after the bet, so a winner's payout can be checked on TAB."""
+    BetMatic gives them different results. BetMatic's profit already has its deduction off: Geelong R6 on 29 Dec 2026, the
+    first bet it ever showed one on (2.000%), $11 at $4.00, profit $32.12 = 44 x 0.98 - 11. So ded is the share of the
+    payout that is gone (None unless it won). Beside a winner it has 0% on, late names the dogs scratched after the bet, so
+    the payout can be checked on TAB."""
     races, box, gone, out = card(feed), {}, {}, []
     for r in feed["races"]:
         gone[raced(r["track"], r["race"])] = [(x["dog"], x["out"]) for x in r["dogs"] if x.get("out") and x.get("tab_open")]
@@ -261,10 +255,8 @@ def settled(records: list, feed: dict) -> list:
         t, start, dogs = races.get((v, int(race)), (v, None, {}))
         kinds = {str(r.get("status") or "") for r in mine}
         status = "waiting" if "" in kinds or any(r.get("profit") is None for r in mine) else kinds.pop() if len(kinds) == 1 else "check"
-        net = lambda r: float(r["profit"]) * (1 - share_off(r.get("deduction")) if r["status"] == "Won" else 1)
-        profit = None if status == "waiting" else round(sum(map(net, mine)), 2)
-        full = b["pay"] - b["amt"]
-        ded = round(1 - profit / full, 3) if status == "Won" and full > 0 else None
+        profit = None if status == "waiting" else round(sum(float(r["profit"]) for r in mine), 2)
+        ded = round(1 - (profit + b["amt"]) / b["pay"], 3) if status == "Won" and b["pay"] > 0 else None
         out.append({"start": start.isoformat() if start else "", "track": t, "race": int(race), "box": box.get((v, int(race), int(n)), int(n)),
                     "dog": dogs.get(int(n), f"runner {n}"), "amt": b["amt"], "price": b["pay"] / b["amt"], "status": status, "profit": profit, "ded": ded,
                     "late": [dog for dog, at in gone.get((v, int(race)), []) if mel(at) > mel(b["at"])]})
