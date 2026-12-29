@@ -1,0 +1,97 @@
+1|9|Saraya|False|False
+1|2|Gemofsixteencarats|False|False
+1|14|Juno's Song|True|False
+1|13|Swift Rosette|True|False
+1|4|Smart King|False|False
+1|8|Nano Bubbles|False|False
+1|6|Chasing Atlantis|False|False
+1|7|Enough Bucks|False|False
+1|11|It's A Task|True|False
+1|3|Mysterious Master|False|False
+1|1|Commandeur|False|False
+1|12|Thunder Dragon|True|False
+1|10|Nic The Treasure|False|False
+1|5|Unique Smokey|False|False
+2|5|Slomo|False|False
+2|1|Cold Train|False|False
+2|4|Shades Of Sheriff|False|False
+2|12|Highland Storm|True|False
+2|13|Wizardess|True|False
+2|8|Jezebel Jenni|False|False
+2|6|Chicky Wa Wa|False|False
+2|2|Just Stay|False|False
+2|11|Cirque|True|False
+2|10|Yakapna|False|False
+2|9|Norfolk Victory|False|False
+2|3|Russian Monarch|False|False
+2|7|Evening Tycoon|False|False
+3|5|Bannerton|False|False
+3|6|Knuckle|False|False
+3|7|Geegees Hisword|False|False
+3|3|Lyttelton|False|False
+3|2|Grunnettan|False|False
+3|12|The Cast Off|True|False
+3|8|Sacred Ingot|False|False
+3|11|Tarshin|True|False
+3|14|Strummer|True|False
+3|13|Idling Behind|True|False
+3|4|All Torque|False|False
+3|10|Runway Ruler|False|False
+3|1|African Grey|False|False
+3|9|Slippery Thinker|False|False
+4|14|The Kings Gospel|True|False
+4|4|Amphactor|False|False
+4|12|Bellakai|True|False
+4|10|Trinity's D'oro|False|False
+4|2|King Alla|False|False
+4|11|Mickidamuzz|True|False
+4|1|Eight Under|False|False
+4|8|Mash And Gravy|False|False
+4|13|Brassi Road|True|False
+4|6|Darken|False|False
+4|3|Without Fail|False|False
+4|7|Good Lordy Me|False|False
+4|5|Burning Sensation|False|False
+4|9|The Comanche|False|False
+5|2|Maputo|False|False
+5|7|Larryoctane|False|False
+5|9|Ring The Sheriff|False|False
+5|13|Shintaro Samurai|True|False
+5|1|Late Harvest|False|False
+5|10|Eminent Ella|False|False
+5|12|Tulchan|True|False
+5|4|Murgasty|False|False
+5|3|Riozino|False|False
+5|11|Sasterion|True|False
+5|14|Iron Legacy|True|False
+5|5|King Kauffo|False|False
+5|8|Creusa|False|False
+5|6|Julep|False|False
+6|6|Tarakash|False|False
+6|1|Alternate|False|False
+6|7|Elle Mcfearsome|False|False
+6|2|San Marco|False|False
+6|10|Swycho|False|False
+6|9|I'mfallinforyou|False|False
+6|12|Clinger|True|False
+6|13|Gold Gladiator|True|False
+6|5|Black Frost|False|False
+6|8|Two Stroke Baby|False|False
+6|11|Bertrand|True|False
+6|14|Ashen Knight|True|False
+6|4|Invisible Caravan|False|False
+6|3|Cashemcowboy|False|False
+7|14|Bangholme|True|False
+7|1|The Swooper|False|False
+7|12|Cumboogle|True|False
+7|6|White Bear|False|False
+7|13|Shadow Black|True|False
+7|4|Icy Pole|False|False
+7|2|Close To Midnight|False|False
+7|7|Tesoro Mio|False|False
+7|3|Snapshot|False|False
+7|8|The Birthday Party|False|False
+7|11|Lake Gillear|True|False
+7|10|Hegely|False|False
+7|5|Longreach Drover|False|False
+7|9|Neotropical|False|False
