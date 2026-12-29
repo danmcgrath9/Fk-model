@@ -1,0 +1,100 @@
+1|7|Vereeva|False|False
+1|4|Hope And Glory|False|False
+1|1|Bosco|False|False
+1|8|Slay Queen|False|False
+1|2|Zoucat|False|False
+1|3|Remy's Bro|False|False
+1|6|Southern Grace|False|False
+1|5|Petomai|False|False
+2|2|Family Vision|False|False
+2|5|Charmzera|False|False
+2|10|Eighteen Months|False|False
+2|3|Rogue Nation|False|False
+2|6|Lookin' Suave Harv|False|False
+2|1|Mid Knight Rebel|False|False
+2|12|Jenni Moo Moo|False|False
+2|11|Hit The Nos|False|False
+2|9|Blackhill Dolly|False|False
+2|8|Nightingale Lass|False|False
+2|7|Mosangellic|False|False
+2|4|Callum|False|False
+3|10|Rangatira|False|False
+3|9|Vereeva|False|False
+3|6|Casino Shaw|False|False
+3|4|Reina Isabella|False|False
+3|7|Stern Reminder|False|False
+3|5|Smashing Lulu|False|False
+3|3|Navajo Code|False|False
+3|2|Wear The Crown|False|False
+3|8|Bourbon Queen|False|False
+3|1|Sunburnt Country|False|False
+4|6|Lunar Dancer|False|False
+4|8|Yes Arnie|False|False
+4|12|Muchobor|False|False
+4|4|Shalaa And Willyn|False|False
+4|11|Farsain|False|False
+4|3|Our Man Alfie|False|False
+4|2|Armed For Glory|False|False
+4|1|Dartanu|False|False
+4|5|Ballet Noir|False|False
+4|7|River Mersey|False|False
+4|10|Who's Cooking|False|False
+4|13|Sworn|False|False
+4|9|Hysteria|False|False
+5|2|Bang On Time|False|False
+5|6|Dunwithya|False|False
+5|9|Pink Lamborghini|False|False
+5|8|Manwari|False|False
+5|4|Ain't Seen Mars|False|False
+5|5|Reel Crystal|False|False
+5|1|Falstaffian|False|False
+5|3|Will The Thinker|False|False
+5|10|Six Kings|False|False
+5|7|Restless Spirit|False|False
+6|8|King Gutho|False|False
+6|1|Keikoku|False|False
+6|11|Vella Fox|False|False
+6|13|King Taurus|False|False
+6|3|Iron Will|False|False
+6|6|Laurel Hill|False|False
+6|12|Atmospheric Rock|False|False
+6|14|Monte Maximus|False|False
+6|2|Presides|False|False
+6|9|Dumebi|False|False
+6|4|Sutton Vella|False|False
+6|7|Heuristic|False|False
+6|5|Everido|False|False
+6|10|Gooloo Bucky|False|False
+7|18|Go Gazza|True|False
+7|9|All Machiavellian|False|False
+7|2|I've Bean Tryin'|False|False
+7|10|Belleistic Kids|False|False
+7|7|Audenzia|False|False
+7|6|Acheson|False|False
+7|17|Master Riley|True|False
+7|20|Monte Maximus|True|False
+7|16|Good Prize|True|False
+7|3|Hot Bandit|False|False
+7|4|Hurry Miss|False|False
+7|11|Bombelleistic|False|False
+7|12|Brutal Belle|False|False
+7|15|Rocco Lini|True|False
+7|13|Lady Yarrow|False|False
+7|14|Rileycat|False|False
+7|5|Magical Moments|False|False
+7|8|Peleus|False|False
+7|19|Sunburnt Country|True|False
+7|1|Graffiti Tycoon|False|False
+8|2|The Arrow|False|False
+8|12|Cable King|False|False
+8|13|Cold Mist|False|False
+8|4|Cuban Rain|False|False
+8|5|Gunfighter Road|False|False
+8|8|Graynita|False|False
+8|10|Miss Leeway|False|False
+8|7|Bikini Babe|False|False
+8|3|Fortythreebeans|False|False
+8|11|Vanrosa|False|False
+8|1|Look Here|False|False
+8|6|Smiley Miley|False|False
+8|9|Tesstify|False|False

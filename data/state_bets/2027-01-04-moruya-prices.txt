@@ -1,0 +1,101 @@
+# Moruya (NSW) Mon 4 Jan, Dead, final fields; NSW's own model; PAPER ONLY
+1, Vereeva, 0, 0
+1, Hope And Glory, 0, 0
+1, Bosco, 0, 0
+1, Slay Queen, 0, 0
+1, Zoucat, 0, 0
+1, Remy's Bro, 0, 0
+1, Southern Grace, 0, 0
+1, Petomai, 0, 0
+2, Family Vision, 0, 0
+2, Charmzera, 0, 0
+2, Eighteen Months, 0, 0
+2, Rogue Nation, 0, 0
+2, Lookin' Suave Harv, 0, 0
+2, Mid Knight Rebel, 0, 0
+2, Jenni Moo Moo, 0, 0
+2, Hit The Nos, 0, 0
+2, Blackhill Dolly, 0, 0
+2, Nightingale Lass, 0, 0
+2, Mosangellic, 0, 0
+2, Callum, 0, 0
+3, Rangatira, 0, 0
+3, Vereeva, 0, 0
+3, Casino Shaw, 0, 0
+3, Reina Isabella, 0, 0
+3, Stern Reminder, 0, 0
+3, Smashing Lulu, 0, 0
+3, Navajo Code, 0, 0
+3, Wear The Crown, 0, 0
+3, Bourbon Queen, 0, 0
+3, Sunburnt Country, 0, 0
+4, Lunar Dancer, 0, 0
+4, Yes Arnie, 0, 0
+4, Muchobor, 0, 0
+4, Shalaa And Willyn, 0, 0
+4, Farsain, 0, 0
+4, Our Man Alfie, 0, 0
+4, Armed For Glory, 0, 0
+4, Dartanu, 0, 0
+4, Ballet Noir, 0, 0
+4, River Mersey, 0, 0
+4, Who's Cooking, 0, 0
+4, Sworn, 0, 0
+4, Hysteria, 0, 0
+5, Bang On Time, 0, 0
+5, Dunwithya, 0, 0
+5, Pink Lamborghini, 0, 0
+5, Manwari, 0, 0
+5, Ain't Seen Mars, 0, 0
+5, Reel Crystal, 0, 0
+5, Falstaffian, 0, 0
+5, Will The Thinker, 0, 0
+5, Six Kings, 0, 0
+5, Restless Spirit, 0, 0
+6, King Gutho, 0, 0
+6, Keikoku, 0, 0
+6, Vella Fox, 0, 0
+6, King Taurus, 0, 0
+6, Iron Will, 0, 0
+6, Laurel Hill, 0, 0
+6, Atmospheric Rock, 0, 0
+6, Monte Maximus, 0, 0
+6, Presides, 0, 0
+6, Dumebi, 0, 0
+6, Sutton Vella, 0, 0
+6, Heuristic, 0, 0
+6, Everido, 0, 0
+6, Gooloo Bucky, 0, 0
+7, Go Gazza, SCR
+7, All Machiavellian, 0, 0
+7, I've Bean Tryin', 0, 0
+7, Belleistic Kids, 0, 0
+7, Audenzia, 0, 0
+7, Acheson, 0, 0
+7, Master Riley, SCR
+7, Monte Maximus, SCR
+7, Good Prize, SCR
+7, Hot Bandit, 0, 0
+7, Hurry Miss, 0, 0
+7, Bombelleistic, 0, 0
+7, Brutal Belle, 0, 0
+7, Rocco Lini, SCR
+7, Lady Yarrow, 0, 0
+7, Rileycat, 0, 0
+7, Magical Moments, 0, 0
+7, Peleus, 0, 0
+7, Sunburnt Country, SCR
+7, Graffiti Tycoon, 0, 0
+8, The Arrow, 0, 0
+8, Cable King, 0, 0
+8, Cold Mist, 0, 0
+8, Cuban Rain, 0, 0
+8, Gunfighter Road, 0, 0
+8, Graynita, 0, 0
+8, Miss Leeway, 0, 0
+8, Bikini Babe, 0, 0
+8, Fortythreebeans, 0, 0
+8, Vanrosa, 0, 0
+8, Look Here, 0, 0
+8, Smiley Miley, 0, 0
+8, Tesstify, 0, 0
