@@ -27,3 +27,5 @@ Before these, timed from BetMatic firing: Corowa R1 56 seconds, Bowraville R4 64
 3. The remote Update button does not work on a Mac yet. Support said on 28 Dec they would check whether it can be added.
 - **Remote update on Mac (Mon 28 Dec, about 10:26pm):** the remote upgrade to 1.2.75-beta01 was sent from the website and showed as sent. Nine minutes later (10:35pm) the bot was still on the old
   version, running and logged in, and BetMatic still said "The bot is outdated". Does a Mac need someone at the machine for it to install?
+- **Flemington R3 (Thu 31 Dec), opened 11:50:24am Tue 29 Dec, Everain $15:** orders fired 11:50:28, reached the bot 11:50:31, first price 11:50:33 (2 seconds, against 12 to 19 on Monday), placing 11:50:35, TAB
+  accepted $45 at 11:50:50. The second order on the same horse ($8, placing 11:50:38) was rejected at the same second as the first was accepted.

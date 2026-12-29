@@ -104,3 +104,9 @@ Mon 28 Dec, 10:01am: Hustle In Heels taken by hand, $192 at $8.50, TAB. Every mi
 | Wed 30 Dec | Ipswich (QLD) | 5 | Facundo (2) | $11 at about 4:15:50pm Mon | $10.45 | $70 | $0 | $70 | TAB rejected it ("not accepted") at 4:16:06pm at a STEADY $11: fired 4:15:47, bot had the price at 4:15:57, bet in at 4:15:59 | $11 at 4:17pm, $7.50 at TAB and Sportsbet by 4:20pm: too short to take |
 | Wed 30 Dec | Coffs Harbour (NSW) | 1 | Nordic Star (6) | $4.40 at 4:27:36pm Mon | $3.22 | $246 | $190 at $3.90 | $56 | price already $3.80 at the bot's first look, 15 seconds after the open; the last $56 needed $4.00 and $4.25 | $3.90 at 4:30pm |
 | Wed 30 Dec | Coffs Harbour (NSW) | 3 | Sneaky (8) | $6.00 at about 4:36:35pm Mon | $5.22 | $121 | $0 | $121 | TAB rejected it ("not accepted") at 4:36:58pm at a steady $6.00; NSW, where the minimum bet rule does not cover the open until 1 Feb | $6.00 at 4:37pm, $4.60 at TAB and $3.50 at Sportsbet by 4:40pm: too short to take |
+
+### Thursday 31 Dec
+
+| Race day | Meeting | Race | Horse | Opened | Minimum | Due | On | Missed | Why | After |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Thu 31 Dec | Flemington | 3 | Everain (8) | $15 at 11:50:24am Tue | $11.57 | $53 | $45 at $15 | $8 | TAB took the $45 order and rejected the separate $8 one ("not accepted") at 11:50:50am, both at a steady $15 | |
