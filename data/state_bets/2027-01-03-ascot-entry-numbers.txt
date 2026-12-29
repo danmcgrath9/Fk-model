@@ -1,0 +1,136 @@
+1|4|Like A Rock|False|False
+1|7|Fallen City|False|False
+1|2|Hansadios|False|False
+1|6|Manhattan Squeeze|False|False
+1|3|God's Hammer|False|False
+1|8|Lawra Biding|False|False
+1|5|Luminous Lil|False|False
+1|1|Clear Approval|False|False
+2|6|Scorpion Reign|False|False
+2|9|Flextrovert|False|False
+2|12|Most Top|False|False
+2|7|Any Witch Way|False|False
+2|4|Lovetoloveyoubaby|False|False
+2|1|Act Of Defiance|False|False
+2|3|Hey Habibi|False|False
+2|8|Firework Princess|False|False
+2|10|Kazono|False|False
+2|2|Classic Tex|False|False
+2|11|Lady In Lights|False|False
+2|5|Miami Cuban|False|False
+3|12|Forever Dreaming|False|False
+3|10|Fearless Talk|False|False
+3|3|Don't Trust Judas|False|False
+3|9|Ruler Rocket|False|False
+3|14|Best Of The Gods|False|False
+3|1|History Won't Care|False|False
+3|6|Show The Way|False|False
+3|8|Nickelplay|False|False
+3|13|Triple The Chant|False|False
+3|11|Lady Money Talk|False|False
+3|7|Kings Park|False|False
+3|5|Double The Fun|False|False
+3|2|Articole|False|False
+3|4|Peaceful Ruler|False|False
+4|3|Keep Reading|False|False
+4|2|Devine Belief|False|False
+4|1|Snowdome|False|False
+4|4|Lord Shiva|False|False
+4|8|Santanova|False|False
+4|5|Luana Miss|False|False
+4|7|Playin'it Sweet|False|False
+4|6|Maria Lucia|False|False
+5|13|Imapagethree Girl|False|False
+5|5|Bosun|False|False
+5|4|Scurgeofthewest|False|False
+5|1|Hezangelic|False|False
+5|3|Aardvark|False|False
+5|9|Define Beautiful|False|False
+5|10|Flagship|False|False
+5|11|Great Emotion|False|False
+5|7|Dark Ambition|False|False
+5|12|Reminiscence|False|False
+5|2|Ninetymilestraight|False|False
+5|8|Jimmy Angel|False|False
+5|14|So Much Serenity|False|False
+5|6|Lanfranco|False|False
+6|1|River Rubicon|False|False
+6|2|Decoration|False|False
+6|4|Simply Thinkin'|False|False
+6|9|Idyllic Ruler|False|False
+6|3|Our Paladin Al|False|False
+6|11|Shimonoseki|False|False
+6|6|Sixinch Heels|False|False
+6|12|Startling Star|False|False
+6|5|Battle Commander|False|False
+6|7|With Discretion|False|False
+6|10|Searchin' Times|False|False
+6|8|I Love Ya Money|False|False
+7|4|Black For Cash|False|False
+7|12|Manhattan Strip|False|False
+7|7|Late Arrival|False|False
+7|5|Stylish Lord|False|False
+7|11|Prince Of Santos|False|False
+7|1|Snippety Legend|False|False
+7|3|Astro World|False|False
+7|14|Saxon Jewel|False|False
+7|6|Hoya Destroyer|False|False
+7|13|American Image|False|False
+7|2|Esta Mirando|False|False
+7|9|Streamlined|False|False
+7|10|My Authoritah|False|False
+7|8|Properata|False|False
+8|12|Katona|False|False
+8|6|Desennea|False|False
+8|9|Zeezea|False|False
+8|5|Dug Another Hole|False|False
+8|4|Timeless Gem|False|False
+8|1|King Hit|False|False
+8|7|Javelin Strike|False|False
+8|2|Urquharts Bluff|False|False
+8|13|Simply Outrageous|False|False
+8|10|Monte Tremezzo|False|False
+8|8|Don't Declare|False|False
+8|3|Zourun Run|False|False
+8|11|One Last Resort|False|False
+9|4|I Love Your Smile|False|False
+9|5|Noahquintilly|False|False
+9|10|Age Of Grace|False|False
+9|8|Vexatious Rose|False|False
+9|1|Ladies Pro|False|False
+9|7|Pony Up|False|False
+9|6|Like Clockwork|False|False
+9|2|In Confidence|False|False
+9|9|Vampi Queen|False|False
+9|3|Cinque Stelle|False|False
+10|12|Sowar|False|False
+10|3|Sentimental Hero|False|False
+10|6|Ginger Baker|False|False
+10|8|Playhouse Patron|False|False
+10|5|Brayden Star|False|False
+10|10|Rocking Society|False|False
+10|2|Forever Boy|False|False
+10|11|Royal Law|False|False
+10|9|Redrye|False|False
+10|4|All Grunt|False|False
+10|7|Lavalier|False|False
+10|1|Plymouth|False|False
+10|15|Western Lady|False|False
+10|13|Tahni Talk|False|False
+10|14|Westbound|False|False
+11|15|Rodney Oh Rodney|False|False
+11|16|Swansee|False|False
+11|5|Girls Day Out|False|False
+11|4|Pond Master|False|False
+11|1|Amaroo Star|False|False
+11|6|Shmoov Moova|False|False
+11|10|Perfect Chant|False|False
+11|14|Earth God|False|False
+11|13|Do I Feel Lucky|False|False
+11|12|Bricini|False|False
+11|7|Long Service Leaf|False|False
+11|11|Sound Of Speed|False|False
+11|3|Xentaro|False|False
+11|2|Baby Pearl|False|False
+11|8|Castle Road|False|False
+11|9|Boy Crush|False|False

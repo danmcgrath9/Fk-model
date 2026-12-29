@@ -1,0 +1,137 @@
+# Ascot (WA) Sun 3 Jan, Dead, final fields; WA's own model; PAPER ONLY
+1, Like A Rock, 0, 0
+1, Fallen City, 0, 0
+1, Hansadios, 0, 0
+1, Manhattan Squeeze, 0, 0
+1, God's Hammer, 0, 0
+1, Lawra Biding, 0, 0
+1, Luminous Lil, 0, 0
+1, Clear Approval, 0, 0
+2, Scorpion Reign, 0, 0
+2, Flextrovert, 0, 0
+2, Most Top, 0, 0
+2, Any Witch Way, 0, 0
+2, Lovetoloveyoubaby, 0, 0
+2, Act Of Defiance, 0, 0
+2, Hey Habibi, 0, 0
+2, Firework Princess, 0, 0
+2, Kazono, 0, 0
+2, Classic Tex, 0, 0
+2, Lady In Lights, 0, 0
+2, Miami Cuban, 0, 0
+3, Forever Dreaming, 0, 0
+3, Fearless Talk, 0, 0
+3, Don't Trust Judas, 0, 0
+3, Ruler Rocket, 0, 0
+3, Best Of The Gods, 0, 0
+3, History Won't Care, 0, 0
+3, Show The Way, 0, 0
+3, Nickelplay, 0, 0
+3, Triple The Chant, 0, 0
+3, Lady Money Talk, 0, 0
+3, Kings Park, 0, 0
+3, Double The Fun, 0, 0
+3, Articole, 0, 0
+3, Peaceful Ruler, 0, 0
+4, Keep Reading, 0, 0
+4, Devine Belief, 0, 0
+4, Snowdome, 0, 0
+4, Lord Shiva, 0, 0
+4, Santanova, 0, 0
+4, Luana Miss, 0, 0
+4, Playin'it Sweet, 0, 0
+4, Maria Lucia, 0, 0
+5, Imapagethree Girl, 0, 0
+5, Bosun, 0, 0
+5, Scurgeofthewest, 0, 0
+5, Hezangelic, 0, 0
+5, Aardvark, 0, 0
+5, Define Beautiful, 0, 0
+5, Flagship, 0, 0
+5, Great Emotion, 0, 0
+5, Dark Ambition, 0, 0
+5, Reminiscence, 0, 0
+5, Ninetymilestraight, 0, 0
+5, Jimmy Angel, 0, 0
+5, So Much Serenity, 0, 0
+5, Lanfranco, 0, 0
+6, River Rubicon, 0, 0
+6, Decoration, 0, 0
+6, Simply Thinkin', 0, 0
+6, Idyllic Ruler, 0, 0
+6, Our Paladin Al, 0, 0
+6, Shimonoseki, 0, 0
+6, Sixinch Heels, 0, 0
+6, Startling Star, 0, 0
+6, Battle Commander, 0, 0
+6, With Discretion, 0, 0
+6, Searchin' Times, 0, 0
+6, I Love Ya Money, 0, 0
+7, Black For Cash, 0, 0
+7, Manhattan Strip, 0, 0
+7, Late Arrival, 0, 0
+7, Stylish Lord, 0, 0
+7, Prince Of Santos, 0, 0
+7, Snippety Legend, 0, 0
+7, Astro World, 0, 0
+7, Saxon Jewel, 0, 0
+7, Hoya Destroyer, 0, 0
+7, American Image, 0, 0
+7, Esta Mirando, 0, 0
+7, Streamlined, 0, 0
+7, My Authoritah, 0, 0
+7, Properata, 0, 0
+8, Katona, 0, 0
+8, Desennea, 0, 0
+8, Zeezea, 0, 0
+8, Dug Another Hole, 0, 0
+8, Timeless Gem, 0, 0
+8, King Hit, 0, 0
+8, Javelin Strike, 0, 0
+8, Urquharts Bluff, 0, 0
+8, Simply Outrageous, 0, 0
+8, Monte Tremezzo, 0, 0
+8, Don't Declare, 0, 0
+8, Zourun Run, 0, 0
+8, One Last Resort, 0, 0
+9, I Love Your Smile, 0, 0
+9, Noahquintilly, 0, 0
+9, Age Of Grace, 0, 0
+9, Vexatious Rose, 0, 0
+9, Ladies Pro, 0, 0
+9, Pony Up, 0, 0
+9, Like Clockwork, 0, 0
+9, In Confidence, 0, 0
+9, Vampi Queen, 0, 0
+9, Cinque Stelle, 0, 0
+10, Sowar, 0, 0
+10, Sentimental Hero, 0, 0
+10, Ginger Baker, 0, 0
+10, Playhouse Patron, 0, 0
+10, Brayden Star, 0, 0
+10, Rocking Society, 0, 0
+10, Forever Boy, 0, 0
+10, Royal Law, 0, 0
+10, Redrye, 0, 0
+10, All Grunt, 0, 0
+10, Lavalier, 0, 0
+10, Plymouth, 0, 0
+10, Western Lady, 0, 0
+10, Tahni Talk, 0, 0
+10, Westbound, 0, 0
+11, Rodney Oh Rodney, 0, 0
+11, Swansee, 0, 0
+11, Girls Day Out, 0, 0
+11, Pond Master, 0, 0
+11, Amaroo Star, 0, 0
+11, Shmoov Moova, 0, 0
+11, Perfect Chant, 0, 0
+11, Earth God, 0, 0
+11, Do I Feel Lucky, 0, 0
+11, Bricini, 0, 0
+11, Long Service Leaf, 0, 0
+11, Sound Of Speed, 0, 0
+11, Xentaro, 0, 0
+11, Baby Pearl, 0, 0
+11, Castle Road, 0, 0
+11, Boy Crush, 0, 0

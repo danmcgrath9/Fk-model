@@ -1,0 +1,86 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2027-01-03,Ascot,1,,7,Fallen City,WIN,18.50,73.58,0.77,38,1 of 2,0.77u,12.26,
+2027-01-03,Ascot,1,,7,Fallen City,WIN,23.12,73.58,0.13,6,2 of 2,0.90u,12.26,
+2027-01-03,Ascot,1,,2,Hansadios,WIN,5.68,23.92,2.79,140,1 of 3,2.79u,3.99,
+2027-01-03,Ascot,1,,2,Hansadios,WIN,7.10,23.92,0.41,20,2 of 3,3.20u,3.99,
+2027-01-03,Ascot,1,,2,Hansadios,WIN,8.78,23.92,3.20,160,3 of 3,6.40u,3.99,opens $8.78+ (2.2x ours): stake doubled
+2027-01-03,Ascot,1,,5,Luminous Lil,WIN,11.51,46.86,1.27,64,1 of 3,1.27u,7.81,
+2027-01-03,Ascot,1,,5,Luminous Lil,WIN,14.39,46.86,0.21,10,2 of 3,1.48u,7.81,
+2027-01-03,Ascot,1,,5,Luminous Lil,WIN,17.19,46.86,1.48,74,3 of 3,2.96u,7.81,opens $17.19+ (2.2x ours): stake doubled
+2027-01-03,Ascot,2,,1,Act Of Defiance,WIN,4.44,15.01,3.75,188,1 of 3,3.75u,3.15,EARLY: $15 or shorter only
+2027-01-03,Ascot,2,,1,Act Of Defiance,WIN,5.55,15.01,0.50,25,2 of 3,4.25u,3.15,EARLY: $15 or shorter only
+2027-01-03,Ascot,2,,1,Act Of Defiance,WIN,6.95,15.01,4.25,212,3 of 3,8.50u,3.15,EARLY: $15 or shorter only; opens $6.95+ (2.2x ours): stake doubled
+2027-01-03,Ascot,3,,2,Articole,WIN,12.45,50.48,1.17,58,1 of 2,1.17u,8.41,
+2027-01-03,Ascot,3,,2,Articole,WIN,15.56,50.48,0.19,10,2 of 2,1.36u,8.41,
+2027-01-03,Ascot,3,,1,History Won't Care,WIN,12.34,50.08,1.18,59,1 of 2,1.18u,8.35,
+2027-01-03,Ascot,3,,1,History Won't Care,WIN,15.43,50.08,0.19,10,2 of 2,1.37u,8.35,
+2027-01-03,Ascot,3,,4,Peaceful Ruler,WIN,6.91,28.82,2.23,112,1 of 3,2.23u,4.80,
+2027-01-03,Ascot,3,,4,Peaceful Ruler,WIN,8.64,28.82,0.34,17,2 of 3,2.57u,4.80,
+2027-01-03,Ascot,3,,4,Peaceful Ruler,WIN,10.57,28.82,2.57,128,3 of 3,5.14u,4.80,opens $10.57+ (2.2x ours): stake doubled
+2027-01-03,Ascot,4,,3,Keep Reading,WIN,13.70,55.30,1.06,53,1 of 2,1.06u,9.22,
+2027-01-03,Ascot,4,,3,Keep Reading,WIN,17.12,55.30,0.17,8,2 of 2,1.23u,9.22,
+2027-01-03,Ascot,4,,6,Maria Lucia,WIN,15.45,61.98,0.93,46,1 of 2,0.93u,10.33,
+2027-01-03,Ascot,4,,6,Maria Lucia,WIN,19.31,61.98,0.15,8,2 of 2,1.08u,10.33,
+2027-01-03,Ascot,4,,7,Playin'it Sweet,WIN,9.83,40.31,1.51,76,1 of 3,1.51u,6.72,
+2027-01-03,Ascot,4,,7,Playin'it Sweet,WIN,12.29,40.31,0.24,12,2 of 3,1.75u,6.72,
+2027-01-03,Ascot,4,,7,Playin'it Sweet,WIN,14.79,40.31,1.75,88,3 of 3,3.50u,6.72,opens $14.79+ (2.2x ours): stake doubled
+2027-01-03,Ascot,5,,7,Dark Ambition,WIN,7.96,32.98,1.90,95,1 of 3,1.90u,5.50,
+2027-01-03,Ascot,5,,7,Dark Ambition,WIN,9.95,32.98,0.30,15,2 of 3,2.20u,5.50,
+2027-01-03,Ascot,5,,7,Dark Ambition,WIN,12.10,32.98,2.20,110,3 of 3,4.40u,5.50,opens $12.10+ (2.2x ours): stake doubled
+2027-01-03,Ascot,5,,11,Great Emotion,WIN,16.01,64.14,0.90,45,1 of 2,0.90u,10.69,
+2027-01-03,Ascot,5,,11,Great Emotion,WIN,20.01,64.14,0.14,7,2 of 2,1.04u,10.69,
+2027-01-03,Ascot,5,,1,Hezangelic,WIN,16.00,64.09,0.90,45,1 of 2,0.90u,10.68,
+2027-01-03,Ascot,5,,1,Hezangelic,WIN,20.00,64.09,0.15,8,2 of 2,1.05u,10.68,
+2027-01-03,Ascot,6,,2,Decoration,WIN,12.42,50.35,1.17,58,1 of 2,1.17u,8.39,
+2027-01-03,Ascot,6,,2,Decoration,WIN,15.53,50.35,0.19,10,2 of 2,1.36u,8.39,
+2027-01-03,Ascot,6,,8,I Love Ya Money,WIN,7.95,32.96,1.90,95,1 of 3,1.90u,5.49,
+2027-01-03,Ascot,6,,8,I Love Ya Money,WIN,9.94,32.96,0.30,15,2 of 3,2.20u,5.49,
+2027-01-03,Ascot,6,,8,I Love Ya Money,WIN,12.09,32.96,2.20,110,3 of 3,4.40u,5.49,opens $12.09+ (2.2x ours): stake doubled
+2027-01-03,Ascot,6,,11,Shimonoseki,WIN,6.45,27.01,2.41,120,1 of 3,2.41u,4.50,
+2027-01-03,Ascot,6,,11,Shimonoseki,WIN,8.06,27.01,0.36,18,2 of 3,2.77u,4.50,
+2027-01-03,Ascot,6,,11,Shimonoseki,WIN,9.91,27.01,2.77,138,3 of 3,5.54u,4.50,opens $9.91+ (2.2x ours): stake doubled
+2027-01-03,Ascot,7,,2,Esta Mirando,WIN,12.46,15.01,0.79,40,1 of 1,0.79u,8.42,EARLY: $15 or shorter only
+2027-01-03,Ascot,7,,6,Hoya Destroyer,WIN,7.46,31.02,2.04,102,1 of 3,2.04u,5.17,
+2027-01-03,Ascot,7,,6,Hoya Destroyer,WIN,9.32,31.02,0.32,16,2 of 3,2.36u,5.17,
+2027-01-03,Ascot,7,,6,Hoya Destroyer,WIN,11.38,31.02,2.36,118,3 of 3,4.72u,5.17,opens $11.38+ (2.2x ours): stake doubled
+2027-01-03,Ascot,7,,8,Properata,WIN,10.49,42.90,1.41,70,1 of 3,1.41u,7.15,
+2027-01-03,Ascot,7,,8,Properata,WIN,13.11,42.90,0.22,11,2 of 3,1.63u,7.15,
+2027-01-03,Ascot,7,,8,Properata,WIN,15.73,42.90,1.63,82,3 of 3,3.26u,7.15,opens $15.73+ (2.2x ours): stake doubled
+2027-01-03,Ascot,8,,8,Don't Declare,WIN,2.92,13.39,5.66,283,1 of 4,5.66u,2.23,opens under $4: edge 1.15
+2027-01-03,Ascot,8,,8,Don't Declare,WIN,3.65,13.39,0.81,40,2 of 4,6.47u,2.23,opens under $4: edge 1.15
+2027-01-03,Ascot,8,,8,Don't Declare,WIN,4.00,13.39,0.16,8,3 of 4,6.63u,2.23,
+2027-01-03,Ascot,8,,8,Don't Declare,WIN,4.92,13.39,3.37,168,4 of 4,10.00u,2.23,opens $4.92+ (2.2x ours): stake doubled
+2027-01-03,Ascot,8,,11,One Last Resort,WIN,6.38,26.73,2.44,122,1 of 3,2.44u,4.46,
+2027-01-03,Ascot,8,,11,One Last Resort,WIN,7.97,26.73,0.37,18,2 of 3,2.81u,4.46,
+2027-01-03,Ascot,8,,11,One Last Resort,WIN,9.81,26.73,2.81,140,3 of 3,5.62u,4.46,opens $9.81+ (2.2x ours): stake doubled
+2027-01-03,Ascot,8,,4,Timeless Gem,WIN,22.06,87.00,0.64,32,1 of 2,0.64u,14.50,
+2027-01-03,Ascot,8,,4,Timeless Gem,WIN,27.57,87.00,0.11,6,2 of 2,0.75u,14.50,
+2027-01-03,Ascot,9,,3,Cinque Stelle,WIN,3.57,16.21,4.33,216,1 of 4,4.33u,2.70,opens under $4: edge 1.15
+2027-01-03,Ascot,9,,3,Cinque Stelle,WIN,4.00,16.21,0.25,12,2 of 4,4.58u,2.70,
+2027-01-03,Ascot,9,,3,Cinque Stelle,WIN,4.71,16.21,0.58,29,3 of 4,5.16u,2.70,
+2027-01-03,Ascot,9,,3,Cinque Stelle,WIN,5.95,16.21,4.84,242,4 of 4,10.00u,2.70,opens $5.95+ (2.2x ours): stake doubled
+2027-01-03,Ascot,9,,1,Ladies Pro,WIN,8.50,35.12,1.77,88,1 of 3,1.77u,5.85,
+2027-01-03,Ascot,9,,1,Ladies Pro,WIN,10.62,35.12,0.28,14,2 of 3,2.05u,5.85,
+2027-01-03,Ascot,9,,1,Ladies Pro,WIN,12.88,35.12,2.05,102,3 of 3,4.10u,5.85,opens $12.88+ (2.2x ours): stake doubled
+2027-01-03,Ascot,9,,6,Like Clockwork,WIN,5.51,23.24,2.90,145,1 of 3,2.90u,3.87,
+2027-01-03,Ascot,9,,6,Like Clockwork,WIN,6.89,23.24,0.41,20,2 of 3,3.31u,3.87,
+2027-01-03,Ascot,9,,6,Like Clockwork,WIN,8.53,23.24,3.31,166,3 of 3,6.62u,3.87,opens $8.53+ (2.2x ours): stake doubled
+2027-01-03,Ascot,10,,1,Plymouth,WIN,8.56,35.34,1.76,88,1 of 3,1.76u,5.89,
+2027-01-03,Ascot,10,,1,Plymouth,WIN,10.70,35.34,0.27,14,2 of 3,2.03u,5.89,
+2027-01-03,Ascot,10,,1,Plymouth,WIN,12.96,35.34,2.03,101,3 of 3,4.06u,5.89,opens $12.96+ (2.2x ours): stake doubled
+2027-01-03,Ascot,10,,14,Westbound,WIN,3.30,15.03,4.81,240,1 of 4,4.81u,2.50,opens under $4: edge 1.15
+2027-01-03,Ascot,10,,14,Westbound,WIN,4.00,15.03,0.26,13,2 of 4,5.07u,2.50,
+2027-01-03,Ascot,10,,14,Westbound,WIN,4.35,15.03,0.62,31,3 of 4,5.69u,2.50,
+2027-01-03,Ascot,10,,14,Westbound,WIN,5.52,15.03,4.31,215,4 of 4,10.00u,2.50,opens $5.52+ (2.2x ours): stake doubled
+2027-01-03,Ascot,10,,15,Western Lady,WIN,5.42,22.88,2.96,148,1 of 3,2.96u,3.81,
+2027-01-03,Ascot,10,,15,Western Lady,WIN,6.78,22.88,0.42,21,2 of 3,3.38u,3.81,
+2027-01-03,Ascot,10,,15,Western Lady,WIN,8.39,22.88,3.38,169,3 of 3,6.76u,3.81,opens $8.39+ (2.2x ours): stake doubled
+2027-01-03,Ascot,11,,9,Boy Crush,WIN,7.20,29.99,2.13,106,1 of 3,2.13u,5.00,
+2027-01-03,Ascot,11,,9,Boy Crush,WIN,9.00,29.99,0.32,16,2 of 3,2.45u,5.00,
+2027-01-03,Ascot,11,,9,Boy Crush,WIN,11.00,29.99,2.45,123,3 of 3,4.90u,5.00,opens $11.00+ (2.2x ours): stake doubled
+2027-01-03,Ascot,11,,10,Perfect Chant,WIN,10.78,44.03,1.36,68,1 of 3,1.36u,7.34,
+2027-01-03,Ascot,11,,10,Perfect Chant,WIN,13.47,44.03,0.22,11,2 of 3,1.58u,7.34,
+2027-01-03,Ascot,11,,10,Perfect Chant,WIN,16.15,44.03,1.58,79,3 of 3,3.16u,7.34,opens $16.15+ (2.2x ours): stake doubled
+2027-01-03,Ascot,11,,6,Shmoov Moova,WIN,11.75,47.78,1.24,62,1 of 3,1.24u,7.96,
+2027-01-03,Ascot,11,,6,Shmoov Moova,WIN,14.69,47.78,0.21,10,2 of 3,1.45u,7.96,
+2027-01-03,Ascot,11,,6,Shmoov Moova,WIN,17.52,47.78,1.45,72,3 of 3,2.90u,7.96,opens $17.52+ (2.2x ours): stake doubled
