@@ -5,3 +5,6 @@
   we rate it $6.16, minimum $8.98; it opened $3.80 and was $4.20 on Betwatch when he told us. Counts in his real money; never in the opening bets or the model's record.
 - Same race: Yoyo Yeezy wins = +$732.56 across both before deductions (Surprise Honey, about $7 to $8, was scratched 5:37pm Tue after that bet, so roughly 10c in the dollar comes off: about +$620); Benzou wins = +$226; neither = -$374.
 - By the bot at TAB, confirmed on by him Wed 7:22am: Zouwin (Gawler R4) $106 at about $6, Noah's Ark (Gawler R5) $55 at about $12.
+- Wed 30 Dec, 9:51am (his TAB ticket): Military Tycoon (Eagle Farm R4, no. 8) $120 at $3.10, collects $372. An ANTHONY DON FOLLOW, not a model bet: we rate it $6.54,
+  minimum $9.56; it opened $6. Same race as Better Not Slip ($86 at $9.00, a model bet): Military Tycoon wins = +$166, neither = -$206; Better Not Slip wins = +$568 less
+  TAB's deduction for the runners scratched since that bet (Without Parallel was about $4).
