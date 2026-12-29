@@ -1,0 +1,18 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-02-geelong-r10-n11-s1,10,11,Mathematician,2.20,11.26,326,14303231,Notification has been scheduled.
+fk-2027-01-02-geelong-r9-n8-s1,9,8,Hankee Alpha,3.57,17.81,166,14303236,Notification has been scheduled.
+fk-2027-01-02-geelong-r9-n1-s1,9,1,She's Got Pizzazz,8.43,38.31,70,14303265,Notification has been scheduled.
+fk-2027-01-02-geelong-r9-n13-s1,9,13,Kokako,12.23,54.59,47,14303295,Notification has been scheduled.
+fk-2027-01-02-geelong-r10-n3-s1,10,3,Stoli Bolli,12.29,54.83,46,14303301,Notification has been scheduled.
+fk-2027-01-02-geelong-r10-n8-s1,10,8,Verdoux,17.14,75.25,33,14303303,Notification has been scheduled.
+fk-2027-01-02-geelong-r9-n8-s4,9,8,Hankee Alpha,6.53,17.81,217,14303306,Notification has been scheduled.
+fk-2027-01-02-geelong-r10-n11-s4,10,11,Mathematician,4.13,11.26,95,14303337,Notification has been scheduled.
+fk-2027-01-02-geelong-r9-n1-s3,9,1,She's Got Pizzazz,14.05,38.31,86,14303342,Notification has been scheduled.
+fk-2027-01-02-geelong-r10-n11-s2,10,11,Mathematician,2.75,11.26,66,14303363,Notification has been scheduled.
+fk-2027-01-02-geelong-r9-n8-s3,9,8,Hankee Alpha,4.71,17.81,36,14303369,Notification has been scheduled.
+fk-2027-01-02-geelong-r9-n1-s2,9,1,She's Got Pizzazz,10.54,38.31,16,14303408,Notification has been scheduled.
+fk-2027-01-02-geelong-r9-n8-s2,9,8,Hankee Alpha,4.00,17.81,14,14303422,Notification has been scheduled.
+fk-2027-01-02-geelong-r10-n11-s3,10,11,Mathematician,4.00,11.26,13,14303424,Notification has been scheduled.
+fk-2027-01-02-geelong-r10-n3-s2,10,3,Stoli Bolli,15.36,54.83,12,14303430,Notification has been scheduled.
+fk-2027-01-02-geelong-r9-n13-s2,9,13,Kokako,15.29,54.59,11,14303442,Notification has been scheduled.
+fk-2027-01-02-geelong-r10-n8-s2,10,8,Verdoux,21.43,75.25,8,14303445,Notification has been scheduled.
