@@ -1,0 +1,24 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-31-warrnambool-r2-n13-s1,2,13,Balgownie Miss,5.41,25.12,116,14301008,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r3-n10-s1,3,10,Doubella,5.81,26.92,106,14301010,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r1-n5-s1,1,5,El Dudar,6.07,15.01,101,14301012,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r3-n2-s1,3,2,Call Me Charlie,7.85,15.01,76,14301026,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r3-n13-s1,3,13,She Excels,10.06,45.34,58,14301032,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r1-n8-s1,1,8,Superwill,11.70,52.36,49,14301044,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r1-n1-s1,1,1,Bjorson,12.53,55.87,46,14301048,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r2-n5-s1,2,5,Chancellor,13.29,59.10,43,14301050,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r2-n7-s1,2,7,Wookeeta,14.96,66.13,38,14301052,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r2-n13-s3,2,13,Balgownie Miss,9.22,25.12,142,14301058,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r3-n10-s3,3,10,Doubella,9.87,26.92,130,14301060,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r1-n5-s3,1,5,El Dudar,10.29,15.01,124,14301063,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r3-n2-s3,3,2,Call Me Charlie,13.14,15.01,94,14301076,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r3-n13-s3,3,13,She Excels,16.63,45.34,72,14301079,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r2-n13-s2,2,13,Balgownie Miss,6.76,25.12,25,14301085,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r3-n10-s2,3,10,Doubella,7.26,26.92,24,14301087,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r1-n5-s2,1,5,El Dudar,7.59,15.01,22,14301088,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r3-n2-s2,3,2,Call Me Charlie,9.81,15.01,18,14301091,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r3-n13-s2,3,13,She Excels,12.58,45.34,14,14301102,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r1-n8-s2,1,8,Superwill,14.62,52.36,12,14301108,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r1-n1-s2,1,1,Bjorson,15.66,55.87,11,14301110,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r2-n5-s2,2,5,Chancellor,16.61,59.10,10,14301111,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r2-n7-s2,2,7,Wookeeta,18.70,66.13,9,14301112,Notification has been scheduled.
