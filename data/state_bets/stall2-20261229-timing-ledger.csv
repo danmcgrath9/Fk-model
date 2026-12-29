@@ -1,0 +1,13 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-02-gawler-r9-n14-s1,9,14,Miss Chevalier,5.36,24.90,118,14303551,Notification has been scheduled.
+fk-2027-01-02-gawler-r4-n7-s1,4,7,Zouwin,5.88,27.19,106,14303553,Notification has been scheduled.
+fk-2027-01-02-gawler-r8-n7-s1,8,7,Captain Happy,6.28,28.97,98,14303556,Notification has been scheduled.
+fk-2027-01-02-gawler-r8-n10-s1,8,10,Miss Slipstream,9.14,41.37,64,14303563,Notification has been scheduled.
+fk-2027-01-02-gawler-r8-n5-s1,8,5,Declared,9.48,15.01,62,14303565,Notification has been scheduled.
+fk-2027-01-02-gawler-r9-n9-s1,9,9,Maysoonfly,9.72,43.88,60,14303567,Notification has been scheduled.
+fk-2027-01-02-gawler-r5-n6-s1,5,6,Noah's Ark,10.64,47.80,55,14303569,Notification has been scheduled.
+fk-2027-01-02-gawler-r9-n12-s1,9,12,Fluttering Ruby,13.33,59.25,42,14303572,Notification has been scheduled.
+fk-2027-01-02-gawler-r4-n7-s3,4,7,Zouwin,9.97,27.19,129,14303580,Notification has been scheduled.
+fk-2027-01-02-gawler-r5-n6-s3,5,6,Noah's Ark,17.53,47.80,68,14303594,Notification has been scheduled.
+fk-2027-01-02-gawler-r4-n7-s2,4,7,Zouwin,7.35,27.19,24,14303601,Notification has been scheduled.
+fk-2027-01-02-gawler-r5-n6-s2,5,6,Noah's Ark,13.30,47.80,13,14303618,Notification has been scheduled.
