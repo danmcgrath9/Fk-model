@@ -1,0 +1,58 @@
+{
+ "day": "Wednesday",
+ "date": "30 Dec",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "",
+   "note": "",
+   "bets": [
+    {
+     "race": 1,
+     "time": "1:25PM",
+     "horse": "Dream Invader",
+     "price": "$6.44",
+     "units": "2.98u",
+     "rated": "$4.00",
+     "track": "Coffs Harbour (NSW)"
+    },
+    {
+     "race": 1,
+     "time": "1:25PM",
+     "horse": "Nordic Star",
+     "price": "$3.90",
+     "units": "3.80u",
+     "rated": "$2.69",
+     "track": "Coffs Harbour (NSW)"
+    },
+    {
+     "race": 1,
+     "time": "1:39PM",
+     "horse": "Arctic Bright",
+     "price": "$5.50",
+     "units": "3.06u",
+     "rated": "$3.70",
+     "track": "Ipswich (QLD)"
+    },
+    {
+     "race": 2,
+     "time": "2:00PM",
+     "horse": "Kahina",
+     "price": "$16",
+     "units": "1.36u",
+     "rated": "$7.97",
+     "track": "Coffs Harbour (NSW)"
+    },
+    {
+     "race": 5,
+     "time": "3:55PM",
+     "horse": "Courvet",
+     "price": "$4.40",
+     "units": "5.43u",
+     "rated": "$2.49",
+     "track": "Bendigo"
+    }
+   ]
+  }
+ ]
+}

@@ -26,6 +26,15 @@
      "track": "Coffs Harbour (NSW)"
     },
     {
+     "race": 1,
+     "time": "1:39PM",
+     "horse": "Arctic Bright",
+     "price": "$7",
+     "units": "3.50u",
+     "rated": "$3.70",
+     "track": "Ipswich (QLD)"
+    },
+    {
      "race": 2,
      "time": "2:00PM",
      "horse": "Kahina",
@@ -44,15 +53,6 @@
      "track": "Coffs Harbour (NSW)"
     },
     {
-     "race": 1,
-     "time": "2:49PM",
-     "horse": "Arctic Bright",
-     "price": "$7",
-     "units": "3.50u",
-     "rated": "$3.70",
-     "track": "Ipswich (QLD)"
-    },
-    {
      "race": 5,
      "time": "3:55PM",
      "horse": "Courvet",
@@ -63,7 +63,7 @@
     },
     {
      "race": 5,
-     "time": "5:09PM",
+     "time": "3:59PM",
      "horse": "Facundo",
      "price": "$11",
      "units": "1.41u",
