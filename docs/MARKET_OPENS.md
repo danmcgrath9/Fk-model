@@ -398,3 +398,18 @@ But a lower minimum takes every horse that OPENS just under it as well, and thos
 
 The bets saved from a cut (bot at 20 seconds): 7, 14 and 22 a year, +11u, +10u, +11u. Verdict: the minimum stays; the money is in a second
 try at the cut price only for a horse that opened over the minimum. The feed shows far fewer cuts in the first 20 seconds than the bot met on 30 Dec.
+
+How fast TAB cuts our opening bets (3% or more), same data:
+
+| | bets | within 20s | within 30s | within 60s |
+|---|---|---|---|---|
+| January | 905 | 0.7% | 1.3% | 7% |
+| June | 871 | 0.3% | 1.5% | 10% |
+| September | 758 | 2.1% | 5.3% | 17% |
+| November | 877 | 3.4% | 8.2% | 23% |
+| December (to 28 Dec) | 485 | 8.5% | 17% | 33% |
+| meetings of 31 Dec to 3 Jan opened so far | 32 | 28% | 41% | 69% |
+
+So the feed is not slow: the cuts have got faster. Overzone at Gilgandra had no order of ours on it and still went $3.50, $3.00 inside a minute, so it is
+not only our bets that move them. A second go at the cut price (0-10% under) lost 15u on 76u in Nov-Dec (69 bets, +16% against Betfair SP): too few to
+call, not a proven gain. Every second the bot saves is worth more than a lower minimum.
