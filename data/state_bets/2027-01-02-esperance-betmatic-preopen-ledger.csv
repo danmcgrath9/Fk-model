@@ -1,0 +1,56 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-02-esperance-r1-n1-s1,1,1,Market Player,2.33,10.80,393,14318755,Notification has been scheduled.
+fk-2027-01-02-esperance-r3-n4-s1,3,4,Razmas,2.58,11.92,337,14318762,Notification has been scheduled.
+fk-2027-01-02-esperance-r7-n3-s1,7,3,Meat Pie Artie,3.35,15.27,236,14318769,Notification has been scheduled.
+fk-2027-01-02-esperance-r4-n1-s1,4,1,Oregon Hiker,3.77,17.08,202,14318777,Notification has been scheduled.
+fk-2027-01-02-esperance-r5-n9-s1,5,9,Big Opinion,4.23,18.09,198,14318781,Notification has been scheduled.
+fk-2027-01-02-esperance-r2-n3-s1,2,3,Silent Amarda,4.68,19.90,176,14318785,Notification has been scheduled.
+fk-2027-01-02-esperance-r2-n2-s1,2,2,Cannotstop,5.82,24.50,136,14318791,Notification has been scheduled.
+fk-2027-01-02-esperance-r6-n3-s1,6,3,Celestial Boom,6.11,25.66,128,14318797,Notification has been scheduled.
+fk-2027-01-02-esperance-r6-n2-s1,6,2,Tiger Tank,6.54,27.35,119,14318799,Notification has been scheduled.
+fk-2027-01-02-esperance-r2-n1-s1,2,1,Puissance Playboy,7.38,30.70,103,14318805,Notification has been scheduled.
+fk-2027-01-02-esperance-r5-n4-s1,5,4,Harlequin Prancer,10.03,41.12,74,14318811,Notification has been scheduled.
+fk-2027-01-02-esperance-r6-n5-s1,6,5,Royal Talk,10.21,41.82,72,14318816,Notification has been scheduled.
+fk-2027-01-02-esperance-r3-n3-s1,3,3,True Chance,11.06,15.01,66,14318819,Notification has been scheduled.
+fk-2027-01-02-esperance-r5-n2-s1,5,2,West Coast Warrior,12.01,48.78,61,14318825,Notification has been scheduled.
+fk-2027-01-02-esperance-r4-n4-s1,4,4,Catch Carter,12.01,48.80,60,14318830,Notification has been scheduled.
+fk-2027-01-02-esperance-r3-n5-s1,3,5,Zadows Landing,12.51,50.70,58,14318836,Notification has been scheduled.
+fk-2027-01-02-esperance-r7-n11-s1,7,11,Shasfa,12.71,51.50,57,14318840,Notification has been scheduled.
+fk-2027-01-02-esperance-r1-n6-s1,1,6,Secret Intent,13.09,52.96,56,14318846,Notification has been scheduled.
+fk-2027-01-02-esperance-r7-n8-s1,7,8,The Showvinist,13.24,53.53,55,14318853,Notification has been scheduled.
+fk-2027-01-02-esperance-r1-n7-s1,1,7,Enchanted Lass,13.38,54.08,54,14318859,Notification has been scheduled.
+fk-2027-01-02-esperance-r4-n7-s1,4,7,Esquel,12.37,15.01,40,14318866,Notification has been scheduled.
+fk-2027-01-02-esperance-r4-n1-s4,4,1,Oregon Hiker,6.27,17.08,242,14318872,Notification has been scheduled.
+fk-2027-01-02-esperance-r5-n9-s3,5,9,Big Opinion,6.64,18.09,225,14318876,Notification has been scheduled.
+fk-2027-01-02-esperance-r7-n3-s4,7,3,Meat Pie Artie,5.60,15.27,222,14318881,Notification has been scheduled.
+fk-2027-01-02-esperance-r2-n3-s3,2,3,Silent Amarda,7.30,19.90,200,14318888,Notification has been scheduled.
+fk-2027-01-02-esperance-r2-n2-s3,2,2,Cannotstop,8.99,24.50,156,14318893,Notification has been scheduled.
+fk-2027-01-02-esperance-r6-n3-s3,6,3,Celestial Boom,9.42,25.66,147,14318897,Notification has been scheduled.
+fk-2027-01-02-esperance-r6-n2-s3,6,2,Tiger Tank,10.03,27.35,136,14318904,Notification has been scheduled.
+fk-2027-01-02-esperance-r2-n1-s3,2,1,Puissance Playboy,11.26,30.70,120,14318912,Notification has been scheduled.
+fk-2027-01-02-esperance-r3-n4-s4,3,4,Razmas,4.37,11.92,112,14318918,Notification has been scheduled.
+fk-2027-01-02-esperance-r5-n4-s3,5,4,Harlequin Prancer,15.08,41.12,86,14318926,Notification has been scheduled.
+fk-2027-01-02-esperance-r6-n5-s3,6,5,Royal Talk,15.34,41.82,84,14318934,Notification has been scheduled.
+fk-2027-01-02-esperance-r1-n1-s3,1,1,Market Player,3.96,10.80,61,14318937,Notification has been scheduled.
+fk-2027-01-02-esperance-r1-n1-s2,1,1,Market Player,2.91,10.80,46,14318941,Notification has been scheduled.
+fk-2027-01-02-esperance-r3-n4-s2,3,4,Razmas,3.23,11.92,44,14318946,Notification has been scheduled.
+fk-2027-01-02-esperance-r7-n3-s3,7,3,Meat Pie Artie,4.42,15.27,30,14318949,Notification has been scheduled.
+fk-2027-01-02-esperance-r4-n1-s3,4,1,Oregon Hiker,4.99,17.08,28,14318954,Notification has been scheduled.
+fk-2027-01-02-esperance-r5-n9-s2,5,9,Big Opinion,5.29,18.09,26,14318957,Notification has been scheduled.
+fk-2027-01-02-esperance-r2-n3-s2,2,3,Silent Amarda,5.85,19.90,24,14318961,Notification has been scheduled.
+fk-2027-01-02-esperance-r2-n2-s2,2,2,Cannotstop,7.28,24.50,20,14318965,Notification has been scheduled.
+fk-2027-01-02-esperance-r6-n3-s2,6,3,Celestial Boom,7.64,25.66,19,14318967,Notification has been scheduled.
+fk-2027-01-02-esperance-r6-n2-s2,6,2,Tiger Tank,8.18,27.35,18,14318968,Notification has been scheduled.
+fk-2027-01-02-esperance-r2-n1-s2,2,1,Puissance Playboy,9.22,30.70,16,14318970,Notification has been scheduled.
+fk-2027-01-02-esperance-r4-n1-s2,4,1,Oregon Hiker,4.00,17.08,12,14318971,Notification has been scheduled.
+fk-2027-01-02-esperance-r5-n4-s2,5,4,Harlequin Prancer,12.54,41.12,12,14318973,Notification has been scheduled.
+fk-2027-01-02-esperance-r6-n5-s2,6,5,Royal Talk,12.76,41.82,12,14318975,Notification has been scheduled.
+fk-2027-01-02-esperance-r7-n3-s2,7,3,Meat Pie Artie,4.00,15.27,12,14318978,Notification has been scheduled.
+fk-2027-01-02-esperance-r3-n5-s2,3,5,Zadows Landing,15.64,50.70,10,14318979,Notification has been scheduled.
+fk-2027-01-02-esperance-r4-n4-s2,4,4,Catch Carter,15.01,48.80,10,14318982,Notification has been scheduled.
+fk-2027-01-02-esperance-r5-n2-s2,5,2,West Coast Warrior,15.01,48.78,10,14318985,Notification has been scheduled.
+fk-2027-01-02-esperance-r7-n11-s2,7,11,Shasfa,15.89,51.50,10,14318987,Notification has been scheduled.
+fk-2027-01-02-esperance-r1-n7-s2,1,7,Enchanted Lass,16.73,54.08,9,14318989,Notification has been scheduled.
+fk-2027-01-02-esperance-r1-n6-s2,1,6,Secret Intent,16.36,52.96,9,14318990,Notification has been scheduled.
+fk-2027-01-02-esperance-r3-n4-s3,3,4,Razmas,4.00,11.92,8,14318992,Notification has been scheduled.
+fk-2027-01-02-esperance-r7-n8-s2,7,8,The Showvinist,16.55,53.53,8,14318994,Notification has been scheduled.
