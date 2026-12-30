@@ -381,3 +381,20 @@ usable TAB open time from Betwatch, Pinjarra left out:
   Betwatch already had prices in most of those races, so they were on TAB somewhere. Betwatch's times can be out by up to about 30 seconds, and the
   log does not show whether the page itself or the bot's reading of it was behind. That is the question for BetMatic.
 - Murray Bridge (Fri 1 Jan, SA) all 8 races opened about 2:18pm Wed 30 Dec; no bets. Favourite Chair (R2) opened $5.50 against a $5.51 minimum ($114), $6 on the feed minutes later.
+
+## Horses that open over our minimum and are cut under it, 30 Dec 2026 (founder: "So you still think lowering our limit won't help?")
+
+Top 3 rated, every state, 1 Jan to 28 Dec 2026, live minimum, 16% allowance (t_cut_after_open.py on TAB's own price changes from
+scripts/betwatch_early.py). 9,792 opening bets. Already under our minimum: 52 (0.5%) at 20 seconds, 142 (1.5%) at 30, 546 (5.6%) at 60.
+Taken at the cut price they are still good bets: at 60 seconds, 0-10% under the minimum, 276 bets, 315u, +43u (+14%), +13% against Betfair SP.
+
+But a lower minimum takes every horse that OPENS just under it as well, and those are 99% of the extra bets:
+
+| minimum lowered | extra bets | staked | 2026 | Jan-Jun | Jul-Dec | v Betfair SP |
+|---|---|---|---|---|---|---|
+| 3% | 939 | 1,292u | +87u | +120u | -32u | +2.6% |
+| 6% | 2,011 | 2,480u | +102u | +193u | -91u | +2.7% |
+| 10% | 3,607 | 3,854u | +72u | +191u | -119u | +1.7% |
+
+The bets saved from a cut (bot at 20 seconds): 7, 14 and 22 a year, +11u, +10u, +11u. Verdict: the minimum stays; the money is in a second
+try at the cut price only for a horse that opened over the minimum. The feed shows far fewer cuts in the first 20 seconds than the bot met on 30 Dec.

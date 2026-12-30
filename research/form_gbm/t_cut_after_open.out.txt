@@ -1,0 +1,54 @@
+17728 runners to 2026-12-28, 9792 opening bets, 4410 cut 3%+ inside ten minutes
+
+
+20 SECONDS after the open: 52 of 9792 opening bets already under our minimum
+| | bets | won | staked | profit | ROI | value v BSP |
+|---|---|---|---|---|---|---|
+| held over the minimum, at the price then | 9740 | 2248 | 24393u | +11910u | +49% | +45.6% |
+| cut to 0%-3% under it, taken there | 7 | 4 | 12u | +11u | +89% | +28.1% |
+| cut to 3%-6% under it, taken there | 7 | 2 | 8u | -1u | -10% | +8.1% |
+| cut to 6%-10% under it, taken there | 8 | 2 | 6u | +1u | +19% | +33.2% |
+| cut to 10%-20% under it, taken there | 20 | 8 | 6u | +9u | +147% | +14.5% |
+| cut to 20%-90% under it, taken there | 10 | 2 | 0u | -0u | -80% | +11.4% |
+
+30 SECONDS after the open: 142 of 9792 opening bets already under our minimum
+| | bets | won | staked | profit | ROI | value v BSP |
+|---|---|---|---|---|---|---|
+| held over the minimum, at the price then | 9650 | 2225 | 24164u | +11730u | +49% | +45.2% |
+| cut to 0%-3% under it, taken there | 17 | 3 | 27u | -11u | -40% | +10.1% |
+| cut to 3%-6% under it, taken there | 23 | 9 | 25u | +12u | +48% | +17.1% |
+| cut to 6%-10% under it, taken there | 30 | 7 | 25u | +2u | +6% | +17.5% |
+| cut to 10%-20% under it, taken there | 53 | 18 | 21u | +21u | +100% | +15.9% |
+| cut to 20%-90% under it, taken there | 19 | 4 | 1u | -1u | -82% | +4.6% |
+
+60 SECONDS after the open: 546 of 9792 opening bets already under our minimum
+| | bets | won | staked | profit | ROI | value v BSP |
+|---|---|---|---|---|---|---|
+| held over the minimum, at the price then | 9246 | 2116 | 23083u | +10652u | +46% | +43.6% |
+| cut to 0%-3% under it, taken there | 76 | 25 | 110u | +34u | +31% | +9.9% |
+| cut to 3%-6% under it, taken there | 97 | 27 | 119u | +8u | +7% | +14.7% |
+| cut to 6%-10% under it, taken there | 103 | 28 | 86u | +1u | +1% | +13.8% |
+| cut to 10%-20% under it, taken there | 177 | 55 | 72u | +35u | +49% | +10.2% |
+| cut to 20%-90% under it, taken there | 93 | 15 | 3u | -1u | -33% | -4.7% |
+
+THE WHOLE CHANGE, bot at 20 seconds: what a lower minimum adds
+| | bets | won | staked | profit | ROI | value v BSP |
+|---|---|---|---|---|---|---|
+| 2026, 3% lower: opened under it | 939 | 224 | 1292u | +87u | +7% | +2.6% |
+| 2026, 3% lower: opened over, cut under (saved) | 7 | 4 | 12u | +11u | +89% | +28.1% |
+| 2026, 6% lower: opened under it | 2011 | 470 | 2480u | +102u | +4% | +2.7% |
+| 2026, 6% lower: opened over, cut under (saved) | 14 | 6 | 20u | +10u | +49% | +20.1% |
+| 2026, 10% lower: opened under it | 3607 | 826 | 3854u | +72u | +2% | +1.7% |
+| 2026, 10% lower: opened over, cut under (saved) | 22 | 8 | 25u | +11u | +43% | +23.0% |
+| Jan-Jun, 3% lower: opened under it | 502 | 133 | 700u | +120u | +17% | +0.8% |
+| Jan-Jun, 3% lower: opened over, cut under (saved) | 3 | 2 | 6u | +5u | +81% | +9.8% |
+| Jan-Jun, 6% lower: opened under it | 1065 | 270 | 1313u | +193u | +15% | +1.4% |
+| Jan-Jun, 6% lower: opened over, cut under (saved) | 4 | 2 | 8u | +3u | +41% | +4.1% |
+| Jan-Jun, 10% lower: opened under it | 1887 | 461 | 2015u | +191u | +9% | +0.4% |
+| Jan-Jun, 10% lower: opened over, cut under (saved) | 4 | 2 | 8u | +3u | +41% | +4.1% |
+| Jul-Dec, 3% lower: opened under it | 437 | 91 | 592u | -32u | -5% | +4.6% |
+| Jul-Dec, 3% lower: opened over, cut under (saved) | 4 | 2 | 6u | +5u | +97% | +49.2% |
+| Jul-Dec, 6% lower: opened under it | 946 | 200 | 1167u | -91u | -8% | +4.2% |
+| Jul-Dec, 6% lower: opened over, cut under (saved) | 10 | 4 | 12u | +6u | +55% | +31.4% |
+| Jul-Dec, 10% lower: opened under it | 1720 | 365 | 1839u | -119u | -6% | +3.2% |
+| Jul-Dec, 10% lower: opened over, cut under (saved) | 18 | 6 | 17u | +7u | +43% | +32.0% |
