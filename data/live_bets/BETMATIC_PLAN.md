@@ -5,6 +5,7 @@ From BetMatic support's answers (14 Oct): market-open bets fire within seconds; 
 cancel via POST /notification/{id}/cancel/ (no editing); bet status and P/L by WebSocket or REST; a market-open bet
 targets ONE bookmaker (no failover); the bot must run on a real machine 24/7 (bookmakers block VPS), and a bet
 pending when the machine is offline at the open expires. $199/month + 1% of turnover ($10k-$300k); no trial.
+(31 Dec 2026, founder: "it's free till $10,000": the 1% starts above $10,000 of turnover.)
 
 Standing rule: Claude builds the order files and the API payloads; the founder's machine sends them. Claude does not
 place bets.
