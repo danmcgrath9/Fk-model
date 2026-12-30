@@ -8,6 +8,15 @@
    "note": "",
    "bets": [
     {
+     "race": 1,
+     "time": "12:35PM",
+     "horse": "Berkshire",
+     "price": "$15",
+     "units": "1.49u",
+     "rated": "$7.27",
+     "track": "Randwick (NSW)"
+    },
+    {
      "race": 2,
      "time": "12:50PM",
      "horse": "Running Rich",
@@ -15,6 +24,33 @@
      "units": "1.76u",
      "rated": "$5.26",
      "track": "Geelong"
+    },
+    {
+     "race": 1,
+     "time": "1:03PM",
+     "horse": "Reciprocal",
+     "price": "$4.80",
+     "units": "3.09u",
+     "rated": "$3.35",
+     "track": "Gawler (SA)"
+    },
+    {
+     "race": 2,
+     "time": "1:10PM",
+     "horse": "Overzone",
+     "price": "$6",
+     "units": "3.40u",
+     "rated": "$3.60",
+     "track": "Randwick (NSW)"
+    },
+    {
+     "race": 2,
+     "time": "1:10PM",
+     "horse": "Shortcut",
+     "price": "$8",
+     "units": "1.54u",
+     "rated": "$5.90",
+     "track": "Randwick (NSW)"
     },
     {
      "race": 2,
@@ -27,12 +63,39 @@
     },
     {
      "race": 4,
+     "time": "2:49PM",
+     "horse": "Zouwin",
+     "price": "$6",
+     "units": "2.11u",
+     "rated": "$4.53",
+     "track": "Gawler (SA)"
+    },
+    {
+     "race": 4,
      "time": "3:03PM",
      "horse": "Better Not Slip",
      "price": "$9",
      "units": "1.73u",
      "rated": "$5.98",
      "track": "Eagle Farm (QLD)"
+    },
+    {
+     "race": 5,
+     "time": "3:24PM",
+     "horse": "Noah's Ark",
+     "price": "$12",
+     "units": "1.09u",
+     "rated": "$7.97",
+     "track": "Gawler (SA)"
+    },
+    {
+     "race": 6,
+     "time": "3:30PM",
+     "horse": "Cardamom",
+     "price": "$3.60",
+     "units": "3.93u",
+     "rated": "$2.63",
+     "track": "Randwick (NSW)"
     },
     {
      "race": 5,
