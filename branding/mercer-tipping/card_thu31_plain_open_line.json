@@ -18,15 +18,6 @@
     },
     {
      "race": 2,
-     "time": "2:30PM",
-     "horse": "La Pelago",
-     "price": "$12",
-     "units": "1.04u",
-     "rated": "$8.32",
-     "track": "Nowra (NSW)"
-    },
-    {
-     "race": 2,
      "time": "2:50PM",
      "horse": "Balgownie Miss",
      "price": "$6",
@@ -114,15 +105,6 @@
      "units": "3.22u",
      "rated": "$3.23",
      "track": "Gosford (NSW)"
-    },
-    {
-     "race": 3,
-     "time": "5:39PM",
-     "horse": "Baciami",
-     "price": "$13",
-     "units": "1.97u",
-     "rated": "$6.04",
-     "track": "Sunshine Coast (QLD)"
     },
     {
      "race": 4,

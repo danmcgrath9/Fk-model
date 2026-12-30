@@ -1,0 +1,67 @@
+{
+ "day": "Thursday",
+ "date": "31 Dec",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "",
+   "note": "",
+   "bets": [
+    {
+     "race": 2,
+     "time": "2:50PM",
+     "horse": "Balgownie Miss",
+     "price": "$6",
+     "units": "0.52u",
+     "rated": "$4.19",
+     "track": "Warrnambool"
+    },
+    {
+     "race": 3,
+     "time": "3:25PM",
+     "horse": "Call Me Charlie",
+     "price": "$9.45",
+     "units": "1.55u",
+     "rated": "$5.97",
+     "track": "Warrnambool"
+    },
+    {
+     "race": 4,
+     "time": "3:30PM",
+     "horse": "The Pacific",
+     "price": "$34",
+     "units": "0.48u",
+     "rated": "$17.01",
+     "track": "Gosford (NSW)"
+    },
+    {
+     "race": 4,
+     "time": "4:00PM",
+     "horse": "Haiiro",
+     "price": "$6.21",
+     "units": "2.68u",
+     "rated": "$3.72",
+     "track": "Warrnambool"
+    },
+    {
+     "race": 5,
+     "time": "4:19PM",
+     "horse": "Gunfighter Road",
+     "price": "$15",
+     "units": "1.04u",
+     "rated": "$8.40",
+     "track": "Nowra (NSW)"
+    },
+    {
+     "race": 2,
+     "time": "4:50PM",
+     "horse": "Maisy",
+     "price": "$9.50",
+     "units": "1.28u",
+     "rated": "$5.78",
+     "track": "Flemington"
+    }
+   ]
+  }
+ ]
+}
