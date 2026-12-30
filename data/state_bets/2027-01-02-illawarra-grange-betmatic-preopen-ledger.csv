@@ -1,0 +1,59 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-02-illawarragrange-r6-n13-s1,6,13,Titan Punch,3.42,15.01,148,14326050,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r7-n2-s1,7,2,Yesnova,4.54,15.01,124,14326051,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r3-n4-s1,3,4,Bellenth,5.16,25.21,106,14326052,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r1-n2-s1,1,2,Composed,5.20,15.01,105,14326053,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r3-n8-s1,3,8,Like A Surgeon,5.56,27.10,97,14326054,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r7-n3-s1,7,3,Dartanu,5.76,28.02,93,14326056,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r1-n4-s1,1,4,Yoshida,5.86,28.49,92,14326057,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r5-n6-s1,5,6,Tannin,6.10,29.57,88,14326059,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r4-n14-s1,4,14,Liaison,7.13,15.01,73,14326060,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r4-n8-s1,4,8,Pampelonne,7.35,15.01,70,14326061,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r5-n11-s1,5,11,Stonecrest,7.50,36.00,69,14326062,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r6-n11-s1,6,11,Hitch,7.57,15.01,68,14326063,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r2-n3-s1,2,3,The Munster,8.10,38.76,64,14326064,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r4-n2-s1,4,2,Mistadobalina,8.22,15.01,62,14326065,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r6-n10-s1,6,10,Heatstroke,8.67,41.32,59,14326066,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r1-n3-s1,1,3,Impuriteze,8.82,15.01,57,14326067,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r2-n9-s1,2,9,Jenni Bassett,8.84,15.01,57,14326068,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r5-n1-s1,5,1,Harry's Halo,10.26,48.51,49,14326069,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r2-n10-s1,2,10,Sugilite,11.79,55.37,42,14326071,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r7-n10-s1,7,10,Howcani Resistyou,15.70,72.69,31,14326072,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r3-n2-s1,3,2,Cryptonic,15.88,73.51,30,14326073,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r6-n13-s4,6,13,Titan Punch,6.59,15.01,206,14326074,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r7-n2-s3,7,2,Yesnova,8.19,15.01,156,14326076,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r3-n4-s3,3,4,Bellenth,9.25,25.21,135,14326078,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r1-n2-s3,1,2,Composed,9.33,15.01,134,14326079,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r3-n8-s3,3,8,Like A Surgeon,9.94,27.10,124,14326080,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r7-n3-s3,7,3,Dartanu,10.28,28.02,119,14326081,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r1-n4-s3,1,4,Yoshida,10.45,28.49,116,14326082,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r5-n6-s3,5,6,Tannin,10.85,29.57,112,14326086,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r4-n14-s3,4,14,Liaison,12.59,15.01,94,14326089,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r4-n8-s3,4,8,Pampelonne,12.96,15.01,90,14326093,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r5-n11-s3,5,11,Stonecrest,13.21,36.00,88,14326097,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r6-n11-s3,6,11,Hitch,13.32,15.01,88,14326101,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r2-n3-s3,2,3,The Munster,14.22,38.76,82,14326103,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r4-n2-s3,4,2,Mistadobalina,14.41,15.01,80,14326105,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r6-n10-s3,6,10,Heatstroke,15.16,41.32,76,14326109,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r6-n13-s3,6,13,Titan Punch,4.51,15.01,41,14326110,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r7-n2-s2,7,2,Yesnova,5.67,15.01,32,14326112,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r1-n2-s2,1,2,Composed,6.50,15.01,28,14326113,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r3-n4-s2,3,4,Bellenth,6.45,25.21,28,14326114,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r3-n8-s2,3,8,Like A Surgeon,6.95,27.10,27,14326115,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r7-n3-s2,7,3,Dartanu,7.20,28.02,26,14326116,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r1-n4-s2,1,4,Yoshida,7.33,28.49,25,14326118,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r5-n6-s2,5,6,Tannin,7.62,29.57,24,14326119,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r4-n14-s2,4,14,Liaison,8.91,15.01,21,14326120,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r4-n8-s2,4,8,Pampelonne,9.19,15.01,20,14326121,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r5-n11-s2,5,11,Stonecrest,9.38,36.00,20,14326122,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r6-n11-s2,6,11,Hitch,9.46,15.01,20,14326123,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r2-n3-s2,2,3,The Munster,10.12,38.76,18,14326124,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r4-n2-s2,4,2,Mistadobalina,10.28,15.01,18,14326125,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r1-n3-s2,1,3,Impuriteze,11.03,15.01,17,14326126,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r2-n9-s2,2,9,Jenni Bassett,11.05,15.01,17,14326127,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r6-n10-s2,6,10,Heatstroke,10.84,41.32,16,14326128,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r6-n13-s2,6,13,Titan Punch,4.00,15.01,16,14326130,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r5-n1-s2,5,1,Harry's Halo,12.82,48.51,14,14326132,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r2-n10-s2,2,10,Sugilite,14.74,55.37,12,14326133,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r3-n2-s2,3,2,Cryptonic,19.85,73.51,10,14326134,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r7-n10-s2,7,10,Howcani Resistyou,19.62,72.69,10,14326135,Notification has been scheduled.
