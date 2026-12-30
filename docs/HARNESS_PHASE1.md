@@ -1411,3 +1411,6 @@ Our price alone on SA's timed races: 1.6055 to 1.5737, -0.0318 (-0.0481 to -0.01
 **Reading.** Passed: better in both halves. Failed: the year's gain just touches nil, and the other states got slightly worse, Queensland beyond its own range. The gain in SA is real for our own price
 and small once TAB's is in, the same size as in Test 40, but the SA races are mostly the same ones, so that is not a second proof. Bets at 10% made fewer units and were worth more at TAB's last price;
 too few to settle it. **Decision:** not in the live model. Using it for SA's races only would take away the harm elsewhere, but that idea came after seeing 2026, so it can only be judged on races still to come.
+
+**Tracked from 31 Dec 2026, on paper only** (bw_sa_track.py; the founder, asked about running it on paper for SA's races only: "No no betmatic order just track them"). Frozen as above, SA's own weights
+0.50/0.65, scored on SA races from 31 December 2026 beside the model as it is. Each run also repeats 2026 up to 30 December, which has to match the table above.
