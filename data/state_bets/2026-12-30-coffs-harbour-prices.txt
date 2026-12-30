@@ -1,94 +1,94 @@
 # Coffs Harbour (NSW) Wed 30 Dec, Dead, final fields; NSW's own model; PAPER ONLY
-1, Glowing Mist, 0, 0
-1, Gunshots, 0, 0
-1, Nordic Star, 0, 0
-1, Heza King, 0, 0
-1, Another Bling, 0, 0
-1, Reconstructed, 0, 0
-1, Dream Invader, 0, 0
-1, Choosy, 0, 0
-1, Snatch Artist, 0, 0
-2, Stainless Steel, 0, 0
-2, Sea Turtle, 0, 0
+1, Glowing Mist, 0, 0, tab_open 101
+1, Gunshots, 0, 0, tab_open 26
+1, Nordic Star, 0, 0, tab_open 4.4
+1, Heza King, 0, 0, tab_open 4.4
+1, Another Bling, 0, 0, tab_open 3.4
+1, Reconstructed, 0, 0, tab_open 15
+1, Dream Invader, 0, 0, tab_open 8
+1, Choosy, 0, 0, tab_open 26
+1, Snatch Artist, 0, 0, tab_open 3.4
+2, Stainless Steel, 0, 0, tab_open 101
+2, Sea Turtle, 0, 0, tab_open 4.4
 2, Macc, SCR
-2, Kiwi Harmony, 0, 0
-2, Bobbin Back, 0, 0
-2, Roxolani, 0, 0
-2, Habib Albi, 0, 0
-2, Tilba Magic, 0, 0
-2, Ember Strike, 0, 0
-2, Omaha Bart, 0, 0
-2, Kahina, 0, 0
-2, Lady Tuatara, 0, 0
-2, Vroom Bloom, 0, 0
-2, Sienna Of Brighton, 0, 0
-2, Dynamic Diva, 0, 0
-3, Traveller, 0, 0
+2, Kiwi Harmony, 0, 0, tab_open 7.5
+2, Bobbin Back, 0, 0, tab_open 11
+2, Roxolani, 0, 0, tab_open 26
+2, Habib Albi, 0, 0, tab_open 7.5
+2, Tilba Magic, 0, 0, tab_open 151
+2, Ember Strike, 0, 0, tab_open 15
+2, Omaha Bart, 0, 0, tab_open 21
+2, Kahina, 0, 0, tab_open 15
+2, Lady Tuatara, 0, 0, tab_open 151
+2, Vroom Bloom, 0, 0, tab_open 3.4
+2, Sienna Of Brighton, 0, 0, tab_open 15
+2, Dynamic Diva, 0, 0, tab_open 7.5
+3, Traveller, 0, 0, tab_open 26
 3, Poppy Day, SCR
-3, Hold My Drink, 0, 0
+3, Hold My Drink, 0, 0, tab_open 4.2
 3, Cosmic Fun, SCR
 3, Tahitian, SCR
 3, Angel Stella Belle, SCR
-3, Cherry Jubilee, 0, 0
-3, Goodonya Ausbred, 0, 0
-3, Vidaloa, 0, 0
+3, Cherry Jubilee, 0, 0, tab_open 34
+3, Goodonya Ausbred, 0, 0, tab_open 12
+3, Vidaloa, 0, 0, tab_open 26
 3, Politelyaskthewolf, SCR
-3, Yeszem, 0, 0
-3, Bullemor, 0, 0
-3, Graffiti Star, 0, 0
-3, Napoleon Star, 0, 0
-3, Elton, 0, 0
-3, Think She's It, 0, 0
-3, Sneaky, 0, 0
+3, Yeszem, 0, 0, tab_open 16
+3, Bullemor, 0, 0, tab_open 6
+3, Graffiti Star, 0, 0, tab_open 16
+3, Napoleon Star, 0, 0, tab_open 8.5
+3, Elton, 0, 0, tab_open 101
+3, Think She's It, 0, 0, tab_open 26
+3, Sneaky, 0, 0, tab_open 6
 3, In Advance, 0, 0
-3, Bollente Bella, 0, 0
-4, Dis Is Heaven, 0, 0
-4, Lordster, 0, 0
-4, Supreme Command, 0, 0
-4, Lunaite, 0, 0
-4, Kingdom Undersiege, 0, 0
-4, Fasvara, 0, 0
-5, Spills, 0, 0
-5, Raised By Wolves, 0, 0
-5, Prince Of Prophets, 0, 0
-5, Highland Hustle, 0, 0
-5, Fabs Cuz, 0, 0
-5, Zou Big Boy, 0, 0
-5, Parfumier, 0, 0
-5, Borjnord, 0, 0
-5, Monsieur Wolf, 0, 0
+3, Bollente Bella, 0, 0, tab_open 3.7
+4, Dis Is Heaven, 0, 0, tab_open 6
+4, Lordster, 0, 0, tab_open 11
+4, Supreme Command, 0, 0, tab_open 11
+4, Lunaite, 0, 0, tab_open 3.5
+4, Kingdom Undersiege, 0, 0, tab_open 2.8
+4, Fasvara, 0, 0, tab_open 3.5
+5, Spills, 0, 0, tab_open 13
+5, Raised By Wolves, 0, 0, tab_open 23
+5, Prince Of Prophets, 0, 0, tab_open 13
+5, Highland Hustle, 0, 0, tab_open 4.4
+5, Fabs Cuz, 0, 0, tab_open 26
+5, Zou Big Boy, 0, 0, tab_open 4
+5, Parfumier, 0, 0, tab_open 13
+5, Borjnord, 0, 0, tab_open 7
+5, Monsieur Wolf, 0, 0, tab_open 2.6
 6, Devious Mind, SCR
 6, Rephrase, SCR
-6, Lord Seymour, 0, 0
-6, Redadel, 0, 0
+6, Lord Seymour, 0, 0, tab_open 11
+6, Redadel, 0, 0, tab_open 26
 6, Evil Lover, SCR
 6, Look At Mego, SCR
-6, Meadowbrook, 0, 0
-6, Soho Artist, 0, 0
-6, Cool Az Aletta, 0, 0
-6, Eco Force, 0, 0
+6, Meadowbrook, 0, 0, tab_open 21
+6, Soho Artist, 0, 0, tab_open 61
+6, Cool Az Aletta, 0, 0, tab_open 21
+6, Eco Force, 0, 0, tab_open 3.2
 6, Parfumier, SCR
-6, Antonucci, 0, 0
-6, Outoftheoffice, 0, 0
-6, G'day Ausbred, 0, 0
+6, Antonucci, 0, 0, tab_open 12
+6, Outoftheoffice, 0, 0, tab_open 34
+6, G'day Ausbred, 0, 0, tab_open 6
 6, Stratton, SCR
-6, Be Someone, 0, 0
-6, Real Mccoy, 0, 0
-6, Highwire Girl, 0, 0
-6, Cook My Goose, 0, 0
-6, Nozomu, 0, 0
+6, Be Someone, 0, 0, tab_open 23
+6, Real Mccoy, 0, 0, tab_open 5
+6, Highwire Girl, 0, 0, tab_open 14
+6, Cook My Goose, 0, 0, tab_open 19
+6, Nozomu, 0, 0, tab_open 8
 7, Lord Seymour, SCR
-7, La Pelago, 0, 0
-7, Egotistic, 0, 0
-7, Plume, 0, 0
-7, El Qasabi, 0, 0
-7, Miss Mercy, 0, 0
-7, Evil Lover, 0, 0
-7, Hey Daisy, 0, 0
-7, Zouking, 0, 0
-7, Three Red Chooks, 0, 0
-7, Exceed Me, 0, 0
+7, La Pelago, 0, 0, tab_open 51
+7, Egotistic, 0, 0, tab_open 6
+7, Plume, 0, 0, tab_open 6.5
+7, El Qasabi, 0, 0, tab_open 23
+7, Miss Mercy, 0, 0, tab_open 19
+7, Evil Lover, 0, 0, tab_open 26
+7, Hey Daisy, 0, 0, tab_open 3.7
+7, Zouking, 0, 0, tab_open 12
+7, Three Red Chooks, 0, 0, tab_open 41
+7, Exceed Me, 0, 0, tab_open 34
 7, Mariemac, SCR
-7, Morebar, 0, 0
-7, The Crusher, 0, 0
-7, Kuldar, 0, 0
+7, Morebar, 0, 0, tab_open 17
+7, The Crusher, 0, 0, tab_open 19
+7, Kuldar, 0, 0, tab_open 3.7

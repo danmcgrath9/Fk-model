@@ -1,125 +1,125 @@
 # Bendigo Wed 30 Dec, official going, final fields; no market yet; PROVISIONAL: 26 runners without a rider
 1, Celestial Honor, SCR
-1, Bon's Bounty, 0, 0
-1, Northern Roar, 0, 0
-1, Convincing, 0, 0
-1, Shades Of Pink, 0, 0
+1, Bon's Bounty, 0, 0, tab_open 101
+1, Northern Roar, 0, 0, tab_open 51
+1, Convincing, 0, 0, tab_open 9
+1, Shades Of Pink, 0, 0, tab_open 15
 1, Darling Rose, SCR
-1, Piperine, 0, 0
+1, Piperine, 0, 0, tab_open 4.4
 1, On A Profit, SCR
-1, All That And More, 0, 0
-1, Moe Phone Home, 0, 0
-1, On A Journey, 0, 0
-1, Magic Jo, 0, 0
-1, Put To The Sword, 0, 0
-1, Renecca, 0, 0
-1, Just Released, 0, 0
-1, La Foret Belle, 0, 0
-1, Loveland Gap, 0, 0
+1, All That And More, 0, 0, tab_open 5
+1, Moe Phone Home, 0, 0, tab_open 34
+1, On A Journey, 0, 0, tab_open 5
+1, Magic Jo, 0, 0, tab_open 15
+1, Put To The Sword, 0, 0, tab_open 9
+1, Renecca, 0, 0, tab_open 8
+1, Just Released, 0, 0, tab_open 51
+1, La Foret Belle, 0, 0, tab_open 101
+1, Loveland Gap, 0, 0, tab_open 7
 2, Crystallise, SCR
-2, Trojan King, 0, 0
-2, Admire France, 0, 0
-2, Point The Way, 0, 0
-2, Big Storm, 0, 0
-2, Reign Capital, 0, 0
+2, Trojan King, 0, 0, tab_open 26
+2, Admire France, 0, 0, tab_open 26
+2, Point The Way, 0, 0, tab_open 4.4
+2, Big Storm, 0, 0, tab_open 11
+2, Reign Capital, 0, 0, tab_open 5
 2, Ferradura, SCR
-2, Rayyan, 0, 0
-2, Incontestable, 0, 0
-2, Magma Rising, 0, 0
+2, Rayyan, 0, 0, tab_open 26
+2, Incontestable, 0, 0, tab_open 11
+2, Magma Rising, 0, 0, tab_open 15
 2, Smart King, SCR
-2, Wyandra, 0, 0
+2, Wyandra, 0, 0, tab_open 26
 2, Whatittakes, SCR
-2, Pacific Heart, 0, 0
-2, Superior Dame, 0, 0
-2, Muddy, 0, 0
-2, Enough Bucks, 0, 0
-2, Graybach, 0, 0
-3, Source Of Delight, 0, 0
+2, Pacific Heart, 0, 0, tab_open 34
+2, Superior Dame, 0, 0, tab_open 3.2
+2, Muddy, 0, 0, tab_open 51
+2, Enough Bucks, 0, 0, tab_open 51
+2, Graybach, 0, 0, tab_open 8
+3, Source Of Delight, 0, 0, tab_open 8
 3, Vanvitelli, SCR
-3, Kokeshi, 0, 0
-3, Russian Firebird, 0, 0
-3, Sobine, 0, 0
+3, Kokeshi, 0, 0, tab_open 7
+3, Russian Firebird, 0, 0, tab_open 11
+3, Sobine, 0, 0, tab_open 51
 3, Just Curious, 0, 0
-3, Mistadeel, 0, 0
-3, Indigo Smile, 0, 0
-3, Misneach, 0, 0
-3, Lady From Karaka, 0, 0
-3, Hightailoutahere, 0, 0
-3, The Manipulator, 0, 0
-3, Shouldacouldawooda, 0, 0
-3, Cosmic Awe, 0, 0
-3, Brandon Bay, 0, 0
-4, True Lies, 0, 0
-4, Magnus Maximus, 0, 0
-4, Inscribed, 0, 0
-4, Estate Agent, 0, 0
-4, Cyclone Warning, 0, 0
+3, Mistadeel, 0, 0, tab_open 34
+3, Indigo Smile, 0, 0, tab_open 26
+3, Misneach, 0, 0, tab_open 5
+3, Lady From Karaka, 0, 0, tab_open 51
+3, Hightailoutahere, 0, 0, tab_open 11
+3, The Manipulator, 0, 0, tab_open 15
+3, Shouldacouldawooda, 0, 0, tab_open 51
+3, Cosmic Awe, 0, 0, tab_open 4
+3, Brandon Bay, 0, 0, tab_open 5
+4, True Lies, 0, 0, tab_open 71
+4, Magnus Maximus, 0, 0, tab_open 18
+4, Inscribed, 0, 0, tab_open 151
+4, Estate Agent, 0, 0, tab_open 126
+4, Cyclone Warning, 0, 0, tab_open 101
 4, Numbersneverseen, SCR
 4, See Me No More, SCR
-4, Sihaya, 0, 0
-4, Ubique, 0, 0
-4, Vespers, 0, 0
-4, Sound System, 0, 0
+4, Sihaya, 0, 0, tab_open 6.5
+4, Ubique, 0, 0, tab_open 23
+4, Vespers, 0, 0, tab_open 6.5
+4, Sound System, 0, 0, tab_open 23
 4, Flyaway, SCR
-4, Spirited Dee, 0, 0
-4, Mongolian Vulture, 0, 0
-4, Prolific Angel, 0, 0
-4, Precious Delight, 0, 0
-4, Joking, 0, 0
-5, Mastmira, 0, 0
-5, Alvin, 0, 0
-5, Gijima Gal, 0, 0
-5, More Give It, 0, 0
-5, Jamesjohno, 0, 0
-5, Oyster Lane, 0, 0
-5, Some Chance, 0, 0
-5, Dunnenkate Bro, 0, 0
-5, Strangethingdesire, 0, 0
-5, Upolu, 0, 0
-5, Lift Net, 0, 0
-5, Pinamilloy, 0, 0
-5, Courvet, 0, 0
-5, Thermic, 0, 0
-6, Fileeta, 0, 0
-6, Pocket Size, 0, 0
-6, Yuuki, 0, 0
-6, Tutto Finito, 0, 0
-6, Snapshot, 0, 0
-6, French Accord, 0, 0
-6, Gamadale Possum, 0, 0
-6, Spark, 0, 0
-6, Gattino Veloce, 0, 0
-6, Fox Phire, 0, 0
-6, Orchid Sky, 0, 0
-6, Amber Queen, 0, 0
-7, Snappy Tycoon, 0, 0
-7, Asawin, 0, 0
-7, Strike Gold, 0, 0
-7, Intimeofneed, 0, 0
+4, Spirited Dee, 0, 0, tab_open 41
+4, Mongolian Vulture, 0, 0, tab_open 23
+4, Prolific Angel, 0, 0, tab_open 5.5
+4, Precious Delight, 0, 0, tab_open 23
+4, Joking, 0, 0, tab_open 1.8
+5, Mastmira, 0, 0, tab_open 151
+5, Alvin, 0, 0, tab_open 34
+5, Gijima Gal, 0, 0, tab_open 151
+5, More Give It, 0, 0, tab_open 41
+5, Jamesjohno, 0, 0, tab_open 15
+5, Oyster Lane, 0, 0, tab_open 11
+5, Some Chance, 0, 0, tab_open 26
+5, Dunnenkate Bro, 0, 0, tab_open 151
+5, Strangethingdesire, 0, 0, tab_open 41
+5, Upolu, 0, 0, tab_open 7.5
+5, Lift Net, 0, 0, tab_open 11
+5, Pinamilloy, 0, 0, tab_open 3.1
+5, Courvet, 0, 0, tab_open 4.4
+5, Thermic, 0, 0, tab_open 3.9
+6, Fileeta, 0, 0, tab_open 51
+6, Pocket Size, 0, 0, tab_open 26
+6, Yuuki, 0, 0, tab_open 4.8
+6, Tutto Finito, 0, 0, tab_open 8.5
+6, Snapshot, 0, 0, tab_open 10
+6, French Accord, 0, 0, tab_open 3.4
+6, Gamadale Possum, 0, 0, tab_open 101
+6, Spark, 0, 0, tab_open 4.2
+6, Gattino Veloce, 0, 0, tab_open 8.5
+6, Fox Phire, 0, 0, tab_open 10
+6, Orchid Sky, 0, 0, tab_open 10
+6, Amber Queen, 0, 0, tab_open 1.01
+7, Snappy Tycoon, 0, 0, tab_open 41
+7, Asawin, 0, 0, tab_open 11
+7, Strike Gold, 0, 0, tab_open 51
+7, Intimeofneed, 0, 0, tab_open 15
 7, Altruist, SCR
-7, Blue Light Disco, 0, 0
-7, Recycle King, 0, 0
-7, Up The Front, 0, 0
-7, Tesoro Mio, 0, 0
-7, Strong Box, 0, 0
-7, Gunz, 0, 0
-7, Golden Magnate, 0, 0
-7, Twister, 0, 0
-7, Hetzendorf, 0, 0
-7, Alzaro, 0, 0
-8, Our Lone Star, 0, 0
-8, The Negotiator, 0, 0
+7, Blue Light Disco, 0, 0, tab_open 2.3
+7, Recycle King, 0, 0, tab_open 8
+7, Up The Front, 0, 0, tab_open 26
+7, Tesoro Mio, 0, 0, tab_open 51
+7, Strong Box, 0, 0, tab_open 15
+7, Gunz, 0, 0, tab_open 8
+7, Golden Magnate, 0, 0, tab_open 13
+7, Twister, 0, 0, tab_open 11
+7, Hetzendorf, 0, 0, tab_open 34
+7, Alzaro, 0, 0, tab_open 8
+8, Our Lone Star, 0, 0, tab_open 34
+8, The Negotiator, 0, 0, tab_open 41
 8, Frozen Tide, SCR
 8, The Bantam, SCR
-8, Power Of Time, 0, 0
-8, Muthabara, 0, 0
-8, Fenestella, 0, 0
-8, Olatunde, 0, 0
-8, Fatty Finn, 0, 0
-8, Deliberate Ploy, 0, 0
-8, Glam Award, 0, 0
-8, Pray Tell, 0, 0
-8, Perfect Night, 0, 0
-8, Alpine Point, 0, 0
-8, Mongolian Eagle, 0, 0
-8, Exploit, 0, 0
+8, Power Of Time, 0, 0, tab_open 11
+8, Muthabara, 0, 0, tab_open 19
+8, Fenestella, 0, 0, tab_open 11
+8, Olatunde, 0, 0, tab_open 26
+8, Fatty Finn, 0, 0, tab_open 15
+8, Deliberate Ploy, 0, 0, tab_open 19
+8, Glam Award, 0, 0, tab_open 7
+8, Pray Tell, 0, 0, tab_open 2.7
+8, Perfect Night, 0, 0, tab_open 8
+8, Alpine Point, 0, 0, tab_open 11
+8, Mongolian Eagle, 0, 0, tab_open 8
+8, Exploit, 0, 0, tab_open 34
