@@ -7,6 +7,20 @@ Written 21 Dec 2026. Updated the same night: TABtouch dropped (WA only, no Victo
 - Each other bookie only bets horses that **TAB's open filled**. A horse TAB missed goes nowhere else.
 - Same order sheet, sent by the follow-TAB watcher (betmatic/follow_tab.py) to each bookie's BetMatic session.
 
+## CORRECTED 31 Dec 2026: the profit figures below are too high
+
+The backtest priced each race on the horses that ran, but TAB's first price is quoted with every later scratching still in,
+so it bet on value that was never there. Re-priced on the field at the open (research/form_gbm/t_open_field.py; emergencies
+are not in a bookmaker's book and are left out), 1 Jan to 19 Dec 2026 at $50 a unit, all seven states:
+
+| | Before | Corrected |
+|---|---|---|
+| TAB | 9,378 bets, $1,292,850 staked, $609,511 | 4,612 bets, $506,100 staked, **$305,873** (+60%) |
+| Sportsbet, Neds, Ladbrokes, PointsBet, Unibet, Betr, Palmerbet together | 4.5x TAB's stake, $1,934,026 | 3.5x TAB's stake, **$710,147** (+40%) |
+
+Check: the corrected price matches what our live Victorian sheets said at the open (median ratio 0.999 on 1,616 horses; it was
+1.12 before), and November's corrected Victorian turnover is 259u against 277u live (691u before).
+
 ## Totals (2026 backtest, $50 units, uncapped)
 - **28 accounts** (TAB plus 27)
 - **$5.95M a year**: TAB $695k, the other 27 $5.25M. The real figure is probably nearer $5.5M, because this list keeps only bookies that tested well.
