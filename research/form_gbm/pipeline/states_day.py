@@ -100,6 +100,14 @@ def main():
                 out.append(f"{st} {track}: {stt.get('status', 'no status')}, not priced"); continue
             if pre in have and "--again" not in a:
                 out.append(f"{st} {track}: already priced"); continue
+            # 30 Dec 2026: Canterbury showed FINAL_FIELDS while races 1 to 5 still held the nominations (every number a multiple
+            # of ten, horses entered twice). BetMatic refused all 33 orders. Such a meeting waits for the next check.
+            nums = {}
+            for l in (open(ind / mid / "entry_numbers.md") if (ind / mid / "entry_numbers.md").exists() else []):
+                q = l.split("|")
+                if len(q) > 2 and q[0].isdigit() and q[1].isdigit(): nums.setdefault(int(q[0]), []).append(int(q[1]))
+            half = [r_ for r_, v in sorted(nums.items()) if len(v) > 1 and all(x % 10 == 0 for x in v)]
+            if half: out.append(f"{st} {track}: races {half} still have nomination numbers, not priced yet"); continue
             pf = SB / f"{pre}-prices.txt"
             if pre in have and pf.exists() and "fk_open" in pf.read_text():
                 # 21 Dec 2026: a re-price after the market opened replaced Canterbury's sheet of record (Claudel 1.73u
