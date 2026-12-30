@@ -1342,3 +1342,36 @@ nothing (35 races, 25 already open and 10 still shut; self-test agrees; 13 polls
 **A moved meeting (29 Dec 2026).** Mildura was moved from Tuesday evening to Wednesday afternoon for the heat (HRV, 27 Dec). The usual feed was right to
 leave it out on Tuesday; the beta feed listed it on both days, so orders sat on a meeting that was not being run (none could fire). A beta race that one of
 the next three days lists again, same track and half the horses or more, is now left out of the earlier day.
+
+## Test 40: a rough check of South Australia's sectionals (30 Dec 2026, bw_sa.py, run 52673637002)
+
+The founder said yes to a rough check of SA's 2026 sectionals (107 meetings, 834 races, 8 March to 26 December, typed from Harness Racing SA's PDFs into the private harness-data repository;
+personal modelling only). Rough because the tables hold no race before 2026: the model could not learn from them, and nothing could be tuned on them.
+
+**Method.** The live paper model as it stands, taught on races before 2026 with no SA sectionals, priced SA's 2026 races as now, and again with each horse's EARLIER SA runs filled in: last 800m, last
+400m, whole time and metres beaten. The 400m position is used only in races that pass every check; four runners with junk times or no usable time are left out. A timed track also lets a horse's
+earlier Victorian, Queensland and Tasmanian runs count there, so the gain below is not all from the SA tables. Checks: rebuilt without SA, every input equals the live model's; all 6,579 runners were
+found in Betwatch with the same winner in every race; the count of horses with an earlier timed run was worked out again separately and agreed (825 races with half the field or more).
+
+| 831 SA races, log loss (lower is better) | now | with SA's | difference (95% range) |
+|---|---|---|---|
+| our price alone | 1.5971 | 1.5703 | -0.0268 (-0.0431 to -0.0122) |
+| - first half (389) / second half (442) | 1.6119 / 1.5841 | 1.5860 / 1.5566 | -0.0259 / -0.0275, both ranges below nil |
+| with TAB's first price, weighed as now | 1.5396 | 1.5317 | -0.0078 (-0.0158 to -0.0008) |
+| - first half / second half | 1.5360 / 1.5427 | 1.5277 / 1.5352 | -0.0082 / -0.0075, both ranges cross nil |
+| with TAB's first price, weighed as at the timed tracks | 1.5396 | 1.5340 | -0.0055 (-0.0150 to +0.0036) |
+
+TAB's first price alone scores 1.5711 there. Other states (12,560 races): no change (-0.0001).
+
+| bets at TAB's first price, after deductions | bets, winners | units | ROI |
+|---|---|---|---|
+| now, 10% edge | 121, 42 | +40.0 | +33.1% |
+| with SA's, weighed as now, 10% | 107, 43 | +39.8 | +37.2% |
+| with SA's, weighed as at the timed tracks, 10% | 158, 66 | +38.6 | +24.5% |
+| now, 5% edge | 191, 59 | +15.0 | +7.8% |
+| with SA's, weighed as now, 5% | 171, 62 | +30.1 | +17.6% |
+| with SA's, weighed as at the timed tracks, 5% | 277, 124 | +61.4 | +22.1% |
+
+**Reading.** They look worth having: our own price gets better in both halves, by about as much as the rest of the inputs left it behind TAB. At the 10% edge we bet at, the units did not move, and 107 to
+158 bets cannot tell the versions apart. **Decision:** not in the live model. The proper test waits for SA's 2025 meetings (then 2024), so the weights can be fitted before 2026 as they were for the
+other states. Live use would also need each new SA meeting read into the tables as it is published.

@@ -62,7 +62,7 @@ def main(bf, bw_dir, label):
     timed = nw[s].groupby("race").agg(share=("sec_runs", lambda x: (x > 0).mean()), date=("date", "first")); some, half = set(timed.index[timed.share > 0]), set(timed.index[timed.share >= .5])
     ds = np.sort(timed.date[timed.index.isin(some)].unique()); cut = ds[len(ds) // 2]
     first, last = set(timed.index[timed.index.isin(some) & (timed.date < cut)]), set(timed.index[timed.index.isin(some) & (timed.date >= cut)])
-    print(f"\n# {label}: Test 40, SA's 2026 sectionals\n\nSA races of 2026: {len(timed):,}; any horse with an earlier SA run in the tables {len(some):,}, half the field or more {len(half):,}\n")
+    print(f"\n# {label}: Test 40, SA's 2026 sectionals\n\nSA races of 2026: {len(timed):,}; in the tables with any horse timed before (SA, Victoria, Queensland or Tasmania) {len(some):,}, half the field or more {len(half):,}\n")
     days = nw.groupby("race").date.first(); names = list(T); off = set(nw[~s].race)
     print("## Log loss (lower is better)\n\n| races | TAB first | ours alone: now | ours alone: with SA's | difference (95% range) | with TAB: now | with SA's, weighed as now | difference (95% range) | with SA's, as timed tracks | difference (95% range) |\n|---|" + "---|" * 9)
     for n, w in ((f"SA, any horse timed ({len(some)})", some), (f"- first half ({len(first)})", first), (f"- second half ({len(last)})", last), (f"SA, half the field timed ({len(half)})", half), (f"other states ({len(off):,})", off)):
