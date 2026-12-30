@@ -1,0 +1,126 @@
+# Illawarra Grange (NSW) Sat 2 Jan, Dead, final fields; NSW's own model; PAPER ONLY
+1, Spare, 0, 0
+1, Li'l Grug, SCR
+1, De Joker, 0, 0
+1, Composed, 0, 0
+1, Captivating Tycoon, 0, 0
+1, Galactic Force, 0, 0
+1, On Her Merits, 0, 0
+1, Yoshida, 0, 0
+1, Hinzel, 0, 0
+1, Thorsten, 0, 0
+1, Impuriteze, 0, 0
+1, Master Zous, SCR
+1, Buccaneering, 0, 0
+1, Red Lips, 0, 0
+2, Neferusobek, SCR
+2, Adamantine, SCR
+2, Lady Winston, 0, 0
+2, Pure Sin, SCR
+2, Gloria, 0, 0
+2, Rouladen, 0, 0
+2, Capone, 0, 0
+2, Sugilite, 0, 0
+2, Segreto, 0, 0
+2, Jenni Bassett, 0, 0
+2, The Munster, 0, 0
+2, Titian Highlight, SCR
+2, Meshach, 0, 0
+2, Blue Zone, 0, 0
+2, Two Birds, 0, 0
+2, Superb Thirtyeight, 0, 0
+2, Years Gone By, SCR
+2, Lady Grey, 0, 0
+2, Barr Turn, SCR
+2, Velastra, 0, 0
+3, Calgary King, 0, 0
+3, All Machiavellian, 0, 0
+3, Cryptonic, 0, 0
+3, Bellenth, 0, 0
+3, Change The Date, 0, 0
+3, Presides, 0, 0
+3, Bold And Blazen, 0, 0
+3, Like A Surgeon, 0, 0
+3, Donwon, 0, 0
+3, Cuban Rain, 0, 0
+3, Boom Break, 0, 0
+3, Dashing Rupert, 0, 0
+3, Atlantic Diva, 0, 0
+3, Stability, 0, 0
+4, Gondorff, SCR
+4, Much To Admire, 0, 0
+4, King For A Day, 0, 0
+4, Shalaa And Willyn, 0, 0
+4, The Munster, SCR
+4, Titian Highlight, SCR
+4, Formaggio, 0, 0
+4, Pacific Titan, 0, 0
+4, Blue Zone, SCR
+4, Duloc, SCR
+4, Mervega, 0, 0
+4, Hokori, 0, 0
+4, Mistadobalina, 0, 0
+4, Oceanic, 0, 0
+4, Years Gone By, SCR
+4, Liaison, 0, 0
+4, Barr Turn, 0, 0
+4, Iconography, 0, 0
+4, Vatican, 0, 0
+4, Pampelonne, 0, 0
+5, Share The Joy, SCR
+5, Tenderize, 0, 0
+5, Monte Maximus, SCR
+5, Prince Harrison, 0, 0
+5, Damascus Calling, SCR
+5, Molteuno, 0, 0
+5, Spiv, 0, 0
+5, Tillstrom, SCR
+5, Temu Tilly, 0, 0
+5, Harry's Halo, 0, 0
+5, Don't What Me, SCR
+5, Namaste, 0, 0
+5, Crimson Wings, 0, 0
+5, Stability, SCR
+5, Tannin, 0, 0
+5, Helldeeva, 0, 0
+5, Home Missile, 0, 0
+5, Ultimate Warrior, 0, 0
+5, Stonecrest, 0, 0
+6, Substantial, 0, 0
+6, Luna Angel, SCR
+6, Wizards, 0, 0
+6, Chilly Charlie, SCR
+6, Master Riley, SCR
+6, Earl Of Bantry, 0, 0
+6, Super Jaie, SCR
+6, Bang On Time, 0, 0
+6, Squeezebox, 0, 0
+6, Saloon Passage, 0, 0
+6, Flying Party, 0, 0
+6, High Grade, SCR
+6, Pompatus, 0, 0
+6, Sheeza Diva, 0, 0
+6, Lightness, 0, 0
+6, Miss Chastain, 0, 0
+6, The Champion, 0, 0
+6, Titan Punch, 0, 0
+6, Heatstroke, 0, 0
+6, Ultimate Warrior, SCR
+6, Hitch, 0, 0
+7, Slipstream Sarah, SCR
+7, Magnanamous, SCR
+7, Instant Power, 0, 0
+7, Yesnova, 0, 0
+7, Sovereign Silence, 0, 0
+7, Dartanu, 0, 0
+7, Hellflight, SCR
+7, Box Box, 0, 0
+7, Global Light, SCR
+7, Watto, 0, 0
+7, What Pho, 0, 0
+7, Valiant Man, 0, 0
+7, Howcani Resistyou, 0, 0
+7, Our Lady Boogs, SCR
+7, Te Fiti, 0, 0
+7, Emerald Diva, 0, 0
+7, Yana, SCR

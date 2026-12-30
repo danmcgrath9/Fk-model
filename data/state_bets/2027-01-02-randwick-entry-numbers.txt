@@ -1,0 +1,169 @@
+1|12|I'm Admired|False|False
+1|6|Holiday Hero|False|False
+1|3|Caradoc|False|False
+1|2|Capitano|False|False
+1|14|Monroe|False|False
+1|9|Reflection|False|False
+1|8|Military|False|False
+1|7|Jedi Warrior|False|False
+1|4|Eagle Jac|False|False
+1|13|Miss Tsarina|False|False
+1|10|Sejata|False|False
+1|11|Bonnie Who|False|False
+1|1|Berkshire|False|False
+1|5|Enter My Dreams|False|False
+2|18|Shipshape|False|False
+2|16|Release Point|False|False
+2|2|Samurai|False|False
+2|17|Manwari|False|False
+2|5|Overzone|False|False
+2|9|Bails|False|False
+2|19|Faiza Star|False|False
+2|1|Southerly Buster|False|False
+2|14|Ain't Seen Mars|False|False
+2|6|Lord Limerick|False|False
+2|10|Maremoto|False|False
+2|15|Ordinary Angel|False|False
+2|3|Shortcut|False|False
+2|7|Maurraqa|False|False
+2|13|Whoopi Do|False|False
+2|8|In Circles|False|False
+2|4|No No No No No|False|False
+2|11|To Dubai We Go|False|False
+2|12|Restless Spirit|False|False
+3|19|Zoukerino|True|False
+3|9|Cosy Corner|False|False
+3|17|Apache Breeze|True|False
+3|8|Broadway Bouncer|False|False
+3|6|Mailata|False|False
+3|20|Bremel|True|False
+3|1|Spartus|False|False
+3|14|Tides Turning|False|False
+3|12|Donwon|False|False
+3|4|Century Song|False|False
+3|5|He's Cool|False|False
+3|11|Shalaa Gold|False|False
+3|18|Singing Star|True|False
+3|3|Zounaka|False|False
+3|13|At Her Mercy|False|False
+3|2|Aleppo Pine|False|False
+3|16|Lighthouse Lass|False|False
+3|10|Spice Baby|False|False
+3|15|Vingt Neuf Noir|False|False
+3|7|Krasina|False|False
+4|4|Trapdoor|False|False
+4|7|Cosmic Avenger|False|False
+4|12|Eureka Rebel|False|False
+4|15|Angel City|False|False
+4|9|Erin Jo|False|False
+4|11|Just Maz|False|False
+4|3|Champagne Hero|False|False
+4|5|Arantu|False|False
+4|13|I Love Prague|False|False
+4|6|Congressman|False|False
+4|1|Big Tiger|False|False
+4|2|Hush Hush|False|False
+4|8|Tambeloa|False|False
+4|10|Friendly Fire|False|False
+4|14|Breakout|False|False
+4|16|Saltwater|False|False
+5|21|King Kikau|True|False
+5|7|Luskaire|False|False
+5|12|Zenmaster|False|False
+5|14|Centenario|False|False
+5|8|Nearing Liberty|False|False
+5|17|Mornington Pier|True|False
+5|5|Caltsar|False|False
+5|2|Brave Call|False|False
+5|10|Placid Pearl|False|False
+5|1|Geemes|False|False
+5|13|Black Babylon|False|False
+5|4|Poisen Point|False|False
+5|18|Deepwater Artist|True|False
+5|9|So Suave|False|False
+5|3|One Step Closer|False|False
+5|19|Valentiago|True|False
+5|20|Lunaman|True|False
+5|15|Stealthfire|False|False
+5|22|Simply Gold|True|False
+5|11|O'sheamus|False|False
+5|6|Hammoon Sensation|False|False
+5|16|La Morra|False|False
+6|3|Miss Hades|False|False
+6|6|Hurry Miss|False|False
+6|5|Bella Corazon|False|False
+6|4|Perfect Picture|False|False
+6|13|Celtic Sin|False|False
+6|11|Belle Detelle|False|False
+6|17|Crime Of Passion|True|False
+6|7|Cherish Me|False|False
+6|10|Cardamom|False|False
+6|2|Peace Bird|False|False
+6|1|Attractiveness|False|False
+6|8|Cape Cod|False|False
+6|9|Mojave River|False|False
+6|18|Aisle Two|True|False
+6|16|Lipstick|False|False
+6|15|Diacon|False|False
+6|14|Chilli Margs|False|False
+6|12|Glissando|False|False
+7|12|Indifference|False|False
+7|2|Promitto|False|False
+7|10|New Pharoah|False|False
+7|3|Fiddlers Green|False|False
+7|14|Existential Bob|False|False
+7|7|Chief In Charge|False|False
+7|4|Iceman|False|False
+7|5|Kokatahi|False|False
+7|8|Champagne Hero|False|False
+7|11|Arantu|False|False
+7|13|Aisle Two|False|False
+7|6|Big Tiger|False|False
+7|9|Menthon|False|False
+7|1|Graffiti Tycoon|False|False
+7|15|Breakout|False|False
+8|5|Highlights|False|False
+8|8|Mickey's Medal|False|False
+8|10|Midnight Opal|False|False
+8|6|New Forest|False|False
+8|11|Well Timed|False|False
+8|4|Collect Your Cash|False|False
+8|7|Dark Glitter|False|False
+8|1|Point And Shoot|False|False
+8|3|Arriving Home|False|False
+8|9|Enamorada|False|False
+8|12|Mawjood|False|False
+8|14|Oakfield Jupiter|False|False
+8|2|Surf's Up|False|False
+8|13|Graffiti Tycoon|False|False
+9|8|Phearson|False|False
+9|5|Eye Of The Fire|False|False
+9|3|New Forest|False|False
+9|14|Super Norwest|False|False
+9|15|Lulumon|False|False
+9|7|Istolea Merc|False|False
+9|6|Lightning Glory|False|False
+9|11|Pride To Follow|False|False
+9|9|Big Red Tequila|False|False
+9|16|Jellicious|False|False
+9|10|Oakfield Jupiter|False|False
+9|4|Horseshoe Hill|False|False
+9|2|Benevac|False|False
+9|13|Chix|False|False
+9|12|Ernaux|False|False
+9|1|Nepo Baby|False|False
+10|5|Gracie's Rain|False|False
+10|2|Ready To Shine|False|False
+10|4|Power Of The Brave|False|False
+10|6|Cassiel|False|False
+10|3|My Mum's Toyboy|False|False
+10|1|Istolea Merc|False|False
+10|7|Zouripper|False|False
+10|12|Regimental Colours|False|False
+10|13|Bremel|False|False
+10|15|Overtook|False|False
+10|9|Straand Beauty|False|False
+10|8|Shropshire Lad|False|False
+10|10|Yoyo Yeezy|False|False
+10|11|Escargoes|False|False
+10|14|Where's The Circus|False|False

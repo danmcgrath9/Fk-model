@@ -1,0 +1,73 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2027-01-02,Randwick,1,,1,Berkshire,WIN,9.66,15.01,1.21,60,1 of 2,1.21u,7.27,EARLY: $15 or shorter only
+2027-01-02,Randwick,1,,1,Berkshire,WIN,12.07,15.01,0.28,14,2 of 2,1.49u,7.27,EARLY: $15 or shorter only
+2027-01-02,Randwick,2,,4,No No No No No,WIN,14.48,64.12,0.78,39,1 of 2,0.78u,10.69,
+2027-01-02,Randwick,2,,4,No No No No No,WIN,18.10,64.12,0.19,10,2 of 2,0.97u,10.69,
+2027-01-02,Randwick,2,,5,Overzone,WIN,4.62,21.61,2.81,140,1 of 3,2.81u,3.60,
+2027-01-02,Randwick,2,,5,Overzone,WIN,5.78,21.61,0.59,30,2 of 3,3.40u,3.60,
+2027-01-02,Randwick,2,,5,Overzone,WIN,7.93,21.61,3.40,170,3 of 3,6.80u,3.60,opens $7.93+ (2.2x ours): stake doubled
+2027-01-02,Randwick,2,,3,Shortcut,WIN,7.75,35.39,1.54,77,1 of 3,1.54u,5.90,
+2027-01-02,Randwick,2,,3,Shortcut,WIN,9.69,35.39,0.35,18,2 of 3,1.89u,5.90,
+2027-01-02,Randwick,2,,3,Shortcut,WIN,12.98,35.39,1.89,94,3 of 3,3.78u,5.90,opens $12.98+ (2.2x ours): stake doubled
+2027-01-02,Randwick,3,,2,Aleppo Pine,WIN,7.09,32.52,1.70,85,1 of 3,1.70u,5.42,
+2027-01-02,Randwick,3,,2,Aleppo Pine,WIN,8.86,32.52,0.39,20,2 of 3,2.09u,5.42,
+2027-01-02,Randwick,3,,2,Aleppo Pine,WIN,11.93,32.52,2.09,104,3 of 3,4.18u,5.42,opens $11.93+ (2.2x ours): stake doubled
+2027-01-02,Randwick,3,,7,Krasina,WIN,9.70,15.01,1.20,60,1 of 2,1.20u,7.30,EARLY: $15 or shorter only
+2027-01-02,Randwick,3,,7,Krasina,WIN,12.12,15.01,0.28,14,2 of 2,1.48u,7.30,EARLY: $15 or shorter only
+2027-01-02,Randwick,3,,10,Spice Baby,WIN,4.71,22.01,2.75,138,1 of 3,2.75u,3.67,
+2027-01-02,Randwick,3,,10,Spice Baby,WIN,5.89,22.01,0.57,28,2 of 3,3.32u,3.67,
+2027-01-02,Randwick,3,,10,Spice Baby,WIN,8.07,22.01,3.32,166,3 of 3,6.64u,3.67,opens $8.07+ (2.2x ours): stake doubled
+2027-01-02,Randwick,4,,5,Arantu,WIN,8.90,40.33,1.32,66,1 of 3,1.32u,6.72,
+2027-01-02,Randwick,4,,5,Arantu,WIN,11.12,40.33,0.31,16,2 of 3,1.63u,6.72,
+2027-01-02,Randwick,4,,5,Arantu,WIN,14.79,40.33,1.63,82,3 of 3,3.26u,6.72,opens $14.79+ (2.2x ours): stake doubled
+2027-01-02,Randwick,4,,2,Hush Hush,WIN,13.07,58.15,0.87,44,1 of 2,0.87u,9.69,
+2027-01-02,Randwick,4,,2,Hush Hush,WIN,16.34,58.15,0.21,10,2 of 2,1.08u,9.69,
+2027-01-02,Randwick,4,,16,Saltwater,WIN,13.51,15.01,0.46,23,1 of 1,0.46u,10.00,EARLY: $15 or shorter only
+2027-01-02,Randwick,5,,16,La Morra,WIN,13.40,59.56,0.85,42,1 of 2,0.85u,9.93,
+2027-01-02,Randwick,5,,16,La Morra,WIN,16.75,59.56,0.20,10,2 of 2,1.05u,9.93,
+2027-01-02,Randwick,5,,11,O'sheamus,WIN,8.66,39.33,1.36,68,1 of 3,1.36u,6.56,
+2027-01-02,Randwick,5,,11,O'sheamus,WIN,10.82,39.33,0.32,16,2 of 3,1.68u,6.56,
+2027-01-02,Randwick,5,,11,O'sheamus,WIN,14.43,39.33,1.68,84,3 of 3,3.36u,6.56,opens $14.43+ (2.2x ours): stake doubled
+2027-01-02,Randwick,5,,15,Stealthfire,WIN,13.49,59.95,0.84,42,1 of 2,0.84u,9.99,
+2027-01-02,Randwick,5,,15,Stealthfire,WIN,16.86,59.95,0.21,10,2 of 2,1.05u,9.99,
+2027-01-02,Randwick,6,,1,Attractiveness,WIN,14.28,15.01,0.43,22,1 of 1,0.43u,10.55,EARLY: $15 or shorter only
+2027-01-02,Randwick,6,,8,Cape Cod,WIN,14.48,64.09,0.78,39,1 of 2,0.78u,10.68,
+2027-01-02,Randwick,6,,8,Cape Cod,WIN,18.10,64.09,0.19,10,2 of 2,0.97u,10.68,
+2027-01-02,Randwick,6,,10,Cardamom,WIN,3.14,15.77,3.93,196,1 of 4,3.93u,2.63,opens under $4: edge 1.15
+2027-01-02,Randwick,6,,10,Cardamom,WIN,3.93,15.77,0.95,48,2 of 4,4.88u,2.63,opens under $4: edge 1.15
+2027-01-02,Randwick,6,,10,Cardamom,WIN,4.14,15.77,0.18,9,3 of 4,5.06u,2.63,
+2027-01-02,Randwick,6,,10,Cardamom,WIN,5.79,15.77,4.94,247,4 of 4,10.00u,2.63,opens $5.79+ (2.2x ours): stake doubled
+2027-01-02,Randwick,7,,11,Arantu,WIN,5.88,27.19,2.11,106,1 of 3,2.11u,4.53,
+2027-01-02,Randwick,7,,11,Arantu,WIN,7.35,27.19,0.47,24,2 of 3,2.58u,4.53,
+2027-01-02,Randwick,7,,11,Arantu,WIN,9.98,27.19,2.58,129,3 of 3,5.16u,4.53,opens $9.98+ (2.2x ours): stake doubled
+2027-01-02,Randwick,7,,1,Graffiti Tycoon,WIN,4.86,22.71,2.64,132,1 of 3,2.64u,3.79,
+2027-01-02,Randwick,7,,1,Graffiti Tycoon,WIN,6.08,22.71,0.56,28,2 of 3,3.20u,3.79,
+2027-01-02,Randwick,7,,1,Graffiti Tycoon,WIN,8.33,22.71,3.20,160,3 of 3,6.40u,3.79,opens $8.33+ (2.2x ours): stake doubled
+2027-01-02,Randwick,7,,5,Kokatahi,WIN,11.50,51.48,1.00,50,1 of 2,1.00u,8.58,
+2027-01-02,Randwick,7,,5,Kokatahi,WIN,14.38,51.48,0.24,12,2 of 2,1.24u,8.58,
+2027-01-02,Randwick,8,,9,Enamorada,WIN,4.52,21.19,2.88,144,1 of 3,2.88u,3.53,
+2027-01-02,Randwick,8,,9,Enamorada,WIN,5.65,21.19,0.60,30,2 of 3,3.48u,3.53,
+2027-01-02,Randwick,8,,9,Enamorada,WIN,7.77,21.19,3.48,174,3 of 3,6.96u,3.53,opens $7.77+ (2.2x ours): stake doubled
+2027-01-02,Randwick,8,,13,Graffiti Tycoon,WIN,3.49,17.45,3.40,170,1 of 4,3.40u,2.91,opens under $4: edge 1.15
+2027-01-02,Randwick,8,,13,Graffiti Tycoon,WIN,4.00,17.45,0.31,16,2 of 4,3.71u,2.91,
+2027-01-02,Randwick,8,,13,Graffiti Tycoon,WIN,4.61,17.45,0.74,37,3 of 4,4.45u,2.91,
+2027-01-02,Randwick,8,,13,Graffiti Tycoon,WIN,6.40,17.45,4.45,222,4 of 4,8.90u,2.91,opens $6.40+ (2.2x ours): stake doubled
+2027-01-02,Randwick,8,,2,Surf's Up,WIN,13.49,59.92,0.84,42,1 of 2,0.84u,9.99,
+2027-01-02,Randwick,8,,2,Surf's Up,WIN,16.86,59.92,0.21,10,2 of 2,1.05u,9.99,
+2027-01-02,Randwick,9,,2,Benevac,WIN,4.52,21.17,2.88,144,1 of 3,2.88u,3.53,
+2027-01-02,Randwick,9,,2,Benevac,WIN,5.65,21.17,0.61,30,2 of 3,3.49u,3.53,
+2027-01-02,Randwick,9,,2,Benevac,WIN,7.77,21.17,3.49,174,3 of 3,6.98u,3.53,opens $7.77+ (2.2x ours): stake doubled
+2027-01-02,Randwick,9,,9,Big Red Tequila,WIN,14.94,66.06,0.76,38,1 of 2,0.76u,11.01,
+2027-01-02,Randwick,9,,9,Big Red Tequila,WIN,18.68,66.06,0.18,9,2 of 2,0.94u,11.01,
+2027-01-02,Randwick,9,,4,Horseshoe Hill,WIN,8.02,36.54,1.48,74,1 of 3,1.48u,6.09,
+2027-01-02,Randwick,9,,4,Horseshoe Hill,WIN,10.02,36.54,0.35,18,2 of 3,1.83u,6.09,
+2027-01-02,Randwick,9,,4,Horseshoe Hill,WIN,13.40,36.54,1.83,92,3 of 3,3.66u,6.09,opens $13.40+ (2.2x ours): stake doubled
+2027-01-02,Randwick,10,,6,Cassiel,WIN,9.02,40.85,1.30,65,1 of 3,1.30u,6.81,
+2027-01-02,Randwick,10,,6,Cassiel,WIN,11.27,40.85,0.31,16,2 of 3,1.61u,6.81,
+2027-01-02,Randwick,10,,6,Cassiel,WIN,14.98,40.85,1.61,80,3 of 3,3.22u,6.81,opens $14.98+ (2.2x ours): stake doubled
+2027-01-02,Randwick,10,,11,Escargoes,WIN,4.54,21.25,2.87,144,1 of 3,2.87u,3.54,
+2027-01-02,Randwick,10,,11,Escargoes,WIN,5.67,21.25,0.60,30,2 of 3,3.47u,3.54,
+2027-01-02,Randwick,10,,11,Escargoes,WIN,7.80,21.25,3.47,174,3 of 3,6.94u,3.54,opens $7.80+ (2.2x ours): stake doubled
+2027-01-02,Randwick,10,,10,Yoyo Yeezy,WIN,6.98,15.01,1.74,87,1 of 3,1.74u,5.34,EARLY: $15 or shorter only
+2027-01-02,Randwick,10,,10,Yoyo Yeezy,WIN,8.73,15.01,0.39,20,2 of 3,2.13u,5.34,EARLY: $15 or shorter only
+2027-01-02,Randwick,10,,10,Yoyo Yeezy,WIN,11.74,15.01,2.13,106,3 of 3,4.26u,5.34,EARLY: $15 or shorter only; opens $11.74+ (2.2x ours): stake doubled

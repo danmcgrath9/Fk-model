@@ -1,0 +1,125 @@
+1|5|Spare|False|False
+1|14|Li'l Grug|True|False
+1|9|De Joker|False|False
+1|2|Composed|False|False
+1|8|Captivating Tycoon|False|False
+1|10|Galactic Force|False|False
+1|12|On Her Merits|False|False
+1|4|Yoshida|False|False
+1|1|Hinzel|False|False
+1|7|Thorsten|False|False
+1|3|Impuriteze|False|False
+1|13|Master Zous|True|False
+1|6|Buccaneering|False|False
+1|11|Red Lips|False|False
+2|18|Neferusobek|True|False
+2|16|Adamantine|True|False
+2|11|Lady Winston|False|False
+2|19|Pure Sin|True|False
+2|7|Gloria|False|False
+2|2|Rouladen|False|False
+2|1|Capone|False|False
+2|10|Sugilite|False|False
+2|8|Segreto|False|False
+2|9|Jenni Bassett|False|False
+2|3|The Munster|False|False
+2|17|Titian Highlight|True|False
+2|5|Meshach|False|False
+2|6|Blue Zone|False|False
+2|13|Two Birds|False|False
+2|4|Superb Thirtyeight|False|False
+2|15|Years Gone By|True|False
+2|14|Lady Grey|False|False
+2|20|Barr Turn|True|False
+2|12|Velastra|False|False
+3|12|Calgary King|False|False
+3|7|All Machiavellian|False|False
+3|2|Cryptonic|False|False
+3|4|Bellenth|False|False
+3|14|Change The Date|False|False
+3|1|Presides|False|False
+3|11|Bold And Blazen|False|False
+3|8|Like A Surgeon|False|False
+3|6|Donwon|False|False
+3|13|Cuban Rain|False|False
+3|9|Boom Break|False|False
+3|3|Dashing Rupert|False|False
+3|10|Atlantic Diva|False|False
+3|5|Stability|False|False
+4|16|Gondorff|True|False
+4|6|Much To Admire|False|False
+4|1|King For A Day|False|False
+4|9|Shalaa And Willyn|False|False
+4|19|The Munster|True|False
+4|18|Titian Highlight|True|False
+4|12|Formaggio|False|False
+4|11|Pacific Titan|False|False
+4|20|Blue Zone|True|False
+4|17|Duloc|True|False
+4|10|Mervega|False|False
+4|13|Hokori|False|False
+4|2|Mistadobalina|False|False
+4|7|Oceanic|False|False
+4|15|Years Gone By|True|False
+4|14|Liaison|False|False
+4|4|Barr Turn|False|False
+4|5|Iconography|False|False
+4|3|Vatican|False|False
+4|8|Pampelonne|False|False
+5|19|Share The Joy|True|False
+5|5|Tenderize|False|False
+5|17|Monte Maximus|True|False
+5|7|Prince Harrison|False|False
+5|18|Damascus Calling|True|False
+5|13|Molteuno|False|False
+5|3|Spiv|False|False
+5|15|Tillstrom|True|False
+5|4|Temu Tilly|False|False
+5|1|Harry's Halo|False|False
+5|16|Don't What Me|True|False
+5|2|Namaste|False|False
+5|9|Crimson Wings|False|False
+5|20|Stability|True|False
+5|6|Tannin|False|False
+5|8|Helldeeva|False|False
+5|14|Home Missile|False|False
+5|12|Ultimate Warrior|False|False
+5|11|Stonecrest|False|False
+6|4|Substantial|False|False
+6|20|Luna Angel|True|False
+6|5|Wizards|False|False
+6|17|Chilly Charlie|True|False
+6|18|Master Riley|True|False
+6|2|Earl Of Bantry|False|False
+6|21|Super Jaie|True|False
+6|15|Bang On Time|False|False
+6|7|Squeezebox|False|False
+6|9|Saloon Passage|False|False
+6|6|Flying Party|False|False
+6|19|High Grade|True|False
+6|3|Pompatus|False|False
+6|14|Sheeza Diva|False|False
+6|16|Lightness|False|False
+6|1|Miss Chastain|False|False
+6|12|The Champion|False|False
+6|13|Titan Punch|False|False
+6|10|Heatstroke|False|False
+6|22|Ultimate Warrior|True|False
+6|11|Hitch|False|False
+7|16|Slipstream Sarah|True|False
+7|13|Magnanamous|True|False
+7|1|Instant Power|False|False
+7|2|Yesnova|False|False
+7|5|Sovereign Silence|False|False
+7|3|Dartanu|False|False
+7|15|Hellflight|True|False
+7|8|Box Box|False|False
+7|14|Global Light|True|False
+7|7|Watto|False|False
+7|12|What Pho|False|False
+7|6|Valiant Man|False|False
+7|10|Howcani Resistyou|False|False
+7|17|Our Lady Boogs|True|False
+7|11|Te Fiti|False|False
+7|9|Emerald Diva|False|False
+7|18|Yana|True|False
