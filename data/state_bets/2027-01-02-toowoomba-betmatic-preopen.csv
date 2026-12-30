@@ -1,66 +1,66 @@
 date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
-2027-01-02,Toowoomba,1,,1,Rowdy Return,WIN,3.69,15.01,4.17,208,1 of 4,4.17u,2.78,EARLY: $15 or shorter only; opens under $4: edge 1.15
-2027-01-02,Toowoomba,1,,1,Rowdy Return,WIN,4.00,15.01,0.23,12,2 of 4,4.40u,2.78,EARLY: $15 or shorter only
-2027-01-02,Toowoomba,1,,1,Rowdy Return,WIN,4.86,15.01,0.56,28,3 of 4,4.96u,2.78,EARLY: $15 or shorter only
-2027-01-02,Toowoomba,1,,1,Rowdy Return,WIN,6.13,15.01,4.96,248,4 of 4,9.92u,2.78,EARLY: $15 or shorter only; opens $6.13+ (2.2x ours): stake doubled
-2027-01-02,Toowoomba,2,,7,African Evening,WIN,11.47,46.72,1.28,64,1 of 3,1.28u,7.79,
-2027-01-02,Toowoomba,2,,7,African Evening,WIN,14.34,46.72,0.20,10,2 of 3,1.48u,7.79,
-2027-01-02,Toowoomba,2,,7,African Evening,WIN,17.14,46.72,1.48,74,3 of 3,2.96u,7.79,opens $17.14+ (2.2x ours): stake doubled
-2027-01-02,Toowoomba,2,,3,Fagin,WIN,11.57,47.09,1.26,63,1 of 3,1.26u,7.85,
-2027-01-02,Toowoomba,2,,3,Fagin,WIN,14.46,47.09,0.21,10,2 of 3,1.47u,7.85,
-2027-01-02,Toowoomba,2,,3,Fagin,WIN,17.27,47.09,1.47,74,3 of 3,2.94u,7.85,opens $17.27+ (2.2x ours): stake doubled
-2027-01-02,Toowoomba,2,,5,She Conquers,WIN,8.93,36.79,1.68,84,1 of 3,1.68u,6.13,
-2027-01-02,Toowoomba,2,,5,She Conquers,WIN,11.16,36.79,0.26,13,2 of 3,1.94u,6.13,
-2027-01-02,Toowoomba,2,,5,She Conquers,WIN,13.49,36.79,1.94,97,3 of 3,3.88u,6.13,opens $13.49+ (2.2x ours): stake doubled
-2027-01-02,Toowoomba,3,,10,Beelzie,WIN,7.60,31.57,2.00,100,1 of 3,2.00u,5.26,
-2027-01-02,Toowoomba,3,,10,Beelzie,WIN,9.50,31.57,0.31,16,2 of 3,2.31u,5.26,
-2027-01-02,Toowoomba,3,,10,Beelzie,WIN,11.58,31.57,2.31,116,3 of 3,4.62u,5.26,opens $11.58+ (2.2x ours): stake doubled
-2027-01-02,Toowoomba,3,,7,Mondello,WIN,6.11,25.67,2.56,128,1 of 3,2.56u,4.28,
-2027-01-02,Toowoomba,3,,7,Mondello,WIN,7.64,25.67,0.38,19,2 of 3,2.94u,4.28,
-2027-01-02,Toowoomba,3,,7,Mondello,WIN,9.42,25.67,2.94,147,3 of 3,5.88u,4.28,opens $9.42+ (2.2x ours): stake doubled
-2027-01-02,Toowoomba,3,,9,Tartan Tiger,WIN,9.74,15.01,1.52,76,1 of 3,1.52u,6.66,EARLY: $15 or shorter only
-2027-01-02,Toowoomba,3,,9,Tartan Tiger,WIN,12.18,15.01,0.25,12,2 of 3,1.77u,6.66,EARLY: $15 or shorter only
-2027-01-02,Toowoomba,3,,9,Tartan Tiger,WIN,14.66,15.01,1.77,88,3 of 3,3.54u,6.66,EARLY: $15 or shorter only; opens $14.66+ (2.2x ours): stake doubled
-2027-01-02,Toowoomba,4,,3,North Court,WIN,12.68,51.36,1.15,57,1 of 2,1.15u,8.56,
-2027-01-02,Toowoomba,4,,3,North Court,WIN,15.85,51.36,0.18,9,2 of 2,1.33u,8.56,
-2027-01-02,Toowoomba,4,,6,Thats Archies Girl,WIN,8.77,36.19,1.71,86,1 of 3,1.71u,6.03,
-2027-01-02,Toowoomba,4,,6,Thats Archies Girl,WIN,10.96,36.19,0.27,14,2 of 3,1.98u,6.03,
-2027-01-02,Toowoomba,4,,6,Thats Archies Girl,WIN,13.27,36.19,1.98,99,3 of 3,3.96u,6.03,opens $13.27+ (2.2x ours): stake doubled
-2027-01-02,Toowoomba,4,,10,Throw It Back,WIN,7.11,29.64,2.16,108,1 of 3,2.16u,4.94,
-2027-01-02,Toowoomba,4,,10,Throw It Back,WIN,8.89,29.64,0.33,16,2 of 3,2.49u,4.94,
-2027-01-02,Toowoomba,4,,10,Throw It Back,WIN,10.87,29.64,2.49,125,3 of 3,4.98u,4.94,opens $10.87+ (2.2x ours): stake doubled
-2027-01-02,Toowoomba,5,,7,Einstag,WIN,4.95,21.01,3.28,164,1 of 3,3.28u,3.50,
-2027-01-02,Toowoomba,5,,7,Einstag,WIN,6.19,21.01,0.46,23,2 of 3,3.74u,3.50,
-2027-01-02,Toowoomba,5,,7,Einstag,WIN,7.71,21.01,3.74,187,3 of 3,7.48u,3.50,opens $7.71+ (2.2x ours): stake doubled
-2027-01-02,Toowoomba,5,,10,Mishani Vision,WIN,3.95,17.84,3.82,191,1 of 4,3.82u,2.97,opens under $4: edge 1.15
-2027-01-02,Toowoomba,5,,10,Mishani Vision,WIN,4.17,17.84,0.22,11,2 of 4,4.04u,2.97,
-2027-01-02,Toowoomba,5,,10,Mishani Vision,WIN,5.21,17.84,0.53,26,3 of 4,4.57u,2.97,
-2027-01-02,Toowoomba,5,,10,Mishani Vision,WIN,6.55,17.84,4.57,228,4 of 4,9.14u,2.97,opens $6.55+ (2.2x ours): stake doubled
-2027-01-02,Toowoomba,5,,9,Sir Memphis,WIN,11.17,45.53,1.31,66,1 of 3,1.31u,7.59,
-2027-01-02,Toowoomba,5,,9,Sir Memphis,WIN,13.96,45.53,0.22,11,2 of 3,1.53u,7.59,
-2027-01-02,Toowoomba,5,,9,Sir Memphis,WIN,16.70,45.53,1.53,76,3 of 3,3.06u,7.59,opens $16.70+ (2.2x ours): stake doubled
-2027-01-02,Toowoomba,6,,5,Epic,WIN,5.16,21.83,3.13,156,1 of 3,3.13u,3.64,
-2027-01-02,Toowoomba,6,,5,Epic,WIN,6.45,21.83,0.44,22,2 of 3,3.57u,3.64,
-2027-01-02,Toowoomba,6,,5,Epic,WIN,8.01,21.83,3.57,178,3 of 3,7.14u,3.64,opens $8.01+ (2.2x ours): stake doubled
-2027-01-02,Toowoomba,6,,6,Rothgo,WIN,9.09,37.42,1.64,82,1 of 3,1.64u,6.24,
-2027-01-02,Toowoomba,6,,6,Rothgo,WIN,11.36,37.42,0.26,13,2 of 3,1.90u,6.24,
-2027-01-02,Toowoomba,6,,6,Rothgo,WIN,13.73,37.42,1.90,95,3 of 3,3.80u,6.24,opens $13.73+ (2.2x ours): stake doubled
-2027-01-02,Toowoomba,6,,8,Zousain's Choice,WIN,11.16,45.50,1.32,66,1 of 3,1.32u,7.58,
-2027-01-02,Toowoomba,6,,8,Zousain's Choice,WIN,13.95,45.50,0.21,10,2 of 3,1.53u,7.58,
-2027-01-02,Toowoomba,6,,8,Zousain's Choice,WIN,16.69,45.50,1.53,76,3 of 3,3.06u,7.58,opens $16.69+ (2.2x ours): stake doubled
-2027-01-02,Toowoomba,7,,6,Hello Mistress,WIN,6.58,15.01,2.35,118,1 of 3,2.35u,4.59,EARLY: $15 or shorter only
-2027-01-02,Toowoomba,7,,6,Hello Mistress,WIN,8.22,15.01,0.36,18,2 of 3,2.71u,4.59,EARLY: $15 or shorter only
-2027-01-02,Toowoomba,7,,6,Hello Mistress,WIN,10.10,15.01,2.71,136,3 of 3,5.42u,4.59,EARLY: $15 or shorter only; opens $10.10+ (2.2x ours): stake doubled
-2027-01-02,Toowoomba,7,,1,Money Maestro,WIN,13.44,54.31,1.08,54,1 of 2,1.08u,9.05,
-2027-01-02,Toowoomba,7,,1,Money Maestro,WIN,16.80,54.31,0.17,8,2 of 2,1.25u,9.05,
-2027-01-02,Toowoomba,7,,12,Serene Legacy,WIN,16.17,64.72,0.89,44,1 of 2,0.89u,10.79,
-2027-01-02,Toowoomba,7,,12,Serene Legacy,WIN,20.21,64.72,0.14,7,2 of 2,1.03u,10.79,
-2027-01-02,Toowoomba,8,,10,Coolazcanbe,WIN,6.65,27.82,2.33,116,1 of 3,2.33u,4.64,
-2027-01-02,Toowoomba,8,,10,Coolazcanbe,WIN,8.31,27.82,0.35,18,2 of 3,2.68u,4.64,
-2027-01-02,Toowoomba,8,,10,Coolazcanbe,WIN,10.20,27.82,2.68,134,3 of 3,5.36u,4.64,opens $10.20+ (2.2x ours): stake doubled
-2027-01-02,Toowoomba,8,,8,Wingeandwin,WIN,6.39,26.76,2.44,122,1 of 3,2.44u,4.46,
-2027-01-02,Toowoomba,8,,8,Wingeandwin,WIN,7.99,26.76,0.36,18,2 of 3,2.80u,4.46,
-2027-01-02,Toowoomba,8,,8,Wingeandwin,WIN,9.82,26.76,2.80,140,3 of 3,5.60u,4.46,opens $9.82+ (2.2x ours): stake doubled
-2027-01-02,Toowoomba,8,,3,Worthy Star,WIN,7.54,31.32,2.03,101,1 of 3,2.03u,5.22,
-2027-01-02,Toowoomba,8,,3,Worthy Star,WIN,9.43,31.32,0.30,15,2 of 3,2.33u,5.22,
-2027-01-02,Toowoomba,8,,3,Worthy Star,WIN,11.49,31.32,2.33,116,3 of 3,4.66u,5.22,opens $11.49+ (2.2x ours): stake doubled
+2027-01-02,Toowoomba,1,,1,Rowdy Return,WIN,3.50,15.01,3.91,196,1 of 4,3.91u,2.78,EARLY: $15 or shorter only; opens under $4: edge 1.15
+2027-01-02,Toowoomba,1,,1,Rowdy Return,WIN,4.00,15.01,0.27,14,2 of 4,4.18u,2.78,EARLY: $15 or shorter only
+2027-01-02,Toowoomba,1,,1,Rowdy Return,WIN,4.62,15.01,0.66,33,3 of 4,4.84u,2.78,EARLY: $15 or shorter only
+2027-01-02,Toowoomba,1,,1,Rowdy Return,WIN,6.13,15.01,4.84,242,4 of 4,9.68u,2.78,EARLY: $15 or shorter only; opens $6.13+ (2.2x ours): stake doubled
+2027-01-02,Toowoomba,2,,7,African Evening,WIN,10.90,46.72,1.20,60,1 of 3,1.20u,7.79,
+2027-01-02,Toowoomba,2,,7,African Evening,WIN,13.62,46.72,0.23,12,2 of 3,1.43u,7.79,
+2027-01-02,Toowoomba,2,,7,African Evening,WIN,17.14,46.72,1.43,72,3 of 3,2.86u,7.79,opens $17.14+ (2.2x ours): stake doubled
+2027-01-02,Toowoomba,2,,3,Fagin,WIN,10.99,47.09,1.19,60,1 of 3,1.19u,7.85,
+2027-01-02,Toowoomba,2,,3,Fagin,WIN,13.74,47.09,0.23,12,2 of 3,1.42u,7.85,
+2027-01-02,Toowoomba,2,,3,Fagin,WIN,17.27,47.09,1.42,71,3 of 3,2.84u,7.85,opens $17.27+ (2.2x ours): stake doubled
+2027-01-02,Toowoomba,2,,5,She Conquers,WIN,8.48,36.79,1.58,79,1 of 3,1.58u,6.13,
+2027-01-02,Toowoomba,2,,5,She Conquers,WIN,10.60,36.79,0.30,15,2 of 3,1.88u,6.13,
+2027-01-02,Toowoomba,2,,5,She Conquers,WIN,13.49,36.79,1.88,94,3 of 3,3.76u,6.13,opens $13.49+ (2.2x ours): stake doubled
+2027-01-02,Toowoomba,3,,10,Beelzie,WIN,7.22,31.57,1.89,94,1 of 3,1.89u,5.26,
+2027-01-02,Toowoomba,3,,10,Beelzie,WIN,9.03,31.57,0.35,18,2 of 3,2.24u,5.26,
+2027-01-02,Toowoomba,3,,10,Beelzie,WIN,11.58,31.57,2.24,112,3 of 3,4.48u,5.26,opens $11.58+ (2.2x ours): stake doubled
+2027-01-02,Toowoomba,3,,7,Mondello,WIN,5.81,25.67,2.42,121,1 of 3,2.42u,4.28,
+2027-01-02,Toowoomba,3,,7,Mondello,WIN,7.26,25.67,0.43,22,2 of 3,2.85u,4.28,
+2027-01-02,Toowoomba,3,,7,Mondello,WIN,9.42,25.67,2.85,142,3 of 3,5.70u,4.28,opens $9.42+ (2.2x ours): stake doubled
+2027-01-02,Toowoomba,3,,9,Tartan Tiger,WIN,9.25,15.01,1.43,72,1 of 3,1.43u,6.66,EARLY: $15 or shorter only
+2027-01-02,Toowoomba,3,,9,Tartan Tiger,WIN,11.56,15.01,0.28,14,2 of 3,1.71u,6.66,EARLY: $15 or shorter only
+2027-01-02,Toowoomba,3,,9,Tartan Tiger,WIN,14.66,15.01,1.71,86,3 of 3,3.42u,6.66,EARLY: $15 or shorter only; opens $14.66+ (2.2x ours): stake doubled
+2027-01-02,Toowoomba,4,,3,North Court,WIN,12.04,51.36,1.08,54,1 of 2,1.08u,8.56,
+2027-01-02,Toowoomba,4,,3,North Court,WIN,15.05,51.36,0.21,10,2 of 2,1.29u,8.56,
+2027-01-02,Toowoomba,4,,6,Thats Archies Girl,WIN,8.33,36.19,1.61,80,1 of 3,1.61u,6.03,
+2027-01-02,Toowoomba,4,,6,Thats Archies Girl,WIN,10.41,36.19,0.30,15,2 of 3,1.91u,6.03,
+2027-01-02,Toowoomba,4,,6,Thats Archies Girl,WIN,13.27,36.19,1.91,96,3 of 3,3.82u,6.03,opens $13.27+ (2.2x ours): stake doubled
+2027-01-02,Toowoomba,4,,10,Throw It Back,WIN,6.76,29.64,2.04,102,1 of 3,2.04u,4.94,
+2027-01-02,Toowoomba,4,,10,Throw It Back,WIN,8.45,29.64,0.37,18,2 of 3,2.41u,4.94,
+2027-01-02,Toowoomba,4,,10,Throw It Back,WIN,10.87,29.64,2.41,120,3 of 3,4.82u,4.94,opens $10.87+ (2.2x ours): stake doubled
+2027-01-02,Toowoomba,5,,7,Einstag,WIN,4.71,21.01,3.11,156,1 of 3,3.11u,3.50,
+2027-01-02,Toowoomba,5,,7,Einstag,WIN,5.89,21.01,0.53,26,2 of 3,3.64u,3.50,
+2027-01-02,Toowoomba,5,,7,Einstag,WIN,7.71,21.01,3.64,182,3 of 3,7.28u,3.50,opens $7.71+ (2.2x ours): stake doubled
+2027-01-02,Toowoomba,5,,10,Mishani Vision,WIN,3.75,17.84,3.57,178,1 of 4,3.57u,2.97,opens under $4: edge 1.15
+2027-01-02,Toowoomba,5,,10,Mishani Vision,WIN,4.00,17.84,0.26,13,2 of 4,3.83u,2.97,
+2027-01-02,Toowoomba,5,,10,Mishani Vision,WIN,4.95,17.84,0.62,31,3 of 4,4.45u,2.97,
+2027-01-02,Toowoomba,5,,10,Mishani Vision,WIN,6.55,17.84,4.45,222,4 of 4,8.90u,2.97,opens $6.55+ (2.2x ours): stake doubled
+2027-01-02,Toowoomba,5,,9,Sir Memphis,WIN,10.61,45.53,1.23,62,1 of 3,1.23u,7.59,
+2027-01-02,Toowoomba,5,,9,Sir Memphis,WIN,13.26,45.53,0.25,12,2 of 3,1.48u,7.59,
+2027-01-02,Toowoomba,5,,9,Sir Memphis,WIN,16.70,45.53,1.48,74,3 of 3,2.96u,7.59,opens $16.70+ (2.2x ours): stake doubled
+2027-01-02,Toowoomba,6,,5,Epic,WIN,4.90,21.83,2.96,148,1 of 3,2.96u,3.64,
+2027-01-02,Toowoomba,6,,5,Epic,WIN,6.12,21.83,0.51,26,2 of 3,3.47u,3.64,
+2027-01-02,Toowoomba,6,,5,Epic,WIN,8.01,21.83,3.47,174,3 of 3,6.94u,3.64,opens $8.01+ (2.2x ours): stake doubled
+2027-01-02,Toowoomba,6,,6,Rothgo,WIN,8.63,37.42,1.55,78,1 of 3,1.55u,6.24,
+2027-01-02,Toowoomba,6,,6,Rothgo,WIN,10.79,37.42,0.29,14,2 of 3,1.84u,6.24,
+2027-01-02,Toowoomba,6,,6,Rothgo,WIN,13.73,37.42,1.84,92,3 of 3,3.68u,6.24,opens $13.73+ (2.2x ours): stake doubled
+2027-01-02,Toowoomba,6,,8,Zousain's Choice,WIN,10.60,45.50,1.24,62,1 of 3,1.24u,7.58,
+2027-01-02,Toowoomba,6,,8,Zousain's Choice,WIN,13.25,45.50,0.24,12,2 of 3,1.48u,7.58,
+2027-01-02,Toowoomba,6,,8,Zousain's Choice,WIN,16.69,45.50,1.48,74,3 of 3,2.96u,7.58,opens $16.69+ (2.2x ours): stake doubled
+2027-01-02,Toowoomba,7,,6,Hello Mistress,WIN,6.25,15.01,2.22,111,1 of 3,2.22u,4.59,EARLY: $15 or shorter only
+2027-01-02,Toowoomba,7,,6,Hello Mistress,WIN,7.81,15.01,0.41,20,2 of 3,2.63u,4.59,EARLY: $15 or shorter only
+2027-01-02,Toowoomba,7,,6,Hello Mistress,WIN,10.10,15.01,2.63,132,3 of 3,5.26u,4.59,EARLY: $15 or shorter only; opens $10.10+ (2.2x ours): stake doubled
+2027-01-02,Toowoomba,7,,1,Money Maestro,WIN,12.77,54.31,1.01,50,1 of 2,1.01u,9.05,
+2027-01-02,Toowoomba,7,,1,Money Maestro,WIN,15.96,54.31,0.20,10,2 of 2,1.21u,9.05,
+2027-01-02,Toowoomba,7,,12,Serene Legacy,WIN,15.36,64.72,0.83,42,1 of 2,0.83u,10.79,
+2027-01-02,Toowoomba,7,,12,Serene Legacy,WIN,19.20,64.72,0.17,8,2 of 2,1.00u,10.79,
+2027-01-02,Toowoomba,8,,10,Coolazcanbe,WIN,6.32,27.82,2.19,110,1 of 3,2.19u,4.64,
+2027-01-02,Toowoomba,8,,10,Coolazcanbe,WIN,7.90,27.82,0.41,20,2 of 3,2.60u,4.64,
+2027-01-02,Toowoomba,8,,10,Coolazcanbe,WIN,10.20,27.82,2.60,130,3 of 3,5.20u,4.64,opens $10.20+ (2.2x ours): stake doubled
+2027-01-02,Toowoomba,8,,8,Wingeandwin,WIN,6.07,26.76,2.30,115,1 of 3,2.30u,4.46,
+2027-01-02,Toowoomba,8,,8,Wingeandwin,WIN,7.59,26.76,0.42,21,2 of 3,2.72u,4.46,
+2027-01-02,Toowoomba,8,,8,Wingeandwin,WIN,9.82,26.76,2.72,136,3 of 3,5.44u,4.46,opens $9.82+ (2.2x ours): stake doubled
+2027-01-02,Toowoomba,8,,3,Worthy Star,WIN,7.16,31.32,1.91,96,1 of 3,1.91u,5.22,
+2027-01-02,Toowoomba,8,,3,Worthy Star,WIN,8.95,31.32,0.35,18,2 of 3,2.26u,5.22,
+2027-01-02,Toowoomba,8,,3,Worthy Star,WIN,11.49,31.32,2.26,113,3 of 3,4.52u,5.22,opens $11.49+ (2.2x ours): stake doubled
