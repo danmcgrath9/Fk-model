@@ -1,0 +1,4 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-03-ascot-r6-n8-s1,6,8,I Love Ya Money,7.95,32.96,95,14306904,Notification has been scheduled.
+fk-2027-01-03-ascot-r6-n8-s3,6,8,I Love Ya Money,12.09,32.96,110,14306962,Notification has been scheduled.
+fk-2027-01-03-ascot-r6-n8-s2,6,8,I Love Ya Money,9.94,32.96,15,14307002,Notification has been scheduled.
