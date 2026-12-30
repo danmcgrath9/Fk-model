@@ -1,0 +1,154 @@
+# Canterbury (NSW) Fri 1 Jan, Dead, final fields; NSW's own model; PAPER ONLY
+1, Who But Roo, 0, 0
+1, Phearson, 0, 0
+1, Cool Jakey, 0, 0
+1, New Forest, 0, 0
+1, Well Timed, 0, 0
+1, Golden Decade, 0, 0
+1, Istolea Merc, 0, 0
+1, King Of Roseau, 0, 0
+1, Arriving Home, 0, 0
+1, Pride To Follow, 0, 0
+1, Big Red Tequila, 0, 0
+1, Althoff, 0, 0
+1, Catch The Glory, 0, 0
+1, Tuned, 0, 0
+1, Horseshoe Hill, 0, 0
+1, Benevac, 0, 0
+1, Nepo Baby, 0, 0
+2, Who But Roo, 0, 0
+2, All Machiavellian, 0, 0
+2, Do Ya Punk, 0, 0
+2, Moor Mumm, 0, 0
+2, Laurel Hill, 0, 0
+2, Fine Vintage, 0, 0
+2, O'ziggy, 0, 0
+2, Miss Emma, 0, 0
+2, Hellova Nature, 0, 0
+2, Broadway Bouncer, 0, 0
+2, Heuristic, 0, 0
+2, Frontex, 0, 0
+2, Overtook, 0, 0
+2, Lunaite, 0, 0
+2, Oakfield Neptune, 0, 0
+2, Ahellbenda, 0, 0
+2, Kingdom Undersiege, 0, 0
+2, Spiv, 0, 0
+2, Super Nui, 0, 0
+2, Shelstein, 0, 0
+2, Pretty Powerful, 0, 0
+2, Yes Siree, 0, 0
+2, Inspired Star, 0, 0
+3, King Kikau, 0, 0
+3, Aussie Nation, 0, 0
+3, Frenchburg, 0, 0
+3, Midnight Luna, 0, 0
+3, Pentagon, 0, 0
+3, Okami Star, 0, 0
+3, Moana Gold, 0, 0
+3, Outta Line, 0, 0
+3, Ivy Legend, 0, 0
+3, Shadashi, 0, 0
+3, Bearings, 0, 0
+3, Kosuke, 0, 0
+3, Pleasure Artist, 0, 0
+3, Glastonbury Girl, 0, 0
+3, Dance With Destiny, 0, 0
+3, Canjustify, 0, 0
+3, Alnair, 0, 0
+3, Lunaman, 0, 0
+3, Flying Arabesque, 0, 0
+3, Verry Stella, 0, 0
+3, Stunning Future, 0, 0
+3, Kosei Top, 0, 0
+3, Mr Bohemian, 0, 0
+4, Young Mister Grace, 0, 0
+4, At Her Mercy, 0, 0
+4, Composed, 0, 0
+4, Precious Girl, 0, 0
+4, National News, 0, 0
+4, Le Smoke, 0, 0
+4, Alice Alice, 0, 0
+4, Gilette, 0, 0
+4, Seven Days, 0, 0
+4, Atlantic Diva, 0, 0
+4, You're The Choice, 0, 0
+4, Ocean Empress, 0, 0
+4, Noble Pride, 0, 0
+4, On Her Merits, 0, 0
+4, Salma's Star, 0, 0
+4, Isawyou, 0, 0
+4, Giddy Girl, 0, 0
+4, Hy, 0, 0
+4, Vingt Neuf Noir, 0, 0
+4, Dark Matter, 0, 0
+4, Artemex, 0, 0
+4, Celestial Charm, 0, 0
+4, Buccaneering, 0, 0
+4, Red Lips, 0, 0
+5, Gunfighter Road, 0, 0
+5, Bondi Blossom, 0, 0
+5, Concorde Jet, 0, 0
+5, Saloon Passage, 0, 0
+5, Cosmic Avenger, 0, 0
+5, Flying Party, 0, 0
+5, Fly The Wind, 0, 0
+5, Mamma Mia, 0, 0
+5, Dynast King, 0, 0
+5, Pompatus, 0, 0
+5, Sheeza Diva, 0, 0
+5, Falstaffian, 0, 0
+5, Claudel, 0, 0
+5, Lipstick, 0, 0
+5, Diacon, 0, 0
+5, Movie Night, 0, 0
+5, Merini, 0, 0
+5, Strike A Pose, 0, 0
+5, Cadillac Sam, 0, 0
+5, Eleven X, 0, 0
+5, Heatstroke, 0, 0
+5, Thyme To Go, 0, 0
+5, Hidden Tycoon, 0, 0
+5, Crunch, 0, 0
+5, Saltwater, 0, 0
+5, Hitch, 0, 0
+6, Young Mister Grace, 0, 0
+6, At Her Mercy, 0, 0
+6, Composed, 0, 0
+6, Precious Girl, 0, 0
+6, Le Smoke, 0, 0
+6, Alice Alice, 0, 0
+6, Gilette, 0, 0
+6, You're The Choice, 0, 0
+6, Ocean Empress, SCR
+6, Noble Pride, 0, 0
+6, On Her Merits, SCR
+6, Giddy Girl, 0, 0
+6, Dark Matter, 0, 0
+6, Artemex, 0, 0
+6, Buccaneering, 0, 0
+6, Red Lips, 0, 0
+7, Who But Roo, 0, 0
+7, Cool Jakey, 0, 0
+7, New Forest, 0, 0
+7, King Of Roseau, 0, 0
+7, Big Red Tequila, 0, 0
+7, Althoff, 0, 0
+7, Catch The Glory, 0, 0
+7, Tuned, 0, 0
+7, Benevac, 0, 0
+7, Nepo Baby, 0, 0
+8, Do Ya Punk, 0, 0
+8, Fine Vintage, 0, 0
+8, O'ziggy, 0, 0
+8, Hellova Nature, 0, 0
+8, Frontex, 0, 0
+8, Lunaite, 0, 0
+8, Oakfield Neptune, 0, 0
+8, Ahellbenda, 0, 0
+8, Spiv, 0, 0
+8, Super Nui, 0, 0
+8, Shelstein, 0, 0
+8, Pretty Powerful, 0, 0
+8, Yes Siree, 0, 0
+8, Inspired Star, 0, 0

@@ -1,0 +1,100 @@
+1|3|Nodefence|False|False
+1|1|All Over It|False|False
+1|2|Fratianno|False|False
+1|7|Concordia's Grace|False|False
+1|8|Side Quest|False|False
+1|9|Una Gentle|False|False
+1|4|Spellecast|False|False
+1|11|Miss Andreas|False|False
+1|5|Acqua Romane|False|False
+1|10|Astra Via|False|False
+1|6|Malay Peninsula|False|False
+1|12|Tiger Tiers|False|False
+2|9|Whittaker|False|False
+2|8|Flats|False|False
+2|7|Uno Fred|False|False
+2|11|Ilana The First|False|False
+2|10|Souls Companion|False|False
+2|2|Cadaques|False|False
+2|3|Vintage Bell|False|False
+2|1|Wolfcraig|False|False
+2|6|Whiskeysippi River|False|False
+2|5|Mossrocket|False|False
+2|4|My Welcomestranger|False|False
+3|12|Summer Sonata|False|False
+3|7|Fort Laramie|False|False
+3|5|Stryke An Icon|False|False
+3|8|Hurricane Hank|False|False
+3|14|Zou De Lagos|False|False
+3|11|Stelletta|False|False
+3|9|Mr Packer|False|False
+3|6|Captainthunderbolt|False|False
+3|3|How To Make Gravy|False|False
+3|10|Pie Chart|False|False
+3|1|Madollmia|False|False
+3|2|On The Fritz|False|False
+3|4|Hot Topic|False|False
+3|13|Underpin|False|False
+4|4|Red Beryl|False|False
+4|6|Maurice's Medad|False|False
+4|5|Five Rings|False|False
+4|8|Feedback|False|False
+4|10|Pappiana|False|False
+4|12|Tycoon Lad|False|False
+4|2|Afloat|False|False
+4|3|Brilliant Knight|False|False
+4|11|Fabs Cuz|False|False
+4|7|Bonfidelity|False|False
+4|9|Hard As Brok|False|False
+4|1|Mr Worthington|False|False
+5|8|On Hold|False|False
+5|5|Rembroy|False|False
+5|11|Play The Record|False|False
+5|2|Kate's Tiara|False|False
+5|10|Ellro|False|False
+5|7|Little Surprise|False|False
+5|6|Shut Eye|False|False
+5|9|Tomoe Gozen|False|False
+5|1|Vierville|False|False
+5|3|Iknowyou|False|False
+5|4|Beyond The Sky|False|False
+6|7|Dream Game|False|False
+6|11|Cool Fizz|False|False
+6|2|Don Pedro|False|False
+6|13|Kate's Tiara|True|False
+6|12|Enniroc|False|False
+6|8|Jewels Statement|False|False
+6|4|Grey Effects|False|False
+6|3|Not Written Off|False|False
+6|5|Overtook|False|False
+6|10|Apollo Ridge|False|False
+6|9|Zampano|False|False
+6|1|Mister Bianco|False|False
+6|6|Come On Glamour|False|False
+7|1|Skyforger|False|False
+7|7|Green Shadows|False|False
+7|10|Prancing With Fire|False|False
+7|11|Super Duck|False|False
+7|9|Zamborghini|False|False
+7|4|Shamedy|False|False
+7|18|Mr Chips|True|False
+7|14|Kaihoko|False|False
+7|13|Volcanic Love|False|False
+7|2|Voracious|False|False
+7|15|News Bound|True|False
+7|16|Night Fighter|True|False
+7|12|Tainui|False|False
+7|6|Bingi|False|False
+7|17|Lyon|True|False
+8|6|Nuts 'n' Bolts|False|False
+8|12|Risk Assessment|False|False
+8|10|Major Makeover|False|False
+8|8|Dubalene|False|False
+8|2|Dub|False|False
+8|3|Ritzsun|False|False
+8|4|Revamped|False|False
+8|9|Sir Herridah|False|False
+8|1|Woodrow|False|False
+8|5|Graphic Image|False|False
+8|11|Our Cielo|False|False
+8|7|Honniball Drive|False|False
