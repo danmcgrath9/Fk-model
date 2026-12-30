@@ -1,0 +1,69 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-05-taree-r2-n1-s1,2,1,Simply Gold,2.09,11.27,298,14327188,Notification has been scheduled.
+fk-2027-01-05-taree-r8-n5-s1,8,5,Serious Jewel,2.66,14.15,209,14327191,Notification has been scheduled.
+fk-2027-01-05-taree-r1-n2-s1,1,2,Boa Vista,2.78,14.73,196,14327196,Notification has been scheduled.
+fk-2027-01-05-taree-r6-n12-s1,6,12,Zecchini,4.48,22.04,126,14327200,Notification has been scheduled.
+fk-2027-01-05-taree-r4-n7-s1,4,7,Jenni Bassett,4.70,15.01,119,14327202,Notification has been scheduled.
+fk-2027-01-05-taree-r1-n5-s1,1,5,Far More Radiant,5.40,26.36,100,14327203,Notification has been scheduled.
+fk-2027-01-05-taree-r4-n8-s1,4,8,Moon Flash,5.39,26.31,100,14327205,Notification has been scheduled.
+fk-2027-01-05-taree-r7-n5-s1,7,5,Mosgiel Crystal,6.14,29.74,87,14327206,Notification has been scheduled.
+fk-2027-01-05-taree-r3-n5-s1,3,5,Tierra,6.25,30.25,85,14327207,Notification has been scheduled.
+fk-2027-01-05-taree-r7-n1-s1,7,1,Coco Dreaming,6.29,30.47,84,14327209,Notification has been scheduled.
+fk-2027-01-05-taree-r2-n2-s1,2,2,Currumbin Alley,6.39,30.93,83,14327210,Notification has been scheduled.
+fk-2027-01-05-taree-r5-n6-s1,5,6,Clarry's Run,6.94,33.46,76,14327211,Notification has been scheduled.
+fk-2027-01-05-taree-r7-n6-s1,7,6,Tulipwood,7.07,34.05,74,14327212,Notification has been scheduled.
+fk-2027-01-05-taree-r3-n2-s1,3,2,Ordinary Angel,7.75,37.14,66,14327215,Notification has been scheduled.
+fk-2027-01-05-taree-r5-n8-s1,5,8,Celestial Deal,8.43,40.25,60,14327216,Notification has been scheduled.
+fk-2027-01-05-taree-r8-n3-s1,8,3,Spartan Steel,9.12,43.35,56,14327217,Notification has been scheduled.
+fk-2027-01-05-taree-r3-n7-s1,3,7,Mr Villa,9.39,44.59,54,14327218,Notification has been scheduled.
+fk-2027-01-05-taree-r5-n5-s1,5,5,She's A Wild One,10.65,50.27,47,14327220,Notification has been scheduled.
+fk-2027-01-05-taree-r8-n2-s1,8,2,Artfull,13.07,61.06,38,14327225,Notification has been scheduled.
+fk-2027-01-05-taree-r6-n14-s1,6,14,Flaunter,15.73,72.85,31,14327227,Notification has been scheduled.
+fk-2027-01-05-taree-r6-n5-s1,6,5,Kalani Kid,16.63,76.78,30,14327228,Notification has been scheduled.
+fk-2027-01-05-taree-r2-n3-s1,2,3,Fighting Magnus,22.59,102.75,22,14327229,Notification has been scheduled.
+fk-2027-01-05-taree-r4-n4-s1,4,4,Wodestar,21.71,98.97,22,14327232,Notification has been scheduled.
+fk-2027-01-05-taree-r1-n6-s1,1,6,Soft Launch,39.52,174.94,12,14327233,Notification has been scheduled.
+fk-2027-01-05-taree-r1-n2-s4,1,2,Boa Vista,5.41,14.73,232,14327235,Notification has been scheduled.
+fk-2027-01-05-taree-r8-n5-s4,8,5,Serious Jewel,5.19,14.15,217,14327237,Notification has been scheduled.
+fk-2027-01-05-taree-r6-n12-s3,6,12,Zecchini,8.09,22.04,159,14327239,Notification has been scheduled.
+fk-2027-01-05-taree-r4-n7-s3,4,7,Jenni Bassett,8.46,15.01,150,14327240,Notification has been scheduled.
+fk-2027-01-05-taree-r1-n5-s3,1,5,Far More Radiant,9.67,26.36,128,14327241,Notification has been scheduled.
+fk-2027-01-05-taree-r4-n8-s3,4,8,Moon Flash,9.65,26.31,128,14327243,Notification has been scheduled.
+fk-2027-01-05-taree-r7-n5-s3,7,5,Mosgiel Crystal,10.91,29.74,111,14327244,Notification has been scheduled.
+fk-2027-01-05-taree-r3-n5-s3,3,5,Tierra,11.10,30.25,109,14327246,Notification has been scheduled.
+fk-2027-01-05-taree-r2-n1-s4,2,1,Simply Gold,4.14,11.27,108,14327247,Notification has been scheduled.
+fk-2027-01-05-taree-r7-n1-s3,7,1,Coco Dreaming,11.18,30.47,108,14327252,Notification has been scheduled.
+fk-2027-01-05-taree-r2-n2-s3,2,2,Currumbin Alley,11.35,30.93,106,14327257,Notification has been scheduled.
+fk-2027-01-05-taree-r5-n6-s3,5,6,Clarry's Run,12.27,33.46,96,14327258,Notification has been scheduled.
+fk-2027-01-05-taree-r7-n6-s3,7,6,Tulipwood,12.49,34.05,94,14327259,Notification has been scheduled.
+fk-2027-01-05-taree-r3-n2-s3,3,2,Ordinary Angel,13.62,37.14,86,14327261,Notification has been scheduled.
+fk-2027-01-05-taree-r2-n1-s2,2,1,Simply Gold,2.61,11.27,78,14327262,Notification has been scheduled.
+fk-2027-01-05-taree-r5-n8-s3,5,8,Celestial Deal,14.76,40.25,78,14327264,Notification has been scheduled.
+fk-2027-01-05-taree-r8-n3-s3,8,3,Spartan Steel,15.90,43.35,72,14327265,Notification has been scheduled.
+fk-2027-01-05-taree-r3-n7-s3,3,7,Mr Villa,16.35,44.59,70,14327267,Notification has been scheduled.
+fk-2027-01-05-taree-r8-n5-s2,8,5,Serious Jewel,3.33,14.15,61,14327269,Notification has been scheduled.
+fk-2027-01-05-taree-r1-n2-s2,1,2,Boa Vista,3.47,14.73,60,14327270,Notification has been scheduled.
+fk-2027-01-05-taree-r6-n12-s2,6,12,Zecchini,5.60,22.04,33,14327271,Notification has been scheduled.
+fk-2027-01-05-taree-r4-n7-s2,4,7,Jenni Bassett,5.88,15.01,32,14327273,Notification has been scheduled.
+fk-2027-01-05-taree-r1-n5-s2,1,5,Far More Radiant,6.75,26.36,28,14327274,Notification has been scheduled.
+fk-2027-01-05-taree-r4-n8-s2,4,8,Moon Flash,6.74,26.31,28,14327275,Notification has been scheduled.
+fk-2027-01-05-taree-r3-n5-s2,3,5,Tierra,7.81,30.25,24,14327278,Notification has been scheduled.
+fk-2027-01-05-taree-r7-n1-s2,7,1,Coco Dreaming,7.86,30.47,24,14327283,Notification has been scheduled.
+fk-2027-01-05-taree-r7-n5-s2,7,5,Mosgiel Crystal,7.67,29.74,24,14327284,Notification has been scheduled.
+fk-2027-01-05-taree-r2-n2-s2,2,2,Currumbin Alley,7.99,30.93,23,14327286,Notification has been scheduled.
+fk-2027-01-05-taree-r5-n6-s2,5,6,Clarry's Run,8.68,33.46,21,14327287,Notification has been scheduled.
+fk-2027-01-05-taree-r7-n6-s2,7,6,Tulipwood,8.84,34.05,20,14327289,Notification has been scheduled.
+fk-2027-01-05-taree-r3-n2-s2,3,2,Ordinary Angel,9.69,37.14,19,14327294,Notification has been scheduled.
+fk-2027-01-05-taree-r5-n8-s2,5,8,Celestial Deal,10.54,40.25,18,14327303,Notification has been scheduled.
+fk-2027-01-05-taree-r2-n1-s3,2,1,Simply Gold,4.00,11.27,16,14327306,Notification has been scheduled.
+fk-2027-01-05-taree-r3-n7-s2,3,7,Mr Villa,11.74,44.59,16,14327309,Notification has been scheduled.
+fk-2027-01-05-taree-r8-n3-s2,8,3,Spartan Steel,11.40,43.35,16,14327310,Notification has been scheduled.
+fk-2027-01-05-taree-r5-n5-s2,5,5,She's A Wild One,13.31,50.27,14,14327311,Notification has been scheduled.
+fk-2027-01-05-taree-r1-n2-s3,1,2,Boa Vista,4.00,14.73,12,14327313,Notification has been scheduled.
+fk-2027-01-05-taree-r8-n5-s3,8,5,Serious Jewel,4.00,14.15,12,14327314,Notification has been scheduled.
+fk-2027-01-05-taree-r8-n2-s2,8,2,Artfull,16.34,61.06,11,14327316,Notification has been scheduled.
+fk-2027-01-05-taree-r6-n14-s2,6,14,Flaunter,19.66,72.85,9,14327318,Notification has been scheduled.
+fk-2027-01-05-taree-r6-n5-s2,6,5,Kalani Kid,20.79,76.78,8,14327319,Notification has been scheduled.
+fk-2027-01-05-taree-r4-n4-s2,4,4,Wodestar,27.14,98.97,7,14327320,Notification has been scheduled.
+fk-2027-01-05-taree-r2-n3-s2,2,3,Fighting Magnus,28.24,102.75,6,14327321,Notification has been scheduled.
+fk-2027-01-05-taree-r1-n6-s2,1,6,Soft Launch,49.40,174.94,4,14327322,Notification has been scheduled.
