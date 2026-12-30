@@ -118,5 +118,5 @@ By state: NSW -20.38u, SA +12.52u, WA -19.16u.
 
 Tue 29 Dec: no lay was beaten by a winner in the other states. By state: NSW +5.44u (Corowa, Gosford, Bowraville R1-R2; abandoned from R3).
 
-Wed 30 Dec: one lay was beaten by a winner, Ipswich R3 Medals at $10.00 (the $8-$12 lay in the three, and Queensland's own rule, -9.00u each).
-By state: NSW +0.68u, QLD -18.08u (races 1 to 3 only), WA +0.68u.
+Wed 30 Dec (after the fix): two lays were beaten by winners, Pinjarra R7 Showlas at $14.50 (the $12-$15 drifter, -13.50u) and Ipswich R3 Medals at $10.00
+(the $8-$12 lay in the three, and Queensland's own rule, -9.00u each). By state: NSW +3.14u, QLD -21.16u (races 1 to 3 only), WA -11.30u.
