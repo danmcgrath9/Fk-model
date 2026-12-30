@@ -21,6 +21,11 @@ are not in a bookmaker's book and are left out), 1 Jan to 19 Dec 2026 at $50 a u
 Check: the corrected price matches what our live Victorian sheets said at the open (median ratio 0.999 on 1,616 horses; it was
 1.12 before), and November's corrected Victorian turnover is 259u against 277u live (691u before).
 
+All 28 bookies on the corrected field (t_open_field_all28.py; TAB on the 5% lower minimums, the others on the old ones, live
+big-overlay doubling on, scaled to 365 days, $50 a unit): TAB $425,000 (+63%), the seven above $904,000 (+41%), the other 20
+$1,392,000 (+32%), all 28 $2,721,000 on $7.25M staked. Without the doubling: $335,000 / $726,000 / $1,049,000. The bookies outside TAB
+returned 44% to June and 24% from July. First-starter and first-up rules are not in it. Replaces the $5.95M.
+
 ## Totals (2026 backtest, $50 units, uncapped)
 - **28 accounts** (TAB plus 27)
 - **$5.95M a year**: TAB $695k, the other 27 $5.25M. The real figure is probably nearer $5.5M, because this list keeps only bookies that tested well.
