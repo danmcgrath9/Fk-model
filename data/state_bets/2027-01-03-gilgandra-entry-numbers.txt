@@ -1,0 +1,92 @@
+1|8|Firestorm Boy|False|False
+1|6|Mellencamp|False|False
+1|5|Sidenay|False|False
+1|4|Johnny Boz|False|False
+1|3|The Great Armada|False|False
+1|2|Talakai|False|False
+1|7|Zinotar|False|False
+1|1|Currumbin Alley|False|False
+2|6|Litlfela|False|False
+2|1|Castro|False|False
+2|7|Majestic Roca|False|False
+2|8|Pierro's Girl|False|False
+2|9|Show Us Ya Texts|False|False
+2|2|The Beast|False|False
+2|4|Zoysia|False|False
+2|3|Reylegado|False|False
+2|5|Grey Belief|False|False
+2|10|Woollen|False|False
+3|11|Lite Side|False|False
+3|4|Rutley Exceeds|False|False
+3|1|Comradeship|False|False
+3|10|Baqueira|False|False
+3|3|Persona Non Grata|False|False
+3|5|Chasing Dragons|False|False
+3|14|Sparrow|True|False
+3|6|Lonnegan|False|False
+3|7|Malay Peninsula|False|False
+3|12|Burwood Road|False|False
+3|8|Point Of View|False|False
+3|9|Triple Dare|False|False
+4|1|Castlebar Road|False|False
+4|4|Dream Game|False|False
+4|8|Street Parade|False|False
+4|2|Prince Of Sepang|False|False
+4|6|King Larry|False|False
+4|5|Keadool|False|False
+4|3|Angie's Sister|False|False
+4|7|Frankie's Shout|False|False
+5|10|I Am Hearts|False|False
+5|12|Miss Maverick|False|False
+5|13|Adamana|True|False
+5|14|Don't Share Shamus|True|False
+5|16|Zoysia|True|False
+5|5|Cosmic Rosa|False|False
+5|6|Finance Work|False|False
+5|11|Little Miss Sass|False|False
+5|15|Smokin' Genie|True|False
+5|4|Yugen Star|False|False
+5|7|Blue Ensign|False|False
+5|2|Danny's Ocean|False|False
+5|1|Done Enuff|False|False
+5|9|Sparrow|False|False
+5|8|Call Me Valerie|False|False
+5|3|Maryvale|False|False
+6|11|Sunday Bell|False|False
+6|7|Black Nature|False|False
+6|6|Baycat|False|False
+6|10|Andale|False|False
+6|5|Tessy Tee|False|False
+6|2|De Joker|False|False
+6|4|Mega Pixel|False|False
+6|8|Varius|False|False
+6|1|Feared|False|False
+6|3|Magurtz|False|False
+6|9|The Crusher|False|False
+7|6|Knife's Edge|False|False
+7|4|Macleay|False|False
+7|8|Talkachino|False|False
+7|3|All In The Mind|False|False
+7|7|Wealthy Investor|False|False
+7|10|Aoife|False|False
+7|13|Mariota|True|False
+7|1|Micro Mikki|False|False
+7|12|Maid In Dubai|False|False
+7|14|Irrefutably|True|False
+7|11|Overzone|False|False
+7|5|Jasper's Way|False|False
+7|9|Meltdown|False|False
+8|9|Divine Sinner|False|False
+8|14|Sunday Bell|True|False
+8|8|Honey Slider|False|False
+8|11|Erion|False|False
+8|12|Cool Space|False|False
+8|3|Line Of Law|False|False
+8|4|Star Intrigue|False|False
+8|10|Strassman|False|False
+8|6|Bonoyster|False|False
+8|5|Torendosetta|False|False
+8|1|Flying Argyle|False|False
+8|2|Iknowyou|False|False
+8|13|De Joker|True|False
+8|7|Del Lirenza|False|False

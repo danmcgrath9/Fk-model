@@ -1,0 +1,93 @@
+# Gilgandra (NSW) Sun 3 Jan, Dead, final fields; NSW's own model; PAPER ONLY
+1, Firestorm Boy, 0, 0
+1, Mellencamp, 0, 0
+1, Sidenay, 0, 0
+1, Johnny Boz, 0, 0
+1, The Great Armada, 0, 0
+1, Talakai, 0, 0
+1, Zinotar, 0, 0
+1, Currumbin Alley, 0, 0
+2, Litlfela, 0, 0
+2, Castro, 0, 0
+2, Majestic Roca, 0, 0
+2, Pierro's Girl, 0, 0
+2, Show Us Ya Texts, 0, 0
+2, The Beast, 0, 0
+2, Zoysia, 0, 0
+2, Reylegado, 0, 0
+2, Grey Belief, 0, 0
+2, Woollen, 0, 0
+3, Lite Side, 0, 0
+3, Rutley Exceeds, 0, 0
+3, Comradeship, 0, 0
+3, Baqueira, 0, 0
+3, Persona Non Grata, 0, 0
+3, Chasing Dragons, 0, 0
+3, Sparrow, SCR
+3, Lonnegan, 0, 0
+3, Malay Peninsula, 0, 0
+3, Burwood Road, 0, 0
+3, Point Of View, 0, 0
+3, Triple Dare, 0, 0
+4, Castlebar Road, 0, 0
+4, Dream Game, 0, 0
+4, Street Parade, 0, 0
+4, Prince Of Sepang, 0, 0
+4, King Larry, 0, 0
+4, Keadool, 0, 0
+4, Angie's Sister, 0, 0
+4, Frankie's Shout, 0, 0
+5, I Am Hearts, 0, 0
+5, Miss Maverick, 0, 0
+5, Adamana, SCR
+5, Don't Share Shamus, SCR
+5, Zoysia, SCR
+5, Cosmic Rosa, 0, 0
+5, Finance Work, 0, 0
+5, Little Miss Sass, 0, 0
+5, Smokin' Genie, SCR
+5, Yugen Star, 0, 0
+5, Blue Ensign, 0, 0
+5, Danny's Ocean, 0, 0
+5, Done Enuff, 0, 0
+5, Sparrow, 0, 0
+5, Call Me Valerie, 0, 0
+5, Maryvale, 0, 0
+6, Sunday Bell, 0, 0
+6, Black Nature, 0, 0
+6, Baycat, 0, 0
+6, Andale, 0, 0
+6, Tessy Tee, 0, 0
+6, De Joker, 0, 0
+6, Mega Pixel, 0, 0
+6, Varius, 0, 0
+6, Feared, 0, 0
+6, Magurtz, 0, 0
+6, The Crusher, 0, 0
+7, Knife's Edge, 0, 0
+7, Macleay, 0, 0
+7, Talkachino, 0, 0
+7, All In The Mind, 0, 0
+7, Wealthy Investor, 0, 0
+7, Aoife, 0, 0
+7, Mariota, SCR
+7, Micro Mikki, 0, 0
+7, Maid In Dubai, 0, 0
+7, Irrefutably, SCR
+7, Overzone, 0, 0
+7, Jasper's Way, 0, 0
+7, Meltdown, 0, 0
+8, Divine Sinner, 0, 0
+8, Sunday Bell, SCR
+8, Honey Slider, 0, 0
+8, Erion, 0, 0
+8, Cool Space, 0, 0
+8, Line Of Law, 0, 0
+8, Star Intrigue, 0, 0
+8, Strassman, 0, 0
+8, Bonoyster, 0, 0
+8, Torendosetta, 0, 0
+8, Flying Argyle, 0, 0
+8, Iknowyou, 0, 0
+8, De Joker, SCR
+8, Del Lirenza, 0, 0
