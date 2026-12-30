@@ -1414,3 +1414,13 @@ too few to settle it. **Decision:** not in the live model. Using it for SA's rac
 
 **Tracked from 31 Dec 2026, on paper only** (bw_sa_track.py; the founder, asked about running it on paper for SA's races only: "No no betmatic order just track them"). Frozen as above, SA's own weights
 0.50/0.65, scored on SA races from 31 December 2026 beside the model as it is. Each run also repeats 2026 up to 30 December, which has to match the table above.
+
+**How much two runs of the same test differ** (runs 52832997908 and 52840554333, the tracker's check of the same 1,016 SA races, same data). GitHub's machines do not grow quite the same trees each time:
+
+| run | now: log loss | now: 10% bets, units | with SA's: log loss | with SA's: 10% bets, units | with SA's: the 5 to 10% bets alone |
+|---|---|---|---|---|---|
+| Test 41 | 1.5510 | 144, +54.5 | 1.5432 | 115, +22.9 | 90, -5.8 |
+| check 1 | 1.5510 | 144, +54.5 | 1.5436 | 119, +19.0 | 81, -1.7 |
+| check 2 | 1.5501 | 148, +55.9 | 1.5433 | 117, +25.5 | 94, +7.4 |
+
+So a handful of bets and several units are the luck of the run. SA's gain came out at -0.0078, -0.0074 and -0.0068: the decision stands. The 5 to 10% bets are about break-even in SA, not clearly losing.
