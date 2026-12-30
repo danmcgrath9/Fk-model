@@ -59,3 +59,4 @@ runners", or does it sit on the page it first loaded? Can it reload after 2 seco
   R4 Spring Ruler fired 9:51:53, bot 9:52:00, page blank until 9:52:19 (19 seconds), in review 9:52:20, not accepted 9:52:42. R5 Gunfighter Road fired 9:53:54,
   bot 9:54:03, first price 9:54:11, accepted 9:54:27.
 - **Randwick R6 (Sat 2 Jan), opened Wed 30 Dec 12:26pm:** all four Cardamom orders were skipped once at 12:26:08 to 12:26:09 for the account balance and never tried again, though the account was topped up about two minutes later. Ask: does a skipped order get another try once the account is funded, and how long after a deposit does BetMatic see it?
+- **Ascot R10 (Sun 3 Jan), opened Wed 30 Dec:** Westbound fired 13:08:10, reached the bot 13:08:15, priced 13:08:22, accepted 13:08:31 (21 seconds, $240 in full).

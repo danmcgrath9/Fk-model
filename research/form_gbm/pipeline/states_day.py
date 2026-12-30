@@ -69,12 +69,19 @@ def main():
     have = {r["prefix"] for r in csv.DictReader(open(mf))} if mf.exists() else set()
     out = []
     for st in states:
-        if run_workflow("fk-state-inputs.yml", {"state": st, "dates": date}) != "success":
-            out.append(f"{st}: inputs run failed"); continue
         ind = S / "st" / f"{st}-{date}" / "in"
-        shutil.rmtree(ind, ignore_errors=True); ind.mkdir(parents=True)
-        sh("git fetch -q origin +pricing-states:refs/remotes/origin/pricing-states", cwd=REPO)
-        sh(f"git archive origin/pricing-states | tar -x -C {ind}", cwd=REPO)
+        # --inputs-ready (30 Dec 2026): a --fetch-only run has already put this state's files in place while another
+        # meeting was being priced, so nothing is dispatched here.
+        if "--inputs-ready" in a and (ind / "STATE").exists():
+            price_run.log(f"{st} {date}: files fetched earlier")
+        else:
+            if run_workflow("fk-state-inputs.yml", {"state": st, "dates": date}) != "success":
+                out.append(f"{st}: inputs run failed"); continue
+            shutil.rmtree(ind, ignore_errors=True); ind.mkdir(parents=True)
+            sh("git fetch -q origin +pricing-states:refs/remotes/origin/pricing-states", cwd=REPO)
+            sh(f"git archive origin/pricing-states | tar -x -C {ind}", cwd=REPO)
+        if "--fetch-only" in a:
+            print(f"{st} {date}: fetched"); continue
         if (ind / "STATE").read_text().strip() != st:
             out.append(f"{st}: the inputs branch holds another state, skipped"); continue
         idx = list(csv.DictReader(open(ind / "index.tsv"), delimiter="\t")) if (ind / "index.tsv").exists() else []
