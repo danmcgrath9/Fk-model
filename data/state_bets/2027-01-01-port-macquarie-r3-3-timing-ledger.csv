@@ -1,0 +1,7 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-01-portmacquarie-r3-n5-s1,3,5,Prince Of Wants,4.59,22.56,123,14324843,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r3-n1-s1,3,1,Bobbiwaa,5.02,24.57,110,14324844,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r3-n5-s3,3,5,Prince Of Wants,8.28,22.56,154,14324863,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r3-n1-s3,3,1,Bobbiwaa,9.01,24.57,140,14324864,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r3-n5-s2,3,5,Prince Of Wants,5.74,22.56,32,14324881,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r3-n1-s2,3,1,Bobbiwaa,6.27,24.57,30,14324882,Notification has been scheduled.
