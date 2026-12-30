@@ -415,3 +415,4 @@ not only our bets that move them. A second go at the cut price (0-10% under) los
 call, not a proven gain. Every second the bot saves is worth more than a lower minimum.
 
 - Moe (Sun 3 Jan) opened 2:40pm to 3:08pm Wed 30 Dec, one or two races every three to six minutes. Two bets, both in R5, $178 due, $0 on (cut inside ten seconds).
+- Canterbury (Fri 1 Jan, NSW): R7 opened about 2:50pm Wed 30 Dec, the rest 3:51pm to 4:01pm. Three bets, $586 due, $397 on (All Over Harry $99 of $99, Aurora Boom $138 of $277, Stunning Future $160 of $210).

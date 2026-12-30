@@ -17,6 +17,24 @@
      "track": "Mornington"
     },
     {
+     "race": 3,
+     "time": "4:00PM",
+     "horse": "All Over Harry",
+     "price": "$7",
+     "units": "1.98u",
+     "rated": "$4.78",
+     "track": "Canterbury (NSW)"
+    },
+    {
+     "race": 3,
+     "time": "4:00PM",
+     "horse": "Aurora Boom",
+     "price": "$9.50",
+     "units": "5.56u",
+     "rated": "$4.25",
+     "track": "Canterbury (NSW)"
+    },
+    {
      "race": 6,
      "time": "4:20PM",
      "horse": "Can't Be Reel",
@@ -24,6 +42,15 @@
      "units": "2.37u",
      "rated": "$4.87",
      "track": "Mornington"
+    },
+    {
+     "race": 5,
+     "time": "5:20PM",
+     "horse": "Stunning Future",
+     "price": "$5",
+     "units": "4.21u",
+     "rated": "$3.04",
+     "track": "Canterbury (NSW)"
     }
    ]
   }
