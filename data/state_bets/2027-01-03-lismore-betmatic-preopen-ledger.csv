@@ -1,0 +1,64 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-03-lismore-r7-n12-s1,7,12,Testimony,3.56,15.01,140,14326349,Notification has been scheduled.
+fk-2027-01-03-lismore-r2-n2-s1,2,2,Hopeful Cause,3.73,19.52,132,14326350,Notification has been scheduled.
+fk-2027-01-03-lismore-r2-n1-s1,2,1,China Sea,4.36,21.51,130,14326351,Notification has been scheduled.
+fk-2027-01-03-lismore-r1-n3-s1,1,3,Sailhant,4.52,22.22,125,14326352,Notification has been scheduled.
+fk-2027-01-03-lismore-r4-n10-s1,4,10,Astropartical,4.59,22.55,123,14326353,Notification has been scheduled.
+fk-2027-01-03-lismore-r3-n7-s1,3,7,Vengeful Lass,4.81,23.59,116,14326354,Notification has been scheduled.
+fk-2027-01-03-lismore-r6-n12-s1,6,12,Dreamwriter,5.40,15.01,101,14326355,Notification has been scheduled.
+fk-2027-01-03-lismore-r5-n3-s1,5,3,Latin Lights,5.63,27.42,96,14326356,Notification has been scheduled.
+fk-2027-01-03-lismore-r5-n6-s1,5,6,Tomoyuki,5.95,28.87,90,14326357,Notification has been scheduled.
+fk-2027-01-03-lismore-r6-n7-s1,6,7,Whispering Rogue,6.30,30.51,84,14326358,Notification has been scheduled.
+fk-2027-01-03-lismore-r4-n13-s1,4,13,Voltessa,6.49,15.01,82,14326359,Notification has been scheduled.
+fk-2027-01-03-lismore-r6-n8-s1,6,8,Hot Wings,6.66,32.14,79,14326360,Notification has been scheduled.
+fk-2027-01-03-lismore-r1-n1-s1,1,1,Le Starcell,6.74,32.54,78,14326361,Notification has been scheduled.
+fk-2027-01-03-lismore-r3-n12-s1,3,12,Sovereign Style,7.42,35.65,70,14326362,Notification has been scheduled.
+fk-2027-01-03-lismore-r1-n2-s1,1,2,Limbazi,7.90,37.82,66,14326363,Notification has been scheduled.
+fk-2027-01-03-lismore-r2-n4-s1,2,4,Righteous Legend,8.35,39.85,62,14326364,Notification has been scheduled.
+fk-2027-01-03-lismore-r5-n1-s1,5,1,Master Artist,8.60,41.00,60,14326365,Notification has been scheduled.
+fk-2027-01-03-lismore-r4-n14-s1,4,14,If She Dares,9.54,15.01,53,14326366,Notification has been scheduled.
+fk-2027-01-03-lismore-r4-n9-s1,4,9,Vroom Bloom,9.53,45.24,53,14326368,Notification has been scheduled.
+fk-2027-01-03-lismore-r7-n3-s1,7,3,Farnished,10.97,51.69,46,14326370,Notification has been scheduled.
+fk-2027-01-03-lismore-r7-n2-s1,7,2,City Gold Field,11.21,15.01,44,14326371,Notification has been scheduled.
+fk-2027-01-03-lismore-r3-n10-s1,3,10,Parole Denied,13.30,62.09,37,14326372,Notification has been scheduled.
+fk-2027-01-03-lismore-r7-n12-s4,7,12,Testimony,6.86,15.01,196,14326374,Notification has been scheduled.
+fk-2027-01-03-lismore-r2-n2-s4,2,2,Hopeful Cause,7.16,19.52,185,14326375,Notification has been scheduled.
+fk-2027-01-03-lismore-r2-n1-s3,2,1,China Sea,7.89,21.51,164,14326376,Notification has been scheduled.
+fk-2027-01-03-lismore-r1-n3-s3,1,3,Sailhant,8.15,22.22,158,14326377,Notification has been scheduled.
+fk-2027-01-03-lismore-r4-n10-s3,4,10,Astropartical,8.27,22.55,154,14326378,Notification has been scheduled.
+fk-2027-01-03-lismore-r3-n7-s3,3,7,Vengeful Lass,8.65,23.59,146,14326379,Notification has been scheduled.
+fk-2027-01-03-lismore-r6-n12-s3,6,12,Dreamwriter,9.66,15.01,128,14326380,Notification has been scheduled.
+fk-2027-01-03-lismore-r5-n3-s3,5,3,Latin Lights,10.06,27.42,122,14326381,Notification has been scheduled.
+fk-2027-01-03-lismore-r5-n6-s3,5,6,Tomoyuki,10.59,28.87,115,14326382,Notification has been scheduled.
+fk-2027-01-03-lismore-r6-n7-s3,6,7,Whispering Rogue,11.19,30.51,108,14326383,Notification has been scheduled.
+fk-2027-01-03-lismore-r4-n13-s3,4,13,Voltessa,11.51,15.01,104,14326384,Notification has been scheduled.
+fk-2027-01-03-lismore-r6-n8-s3,6,8,Hot Wings,11.79,32.14,101,14326385,Notification has been scheduled.
+fk-2027-01-03-lismore-r1-n1-s3,1,1,Le Starcell,11.94,32.54,100,14326386,Notification has been scheduled.
+fk-2027-01-03-lismore-r3-n12-s3,3,12,Sovereign Style,13.08,35.65,90,14326387,Notification has been scheduled.
+fk-2027-01-03-lismore-r1-n2-s3,1,2,Limbazi,13.87,37.82,84,14326388,Notification has been scheduled.
+fk-2027-01-03-lismore-r2-n4-s3,2,4,Righteous Legend,14.62,39.85,79,14326389,Notification has been scheduled.
+fk-2027-01-03-lismore-r5-n1-s3,5,1,Master Artist,15.04,41.00,76,14326390,Notification has been scheduled.
+fk-2027-01-03-lismore-r4-n9-s3,4,9,Vroom Bloom,16.59,45.24,68,14326391,Notification has been scheduled.
+fk-2027-01-03-lismore-r7-n12-s3,7,12,Testimony,4.70,15.01,40,14326392,Notification has been scheduled.
+fk-2027-01-03-lismore-r2-n2-s3,2,2,Hopeful Cause,4.92,19.52,38,14326393,Notification has been scheduled.
+fk-2027-01-03-lismore-r2-n1-s2,2,1,China Sea,5.45,21.51,34,14326394,Notification has been scheduled.
+fk-2027-01-03-lismore-r1-n3-s2,1,3,Sailhant,5.65,22.22,32,14326395,Notification has been scheduled.
+fk-2027-01-03-lismore-r4-n10-s2,4,10,Astropartical,5.74,22.55,32,14326396,Notification has been scheduled.
+fk-2027-01-03-lismore-r3-n7-s2,3,7,Vengeful Lass,6.01,23.59,31,14326397,Notification has been scheduled.
+fk-2027-01-03-lismore-r6-n12-s2,6,12,Dreamwriter,6.75,15.01,27,14326398,Notification has been scheduled.
+fk-2027-01-03-lismore-r5-n3-s2,5,3,Latin Lights,7.04,27.42,26,14326399,Notification has been scheduled.
+fk-2027-01-03-lismore-r5-n6-s2,5,6,Tomoyuki,7.44,28.87,25,14326400,Notification has been scheduled.
+fk-2027-01-03-lismore-r6-n7-s2,6,7,Whispering Rogue,7.88,30.51,24,14326401,Notification has been scheduled.
+fk-2027-01-03-lismore-r1-n1-s2,1,1,Le Starcell,8.43,32.54,22,14326402,Notification has been scheduled.
+fk-2027-01-03-lismore-r4-n13-s2,4,13,Voltessa,8.11,15.01,22,14326403,Notification has been scheduled.
+fk-2027-01-03-lismore-r6-n8-s2,6,8,Hot Wings,8.32,32.14,22,14326404,Notification has been scheduled.
+fk-2027-01-03-lismore-r3-n12-s2,3,12,Sovereign Style,9.28,35.65,20,14326405,Notification has been scheduled.
+fk-2027-01-03-lismore-r1-n2-s2,1,2,Limbazi,9.88,37.82,18,14326406,Notification has been scheduled.
+fk-2027-01-03-lismore-r2-n4-s2,2,4,Righteous Legend,10.44,39.85,18,14326407,Notification has been scheduled.
+fk-2027-01-03-lismore-r5-n1-s2,5,1,Master Artist,10.75,41.00,17,14326408,Notification has been scheduled.
+fk-2027-01-03-lismore-r4-n14-s2,4,14,If She Dares,11.92,15.01,16,14326409,Notification has been scheduled.
+fk-2027-01-03-lismore-r4-n9-s2,4,9,Vroom Bloom,11.91,45.24,16,14326410,Notification has been scheduled.
+fk-2027-01-03-lismore-r7-n12-s2,7,12,Testimony,4.00,15.01,16,14326411,Notification has been scheduled.
+fk-2027-01-03-lismore-r2-n2-s2,2,2,Hopeful Cause,4.00,19.52,15,14326412,Notification has been scheduled.
+fk-2027-01-03-lismore-r7-n3-s2,7,3,Farnished,13.71,51.69,14,14326413,Notification has been scheduled.
+fk-2027-01-03-lismore-r3-n10-s2,3,10,Parole Denied,16.62,62.09,11,14326414,Notification has been scheduled.
