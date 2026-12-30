@@ -1,0 +1,96 @@
+# Taree (NSW) Tue 5 Jan, Heavy, final fields; NSW's own model; PAPER ONLY
+1, Far More Radiant, 0, 0
+1, Spirits Kiss, 0, 0
+1, The High Roller, 0, 0
+1, Boa Vista, 0, 0
+1, Soft Launch, 0, 0
+1, Profits Dream, 0, 0
+1, Thoughtful Kiss, 0, 0
+2, Fighting Magnus, 0, 0
+2, Frenchburg, 0, 0
+2, Farraige, 0, 0
+2, Clench, 0, 0
+2, Faiza Star, 0, 0
+2, Currumbin Alley, 0, 0
+2, Pepperina, 0, 0
+2, Simply Gold, 0, 0
+3, Dayu, 0, 0
+3, Mr Villa, 0, 0
+3, Coella, 0, 0
+3, Snitzenegger, 0, 0
+3, Gemtiki, 0, 0
+3, Tierra, 0, 0
+3, Pepperina, 0, 0
+3, Ordinary Angel, 0, 0
+3, Kakkoii, 0, 0
+3, Firey Truth, 0, 0
+4, Moon Flash, 0, 0
+4, Blinging, 0, 0
+4, Powerful Annie, 0, 0
+4, Tennant Creek, 0, 0
+4, Strasbelle, 0, 0
+4, Zorko, 0, 0
+4, Jenni Bassett, 0, 0
+4, Dear Diary, 0, 0
+4, Prestige Fantastic, 0, 0
+4, Dun Perfectly, 0, 0
+4, Montana Trail, 0, 0
+4, Hell's Kitchen, SCR
+4, Sibling, 0, 0
+4, Terrawatt, 0, 0
+4, Wodestar, 0, 0
+5, Seeni, 0, 0
+5, Prince Papa, 0, 0
+5, Veecee, 0, 0
+5, Crazy Mikki, 0, 0
+5, Mum Knows, 0, 0
+5, She's A Wild One, 0, 0
+5, Bullion Hunter, 0, 0
+5, I'm Super, 0, 0
+5, Wishful Thinker, 0, 0
+5, Celestial Deal, 0, 0
+5, Dam Impact, 0, 0
+5, Clarry's Run, 0, 0
+6, Zecchini, 0, 0
+6, Sono Immortale, 0, 0
+6, Cherry Jubilee, 0, 0
+6, Royal Ribbons, 0, 0
+6, Captain Black, 0, 0
+6, Moncel, 0, 0
+6, Truly Graphic, 0, 0
+6, Ammunition, 0, 0
+6, The Fella, 0, 0
+6, Kalani Kid, 0, 0
+6, Pinbo, 0, 0
+6, Liliya, SCR
+6, Call Me Valerie, 0, 0
+6, Boesky, 0, 0
+6, Flaunter, 0, 0
+6, Josain, SCR
+7, Lensman, 0, 0
+7, Bonus Tempus, 0, 0
+7, Coco Dreaming, 0, 0
+7, He's Godspeed, 0, 0
+7, Fancy Shoulder, 0, 0
+7, Mosgiel Daisy, 0, 0
+7, Tulipwood, 0, 0
+7, Parfumier, 0, 0
+7, Rockbarton Marshal, 0, 0
+7, Mamma Mia, 0, 0
+7, Mosgiel Crystal, 0, 0
+8, Walk Like A Man, 0, 0
+8, City Gold Speed, SCR
+8, Thunder Lights, 0, 0
+8, Bonjour Bill, 0, 0
+8, Galactic Force, 0, 0
+8, Farnciful, 0, 0
+8, Evening Delle, 0, 0
+8, Artfull, 0, 0
+8, Sasqua, 0, 0
+8, Spartan Steel, 0, 0
+8, Time To Commit, 0, 0
+8, Taga Smile, 0, 0
+8, Miss Dee Reign, SCR
+8, Airburst, 0, 0
+8, Blackstone Plaza, 0, 0
+8, Serious Jewel, 0, 0

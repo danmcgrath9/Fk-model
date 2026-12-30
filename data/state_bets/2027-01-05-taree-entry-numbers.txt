@@ -1,0 +1,95 @@
+1|5|Far More Radiant|False|False
+1|3|Spirits Kiss|False|False
+1|1|The High Roller|False|False
+1|2|Boa Vista|False|False
+1|6|Soft Launch|False|False
+1|4|Profits Dream|False|False
+1|7|Thoughtful Kiss|False|False
+2|3|Fighting Magnus|False|False
+2|5|Frenchburg|False|False
+2|7|Farraige|False|False
+2|4|Clench|False|False
+2|6|Faiza Star|False|False
+2|2|Currumbin Alley|False|False
+2|8|Pepperina|False|False
+2|1|Simply Gold|False|False
+3|10|Dayu|False|False
+3|7|Mr Villa|False|False
+3|6|Coella|False|False
+3|9|Snitzenegger|False|False
+3|3|Gemtiki|False|False
+3|5|Tierra|False|False
+3|8|Pepperina|False|False
+3|2|Ordinary Angel|False|False
+3|1|Kakkoii|False|False
+3|4|Firey Truth|False|False
+4|8|Moon Flash|False|False
+4|5|Blinging|False|False
+4|9|Powerful Annie|False|False
+4|11|Tennant Creek|False|False
+4|10|Strasbelle|False|False
+4|2|Zorko|False|False
+4|7|Jenni Bassett|False|False
+4|6|Dear Diary|False|False
+4|1|Prestige Fantastic|False|False
+4|12|Dun Perfectly|False|False
+4|13|Montana Trail|False|False
+4|15|Hell's Kitchen|True|False
+4|14|Sibling|False|False
+4|3|Terrawatt|False|False
+4|4|Wodestar|False|False
+5|12|Seeni|False|False
+5|11|Prince Papa|False|False
+5|1|Veecee|False|False
+5|7|Crazy Mikki|False|False
+5|10|Mum Knows|False|False
+5|5|She's A Wild One|False|False
+5|2|Bullion Hunter|False|False
+5|4|I'm Super|False|False
+5|3|Wishful Thinker|False|False
+5|8|Celestial Deal|False|False
+5|9|Dam Impact|False|False
+5|6|Clarry's Run|False|False
+6|12|Zecchini|False|False
+6|1|Sono Immortale|False|False
+6|10|Cherry Jubilee|False|False
+6|11|Royal Ribbons|False|False
+6|4|Captain Black|False|False
+6|6|Moncel|False|False
+6|9|Truly Graphic|False|False
+6|2|Ammunition|False|False
+6|8|The Fella|False|False
+6|5|Kalani Kid|False|False
+6|7|Pinbo|False|False
+6|16|Liliya|True|False
+6|13|Call Me Valerie|False|False
+6|3|Boesky|False|False
+6|14|Flaunter|False|False
+6|15|Josain|True|False
+7|4|Lensman|False|False
+7|7|Bonus Tempus|False|False
+7|1|Coco Dreaming|False|False
+7|8|He's Godspeed|False|False
+7|3|Fancy Shoulder|False|False
+7|10|Mosgiel Daisy|False|False
+7|6|Tulipwood|False|False
+7|11|Parfumier|False|False
+7|2|Rockbarton Marshal|False|False
+7|9|Mamma Mia|False|False
+7|5|Mosgiel Crystal|False|False
+8|8|Walk Like A Man|False|False
+8|16|City Gold Speed|True|False
+8|6|Thunder Lights|False|False
+8|4|Bonjour Bill|False|False
+8|1|Galactic Force|False|False
+8|10|Farnciful|False|False
+8|14|Evening Delle|False|False
+8|2|Artfull|False|False
+8|7|Sasqua|False|False
+8|3|Spartan Steel|False|False
+8|13|Time To Commit|False|False
+8|12|Taga Smile|False|False
+8|15|Miss Dee Reign|True|False
+8|11|Airburst|False|False
+8|9|Blackstone Plaza|False|False
+8|5|Serious Jewel|False|False

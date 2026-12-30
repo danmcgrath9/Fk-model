@@ -1,0 +1,69 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2027-01-05,Taree,1,,2,Boa Vista,WIN,2.78,14.73,3.92,196,1 of 4,3.92u,2.46,opens under $4: edge 1.15
+2027-01-05,Taree,1,,2,Boa Vista,WIN,3.47,14.73,1.20,60,2 of 4,5.12u,2.46,opens under $4: edge 1.15
+2027-01-05,Taree,1,,2,Boa Vista,WIN,4.00,14.73,0.24,12,3 of 4,5.36u,2.46,
+2027-01-05,Taree,1,,2,Boa Vista,WIN,5.41,14.73,4.64,232,4 of 4,10.00u,2.46,opens $5.41+ (2.2x ours): stake doubled
+2027-01-05,Taree,1,,5,Far More Radiant,WIN,5.40,26.36,2.01,100,1 of 3,2.01u,4.39,
+2027-01-05,Taree,1,,5,Far More Radiant,WIN,6.75,26.36,0.55,28,2 of 3,2.56u,4.39,
+2027-01-05,Taree,1,,5,Far More Radiant,WIN,9.67,26.36,2.56,128,3 of 3,5.12u,4.39,opens $9.67+ (2.2x ours): stake doubled
+2027-01-05,Taree,1,,6,Soft Launch,WIN,39.52,174.94,0.24,12,1 of 2,0.24u,29.16,
+2027-01-05,Taree,1,,6,Soft Launch,WIN,49.40,174.94,0.07,4,2 of 2,0.31u,29.16,
+2027-01-05,Taree,2,,2,Currumbin Alley,WIN,6.39,30.93,1.66,83,1 of 3,1.66u,5.16,
+2027-01-05,Taree,2,,2,Currumbin Alley,WIN,7.99,30.93,0.46,23,2 of 3,2.12u,5.16,
+2027-01-05,Taree,2,,2,Currumbin Alley,WIN,11.35,30.93,2.12,106,3 of 3,4.24u,5.16,opens $11.35+ (2.2x ours): stake doubled
+2027-01-05,Taree,2,,3,Fighting Magnus,WIN,22.59,102.75,0.43,22,1 of 2,0.43u,17.13,
+2027-01-05,Taree,2,,3,Fighting Magnus,WIN,28.24,102.75,0.12,6,2 of 2,0.55u,17.13,
+2027-01-05,Taree,2,,1,Simply Gold,WIN,2.09,11.27,5.95,298,1 of 4,5.95u,1.88,opens under $4: edge 1.15
+2027-01-05,Taree,2,,1,Simply Gold,WIN,2.61,11.27,1.57,78,2 of 4,7.52u,1.88,opens under $4: edge 1.15
+2027-01-05,Taree,2,,1,Simply Gold,WIN,4.00,11.27,0.32,16,3 of 4,7.84u,1.88,
+2027-01-05,Taree,2,,1,Simply Gold,WIN,4.14,11.27,2.16,108,4 of 4,10.00u,1.88,opens $4.14+ (2.2x ours): stake doubled
+2027-01-05,Taree,3,,7,Mr Villa,WIN,9.39,44.59,1.08,54,1 of 3,1.08u,7.43,
+2027-01-05,Taree,3,,7,Mr Villa,WIN,11.74,44.59,0.31,16,2 of 3,1.39u,7.43,
+2027-01-05,Taree,3,,7,Mr Villa,WIN,16.35,44.59,1.39,70,3 of 3,2.78u,7.43,opens $16.35+ (2.2x ours): stake doubled
+2027-01-05,Taree,3,,2,Ordinary Angel,WIN,7.75,37.14,1.33,66,1 of 3,1.33u,6.19,
+2027-01-05,Taree,3,,2,Ordinary Angel,WIN,9.69,37.14,0.38,19,2 of 3,1.71u,6.19,
+2027-01-05,Taree,3,,2,Ordinary Angel,WIN,13.62,37.14,1.71,86,3 of 3,3.42u,6.19,opens $13.62+ (2.2x ours): stake doubled
+2027-01-05,Taree,3,,5,Tierra,WIN,6.25,30.25,1.70,85,1 of 3,1.70u,5.04,
+2027-01-05,Taree,3,,5,Tierra,WIN,7.81,30.25,0.48,24,2 of 3,2.18u,5.04,
+2027-01-05,Taree,3,,5,Tierra,WIN,11.10,30.25,2.18,109,3 of 3,4.36u,5.04,opens $11.10+ (2.2x ours): stake doubled
+2027-01-05,Taree,4,,7,Jenni Bassett,WIN,4.70,15.01,2.38,119,1 of 3,2.38u,3.85,EARLY: $15 or shorter only
+2027-01-05,Taree,4,,7,Jenni Bassett,WIN,5.88,15.01,0.63,32,2 of 3,3.01u,3.85,EARLY: $15 or shorter only
+2027-01-05,Taree,4,,7,Jenni Bassett,WIN,8.46,15.01,3.01,150,3 of 3,6.02u,3.85,EARLY: $15 or shorter only; opens $8.46+ (2.2x ours): stake doubled
+2027-01-05,Taree,4,,8,Moon Flash,WIN,5.39,26.31,2.01,100,1 of 3,2.01u,4.39,
+2027-01-05,Taree,4,,8,Moon Flash,WIN,6.74,26.31,0.55,28,2 of 3,2.56u,4.39,
+2027-01-05,Taree,4,,8,Moon Flash,WIN,9.65,26.31,2.56,128,3 of 3,5.12u,4.39,opens $9.65+ (2.2x ours): stake doubled
+2027-01-05,Taree,4,,4,Wodestar,WIN,21.71,98.97,0.44,22,1 of 2,0.44u,16.49,
+2027-01-05,Taree,4,,4,Wodestar,WIN,27.14,98.97,0.14,7,2 of 2,0.58u,16.49,
+2027-01-05,Taree,5,,8,Celestial Deal,WIN,8.43,40.25,1.21,60,1 of 3,1.21u,6.71,
+2027-01-05,Taree,5,,8,Celestial Deal,WIN,10.54,40.25,0.35,18,2 of 3,1.56u,6.71,
+2027-01-05,Taree,5,,8,Celestial Deal,WIN,14.76,40.25,1.56,78,3 of 3,3.12u,6.71,opens $14.76+ (2.2x ours): stake doubled
+2027-01-05,Taree,5,,6,Clarry's Run,WIN,6.94,33.46,1.51,76,1 of 3,1.51u,5.58,
+2027-01-05,Taree,5,,6,Clarry's Run,WIN,8.68,33.46,0.42,21,2 of 3,1.93u,5.58,
+2027-01-05,Taree,5,,6,Clarry's Run,WIN,12.27,33.46,1.93,96,3 of 3,3.86u,5.58,opens $12.27+ (2.2x ours): stake doubled
+2027-01-05,Taree,5,,5,She's A Wild One,WIN,10.65,50.27,0.94,47,1 of 2,0.94u,8.38,
+2027-01-05,Taree,5,,5,She's A Wild One,WIN,13.31,50.27,0.27,14,2 of 2,1.21u,8.38,
+2027-01-05,Taree,6,,14,Flaunter,WIN,15.73,72.85,0.62,31,1 of 2,0.62u,12.14,
+2027-01-05,Taree,6,,14,Flaunter,WIN,19.66,72.85,0.18,9,2 of 2,0.80u,12.14,
+2027-01-05,Taree,6,,5,Kalani Kid,WIN,16.63,76.78,0.59,30,1 of 2,0.59u,12.80,
+2027-01-05,Taree,6,,5,Kalani Kid,WIN,20.79,76.78,0.17,8,2 of 2,0.76u,12.80,
+2027-01-05,Taree,6,,12,Zecchini,WIN,4.48,22.04,2.52,126,1 of 3,2.52u,3.67,
+2027-01-05,Taree,6,,12,Zecchini,WIN,5.60,22.04,0.66,33,2 of 3,3.18u,3.67,
+2027-01-05,Taree,6,,12,Zecchini,WIN,8.09,22.04,3.18,159,3 of 3,6.36u,3.67,opens $8.09+ (2.2x ours): stake doubled
+2027-01-05,Taree,7,,1,Coco Dreaming,WIN,6.29,30.47,1.68,84,1 of 3,1.68u,5.08,
+2027-01-05,Taree,7,,1,Coco Dreaming,WIN,7.86,30.47,0.47,24,2 of 3,2.15u,5.08,
+2027-01-05,Taree,7,,1,Coco Dreaming,WIN,11.18,30.47,2.15,108,3 of 3,4.30u,5.08,opens $11.18+ (2.2x ours): stake doubled
+2027-01-05,Taree,7,,5,Mosgiel Crystal,WIN,6.14,29.74,1.74,87,1 of 3,1.74u,4.96,
+2027-01-05,Taree,7,,5,Mosgiel Crystal,WIN,7.67,29.74,0.48,24,2 of 3,2.22u,4.96,
+2027-01-05,Taree,7,,5,Mosgiel Crystal,WIN,10.91,29.74,2.22,111,3 of 3,4.44u,4.96,opens $10.91+ (2.2x ours): stake doubled
+2027-01-05,Taree,7,,6,Tulipwood,WIN,7.07,34.05,1.48,74,1 of 3,1.48u,5.67,
+2027-01-05,Taree,7,,6,Tulipwood,WIN,8.84,34.05,0.41,20,2 of 3,1.89u,5.67,
+2027-01-05,Taree,7,,6,Tulipwood,WIN,12.49,34.05,1.89,94,3 of 3,3.78u,5.67,opens $12.49+ (2.2x ours): stake doubled
+2027-01-05,Taree,8,,2,Artfull,WIN,13.07,61.06,0.76,38,1 of 2,0.76u,10.18,
+2027-01-05,Taree,8,,2,Artfull,WIN,16.34,61.06,0.22,11,2 of 2,0.98u,10.18,
+2027-01-05,Taree,8,,5,Serious Jewel,WIN,2.66,14.15,4.18,209,1 of 4,4.18u,2.36,opens under $4: edge 1.15
+2027-01-05,Taree,8,,5,Serious Jewel,WIN,3.33,14.15,1.22,61,2 of 4,5.40u,2.36,opens under $4: edge 1.15
+2027-01-05,Taree,8,,5,Serious Jewel,WIN,4.00,14.15,0.25,12,3 of 4,5.65u,2.36,
+2027-01-05,Taree,8,,5,Serious Jewel,WIN,5.19,14.15,4.35,217,4 of 4,10.00u,2.36,opens $5.19+ (2.2x ours): stake doubled
+2027-01-05,Taree,8,,3,Spartan Steel,WIN,9.12,43.35,1.11,56,1 of 3,1.11u,7.23,
+2027-01-05,Taree,8,,3,Spartan Steel,WIN,11.40,43.35,0.33,16,2 of 3,1.44u,7.23,
+2027-01-05,Taree,8,,3,Spartan Steel,WIN,15.90,43.35,1.44,72,3 of 3,2.88u,7.23,opens $15.90+ (2.2x ours): stake doubled
