@@ -1,0 +1,91 @@
+# Townsville (QLD) Sun 3 Jan, Dead, final fields; QLD's own model; PAPER ONLY
+1, Veretta, 0, 0
+1, Let's Be Brave, 0, 0
+1, Divine Soul, 0, 0
+1, Raar, 0, 0
+1, Beersheba, 0, 0
+1, Noble Legacy, 0, 0
+1, Wild Yarn, 0, 0
+1, Leopard Tank, 0, 0
+1, Balkan Melody, 0, 0
+2, Wave Dancer, 0, 0
+2, Leuboom, 0, 0
+2, Volare, 0, 0
+2, Top Pick, 0, 0
+2, Dynamic Legend, 0, 0
+2, Watch The Fort, 0, 0
+2, Foxtrotting, 0, 0
+2, Power Cruise, 0, 0
+2, That's Sid, 0, 0
+2, Imalooker, 0, 0
+3, Fistsoffury, 0, 0
+3, Tariff, 0, 0
+3, First Man, 0, 0
+3, Thunder Blaze, 0, 0
+3, Playful Puzzle, 0, 0
+3, Khals, 0, 0
+3, Gotcha Moment, 0, 0
+3, Tarong, 0, 0
+4, Spring's Gift, 0, 0
+4, Kirwans Bridge, 0, 0
+4, Sweet 'n' Elite, 0, 0
+4, Blazing Future, 0, 0
+4, King Of Valhalla, 0, 0
+4, Properleigh, 0, 0
+4, Go Commando, 0, 0
+4, Mashean, 0, 0
+4, Chateau Von Tess, 0, 0
+4, Ceretti, 0, 0
+4, Rocky Prince, 0, 0
+4, Octopolis, 0, 0
+5, Manic Light, 0, 0
+5, Aegipan, 0, 0
+5, Getty, 0, 0
+5, Lowlands, 0, 0
+5, Machine Head, 0, 0
+5, Lunar Eight, 0, 0
+5, Coppabella Road, 0, 0
+5, Blue Stratum, 0, 0
+5, Aspen Cowboy, 0, 0
+5, Latin Boss, 0, 0
+6, Free Carry, 0, 0
+6, Brave Agenda, 0, 0
+6, Fistsoffury, 0, 0
+6, Lean Eagle, 0, 0
+6, El Pensador, 0, 0
+6, Turn Bird, 0, 0
+6, Colours Of Autumn, 0, 0
+6, Outsmarted, 0, 0
+6, Sand 'n' Power, 0, 0
+7, Mr Ferrari, 0, 0
+7, Catch A Break, 0, 0
+7, Looming One, 0, 0
+7, Kirwans Bridge, 0, 0
+7, Grovers Prediction, 0, 0
+7, Purpose 'n' Vision, 0, 0
+7, Ohh Errol, 0, 0
+7, Rum Rumble, 0, 0
+7, Naughty Nurse, 0, 0
+7, Gotcha Moment, 0, 0
+7, Not Worth It, 0, 0
+7, Far Beyond, 0, 0
+7, Prince Pier, 0, 0
+7, Tarong, 0, 0
+7, Aye Vee Aitch, 0, 0
+7, Boomious, 0, 0
+8, Spirit Of Giving, 0, 0
+8, Looming One, 0, 0
+8, Power Puff, 0, 0
+8, Spring's Gift, 0, 0
+8, Snitzaroo, 0, 0
+8, Spec Of Silver, 0, 0
+8, Remember Roy, 0, 0
+8, Sir Lunchalots, 0, 0
+8, Shipping Lane, 0, 0
+8, Saint Anns, 0, 0
+8, Amore Sirena, 0, 0
+8, Belinda's Rubi, 0, 0
+8, Forward Ho, 0, 0
+8, Webs, 0, 0
+8, Mister Tia, 0, 0
+8, Army Green, 0, 0

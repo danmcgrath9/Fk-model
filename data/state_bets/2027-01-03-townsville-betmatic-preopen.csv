@@ -1,0 +1,66 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2027-01-03,Townsville,1,,1,Beersheba,WIN,15.13,60.78,0.95,48,1 of 2,0.95u,10.13,
+2027-01-03,Townsville,1,,1,Beersheba,WIN,18.91,60.78,0.16,8,2 of 2,1.11u,10.13,
+2027-01-03,Townsville,1,,2,Divine Soul,WIN,15.15,60.85,0.95,48,1 of 2,0.95u,10.14,
+2027-01-03,Townsville,1,,2,Divine Soul,WIN,18.94,60.85,0.16,8,2 of 2,1.11u,10.14,
+2027-01-03,Townsville,1,,8,Veretta,WIN,6.96,29.02,2.21,110,1 of 3,2.21u,4.84,
+2027-01-03,Townsville,1,,8,Veretta,WIN,8.70,29.02,0.34,17,2 of 3,2.55u,4.84,
+2027-01-03,Townsville,1,,8,Veretta,WIN,10.65,29.02,2.55,127,3 of 3,5.10u,4.84,opens $10.65+ (2.2x ours): stake doubled
+2027-01-03,Townsville,2,,2,Dynamic Legend,WIN,3.57,16.22,4.33,216,1 of 4,4.33u,2.70,opens under $4: edge 1.15
+2027-01-03,Townsville,2,,2,Dynamic Legend,WIN,4.00,16.22,0.24,12,2 of 4,4.57u,2.70,
+2027-01-03,Townsville,2,,2,Dynamic Legend,WIN,4.71,16.22,0.59,30,3 of 4,5.16u,2.70,
+2027-01-03,Townsville,2,,2,Dynamic Legend,WIN,5.95,16.22,4.84,242,4 of 4,10.00u,2.70,opens $5.95+ (2.2x ours): stake doubled
+2027-01-03,Townsville,2,,4,Top Pick,WIN,14.59,58.70,0.99,50,1 of 2,0.99u,9.78,
+2027-01-03,Townsville,2,,4,Top Pick,WIN,18.24,58.70,0.16,8,2 of 2,1.15u,9.78,
+2027-01-03,Townsville,2,,1,Watch The Fort,WIN,4.64,19.76,3.54,177,1 of 3,3.54u,3.29,
+2027-01-03,Townsville,2,,1,Watch The Fort,WIN,5.80,19.76,0.49,24,2 of 3,4.03u,3.29,
+2027-01-03,Townsville,2,,1,Watch The Fort,WIN,7.25,19.76,4.03,202,3 of 3,8.06u,3.29,opens $7.25+ (2.2x ours): stake doubled
+2027-01-03,Townsville,3,,3,Khals,WIN,15.31,61.45,0.94,47,1 of 2,0.94u,10.24,
+2027-01-03,Townsville,3,,3,Khals,WIN,19.14,61.45,0.15,8,2 of 2,1.09u,10.24,
+2027-01-03,Townsville,3,,5,Playful Puzzle,WIN,6.72,28.07,2.30,115,1 of 3,2.30u,4.68,
+2027-01-03,Townsville,3,,5,Playful Puzzle,WIN,8.40,28.07,0.35,18,2 of 3,2.65u,4.68,
+2027-01-03,Townsville,3,,5,Playful Puzzle,WIN,10.30,28.07,2.65,132,3 of 3,5.30u,4.68,opens $10.30+ (2.2x ours): stake doubled
+2027-01-03,Townsville,3,,4,Thunder Blaze,WIN,2.55,11.78,6.86,343,1 of 4,6.86u,1.96,opens under $4: edge 1.15
+2027-01-03,Townsville,3,,4,Thunder Blaze,WIN,3.19,11.78,0.88,44,2 of 4,7.74u,1.96,opens under $4: edge 1.15
+2027-01-03,Townsville,3,,4,Thunder Blaze,WIN,4.00,11.78,0.16,8,3 of 4,7.90u,1.96,
+2027-01-03,Townsville,3,,4,Thunder Blaze,WIN,4.32,11.78,2.10,105,4 of 4,10.00u,1.96,opens $4.32+ (2.2x ours): stake doubled
+2027-01-03,Townsville,4,,7,Ceretti,WIN,11.16,45.51,1.31,66,1 of 3,1.31u,7.59,
+2027-01-03,Townsville,4,,7,Ceretti,WIN,13.95,45.51,0.22,11,2 of 3,1.53u,7.59,
+2027-01-03,Townsville,4,,7,Ceretti,WIN,16.69,45.51,1.53,76,3 of 3,3.06u,7.59,opens $16.69+ (2.2x ours): stake doubled
+2027-01-03,Townsville,4,,5,Go Commando,WIN,13.99,56.39,1.03,52,1 of 2,1.03u,9.40,
+2027-01-03,Townsville,4,,5,Go Commando,WIN,17.49,56.39,0.17,8,2 of 2,1.20u,9.40,
+2027-01-03,Townsville,4,,1,King Of Valhalla,WIN,12.95,52.41,1.12,56,1 of 2,1.12u,8.73,
+2027-01-03,Townsville,4,,1,King Of Valhalla,WIN,16.19,52.41,0.18,9,2 of 2,1.30u,8.73,
+2027-01-03,Townsville,5,,1,Blue Stratum,WIN,4.47,19.06,3.71,186,1 of 3,3.71u,3.18,
+2027-01-03,Townsville,5,,1,Blue Stratum,WIN,5.59,19.06,0.51,26,2 of 3,4.22u,3.18,
+2027-01-03,Townsville,5,,1,Blue Stratum,WIN,6.99,19.06,4.22,211,3 of 3,8.44u,3.18,opens $6.99+ (2.2x ours): stake doubled
+2027-01-03,Townsville,5,,2,Latin Boss,WIN,9.29,38.22,1.60,80,1 of 3,1.60u,6.37,
+2027-01-03,Townsville,5,,2,Latin Boss,WIN,11.61,38.22,0.26,13,2 of 3,1.86u,6.37,
+2027-01-03,Townsville,5,,2,Latin Boss,WIN,14.02,38.22,1.86,93,3 of 3,3.72u,6.37,opens $14.02+ (2.2x ours): stake doubled
+2027-01-03,Townsville,5,,3,Lowlands,WIN,10.81,44.14,1.36,68,1 of 3,1.36u,7.36,
+2027-01-03,Townsville,5,,3,Lowlands,WIN,13.51,44.14,0.22,11,2 of 3,1.58u,7.36,
+2027-01-03,Townsville,5,,3,Lowlands,WIN,16.19,44.14,1.58,79,3 of 3,3.16u,7.36,opens $16.19+ (2.2x ours): stake doubled
+2027-01-03,Townsville,6,,5,Colours Of Autumn,WIN,5.55,23.39,2.87,144,1 of 3,2.87u,3.90,
+2027-01-03,Townsville,6,,5,Colours Of Autumn,WIN,6.94,23.39,0.42,21,2 of 3,3.29u,3.90,
+2027-01-03,Townsville,6,,5,Colours Of Autumn,WIN,8.58,23.39,3.29,164,3 of 3,6.58u,3.90,opens $8.58+ (2.2x ours): stake doubled
+2027-01-03,Townsville,6,,2,Free Carry,WIN,8.28,34.27,1.82,91,1 of 3,1.82u,5.71,
+2027-01-03,Townsville,6,,2,Free Carry,WIN,10.35,34.27,0.28,14,2 of 3,2.10u,5.71,
+2027-01-03,Townsville,6,,2,Free Carry,WIN,12.57,34.27,2.10,105,3 of 3,4.20u,5.71,opens $12.57+ (2.2x ours): stake doubled
+2027-01-03,Townsville,6,,1,Turn Bird,WIN,9.19,37.81,1.63,82,1 of 3,1.63u,6.30,
+2027-01-03,Townsville,6,,1,Turn Bird,WIN,11.49,37.81,0.25,12,2 of 3,1.88u,6.30,
+2027-01-03,Townsville,6,,1,Turn Bird,WIN,13.87,37.81,1.88,94,3 of 3,3.76u,6.30,opens $13.87+ (2.2x ours): stake doubled
+2027-01-03,Townsville,7,,5,Aye Vee Aitch,WIN,9.82,40.28,1.51,76,1 of 3,1.51u,6.71,
+2027-01-03,Townsville,7,,5,Aye Vee Aitch,WIN,12.28,40.28,0.24,12,2 of 3,1.75u,6.71,
+2027-01-03,Townsville,7,,5,Aye Vee Aitch,WIN,14.77,40.28,1.75,88,3 of 3,3.50u,6.71,opens $14.77+ (2.2x ours): stake doubled
+2027-01-03,Townsville,7,,2,Looming One,WIN,12.04,48.89,1.21,60,1 of 2,1.21u,8.15,
+2027-01-03,Townsville,7,,2,Looming One,WIN,15.05,48.89,0.20,10,2 of 2,1.41u,8.15,
+2027-01-03,Townsville,7,,12,Tarong,WIN,13.99,56.41,1.03,52,1 of 2,1.03u,9.40,
+2027-01-03,Townsville,7,,12,Tarong,WIN,17.49,56.41,0.17,8,2 of 2,1.20u,9.40,
+2027-01-03,Townsville,8,,10,Army Green,WIN,8.11,33.57,1.87,94,1 of 3,1.87u,5.60,
+2027-01-03,Townsville,8,,10,Army Green,WIN,10.14,33.57,0.28,14,2 of 3,2.15u,5.60,
+2027-01-03,Townsville,8,,10,Army Green,WIN,12.32,33.57,2.15,108,3 of 3,4.30u,5.60,opens $12.32+ (2.2x ours): stake doubled
+2027-01-03,Townsville,8,,1,Looming One,WIN,10.68,43.62,1.38,69,1 of 3,1.38u,7.27,
+2027-01-03,Townsville,8,,1,Looming One,WIN,13.35,43.62,0.22,11,2 of 3,1.60u,7.27,
+2027-01-03,Townsville,8,,1,Looming One,WIN,16.00,43.62,1.60,80,3 of 3,3.20u,7.27,opens $16.00+ (2.2x ours): stake doubled
+2027-01-03,Townsville,8,,4,Remember Roy,WIN,12.13,49.26,1.20,60,1 of 2,1.20u,8.21,
+2027-01-03,Townsville,8,,4,Remember Roy,WIN,15.16,49.26,0.20,10,2 of 2,1.40u,8.21,

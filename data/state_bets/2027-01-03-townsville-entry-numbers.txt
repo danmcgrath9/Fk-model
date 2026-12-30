@@ -1,0 +1,90 @@
+1|8|Veretta|False|False
+1|6|Let's Be Brave|False|False
+1|2|Divine Soul|False|False
+1|4|Raar|False|False
+1|1|Beersheba|False|False
+1|7|Noble Legacy|False|False
+1|9|Wild Yarn|False|False
+1|3|Leopard Tank|False|False
+1|5|Balkan Melody|False|False
+2|5|Wave Dancer|False|False
+2|7|Leuboom|False|False
+2|10|Volare|False|False
+2|4|Top Pick|False|False
+2|2|Dynamic Legend|False|False
+2|1|Watch The Fort|False|False
+2|8|Foxtrotting|False|False
+2|9|Power Cruise|False|False
+2|3|That's Sid|False|False
+2|6|Imalooker|False|False
+3|2|Fistsoffury|False|False
+3|8|Tariff|False|False
+3|1|First Man|False|False
+3|4|Thunder Blaze|False|False
+3|5|Playful Puzzle|False|False
+3|3|Khals|False|False
+3|6|Gotcha Moment|False|False
+3|7|Tarong|False|False
+4|8|Spring's Gift|False|False
+4|3|Kirwans Bridge|False|False
+4|9|Sweet 'n' Elite|False|False
+4|2|Blazing Future|False|False
+4|1|King Of Valhalla|False|False
+4|12|Properleigh|False|False
+4|5|Go Commando|False|False
+4|4|Mashean|False|False
+4|10|Chateau Von Tess|False|False
+4|7|Ceretti|False|False
+4|6|Rocky Prince|False|False
+4|11|Octopolis|False|False
+5|10|Manic Light|False|False
+5|6|Aegipan|False|False
+5|8|Getty|False|False
+5|3|Lowlands|False|False
+5|7|Machine Head|False|False
+5|5|Lunar Eight|False|False
+5|9|Coppabella Road|False|False
+5|1|Blue Stratum|False|False
+5|4|Aspen Cowboy|False|False
+5|2|Latin Boss|False|False
+6|2|Free Carry|False|False
+6|4|Brave Agenda|False|False
+6|9|Fistsoffury|False|False
+6|3|Lean Eagle|False|False
+6|8|El Pensador|False|False
+6|1|Turn Bird|False|False
+6|5|Colours Of Autumn|False|False
+6|6|Outsmarted|False|False
+6|7|Sand 'n' Power|False|False
+7|16|Mr Ferrari|False|False
+7|1|Catch A Break|False|False
+7|2|Looming One|False|False
+7|3|Kirwans Bridge|False|False
+7|10|Grovers Prediction|False|False
+7|13|Purpose 'n' Vision|False|False
+7|11|Ohh Errol|False|False
+7|4|Rum Rumble|False|False
+7|14|Naughty Nurse|False|False
+7|6|Gotcha Moment|False|False
+7|15|Not Worth It|False|False
+7|7|Far Beyond|False|False
+7|9|Prince Pier|False|False
+7|12|Tarong|False|False
+7|5|Aye Vee Aitch|False|False
+7|8|Boomious|False|False
+8|5|Spirit Of Giving|False|False
+8|1|Looming One|False|False
+8|15|Power Puff|False|False
+8|9|Spring's Gift|False|False
+8|2|Snitzaroo|False|False
+8|14|Spec Of Silver|False|False
+8|4|Remember Roy|False|False
+8|8|Sir Lunchalots|False|False
+8|3|Shipping Lane|False|False
+8|13|Saint Anns|False|False
+8|6|Amore Sirena|False|False
+8|7|Belinda's Rubi|False|False
+8|16|Forward Ho|False|False
+8|12|Webs|False|False
+8|11|Mister Tia|False|False
+8|10|Army Green|False|False
