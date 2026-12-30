@@ -141,6 +141,13 @@ jobs:
           HARNESS_KEY="${{ github.event.inputs.horse_key }}" SECT_SOURCES="${{ github.event.inputs.sect }}" TAS_DIR=tas-data MODELS=A,C,E \
             python "${{ github.event.inputs.script }}" bf "betwatch-cache/$TYPE" "Australian harness" | tee -a "$GITHUB_STEP_SUMMARY"
 
+      - name: Keep the trees bw_trees.py built (Actions cache, this repository only)
+        if: github.event.inputs.mode == 'model' && github.event.inputs.script == 'research/harness/bw_trees.py'
+        uses: actions/cache/save@v4
+        with:
+          path: trees
+          key: harness-trees-${{ github.run_id }}
+
       - name: Racing Queensland's new sectional files (live; counts only)
         if: github.event.inputs.mode == 'live'
         run: python research/harness/rq_sectionals.py pull rq-cache --max-minutes 10

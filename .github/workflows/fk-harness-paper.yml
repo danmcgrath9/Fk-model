@@ -121,6 +121,14 @@ jobs:
           path: rq-cache
           key: rq-sectionals-none
           restore-keys: rq-sectionals-
+      - name: The model's stored trees (Test 42; without them the run builds its own)
+        if: steps.t.outputs.go == 'yes'
+        continue-on-error: true
+        uses: actions/cache/restore@v4
+        with:
+          path: trees
+          key: harness-trees-none
+          restore-keys: harness-trees-
       - name: Racing Queensland's new sectional files (counts only)
         if: steps.t.outputs.go == 'yes'
         run: python research/harness/rq_sectionals.py pull rq-cache --max-minutes 15
@@ -145,6 +153,7 @@ jobs:
       - name: Build once, then watch TAB's prices (counts only; prices and picks sealed)
         if: steps.t.outputs.go == 'yes'
         env:
+          TREES: trees/trees.json.gz
           PUSH_TOKEN: ${{ github.token }}
           BETMATIC_EMAIL: ${{ secrets.BETMATIC_EMAIL }}            # the sheet: checked every day, sent only while live_switch.json says so
           BETMATIC_PASSWORD: ${{ secrets.BETMATIC_PASSWORD }}

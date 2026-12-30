@@ -17,7 +17,7 @@ betmatic_send.py's dry run. LIVE only while live_switch.json says so (read every
 send them at $50 a bet live", for 24 Dec; VIC and QLD first, as agreed on 22 Dec). The live picks stay on paper either way.
     ... --sheet-only     today's sheet from the card as it stands, checked and sealed; then stop
 """
-import argparse, base64, csv, json, math, os, signal, subprocess, sys, tempfile, time
+import argparse, base64, csv, gzip, json, math, os, signal, subprocess, sys, tempfile, time
 from datetime import date, datetime, timedelta
 from pathlib import Path
 import numpy as np, pandas as pd
@@ -58,6 +58,21 @@ def rated(d, o, mk):
     return new + mkt + PAST
 
 
+def stored(path, F, va):
+    """(trees, weights) as bw_trees.py left them: 8 builds, made once (Test 42), so a run is ready about 10 minutes sooner and every run of a day prices alike. None, and the
+    run builds its own 2 as before, when there is no file, the inputs are not the same ones, or the trees do not score Jul to Dec 2025 as they did when they were made."""
+    if not path or not os.path.exists(path):
+        return None
+    try:
+        import lightgbm as lgb
+        k = json.load(gzip.open(path, "rt")); models = [lgb.Booster(model_str=x) for x in k["models"]] if k["F"] == list(F) else []
+        got = ll(price(sum(m.predict(va[F]) for m in models) / len(models), va.race, 1.0), va) if models else float("nan")
+    except Exception as e:                                             # a spoilt file must never stop a morning
+        print(f"stored trees not used: {type(e).__name__}", flush=True); return None
+    ok = abs(got - k["loss"]) <= .002; print(f"stored trees of {k['made']}: {len(models)} builds, {got:.4f} against {k['loss']:.4f} when made: {'used' if ok else 'NOT used'}", flush=True)
+    return (models, {g: tuple(w) for g, w in k["w"].items()}) if ok else None
+
+
 class Paper(bw_fast.Model):
     def __init__(self, hist, today, td, rq, bf, train=True):
         t0 = time.time(); self.hist, self.today, self.td, self.top = hist.reset_index(drop=True), today, td, class_top(hist)
@@ -80,15 +95,19 @@ class Paper(bw_fast.Model):
         if tr.race.nunique() < MIN_TRAIN:
             sys.exit("too few training races: the stored history is missing")
         assert not {"bsp", "p_bsp", "p_last", "target", "tab_last", "won", "bw_pos", "tab_open", "p_tab_open"} & set(F)
-        pv, self.models = 0, []
-        for s in range(SEEDS):
-            m = by_race(tr, F, 3000, va, s, "target"); pv = pv + m.predict(va[F]) / SEEDS; self.models.append(by_race(full, F, int(m.best_iteration * 1.1), None, s, "target"))
-            print(f"model {s + 1}: {m.best_iteration} rounds [{(time.time() - t0) / 60:.1f} min]", flush=True)
-        v = va.assign(p_model=price(pv, va.race, 1.0)); _, self.w = stage2(v, v, True); print("stage 2: " + ", ".join(f"{k} {a:.2f}/{b:.2f}" for k, (a, b) in self.w.items()))
+        kept = stored(os.environ.get("TREES"), F, va)
+        if kept:
+            self.models, self.w = kept
+        else:
+            pv, self.models = 0, []
+            for s in range(SEEDS):
+                m = by_race(tr, F, 3000, va, s, "target"); pv = pv + m.predict(va[F]) / SEEDS; self.models.append(by_race(full, F, int(m.best_iteration * 1.1), None, s, "target"))
+                print(f"model {s + 1}: {m.best_iteration} rounds [{(time.time() - t0) / 60:.1f} min]", flush=True)
+            v = va.assign(p_model=price(pv, va.race, 1.0)); _, self.w = stage2(v, v, True); print("stage 2: " + ", ".join(f"{k} {a:.2f}/{b:.2f}" for k, (a, b) in self.w.items()))
         self.te = u[u.date >= TEST_START]
 
     def chances(self, d):
-        return price(sum(m.predict(d[self.X + CATS]) for m in self.models) / SEEDS, d.race, 1.0)
+        return price(sum(m.predict(d[self.X + CATS]) for m in self.models) / len(self.models), d.race, 1.0)
 
     def sections(self, df):
         """Everything after bw_live.frame for races still to come: sectionals, ratings, figures, our chance."""

@@ -1424,3 +1424,20 @@ too few to settle it. **Decision:** not in the live model. Using it for SA's rac
 | check 2 | 1.5501 | 148, +55.9 | 1.5433 | 117, +25.5 | 94, +7.4 |
 
 So a handful of bets and several units are the luck of the run. SA's gain came out at -0.0078, -0.0074 and -0.0068: the decision stands. The 5 to 10% bets are about break-even in SA, not clearly losing.
+
+## Test 42: the live model averaged over 8 builds instead of 2 (31 Dec 2026, bw_seeds.py, run 52848479419)
+
+Test 41's repeats showed the model comes out a little different each time it is built. Here it was built from 8 seeds and priced as four separate pairs (what ran live, four times over), two fours and all
+eight; weights against TAB's price fitted on July to December 2025 for each group; 13,674 races of 2026 scored once. **The rule, set before the run:** 8 go live if the price with TAB's beats the pairs'
+average in both halves of the year and the 95% range leaves out nil.
+
+| builds | log loss with TAB | ours alone | 10% bets | units | ROI | worth at TAB's last |
+|---|---|---|---|---|---|---|
+| 2 (four different pairs) | 1.6543 to 1.6550 | 1.7034 to 1.7048 | 4,053 to 4,145 | +972 to +1,091 | +23.8% to +26.9% | +21.9% to +22.4% |
+| 4 (two) | 1.6542, 1.6549 | 1.7030, 1.7042 | 4,092, 4,043 | +1,021, +1,057 | +25.0%, +26.2% | +22.2%, +22.3% |
+| 8 | 1.6545 | 1.7034 | 4,042 | +1,046 | +25.9% | +22.4% |
+
+Against the pairs' average, 8 builds: -0.0002 with TAB, in both halves and every state; ours alone -0.0007. **Passed, but the rule was too easy:** averaging builds beats the average of the same builds
+almost by arithmetic, so the narrow range (-0.00021 to -0.00020) shows nothing beyond that. The gain in price is tiny and the profit is the same within luck. What it does buy is steadiness: two models of 2
+builds share only 81% of the bets either makes, two of 4 share 87%. **Decision:** 8 builds, made once by bw_trees.py and stored, for the paper model. Every run of a day then prices alike, and a run is ready
+about 10 minutes sooner because it builds nothing. If the stored trees are missing, or do not score 2025 as they did when made, the run builds its own 2 as before.
