@@ -122,6 +122,7 @@ jobs:
           sparse-checkout: |
             data
             vic/data
+            sa/data
 
       - name: Download Betfair's free harness files (model)
         if: github.event.inputs.mode == 'model'
