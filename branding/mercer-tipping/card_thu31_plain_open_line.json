@@ -8,13 +8,112 @@
    "note": "",
    "bets": [
     {
+     "race": 1,
+     "time": "2:15PM",
+     "horse": "Superwill",
+     "price": "$13",
+     "units": "0.98u",
+     "rated": "$8.73",
+     "track": "Warrnambool"
+    },
+    {
+     "race": 2,
+     "time": "2:30PM",
+     "horse": "La Pelago",
+     "price": "$12",
+     "units": "1.04u",
+     "rated": "$8.32",
+     "track": "Nowra (NSW)"
+    },
+    {
+     "race": 2,
+     "time": "2:50PM",
+     "horse": "Balgownie Miss",
+     "price": "$6",
+     "units": "2.33u",
+     "rated": "$4.19",
+     "track": "Warrnambool"
+    },
+    {
+     "race": 3,
+     "time": "3:25PM",
+     "horse": "Call Me Charlie",
+     "price": "$13",
+     "units": "1.87u",
+     "rated": "$5.97",
+     "track": "Warrnambool"
+    },
+    {
+     "race": 4,
+     "time": "3:30PM",
+     "horse": "The Pacific",
+     "price": "$34",
+     "units": "0.59u",
+     "rated": "$17.01",
+     "track": "Gosford (NSW)"
+    },
+    {
+     "race": 4,
+     "time": "3:40PM",
+     "horse": "Spring Ruler",
+     "price": "$31",
+     "units": "0.60u",
+     "rated": "$16.52",
+     "track": "Nowra (NSW)"
+    },
+    {
+     "race": 4,
+     "time": "4:00PM",
+     "horse": "Haiiro",
+     "price": "$5.50",
+     "units": "2.69u",
+     "rated": "$3.72",
+     "track": "Warrnambool"
+    },
+    {
+     "race": 5,
+     "time": "4:19PM",
+     "horse": "Gunfighter Road",
+     "price": "$15",
+     "units": "1.27u",
+     "rated": "$8.40",
+     "track": "Nowra (NSW)"
+    },
+    {
+     "race": 5,
+     "time": "4:35PM",
+     "horse": "Thaimor",
+     "price": "$11",
+     "units": "2.00u",
+     "rated": "$5.62",
+     "track": "Warrnambool"
+    },
+    {
+     "race": 6,
+     "time": "4:40PM",
+     "horse": "Adeleke",
+     "price": "$13",
+     "units": "1.01u",
+     "rated": "$8.55",
+     "track": "Gosford (NSW)"
+    },
+    {
      "race": 2,
      "time": "4:50PM",
      "horse": "Maisy",
-     "price": "$9",
+     "price": "$9.50",
      "units": "1.27u",
      "rated": "$5.78",
      "track": "Flemington"
+    },
+    {
+     "race": 7,
+     "time": "5:15PM",
+     "horse": "Crimean General",
+     "price": "$4.80",
+     "units": "3.22u",
+     "rated": "$3.23",
+     "track": "Gosford (NSW)"
     },
     {
      "race": 3,
@@ -24,6 +123,15 @@
      "units": "1.06u",
      "rated": "$7.78",
      "track": "Flemington"
+    },
+    {
+     "race": 3,
+     "time": "5:39PM",
+     "horse": "Baciami",
+     "price": "$13",
+     "units": "1.97u",
+     "rated": "$6.04",
+     "track": "Sunshine Coast (QLD)"
     },
     {
      "race": 4,
