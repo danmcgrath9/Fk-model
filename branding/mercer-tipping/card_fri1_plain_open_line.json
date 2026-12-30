@@ -36,6 +36,24 @@
     },
     {
      "race": 3,
+     "time": "3:36PM",
+     "horse": "Bobbiwaa",
+     "price": "$5.50",
+     "units": "2.19u",
+     "rated": "$4.09",
+     "track": "Port Macquarie (NSW)"
+    },
+    {
+     "race": 3,
+     "time": "3:36PM",
+     "horse": "Prince Of Wants",
+     "price": "$5.50",
+     "units": "2.45u",
+     "rated": "$3.76",
+     "track": "Port Macquarie (NSW)"
+    },
+    {
+     "race": 3,
      "time": "4:00PM",
      "horse": "All Over Harry",
      "price": "$7",
@@ -60,6 +78,15 @@
      "units": "3.02u",
      "rated": "$3.84",
      "track": "Burrumbeet"
+    },
+    {
+     "race": 5,
+     "time": "4:56PM",
+     "horse": "Aerofoil",
+     "price": "$6",
+     "units": "1.88u",
+     "rated": "$4.64",
+     "track": "Port Macquarie (NSW)"
     },
     {
      "race": 7,

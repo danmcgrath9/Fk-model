@@ -160,3 +160,4 @@ Mon 28 Dec, 10:01am: Hustle In Heels taken by hand, $192 at $8.50, TAB. Every mi
 | Fri 1 Jan | Burrumbeet (VIC) | 7 | Regal Surge (8) | $6 at about 10:29am Thu | $4.69 | $151 | $0 | $151 | paper | still $6 at 10:31am; told him |
 | Fri 1 Jan | Port Macquarie (NSW) | 3 | Bobbiwaa (1) | $5.50 at about 10:36am Thu | $5.02 | $110 | $0 | $110 | paper: skipped 10:35:53, balance | $6 at 10:41am; told him |
 | Fri 1 Jan | Port Macquarie (NSW) | 3 | Prince Of Wants (5) | $5.50 at about 10:36am Thu | $4.59 | $123 | $0 | $123 | paper: skipped 10:35:54, balance | $4.40 at 10:41am, $4.80 Sportsbet; told him |
+| Fri 1 Jan | Port Macquarie (NSW) | 5 | Aerofoil (1) | $6 at about 10:46am Thu | $5.72 | $94 | $0 | $94 | paper: skipped 10:46:29, balance | still $6 at 10:49am, $7 Sportsbet; told him |
