@@ -1,0 +1,73 @@
+1|4|Douglah|False|False
+1|7|Enchanted Lass|False|False
+1|6|Secret Intent|False|False
+1|1|Market Player|False|False
+1|9|Desert Madame|False|False
+1|8|Bellona Girl|False|False
+1|3|Winlosewedrinkbooz|False|False
+1|5|Cash On Demand|False|False
+1|2|Social Playboy|False|False
+1|10|Kala Rose|False|False
+2|8|Virikah|False|False
+2|7|Simply Royalty|False|False
+2|3|Silent Amarda|False|False
+2|1|Puissance Playboy|False|False
+2|6|Lady Vanhusen|False|False
+2|9|Mrs Harris|False|False
+2|2|Cannotstop|False|False
+2|4|Import|False|False
+2|5|I'll Keep Half|False|False
+3|9|My Boy Eddy|False|False
+3|7|Satay Chicken|False|False
+3|6|Mocha Dream|False|False
+3|1|Galaxy Affair|False|False
+3|3|True Chance|False|False
+3|2|Angry Skies|False|False
+3|8|Gondrinkin|False|False
+3|4|Razmas|False|False
+3|5|Zadows Landing|False|False
+4|2|Royal Accolade|False|False
+4|6|City Of Sin|False|False
+4|9|Via Monte|False|False
+4|3|Lost Gravity|False|False
+4|1|Oregon Hiker|False|False
+4|8|La Signora Dane|False|False
+4|5|Buster's Girl|False|False
+4|4|Catch Carter|False|False
+4|7|Esquel|False|False
+5|8|Talk Softly|False|False
+5|5|Jackemjames|False|False
+5|11|Our Kiwi Princess|False|False
+5|2|West Coast Warrior|False|False
+5|3|Midnight Rush|False|False
+5|6|Celebrity Prince|False|False
+5|9|Big Opinion|False|False
+5|1|Crunchy Nut|False|False
+5|10|Favaios|False|False
+5|4|Harlequin Prancer|False|False
+5|7|Brullen|False|False
+6|13|Shinboner|False|False
+6|4|Luna Ballet|False|False
+6|5|Royal Talk|False|False
+6|11|Dolce Diva|False|False
+6|12|Golden Opera|False|False
+6|6|Joyhouse Rock|False|False
+6|9|Gingeriffic|False|False
+6|10|Orange|False|False
+6|7|Knockonheavensdoor|False|False
+6|2|Tiger Tank|False|False
+6|1|Guard The Mullah|False|False
+6|3|Celestial Boom|False|False
+6|8|Celestial Crown|False|False
+7|7|False Statement|False|False
+7|4|Dothraki|False|False
+7|10|First Law|False|False
+7|2|Keep Attacking|False|False
+7|6|Under Influence|False|False
+7|12|Star Power|False|False
+7|5|Rocking Gem|False|False
+7|11|Shasfa|False|False
+7|3|Meat Pie Artie|False|False
+7|9|Another Nephew|False|False
+7|1|Dynamic One|False|False
+7|8|The Showvinist|False|False
