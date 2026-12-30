@@ -14,6 +14,13 @@ after the open $277,139 to $298,657, 10 of 12 months up; our own live sheets +$4
 swapped the same morning; the orders taken off are kept as <prefix>-low5-cancel.csv. Meetings already open, and Port Lincoln (31 Dec,
 about to open), stay on the old sheets. The other bookies' paper bets stay on the old minimums. Units stay at $50 until the bot is sorted.
 
+## One of our top 3 scratched before the open (31 Dec 2026)
+
+Founder, 31 Dec 2026: "Of course?" (asked whether to do this from now on without asking). When a horse we have orders on comes out before
+its market opens: cancel its orders, re-price that race on the horses left, and swap that race's orders. No question to him. Every other
+race on the sheet must rebuild unchanged first. If an emergency can now get a start she keeps a small share of the race, because she is not
+priced. Never in a race whose market is open. Steps: respread1.py then respread1.sh in the scratch folder.
+
 ## Top 3 rated a race (24 Dec 2026)
 
 Founder, 24 Dec 2026, 1:50pm: "Yes cancel and re send." Orders go to BetMatic for our three shortest-rated runners in each race only
