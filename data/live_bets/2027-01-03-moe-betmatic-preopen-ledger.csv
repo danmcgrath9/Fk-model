@@ -1,0 +1,68 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-03-moe-r4-n3-s1,4,3,Stottydoesn'tknow,3.32,15.01,182,14317953,Notification has been scheduled.
+fk-2027-01-03-moe-r2-n6-s1,2,6,Thinkyahot,4.77,22.31,134,14317954,Notification has been scheduled.
+fk-2027-01-03-moe-r5-n3-s1,5,3,Can't Be Reel,4.84,22.60,132,14317955,Notification has been scheduled.
+fk-2027-01-03-moe-r7-n3-s1,7,3,Shotaro,5.70,26.40,110,14317956,Notification has been scheduled.
+fk-2027-01-03-moe-r8-n1-s1,8,1,Bit Of Shoosh,5.84,27.05,106,14317957,Notification has been scheduled.
+fk-2027-01-03-moe-r2-n5-s1,2,5,Soundwave,6.35,29.27,96,14317958,Notification has been scheduled.
+fk-2027-01-03-moe-r1-n7-s1,1,7,Seinfeld,6.51,29.96,94,14317959,Notification has been scheduled.
+fk-2027-01-03-moe-r6-n8-s1,6,8,Cherry Hills,6.97,31.97,87,14317960,Notification has been scheduled.
+fk-2027-01-03-moe-r1-n6-s1,1,6,Royal Business,7.08,32.45,86,14317961,Notification has been scheduled.
+fk-2027-01-03-moe-r3-n4-s1,3,4,Big Lap,7.11,32.57,85,14317962,Notification has been scheduled.
+fk-2027-01-03-moe-r7-n2-s1,7,2,Madesian,7.29,33.39,82,14317963,Notification has been scheduled.
+fk-2027-01-03-moe-r8-n4-s1,8,4,Lotta City,7.82,35.66,76,14317964,Notification has been scheduled.
+fk-2027-01-03-moe-r7-n5-s1,7,5,Set Me Free,7.91,36.09,75,14317965,Notification has been scheduled.
+fk-2027-01-03-moe-r8-n6-s1,8,6,Hook 'n' Spur,8.07,36.77,74,14317966,Notification has been scheduled.
+fk-2027-01-03-moe-r6-n2-s1,6,2,Les Braves,8.27,37.64,72,14317967,Notification has been scheduled.
+fk-2027-01-03-moe-r1-n13-s1,1,13,She's Astunnerarch,8.57,38.91,69,14317968,Notification has been scheduled.
+fk-2027-01-03-moe-r4-n1-s1,4,1,Mafee,8.97,40.63,66,14317969,Notification has been scheduled.
+fk-2027-01-03-moe-r6-n4-s1,6,4,Empressive Enuff,9.07,41.09,64,14317970,Notification has been scheduled.
+fk-2027-01-03-moe-r4-n4-s1,4,4,Bifrost,10.22,46.04,57,14317971,Notification has been scheduled.
+fk-2027-01-03-moe-r5-n1-s1,5,1,Big Big Knight,10.76,15.01,54,14317972,Notification has been scheduled.
+fk-2027-01-03-moe-r5-n2-s1,5,2,Bemm River,12.30,54.88,46,14317973,Notification has been scheduled.
+fk-2027-01-03-moe-r3-n14-s1,3,14,Rockin Roller Nola,13.05,58.09,44,14317974,Notification has been scheduled.
+fk-2027-01-03-moe-r2-n11-s1,2,11,Scentrique,13.73,60.95,42,14317975,Notification has been scheduled.
+fk-2027-01-03-moe-r3-n9-s1,3,9,Heavy Is The Head,19.98,87.09,28,14317976,Notification has been scheduled.
+fk-2027-01-03-moe-r4-n3-s4,4,3,Stottydoesn'tknow,6.11,15.01,236,14317977,Notification has been scheduled.
+fk-2027-01-03-moe-r2-n6-s3,2,6,Thinkyahot,8.19,22.31,163,14317978,Notification has been scheduled.
+fk-2027-01-03-moe-r5-n3-s3,5,3,Can't Be Reel,8.29,22.60,161,14317979,Notification has been scheduled.
+fk-2027-01-03-moe-r7-n3-s3,7,3,Shotaro,9.68,26.40,134,14317980,Notification has been scheduled.
+fk-2027-01-03-moe-r8-n1-s3,8,1,Bit Of Shoosh,9.92,27.05,130,14317981,Notification has been scheduled.
+fk-2027-01-03-moe-r2-n5-s3,2,5,Soundwave,10.74,29.27,118,14317982,Notification has been scheduled.
+fk-2027-01-03-moe-r1-n7-s3,1,7,Seinfeld,10.99,29.96,115,14317983,Notification has been scheduled.
+fk-2027-01-03-moe-r6-n8-s3,6,8,Cherry Hills,11.73,31.97,106,14317984,Notification has been scheduled.
+fk-2027-01-03-moe-r1-n6-s3,1,6,Royal Business,11.90,32.45,104,14317985,Notification has been scheduled.
+fk-2027-01-03-moe-r3-n4-s3,3,4,Big Lap,11.95,32.57,104,14317986,Notification has been scheduled.
+fk-2027-01-03-moe-r7-n2-s3,7,2,Madesian,12.25,33.39,101,14317987,Notification has been scheduled.
+fk-2027-01-03-moe-r8-n4-s3,8,4,Lotta City,13.08,35.66,94,14317988,Notification has been scheduled.
+fk-2027-01-03-moe-r7-n5-s3,7,5,Set Me Free,13.24,36.09,92,14317989,Notification has been scheduled.
+fk-2027-01-03-moe-r8-n6-s3,8,6,Hook 'n' Spur,13.49,36.77,90,14317990,Notification has been scheduled.
+fk-2027-01-03-moe-r6-n2-s3,6,2,Les Braves,13.81,37.64,88,14317991,Notification has been scheduled.
+fk-2027-01-03-moe-r1-n13-s3,1,13,She's Astunnerarch,14.27,38.91,85,14317992,Notification has been scheduled.
+fk-2027-01-03-moe-r4-n1-s3,4,1,Mafee,14.90,40.63,81,14317993,Notification has been scheduled.
+fk-2027-01-03-moe-r6-n4-s3,6,4,Empressive Enuff,15.07,41.09,80,14317994,Notification has been scheduled.
+fk-2027-01-03-moe-r4-n4-s3,4,4,Bifrost,16.89,46.04,70,14317995,Notification has been scheduled.
+fk-2027-01-03-moe-r4-n3-s3,4,3,Stottydoesn'tknow,4.39,15.01,38,14317996,Notification has been scheduled.
+fk-2027-01-03-moe-r2-n6-s2,2,6,Thinkyahot,5.96,22.31,28,14317997,Notification has been scheduled.
+fk-2027-01-03-moe-r5-n3-s2,5,3,Can't Be Reel,6.05,22.60,28,14317998,Notification has been scheduled.
+fk-2027-01-03-moe-r7-n3-s2,7,3,Shotaro,7.12,26.40,24,14317999,Notification has been scheduled.
+fk-2027-01-03-moe-r8-n1-s2,8,1,Bit Of Shoosh,7.30,27.05,24,14318000,Notification has been scheduled.
+fk-2027-01-03-moe-r2-n5-s2,2,5,Soundwave,7.94,29.27,22,14318001,Notification has been scheduled.
+fk-2027-01-03-moe-r1-n7-s2,1,7,Seinfeld,8.14,29.96,21,14318002,Notification has been scheduled.
+fk-2027-01-03-moe-r3-n4-s2,3,4,Big Lap,8.89,32.57,20,14318003,Notification has been scheduled.
+fk-2027-01-03-moe-r6-n8-s2,6,8,Cherry Hills,8.71,31.97,20,14318004,Notification has been scheduled.
+fk-2027-01-03-moe-r1-n6-s2,1,6,Royal Business,8.85,32.45,19,14318005,Notification has been scheduled.
+fk-2027-01-03-moe-r7-n2-s2,7,2,Madesian,9.11,33.39,19,14318006,Notification has been scheduled.
+fk-2027-01-03-moe-r7-n5-s2,7,5,Set Me Free,9.89,36.09,18,14318007,Notification has been scheduled.
+fk-2027-01-03-moe-r8-n4-s2,8,4,Lotta City,9.78,35.66,18,14318008,Notification has been scheduled.
+fk-2027-01-03-moe-r8-n6-s2,8,6,Hook 'n' Spur,10.09,36.77,17,14318010,Notification has been scheduled.
+fk-2027-01-03-moe-r1-n13-s2,1,13,She's Astunnerarch,10.71,38.91,16,14318014,Notification has been scheduled.
+fk-2027-01-03-moe-r4-n1-s2,4,1,Mafee,11.21,40.63,16,14318015,Notification has been scheduled.
+fk-2027-01-03-moe-r4-n3-s2,4,3,Stottydoesn'tknow,4.00,15.01,16,14318016,Notification has been scheduled.
+fk-2027-01-03-moe-r6-n4-s2,6,4,Empressive Enuff,11.34,41.09,16,14318017,Notification has been scheduled.
+fk-2027-01-03-moe-r6-n2-s2,6,2,Les Braves,10.34,37.64,16,14318018,Notification has been scheduled.
+fk-2027-01-03-moe-r4-n4-s2,4,4,Bifrost,12.78,46.04,13,14318019,Notification has been scheduled.
+fk-2027-01-03-moe-r5-n2-s2,5,2,Bemm River,15.38,54.88,11,14318021,Notification has been scheduled.
+fk-2027-01-03-moe-r2-n11-s2,2,11,Scentrique,17.16,60.95,10,14318022,Notification has been scheduled.
+fk-2027-01-03-moe-r3-n14-s2,3,14,Rockin Roller Nola,16.31,58.09,10,14318023,Notification has been scheduled.
+fk-2027-01-03-moe-r3-n9-s2,3,9,Heavy Is The Head,24.98,87.09,6,14318024,Notification has been scheduled.
