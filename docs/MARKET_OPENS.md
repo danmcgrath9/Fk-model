@@ -413,3 +413,5 @@ How fast TAB cuts our opening bets (3% or more), same data:
 So the feed is not slow: the cuts have got faster. Overzone at Gilgandra had no order of ours on it and still went $3.50, $3.00 inside a minute, so it is
 not only our bets that move them. A second go at the cut price (0-10% under) lost 15u on 76u in Nov-Dec (69 bets, +16% against Betfair SP): too few to
 call, not a proven gain. Every second the bot saves is worth more than a lower minimum.
+
+- Moe (Sun 3 Jan) opened 2:40pm to 3:08pm Wed 30 Dec, one or two races every three to six minutes. Two bets, both in R5, $178 due, $0 on (cut inside ten seconds).
