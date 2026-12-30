@@ -1,0 +1,72 @@
+## coffs-harbour-20261230: 71 entries
+R1 Dream Invader            finish 1  SP 2.45  BSP 3.11
+R1 Another Bling            finish 2  SP 4.2  BSP 5.2
+R1 Nordic Star              finish 3  SP 2.9  BSP 3.05
+R1 Reconstructed            finish 4  SP 31  BSP 44.0
+R1 Snatch Artist            finish 5  SP 13  BSP 22.0
+R1 Gunshots                 finish 6  SP 31  BSP 99.5
+R1 Choosy                   finish 7  SP 21  BSP 48.0
+R1 Heza King                finish 8  SP 31  BSP 84.94
+R1 Glowing Mist             finish 9  SP 151  BSP 679.24
+R2 Vroom Bloom              finish 1  SP 6  BSP 7.67
+R2 Habib Albi               finish 2  SP 3.7  BSP 4.6
+R2 Omaha Bart               finish 3  SP 8  BSP 8.91
+R2 Kahina                   finish 4  SP 8.5  BSP 10.5
+R2 Sea Turtle               finish 5  SP 13  BSP 18.0
+R2 Kiwi Harmony             finish 6  SP 17  BSP 18.88
+R2 Sienna Of Brighton       finish 7  SP 18  BSP 27.0
+R2 Dynamic Diva             finish 8  SP 5  BSP 6.8
+R2 Roxolani                 finish 9  SP 26  BSP 36.07
+R2 Stainless Steel          finish 10  SP 41  BSP 44.0
+R2 Ember Strike             finish 11  SP 15  BSP 20.77
+R2 Lady Tuatara             finish 12  SP 101  BSP 423.01
+R2 Tilba Magic              finish 13  SP 101  BSP 320.0
+R3 Bollente Bella           finish 1  SP 1.75  BSP 1.78
+R3 Angel Stella Belle       finish 2  SP 51  BSP 84.0
+R3 Sneaky                   finish 3  SP 3.8  BSP 5.23
+R3 Napoleon Star            finish 4  SP 18  BSP 28.0
+R3 Yeszem                   finish 5  SP 5.5  BSP 7.65
+R3 Tahitian                 finish 6  SP 81  BSP 177.33
+R3 Think She's It           finish 7  SP 61  BSP 149.33
+R3 Graffiti Star            finish 8  SP 31  BSP 43.57
+R3 Politelyaskthewolf       finish 9  SP 81  BSP 224.0
+R3 Elton                    finish 10  SP 61  BSP 112.0
+R3 Cosmic Fun               finish 11  SP 101  BSP 422.75
+R3 Vidaloa                  finish 12  SP 91  BSP 158.67
+R4 Kingdom Undersiege       finish 1  SP 1.5  BSP 1.68
+R4 Lordster                 finish 2  SP 12  BSP 15.5
+R4 Fasvara                  finish 3  SP 3.5  BSP 4.31
+R4 Dis Is Heaven            finish 4  SP 11  BSP 13.46
+R4 Supreme Command          finish 5  SP 17  BSP 18.83
+R5 Highland Hustle          finish 1  SP 4.4  BSP 5.31
+R5 Prince Of Prophets       finish 2  SP 8  BSP 7.8
+R5 Zou Big Boy              finish 3  SP 7  BSP 9.4
+R5 Raised By Wolves         finish 4  SP 8.5  BSP 8.39
+R5 Monsieur Wolf            finish 5  SP 2.6  BSP 3.14
+R5 Spills                   finish 6  SP 10  BSP 14.78
+R5 Borjnord                 finish 7  SP 8.5  BSP 14.5
+R6 G'day Ausbred            finish 1  SP 2.7  BSP 2.74
+R6 Lord Seymour             finish 2  SP 7.5  BSP 9.31
+R6 Outoftheoffice           finish 3  SP 61  BSP 80.0
+R6 Antonucci                finish 4  SP 6  BSP 8.6
+R6 Real Mccoy               finish 5  SP 4.8  BSP 6.0
+R6 Meadowbrook              finish 6  SP 21  BSP 28.0
+R6 Soho Artist              finish 7  SP 101  BSP 232.31
+R6 Cool Az Aletta           finish 8  SP 26  BSP 44.0
+R6 Cook My Goose            finish 9  SP 51  BSP 119.61
+R6 Devious Mind             finish 10  SP 21  BSP 26.5
+R6 Nozomu                   finish 11  SP 7  BSP 9.8
+R6 Look At Mego             finish 12  SP 151  BSP 474.12
+R6 Redadel                  finish 13  SP 61  BSP 99.59
+R6 Be Someone               finish 14  SP 26  BSP 46.97
+R7 Miss Mercy               finish 1  SP 16  BSP 22.95
+R7 Plume                    finish 2  SP 7  BSP 8.5
+R7 Three Red Chooks         finish 3  SP 8  BSP 7.94
+R7 Evil Lover               finish 4  SP 12  BSP 19.12
+R7 Kuldar                   finish 5  SP 3  BSP 4.41
+R7 La Pelago                finish 6  SP 21  BSP 23.07
+R7 Mariemac                 finish 7  SP 21  BSP 23.08
+R7 Zouking                  finish 8  SP 4.6  BSP 3.97
+R7 Egotistic                finish 9  SP 9  BSP 12.35
+R7 El Qasabi                finish 10  SP 41  BSP 75.0
+R7 Exceed Me                finish 11  SP 31  BSP 42.15

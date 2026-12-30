@@ -1,0 +1,88 @@
+## bendigo-20261230: 87 entries
+R1 Shades Of Pink           finish 1  SP 6.5  BSP 7.98
+R1 Piperine                 finish 2  SP 2.9  BSP 3.38
+R1 Loveland Gap             finish 3  SP 12.0  BSP 18.0
+R1 Renecca                  finish 4  SP 5.5  BSP 5.6
+R1 Magic Jo                 finish 5  SP 10.0  BSP 9.61
+R1 Moe Phone Home           finish 6  SP 201.0  BSP 416.51
+R1 On A Profit              finish 7  SP 26.0  BSP 35.13
+R1 La Foret Belle           finish 8  SP 151.0  BSP 289.53
+R1 Convincing               finish 9  SP 5.5  BSP 7.37
+R1 Just Released            finish 10  SP 51.0  BSP 85.0
+R1 Darling Rose             finish 11  SP 10.0  BSP 11.55
+R1 Bon's Bounty             finish 12  SP 201.0  BSP 263.83
+R1 Northern Roar            finish 13  SP 71.0  BSP 120.0
+R2 Superior Dame            finish 1  SP 2.45  BSP 2.22
+R2 Point The Way            finish 2  SP 5.0  BSP 6.62
+R2 Admire France            finish 3  SP 17.0  BSP 19.0
+R2 Big Storm                finish 4  SP 14.0  BSP 21.13
+R2 Incontestable            finish 5  SP 10.0  BSP 16.55
+R2 Ferradura                finish 6  SP 101.0  BSP 280.0
+R2 Wyandra                  finish 7  SP 26.0  BSP 46.0
+R2 Whatittakes              finish 8  SP 26.0  BSP 42.09
+R2 Reign Capital            finish 9  SP 3.7  BSP 6.4
+R3 Hightailoutahere         finish 1  SP 4.0  BSP 5.01
+R3 Misneach                 finish 2  SP 6.5  BSP 7.2
+R3 Kokeshi                  finish 3  SP 3.3  BSP 3.52
+R3 Shouldacouldawooda       finish 4  SP 41.0  BSP 33.76
+R3 Sobine                   finish 5  SP 81.0  BSP 203.53
+R3 Vanvitelli               finish 6  SP 16.0  BSP 20.33
+R3 Lady From Karaka         finish 7  SP 18.0  BSP 20.71
+R3 Mistadeel                finish 8  SP 41.0  BSP 85.0
+R3 Russian Firebird         finish 9  SP 9.0  BSP 12.91
+R3 Source Of Delight        finish 10  SP 4.8  BSP 6.21
+R4 Prolific Angel           finish 1  SP 1.85  BSP 2.2
+R4 Precious Delight         finish 2  SP 8.5  BSP 14.26
+R4 True Lies                finish 3  SP 17.0  BSP 20.0
+R4 Spirited Dee             finish 4  SP 7.5  BSP 7.8
+R4 Sound System             finish 5  SP 5.0  BSP 6.35
+R4 Ubique                   finish 6  SP 26.0  BSP 60.0
+R4 Estate Agent             finish 7  SP 18.0  BSP 28.0
+R4 Magnus Maximus           finish 8  SP 19.0  BSP 36.0
+R4 Numbersneverseen         finish 9  SP 101.0  BSP 159.75
+R4 Cyclone Warning          finish 10  SP 151.0  BSP 377.1
+R4 Inscribed                finish 11  SP 101.0  BSP 302.39
+R5 Courvet                  finish 1  SP 2.3  BSP 3.2
+R5 Upolu                    finish 2  SP 6.0  BSP 7.81
+R5 Pinamilloy               finish 3  SP 2.5  BSP 2.24
+R5 Oyster Lane              finish 4  SP 12.0  BSP 18.1
+R5 Lift Net                 finish 5  SP 21.0  BSP 36.66
+R5 More Give It             finish 6  SP 61.0  BSP 109.1
+R5 Strangethingdesire       finish 7  SP 61.0  BSP 99.69
+R5 Alvin                    finish 8  SP 81.0  BSP 107.86
+R5 Some Chance              finish 9  SP 41.0  BSP 64.42
+R5 Gijima Gal               finish 10  SP 201.0  BSP 699.42
+R5 Dunnenkate Bro           finish 11  SP 101.0  BSP 308.56
+R5 Mastmira                 finish 12  SP 201.0  BSP 736.03
+R6 Tutto Finito             finish 1  SP 6.0  BSP 7.5
+R6 Orchid Sky               finish 2  SP 17.0  BSP 23.96
+R6 Yuuki                    finish 3  SP 4.2  BSP 4.4
+R6 French Accord            finish 4  SP 3.8  BSP 5.3
+R6 Gamadale Possum          finish 5  SP 81.0  BSP 163.43
+R6 Fileeta                  finish 6  SP 26.0  BSP 44.77
+R6 Spark                    finish 7  SP 2.4  BSP 2.72
+R7 Blue Light Disco         finish 1  SP 2.0  BSP 2.32
+R7 Gunz                     finish 2  SP 6.0  BSP 6.38
+R7 Golden Magnate           finish 3  SP 8.0  BSP 9.2
+R7 Strike Gold              finish 4  SP 81.0  BSP 170.0
+R7 Snappy Tycoon            finish 5  SP 91.0  BSP 130.0
+R7 Strong Box               finish 6  SP 21.0  BSP 36.61
+R7 Altruist                 finish 7  SP 51.0  BSP 60.0
+R7 Hetzendorf               finish 8  SP 151.0  BSP 254.22
+R7 Recycle King             finish 9  SP 15.0  BSP 26.46
+R7 Intimeofneed             finish 10  SP 11.0  BSP 12.5
+R7 Asawin                   finish 11  SP 41.0  BSP 70.0
+R7 Alzaro                   finish 12  SP 8.0  BSP 11.0
+R7 Up The Front             finish 13  SP 41.0  BSP 55.0
+R8 Power Of Time            finish 1  SP 4.8  BSP 5.53
+R8 Mongolian Eagle          finish 2  SP 2.15  BSP 2.26
+R8 Glam Award               finish 3  SP 11.0  BSP 14.65
+R8 The Bantam               finish 4  SP 12.0  BSP 13.67
+R8 Perfect Night            finish 5  SP 9.0  BSP 11.11
+R8 Exploit                  finish 6  SP 81.0  BSP 162.97
+R8 Alpine Point             finish 7  SP 15.0  BSP 21.83
+R8 The Negotiator           finish 8  SP 31.0  BSP 75.0
+R8 Olatunde                 finish 9  SP 18.0  BSP 29.0
+R8 Our Lone Star            finish 10  SP 41.0  BSP 80.0
+R8 Frozen Tide              finish 11  SP 61.0  BSP 131.12
+R8 Fenestella               finish 12  SP 16.0  BSP 21.05
