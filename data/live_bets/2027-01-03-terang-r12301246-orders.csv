@@ -1,0 +1,58 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2027-01-03,Terang,1,,10,All That And More,WIN,3.80,18.91,3.06,153,1 of 4,3.06u,3.15,opens under $4: edge 1.15
+2027-01-03,Terang,1,,10,All That And More,WIN,4.01,18.91,0.27,14,2 of 4,3.33u,3.15,
+2027-01-03,Terang,1,,10,All That And More,WIN,5.01,18.91,0.68,34,3 of 4,4.01u,3.15,
+2027-01-03,Terang,1,,10,All That And More,WIN,6.94,18.91,4.01,200,4 of 4,8.02u,3.15,opens $6.94+ (2.2x ours): stake doubled
+2027-01-03,Terang,1,,13,Victimised,WIN,9.55,43.13,1.23,62,1 of 3,1.23u,7.19,
+2027-01-03,Terang,1,,13,Victimised,WIN,11.94,43.13,0.28,14,2 of 3,1.51u,7.19,
+2027-01-03,Terang,1,,13,Victimised,WIN,15.82,43.13,1.51,76,3 of 3,3.02u,7.19,opens $15.82+ (2.2x ours): stake doubled
+2027-01-03,Terang,2,,9,Charlotte's Web,WIN,6.52,30.02,1.87,94,1 of 3,1.87u,5.00,
+2027-01-03,Terang,2,,9,Charlotte's Web,WIN,8.15,30.02,0.42,21,2 of 3,2.29u,5.00,
+2027-01-03,Terang,2,,9,Charlotte's Web,WIN,11.01,30.02,2.29,114,3 of 3,4.58u,5.00,opens $11.01+ (2.2x ours): stake doubled
+2027-01-03,Terang,2,,11,Kinky Mistress,WIN,10.10,45.51,1.15,57,1 of 3,1.15u,7.59,
+2027-01-03,Terang,2,,11,Kinky Mistress,WIN,12.62,45.51,0.27,14,2 of 3,1.42u,7.59,
+2027-01-03,Terang,2,,11,Kinky Mistress,WIN,16.69,45.51,1.42,71,3 of 3,2.84u,7.59,opens $16.69+ (2.2x ours): stake doubled
+2027-01-03,Terang,2,,12,Ravens Glow,WIN,9.95,44.87,1.17,58,1 of 3,1.17u,7.48,
+2027-01-03,Terang,2,,12,Ravens Glow,WIN,12.44,44.87,0.28,14,2 of 3,1.45u,7.48,
+2027-01-03,Terang,2,,12,Ravens Glow,WIN,16.46,44.87,1.45,72,3 of 3,2.90u,7.48,opens $16.46+ (2.2x ours): stake doubled
+2027-01-03,Terang,3,,11,Crafty Queen,WIN,11.49,51.44,1.00,50,1 of 2,1.00u,8.57,
+2027-01-03,Terang,3,,11,Crafty Queen,WIN,14.36,51.44,0.24,12,2 of 2,1.24u,8.57,
+2027-01-03,Terang,3,,7,The Pallet Man,WIN,3.42,17.11,3.51,176,1 of 4,3.51u,2.85,opens under $4: edge 1.15
+2027-01-03,Terang,3,,7,The Pallet Man,WIN,4.00,17.11,0.29,14,2 of 4,3.80u,2.85,
+2027-01-03,Terang,3,,7,The Pallet Man,WIN,4.51,17.11,0.76,38,3 of 4,4.56u,2.85,
+2027-01-03,Terang,3,,7,The Pallet Man,WIN,6.28,17.11,4.56,228,4 of 4,9.12u,2.85,opens $6.28+ (2.2x ours): stake doubled
+2027-01-03,Terang,3,,9,Wookeeta,WIN,10.35,46.58,1.12,56,1 of 3,1.12u,7.76,
+2027-01-03,Terang,3,,9,Wookeeta,WIN,12.94,46.58,0.27,14,2 of 3,1.39u,7.76,
+2027-01-03,Terang,3,,9,Wookeeta,WIN,17.08,46.58,1.39,70,3 of 3,2.78u,7.76,opens $17.08+ (2.2x ours): stake doubled
+2027-01-03,Terang,4,,3,Normandy Peace,WIN,6.09,28.13,2.02,101,1 of 3,2.02u,4.69,
+2027-01-03,Terang,4,,3,Normandy Peace,WIN,7.61,28.13,0.45,22,2 of 3,2.47u,4.69,
+2027-01-03,Terang,4,,3,Normandy Peace,WIN,10.32,28.13,2.47,124,3 of 3,4.94u,4.69,opens $10.32+ (2.2x ours): stake doubled
+2027-01-03,Terang,4,,9,Rose Velvet,WIN,5.73,26.53,2.17,108,1 of 3,2.17u,4.42,
+2027-01-03,Terang,4,,9,Rose Velvet,WIN,7.16,26.53,0.48,24,2 of 3,2.65u,4.42,
+2027-01-03,Terang,4,,9,Rose Velvet,WIN,9.73,26.53,2.65,132,3 of 3,5.30u,4.42,opens $9.73+ (2.2x ours): stake doubled
+2027-01-03,Terang,4,,2,Somebody Told Me,WIN,11.69,52.28,0.98,49,1 of 2,0.98u,8.71,
+2027-01-03,Terang,4,,2,Somebody Told Me,WIN,14.61,52.28,0.24,12,2 of 2,1.22u,8.71,
+2027-01-03,Terang,5,,10,Frosty Night,WIN,11.92,53.30,0.96,48,1 of 2,0.96u,8.88,
+2027-01-03,Terang,5,,10,Frosty Night,WIN,14.90,53.30,0.23,12,2 of 2,1.19u,8.88,
+2027-01-03,Terang,5,,9,Sotomayor,WIN,5.55,25.75,2.26,113,1 of 3,2.26u,4.29,
+2027-01-03,Terang,5,,9,Sotomayor,WIN,6.94,25.75,0.49,24,2 of 3,2.75u,4.29,
+2027-01-03,Terang,5,,9,Sotomayor,WIN,9.45,25.75,2.75,138,3 of 3,5.50u,4.29,opens $9.45+ (2.2x ours): stake doubled
+2027-01-03,Terang,5,,12,World Action,WIN,11.00,49.37,1.05,52,1 of 2,1.05u,8.23,
+2027-01-03,Terang,5,,12,World Action,WIN,13.75,49.37,0.25,12,2 of 2,1.30u,8.23,
+2027-01-03,Terang,6,,3,Mongolian Gobi,WIN,6.74,30.96,1.81,90,1 of 3,1.81u,5.16,
+2027-01-03,Terang,6,,3,Mongolian Gobi,WIN,8.43,30.96,0.40,20,2 of 3,2.21u,5.16,
+2027-01-03,Terang,6,,3,Mongolian Gobi,WIN,11.36,30.96,2.21,110,3 of 3,4.42u,5.16,opens $11.36+ (2.2x ours): stake doubled
+2027-01-03,Terang,6,,6,Vain Champagne,WIN,3.80,18.90,3.07,154,1 of 4,3.07u,3.15,opens under $4: edge 1.15
+2027-01-03,Terang,6,,6,Vain Champagne,WIN,4.01,18.90,0.27,14,2 of 4,3.34u,3.15,
+2027-01-03,Terang,6,,6,Vain Champagne,WIN,5.01,18.90,0.67,34,3 of 4,4.01u,3.15,
+2027-01-03,Terang,6,,6,Vain Champagne,WIN,6.93,18.90,4.01,200,4 of 4,8.02u,3.15,opens $6.93+ (2.2x ours): stake doubled
+2027-01-03,Terang,6,,4,Wintery,WIN,4.92,22.95,2.60,130,1 of 3,2.60u,3.82,
+2027-01-03,Terang,6,,4,Wintery,WIN,6.15,22.95,0.56,28,2 of 3,3.16u,3.82,
+2027-01-03,Terang,6,,4,Wintery,WIN,8.42,22.95,3.16,158,3 of 3,6.32u,3.82,opens $8.42+ (2.2x ours): stake doubled
+2027-01-03,Terang,7,,3,Bakersbend,WIN,8.63,39.17,1.37,68,1 of 3,1.37u,6.53,
+2027-01-03,Terang,7,,3,Bakersbend,WIN,10.79,39.17,0.32,16,2 of 3,1.69u,6.53,
+2027-01-03,Terang,7,,3,Bakersbend,WIN,14.37,39.17,1.69,84,3 of 3,3.38u,6.53,opens $14.37+ (2.2x ours): stake doubled
+2027-01-03,Terang,7,,1,The Daily Planet,WIN,11.24,50.39,1.03,52,1 of 2,1.03u,8.40,
+2027-01-03,Terang,7,,1,The Daily Planet,WIN,14.05,50.39,0.24,12,2 of 2,1.27u,8.40,
+2027-01-03,Terang,7,,2,Tudaya,WIN,11.17,50.10,1.03,52,1 of 2,1.03u,8.35,
+2027-01-03,Terang,7,,2,Tudaya,WIN,13.96,50.10,0.25,12,2 of 2,1.28u,8.35,

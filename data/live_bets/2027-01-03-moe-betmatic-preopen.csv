@@ -1,0 +1,68 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2027-01-03,Moe,1,,6,Royal Business,WIN,7.08,32.45,1.71,86,1 of 3,1.71u,5.41,
+2027-01-03,Moe,1,,6,Royal Business,WIN,8.85,32.45,0.38,19,2 of 3,2.09u,5.41,
+2027-01-03,Moe,1,,6,Royal Business,WIN,11.90,32.45,2.09,104,3 of 3,4.18u,5.41,opens $11.90+ (2.2x ours): stake doubled
+2027-01-03,Moe,1,,7,Seinfeld,WIN,6.51,29.96,1.88,94,1 of 3,1.88u,4.99,
+2027-01-03,Moe,1,,7,Seinfeld,WIN,8.14,29.96,0.42,21,2 of 3,2.30u,4.99,
+2027-01-03,Moe,1,,7,Seinfeld,WIN,10.99,29.96,2.30,115,3 of 3,4.60u,4.99,opens $10.99+ (2.2x ours): stake doubled
+2027-01-03,Moe,1,,13,She's Astunnerarch,WIN,8.57,38.91,1.38,69,1 of 3,1.38u,6.49,
+2027-01-03,Moe,1,,13,She's Astunnerarch,WIN,10.71,38.91,0.32,16,2 of 3,1.70u,6.49,
+2027-01-03,Moe,1,,13,She's Astunnerarch,WIN,14.27,38.91,1.70,85,3 of 3,3.40u,6.49,opens $14.27+ (2.2x ours): stake doubled
+2027-01-03,Moe,2,,11,Scentrique,WIN,13.73,60.95,0.83,42,1 of 2,0.83u,10.16,
+2027-01-03,Moe,2,,11,Scentrique,WIN,17.16,60.95,0.20,10,2 of 2,1.03u,10.16,
+2027-01-03,Moe,2,,5,Soundwave,WIN,6.35,29.27,1.93,96,1 of 3,1.93u,4.88,
+2027-01-03,Moe,2,,5,Soundwave,WIN,7.94,29.27,0.43,22,2 of 3,2.36u,4.88,
+2027-01-03,Moe,2,,5,Soundwave,WIN,10.74,29.27,2.36,118,3 of 3,4.72u,4.88,opens $10.74+ (2.2x ours): stake doubled
+2027-01-03,Moe,2,,6,Thinkyahot,WIN,4.77,22.31,2.69,134,1 of 3,2.69u,3.72,
+2027-01-03,Moe,2,,6,Thinkyahot,WIN,5.96,22.31,0.57,28,2 of 3,3.26u,3.72,
+2027-01-03,Moe,2,,6,Thinkyahot,WIN,8.19,22.31,3.26,163,3 of 3,6.52u,3.72,opens $8.19+ (2.2x ours): stake doubled
+2027-01-03,Moe,3,,4,Big Lap,WIN,7.11,32.57,1.70,85,1 of 3,1.70u,5.43,
+2027-01-03,Moe,3,,4,Big Lap,WIN,8.89,32.57,0.39,20,2 of 3,2.09u,5.43,
+2027-01-03,Moe,3,,4,Big Lap,WIN,11.95,32.57,2.09,104,3 of 3,4.18u,5.43,opens $11.95+ (2.2x ours): stake doubled
+2027-01-03,Moe,3,,9,Heavy Is The Head,WIN,19.98,87.09,0.56,28,1 of 2,0.56u,14.52,
+2027-01-03,Moe,3,,9,Heavy Is The Head,WIN,24.98,87.09,0.13,6,2 of 2,0.69u,14.52,
+2027-01-03,Moe,3,,14,Rockin Roller Nola,WIN,13.05,58.09,0.87,44,1 of 2,0.87u,9.68,
+2027-01-03,Moe,3,,14,Rockin Roller Nola,WIN,16.31,58.09,0.21,10,2 of 2,1.08u,9.68,
+2027-01-03,Moe,4,,4,Bifrost,WIN,10.22,46.04,1.14,57,1 of 3,1.14u,7.67,
+2027-01-03,Moe,4,,4,Bifrost,WIN,12.78,46.04,0.26,13,2 of 3,1.40u,7.67,
+2027-01-03,Moe,4,,4,Bifrost,WIN,16.89,46.04,1.40,70,3 of 3,2.80u,7.67,opens $16.89+ (2.2x ours): stake doubled
+2027-01-03,Moe,4,,1,Mafee,WIN,8.97,40.63,1.31,66,1 of 3,1.31u,6.77,
+2027-01-03,Moe,4,,1,Mafee,WIN,11.21,40.63,0.31,16,2 of 3,1.62u,6.77,
+2027-01-03,Moe,4,,1,Mafee,WIN,14.90,40.63,1.62,81,3 of 3,3.24u,6.77,opens $14.90+ (2.2x ours): stake doubled
+2027-01-03,Moe,4,,3,Stottydoesn'tknow,WIN,3.32,15.01,3.63,182,1 of 4,3.63u,2.77,EARLY: $15 or shorter only; opens under $4: edge 1.15
+2027-01-03,Moe,4,,3,Stottydoesn'tknow,WIN,4.00,15.01,0.33,16,2 of 4,3.96u,2.77,EARLY: $15 or shorter only
+2027-01-03,Moe,4,,3,Stottydoesn'tknow,WIN,4.39,15.01,0.76,38,3 of 4,4.72u,2.77,EARLY: $15 or shorter only
+2027-01-03,Moe,4,,3,Stottydoesn'tknow,WIN,6.11,15.01,4.72,236,4 of 4,9.44u,2.77,EARLY: $15 or shorter only; opens $6.11+ (2.2x ours): stake doubled
+2027-01-03,Moe,5,,2,Bemm River,WIN,12.30,54.88,0.93,46,1 of 2,0.93u,9.15,
+2027-01-03,Moe,5,,2,Bemm River,WIN,15.38,54.88,0.22,11,2 of 2,1.15u,9.15,
+2027-01-03,Moe,5,,1,Big Big Knight,WIN,10.76,15.01,1.08,54,1 of 1,1.08u,8.06,EARLY: $15 or shorter only
+2027-01-03,Moe,5,,3,Can't Be Reel,WIN,4.84,22.60,2.65,132,1 of 3,2.65u,3.77,
+2027-01-03,Moe,5,,3,Can't Be Reel,WIN,6.05,22.60,0.57,28,2 of 3,3.22u,3.77,
+2027-01-03,Moe,5,,3,Can't Be Reel,WIN,8.29,22.60,3.22,161,3 of 3,6.44u,3.77,opens $8.29+ (2.2x ours): stake doubled
+2027-01-03,Moe,6,,8,Cherry Hills,WIN,6.97,31.97,1.74,87,1 of 3,1.74u,5.33,
+2027-01-03,Moe,6,,8,Cherry Hills,WIN,8.71,31.97,0.39,20,2 of 3,2.13u,5.33,
+2027-01-03,Moe,6,,8,Cherry Hills,WIN,11.73,31.97,2.13,106,3 of 3,4.26u,5.33,opens $11.73+ (2.2x ours): stake doubled
+2027-01-03,Moe,6,,4,Empressive Enuff,WIN,9.07,41.09,1.29,64,1 of 3,1.29u,6.85,
+2027-01-03,Moe,6,,4,Empressive Enuff,WIN,11.34,41.09,0.31,16,2 of 3,1.60u,6.85,
+2027-01-03,Moe,6,,4,Empressive Enuff,WIN,15.07,41.09,1.60,80,3 of 3,3.20u,6.85,opens $15.07+ (2.2x ours): stake doubled
+2027-01-03,Moe,6,,2,Les Braves,WIN,8.27,37.64,1.43,72,1 of 3,1.43u,6.27,
+2027-01-03,Moe,6,,2,Les Braves,WIN,10.34,37.64,0.33,16,2 of 3,1.76u,6.27,
+2027-01-03,Moe,6,,2,Les Braves,WIN,13.81,37.64,1.76,88,3 of 3,3.52u,6.27,opens $13.81+ (2.2x ours): stake doubled
+2027-01-03,Moe,7,,2,Madesian,WIN,7.29,33.39,1.65,82,1 of 3,1.65u,5.56,
+2027-01-03,Moe,7,,2,Madesian,WIN,9.11,33.39,0.38,19,2 of 3,2.03u,5.56,
+2027-01-03,Moe,7,,2,Madesian,WIN,12.25,33.39,2.03,101,3 of 3,4.06u,5.56,opens $12.25+ (2.2x ours): stake doubled
+2027-01-03,Moe,7,,5,Set Me Free,WIN,7.91,36.09,1.50,75,1 of 3,1.50u,6.02,
+2027-01-03,Moe,7,,5,Set Me Free,WIN,9.89,36.09,0.35,18,2 of 3,1.85u,6.02,
+2027-01-03,Moe,7,,5,Set Me Free,WIN,13.24,36.09,1.85,92,3 of 3,3.70u,6.02,opens $13.24+ (2.2x ours): stake doubled
+2027-01-03,Moe,7,,3,Shotaro,WIN,5.70,26.40,2.19,110,1 of 3,2.19u,4.40,
+2027-01-03,Moe,7,,3,Shotaro,WIN,7.12,26.40,0.48,24,2 of 3,2.67u,4.40,
+2027-01-03,Moe,7,,3,Shotaro,WIN,9.68,26.40,2.67,134,3 of 3,5.34u,4.40,opens $9.68+ (2.2x ours): stake doubled
+2027-01-03,Moe,8,,1,Bit Of Shoosh,WIN,5.84,27.05,2.12,106,1 of 3,2.12u,4.51,
+2027-01-03,Moe,8,,1,Bit Of Shoosh,WIN,7.30,27.05,0.47,24,2 of 3,2.59u,4.51,
+2027-01-03,Moe,8,,1,Bit Of Shoosh,WIN,9.92,27.05,2.59,130,3 of 3,5.18u,4.51,opens $9.92+ (2.2x ours): stake doubled
+2027-01-03,Moe,8,,6,Hook 'n' Spur,WIN,8.07,36.77,1.47,74,1 of 3,1.47u,6.13,
+2027-01-03,Moe,8,,6,Hook 'n' Spur,WIN,10.09,36.77,0.34,17,2 of 3,1.81u,6.13,
+2027-01-03,Moe,8,,6,Hook 'n' Spur,WIN,13.49,36.77,1.81,90,3 of 3,3.62u,6.13,opens $13.49+ (2.2x ours): stake doubled
+2027-01-03,Moe,8,,4,Lotta City,WIN,7.82,35.66,1.53,76,1 of 3,1.53u,5.94,
+2027-01-03,Moe,8,,4,Lotta City,WIN,9.78,35.66,0.35,18,2 of 3,1.88u,5.94,
+2027-01-03,Moe,8,,4,Lotta City,WIN,13.08,35.66,1.88,94,3 of 3,3.76u,5.94,opens $13.08+ (2.2x ours): stake doubled

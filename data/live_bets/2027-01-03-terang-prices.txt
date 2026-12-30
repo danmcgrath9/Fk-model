@@ -1,0 +1,97 @@
+# Terang Sun 3 Jan, official going, final fields; no market yet; PROVISIONAL: 13 runners without a rider; NEW VENUE, SENT (the model has 48 races at this venue, 0 since the 3 Jun holdout)
+1, Tony's Pony, 0, 0
+1, Enduring Miss, 0, 0
+1, Patrol Leader, 0, 0
+1, Eclair Blossom, SCR
+1, All That And More, 0, 0
+1, Knocker Knocker, 0, 0
+1, Spanish Royal, 0, 0
+1, Victimised, 0, 0
+1, Awesome Thinker, 0, 0
+1, Volting In, 0, 0
+1, Iron Pyrite, 0, 0
+1, Taema, SCR
+1, Larkfield, 0, 0
+1, Tiger One, 0, 0
+1, Written Wand, 0, 0
+2, Tycoonette, 0, 0
+2, Charlotte's Web, 0, 0
+2, Just Like Jagger, 0, 0
+2, Mag Max, SCR
+2, Malawi Man, SCR
+2, Tamwood, 0, 0
+2, Ravens Glow, 0, 0
+2, Chichi Shindig, 0, 0
+2, Kenya Win, 0, 0
+2, Detective Gus, 0, 0
+2, Sayyidat Al Noor, 0, 0
+2, Kinky Mistress, 0, 0
+2, Parak, 0, 0
+2, Rebel's Legacy, 0, 0
+2, Inthepink, 0, 0
+2, Mongolian Vulture, 0, 0
+3, Crafty Queen, 0, 0
+3, Keepy Uppy, 0, 0
+3, Tear Apart, 0, 0
+3, Ambisaam, 0, 0
+3, Tycoon Iggy, 0, 0
+3, Upcoming, 0, 0
+3, Enzo Charley, 0, 0
+3, Just Curious, 0, 0
+3, The Pallet Man, 0, 0
+3, Trigger Warning, 0, 0
+3, Istvan, 0, 0
+3, Dame Of Romance, 0, 0
+3, Wookeeta, 0, 0
+4, Duhlata, 0, 0
+4, High Altitude, 0, 0
+4, Harry Devil, 0, 0
+4, Reel Latino, 0, 0
+4, Rose Velvet, 0, 0
+4, Good Lordy Me, SCR
+4, Parkrun, 0, 0
+4, Sweater Girl, 0, 0
+4, Littlebitcheeky, 0, 0
+4, Belle Flamme, 0, 0
+4, I Believe I Belong, 0, 0
+4, Somebody Told Me, 0, 0
+4, Normandy Peace, 0, 0
+5, World Action, 0, 0
+5, Hell's Itch, 0, 0
+5, Lucky Compass, SCR
+5, Count Of Anjou, SCR
+5, Network Error, 0, 0
+5, Crackle 'n' Burn, 0, 0
+5, Don't Say No Mikki, 0, 0
+5, Liberty Rae, 0, 0
+5, Koyuga Breeze, 0, 0
+5, Express Guard, SCR
+5, Bruzani, 0, 0
+5, Kilmer, 0, 0
+5, Frosty Night, 0, 0
+5, Sotomayor, 0, 0
+5, Celestial Option, 0, 0
+5, Hellish Lee, 0, 0
+5, Charlecote Mill, SCR
+5, Krasnoludek, 0, 0
+6, Francine, 0, 0
+6, Celsius Star, 0, 0
+6, Pano's Pride, 0, 0
+6, Full Credit, 0, 0
+6, Vain Champagne, 0, 0
+6, Shout Me, 0, 0
+6, Wintery, 0, 0
+6, Mongolian Gobi, 0, 0
+7, Fashion Fighter, 0, 0
+7, Imminent Storm, 0, 0
+7, I'mfallinforyou, 0, 0
+7, Ginger Sweet, 0, 0
+7, Bakersbend, 0, 0
+7, Misty Emotions, 0, 0
+7, Immortal Justice, 0, 0
+7, Winning Toast, 0, 0
+7, The Daily Planet, 0, 0
+7, Gold Gladiator, 0, 0
+7, Tudaya, 0, 0
+7, Lady Colonist, 0, 0
+7, Bertrand, 0, 0

@@ -1,0 +1,96 @@
+1|8|Tony's Pony|False|False
+1|11|Enduring Miss|False|False
+1|5|Patrol Leader|False|False
+1|16|Eclair Blossom|True|False
+1|10|All That And More|False|False
+1|3|Knocker Knocker|False|False
+1|12|Spanish Royal|False|False
+1|13|Victimised|False|False
+1|1|Awesome Thinker|False|False
+1|9|Volting In|False|False
+1|2|Iron Pyrite|False|False
+1|15|Taema|True|False
+1|4|Larkfield|False|False
+1|7|Tiger One|False|False
+1|14|Written Wand|False|False
+2|14|Tycoonette|False|False
+2|9|Charlotte's Web|False|False
+2|4|Just Like Jagger|False|False
+2|16|Mag Max|True|False
+2|15|Malawi Man|True|False
+2|8|Tamwood|False|False
+2|12|Ravens Glow|False|False
+2|1|Chichi Shindig|False|False
+2|10|Kenya Win|False|False
+2|2|Detective Gus|False|False
+2|13|Sayyidat Al Noor|False|False
+2|11|Kinky Mistress|False|False
+2|6|Parak|False|False
+2|7|Rebel's Legacy|False|False
+2|3|Inthepink|False|False
+2|5|Mongolian Vulture|False|False
+3|11|Crafty Queen|False|False
+3|2|Keepy Uppy|False|False
+3|3|Tear Apart|False|False
+3|10|Ambisaam|False|False
+3|4|Tycoon Iggy|False|False
+3|5|Upcoming|False|False
+3|1|Enzo Charley|False|False
+3|12|Just Curious|False|False
+3|7|The Pallet Man|False|False
+3|8|Trigger Warning|False|False
+3|6|Istvan|False|False
+3|13|Dame Of Romance|False|False
+3|9|Wookeeta|False|False
+4|12|Duhlata|False|False
+4|11|High Altitude|False|False
+4|1|Harry Devil|False|False
+4|7|Reel Latino|False|False
+4|9|Rose Velvet|False|False
+4|13|Good Lordy Me|True|False
+4|4|Parkrun|False|False
+4|10|Sweater Girl|False|False
+4|5|Littlebitcheeky|False|False
+4|8|Belle Flamme|False|False
+4|6|I Believe I Belong|False|False
+4|2|Somebody Told Me|False|False
+4|3|Normandy Peace|False|False
+5|12|World Action|False|False
+5|6|Hell's Itch|False|False
+5|17|Lucky Compass|True|False
+5|18|Count Of Anjou|True|False
+5|14|Network Error|False|False
+5|5|Crackle 'n' Burn|False|False
+5|1|Don't Say No Mikki|False|False
+5|13|Liberty Rae|False|False
+5|7|Koyuga Breeze|False|False
+5|16|Express Guard|True|False
+5|3|Bruzani|False|False
+5|2|Kilmer|False|False
+5|10|Frosty Night|False|False
+5|9|Sotomayor|False|False
+5|4|Celestial Option|False|False
+5|11|Hellish Lee|False|False
+5|15|Charlecote Mill|True|False
+5|8|Krasnoludek|False|False
+6|8|Francine|False|False
+6|1|Celsius Star|False|False
+6|5|Pano's Pride|False|False
+6|2|Full Credit|False|False
+6|6|Vain Champagne|False|False
+6|7|Shout Me|False|False
+6|4|Wintery|False|False
+6|3|Mongolian Gobi|False|False
+7|7|Fashion Fighter|False|False
+7|5|Imminent Storm|False|False
+7|9|I'mfallinforyou|False|False
+7|13|Ginger Sweet|False|False
+7|3|Bakersbend|False|False
+7|11|Misty Emotions|False|False
+7|12|Immortal Justice|False|False
+7|6|Winning Toast|False|False
+7|1|The Daily Planet|False|False
+7|8|Gold Gladiator|False|False
+7|2|Tudaya|False|False
+7|10|Lady Colonist|False|False
+7|4|Bertrand|False|False

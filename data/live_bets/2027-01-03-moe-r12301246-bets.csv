@@ -1,0 +1,8 @@
+race,race_id,horse,plan,price,price_now,open,fk_open,tab_open,model_price,value,angles,stake,hurdle,result,returned
+1,MOE_030127_1,Seinfeld,top_pick,0.0,0.0,0.0,,,4.99,-1.0,Already run to today's class,1.0,no,,
+2,MOE_030127_2,Thinkyahot,top_pick,0.0,0.0,0.0,,,3.72,-1.0,Already run to today's class,1.0,no,,
+4,MOE_030127_4,Stottydoesn'tknow,top_pick,0.0,0.0,0.0,,,2.77,-1.0,; EARLY ONLY: bet near the open,1.0,no,,
+5,MOE_030127_5,Can't Be Reel,top_pick,0.0,0.0,0.0,,,3.77,-1.0,"Already run to today's class; Third-up, improving",1.0,no,,
+6,MOE_030127_6,Cherry Hills,top_pick,0.0,0.0,0.0,,,5.33,-1.0,,1.0,no,,
+7,MOE_030127_7,Shotaro,top_pick,0.0,0.0,0.0,,,4.4,-1.0,,1.0,no,,
+8,MOE_030127_8,Bit Of Shoosh,top_pick,0.0,0.0,0.0,,,4.51,-1.0,Beaten by the pace last start; Already run to today's class,1.0,no,,

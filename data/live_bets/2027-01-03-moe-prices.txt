@@ -1,0 +1,101 @@
+# Moe Sun 3 Jan, official going, final fields; no market yet; PROVISIONAL: 12 runners without a rider
+1, Marquisard, 0, 0
+1, Golden Mask, 0, 0
+1, Highland Storm, 0, 0
+1, Ashoka Tano, 0, 0
+1, Wizardess, 0, 0
+1, Doppio, 0, 0
+1, Rough Act, 0, 0
+1, She's Astunnerarch, 0, 0
+1, Hansard, 0, 0
+1, Erupt, 0, 0
+1, Seinfeld, 0, 0
+1, Royal Business, 0, 0
+1, Tequila's Bro, 0, 0
+1, Gordacious, 0, 0
+2, All Chips In, SCR
+2, Dempsey, 0, 0
+2, Admire Mercury, 0, 0
+2, Soundwave, 0, 0
+2, Foxalation, 0, 0
+2, Sweet Champagne, 0, 0
+2, Chauhan, 0, 0
+2, Scentrique, 0, 0
+2, Thinkyahot, 0, 0
+2, Setfortakeoff, 0, 0
+2, Hammer Head, 0, 0
+2, South Yarra Miss, 0, 0
+2, On Fire Zachariah, 0, 0
+2, Mooz 'n' Steeny, 0, 0
+2, Cosmic Snitz, 0, 0
+3, San Pueblo, 0, 0
+3, Welcometodetroit, SCR
+3, Pjanoo, SCR
+3, Krebs, 0, 0
+3, Help Her Wedgey, 0, 0
+3, Givemeyourhandlove, SCR
+3, Heavy Is The Head, 0, 0
+3, Honky Dory, SCR
+3, Nedhammer Hen, 0, 0
+3, Res Mira, 0, 0
+3, Big Lap, 0, 0
+3, Li'l Tugs, 0, 0
+3, Portsea Pier, 0, 0
+3, Pure Pace, 0, 0
+3, Rockin Roller Nola, 0, 0
+3, Lumination, 0, 0
+3, Peachy Keen, 0, 0
+4, Bifrost, 0, 0
+4, Over Shady, 0, 0
+4, Mafee, 0, 0
+4, Dapper Darri, 0, 0
+4, Eye Succeed, 0, 0
+4, Stahnado, 0, 0
+4, Lake Gillear, 0, 0
+4, Stottydoesn'tknow, 0, 0
+5, Distant Dream, 0, 0
+5, Big Big Knight, 0, 0
+5, Royal Hill, 0, 0
+5, Never A Thought, 0, 0
+5, Vanlee, 0, 0
+5, Ulfberht, 0, 0
+5, Inner Thoughts, 0, 0
+5, Zouie, 0, 0
+5, Can't Be Reel, 0, 0
+5, Twister, 0, 0
+5, Bemm River, 0, 0
+5, My Bonnie Lassie, 0, 0
+6, Vail Mountain, 0, 0
+6, Empressive Enuff, 0, 0
+6, Street Conqueror, 0, 0
+6, Buzitup, 0, 0
+6, Bleak Mid Winter, 0, 0
+6, Les Braves, 0, 0
+6, Doc's Nipper, 0, 0
+6, Salarae, 0, 0
+6, Oak Park Mia, 0, 0
+6, Cherry Hills, 0, 0
+6, Announced Speed, 0, 0
+7, Aseventy Seven, 0, 0
+7, The Englishman, 0, 0
+7, Gymkhana, 0, 0
+7, Sacredarro, 0, 0
+7, Winter Grace, 0, 0
+7, Preservator, 0, 0
+7, Diggers Aim, 0, 0
+7, Shotaro, 0, 0
+7, Brighthill, 0, 0
+7, Madesian, 0, 0
+7, Set Me Free, 0, 0
+8, Lottaroc, 0, 0
+8, Grand Sage, 0, 0
+8, Hey Bella, 0, 0
+8, Sara's Rocket, 0, 0
+8, Bit Of Shoosh, 0, 0
+8, Hook 'n' Spur, 0, 0
+8, Dr Davinci, 0, 0
+8, Ngongotaha, 0, 0
+8, So You Excel, 0, 0
+8, Lotta City, 0, 0
+8, Brickendon, 0, 0
+8, Epeiric, 0, 0

@@ -1,0 +1,100 @@
+1|4|Marquisard|False|False
+1|2|Golden Mask|False|False
+1|12|Highland Storm|False|False
+1|10|Ashoka Tano|False|False
+1|14|Wizardess|False|False
+1|11|Doppio|False|False
+1|5|Rough Act|False|False
+1|13|She's Astunnerarch|False|False
+1|3|Hansard|False|False
+1|1|Erupt|False|False
+1|7|Seinfeld|False|False
+1|6|Royal Business|False|False
+1|9|Tequila's Bro|False|False
+1|8|Gordacious|False|False
+2|15|All Chips In|True|False
+2|3|Dempsey|False|False
+2|1|Admire Mercury|False|False
+2|5|Soundwave|False|False
+2|4|Foxalation|False|False
+2|12|Sweet Champagne|False|False
+2|2|Chauhan|False|False
+2|11|Scentrique|False|False
+2|6|Thinkyahot|False|False
+2|13|Setfortakeoff|False|False
+2|8|Hammer Head|False|False
+2|14|South Yarra Miss|False|False
+2|10|On Fire Zachariah|False|False
+2|9|Mooz 'n' Steeny|False|False
+2|7|Cosmic Snitz|False|False
+3|3|San Pueblo|False|False
+3|18|Welcometodetroit|True|False
+3|17|Pjanoo|True|False
+3|1|Krebs|False|False
+3|10|Help Her Wedgey|False|False
+3|15|Givemeyourhandlove|True|False
+3|9|Heavy Is The Head|False|False
+3|16|Honky Dory|True|False
+3|2|Nedhammer Hen|False|False
+3|7|Res Mira|False|False
+3|4|Big Lap|False|False
+3|11|Li'l Tugs|False|False
+3|5|Portsea Pier|False|False
+3|6|Pure Pace|False|False
+3|14|Rockin Roller Nola|False|False
+3|12|Lumination|False|False
+3|13|Peachy Keen|False|False
+4|4|Bifrost|False|False
+4|7|Over Shady|False|False
+4|1|Mafee|False|False
+4|2|Dapper Darri|False|False
+4|8|Eye Succeed|False|False
+4|5|Stahnado|False|False
+4|6|Lake Gillear|False|False
+4|3|Stottydoesn'tknow|False|False
+5|12|Distant Dream|False|False
+5|1|Big Big Knight|False|False
+5|5|Royal Hill|False|False
+5|8|Never A Thought|False|False
+5|9|Vanlee|False|False
+5|6|Ulfberht|False|False
+5|11|Inner Thoughts|False|False
+5|10|Zouie|False|False
+5|3|Can't Be Reel|False|False
+5|4|Twister|False|False
+5|2|Bemm River|False|False
+5|7|My Bonnie Lassie|False|False
+6|1|Vail Mountain|False|False
+6|4|Empressive Enuff|False|False
+6|5|Street Conqueror|False|False
+6|3|Buzitup|False|False
+6|7|Bleak Mid Winter|False|False
+6|2|Les Braves|False|False
+6|6|Doc's Nipper|False|False
+6|10|Salarae|False|False
+6|9|Oak Park Mia|False|False
+6|8|Cherry Hills|False|False
+6|11|Announced Speed|False|False
+7|4|Aseventy Seven|False|False
+7|8|The Englishman|False|False
+7|9|Gymkhana|False|False
+7|1|Sacredarro|False|False
+7|6|Winter Grace|False|False
+7|11|Preservator|False|False
+7|10|Diggers Aim|False|False
+7|3|Shotaro|False|False
+7|7|Brighthill|False|False
+7|2|Madesian|False|False
+7|5|Set Me Free|False|False
+8|9|Lottaroc|False|False
+8|12|Grand Sage|False|False
+8|3|Hey Bella|False|False
+8|7|Sara's Rocket|False|False
+8|1|Bit Of Shoosh|False|False
+8|6|Hook 'n' Spur|False|False
+8|2|Dr Davinci|False|False
+8|8|Ngongotaha|False|False
+8|11|So You Excel|False|False
+8|4|Lotta City|False|False
+8|5|Brickendon|False|False
+8|10|Epeiric|False|False
