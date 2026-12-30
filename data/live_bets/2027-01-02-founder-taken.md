@@ -8,3 +8,4 @@
 - Wed 30 Dec, 9:51am (his TAB ticket): Military Tycoon (Eagle Farm R4, no. 8) $120 at $3.10, collects $372. An ANTHONY DON FOLLOW, not a model bet: we rate it $6.54,
   minimum $9.56; it opened $6. Same race as Better Not Slip ($86 at $9.00, a model bet): Military Tycoon wins = +$166, neither = -$206; Better Not Slip wins = +$568 less
   TAB's deduction for the runners scratched since that bet (Without Parallel was about $4).
+- Randwick R6 Cardamom: taken by hand at $2.70 after the open was missed (his message, about 12:34pm Wed 30 Dec); stake not given yet. Under the model's $3.14 minimum, so his own bet, not a model bet.
