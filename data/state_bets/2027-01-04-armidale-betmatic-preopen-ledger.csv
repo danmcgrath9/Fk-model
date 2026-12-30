@@ -1,0 +1,62 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-04-armidale-r5-n2-s1,5,2,Mongolian Master,3.12,15.68,198,14318148,Notification has been scheduled.
+fk-2027-01-04-armidale-r4-n4-s1,4,4,Graffanna,3.98,19.79,144,14318149,Notification has been scheduled.
+fk-2027-01-04-armidale-r2-n1-s1,2,1,Watermelon,4.87,22.72,132,14318150,Notification has been scheduled.
+fk-2027-01-04-armidale-r7-n4-s1,7,4,Mossrocket,5.36,24.90,118,14318151,Notification has been scheduled.
+fk-2027-01-04-armidale-r7-n1-s1,7,1,Magurtz,5.41,25.12,116,14318152,Notification has been scheduled.
+fk-2027-01-04-armidale-r3-n4-s1,3,4,Expanding Power,5.93,27.43,104,14318153,Notification has been scheduled.
+fk-2027-01-04-armidale-r1-n2-s1,1,2,Heligan,5.96,27.58,103,14318154,Notification has been scheduled.
+fk-2027-01-04-armidale-r2-n3-s1,2,3,Turn Left,6.68,30.70,91,14318155,Notification has been scheduled.
+fk-2027-01-04-armidale-r1-n5-s1,1,5,Stryke An Icon,6.72,30.87,90,14318156,Notification has been scheduled.
+fk-2027-01-04-armidale-r4-n2-s1,4,2,Perfect Force,6.96,31.94,87,14318157,Notification has been scheduled.
+fk-2027-01-04-armidale-r5-n3-s1,5,3,Beyond The Sky,7.13,32.68,84,14318158,Notification has been scheduled.
+fk-2027-01-04-armidale-r6-n5-s1,6,5,Major Makeover,7.21,15.01,84,14318159,Notification has been scheduled.
+fk-2027-01-04-armidale-r6-n3-s1,6,3,Orsum,7.86,35.86,76,14318160,Notification has been scheduled.
+fk-2027-01-04-armidale-r7-n2-s1,7,2,Avido,8.11,36.94,74,14318161,Notification has been scheduled.
+fk-2027-01-04-armidale-r6-n9-s1,6,9,Hoo Haa,8.58,38.98,68,14318162,Notification has been scheduled.
+fk-2027-01-04-armidale-r3-n1-s1,3,1,Spellecast,8.99,40.76,66,14318163,Notification has been scheduled.
+fk-2027-01-04-armidale-r2-n9-s1,2,9,Tycoon Lad,9.95,44.85,58,14318164,Notification has been scheduled.
+fk-2027-01-04-armidale-r5-n1-s1,5,1,Master Gee,11.00,49.37,52,14318165,Notification has been scheduled.
+fk-2027-01-04-armidale-r3-n5-s1,3,5,Idol Bye,12.13,54.18,47,14318166,Notification has been scheduled.
+fk-2027-01-04-armidale-r1-n8-s1,1,8,Nautical Twilight,12.43,55.43,46,14318167,Notification has been scheduled.
+fk-2027-01-04-armidale-r4-n6-s1,4,6,Discreet Lady,22.58,97.81,24,14318168,Notification has been scheduled.
+fk-2027-01-04-armidale-r5-n2-s4,5,2,Mongolian Master,5.76,15.68,244,14318169,Notification has been scheduled.
+fk-2027-01-04-armidale-r4-n4-s4,4,4,Graffanna,7.26,19.79,190,14318170,Notification has been scheduled.
+fk-2027-01-04-armidale-r2-n1-s3,2,1,Watermelon,8.33,22.72,160,14318171,Notification has been scheduled.
+fk-2027-01-04-armidale-r7-n4-s3,7,4,Mossrocket,9.14,24.90,143,14318172,Notification has been scheduled.
+fk-2027-01-04-armidale-r7-n1-s3,7,1,Magurtz,9.22,25.12,142,14318173,Notification has been scheduled.
+fk-2027-01-04-armidale-r3-n4-s3,3,4,Expanding Power,10.06,27.43,127,14318174,Notification has been scheduled.
+fk-2027-01-04-armidale-r1-n2-s3,1,2,Heligan,10.12,27.58,126,14318175,Notification has been scheduled.
+fk-2027-01-04-armidale-r2-n3-s3,2,3,Turn Left,11.26,30.70,112,14318176,Notification has been scheduled.
+fk-2027-01-04-armidale-r1-n5-s3,1,5,Stryke An Icon,11.33,30.87,111,14318177,Notification has been scheduled.
+fk-2027-01-04-armidale-r4-n2-s3,4,2,Perfect Force,11.72,31.94,106,14318178,Notification has been scheduled.
+fk-2027-01-04-armidale-r5-n3-s3,5,3,Beyond The Sky,11.99,32.68,104,14318179,Notification has been scheduled.
+fk-2027-01-04-armidale-r6-n5-s3,6,5,Major Makeover,12.11,15.01,102,14318180,Notification has been scheduled.
+fk-2027-01-04-armidale-r6-n3-s3,6,3,Orsum,13.15,35.86,94,14318181,Notification has been scheduled.
+fk-2027-01-04-armidale-r7-n2-s3,7,2,Avido,13.55,36.94,90,14318182,Notification has been scheduled.
+fk-2027-01-04-armidale-r6-n9-s3,6,9,Hoo Haa,14.30,38.98,84,14318183,Notification has been scheduled.
+fk-2027-01-04-armidale-r3-n1-s3,3,1,Spellecast,14.95,40.76,80,14318184,Notification has been scheduled.
+fk-2027-01-04-armidale-r2-n9-s3,2,9,Tycoon Lad,16.45,44.85,72,14318185,Notification has been scheduled.
+fk-2027-01-04-armidale-r5-n2-s2,5,2,Mongolian Master,3.90,15.68,48,14318186,Notification has been scheduled.
+fk-2027-01-04-armidale-r4-n4-s3,4,4,Graffanna,5.26,19.79,32,14318187,Notification has been scheduled.
+fk-2027-01-04-armidale-r2-n1-s2,2,1,Watermelon,6.09,22.72,28,14318188,Notification has been scheduled.
+fk-2027-01-04-armidale-r7-n1-s2,7,1,Magurtz,6.76,25.12,26,14318189,Notification has been scheduled.
+fk-2027-01-04-armidale-r7-n4-s2,7,4,Mossrocket,6.70,24.90,26,14318190,Notification has been scheduled.
+fk-2027-01-04-armidale-r1-n2-s2,1,2,Heligan,7.45,27.58,23,14318191,Notification has been scheduled.
+fk-2027-01-04-armidale-r3-n4-s2,3,4,Expanding Power,7.41,27.43,23,14318192,Notification has been scheduled.
+fk-2027-01-04-armidale-r1-n5-s2,1,5,Stryke An Icon,8.40,30.87,20,14318193,Notification has been scheduled.
+fk-2027-01-04-armidale-r2-n3-s2,2,3,Turn Left,8.35,30.70,20,14318194,Notification has been scheduled.
+fk-2027-01-04-armidale-r4-n2-s2,4,2,Perfect Force,8.70,31.94,20,14318195,Notification has been scheduled.
+fk-2027-01-04-armidale-r5-n3-s2,5,3,Beyond The Sky,8.91,32.68,20,14318196,Notification has been scheduled.
+fk-2027-01-04-armidale-r6-n5-s2,6,5,Major Makeover,9.01,15.01,19,14318197,Notification has been scheduled.
+fk-2027-01-04-armidale-r6-n3-s2,6,3,Orsum,9.83,35.86,18,14318198,Notification has been scheduled.
+fk-2027-01-04-armidale-r6-n9-s2,6,9,Hoo Haa,10.72,38.98,16,14318199,Notification has been scheduled.
+fk-2027-01-04-armidale-r7-n2-s2,7,2,Avido,10.14,36.94,16,14318200,Notification has been scheduled.
+fk-2027-01-04-armidale-r3-n1-s2,3,1,Spellecast,11.24,40.76,15,14318201,Notification has been scheduled.
+fk-2027-01-04-armidale-r2-n9-s2,2,9,Tycoon Lad,12.44,44.85,14,14318202,Notification has been scheduled.
+fk-2027-01-04-armidale-r4-n4-s2,4,4,Graffanna,4.21,19.79,14,14318203,Notification has been scheduled.
+fk-2027-01-04-armidale-r3-n5-s2,3,5,Idol Bye,15.16,54.18,12,14318204,Notification has been scheduled.
+fk-2027-01-04-armidale-r5-n1-s2,5,1,Master Gee,13.75,49.37,12,14318205,Notification has been scheduled.
+fk-2027-01-04-armidale-r1-n8-s2,1,8,Nautical Twilight,15.54,55.43,11,14318206,Notification has been scheduled.
+fk-2027-01-04-armidale-r5-n2-s3,5,2,Mongolian Master,4.12,15.68,10,14318207,Notification has been scheduled.
+fk-2027-01-04-armidale-r4-n6-s2,4,6,Discreet Lady,28.22,97.81,6,14318208,Notification has been scheduled.
