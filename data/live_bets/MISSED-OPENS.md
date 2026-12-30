@@ -136,3 +136,4 @@ Mon 28 Dec, 10:01am: Hustle In Heels taken by hand, $192 at $8.50, TAB. Every mi
 | Thu 31 Dec | Warrnambool | 3 | Call Me Charlie (2) | $13 at 10:10:00am Wed | $7.85 | $94 | $0 | $94 | no money in the account; kept as PAPER on his word (10:16am Wed) | $7 at TAB by 10:31am |
 | Thu 31 Dec | Warrnambool | 4 | Haiiro (6) | $5.50 at 10:18:12am Wed | $4.77 | $134 | $0 | $134 | no money in the account; kept as PAPER on his word (10:16am Wed) | $5 at TAB by 10:31am |
 | Thu 31 Dec | Warrnambool | 5 | Thaimor (11) | $11 at 10:18:12am Wed | $7.37 | $100 | $0 | $100 | no money in the account; kept as PAPER on his word (10:16am Wed) | $6 at TAB by 10:31am |
+| Thu 31 Dec | Sunshine Coast (QLD) | 3 | Baciami (3) | $13 at 10:55:36am Wed | $8.78 | $99 | $0 | $99 | no money in the account (the bot skipped it, 10:55:12am); on PAPER | $7 at TAB, $7.50 at Sportsbet by 10:59am |
