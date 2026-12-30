@@ -509,3 +509,21 @@ TAB (the record): 417 bets, 95 won, 861.59u, +886.47u, +103%. The other eight at
 Neds +130.4u, Ladbrokes +130.1u, Sportsbet +118.3u, BetDeluxe +103.5u, PointsBet +98.3u, Unibet +96.2u, Palmerbet +33.6u, Betr +24.4u.
 Since 28 Nov: TAB +426.5u on 370.2u; the other eight +600.4u on 816.8u, +74%. October rests on 90 of its 112 bets. (t_big9_since_live.py; needs FK_SCRATCH.)
 Smaller bookmakers (EliteBet, BetRight and the rest) have no history before Mon 28 Dec.
+
+## Each state on its own Betfair rules only (31 Dec, founder: "What about the ones that if we went live we'd get for each state?")
+
+`t_state_bsp_home.py`: 2026 to 20 Dec, 1u at BSP, 8% commission, a horse in two rules on the same side counted once.
+
+| State | Bets | 2026 | Months up | Jul-Dec 2025 |
+|---|---|---|---|---|
+| VIC (the seven that hold) | 5,676 | +736u | 10/12 | -479u |
+| NSW | 1,524 | +509u | 9/12 | +78u |
+| QLD | 1,543 | +411u | 10/12 | -75u |
+| SA | 747 | +382u | 11/12 | +18u |
+| WA | 754 | +328u | 11/12 | -275u |
+| TAS | 597 | +278u | 12/12 | +10u |
+| NT | 453 | +235u | 11/12 | +57u |
+| All | 11,294 | +2,879u | | -666u |
+
+Chosen on these same races, from about 2,000 candidates a state, so most of this is hindsight. The search as a whole
+only carried to unseen months in Tasmania. Live on paper to 30 Dec the states' own rules are -96.6u on 135 bets.
