@@ -1,0 +1,49 @@
+{
+ "day": "Sunday",
+ "date": "3 Jan",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "",
+   "note": "",
+   "bets": [
+    {
+     "race": 4,
+     "time": "2:56PM",
+     "horse": "King Larry",
+     "price": "$15",
+     "units": "3.44u",
+     "rated": "$6.42",
+     "track": "Gilgandra (NSW)"
+    },
+    {
+     "race": 5,
+     "time": "3:35PM",
+     "horse": "Maryvale",
+     "price": "$3.20",
+     "units": "6.37u",
+     "rated": "$2.16",
+     "track": "Gilgandra (NSW)"
+    },
+    {
+     "race": 7,
+     "time": "4:55PM",
+     "horse": "Overzone",
+     "price": "$3.50",
+     "units": "4.39u",
+     "rated": "$2.43",
+     "track": "Gilgandra (NSW)"
+    },
+    {
+     "race": 10,
+     "time": "8:20PM",
+     "horse": "Westbound",
+     "price": "$3.40",
+     "units": "4.81u",
+     "rated": "$2.50",
+     "track": "Ascot (WA)"
+    }
+   ]
+  }
+ ]
+}

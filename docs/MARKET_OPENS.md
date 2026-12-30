@@ -380,3 +380,4 @@ usable TAB open time from Betwatch, Pinjarra left out:
 - While blank the log says "scrapeRacingOdds returned no runners", "not found" or "price=0" once a second, then every horse is priced at once.
   Betwatch already had prices in most of those races, so they were on TAB somewhere. Betwatch's times can be out by up to about 30 seconds, and the
   log does not show whether the page itself or the bot's reading of it was behind. That is the question for BetMatic.
+- Murray Bridge (Fri 1 Jan, SA) all 8 races opened about 2:18pm Wed 30 Dec; no bets. Favourite Chair (R2) opened $5.50 against a $5.51 minimum ($114), $6 on the feed minutes later.
