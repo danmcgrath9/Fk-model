@@ -1,62 +1,62 @@
 date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
-2027-01-01,Longford,1,,3,Midnight Wanderer,WIN,11.77,52.63,0.98,49,1 of 2,0.98u,8.77,
-2027-01-01,Longford,1,,3,Midnight Wanderer,WIN,14.71,52.63,0.23,12,2 of 2,1.21u,8.77,
-2027-01-01,Longford,1,,6,Offa More,WIN,5.98,27.64,2.07,103,1 of 3,2.07u,4.61,
-2027-01-01,Longford,1,,6,Offa More,WIN,7.48,27.64,0.46,23,2 of 3,2.53u,4.61,
-2027-01-01,Longford,1,,6,Offa More,WIN,10.14,27.64,2.53,126,3 of 3,5.06u,4.61,opens $10.14+ (2.2x ours): stake doubled
-2027-01-01,Longford,1,,4,Rousing Levi,WIN,2.19,11.21,6.58,329,1 of 4,6.58u,1.87,opens under $4: edge 1.15
-2027-01-01,Longford,1,,4,Rousing Levi,WIN,2.74,11.21,1.31,66,2 of 4,7.89u,1.87,opens under $4: edge 1.15
-2027-01-01,Longford,1,,4,Rousing Levi,WIN,4.00,11.21,0.25,12,3 of 4,8.14u,1.87,
-2027-01-01,Longford,1,,4,Rousing Levi,WIN,4.12,11.21,1.86,93,4 of 4,10.00u,1.87,opens $4.12+ (2.2x ours): stake doubled
-2027-01-01,Longford,2,,1,Alpine Whiskey,WIN,4.60,21.53,2.82,141,1 of 3,2.82u,3.59,
-2027-01-01,Longford,2,,1,Alpine Whiskey,WIN,5.75,21.53,0.59,30,2 of 3,3.41u,3.59,
-2027-01-01,Longford,2,,1,Alpine Whiskey,WIN,7.90,21.53,3.41,170,3 of 3,6.82u,3.59,opens $7.90+ (2.2x ours): stake doubled
-2027-01-01,Longford,2,,2,Boss Bundle,WIN,5.21,24.23,2.43,122,1 of 3,2.43u,4.04,
-2027-01-01,Longford,2,,2,Boss Bundle,WIN,6.51,24.23,0.53,26,2 of 3,2.96u,4.04,
-2027-01-01,Longford,2,,2,Boss Bundle,WIN,8.89,24.23,2.96,148,3 of 3,5.92u,4.04,opens $8.89+ (2.2x ours): stake doubled
-2027-01-01,Longford,2,,7,Flying Further,WIN,7.04,32.27,1.72,86,1 of 3,1.72u,5.38,
-2027-01-01,Longford,2,,7,Flying Further,WIN,8.80,32.27,0.39,20,2 of 3,2.11u,5.38,
-2027-01-01,Longford,2,,7,Flying Further,WIN,11.84,32.27,2.11,106,3 of 3,4.22u,5.38,opens $11.84+ (2.2x ours): stake doubled
-2027-01-01,Longford,3,,3,Gladding,WIN,6.71,30.82,1.82,91,1 of 3,1.82u,5.14,
-2027-01-01,Longford,3,,3,Gladding,WIN,8.39,30.82,0.40,20,2 of 3,2.22u,5.14,
-2027-01-01,Longford,3,,3,Gladding,WIN,11.31,30.82,2.22,111,3 of 3,4.44u,5.14,opens $11.31+ (2.2x ours): stake doubled
-2027-01-01,Longford,3,,4,Popilita,WIN,7.95,36.24,1.50,75,1 of 3,1.50u,6.04,
-2027-01-01,Longford,3,,4,Popilita,WIN,9.94,36.24,0.34,17,2 of 3,1.84u,6.04,
-2027-01-01,Longford,3,,4,Popilita,WIN,13.29,36.24,1.84,92,3 of 3,3.68u,6.04,opens $13.29+ (2.2x ours): stake doubled
-2027-01-01,Longford,3,,7,The Wizard King,WIN,6.49,29.86,1.88,94,1 of 3,1.88u,4.98,
-2027-01-01,Longford,3,,7,The Wizard King,WIN,8.11,29.86,0.43,22,2 of 3,2.31u,4.98,
-2027-01-01,Longford,3,,7,The Wizard King,WIN,10.96,29.86,2.31,116,3 of 3,4.62u,4.98,opens $10.96+ (2.2x ours): stake doubled
-2027-01-01,Longford,4,,8,Baybougg,WIN,9.25,41.85,1.27,64,1 of 3,1.27u,6.97,
-2027-01-01,Longford,4,,8,Baybougg,WIN,11.56,41.85,0.30,15,2 of 3,1.57u,6.97,
-2027-01-01,Longford,4,,8,Baybougg,WIN,15.35,41.85,1.57,78,3 of 3,3.14u,6.97,opens $15.35+ (2.2x ours): stake doubled
-2027-01-01,Longford,4,,7,Warrior Smile,WIN,11.65,52.13,0.99,50,1 of 2,0.99u,8.69,
-2027-01-01,Longford,4,,7,Warrior Smile,WIN,14.56,52.13,0.23,12,2 of 2,1.22u,8.69,
-2027-01-01,Longford,4,,4,Within Sight,WIN,6.91,31.73,1.75,88,1 of 3,1.75u,5.29,
-2027-01-01,Longford,4,,4,Within Sight,WIN,8.64,31.73,0.40,20,2 of 3,2.15u,5.29,
-2027-01-01,Longford,4,,4,Within Sight,WIN,11.64,31.73,2.15,108,3 of 3,4.30u,5.29,opens $11.64+ (2.2x ours): stake doubled
-2027-01-01,Longford,5,,4,Dancing Wolf,WIN,7.86,35.84,1.52,76,1 of 3,1.52u,5.97,
-2027-01-01,Longford,5,,4,Dancing Wolf,WIN,9.83,35.84,0.35,18,2 of 3,1.87u,5.97,
-2027-01-01,Longford,5,,4,Dancing Wolf,WIN,13.15,35.84,1.87,94,3 of 3,3.74u,5.97,opens $13.15+ (2.2x ours): stake doubled
-2027-01-01,Longford,5,,6,Sky Eagle,WIN,10.07,45.38,1.16,58,1 of 3,1.16u,7.56,
-2027-01-01,Longford,5,,6,Sky Eagle,WIN,12.59,45.38,0.27,14,2 of 3,1.43u,7.56,
-2027-01-01,Longford,5,,6,Sky Eagle,WIN,16.64,45.38,1.43,72,3 of 3,2.86u,7.56,opens $16.64+ (2.2x ours): stake doubled
-2027-01-01,Longford,5,,8,The Pirate Queen,WIN,5.27,24.49,2.40,120,1 of 3,2.40u,4.08,
-2027-01-01,Longford,5,,8,The Pirate Queen,WIN,6.59,24.49,0.52,26,2 of 3,2.92u,4.08,
-2027-01-01,Longford,5,,8,The Pirate Queen,WIN,8.99,24.49,2.92,146,3 of 3,5.84u,4.08,opens $8.99+ (2.2x ours): stake doubled
-2027-01-01,Longford,6,,4,Night People,WIN,2.71,13.70,4.82,241,1 of 4,4.82u,2.28,opens under $4: edge 1.15
-2027-01-01,Longford,6,,4,Night People,WIN,3.39,13.70,1.08,54,2 of 4,5.90u,2.28,opens under $4: edge 1.15
-2027-01-01,Longford,6,,4,Night People,WIN,4.00,13.70,0.22,11,3 of 4,6.12u,2.28,
-2027-01-01,Longford,6,,4,Night People,WIN,5.03,13.70,3.88,194,4 of 4,10.00u,2.28,opens $5.03+ (2.2x ours): stake doubled
-2027-01-01,Longford,6,,5,Zewinna,WIN,11.22,50.31,1.03,52,1 of 2,1.03u,8.38,
-2027-01-01,Longford,6,,5,Zewinna,WIN,14.03,50.31,0.24,12,2 of 2,1.27u,8.38,
-2027-01-01,Longford,6,,3,Zulu Angel,WIN,10.21,45.97,1.14,57,1 of 3,1.14u,7.66,
-2027-01-01,Longford,6,,3,Zulu Angel,WIN,12.76,45.97,0.27,14,2 of 3,1.41u,7.66,
-2027-01-01,Longford,6,,3,Zulu Angel,WIN,16.86,45.97,1.41,70,3 of 3,2.82u,7.66,opens $16.86+ (2.2x ours): stake doubled
-2027-01-01,Longford,7,,1,Pitman,WIN,2.54,12.89,5.27,264,1 of 4,5.27u,2.15,opens under $4: edge 1.15
-2027-01-01,Longford,7,,1,Pitman,WIN,3.17,12.89,1.17,58,2 of 4,6.44u,2.15,opens under $4: edge 1.15
-2027-01-01,Longford,7,,1,Pitman,WIN,4.00,12.89,0.22,11,3 of 4,6.66u,2.15,
-2027-01-01,Longford,7,,1,Pitman,WIN,4.73,12.89,3.34,167,4 of 4,10.00u,2.15,opens $4.73+ (2.2x ours): stake doubled
-2027-01-01,Longford,7,,3,Star Performer,WIN,11.38,50.99,1.01,50,1 of 2,1.01u,8.50,
-2027-01-01,Longford,7,,3,Star Performer,WIN,14.23,50.99,0.24,12,2 of 2,1.25u,8.50,
-2027-01-01,Longford,7,,6,Time For Snow,WIN,11.52,51.56,1.00,50,1 of 2,1.00u,8.59,
-2027-01-01,Longford,7,,6,Time For Snow,WIN,14.40,51.56,0.24,12,2 of 2,1.24u,8.59,
+2027-01-01,Longford,1,,3,Midnight Wanderer,WIN,11.18,52.63,0.89,44,1 of 2,0.89u,8.77,
+2027-01-01,Longford,1,,3,Midnight Wanderer,WIN,13.97,52.63,0.26,13,2 of 2,1.15u,8.77,
+2027-01-01,Longford,1,,6,Offa More,WIN,5.68,27.64,1.90,95,1 of 3,1.90u,4.61,
+2027-01-01,Longford,1,,6,Offa More,WIN,7.10,27.64,0.52,26,2 of 3,2.42u,4.61,
+2027-01-01,Longford,1,,6,Offa More,WIN,10.14,27.64,2.42,121,3 of 3,4.84u,4.61,opens $10.14+ (2.2x ours): stake doubled
+2027-01-01,Longford,1,,4,Rousing Levi,WIN,2.08,11.21,6.02,301,1 of 4,6.02u,1.87,opens under $4: edge 1.15
+2027-01-01,Longford,1,,4,Rousing Levi,WIN,2.60,11.21,1.57,78,2 of 4,7.59u,1.87,opens under $4: edge 1.15
+2027-01-01,Longford,1,,4,Rousing Levi,WIN,4.00,11.21,0.32,16,3 of 4,7.91u,1.87,
+2027-01-01,Longford,1,,4,Rousing Levi,WIN,4.12,11.21,2.09,104,4 of 4,10.00u,1.87,opens $4.12+ (2.2x ours): stake doubled
+2027-01-01,Longford,2,,1,Alpine Whiskey,WIN,4.37,21.53,2.59,130,1 of 3,2.59u,3.59,
+2027-01-01,Longford,2,,1,Alpine Whiskey,WIN,5.46,21.53,0.68,34,2 of 3,3.27u,3.59,
+2027-01-01,Longford,2,,1,Alpine Whiskey,WIN,7.90,21.53,3.27,164,3 of 3,6.54u,3.59,opens $7.90+ (2.2x ours): stake doubled
+2027-01-01,Longford,2,,2,Boss Bundle,WIN,4.95,24.23,2.24,112,1 of 3,2.24u,4.04,
+2027-01-01,Longford,2,,2,Boss Bundle,WIN,6.19,24.23,0.60,30,2 of 3,2.84u,4.04,
+2027-01-01,Longford,2,,2,Boss Bundle,WIN,8.89,24.23,2.84,142,3 of 3,5.68u,4.04,opens $8.89+ (2.2x ours): stake doubled
+2027-01-01,Longford,2,,7,Flying Further,WIN,6.68,32.27,1.57,78,1 of 3,1.57u,5.38,
+2027-01-01,Longford,2,,7,Flying Further,WIN,8.35,32.27,0.44,22,2 of 3,2.01u,5.38,
+2027-01-01,Longford,2,,7,Flying Further,WIN,11.84,32.27,2.01,100,3 of 3,4.02u,5.38,opens $11.84+ (2.2x ours): stake doubled
+2027-01-01,Longford,3,,3,Gladding,WIN,6.37,30.82,1.66,83,1 of 3,1.66u,5.14,
+2027-01-01,Longford,3,,3,Gladding,WIN,7.96,30.82,0.46,23,2 of 3,2.12u,5.14,
+2027-01-01,Longford,3,,3,Gladding,WIN,11.31,30.82,2.12,106,3 of 3,4.24u,5.14,opens $11.31+ (2.2x ours): stake doubled
+2027-01-01,Longford,3,,4,Popilita,WIN,7.55,36.24,1.37,68,1 of 3,1.37u,6.04,
+2027-01-01,Longford,3,,4,Popilita,WIN,9.44,36.24,0.39,20,2 of 3,1.76u,6.04,
+2027-01-01,Longford,3,,4,Popilita,WIN,13.29,36.24,1.76,88,3 of 3,3.52u,6.04,opens $13.29+ (2.2x ours): stake doubled
+2027-01-01,Longford,3,,7,The Wizard King,WIN,6.16,29.86,1.73,86,1 of 3,1.73u,4.98,
+2027-01-01,Longford,3,,7,The Wizard King,WIN,7.70,29.86,0.48,24,2 of 3,2.21u,4.98,
+2027-01-01,Longford,3,,7,The Wizard King,WIN,10.96,29.86,2.21,110,3 of 3,4.42u,4.98,opens $10.96+ (2.2x ours): stake doubled
+2027-01-01,Longford,4,,8,Baybougg,WIN,8.78,41.85,1.16,58,1 of 3,1.16u,6.97,
+2027-01-01,Longford,4,,8,Baybougg,WIN,10.97,41.85,0.33,16,2 of 3,1.49u,6.97,
+2027-01-01,Longford,4,,8,Baybougg,WIN,15.35,41.85,1.49,74,3 of 3,2.98u,6.97,opens $15.35+ (2.2x ours): stake doubled
+2027-01-01,Longford,4,,7,Warrior Smile,WIN,11.07,52.13,0.90,45,1 of 2,0.90u,8.69,
+2027-01-01,Longford,4,,7,Warrior Smile,WIN,13.84,52.13,0.27,14,2 of 2,1.17u,8.69,
+2027-01-01,Longford,4,,4,Within Sight,WIN,6.57,31.73,1.61,80,1 of 3,1.61u,5.29,
+2027-01-01,Longford,4,,4,Within Sight,WIN,8.21,31.73,0.45,22,2 of 3,2.06u,5.29,
+2027-01-01,Longford,4,,4,Within Sight,WIN,11.64,31.73,2.06,103,3 of 3,4.12u,5.29,opens $11.64+ (2.2x ours): stake doubled
+2027-01-01,Longford,5,,4,Dancing Wolf,WIN,7.46,35.84,1.39,70,1 of 3,1.39u,5.97,
+2027-01-01,Longford,5,,4,Dancing Wolf,WIN,9.32,35.84,0.39,20,2 of 3,1.78u,5.97,
+2027-01-01,Longford,5,,4,Dancing Wolf,WIN,13.15,35.84,1.78,89,3 of 3,3.56u,5.97,opens $13.15+ (2.2x ours): stake doubled
+2027-01-01,Longford,5,,6,Sky Eagle,WIN,9.57,45.38,1.06,53,1 of 3,1.06u,7.56,
+2027-01-01,Longford,5,,6,Sky Eagle,WIN,11.96,45.38,0.30,15,2 of 3,1.36u,7.56,
+2027-01-01,Longford,5,,6,Sky Eagle,WIN,16.64,45.38,1.36,68,3 of 3,2.72u,7.56,opens $16.64+ (2.2x ours): stake doubled
+2027-01-01,Longford,5,,8,The Pirate Queen,WIN,5.00,24.49,2.20,110,1 of 3,2.20u,4.08,
+2027-01-01,Longford,5,,8,The Pirate Queen,WIN,6.25,24.49,0.60,30,2 of 3,2.80u,4.08,
+2027-01-01,Longford,5,,8,The Pirate Queen,WIN,8.99,24.49,2.80,140,3 of 3,5.60u,4.08,opens $8.99+ (2.2x ours): stake doubled
+2027-01-01,Longford,6,,4,Night People,WIN,2.57,13.70,4.36,218,1 of 4,4.36u,2.28,opens under $4: edge 1.15
+2027-01-01,Longford,6,,4,Night People,WIN,3.21,13.70,1.28,64,2 of 4,5.64u,2.28,opens under $4: edge 1.15
+2027-01-01,Longford,6,,4,Night People,WIN,4.00,13.70,0.28,14,3 of 4,5.92u,2.28,
+2027-01-01,Longford,6,,4,Night People,WIN,5.03,13.70,4.08,204,4 of 4,10.00u,2.28,opens $5.03+ (2.2x ours): stake doubled
+2027-01-01,Longford,6,,5,Zewinna,WIN,10.66,50.31,0.94,47,1 of 2,0.94u,8.38,
+2027-01-01,Longford,6,,5,Zewinna,WIN,13.32,50.31,0.27,14,2 of 2,1.21u,8.38,
+2027-01-01,Longford,6,,3,Zulu Angel,WIN,9.70,45.97,1.04,52,1 of 3,1.04u,7.66,
+2027-01-01,Longford,6,,3,Zulu Angel,WIN,12.12,45.97,0.30,15,2 of 3,1.34u,7.66,
+2027-01-01,Longford,6,,3,Zulu Angel,WIN,16.86,45.97,1.34,67,3 of 3,2.68u,7.66,opens $16.86+ (2.2x ours): stake doubled
+2027-01-01,Longford,7,,1,Pitman,WIN,2.41,12.89,4.80,240,1 of 4,4.80u,2.15,opens under $4: edge 1.15
+2027-01-01,Longford,7,,1,Pitman,WIN,3.01,12.89,1.38,69,2 of 4,6.18u,2.15,opens under $4: edge 1.15
+2027-01-01,Longford,7,,1,Pitman,WIN,4.00,12.89,0.27,14,3 of 4,6.45u,2.15,
+2027-01-01,Longford,7,,1,Pitman,WIN,4.73,12.89,3.55,178,4 of 4,10.00u,2.15,opens $4.73+ (2.2x ours): stake doubled
+2027-01-01,Longford,7,,3,Star Performer,WIN,10.81,50.99,0.92,46,1 of 2,0.92u,8.50,
+2027-01-01,Longford,7,,3,Star Performer,WIN,13.51,50.99,0.27,14,2 of 2,1.19u,8.50,
+2027-01-01,Longford,7,,6,Time For Snow,WIN,10.94,51.56,0.91,46,1 of 2,0.91u,8.59,
+2027-01-01,Longford,7,,6,Time For Snow,WIN,13.67,51.56,0.27,14,2 of 2,1.18u,8.59,
