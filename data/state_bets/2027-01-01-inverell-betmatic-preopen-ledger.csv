@@ -1,0 +1,70 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-01-inverell-r5-n4-s1,5,4,Beyond The Sky,2.82,14.98,190,14324677,Notification has been scheduled.
+fk-2027-01-01-inverell-r3-n2-s1,3,2,On The Fritz,3.16,15.01,164,14324678,Notification has been scheduled.
+fk-2027-01-01-inverell-r6-n6-s1,6,6,Come On Glamour,4.27,21.07,134,14324679,Notification has been scheduled.
+fk-2027-01-01-inverell-r1-n10-s1,1,10,Astra Via,3.73,15.01,132,14324680,Notification has been scheduled.
+fk-2027-01-01-inverell-r3-n1-s1,3,1,Madollmia,5.05,15.01,109,14324681,Notification has been scheduled.
+fk-2027-01-01-inverell-r4-n1-s1,4,1,Mr Worthington,5.40,26.32,101,14324682,Notification has been scheduled.
+fk-2027-01-01-inverell-r7-n13-s1,7,13,Volcanic Love,5.90,28.67,91,14324683,Notification has been scheduled.
+fk-2027-01-01-inverell-r8-n7-s1,8,7,Honniball Drive,5.90,28.66,91,14324684,Notification has been scheduled.
+fk-2027-01-01-inverell-r2-n4-s1,2,4,My Welcomestranger,6.43,31.10,82,14324685,Notification has been scheduled.
+fk-2027-01-01-inverell-r4-n9-s1,4,9,Hard As Brok,6.64,32.05,80,14324686,Notification has been scheduled.
+fk-2027-01-01-inverell-r7-n7-s1,7,7,Green Shadows,6.82,32.89,77,14324687,Notification has been scheduled.
+fk-2027-01-01-inverell-r8-n5-s1,8,5,Graphic Image,7.02,33.82,74,14324688,Notification has been scheduled.
+fk-2027-01-01-inverell-r2-n5-s1,2,5,Mossrocket,7.24,34.83,72,14324689,Notification has been scheduled.
+fk-2027-01-01-inverell-r2-n3-s1,2,3,Vintage Bell,7.95,38.07,64,14324691,Notification has been scheduled.
+fk-2027-01-01-inverell-r6-n4-s1,6,4,Grey Effects,8.08,38.64,64,14324692,Notification has been scheduled.
+fk-2027-01-01-inverell-r7-n9-s1,7,9,Zamborghini,9.36,44.47,54,14324693,Notification has been scheduled.
+fk-2027-01-01-inverell-r3-n5-s1,3,5,Stryke An Icon,9.53,45.21,53,14324694,Notification has been scheduled.
+fk-2027-01-01-inverell-r1-n11-s1,1,11,Miss Andreas,9.96,47.18,50,14324695,Notification has been scheduled.
+fk-2027-01-01-inverell-r5-n2-s1,5,2,Kate's Tiara,10.28,48.60,49,14324696,Notification has been scheduled.
+fk-2027-01-01-inverell-r5-n6-s1,5,6,Shut Eye,10.71,50.55,46,14324697,Notification has been scheduled.
+fk-2027-01-01-inverell-r8-n3-s1,8,3,Ritzsun,10.72,50.55,46,14324698,Notification has been scheduled.
+fk-2027-01-01-inverell-r4-n5-s1,4,5,Five Rings,11.63,54.65,43,14324699,Notification has been scheduled.
+fk-2027-01-01-inverell-r1-n2-s1,1,2,Fratianno,12.22,57.26,40,14324700,Notification has been scheduled.
+fk-2027-01-01-inverell-r6-n1-s1,6,1,Mister Bianco,13.32,62.16,37,14324701,Notification has been scheduled.
+fk-2027-01-01-inverell-r5-n4-s4,5,4,Beyond The Sky,5.50,14.98,238,14324702,Notification has been scheduled.
+fk-2027-01-01-inverell-r3-n2-s4,3,2,On The Fritz,6.12,15.01,227,14324703,Notification has been scheduled.
+fk-2027-01-01-inverell-r1-n10-s4,1,10,Astra Via,7.15,15.01,186,14324704,Notification has been scheduled.
+fk-2027-01-01-inverell-r6-n6-s3,6,6,Come On Glamour,7.73,21.07,168,14324705,Notification has been scheduled.
+fk-2027-01-01-inverell-r3-n1-s3,3,1,Madollmia,9.06,15.01,138,14324706,Notification has been scheduled.
+fk-2027-01-01-inverell-r4-n1-s3,4,1,Mr Worthington,9.66,26.32,128,14324707,Notification has been scheduled.
+fk-2027-01-01-inverell-r7-n13-s3,7,13,Volcanic Love,10.52,28.67,116,14324708,Notification has been scheduled.
+fk-2027-01-01-inverell-r8-n7-s3,8,7,Honniball Drive,10.51,28.66,116,14324709,Notification has been scheduled.
+fk-2027-01-01-inverell-r2-n4-s3,2,4,My Welcomestranger,11.41,31.10,105,14324710,Notification has been scheduled.
+fk-2027-01-01-inverell-r4-n9-s3,4,9,Hard As Brok,11.76,32.05,101,14324711,Notification has been scheduled.
+fk-2027-01-01-inverell-r7-n7-s3,7,7,Green Shadows,12.07,32.89,98,14324712,Notification has been scheduled.
+fk-2027-01-01-inverell-r8-n5-s3,8,5,Graphic Image,12.41,33.82,96,14324713,Notification has been scheduled.
+fk-2027-01-01-inverell-r2-n5-s3,2,5,Mossrocket,12.78,34.83,92,14324714,Notification has been scheduled.
+fk-2027-01-01-inverell-r2-n3-s3,2,3,Vintage Bell,13.96,38.07,83,14324715,Notification has been scheduled.
+fk-2027-01-01-inverell-r6-n4-s3,6,4,Grey Effects,14.17,38.64,82,14324716,Notification has been scheduled.
+fk-2027-01-01-inverell-r7-n9-s3,7,9,Zamborghini,16.31,44.47,70,14324717,Notification has been scheduled.
+fk-2027-01-01-inverell-r3-n5-s3,3,5,Stryke An Icon,16.58,45.21,68,14324718,Notification has been scheduled.
+fk-2027-01-01-inverell-r1-n11-s3,1,11,Miss Andreas,17.30,47.18,65,14324719,Notification has been scheduled.
+fk-2027-01-01-inverell-r5-n4-s2,5,4,Beyond The Sky,3.52,14.98,59,14324721,Notification has been scheduled.
+fk-2027-01-01-inverell-r3-n2-s2,3,2,On The Fritz,3.95,15.01,52,14324722,Notification has been scheduled.
+fk-2027-01-01-inverell-r1-n10-s3,1,10,Astra Via,4.92,15.01,38,14324723,Notification has been scheduled.
+fk-2027-01-01-inverell-r6-n6-s2,6,6,Come On Glamour,5.34,21.07,34,14324724,Notification has been scheduled.
+fk-2027-01-01-inverell-r3-n1-s2,3,1,Madollmia,6.31,15.01,30,14324725,Notification has been scheduled.
+fk-2027-01-01-inverell-r4-n1-s2,4,1,Mr Worthington,6.75,26.32,28,14324726,Notification has been scheduled.
+fk-2027-01-01-inverell-r8-n7-s2,8,7,Honniball Drive,7.38,28.66,25,14324727,Notification has been scheduled.
+fk-2027-01-01-inverell-r7-n13-s2,7,13,Volcanic Love,7.38,28.67,24,14324728,Notification has been scheduled.
+fk-2027-01-01-inverell-r2-n4-s2,2,4,My Welcomestranger,8.04,31.10,22,14324731,Notification has been scheduled.
+fk-2027-01-01-inverell-r4-n9-s2,4,9,Hard As Brok,8.30,32.05,22,14324734,Notification has been scheduled.
+fk-2027-01-01-inverell-r7-n7-s2,7,7,Green Shadows,8.53,32.89,22,14324738,Notification has been scheduled.
+fk-2027-01-01-inverell-r8-n5-s2,8,5,Graphic Image,8.77,33.82,21,14324741,Notification has been scheduled.
+fk-2027-01-01-inverell-r2-n5-s2,2,5,Mossrocket,9.05,34.83,20,14324744,Notification has been scheduled.
+fk-2027-01-01-inverell-r2-n3-s2,2,3,Vintage Bell,9.94,38.07,18,14324748,Notification has been scheduled.
+fk-2027-01-01-inverell-r6-n4-s2,6,4,Grey Effects,10.10,38.64,18,14324753,Notification has been scheduled.
+fk-2027-01-01-inverell-r3-n5-s2,3,5,Stryke An Icon,11.91,45.21,16,14324757,Notification has been scheduled.
+fk-2027-01-01-inverell-r7-n9-s2,7,9,Zamborghini,11.70,44.47,16,14324760,Notification has been scheduled.
+fk-2027-01-01-inverell-r1-n10-s2,1,10,Astra Via,4.00,15.01,15,14324764,Notification has been scheduled.
+fk-2027-01-01-inverell-r1-n11-s2,1,11,Miss Andreas,12.45,47.18,14,14324768,Notification has been scheduled.
+fk-2027-01-01-inverell-r5-n2-s2,5,2,Kate's Tiara,12.85,48.60,14,14324772,Notification has been scheduled.
+fk-2027-01-01-inverell-r5-n6-s2,5,6,Shut Eye,13.39,50.55,14,14324776,Notification has been scheduled.
+fk-2027-01-01-inverell-r8-n3-s2,8,3,Ritzsun,13.40,50.55,14,14324780,Notification has been scheduled.
+fk-2027-01-01-inverell-r1-n2-s2,1,2,Fratianno,15.28,57.26,12,14324783,Notification has been scheduled.
+fk-2027-01-01-inverell-r3-n2-s3,3,2,On The Fritz,4.17,15.01,12,14324787,Notification has been scheduled.
+fk-2027-01-01-inverell-r4-n5-s2,4,5,Five Rings,14.54,54.65,12,14324790,Notification has been scheduled.
+fk-2027-01-01-inverell-r5-n4-s3,5,4,Beyond The Sky,4.00,14.98,12,14324792,Notification has been scheduled.
+fk-2027-01-01-inverell-r6-n1-s2,6,1,Mister Bianco,16.65,62.16,11,14324795,Notification has been scheduled.
