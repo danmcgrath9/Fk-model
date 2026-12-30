@@ -51,7 +51,7 @@ re-price, settling). A meeting the rules keep on paper is named so, e.g. "Balnar
 | Tue 15 Dec | https://claude.ai/artifact/DHxJvgg6LqTbRAw164Jwdw | Terang (paper) 5Bft1nVGvDzZ2XnnQr5V69 |
 | Wed 16 Dec | https://claude.ai/artifact/N5YDEL8S397GmgUQauH3ws | Mornington (provisional) 185kxURcCxWeqpmTUWgXrq |
 | Thu 17 Dec | https://claude.ai/artifact/SpG1RX9uUJ7tFYmPaxutX2 | Seymour (provisional) HKjwYpwfz1YaAGXwYk5Fqq |
-| Fri 18 Dec | https://claude.ai/artifact/Bg3xbbwj6pGJrup8i7ZXxw | Cranbourne (provisional) QiUtnFK5MitUbvuSUMQZDK, Yarra Valley (provisional) KSMLsqoFrbyjT9egKneHGv |
+| Fri 18 Dec | https://claude.ai/artifact/Bg3xbbwj6pGJrup8i7ZXxw | Cranbourne (provisional) QiUtnFK5MitUbvuSUMQZDK, Yarra Valley KSMLsqoFrbyjT9egKneHGv |
 | Sat 19 Dec | https://claude.ai/artifact/Va3pB8cEuFGJG9gvg9gYXC | Colac (provisional) VqNW6Lcb3kKpLEDtD7msBG, Sandown (provisional) EYubmGViuUBadZYLFfe1hk, Woolamai AGJJrQBBDrUZmgABoVQgiF |
 | Sun 20 Dec | https://claude.ai/artifact/V5K9s9HedutN1LkCYCyzQJ | Horsham (provisional) 9XoK2e9njvkRCz7zqkWaMp, Moe (provisional) RkapYvy7do3ZznzrtnFNC7 |
 | Tue 22 Dec | https://claude.ai/artifact/MCLwVmBLx6fovdfSwzWK64 | Wangaratta (provisional) XgqKgFqEw8KzjU3ar7vkHW |
@@ -60,7 +60,7 @@ re-price, settling). A meeting the rules keep on paper is named so, e.g. "Balnar
 | Sat 26 Dec | https://claude.ai/artifact/KexLbLDuqergjFj3cY1t8M | Sandown (provisional) SspmaQS5Qo1nY9Lo8UMdvi, Nhill (provisional) G4iUBPhKMiARQmjicLs1ji, Drouin (provisional) 371EZCFkWxz6ygWHsYX5nj |
 | Sun 27 Dec | https://claude.ai/artifact/NczM3UcgzrTAwiQ2myDtgU | Seymour (provisional) VoaKbXoeJsi149TAKZjA5B, Kerang (provisional) V1P8FE3A2M1Bg2r3CwEtbf |
 | Mon 28 Dec | https://claude.ai/artifact/KXCBg5i85YKfHFT2emobsX | Alexandra (provisional) DRWXTmJfvLKKFyAQCVgrRz, Stony Creek (provisional) 7rfmv7bJA82jFvzRJeRBqt |
-| Tue 29 Dec | https://claude.ai/artifact/Jvbg2Fi5QgfbSqARZKuMAd | Yarra Valley (provisional) L2P85dAfaqBJWbERMXc1GX |
+| Tue 29 Dec | https://claude.ai/artifact/Jvbg2Fi5QgfbSqARZKuMAd | Yarra Valley L2P85dAfaqBJWbERMXc1GX |
 | Wed 30 Dec | https://claude.ai/artifact/Su4nJW4rsC6yCgbjQ6jzrm | Bendigo 2wwndhhuXFM28Yfovf4r5V |
 | Thu 31 Dec | https://claude.ai/artifact/FzELpvbkBWeFfpo6cgeh2A | Flemington (provisional) 93cLdt3RSTnvCraToyCGDw, Warrnambool (provisional) G8ihmk24qdtY4oZouXooJS |
 | Fri 1 Jan | https://claude.ai/artifact/SDc2XjQTogXdnFVex2zKFL | Mornington (provisional) Uf677XWDyhv8aoHLi62FiY, Burrumbeet (provisional) UooLKwVyLXhNTNXo4n7VT6, Hanging Rock (provisional) LPJBnbULru3QJMiAVLZEoE |
