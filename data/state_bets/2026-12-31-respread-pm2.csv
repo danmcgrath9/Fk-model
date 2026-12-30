@@ -1,0 +1,10 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2027-01-01,Port Macquarie,2,,3,Probing,WIN,11.01,51.88,0.91,46,1 of 2,0.91u,8.65,
+2027-01-01,Port Macquarie,2,,3,Probing,WIN,13.76,51.88,0.26,13,2 of 2,1.17u,8.65,
+2027-01-01,Port Macquarie,2,,8,Simple Pleasures,WIN,8.21,39.22,1.25,62,1 of 3,1.25u,6.54,
+2027-01-01,Port Macquarie,2,,8,Simple Pleasures,WIN,10.26,39.22,0.36,18,2 of 3,1.61u,6.54,
+2027-01-01,Port Macquarie,2,,8,Simple Pleasures,WIN,14.38,39.22,1.61,80,3 of 3,3.22u,6.54,opens $14.38+ (2.2x ours): stake doubled
+2027-01-01,Port Macquarie,2,,9,Sparrow,WIN,2.91,15.01,3.70,185,1 of 4,3.70u,2.56,EARLY: $15 or shorter only; opens under $4: edge 1.15
+2027-01-01,Port Macquarie,2,,9,Sparrow,WIN,3.64,15.01,1.13,56,2 of 4,4.83u,2.56,EARLY: $15 or shorter only; opens under $4: edge 1.15
+2027-01-01,Port Macquarie,2,,9,Sparrow,WIN,4.00,15.01,0.22,11,3 of 4,5.05u,2.56,EARLY: $15 or shorter only
+2027-01-01,Port Macquarie,2,,9,Sparrow,WIN,5.65,15.01,4.95,248,4 of 4,10.00u,2.56,EARLY: $15 or shorter only; opens $5.65+ (2.2x ours): stake doubled

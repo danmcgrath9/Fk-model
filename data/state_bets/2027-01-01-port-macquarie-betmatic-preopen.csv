@@ -8,16 +8,15 @@ date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollar
 2027-01-01,Port Macquarie,1,,4,Terrawatt,WIN,5.15,25.18,2.13,106,1 of 3,2.13u,4.20,
 2027-01-01,Port Macquarie,1,,4,Terrawatt,WIN,6.44,25.18,0.58,29,2 of 3,2.71u,4.20,
 2027-01-01,Port Macquarie,1,,4,Terrawatt,WIN,9.24,25.18,2.71,136,3 of 3,5.42u,4.20,opens $9.24+ (2.2x ours): stake doubled
-2027-01-01,Port Macquarie,2,,8,Simple Pleasures,WIN,9.64,45.70,1.05,52,1 of 3,1.05u,7.62,
-2027-01-01,Port Macquarie,2,,8,Simple Pleasures,WIN,12.05,45.70,0.30,15,2 of 3,1.35u,7.62,
-2027-01-01,Port Macquarie,2,,8,Simple Pleasures,WIN,16.76,45.70,1.35,68,3 of 3,2.70u,7.62,opens $16.76+ (2.2x ours): stake doubled
-2027-01-01,Port Macquarie,2,,9,Sparrow,WIN,3.41,15.01,2.96,148,1 of 4,2.96u,2.99,EARLY: $15 or shorter only; opens under $4: edge 1.15
-2027-01-01,Port Macquarie,2,,9,Sparrow,WIN,4.00,15.01,0.34,17,2 of 4,3.30u,2.99,EARLY: $15 or shorter only
-2027-01-01,Port Macquarie,2,,9,Sparrow,WIN,4.50,15.01,0.82,41,3 of 4,4.12u,2.99,EARLY: $15 or shorter only
-2027-01-01,Port Macquarie,2,,9,Sparrow,WIN,6.58,15.01,4.12,206,4 of 4,8.24u,2.99,EARLY: $15 or shorter only; opens $6.58+ (2.2x ours): stake doubled
-2027-01-01,Port Macquarie,2,,10,Womensworld,WIN,7.21,34.69,1.44,72,1 of 3,1.44u,5.78,
-2027-01-01,Port Macquarie,2,,10,Womensworld,WIN,9.01,34.69,0.41,20,2 of 3,1.85u,5.78,
-2027-01-01,Port Macquarie,2,,10,Womensworld,WIN,12.72,34.69,1.85,92,3 of 3,3.70u,5.78,opens $12.72+ (2.2x ours): stake doubled
+2027-01-01,Port Macquarie,2,,3,Probing,WIN,11.01,51.88,0.91,46,1 of 2,0.91u,8.65,
+2027-01-01,Port Macquarie,2,,3,Probing,WIN,13.76,51.88,0.26,13,2 of 2,1.17u,8.65,
+2027-01-01,Port Macquarie,2,,8,Simple Pleasures,WIN,8.21,39.22,1.25,62,1 of 3,1.25u,6.54,
+2027-01-01,Port Macquarie,2,,8,Simple Pleasures,WIN,10.26,39.22,0.36,18,2 of 3,1.61u,6.54,
+2027-01-01,Port Macquarie,2,,8,Simple Pleasures,WIN,14.38,39.22,1.61,80,3 of 3,3.22u,6.54,opens $14.38+ (2.2x ours): stake doubled
+2027-01-01,Port Macquarie,2,,9,Sparrow,WIN,2.91,15.01,3.70,185,1 of 4,3.70u,2.56,EARLY: $15 or shorter only; opens under $4: edge 1.15
+2027-01-01,Port Macquarie,2,,9,Sparrow,WIN,3.64,15.01,1.13,56,2 of 4,4.83u,2.56,EARLY: $15 or shorter only; opens under $4: edge 1.15
+2027-01-01,Port Macquarie,2,,9,Sparrow,WIN,4.00,15.01,0.22,11,3 of 4,5.05u,2.56,EARLY: $15 or shorter only
+2027-01-01,Port Macquarie,2,,9,Sparrow,WIN,5.65,15.01,4.95,248,4 of 4,10.00u,2.56,EARLY: $15 or shorter only; opens $5.65+ (2.2x ours): stake doubled
 2027-01-01,Port Macquarie,3,,1,Bobbiwaa,WIN,5.02,24.57,2.19,110,1 of 3,2.19u,4.09,
 2027-01-01,Port Macquarie,3,,1,Bobbiwaa,WIN,6.27,24.57,0.60,30,2 of 3,2.79u,4.09,
 2027-01-01,Port Macquarie,3,,1,Bobbiwaa,WIN,9.01,24.57,2.79,140,3 of 3,5.58u,4.09,opens $9.01+ (2.2x ours): stake doubled
