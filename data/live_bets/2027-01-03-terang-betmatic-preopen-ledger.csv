@@ -1,0 +1,58 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-03-terang-r3-n7-s1,3,7,The Pallet Man,3.42,17.11,176,14318026,Notification has been scheduled.
+fk-2027-01-03-terang-r6-n6-s1,6,6,Vain Champagne,3.80,18.90,154,14318027,Notification has been scheduled.
+fk-2027-01-03-terang-r1-n10-s1,1,10,All That And More,3.80,18.91,153,14318028,Notification has been scheduled.
+fk-2027-01-03-terang-r6-n4-s1,6,4,Wintery,4.92,22.95,130,14318029,Notification has been scheduled.
+fk-2027-01-03-terang-r5-n9-s1,5,9,Sotomayor,5.55,25.75,113,14318030,Notification has been scheduled.
+fk-2027-01-03-terang-r4-n9-s1,4,9,Rose Velvet,5.73,26.53,108,14318031,Notification has been scheduled.
+fk-2027-01-03-terang-r4-n3-s1,4,3,Normandy Peace,6.09,28.13,101,14318032,Notification has been scheduled.
+fk-2027-01-03-terang-r2-n9-s1,2,9,Charlotte's Web,6.52,30.02,94,14318033,Notification has been scheduled.
+fk-2027-01-03-terang-r6-n3-s1,6,3,Mongolian Gobi,6.74,30.96,90,14318034,Notification has been scheduled.
+fk-2027-01-03-terang-r7-n3-s1,7,3,Bakersbend,8.63,39.17,68,14318035,Notification has been scheduled.
+fk-2027-01-03-terang-r1-n13-s1,1,13,Victimised,9.55,43.13,62,14318036,Notification has been scheduled.
+fk-2027-01-03-terang-r2-n12-s1,2,12,Ravens Glow,9.95,44.87,58,14318037,Notification has been scheduled.
+fk-2027-01-03-terang-r2-n11-s1,2,11,Kinky Mistress,10.10,45.51,57,14318038,Notification has been scheduled.
+fk-2027-01-03-terang-r3-n9-s1,3,9,Wookeeta,10.35,46.58,56,14318039,Notification has been scheduled.
+fk-2027-01-03-terang-r5-n12-s1,5,12,World Action,11.00,49.37,52,14318040,Notification has been scheduled.
+fk-2027-01-03-terang-r7-n1-s1,7,1,The Daily Planet,11.24,50.39,52,14318041,Notification has been scheduled.
+fk-2027-01-03-terang-r7-n2-s1,7,2,Tudaya,11.17,50.10,52,14318042,Notification has been scheduled.
+fk-2027-01-03-terang-r3-n11-s1,3,11,Crafty Queen,11.49,51.44,50,14318043,Notification has been scheduled.
+fk-2027-01-03-terang-r4-n2-s1,4,2,Somebody Told Me,11.69,52.28,49,14318044,Notification has been scheduled.
+fk-2027-01-03-terang-r5-n10-s1,5,10,Frosty Night,11.92,53.30,48,14318045,Notification has been scheduled.
+fk-2027-01-03-terang-r3-n7-s4,3,7,The Pallet Man,6.28,17.11,228,14318046,Notification has been scheduled.
+fk-2027-01-03-terang-r1-n10-s4,1,10,All That And More,6.94,18.91,200,14318047,Notification has been scheduled.
+fk-2027-01-03-terang-r6-n6-s4,6,6,Vain Champagne,6.93,18.90,200,14318048,Notification has been scheduled.
+fk-2027-01-03-terang-r6-n4-s3,6,4,Wintery,8.42,22.95,158,14318049,Notification has been scheduled.
+fk-2027-01-03-terang-r5-n9-s3,5,9,Sotomayor,9.45,25.75,138,14318050,Notification has been scheduled.
+fk-2027-01-03-terang-r4-n9-s3,4,9,Rose Velvet,9.73,26.53,132,14318051,Notification has been scheduled.
+fk-2027-01-03-terang-r4-n3-s3,4,3,Normandy Peace,10.32,28.13,124,14318052,Notification has been scheduled.
+fk-2027-01-03-terang-r2-n9-s3,2,9,Charlotte's Web,11.01,30.02,114,14318053,Notification has been scheduled.
+fk-2027-01-03-terang-r6-n3-s3,6,3,Mongolian Gobi,11.36,30.96,110,14318054,Notification has been scheduled.
+fk-2027-01-03-terang-r7-n3-s3,7,3,Bakersbend,14.37,39.17,84,14318055,Notification has been scheduled.
+fk-2027-01-03-terang-r1-n13-s3,1,13,Victimised,15.82,43.13,76,14318056,Notification has been scheduled.
+fk-2027-01-03-terang-r2-n12-s3,2,12,Ravens Glow,16.46,44.87,72,14318057,Notification has been scheduled.
+fk-2027-01-03-terang-r2-n11-s3,2,11,Kinky Mistress,16.69,45.51,71,14318058,Notification has been scheduled.
+fk-2027-01-03-terang-r3-n9-s3,3,9,Wookeeta,17.08,46.58,70,14318059,Notification has been scheduled.
+fk-2027-01-03-terang-r3-n7-s3,3,7,The Pallet Man,4.51,17.11,38,14318060,Notification has been scheduled.
+fk-2027-01-03-terang-r1-n10-s3,1,10,All That And More,5.01,18.91,34,14318061,Notification has been scheduled.
+fk-2027-01-03-terang-r6-n6-s3,6,6,Vain Champagne,5.01,18.90,34,14318062,Notification has been scheduled.
+fk-2027-01-03-terang-r6-n4-s2,6,4,Wintery,6.15,22.95,28,14318063,Notification has been scheduled.
+fk-2027-01-03-terang-r4-n9-s2,4,9,Rose Velvet,7.16,26.53,24,14318064,Notification has been scheduled.
+fk-2027-01-03-terang-r5-n9-s2,5,9,Sotomayor,6.94,25.75,24,14318065,Notification has been scheduled.
+fk-2027-01-03-terang-r4-n3-s2,4,3,Normandy Peace,7.61,28.13,22,14318066,Notification has been scheduled.
+fk-2027-01-03-terang-r2-n9-s2,2,9,Charlotte's Web,8.15,30.02,21,14318067,Notification has been scheduled.
+fk-2027-01-03-terang-r6-n3-s2,6,3,Mongolian Gobi,8.43,30.96,20,14318068,Notification has been scheduled.
+fk-2027-01-03-terang-r7-n3-s2,7,3,Bakersbend,10.79,39.17,16,14318069,Notification has been scheduled.
+fk-2027-01-03-terang-r1-n10-s2,1,10,All That And More,4.01,18.91,14,14318070,Notification has been scheduled.
+fk-2027-01-03-terang-r1-n13-s2,1,13,Victimised,11.94,43.13,14,14318071,Notification has been scheduled.
+fk-2027-01-03-terang-r2-n11-s2,2,11,Kinky Mistress,12.62,45.51,14,14318072,Notification has been scheduled.
+fk-2027-01-03-terang-r2-n12-s2,2,12,Ravens Glow,12.44,44.87,14,14318073,Notification has been scheduled.
+fk-2027-01-03-terang-r3-n7-s2,3,7,The Pallet Man,4.00,17.11,14,14318074,Notification has been scheduled.
+fk-2027-01-03-terang-r3-n9-s2,3,9,Wookeeta,12.94,46.58,14,14318076,Notification has been scheduled.
+fk-2027-01-03-terang-r6-n6-s2,6,6,Vain Champagne,4.01,18.90,14,14318077,Notification has been scheduled.
+fk-2027-01-03-terang-r3-n11-s2,3,11,Crafty Queen,14.36,51.44,12,14318078,Notification has been scheduled.
+fk-2027-01-03-terang-r4-n2-s2,4,2,Somebody Told Me,14.61,52.28,12,14318079,Notification has been scheduled.
+fk-2027-01-03-terang-r5-n10-s2,5,10,Frosty Night,14.90,53.30,12,14318080,Notification has been scheduled.
+fk-2027-01-03-terang-r5-n12-s2,5,12,World Action,13.75,49.37,12,14318081,Notification has been scheduled.
+fk-2027-01-03-terang-r7-n1-s2,7,1,The Daily Planet,14.05,50.39,12,14318082,Notification has been scheduled.
+fk-2027-01-03-terang-r7-n2-s2,7,2,Tudaya,13.96,50.10,12,14318083,Notification has been scheduled.
