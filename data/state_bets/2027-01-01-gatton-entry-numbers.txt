@@ -1,0 +1,132 @@
+1|9|Heartfelt Award|False|False
+1|13|Lucky Crimson|True|False
+1|3|Divinity Star|False|False
+1|10|Miss Firestar|False|False
+1|7|Chayse 'n' Ralph|False|False
+1|4|Astropartical|False|False
+1|12|Queen Victorious|False|False
+1|1|Good Time Fella|False|False
+1|8|Lean Warrior|False|False
+1|11|Polyester Girl|False|False
+1|6|Trusty Felina|False|False
+1|5|Redpro|False|False
+1|2|Art Vega|False|False
+2|13|Proud Miss|True|False
+2|6|Miss D'mez|False|False
+2|4|Cheekosway|False|False
+2|8|His Lady Bay|False|False
+2|7|Our Jandy|False|False
+2|11|Koban|False|False
+2|2|Godt Played|False|False
+2|1|Ballistic Star|False|False
+2|3|Shibui|False|False
+2|5|Legas Spirit|False|False
+2|12|Super Swazey|False|False
+2|9|Beluga Barbie|False|False
+2|10|Cause She's Worthy|False|False
+3|14|Bellah's Hope|True|False
+3|13|Excess Capital|True|False
+3|15|Egyptian Goddess|True|False
+3|5|Proffer|False|False
+3|1|Westies And Eskies|False|False
+3|4|Hello Mistress|False|False
+3|9|Lovely Gem|False|False
+3|3|Concluded|False|False
+3|2|Party Trick|False|False
+3|11|Jasmintina|True|False
+3|10|Averykinkygirl|False|False
+3|12|Divine Blessing|True|False
+3|6|Gritbuster|False|False
+3|7|Lara Beach|False|False
+3|8|Naughty Nanna|False|False
+4|14|Shelly's Ace|True|False
+4|11|Oochie Magucchee|True|False
+4|8|Rocky Blonde|False|False
+4|12|Panigale|True|False
+4|9|Synergize|False|False
+4|4|Betterindanude|False|False
+4|5|Just Plain Nuts|False|False
+4|1|Sweet Hesitation|False|False
+4|7|Kiwi Raider|False|False
+4|3|Switch The Stars|False|False
+4|13|Aeternum|True|False
+4|2|Laurels|False|False
+4|6|Watchman|False|False
+4|10|Chat Mignon|False|False
+5|13|Chance With Wolves|True|False
+5|2|Maravich|False|False
+5|1|Great Aspirations|False|False
+5|15|Ancient Mission|True|False
+5|8|Lord Danilo|False|False
+5|5|Fast Blue|False|False
+5|12|Happy Wins|False|False
+5|6|Mondello|False|False
+5|3|Harley Charlie|False|False
+5|4|Kemal|False|False
+5|10|Flirting With Fire|False|False
+5|9|Bambino Di Vino|False|False
+5|14|Oakfield Montana|True|False
+5|11|Strike Me Pink|False|False
+5|7|Always Delivers|False|False
+6|15|Buddy's Tale|True|False
+6|13|Roigard|True|False
+6|11|Don't Stop Me Now|False|False
+6|9|Something Forjo|False|False
+6|5|Spirit Of Nurai|False|False
+6|14|Planned Encounter|True|False
+6|6|Gas Brigade|False|False
+6|3|I Drove All Night|False|False
+6|10|Key Component|False|False
+6|2|Simply Fun|False|False
+6|7|Painted Wings|False|False
+6|12|Lettie's Lot|False|False
+6|4|Mister Mighty|False|False
+6|8|Rainbow Glitter|False|False
+6|1|Mahmoa|False|False
+7|8|Sian|False|False
+7|15|Termite|True|False
+7|5|Gold Merchant|False|False
+7|14|Daunting Instinct|True|False
+7|12|Peach Galantes|False|False
+7|3|Twilight Steps|False|False
+7|10|Flying Celica|False|False
+7|13|Imarealamerican|True|False
+7|4|Chayse 'n' Penny|False|False
+7|6|Slugworth|False|False
+7|1|Handsome Triumph|False|False
+7|7|Mozzoni|False|False
+7|2|Copper Star|False|False
+7|11|Flying Phoenix|False|False
+7|9|Do What I Say|False|False
+8|10|Copper Sunset|False|False
+8|13|Ken'ker|True|False
+8|7|Jessup|False|False
+8|15|Costa Catori|True|False
+8|1|Bad Forest|False|False
+8|8|Lucky Man|False|False
+8|11|Lope By Night|False|False
+8|3|Perfect Good Star|False|False
+8|14|Pride Of Lanka|True|False
+8|2|Bama Slama|False|False
+8|4|Points For Effort|False|False
+8|12|Save The Roses|False|False
+8|6|Talleyrand|False|False
+8|5|Problematical|False|False
+8|9|Trooper Sam|False|False
+9|10|Eye Wanted|False|False
+9|4|Miss Zermatt|False|False
+9|15|Human Touch|True|False
+9|8|Riva D'amor|False|False
+9|17|Dashing Hope|True|False
+9|1|Revitup Charlie|False|False
+9|16|Point Be|True|False
+9|14|Decorative|True|False
+9|2|Madame Fiocca|False|False
+9|13|In Great Spirit|True|False
+9|11|Hannabana|False|False
+9|3|Pewter Pearl|False|False
+9|9|Torque Too Easy|False|False
+9|5|Raygun Express|False|False
+9|12|Tuesday|False|False
+9|6|Burum Beau|False|False
+9|7|Flying Scarlett|False|False
