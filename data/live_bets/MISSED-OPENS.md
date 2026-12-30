@@ -154,3 +154,4 @@ Mon 28 Dec, 10:01am: Hustle In Heels taken by hand, $192 at $8.50, TAB. Every mi
 | Thu 31 Dec | Port Lincoln (SA) | 5 | Lumber Dream (6) | $3.50 at 8:30am | $2.86 | $222 | $148 at $3.30 | $74 | paper | $2.80 by 8:34am |
 | Thu 31 Dec | Port Lincoln (SA) | 7 | Lady Memphis (11) | $9.50 at 8:31am | $6.20 | $121 | $0 | $121 | paper | $6 by 8:34am |
 | Thu 31 Dec | Port Lincoln (SA) | 9 | Welcome Gypsy (9) | $16 at about 8:31am | $9.08 | $159 | $0 | $159 | paper | $9 by 8:37am |
+| Fri 1 Jan | Inverell (NSW) | 7 | Zamborghini (9) | $13 at about 10:10am Thu | $9.36 | $70 | $0 | $70 | paper: skipped 10:10:18, balance | $14 at 10:14am, still a bet; told him |
