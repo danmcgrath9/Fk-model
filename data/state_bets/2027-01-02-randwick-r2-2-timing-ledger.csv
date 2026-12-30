@@ -1,0 +1,7 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-02-randwick-r2-n5-s1,2,5,Overzone,4.62,21.61,140,14316421,Notification has been scheduled.
+fk-2027-01-02-randwick-r2-n3-s1,2,3,Shortcut,7.75,35.39,77,14316427,Notification has been scheduled.
+fk-2027-01-02-randwick-r2-n5-s3,2,5,Overzone,7.93,21.61,170,14316451,Notification has been scheduled.
+fk-2027-01-02-randwick-r2-n3-s3,2,3,Shortcut,12.98,35.39,94,14316473,Notification has been scheduled.
+fk-2027-01-02-randwick-r2-n5-s2,2,5,Overzone,5.78,21.61,30,14316500,Notification has been scheduled.
+fk-2027-01-02-randwick-r2-n3-s2,2,3,Shortcut,9.69,35.39,18,14316517,Notification has been scheduled.
