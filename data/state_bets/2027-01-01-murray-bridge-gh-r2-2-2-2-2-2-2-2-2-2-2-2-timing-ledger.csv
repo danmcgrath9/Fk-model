@@ -1,0 +1,15 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-01-murraybridgegh-r2-n6-s1,2,6,Pure Crown,3.99,19.82,144,,SKIPPED: MURRAY BRIDGE GH R2 on 2027-01-01 is not in BetMatic's race schedule
+fk-2027-01-01-murraybridgegh-r2-n4-s1,2,4,Favourite Chair,5.51,25.56,114,,SKIPPED: MURRAY BRIDGE GH R2 on 2027-01-01 is not in BetMatic's race schedule
+fk-2027-01-01-murraybridgegh-r2-n6-s4,2,6,Pure Crown,7.27,19.82,189,,SKIPPED: MURRAY BRIDGE GH R2 on 2027-01-01 is not in BetMatic's race schedule
+fk-2027-01-01-murraybridgegh-r2-n4-s3,2,4,Favourite Chair,9.38,25.56,139,,SKIPPED: MURRAY BRIDGE GH R2 on 2027-01-01 is not in BetMatic's race schedule
+fk-2027-01-01-murraybridgegh-r2-n6-s3,2,6,Pure Crown,5.27,19.82,32,,SKIPPED: MURRAY BRIDGE GH R2 on 2027-01-01 is not in BetMatic's race schedule
+fk-2027-01-01-murraybridgegh-r2-n4-s2,2,4,Favourite Chair,6.89,25.56,25,,SKIPPED: MURRAY BRIDGE GH R2 on 2027-01-01 is not in BetMatic's race schedule
+fk-2027-01-01-murraybridgegh-r2-n6-s2,2,6,Pure Crown,4.22,19.82,14,,SKIPPED: MURRAY BRIDGE GH R2 on 2027-01-01 is not in BetMatic's race schedule
+fk-2027-01-01-murraybridgegh-r2-n6-s1,2,6,Pure Crown,3.99,19.82,144,14302272,Notification has been scheduled.
+fk-2027-01-01-murraybridgegh-r2-n4-s1,2,4,Favourite Chair,5.51,25.56,114,14302276,Notification has been scheduled.
+fk-2027-01-01-murraybridgegh-r2-n6-s4,2,6,Pure Crown,7.27,19.82,189,14302297,Notification has been scheduled.
+fk-2027-01-01-murraybridgegh-r2-n4-s3,2,4,Favourite Chair,9.38,25.56,139,14302300,Notification has been scheduled.
+fk-2027-01-01-murraybridgegh-r2-n6-s3,2,6,Pure Crown,5.27,19.82,32,14302315,Notification has been scheduled.
+fk-2027-01-01-murraybridgegh-r2-n4-s2,2,4,Favourite Chair,6.89,25.56,25,14302320,Notification has been scheduled.
+fk-2027-01-01-murraybridgegh-r2-n6-s2,2,6,Pure Crown,4.22,19.82,14,14302331,Notification has been scheduled.
