@@ -72,3 +72,4 @@ runners", or does it sit on the page it first loaded? Can it reload after 2 seco
 - **REPLY Wed 30 Dec, 4:03pm:** "several" of the seven are fixed in the new version (not said which); no tickets needed now, raise one on the specific bet if a problem comes back after the update. Computer: they recommend Windows, because it gives them more detailed logs (they did not say it is faster, and gave no specs).
 - **Ascot R3 (Sun 3 Jan), opened Wed 30 Dec:** Articole fired 16:33:52, in review 16:34:04, accepted 16:34:21 (29 seconds), $58 in full at $14.
 - **Ascot R6 (Sun 3 Jan), opened Wed 30 Dec:** I Love Ya Money fired 16:40:23, in review 16:40:41 at $8, not accepted; TAB $7.50 afterwards (minimum $7.95).
+- **Ascot R8 (Sun 3 Jan), opened Wed 30 Dec:** fired 16:43:25, reached the bot 16:43:32, first price 16:43:43 ($3.00, 11 seconds waiting), placing 16:43:44, cut to $2.80, under our $2.92. $283 missed.

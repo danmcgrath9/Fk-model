@@ -44,6 +44,15 @@
      "track": "Gilgandra (NSW)"
     },
     {
+     "race": 3,
+     "time": "4:05PM",
+     "horse": "Articole",
+     "price": "$14",
+     "units": "1.17u",
+     "rated": "$8.41",
+     "track": "Ascot (WA)"
+    },
+    {
      "race": 7,
      "time": "4:55PM",
      "horse": "Overzone",
@@ -51,6 +60,24 @@
      "units": "4.39u",
      "rated": "$2.43",
      "track": "Gilgandra (NSW)"
+    },
+    {
+     "race": 6,
+     "time": "6:00PM",
+     "horse": "I Love Ya Money",
+     "price": "$8",
+     "units": "1.90u",
+     "rated": "$5.49",
+     "track": "Ascot (WA)"
+    },
+    {
+     "race": 8,
+     "time": "7:10PM",
+     "horse": "Don't Declare",
+     "price": "$3",
+     "units": "5.66u",
+     "rated": "$2.23",
+     "track": "Ascot (WA)"
     },
     {
      "race": 10,
