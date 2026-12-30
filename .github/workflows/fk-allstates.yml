@@ -29,6 +29,15 @@ on:
       dry_run:
         description: 'yes = plan and price only (pull mode), no network, no database'
         default: 'no'
+      track:
+        description: 'pull mode: only this track (e.g. Canterbury)'
+        default: ''
+      races:
+        description: 'pull mode: only these race numbers, comma separated (e.g. 1,2,3)'
+        default: ''
+      force:
+        description: 'yes = re-fetch races already fetched in the last 12 hours (e.g. races that still held nominations)'
+        default: 'no'
 
 concurrency:
   group: fk-daily-pull
@@ -50,6 +59,8 @@ jobs:
       FK_MAX_CREDITS_PER_RUN: '900'
       FK_MIN_BALANCE: ${{ vars.FK_MIN_BALANCE || '1000' }}
       FK_API_KEY: ${{ secrets.FK_API_KEY }}
+      ONLY_TRACK: ${{ github.event.inputs.track }}
+      ONLY_RACES: ${{ github.event.inputs.races }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -74,6 +85,8 @@ jobs:
             python scripts/fetch_results.py --key live --yes --state "$STATES" $DATE_ARG | tee -a "$GITHUB_STEP_SUMMARY" || true
           else
             DRY=""; [ "${{ github.event.inputs.dry_run }}" = "yes" ] && DRY="--dry-run"
-            python scripts/daily_pull.py --key live --yes --state "$STATES" --no-profiles --no-past-events $DATE_ARG $DRY | tee -a "$GITHUB_STEP_SUMMARY"
+            ONLY=(); [ -n "$ONLY_TRACK" ] && ONLY+=(--track "$ONLY_TRACK"); [ -n "$ONLY_RACES" ] && ONLY+=(--races "$ONLY_RACES")
+            [ "${{ github.event.inputs.force }}" = "yes" ] && ONLY+=(--force)
+            python scripts/daily_pull.py --key live --yes --state "$STATES" --no-profiles --no-past-events $DATE_ARG $DRY "${ONLY[@]}" | tee -a "$GITHUB_STEP_SUMMARY"
           fi
           python scripts/db_size.py | tail -3 | tee -a "$GITHUB_STEP_SUMMARY"
