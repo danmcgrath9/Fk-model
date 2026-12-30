@@ -309,8 +309,11 @@ def page_settle(L, P):
         if r.returncode:
             return None
         out = {}
-        for m in re.finditer(r"<tr><td><a href='#r(\d+)'>R\d+</a> (.*?)</td><td><b>([\d.]+)u</b></td>.*?<td>([^<]*(?:<b[^>]*>([+-][\d.]+)u</b>)?[^<]*)</td></tr>",
-                             open(page).read()):
+        # a scratched horse's row ends <b>VOID</b>: without this it had no match of its own and ran on into the next row's
+        # figure, so the horses after it went missing and the void one took their loss (29 Dec 2026, Yarra Glen R4-R8)
+        txt = re.sub(r"<b[^>]*>VOID</b></td></tr>", "<b>+0.00u</b></td></tr>", open(page).read())
+        for m in re.finditer(r"<tr><td><a href='#r(\d+)'>R\d+</a> (.*?)</td><td><b>([\d.]+)u</b></td>(?:(?!</tr>).)*?<td>([^<]*(?:<b[^>]*>([+-][\d.]+)u</b>)?[^<]*)</td></tr>",
+                             txt):
             if "REAL" in m[2]:
                 continue                                  # a real BetMatic fill beside the paper row: not the open book
             out[(int(m[1]), norm(html.unescape(re.sub(r"<[^>]+>", "", m[2]))))] = (float(m[3]), float(m[5]) if m[5] else None)

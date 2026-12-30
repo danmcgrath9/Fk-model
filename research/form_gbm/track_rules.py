@@ -85,7 +85,10 @@ def opens(pre):
     if os.path.exists(f):
         for l in open(f):
             pa = [x.strip() for x in l.split("#")[0].split(",")]
-            mo = re.search(r"fk_open\s+([\d.]+)", l)
+            # Form King's opening price first (what the rules were tested on); TAB's first price where there is none. From 23 Dec
+            # 2026 the price files carry only tab_open, so the firm and drift rules had no open at all until this line (found
+            # 31 Dec). On 6,251 runners with both: median ratio 1.00, 93% within 10%.
+            mo = re.search(r"fk_open\s+([\d.]+)", l) or re.search(r"tab_open\s+([\d.]+)", l)
             if len(pa) >= 3 and pa[0].isdigit() and mo: d[(int(pa[0]), nm(pa[1]))] = float(mo.group(1))
     return d
 

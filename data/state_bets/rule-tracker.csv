@@ -168,24 +168,55 @@ NSW,0,2026-12-22,orange,TAS_L1525drift15,LAY,7,Green Pineapple,25.25,14.5,21.76,
 NSW,,2026-12-22,orange,L812firm,LAY,7,Onyspeed,7.47,16.67,8.49,0,0.92,1
 NSW,0,2026-12-22,orange,SA_B1525fw,BACK,7,Metallic Ruler,48.49,29.25,18.54,0,-1.0,1
 NSW,0,2026-12-22,orange,SA_L1215x125,LAY,7,Twin Gift,9.47,13.5,12.0,0,0.92,1
-WA,,2026-12-23,ascot,L1540x15,LAY,1,Zali's Gift,7.71,,21.0,0,0.92,0
-WA,0,2026-12-23,ascot,NT_L1525x125,LAY,1,Zali's Gift,7.71,,21.0,0,0.92,0
-WA,,2026-12-23,ascot,B47x16,BACK,1,Rock Silver,10.8,,5.9,1,4.508,0
-WA,,2026-12-23,ascot,B47x16,BACK,2,Eddietemple,8.63,,5.2,0,-1.0,0
-WA,0,2026-12-23,ascot,NT_L1525x125,LAY,2,Ace Queen Suited,12.26,,15.56,0,0.92,0
-WA,,2026-12-23,ascot,L812x16,LAY,4,Stern Player,4.35,,8.34,0,0.92,1
-WA,0,2026-12-23,ascot,QLD_L812x15,LAY,4,Stern Player,4.35,,8.34,0,0.92,1
-WA,0,2026-12-23,ascot,QLD_L812x15_notsat,LAY,4,Stern Player,4.35,,8.34,0,0.92,1
-WA,1,2026-12-23,ascot,WA_L2540worse125,LAY,4,Maurice's Princess,34.63,,26.74,1,-25.74,1
-WA,1,2026-12-23,ascot,WA_B812x15,BACK,4,Dominant Force,50.48,,9.98,0,-1.0,1
-WA,1,2026-12-23,ascot,WA_L2540worse125,LAY,5,Invincible Ruby,36.94,,28.44,0,0.92,1
-WA,1,2026-12-23,ascot,WA_B812x15,BACK,5,Paint It Red,14.67,,8.86,0,-1.0,1
-WA,1,2026-12-23,ascot,WA_B812x125_sprint,BACK,5,Paint It Red,14.67,,8.86,0,-1.0,1
-WA,1,2026-12-23,ascot,WA_L2540worse125,LAY,6,Do I Feel Lucky,44.65,,34.69,0,0.92,0
-WA,1,2026-12-23,ascot,WA_L2540worse125,LAY,6,Prawns Eleven,47.38,,32.71,0,0.92,0
-WA,0,2026-12-23,ascot,SA_L1215x125,LAY,6,Scream,10.71,,14.5,0,0.92,0
-WA,,2026-12-23,ascot,L1540x15,LAY,6,Bookends,15.74,,27.0,0,0.92,0
-WA,0,2026-12-23,ascot,NSW_B2540x15_metro,BACK,6,Bookends,15.74,,27.0,0,-1.0,0
+WA,0,2026-12-23,ascot,QLD_B47d15_f8,BACK,1,Sweeter,4.16,2.8,4.88,0,-1.0,0
+WA,,2026-12-23,ascot,L1540x15,LAY,1,Zali's Gift,7.71,3.8,21.0,0,0.92,0
+WA,0,2026-12-23,ascot,NT_L1525x125,LAY,1,Zali's Gift,7.71,3.8,21.0,0,0.92,0
+WA,0,2026-12-23,ascot,TAS_L1525drift15,LAY,1,Zali's Gift,7.71,3.8,21.0,0,0.92,0
+WA,0,2026-12-23,ascot,QLD_B1525dl_f8,BACK,1,Zali's Gift,7.71,3.8,21.0,0,-1.0,0
+WA,0,2026-12-23,ascot,NT_L1525dl,LAY,1,Zali's Gift,7.71,3.8,21.0,0,0.92,0
+WA,,2026-12-23,ascot,B47x16,BACK,1,Rock Silver,10.8,7.0,5.9,1,4.508,0
+WA,,2026-12-23,ascot,B47x16,BACK,2,Eddietemple,8.63,6.0,5.2,0,-1.0,0
+WA,0,2026-12-23,ascot,NT_L1525x125,LAY,2,Ace Queen Suited,12.26,12.0,15.56,0,0.92,0
+WA,0,2026-12-23,ascot,QLD_B1525dl_f8,BACK,2,Ace Queen Suited,12.26,12.0,15.56,0,-1.0,0
+WA,0,2026-12-23,ascot,NT_L1525dl,LAY,2,Ace Queen Suited,12.26,12.0,15.56,0,0.92,0
+WA,0,2026-12-23,ascot,NT_L58dl_f8,LAY,2,Whispering John,4.17,3.0,5.4,0,0.92,0
+WA,0,2026-12-23,ascot,QLD_B47d15_f8,BACK,2,Whispering John,4.17,3.0,5.4,0,-1.0,0
+WA,,2026-12-23,ascot,B35firm,BACK,3,Skyhigh Journey,5.26,7.5,4.5,0,-1.0,0
+WA,,2026-12-23,ascot,B47firm,BACK,3,Skyhigh Journey,5.26,7.5,4.5,0,-1.0,0
+WA,0,2026-12-23,ascot,NSW_B2540dl_metro,BACK,3,Optimal,26.08,23.0,38.0,0,-1.0,0
+WA,0,2026-12-23,ascot,NT_L35d_1200,LAY,3,Carrigane Boy,3.11,2.5,3.15,0,0.92,0
+WA,0,2026-12-23,ascot,SA_L47drift2,LAY,3,Time To Admire,7.34,3.0,6.4,0,0.92,0
+WA,0,2026-12-23,ascot,QLD_B47d15_f8,BACK,3,Time To Admire,7.34,3.0,6.4,0,-1.0,0
+WA,,2026-12-23,ascot,L812x16,LAY,4,Stern Player,4.35,4.4,8.34,0,0.92,1
+WA,0,2026-12-23,ascot,QLD_L812x15,LAY,4,Stern Player,4.35,4.4,8.34,0,0.92,1
+WA,0,2026-12-23,ascot,QLD_L812x15_notsat,LAY,4,Stern Player,4.35,4.4,8.34,0,0.92,1
+WA,0,2026-12-23,ascot,TAS_L812d_f8,LAY,4,Stern Player,4.35,4.4,8.34,0,0.92,1
+WA,,2026-12-23,ascot,L2540drift2,LAY,4,Can't Catch Me,25.34,13.0,27.49,0,0.92,1
+WA,0,2026-12-23,ascot,QLD_B47d15_f8,BACK,4,Admire Astra,6.71,3.2,6.0,0,-1.0,1
+WA,1,2026-12-23,ascot,WA_L2540worse125,LAY,4,Maurice's Princess,34.63,17.0,26.74,1,-25.74,1
+WA,1,2026-12-23,ascot,WA_L2540dw,LAY,4,Maurice's Princess,34.63,17.0,26.74,1,-25.74,1
+WA,,2026-12-23,ascot,L812firm,LAY,4,Dominant Force,50.48,31.0,9.98,0,0.92,1
+WA,1,2026-12-23,ascot,WA_B812x15,BACK,4,Dominant Force,50.48,31.0,9.98,0,-1.0,1
+WA,1,2026-12-23,ascot,WA_L2540worse125,LAY,5,Invincible Ruby,36.94,19.0,28.44,0,0.92,1
+WA,1,2026-12-23,ascot,WA_L2540dw,LAY,5,Invincible Ruby,36.94,19.0,28.44,0,0.92,1
+WA,,2026-12-23,ascot,L812firm,LAY,5,Paint It Red,14.67,14.0,8.86,0,0.92,1
+WA,1,2026-12-23,ascot,WA_B812x15,BACK,5,Paint It Red,14.67,14.0,8.86,0,-1.0,1
+WA,1,2026-12-23,ascot,WA_B812x125_sprint,BACK,5,Paint It Red,14.67,14.0,8.86,0,-1.0,1
+WA,0,2026-12-23,ascot,TAS_L1525drift15,LAY,5,God She's Sassy,21.28,9.5,16.22,0,0.92,1
+WA,,2026-12-23,ascot,L2540drift2,LAY,5,Mandible Magic,26.67,11.0,30.0,0,0.92,1
+WA,,2026-12-23,ascot,L1215drift,LAY,5,Sound Of Speed,11.98,11.0,14.29,0,0.92,1
+WA,0,2026-12-23,ascot,NSW_B812dl_4th,BACK,5,Elite Beau,6.49,5.5,9.2,0,-1.0,1
+WA,0,2026-12-23,ascot,NT_L812d_f911,LAY,5,Elite Beau,6.49,5.5,9.2,0,0.92,1
+WA,1,2026-12-23,ascot,WA_L2540worse125,LAY,6,Do I Feel Lucky,44.65,18.0,34.69,0,0.92,0
+WA,1,2026-12-23,ascot,WA_L2540dw,LAY,6,Do I Feel Lucky,44.65,18.0,34.69,0,0.92,0
+WA,,2026-12-23,ascot,L2540drift2,LAY,6,Prawns Eleven,47.38,13.0,32.71,0,0.92,0
+WA,1,2026-12-23,ascot,WA_L2540worse125,LAY,6,Prawns Eleven,47.38,13.0,32.71,0,0.92,0
+WA,1,2026-12-23,ascot,WA_L2540dw,LAY,6,Prawns Eleven,47.38,13.0,32.71,0,0.92,0
+WA,0,2026-12-23,ascot,SA_L1215x125,LAY,6,Scream,10.71,13.0,14.5,0,0.92,0
+WA,,2026-12-23,ascot,L2540drift2,LAY,6,Bookends,15.74,12.0,27.0,0,0.92,0
+WA,,2026-12-23,ascot,L1540x15,LAY,6,Bookends,15.74,12.0,27.0,0,0.92,0
+WA,0,2026-12-23,ascot,NSW_B2540dl_metro,BACK,6,Bookends,15.74,12.0,27.0,0,-1.0,0
+WA,0,2026-12-23,ascot,NSW_B2540x15_metro,BACK,6,Bookends,15.74,12.0,27.0,0,-1.0,0
 NSW,,2026-12-23,canterbury,L1215drift,LAY,1,Victor The Warrior,12.28,6.0,13.85,1,-12.85,1
 NSW,0,2026-12-23,canterbury,TAS_L1525drift15,LAY,2,Moon Lander,15.51,8.0,19.0,0,0.92,1
 NSW,0,2026-12-23,canterbury,NT_L35d_1200,LAY,2,Darn Sure,4.36,2.3,3.05,0,0.92,1
@@ -236,315 +267,709 @@ NSW,0,2026-12-23,canterbury,NT_L812d_f911,LAY,7,Pierro Lad,5.8,6.0,10.5,0,0.92,0
 NSW,,2026-12-23,canterbury,L1540x15,LAY,7,Five Of A Kind,6.25,11.0,15.09,0,0.92,0
 NSW,0,2026-12-23,canterbury,NT_L1525x125,LAY,7,Five Of A Kind,6.25,11.0,15.09,0,0.92,0
 NSW,0,2026-12-23,canterbury,NT_L1525dl,LAY,7,Five Of A Kind,6.25,11.0,15.09,0,0.92,0
-TAS,0,2026-12-23,hobart,SA_L1215x125,LAY,1,Alpine Honey,7.89,,12.0,1,-11.0,0
-TAS,,2026-12-23,hobart,L1540x15,LAY,2,Graphite Power,14.97,,25.09,0,0.92,1
-TAS,0,2026-12-23,hobart,NSW_B2540x15_metro,BACK,2,Graphite Power,14.97,,25.09,0,-1.0,1
-TAS,0,2026-12-23,hobart,WA_L2540worse125,LAY,2,Cool As You,38.11,,26.0,0,0.92,1
-TAS,,2026-12-23,hobart,L1540x15,LAY,3,Fancy Pants,10.83,,24.02,0,0.92,0
-TAS,0,2026-12-23,hobart,NT_L1525x125,LAY,3,Fancy Pants,10.83,,24.02,0,0.92,0
-TAS,0,2026-12-23,hobart,SA_L1215x125,LAY,4,Berserker,5.37,,12.12,0,0.92,0
-TAS,,2026-12-23,hobart,B47x16,BACK,4,Miss De Lune,8.35,,5.2,0,-1.0,0
-TAS,,2026-12-23,hobart,B47x16,BACK,4,Scarletti,10.9,,5.57,0,-1.0,0
-TAS,,2026-12-23,hobart,L1540x15,LAY,5,Dancing Wolf,14.46,,21.82,0,0.92,0
-TAS,0,2026-12-23,hobart,NT_L1525x125,LAY,5,Dancing Wolf,14.46,,21.82,0,0.92,0
-TAS,,2026-12-23,hobart,L1540x15,LAY,5,Make A Decision,20.69,,32.0,0,0.92,0
-TAS,0,2026-12-23,hobart,NSW_B2540x15_metro,BACK,5,Make A Decision,20.69,,32.0,0,-1.0,0
-TAS,0,2026-12-23,hobart,NT_L1525x125,LAY,5,Geegees Downpour,10.17,,15.0,0,0.92,0
-TAS,0,2026-12-23,hobart,WA_B812x15,BACK,5,Stroak Of Art,13.5,,9.0,0,-1.0,0
-TAS,0,2026-12-23,hobart,SA_L1215x125,LAY,6,Time For Snow,9.91,,12.5,0,0.92,0
-TAS,,2026-12-23,hobart,L2540worse,LAY,7,Whisper Of Matilda,57.09,,32.0,0,0.92,1
-TAS,0,2026-12-23,hobart,WA_L2540worse125,LAY,7,Whisper Of Matilda,57.09,,32.0,0,0.92,1
-TAS,0,2026-12-23,hobart,SA_L1215x125,LAY,8,Geegees Gemstone,9.99,,14.0,0,0.92,0
-TAS,,2026-12-23,hobart,L1540x15,LAY,8,Furneaux,14.07,,28.59,0,0.92,0
-TAS,0,2026-12-23,hobart,NSW_B2540x15_metro,BACK,8,Furneaux,14.07,,28.59,0,-1.0,0
-TAS,0,2026-12-23,hobart,NT_L1525x125,LAY,9,Warrior Smile,14.62,,21.14,0,0.92,1
-TAS,0,2026-12-23,hobart,NT_L1525x125,LAY,9,Nandi Clan,11.14,,15.21,0,0.92,1
-TAS,0,2026-12-23,hobart,SA_L1215x125,LAY,9,Lawrenny Boys,8.14,,14.5,1,-13.5,1
-TAS,0,2026-12-23,hobart,WA_B812x15,BACK,9,Argyll Diamond,19.58,,9.65,0,-1.0,1
-TAS,0,2026-12-23,hobart,WA_B812x125_sprint,BACK,9,Argyll Diamond,19.58,,9.65,0,-1.0,1
-TAS,,2026-12-23,hobart,B47x16,BACK,9,Dolce Carolina,14.14,,4.78,0,-1.0,1
-QLD,0,2026-12-23,ipswich,WA_B812x15,BACK,1,Abitloa,21.21,,8.59,0,-1.0,1
-QLD,,2026-12-23,ipswich,B47x16,BACK,1,Vital Impact,11.54,,5.8,0,-1.0,1
-QLD,0,2026-12-23,ipswich,WA_L2540worse125,LAY,2,One Last Song,43.8,,28.24,0,0.92,1
-QLD,0,2026-12-23,ipswich,SA_B1215x15,BACK,2,Queen Of Aces,27.4,,14.71,0,-1.0,1
-QLD,0,2026-12-23,ipswich,SA_L1215x125,LAY,3,Hard Knox,8.82,,12.05,0,0.92,1
-QLD,0,2026-12-23,ipswich,SA_L1215x125,LAY,3,Bomb Perignon,6.72,,13.51,0,0.92,1
-QLD,0,2026-12-23,ipswich,SA_L1215x125,LAY,4,Overoptomystic,8.53,,13.0,0,0.92,1
-QLD,0,2026-12-23,ipswich,SA_L1215x125,LAY,5,Shedrivesabentley,9.7,,13.5,0,0.92,1
-QLD,,2026-12-23,ipswich,L1540x15,LAY,6,Tonneofgrit,12.66,,20.94,0,0.92,1
-QLD,0,2026-12-23,ipswich,NT_L1525x125,LAY,6,Tonneofgrit,12.66,,20.94,0,0.92,1
-QLD,0,2026-12-23,ipswich,SA_L1530x125_f8,LAY,6,Zoufani,5.23,,1.99,0,0.92,1
-QLD,,2026-12-23,ipswich,L812x16,LAY,6,Moon Sweeper,4.83,,8.8,0,0.92,1
-QLD,1,2026-12-23,ipswich,QLD_L812x15,LAY,6,Moon Sweeper,4.83,,8.8,0,0.92,1
-QLD,1,2026-12-23,ipswich,QLD_L812x15_notsat,LAY,6,Moon Sweeper,4.83,,8.8,0,0.92,1
-QLD,0,2026-12-23,ipswich,SA_L1530x125_f8,LAY,7,I'lltellyoutonight,3.74,,2.22,1,-1.22,1
-QLD,,2026-12-23,ipswich,L1540x15,LAY,7,Brief Authority,13.22,,40.0,0,0.92,1
-QLD,,2026-12-23,ipswich,L1540x15,LAY,7,Conflict,7.35,,16.52,0,0.92,1
-QLD,0,2026-12-23,ipswich,NT_L1525x125,LAY,7,Conflict,7.35,,16.52,0,0.92,1
-QLD,,2026-12-23,ipswich,L812x16,LAY,7,Ardie Three,5.9,,11.56,0,0.92,1
-QLD,1,2026-12-23,ipswich,QLD_L812x15,LAY,7,Ardie Three,5.9,,11.56,0,0.92,1
-QLD,1,2026-12-23,ipswich,QLD_L812x15_notsat,LAY,7,Ardie Three,5.9,,11.56,0,0.92,1
-QLD,,2026-12-23,ipswich,L1540x15,LAY,8,Debello,9.26,,15.73,0,0.92,1
-QLD,0,2026-12-23,ipswich,NT_L1525x125,LAY,8,Debello,9.26,,15.73,0,0.92,1
-QLD,,2026-12-23,ipswich,B47x16,BACK,8,Saint Aldwyn,11.28,,5.89,0,-1.0,1
-SA,0,2026-12-23,strathalbyn,NT_L1525x125,LAY,1,Steely Miss,11.2,,16.0,0,0.92,0
-SA,,2026-12-23,strathalbyn,B47x16,BACK,1,Mystrix,9.02,,4.52,1,3.2384,0
-SA,,2026-12-23,strathalbyn,B47x16,BACK,1,Mostly Joy,12.08,,5.9,0,-1.0,0
-SA,0,2026-12-23,strathalbyn,WA_B812x15,BACK,2,Monarchy Lad,16.58,,9.8,0,-1.0,0
-SA,,2026-12-23,strathalbyn,L1540x15,LAY,2,Final Spec,10.98,,36.0,0,0.92,0
-SA,0,2026-12-23,strathalbyn,WA_L2540worse125,LAY,2,Fear The Zou,42.84,,29.0,0,0.92,0
-SA,,2026-12-23,strathalbyn,L1540x15,LAY,2,Galileo Gold,13.68,,22.32,1,-21.32,0
-SA,0,2026-12-23,strathalbyn,NT_L1525x125,LAY,2,Galileo Gold,13.68,,22.32,1,-21.32,0
-SA,0,2026-12-23,strathalbyn,NT_L1525x125,LAY,3,Goochee Gal,14.54,,19.91,0,0.92,0
-SA,1,2026-12-23,strathalbyn,SA_L1215x125,LAY,4,Veloce Girl,9.32,,14.5,0,0.92,0
-SA,,2026-12-23,strathalbyn,L1540x15,LAY,4,Our Beau,23.59,,36.0,0,0.92,0
-SA,0,2026-12-23,strathalbyn,NT_L1525x125,LAY,5,Pieronimo,11.67,,17.33,0,0.92,0
-SA,,2026-12-23,strathalbyn,L1540x15,LAY,5,Lysander,10.44,,21.85,0,0.92,0
-SA,0,2026-12-23,strathalbyn,NT_L1525x125,LAY,5,Lysander,10.44,,21.85,0,0.92,0
-SA,,2026-12-23,strathalbyn,L1540x15,LAY,5,Kindra Park,8.88,,17.0,0,0.92,0
-SA,0,2026-12-23,strathalbyn,NT_L1525x125,LAY,5,Kindra Park,8.88,,17.0,0,0.92,0
-SA,,2026-12-23,strathalbyn,L1540x15,LAY,5,Ekanite,12.3,,22.0,0,0.92,0
-SA,0,2026-12-23,strathalbyn,NT_L1525x125,LAY,5,Ekanite,12.3,,22.0,0,0.92,0
-SA,,2026-12-23,strathalbyn,L1540x15,LAY,5,Tannenburg,13.35,,24.72,0,0.92,0
-SA,0,2026-12-23,strathalbyn,NT_L1525x125,LAY,5,Tannenburg,13.35,,24.72,0,0.92,0
-SA,,2026-12-23,strathalbyn,L1540x15,LAY,6,Mapleway,10.81,,25.8,0,0.92,0
-SA,0,2026-12-23,strathalbyn,NT_L1525x125,LAY,6,Backflips,11.7,,16.5,0,0.92,0
-SA,,2026-12-23,strathalbyn,L1540x15,LAY,7,Bonavena,11.91,,20.86,0,0.92,1
-SA,0,2026-12-23,strathalbyn,NT_L1525x125,LAY,7,Bonavena,11.91,,20.86,0,0.92,1
-SA,,2026-12-23,strathalbyn,L1540x15,LAY,7,Garcon Renard,17.24,,28.94,0,0.92,1
-QLD,,2026-12-24,beaudesert,L1540x15,LAY,1,Coccinella,8.37,,15.5,0,0.92,1
-QLD,0,2026-12-24,beaudesert,NT_L1525x125,LAY,1,Coccinella,8.37,,15.5,0,0.92,1
-QLD,0,2026-12-24,beaudesert,SA_L1215x125,LAY,2,Sine Dubio,9.01,,14.42,0,0.92,0
-QLD,0,2026-12-24,beaudesert,NT_L1525x125,LAY,2,Lemons Latest,13.02,,18.75,0,0.92,0
-QLD,0,2026-12-24,beaudesert,SA_L1215x125,LAY,2,Monarchal,5.63,,12.0,0,0.92,0
-QLD,,2026-12-24,beaudesert,L1540x15,LAY,3,Run For The Girls,11.63,,20.0,0,0.92,0
-QLD,0,2026-12-24,beaudesert,NT_L1525x125,LAY,3,Run For The Girls,11.63,,20.0,0,0.92,0
-QLD,,2026-12-24,beaudesert,L812x16,LAY,3,She's Our Vega,3.45,,8.4,0,0.92,0
-QLD,1,2026-12-24,beaudesert,QLD_L812x15,LAY,3,She's Our Vega,3.45,,8.4,0,0.92,0
-QLD,1,2026-12-24,beaudesert,QLD_L812x15_notsat,LAY,3,She's Our Vega,3.45,,8.4,0,0.92,0
-QLD,1,2026-12-24,beaudesert,QLD_L812x15,LAY,4,Mishani Devine,5.65,,8.98,0,0.92,1
-QLD,1,2026-12-24,beaudesert,QLD_L812x15_notsat,LAY,4,Mishani Devine,5.65,,8.98,0,0.92,1
-QLD,,2026-12-24,beaudesert,L1540x15,LAY,4,Bee Two,13.03,,22.0,0,0.92,1
-QLD,0,2026-12-24,beaudesert,NT_L1525x125,LAY,4,Bee Two,13.03,,22.0,0,0.92,1
-QLD,,2026-12-24,beaudesert,L1540x15,LAY,4,Zouslayer,15.31,,25.9,0,0.92,1
-QLD,1,2026-12-24,beaudesert,QLD_L812x15,LAY,5,Vacillation,5.75,,9.05,0,0.92,1
-QLD,1,2026-12-24,beaudesert,QLD_L812x15_notsat,LAY,5,Vacillation,5.75,,9.05,0,0.92,1
-QLD,,2026-12-24,beaudesert,L1540x15,LAY,5,Raising Suspicion,10.69,,18.49,0,0.92,1
-QLD,0,2026-12-24,beaudesert,NT_L1525x125,LAY,5,Raising Suspicion,10.69,,18.49,0,0.92,1
-QLD,,2026-12-24,beaudesert,B47x16,BACK,5,Next Jen,7.18,,4.06,0,-1.0,1
-QLD,0,2026-12-24,beaudesert,NT_L1525x125,LAY,6,The Messiah,17.05,,22.47,0,0.92,1
-QLD,,2026-12-24,beaudesert,BfavX16,BACK,6,Prince Phoenix,7.81,,4.87,1,3.5604,1
-QLD,,2026-12-24,beaudesert,B47x16,BACK,6,Prince Phoenix,7.81,,4.87,1,3.5604,1
-QLD,,2026-12-24,beaudesert,L812x16,LAY,6,Escape Beach,6.21,,10.0,0,0.92,1
-QLD,1,2026-12-24,beaudesert,QLD_L812x15,LAY,6,Escape Beach,6.21,,10.0,0,0.92,1
-QLD,1,2026-12-24,beaudesert,QLD_L812x15_notsat,LAY,6,Escape Beach,6.21,,10.0,0,0.92,1
-QLD,,2026-12-24,beaudesert,L1540x15,LAY,7,Keiko Say,9.44,,30.0,0,0.92,1
-QLD,,2026-12-24,beaudesert,L1540x15,LAY,7,Thunderous,7.08,,17.5,0,0.92,1
-QLD,0,2026-12-24,beaudesert,NT_L1525x125,LAY,7,Thunderous,7.08,,17.5,0,0.92,1
-QLD,0,2026-12-24,beaudesert,NT_L1525x125,LAY,7,Baltray,12.6,,18.0,0,0.92,1
-QLD,,2026-12-24,beaudesert,L1540x15,LAY,7,Hot Cocoa,2.32,,16.42,0,0.92,1
-QLD,0,2026-12-24,beaudesert,NT_L1525x125,LAY,7,Hot Cocoa,2.32,,16.42,0,0.92,1
-NSW,,2026-12-24,wagga,B47x16,BACK,1,Borata's Girl,10.93,,6.4,0,-1.0,1
-NSW,,2026-12-24,wagga,L1540x15,LAY,1,Little Sister,11.93,,28.0,0,0.92,1
-NSW,,2026-12-24,wagga,L1540x15,LAY,2,Imperial Valley,11.88,,26.33,0,0.92,0
-NSW,,2026-12-24,wagga,L1540x15,LAY,2,Mctominay,12.48,,22.2,0,0.92,0
-NSW,0,2026-12-24,wagga,NT_L1525x125,LAY,2,Mctominay,12.48,,22.2,0,0.92,0
-NSW,0,2026-12-24,wagga,NT_L1525x125,LAY,2,Elastane Miss,14.58,,19.94,0,0.92,0
-NSW,0,2026-12-24,wagga,NT_L1525x125,LAY,3,Ride The River,11.76,,15.92,0,0.92,0
-NSW,,2026-12-24,wagga,L1540x15,LAY,3,Ditterich,15.9,,25.0,0,0.92,0
-NSW,0,2026-12-24,wagga,SA_B1215x15,BACK,4,Midnight Eagle,34.12,,14.89,0,-1.0,1
-NSW,0,2026-12-24,wagga,WA_B812x15,BACK,4,Gold Tracker,16.78,,11.07,0,-1.0,1
-NSW,0,2026-12-24,wagga,WA_B812x15,BACK,4,Doc March,25.5,,11.68,0,-1.0,1
-NSW,0,2026-12-24,wagga,WA_B812x15,BACK,5,Panic,16.46,,9.6,0,-1.0,1
-NSW,0,2026-12-24,wagga,WA_B812x15,BACK,5,The Shaper,14.51,,9.2,0,-1.0,1
-NSW,0,2026-12-24,wagga,SA_B1215x15,BACK,5,Show County,46.64,,14.0,0,-1.0,1
-NSW,0,2026-12-24,wagga,SA_L1215x125,LAY,6,Ordinary Star,7.13,,13.18,0,0.92,1
-NSW,,2026-12-24,wagga,L1540x15,LAY,7,Luna Angel,19.13,,38.0,0,0.92,1
-NSW,,2026-12-24,wagga,B47x16,BACK,7,Good Prize,11.36,,6.41,0,-1.0,1
-NSW,0,2026-12-24,wagga,NT_L1525x125,LAY,7,Future Fund,14.85,,18.96,0,0.92,1
-NSW,,2026-12-24,wagga,L2540worse,LAY,7,Mathrin,67.7,,37.57,0,0.92,1
-NSW,0,2026-12-24,wagga,WA_L2540worse125,LAY,7,Mathrin,67.7,,37.57,0,0.92,1
-WA,0,2026-12-26,albany,QLD_L812x15,LAY,1,Luz Del Sol,7.34,,11.66,0,0.92,0
-WA,0,2026-12-26,albany,NT_L1525x125,LAY,1,Blue Symphony,15.97,,20.97,0,0.92,0
-WA,0,2026-12-26,albany,SA_B1215x15,BACK,3,Ezelove,27.15,,14.97,0,-1.0,0
-WA,0,2026-12-26,albany,SA_L1530x125_f8,LAY,3,Is This Thing On,3.41,,2.32,1,-1.32,0
-WA,,2026-12-26,albany,L812x16,LAY,3,Miss Rompin,3.69,,8.18,0,0.92,0
-WA,0,2026-12-26,albany,QLD_L812x15,LAY,3,Miss Rompin,3.69,,8.18,0,0.92,0
-WA,0,2026-12-26,albany,SA_L1530x125_f8,LAY,4,Art Session,3.01,,2.1,1,-1.1,1
-WA,,2026-12-26,albany,L1540x15,LAY,4,Flick The Switch,7.79,,22.0,0,0.92,1
-WA,0,2026-12-26,albany,NT_L1525x125,LAY,4,Flick The Switch,7.79,,22.0,0,0.92,1
-WA,,2026-12-26,albany,L812x16,LAY,4,Insyde Success,5.27,,10.0,0,0.92,1
-WA,0,2026-12-26,albany,QLD_L812x15,LAY,4,Insyde Success,5.27,,10.0,0,0.92,1
-WA,,2026-12-26,albany,L1540x15,LAY,5,Petite Vitesse,17.35,,36.0,0,0.92,1
-WA,,2026-12-26,albany,L1540x15,LAY,5,Crashed And Burned,9.11,,15.0,0,0.92,1
-WA,0,2026-12-26,albany,NT_L1525x125,LAY,5,Crashed And Burned,9.11,,15.0,0,0.92,1
-WA,0,2026-12-26,albany,QLD_L812x15,LAY,5,Great Deal,5.7,,8.9,1,-7.9,1
-WA,,2026-12-26,albany,L1540x15,LAY,6,Red Top,13.93,,26.65,0,0.92,1
-WA,0,2026-12-26,albany,SA_L1215x125,LAY,6,Makin Prophets,10.22,,14.5,0,0.92,1
-WA,,2026-12-26,albany,L1540x15,LAY,6,Pray Again,10.06,,20.86,0,0.92,1
-WA,0,2026-12-26,albany,NT_L1525x125,LAY,6,Pray Again,10.06,,20.86,0,0.92,1
-WA,,2026-12-26,albany,L1540x15,LAY,7,Gift Of The Heart,10.68,,20.11,0,0.92,1
-WA,0,2026-12-26,albany,NT_L1525x125,LAY,7,Gift Of The Heart,10.68,,20.11,0,0.92,1
-WA,,2026-12-26,albany,L1540x15,LAY,7,Hostile Talk,15.86,,26.67,0,0.92,1
-WA,,2026-12-26,albany,L2540worse,LAY,8,Reggio Calabria,56.09,,27.44,0,0.92,1
-WA,1,2026-12-26,albany,WA_L2540worse125,LAY,8,Reggio Calabria,56.09,,27.44,0,0.92,1
-WA,0,2026-12-26,albany,SA_B1215x15,BACK,8,Tora Bora,22.79,,12.59,0,-1.0,1
-QLD,,2026-12-26,eagle-farm,L1540x15,LAY,1,Norty Forty,12.85,,26.75,0,0.92,1
-QLD,0,2026-12-26,eagle-farm,NSW_B2540x15_metro,BACK,1,Norty Forty,12.85,,26.75,0,-1.0,1
-QLD,,2026-12-26,eagle-farm,L1540x15,LAY,1,Super Quick,15.89,,32.0,0,0.92,1
-QLD,0,2026-12-26,eagle-farm,NSW_B2540x15_metro,BACK,1,Super Quick,15.89,,32.0,0,-1.0,1
-QLD,,2026-12-26,eagle-farm,B47x16,BACK,10,Barrelling,11.35,,6.49,0,-1.0,1
-QLD,,2026-12-26,eagle-farm,L1540x15,LAY,10,Money Team,12.22,,26.79,0,0.92,1
-QLD,0,2026-12-26,eagle-farm,NSW_B2540x15_metro,BACK,10,Money Team,12.22,,26.79,0,-1.0,1
-QLD,,2026-12-26,eagle-farm,L1540x15,LAY,2,Hopeful Cause,8.9,,37.99,0,0.92,1
-QLD,0,2026-12-26,eagle-farm,NSW_B2540x15_metro,BACK,2,Hopeful Cause,8.9,,37.99,0,-1.0,1
-QLD,0,2026-12-26,eagle-farm,WA_L2540worse125,LAY,2,Makamae,37.05,,28.72,0,0.92,1
-QLD,,2026-12-26,eagle-farm,BfavX16,BACK,2,Hard Evidence,8.32,,4.68,1,3.3856,1
-QLD,,2026-12-26,eagle-farm,B47x16,BACK,2,Hard Evidence,8.32,,4.68,1,3.3856,1
-QLD,,2026-12-26,eagle-farm,L1540x15,LAY,2,Prochester,15.27,,24.84,0,0.92,1
-QLD,0,2026-12-26,eagle-farm,NT_L1525x125,LAY,2,Prochester,15.27,,24.84,0,0.92,1
-QLD,0,2026-12-26,eagle-farm,SA_L1215x125,LAY,3,Cryptic Beauty,9.5,,13.16,1,-12.16,1
-QLD,,2026-12-26,eagle-farm,L1540x15,LAY,4,Laydownlily,14.72,,31.57,0,0.92,1
-QLD,0,2026-12-26,eagle-farm,NSW_B2540x15_metro,BACK,4,Laydownlily,14.72,,31.57,0,-1.0,1
-QLD,,2026-12-26,eagle-farm,L1540x15,LAY,4,Mean Approach,8.16,,17.02,0,0.92,1
-QLD,0,2026-12-26,eagle-farm,NT_L1525x125,LAY,4,Mean Approach,8.16,,17.02,0,0.92,1
-QLD,0,2026-12-26,eagle-farm,SA_L1215x125,LAY,4,Maximum Output,9.97,,12.85,0,0.92,1
-QLD,0,2026-12-26,eagle-farm,SA_L1215x125,LAY,5,Fiorsum Fred,8.0,,12.92,0,0.92,1
-QLD,,2026-12-26,eagle-farm,L1540x15,LAY,5,Stranglehold,16.04,,32.0,0,0.92,1
-QLD,0,2026-12-26,eagle-farm,NSW_B2540x15_metro,BACK,5,Stranglehold,16.04,,32.0,0,-1.0,1
-QLD,,2026-12-26,eagle-farm,L1540x15,LAY,6,Encoder,11.85,,24.44,0,0.92,0
-QLD,0,2026-12-26,eagle-farm,NT_L1525x125,LAY,6,Encoder,11.85,,24.44,0,0.92,0
-QLD,,2026-12-26,eagle-farm,L1540x15,LAY,6,Diamond Epic,9.22,,18.5,0,0.92,0
-QLD,0,2026-12-26,eagle-farm,NT_L1525x125,LAY,6,Diamond Epic,9.22,,18.5,0,0.92,0
-QLD,0,2026-12-26,eagle-farm,WA_B812x15,BACK,6,Lord Of Biscay,13.68,,8.8,0,-1.0,0
-QLD,,2026-12-26,eagle-farm,L1540x15,LAY,7,Spicy Angel,10.58,,18.2,1,-17.2,1
-QLD,0,2026-12-26,eagle-farm,NT_L1525x125,LAY,7,Spicy Angel,10.58,,18.2,1,-17.2,1
-QLD,0,2026-12-26,eagle-farm,SA_B1215x15,BACK,7,Stefido,30.18,,14.08,0,-1.0,1
-QLD,0,2026-12-26,eagle-farm,WA_B812x15,BACK,8,Taltarni Fields,15.37,,10.02,0,-1.0,1
-QLD,,2026-12-26,eagle-farm,L1540x15,LAY,8,Street Chase,12.71,,25.0,0,0.92,1
-QLD,0,2026-12-26,eagle-farm,NSW_B2540x15_metro,BACK,8,Street Chase,12.71,,25.0,0,-1.0,1
-QLD,1,2026-12-26,eagle-farm,QLD_L812x15,LAY,8,Cosmic Fire,5.89,,8.96,1,-7.96,1
-WA,,2026-12-26,esperance,L1540x15,LAY,1,I Had A Dream,13.34,,40.0,0,0.92,0
-WA,,2026-12-26,esperance,L1540x15,LAY,1,Marlaina Miss,13.69,,22.0,0,0.92,0
-WA,0,2026-12-26,esperance,NT_L1525x125,LAY,1,Marlaina Miss,13.69,,22.0,0,0.92,0
-WA,,2026-12-26,esperance,L1540x15,LAY,2,Star Assault,11.02,,17.0,0,0.92,0
-WA,0,2026-12-26,esperance,NT_L1525x125,LAY,2,Star Assault,11.02,,17.0,0,0.92,0
-WA,1,2026-12-26,esperance,WA_B812x15,BACK,2,Market Player,14.93,,9.8,0,-1.0,0
-WA,1,2026-12-26,esperance,WA_B812x15,BACK,3,Gingeriffic,24.11,,10.7,0,-1.0,0
-WA,0,2026-12-26,esperance,SA_L1215x125,LAY,3,Mrs Harris,11.42,,14.69,0,0.92,0
-WA,,2026-12-26,esperance,L1540x15,LAY,4,Pancho's Place,14.03,,23.02,0,0.92,0
-WA,0,2026-12-26,esperance,NT_L1525x125,LAY,4,Pancho's Place,14.03,,23.02,0,0.92,0
-WA,0,2026-12-26,esperance,QLD_L812x15,LAY,4,Vienna Calling,5.33,,8.4,1,-7.4,0
-WA,0,2026-12-26,esperance,NT_L1525x125,LAY,4,Lipstick Jungle,11.25,,16.5,0,0.92,0
-WA,1,2026-12-26,esperance,WA_B812x15,BACK,4,Knockonheavensdoor,23.97,,10.68,0,-1.0,0
-WA,1,2026-12-26,esperance,WA_B812x125_sprint,BACK,4,Knockonheavensdoor,23.97,,10.68,0,-1.0,0
-WA,,2026-12-26,esperance,L1540x15,LAY,5,Eighty Mile Beach,14.36,,27.51,0,0.92,0
-WA,,2026-12-26,esperance,L1540x15,LAY,5,Harlequin Prancer,11.33,,17.02,0,0.92,0
-WA,0,2026-12-26,esperance,NT_L1525x125,LAY,5,Harlequin Prancer,11.33,,17.02,0,0.92,0
-WA,,2026-12-26,esperance,L1540x15,LAY,6,Kirrily,10.58,,17.0,0,0.92,0
-WA,0,2026-12-26,esperance,NT_L1525x125,LAY,6,Kirrily,10.58,,17.0,0,0.92,0
-WA,0,2026-12-26,esperance,SA_L1215x125,LAY,7,Midnight Rush,9.99,,13.5,0,0.92,0
-WA,,2026-12-26,esperance,L1540x15,LAY,7,Under Influence,8.42,,16.28,0,0.92,0
-WA,0,2026-12-26,esperance,NT_L1525x125,LAY,7,Under Influence,8.42,,16.28,0,0.92,0
-WA,0,2026-12-26,esperance,SA_L1215x125,LAY,7,Angry Skies,8.76,,13.0,0,0.92,0
-WA,,2026-12-26,esperance,B47x16,BACK,7,Uncompromised,18.44,,6.62,0,-1.0,0
-WA,,2026-12-26,esperance,L1540x15,LAY,7,Jackemjames,9.4,,17.0,0,0.92,0
-WA,0,2026-12-26,esperance,NT_L1525x125,LAY,7,Jackemjames,9.4,,17.0,0,0.92,0
-WA,0,2026-12-26,esperance,SA_B1215x15,BACK,7,Satay Chicken,27.79,,14.5,0,-1.0,0
-SA,,2026-12-26,morphettville-parks,L812x16,LAY,1,I Am Speed,5.55,,9.4,0,0.92,1
-SA,0,2026-12-26,morphettville-parks,QLD_L812x15,LAY,1,I Am Speed,5.55,,9.4,0,0.92,1
-SA,,2026-12-26,morphettville-parks,BfavX16,BACK,2,Tiptop Tori,8.26,,4.0,1,2.76,1
-SA,,2026-12-26,morphettville-parks,B47x16,BACK,2,Tiptop Tori,8.26,,4.0,1,2.76,1
-SA,,2026-12-26,morphettville-parks,L2540worse,LAY,2,Savsonic,74.13,,32.0,0,0.92,1
-SA,0,2026-12-26,morphettville-parks,WA_L2540worse125,LAY,2,Savsonic,74.13,,32.0,0,0.92,1
-SA,1,2026-12-26,morphettville-parks,SA_L1215x125,LAY,3,Mercury Eight,7.25,,12.0,0,0.92,0
-SA,0,2026-12-26,morphettville-parks,NT_L1525x125,LAY,3,She's Xtravagant,15.38,,19.28,0,0.92,0
-SA,,2026-12-26,morphettville-parks,L812x16,LAY,4,Took Gardner,5.16,,9.04,0,0.92,1
-SA,0,2026-12-26,morphettville-parks,QLD_L812x15,LAY,4,Took Gardner,5.16,,9.04,0,0.92,1
-SA,0,2026-12-26,morphettville-parks,NT_L1525x125,LAY,4,The Jazz Furrier,16.15,,23.0,0,0.92,1
-SA,1,2026-12-26,morphettville-parks,SA_B1215x15,BACK,4,Magic Mariner,22.94,,13.0,0,-1.0,1
-SA,0,2026-12-26,morphettville-parks,WA_B812x15,BACK,5,Wine Barron,22.42,,11.0,0,-1.0,0
-SA,0,2026-12-26,morphettville-parks,NT_L1525x125,LAY,5,Hidden Witness,13.15,,17.47,1,-16.47,0
-SA,,2026-12-26,morphettville-parks,L1540x15,LAY,5,Cyclone Harmony,24.47,,38.0,0,0.92,0
-SA,0,2026-12-26,morphettville-parks,NSW_B2540x15_metro,BACK,5,Cyclone Harmony,24.47,,38.0,0,-1.0,0
-SA,0,2026-12-26,morphettville-parks,WA_B812x15,BACK,5,Arcturus Star,15.24,,8.7,0,-1.0,0
-SA,1,2026-12-26,morphettville-parks,SA_L1215x125,LAY,5,Frontpoint,9.19,,12.0,0,0.92,0
-SA,,2026-12-26,morphettville-parks,L1540x15,LAY,6,Power Dancer,15.83,,26.19,0,0.92,0
-SA,0,2026-12-26,morphettville-parks,NSW_B2540x15_metro,BACK,6,Power Dancer,15.83,,26.19,0,-1.0,0
-SA,,2026-12-26,morphettville-parks,L1540x15,LAY,6,Mesrour,9.24,,21.18,0,0.92,0
-SA,0,2026-12-26,morphettville-parks,NT_L1525x125,LAY,6,Mesrour,9.24,,21.18,0,0.92,0
-SA,0,2026-12-26,morphettville-parks,WA_B812x15,BACK,6,Act Of Treachery,23.0,,11.1,0,-1.0,0
-SA,0,2026-12-26,morphettville-parks,WA_B812x125_sprint,BACK,6,Act Of Treachery,23.0,,11.1,0,-1.0,0
-SA,,2026-12-26,morphettville-parks,L1540x15,LAY,6,Bel Ragazzo,10.1,,17.5,0,0.92,0
-SA,0,2026-12-26,morphettville-parks,NT_L1525x125,LAY,6,Bel Ragazzo,10.1,,17.5,0,0.92,0
-SA,,2026-12-26,morphettville-parks,L1540x15,LAY,6,Blandford Baron,12.99,,23.56,0,0.92,0
-SA,0,2026-12-26,morphettville-parks,NT_L1525x125,LAY,6,Blandford Baron,12.99,,23.56,0,0.92,0
-SA,,2026-12-26,morphettville-parks,L1540x15,LAY,7,Talisay,8.82,,22.64,0,0.92,1
-SA,0,2026-12-26,morphettville-parks,NT_L1525x125,LAY,7,Talisay,8.82,,22.64,0,0.92,1
-SA,,2026-12-26,morphettville-parks,B47x16,BACK,7,Dubai Focus,14.66,,6.6,0,-1.0,1
-SA,,2026-12-26,morphettville-parks,L1540x15,LAY,7,Nicish,14.72,,31.99,0,0.92,1
-SA,0,2026-12-26,morphettville-parks,NSW_B2540x15_metro,BACK,7,Nicish,14.72,,31.99,0,-1.0,1
-SA,0,2026-12-26,morphettville-parks,NT_L1525x125,LAY,7,Silvaloa,12.26,,15.82,0,0.92,1
-SA,,2026-12-26,morphettville-parks,L1540x15,LAY,7,Big Brute,12.07,,22.0,0,0.92,1
-SA,0,2026-12-26,morphettville-parks,NT_L1525x125,LAY,7,Big Brute,12.07,,22.0,0,0.92,1
-SA,0,2026-12-26,morphettville-parks,NT_L1525x125,LAY,8,Fine Future,14.77,,21.11,0,0.92,0
-SA,0,2026-12-26,morphettville-parks,NT_L1525x125,LAY,8,Sir Sway,15.78,,20.0,0,0.92,0
-SA,,2026-12-26,morphettville-parks,L1540x15,LAY,8,Streetcar Apollo,15.03,,32.0,0,0.92,0
-SA,0,2026-12-26,morphettville-parks,NSW_B2540x15_metro,BACK,8,Streetcar Apollo,15.03,,32.0,0,-1.0,0
-SA,0,2026-12-26,morphettville-parks,WA_B812x15,BACK,9,Delightful Shecky,15.08,,9.46,0,-1.0,1
-SA,,2026-12-26,morphettville-parks,L1540x15,LAY,9,Santastico,18.46,,30.09,0,0.92,1
-SA,0,2026-12-26,morphettville-parks,NSW_B2540x15_metro,BACK,9,Santastico,18.46,,30.09,0,-1.0,1
-SA,0,2026-12-26,morphettville-parks,NT_L1525x125,LAY,9,Flashing Steel,14.07,,19.35,0,0.92,1
-SA,,2026-12-26,morphettville-parks,L812x16,LAY,9,Shystar,6.74,,11.25,0,0.92,1
-SA,0,2026-12-26,morphettville-parks,QLD_L812x15,LAY,9,Shystar,6.74,,11.25,0,0.92,1
-WA,,2026-12-26,pinjarra,L1540x15,LAY,1,Leg Godt,21.48,,37.75,0,0.92,0
-WA,,2026-12-26,pinjarra,L2540worse,LAY,1,Hidden Jewels,52.27,,31.84,0,0.92,0
-WA,1,2026-12-26,pinjarra,WA_L2540worse125,LAY,1,Hidden Jewels,52.27,,31.84,0,0.92,0
-WA,0,2026-12-26,pinjarra,SA_L1215x125,LAY,1,Zippy Zany,10.01,,13.5,0,0.92,0
-WA,0,2026-12-26,pinjarra,SA_L1530x125_f8,LAY,2,Optimus Prime,3.94,,2.42,0,0.92,1
-WA,,2026-12-26,pinjarra,L1540x15,LAY,2,Axopar,9.1,,18.5,0,0.92,1
-WA,0,2026-12-26,pinjarra,NT_L1525x125,LAY,2,Axopar,9.1,,18.5,0,0.92,1
-WA,0,2026-12-26,pinjarra,SA_L1215x125,LAY,3,Kazzamatazz,7.82,,14.1,0,0.92,0
-WA,0,2026-12-26,pinjarra,NT_L1525x125,LAY,3,Funky Boy,12.58,,16.12,1,-15.12,0
-WA,,2026-12-26,pinjarra,L2540worse,LAY,3,Neubronner,62.63,,34.0,0,0.92,0
-WA,1,2026-12-26,pinjarra,WA_L2540worse125,LAY,3,Neubronner,62.63,,34.0,0,0.92,0
-WA,,2026-12-26,pinjarra,L1540x15,LAY,4,Le Troy,18.78,,33.83,0,0.92,1
-WA,,2026-12-26,pinjarra,B47x16,BACK,4,Final Flush,10.16,,4.64,0,-1.0,1
-WA,,2026-12-26,pinjarra,L1540x15,LAY,5,Short Straw,13.73,,28.0,0,0.92,0
-WA,,2026-12-26,pinjarra,L812x16,LAY,6,Beyond A Doubt,6.48,,11.0,0,0.92,0
-WA,0,2026-12-26,pinjarra,QLD_L812x15,LAY,6,Beyond A Doubt,6.48,,11.0,0,0.92,0
-WA,0,2026-12-26,pinjarra,NT_L1525x125,LAY,6,Jazalot,16.96,,22.14,0,0.92,0
-WA,0,2026-12-26,pinjarra,NT_L1525x125,LAY,7,Fast Flicker,11.53,,15.79,0,0.92,0
-WA,,2026-12-26,pinjarra,L1540x15,LAY,7,Charino,10.19,,18.0,0,0.92,0
-WA,0,2026-12-26,pinjarra,NT_L1525x125,LAY,7,Charino,10.19,,18.0,0,0.92,0
-WA,1,2026-12-26,pinjarra,WA_B812x15,BACK,7,Thermosphere Lad,14.88,,8.0,0,-1.0,0
-WA,,2026-12-26,pinjarra,L2540worse,LAY,8,Manhattan Strip,43.57,,25.0,1,-24.0,0
-WA,1,2026-12-26,pinjarra,WA_L2540worse125,LAY,8,Manhattan Strip,43.57,,25.0,1,-24.0,0
-WA,1,2026-12-26,pinjarra,WA_B812x15,BACK,8,Macciateau,15.05,,9.91,0,-1.0,0
-NSW,0,2026-12-26,randwick,SA_L1215x125,LAY,1,Runaway Boy,6.3,,12.15,0,0.92,1
-NSW,,2026-12-26,randwick,L1540x15,LAY,1,Exo Velocity,12.8,,25.0,0,0.92,1
-NSW,1,2026-12-26,randwick,NSW_B2540x15_metro,BACK,1,Exo Velocity,12.8,,25.0,0,-1.0,1
-NSW,,2026-12-26,randwick,L1540x15,LAY,1,Bellacina,17.22,,40.0,0,0.92,1
-NSW,,2026-12-26,randwick,L1540x15,LAY,10,Watson,7.9,,19.5,0,0.92,1
-NSW,0,2026-12-26,randwick,NT_L1525x125,LAY,10,Watson,7.9,,19.5,0,0.92,1
-NSW,0,2026-12-26,randwick,SA_L1215x125,LAY,10,Better Late,5.39,,14.12,1,-13.12,1
-NSW,0,2026-12-26,randwick,SA_L1215x125,LAY,10,Just Response,7.86,,14.17,0,0.92,1
-NSW,0,2026-12-26,randwick,SA_L1215x125,LAY,5,Liberty Park,6.36,,14.5,0,0.92,1
-NSW,,2026-12-26,randwick,B47x16,BACK,6,Taxation,11.7,,5.0,0,-1.0,1
-NSW,,2026-12-26,randwick,L1540x15,LAY,6,All Adore,23.02,,38.0,0,0.92,1
-NSW,1,2026-12-26,randwick,NSW_B2540x15_metro,BACK,6,All Adore,23.02,,38.0,0,-1.0,1
-NSW,0,2026-12-26,randwick,NT_L1525x125,LAY,6,She's Assort,13.7,,19.5,0,0.92,1
-NSW,,2026-12-26,randwick,L1540x15,LAY,7,Emalyn,13.26,,34.0,0,0.92,1
-NSW,1,2026-12-26,randwick,NSW_B2540x15_metro,BACK,7,Emalyn,13.26,,34.0,0,-1.0,1
-NSW,,2026-12-26,randwick,L1540x15,LAY,7,Sequista,10.57,,16.9,0,0.92,1
-NSW,0,2026-12-26,randwick,NT_L1525x125,LAY,7,Sequista,10.57,,16.9,0,0.92,1
-NSW,,2026-12-26,randwick,L812x16,LAY,8,Matias,6.85,,11.0,0,0.92,1
-NSW,0,2026-12-26,randwick,QLD_L812x15,LAY,8,Matias,6.85,,11.0,0,0.92,1
-NSW,,2026-12-26,randwick,L1540x15,LAY,8,Matusalem,16.55,,31.49,0,0.92,1
-NSW,1,2026-12-26,randwick,NSW_B2540x15_metro,BACK,8,Matusalem,16.55,,31.49,0,-1.0,1
-NSW,0,2026-12-26,randwick,NT_L1525x125,LAY,9,Le Troisir,16.22,,21.38,0,0.92,1
-NSW,,2026-12-26,randwick,L1540x15,LAY,9,Bojangles,10.04,,20.64,0,0.92,1
-NSW,0,2026-12-26,randwick,NT_L1525x125,LAY,9,Bojangles,10.04,,20.64,0,0.92,1
+TAS,0,2026-12-23,hobart,SA_L1215x125,LAY,1,Alpine Honey,7.89,10.0,12.0,1,-11.0,0
+TAS,0,2026-12-23,hobart,QLD_B47d15_f8,BACK,1,Zurich,4.4,2.8,4.8,0,-1.0,0
+TAS,,2026-12-23,hobart,L1540x15,LAY,2,Graphite Power,14.97,19.0,25.09,0,0.92,1
+TAS,0,2026-12-23,hobart,NSW_B2540dl_metro,BACK,2,Graphite Power,14.97,19.0,25.09,0,-1.0,1
+TAS,0,2026-12-23,hobart,NSW_B2540x15_metro,BACK,2,Graphite Power,14.97,19.0,25.09,0,-1.0,1
+TAS,0,2026-12-23,hobart,NT_L812d_f911,LAY,2,Steel Spaniel,10.15,6.5,8.4,1,-7.4,1
+TAS,,2026-12-23,hobart,L2540drift2,LAY,2,Cool As You,38.11,9.0,26.0,0,0.92,1
+TAS,0,2026-12-23,hobart,WA_L2540worse125,LAY,2,Cool As You,38.11,9.0,26.0,0,0.92,1
+TAS,0,2026-12-23,hobart,WA_L2540dw,LAY,2,Cool As You,38.11,9.0,26.0,0,0.92,1
+TAS,,2026-12-23,hobart,L1540x15,LAY,3,Fancy Pants,10.83,12.0,24.02,0,0.92,0
+TAS,0,2026-12-23,hobart,NT_L1525x125,LAY,3,Fancy Pants,10.83,12.0,24.02,0,0.92,0
+TAS,1,2026-12-23,hobart,TAS_L1525drift15,LAY,3,Fancy Pants,10.83,12.0,24.02,0,0.92,0
+TAS,0,2026-12-23,hobart,NT_L1525dl,LAY,3,Fancy Pants,10.83,12.0,24.02,0,0.92,0
+TAS,,2026-12-23,hobart,L1215drift,LAY,4,Berserker,5.37,3.3,12.12,0,0.92,0
+TAS,0,2026-12-23,hobart,SA_L1215x125,LAY,4,Berserker,5.37,3.3,12.12,0,0.92,0
+TAS,1,2026-12-23,hobart,TAS_B1215dl,BACK,4,Berserker,5.37,3.3,12.12,0,-1.0,0
+TAS,,2026-12-23,hobart,L2540drift2,LAY,4,Sky Eagle,20.58,11.0,28.0,0,0.92,0
+TAS,0,2026-12-23,hobart,NSW_B2540dl_metro,BACK,4,Sky Eagle,20.58,11.0,28.0,0,-1.0,0
+TAS,,2026-12-23,hobart,B47x16,BACK,4,Miss De Lune,8.35,5.0,5.2,0,-1.0,0
+TAS,,2026-12-23,hobart,B47x16,BACK,4,Scarletti,10.9,7.0,5.57,0,-1.0,0
+TAS,,2026-12-23,hobart,L1540x15,LAY,5,Dancing Wolf,14.46,6.5,21.82,0,0.92,0
+TAS,0,2026-12-23,hobart,NT_L1525x125,LAY,5,Dancing Wolf,14.46,6.5,21.82,0,0.92,0
+TAS,1,2026-12-23,hobart,TAS_L1525drift15,LAY,5,Dancing Wolf,14.46,6.5,21.82,0,0.92,0
+TAS,0,2026-12-23,hobart,NT_L1525dl,LAY,5,Dancing Wolf,14.46,6.5,21.82,0,0.92,0
+TAS,,2026-12-23,hobart,L2540drift2,LAY,5,Make A Decision,20.69,14.0,32.0,0,0.92,0
+TAS,,2026-12-23,hobart,L1540x15,LAY,5,Make A Decision,20.69,14.0,32.0,0,0.92,0
+TAS,0,2026-12-23,hobart,NSW_B2540dl_metro,BACK,5,Make A Decision,20.69,14.0,32.0,0,-1.0,0
+TAS,0,2026-12-23,hobart,NSW_B2540x15_metro,BACK,5,Make A Decision,20.69,14.0,32.0,0,-1.0,0
+TAS,0,2026-12-23,hobart,NT_L1525x125,LAY,5,Geegees Downpour,10.17,5.5,15.0,0,0.92,0
+TAS,1,2026-12-23,hobart,TAS_L1525drift15,LAY,5,Geegees Downpour,10.17,5.5,15.0,0,0.92,0
+TAS,0,2026-12-23,hobart,NT_L1525dl,LAY,5,Geegees Downpour,10.17,5.5,15.0,0,0.92,0
+TAS,0,2026-12-23,hobart,WA_B812x15,BACK,5,Stroak Of Art,13.5,8.5,9.0,0,-1.0,0
+TAS,1,2026-12-23,hobart,TAS_L1525drift15,LAY,5,Global Turn,16.74,10.0,15.53,1,-14.53,0
+TAS,1,2026-12-23,hobart,TAS_L1525drift15,LAY,6,Lord Hear Us,21.54,9.0,19.5,0,0.92,0
+TAS,,2026-12-23,hobart,B35firm,BACK,6,Irish Bloom,5.76,5.5,3.6,0,-1.0,0
+TAS,,2026-12-23,hobart,L1215drift,LAY,6,Time For Snow,9.91,8.5,12.5,0,0.92,0
+TAS,0,2026-12-23,hobart,SA_L1215x125,LAY,6,Time For Snow,9.91,8.5,12.5,0,0.92,0
+TAS,1,2026-12-23,hobart,TAS_B1215dl,BACK,6,Time For Snow,9.91,8.5,12.5,0,-1.0,0
+TAS,0,2026-12-23,hobart,SA_B1525fw,BACK,7,Cool Conquest,43.2,31.0,19.5,0,-1.0,1
+TAS,,2026-12-23,hobart,L2540worse,LAY,7,Whisper Of Matilda,57.09,81.0,32.0,0,0.92,1
+TAS,0,2026-12-23,hobart,WA_L2540worse125,LAY,7,Whisper Of Matilda,57.09,81.0,32.0,0,0.92,1
+TAS,0,2026-12-23,hobart,QLD_B47d15_f8,BACK,8,Taroona,4.49,2.7,5.13,0,-1.0,0
+TAS,,2026-12-23,hobart,L1215drift,LAY,8,Geegees Gemstone,9.99,8.0,14.0,0,0.92,0
+TAS,0,2026-12-23,hobart,SA_L1215x125,LAY,8,Geegees Gemstone,9.99,8.0,14.0,0,0.92,0
+TAS,1,2026-12-23,hobart,TAS_B1215dl,BACK,8,Geegees Gemstone,9.99,8.0,14.0,0,-1.0,0
+TAS,,2026-12-23,hobart,L2540drift2,LAY,8,Furneaux,14.07,7.0,28.59,0,0.92,0
+TAS,,2026-12-23,hobart,L1540x15,LAY,8,Furneaux,14.07,7.0,28.59,0,0.92,0
+TAS,0,2026-12-23,hobart,NSW_B2540dl_metro,BACK,8,Furneaux,14.07,7.0,28.59,0,-1.0,0
+TAS,0,2026-12-23,hobart,NSW_B2540x15_metro,BACK,8,Furneaux,14.07,7.0,28.59,0,-1.0,0
+TAS,,2026-12-23,hobart,L2540drift2,LAY,8,Perola,31.77,11.0,27.55,0,0.92,0
+TAS,0,2026-12-23,hobart,NT_L1525x125,LAY,9,Warrior Smile,14.62,14.0,21.14,0,0.92,1
+TAS,1,2026-12-23,hobart,TAS_L1525drift15,LAY,9,Warrior Smile,14.62,14.0,21.14,0,0.92,1
+TAS,0,2026-12-23,hobart,QLD_B1525dl_f8,BACK,9,Warrior Smile,14.62,14.0,21.14,0,-1.0,1
+TAS,0,2026-12-23,hobart,NT_L1525dl,LAY,9,Warrior Smile,14.62,14.0,21.14,0,0.92,1
+TAS,1,2026-12-23,hobart,TAS_L812d_f8,LAY,9,Roxy Dancer,5.94,4.2,8.54,0,0.92,1
+TAS,0,2026-12-23,hobart,NT_L1525x125,LAY,9,Nandi Clan,11.14,10.0,15.21,0,0.92,1
+TAS,1,2026-12-23,hobart,TAS_L1525drift15,LAY,9,Nandi Clan,11.14,10.0,15.21,0,0.92,1
+TAS,0,2026-12-23,hobart,QLD_B1525dl_f8,BACK,9,Nandi Clan,11.14,10.0,15.21,0,-1.0,1
+TAS,0,2026-12-23,hobart,NT_L1525dl,LAY,9,Nandi Clan,11.14,10.0,15.21,0,0.92,1
+TAS,,2026-12-23,hobart,L1215drift,LAY,9,Lawrenny Boys,8.14,8.0,14.5,1,-13.5,1
+TAS,0,2026-12-23,hobart,SA_L1215x125,LAY,9,Lawrenny Boys,8.14,8.0,14.5,1,-13.5,1
+TAS,1,2026-12-23,hobart,TAS_B1215dl,BACK,9,Lawrenny Boys,8.14,8.0,14.5,1,12.42,1
+TAS,,2026-12-23,hobart,L812firm,LAY,9,Argyll Diamond,19.58,15.0,9.65,0,0.92,1
+TAS,0,2026-12-23,hobart,WA_B812x15,BACK,9,Argyll Diamond,19.58,15.0,9.65,0,-1.0,1
+TAS,0,2026-12-23,hobart,WA_B812x125_sprint,BACK,9,Argyll Diamond,19.58,15.0,9.65,0,-1.0,1
+TAS,,2026-12-23,hobart,B47x16,BACK,9,Dolce Carolina,14.14,5.0,4.78,0,-1.0,1
+QLD,0,2026-12-23,ipswich,WA_B812x15,BACK,1,Abitloa,21.21,4.6,8.59,0,-1.0,1
+QLD,0,2026-12-23,ipswich,TAS_L812d_f8,LAY,1,Abitloa,21.21,4.6,8.59,0,0.92,1
+QLD,,2026-12-23,ipswich,B47x16,BACK,1,Vital Impact,11.54,6.0,5.8,0,-1.0,1
+QLD,,2026-12-23,ipswich,L2540drift2,LAY,2,One Last Song,43.8,8.0,28.24,0,0.92,1
+QLD,0,2026-12-23,ipswich,WA_L2540worse125,LAY,2,One Last Song,43.8,8.0,28.24,0,0.92,1
+QLD,0,2026-12-23,ipswich,WA_L2540dw,LAY,2,One Last Song,43.8,8.0,28.24,0,0.92,1
+QLD,0,2026-12-23,ipswich,SA_L47drift2,LAY,2,Lady Resolute,3.31,1.85,4.1,1,-3.1,1
+QLD,0,2026-12-23,ipswich,NT_L35d_1200,LAY,2,Lady Resolute,3.31,1.85,4.1,1,-3.1,1
+QLD,1,2026-12-23,ipswich,QLD_B47d15_f8,BACK,2,Lady Resolute,3.31,1.85,4.1,1,2.852,1
+QLD,0,2026-12-23,ipswich,SA_B1215x15,BACK,2,Queen Of Aces,27.4,26.0,14.71,0,-1.0,1
+QLD,0,2026-12-23,ipswich,SA_B1525fw,BACK,3,Sir Verdi,75.77,51.0,24.0,0,-1.0,1
+QLD,,2026-12-23,ipswich,L1215drift,LAY,3,Hard Knox,8.82,8.0,12.05,0,0.92,1
+QLD,0,2026-12-23,ipswich,SA_L1215x125,LAY,3,Hard Knox,8.82,8.0,12.05,0,0.92,1
+QLD,0,2026-12-23,ipswich,TAS_B1215dl,BACK,3,Hard Knox,8.82,8.0,12.05,0,-1.0,1
+QLD,0,2026-12-23,ipswich,SA_L1215x125,LAY,3,Bomb Perignon,6.72,11.0,13.51,0,0.92,1
+QLD,,2026-12-23,ipswich,L1215drift,LAY,4,Overoptomystic,8.53,8.0,13.0,0,0.92,1
+QLD,0,2026-12-23,ipswich,SA_L1215x125,LAY,4,Overoptomystic,8.53,8.0,13.0,0,0.92,1
+QLD,0,2026-12-23,ipswich,TAS_B1215dl,BACK,4,Overoptomystic,8.53,8.0,13.0,0,-1.0,1
+QLD,0,2026-12-23,ipswich,SA_L1215x125,LAY,5,Shedrivesabentley,9.7,31.0,13.5,0,0.92,1
+QLD,1,2026-12-23,ipswich,QLD_B47d15_f8,BACK,5,Taravia,6.31,3.0,4.7,0,-1.0,1
+QLD,,2026-12-23,ipswich,L812firm,LAY,6,Party Spirit,8.98,19.0,8.54,0,0.92,1
+QLD,,2026-12-23,ipswich,L1540x15,LAY,6,Tonneofgrit,12.66,10.0,20.94,0,0.92,1
+QLD,0,2026-12-23,ipswich,NT_L1525x125,LAY,6,Tonneofgrit,12.66,10.0,20.94,0,0.92,1
+QLD,0,2026-12-23,ipswich,TAS_L1525drift15,LAY,6,Tonneofgrit,12.66,10.0,20.94,0,0.92,1
+QLD,1,2026-12-23,ipswich,QLD_B1525dl_f8,BACK,6,Tonneofgrit,12.66,10.0,20.94,0,-1.0,1
+QLD,0,2026-12-23,ipswich,NT_L1525dl,LAY,6,Tonneofgrit,12.66,10.0,20.94,0,0.92,1
+QLD,0,2026-12-23,ipswich,SA_L1530x125_f8,LAY,6,Zoufani,5.23,10.0,1.99,0,0.92,1
+QLD,,2026-12-23,ipswich,L812x16,LAY,6,Moon Sweeper,4.83,4.4,8.8,0,0.92,1
+QLD,1,2026-12-23,ipswich,QLD_L812x15,LAY,6,Moon Sweeper,4.83,4.4,8.8,0,0.92,1
+QLD,0,2026-12-23,ipswich,NSW_B812dl_4th,BACK,6,Moon Sweeper,4.83,4.4,8.8,0,-1.0,1
+QLD,1,2026-12-23,ipswich,QLD_L812x15_notsat,LAY,6,Moon Sweeper,4.83,4.4,8.8,0,0.92,1
+QLD,0,2026-12-23,ipswich,TAS_L812d_f8,LAY,6,Moon Sweeper,4.83,4.4,8.8,0,0.92,1
+QLD,0,2026-12-23,ipswich,SA_L1530x125_f8,LAY,7,I'lltellyoutonight,3.74,6.0,2.22,1,-1.22,1
+QLD,,2026-12-23,ipswich,L1540x15,LAY,7,Brief Authority,13.22,11.0,40.0,0,0.92,1
+QLD,,2026-12-23,ipswich,L1540x15,LAY,7,Conflict,7.35,11.0,16.52,0,0.92,1
+QLD,0,2026-12-23,ipswich,NT_L1525x125,LAY,7,Conflict,7.35,11.0,16.52,0,0.92,1
+QLD,0,2026-12-23,ipswich,TAS_L1525drift15,LAY,7,Conflict,7.35,11.0,16.52,0,0.92,1
+QLD,1,2026-12-23,ipswich,QLD_B1525dl_f8,BACK,7,Conflict,7.35,11.0,16.52,0,-1.0,1
+QLD,0,2026-12-23,ipswich,NT_L1525dl,LAY,7,Conflict,7.35,11.0,16.52,0,0.92,1
+QLD,,2026-12-23,ipswich,L812x16,LAY,7,Ardie Three,5.9,6.0,11.56,0,0.92,1
+QLD,1,2026-12-23,ipswich,QLD_L812x15,LAY,7,Ardie Three,5.9,6.0,11.56,0,0.92,1
+QLD,0,2026-12-23,ipswich,NSW_B812dl_4th,BACK,7,Ardie Three,5.9,6.0,11.56,0,-1.0,1
+QLD,1,2026-12-23,ipswich,QLD_L812x15_notsat,LAY,7,Ardie Three,5.9,6.0,11.56,0,0.92,1
+QLD,0,2026-12-23,ipswich,TAS_L812d_f8,LAY,7,Ardie Three,5.9,6.0,11.56,0,0.92,1
+QLD,,2026-12-23,ipswich,L1540x15,LAY,8,Debello,9.26,14.0,15.73,0,0.92,1
+QLD,0,2026-12-23,ipswich,NT_L1525x125,LAY,8,Debello,9.26,14.0,15.73,0,0.92,1
+QLD,,2026-12-23,ipswich,B47firm,BACK,8,Saint Aldwyn,11.28,23.0,5.89,0,-1.0,1
+QLD,,2026-12-23,ipswich,B47x16,BACK,8,Saint Aldwyn,11.28,23.0,5.89,0,-1.0,1
+QLD,,2026-12-23,ipswich,B35firm,BACK,8,Chevallum,4.54,8.0,4.6,0,-1.0,1
+QLD,,2026-12-23,ipswich,B47firm,BACK,8,Chevallum,4.54,8.0,4.6,0,-1.0,1
+QLD,0,2026-12-23,ipswich,NSW_L47fm_short_notsat,LAY,8,Chevallum,4.54,8.0,4.6,0,0.92,1
+SA,0,2026-12-23,strathalbyn,NT_L1525x125,LAY,1,Steely Miss,11.2,11.0,16.0,0,0.92,0
+SA,0,2026-12-23,strathalbyn,NT_L1525dl,LAY,1,Steely Miss,11.2,11.0,16.0,0,0.92,0
+SA,,2026-12-23,strathalbyn,B47x16,BACK,1,Mystrix,9.02,6.5,4.52,1,3.2384,0
+SA,,2026-12-23,strathalbyn,B47x16,BACK,1,Mostly Joy,12.08,4.0,5.9,0,-1.0,0
+SA,0,2026-12-23,strathalbyn,TAS_L1525drift15,LAY,1,To The Rippers,22.22,13.0,20.12,0,0.92,0
+SA,,2026-12-23,strathalbyn,L812firm,LAY,2,Monarchy Lad,16.58,15.0,9.8,0,0.92,0
+SA,0,2026-12-23,strathalbyn,WA_B812x15,BACK,2,Monarchy Lad,16.58,15.0,9.8,0,-1.0,0
+SA,,2026-12-23,strathalbyn,L1540x15,LAY,2,Final Spec,10.98,26.0,36.0,0,0.92,0
+SA,0,2026-12-23,strathalbyn,WA_L2540worse125,LAY,2,Fear The Zou,42.84,26.0,29.0,0,0.92,0
+SA,,2026-12-23,strathalbyn,L1540x15,LAY,2,Galileo Gold,13.68,9.5,22.32,1,-21.32,0
+SA,0,2026-12-23,strathalbyn,NT_L1525x125,LAY,2,Galileo Gold,13.68,9.5,22.32,1,-21.32,0
+SA,0,2026-12-23,strathalbyn,TAS_L1525drift15,LAY,2,Galileo Gold,13.68,9.5,22.32,1,-21.32,0
+SA,0,2026-12-23,strathalbyn,NT_L1525dl,LAY,2,Galileo Gold,13.68,9.5,22.32,1,-21.32,0
+SA,0,2026-12-23,strathalbyn,NT_L1525x125,LAY,3,Goochee Gal,14.54,11.0,19.91,0,0.92,0
+SA,0,2026-12-23,strathalbyn,TAS_L1525drift15,LAY,3,Goochee Gal,14.54,11.0,19.91,0,0.92,0
+SA,0,2026-12-23,strathalbyn,NT_L1525dl,LAY,3,Goochee Gal,14.54,11.0,19.91,0,0.92,0
+SA,0,2026-12-23,strathalbyn,NT_L812d_f911,LAY,3,Scandalist,13.05,7.0,10.5,0,0.92,0
+SA,,2026-12-23,strathalbyn,L1215drift,LAY,4,Veloce Girl,9.32,8.0,14.5,0,0.92,0
+SA,1,2026-12-23,strathalbyn,SA_L1215x125,LAY,4,Veloce Girl,9.32,8.0,14.5,0,0.92,0
+SA,0,2026-12-23,strathalbyn,TAS_B1215dl,BACK,4,Veloce Girl,9.32,8.0,14.5,0,-1.0,0
+SA,,2026-12-23,strathalbyn,L1540x15,LAY,4,Our Beau,23.59,31.0,36.0,0,0.92,0
+SA,0,2026-12-23,strathalbyn,NT_L1525x125,LAY,5,Pieronimo,11.67,7.0,17.33,0,0.92,0
+SA,0,2026-12-23,strathalbyn,TAS_L1525drift15,LAY,5,Pieronimo,11.67,7.0,17.33,0,0.92,0
+SA,0,2026-12-23,strathalbyn,NT_L1525dl,LAY,5,Pieronimo,11.67,7.0,17.33,0,0.92,0
+SA,,2026-12-23,strathalbyn,L1540x15,LAY,5,Lysander,10.44,12.0,21.85,0,0.92,0
+SA,0,2026-12-23,strathalbyn,NT_L1525x125,LAY,5,Lysander,10.44,12.0,21.85,0,0.92,0
+SA,0,2026-12-23,strathalbyn,TAS_L1525drift15,LAY,5,Lysander,10.44,12.0,21.85,0,0.92,0
+SA,0,2026-12-23,strathalbyn,NT_L1525dl,LAY,5,Lysander,10.44,12.0,21.85,0,0.92,0
+SA,,2026-12-23,strathalbyn,L1540x15,LAY,5,Kindra Park,8.88,11.0,17.0,0,0.92,0
+SA,0,2026-12-23,strathalbyn,NT_L1525x125,LAY,5,Kindra Park,8.88,11.0,17.0,0,0.92,0
+SA,0,2026-12-23,strathalbyn,TAS_L1525drift15,LAY,5,Kindra Park,8.88,11.0,17.0,0,0.92,0
+SA,0,2026-12-23,strathalbyn,NT_L1525dl,LAY,5,Kindra Park,8.88,11.0,17.0,0,0.92,0
+SA,,2026-12-23,strathalbyn,L1540x15,LAY,5,Ekanite,12.3,13.0,22.0,0,0.92,0
+SA,0,2026-12-23,strathalbyn,NT_L1525x125,LAY,5,Ekanite,12.3,13.0,22.0,0,0.92,0
+SA,0,2026-12-23,strathalbyn,TAS_L1525drift15,LAY,5,Ekanite,12.3,13.0,22.0,0,0.92,0
+SA,0,2026-12-23,strathalbyn,NT_L1525dl,LAY,5,Ekanite,12.3,13.0,22.0,0,0.92,0
+SA,,2026-12-23,strathalbyn,L1540x15,LAY,5,Tannenburg,13.35,8.0,24.72,0,0.92,0
+SA,0,2026-12-23,strathalbyn,NT_L1525x125,LAY,5,Tannenburg,13.35,8.0,24.72,0,0.92,0
+SA,0,2026-12-23,strathalbyn,TAS_L1525drift15,LAY,5,Tannenburg,13.35,8.0,24.72,0,0.92,0
+SA,0,2026-12-23,strathalbyn,NT_L1525dl,LAY,5,Tannenburg,13.35,8.0,24.72,0,0.92,0
+SA,,2026-12-23,strathalbyn,L2540drift2,LAY,6,Mapleway,10.81,9.5,25.8,0,0.92,0
+SA,,2026-12-23,strathalbyn,L1540x15,LAY,6,Mapleway,10.81,9.5,25.8,0,0.92,0
+SA,0,2026-12-23,strathalbyn,NT_L1525x125,LAY,6,Backflips,11.7,8.0,16.5,0,0.92,0
+SA,0,2026-12-23,strathalbyn,TAS_L1525drift15,LAY,6,Backflips,11.7,8.0,16.5,0,0.92,0
+SA,0,2026-12-23,strathalbyn,NT_L1525dl,LAY,6,Backflips,11.7,8.0,16.5,0,0.92,0
+SA,,2026-12-23,strathalbyn,B35firm,BACK,6,Proshow,5.24,5.0,3.0,1,1.84,0
+SA,0,2026-12-23,strathalbyn,TAS_L1525drift15,LAY,6,Saint Boom,22.7,12.0,19.13,0,0.92,0
+SA,,2026-12-23,strathalbyn,L1540x15,LAY,7,Bonavena,11.91,10.0,20.86,0,0.92,1
+SA,0,2026-12-23,strathalbyn,NT_L1525x125,LAY,7,Bonavena,11.91,10.0,20.86,0,0.92,1
+SA,0,2026-12-23,strathalbyn,TAS_L1525drift15,LAY,7,Bonavena,11.91,10.0,20.86,0,0.92,1
+SA,0,2026-12-23,strathalbyn,NT_L1525dl,LAY,7,Bonavena,11.91,10.0,20.86,0,0.92,1
+SA,0,2026-12-23,strathalbyn,TAS_L1525drift15,LAY,7,Smashing Action,16.57,10.0,20.09,0,0.92,1
+SA,,2026-12-23,strathalbyn,L1215drift,LAY,7,Lastar,15.84,10.0,12.71,0,0.92,1
+SA,,2026-12-23,strathalbyn,L2540drift2,LAY,7,Vaninetti,33.16,15.0,31.89,0,0.92,1
+SA,,2026-12-23,strathalbyn,L1215drift,LAY,7,Olive Baguette,10.45,8.0,12.5,0,0.92,1
+SA,,2026-12-23,strathalbyn,L2540drift2,LAY,7,Garcon Renard,17.24,10.0,28.94,0,0.92,1
+SA,,2026-12-23,strathalbyn,L1540x15,LAY,7,Garcon Renard,17.24,10.0,28.94,0,0.92,1
+QLD,,2026-12-24,beaudesert,L1540x15,LAY,1,Coccinella,8.37,3.6,15.5,0,0.92,1
+QLD,0,2026-12-24,beaudesert,NT_L1525x125,LAY,1,Coccinella,8.37,3.6,15.5,0,0.92,1
+QLD,0,2026-12-24,beaudesert,TAS_L1525drift15,LAY,1,Coccinella,8.37,3.6,15.5,0,0.92,1
+QLD,1,2026-12-24,beaudesert,QLD_B1525dl_f8,BACK,1,Coccinella,8.37,3.6,15.5,0,-1.0,1
+QLD,0,2026-12-24,beaudesert,NT_L1525dl,LAY,1,Coccinella,8.37,3.6,15.5,0,0.92,1
+QLD,,2026-12-24,beaudesert,B35firm,BACK,1,Don Stefano,3.18,6.0,3.8,0,-1.0,1
+QLD,1,2026-12-24,beaudesert,QLD_L35fm_top,LAY,1,Don Stefano,3.18,6.0,3.8,0,0.92,1
+QLD,,2026-12-24,beaudesert,L1215drift,LAY,2,Sine Dubio,9.01,6.0,14.42,0,0.92,0
+QLD,0,2026-12-24,beaudesert,SA_L1215x125,LAY,2,Sine Dubio,9.01,6.0,14.42,0,0.92,0
+QLD,0,2026-12-24,beaudesert,TAS_B1215dl,BACK,2,Sine Dubio,9.01,6.0,14.42,0,-1.0,0
+QLD,0,2026-12-24,beaudesert,NT_L1525x125,LAY,2,Lemons Latest,13.02,15.0,18.75,0,0.92,0
+QLD,0,2026-12-24,beaudesert,NT_L1525dl,LAY,2,Lemons Latest,13.02,15.0,18.75,0,0.92,0
+QLD,,2026-12-24,beaudesert,L1215drift,LAY,2,Monarchal,5.63,8.0,12.0,0,0.92,0
+QLD,0,2026-12-24,beaudesert,SA_L1215x125,LAY,2,Monarchal,5.63,8.0,12.0,0,0.92,0
+QLD,0,2026-12-24,beaudesert,TAS_B1215dl,BACK,2,Monarchal,5.63,8.0,12.0,0,-1.0,0
+QLD,,2026-12-24,beaudesert,L1540x15,LAY,3,Run For The Girls,11.63,11.0,20.0,0,0.92,0
+QLD,0,2026-12-24,beaudesert,NT_L1525x125,LAY,3,Run For The Girls,11.63,11.0,20.0,0,0.92,0
+QLD,0,2026-12-24,beaudesert,TAS_L1525drift15,LAY,3,Run For The Girls,11.63,11.0,20.0,0,0.92,0
+QLD,0,2026-12-24,beaudesert,NT_L1525dl,LAY,3,Run For The Girls,11.63,11.0,20.0,0,0.92,0
+QLD,,2026-12-24,beaudesert,L812x16,LAY,3,She's Our Vega,3.45,3.5,8.4,0,0.92,0
+QLD,1,2026-12-24,beaudesert,QLD_L812x15,LAY,3,She's Our Vega,3.45,3.5,8.4,0,0.92,0
+QLD,1,2026-12-24,beaudesert,QLD_L812x15_notsat,LAY,3,She's Our Vega,3.45,3.5,8.4,0,0.92,0
+QLD,0,2026-12-24,beaudesert,NT_L812d_f911,LAY,3,She's Our Vega,3.45,3.5,8.4,0,0.92,0
+QLD,1,2026-12-24,beaudesert,QLD_L812x15,LAY,4,Mishani Devine,5.65,4.4,8.98,0,0.92,1
+QLD,0,2026-12-24,beaudesert,NSW_B812dl_4th,BACK,4,Mishani Devine,5.65,4.4,8.98,0,-1.0,1
+QLD,1,2026-12-24,beaudesert,QLD_L812x15_notsat,LAY,4,Mishani Devine,5.65,4.4,8.98,0,0.92,1
+QLD,0,2026-12-24,beaudesert,NT_L812d_f911,LAY,4,Mishani Devine,5.65,4.4,8.98,0,0.92,1
+QLD,,2026-12-24,beaudesert,L1540x15,LAY,4,Bee Two,13.03,8.0,22.0,0,0.92,1
+QLD,0,2026-12-24,beaudesert,NT_L1525x125,LAY,4,Bee Two,13.03,8.0,22.0,0,0.92,1
+QLD,0,2026-12-24,beaudesert,TAS_L1525drift15,LAY,4,Bee Two,13.03,8.0,22.0,0,0.92,1
+QLD,0,2026-12-24,beaudesert,NT_L1525dl,LAY,4,Bee Two,13.03,8.0,22.0,0,0.92,1
+QLD,,2026-12-24,beaudesert,L2540drift2,LAY,4,Zouslayer,15.31,11.0,25.9,0,0.92,1
+QLD,,2026-12-24,beaudesert,L1540x15,LAY,4,Zouslayer,15.31,11.0,25.9,0,0.92,1
+QLD,,2026-12-24,beaudesert,B35firm,BACK,4,All Too Foxy,5.75,8.0,3.1,1,1.932,1
+QLD,1,2026-12-24,beaudesert,QLD_L812x15,LAY,5,Vacillation,5.75,6.0,9.05,0,0.92,1
+QLD,0,2026-12-24,beaudesert,NSW_B812dl_4th,BACK,5,Vacillation,5.75,6.0,9.05,0,-1.0,1
+QLD,1,2026-12-24,beaudesert,QLD_L812x15_notsat,LAY,5,Vacillation,5.75,6.0,9.05,0,0.92,1
+QLD,0,2026-12-24,beaudesert,NT_L812d_f911,LAY,5,Vacillation,5.75,6.0,9.05,0,0.92,1
+QLD,,2026-12-24,beaudesert,L2540drift2,LAY,5,Cool Panels,33.45,16.0,34.0,0,0.92,1
+QLD,,2026-12-24,beaudesert,L1540x15,LAY,5,Raising Suspicion,10.69,8.0,18.49,0,0.92,1
+QLD,0,2026-12-24,beaudesert,NT_L1525x125,LAY,5,Raising Suspicion,10.69,8.0,18.49,0,0.92,1
+QLD,0,2026-12-24,beaudesert,TAS_L1525drift15,LAY,5,Raising Suspicion,10.69,8.0,18.49,0,0.92,1
+QLD,0,2026-12-24,beaudesert,NT_L1525dl,LAY,5,Raising Suspicion,10.69,8.0,18.49,0,0.92,1
+QLD,,2026-12-24,beaudesert,B35firm,BACK,5,Next Jen,7.18,8.0,4.06,0,-1.0,1
+QLD,,2026-12-24,beaudesert,B47firm,BACK,5,Next Jen,7.18,8.0,4.06,0,-1.0,1
+QLD,,2026-12-24,beaudesert,B47x16,BACK,5,Next Jen,7.18,8.0,4.06,0,-1.0,1
+QLD,0,2026-12-24,beaudesert,NT_L1525x125,LAY,6,The Messiah,17.05,11.0,22.47,0,0.92,1
+QLD,0,2026-12-24,beaudesert,TAS_L1525drift15,LAY,6,The Messiah,17.05,11.0,22.47,0,0.92,1
+QLD,0,2026-12-24,beaudesert,NT_L1525dl,LAY,6,The Messiah,17.05,11.0,22.47,0,0.92,1
+QLD,,2026-12-24,beaudesert,B47firm,BACK,6,Xtra La Vita,3.03,11.0,6.4,0,-1.0,1
+QLD,0,2026-12-24,beaudesert,NSW_L47fm_short_notsat,LAY,6,Xtra La Vita,3.03,11.0,6.4,0,0.92,1
+QLD,0,2026-12-24,beaudesert,TAS_L1525drift15,LAY,6,Bowling Harry,12.92,6.0,15.0,0,0.92,1
+QLD,,2026-12-24,beaudesert,BfavX16,BACK,6,Prince Phoenix,7.81,4.4,4.87,1,3.5604,1
+QLD,,2026-12-24,beaudesert,B47x16,BACK,6,Prince Phoenix,7.81,4.4,4.87,1,3.5604,1
+QLD,0,2026-12-24,beaudesert,TAS_L1525drift15,LAY,6,Rainbow Charlie,19.73,11.0,23.46,0,0.92,1
+QLD,,2026-12-24,beaudesert,L812x16,LAY,6,Escape Beach,6.21,6.0,10.0,0,0.92,1
+QLD,1,2026-12-24,beaudesert,QLD_L812x15,LAY,6,Escape Beach,6.21,6.0,10.0,0,0.92,1
+QLD,1,2026-12-24,beaudesert,QLD_L812x15_notsat,LAY,6,Escape Beach,6.21,6.0,10.0,0,0.92,1
+QLD,0,2026-12-24,beaudesert,NT_L812d_f911,LAY,6,Escape Beach,6.21,6.0,10.0,0,0.92,1
+QLD,,2026-12-24,beaudesert,L2540drift2,LAY,7,Keiko Say,9.44,6.0,30.0,0,0.92,1
+QLD,,2026-12-24,beaudesert,L1540x15,LAY,7,Keiko Say,9.44,6.0,30.0,0,0.92,1
+QLD,,2026-12-24,beaudesert,L1540x15,LAY,7,Thunderous,7.08,11.0,17.5,0,0.92,1
+QLD,0,2026-12-24,beaudesert,NT_L1525x125,LAY,7,Thunderous,7.08,11.0,17.5,0,0.92,1
+QLD,0,2026-12-24,beaudesert,TAS_L1525drift15,LAY,7,Thunderous,7.08,11.0,17.5,0,0.92,1
+QLD,1,2026-12-24,beaudesert,QLD_B1525dl_f8,BACK,7,Thunderous,7.08,11.0,17.5,0,-1.0,1
+QLD,0,2026-12-24,beaudesert,NT_L1525dl,LAY,7,Thunderous,7.08,11.0,17.5,0,0.92,1
+QLD,,2026-12-24,beaudesert,L2540drift2,LAY,7,Gozo,29.04,15.0,36.0,0,0.92,1
+QLD,,2026-12-24,beaudesert,L2540drift2,LAY,7,Hollywood Epic,28.08,11.0,34.0,0,0.92,1
+QLD,0,2026-12-24,beaudesert,NT_L1525x125,LAY,7,Baltray,12.6,15.0,18.0,0,0.92,1
+QLD,,2026-12-24,beaudesert,L1540x15,LAY,7,Hot Cocoa,2.32,3.5,16.42,0,0.92,1
+QLD,0,2026-12-24,beaudesert,NT_L1525x125,LAY,7,Hot Cocoa,2.32,3.5,16.42,0,0.92,1
+QLD,0,2026-12-24,beaudesert,TAS_L1525drift15,LAY,7,Hot Cocoa,2.32,3.5,16.42,0,0.92,1
+QLD,1,2026-12-24,beaudesert,QLD_B1525dl_f8,BACK,7,Hot Cocoa,2.32,3.5,16.42,0,-1.0,1
+QLD,0,2026-12-24,beaudesert,NT_L1525dl,LAY,7,Hot Cocoa,2.32,3.5,16.42,0,0.92,1
+QLD,,2026-12-24,beaudesert,B35firm,BACK,7,Surreal Ascot,5.82,8.0,3.8,1,2.576,1
+NSW,,2026-12-24,wagga,B47x16,BACK,1,Borata's Girl,10.93,8.0,6.4,0,-1.0,1
+NSW,,2026-12-24,wagga,L2540drift2,LAY,1,Little Sister,11.93,4.6,28.0,0,0.92,1
+NSW,,2026-12-24,wagga,L1540x15,LAY,1,Little Sister,11.93,4.6,28.0,0,0.92,1
+NSW,0,2026-12-24,wagga,SA_L47drift2,LAY,1,Anthea's Boys,5.39,2.3,4.8,0,0.92,1
+NSW,0,2026-12-24,wagga,NT_L35d_1200,LAY,1,Anthea's Boys,5.39,2.3,4.8,0,0.92,1
+NSW,,2026-12-24,wagga,L2540drift2,LAY,2,Imperial Valley,11.88,6.0,26.33,0,0.92,0
+NSW,,2026-12-24,wagga,L1540x15,LAY,2,Imperial Valley,11.88,6.0,26.33,0,0.92,0
+NSW,1,2026-12-24,wagga,NSW_L47fm_short_notsat,LAY,2,Miss Fennell,4.77,8.0,5.95,0,0.92,0
+NSW,,2026-12-24,wagga,L1540x15,LAY,2,Mctominay,12.48,8.0,22.2,0,0.92,0
+NSW,0,2026-12-24,wagga,NT_L1525x125,LAY,2,Mctominay,12.48,8.0,22.2,0,0.92,0
+NSW,0,2026-12-24,wagga,TAS_L1525drift15,LAY,2,Mctominay,12.48,8.0,22.2,0,0.92,0
+NSW,0,2026-12-24,wagga,NT_L1525dl,LAY,2,Mctominay,12.48,8.0,22.2,0,0.92,0
+NSW,0,2026-12-24,wagga,NT_L1525x125,LAY,2,Elastane Miss,14.58,11.0,19.94,0,0.92,0
+NSW,0,2026-12-24,wagga,TAS_L1525drift15,LAY,2,Elastane Miss,14.58,11.0,19.94,0,0.92,0
+NSW,0,2026-12-24,wagga,NT_L1525dl,LAY,2,Elastane Miss,14.58,11.0,19.94,0,0.92,0
+NSW,,2026-12-24,wagga,L2540drift2,LAY,3,Induction,31.39,11.0,26.29,0,0.92,0
+NSW,0,2026-12-24,wagga,NT_L1525x125,LAY,3,Ride The River,11.76,3.5,15.92,0,0.92,0
+NSW,0,2026-12-24,wagga,TAS_L1525drift15,LAY,3,Ride The River,11.76,3.5,15.92,0,0.92,0
+NSW,0,2026-12-24,wagga,NT_L1525dl,LAY,3,Ride The River,11.76,3.5,15.92,0,0.92,0
+NSW,,2026-12-24,wagga,L2540drift2,LAY,3,She's Elusive,28.37,8.0,29.5,0,0.92,0
+NSW,,2026-12-24,wagga,L1540x15,LAY,3,Ditterich,15.9,15.0,25.0,0,0.92,0
+NSW,,2026-12-24,wagga,L1215drift,LAY,4,Midnight Eagle,34.12,11.0,14.89,0,0.92,1
+NSW,0,2026-12-24,wagga,SA_B1215x15,BACK,4,Midnight Eagle,34.12,11.0,14.89,0,-1.0,1
+NSW,1,2026-12-24,wagga,NSW_B812dl_4th,BACK,4,Giant's Reprieve,9.04,6.0,11.33,1,9.5036,1
+NSW,0,2026-12-24,wagga,TAS_L812d_f8,LAY,4,Giant's Reprieve,9.04,6.0,11.33,1,-10.33,1
+NSW,,2026-12-24,wagga,L812firm,LAY,4,Gold Tracker,16.78,17.0,11.07,0,0.92,1
+NSW,0,2026-12-24,wagga,WA_B812x15,BACK,4,Gold Tracker,16.78,17.0,11.07,0,-1.0,1
+NSW,,2026-12-24,wagga,B35firm,BACK,4,Harry Devil,4.42,11.0,4.92,0,-1.0,1
+NSW,,2026-12-24,wagga,B47firm,BACK,4,Harry Devil,4.42,11.0,4.92,0,-1.0,1
+NSW,1,2026-12-24,wagga,NSW_L47fm_short_notsat,LAY,4,Harry Devil,4.42,11.0,4.92,0,0.92,1
+NSW,,2026-12-24,wagga,L812firm,LAY,4,Doc March,25.5,26.0,11.68,0,0.92,1
+NSW,0,2026-12-24,wagga,WA_B812x15,BACK,4,Doc March,25.5,26.0,11.68,0,-1.0,1
+NSW,,2026-12-24,wagga,L812firm,LAY,5,Demi God,11.28,26.0,10.0,0,0.92,1
+NSW,0,2026-12-24,wagga,NT_L35d_1200,LAY,5,Super Infinity,2.67,2.3,4.4,0,0.92,1
+NSW,,2026-12-24,wagga,L2540drift2,LAY,5,Gundy Guy,29.17,15.0,37.57,0,0.92,1
+NSW,0,2026-12-24,wagga,WA_B812x15,BACK,5,Panic,16.46,8.0,9.6,0,-1.0,1
+NSW,0,2026-12-24,wagga,WA_B812x15,BACK,5,The Shaper,14.51,11.0,9.2,0,-1.0,1
+NSW,0,2026-12-24,wagga,NT_L812d_f911,LAY,5,Paparazzo,11.15,6.0,8.56,1,-7.56,1
+NSW,0,2026-12-24,wagga,SA_B1215x15,BACK,5,Show County,46.64,26.0,14.0,0,-1.0,1
+NSW,,2026-12-24,wagga,B47firm,BACK,6,Snow Surge,5.15,11.0,5.73,0,-1.0,1
+NSW,1,2026-12-24,wagga,NSW_L47fm_short_notsat,LAY,6,Snow Surge,5.15,11.0,5.73,0,0.92,1
+NSW,0,2026-12-24,wagga,SA_L1215x125,LAY,6,Ordinary Star,7.13,11.0,13.18,0,0.92,1
+NSW,,2026-12-24,wagga,L1540x15,LAY,7,Luna Angel,19.13,26.0,38.0,0,0.92,1
+NSW,,2026-12-24,wagga,B47x16,BACK,7,Good Prize,11.36,8.0,6.41,0,-1.0,1
+NSW,,2026-12-24,wagga,L2540drift2,LAY,7,Quamby,25.37,15.0,36.0,0,0.92,1
+NSW,,2026-12-24,wagga,L2540drift2,LAY,7,Eamonn's Memory,35.61,11.0,34.0,0,0.92,1
+NSW,0,2026-12-24,wagga,NT_L1525x125,LAY,7,Future Fund,14.85,15.0,18.96,0,0.92,1
+NSW,0,2026-12-24,wagga,NT_L1525dl,LAY,7,Future Fund,14.85,15.0,18.96,0,0.92,1
+NSW,,2026-12-24,wagga,L812firm,LAY,7,Pride Of Jezza,13.05,15.0,9.0,0,0.92,1
+NSW,,2026-12-24,wagga,L2540drift2,LAY,7,Mathrin,67.7,15.0,37.57,0,0.92,1
+NSW,,2026-12-24,wagga,L2540worse,LAY,7,Mathrin,67.7,15.0,37.57,0,0.92,1
+NSW,0,2026-12-24,wagga,WA_L2540worse125,LAY,7,Mathrin,67.7,15.0,37.57,0,0.92,1
+NSW,0,2026-12-24,wagga,WA_L2540dw,LAY,7,Mathrin,67.7,15.0,37.57,0,0.92,1
+NSW,,2026-12-24,wagga,L1215drift,LAY,7,Morning Darling,16.09,8.0,13.0,0,0.92,1
+NSW,0,2026-12-24,wagga,TAS_L1525drift15,LAY,8,Serenading,15.42,4.4,16.98,0,0.92,1
+NSW,0,2026-12-24,wagga,QLD_L35fm_top,LAY,8,Central Otago,3.43,6.0,4.4,1,-3.4,1
+NSW,1,2026-12-24,wagga,NSW_L47fm_short_notsat,LAY,8,Central Otago,3.43,6.0,4.4,1,-3.4,1
+NSW,,2026-12-24,wagga,B35firm,BACK,8,Yes Matty Yes,4.74,8.0,4.3,0,-1.0,1
+NSW,,2026-12-24,wagga,B47firm,BACK,8,Yes Matty Yes,4.74,8.0,4.3,0,-1.0,1
+WA,,2026-12-26,albany,L2540drift2,LAY,1,Heaps True Aye,23.58,14.0,30.5,0,0.92,0
+WA,0,2026-12-26,albany,QLD_L812x15,LAY,1,Luz Del Sol,7.34,7.0,11.66,0,0.92,0
+WA,0,2026-12-26,albany,NSW_B812dl_4th,BACK,1,Luz Del Sol,7.34,7.0,11.66,0,-1.0,0
+WA,0,2026-12-26,albany,TAS_L812d_f8,LAY,1,Luz Del Sol,7.34,7.0,11.66,0,0.92,0
+WA,0,2026-12-26,albany,NT_L1525x125,LAY,1,Blue Symphony,15.97,4.2,20.97,0,0.92,0
+WA,0,2026-12-26,albany,TAS_L1525drift15,LAY,1,Blue Symphony,15.97,4.2,20.97,0,0.92,0
+WA,0,2026-12-26,albany,QLD_B1525dl_f8,BACK,1,Blue Symphony,15.97,4.2,20.97,0,-1.0,0
+WA,0,2026-12-26,albany,NT_L1525dl,LAY,1,Blue Symphony,15.97,4.2,20.97,0,0.92,0
+WA,0,2026-12-26,albany,TAS_L1525drift15,LAY,2,Dundeemicky,24.42,12.0,19.0,0,0.92,0
+WA,0,2026-12-26,albany,SA_B1215x15,BACK,3,Ezelove,27.15,14.0,14.97,0,-1.0,0
+WA,0,2026-12-26,albany,SA_L1530x125_f8,LAY,3,Is This Thing On,3.41,2.4,2.32,1,-1.32,0
+WA,0,2026-12-26,albany,QLD_B47d15_f8,BACK,3,Brazen Bid,4.1,3.2,4.88,0,-1.0,0
+WA,,2026-12-26,albany,L812x16,LAY,3,Miss Rompin,3.69,3.2,8.18,0,0.92,0
+WA,0,2026-12-26,albany,QLD_L812x15,LAY,3,Miss Rompin,3.69,3.2,8.18,0,0.92,0
+WA,0,2026-12-26,albany,TAS_L812d_f8,LAY,3,Miss Rompin,3.69,3.2,8.18,0,0.92,0
+WA,0,2026-12-26,albany,TAS_L812d_f8,LAY,4,We Love Charlie,6.96,4.4,8.01,0,0.92,1
+WA,0,2026-12-26,albany,SA_L1530x125_f8,LAY,4,Art Session,3.01,2.7,2.1,1,-1.1,1
+WA,,2026-12-26,albany,L1540x15,LAY,4,Flick The Switch,7.79,7.0,22.0,0,0.92,1
+WA,0,2026-12-26,albany,NT_L1525x125,LAY,4,Flick The Switch,7.79,7.0,22.0,0,0.92,1
+WA,0,2026-12-26,albany,TAS_L1525drift15,LAY,4,Flick The Switch,7.79,7.0,22.0,0,0.92,1
+WA,0,2026-12-26,albany,QLD_B1525dl_f8,BACK,4,Flick The Switch,7.79,7.0,22.0,0,-1.0,1
+WA,0,2026-12-26,albany,NT_L1525dl,LAY,4,Flick The Switch,7.79,7.0,22.0,0,0.92,1
+WA,,2026-12-26,albany,L812x16,LAY,4,Insyde Success,5.27,5.5,10.0,0,0.92,1
+WA,0,2026-12-26,albany,QLD_L812x15,LAY,4,Insyde Success,5.27,5.5,10.0,0,0.92,1
+WA,0,2026-12-26,albany,NSW_B812dl_4th,BACK,4,Insyde Success,5.27,5.5,10.0,0,-1.0,1
+WA,0,2026-12-26,albany,TAS_L812d_f8,LAY,4,Insyde Success,5.27,5.5,10.0,0,0.92,1
+WA,,2026-12-26,albany,L1540x15,LAY,5,Petite Vitesse,17.35,31.0,36.0,0,0.92,1
+WA,,2026-12-26,albany,L1540x15,LAY,5,Crashed And Burned,9.11,7.0,15.0,0,0.92,1
+WA,0,2026-12-26,albany,NT_L1525x125,LAY,5,Crashed And Burned,9.11,7.0,15.0,0,0.92,1
+WA,0,2026-12-26,albany,TAS_L1525drift15,LAY,5,Crashed And Burned,9.11,7.0,15.0,0,0.92,1
+WA,0,2026-12-26,albany,NT_L1525dl,LAY,5,Crashed And Burned,9.11,7.0,15.0,0,0.92,1
+WA,,2026-12-26,albany,B47firm,BACK,5,Testy Pharoah,6.87,8.0,5.1,0,-1.0,1
+WA,0,2026-12-26,albany,NSW_B812dl_4th,BACK,5,Capricious Ruler,7.59,6.0,11.07,0,-1.0,1
+WA,0,2026-12-26,albany,NT_L812d_f911,LAY,5,Capricious Ruler,7.59,6.0,11.07,0,0.92,1
+WA,0,2026-12-26,albany,QLD_L812x15,LAY,5,Great Deal,5.7,6.0,8.9,1,-7.9,1
+WA,0,2026-12-26,albany,NSW_B812dl_4th,BACK,5,Great Deal,5.7,6.0,8.9,1,7.268,1
+WA,0,2026-12-26,albany,NT_L812d_f911,LAY,5,Great Deal,5.7,6.0,8.9,1,-7.9,1
+WA,,2026-12-26,albany,L2540drift2,LAY,6,Red Top,13.93,6.5,26.65,0,0.92,1
+WA,,2026-12-26,albany,L1540x15,LAY,6,Red Top,13.93,6.5,26.65,0,0.92,1
+WA,,2026-12-26,albany,L1215drift,LAY,6,Makin Prophets,10.22,10.0,14.5,0,0.92,1
+WA,0,2026-12-26,albany,SA_L1215x125,LAY,6,Makin Prophets,10.22,10.0,14.5,0,0.92,1
+WA,0,2026-12-26,albany,TAS_B1215dl,BACK,6,Makin Prophets,10.22,10.0,14.5,0,-1.0,1
+WA,,2026-12-26,albany,L1540x15,LAY,6,Pray Again,10.06,10.0,20.86,0,0.92,1
+WA,0,2026-12-26,albany,NT_L1525x125,LAY,6,Pray Again,10.06,10.0,20.86,0,0.92,1
+WA,0,2026-12-26,albany,TAS_L1525drift15,LAY,6,Pray Again,10.06,10.0,20.86,0,0.92,1
+WA,0,2026-12-26,albany,NT_L1525dl,LAY,6,Pray Again,10.06,10.0,20.86,0,0.92,1
+WA,,2026-12-26,albany,L1540x15,LAY,7,Gift Of The Heart,10.68,7.0,20.11,0,0.92,1
+WA,0,2026-12-26,albany,NT_L1525x125,LAY,7,Gift Of The Heart,10.68,7.0,20.11,0,0.92,1
+WA,0,2026-12-26,albany,TAS_L1525drift15,LAY,7,Gift Of The Heart,10.68,7.0,20.11,0,0.92,1
+WA,0,2026-12-26,albany,NT_L1525dl,LAY,7,Gift Of The Heart,10.68,7.0,20.11,0,0.92,1
+WA,,2026-12-26,albany,L2540drift2,LAY,7,Hostile Talk,15.86,10.0,26.67,0,0.92,1
+WA,,2026-12-26,albany,L1540x15,LAY,7,Hostile Talk,15.86,10.0,26.67,0,0.92,1
+WA,0,2026-12-26,albany,TAS_L1525drift15,LAY,8,Twisted Trickster,18.27,14.0,22.0,0,0.92,1
+WA,,2026-12-26,albany,L2540worse,LAY,8,Reggio Calabria,56.09,23.0,27.44,0,0.92,1
+WA,1,2026-12-26,albany,WA_L2540worse125,LAY,8,Reggio Calabria,56.09,23.0,27.44,0,0.92,1
+WA,0,2026-12-26,albany,NSW_B812dl_4th,BACK,8,Jellybean Jones,7.22,6.0,9.81,0,-1.0,1
+WA,0,2026-12-26,albany,NT_L812d_f911,LAY,8,Jellybean Jones,7.22,6.0,9.81,0,0.92,1
+WA,0,2026-12-26,albany,SA_B1215x15,BACK,8,Tora Bora,22.79,13.0,12.59,0,-1.0,1
+QLD,0,2026-12-26,eagle-farm,NSW_B812dl_4th,BACK,1,Moonan Quartz,7.15,6.5,10.11,0,-1.0,1
+QLD,,2026-12-26,eagle-farm,L2540drift2,LAY,1,Norty Forty,12.85,10.0,26.75,0,0.92,1
+QLD,,2026-12-26,eagle-farm,L1540x15,LAY,1,Norty Forty,12.85,10.0,26.75,0,0.92,1
+QLD,0,2026-12-26,eagle-farm,NSW_B2540dl_metro,BACK,1,Norty Forty,12.85,10.0,26.75,0,-1.0,1
+QLD,0,2026-12-26,eagle-farm,NSW_B2540x15_metro,BACK,1,Norty Forty,12.85,10.0,26.75,0,-1.0,1
+QLD,,2026-12-26,eagle-farm,B35firm,BACK,1,Duomo,7.17,10.0,3.8,1,2.576,1
+QLD,,2026-12-26,eagle-farm,L2540drift2,LAY,1,Super Quick,15.89,10.0,32.0,0,0.92,1
+QLD,,2026-12-26,eagle-farm,L1540x15,LAY,1,Super Quick,15.89,10.0,32.0,0,0.92,1
+QLD,0,2026-12-26,eagle-farm,NSW_B2540dl_metro,BACK,1,Super Quick,15.89,10.0,32.0,0,-1.0,1
+QLD,0,2026-12-26,eagle-farm,NSW_B2540x15_metro,BACK,1,Super Quick,15.89,10.0,32.0,0,-1.0,1
+QLD,,2026-12-26,eagle-farm,B47firm,BACK,10,Barrelling,11.35,10.0,6.49,0,-1.0,1
+QLD,,2026-12-26,eagle-farm,B47x16,BACK,10,Barrelling,11.35,10.0,6.49,0,-1.0,1
+QLD,0,2026-12-26,eagle-farm,NSW_B812dl_4th,BACK,10,Nails Murphy,7.41,8.0,11.04,0,-1.0,1
+QLD,0,2026-12-26,eagle-farm,NT_L812d_f911,LAY,10,Nails Murphy,7.41,8.0,11.04,0,0.92,1
+QLD,0,2026-12-26,eagle-farm,TAS_L1525drift15,LAY,10,Eye Of The Eagle,14.62,7.0,16.5,1,-15.5,1
+QLD,,2026-12-26,eagle-farm,L1215drift,LAY,10,Ser Joh,17.49,7.0,13.7,0,0.92,1
+QLD,,2026-12-26,eagle-farm,L2540drift2,LAY,10,Money Team,12.22,12.0,26.79,0,0.92,1
+QLD,,2026-12-26,eagle-farm,L1540x15,LAY,10,Money Team,12.22,12.0,26.79,0,0.92,1
+QLD,0,2026-12-26,eagle-farm,NSW_B2540dl_metro,BACK,10,Money Team,12.22,12.0,26.79,0,-1.0,1
+QLD,0,2026-12-26,eagle-farm,NSW_B2540x15_metro,BACK,10,Money Team,12.22,12.0,26.79,0,-1.0,1
+QLD,,2026-12-26,eagle-farm,L2540drift2,LAY,2,Mr Fabulous,36.86,15.0,37.69,0,0.92,1
+QLD,,2026-12-26,eagle-farm,L2540drift2,LAY,2,Hopeful Cause,8.9,12.0,37.99,0,0.92,1
+QLD,,2026-12-26,eagle-farm,L1540x15,LAY,2,Hopeful Cause,8.9,12.0,37.99,0,0.92,1
+QLD,0,2026-12-26,eagle-farm,NSW_B2540dl_metro,BACK,2,Hopeful Cause,8.9,12.0,37.99,0,-1.0,1
+QLD,0,2026-12-26,eagle-farm,NSW_B2540x15_metro,BACK,2,Hopeful Cause,8.9,12.0,37.99,0,-1.0,1
+QLD,,2026-12-26,eagle-farm,L2540drift2,LAY,2,Makamae,37.05,14.0,28.72,0,0.92,1
+QLD,0,2026-12-26,eagle-farm,WA_L2540worse125,LAY,2,Makamae,37.05,14.0,28.72,0,0.92,1
+QLD,0,2026-12-26,eagle-farm,WA_L2540dw,LAY,2,Makamae,37.05,14.0,28.72,0,0.92,1
+QLD,,2026-12-26,eagle-farm,B47firm,BACK,2,Peccavi,9.86,10.0,6.4,0,-1.0,1
+QLD,,2026-12-26,eagle-farm,BfavX16,BACK,2,Hard Evidence,8.32,5.5,4.68,1,3.3856,1
+QLD,,2026-12-26,eagle-farm,B47x16,BACK,2,Hard Evidence,8.32,5.5,4.68,1,3.3856,1
+QLD,,2026-12-26,eagle-farm,L1540x15,LAY,2,Prochester,15.27,14.0,24.84,0,0.92,1
+QLD,0,2026-12-26,eagle-farm,NT_L1525x125,LAY,2,Prochester,15.27,14.0,24.84,0,0.92,1
+QLD,0,2026-12-26,eagle-farm,TAS_L1525drift15,LAY,2,Prochester,15.27,14.0,24.84,0,0.92,1
+QLD,0,2026-12-26,eagle-farm,NT_L1525dl,LAY,2,Prochester,15.27,14.0,24.84,0,0.92,1
+QLD,,2026-12-26,eagle-farm,B47firm,BACK,2,Hot Majesty,7.51,9.0,5.91,0,-1.0,1
+QLD,0,2026-12-26,eagle-farm,NSW_B812dl_4th,BACK,2,Power Reece,6.86,5.5,8.74,0,-1.0,1
+QLD,0,2026-12-26,eagle-farm,NT_L812d_f911,LAY,3,Another Cashie,7.2,5.5,8.92,0,0.92,1
+QLD,0,2026-12-26,eagle-farm,SA_L1215x125,LAY,3,Cryptic Beauty,9.5,15.0,13.16,1,-12.16,1
+QLD,,2026-12-26,eagle-farm,L1540x15,LAY,4,Laydownlily,14.72,18.0,31.57,0,0.92,1
+QLD,0,2026-12-26,eagle-farm,NSW_B2540dl_metro,BACK,4,Laydownlily,14.72,18.0,31.57,0,-1.0,1
+QLD,0,2026-12-26,eagle-farm,NSW_B2540x15_metro,BACK,4,Laydownlily,14.72,18.0,31.57,0,-1.0,1
+QLD,,2026-12-26,eagle-farm,L1540x15,LAY,4,Mean Approach,8.16,10.0,17.02,0,0.92,1
+QLD,0,2026-12-26,eagle-farm,NT_L1525x125,LAY,4,Mean Approach,8.16,10.0,17.02,0,0.92,1
+QLD,0,2026-12-26,eagle-farm,TAS_L1525drift15,LAY,4,Mean Approach,8.16,10.0,17.02,0,0.92,1
+QLD,0,2026-12-26,eagle-farm,NT_L1525dl,LAY,4,Mean Approach,8.16,10.0,17.02,0,0.92,1
+QLD,0,2026-12-26,eagle-farm,SA_L1215x125,LAY,4,Maximum Output,9.97,11.0,12.85,0,0.92,1
+QLD,,2026-12-26,eagle-farm,B35firm,BACK,5,Shiny New Deel,3.32,10.0,3.72,1,2.5024,1
+QLD,1,2026-12-26,eagle-farm,QLD_L35fm_top,LAY,5,Shiny New Deel,3.32,10.0,3.72,1,-2.72,1
+QLD,,2026-12-26,eagle-farm,L1215drift,LAY,5,Fiorsum Fred,8.0,7.5,12.92,0,0.92,1
+QLD,0,2026-12-26,eagle-farm,SA_L1215x125,LAY,5,Fiorsum Fred,8.0,7.5,12.92,0,0.92,1
+QLD,0,2026-12-26,eagle-farm,TAS_B1215dl,BACK,5,Fiorsum Fred,8.0,7.5,12.92,0,-1.0,1
+QLD,,2026-12-26,eagle-farm,L1215drift,LAY,5,Prince Levi,12.42,7.5,13.29,0,0.92,1
+QLD,,2026-12-26,eagle-farm,L1540x15,LAY,5,Stranglehold,16.04,21.0,32.0,0,0.92,1
+QLD,0,2026-12-26,eagle-farm,NSW_B2540dl_metro,BACK,5,Stranglehold,16.04,21.0,32.0,0,-1.0,1
+QLD,0,2026-12-26,eagle-farm,NSW_B2540x15_metro,BACK,5,Stranglehold,16.04,21.0,32.0,0,-1.0,1
+QLD,,2026-12-26,eagle-farm,L1540x15,LAY,6,Encoder,11.85,13.0,24.44,0,0.92,0
+QLD,0,2026-12-26,eagle-farm,NT_L1525x125,LAY,6,Encoder,11.85,13.0,24.44,0,0.92,0
+QLD,0,2026-12-26,eagle-farm,TAS_L1525drift15,LAY,6,Encoder,11.85,13.0,24.44,0,0.92,0
+QLD,0,2026-12-26,eagle-farm,NT_L1525dl,LAY,6,Encoder,11.85,13.0,24.44,0,0.92,0
+QLD,,2026-12-26,eagle-farm,L1540x15,LAY,6,Diamond Epic,9.22,9.0,18.5,0,0.92,0
+QLD,0,2026-12-26,eagle-farm,NT_L1525x125,LAY,6,Diamond Epic,9.22,9.0,18.5,0,0.92,0
+QLD,0,2026-12-26,eagle-farm,TAS_L1525drift15,LAY,6,Diamond Epic,9.22,9.0,18.5,0,0.92,0
+QLD,0,2026-12-26,eagle-farm,NT_L1525dl,LAY,6,Diamond Epic,9.22,9.0,18.5,0,0.92,0
+QLD,0,2026-12-26,eagle-farm,WA_B812x15,BACK,6,Lord Of Biscay,13.68,6.5,8.8,0,-1.0,0
+QLD,0,2026-12-26,eagle-farm,NT_L812d_f911,LAY,6,Lord Of Biscay,13.68,6.5,8.8,0,0.92,0
+QLD,,2026-12-26,eagle-farm,L1540x15,LAY,7,Spicy Angel,10.58,21.0,18.2,1,-17.2,1
+QLD,0,2026-12-26,eagle-farm,NT_L1525x125,LAY,7,Spicy Angel,10.58,21.0,18.2,1,-17.2,1
+QLD,,2026-12-26,eagle-farm,L1215drift,LAY,7,Stefido,30.18,11.0,14.08,0,0.92,1
+QLD,0,2026-12-26,eagle-farm,SA_B1215x15,BACK,7,Stefido,30.18,11.0,14.08,0,-1.0,1
+QLD,0,2026-12-26,eagle-farm,NT_L812d_f911,LAY,7,Musandam,10.15,6.0,9.1,0,0.92,1
+QLD,0,2026-12-26,eagle-farm,WA_B812x15,BACK,8,Taltarni Fields,15.37,15.0,10.02,0,-1.0,1
+QLD,,2026-12-26,eagle-farm,L2540drift2,LAY,8,Street Chase,12.71,9.5,25.0,0,0.92,1
+QLD,,2026-12-26,eagle-farm,L1540x15,LAY,8,Street Chase,12.71,9.5,25.0,0,0.92,1
+QLD,0,2026-12-26,eagle-farm,NSW_B2540dl_metro,BACK,8,Street Chase,12.71,9.5,25.0,0,-1.0,1
+QLD,0,2026-12-26,eagle-farm,NSW_B2540x15_metro,BACK,8,Street Chase,12.71,9.5,25.0,0,-1.0,1
+QLD,1,2026-12-26,eagle-farm,QLD_L812x15,LAY,8,Cosmic Fire,5.89,7.5,8.96,1,-7.96,1
+QLD,1,2026-12-26,eagle-farm,QLD_L35fm_top,LAY,8,Let'sfacethemusic,4.18,4.8,3.41,0,0.92,1
+QLD,1,2026-12-26,eagle-farm,QLD_L35fm_top,LAY,9,Say You Will,3.76,4.6,3.18,0,0.92,1
+QLD,,2026-12-26,eagle-farm,L1215drift,LAY,9,My Utopia,13.39,6.0,13.0,0,0.92,1
+WA,,2026-12-26,esperance,L1540x15,LAY,1,I Had A Dream,13.34,6.5,40.0,0,0.92,0
+WA,,2026-12-26,esperance,L1540x15,LAY,1,Marlaina Miss,13.69,6.5,22.0,0,0.92,0
+WA,0,2026-12-26,esperance,NT_L1525x125,LAY,1,Marlaina Miss,13.69,6.5,22.0,0,0.92,0
+WA,0,2026-12-26,esperance,TAS_L1525drift15,LAY,1,Marlaina Miss,13.69,6.5,22.0,0,0.92,0
+WA,0,2026-12-26,esperance,NT_L1525dl,LAY,1,Marlaina Miss,13.69,6.5,22.0,0,0.92,0
+WA,,2026-12-26,esperance,L1215drift,LAY,1,He's A Firecracker,15.72,10.0,14.43,0,0.92,0
+WA,,2026-12-26,esperance,L2540drift2,LAY,1,Cobar Sky,34.37,13.0,31.67,0,0.92,0
+WA,,2026-12-26,esperance,L1540x15,LAY,2,Star Assault,11.02,6.0,17.0,0,0.92,0
+WA,0,2026-12-26,esperance,NT_L1525x125,LAY,2,Star Assault,11.02,6.0,17.0,0,0.92,0
+WA,0,2026-12-26,esperance,TAS_L1525drift15,LAY,2,Star Assault,11.02,6.0,17.0,0,0.92,0
+WA,0,2026-12-26,esperance,NT_L1525dl,LAY,2,Star Assault,11.02,6.0,17.0,0,0.92,0
+WA,,2026-12-26,esperance,L812firm,LAY,2,Market Player,14.93,15.0,9.8,0,0.92,0
+WA,1,2026-12-26,esperance,WA_B812x15,BACK,2,Market Player,14.93,15.0,9.8,0,-1.0,0
+WA,,2026-12-26,esperance,L2540drift2,LAY,2,Secret Intent,30.57,13.0,30.0,0,0.92,0
+WA,0,2026-12-26,esperance,SA_B1525fw,BACK,2,Bellona Girl,28.55,23.0,15.15,0,-1.0,0
+WA,,2026-12-26,esperance,L1215drift,LAY,3,Simply Royalty,14.81,8.5,12.82,0,0.92,0
+WA,1,2026-12-26,esperance,WA_B812x15,BACK,3,Gingeriffic,24.11,10.0,10.7,0,-1.0,0
+WA,,2026-12-26,esperance,L1215drift,LAY,3,Mrs Harris,11.42,11.0,14.69,0,0.92,0
+WA,0,2026-12-26,esperance,SA_L1215x125,LAY,3,Mrs Harris,11.42,11.0,14.69,0,0.92,0
+WA,0,2026-12-26,esperance,TAS_B1215dl,BACK,3,Mrs Harris,11.42,11.0,14.69,0,-1.0,0
+WA,,2026-12-26,esperance,L1540x15,LAY,4,Pancho's Place,14.03,14.0,23.02,0,0.92,0
+WA,0,2026-12-26,esperance,NT_L1525x125,LAY,4,Pancho's Place,14.03,14.0,23.02,0,0.92,0
+WA,0,2026-12-26,esperance,TAS_L1525drift15,LAY,4,Pancho's Place,14.03,14.0,23.02,0,0.92,0
+WA,0,2026-12-26,esperance,NT_L1525dl,LAY,4,Pancho's Place,14.03,14.0,23.02,0,0.92,0
+WA,0,2026-12-26,esperance,QLD_L812x15,LAY,4,Vienna Calling,5.33,3.6,8.4,1,-7.4,0
+WA,0,2026-12-26,esperance,NT_L812d_f911,LAY,4,Vienna Calling,5.33,3.6,8.4,1,-7.4,0
+WA,0,2026-12-26,esperance,NT_L1525x125,LAY,4,Lipstick Jungle,11.25,7.5,16.5,0,0.92,0
+WA,0,2026-12-26,esperance,TAS_L1525drift15,LAY,4,Lipstick Jungle,11.25,7.5,16.5,0,0.92,0
+WA,0,2026-12-26,esperance,NT_L1525dl,LAY,4,Lipstick Jungle,11.25,7.5,16.5,0,0.92,0
+WA,0,2026-12-26,esperance,NT_L812d_f911,LAY,4,Guard The Mullah,12.35,5.5,11.61,0,0.92,0
+WA,,2026-12-26,esperance,L812firm,LAY,4,Knockonheavensdoor,23.97,18.0,10.68,0,0.92,0
+WA,1,2026-12-26,esperance,WA_B812x15,BACK,4,Knockonheavensdoor,23.97,18.0,10.68,0,-1.0,0
+WA,1,2026-12-26,esperance,WA_B812x125_sprint,BACK,4,Knockonheavensdoor,23.97,18.0,10.68,0,-1.0,0
+WA,,2026-12-26,esperance,L2540drift2,LAY,5,Eighty Mile Beach,14.36,6.5,27.51,0,0.92,0
+WA,,2026-12-26,esperance,L1540x15,LAY,5,Eighty Mile Beach,14.36,6.5,27.51,0,0.92,0
+WA,,2026-12-26,esperance,L1540x15,LAY,5,Harlequin Prancer,11.33,7.5,17.02,0,0.92,0
+WA,0,2026-12-26,esperance,NT_L1525x125,LAY,5,Harlequin Prancer,11.33,7.5,17.02,0,0.92,0
+WA,0,2026-12-26,esperance,TAS_L1525drift15,LAY,5,Harlequin Prancer,11.33,7.5,17.02,0,0.92,0
+WA,0,2026-12-26,esperance,NT_L1525dl,LAY,5,Harlequin Prancer,11.33,7.5,17.02,0,0.92,0
+WA,0,2026-12-26,esperance,TAS_L1525drift15,LAY,6,West Coast Warrior,13.91,7.5,16.0,0,0.92,0
+WA,,2026-12-26,esperance,L1540x15,LAY,6,Kirrily,10.58,12.0,17.0,0,0.92,0
+WA,0,2026-12-26,esperance,NT_L1525x125,LAY,6,Kirrily,10.58,12.0,17.0,0,0.92,0
+WA,0,2026-12-26,esperance,NT_L1525dl,LAY,6,Kirrily,10.58,12.0,17.0,0,0.92,0
+WA,0,2026-12-26,esperance,NSW_B812dl_4th,BACK,6,I'll Keep Half,8.34,3.7,11.81,0,-1.0,0
+WA,0,2026-12-26,esperance,NT_L812d_f911,LAY,6,I'll Keep Half,8.34,3.7,11.81,0,0.92,0
+WA,,2026-12-26,esperance,L1215drift,LAY,7,Midnight Rush,9.99,9.0,13.5,0,0.92,0
+WA,0,2026-12-26,esperance,SA_L1215x125,LAY,7,Midnight Rush,9.99,9.0,13.5,0,0.92,0
+WA,0,2026-12-26,esperance,TAS_B1215dl,BACK,7,Midnight Rush,9.99,9.0,13.5,0,-1.0,0
+WA,,2026-12-26,esperance,L1540x15,LAY,7,Under Influence,8.42,6.0,16.28,0,0.92,0
+WA,0,2026-12-26,esperance,NT_L1525x125,LAY,7,Under Influence,8.42,6.0,16.28,0,0.92,0
+WA,0,2026-12-26,esperance,TAS_L1525drift15,LAY,7,Under Influence,8.42,6.0,16.28,0,0.92,0
+WA,0,2026-12-26,esperance,NT_L1525dl,LAY,7,Under Influence,8.42,6.0,16.28,0,0.92,0
+WA,,2026-12-26,esperance,L1215drift,LAY,7,Angry Skies,8.76,4.6,13.0,0,0.92,0
+WA,0,2026-12-26,esperance,SA_L1215x125,LAY,7,Angry Skies,8.76,4.6,13.0,0,0.92,0
+WA,0,2026-12-26,esperance,TAS_B1215dl,BACK,7,Angry Skies,8.76,4.6,13.0,0,-1.0,0
+WA,,2026-12-26,esperance,B47firm,BACK,7,Uncompromised,18.44,13.0,6.62,0,-1.0,0
+WA,,2026-12-26,esperance,B47x16,BACK,7,Uncompromised,18.44,13.0,6.62,0,-1.0,0
+WA,,2026-12-26,esperance,L1540x15,LAY,7,Jackemjames,9.4,13.0,17.0,0,0.92,0
+WA,0,2026-12-26,esperance,NT_L1525x125,LAY,7,Jackemjames,9.4,13.0,17.0,0,0.92,0
+WA,0,2026-12-26,esperance,NT_L1525dl,LAY,7,Jackemjames,9.4,13.0,17.0,0,0.92,0
+WA,0,2026-12-26,esperance,NSW_B812dl_4th,BACK,7,Debonnaire,8.0,9.0,11.5,0,-1.0,0
+WA,0,2026-12-26,esperance,NT_L812d_f911,LAY,7,Debonnaire,8.0,9.0,11.5,0,0.92,0
+WA,,2026-12-26,esperance,L1215drift,LAY,7,Mocha Dream,11.32,6.0,12.11,0,0.92,0
+WA,0,2026-12-26,esperance,SA_B1215x15,BACK,7,Satay Chicken,27.79,16.0,14.5,0,-1.0,0
+SA,,2026-12-26,morphettville-parks,L812x16,LAY,1,I Am Speed,5.55,8.5,9.4,0,0.92,1
+SA,0,2026-12-26,morphettville-parks,QLD_L812x15,LAY,1,I Am Speed,5.55,8.5,9.4,0,0.92,1
+SA,0,2026-12-26,morphettville-parks,NT_L812d_f911,LAY,2,Nunya,9.24,5.5,9.5,0,0.92,1
+SA,,2026-12-26,morphettville-parks,B35firm,BACK,2,Tiptop Tori,8.26,6.5,4.0,1,2.76,1
+SA,,2026-12-26,morphettville-parks,BfavX16,BACK,2,Tiptop Tori,8.26,6.5,4.0,1,2.76,1
+SA,,2026-12-26,morphettville-parks,B47firm,BACK,2,Tiptop Tori,8.26,6.5,4.0,1,2.76,1
+SA,,2026-12-26,morphettville-parks,B47x16,BACK,2,Tiptop Tori,8.26,6.5,4.0,1,2.76,1
+SA,0,2026-12-26,morphettville-parks,NSW_B812dl_4th,BACK,2,Dartboard,6.11,6.0,8.43,0,-1.0,1
+SA,0,2026-12-26,morphettville-parks,NT_L812d_f911,LAY,2,Dartboard,6.11,6.0,8.43,0,0.92,1
+SA,,2026-12-26,morphettville-parks,L2540worse,LAY,2,Savsonic,74.13,51.0,32.0,0,0.92,1
+SA,0,2026-12-26,morphettville-parks,WA_L2540worse125,LAY,2,Savsonic,74.13,51.0,32.0,0,0.92,1
+SA,,2026-12-26,morphettville-parks,L1215drift,LAY,3,Mercury Eight,7.25,7.0,12.0,0,0.92,0
+SA,1,2026-12-26,morphettville-parks,SA_L1215x125,LAY,3,Mercury Eight,7.25,7.0,12.0,0,0.92,0
+SA,0,2026-12-26,morphettville-parks,TAS_B1215dl,BACK,3,Mercury Eight,7.25,7.0,12.0,0,-1.0,0
+SA,0,2026-12-26,morphettville-parks,NT_L1525x125,LAY,3,She's Xtravagant,15.38,11.0,19.28,0,0.92,0
+SA,0,2026-12-26,morphettville-parks,TAS_L1525drift15,LAY,3,She's Xtravagant,15.38,11.0,19.28,0,0.92,0
+SA,0,2026-12-26,morphettville-parks,NT_L1525dl,LAY,3,She's Xtravagant,15.38,11.0,19.28,0,0.92,0
+SA,,2026-12-26,morphettville-parks,L812x16,LAY,4,Took Gardner,5.16,6.5,9.04,0,0.92,1
+SA,0,2026-12-26,morphettville-parks,QLD_L812x15,LAY,4,Took Gardner,5.16,6.5,9.04,0,0.92,1
+SA,0,2026-12-26,morphettville-parks,NSW_B812dl_4th,BACK,4,Took Gardner,5.16,6.5,9.04,0,-1.0,1
+SA,0,2026-12-26,morphettville-parks,NT_L812d_f911,LAY,4,Took Gardner,5.16,6.5,9.04,0,0.92,1
+SA,0,2026-12-26,morphettville-parks,NT_L1525x125,LAY,4,The Jazz Furrier,16.15,17.0,23.0,0,0.92,1
+SA,0,2026-12-26,morphettville-parks,NT_L1525dl,LAY,4,The Jazz Furrier,16.15,17.0,23.0,0,0.92,1
+SA,,2026-12-26,morphettville-parks,B47firm,BACK,4,Sir Castleton,8.47,17.0,6.92,0,-1.0,1
+SA,1,2026-12-26,morphettville-parks,SA_B1215x15,BACK,4,Magic Mariner,22.94,19.0,13.0,0,-1.0,1
+SA,0,2026-12-26,morphettville-parks,WA_B812x15,BACK,5,Wine Barron,22.42,11.0,11.0,0,-1.0,0
+SA,0,2026-12-26,morphettville-parks,NT_L1525x125,LAY,5,Hidden Witness,13.15,7.5,17.47,1,-16.47,0
+SA,0,2026-12-26,morphettville-parks,TAS_L1525drift15,LAY,5,Hidden Witness,13.15,7.5,17.47,1,-16.47,0
+SA,0,2026-12-26,morphettville-parks,NT_L1525dl,LAY,5,Hidden Witness,13.15,7.5,17.47,1,-16.47,0
+SA,,2026-12-26,morphettville-parks,L2540drift2,LAY,5,Cyclone Harmony,24.47,11.0,38.0,0,0.92,0
+SA,,2026-12-26,morphettville-parks,L1540x15,LAY,5,Cyclone Harmony,24.47,11.0,38.0,0,0.92,0
+SA,0,2026-12-26,morphettville-parks,NSW_B2540dl_metro,BACK,5,Cyclone Harmony,24.47,11.0,38.0,0,-1.0,0
+SA,0,2026-12-26,morphettville-parks,NSW_B2540x15_metro,BACK,5,Cyclone Harmony,24.47,11.0,38.0,0,-1.0,0
+SA,0,2026-12-26,morphettville-parks,WA_B812x15,BACK,5,Arcturus Star,15.24,9.0,8.7,0,-1.0,0
+SA,1,2026-12-26,morphettville-parks,SA_L1215x125,LAY,5,Frontpoint,9.19,12.0,12.0,0,0.92,0
+SA,,2026-12-26,morphettville-parks,L2540drift2,LAY,6,Power Dancer,15.83,12.0,26.19,0,0.92,0
+SA,,2026-12-26,morphettville-parks,L1540x15,LAY,6,Power Dancer,15.83,12.0,26.19,0,0.92,0
+SA,0,2026-12-26,morphettville-parks,NSW_B2540dl_metro,BACK,6,Power Dancer,15.83,12.0,26.19,0,-1.0,0
+SA,0,2026-12-26,morphettville-parks,NSW_B2540x15_metro,BACK,6,Power Dancer,15.83,12.0,26.19,0,-1.0,0
+SA,,2026-12-26,morphettville-parks,L2540drift2,LAY,6,Firerated,26.08,15.0,33.31,0,0.92,0
+SA,0,2026-12-26,morphettville-parks,NSW_B2540dl_metro,BACK,6,Firerated,26.08,15.0,33.31,0,-1.0,0
+SA,,2026-12-26,morphettville-parks,L1540x15,LAY,6,Mesrour,9.24,9.5,21.18,0,0.92,0
+SA,0,2026-12-26,morphettville-parks,NT_L1525x125,LAY,6,Mesrour,9.24,9.5,21.18,0,0.92,0
+SA,0,2026-12-26,morphettville-parks,TAS_L1525drift15,LAY,6,Mesrour,9.24,9.5,21.18,0,0.92,0
+SA,0,2026-12-26,morphettville-parks,NT_L1525dl,LAY,6,Mesrour,9.24,9.5,21.18,0,0.92,0
+SA,0,2026-12-26,morphettville-parks,WA_B812x15,BACK,6,Act Of Treachery,23.0,11.0,11.1,0,-1.0,0
+SA,0,2026-12-26,morphettville-parks,WA_B812x125_sprint,BACK,6,Act Of Treachery,23.0,11.0,11.1,0,-1.0,0
+SA,,2026-12-26,morphettville-parks,L1540x15,LAY,6,Bel Ragazzo,10.1,11.0,17.5,0,0.92,0
+SA,0,2026-12-26,morphettville-parks,NT_L1525x125,LAY,6,Bel Ragazzo,10.1,11.0,17.5,0,0.92,0
+SA,0,2026-12-26,morphettville-parks,TAS_L1525drift15,LAY,6,Bel Ragazzo,10.1,11.0,17.5,0,0.92,0
+SA,0,2026-12-26,morphettville-parks,NT_L1525dl,LAY,6,Bel Ragazzo,10.1,11.0,17.5,0,0.92,0
+SA,,2026-12-26,morphettville-parks,L1540x15,LAY,6,Blandford Baron,12.99,9.5,23.56,0,0.92,0
+SA,0,2026-12-26,morphettville-parks,NT_L1525x125,LAY,6,Blandford Baron,12.99,9.5,23.56,0,0.92,0
+SA,0,2026-12-26,morphettville-parks,TAS_L1525drift15,LAY,6,Blandford Baron,12.99,9.5,23.56,0,0.92,0
+SA,0,2026-12-26,morphettville-parks,NT_L1525dl,LAY,6,Blandford Baron,12.99,9.5,23.56,0,0.92,0
+SA,,2026-12-26,morphettville-parks,L1540x15,LAY,7,Talisay,8.82,9.5,22.64,0,0.92,1
+SA,0,2026-12-26,morphettville-parks,NT_L1525x125,LAY,7,Talisay,8.82,9.5,22.64,0,0.92,1
+SA,0,2026-12-26,morphettville-parks,TAS_L1525drift15,LAY,7,Talisay,8.82,9.5,22.64,0,0.92,1
+SA,0,2026-12-26,morphettville-parks,NT_L1525dl,LAY,7,Talisay,8.82,9.5,22.64,0,0.92,1
+SA,,2026-12-26,morphettville-parks,B47x16,BACK,7,Dubai Focus,14.66,7.0,6.6,0,-1.0,1
+SA,,2026-12-26,morphettville-parks,L2540drift2,LAY,7,Nicish,14.72,10.0,31.99,0,0.92,1
+SA,,2026-12-26,morphettville-parks,L1540x15,LAY,7,Nicish,14.72,10.0,31.99,0,0.92,1
+SA,0,2026-12-26,morphettville-parks,NSW_B2540dl_metro,BACK,7,Nicish,14.72,10.0,31.99,0,-1.0,1
+SA,0,2026-12-26,morphettville-parks,NSW_B2540x15_metro,BACK,7,Nicish,14.72,10.0,31.99,0,-1.0,1
+SA,0,2026-12-26,morphettville-parks,NT_L1525x125,LAY,7,Silvaloa,12.26,10.0,15.82,0,0.92,1
+SA,0,2026-12-26,morphettville-parks,TAS_L1525drift15,LAY,7,Silvaloa,12.26,10.0,15.82,0,0.92,1
+SA,0,2026-12-26,morphettville-parks,NT_L1525dl,LAY,7,Silvaloa,12.26,10.0,15.82,0,0.92,1
+SA,,2026-12-26,morphettville-parks,L1540x15,LAY,7,Big Brute,12.07,11.0,22.0,0,0.92,1
+SA,0,2026-12-26,morphettville-parks,NT_L1525x125,LAY,7,Big Brute,12.07,11.0,22.0,0,0.92,1
+SA,0,2026-12-26,morphettville-parks,TAS_L1525drift15,LAY,7,Big Brute,12.07,11.0,22.0,0,0.92,1
+SA,0,2026-12-26,morphettville-parks,NT_L1525dl,LAY,7,Big Brute,12.07,11.0,22.0,0,0.92,1
+SA,,2026-12-26,morphettville-parks,B47firm,BACK,7,Midlife Crisis,7.57,10.0,5.06,0,-1.0,1
+SA,0,2026-12-26,morphettville-parks,NT_L1525x125,LAY,8,Fine Future,14.77,12.0,21.11,0,0.92,0
+SA,0,2026-12-26,morphettville-parks,TAS_L1525drift15,LAY,8,Fine Future,14.77,12.0,21.11,0,0.92,0
+SA,0,2026-12-26,morphettville-parks,NT_L1525dl,LAY,8,Fine Future,14.77,12.0,21.11,0,0.92,0
+SA,0,2026-12-26,morphettville-parks,NT_L1525x125,LAY,8,Sir Sway,15.78,17.0,20.0,0,0.92,0
+SA,,2026-12-26,morphettville-parks,L1215drift,LAY,8,You Sexy Thing,17.24,8.5,14.0,0,0.92,0
+SA,,2026-12-26,morphettville-parks,L1540x15,LAY,8,Streetcar Apollo,15.03,23.0,32.0,0,0.92,0
+SA,0,2026-12-26,morphettville-parks,NSW_B2540dl_metro,BACK,8,Streetcar Apollo,15.03,23.0,32.0,0,-1.0,0
+SA,0,2026-12-26,morphettville-parks,NSW_B2540x15_metro,BACK,8,Streetcar Apollo,15.03,23.0,32.0,0,-1.0,0
+SA,0,2026-12-26,morphettville-parks,WA_B812x15,BACK,9,Delightful Shecky,15.08,11.0,9.46,0,-1.0,1
+SA,,2026-12-26,morphettville-parks,L2540drift2,LAY,9,Santastico,18.46,11.0,30.09,0,0.92,1
+SA,,2026-12-26,morphettville-parks,L1540x15,LAY,9,Santastico,18.46,11.0,30.09,0,0.92,1
+SA,0,2026-12-26,morphettville-parks,NSW_B2540dl_metro,BACK,9,Santastico,18.46,11.0,30.09,0,-1.0,1
+SA,0,2026-12-26,morphettville-parks,NSW_B2540x15_metro,BACK,9,Santastico,18.46,11.0,30.09,0,-1.0,1
+SA,0,2026-12-26,morphettville-parks,NT_L1525x125,LAY,9,Flashing Steel,14.07,14.0,19.35,0,0.92,1
+SA,0,2026-12-26,morphettville-parks,NT_L1525dl,LAY,9,Flashing Steel,14.07,14.0,19.35,0,0.92,1
+SA,,2026-12-26,morphettville-parks,L812x16,LAY,9,Shystar,6.74,9.5,11.25,0,0.92,1
+SA,0,2026-12-26,morphettville-parks,QLD_L812x15,LAY,9,Shystar,6.74,9.5,11.25,0,0.92,1
+SA,,2026-12-26,morphettville-parks,L1215drift,LAY,9,Sir Myka,13.73,10.0,13.5,0,0.92,1
+WA,,2026-12-26,pinjarra,L1540x15,LAY,1,Leg Godt,21.48,26.0,37.75,0,0.92,0
+WA,,2026-12-26,pinjarra,L2540worse,LAY,1,Hidden Jewels,52.27,34.0,31.84,0,0.92,0
+WA,1,2026-12-26,pinjarra,WA_L2540worse125,LAY,1,Hidden Jewels,52.27,34.0,31.84,0,0.92,0
+WA,0,2026-12-26,pinjarra,NT_L812d_f911,LAY,1,Solar Crest,8.13,5.0,8.2,0,0.92,0
+WA,,2026-12-26,pinjarra,L1215drift,LAY,1,Zippy Zany,10.01,4.6,13.5,0,0.92,0
+WA,0,2026-12-26,pinjarra,SA_L1215x125,LAY,1,Zippy Zany,10.01,4.6,13.5,0,0.92,0
+WA,0,2026-12-26,pinjarra,TAS_B1215dl,BACK,1,Zippy Zany,10.01,4.6,13.5,0,-1.0,0
+WA,0,2026-12-26,pinjarra,SA_L1530x125_f8,LAY,2,Optimus Prime,3.94,2.4,2.42,0,0.92,1
+WA,,2026-12-26,pinjarra,L1540x15,LAY,2,Axopar,9.1,6.5,18.5,0,0.92,1
+WA,0,2026-12-26,pinjarra,NT_L1525x125,LAY,2,Axopar,9.1,6.5,18.5,0,0.92,1
+WA,0,2026-12-26,pinjarra,TAS_L1525drift15,LAY,2,Axopar,9.1,6.5,18.5,0,0.92,1
+WA,0,2026-12-26,pinjarra,QLD_B1525dl_f8,BACK,2,Axopar,9.1,6.5,18.5,0,-1.0,1
+WA,0,2026-12-26,pinjarra,NT_L1525dl,LAY,2,Axopar,9.1,6.5,18.5,0,0.92,1
+WA,0,2026-12-26,pinjarra,TAS_L1525drift15,LAY,2,Heza Hellraiser,17.1,8.0,17.28,0,0.92,1
+WA,,2026-12-26,pinjarra,L1215drift,LAY,3,Kazzamatazz,7.82,6.5,14.1,0,0.92,0
+WA,0,2026-12-26,pinjarra,SA_L1215x125,LAY,3,Kazzamatazz,7.82,6.5,14.1,0,0.92,0
+WA,0,2026-12-26,pinjarra,TAS_B1215dl,BACK,3,Kazzamatazz,7.82,6.5,14.1,0,-1.0,0
+WA,0,2026-12-26,pinjarra,QLD_L35fm_top,LAY,3,Oscars No Grouch,5.18,6.0,4.4,0,0.92,0
+WA,0,2026-12-26,pinjarra,NT_L1525x125,LAY,3,Funky Boy,12.58,8.5,16.12,1,-15.12,0
+WA,0,2026-12-26,pinjarra,TAS_L1525drift15,LAY,3,Funky Boy,12.58,8.5,16.12,1,-15.12,0
+WA,0,2026-12-26,pinjarra,NT_L1525dl,LAY,3,Funky Boy,12.58,8.5,16.12,1,-15.12,0
+WA,,2026-12-26,pinjarra,L2540drift2,LAY,3,Neubronner,62.63,11.0,34.0,0,0.92,0
+WA,,2026-12-26,pinjarra,L2540worse,LAY,3,Neubronner,62.63,11.0,34.0,0,0.92,0
+WA,1,2026-12-26,pinjarra,WA_L2540worse125,LAY,3,Neubronner,62.63,11.0,34.0,0,0.92,0
+WA,1,2026-12-26,pinjarra,WA_L2540dw,LAY,3,Neubronner,62.63,11.0,34.0,0,0.92,0
+WA,0,2026-12-26,pinjarra,NT_L58dl_f8,LAY,4,Super Sentai,3.13,3.7,5.15,1,-4.15,1
+WA,,2026-12-26,pinjarra,L1540x15,LAY,4,Le Troy,18.78,26.0,33.83,0,0.92,1
+WA,,2026-12-26,pinjarra,L812firm,LAY,4,Jesa Lupa,8.07,14.0,8.62,0,0.92,1
+WA,,2026-12-26,pinjarra,B35firm,BACK,4,Final Flush,10.16,7.5,4.64,0,-1.0,1
+WA,,2026-12-26,pinjarra,B47firm,BACK,4,Final Flush,10.16,7.5,4.64,0,-1.0,1
+WA,,2026-12-26,pinjarra,B47x16,BACK,4,Final Flush,10.16,7.5,4.64,0,-1.0,1
+WA,,2026-12-26,pinjarra,L1215drift,LAY,4,Hanselle,16.65,6.0,14.73,0,0.92,1
+WA,0,2026-12-26,pinjarra,NT_L35d_1200,LAY,5,Riva Aquarama,5.0,3.3,4.2,0,0.92,0
+WA,0,2026-12-26,pinjarra,TAS_L1525drift15,LAY,5,Pure Silver,39.06,9.5,19.06,0,0.92,0
+WA,,2026-12-26,pinjarra,L1215drift,LAY,5,Amarlime,13.51,8.5,14.0,0,0.92,0
+WA,,2026-12-26,pinjarra,L2540drift2,LAY,5,Short Straw,13.73,10.0,28.0,0,0.92,0
+WA,,2026-12-26,pinjarra,L1540x15,LAY,5,Short Straw,13.73,10.0,28.0,0,0.92,0
+WA,,2026-12-26,pinjarra,L812x16,LAY,6,Beyond A Doubt,6.48,5.0,11.0,0,0.92,0
+WA,0,2026-12-26,pinjarra,QLD_L812x15,LAY,6,Beyond A Doubt,6.48,5.0,11.0,0,0.92,0
+WA,0,2026-12-26,pinjarra,NSW_B812dl_4th,BACK,6,Beyond A Doubt,6.48,5.0,11.0,0,-1.0,0
+WA,0,2026-12-26,pinjarra,NT_L812d_f911,LAY,6,Beyond A Doubt,6.48,5.0,11.0,0,0.92,0
+WA,0,2026-12-26,pinjarra,NT_L1525x125,LAY,6,Jazalot,16.96,9.0,22.14,0,0.92,0
+WA,0,2026-12-26,pinjarra,TAS_L1525drift15,LAY,6,Jazalot,16.96,9.0,22.14,0,0.92,0
+WA,0,2026-12-26,pinjarra,NT_L1525dl,LAY,6,Jazalot,16.96,9.0,22.14,0,0.92,0
+WA,0,2026-12-26,pinjarra,NT_L1525x125,LAY,7,Fast Flicker,11.53,11.0,15.79,0,0.92,0
+WA,0,2026-12-26,pinjarra,NT_L1525dl,LAY,7,Fast Flicker,11.53,11.0,15.79,0,0.92,0
+WA,,2026-12-26,pinjarra,L1540x15,LAY,7,Charino,10.19,5.5,18.0,0,0.92,0
+WA,0,2026-12-26,pinjarra,NT_L1525x125,LAY,7,Charino,10.19,5.5,18.0,0,0.92,0
+WA,0,2026-12-26,pinjarra,TAS_L1525drift15,LAY,7,Charino,10.19,5.5,18.0,0,0.92,0
+WA,0,2026-12-26,pinjarra,NT_L1525dl,LAY,7,Charino,10.19,5.5,18.0,0,0.92,0
+WA,1,2026-12-26,pinjarra,WA_B812x15,BACK,7,Thermosphere Lad,14.88,7.5,8.0,0,-1.0,0
+WA,,2026-12-26,pinjarra,L2540worse,LAY,8,Manhattan Strip,43.57,34.0,25.0,1,-24.0,0
+WA,1,2026-12-26,pinjarra,WA_L2540worse125,LAY,8,Manhattan Strip,43.57,34.0,25.0,1,-24.0,0
+WA,0,2026-12-26,pinjarra,NT_L812d_f911,LAY,8,Madame Magic,7.76,5.5,9.0,0,0.92,0
+WA,,2026-12-26,pinjarra,L2540drift2,LAY,8,Amamus,30.32,16.0,36.0,0,0.92,0
+WA,1,2026-12-26,pinjarra,WA_B812x15,BACK,8,Macciateau,15.05,12.0,9.91,0,-1.0,0
+WA,,2026-12-26,pinjarra,L2540drift2,LAY,8,Starating,29.56,16.0,33.54,0,0.92,0
+NSW,,2026-12-26,randwick,L1215drift,LAY,1,Runaway Boy,6.3,6.0,12.15,0,0.92,1
+NSW,0,2026-12-26,randwick,SA_L1215x125,LAY,1,Runaway Boy,6.3,6.0,12.15,0,0.92,1
+NSW,0,2026-12-26,randwick,TAS_B1215dl,BACK,1,Runaway Boy,6.3,6.0,12.15,0,-1.0,1
+NSW,,2026-12-26,randwick,L1540x15,LAY,1,Exo Velocity,12.8,15.0,25.0,0,0.92,1
+NSW,1,2026-12-26,randwick,NSW_B2540dl_metro,BACK,1,Exo Velocity,12.8,15.0,25.0,0,-1.0,1
+NSW,1,2026-12-26,randwick,NSW_B2540x15_metro,BACK,1,Exo Velocity,12.8,15.0,25.0,0,-1.0,1
+NSW,,2026-12-26,randwick,L1540x15,LAY,1,Bellacina,17.22,15.0,40.0,0,0.92,1
+NSW,,2026-12-26,randwick,L1540x15,LAY,10,Watson,7.9,15.0,19.5,0,0.92,1
+NSW,0,2026-12-26,randwick,NT_L1525x125,LAY,10,Watson,7.9,15.0,19.5,0,0.92,1
+NSW,0,2026-12-26,randwick,NT_L1525dl,LAY,10,Watson,7.9,15.0,19.5,0,0.92,1
+NSW,,2026-12-26,randwick,L1215drift,LAY,10,Better Late,5.39,11.0,14.12,1,-13.12,1
+NSW,0,2026-12-26,randwick,SA_L1215x125,LAY,10,Better Late,5.39,11.0,14.12,1,-13.12,1
+NSW,0,2026-12-26,randwick,TAS_B1215dl,BACK,10,Better Late,5.39,11.0,14.12,1,12.0704,1
+NSW,0,2026-12-26,randwick,NT_L812d_f911,LAY,10,Tarzing,9.08,8.0,10.45,0,0.92,1
+NSW,,2026-12-26,randwick,L1215drift,LAY,10,Just Response,7.86,11.0,14.17,0,0.92,1
+NSW,0,2026-12-26,randwick,SA_L1215x125,LAY,10,Just Response,7.86,11.0,14.17,0,0.92,1
+NSW,0,2026-12-26,randwick,TAS_B1215dl,BACK,10,Just Response,7.86,11.0,14.17,0,-1.0,1
+NSW,,2026-12-26,randwick,L1215drift,LAY,5,Liberty Park,6.36,6.0,14.5,0,0.92,1
+NSW,0,2026-12-26,randwick,SA_L1215x125,LAY,5,Liberty Park,6.36,6.0,14.5,0,0.92,1
+NSW,0,2026-12-26,randwick,TAS_B1215dl,BACK,5,Liberty Park,6.36,6.0,14.5,0,-1.0,1
+NSW,,2026-12-26,randwick,L1215drift,LAY,6,She's Extra,12.19,8.0,14.0,0,0.92,1
+NSW,,2026-12-26,randwick,B47firm,BACK,6,Taxation,11.7,8.0,5.0,0,-1.0,1
+NSW,,2026-12-26,randwick,B47x16,BACK,6,Taxation,11.7,8.0,5.0,0,-1.0,1
+NSW,,2026-12-26,randwick,L1540x15,LAY,6,All Adore,23.02,26.0,38.0,0,0.92,1
+NSW,1,2026-12-26,randwick,NSW_B2540dl_metro,BACK,6,All Adore,23.02,26.0,38.0,0,-1.0,1
+NSW,1,2026-12-26,randwick,NSW_B2540x15_metro,BACK,6,All Adore,23.02,26.0,38.0,0,-1.0,1
+NSW,0,2026-12-26,randwick,NT_L1525x125,LAY,6,She's Assort,13.7,26.0,19.5,0,0.92,1
+NSW,0,2026-12-26,randwick,TAS_L1525drift15,LAY,7,Lulumon,17.87,11.0,19.0,0,0.92,1
+NSW,,2026-12-26,randwick,L1540x15,LAY,7,Emalyn,13.26,26.0,34.0,0,0.92,1
+NSW,1,2026-12-26,randwick,NSW_B2540dl_metro,BACK,7,Emalyn,13.26,26.0,34.0,0,-1.0,1
+NSW,1,2026-12-26,randwick,NSW_B2540x15_metro,BACK,7,Emalyn,13.26,26.0,34.0,0,-1.0,1
+NSW,,2026-12-26,randwick,B35firm,BACK,7,Sapphire Rose,5.53,8.0,3.84,0,-1.0,1
+NSW,,2026-12-26,randwick,L1540x15,LAY,7,Sequista,10.57,16.0,16.9,0,0.92,1
+NSW,0,2026-12-26,randwick,NT_L1525x125,LAY,7,Sequista,10.57,16.0,16.9,0,0.92,1
+NSW,,2026-12-26,randwick,L812x16,LAY,8,Matias,6.85,6.0,11.0,0,0.92,1
+NSW,0,2026-12-26,randwick,QLD_L812x15,LAY,8,Matias,6.85,6.0,11.0,0,0.92,1
+NSW,0,2026-12-26,randwick,TAS_L812d_f8,LAY,8,Matias,6.85,6.0,11.0,0,0.92,1
+NSW,,2026-12-26,randwick,L2540drift2,LAY,8,Matusalem,16.55,15.0,31.49,0,0.92,1
+NSW,,2026-12-26,randwick,L1540x15,LAY,8,Matusalem,16.55,15.0,31.49,0,0.92,1
+NSW,1,2026-12-26,randwick,NSW_B2540dl_metro,BACK,8,Matusalem,16.55,15.0,31.49,0,-1.0,1
+NSW,1,2026-12-26,randwick,NSW_B2540x15_metro,BACK,8,Matusalem,16.55,15.0,31.49,0,-1.0,1
+NSW,0,2026-12-26,randwick,NT_L1525x125,LAY,9,Le Troisir,16.22,26.0,21.38,0,0.92,1
+NSW,,2026-12-26,randwick,L1540x15,LAY,9,Bojangles,10.04,15.0,20.64,0,0.92,1
+NSW,0,2026-12-26,randwick,NT_L1525x125,LAY,9,Bojangles,10.04,15.0,20.64,0,0.92,1
+NSW,0,2026-12-26,randwick,QLD_B1525dl_f8,BACK,9,Bojangles,10.04,15.0,20.64,0,-1.0,1
+NSW,0,2026-12-26,randwick,NT_L1525dl,LAY,9,Bojangles,10.04,15.0,20.64,0,0.92,1
 QLD,1,2026-12-26,sunshine-coast,QLD_L812x15,LAY,1,Zous A Chance,5.29,,8.2,0,0.92,1
 QLD,0,2026-12-26,sunshine-coast,NT_L1525x125,LAY,1,Seaphira,10.34,,15.0,0,0.92,1
 QLD,0,2026-12-26,sunshine-coast,WA_L2540worse125,LAY,2,Melodrama Miss,59.56,,38.9,0,0.92,1
@@ -558,301 +983,725 @@ QLD,,2026-12-26,sunshine-coast,L1540x15,LAY,7,The Aviator,11.76,,18.79,0,0.92,1
 QLD,0,2026-12-26,sunshine-coast,NT_L1525x125,LAY,7,The Aviator,11.76,,18.79,0,0.92,1
 QLD,,2026-12-26,sunshine-coast,BfavX16,BACK,7,Conformity,7.88,,4.1,0,-1.0,1
 QLD,,2026-12-26,sunshine-coast,B47x16,BACK,7,Conformity,7.88,,4.1,0,-1.0,1
-QLD,,2026-12-26,toowoomba,L1540x15,LAY,1,I'm Lucky Two,9.88,,17.5,0,0.92,1
-QLD,0,2026-12-26,toowoomba,NT_L1525x125,LAY,1,I'm Lucky Two,9.88,,17.5,0,0.92,1
-QLD,,2026-12-26,toowoomba,L1540x15,LAY,1,Revantas,8.14,,26.66,0,0.92,1
-QLD,,2026-12-26,toowoomba,L2540worse,LAY,1,Zanjeer,44.16,,27.0,0,0.92,1
-QLD,0,2026-12-26,toowoomba,WA_L2540worse125,LAY,1,Zanjeer,44.16,,27.0,0,0.92,1
-QLD,,2026-12-26,toowoomba,L1540x15,LAY,3,Switchblade,12.81,,22.0,0,0.92,1
-QLD,0,2026-12-26,toowoomba,NT_L1525x125,LAY,3,Switchblade,12.81,,22.0,0,0.92,1
-QLD,0,2026-12-26,toowoomba,SA_B1215x15,BACK,3,New Joy,21.62,,12.5,0,-1.0,1
-QLD,,2026-12-26,toowoomba,L1540x15,LAY,4,Shrewdness,8.0,,15.5,0,0.92,0
-QLD,0,2026-12-26,toowoomba,NT_L1525x125,LAY,4,Shrewdness,8.0,,15.5,0,0.92,0
-QLD,,2026-12-26,toowoomba,L1540x15,LAY,4,Tarzam,23.04,,40.0,0,0.92,0
-QLD,0,2026-12-26,toowoomba,SA_L1215x125,LAY,5,Ambassadors,9.23,,13.0,0,0.92,1
-QLD,0,2026-12-26,toowoomba,SA_L1215x125,LAY,5,Michifuku,9.61,,14.0,0,0.92,1
-QLD,0,2026-12-26,toowoomba,SA_L1215x125,LAY,5,Sir Goldalot,9.69,,12.56,1,-11.56,1
-QLD,0,2026-12-26,toowoomba,WA_L2540worse125,LAY,5,Taradale,33.77,,26.0,0,0.92,1
-QLD,,2026-12-26,toowoomba,L1540x15,LAY,6,Gunna Wannabe,11.61,,19.5,0,0.92,0
-QLD,0,2026-12-26,toowoomba,NT_L1525x125,LAY,6,Gunna Wannabe,11.61,,19.5,0,0.92,0
-QLD,,2026-12-26,toowoomba,L1540x15,LAY,6,Showbiz Vega,5.79,,18.5,0,0.92,0
-QLD,0,2026-12-26,toowoomba,NT_L1525x125,LAY,6,Showbiz Vega,5.79,,18.5,0,0.92,0
-QLD,,2026-12-26,toowoomba,BfavX16,BACK,6,Miss Chamonix,7.65,,4.1,0,-1.0,0
-QLD,,2026-12-26,toowoomba,B47x16,BACK,6,Miss Chamonix,7.65,,4.1,0,-1.0,0
-QLD,,2026-12-26,toowoomba,L2540worse,LAY,6,Pearl Of Sicily,80.95,,28.66,0,0.92,0
-QLD,0,2026-12-26,toowoomba,WA_L2540worse125,LAY,6,Pearl Of Sicily,80.95,,28.66,0,0.92,0
-QLD,0,2026-12-26,toowoomba,SA_B1215x15,BACK,6,Fire Island,24.99,,14.48,0,-1.0,0
-QLD,,2026-12-26,toowoomba,L1540x15,LAY,7,Jethro,11.24,,17.15,0,0.92,0
-QLD,0,2026-12-26,toowoomba,NT_L1525x125,LAY,7,Jethro,11.24,,17.15,0,0.92,0
-QLD,0,2026-12-26,toowoomba,WA_L2540worse125,LAY,7,Portly Jack,44.7,,29.0,0,0.92,0
-QLD,,2026-12-26,warwick,B47x16,BACK,1,Mishani Passion,12.57,,4.6,0,-1.0,1
-QLD,0,2026-12-26,warwick,SA_L1530x125_f8,LAY,2,Kingsland,2.99,,2.06,1,-1.06,1
-QLD,,2026-12-26,warwick,L1540x15,LAY,3,Flying Vision,8.45,,17.5,1,-16.5,1
-QLD,0,2026-12-26,warwick,NT_L1525x125,LAY,3,Flying Vision,8.45,,17.5,1,-16.5,1
-QLD,,2026-12-26,warwick,L812x16,LAY,3,Uncle Russ,4.7,,10.5,0,0.92,1
-QLD,1,2026-12-26,warwick,QLD_L812x15,LAY,3,Uncle Russ,4.7,,10.5,0,0.92,1
-QLD,,2026-12-26,warwick,L1540x15,LAY,4,Smackeroony,19.07,,39.57,0,0.92,1
-QLD,0,2026-12-26,warwick,WA_B812x15,BACK,4,Este Dia,19.48,,10.0,0,-1.0,1
-QLD,,2026-12-26,warwick,L2540worse,LAY,6,Ilana The First,80.53,,35.59,0,0.92,1
-QLD,0,2026-12-26,warwick,WA_L2540worse125,LAY,6,Ilana The First,80.53,,35.59,0,0.92,1
-QLD,,2026-12-26,warwick,B47x16,BACK,6,Better Yet,9.62,,6.0,0,-1.0,1
-QLD,,2026-12-26,warwick,L1540x15,LAY,6,Bitoftheblarney,9.32,,19.27,0,0.92,1
-QLD,0,2026-12-26,warwick,NT_L1525x125,LAY,6,Bitoftheblarney,9.32,,19.27,0,0.92,1
-QLD,,2026-12-26,warwick,L812x16,LAY,6,Bate,5.26,,11.85,0,0.92,1
-QLD,1,2026-12-26,warwick,QLD_L812x15,LAY,6,Bate,5.26,,11.85,0,0.92,1
-NSW,,2026-12-27,beaumont,B47x16,BACK,1,Ocean Predator,9.23,,4.41,1,3.1372,1
-NSW,,2026-12-27,beaumont,L2540worse,LAY,2,Just To Say Hi,60.18,,34.0,0,0.92,1
-NSW,0,2026-12-27,beaumont,WA_L2540worse125,LAY,2,Just To Say Hi,60.18,,34.0,0,0.92,1
-NSW,,2026-12-27,beaumont,L1540x15,LAY,5,Chestime,14.19,,25.14,0,0.92,1
-NSW,0,2026-12-27,beaumont,SA_L1215x125,LAY,6,Zoucratic,7.71,,12.09,0,0.92,1
-NSW,,2026-12-27,beaumont,L1540x15,LAY,7,Dianella,8.22,,15.5,0,0.92,1
-NSW,0,2026-12-27,beaumont,NT_L1525x125,LAY,7,Dianella,8.22,,15.5,0,0.92,1
-NSW,,2026-12-27,beaumont,L1540x15,LAY,7,Inferencia,13.18,,23.0,0,0.92,1
-NSW,0,2026-12-27,beaumont,NT_L1525x125,LAY,7,Inferencia,13.18,,23.0,0,0.92,1
-WA,,2026-12-27,geraldton,L1540x15,LAY,1,Gigi Gogo,20.75,,32.0,0,0.92,0
-WA,,2026-12-27,geraldton,L1540x15,LAY,1,Wild Gossip,10.0,,16.0,0,0.92,0
-WA,0,2026-12-27,geraldton,NT_L1525x125,LAY,1,Wild Gossip,10.0,,16.0,0,0.92,0
-WA,0,2026-12-27,geraldton,NT_L1525x125,LAY,1,Auburn,15.02,,20.0,0,0.92,0
-WA,,2026-12-27,geraldton,L1540x15,LAY,2,Alittle Scooner,11.7,,20.0,0,0.92,0
-WA,0,2026-12-27,geraldton,NT_L1525x125,LAY,2,Alittle Scooner,11.7,,20.0,0,0.92,0
-WA,0,2026-12-27,geraldton,SA_B1215x15,BACK,2,Splinterfly,29.22,,14.0,0,-1.0,0
-WA,1,2026-12-27,geraldton,WA_B812x125_sprint,BACK,3,Himizu,11.54,,8.92,0,-1.0,0
-WA,,2026-12-27,geraldton,L1540x15,LAY,3,Violent,8.4,,16.92,0,0.92,0
-WA,0,2026-12-27,geraldton,NT_L1525x125,LAY,3,Violent,8.4,,16.92,0,0.92,0
-WA,,2026-12-27,geraldton,L812x16,LAY,4,Kentucky Blue,5.83,,11.0,0,0.92,0
-WA,0,2026-12-27,geraldton,QLD_L812x15,LAY,4,Kentucky Blue,5.83,,11.0,0,0.92,0
-WA,0,2026-12-27,geraldton,QLD_L812x15_notsat,LAY,4,Kentucky Blue,5.83,,11.0,0,0.92,0
-WA,,2026-12-27,geraldton,L1540x15,LAY,4,Sparkle Corner,14.35,,34.43,0,0.92,0
-WA,0,2026-12-27,geraldton,SA_L1215x125,LAY,5,Pro Aussie,9.43,,12.11,0,0.92,0
-WA,,2026-12-27,geraldton,L812x16,LAY,6,Crimmo,4.13,,8.73,1,-7.73,0
-WA,0,2026-12-27,geraldton,QLD_L812x15,LAY,6,Crimmo,4.13,,8.73,1,-7.73,0
-WA,0,2026-12-27,geraldton,QLD_L812x15_notsat,LAY,6,Crimmo,4.13,,8.73,1,-7.73,0
-WA,,2026-12-27,geraldton,L1540x15,LAY,6,Hillside Horace,15.29,,24.38,0,0.92,0
-WA,0,2026-12-27,geraldton,NT_L1525x125,LAY,6,Hillside Horace,15.29,,24.38,0,0.92,0
-WA,,2026-12-27,geraldton,L1540x15,LAY,6,Truly Supreme,18.56,,30.0,0,0.92,0
-WA,,2026-12-27,geraldton,B47x16,BACK,7,Lano,9.74,,5.8,0,-1.0,0
-WA,0,2026-12-27,geraldton,NT_L1525x125,LAY,8,Knockoneback,16.12,,20.35,0,0.92,0
-WA,0,2026-12-27,geraldton,NT_L1525x125,LAY,8,Patchwork,11.72,,15.3,0,0.92,0
-WA,,2026-12-27,geraldton,L2540worse,LAY,8,Hard Questions,51.1,,28.23,0,0.92,0
-WA,1,2026-12-27,geraldton,WA_L2540worse125,LAY,8,Hard Questions,51.1,,28.23,0,0.92,0
-TAS,0,2026-12-27,hobart,QLD_L812x15,LAY,1,I'm A Machine,5.39,,8.4,0,0.92,1
-TAS,0,2026-12-27,hobart,QLD_L812x15_notsat,LAY,1,I'm A Machine,5.39,,8.4,0,0.92,1
-TAS,,2026-12-27,hobart,B47x16,BACK,1,Goddess Of Rock,7.29,,4.1,1,2.852,1
-TAS,,2026-12-27,hobart,L1540x15,LAY,10,Geegeeschaser,7.12,,15.0,0,0.92,0
-TAS,0,2026-12-27,hobart,NT_L1525x125,LAY,10,Geegeeschaser,7.12,,15.0,0,0.92,0
-TAS,0,2026-12-27,hobart,WA_L2540worse125,LAY,2,Royal Dispatch,52.92,,35.14,0,0.92,0
-TAS,,2026-12-27,hobart,B47x16,BACK,2,Wolfy,9.79,,6.0,0,-1.0,0
-TAS,,2026-12-27,hobart,L812x16,LAY,3,Hububbajahn,4.32,,8.0,0,0.92,1
-TAS,0,2026-12-27,hobart,QLD_L812x15,LAY,3,Hububbajahn,4.32,,8.0,0,0.92,1
-TAS,0,2026-12-27,hobart,QLD_L812x15_notsat,LAY,3,Hububbajahn,4.32,,8.0,0,0.92,1
-TAS,0,2026-12-27,hobart,SA_L1215x125,LAY,4,Star Of Arizona,9.66,,14.14,0,0.92,0
-TAS,,2026-12-27,hobart,L2540worse,LAY,4,Full Flight,60.32,,30.0,0,0.92,0
-TAS,0,2026-12-27,hobart,WA_L2540worse125,LAY,4,Full Flight,60.32,,30.0,0,0.92,0
-TAS,0,2026-12-27,hobart,QLD_L812x15,LAY,5,Out Of Words,7.28,,11.5,0,0.92,0
-TAS,0,2026-12-27,hobart,QLD_L812x15_notsat,LAY,5,Out Of Words,7.28,,11.5,0,0.92,0
-TAS,0,2026-12-27,hobart,SA_B1215x15,BACK,6,Unfiltered,34.12,,14.91,0,-1.0,1
-TAS,,2026-12-27,hobart,L1540x15,LAY,6,Light Force,7.44,,15.94,0,0.92,1
-TAS,0,2026-12-27,hobart,NT_L1525x125,LAY,6,Light Force,7.44,,15.94,0,0.92,1
-TAS,0,2026-12-27,hobart,WA_L2540worse125,LAY,6,Ice Crystal,38.04,,29.68,0,0.92,1
-TAS,0,2026-12-27,hobart,WA_B812x15,BACK,7,Happy Clan,19.74,,10.14,0,-1.0,1
-TAS,0,2026-12-27,hobart,SA_L1215x125,LAY,8,King Candy,8.8,,13.5,0,0.92,0
-TAS,0,2026-12-27,hobart,WA_L2540worse125,LAY,8,Copper Reign,40.98,,31.34,0,0.92,0
-TAS,0,2026-12-27,hobart,WA_B812x15,BACK,8,Bohemian Boy,19.51,,9.0,0,-1.0,0
-NSW,,2026-12-27,orange,L1540x15,LAY,1,Cabaret Queen,14.0,,29.69,0,0.92,1
-NSW,,2026-12-27,orange,L1540x15,LAY,2,Will To Excel,5.6,,15.5,0,0.92,1
-NSW,0,2026-12-27,orange,NT_L1525x125,LAY,2,Will To Excel,5.6,,15.5,0,0.92,1
-NSW,0,2026-12-27,orange,NT_L1525x125,LAY,2,Queen Tavane,13.18,,16.71,0,0.92,1
-NSW,0,2026-12-27,orange,SA_B1215x15,BACK,3,Hallowedismyname,111.13,,12.35,0,-1.0,1
-NSW,0,2026-12-27,orange,SA_B1215x15,BACK,4,Sebilla,22.96,,12.64,0,-1.0,1
-NSW,,2026-12-27,orange,L1540x15,LAY,4,How's It Kev,7.2,,21.69,0,0.92,1
-NSW,0,2026-12-27,orange,NT_L1525x125,LAY,4,How's It Kev,7.2,,21.69,0,0.92,1
-NSW,,2026-12-27,orange,L1540x15,LAY,5,Above Board,20.18,,38.25,0,0.92,0
-NSW,,2026-12-27,orange,L1540x15,LAY,6,Cool As Ted,5.56,,17.5,0,0.92,1
-NSW,0,2026-12-27,orange,NT_L1525x125,LAY,6,Cool As Ted,5.56,,17.5,0,0.92,1
-NSW,,2026-12-27,orange,L1540x15,LAY,6,Chappolicious,7.23,,16.02,0,0.92,1
-NSW,0,2026-12-27,orange,NT_L1525x125,LAY,6,Chappolicious,7.23,,16.02,0,0.92,1
-NSW,0,2026-12-27,orange,WA_B812x15,BACK,6,Forjori,14.56,,9.6,0,-1.0,1
-NSW,0,2026-12-27,orange,WA_B812x125_sprint,BACK,6,Forjori,14.56,,9.6,0,-1.0,1
-NSW,,2026-12-27,orange,B47x16,BACK,6,Whittello Sun,11.25,,6.94,1,5.4648,1
-NSW,0,2026-12-27,orange,WA_B812x15,BACK,7,Coyote,12.88,,8.12,0,-1.0,1
-NSW,,2026-12-27,orange,L1540x15,LAY,7,Grande Diablo,9.18,,19.62,1,-18.62,1
-NSW,0,2026-12-27,orange,NT_L1525x125,LAY,7,Grande Diablo,9.18,,19.62,1,-18.62,1
-NSW,,2026-12-27,orange,L1540x15,LAY,7,Divine Conclusion,23.53,,36.0,0,0.92,1
-NSW,,2026-12-27,orange,L812x16,LAY,7,Call The Option,3.79,,9.3,0,0.92,1
-NSW,0,2026-12-27,orange,QLD_L812x15,LAY,7,Call The Option,3.79,,9.3,0,0.92,1
-NSW,0,2026-12-27,orange,QLD_L812x15_notsat,LAY,7,Call The Option,3.79,,9.3,0,0.92,1
-QLD,0,2026-12-27,townsville,SA_L1215x125,LAY,1,Lady Profit,9.58,,13.0,0,0.92,1
-QLD,,2026-12-27,townsville,L1540x15,LAY,2,Whirlwind,17.29,,27.0,0,0.92,0
-QLD,,2026-12-27,townsville,L1540x15,LAY,2,It's Been A Trek,16.89,,37.05,0,0.92,0
-QLD,,2026-12-27,townsville,L1540x15,LAY,2,Darts Daly,25.67,,38.58,0,0.92,0
-QLD,0,2026-12-27,townsville,WA_L2540worse125,LAY,2,Playful Puzzle,34.96,,26.0,0,0.92,0
-QLD,,2026-12-27,townsville,L1540x15,LAY,3,Surfers Royale,9.91,,22.36,0,0.92,1
-QLD,0,2026-12-27,townsville,NT_L1525x125,LAY,3,Surfers Royale,9.91,,22.36,0,0.92,1
-QLD,1,2026-12-27,townsville,QLD_L812x15,LAY,3,Khabalov,6.76,,10.5,0,0.92,1
-QLD,1,2026-12-27,townsville,QLD_L812x15_notsat,LAY,3,Khabalov,6.76,,10.5,0,0.92,1
-QLD,,2026-12-27,townsville,L1540x15,LAY,4,Capter Le Vent,14.7,,39.1,0,0.92,1
-QLD,0,2026-12-27,townsville,SA_B1215x15,BACK,4,Monday Close,27.23,,13.38,0,-1.0,1
-QLD,0,2026-12-27,townsville,SA_B1215x15,BACK,5,Perfect Motion,49.01,,14.52,0,-1.0,1
-QLD,,2026-12-27,townsville,L2540worse,LAY,5,Nuclear Rose,110.65,,38.0,0,0.92,1
-QLD,0,2026-12-27,townsville,WA_L2540worse125,LAY,5,Nuclear Rose,110.65,,38.0,0,0.92,1
-QLD,0,2026-12-27,townsville,NT_L1525x125,LAY,5,Flying Jabali,13.77,,17.5,0,0.92,1
-QLD,,2026-12-27,townsville,L1540x15,LAY,6,Canny Prospect,9.29,,15.7,0,0.92,1
-QLD,0,2026-12-27,townsville,NT_L1525x125,LAY,6,Canny Prospect,9.29,,15.7,0,0.92,1
-QLD,0,2026-12-27,townsville,SA_L1530x125_f8,LAY,6,Super Freeze,3.11,,2.08,0,0.92,1
-QLD,,2026-12-27,townsville,L812x16,LAY,6,She's Speedy,5.41,,10.4,0,0.92,1
-QLD,1,2026-12-27,townsville,QLD_L812x15,LAY,6,She's Speedy,5.41,,10.4,0,0.92,1
-QLD,1,2026-12-27,townsville,QLD_L812x15_notsat,LAY,6,She's Speedy,5.41,,10.4,0,0.92,1
-QLD,0,2026-12-27,townsville,WA_L2540worse125,LAY,7,Andi Don't Care,45.04,,34.0,0,0.92,1
-QLD,,2026-12-27,townsville,L1540x15,LAY,7,Tommy Flyer,20.59,,38.93,0,0.92,1
-QLD,,2026-12-27,townsville,L812x16,LAY,7,Golden Octavian,4.98,,10.06,0,0.92,1
-QLD,1,2026-12-27,townsville,QLD_L812x15,LAY,7,Golden Octavian,4.98,,10.06,0,0.92,1
-QLD,1,2026-12-27,townsville,QLD_L812x15_notsat,LAY,7,Golden Octavian,4.98,,10.06,0,0.92,1
-QLD,0,2026-12-27,townsville,NT_L1525x125,LAY,7,Extra Free,14.63,,21.0,0,0.92,1
-QLD,,2026-12-27,townsville,L1540x15,LAY,8,Let's Ride,12.17,,24.0,0,0.92,1
-QLD,0,2026-12-27,townsville,NT_L1525x125,LAY,8,Let's Ride,12.17,,24.0,0,0.92,1
-QLD,,2026-12-27,townsville,L1540x15,LAY,8,Looming One,12.25,,19.63,0,0.92,1
-QLD,0,2026-12-27,townsville,NT_L1525x125,LAY,8,Looming One,12.25,,19.63,0,0.92,1
-QLD,0,2026-12-27,townsville,SA_B1215x15,BACK,9,Sunnycoast,26.28,,14.02,0,-1.0,1
-QLD,0,2026-12-27,townsville,SA_L1215x125,LAY,9,Roweiner's Dance,8.67,,12.87,0,0.92,1
-QLD,0,2026-12-27,townsville,NT_L1525x125,LAY,9,Exodas,10.45,,15.5,0,0.92,1
-WA,,2026-12-28,bunbury,L1540x15,LAY,2,Just Petty Cash,18.76,,40.0,0,0.92,1
-WA,0,2026-12-28,bunbury,NT_L1525x125,LAY,3,Banffshire,10.4,,15.0,0,0.92,0
-WA,0,2026-12-28,bunbury,QLD_L812x15,LAY,4,Tosen Impact,7.01,,11.0,0,0.92,1
-WA,0,2026-12-28,bunbury,QLD_L812x15_notsat,LAY,4,Tosen Impact,7.01,,11.0,0,0.92,1
-WA,,2026-12-28,bunbury,B47x16,BACK,4,Milly's Clever Too,10.12,,5.86,0,-1.0,1
-WA,0,2026-12-28,bunbury,SA_B1215x15,BACK,4,Cherokee Miss,22.16,,12.94,0,-1.0,1
-WA,,2026-12-28,bunbury,L1540x15,LAY,6,Mangifera,6.02,,15.16,0,0.92,0
-WA,0,2026-12-28,bunbury,NT_L1525x125,LAY,6,Mangifera,6.02,,15.16,0,0.92,0
-WA,1,2026-12-28,bunbury,WA_B812x15,BACK,6,Great Edition,19.29,,8.0,0,-1.0,0
-WA,,2026-12-28,bunbury,L1540x15,LAY,7,Neap Tide,11.99,,20.0,1,-19.0,0
-WA,0,2026-12-28,bunbury,NT_L1525x125,LAY,7,Neap Tide,11.99,,20.0,1,-19.0,0
-NSW,0,2026-12-28,lismore,SA_L1215x125,LAY,1,Golden Copper,9.28,,12.87,0,0.92,1
-NSW,0,2026-12-28,lismore,WA_L2540worse125,LAY,2,Castel Trosino,48.96,,38.0,0,0.92,1
-NSW,,2026-12-28,lismore,L1540x15,LAY,6,National Interest,10.92,,21.0,0,0.92,1
-NSW,0,2026-12-28,lismore,NT_L1525x125,LAY,6,National Interest,10.92,,21.0,0,0.92,1
-NSW,,2026-12-28,lismore,L1540x15,LAY,6,Bee Exact,25.03,,40.0,0,0.92,1
-NSW,0,2026-12-28,lismore,NT_L1525x125,LAY,6,Headstrong,16.36,,22.0,0,0.92,1
-NSW,0,2026-12-28,lismore,SA_B1215x15,BACK,6,Brechen,20.24,,12.6,0,-1.0,1
-NSW,,2026-12-28,lismore,L1540x15,LAY,7,Prestige Headwater,7.81,,20.0,0,0.92,1
-NSW,0,2026-12-28,lismore,NT_L1525x125,LAY,7,Prestige Headwater,7.81,,20.0,0,0.92,1
-NSW,,2026-12-28,lismore,L1540x15,LAY,7,English Conqueror,11.4,,22.0,0,0.92,1
-NSW,0,2026-12-28,lismore,NT_L1525x125,LAY,7,English Conqueror,11.4,,22.0,0,0.92,1
-SA,1,2026-12-28,naracoorte,SA_L1530x125_f8,LAY,1,Artful Maximus,2.7,,1.92,0,0.92,1
-SA,,2026-12-28,naracoorte,L2540worse,LAY,1,Popeye,94.98,,32.0,0,0.92,1
-SA,0,2026-12-28,naracoorte,WA_L2540worse125,LAY,1,Popeye,94.98,,32.0,0,0.92,1
-SA,,2026-12-28,naracoorte,L1540x15,LAY,2,Classic Harry,16.13,,25.79,0,0.92,1
-SA,1,2026-12-28,naracoorte,SA_L1215x125,LAY,2,Arizona Wildfire,9.2,,12.74,0,0.92,1
-SA,0,2026-12-28,naracoorte,NT_L1525x125,LAY,3,Dangerous Secret,12.71,,17.5,0,0.92,1
-SA,,2026-12-28,naracoorte,B47x16,BACK,3,Bell's Bighouse,10.75,,5.79,1,4.4068,1
-SA,0,2026-12-28,naracoorte,QLD_L812x15,LAY,3,The Better Husband,7.05,,11.26,0,0.92,1
-SA,0,2026-12-28,naracoorte,QLD_L812x15_notsat,LAY,3,The Better Husband,7.05,,11.26,0,0.92,1
-SA,,2026-12-28,naracoorte,L1540x15,LAY,3,Fantastic Host,11.65,,27.0,0,0.92,1
-SA,,2026-12-28,naracoorte,L1540x15,LAY,3,Rock Shot,12.06,,27.97,0,0.92,1
-SA,,2026-12-28,naracoorte,L2540worse,LAY,4,Lost His Beans,100.37,,26.92,0,0.92,1
-SA,0,2026-12-28,naracoorte,WA_L2540worse125,LAY,4,Lost His Beans,100.37,,26.92,0,0.92,1
-SA,0,2026-12-28,naracoorte,WA_B812x15,BACK,4,Ripper,21.71,,10.21,0,-1.0,1
-SA,,2026-12-28,naracoorte,B47x16,BACK,5,Party At Artie's,12.42,,6.5,0,-1.0,0
-SA,,2026-12-28,naracoorte,L1540x15,LAY,5,Archdeacon,9.1,,28.87,0,0.92,0
-SA,,2026-12-28,naracoorte,L1540x15,LAY,5,Don't Matta Me,9.75,,16.73,0,0.92,0
-SA,0,2026-12-28,naracoorte,NT_L1525x125,LAY,5,Don't Matta Me,9.75,,16.73,0,0.92,0
-SA,1,2026-12-28,naracoorte,SA_B1215x15,BACK,6,Drumlargen,25.48,,12.5,0,-1.0,0
-SA,0,2026-12-28,naracoorte,NT_L1525x125,LAY,6,Bonjour Madame,14.59,,20.0,0,0.92,0
-SA,,2026-12-28,naracoorte,L1540x15,LAY,6,Capitalex,9.95,,18.5,0,0.92,0
-SA,0,2026-12-28,naracoorte,NT_L1525x125,LAY,6,Capitalex,9.95,,18.5,0,0.92,0
-SA,0,2026-12-28,naracoorte,NT_L1525x125,LAY,6,Gopher Frank,12.09,,17.03,0,0.92,0
-SA,0,2026-12-28,naracoorte,NT_L1525x125,LAY,7,Eclair Vitality,10.15,,15.13,0,0.92,1
-SA,1,2026-12-28,naracoorte,SA_L1215x125,LAY,7,Bolshoi Babe,9.84,,14.0,0,0.92,1
-NSW,,2026-12-28,sapphire-coast,L812x16,LAY,2,Setta Icon,4.88,,9.86,0,0.92,1
-NSW,0,2026-12-28,sapphire-coast,QLD_L812x15,LAY,2,Setta Icon,4.88,,9.86,0,0.92,1
-NSW,0,2026-12-28,sapphire-coast,QLD_L812x15_notsat,LAY,2,Setta Icon,4.88,,9.86,0,0.92,1
-NSW,0,2026-12-28,sapphire-coast,SA_L1530x125_f8,LAY,2,Room Service,2.19,,1.74,1,-0.74,1
-NSW,0,2026-12-28,sapphire-coast,SA_B1215x15,BACK,3,Dancing Mumma,22.02,,13.52,0,-1.0,1
-NSW,0,2026-12-28,sapphire-coast,NT_L1525x125,LAY,3,Hell Of A Show,10.54,,15.34,0,0.92,1
-NSW,0,2026-12-28,sapphire-coast,WA_B812x15,BACK,3,Wild Sensation,22.69,,11.83,0,-1.0,1
-NSW,0,2026-12-28,sapphire-coast,WA_B812x125_sprint,BACK,3,Wild Sensation,22.69,,11.83,0,-1.0,1
-NSW,0,2026-12-28,sapphire-coast,SA_L1530x125_f8,LAY,4,Ready Made Heir,4.56,,2.07,0,0.92,1
-NSW,,2026-12-28,sapphire-coast,L1540x15,LAY,4,Kaihalulu Beach,13.1,,28.58,1,-27.58,1
-NSW,,2026-12-28,sapphire-coast,L1540x15,LAY,4,Better Bloom,10.75,,18.3,0,0.92,1
-NSW,0,2026-12-28,sapphire-coast,NT_L1525x125,LAY,4,Better Bloom,10.75,,18.3,0,0.92,1
-NSW,,2026-12-28,sapphire-coast,L1540x15,LAY,5,Kindamagic,12.42,,22.04,0,0.92,1
-NSW,0,2026-12-28,sapphire-coast,NT_L1525x125,LAY,5,Kindamagic,12.42,,22.04,0,0.92,1
-NSW,,2026-12-28,sapphire-coast,B47x16,BACK,6,Sonnig,12.47,,5.97,0,-1.0,1
-NSW,0,2026-12-28,sapphire-coast,SA_L1215x125,LAY,6,Written By Lucy,6.66,,14.82,0,0.92,1
-NSW,0,2026-12-28,sapphire-coast,WA_B812x15,BACK,7,Chairman's List,18.61,,11.0,0,-1.0,1
-NSW,,2026-12-28,sapphire-coast,L1540x15,LAY,7,O'hellyeah,15.62,,29.0,0,0.92,1
-NSW,0,2026-12-28,sapphire-coast,SA_L1530x125_f8,LAY,8,Mandy Canrun,3.42,,2.32,1,-1.32,1
-NSW,,2026-12-28,sapphire-coast,B47x16,BACK,8,Lantau Island,11.38,,4.9,0,-1.0,1
-NSW,,2026-12-28,sapphire-coast,L1540x15,LAY,8,You Wish,16.84,,32.0,0,0.92,1
-NSW,,2026-12-28,sapphire-coast,L1540x15,LAY,8,Nights Inferno,10.11,,21.91,0,0.92,1
-NSW,0,2026-12-28,sapphire-coast,NT_L1525x125,LAY,8,Nights Inferno,10.11,,21.91,0,0.92,1
-NSW,0,2026-12-29,bowraville,SA_L1530x125_f8,LAY,1,Taverna,4.24,,2.97,0,0.92,0
-NSW,0,2026-12-29,bowraville,SA_L1215x125,LAY,2,Finding Elle,10.7,,14.5,0,0.92,1
-NSW,0,2026-12-29,bowraville,SA_L1215x125,LAY,2,Green Meadows,6.89,,13.5,0,0.92,1
-NSW,0,2026-12-29,corowa,SA_B1215x15,BACK,3,Impenetrable,49.75,,12.45,0,-1.0,1
-NSW,0,2026-12-29,corowa,WA_L2540worse125,LAY,3,Love Dad,35.25,,26.0,0,0.92,1
-NSW,0,2026-12-29,corowa,NT_L1525x125,LAY,4,No Worries,12.8,,16.84,0,0.92,1
-NSW,,2026-12-29,corowa,L1540x15,LAY,4,Rose Diamond,13.28,,20.0,0,0.92,1
-NSW,0,2026-12-29,corowa,NT_L1525x125,LAY,4,Rose Diamond,13.28,,20.0,0,0.92,1
-NSW,0,2026-12-29,corowa,SA_L1530x125_f8,LAY,4,Asami,4.3,,2.96,1,-1.96,1
-NSW,0,2026-12-29,corowa,NT_L1525x125,LAY,5,Sundrop,12.77,,16.0,0,0.92,1
-NSW,,2026-12-29,corowa,L2540worse,LAY,6,Wannabeapoodle,57.34,,32.8,0,0.92,1
-NSW,0,2026-12-29,corowa,WA_L2540worse125,LAY,6,Wannabeapoodle,57.34,,32.8,0,0.92,1
-NSW,0,2026-12-29,gosford,QLD_L812x15,LAY,3,Fornelli,6.43,,9.8,0,0.92,1
-NSW,0,2026-12-29,gosford,QLD_L812x15_notsat,LAY,3,Fornelli,6.43,,9.8,0,0.92,1
-NSW,,2026-12-29,gosford,L1540x15,LAY,5,Unit Five,9.45,,15.0,0,0.92,1
-NSW,0,2026-12-29,gosford,NT_L1525x125,LAY,5,Unit Five,9.45,,15.0,0,0.92,1
-NSW,0,2026-12-29,gosford,SA_L1215x125,LAY,5,Essay,7.71,,13.35,1,-12.35,1
-NSW,0,2026-12-29,gosford,WA_B812x15,BACK,5,Keen To Exceed,24.7,,11.0,0,-1.0,1
-NSW,0,2026-12-29,gosford,SA_L1530x125_f8,LAY,5,Barracks,5.16,,2.74,0,0.92,1
-NSW,,2026-12-29,gosford,L1540x15,LAY,5,Celestial Charm,15.06,,36.0,0,0.92,1
-NSW,,2026-12-29,gosford,L1540x15,LAY,6,Four Inthe Morning,6.42,,29.58,0,0.92,1
-NSW,0,2026-12-29,gosford,WA_B812x15,BACK,6,Change My Address,13.19,,8.6,0,-1.0,1
-NSW,0,2026-12-29,gosford,NT_L1525x125,LAY,6,Amreekiyah,15.51,,20.36,0,0.92,1
-NSW,,2026-12-29,gosford,L812x16,LAY,7,What A Scandal,5.22,,9.81,0,0.92,1
-NSW,0,2026-12-29,gosford,QLD_L812x15,LAY,7,What A Scandal,5.22,,9.81,0,0.92,1
-NSW,0,2026-12-29,gosford,QLD_L812x15_notsat,LAY,7,What A Scandal,5.22,,9.81,0,0.92,1
-NSW,,2026-12-29,gosford,L1540x15,LAY,7,Parthenon,9.62,,26.0,0,0.92,1
-NSW,,2026-12-29,gosford,B47x16,BACK,7,Stratafy,8.84,,4.47,0,-1.0,1
-NSW,0,2026-12-29,gosford,NT_L1525x125,LAY,7,Indecisive,12.11,,16.13,0,0.92,1
-NSW,,2026-12-30,coffs-harbour,B47x16,BACK,1,Another Bling,8.59,,5.2,0,-1.0,0
-NSW,0,2026-12-30,coffs-harbour,WA_B812x125_sprint,BACK,2,Omaha Bart,11.26,,8.91,0,-1.0,1
-NSW,,2026-12-30,coffs-harbour,L1540x15,LAY,2,Sea Turtle,9.32,,18.0,0,0.92,1
-NSW,0,2026-12-30,coffs-harbour,NT_L1525x125,LAY,2,Sea Turtle,9.32,,18.0,0,0.92,1
-NSW,,2026-12-30,coffs-harbour,BfavX16,BACK,2,Habib Albi,7.67,,4.6,0,-1.0,1
-NSW,,2026-12-30,coffs-harbour,B47x16,BACK,2,Habib Albi,7.67,,4.6,0,-1.0,1
-NSW,,2026-12-30,coffs-harbour,L1540x15,LAY,2,Sienna Of Brighton,12.76,,27.0,0,0.92,1
-NSW,,2026-12-30,coffs-harbour,L1540x15,LAY,2,Kiwi Harmony,12.39,,18.88,0,0.92,1
-NSW,0,2026-12-30,coffs-harbour,NT_L1525x125,LAY,2,Kiwi Harmony,12.39,,18.88,0,0.92,1
-NSW,0,2026-12-30,coffs-harbour,SA_L1530x125_f8,LAY,3,Bollente Bella,4.1,,1.78,1,-0.78,1
-NSW,0,2026-12-30,coffs-harbour,SA_L1530x125_f8,LAY,4,Kingdom Undersiege,2.1,,1.68,1,-0.68,1
-NSW,,2026-12-30,coffs-harbour,L1540x15,LAY,4,Lordster,9.18,,15.5,0,0.92,1
-NSW,0,2026-12-30,coffs-harbour,NT_L1525x125,LAY,4,Lordster,9.18,,15.5,0,0.92,1
-NSW,0,2026-12-30,coffs-harbour,SA_L1215x125,LAY,5,Spills,10.57,,14.78,0,0.92,1
-NSW,0,2026-12-30,coffs-harbour,WA_B812x15,BACK,5,Raised By Wolves,14.86,,8.39,0,-1.0,1
-NSW,0,2026-12-30,coffs-harbour,WA_B812x125_sprint,BACK,5,Raised By Wolves,14.86,,8.39,0,-1.0,1
-NSW,0,2026-12-30,coffs-harbour,SA_L1215x125,LAY,5,Borjnord,6.77,,14.5,0,0.92,1
-NSW,0,2026-12-30,coffs-harbour,QLD_L812x15,LAY,7,Plume,5.52,,8.5,0,0.92,1
-NSW,0,2026-12-30,coffs-harbour,QLD_L812x15_notsat,LAY,7,Plume,5.52,,8.5,0,0.92,1
-NSW,0,2026-12-30,coffs-harbour,SA_L1215x125,LAY,7,Egotistic,6.64,,12.35,0,0.92,1
-QLD,,2026-12-30,ipswich,L1540x15,LAY,1,Tempting Conza,9.5,,25.24,0,0.92,1
-QLD,0,2026-12-30,ipswich,NT_L1525x125,LAY,1,Posh Pommery,12.04,,15.33,0,0.92,1
-QLD,,2026-12-30,ipswich,B47x16,BACK,2,Storm Of Minto,12.25,,5.18,0,-1.0,1
-QLD,,2026-12-30,ipswich,L812x16,LAY,3,Medals,4.97,,10.0,1,-9.0,1
-QLD,1,2026-12-30,ipswich,QLD_L812x15,LAY,3,Medals,4.97,,10.0,1,-9.0,1
-QLD,1,2026-12-30,ipswich,QLD_L812x15_notsat,LAY,3,Medals,4.97,,10.0,1,-9.0,1
-QLD,0,2026-12-30,ipswich,SA_L1215x125,LAY,3,Slippin' Jimmy,5.78,,12.0,0,0.92,1
-WA,0,2026-12-30,pinjarra,SA_L1215x125,LAY,1,Buckshot Bandit,7.1,,12.13,0,0.92,0
-WA,0,2026-12-30,pinjarra,NT_L1525x125,LAY,2,Celebrity Angel,13.13,,19.28,0,0.92,0
-WA,1,2026-12-30,pinjarra,WA_L2540worse125,LAY,2,Majestic View,35.21,,25.0,0,0.92,0
-WA,0,2026-12-30,pinjarra,SA_L1215x125,LAY,3,Manhattan Rhythm,8.73,,13.8,0,0.92,0
-WA,,2026-12-30,pinjarra,L1540x15,LAY,4,Bradbury's Moment,6.1,,15.82,0,0.92,1
-WA,0,2026-12-30,pinjarra,NT_L1525x125,LAY,4,Bradbury's Moment,6.1,,15.82,0,0.92,1
-WA,0,2026-12-30,pinjarra,NT_L1525x125,LAY,4,New York Groove,12.73,,16.26,1,-15.26,1
-WA,,2026-12-30,pinjarra,L1540x15,LAY,5,Funky Time,12.94,,23.0,0,0.92,0
-WA,0,2026-12-30,pinjarra,NT_L1525x125,LAY,5,Funky Time,12.94,,23.0,0,0.92,0
-WA,0,2026-12-30,pinjarra,NT_L1525x125,LAY,5,Badger Bob,14.15,,18.5,0,0.92,0
-WA,,2026-12-30,pinjarra,B47x16,BACK,5,Magic Swoop,10.02,,4.25,0,-1.0,0
-WA,,2026-12-30,pinjarra,BfavX16,BACK,6,Traded My Shoes,13.08,,5.1,0,-1.0,1
-WA,,2026-12-30,pinjarra,B47x16,BACK,6,Traded My Shoes,13.08,,5.1,0,-1.0,1
-WA,0,2026-12-30,pinjarra,SA_L1215x125,LAY,7,Showlas,10.07,,14.5,1,-13.5,1
-WA,,2026-12-30,pinjarra,L1540x15,LAY,7,Shaula,22.07,,34.0,0,0.92,1
+QLD,,2026-12-26,toowoomba,L1540x15,LAY,1,I'm Lucky Two,9.88,13.0,17.5,0,0.92,1
+QLD,0,2026-12-26,toowoomba,NT_L1525x125,LAY,1,I'm Lucky Two,9.88,13.0,17.5,0,0.92,1
+QLD,0,2026-12-26,toowoomba,NT_L1525dl,LAY,1,I'm Lucky Two,9.88,13.0,17.5,0,0.92,1
+QLD,,2026-12-26,toowoomba,L2540drift2,LAY,1,Revantas,8.14,11.0,26.66,0,0.92,1
+QLD,,2026-12-26,toowoomba,L1540x15,LAY,1,Revantas,8.14,11.0,26.66,0,0.92,1
+QLD,,2026-12-26,toowoomba,L2540worse,LAY,1,Zanjeer,44.16,34.0,27.0,0,0.92,1
+QLD,0,2026-12-26,toowoomba,WA_L2540worse125,LAY,1,Zanjeer,44.16,34.0,27.0,0,0.92,1
+QLD,,2026-12-26,toowoomba,L1540x15,LAY,3,Switchblade,12.81,17.0,22.0,0,0.92,1
+QLD,0,2026-12-26,toowoomba,NT_L1525x125,LAY,3,Switchblade,12.81,17.0,22.0,0,0.92,1
+QLD,0,2026-12-26,toowoomba,NT_L1525dl,LAY,3,Switchblade,12.81,17.0,22.0,0,0.92,1
+QLD,,2026-12-26,toowoomba,B35firm,BACK,3,Last Chance Saloon,7.84,10.0,3.38,0,-1.0,1
+QLD,0,2026-12-26,toowoomba,SA_B1215x15,BACK,3,New Joy,21.62,16.0,12.5,0,-1.0,1
+QLD,,2026-12-26,toowoomba,L812firm,LAY,3,Kinross Lane,8.55,18.0,11.0,0,0.92,1
+QLD,,2026-12-26,toowoomba,L1540x15,LAY,4,Shrewdness,8.0,7.0,15.5,0,0.92,0
+QLD,0,2026-12-26,toowoomba,NT_L1525x125,LAY,4,Shrewdness,8.0,7.0,15.5,0,0.92,0
+QLD,0,2026-12-26,toowoomba,TAS_L1525drift15,LAY,4,Shrewdness,8.0,7.0,15.5,0,0.92,0
+QLD,0,2026-12-26,toowoomba,NT_L1525dl,LAY,4,Shrewdness,8.0,7.0,15.5,0,0.92,0
+QLD,0,2026-12-26,toowoomba,TAS_L1525drift15,LAY,4,Territory Dreamer,37.99,8.5,23.0,0,0.92,0
+QLD,,2026-12-26,toowoomba,L1540x15,LAY,4,Tarzam,23.04,19.0,40.0,0,0.92,0
+QLD,0,2026-12-26,toowoomba,SA_B1525fw,BACK,5,Flying Rothe,32.62,61.0,21.4,0,-1.0,1
+QLD,,2026-12-26,toowoomba,L1215drift,LAY,5,Ambassadors,9.23,8.0,13.0,0,0.92,1
+QLD,0,2026-12-26,toowoomba,SA_L1215x125,LAY,5,Ambassadors,9.23,8.0,13.0,0,0.92,1
+QLD,0,2026-12-26,toowoomba,TAS_B1215dl,BACK,5,Ambassadors,9.23,8.0,13.0,0,-1.0,1
+QLD,,2026-12-26,toowoomba,L1215drift,LAY,5,Michifuku,9.61,11.0,14.0,0,0.92,1
+QLD,0,2026-12-26,toowoomba,SA_L1215x125,LAY,5,Michifuku,9.61,11.0,14.0,0,0.92,1
+QLD,0,2026-12-26,toowoomba,TAS_B1215dl,BACK,5,Michifuku,9.61,11.0,14.0,0,-1.0,1
+QLD,1,2026-12-26,toowoomba,QLD_L35fm_top,LAY,5,Rugby,4.01,5.5,3.91,0,0.92,1
+QLD,,2026-12-26,toowoomba,L1215drift,LAY,5,Sir Goldalot,9.69,9.5,12.56,1,-11.56,1
+QLD,0,2026-12-26,toowoomba,SA_L1215x125,LAY,5,Sir Goldalot,9.69,9.5,12.56,1,-11.56,1
+QLD,0,2026-12-26,toowoomba,TAS_B1215dl,BACK,5,Sir Goldalot,9.69,9.5,12.56,1,10.6352,1
+QLD,,2026-12-26,toowoomba,L2540drift2,LAY,5,Taradale,33.77,9.5,26.0,0,0.92,1
+QLD,0,2026-12-26,toowoomba,WA_L2540worse125,LAY,5,Taradale,33.77,9.5,26.0,0,0.92,1
+QLD,0,2026-12-26,toowoomba,WA_L2540dw,LAY,5,Taradale,33.77,9.5,26.0,0,0.92,1
+QLD,,2026-12-26,toowoomba,L1540x15,LAY,6,Gunna Wannabe,11.61,4.2,19.5,0,0.92,0
+QLD,0,2026-12-26,toowoomba,NT_L1525x125,LAY,6,Gunna Wannabe,11.61,4.2,19.5,0,0.92,0
+QLD,0,2026-12-26,toowoomba,TAS_L1525drift15,LAY,6,Gunna Wannabe,11.61,4.2,19.5,0,0.92,0
+QLD,0,2026-12-26,toowoomba,NT_L1525dl,LAY,6,Gunna Wannabe,11.61,4.2,19.5,0,0.92,0
+QLD,,2026-12-26,toowoomba,L1540x15,LAY,6,Showbiz Vega,5.79,9.5,18.5,0,0.92,0
+QLD,0,2026-12-26,toowoomba,NT_L1525x125,LAY,6,Showbiz Vega,5.79,9.5,18.5,0,0.92,0
+QLD,0,2026-12-26,toowoomba,TAS_L1525drift15,LAY,6,Showbiz Vega,5.79,9.5,18.5,0,0.92,0
+QLD,0,2026-12-26,toowoomba,NT_L1525dl,LAY,6,Showbiz Vega,5.79,9.5,18.5,0,0.92,0
+QLD,,2026-12-26,toowoomba,BfavX16,BACK,6,Miss Chamonix,7.65,5.0,4.1,0,-1.0,0
+QLD,,2026-12-26,toowoomba,B47x16,BACK,6,Miss Chamonix,7.65,5.0,4.1,0,-1.0,0
+QLD,,2026-12-26,toowoomba,L2540worse,LAY,6,Pearl Of Sicily,80.95,34.0,28.66,0,0.92,0
+QLD,0,2026-12-26,toowoomba,WA_L2540worse125,LAY,6,Pearl Of Sicily,80.95,34.0,28.66,0,0.92,0
+QLD,0,2026-12-26,toowoomba,SA_B1215x15,BACK,6,Fire Island,24.99,21.0,14.48,0,-1.0,0
+QLD,,2026-12-26,toowoomba,L1540x15,LAY,7,Jethro,11.24,7.5,17.15,0,0.92,0
+QLD,0,2026-12-26,toowoomba,NT_L1525x125,LAY,7,Jethro,11.24,7.5,17.15,0,0.92,0
+QLD,0,2026-12-26,toowoomba,TAS_L1525drift15,LAY,7,Jethro,11.24,7.5,17.15,0,0.92,0
+QLD,0,2026-12-26,toowoomba,NT_L1525dl,LAY,7,Jethro,11.24,7.5,17.15,0,0.92,0
+QLD,,2026-12-26,toowoomba,L2540drift2,LAY,7,Portly Jack,44.7,10.0,29.0,0,0.92,0
+QLD,0,2026-12-26,toowoomba,WA_L2540worse125,LAY,7,Portly Jack,44.7,10.0,29.0,0,0.92,0
+QLD,0,2026-12-26,toowoomba,WA_L2540dw,LAY,7,Portly Jack,44.7,10.0,29.0,0,0.92,0
+QLD,,2026-12-26,warwick,B35firm,BACK,1,Mishani Passion,12.57,15.0,4.6,0,-1.0,1
+QLD,,2026-12-26,warwick,B47firm,BACK,1,Mishani Passion,12.57,15.0,4.6,0,-1.0,1
+QLD,,2026-12-26,warwick,B47x16,BACK,1,Mishani Passion,12.57,15.0,4.6,0,-1.0,1
+QLD,0,2026-12-26,warwick,NT_L35d_1200,LAY,1,King Dusty,2.47,2.4,4.2,0,0.92,1
+QLD,1,2026-12-26,warwick,QLD_B47d15_f8,BACK,1,King Dusty,2.47,2.4,4.2,0,-1.0,1
+QLD,0,2026-12-26,warwick,TAS_L1525drift15,LAY,1,Imagoodsort,21.79,10.0,18.0,1,-17.0,1
+QLD,,2026-12-26,warwick,L1215drift,LAY,1,Ready To Boil,12.12,6.0,12.19,0,0.92,1
+QLD,0,2026-12-26,warwick,SA_L1530x125_f8,LAY,2,Kingsland,2.99,3.3,2.06,1,-1.06,1
+QLD,0,2026-12-26,warwick,SA_L47drift2,LAY,2,Nuts 'n' Bolts,3.97,1.65,4.14,0,0.92,1
+QLD,0,2026-12-26,warwick,NT_L35d_1200,LAY,2,Nuts 'n' Bolts,3.97,1.65,4.14,0,0.92,1
+QLD,1,2026-12-26,warwick,QLD_B47d15_f8,BACK,2,Nuts 'n' Bolts,3.97,1.65,4.14,0,-1.0,1
+QLD,0,2026-12-26,warwick,SA_B1525fw,BACK,2,Pretty Rho,34.8,34.0,22.0,0,-1.0,1
+QLD,0,2026-12-26,warwick,NT_L58dl_f8,LAY,2,Zousain Girl,3.8,4.6,5.9,0,0.92,1
+QLD,,2026-12-26,warwick,L1540x15,LAY,3,Flying Vision,8.45,7.5,17.5,1,-16.5,1
+QLD,0,2026-12-26,warwick,NT_L1525x125,LAY,3,Flying Vision,8.45,7.5,17.5,1,-16.5,1
+QLD,0,2026-12-26,warwick,TAS_L1525drift15,LAY,3,Flying Vision,8.45,7.5,17.5,1,-16.5,1
+QLD,1,2026-12-26,warwick,QLD_B1525dl_f8,BACK,3,Flying Vision,8.45,7.5,17.5,1,15.18,1
+QLD,0,2026-12-26,warwick,NT_L1525dl,LAY,3,Flying Vision,8.45,7.5,17.5,1,-16.5,1
+QLD,,2026-12-26,warwick,B35firm,BACK,3,Miss Dramatic,2.27,14.0,4.43,0,-1.0,1
+QLD,,2026-12-26,warwick,B47firm,BACK,3,Miss Dramatic,2.27,14.0,4.43,0,-1.0,1
+QLD,1,2026-12-26,warwick,QLD_L35fm_top,LAY,3,Miss Dramatic,2.27,14.0,4.43,0,0.92,1
+QLD,,2026-12-26,warwick,B47firm,BACK,3,Exostova,4.39,17.0,6.59,0,-1.0,1
+QLD,,2026-12-26,warwick,L812x16,LAY,3,Uncle Russ,4.7,14.0,10.5,0,0.92,1
+QLD,1,2026-12-26,warwick,QLD_L812x15,LAY,3,Uncle Russ,4.7,14.0,10.5,0,0.92,1
+QLD,,2026-12-26,warwick,L2540drift2,LAY,4,Under The Limit,27.64,8.0,36.0,0,0.92,1
+QLD,,2026-12-26,warwick,L2540drift2,LAY,4,Smackeroony,19.07,10.0,39.57,0,0.92,1
+QLD,,2026-12-26,warwick,L1540x15,LAY,4,Smackeroony,19.07,10.0,39.57,0,0.92,1
+QLD,,2026-12-26,warwick,B35firm,BACK,4,Super Duck,3.62,9.0,3.8,0,-1.0,1
+QLD,1,2026-12-26,warwick,QLD_L35fm_top,LAY,4,Super Duck,3.62,9.0,3.8,0,0.92,1
+QLD,,2026-12-26,warwick,L812firm,LAY,4,Este Dia,19.48,15.0,10.0,0,0.92,1
+QLD,0,2026-12-26,warwick,WA_B812x15,BACK,4,Este Dia,19.48,15.0,10.0,0,-1.0,1
+QLD,0,2026-12-26,warwick,TAS_L1525drift15,LAY,4,Inatick,13.35,6.0,16.58,0,0.92,1
+QLD,0,2026-12-26,warwick,TAS_L1525drift15,LAY,6,Happy Wins,14.0,8.5,15.0,0,0.92,1
+QLD,,2026-12-26,warwick,L2540worse,LAY,6,Ilana The First,80.53,26.0,35.59,0,0.92,1
+QLD,0,2026-12-26,warwick,WA_L2540worse125,LAY,6,Ilana The First,80.53,26.0,35.59,0,0.92,1
+QLD,0,2026-12-26,warwick,WA_L2540dw,LAY,6,Ilana The First,80.53,26.0,35.59,0,0.92,1
+QLD,,2026-12-26,warwick,B47x16,BACK,6,Better Yet,9.62,8.5,6.0,0,-1.0,1
+QLD,,2026-12-26,warwick,L1540x15,LAY,6,Bitoftheblarney,9.32,5.0,19.27,0,0.92,1
+QLD,0,2026-12-26,warwick,NT_L1525x125,LAY,6,Bitoftheblarney,9.32,5.0,19.27,0,0.92,1
+QLD,0,2026-12-26,warwick,TAS_L1525drift15,LAY,6,Bitoftheblarney,9.32,5.0,19.27,0,0.92,1
+QLD,0,2026-12-26,warwick,NT_L1525dl,LAY,6,Bitoftheblarney,9.32,5.0,19.27,0,0.92,1
+QLD,,2026-12-26,warwick,L812x16,LAY,6,Bate,5.26,7.0,11.85,0,0.92,1
+QLD,1,2026-12-26,warwick,QLD_L812x15,LAY,6,Bate,5.26,7.0,11.85,0,0.92,1
+QLD,0,2026-12-26,warwick,NSW_B812dl_4th,BACK,6,Bate,5.26,7.0,11.85,0,-1.0,1
+QLD,0,2026-12-26,warwick,NT_L812d_f911,LAY,6,Bate,5.26,7.0,11.85,0,0.92,1
+NSW,,2026-12-27,beaumont,B35firm,BACK,1,Ocean Predator,9.23,7.5,4.41,1,3.1372,1
+NSW,,2026-12-27,beaumont,B47firm,BACK,1,Ocean Predator,9.23,7.5,4.41,1,3.1372,1
+NSW,,2026-12-27,beaumont,B47x16,BACK,1,Ocean Predator,9.23,7.5,4.41,1,3.1372,1
+NSW,0,2026-12-27,beaumont,TAS_L812d_f8,LAY,2,Wave Blaster,8.0,4.8,10.0,0,0.92,1
+NSW,0,2026-12-27,beaumont,NT_L35d_1200,LAY,2,Lady Lieutenant,3.02,2.6,4.21,0,0.92,1
+NSW,0,2026-12-27,beaumont,QLD_B47d15_f8,BACK,2,Lady Lieutenant,3.02,2.6,4.21,0,-1.0,1
+NSW,,2026-12-27,beaumont,L2540worse,LAY,2,Just To Say Hi,60.18,23.0,34.0,0,0.92,1
+NSW,0,2026-12-27,beaumont,WA_L2540worse125,LAY,2,Just To Say Hi,60.18,23.0,34.0,0,0.92,1
+NSW,0,2026-12-27,beaumont,WA_L2540dw,LAY,2,Just To Say Hi,60.18,23.0,34.0,0,0.92,1
+NSW,,2026-12-27,beaumont,B35firm,BACK,5,November Air,8.01,5.5,3.6,0,-1.0,1
+NSW,,2026-12-27,beaumont,L1540x15,LAY,5,Chestime,14.19,14.0,25.14,0,0.92,1
+NSW,0,2026-12-27,beaumont,TAS_L812d_f8,LAY,5,Dawn Or Dusk,11.94,8.5,11.54,1,-10.54,1
+NSW,,2026-12-27,beaumont,B35firm,BACK,6,Baylie's Folly,2.82,6.5,3.76,0,-1.0,1
+NSW,0,2026-12-27,beaumont,QLD_L35fm_top,LAY,6,Baylie's Folly,2.82,6.5,3.76,0,0.92,1
+NSW,,2026-12-27,beaumont,B47firm,BACK,6,Agraffe Rocket,5.98,10.0,5.53,0,-1.0,1
+NSW,0,2026-12-27,beaumont,SA_L1215x125,LAY,6,Zoucratic,7.71,17.0,12.09,0,0.92,1
+NSW,,2026-12-27,beaumont,B35firm,BACK,7,Howzat Harry,4.88,4.8,3.06,0,-1.0,1
+NSW,,2026-12-27,beaumont,L812firm,LAY,7,Take The Jackpot,8.24,23.0,10.5,1,-9.5,1
+NSW,,2026-12-27,beaumont,L1540x15,LAY,7,Dianella,8.22,23.0,15.5,0,0.92,1
+NSW,0,2026-12-27,beaumont,NT_L1525x125,LAY,7,Dianella,8.22,23.0,15.5,0,0.92,1
+NSW,,2026-12-27,beaumont,L1540x15,LAY,7,Inferencia,13.18,51.0,23.0,0,0.92,1
+NSW,0,2026-12-27,beaumont,NT_L1525x125,LAY,7,Inferencia,13.18,51.0,23.0,0,0.92,1
+NSW,,2026-12-27,beaumont,L812firm,LAY,7,Rockin' Millie,14.12,34.0,11.0,0,0.92,1
+WA,,2026-12-27,geraldton,L2540drift2,LAY,1,Gigi Gogo,20.75,13.0,32.0,0,0.92,0
+WA,,2026-12-27,geraldton,L1540x15,LAY,1,Gigi Gogo,20.75,13.0,32.0,0,0.92,0
+WA,,2026-12-27,geraldton,L1540x15,LAY,1,Wild Gossip,10.0,6.5,16.0,0,0.92,0
+WA,0,2026-12-27,geraldton,NT_L1525x125,LAY,1,Wild Gossip,10.0,6.5,16.0,0,0.92,0
+WA,0,2026-12-27,geraldton,TAS_L1525drift15,LAY,1,Wild Gossip,10.0,6.5,16.0,0,0.92,0
+WA,0,2026-12-27,geraldton,NT_L1525dl,LAY,1,Wild Gossip,10.0,6.5,16.0,0,0.92,0
+WA,0,2026-12-27,geraldton,NT_L1525x125,LAY,1,Auburn,15.02,8.0,20.0,0,0.92,0
+WA,0,2026-12-27,geraldton,TAS_L1525drift15,LAY,1,Auburn,15.02,8.0,20.0,0,0.92,0
+WA,0,2026-12-27,geraldton,NT_L1525dl,LAY,1,Auburn,15.02,8.0,20.0,0,0.92,0
+WA,,2026-12-27,geraldton,L1540x15,LAY,2,Alittle Scooner,11.7,12.0,20.0,0,0.92,0
+WA,0,2026-12-27,geraldton,NT_L1525x125,LAY,2,Alittle Scooner,11.7,12.0,20.0,0,0.92,0
+WA,0,2026-12-27,geraldton,TAS_L1525drift15,LAY,2,Alittle Scooner,11.7,12.0,20.0,0,0.92,0
+WA,0,2026-12-27,geraldton,NT_L1525dl,LAY,2,Alittle Scooner,11.7,12.0,20.0,0,0.92,0
+WA,0,2026-12-27,geraldton,TAS_L1525drift15,LAY,2,Ma Dame,19.97,12.0,20.67,0,0.92,0
+WA,0,2026-12-27,geraldton,SA_B1215x15,BACK,2,Splinterfly,29.22,34.0,14.0,0,-1.0,0
+WA,1,2026-12-27,geraldton,WA_B812x125_sprint,BACK,3,Himizu,11.54,10.0,8.92,0,-1.0,0
+WA,0,2026-12-27,geraldton,NT_L812d_f911,LAY,3,She's Capitana,9.12,6.5,10.5,1,-9.5,0
+WA,,2026-12-27,geraldton,L1215drift,LAY,3,Beau's A Lad,13.15,7.0,13.95,0,0.92,0
+WA,,2026-12-27,geraldton,L1540x15,LAY,3,Violent,8.4,6.5,16.92,0,0.92,0
+WA,0,2026-12-27,geraldton,NT_L1525x125,LAY,3,Violent,8.4,6.5,16.92,0,0.92,0
+WA,0,2026-12-27,geraldton,TAS_L1525drift15,LAY,3,Violent,8.4,6.5,16.92,0,0.92,0
+WA,0,2026-12-27,geraldton,NT_L1525dl,LAY,3,Violent,8.4,6.5,16.92,0,0.92,0
+WA,,2026-12-27,geraldton,L812x16,LAY,4,Kentucky Blue,5.83,6.0,11.0,0,0.92,0
+WA,0,2026-12-27,geraldton,QLD_L812x15,LAY,4,Kentucky Blue,5.83,6.0,11.0,0,0.92,0
+WA,0,2026-12-27,geraldton,NSW_B812dl_4th,BACK,4,Kentucky Blue,5.83,6.0,11.0,0,-1.0,0
+WA,0,2026-12-27,geraldton,QLD_L812x15_notsat,LAY,4,Kentucky Blue,5.83,6.0,11.0,0,0.92,0
+WA,0,2026-12-27,geraldton,NT_L812d_f911,LAY,4,Kentucky Blue,5.83,6.0,11.0,0,0.92,0
+WA,,2026-12-27,geraldton,L2540drift2,LAY,4,Sparkle Corner,14.35,9.0,34.43,0,0.92,0
+WA,,2026-12-27,geraldton,L1540x15,LAY,4,Sparkle Corner,14.35,9.0,34.43,0,0.92,0
+WA,0,2026-12-27,geraldton,TAS_L1525drift15,LAY,4,Dark Mist,12.68,7.0,15.5,0,0.92,0
+WA,0,2026-12-27,geraldton,NT_L812d_f911,LAY,4,Allegro Sonata,8.24,7.0,9.6,0,0.92,0
+WA,0,2026-12-27,geraldton,SA_L1215x125,LAY,5,Pro Aussie,9.43,12.0,12.11,0,0.92,0
+WA,,2026-12-27,geraldton,L812x16,LAY,6,Crimmo,4.13,6.5,8.73,1,-7.73,0
+WA,0,2026-12-27,geraldton,QLD_L812x15,LAY,6,Crimmo,4.13,6.5,8.73,1,-7.73,0
+WA,0,2026-12-27,geraldton,QLD_L812x15_notsat,LAY,6,Crimmo,4.13,6.5,8.73,1,-7.73,0
+WA,,2026-12-27,geraldton,L1540x15,LAY,6,Hillside Horace,15.29,15.0,24.38,0,0.92,0
+WA,0,2026-12-27,geraldton,NT_L1525x125,LAY,6,Hillside Horace,15.29,15.0,24.38,0,0.92,0
+WA,0,2026-12-27,geraldton,TAS_L1525drift15,LAY,6,Hillside Horace,15.29,15.0,24.38,0,0.92,0
+WA,0,2026-12-27,geraldton,NT_L1525dl,LAY,6,Hillside Horace,15.29,15.0,24.38,0,0.92,0
+WA,,2026-12-27,geraldton,L1215drift,LAY,6,Lotsamerit,14.33,8.5,12.5,0,0.92,0
+WA,,2026-12-27,geraldton,L1540x15,LAY,6,Truly Supreme,18.56,16.0,30.0,0,0.92,0
+WA,0,2026-12-27,geraldton,TAS_L1525drift15,LAY,7,Collective,12.09,8.5,15.0,0,0.92,0
+WA,,2026-12-27,geraldton,B47x16,BACK,7,Lano,9.74,6.0,5.8,0,-1.0,0
+WA,,2026-12-27,geraldton,L2540drift2,LAY,7,Archenemy,32.58,14.0,32.15,0,0.92,0
+WA,,2026-12-27,geraldton,L1215drift,LAY,7,Leonardo Da Grey,17.07,8.5,13.0,0,0.92,0
+WA,0,2026-12-27,geraldton,NT_L35d_1200,LAY,7,De Grandhomme,3.09,3.1,4.5,1,-3.5,0
+WA,0,2026-12-27,geraldton,NT_L1525x125,LAY,8,Knockoneback,16.12,8.5,20.35,0,0.92,0
+WA,0,2026-12-27,geraldton,TAS_L1525drift15,LAY,8,Knockoneback,16.12,8.5,20.35,0,0.92,0
+WA,0,2026-12-27,geraldton,NT_L1525dl,LAY,8,Knockoneback,16.12,8.5,20.35,0,0.92,0
+WA,0,2026-12-27,geraldton,NT_L1525x125,LAY,8,Patchwork,11.72,7.5,15.3,0,0.92,0
+WA,0,2026-12-27,geraldton,TAS_L1525drift15,LAY,8,Patchwork,11.72,7.5,15.3,0,0.92,0
+WA,0,2026-12-27,geraldton,NT_L1525dl,LAY,8,Patchwork,11.72,7.5,15.3,0,0.92,0
+WA,0,2026-12-27,geraldton,TAS_L1525drift15,LAY,8,Let'sdeal,17.53,9.5,18.96,0,0.92,0
+WA,,2026-12-27,geraldton,L2540worse,LAY,8,Hard Questions,51.1,16.0,28.23,0,0.92,0
+WA,1,2026-12-27,geraldton,WA_L2540worse125,LAY,8,Hard Questions,51.1,16.0,28.23,0,0.92,0
+WA,1,2026-12-27,geraldton,WA_L2540dw,LAY,8,Hard Questions,51.1,16.0,28.23,0,0.92,0
+TAS,0,2026-12-27,hobart,QLD_B47d15_f8,BACK,1,Eaglefurther,7.17,3.8,6.4,0,-1.0,1
+TAS,0,2026-12-27,hobart,QLD_L812x15,LAY,1,I'm A Machine,5.39,5.5,8.4,0,0.92,1
+TAS,0,2026-12-27,hobart,NSW_B812dl_4th,BACK,1,I'm A Machine,5.39,5.5,8.4,0,-1.0,1
+TAS,0,2026-12-27,hobart,QLD_L812x15_notsat,LAY,1,I'm A Machine,5.39,5.5,8.4,0,0.92,1
+TAS,1,2026-12-27,hobart,TAS_L812d_f8,LAY,1,I'm A Machine,5.39,5.5,8.4,0,0.92,1
+TAS,,2026-12-27,hobart,B47x16,BACK,1,Goddess Of Rock,7.29,6.0,4.1,1,2.852,1
+TAS,0,2026-12-27,hobart,NT_L58dl_f8,LAY,1,Elegantly Written,4.62,3.3,7.77,0,0.92,1
+TAS,,2026-12-27,hobart,L1540x15,LAY,10,Geegeeschaser,7.12,5.5,15.0,0,0.92,0
+TAS,0,2026-12-27,hobart,NT_L1525x125,LAY,10,Geegeeschaser,7.12,5.5,15.0,0,0.92,0
+TAS,1,2026-12-27,hobart,TAS_L1525drift15,LAY,10,Geegeeschaser,7.12,5.5,15.0,0,0.92,0
+TAS,0,2026-12-27,hobart,NT_L1525dl,LAY,10,Geegeeschaser,7.12,5.5,15.0,0,0.92,0
+TAS,1,2026-12-27,hobart,TAS_L1525drift15,LAY,10,Outbush,17.03,9.0,16.87,1,-15.87,0
+TAS,0,2026-12-27,hobart,SA_L47drift2,LAY,10,Onlyforaminute,3.25,2.6,5.3,0,0.92,0
+TAS,,2026-12-27,hobart,L1215drift,LAY,10,Geegeehailstorm,15.24,9.0,13.5,0,0.92,0
+TAS,0,2026-12-27,hobart,NT_L35d_1200,LAY,2,Alpine Fury,2.79,2.6,3.85,0,0.92,0
+TAS,0,2026-12-27,hobart,WA_L2540worse125,LAY,2,Royal Dispatch,52.92,26.0,35.14,0,0.92,0
+TAS,0,2026-12-27,hobart,WA_L2540dw,LAY,2,Royal Dispatch,52.92,26.0,35.14,0,0.92,0
+TAS,,2026-12-27,hobart,B47x16,BACK,2,Wolfy,9.79,4.8,6.0,0,-1.0,0
+TAS,,2026-12-27,hobart,L812x16,LAY,3,Hububbajahn,4.32,5.5,8.0,0,0.92,1
+TAS,0,2026-12-27,hobart,QLD_L812x15,LAY,3,Hububbajahn,4.32,5.5,8.0,0,0.92,1
+TAS,0,2026-12-27,hobart,NSW_B812dl_4th,BACK,3,Hububbajahn,4.32,5.5,8.0,0,-1.0,1
+TAS,0,2026-12-27,hobart,QLD_L812x15_notsat,LAY,3,Hububbajahn,4.32,5.5,8.0,0,0.92,1
+TAS,1,2026-12-27,hobart,TAS_L812d_f8,LAY,3,Hububbajahn,4.32,5.5,8.0,0,0.92,1
+TAS,,2026-12-27,hobart,L1215drift,LAY,4,Star Of Arizona,9.66,8.0,14.14,0,0.92,0
+TAS,0,2026-12-27,hobart,SA_L1215x125,LAY,4,Star Of Arizona,9.66,8.0,14.14,0,0.92,0
+TAS,1,2026-12-27,hobart,TAS_B1215dl,BACK,4,Star Of Arizona,9.66,8.0,14.14,0,-1.0,0
+TAS,,2026-12-27,hobart,L2540worse,LAY,4,Full Flight,60.32,21.0,30.0,0,0.92,0
+TAS,0,2026-12-27,hobart,WA_L2540worse125,LAY,4,Full Flight,60.32,21.0,30.0,0,0.92,0
+TAS,0,2026-12-27,hobart,WA_L2540dw,LAY,4,Full Flight,60.32,21.0,30.0,0,0.92,0
+TAS,0,2026-12-27,hobart,QLD_L812x15,LAY,5,Out Of Words,7.28,7.5,11.5,0,0.92,0
+TAS,0,2026-12-27,hobart,NSW_B812dl_4th,BACK,5,Out Of Words,7.28,7.5,11.5,0,-1.0,0
+TAS,0,2026-12-27,hobart,QLD_L812x15_notsat,LAY,5,Out Of Words,7.28,7.5,11.5,0,0.92,0
+TAS,0,2026-12-27,hobart,NSW_B812dl_4th,BACK,5,Geegees Avalanche,8.75,5.0,11.0,0,-1.0,0
+TAS,,2026-12-27,hobart,L1215drift,LAY,5,Sandy Encounter,12.74,7.0,12.48,0,0.92,0
+TAS,1,2026-12-27,hobart,TAS_L1525drift15,LAY,6,Sh'bourne Hiflyer,17.04,4.2,17.69,1,-16.69,1
+TAS,0,2026-12-27,hobart,NT_L35d_1200,LAY,6,Accusaient,4.74,3.8,4.79,0,0.92,1
+TAS,0,2026-12-27,hobart,SA_B1215x15,BACK,6,Unfiltered,34.12,14.0,14.91,0,-1.0,1
+TAS,,2026-12-27,hobart,L1540x15,LAY,6,Light Force,7.44,7.5,15.94,0,0.92,1
+TAS,0,2026-12-27,hobart,NT_L1525x125,LAY,6,Light Force,7.44,7.5,15.94,0,0.92,1
+TAS,1,2026-12-27,hobart,TAS_L1525drift15,LAY,6,Light Force,7.44,7.5,15.94,0,0.92,1
+TAS,0,2026-12-27,hobart,NT_L1525dl,LAY,6,Light Force,7.44,7.5,15.94,0,0.92,1
+TAS,0,2026-12-27,hobart,WA_L2540worse125,LAY,6,Ice Crystal,38.04,34.0,29.68,0,0.92,1
+TAS,,2026-12-27,hobart,L1215drift,LAY,7,Sir Jag,18.1,7.5,14.0,0,0.92,1
+TAS,0,2026-12-27,hobart,WA_B812x15,BACK,7,Happy Clan,19.74,13.0,10.14,0,-1.0,1
+TAS,0,2026-12-27,hobart,SA_B1525fw,BACK,8,All Intrique,62.59,34.0,17.56,0,-1.0,0
+TAS,1,2026-12-27,hobart,TAS_L1525drift15,LAY,8,Romantic Eye,25.94,7.5,15.1,0,0.92,0
+TAS,,2026-12-27,hobart,L1215drift,LAY,8,King Candy,8.8,6.0,13.5,0,0.92,0
+TAS,0,2026-12-27,hobart,SA_L1215x125,LAY,8,King Candy,8.8,6.0,13.5,0,0.92,0
+TAS,1,2026-12-27,hobart,TAS_B1215dl,BACK,8,King Candy,8.8,6.0,13.5,0,-1.0,0
+TAS,0,2026-12-27,hobart,WA_L2540worse125,LAY,8,Copper Reign,40.98,18.0,31.34,0,0.92,0
+TAS,0,2026-12-27,hobart,WA_L2540dw,LAY,8,Copper Reign,40.98,18.0,31.34,0,0.92,0
+TAS,0,2026-12-27,hobart,WA_B812x15,BACK,8,Bohemian Boy,19.51,13.0,9.0,0,-1.0,0
+TAS,1,2026-12-27,hobart,TAS_L1525drift15,LAY,9,Vino Novello,45.2,12.0,23.97,0,0.92,0
+TAS,0,2026-12-27,hobart,NT_L58dl_f8,LAY,9,Just Cruisin',6.0,4.8,7.6,1,-6.6,0
+NSW,,2026-12-27,orange,L2540drift2,LAY,1,Cabaret Queen,14.0,11.0,29.69,0,0.92,1
+NSW,,2026-12-27,orange,L1540x15,LAY,1,Cabaret Queen,14.0,11.0,29.69,0,0.92,1
+NSW,,2026-12-27,orange,L1540x15,LAY,2,Will To Excel,5.6,3.8,15.5,0,0.92,1
+NSW,0,2026-12-27,orange,NT_L1525x125,LAY,2,Will To Excel,5.6,3.8,15.5,0,0.92,1
+NSW,0,2026-12-27,orange,TAS_L1525drift15,LAY,2,Will To Excel,5.6,3.8,15.5,0,0.92,1
+NSW,0,2026-12-27,orange,QLD_B1525dl_f8,BACK,2,Will To Excel,5.6,3.8,15.5,0,-1.0,1
+NSW,0,2026-12-27,orange,NT_L1525dl,LAY,2,Will To Excel,5.6,3.8,15.5,0,0.92,1
+NSW,0,2026-12-27,orange,NT_L1525x125,LAY,2,Queen Tavane,13.18,11.0,16.71,0,0.92,1
+NSW,0,2026-12-27,orange,TAS_L1525drift15,LAY,2,Queen Tavane,13.18,11.0,16.71,0,0.92,1
+NSW,0,2026-12-27,orange,QLD_B1525dl_f8,BACK,2,Queen Tavane,13.18,11.0,16.71,0,-1.0,1
+NSW,0,2026-12-27,orange,NT_L1525dl,LAY,2,Queen Tavane,13.18,11.0,16.71,0,0.92,1
+NSW,0,2026-12-27,orange,QLD_L35fm_top,LAY,2,Semper Fortis,3.64,4.6,3.16,1,-2.16,1
+NSW,,2026-12-27,orange,L2540drift2,LAY,3,Moon Fragment,36.67,18.0,38.41,0,0.92,1
+NSW,,2026-12-27,orange,B35firm,BACK,3,Lord Bassett,4.32,6.5,3.25,0,-1.0,1
+NSW,,2026-12-27,orange,L812firm,LAY,3,Miss Maverick,9.15,17.0,9.4,0,0.92,1
+NSW,0,2026-12-27,orange,SA_B1525fw,BACK,3,Another Mission,60.15,61.0,22.0,0,-1.0,1
+NSW,0,2026-12-27,orange,SA_B1215x15,BACK,3,Hallowedismyname,111.13,81.0,12.35,0,-1.0,1
+NSW,0,2026-12-27,orange,SA_B1215x15,BACK,4,Sebilla,22.96,19.0,12.64,0,-1.0,1
+NSW,0,2026-12-27,orange,NT_L812d_f911,LAY,4,Macleay,6.73,6.0,8.86,0,0.92,1
+NSW,,2026-12-27,orange,L1540x15,LAY,4,How's It Kev,7.2,7.0,21.69,0,0.92,1
+NSW,0,2026-12-27,orange,NT_L1525x125,LAY,4,How's It Kev,7.2,7.0,21.69,0,0.92,1
+NSW,0,2026-12-27,orange,TAS_L1525drift15,LAY,4,How's It Kev,7.2,7.0,21.69,0,0.92,1
+NSW,0,2026-12-27,orange,NT_L1525dl,LAY,4,How's It Kev,7.2,7.0,21.69,0,0.92,1
+NSW,,2026-12-27,orange,L2540drift2,LAY,5,Above Board,20.18,18.0,38.25,0,0.92,0
+NSW,,2026-12-27,orange,L1540x15,LAY,5,Above Board,20.18,18.0,38.25,0,0.92,0
+NSW,,2026-12-27,orange,L2540drift2,LAY,5,Dark Thinker,19.72,6.5,27.0,0,0.92,0
+NSW,,2026-12-27,orange,L1540x15,LAY,6,Cool As Ted,5.56,6.0,17.5,0,0.92,1
+NSW,0,2026-12-27,orange,NT_L1525x125,LAY,6,Cool As Ted,5.56,6.0,17.5,0,0.92,1
+NSW,0,2026-12-27,orange,TAS_L1525drift15,LAY,6,Cool As Ted,5.56,6.0,17.5,0,0.92,1
+NSW,0,2026-12-27,orange,NT_L1525dl,LAY,6,Cool As Ted,5.56,6.0,17.5,0,0.92,1
+NSW,,2026-12-27,orange,L1540x15,LAY,6,Chappolicious,7.23,7.5,16.02,0,0.92,1
+NSW,0,2026-12-27,orange,NT_L1525x125,LAY,6,Chappolicious,7.23,7.5,16.02,0,0.92,1
+NSW,0,2026-12-27,orange,TAS_L1525drift15,LAY,6,Chappolicious,7.23,7.5,16.02,0,0.92,1
+NSW,0,2026-12-27,orange,NT_L1525dl,LAY,6,Chappolicious,7.23,7.5,16.02,0,0.92,1
+NSW,0,2026-12-27,orange,WA_B812x15,BACK,6,Forjori,14.56,12.0,9.6,0,-1.0,1
+NSW,0,2026-12-27,orange,WA_B812x125_sprint,BACK,6,Forjori,14.56,12.0,9.6,0,-1.0,1
+NSW,,2026-12-27,orange,B47firm,BACK,6,Whittello Sun,11.25,17.0,6.94,1,5.4648,1
+NSW,,2026-12-27,orange,B47x16,BACK,6,Whittello Sun,11.25,17.0,6.94,1,5.4648,1
+NSW,,2026-12-27,orange,B35firm,BACK,6,Foray,6.01,12.0,4.5,0,-1.0,1
+NSW,,2026-12-27,orange,B47firm,BACK,6,Foray,6.01,12.0,4.5,0,-1.0,1
+NSW,0,2026-12-27,orange,SA_B1525fw,BACK,6,Zealands Princess,65.88,51.0,20.41,0,-1.0,1
+NSW,,2026-12-27,orange,L812firm,LAY,7,Coyote,12.88,15.0,8.12,0,0.92,1
+NSW,0,2026-12-27,orange,WA_B812x15,BACK,7,Coyote,12.88,15.0,8.12,0,-1.0,1
+NSW,,2026-12-27,orange,L1540x15,LAY,7,Grande Diablo,9.18,13.0,19.62,1,-18.62,1
+NSW,0,2026-12-27,orange,NT_L1525x125,LAY,7,Grande Diablo,9.18,13.0,19.62,1,-18.62,1
+NSW,0,2026-12-27,orange,TAS_L1525drift15,LAY,7,Grande Diablo,9.18,13.0,19.62,1,-18.62,1
+NSW,0,2026-12-27,orange,NT_L1525dl,LAY,7,Grande Diablo,9.18,13.0,19.62,1,-18.62,1
+NSW,,2026-12-27,orange,L2540drift2,LAY,7,Divine Conclusion,23.53,12.0,36.0,0,0.92,1
+NSW,,2026-12-27,orange,L1540x15,LAY,7,Divine Conclusion,23.53,12.0,36.0,0,0.92,1
+NSW,,2026-12-27,orange,L812x16,LAY,7,Call The Option,3.79,6.0,9.3,0,0.92,1
+NSW,0,2026-12-27,orange,QLD_L812x15,LAY,7,Call The Option,3.79,6.0,9.3,0,0.92,1
+NSW,1,2026-12-27,orange,NSW_B812dl_4th,BACK,7,Call The Option,3.79,6.0,9.3,0,-1.0,1
+NSW,0,2026-12-27,orange,QLD_L812x15_notsat,LAY,7,Call The Option,3.79,6.0,9.3,0,0.92,1
+NSW,0,2026-12-27,orange,NT_L812d_f911,LAY,7,Call The Option,3.79,6.0,9.3,0,0.92,1
+QLD,,2026-12-27,townsville,L1215drift,LAY,1,Lady Profit,9.58,6.0,13.0,0,0.92,1
+QLD,0,2026-12-27,townsville,SA_L1215x125,LAY,1,Lady Profit,9.58,6.0,13.0,0,0.92,1
+QLD,0,2026-12-27,townsville,TAS_B1215dl,BACK,1,Lady Profit,9.58,6.0,13.0,0,-1.0,1
+QLD,,2026-12-27,townsville,L1540x15,LAY,2,Whirlwind,17.29,23.0,27.0,0,0.92,0
+QLD,,2026-12-27,townsville,L1215drift,LAY,2,Mister Doobee,15.47,8.0,12.0,0,0.92,0
+QLD,,2026-12-27,townsville,L2540drift2,LAY,2,It's Been A Trek,16.89,17.0,37.05,0,0.92,0
+QLD,,2026-12-27,townsville,L1540x15,LAY,2,It's Been A Trek,16.89,17.0,37.05,0,0.92,0
+QLD,,2026-12-27,townsville,L2540drift2,LAY,2,Darts Daly,25.67,15.0,38.58,0,0.92,0
+QLD,,2026-12-27,townsville,L1540x15,LAY,2,Darts Daly,25.67,15.0,38.58,0,0.92,0
+QLD,0,2026-12-27,townsville,WA_L2540worse125,LAY,2,Playful Puzzle,34.96,14.0,26.0,0,0.92,0
+QLD,0,2026-12-27,townsville,WA_L2540dw,LAY,2,Playful Puzzle,34.96,14.0,26.0,0,0.92,0
+QLD,,2026-12-27,townsville,L1540x15,LAY,3,Surfers Royale,9.91,5.5,22.36,0,0.92,1
+QLD,0,2026-12-27,townsville,NT_L1525x125,LAY,3,Surfers Royale,9.91,5.5,22.36,0,0.92,1
+QLD,0,2026-12-27,townsville,TAS_L1525drift15,LAY,3,Surfers Royale,9.91,5.5,22.36,0,0.92,1
+QLD,0,2026-12-27,townsville,NT_L1525dl,LAY,3,Surfers Royale,9.91,5.5,22.36,0,0.92,1
+QLD,,2026-12-27,townsville,L2540drift2,LAY,3,Diamond Lucy,34.09,15.0,30.0,0,0.92,1
+QLD,1,2026-12-27,townsville,QLD_L812x15,LAY,3,Khabalov,6.76,4.2,10.5,0,0.92,1
+QLD,1,2026-12-27,townsville,QLD_L812x15_notsat,LAY,3,Khabalov,6.76,4.2,10.5,0,0.92,1
+QLD,0,2026-12-27,townsville,NT_L812d_f911,LAY,3,Khabalov,6.76,4.2,10.5,0,0.92,1
+QLD,,2026-12-27,townsville,L2540drift2,LAY,4,Capter Le Vent,14.7,16.0,39.1,0,0.92,1
+QLD,,2026-12-27,townsville,L1540x15,LAY,4,Capter Le Vent,14.7,16.0,39.1,0,0.92,1
+QLD,0,2026-12-27,townsville,SA_B1215x15,BACK,4,Monday Close,27.23,16.0,13.38,0,-1.0,1
+QLD,,2026-12-27,townsville,B35firm,BACK,4,Boomious,9.48,8.0,3.59,1,2.3828,1
+QLD,0,2026-12-27,townsville,SA_B1525fw,BACK,4,Farhah,24.65,71.0,19.2,0,-1.0,1
+QLD,,2026-12-27,townsville,L1215drift,LAY,5,Perfect Motion,49.01,8.0,14.52,0,0.92,1
+QLD,0,2026-12-27,townsville,SA_B1215x15,BACK,5,Perfect Motion,49.01,8.0,14.52,0,-1.0,1
+QLD,,2026-12-27,townsville,L2540worse,LAY,5,Nuclear Rose,110.65,51.0,38.0,0,0.92,1
+QLD,0,2026-12-27,townsville,WA_L2540worse125,LAY,5,Nuclear Rose,110.65,51.0,38.0,0,0.92,1
+QLD,,2026-12-27,townsville,B35firm,BACK,5,Lieutenant Tambo,4.65,8.0,3.6,0,-1.0,1
+QLD,0,2026-12-27,townsville,NT_L1525x125,LAY,5,Flying Jabali,13.77,8.0,17.5,0,0.92,1
+QLD,0,2026-12-27,townsville,TAS_L1525drift15,LAY,5,Flying Jabali,13.77,8.0,17.5,0,0.92,1
+QLD,0,2026-12-27,townsville,NT_L1525dl,LAY,5,Flying Jabali,13.77,8.0,17.5,0,0.92,1
+QLD,,2026-12-27,townsville,L1540x15,LAY,6,Canny Prospect,9.29,9.5,15.7,0,0.92,1
+QLD,0,2026-12-27,townsville,NT_L1525x125,LAY,6,Canny Prospect,9.29,9.5,15.7,0,0.92,1
+QLD,0,2026-12-27,townsville,TAS_L1525drift15,LAY,6,Canny Prospect,9.29,9.5,15.7,0,0.92,1
+QLD,1,2026-12-27,townsville,QLD_B1525dl_f8,BACK,6,Canny Prospect,9.29,9.5,15.7,0,-1.0,1
+QLD,0,2026-12-27,townsville,NT_L1525dl,LAY,6,Canny Prospect,9.29,9.5,15.7,0,0.92,1
+QLD,0,2026-12-27,townsville,NT_L58dl_f8,LAY,6,Khumbila,4.82,5.0,7.51,0,0.92,1
+QLD,0,2026-12-27,townsville,SA_L1530x125_f8,LAY,6,Super Freeze,3.11,3.5,2.08,0,0.92,1
+QLD,,2026-12-27,townsville,L812x16,LAY,6,She's Speedy,5.41,5.5,10.4,0,0.92,1
+QLD,1,2026-12-27,townsville,QLD_L812x15,LAY,6,She's Speedy,5.41,5.5,10.4,0,0.92,1
+QLD,0,2026-12-27,townsville,NSW_B812dl_4th,BACK,6,She's Speedy,5.41,5.5,10.4,0,-1.0,1
+QLD,1,2026-12-27,townsville,QLD_L812x15_notsat,LAY,6,She's Speedy,5.41,5.5,10.4,0,0.92,1
+QLD,0,2026-12-27,townsville,TAS_L812d_f8,LAY,6,She's Speedy,5.41,5.5,10.4,0,0.92,1
+QLD,,2026-12-27,townsville,L2540drift2,LAY,7,Andi Don't Care,45.04,12.0,34.0,0,0.92,1
+QLD,0,2026-12-27,townsville,WA_L2540worse125,LAY,7,Andi Don't Care,45.04,12.0,34.0,0,0.92,1
+QLD,0,2026-12-27,townsville,WA_L2540dw,LAY,7,Andi Don't Care,45.04,12.0,34.0,0,0.92,1
+QLD,,2026-12-27,townsville,L2540drift2,LAY,7,Tommy Flyer,20.59,12.0,38.93,0,0.92,1
+QLD,,2026-12-27,townsville,L1540x15,LAY,7,Tommy Flyer,20.59,12.0,38.93,0,0.92,1
+QLD,,2026-12-27,townsville,L812x16,LAY,7,Golden Octavian,4.98,5.0,10.06,0,0.92,1
+QLD,1,2026-12-27,townsville,QLD_L812x15,LAY,7,Golden Octavian,4.98,5.0,10.06,0,0.92,1
+QLD,0,2026-12-27,townsville,NSW_B812dl_4th,BACK,7,Golden Octavian,4.98,5.0,10.06,0,-1.0,1
+QLD,1,2026-12-27,townsville,QLD_L812x15_notsat,LAY,7,Golden Octavian,4.98,5.0,10.06,0,0.92,1
+QLD,0,2026-12-27,townsville,NT_L812d_f911,LAY,7,Golden Octavian,4.98,5.0,10.06,0,0.92,1
+QLD,,2026-12-27,townsville,B47firm,BACK,7,Grand Voile,8.27,9.0,5.28,1,3.9376,1
+QLD,0,2026-12-27,townsville,NT_L1525x125,LAY,7,Extra Free,14.63,16.0,21.0,0,0.92,1
+QLD,0,2026-12-27,townsville,NT_L1525dl,LAY,7,Extra Free,14.63,16.0,21.0,0,0.92,1
+QLD,,2026-12-27,townsville,L1540x15,LAY,8,Let's Ride,12.17,10.0,24.0,0,0.92,1
+QLD,0,2026-12-27,townsville,NT_L1525x125,LAY,8,Let's Ride,12.17,10.0,24.0,0,0.92,1
+QLD,0,2026-12-27,townsville,TAS_L1525drift15,LAY,8,Let's Ride,12.17,10.0,24.0,0,0.92,1
+QLD,0,2026-12-27,townsville,NT_L1525dl,LAY,8,Let's Ride,12.17,10.0,24.0,0,0.92,1
+QLD,,2026-12-27,townsville,L1540x15,LAY,8,Looming One,12.25,8.5,19.63,0,0.92,1
+QLD,0,2026-12-27,townsville,NT_L1525x125,LAY,8,Looming One,12.25,8.5,19.63,0,0.92,1
+QLD,0,2026-12-27,townsville,TAS_L1525drift15,LAY,8,Looming One,12.25,8.5,19.63,0,0.92,1
+QLD,0,2026-12-27,townsville,NT_L1525dl,LAY,8,Looming One,12.25,8.5,19.63,0,0.92,1
+QLD,,2026-12-27,townsville,L1215drift,LAY,9,Sunnycoast,26.28,7.5,14.02,0,0.92,1
+QLD,0,2026-12-27,townsville,SA_B1215x15,BACK,9,Sunnycoast,26.28,7.5,14.02,0,-1.0,1
+QLD,0,2026-12-27,townsville,TAS_L1525drift15,LAY,9,Russian Mint,21.93,15.0,23.0,0,0.92,1
+QLD,,2026-12-27,townsville,L1215drift,LAY,9,Roweiner's Dance,8.67,7.0,12.87,0,0.92,1
+QLD,0,2026-12-27,townsville,SA_L1215x125,LAY,9,Roweiner's Dance,8.67,7.0,12.87,0,0.92,1
+QLD,0,2026-12-27,townsville,TAS_B1215dl,BACK,9,Roweiner's Dance,8.67,7.0,12.87,0,-1.0,1
+QLD,0,2026-12-27,townsville,NT_L1525x125,LAY,9,Exodas,10.45,4.2,15.5,0,0.92,1
+QLD,0,2026-12-27,townsville,TAS_L1525drift15,LAY,9,Exodas,10.45,4.2,15.5,0,0.92,1
+QLD,0,2026-12-27,townsville,NT_L1525dl,LAY,9,Exodas,10.45,4.2,15.5,0,0.92,1
+QLD,,2026-12-27,townsville,L2540drift2,LAY,9,Upstart Legend,28.45,10.0,30.0,0,0.92,1
+WA,0,2026-12-28,bunbury,NSW_B812dl_4th,BACK,1,Ash Warrior,7.47,7.0,11.04,0,-1.0,0
+WA,0,2026-12-28,bunbury,TAS_L1525drift15,LAY,2,Lucky Lea,16.54,10.0,15.0,0,0.92,1
+WA,,2026-12-28,bunbury,L1540x15,LAY,2,Just Petty Cash,18.76,16.0,40.0,0,0.92,1
+WA,,2026-12-28,bunbury,L2540drift2,LAY,3,On The Fence,28.88,10.0,28.0,0,0.92,0
+WA,0,2026-12-28,bunbury,TAS_L1525drift15,LAY,3,Lexan'ruby,26.26,12.0,23.0,0,0.92,0
+WA,0,2026-12-28,bunbury,NT_L1525x125,LAY,3,Banffshire,10.4,8.0,15.0,0,0.92,0
+WA,0,2026-12-28,bunbury,TAS_L1525drift15,LAY,3,Banffshire,10.4,8.0,15.0,0,0.92,0
+WA,0,2026-12-28,bunbury,NT_L1525dl,LAY,3,Banffshire,10.4,8.0,15.0,0,0.92,0
+WA,0,2026-12-28,bunbury,QLD_L812x15,LAY,4,Tosen Impact,7.01,4.2,11.0,0,0.92,1
+WA,0,2026-12-28,bunbury,NSW_B812dl_4th,BACK,4,Tosen Impact,7.01,4.2,11.0,0,-1.0,1
+WA,0,2026-12-28,bunbury,QLD_L812x15_notsat,LAY,4,Tosen Impact,7.01,4.2,11.0,0,0.92,1
+WA,0,2026-12-28,bunbury,TAS_L812d_f8,LAY,4,Tosen Impact,7.01,4.2,11.0,0,0.92,1
+WA,,2026-12-28,bunbury,B47firm,BACK,4,Milly's Clever Too,10.12,10.0,5.86,0,-1.0,1
+WA,,2026-12-28,bunbury,B47x16,BACK,4,Milly's Clever Too,10.12,10.0,5.86,0,-1.0,1
+WA,,2026-12-28,bunbury,L1215drift,LAY,4,Cherokee Miss,22.16,10.0,12.94,0,0.92,1
+WA,0,2026-12-28,bunbury,SA_B1215x15,BACK,4,Cherokee Miss,22.16,10.0,12.94,0,-1.0,1
+WA,,2026-12-28,bunbury,L2540drift2,LAY,4,Hot Chatter,21.36,10.0,30.05,0,0.92,1
+WA,0,2026-12-28,bunbury,NT_L58dl_f8,LAY,4,Beejay Boy,5.68,5.5,7.88,0,0.92,1
+WA,,2026-12-28,bunbury,L2540drift2,LAY,5,Cryptic Gem,32.48,10.0,37.83,0,0.92,0
+WA,0,2026-12-28,bunbury,TAS_L1525drift15,LAY,5,Extronize,16.6,8.0,16.0,0,0.92,0
+WA,0,2026-12-28,bunbury,TAS_L1525drift15,LAY,5,Universal Hotness,13.52,7.0,16.5,0,0.92,0
+WA,,2026-12-28,bunbury,L1540x15,LAY,6,Mangifera,6.02,9.0,15.16,0,0.92,0
+WA,0,2026-12-28,bunbury,NT_L1525x125,LAY,6,Mangifera,6.02,9.0,15.16,0,0.92,0
+WA,0,2026-12-28,bunbury,TAS_L1525drift15,LAY,6,Mangifera,6.02,9.0,15.16,0,0.92,0
+WA,0,2026-12-28,bunbury,NT_L1525dl,LAY,6,Mangifera,6.02,9.0,15.16,0,0.92,0
+WA,0,2026-12-28,bunbury,NT_L35d_1200,LAY,6,Harbour Rise,3.91,2.5,4.44,1,-3.44,0
+WA,,2026-12-28,bunbury,L812firm,LAY,6,Great Edition,19.29,12.0,8.0,0,0.92,0
+WA,1,2026-12-28,bunbury,WA_B812x15,BACK,6,Great Edition,19.29,12.0,8.0,0,-1.0,0
+WA,,2026-12-28,bunbury,L1540x15,LAY,7,Neap Tide,11.99,10.0,20.0,1,-19.0,0
+WA,0,2026-12-28,bunbury,NT_L1525x125,LAY,7,Neap Tide,11.99,10.0,20.0,1,-19.0,0
+WA,0,2026-12-28,bunbury,TAS_L1525drift15,LAY,7,Neap Tide,11.99,10.0,20.0,1,-19.0,0
+WA,0,2026-12-28,bunbury,NT_L1525dl,LAY,7,Neap Tide,11.99,10.0,20.0,1,-19.0,0
+WA,,2026-12-28,bunbury,L2540drift2,LAY,7,Lordgivemestrength,40.38,15.0,36.0,0,0.92,0
+WA,0,2026-12-28,bunbury,TAS_L1525drift15,LAY,7,Long Genes,16.06,9.5,16.61,0,0.92,0
+WA,0,2026-12-28,bunbury,TAS_L1525drift15,LAY,7,Point Of Luck,24.35,12.0,22.35,0,0.92,0
+NSW,,2026-12-28,lismore,L1215drift,LAY,1,Golden Copper,9.28,4.8,12.87,0,0.92,1
+NSW,0,2026-12-28,lismore,SA_L1215x125,LAY,1,Golden Copper,9.28,4.8,12.87,0,0.92,1
+NSW,0,2026-12-28,lismore,TAS_B1215dl,BACK,1,Golden Copper,9.28,4.8,12.87,0,-1.0,1
+NSW,0,2026-12-28,lismore,QLD_L35fm_top,LAY,2,Down Under Stunnah,2.96,6.5,4.6,1,-3.6,1
+NSW,1,2026-12-28,lismore,NSW_L47fm_short_notsat,LAY,2,Down Under Stunnah,2.96,6.5,4.6,1,-3.6,1
+NSW,0,2026-12-28,lismore,WA_L2540worse125,LAY,2,Castel Trosino,48.96,101.0,38.0,0,0.92,1
+NSW,,2026-12-28,lismore,L1540x15,LAY,6,National Interest,10.92,13.0,21.0,0,0.92,1
+NSW,0,2026-12-28,lismore,NT_L1525x125,LAY,6,National Interest,10.92,13.0,21.0,0,0.92,1
+NSW,0,2026-12-28,lismore,TAS_L1525drift15,LAY,6,National Interest,10.92,13.0,21.0,0,0.92,1
+NSW,0,2026-12-28,lismore,QLD_B1525dl_f8,BACK,6,National Interest,10.92,13.0,21.0,0,-1.0,1
+NSW,0,2026-12-28,lismore,NT_L1525dl,LAY,6,National Interest,10.92,13.0,21.0,0,0.92,1
+NSW,,2026-12-28,lismore,L1540x15,LAY,6,Bee Exact,25.03,11.0,40.0,0,0.92,1
+NSW,0,2026-12-28,lismore,NT_L1525x125,LAY,6,Headstrong,16.36,18.0,22.0,0,0.92,1
+NSW,0,2026-12-28,lismore,QLD_B47d15_f8,BACK,6,Subsiding,5.59,3.7,5.93,0,-1.0,1
+NSW,0,2026-12-28,lismore,SA_B1215x15,BACK,6,Brechen,20.24,15.0,12.6,0,-1.0,1
+NSW,,2026-12-28,lismore,L1540x15,LAY,7,Prestige Headwater,7.81,12.0,20.0,0,0.92,1
+NSW,0,2026-12-28,lismore,NT_L1525x125,LAY,7,Prestige Headwater,7.81,12.0,20.0,0,0.92,1
+NSW,0,2026-12-28,lismore,TAS_L1525drift15,LAY,7,Prestige Headwater,7.81,12.0,20.0,0,0.92,1
+NSW,0,2026-12-28,lismore,QLD_B1525dl_f8,BACK,7,Prestige Headwater,7.81,12.0,20.0,0,-1.0,1
+NSW,0,2026-12-28,lismore,NT_L1525dl,LAY,7,Prestige Headwater,7.81,12.0,20.0,0,0.92,1
+NSW,,2026-12-28,lismore,L1540x15,LAY,7,English Conqueror,11.4,15.0,22.0,0,0.92,1
+NSW,0,2026-12-28,lismore,NT_L1525x125,LAY,7,English Conqueror,11.4,15.0,22.0,0,0.92,1
+NSW,0,2026-12-28,lismore,QLD_B1525dl_f8,BACK,7,English Conqueror,11.4,15.0,22.0,0,-1.0,1
+NSW,0,2026-12-28,lismore,NT_L1525dl,LAY,7,English Conqueror,11.4,15.0,22.0,0,0.92,1
+NSW,,2026-12-28,lismore,B35firm,BACK,7,Da Snoop Dog,4.55,4.8,3.05,1,1.886,1
+SA,1,2026-12-28,naracoorte,SA_L1530x125_f8,LAY,1,Artful Maximus,2.7,1.7,1.92,0,0.92,1
+SA,,2026-12-28,naracoorte,L2540worse,LAY,1,Popeye,94.98,26.0,32.0,0,0.92,1
+SA,0,2026-12-28,naracoorte,WA_L2540worse125,LAY,1,Popeye,94.98,26.0,32.0,0,0.92,1
+SA,,2026-12-28,naracoorte,L2540drift2,LAY,1,Playback Time,29.17,9.5,34.0,0,0.92,1
+SA,0,2026-12-28,naracoorte,TAS_L1525drift15,LAY,2,Glowing Command,18.51,10.0,17.69,0,0.92,1
+SA,,2026-12-28,naracoorte,L1540x15,LAY,2,Classic Harry,16.13,16.0,25.79,0,0.92,1
+SA,1,2026-12-28,naracoorte,SA_L1215x125,LAY,2,Arizona Wildfire,9.2,13.0,12.74,0,0.92,1
+SA,0,2026-12-28,naracoorte,NT_L1525x125,LAY,3,Dangerous Secret,12.71,7.0,17.5,0,0.92,1
+SA,0,2026-12-28,naracoorte,TAS_L1525drift15,LAY,3,Dangerous Secret,12.71,7.0,17.5,0,0.92,1
+SA,0,2026-12-28,naracoorte,NT_L1525dl,LAY,3,Dangerous Secret,12.71,7.0,17.5,0,0.92,1
+SA,,2026-12-28,naracoorte,L812firm,LAY,3,Final Quarter,14.06,16.0,9.87,0,0.92,1
+SA,,2026-12-28,naracoorte,L2540drift2,LAY,3,Johnny Cigar,27.71,12.0,25.0,0,0.92,1
+SA,,2026-12-28,naracoorte,B47firm,BACK,3,Bell's Bighouse,10.75,9.0,5.79,1,4.4068,1
+SA,,2026-12-28,naracoorte,B47x16,BACK,3,Bell's Bighouse,10.75,9.0,5.79,1,4.4068,1
+SA,0,2026-12-28,naracoorte,QLD_L812x15,LAY,3,The Better Husband,7.05,7.5,11.26,0,0.92,1
+SA,0,2026-12-28,naracoorte,NSW_B812dl_4th,BACK,3,The Better Husband,7.05,7.5,11.26,0,-1.0,1
+SA,0,2026-12-28,naracoorte,QLD_L812x15_notsat,LAY,3,The Better Husband,7.05,7.5,11.26,0,0.92,1
+SA,0,2026-12-28,naracoorte,NT_L812d_f911,LAY,3,The Better Husband,7.05,7.5,11.26,0,0.92,1
+SA,,2026-12-28,naracoorte,L2540drift2,LAY,3,Fantastic Host,11.65,7.5,27.0,0,0.92,1
+SA,,2026-12-28,naracoorte,L1540x15,LAY,3,Fantastic Host,11.65,7.5,27.0,0,0.92,1
+SA,,2026-12-28,naracoorte,L2540drift2,LAY,3,Rock Shot,12.06,8.5,27.97,0,0.92,1
+SA,,2026-12-28,naracoorte,L1540x15,LAY,3,Rock Shot,12.06,8.5,27.97,0,0.92,1
+SA,,2026-12-28,naracoorte,L2540drift2,LAY,4,Lost His Beans,100.37,12.0,26.92,0,0.92,1
+SA,,2026-12-28,naracoorte,L2540worse,LAY,4,Lost His Beans,100.37,12.0,26.92,0,0.92,1
+SA,0,2026-12-28,naracoorte,WA_L2540worse125,LAY,4,Lost His Beans,100.37,12.0,26.92,0,0.92,1
+SA,0,2026-12-28,naracoorte,WA_L2540dw,LAY,4,Lost His Beans,100.37,12.0,26.92,0,0.92,1
+SA,,2026-12-28,naracoorte,L1215drift,LAY,4,Red Ripples,14.39,11.0,14.85,0,0.92,1
+SA,0,2026-12-28,naracoorte,WA_B812x15,BACK,4,Ripper,21.71,11.0,10.21,0,-1.0,1
+SA,0,2026-12-28,naracoorte,NSW_B812dl_4th,BACK,4,Free Beer,7.87,3.8,10.72,0,-1.0,1
+SA,0,2026-12-28,naracoorte,NT_L812d_f911,LAY,4,Free Beer,7.87,3.8,10.72,0,0.92,1
+SA,0,2026-12-28,naracoorte,NT_L35d_1200,LAY,4,Aquaholic,2.92,2.4,4.14,0,0.92,1
+SA,,2026-12-28,naracoorte,B47firm,BACK,5,Party At Artie's,12.42,16.0,6.5,0,-1.0,0
+SA,,2026-12-28,naracoorte,B47x16,BACK,5,Party At Artie's,12.42,16.0,6.5,0,-1.0,0
+SA,,2026-12-28,naracoorte,L2540drift2,LAY,5,Archdeacon,9.1,5.5,28.87,0,0.92,0
+SA,,2026-12-28,naracoorte,L1540x15,LAY,5,Archdeacon,9.1,5.5,28.87,0,0.92,0
+SA,,2026-12-28,naracoorte,L1540x15,LAY,5,Don't Matta Me,9.75,16.0,16.73,0,0.92,0
+SA,0,2026-12-28,naracoorte,NT_L1525x125,LAY,5,Don't Matta Me,9.75,16.0,16.73,0,0.92,0
+SA,0,2026-12-28,naracoorte,NT_L812d_f911,LAY,5,Private Jet,8.98,7.5,9.4,0,0.92,0
+SA,1,2026-12-28,naracoorte,SA_B1215x15,BACK,6,Drumlargen,25.48,12.0,12.5,0,-1.0,0
+SA,0,2026-12-28,naracoorte,NT_L812d_f911,LAY,6,Taino Rocket,10.07,5.5,8.47,0,0.92,0
+SA,0,2026-12-28,naracoorte,NT_L1525x125,LAY,6,Bonjour Madame,14.59,5.5,20.0,0,0.92,0
+SA,0,2026-12-28,naracoorte,TAS_L1525drift15,LAY,6,Bonjour Madame,14.59,5.5,20.0,0,0.92,0
+SA,0,2026-12-28,naracoorte,NT_L1525dl,LAY,6,Bonjour Madame,14.59,5.5,20.0,0,0.92,0
+SA,,2026-12-28,naracoorte,L1540x15,LAY,6,Capitalex,9.95,11.0,18.5,0,0.92,0
+SA,0,2026-12-28,naracoorte,NT_L1525x125,LAY,6,Capitalex,9.95,11.0,18.5,0,0.92,0
+SA,0,2026-12-28,naracoorte,TAS_L1525drift15,LAY,6,Capitalex,9.95,11.0,18.5,0,0.92,0
+SA,0,2026-12-28,naracoorte,NT_L1525dl,LAY,6,Capitalex,9.95,11.0,18.5,0,0.92,0
+SA,0,2026-12-28,naracoorte,NT_L1525x125,LAY,6,Gopher Frank,12.09,8.5,17.03,0,0.92,0
+SA,0,2026-12-28,naracoorte,TAS_L1525drift15,LAY,6,Gopher Frank,12.09,8.5,17.03,0,0.92,0
+SA,0,2026-12-28,naracoorte,NT_L1525dl,LAY,6,Gopher Frank,12.09,8.5,17.03,0,0.92,0
+SA,0,2026-12-28,naracoorte,NT_L35d_1200,LAY,7,Nosie By Nature,5.24,2.9,4.5,0,0.92,1
+SA,0,2026-12-28,naracoorte,NT_L1525x125,LAY,7,Eclair Vitality,10.15,7.0,15.13,0,0.92,1
+SA,0,2026-12-28,naracoorte,TAS_L1525drift15,LAY,7,Eclair Vitality,10.15,7.0,15.13,0,0.92,1
+SA,0,2026-12-28,naracoorte,NT_L1525dl,LAY,7,Eclair Vitality,10.15,7.0,15.13,0,0.92,1
+SA,1,2026-12-28,naracoorte,SA_L1215x125,LAY,7,Bolshoi Babe,9.84,17.0,14.0,0,0.92,1
+SA,0,2026-12-28,naracoorte,NT_L812d_f911,LAY,7,Layin' Up,9.02,7.0,9.88,1,-8.88,1
+SA,0,2026-12-28,naracoorte,NT_L812d_f911,LAY,7,Final Countdown,10.9,6.5,8.99,0,0.92,1
+NSW,1,2026-12-28,sapphire-coast,NSW_B812dl_4th,BACK,1,Forgive Me Father,7.84,4.8,11.0,0,-1.0,1
+NSW,0,2026-12-28,sapphire-coast,TAS_L812d_f8,LAY,1,Forgive Me Father,7.84,4.8,11.0,0,0.92,1
+NSW,,2026-12-28,sapphire-coast,L812x16,LAY,2,Setta Icon,4.88,16.0,9.86,0,0.92,1
+NSW,,2026-12-28,sapphire-coast,L812firm,LAY,2,Setta Icon,4.88,16.0,9.86,0,0.92,1
+NSW,0,2026-12-28,sapphire-coast,QLD_L812x15,LAY,2,Setta Icon,4.88,16.0,9.86,0,0.92,1
+NSW,0,2026-12-28,sapphire-coast,QLD_L812x15_notsat,LAY,2,Setta Icon,4.88,16.0,9.86,0,0.92,1
+NSW,0,2026-12-28,sapphire-coast,SA_L1530x125_f8,LAY,2,Room Service,2.19,2.9,1.74,1,-0.74,1
+NSW,0,2026-12-28,sapphire-coast,SA_B1215x15,BACK,3,Dancing Mumma,22.02,12.0,13.52,0,-1.0,1
+NSW,1,2026-12-28,sapphire-coast,NSW_L47fm_short_notsat,LAY,3,Curly Bend,6.77,10.0,6.8,0,0.92,1
+NSW,0,2026-12-28,sapphire-coast,NT_L1525x125,LAY,3,Hell Of A Show,10.54,7.5,15.34,0,0.92,1
+NSW,0,2026-12-28,sapphire-coast,TAS_L1525drift15,LAY,3,Hell Of A Show,10.54,7.5,15.34,0,0.92,1
+NSW,0,2026-12-28,sapphire-coast,QLD_B1525dl_f8,BACK,3,Hell Of A Show,10.54,7.5,15.34,0,-1.0,1
+NSW,0,2026-12-28,sapphire-coast,NT_L1525dl,LAY,3,Hell Of A Show,10.54,7.5,15.34,0,0.92,1
+NSW,,2026-12-28,sapphire-coast,L812firm,LAY,3,Wild Sensation,22.69,51.0,11.83,0,0.92,1
+NSW,0,2026-12-28,sapphire-coast,WA_B812x15,BACK,3,Wild Sensation,22.69,51.0,11.83,0,-1.0,1
+NSW,0,2026-12-28,sapphire-coast,WA_B812x125_sprint,BACK,3,Wild Sensation,22.69,51.0,11.83,0,-1.0,1
+NSW,0,2026-12-28,sapphire-coast,SA_L1530x125_f8,LAY,4,Ready Made Heir,4.56,2.9,2.07,0,0.92,1
+NSW,,2026-12-28,sapphire-coast,L1540x15,LAY,4,Kaihalulu Beach,13.1,26.0,28.58,1,-27.58,1
+NSW,,2026-12-28,sapphire-coast,L1540x15,LAY,4,Better Bloom,10.75,5.0,18.3,0,0.92,1
+NSW,0,2026-12-28,sapphire-coast,NT_L1525x125,LAY,4,Better Bloom,10.75,5.0,18.3,0,0.92,1
+NSW,0,2026-12-28,sapphire-coast,TAS_L1525drift15,LAY,4,Better Bloom,10.75,5.0,18.3,0,0.92,1
+NSW,0,2026-12-28,sapphire-coast,QLD_B1525dl_f8,BACK,4,Better Bloom,10.75,5.0,18.3,0,-1.0,1
+NSW,0,2026-12-28,sapphire-coast,NT_L1525dl,LAY,4,Better Bloom,10.75,5.0,18.3,0,0.92,1
+NSW,,2026-12-28,sapphire-coast,B35firm,BACK,5,Reckless Behaviour,6.44,8.5,4.4,1,3.128,1
+NSW,,2026-12-28,sapphire-coast,B47firm,BACK,5,Reckless Behaviour,6.44,8.5,4.4,1,3.128,1
+NSW,,2026-12-28,sapphire-coast,L2540drift2,LAY,5,O Cara Mia,29.47,13.0,36.27,0,0.92,1
+NSW,,2026-12-28,sapphire-coast,L1540x15,LAY,5,Kindamagic,12.42,8.5,22.04,0,0.92,1
+NSW,0,2026-12-28,sapphire-coast,NT_L1525x125,LAY,5,Kindamagic,12.42,8.5,22.04,0,0.92,1
+NSW,0,2026-12-28,sapphire-coast,TAS_L1525drift15,LAY,5,Kindamagic,12.42,8.5,22.04,0,0.92,1
+NSW,0,2026-12-28,sapphire-coast,NT_L1525dl,LAY,5,Kindamagic,12.42,8.5,22.04,0,0.92,1
+NSW,,2026-12-28,sapphire-coast,B47firm,BACK,6,Sonnig,12.47,15.0,5.97,0,-1.0,1
+NSW,,2026-12-28,sapphire-coast,B47x16,BACK,6,Sonnig,12.47,15.0,5.97,0,-1.0,1
+NSW,,2026-12-28,sapphire-coast,B35firm,BACK,6,Remadosi,5.48,8.0,4.6,0,-1.0,1
+NSW,,2026-12-28,sapphire-coast,B47firm,BACK,6,Remadosi,5.48,8.0,4.6,0,-1.0,1
+NSW,1,2026-12-28,sapphire-coast,NSW_B812dl_4th,BACK,6,Maracaibo Sun,6.94,4.8,8.8,1,7.176,1
+NSW,0,2026-12-28,sapphire-coast,TAS_L812d_f8,LAY,6,Maracaibo Sun,6.94,4.8,8.8,1,-7.8,1
+NSW,,2026-12-28,sapphire-coast,L1215drift,LAY,6,Written By Lucy,6.66,8.0,14.82,0,0.92,1
+NSW,0,2026-12-28,sapphire-coast,SA_L1215x125,LAY,6,Written By Lucy,6.66,8.0,14.82,0,0.92,1
+NSW,0,2026-12-28,sapphire-coast,TAS_B1215dl,BACK,6,Written By Lucy,6.66,8.0,14.82,0,-1.0,1
+NSW,0,2026-12-28,sapphire-coast,NT_L812d_f911,LAY,7,Rockabye Roxy,13.05,5.5,9.6,0,0.92,1
+NSW,0,2026-12-28,sapphire-coast,WA_B812x15,BACK,7,Chairman's List,18.61,11.0,11.0,0,-1.0,1
+NSW,,2026-12-28,sapphire-coast,L2540drift2,LAY,7,Edika,26.92,7.5,28.0,1,-27.0,1
+NSW,,2026-12-28,sapphire-coast,L1540x15,LAY,7,O'hellyeah,15.62,15.0,29.0,0,0.92,1
+NSW,0,2026-12-28,sapphire-coast,SA_L1530x125_f8,LAY,8,Mandy Canrun,3.42,6.5,2.32,1,-1.32,1
+NSW,,2026-12-28,sapphire-coast,B35firm,BACK,8,Lantau Island,11.38,7.5,4.9,0,-1.0,1
+NSW,,2026-12-28,sapphire-coast,B47firm,BACK,8,Lantau Island,11.38,7.5,4.9,0,-1.0,1
+NSW,,2026-12-28,sapphire-coast,B47x16,BACK,8,Lantau Island,11.38,7.5,4.9,0,-1.0,1
+NSW,,2026-12-28,sapphire-coast,L1540x15,LAY,8,You Wish,16.84,21.0,32.0,0,0.92,1
+NSW,1,2026-12-28,sapphire-coast,NSW_B812dl_4th,BACK,8,Girls Weekend,7.72,4.8,9.8,0,-1.0,1
+NSW,0,2026-12-28,sapphire-coast,TAS_L812d_f8,LAY,8,Girls Weekend,7.72,4.8,9.8,0,0.92,1
+NSW,0,2026-12-28,sapphire-coast,NT_L58dl_f8,LAY,8,Sooo Crazy,3.69,3.3,7.42,0,0.92,1
+NSW,0,2026-12-28,sapphire-coast,TAS_L1525drift15,LAY,8,Diamond Frost,19.91,10.0,21.94,0,0.92,1
+NSW,,2026-12-28,sapphire-coast,L1540x15,LAY,8,Nights Inferno,10.11,5.5,21.91,0,0.92,1
+NSW,0,2026-12-28,sapphire-coast,NT_L1525x125,LAY,8,Nights Inferno,10.11,5.5,21.91,0,0.92,1
+NSW,0,2026-12-28,sapphire-coast,TAS_L1525drift15,LAY,8,Nights Inferno,10.11,5.5,21.91,0,0.92,1
+NSW,0,2026-12-28,sapphire-coast,QLD_B1525dl_f8,BACK,8,Nights Inferno,10.11,5.5,21.91,0,-1.0,1
+NSW,0,2026-12-28,sapphire-coast,NT_L1525dl,LAY,8,Nights Inferno,10.11,5.5,21.91,0,0.92,1
+NSW,0,2026-12-29,bowraville,NT_L35d_1200,LAY,1,Secret Encounter,2.45,1.6,3.96,0,0.92,0
+NSW,0,2026-12-29,bowraville,SA_L1530x125_f8,LAY,1,Taverna,4.24,5.0,2.97,0,0.92,0
+NSW,,2026-12-29,bowraville,L1215drift,LAY,2,Finding Elle,10.7,9.0,14.5,0,0.92,1
+NSW,0,2026-12-29,bowraville,SA_L1215x125,LAY,2,Finding Elle,10.7,9.0,14.5,0,0.92,1
+NSW,0,2026-12-29,bowraville,TAS_B1215dl,BACK,2,Finding Elle,10.7,9.0,14.5,0,-1.0,1
+NSW,0,2026-12-29,bowraville,TAS_L812d_f8,LAY,2,Winters Ending,13.2,8.0,11.43,0,0.92,1
+NSW,0,2026-12-29,bowraville,SA_L1215x125,LAY,2,Green Meadows,6.89,16.0,13.5,0,0.92,1
+NSW,0,2026-12-29,corowa,SA_L47drift2,LAY,1,Our Lady Peace,4.99,2.4,5.3,0,0.92,1
+NSW,0,2026-12-29,corowa,QLD_B47d15_f8,BACK,1,Our Lady Peace,4.99,2.4,5.3,0,-1.0,1
+NSW,0,2026-12-29,corowa,NT_L58dl_f8,LAY,1,Howie Do It,3.64,3.3,5.95,0,0.92,1
+NSW,0,2026-12-29,corowa,QLD_B47d15_f8,BACK,1,Howie Do It,3.64,3.3,5.95,0,-1.0,1
+NSW,0,2026-12-29,corowa,NT_L58dl_f8,LAY,2,Midleton Babe,4.61,5.5,7.02,0,0.92,0
+NSW,0,2026-12-29,corowa,SA_B1215x15,BACK,3,Impenetrable,49.75,23.0,12.45,0,-1.0,1
+NSW,,2026-12-29,corowa,B47firm,BACK,3,Tallingas Rocky,6.89,12.0,6.2,0,-1.0,1
+NSW,,2026-12-29,corowa,L812firm,LAY,3,Comanche Fire,7.57,18.0,9.6,0,0.92,1
+NSW,0,2026-12-29,corowa,WA_L2540worse125,LAY,3,Love Dad,35.25,26.0,26.0,0,0.92,1
+NSW,0,2026-12-29,corowa,SA_L47drift2,LAY,3,Samaka,2.97,2.5,6.8,0,0.92,1
+NSW,0,2026-12-29,corowa,NT_L58dl_f8,LAY,3,Samaka,2.97,2.5,6.8,0,0.92,1
+NSW,0,2026-12-29,corowa,QLD_B47d15_f8,BACK,3,Samaka,2.97,2.5,6.8,0,-1.0,1
+NSW,0,2026-12-29,corowa,NT_L1525x125,LAY,4,No Worries,12.8,31.0,16.84,0,0.92,1
+NSW,,2026-12-29,corowa,L1540x15,LAY,4,Rose Diamond,13.28,14.0,20.0,0,0.92,1
+NSW,0,2026-12-29,corowa,NT_L1525x125,LAY,4,Rose Diamond,13.28,14.0,20.0,0,0.92,1
+NSW,0,2026-12-29,corowa,QLD_B1525dl_f8,BACK,4,Rose Diamond,13.28,14.0,20.0,0,-1.0,1
+NSW,0,2026-12-29,corowa,NT_L1525dl,LAY,4,Rose Diamond,13.28,14.0,20.0,0,0.92,1
+NSW,0,2026-12-29,corowa,SA_L1530x125_f8,LAY,4,Asami,4.3,4.6,2.96,1,-1.96,1
+NSW,0,2026-12-29,corowa,NT_L812d_f911,LAY,5,Regal Reggie,9.41,7.5,9.69,0,0.92,1
+NSW,0,2026-12-29,corowa,NT_L1525x125,LAY,5,Sundrop,12.77,15.0,16.0,0,0.92,1
+NSW,,2026-12-29,corowa,L2540worse,LAY,6,Wannabeapoodle,57.34,41.0,32.8,0,0.92,1
+NSW,0,2026-12-29,corowa,WA_L2540worse125,LAY,6,Wannabeapoodle,57.34,41.0,32.8,0,0.92,1
+NSW,,2026-12-29,corowa,L1215drift,LAY,6,Brutal Eyes,15.37,5.5,13.37,0,0.92,1
+NSW,0,2026-12-29,corowa,QLD_L35fm_top,LAY,6,Hellberg,3.69,3.9,3.07,1,-2.07,1
+NSW,0,2026-12-29,gosford,TAS_L812d_f8,LAY,1,Maccbi,8.53,6.0,10.64,0,0.92,1
+NSW,0,2026-12-29,gosford,TAS_L1525drift15,LAY,2,Divine Heights,18.11,10.0,15.5,0,0.92,1
+NSW,0,2026-12-29,gosford,TAS_L812d_f8,LAY,2,Sacrosanct,7.32,7.5,9.4,0,0.92,1
+NSW,,2026-12-29,gosford,L2540drift2,LAY,2,Somerford,25.6,15.0,38.0,0,0.92,1
+NSW,0,2026-12-29,gosford,SA_L47drift2,LAY,2,Hidden Tycoon,6.03,3.0,6.82,0,0.92,1
+NSW,0,2026-12-29,gosford,QLD_B47d15_f8,BACK,2,Hidden Tycoon,6.03,3.0,6.82,0,-1.0,1
+NSW,,2026-12-29,gosford,L1215drift,LAY,3,Radicals,18.25,8.0,14.5,0,0.92,1
+NSW,0,2026-12-29,gosford,QLD_L812x15,LAY,3,Fornelli,6.43,5.0,9.8,0,0.92,1
+NSW,0,2026-12-29,gosford,QLD_L812x15_notsat,LAY,3,Fornelli,6.43,5.0,9.8,0,0.92,1
+NSW,0,2026-12-29,gosford,TAS_L812d_f8,LAY,3,Fornelli,6.43,5.0,9.8,0,0.92,1
+NSW,,2026-12-29,gosford,B35firm,BACK,3,Promenade,6.41,9.5,4.32,1,3.0544,1
+NSW,,2026-12-29,gosford,B47firm,BACK,3,Promenade,6.41,9.5,4.32,1,3.0544,1
+NSW,,2026-12-29,gosford,L812firm,LAY,4,Fuadee,9.75,23.0,11.57,0,0.92,1
+NSW,,2026-12-29,gosford,B35firm,BACK,4,Hay Street,3.22,7.0,3.2,0,-1.0,1
+NSW,,2026-12-29,gosford,L1540x15,LAY,5,Unit Five,9.45,6.0,15.0,0,0.92,1
+NSW,0,2026-12-29,gosford,NT_L1525x125,LAY,5,Unit Five,9.45,6.0,15.0,0,0.92,1
+NSW,0,2026-12-29,gosford,TAS_L1525drift15,LAY,5,Unit Five,9.45,6.0,15.0,0,0.92,1
+NSW,0,2026-12-29,gosford,QLD_B1525dl_f8,BACK,5,Unit Five,9.45,6.0,15.0,0,-1.0,1
+NSW,0,2026-12-29,gosford,NT_L1525dl,LAY,5,Unit Five,9.45,6.0,15.0,0,0.92,1
+NSW,0,2026-12-29,gosford,SA_L1215x125,LAY,5,Essay,7.71,11.0,13.35,1,-12.35,1
+NSW,0,2026-12-29,gosford,TAS_L812d_f8,LAY,5,The Machine Gun,6.92,4.4,8.33,0,0.92,1
+NSW,0,2026-12-29,gosford,WA_B812x15,BACK,5,Keen To Exceed,24.7,11.0,11.0,0,-1.0,1
+NSW,,2026-12-29,gosford,L812firm,LAY,5,Dr Hook,12.53,19.0,10.82,0,0.92,1
+NSW,0,2026-12-29,gosford,SA_L1530x125_f8,LAY,5,Barracks,5.16,3.6,2.74,0,0.92,1
+NSW,,2026-12-29,gosford,L1540x15,LAY,5,Celestial Charm,15.06,26.0,36.0,0,0.92,1
+NSW,,2026-12-29,gosford,L2540drift2,LAY,6,Four Inthe Morning,6.42,11.0,29.58,0,0.92,1
+NSW,,2026-12-29,gosford,L1540x15,LAY,6,Four Inthe Morning,6.42,11.0,29.58,0,0.92,1
+NSW,0,2026-12-29,gosford,WA_B812x15,BACK,6,Change My Address,13.19,11.0,8.6,0,-1.0,1
+NSW,0,2026-12-29,gosford,TAS_L1525drift15,LAY,6,Miss Busslinger,16.59,8.0,16.5,0,0.92,1
+NSW,0,2026-12-29,gosford,NT_L1525x125,LAY,6,Amreekiyah,15.51,10.0,20.36,0,0.92,1
+NSW,0,2026-12-29,gosford,TAS_L1525drift15,LAY,6,Amreekiyah,15.51,10.0,20.36,0,0.92,1
+NSW,0,2026-12-29,gosford,NT_L1525dl,LAY,6,Amreekiyah,15.51,10.0,20.36,0,0.92,1
+NSW,,2026-12-29,gosford,L812x16,LAY,7,What A Scandal,5.22,4.8,9.81,0,0.92,1
+NSW,0,2026-12-29,gosford,QLD_L812x15,LAY,7,What A Scandal,5.22,4.8,9.81,0,0.92,1
+NSW,1,2026-12-29,gosford,NSW_B812dl_4th,BACK,7,What A Scandal,5.22,4.8,9.81,0,-1.0,1
+NSW,0,2026-12-29,gosford,QLD_L812x15_notsat,LAY,7,What A Scandal,5.22,4.8,9.81,0,0.92,1
+NSW,0,2026-12-29,gosford,NT_L812d_f911,LAY,7,What A Scandal,5.22,4.8,9.81,0,0.92,1
+NSW,,2026-12-29,gosford,L1540x15,LAY,7,Parthenon,9.62,14.0,26.0,0,0.92,1
+NSW,,2026-12-29,gosford,B35firm,BACK,7,Stratafy,8.84,10.0,4.47,0,-1.0,1
+NSW,,2026-12-29,gosford,B47firm,BACK,7,Stratafy,8.84,10.0,4.47,0,-1.0,1
+NSW,,2026-12-29,gosford,B47x16,BACK,7,Stratafy,8.84,10.0,4.47,0,-1.0,1
+NSW,,2026-12-29,gosford,B35firm,BACK,7,Be Quiet,5.77,10.0,3.98,1,2.7416,1
+NSW,0,2026-12-29,gosford,NT_L1525x125,LAY,7,Indecisive,12.11,4.2,16.13,0,0.92,1
+NSW,0,2026-12-29,gosford,TAS_L1525drift15,LAY,7,Indecisive,12.11,4.2,16.13,0,0.92,1
+NSW,0,2026-12-29,gosford,NT_L1525dl,LAY,7,Indecisive,12.11,4.2,16.13,0,0.92,1
+NSW,,2026-12-29,gosford,L2540drift2,LAY,8,Too Delicious,27.95,14.0,30.31,0,0.92,1
+NSW,0,2026-12-29,gosford,TAS_L1525drift15,LAY,8,Powerful Tune,12.64,6.5,15.66,0,0.92,1
+NSW,0,2026-12-29,gosford,NT_L812d_f911,LAY,8,Song For Rosie,9.94,4.8,8.0,0,0.92,1
+NSW,,2026-12-30,coffs-harbour,B47x16,BACK,1,Another Bling,8.59,3.4,5.2,0,-1.0,0
+NSW,,2026-12-30,coffs-harbour,B35firm,BACK,1,Dream Invader,4.0,8.0,3.11,1,1.9412,0
+NSW,0,2026-12-30,coffs-harbour,QLD_L35fm_top,LAY,1,Nordic Star,2.69,4.4,3.05,0,0.92,0
+NSW,0,2026-12-30,coffs-harbour,TAS_L1525drift15,LAY,1,Snatch Artist,20.43,3.4,22.0,0,0.92,0
+NSW,,2026-12-30,coffs-harbour,L812firm,LAY,2,Omaha Bart,11.26,21.0,8.91,0,0.92,1
+NSW,0,2026-12-30,coffs-harbour,WA_B812x125_sprint,BACK,2,Omaha Bart,11.26,21.0,8.91,0,-1.0,1
+NSW,,2026-12-30,coffs-harbour,L1540x15,LAY,2,Sea Turtle,9.32,4.4,18.0,0,0.92,1
+NSW,0,2026-12-30,coffs-harbour,NT_L1525x125,LAY,2,Sea Turtle,9.32,4.4,18.0,0,0.92,1
+NSW,0,2026-12-30,coffs-harbour,TAS_L1525drift15,LAY,2,Sea Turtle,9.32,4.4,18.0,0,0.92,1
+NSW,0,2026-12-30,coffs-harbour,NT_L1525dl,LAY,2,Sea Turtle,9.32,4.4,18.0,0,0.92,1
+NSW,,2026-12-30,coffs-harbour,B35firm,BACK,2,Habib Albi,7.67,7.5,4.6,0,-1.0,1
+NSW,,2026-12-30,coffs-harbour,BfavX16,BACK,2,Habib Albi,7.67,7.5,4.6,0,-1.0,1
+NSW,,2026-12-30,coffs-harbour,B47firm,BACK,2,Habib Albi,7.67,7.5,4.6,0,-1.0,1
+NSW,,2026-12-30,coffs-harbour,B47x16,BACK,2,Habib Albi,7.67,7.5,4.6,0,-1.0,1
+NSW,,2026-12-30,coffs-harbour,L1540x15,LAY,2,Sienna Of Brighton,12.76,15.0,27.0,0,0.92,1
+NSW,,2026-12-30,coffs-harbour,L1540x15,LAY,2,Kiwi Harmony,12.39,7.5,18.88,0,0.92,1
+NSW,0,2026-12-30,coffs-harbour,NT_L1525x125,LAY,2,Kiwi Harmony,12.39,7.5,18.88,0,0.92,1
+NSW,0,2026-12-30,coffs-harbour,TAS_L1525drift15,LAY,2,Kiwi Harmony,12.39,7.5,18.88,0,0.92,1
+NSW,0,2026-12-30,coffs-harbour,NT_L1525dl,LAY,2,Kiwi Harmony,12.39,7.5,18.88,0,0.92,1
+NSW,0,2026-12-30,coffs-harbour,SA_L1530x125_f8,LAY,3,Bollente Bella,4.1,3.7,1.78,1,-0.78,1
+NSW,,2026-12-30,coffs-harbour,L2540drift2,LAY,3,Napoleon Star,18.91,8.5,28.0,0,0.92,1
+NSW,,2026-12-30,coffs-harbour,L1215drift,LAY,4,Dis Is Heaven,15.85,6.0,13.46,0,0.92,1
+NSW,0,2026-12-30,coffs-harbour,SA_L1530x125_f8,LAY,4,Kingdom Undersiege,2.1,2.8,1.68,1,-0.68,1
+NSW,0,2026-12-30,coffs-harbour,TAS_L1525drift15,LAY,4,Supreme Command,18.89,11.0,18.83,0,0.92,1
+NSW,,2026-12-30,coffs-harbour,L1540x15,LAY,4,Lordster,9.18,11.0,15.5,0,0.92,1
+NSW,0,2026-12-30,coffs-harbour,NT_L1525x125,LAY,4,Lordster,9.18,11.0,15.5,0,0.92,1
+NSW,0,2026-12-30,coffs-harbour,QLD_B1525dl_f8,BACK,4,Lordster,9.18,11.0,15.5,0,-1.0,1
+NSW,0,2026-12-30,coffs-harbour,NT_L1525dl,LAY,4,Lordster,9.18,11.0,15.5,0,0.92,1
+NSW,0,2026-12-30,coffs-harbour,SA_L1215x125,LAY,5,Spills,10.57,13.0,14.78,0,0.92,1
+NSW,1,2026-12-30,coffs-harbour,NSW_B812dl_4th,BACK,5,Zou Big Boy,6.43,4.0,9.4,0,-1.0,1
+NSW,0,2026-12-30,coffs-harbour,TAS_L812d_f8,LAY,5,Zou Big Boy,6.43,4.0,9.4,0,0.92,1
+NSW,,2026-12-30,coffs-harbour,L812firm,LAY,5,Raised By Wolves,14.86,23.0,8.39,0,0.92,1
+NSW,0,2026-12-30,coffs-harbour,WA_B812x15,BACK,5,Raised By Wolves,14.86,23.0,8.39,0,-1.0,1
+NSW,0,2026-12-30,coffs-harbour,WA_B812x125_sprint,BACK,5,Raised By Wolves,14.86,23.0,8.39,0,-1.0,1
+NSW,,2026-12-30,coffs-harbour,L1215drift,LAY,5,Borjnord,6.77,7.0,14.5,0,0.92,1
+NSW,0,2026-12-30,coffs-harbour,SA_L1215x125,LAY,5,Borjnord,6.77,7.0,14.5,0,0.92,1
+NSW,0,2026-12-30,coffs-harbour,TAS_B1215dl,BACK,5,Borjnord,6.77,7.0,14.5,0,-1.0,1
+NSW,0,2026-12-30,coffs-harbour,QLD_L812x15,LAY,7,Plume,5.52,6.5,8.5,0,0.92,1
+NSW,1,2026-12-30,coffs-harbour,NSW_B812dl_4th,BACK,7,Plume,5.52,6.5,8.5,0,-1.0,1
+NSW,0,2026-12-30,coffs-harbour,QLD_L812x15_notsat,LAY,7,Plume,5.52,6.5,8.5,0,0.92,1
+NSW,0,2026-12-30,coffs-harbour,NT_L812d_f911,LAY,7,Plume,5.52,6.5,8.5,0,0.92,1
+NSW,0,2026-12-30,coffs-harbour,SA_B1525fw,BACK,7,Evil Lover,33.48,26.0,19.12,0,-1.0,1
+NSW,0,2026-12-30,coffs-harbour,SA_B1525fw,BACK,7,La Pelago,35.6,51.0,23.07,0,-1.0,1
+NSW,,2026-12-30,coffs-harbour,L1215drift,LAY,7,Egotistic,6.64,6.0,12.35,0,0.92,1
+NSW,0,2026-12-30,coffs-harbour,SA_L1215x125,LAY,7,Egotistic,6.64,6.0,12.35,0,0.92,1
+NSW,0,2026-12-30,coffs-harbour,TAS_B1215dl,BACK,7,Egotistic,6.64,6.0,12.35,0,-1.0,1
+NSW,,2026-12-30,coffs-harbour,B35firm,BACK,7,Zouking,5.67,12.0,3.97,0,-1.0,1
+QLD,,2026-12-30,ipswich,L2540drift2,LAY,1,Tempting Conza,9.5,9.5,25.24,0,0.92,1
+QLD,,2026-12-30,ipswich,L1540x15,LAY,1,Tempting Conza,9.5,9.5,25.24,0,0.92,1
+QLD,0,2026-12-30,ipswich,NT_L1525x125,LAY,1,Posh Pommery,12.04,11.0,15.33,0,0.92,1
+QLD,0,2026-12-30,ipswich,NT_L1525dl,LAY,1,Posh Pommery,12.04,11.0,15.33,0,0.92,1
+QLD,,2026-12-30,ipswich,B47firm,BACK,2,Storm Of Minto,12.25,8.0,5.18,0,-1.0,1
+QLD,,2026-12-30,ipswich,B47x16,BACK,2,Storm Of Minto,12.25,8.0,5.18,0,-1.0,1
+QLD,,2026-12-30,ipswich,B35firm,BACK,3,I Am A Winner,11.22,11.0,3.6,0,-1.0,1
+QLD,,2026-12-30,ipswich,L812x16,LAY,3,Medals,4.97,8.0,10.0,1,-9.0,1
+QLD,1,2026-12-30,ipswich,QLD_L812x15,LAY,3,Medals,4.97,8.0,10.0,1,-9.0,1
+QLD,0,2026-12-30,ipswich,NSW_B812dl_4th,BACK,3,Medals,4.97,8.0,10.0,1,8.28,1
+QLD,1,2026-12-30,ipswich,QLD_L812x15_notsat,LAY,3,Medals,4.97,8.0,10.0,1,-9.0,1
+QLD,0,2026-12-30,ipswich,TAS_L812d_f8,LAY,3,Medals,4.97,8.0,10.0,1,-9.0,1
+QLD,,2026-12-30,ipswich,B35firm,BACK,3,State In Texas,3.98,5.0,3.1,0,-1.0,1
+QLD,0,2026-12-30,ipswich,SA_L1215x125,LAY,3,Slippin' Jimmy,5.78,11.0,12.0,0,0.92,1
+QLD,0,2026-12-30,ipswich,SA_L47drift2,LAY,3,Thundering Soul,3.85,2.25,4.98,0,0.92,1
+QLD,1,2026-12-30,ipswich,QLD_B47d15_f8,BACK,3,Thundering Soul,3.85,2.25,4.98,0,-1.0,1
+WA,0,2026-12-30,pinjarra,NT_L812d_f911,LAY,1,Winter Bloom,7.11,6.0,9.2,1,-8.2,0
+WA,,2026-12-30,pinjarra,B47firm,BACK,1,Like A Rock,7.6,8.5,5.0,0,-1.0,0
+WA,,2026-12-30,pinjarra,L1215drift,LAY,1,Buckshot Bandit,7.1,5.0,12.13,0,0.92,0
+WA,0,2026-12-30,pinjarra,SA_L1215x125,LAY,1,Buckshot Bandit,7.1,5.0,12.13,0,0.92,0
+WA,0,2026-12-30,pinjarra,TAS_B1215dl,BACK,1,Buckshot Bandit,7.1,5.0,12.13,0,-1.0,0
+WA,0,2026-12-30,pinjarra,NT_L1525x125,LAY,2,Celebrity Angel,13.13,10.0,19.28,0,0.92,0
+WA,0,2026-12-30,pinjarra,TAS_L1525drift15,LAY,2,Celebrity Angel,13.13,10.0,19.28,0,0.92,0
+WA,0,2026-12-30,pinjarra,NT_L1525dl,LAY,2,Celebrity Angel,13.13,10.0,19.28,0,0.92,0
+WA,1,2026-12-30,pinjarra,WA_L2540worse125,LAY,2,Majestic View,35.21,26.0,25.0,0,0.92,0
+WA,0,2026-12-30,pinjarra,TAS_L1525drift15,LAY,2,Finitto Web,51.7,11.0,18.97,0,0.92,0
+WA,0,2026-12-30,pinjarra,NT_L35d_1200,LAY,3,Cryptomania,3.64,2.1,3.69,0,0.92,0
+WA,,2026-12-30,pinjarra,L1215drift,LAY,3,Manhattan Rhythm,8.73,6.5,13.8,0,0.92,0
+WA,0,2026-12-30,pinjarra,SA_L1215x125,LAY,3,Manhattan Rhythm,8.73,6.5,13.8,0,0.92,0
+WA,0,2026-12-30,pinjarra,TAS_B1215dl,BACK,3,Manhattan Rhythm,8.73,6.5,13.8,0,-1.0,0
+WA,,2026-12-30,pinjarra,L1540x15,LAY,4,Bradbury's Moment,6.1,5.5,15.82,0,0.92,1
+WA,0,2026-12-30,pinjarra,NT_L1525x125,LAY,4,Bradbury's Moment,6.1,5.5,15.82,0,0.92,1
+WA,0,2026-12-30,pinjarra,TAS_L1525drift15,LAY,4,Bradbury's Moment,6.1,5.5,15.82,0,0.92,1
+WA,0,2026-12-30,pinjarra,NT_L1525dl,LAY,4,Bradbury's Moment,6.1,5.5,15.82,0,0.92,1
+WA,,2026-12-30,pinjarra,B35firm,BACK,4,Pride Of Omaha,5.48,6.5,3.9,0,-1.0,1
+WA,0,2026-12-30,pinjarra,NT_L1525x125,LAY,4,New York Groove,12.73,9.0,16.26,1,-15.26,1
+WA,0,2026-12-30,pinjarra,TAS_L1525drift15,LAY,4,New York Groove,12.73,9.0,16.26,1,-15.26,1
+WA,0,2026-12-30,pinjarra,NT_L1525dl,LAY,4,New York Groove,12.73,9.0,16.26,1,-15.26,1
+WA,,2026-12-30,pinjarra,L1540x15,LAY,5,Funky Time,12.94,13.0,23.0,0,0.92,0
+WA,0,2026-12-30,pinjarra,NT_L1525x125,LAY,5,Funky Time,12.94,13.0,23.0,0,0.92,0
+WA,0,2026-12-30,pinjarra,TAS_L1525drift15,LAY,5,Funky Time,12.94,13.0,23.0,0,0.92,0
+WA,0,2026-12-30,pinjarra,NT_L1525dl,LAY,5,Funky Time,12.94,13.0,23.0,0,0.92,0
+WA,0,2026-12-30,pinjarra,NSW_B812dl_4th,BACK,5,Lucky Eighty Eight,7.41,5.0,10.5,0,-1.0,0
+WA,0,2026-12-30,pinjarra,NT_L1525x125,LAY,5,Badger Bob,14.15,7.0,18.5,0,0.92,0
+WA,0,2026-12-30,pinjarra,TAS_L1525drift15,LAY,5,Badger Bob,14.15,7.0,18.5,0,0.92,0
+WA,0,2026-12-30,pinjarra,NT_L1525dl,LAY,5,Badger Bob,14.15,7.0,18.5,0,0.92,0
+WA,,2026-12-30,pinjarra,B35firm,BACK,5,Magic Swoop,10.02,6.5,4.25,0,-1.0,0
+WA,,2026-12-30,pinjarra,B47firm,BACK,5,Magic Swoop,10.02,6.5,4.25,0,-1.0,0
+WA,,2026-12-30,pinjarra,B47x16,BACK,5,Magic Swoop,10.02,6.5,4.25,0,-1.0,0
+WA,,2026-12-30,pinjarra,L2540drift2,LAY,6,Mia Gusto,20.07,8.5,26.0,0,0.92,1
+WA,0,2026-12-30,pinjarra,NT_L812d_f911,LAY,6,Good Vibes,11.22,7.0,9.14,0,0.92,1
+WA,0,2026-12-30,pinjarra,TAS_L1525drift15,LAY,6,My Lovely Pet,17.98,12.0,19.5,0,0.92,1
+WA,,2026-12-30,pinjarra,BfavX16,BACK,6,Traded My Shoes,13.08,7.5,5.1,0,-1.0,1
+WA,,2026-12-30,pinjarra,B47x16,BACK,6,Traded My Shoes,13.08,7.5,5.1,0,-1.0,1
+WA,,2026-12-30,pinjarra,L1215drift,LAY,7,Western Ace,13.46,5.5,13.5,0,0.92,1
+WA,0,2026-12-30,pinjarra,NSW_B812dl_4th,BACK,7,Ranyx,9.51,9.0,11.91,0,-1.0,1
+WA,,2026-12-30,pinjarra,L1215drift,LAY,7,Showlas,10.07,10.0,14.5,1,-13.5,1
+WA,0,2026-12-30,pinjarra,SA_L1215x125,LAY,7,Showlas,10.07,10.0,14.5,1,-13.5,1
+WA,0,2026-12-30,pinjarra,TAS_B1215dl,BACK,7,Showlas,10.07,10.0,14.5,1,12.42,1
+WA,,2026-12-30,pinjarra,L2540drift2,LAY,7,Shaula,22.07,15.0,34.0,0,0.92,1
+WA,,2026-12-30,pinjarra,L1540x15,LAY,7,Shaula,22.07,15.0,34.0,0,0.92,1
+WA,,2026-12-30,pinjarra,L812firm,LAY,7,Sir Duskin,11.84,18.0,9.6,0,0.92,1

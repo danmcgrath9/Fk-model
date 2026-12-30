@@ -87,14 +87,18 @@ rule counts in that state only, and a rule and its filtered copy count as one be
 
 | Day | Seven that hold | Three that don't | States' own rules | Total |
 |---|---|---|---|---|
-| Wed 23 Dec 2026 | -7.78u (17 bets, 5 won) | +6.28u (31 bets, 1 won) | -24.22u (11 bets, 1 won) | -25.72u |
-| Thu 24 Dec 2026 | +1.48u (5 bets, 1 won) | +17.36u (16 bets, 1 won) | +3.68u (4 bets, 0 won) | +22.52u |
-| Sat 26 Dec 2026 | -20.41u (19 bets, 3 won) | +35.77u (77 bets, 4 won) | -34.60u (20 bets, 2 won) | -19.25u |
-| Sun 27 Dec 2026 | +13.13u (9 bets, 3 won) | +4.01u (35 bets, 2 won) | +2.68u (5 bets, 0 won) | +19.82u |
-| Mon 28 Dec 2026 | +2.25u (7 bets, 1 won) | -30.02u (20 bets, 2 won) | +0.76u (5 bets, 0 won) | -27.01u |
-| Tue 29 Dec 2026 | -0.08u (2 bets, 0 won) | +5.52u (6 bets, 0 won) | 0.00u (0 bets) | +5.44u |
-| Wed 30 Dec 2026 | -5.00u (5 bets, 0 won) | -3.64u (11 bets, 1 won) | -8.08u (2 bets, 1 won) | -16.72u |
-| Since 21 Dec 2026 | +12.51u (109 bets, 21 won) | +35.60u (218 bets, 12 won) | -59.18u (56 bets, 4 won) | -11.08u |
+| Wed 23 Dec 2026 | -0.60u (52 bets, 7 won) | +6.28u (31 bets, 1 won) | -23.04u (27 bets, 4 won) | -17.36u |
+| Thu 24 Dec 2026 | +16.31u (37 bets, 3 won) | +17.36u (16 bets, 1 won) | +10.46u (13 bets, 2 won) | +44.13u |
+| Sat 26 Dec 2026 | +1.78u (102 bets, 9 won) | +35.77u (77 bets, 4 won) | -19.54u (29 bets, 4 won) | +18.01u |
+| Sun 27 Dec 2026 | +42.21u (54 bets, 9 won) | +4.01u (35 bets, 2 won) | -28.36u (17 bets, 2 won) | +17.86u |
+| Mon 28 Dec 2026 | -1.72u (38 bets, 6 won) | -30.02u (20 bets, 2 won) | +3.26u (10 bets, 2 won) | -28.49u |
+| Tue 29 Dec 2026 | +13.05u (18 bets, 3 won) | +5.52u (6 bets, 0 won) | -1.00u (1 bets, 0 won) | +17.57u |
+| Wed 30 Dec 2026 | -14.60u (30 bets, 2 won) | -3.64u (11 bets, 1 won) | -11.08u (5 bets, 1 won) | -29.32u |
+| Since 21 Dec 2026 | +85.35u (376 bets, 47 won) | +35.60u (218 bets, 12 won) | -68.70u (111 bets, 15 won) | +52.25u |
+
+CORRECTED Thu 31 Dec: from Wed 23 Dec the price files carried only TAB's first price (tab_open), which the tracker did not read, so every rule that needs
+the opening price (the firm and drift rules, and several of the states' own) had no bets on those days. The table is re-run with TAB's first price; before the
+fix it read +12.51u, +35.60u, -59.18u, -11.08u in total. The day notes below were written before the fix and leave those bets out.
 
 Wed 23 Dec: three lays were beaten by winners (NSW $12-$15 drifter -12.85u, SA $15-$40 -13.04u, WA's own $25-$40 rule
 -22.98u).
