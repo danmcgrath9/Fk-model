@@ -1,0 +1,13 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-01-hangingrock-r5-n6-s1,5,6,Julep,10.05,45.28,58,14302618,Notification has been scheduled.
+fk-2027-01-01-hangingrock-r5-n8-s1,5,8,Creusa,10.32,46.47,56,14302621,Notification has been scheduled.
+fk-2027-01-01-hangingrock-r5-n6-s3,5,6,Julep,16.61,45.28,72,14302674,Notification has been scheduled.
+fk-2027-01-01-hangingrock-r5-n8-s3,5,8,Creusa,17.04,46.47,70,14302675,Notification has been scheduled.
+fk-2027-01-01-hangingrock-r5-n8-s2,5,8,Creusa,12.90,46.47,14,14302695,Notification has been scheduled.
+fk-2027-01-01-hangingrock-r5-n6-s2,5,6,Julep,12.56,45.28,14,14302696,Notification has been scheduled.
+fk-2027-01-01-longford-r6-n4-s1,6,4,Night People,3.23,16.20,189,14301543,Notification has been scheduled.
+fk-2027-01-01-longford-r6-n3-s1,6,3,Zulu Angel,12.17,54.36,47,14301564,Notification has been scheduled.
+fk-2027-01-01-longford-r6-n4-s4,6,4,Night People,5.95,16.20,244,14301565,Notification has been scheduled.
+fk-2027-01-01-longford-r6-n4-s3,6,4,Night People,4.26,16.20,40,14301583,Notification has been scheduled.
+fk-2027-01-01-longford-r6-n4-s2,6,4,Night People,4.00,16.20,16,14301594,Notification has been scheduled.
+fk-2027-01-01-longford-r6-n3-s2,6,3,Zulu Angel,15.21,54.36,12,14301601,Notification has been scheduled.

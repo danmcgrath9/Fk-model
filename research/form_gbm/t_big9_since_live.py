@@ -12,7 +12,7 @@ for (d,s,tr,rc,h),v in B.items():
     if d>="2026-10-09": px[(d,int(float(rc)),h)]=v if (d,int(float(rc)),h) not in px else px[(d,int(float(rc)),h)]
 del B
 BW={}
-for d in ("1223","1224","1226","1227","1228"):
+for d in ("1223","1224","1226","1227","1228","1229","1230"):
     t=open(S+f"bw-settle-{d}.md").read(); a=t.find("CSV-BEGIN")+9
     for r in csv.DictReader(io.StringIO(t[a:t.find("CSV-END")].strip())):
         v={}
@@ -49,9 +49,10 @@ for f in sorted(glob.glob(DATA+"live_bets/2026-10-*-betmatic-preopen.csv")+glob.
         u=units(st,p)
         if u: dd=ded.get(rc,0.); R.append(("OCT",d,rc,h,u,u*(p-1)*(1-dd) if fi==1 else -u,fi==1,dd,st))
 O=R[o0:]; print("Oct rebuilt",len(O),sum(x[6] for x in O),round(sum(x[4] for x in O),2),round(sum(x[5] for x in O),2),"| book: 112, 25 won, 238.83u, +217.67u")
-o1=len(R); KNOWN={("2026-12-28","mandycanrun"):.13}   # TAB deduction BetMatic confirmed
-TR={"orange":"Orange","townsville":"Townsville","geraldton":"Geraldton","beaumont":"Newcastle","lismore":"Lismore","naracoorte":"Naracoorte","sapphire-coast":"Sapphire Coast","bunbury":"Bunbury","ascot":"Ascot","canterbury":"Canterbury","hobart":"Hobart","ipswich":"Ipswich","wagga":"Wagga","beaudesert":"Beaudesert","randwick":"Randwick","eagle-farm":"Eagle Farm","toowoomba":"Toowoomba","warwick":"Warwick","morphettville-parks":"Morphettville"}
-for f in sorted(glob.glob(DATA+"state_bets/2026-12-2[34678]-*-betmatic-preopen.csv")):
+o1=len(R); KNOWN={("2026-12-28","mandycanrun"):.13,("2026-12-29","silverserenade"):.06}   # TAB deduction BetMatic confirmed
+TR={"orange":"Orange","townsville":"Townsville","geraldton":"Geraldton","beaumont":"Newcastle","lismore":"Lismore","naracoorte":"Naracoorte","sapphire-coast":"Sapphire Coast","bunbury":"Bunbury","ascot":"Ascot","canterbury":"Canterbury","hobart":"Hobart","ipswich":"Ipswich","wagga":"Wagga","beaudesert":"Beaudesert","randwick":"Randwick","eagle-farm":"Eagle Farm","toowoomba":"Toowoomba","warwick":"Warwick","morphettville-parks":"Morphettville","corowa":"Corowa","gosford":"Gosford","bowraville":"Bowraville","coffs-harbour":"Coffs Harbour","pinjarra":"Pinjarra"}
+ST={}   # (date, race, horse) -> state, for the by-state table
+for f in sorted(glob.glob(DATA+"state_bets/2026-12-[23][0-9]-*-betmatic-preopen.csv")):
     P=os.path.basename(f)[:-len("-betmatic-preopen.csv")]; d=P[:10]; v=P[11:]
     if v not in TR: continue
     bets,_,_=so.fills(Path(DATA+"state_bets"),P); st0=steps(f)
@@ -61,8 +62,8 @@ for f in sorted(glob.glob(DATA+"state_bets/2026-12-2[34678]-*-betmatic-preopen.c
         r=e[1]
         if P=="2026-12-26-beaumont": r=BW[("2026-12-27","Newcastle",int(x["race"]),nm(x["horse"]))][1]   # put back a day: bet at the 26 Dec open, run on the 27th
         if not r["bsp"] and r["pos"] in ("","0"): continue
-        u=float(x["units"]); w=r["pos"]=="1"; dd=KNOWN.get((d,nm(x["horse"])),0.); R.append(("OTHER",d,int(x["race"]),nm(x["horse"]),u,u*(float(x["open"])*(1-dd)-1) if w else -u,w,0.,st0[(int(x["race"]),nm(x["horse"]))]))
-O=R[o1:]; print("Other states",len(O),sum(x[6] for x in O),round(sum(x[4] for x in O),2),round(sum(x[5] for x in O),2),"| record: 50, 14 won, 109.76u, +159.31u")
+        ST[(d,int(x["race"]),nm(x["horse"]))]=r["state"]; u=float(x["units"]); w=r["pos"]=="1"; dd=KNOWN.get((d,nm(x["horse"])),0.); R.append(("OTHER",d,int(x["race"]),nm(x["horse"]),u,u*(float(x["open"])*(1-dd)-1) if w else -u,w,0.,st0[(int(x["race"]),nm(x["horse"]))]))
+O=R[o1:]; print("Other states",len(O),sum(x[6] for x in O),round(sum(x[4] for x in O),2),round(sum(x[5] for x in O),2),"| record: 58, 16 won, 134.75u, +172.52u")
 def tab(sel,lab,lo="",hi="9"):
     print("\n"+lab); X=[x for x in R if x[0] in sel and lo<=x[1]<=hi]; T=[0,0,0.,0.]
     print(f"tab {len(X)} bets {sum(x[6] for x in X)} won {sum(x[4] for x in X):.1f}u {sum(x[5] for x in X):+.1f}u")
@@ -78,3 +79,9 @@ tab(("VIC",),"VIC since 2 Nov"); tab(("OCT",),"VIC 9 Oct-1 Nov"); tab(("OTHER",)
 A=("VIC","OCT","OTHER")
 tab(A,"LAST MONTH (28 Nov on)","2026-11-28")
 for lab,lo,hi in (("9-31 Oct","2026-10-09","2026-10-31"),("Nov","2026-11-01","2026-11-30"),("Dec","2026-12-01","2026-12-31")): tab(A,lab,lo,hi)
+
+# by state (founder, 31 Dec 2026: "what's the go with the other bookies for all states")
+R0=R
+for stt in ("NSW","QLD","WA","SA","TAS"):
+    R=[x for x in R0 if x[0]=="OTHER" and ST.get((x[1],x[2],x[3]))==stt]; tab(("OTHER",),"STATE "+stt)
+R=R0

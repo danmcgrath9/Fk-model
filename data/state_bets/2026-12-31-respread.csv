@@ -1,0 +1,19 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2027-01-01,Hanging Rock,5,,8,Creusa,WIN,7.26,33.23,1.66,83,1 of 3,1.66u,5.54,
+2027-01-01,Hanging Rock,5,,8,Creusa,WIN,9.07,33.23,0.38,19,2 of 3,2.04u,5.54,
+2027-01-01,Hanging Rock,5,,8,Creusa,WIN,12.19,33.23,2.04,102,3 of 3,4.08u,5.54,opens $12.19+ (2.2x ours): stake doubled
+2027-01-01,Hanging Rock,5,,6,Julep,WIN,7.06,32.38,1.71,86,1 of 3,1.71u,5.40,
+2027-01-01,Hanging Rock,5,,6,Julep,WIN,8.82,32.38,0.39,20,2 of 3,2.10u,5.40,
+2027-01-01,Hanging Rock,5,,6,Julep,WIN,11.88,32.38,2.10,105,3 of 3,4.20u,5.40,opens $11.88+ (2.2x ours): stake doubled
+2027-01-01,Hanging Rock,5,,1,Late Harvest,WIN,7.34,33.58,1.64,82,1 of 3,1.64u,5.60,
+2027-01-01,Hanging Rock,5,,1,Late Harvest,WIN,9.18,33.58,0.37,18,2 of 3,2.01u,5.60,
+2027-01-01,Hanging Rock,5,,1,Late Harvest,WIN,12.32,33.58,2.01,100,3 of 3,4.02u,5.60,opens $12.32+ (2.2x ours): stake doubled
+2027-01-01,Longford,6,,4,Night People,WIN,2.71,13.70,4.82,241,1 of 4,4.82u,2.28,opens under $4: edge 1.15
+2027-01-01,Longford,6,,4,Night People,WIN,3.39,13.70,1.08,54,2 of 4,5.90u,2.28,opens under $4: edge 1.15
+2027-01-01,Longford,6,,4,Night People,WIN,4.00,13.70,0.22,11,3 of 4,6.12u,2.28,
+2027-01-01,Longford,6,,4,Night People,WIN,5.03,13.70,3.88,194,4 of 4,10.00u,2.28,opens $5.03+ (2.2x ours): stake doubled
+2027-01-01,Longford,6,,5,Zewinna,WIN,11.22,50.31,1.03,52,1 of 2,1.03u,8.38,
+2027-01-01,Longford,6,,5,Zewinna,WIN,14.03,50.31,0.24,12,2 of 2,1.27u,8.38,
+2027-01-01,Longford,6,,3,Zulu Angel,WIN,10.21,45.97,1.14,57,1 of 3,1.14u,7.66,
+2027-01-01,Longford,6,,3,Zulu Angel,WIN,12.76,45.97,0.27,14,2 of 3,1.41u,7.66,
+2027-01-01,Longford,6,,3,Zulu Angel,WIN,16.86,45.97,1.41,70,3 of 3,2.82u,7.66,opens $16.86+ (2.2x ours): stake doubled

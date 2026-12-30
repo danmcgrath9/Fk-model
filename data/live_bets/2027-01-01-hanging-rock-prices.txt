@@ -54,7 +54,7 @@
 4, Good Lordy Me, 0, 0
 4, Burning Sensation, 0, 0
 4, The Comanche, 0, 0
-5, Maputo, 0, 0
+5, Maputo, SCR
 5, Larryoctane, 0, 0
 5, Ring The Sheriff, 0, 0
 5, Shintaro Samurai, SCR

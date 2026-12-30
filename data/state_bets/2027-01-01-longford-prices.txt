@@ -39,7 +39,7 @@
 5, Alpine Ruby, 0, 0
 5, The Pirate Queen, 0, 0
 5, Pacific Witness, 0, 0
-6, Sushi Express, 0, 0
+6, Sushi Express, SCR
 6, Zewinna, 0, 0
 6, Zurich, 0, 0
 6, Wineglass Bay, 0, 0

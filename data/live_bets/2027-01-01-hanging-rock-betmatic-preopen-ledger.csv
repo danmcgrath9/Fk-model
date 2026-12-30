@@ -1,7 +1,6 @@
 label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
 fk-2027-01-01-hangingrock-r2-n10-s1,2,10,Yakapna,3.45,17.26,172,14302570,Notification has been scheduled.
 fk-2027-01-01-hangingrock-r1-n1-s1,1,1,Commandeur,3.91,19.43,148,14302572,Notification has been scheduled.
-fk-2027-01-01-hangingrock-r5-n2-s1,5,2,Maputo,4.49,21.06,145,14302575,Notification has been scheduled.
 fk-2027-01-01-hangingrock-r6-n3-s1,6,3,Cashemcowboy,5.07,23.64,125,14302579,Notification has been scheduled.
 fk-2027-01-01-hangingrock-r3-n1-s1,3,1,African Grey,5.35,24.88,118,14302582,Notification has been scheduled.
 fk-2027-01-01-hangingrock-r4-n2-s1,4,2,King Alla,5.35,24.88,118,14302585,Notification has been scheduled.
@@ -14,15 +13,12 @@ fk-2027-01-01-hangingrock-r6-n6-s1,6,6,Tarakash,7.77,35.45,77,14302604,Notificat
 fk-2027-01-01-hangingrock-r2-n7-s1,2,7,Evening Tycoon,8.06,36.70,74,14302608,Notification has been scheduled.
 fk-2027-01-01-hangingrock-r3-n7-s1,3,7,Geegees Hisword,8.38,38.12,70,14302611,Notification has been scheduled.
 fk-2027-01-01-hangingrock-r7-n1-s1,7,1,The Swooper,8.55,15.01,69,14302614,Notification has been scheduled.
-fk-2027-01-01-hangingrock-r5-n6-s1,5,6,Julep,10.05,45.28,58,14302618,Notification has been scheduled.
-fk-2027-01-01-hangingrock-r5-n8-s1,5,8,Creusa,10.32,46.47,56,14302621,Notification has been scheduled.
 fk-2027-01-01-hangingrock-r6-n2-s1,6,2,San Marco,10.31,46.40,56,14302622,Notification has been scheduled.
 fk-2027-01-01-hangingrock-r4-n4-s1,4,4,Amphactor,11.23,50.33,52,14302625,Notification has been scheduled.
 fk-2027-01-01-hangingrock-r3-n8-s1,3,8,Sacred Ingot,11.57,51.78,50,14302628,Notification has been scheduled.
 fk-2027-01-01-hangingrock-r1-n6-s1,1,6,Chasing Atlantis,13.42,59.63,42,14302631,Notification has been scheduled.
 fk-2027-01-01-hangingrock-r2-n10-s4,2,10,Yakapna,6.34,17.26,226,14302633,Notification has been scheduled.
 fk-2027-01-01-hangingrock-r1-n1-s4,1,1,Commandeur,7.13,19.43,194,14302636,Notification has been scheduled.
-fk-2027-01-01-hangingrock-r5-n2-s3,5,2,Maputo,7.73,21.06,176,14302639,Notification has been scheduled.
 fk-2027-01-01-hangingrock-r6-n3-s3,6,3,Cashemcowboy,8.67,23.64,152,14302641,Notification has been scheduled.
 fk-2027-01-01-hangingrock-r3-n1-s3,3,1,African Grey,9.13,24.88,143,14302643,Notification has been scheduled.
 fk-2027-01-01-hangingrock-r4-n2-s3,4,2,King Alla,9.13,24.88,143,14302646,Notification has been scheduled.
@@ -35,12 +31,9 @@ fk-2027-01-01-hangingrock-r6-n6-s3,6,6,Tarakash,13.00,35.45,94,14302664,Notifica
 fk-2027-01-01-hangingrock-r2-n7-s3,2,7,Evening Tycoon,13.46,36.70,91,14302668,Notification has been scheduled.
 fk-2027-01-01-hangingrock-r3-n7-s3,3,7,Geegees Hisword,13.98,38.12,87,14302671,Notification has been scheduled.
 fk-2027-01-01-hangingrock-r7-n1-s3,7,1,The Swooper,14.24,15.01,85,14302673,Notification has been scheduled.
-fk-2027-01-01-hangingrock-r5-n6-s3,5,6,Julep,16.61,45.28,72,14302674,Notification has been scheduled.
-fk-2027-01-01-hangingrock-r5-n8-s3,5,8,Creusa,17.04,46.47,70,14302675,Notification has been scheduled.
 fk-2027-01-01-hangingrock-r6-n2-s3,6,2,San Marco,17.02,46.40,70,14302676,Notification has been scheduled.
 fk-2027-01-01-hangingrock-r2-n10-s3,2,10,Yakapna,4.56,17.26,37,14302677,Notification has been scheduled.
 fk-2027-01-01-hangingrock-r1-n1-s3,1,1,Commandeur,5.16,19.43,33,14302678,Notification has been scheduled.
-fk-2027-01-01-hangingrock-r5-n2-s2,5,2,Maputo,5.61,21.06,30,14302679,Notification has been scheduled.
 fk-2027-01-01-hangingrock-r6-n3-s2,6,3,Cashemcowboy,6.34,23.64,27,14302680,Notification has been scheduled.
 fk-2027-01-01-hangingrock-r3-n1-s2,3,1,African Grey,6.69,24.88,26,14302681,Notification has been scheduled.
 fk-2027-01-01-hangingrock-r4-n2-s2,4,2,King Alla,6.69,24.88,26,14302682,Notification has been scheduled.
@@ -55,8 +48,6 @@ fk-2027-01-01-hangingrock-r2-n10-s2,2,10,Yakapna,4.00,17.26,16,14302690,Notifica
 fk-2027-01-01-hangingrock-r3-n7-s2,3,7,Geegees Hisword,10.48,38.12,16,14302691,Notification has been scheduled.
 fk-2027-01-01-hangingrock-r7-n1-s2,7,1,The Swooper,10.69,15.01,16,14302692,Notification has been scheduled.
 fk-2027-01-01-hangingrock-r1-n1-s2,1,1,Commandeur,4.13,19.43,14,14302693,Notification has been scheduled.
-fk-2027-01-01-hangingrock-r5-n8-s2,5,8,Creusa,12.90,46.47,14,14302695,Notification has been scheduled.
-fk-2027-01-01-hangingrock-r5-n6-s2,5,6,Julep,12.56,45.28,14,14302696,Notification has been scheduled.
 fk-2027-01-01-hangingrock-r6-n2-s2,6,2,San Marco,12.89,46.40,13,14302697,Notification has been scheduled.
 fk-2027-01-01-hangingrock-r3-n8-s2,3,8,Sacred Ingot,14.46,51.78,12,14302698,Notification has been scheduled.
 fk-2027-01-01-hangingrock-r4-n4-s2,4,4,Amphactor,14.04,50.33,12,14302699,Notification has been scheduled.
