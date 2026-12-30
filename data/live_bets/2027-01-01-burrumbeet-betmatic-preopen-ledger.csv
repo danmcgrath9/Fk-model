@@ -1,0 +1,70 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-01-burrumbeet-r4-n2-s1,4,2,Savethebesttillast,3.71,19.42,133,14324911,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r1-n9-s1,1,9,Wavelets,3.80,19.87,129,14324912,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r2-n8-s1,2,8,Chestnut Teal,4.50,22.15,125,14324913,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r3-n7-s1,3,7,Miss Verona,4.57,22.45,123,14324914,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r7-n8-s1,7,8,Regal Surge,4.69,23.02,120,14324915,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r8-n4-s1,8,4,The Crusader,5.18,25.32,106,14324917,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r6-n2-s1,6,2,Tempt The Gods,5.24,25.61,104,14324918,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r5-n4-s1,5,4,Iliad,5.29,25.82,103,14324919,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r4-n6-s1,4,6,Foxiet,5.63,27.42,96,14324920,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r1-n3-s1,1,3,Montoya Mak,5.70,15.01,94,14324921,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r2-n1-s1,2,1,Baroness Du Lac,6.09,29.52,88,14324922,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r1-n10-s1,1,10,La Dupeur,6.50,31.42,81,14324923,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r5-n7-s1,5,7,Enigmatise,6.70,32.34,78,14324924,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r4-n3-s1,4,3,Whiskey And Beer,6.86,33.09,76,14324925,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r7-n4-s1,7,4,Rich Champagne,8.15,38.94,63,14324926,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r8-n2-s1,8,2,Boltonova,9.06,43.11,56,14324927,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r3-n5-s1,3,5,Frosted Amber,9.81,46.50,52,14324928,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r6-n8-s1,6,8,Blaze Away,9.71,46.03,52,14324929,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r7-n10-s1,7,10,Scalextrics,9.75,46.20,52,14324930,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r5-n8-s1,5,8,Sweet City Dancer,10.23,48.38,49,14324931,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r8-n1-s1,8,1,Rain Lord,10.27,48.55,49,14324932,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r3-n2-s1,3,2,Sibun,10.32,48.78,48,14324933,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r6-n5-s1,6,5,Flying Capital,10.77,50.81,46,14324934,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r2-n2-s1,2,2,Cracked It,15.07,69.93,32,14324935,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r4-n2-s4,4,2,Savethebesttillast,7.13,19.42,186,14324936,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r1-n9-s4,1,9,Wavelets,7.29,19.87,181,14324937,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r2-n8-s3,2,8,Chestnut Teal,8.13,22.15,158,14324938,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r3-n7-s3,3,7,Miss Verona,8.24,22.45,156,14324939,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r7-n8-s3,7,8,Regal Surge,8.44,23.02,151,14324940,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r8-n4-s3,8,4,The Crusader,9.29,25.32,134,14324941,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r5-n4-s3,5,4,Iliad,9.47,25.82,132,14324942,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r6-n2-s3,6,2,Tempt The Gods,9.40,25.61,132,14324943,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r4-n6-s3,4,6,Foxiet,10.06,27.42,122,14324944,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r1-n3-s3,1,3,Montoya Mak,10.17,15.01,120,14324945,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r2-n1-s3,2,1,Baroness Du Lac,10.83,29.52,112,14324946,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r1-n10-s3,1,10,La Dupeur,11.53,31.42,104,14324947,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r5-n7-s3,5,7,Enigmatise,11.86,32.34,100,14324948,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r4-n3-s3,4,3,Whiskey And Beer,12.14,33.09,98,14324949,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r7-n4-s3,7,4,Rich Champagne,14.28,38.94,81,14324950,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r8-n2-s3,8,2,Boltonova,15.81,43.11,72,14324951,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r6-n8-s3,6,8,Blaze Away,16.88,46.03,67,14324952,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r3-n5-s3,3,5,Frosted Amber,17.05,46.50,66,14324953,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r7-n10-s3,7,10,Scalextrics,16.95,46.20,66,14324954,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r1-n9-s3,1,9,Wavelets,5.01,19.87,38,14324955,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r4-n2-s3,4,2,Savethebesttillast,4.90,19.42,38,14324956,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r2-n8-s2,2,8,Chestnut Teal,5.62,22.15,33,14324957,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r3-n7-s2,3,7,Miss Verona,5.71,22.45,32,14324958,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r7-n8-s2,7,8,Regal Surge,5.86,23.02,32,14324960,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r8-n4-s2,8,4,The Crusader,6.47,25.32,29,14324962,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r5-n4-s2,5,4,Iliad,6.61,25.82,28,14324964,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r6-n2-s2,6,2,Tempt The Gods,6.55,25.61,28,14324965,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r1-n3-s2,1,3,Montoya Mak,7.12,15.01,26,14324966,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r4-n6-s2,4,6,Foxiet,7.04,27.42,26,14324967,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r2-n1-s2,2,1,Baroness Du Lac,7.61,29.52,24,14324968,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r1-n10-s2,1,10,La Dupeur,8.12,31.42,23,14324969,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r4-n3-s2,4,3,Whiskey And Beer,8.58,33.09,22,14324970,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r5-n7-s2,5,7,Enigmatise,8.38,32.34,22,14324971,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r7-n4-s2,7,4,Rich Champagne,10.19,38.94,18,14324972,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r4-n2-s2,4,2,Savethebesttillast,4.00,19.42,16,14324973,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r8-n2-s2,8,2,Boltonova,11.33,43.11,16,14324974,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r6-n8-s2,6,8,Blaze Away,12.14,46.03,15,14324975,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r1-n9-s2,1,9,Wavelets,4.01,19.87,14,14324976,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r3-n5-s2,3,5,Frosted Amber,12.26,46.50,14,14324977,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r3-n2-s2,3,2,Sibun,12.90,48.78,14,14324978,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r5-n8-s2,5,8,Sweet City Dancer,12.79,48.38,14,14324979,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r6-n5-s2,6,5,Flying Capital,13.46,50.81,14,14324980,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r7-n10-s2,7,10,Scalextrics,12.19,46.20,14,14324981,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r8-n1-s2,8,1,Rain Lord,12.84,48.55,14,14324982,Notification has been scheduled.
+fk-2027-01-01-burrumbeet-r2-n2-s2,2,2,Cracked It,18.84,69.93,10,14324983,Notification has been scheduled.
