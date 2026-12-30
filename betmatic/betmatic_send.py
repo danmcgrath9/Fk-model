@@ -143,6 +143,7 @@ def race_day(c: dict, code: str) -> str:
 VENUE_ALIASES = {"yarraglen": "yarravalley", "sandown": "sandownpark", "sandownpark": "sandown",
                  "morphettvilleparks": "morphettville",
                  "murraybridgegh": "murraybridge",   # Form King's "GH" is Gifford Hill (29 Dec 2026: all 68 orders skipped)
+                 "fanniebay": "darwin", "pioneerpark": "alicesprings",   # Form King names the course, BetMatic the town (30 Dec 2026)
                  "beaumont": "newcastle"}   # Beaumont is Newcastle's second track; BetMatic lists it as NEWCASTLE
 
 
