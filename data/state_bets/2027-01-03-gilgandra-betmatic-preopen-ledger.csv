@@ -1,0 +1,59 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-03-gilgandra-r5-n3-s1,5,3,Maryvale,2.55,12.96,262,14318086,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r4-n3-s1,4,3,Angie's Sister,2.84,14.35,224,14318087,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r6-n1-s1,6,1,Feared,3.53,15.01,167,14318088,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r1-n2-s1,1,2,Talakai,4.23,19.90,156,14318089,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r1-n1-s1,1,1,Currumbin Alley,4.32,20.29,152,14318090,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r2-n2-s1,2,2,The Beast,4.96,23.16,128,14318091,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r2-n1-s1,2,1,Castro,6.21,28.63,99,14318092,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r3-n6-s1,3,6,Lonnegan,6.38,29.41,96,14318093,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r6-n3-s1,6,3,Magurtz,6.60,30.38,92,14318094,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r8-n6-s1,8,6,Bonoyster,6.65,30.56,92,14318095,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r3-n12-s1,3,12,Burwood Road,6.88,31.59,88,14318096,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r4-n6-s1,4,6,King Larry,8.48,38.53,70,14318097,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r2-n10-s1,2,10,Woollen,8.83,40.06,66,14318098,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r8-n8-s1,8,8,Honey Slider,9.34,15.01,62,14318099,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r5-n2-s1,5,2,Danny's Ocean,9.68,43.70,60,14318100,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r4-n2-s1,4,2,Prince Of Sepang,10.73,48.19,54,14318101,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r6-n4-s1,6,4,Mega Pixel,11.53,51.64,50,14318102,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r8-n5-s1,8,5,Torendosetta,12.07,53.91,48,14318103,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r1-n4-s1,1,4,Johnny Boz,13.17,58.59,44,14318104,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r3-n3-s1,3,3,Persona Non Grata,22.46,97.32,24,14318105,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r5-n9-s1,5,9,Sparrow,14.83,15.01,21,14318106,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r6-n1-s4,6,1,Feared,6.48,15.01,218,14318107,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r4-n3-s4,4,3,Angie's Sister,5.27,14.35,212,14318108,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r1-n2-s3,1,2,Talakai,7.30,19.90,188,14318109,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r1-n1-s3,1,1,Currumbin Alley,7.44,20.29,184,14318110,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r5-n3-s4,5,3,Maryvale,4.76,12.96,169,14318111,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r2-n2-s3,2,2,The Beast,8.50,23.16,156,14318112,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r2-n1-s3,2,1,Castro,10.50,28.63,121,14318113,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r3-n6-s3,3,6,Lonnegan,10.79,29.41,118,14318114,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r6-n3-s3,6,3,Magurtz,11.15,30.38,113,14318115,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r8-n6-s3,8,6,Bonoyster,11.21,30.56,112,14318116,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r3-n12-s3,3,12,Burwood Road,11.59,31.59,108,14318117,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r4-n6-s3,4,6,King Larry,14.13,38.53,86,14318118,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r2-n10-s3,2,10,Woollen,14.69,40.06,82,14318119,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r5-n2-s3,5,2,Danny's Ocean,16.03,43.70,74,14318120,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r5-n3-s2,5,3,Maryvale,3.19,12.96,57,14318121,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r4-n3-s2,4,3,Angie's Sister,3.55,14.35,52,14318122,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r6-n1-s3,6,1,Feared,4.66,15.01,36,14318123,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r1-n1-s2,1,1,Currumbin Alley,5.40,20.29,32,14318124,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r1-n2-s2,1,2,Talakai,5.29,19.90,32,14318125,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r2-n2-s2,2,2,The Beast,6.20,23.16,28,14318126,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r2-n1-s2,2,1,Castro,7.76,28.63,22,14318127,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r3-n6-s2,3,6,Lonnegan,7.97,29.41,22,14318128,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r6-n3-s2,6,3,Magurtz,8.25,30.38,21,14318129,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r8-n6-s2,8,6,Bonoyster,8.31,30.56,21,14318130,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r3-n12-s2,3,12,Burwood Road,8.60,31.59,20,14318131,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r2-n10-s2,2,10,Woollen,11.04,40.06,16,14318132,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r4-n6-s2,4,6,King Larry,10.60,38.53,16,14318133,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r6-n1-s2,6,1,Feared,4.00,15.01,16,14318134,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r8-n8-s2,8,8,Honey Slider,11.68,15.01,15,14318135,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r5-n2-s2,5,2,Danny's Ocean,12.10,43.70,14,14318136,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r4-n2-s2,4,2,Prince Of Sepang,13.41,48.19,12,14318137,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r5-n3-s3,5,3,Maryvale,4.00,12.96,12,14318138,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r6-n4-s2,6,4,Mega Pixel,14.41,51.64,12,14318139,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r8-n5-s2,8,5,Torendosetta,15.09,53.91,12,14318140,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r1-n4-s2,1,4,Johnny Boz,16.46,58.59,10,14318141,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r4-n3-s3,4,3,Angie's Sister,4.00,14.35,10,14318142,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r3-n3-s2,3,3,Persona Non Grata,28.08,97.32,6,14318143,Notification has been scheduled.
