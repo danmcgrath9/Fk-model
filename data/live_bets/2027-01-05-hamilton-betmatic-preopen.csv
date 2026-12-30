@@ -1,0 +1,56 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2027-01-05,Hamilton,1,,6,All Moonlite,WIN,6.17,29.92,1.72,86,1 of 3,1.72u,4.99,
+2027-01-05,Hamilton,1,,6,All Moonlite,WIN,7.71,29.92,0.48,24,2 of 3,2.20u,4.99,
+2027-01-05,Hamilton,1,,6,All Moonlite,WIN,10.98,29.92,2.20,110,3 of 3,4.40u,4.99,opens $10.98+ (2.2x ours): stake doubled
+2027-01-05,Hamilton,1,,5,Soaring Legend,WIN,2.16,11.58,5.74,287,1 of 4,5.74u,1.93,opens under $4: edge 1.15
+2027-01-05,Hamilton,1,,5,Soaring Legend,WIN,2.70,11.58,1.51,76,2 of 4,7.25u,1.93,opens under $4: edge 1.15
+2027-01-05,Hamilton,1,,5,Soaring Legend,WIN,4.00,11.58,0.29,14,3 of 4,7.54u,1.93,
+2027-01-05,Hamilton,1,,5,Soaring Legend,WIN,4.25,11.58,2.46,123,4 of 4,10.00u,1.93,opens $4.25+ (2.2x ours): stake doubled
+2027-01-05,Hamilton,1,,4,Water Mill,WIN,12.53,58.68,0.79,40,1 of 2,0.79u,9.78,
+2027-01-05,Hamilton,1,,4,Water Mill,WIN,15.66,58.68,0.23,12,2 of 2,1.02u,9.78,
+2027-01-05,Hamilton,2,,1,Blindato,WIN,8.74,41.63,1.17,58,1 of 3,1.17u,6.94,
+2027-01-05,Hamilton,2,,1,Blindato,WIN,10.93,41.63,0.33,16,2 of 3,1.50u,6.94,
+2027-01-05,Hamilton,2,,1,Blindato,WIN,15.27,41.63,1.50,75,3 of 3,3.00u,6.94,opens $15.27+ (2.2x ours): stake doubled
+2027-01-05,Hamilton,2,,7,Initial Moment,WIN,8.08,38.63,1.27,64,1 of 3,1.27u,6.44,
+2027-01-05,Hamilton,2,,7,Initial Moment,WIN,10.10,38.63,0.37,18,2 of 3,1.64u,6.44,
+2027-01-05,Hamilton,2,,7,Initial Moment,WIN,14.17,38.63,1.64,82,3 of 3,3.28u,6.44,opens $14.17+ (2.2x ours): stake doubled
+2027-01-05,Hamilton,2,,3,My Uncle Did It,WIN,4.73,23.23,2.35,118,1 of 3,2.35u,3.87,
+2027-01-05,Hamilton,2,,3,My Uncle Did It,WIN,5.91,23.23,0.63,32,2 of 3,2.98u,3.87,
+2027-01-05,Hamilton,2,,3,My Uncle Did It,WIN,8.52,23.23,2.98,149,3 of 3,5.96u,3.87,opens $8.52+ (2.2x ours): stake doubled
+2027-01-05,Hamilton,3,,2,Parak,WIN,28.90,129.90,0.33,16,1 of 2,0.33u,21.65,
+2027-01-05,Hamilton,3,,2,Parak,WIN,36.12,129.90,0.10,5,2 of 2,0.43u,21.65,
+2027-01-05,Hamilton,4,,9,Elusive Trinity,WIN,13.55,63.18,0.73,36,1 of 2,0.73u,10.53,
+2027-01-05,Hamilton,4,,9,Elusive Trinity,WIN,16.94,63.18,0.21,10,2 of 2,0.94u,10.53,
+2027-01-05,Hamilton,4,,6,Toronado Prince,WIN,10.16,48.08,0.99,50,1 of 2,0.99u,8.01,
+2027-01-05,Hamilton,4,,6,Toronado Prince,WIN,12.70,48.08,0.29,14,2 of 2,1.28u,8.01,
+2027-01-05,Hamilton,4,,14,Vanara Princess,WIN,6.97,33.60,1.50,75,1 of 3,1.50u,5.60,
+2027-01-05,Hamilton,4,,14,Vanara Princess,WIN,8.71,33.60,0.42,21,2 of 3,1.92u,5.60,
+2027-01-05,Hamilton,4,,14,Vanara Princess,WIN,12.32,33.60,1.92,96,3 of 3,3.84u,5.60,opens $12.32+ (2.2x ours): stake doubled
+2027-01-05,Hamilton,5,,1,French Navy,WIN,8.98,42.75,1.13,56,1 of 3,1.13u,7.13,
+2027-01-05,Hamilton,5,,1,French Navy,WIN,11.23,42.75,0.33,16,2 of 3,1.46u,7.13,
+2027-01-05,Hamilton,5,,1,French Navy,WIN,15.68,42.75,1.46,73,3 of 3,2.92u,7.13,opens $15.68+ (2.2x ours): stake doubled
+2027-01-05,Hamilton,5,,2,Skydream,WIN,3.90,20.35,2.51,125,1 of 4,2.51u,3.39,opens under $4: edge 1.15
+2027-01-05,Hamilton,5,,2,Skydream,WIN,4.12,20.35,0.29,14,2 of 4,2.80u,3.39,
+2027-01-05,Hamilton,5,,2,Skydream,WIN,5.15,20.35,0.72,36,3 of 4,3.52u,3.39,
+2027-01-05,Hamilton,5,,2,Skydream,WIN,7.47,20.35,3.52,176,4 of 4,7.04u,3.39,opens $7.47+ (2.2x ours): stake doubled
+2027-01-05,Hamilton,5,,4,The Cellist,WIN,2.98,15.74,3.58,179,1 of 4,3.58u,2.62,opens under $4: edge 1.15
+2027-01-05,Hamilton,5,,4,The Cellist,WIN,3.73,15.74,1.09,55,2 of 4,4.67u,2.62,opens under $4: edge 1.15
+2027-01-05,Hamilton,5,,4,The Cellist,WIN,4.00,15.74,0.22,11,3 of 4,4.89u,2.62,
+2027-01-05,Hamilton,5,,4,The Cellist,WIN,5.78,15.74,4.89,244,4 of 4,9.78u,2.62,opens $5.78+ (2.2x ours): stake doubled
+2027-01-05,Hamilton,6,,7,Dobkins,WIN,4.80,23.54,2.32,116,1 of 3,2.32u,3.92,
+2027-01-05,Hamilton,6,,7,Dobkins,WIN,6.00,23.54,0.62,31,2 of 3,2.94u,3.92,
+2027-01-05,Hamilton,6,,7,Dobkins,WIN,8.64,23.54,2.94,147,3 of 3,5.88u,3.92,opens $8.64+ (2.2x ours): stake doubled
+2027-01-05,Hamilton,6,,8,Mosquito Award,WIN,7.70,36.92,1.34,67,1 of 3,1.34u,6.15,
+2027-01-05,Hamilton,6,,8,Mosquito Award,WIN,9.62,36.92,0.38,19,2 of 3,1.72u,6.15,
+2027-01-05,Hamilton,6,,8,Mosquito Award,WIN,13.54,36.92,1.72,86,3 of 3,3.44u,6.15,opens $13.54+ (2.2x ours): stake doubled
+2027-01-05,Hamilton,6,,4,Short Reply,WIN,12.23,57.31,0.81,40,1 of 2,0.81u,9.55,
+2027-01-05,Hamilton,6,,4,Short Reply,WIN,15.29,57.31,0.24,12,2 of 2,1.05u,9.55,
+2027-01-05,Hamilton,7,,6,Becauseyou're Mine,WIN,3.40,17.89,2.97,148,1 of 4,2.97u,2.98,opens under $4: edge 1.15
+2027-01-05,Hamilton,7,,6,Becauseyou're Mine,WIN,4.00,17.89,0.35,18,2 of 4,3.32u,2.98,
+2027-01-05,Hamilton,7,,6,Becauseyou're Mine,WIN,4.50,17.89,0.82,41,3 of 4,4.14u,2.98,
+2027-01-05,Hamilton,7,,6,Becauseyou're Mine,WIN,6.57,17.89,4.14,207,4 of 4,8.28u,2.98,opens $6.57+ (2.2x ours): stake doubled
+2027-01-05,Hamilton,7,,13,Pentonville Road,WIN,14.72,68.40,0.66,33,1 of 2,0.66u,11.40,
+2027-01-05,Hamilton,7,,13,Pentonville Road,WIN,18.40,68.40,0.20,10,2 of 2,0.86u,11.40,
+2027-01-05,Hamilton,7,,8,Tommyess,WIN,7.11,34.24,1.47,74,1 of 3,1.47u,5.71,
+2027-01-05,Hamilton,7,,8,Tommyess,WIN,8.89,34.24,0.41,20,2 of 3,1.88u,5.71,
+2027-01-05,Hamilton,7,,8,Tommyess,WIN,12.56,34.24,1.88,94,3 of 3,3.76u,5.71,opens $12.56+ (2.2x ours): stake doubled

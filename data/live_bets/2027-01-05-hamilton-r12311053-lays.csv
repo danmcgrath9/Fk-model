@@ -1,0 +1,66 @@
+race,horse,ours,lay_if_bsp_at_least,lay_if_bsp_at_most,price_now,note,band
+1,Soaring Legend,1.93,8.00,12,0,,8-12
+1,Soaring Legend,1.93,15.00,40,0,,15-40
+1,All Moonlite,4.99,8.00,12,0,,8-12
+1,All Moonlite,4.99,15.00,40,0,,15-40
+1,Water Mill,9.78,15.00,40,0,,15-40
+1,He's On Song,16.65,24.97,40,0,,15-40
+2,My Uncle Did It,3.87,8.00,12,0,,8-12
+2,My Uncle Did It,3.87,15.00,40,0,,15-40
+2,Initial Moment,6.44,10.30,12,0,,8-12
+2,Initial Moment,6.44,15.00,40,0,,15-40
+2,Blindato,6.94,11.10,12,0,,8-12
+2,Blindato,6.94,15.00,40,0,,15-40
+2,Dirty Robber,7.80,15.00,40,0,,15-40
+2,Hexed,8.86,15.00,40,0,,15-40
+2,Pianta,12.44,18.66,40,0,,15-40
+2,The Kings Gospel,15.59,23.39,40,0,,15-40
+3,Freijah,4.48,8.00,12,0,first starter: excluded,8-12
+3,Freijah,4.48,15.00,40,0,first starter: excluded,15-40
+3,The Botany Frog,4.56,8.00,12,0,,8-12
+3,The Botany Frog,4.56,15.00,40,0,,15-40
+3,Patrol Leader,6.57,10.51,12,0,first starter: excluded,8-12
+3,Patrol Leader,6.57,15.00,40,0,first starter: excluded,15-40
+3,Eagles Whisper,8.64,15.00,40,0,first starter: excluded,15-40
+3,Just Like Jagger,9.35,15.00,40,0,,15-40
+3,Parak,21.65,32.47,40,0,,15-40
+3,Redfern Express,23.19,34.79,40,0,first starter: excluded,15-40
+4,Aerostatique,3.03,8.00,12,0,,8-12
+4,Aerostatique,3.03,15.00,40,0,,15-40
+4,Vanara Princess,5.60,8.96,12,0,,8-12
+4,Vanara Princess,5.60,15.00,40,0,,15-40
+4,Toronado Prince,8.01,15.00,40,0,,15-40
+4,Rural Estate,9.30,15.00,40,0,first starter: excluded,15-40
+4,Elusive Trinity,10.53,15.80,40,0,,15-40
+4,Full Of Knowledge,19.46,29.18,40,0,,15-40
+4,Malawi Man,25.03,37.55,40,0,,15-40
+5,The Cellist,2.62,8.00,12,0,,8-12
+5,The Cellist,2.62,15.00,40,0,,15-40
+5,Skydream,3.39,8.00,12,0,,8-12
+5,Skydream,3.39,15.00,40,0,,15-40
+5,French Navy,7.13,11.40,12,0,,8-12
+5,French Navy,7.13,15.00,40,0,,15-40
+5,Two Sigma,7.99,15.00,40,0,,15-40
+6,Dobkins,3.92,8.00,12,0,,8-12
+6,Dobkins,3.92,15.00,40,0,,15-40
+6,Mosquito Award,6.15,9.84,12,0,,8-12
+6,Mosquito Award,6.15,15.00,40,0,,15-40
+6,Short Reply,9.55,15.00,40,0,,15-40
+6,Tauri,10.71,16.07,40,0,,15-40
+6,Back Up Barbie,11.76,17.63,40,0,,15-40
+6,Hiney's Bar,12.26,18.40,40,0,,15-40
+6,Diamond War,15.33,23.00,40,0,,15-40
+6,Power Cable,21.41,32.12,40,0,,15-40
+6,Jet Jitsu,22.11,33.17,40,0,,15-40
+6,Charlecote Mill,25.25,37.88,40,0,,15-40
+7,Becauseyou're Mine,2.98,8.00,12,0,,8-12
+7,Becauseyou're Mine,2.98,15.00,40,0,,15-40
+7,Tommyess,5.71,9.13,12,0,,8-12
+7,Tommyess,5.71,15.00,40,0,,15-40
+7,Pentonville Road,11.40,17.10,40,0,,15-40
+7,I'm Helro,15.84,23.76,40,0,,15-40
+7,Edges Diamond,16.03,24.05,40,0,,15-40
+7,Mallee Gold,22.30,33.45,40,0,,15-40
+7,Menzies Creek,22.72,34.08,40,0,,15-40
+7,Sacred Fort,24.01,36.01,40,0,,15-40
+7,Plenty Of Grunt,25.12,37.68,40,0,,15-40

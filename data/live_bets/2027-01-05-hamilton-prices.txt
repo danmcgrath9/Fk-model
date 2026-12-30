@@ -1,0 +1,89 @@
+# Hamilton Tue 5 Jan, official going, final fields; no market yet; PROVISIONAL: 22 runners without a rider
+1, All Moonlite, 0, 0
+1, Money Wheel, 0, 0
+1, No Need For Tears, 0, 0
+1, Cowarrie, 0, 0
+1, Iskadeel, 0, 0
+1, He's On Song, 0, 0
+1, Hopkins Star, 0, 0
+1, Imminent Touch, 0, 0
+1, Oda Mae, 0, 0
+1, Reward Drawer, 0, 0
+1, Ideas Galore, 0, 0
+1, Water Mill, 0, 0
+1, Soaring Legend, 0, 0
+2, The Kings Gospel, 0, 0
+2, Pianta, 0, 0
+2, Initial Moment, 0, 0
+2, Chaussette, 0, 0
+2, Tulchan, 0, 0
+2, Dirty Robber, 0, 0
+2, My Uncle Did It, 0, 0
+2, Blindato, 0, 0
+2, Hexed, 0, 0
+3, Just Like Jagger, 0, 0
+3, Juno's Song, 0, 0
+3, The Botany Frog, 0, 0
+3, Parak, 0, 0
+3, Total Love, 0, 0
+3, Paycheck, 0, 0
+3, Madam Madja, 0, 0
+3, Eagles Whisper, 0, 0
+3, Redfern Express, 0, 0
+3, Doubt Defied, 0, 0
+3, Unstirred, 0, 0
+3, Patrol Leader, 0, 0
+3, Bruceismyname, 0, 0
+3, Pitlochry, SCR
+3, Freijah, 0, 0
+4, Blues Jazz, 0, 0
+4, Rebel Storm, 0, 0
+4, Malawi Man, 0, 0
+4, Copper Glow, 0, 0
+4, Jax Gold, 0, 0
+4, Full Of Knowledge, 0, 0
+4, Elusive Trinity, 0, 0
+4, Toronado Prince, 0, 0
+4, Mercer Island, 0, 0
+4, Aerostatique, 0, 0
+4, Say You Say Me, 0, 0
+4, Barbielicious, 0, 0
+4, Rural Estate, 0, 0
+4, Vanara Princess, 0, 0
+5, Alblazer, 0, 0
+5, Spanish Snitzel, 0, 0
+5, They Call Me Dusty, 0, 0
+5, Miss Xtravaganza, 0, 0
+5, French Navy, 0, 0
+5, First Return, 0, 0
+5, Two Sigma, 0, 0
+5, Skydream, 0, 0
+5, The Cellist, 0, 0
+6, Bomber's Kiss, 0, 0
+6, Jet Jitsu, 0, 0
+6, Power Cable, 0, 0
+6, Count Of Anjou, 0, 0
+6, Diamond War, 0, 0
+6, Kilmister, 0, 0
+6, Short Reply, 0, 0
+6, Tauri, 0, 0
+6, Dobkins, 0, 0
+6, Mosquito Award, 0, 0
+6, Back Up Barbie, 0, 0
+6, Charlecote Mill, 0, 0
+6, Hiney's Bar, 0, 0
+7, Prince Sonic, 0, 0
+7, Yoomee Wonder, SCR
+7, Edges Diamond, 0, 0
+7, I'm Helro, 0, 0
+7, Tommyess, 0, 0
+7, Becauseyou're Mine, 0, 0
+7, Mallee Gold, 0, 0
+7, Plenty Of Grunt, 0, 0
+7, Pentonville Road, 0, 0
+7, Wash Ya Mouth Out, 0, 0
+7, Sacred Fort, 0, 0
+7, Noubentekh, 0, 0
+7, Kilcarn, 0, 0
+7, Menzies Creek, 0, 0
+7, Pare Brise, 0, 0
