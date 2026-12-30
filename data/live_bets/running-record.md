@@ -381,12 +381,12 @@ From data/live_bets/rule-tracker.csv (research/form_gbm/track_rules.py; run it b
 |---|---|---|
 | Lay $15-$40, BSP >= 1.5x ours (current, failing live) | +6.44u (7 bets, 0 won) | -74.89u (742 bets, 34 won) |
 | Lay $8-$12, BSP >= 1.6x ours (current) | +0.92u (1 bets, 0 won) | -26.07u (134 bets, 15 won) |
-| Back $3-$5, firmed 1.5x from open | - | +9.86u (224 bets, 63 won) |
-| Back $4-$7, firmed 1.5x from open | - | +72.30u (256 bets, 66 won) |
+| Back $3-$5, firmed 1.5x from open | -1.00u (1 bets, 0 won) | +16.60u (239 bets, 69 won) |
+| Back $4-$7, firmed 1.5x from open | +6.86u (3 bets, 2 won) | +85.18u (278 bets, 73 won) |
 | Back $4-$7, ours >= 1.6x BSP (any runner) | -1.00u (1 bets, 0 won) | +35.44u (190 bets, 46 won) |
-| Lay $25-$40, drifted 2x from open | - | +82.99u (353 bets, 8 won) |
-| Lay $12-$15, drifted 1.25x from open | - | +53.96u (320 bets, 18 won) |
-| Lay $8-$12, firmed 1.5x from open | - | +70.11u (140 bets, 6 won) |
+| Lay $25-$40, drifted 2x from open | +3.68u (4 bets, 0 won) | +102.31u (374 bets, 8 won) |
+| Lay $12-$15, drifted 1.25x from open | +0.92u (1 bets, 0 won) | +66.84u (334 bets, 18 won) |
+| Lay $8-$12, firmed 1.5x from open | +0.92u (1 bets, 0 won) | +79.31u (150 bets, 6 won) |
 | Back BSP fav $4-$7, ours >= 1.6x BSP (current) | - | +17.24u (35 bets, 12 won) |
 | Lay $25-$40, BSP <= ours/1.6 | - | -9.54u (86 bets, 3 won) |
 
