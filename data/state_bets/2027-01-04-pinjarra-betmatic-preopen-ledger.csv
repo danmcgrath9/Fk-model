@@ -1,0 +1,66 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-04-pinjarra-r3-n5-s1,3,5,Arabian Charm,2.21,10.26,427,14320253,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r8-n3-s1,8,3,Dark Ambition,2.54,11.71,346,14320256,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r6-n4-s1,6,4,Razorcrest,4.28,18.30,196,14320259,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r7-n4-s1,7,4,Acorn,4.51,19.22,184,14320262,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r1-n2-s1,1,2,Superrific,4.82,20.46,170,14320266,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r2-n11-s1,2,11,Perfect Hit,5.36,22.63,150,14320269,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r2-n1-s1,2,1,Caught Looking,5.41,15.01,148,14320273,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r4-n5-s1,4,5,Auto Cruise,5.66,23.87,140,14320276,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r5-n7-s1,5,7,Stern Player,5.72,24.09,138,14320279,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r1-n11-s1,1,11,Right Ripper,6.64,27.75,117,14320282,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r4-n3-s1,4,3,Oly's Choice,6.68,27.93,116,14320285,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r2-n10-s1,2,10,Paradise Queen,7.12,29.67,108,14320289,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r4-n2-s1,4,2,Fast Flicker,7.57,15.01,100,14320292,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r6-n1-s1,6,1,Just Leroy,8.08,33.47,94,14320295,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r5-n8-s1,5,8,Ace Queen Suited,8.36,34.57,90,14320298,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r8-n7-s1,8,7,Excelindeed,8.76,36.14,86,14320302,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r5-n4-s1,5,4,Our Spiceman,9.04,37.23,82,14320305,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r6-n10-s1,6,10,Rising Fame,11.79,47.92,62,14320307,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r3-n3-s1,3,3,Can't Catch Me,12.17,49.41,60,14320310,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r1-n8-s1,1,8,Novalie,14.42,58.04,50,14320314,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r8-n4-s1,8,4,Elite Beau,14.79,59.49,48,14320317,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r7-n11-s1,7,11,Solar Crest,16.62,66.45,43,14320321,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r7-n2-s1,7,2,Sniper's Son,17.62,70.27,40,14320324,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r6-n4-s3,6,4,Razorcrest,6.72,18.30,222,14320327,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r7-n4-s3,7,4,Acorn,7.05,19.22,208,14320329,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r1-n2-s3,1,2,Superrific,7.51,20.46,193,14320330,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r2-n11-s3,2,11,Perfect Hit,8.30,22.63,171,14320331,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r2-n1-s3,2,1,Caught Looking,8.38,15.01,169,14320332,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r4-n5-s3,4,5,Auto Cruise,8.76,23.87,160,14320333,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r5-n7-s3,5,7,Stern Player,8.84,24.09,158,14320334,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r1-n11-s3,1,11,Right Ripper,10.18,27.75,134,14320335,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r4-n3-s3,4,3,Oly's Choice,10.25,27.93,133,14320337,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r2-n10-s3,2,10,Paradise Queen,10.88,29.67,124,14320338,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r4-n2-s3,4,2,Fast Flicker,11.54,15.01,116,14320339,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r6-n1-s3,6,1,Just Leroy,12.28,33.47,108,14320340,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r5-n8-s3,5,8,Ace Queen Suited,12.68,34.57,104,14320342,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r8-n3-s4,8,3,Dark Ambition,4.30,11.71,101,14320343,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r8-n7-s3,8,7,Excelindeed,13.26,36.14,99,14320345,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r5-n4-s3,5,4,Our Spiceman,13.66,37.23,96,14320347,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r6-n10-s3,6,10,Rising Fame,17.58,47.92,72,14320348,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r3-n5-s2,3,5,Arabian Charm,2.76,10.26,46,14320350,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r8-n3-s2,8,3,Dark Ambition,3.17,11.71,44,14320351,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r3-n5-s3,3,5,Arabian Charm,3.77,10.26,26,14320352,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r6-n4-s2,6,4,Razorcrest,5.35,18.30,26,14320353,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r7-n4-s2,7,4,Acorn,5.64,19.22,25,14320354,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r1-n2-s2,1,2,Superrific,6.03,20.46,23,14320355,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r2-n11-s2,2,11,Perfect Hit,6.70,22.63,22,14320356,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r2-n1-s2,2,1,Caught Looking,6.76,15.01,21,14320357,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r4-n5-s2,4,5,Auto Cruise,7.08,23.87,20,14320358,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r5-n7-s2,5,7,Stern Player,7.15,24.09,20,14320359,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r1-n11-s2,1,11,Right Ripper,8.30,27.75,18,14320360,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r4-n3-s2,4,3,Oly's Choice,8.35,27.93,17,14320361,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r2-n10-s2,2,10,Paradise Queen,8.90,29.67,16,14320363,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r4-n2-s2,4,2,Fast Flicker,9.46,15.01,16,14320364,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r5-n8-s2,5,8,Ace Queen Suited,10.45,34.57,14,14320366,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r6-n1-s2,6,1,Just Leroy,10.10,33.47,14,14320368,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r8-n7-s2,8,7,Excelindeed,10.95,36.14,14,14320369,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r5-n4-s2,5,4,Our Spiceman,11.30,37.23,13,14320371,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r3-n3-s2,3,3,Can't Catch Me,15.21,49.41,10,14320372,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r6-n10-s2,6,10,Rising Fame,14.74,47.92,10,14320373,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r1-n8-s2,1,8,Novalie,18.02,58.04,8,14320374,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r8-n3-s3,8,3,Dark Ambition,4.00,11.71,8,14320375,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r8-n4-s2,8,4,Elite Beau,18.49,59.49,8,14320376,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r7-n2-s2,7,2,Sniper's Son,22.03,70.27,7,14320377,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r7-n11-s2,7,11,Solar Crest,20.78,66.45,7,14320378,Notification has been scheduled.
