@@ -1,0 +1,54 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2027-01-02,Woolamai,1,,4,Another Pothole,WIN,2.68,13.57,4.88,244,1 of 4,4.88u,2.26,opens under $4: edge 1.15
+2027-01-02,Woolamai,1,,4,Another Pothole,WIN,3.35,13.57,1.10,55,2 of 4,5.98u,2.26,opens under $4: edge 1.15
+2027-01-02,Woolamai,1,,4,Another Pothole,WIN,4.00,13.57,0.23,12,3 of 4,6.21u,2.26,
+2027-01-02,Woolamai,1,,4,Another Pothole,WIN,4.98,13.57,3.79,190,4 of 4,10.00u,2.26,opens $4.98+ (2.2x ours): stake doubled
+2027-01-02,Woolamai,1,,3,Ghazi,WIN,8.07,36.77,1.47,74,1 of 3,1.47u,6.13,
+2027-01-02,Woolamai,1,,3,Ghazi,WIN,10.09,36.77,0.34,17,2 of 3,1.81u,6.13,
+2027-01-02,Woolamai,1,,3,Ghazi,WIN,13.49,36.77,1.81,90,3 of 3,3.62u,6.13,opens $13.49+ (2.2x ours): stake doubled
+2027-01-02,Woolamai,1,,6,Lady Of Alsace,WIN,10.53,47.34,1.10,55,1 of 3,1.10u,7.89,
+2027-01-02,Woolamai,1,,6,Lady Of Alsace,WIN,13.16,47.34,0.26,13,2 of 3,1.36u,7.89,
+2027-01-02,Woolamai,1,,6,Lady Of Alsace,WIN,17.36,47.34,1.36,68,3 of 3,2.72u,7.89,opens $17.36+ (2.2x ours): stake doubled
+2027-01-02,Woolamai,2,,3,Assertive Sway,WIN,18.62,81.44,0.60,30,1 of 2,0.60u,13.57,
+2027-01-02,Woolamai,2,,3,Assertive Sway,WIN,23.28,81.44,0.15,8,2 of 2,0.75u,13.57,
+2027-01-02,Woolamai,2,,7,Passio,WIN,1.89,9.73,8.41,420,1 of 3,8.41u,1.62,opens under $4: edge 1.15
+2027-01-02,Woolamai,2,,7,Passio,WIN,2.36,9.73,1.44,72,2 of 3,9.85u,1.62,opens under $4: edge 1.15
+2027-01-02,Woolamai,2,,7,Passio,WIN,3.57,9.73,0.15,8,3 of 3,10.00u,1.62,opens under $4: edge 1.15; opens $3.57+ (2.2x ours): stake doubled
+2027-01-02,Woolamai,2,,8,Princess Virginia,WIN,8.87,15.01,1.33,66,1 of 3,1.33u,6.70,EARLY: $15 or shorter only
+2027-01-02,Woolamai,2,,8,Princess Virginia,WIN,11.09,15.01,0.31,16,2 of 3,1.64u,6.70,EARLY: $15 or shorter only
+2027-01-02,Woolamai,2,,8,Princess Virginia,WIN,14.75,15.01,1.64,82,3 of 3,3.28u,6.70,EARLY: $15 or shorter only; opens $14.75+ (2.2x ours): stake doubled
+2027-01-02,Woolamai,3,,2,Flower Gallery,WIN,7.79,35.54,1.53,76,1 of 3,1.53u,5.92,
+2027-01-02,Woolamai,3,,2,Flower Gallery,WIN,9.74,35.54,0.36,18,2 of 3,1.89u,5.92,
+2027-01-02,Woolamai,3,,2,Flower Gallery,WIN,13.04,35.54,1.89,94,3 of 3,3.78u,5.92,opens $13.04+ (2.2x ours): stake doubled
+2027-01-02,Woolamai,3,,7,Here's To Jane,WIN,3.88,19.31,2.97,148,1 of 4,2.97u,3.22,opens under $4: edge 1.15
+2027-01-02,Woolamai,3,,7,Here's To Jane,WIN,4.10,19.31,0.27,14,2 of 4,3.24u,3.22,
+2027-01-02,Woolamai,3,,7,Here's To Jane,WIN,5.12,19.31,0.67,34,3 of 4,3.91u,3.22,
+2027-01-02,Woolamai,3,,7,Here's To Jane,WIN,7.08,19.31,3.91,196,4 of 4,7.82u,3.22,opens $7.08+ (2.2x ours): stake doubled
+2027-01-02,Woolamai,3,,6,Tartan Queen,WIN,10.39,46.76,1.12,56,1 of 3,1.12u,7.79,
+2027-01-02,Woolamai,3,,6,Tartan Queen,WIN,12.99,46.76,0.26,13,2 of 3,1.38u,7.79,
+2027-01-02,Woolamai,3,,6,Tartan Queen,WIN,17.15,46.76,1.38,69,3 of 3,2.76u,7.79,opens $17.15+ (2.2x ours): stake doubled
+2027-01-02,Woolamai,4,,4,Peintre's Pride,WIN,13.23,58.84,0.86,43,1 of 2,0.86u,9.81,
+2027-01-02,Woolamai,4,,4,Peintre's Pride,WIN,16.54,58.84,0.21,10,2 of 2,1.07u,9.81,
+2027-01-02,Woolamai,4,,2,Podargoni,WIN,3.74,18.63,3.12,156,1 of 4,3.12u,3.11,opens under $4: edge 1.15
+2027-01-02,Woolamai,4,,2,Podargoni,WIN,4.00,18.63,0.28,14,2 of 4,3.40u,3.11,
+2027-01-02,Woolamai,4,,2,Podargoni,WIN,4.94,18.63,0.69,34,3 of 4,4.09u,3.11,
+2027-01-02,Woolamai,4,,2,Podargoni,WIN,6.84,18.63,4.09,204,4 of 4,8.18u,3.11,opens $6.84+ (2.2x ours): stake doubled
+2027-01-02,Woolamai,4,,10,Star Fortian,WIN,9.01,40.83,1.30,65,1 of 3,1.30u,6.80,
+2027-01-02,Woolamai,4,,10,Star Fortian,WIN,11.26,40.83,0.31,16,2 of 3,1.61u,6.80,
+2027-01-02,Woolamai,4,,10,Star Fortian,WIN,14.98,40.83,1.61,80,3 of 3,3.22u,6.80,opens $14.98+ (2.2x ours): stake doubled
+2027-01-02,Woolamai,5,,6,Aria Electra,WIN,11.59,51.86,0.99,50,1 of 2,0.99u,8.64,
+2027-01-02,Woolamai,5,,6,Aria Electra,WIN,14.49,51.86,0.24,12,2 of 2,1.23u,8.64,
+2027-01-02,Woolamai,5,,5,Kyokushin,WIN,11.26,50.47,1.02,51,1 of 2,1.02u,8.41,
+2027-01-02,Woolamai,5,,5,Kyokushin,WIN,14.07,50.47,0.25,12,2 of 2,1.27u,8.41,
+2027-01-02,Woolamai,5,,10,Moonlight Romance,WIN,5.52,25.61,2.27,114,1 of 3,2.27u,4.27,
+2027-01-02,Woolamai,5,,10,Moonlight Romance,WIN,6.90,25.61,0.50,25,2 of 3,2.77u,4.27,
+2027-01-02,Woolamai,5,,10,Moonlight Romance,WIN,9.40,25.61,2.77,138,3 of 3,5.54u,4.27,opens $9.40+ (2.2x ours): stake doubled
+2027-01-02,Woolamai,6,,3,Discobay,WIN,8.03,36.60,1.48,74,1 of 3,1.48u,6.10,
+2027-01-02,Woolamai,6,,3,Discobay,WIN,10.04,36.60,0.34,17,2 of 3,1.82u,6.10,
+2027-01-02,Woolamai,6,,3,Discobay,WIN,13.43,36.60,1.82,91,3 of 3,3.64u,6.10,opens $13.43+ (2.2x ours): stake doubled
+2027-01-02,Woolamai,6,,6,Shintaro Samurai,WIN,8.92,40.46,1.32,66,1 of 3,1.32u,6.74,
+2027-01-02,Woolamai,6,,6,Shintaro Samurai,WIN,11.15,40.46,0.30,15,2 of 3,1.62u,6.74,
+2027-01-02,Woolamai,6,,6,Shintaro Samurai,WIN,14.84,40.46,1.62,81,3 of 3,3.24u,6.74,opens $14.84+ (2.2x ours): stake doubled
+2027-01-02,Woolamai,6,,4,Zwasp,WIN,6.21,28.67,1.98,99,1 of 3,1.98u,4.78,
+2027-01-02,Woolamai,6,,4,Zwasp,WIN,7.76,28.67,0.44,22,2 of 3,2.42u,4.78,
+2027-01-02,Woolamai,6,,4,Zwasp,WIN,10.52,28.67,2.42,121,3 of 3,4.84u,4.78,opens $10.52+ (2.2x ours): stake doubled

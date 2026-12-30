@@ -1,0 +1,54 @@
+1|7|Mwamba|False|False
+1|3|Ghazi|False|False
+1|5|Bay Of Joy|False|False
+1|2|Doumo|False|False
+1|1|Billie Stardom|False|False
+1|6|Lady Of Alsace|False|False
+1|4|Another Pothole|False|False
+2|6|Mission Miss|False|False
+2|4|Cheeky Doll|False|False
+2|3|Assertive Sway|False|False
+2|1|Station Road|False|False
+2|2|The Dorkstar|False|False
+2|8|Princess Virginia|False|False
+2|5|Leelamon|False|False
+2|7|Passio|False|False
+3|1|Annoy'en One|False|False
+3|4|Bleuet De France|False|False
+3|7|Here's To Jane|False|False
+3|3|Up To Me|False|False
+3|2|Flower Gallery|False|False
+3|5|Powershare|False|False
+3|6|Tartan Queen|False|False
+4|7|Doctor Coto|False|False
+4|1|The Cruiser|False|False
+4|11|Emerald Court|True|False
+4|6|Midivani|False|False
+4|3|Italian Informant|False|False
+4|4|Peintre's Pride|False|False
+4|5|Artistic Dancer|False|False
+4|8|Belriah|False|False
+4|2|Podargoni|False|False
+4|9|Rock Glory|False|False
+4|10|Star Fortian|False|False
+5|2|Little Richie Turf|False|False
+5|9|Jenni Of Avalon|False|False
+5|3|Redwood Shadow|False|False
+5|7|Sacra|False|False
+5|12|Disclevaboy|True|False
+5|5|Kyokushin|False|False
+5|6|Aria Electra|False|False
+5|11|Downtown Man|True|False
+5|1|Russian Roni|False|False
+5|4|Shahin|False|False
+5|8|Scandoval|False|False
+5|10|Moonlight Romance|False|False
+6|7|Mrs Gossip|False|False
+6|5|Librarchy's Dancer|False|False
+6|3|Discobay|False|False
+6|8|Last Bus Home|False|False
+6|2|King Ben|False|False
+6|6|Shintaro Samurai|False|False
+6|4|Zwasp|False|False
+6|9|Maristela|False|False
+6|1|Ashen Knight|False|False

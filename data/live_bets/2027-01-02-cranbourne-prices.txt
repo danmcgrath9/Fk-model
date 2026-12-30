@@ -1,0 +1,91 @@
+# Cranbourne Sat 2 Jan, official going, final fields; no market yet; PROVISIONAL: 23 runners without a rider
+1, Prestige Valley, 0, 0
+1, Gallantry, 0, 0
+1, Qubit, 0, 0
+1, Excelamidas, 0, 0
+1, Hanseatic Lady, 0, 0
+1, King Bruno, 0, 0
+1, Cheeky Chic Sheikh, 0, 0
+1, Slipp Inn, 0, 0
+1, Around The Marx, 0, 0
+1, Roses For Rita, 0, 0
+2, Banned Witness, 0, 0
+2, Magnoliah, 0, 0
+2, The Secret, SCR
+2, Luminaza, 0, 0
+2, What About Junior, SCR
+2, Hellica, SCR
+2, Prestige Maddy, 0, 0
+2, Moz, 0, 0
+2, Senor Moonlight, 0, 0
+2, Peiriant, 0, 0
+2, Midday Blaze, 0, 0
+2, Vespers, 0, 0
+2, Merivoitto, 0, 0
+2, Chalamet, SCR
+2, Joking, 0, 0
+2, Bettylou Who, 0, 0
+3, On My Own, 0, 0
+3, Duke Of Oman, SCR
+3, Immortal Diva, SCR
+3, Earthstone, 0, 0
+3, Big Fin, 0, 0
+3, Blue Jeans Talk, 0, 0
+3, Ciao Time, 0, 0
+3, Aronow, 0, 0
+3, Lethal Harry, 0, 0
+3, Mr Mortal, 0, 0
+3, Ricky Stanicky, SCR
+3, Supirouette, 0, 0
+3, Roar Talent, 0, 0
+3, King Kelly, 0, 0
+3, Peachy Keen, SCR
+4, Kamchatka, SCR
+4, Octrain, 0, 0
+4, Helluva Barty, 0, 0
+4, Shadow Black, 0, 0
+4, Statice, 0, 0
+4, Bronco Revolution, 0, 0
+4, Stahnado, 0, 0
+4, Regal Vanguard, 0, 0
+4, Jack The Judge, 0, 0
+4, Pacific Chill, 0, 0
+4, Fox Phire, 0, 0
+4, Queen's English, SCR
+4, Relinquishing, 0, 0
+5, Danerich Dan, 0, 0
+5, Illuminance, 0, 0
+5, Tight Grip, 0, 0
+5, Alpine Fox, 0, 0
+5, Vaderlee, 0, 0
+5, Heidi Dancer, 0, 0
+5, Radical Dude, 0, 0
+5, Impending War, 0, 0
+5, Very Torquee, 0, 0
+5, Catch It Kiss It, 0, 0
+5, Divine Bellini, 0, 0
+6, Moose Jaw, 0, 0
+6, Count Of Toulouse, 0, 0
+6, Sinister Sauce, 0, 0
+6, Good Lordy Me, 0, 0
+6, Wondering Spirit, 0, 0
+6, Darn Hot Miss, 0, 0
+6, Hook 'n' Spur, 0, 0
+6, Watt On Earth, 0, 0
+6, Brickendon, 0, 0
+6, Xtra Stylish, 0, 0
+6, Dissident Woods, 0, 0
+7, Hola Amigos, 0, 0
+7, Gracious Diva, SCR
+7, Annabelle Sunshine, 0, 0
+7, Lots Of Time, 0, 0
+7, Mislight, 0, 0
+7, Al Prancer, 0, 0
+7, Emanating, 0, 0
+7, Noble Work, 0, 0
+7, True Spirit, 0, 0
+7, Lady Of Lubeck, 0, 0
+7, Fanfire, SCR
+7, Frewdamoss, 0, 0
+7, Briar Island, 0, 0
+7, Extreme Turbo, 0, 0

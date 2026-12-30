@@ -1,0 +1,90 @@
+1|6|Prestige Valley|False|False
+1|4|Gallantry|False|False
+1|7|Qubit|False|False
+1|3|Excelamidas|False|False
+1|8|Hanseatic Lady|False|False
+1|5|King Bruno|False|False
+1|2|Cheeky Chic Sheikh|False|False
+1|10|Slipp Inn|False|False
+1|1|Around The Marx|False|False
+1|9|Roses For Rita|False|False
+2|7|Banned Witness|False|False
+2|9|Magnoliah|False|False
+2|15|The Secret|True|False
+2|8|Luminaza|False|False
+2|14|What About Junior|True|False
+2|13|Hellica|True|False
+2|10|Prestige Maddy|False|False
+2|2|Moz|False|False
+2|4|Senor Moonlight|False|False
+2|3|Peiriant|False|False
+2|1|Midday Blaze|False|False
+2|11|Vespers|False|False
+2|6|Merivoitto|False|False
+2|16|Chalamet|True|False
+2|5|Joking|False|False
+2|12|Bettylou Who|False|False
+3|2|On My Own|False|False
+3|13|Duke Of Oman|True|False
+3|14|Immortal Diva|True|False
+3|9|Earthstone|False|False
+3|1|Big Fin|False|False
+3|10|Blue Jeans Talk|False|False
+3|4|Ciao Time|False|False
+3|3|Aronow|False|False
+3|6|Lethal Harry|False|False
+3|7|Mr Mortal|False|False
+3|12|Ricky Stanicky|True|False
+3|8|Supirouette|False|False
+3|11|Roar Talent|False|False
+3|5|King Kelly|False|False
+3|15|Peachy Keen|True|False
+4|12|Kamchatka|True|False
+4|1|Octrain|False|False
+4|2|Helluva Barty|False|False
+4|11|Shadow Black|False|False
+4|8|Statice|False|False
+4|9|Bronco Revolution|False|False
+4|5|Stahnado|False|False
+4|3|Regal Vanguard|False|False
+4|4|Jack The Judge|False|False
+4|7|Pacific Chill|False|False
+4|10|Fox Phire|False|False
+4|13|Queen's English|True|False
+4|6|Relinquishing|False|False
+5|11|Danerich Dan|False|False
+5|4|Illuminance|False|False
+5|9|Tight Grip|False|False
+5|5|Alpine Fox|False|False
+5|6|Vaderlee|False|False
+5|3|Heidi Dancer|False|False
+5|2|Radical Dude|False|False
+5|1|Impending War|False|False
+5|7|Very Torquee|False|False
+5|10|Catch It Kiss It|False|False
+5|8|Divine Bellini|False|False
+6|11|Moose Jaw|False|False
+6|8|Count Of Toulouse|False|False
+6|4|Sinister Sauce|False|False
+6|10|Good Lordy Me|False|False
+6|6|Wondering Spirit|False|False
+6|9|Darn Hot Miss|False|False
+6|3|Hook 'n' Spur|False|False
+6|5|Watt On Earth|False|False
+6|1|Brickendon|False|False
+6|7|Xtra Stylish|False|False
+6|2|Dissident Woods|False|False
+7|1|Hola Amigos|False|False
+7|13|Gracious Diva|True|False
+7|6|Annabelle Sunshine|False|False
+7|5|Lots Of Time|False|False
+7|9|Mislight|False|False
+7|2|Al Prancer|False|False
+7|11|Emanating|False|False
+7|4|Noble Work|False|False
+7|10|True Spirit|False|False
+7|8|Lady Of Lubeck|False|False
+7|14|Fanfire|True|False
+7|12|Frewdamoss|False|False
+7|7|Briar Island|False|False
+7|3|Extreme Turbo|False|False
