@@ -1,0 +1,6 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-03-moe-r5-n3-s1,5,3,Can't Be Reel,4.84,22.60,132,14317955,Notification has been scheduled.
+fk-2027-01-03-moe-r5-n2-s1,5,2,Bemm River,12.30,54.88,46,14317973,Notification has been scheduled.
+fk-2027-01-03-moe-r5-n3-s3,5,3,Can't Be Reel,8.29,22.60,161,14317979,Notification has been scheduled.
+fk-2027-01-03-moe-r5-n3-s2,5,3,Can't Be Reel,6.05,22.60,28,14317998,Notification has been scheduled.
+fk-2027-01-03-moe-r5-n2-s2,5,2,Bemm River,15.38,54.88,11,14318021,Notification has been scheduled.
