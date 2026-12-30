@@ -30,6 +30,9 @@ def main(bf, bw_dir, label):
         if n == "with SA":
             sa, mg = load_sa(td, bw); with_sa(sa, mg)
         m = bw_paper.Paper(bw, last.date() + timedelta(days=1), td, rq, load_bf(bf)); x = m.price(m.te.assign(p_model=m.chances(m.te))); T[n] = x[x.state.astype(str).eq("SA")].copy()
+        import hashlib; h = lambda a: hashlib.md5(np.round(np.asarray(a, float), 9).tobytes()).hexdigest()[:8]; z = m.te.sort_values(["race", "number"])
+        print(f"{n}: fingerprints: rows {h(pd.util.hash_pandas_object(z[KEY].astype(str), index=False).to_numpy() % 10**6)}, inputs {h(z[m.X].apply(pd.to_numeric, errors='coerce'))}, trees {h(m.chances(z))}; "
+              f"SA timed, ours alone {ll(*(lambda q: (q.p_model, q))(T[n][T[n].covered.astype(bool)])):.4f}, with TAB at the shared weights {ll(*(lambda q: (q.p_s2, q))(T[n][T[n].covered.astype(bool)])):.4f}", flush=True)
     c = T["with SA"]; i = c.covered.astype(bool); c.loc[i, "p_s2"] = np.asarray(apply2(c[i], *W)); timed = set(c[i].race); late = bw_scr.read(bw_dir, TEST_START[:7])
     print(f"\n# {label}: SA's sectionals on SA's races only, paper\n\nBetwatch to {last:%Y-%m-%d}; SA's tables to {sa.date.max():%Y-%m-%d}\n\n| races | version | races, timed | log loss (TAB first) | edge | bets, winners | units | ROI | worth at TAB's last |\n|---|---|---|---|---|---|---|---|---|")
     for g, f in (("2026 to 30 Dec (check)", lambda d: d.date < START), ("from 31 Dec 2026 (new)", lambda d: d.date >= START)):
