@@ -60,3 +60,5 @@ runners", or does it sit on the page it first loaded? Can it reload after 2 seco
   bot 9:54:03, first price 9:54:11, accepted 9:54:27.
 - **Randwick R6 (Sat 2 Jan), opened Wed 30 Dec 12:26pm:** all four Cardamom orders were skipped once at 12:26:08 to 12:26:09 for the account balance and never tried again, though the account was topped up about two minutes later. Ask: does a skipped order get another try once the account is funded, and how long after a deposit does BetMatic see it?
 - **Ascot R10 (Sun 3 Jan), opened Wed 30 Dec:** Westbound fired 13:08:10, reached the bot 13:08:15, priced 13:08:22, accepted 13:08:31 (21 seconds, $240 in full).
+- **Gilgandra R4 King Larry (Sun 3 Jan), opened Wed 30 Dec:** fired 13:20:44, reached the bot 13:20:50, page blank to 13:20:52, $15 seen 13:20:54, in review 13:20:55, not accepted 13:21:02 (TAB was moving it: $11, then $10). The $16 step went on at $11 at 13:21:01.
+- **Randwick R2 (Sat 2 Jan), opened Wed 30 Dec about 13:20pm:** Overzone in review 13:20:08, accepted 13:20:14 at $5.50; Shortcut was $6.50 by the time it was read (first price $8).
