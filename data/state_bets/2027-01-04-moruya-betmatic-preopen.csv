@@ -1,64 +1,65 @@
 date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
-2027-01-04,Moruya,1,,1,Bosco,WIN,8.85,40.15,1.33,66,1 of 3,1.33u,6.69,
-2027-01-04,Moruya,1,,1,Bosco,WIN,11.06,40.15,0.31,16,2 of 3,1.64u,6.69,
-2027-01-04,Moruya,1,,1,Bosco,WIN,14.73,40.15,1.64,82,3 of 3,3.28u,6.69,opens $14.73+ (2.2x ours): stake doubled
-2027-01-04,Moruya,1,,8,Slay Queen,WIN,9.20,41.64,1.28,64,1 of 3,1.28u,6.94,
-2027-01-04,Moruya,1,,8,Slay Queen,WIN,11.50,41.64,0.29,14,2 of 3,1.57u,6.94,
-2027-01-04,Moruya,1,,8,Slay Queen,WIN,15.27,41.64,1.57,78,3 of 3,3.14u,6.94,opens $15.27+ (2.2x ours): stake doubled
-2027-01-04,Moruya,1,,6,Southern Grace,WIN,4.26,20.04,3.08,154,1 of 3,3.08u,3.34,
-2027-01-04,Moruya,1,,6,Southern Grace,WIN,5.32,20.04,0.65,32,2 of 3,3.73u,3.34,
-2027-01-04,Moruya,1,,6,Southern Grace,WIN,7.35,20.04,3.73,186,3 of 3,7.46u,3.34,opens $7.35+ (2.2x ours): stake doubled
-2027-01-04,Moruya,2,,12,Jenni Moo Moo,WIN,12.02,53.70,0.95,48,1 of 2,0.95u,8.95,
-2027-01-04,Moruya,2,,12,Jenni Moo Moo,WIN,15.02,53.70,0.23,12,2 of 2,1.18u,8.95,
-2027-01-04,Moruya,2,,8,Nightingale Lass,WIN,3.25,16.29,3.75,188,1 of 4,3.75u,2.71,opens under $4: edge 1.15
-2027-01-04,Moruya,2,,8,Nightingale Lass,WIN,4.00,16.29,0.33,16,2 of 4,4.08u,2.71,
-2027-01-04,Moruya,2,,8,Nightingale Lass,WIN,4.29,16.29,0.78,39,3 of 4,4.86u,2.71,
-2027-01-04,Moruya,2,,8,Nightingale Lass,WIN,5.98,16.29,4.86,243,4 of 4,9.72u,2.71,opens $5.98+ (2.2x ours): stake doubled
-2027-01-04,Moruya,2,,3,Rogue Nation,WIN,7.01,32.17,1.72,86,1 of 3,1.72u,5.36,
-2027-01-04,Moruya,2,,3,Rogue Nation,WIN,8.76,32.17,0.40,20,2 of 3,2.12u,5.36,
-2027-01-04,Moruya,2,,3,Rogue Nation,WIN,11.80,32.17,2.12,106,3 of 3,4.24u,5.36,opens $11.80+ (2.2x ours): stake doubled
-2027-01-04,Moruya,3,,8,Bourbon Queen,WIN,21.06,91.57,0.53,26,1 of 2,0.53u,15.26,
-2027-01-04,Moruya,3,,8,Bourbon Queen,WIN,26.32,91.57,0.13,6,2 of 2,0.66u,15.26,
-2027-01-04,Moruya,3,,3,Navajo Code,WIN,5.14,23.96,2.46,123,1 of 3,2.46u,3.99,
-2027-01-04,Moruya,3,,3,Navajo Code,WIN,6.42,23.96,0.54,27,2 of 3,3.00u,3.99,
-2027-01-04,Moruya,3,,3,Navajo Code,WIN,8.79,23.96,3.00,150,3 of 3,6.00u,3.99,opens $8.79+ (2.2x ours): stake doubled
-2027-01-04,Moruya,3,,2,Wear The Crown,WIN,5.49,25.50,2.28,114,1 of 3,2.28u,4.25,
-2027-01-04,Moruya,3,,2,Wear The Crown,WIN,6.86,25.50,0.50,25,2 of 3,2.78u,4.25,
-2027-01-04,Moruya,3,,2,Wear The Crown,WIN,9.35,25.50,2.78,139,3 of 3,5.56u,4.25,opens $9.35+ (2.2x ours): stake doubled
-2027-01-04,Moruya,4,,5,Ballet Noir,WIN,12.97,57.73,0.88,44,1 of 2,0.88u,9.62,
-2027-01-04,Moruya,4,,5,Ballet Noir,WIN,16.21,57.73,0.21,10,2 of 2,1.09u,9.62,
-2027-01-04,Moruya,4,,1,Dartanu,WIN,4.48,21.01,2.91,146,1 of 3,2.91u,3.50,
-2027-01-04,Moruya,4,,1,Dartanu,WIN,5.60,21.01,0.61,30,2 of 3,3.52u,3.50,
-2027-01-04,Moruya,4,,1,Dartanu,WIN,7.71,21.01,3.52,176,3 of 3,7.04u,3.50,opens $7.71+ (2.2x ours): stake doubled
-2027-01-04,Moruya,4,,10,Who's Cooking,WIN,7.58,15.01,1.58,79,1 of 3,1.58u,5.77,EARLY: $15 or shorter only
-2027-01-04,Moruya,4,,10,Who's Cooking,WIN,9.47,15.01,0.36,18,2 of 3,1.94u,5.77,EARLY: $15 or shorter only
-2027-01-04,Moruya,4,,10,Who's Cooking,WIN,12.70,15.01,1.94,97,3 of 3,3.88u,5.77,EARLY: $15 or shorter only; opens $12.70+ (2.2x ours): stake doubled
-2027-01-04,Moruya,5,,4,Ain't Seen Mars,WIN,9.65,43.60,1.21,60,1 of 3,1.21u,7.27,
-2027-01-04,Moruya,5,,4,Ain't Seen Mars,WIN,12.06,43.60,0.28,14,2 of 3,1.49u,7.27,
-2027-01-04,Moruya,5,,4,Ain't Seen Mars,WIN,15.99,43.60,1.49,74,3 of 3,2.98u,7.27,opens $15.99+ (2.2x ours): stake doubled
-2027-01-04,Moruya,5,,7,Restless Spirit,WIN,5.77,15.01,2.15,108,1 of 3,2.15u,4.46,EARLY: $15 or shorter only
-2027-01-04,Moruya,5,,7,Restless Spirit,WIN,7.21,15.01,0.48,24,2 of 3,2.63u,4.46,EARLY: $15 or shorter only
-2027-01-04,Moruya,5,,7,Restless Spirit,WIN,9.81,15.01,2.63,132,3 of 3,5.26u,4.46,EARLY: $15 or shorter only; opens $9.81+ (2.2x ours): stake doubled
-2027-01-04,Moruya,5,,3,Will The Thinker,WIN,5.82,26.92,2.14,107,1 of 3,2.14u,4.49,
-2027-01-04,Moruya,5,,3,Will The Thinker,WIN,7.28,26.92,0.47,24,2 of 3,2.61u,4.49,
-2027-01-04,Moruya,5,,3,Will The Thinker,WIN,9.88,26.92,2.61,130,3 of 3,5.22u,4.49,opens $9.88+ (2.2x ours): stake doubled
-2027-01-04,Moruya,6,,12,Atmospheric Rock,WIN,12.91,57.48,0.88,44,1 of 2,0.88u,9.58,
-2027-01-04,Moruya,6,,12,Atmospheric Rock,WIN,16.14,57.48,0.22,11,2 of 2,1.10u,9.58,
-2027-01-04,Moruya,6,,9,Dumebi,WIN,10.20,45.92,1.14,57,1 of 3,1.14u,7.65,
-2027-01-04,Moruya,6,,9,Dumebi,WIN,12.75,45.92,0.27,14,2 of 3,1.41u,7.65,
-2027-01-04,Moruya,6,,9,Dumebi,WIN,16.84,45.92,1.41,70,3 of 3,2.82u,7.65,opens $16.84+ (2.2x ours): stake doubled
-2027-01-04,Moruya,6,,5,Everido,WIN,11.45,15.01,1.01,50,1 of 1,1.01u,8.54,EARLY: $15 or shorter only
-2027-01-04,Moruya,7,,1,Graffiti Tycoon,WIN,2.58,13.09,5.16,258,1 of 4,5.16u,2.18,opens under $4: edge 1.15
-2027-01-04,Moruya,7,,1,Graffiti Tycoon,WIN,3.23,13.09,1.13,56,2 of 4,6.29u,2.18,opens under $4: edge 1.15
-2027-01-04,Moruya,7,,1,Graffiti Tycoon,WIN,4.00,13.09,0.23,12,3 of 4,6.52u,2.18,
-2027-01-04,Moruya,7,,1,Graffiti Tycoon,WIN,4.81,13.09,3.48,174,4 of 4,10.00u,2.18,opens $4.81+ (2.2x ours): stake doubled
-2027-01-04,Moruya,7,,5,Magical Moments,WIN,13.84,61.43,0.82,41,1 of 2,0.82u,10.24,
-2027-01-04,Moruya,7,,5,Magical Moments,WIN,17.30,61.43,0.20,10,2 of 2,1.02u,10.24,
-2027-01-04,Moruya,7,,8,Peleus,WIN,12.22,54.54,0.94,47,1 of 2,0.94u,9.09,
-2027-01-04,Moruya,7,,8,Peleus,WIN,15.28,54.54,0.22,11,2 of 2,1.16u,9.09,
-2027-01-04,Moruya,8,,8,Graynita,WIN,23.16,100.23,0.48,24,1 of 2,0.48u,16.70,
-2027-01-04,Moruya,8,,8,Graynita,WIN,28.95,100.23,0.12,6,2 of 2,0.60u,16.70,
-2027-01-04,Moruya,8,,5,Gunfighter Road,WIN,40.58,170.86,0.27,14,1 of 2,0.27u,28.48,
-2027-01-04,Moruya,8,,5,Gunfighter Road,WIN,50.72,170.86,0.07,4,2 of 2,0.34u,28.48,
-2027-01-04,Moruya,8,,1,Look Here,WIN,32.44,138.08,0.34,17,1 of 2,0.34u,23.01,
-2027-01-04,Moruya,8,,1,Look Here,WIN,40.55,138.08,0.08,4,2 of 2,0.42u,23.01,
+2027-01-04,Moruya,1,,1,Bosco,WIN,8.41,40.15,1.22,61,1 of 3,1.22u,6.69,
+2027-01-04,Moruya,1,,1,Bosco,WIN,10.51,40.15,0.35,18,2 of 3,1.57u,6.69,
+2027-01-04,Moruya,1,,1,Bosco,WIN,14.73,40.15,1.57,78,3 of 3,3.14u,6.69,opens $14.73+ (2.2x ours): stake doubled
+2027-01-04,Moruya,1,,8,Slay Queen,WIN,8.74,41.64,1.17,58,1 of 3,1.17u,6.94,
+2027-01-04,Moruya,1,,8,Slay Queen,WIN,10.93,41.64,0.33,16,2 of 3,1.50u,6.94,
+2027-01-04,Moruya,1,,8,Slay Queen,WIN,15.27,41.64,1.50,75,3 of 3,3.00u,6.94,opens $15.27+ (2.2x ours): stake doubled
+2027-01-04,Moruya,1,,6,Southern Grace,WIN,3.84,20.04,2.56,128,1 of 4,2.56u,3.34,opens under $4: edge 1.15
+2027-01-04,Moruya,1,,6,Southern Grace,WIN,4.05,20.04,0.28,14,2 of 4,2.84u,3.34,
+2027-01-04,Moruya,1,,6,Southern Grace,WIN,5.06,20.04,0.74,37,3 of 4,3.58u,3.34,
+2027-01-04,Moruya,1,,6,Southern Grace,WIN,7.35,20.04,3.58,179,4 of 4,7.16u,3.34,opens $7.35+ (2.2x ours): stake doubled
+2027-01-04,Moruya,2,,12,Jenni Moo Moo,WIN,11.42,53.70,0.87,44,1 of 2,0.87u,8.95,
+2027-01-04,Moruya,2,,12,Jenni Moo Moo,WIN,14.28,53.70,0.26,13,2 of 2,1.13u,8.95,
+2027-01-04,Moruya,2,,8,Nightingale Lass,WIN,3.08,16.29,3.38,169,1 of 4,3.38u,2.71,opens under $4: edge 1.15
+2027-01-04,Moruya,2,,8,Nightingale Lass,WIN,3.85,16.29,1.07,54,2 of 4,4.45u,2.71,opens under $4: edge 1.15
+2027-01-04,Moruya,2,,8,Nightingale Lass,WIN,4.07,16.29,0.23,12,3 of 4,4.68u,2.71,
+2027-01-04,Moruya,2,,8,Nightingale Lass,WIN,5.98,16.29,4.68,234,4 of 4,9.36u,2.71,opens $5.98+ (2.2x ours): stake doubled
+2027-01-04,Moruya,2,,3,Rogue Nation,WIN,6.66,32.17,1.58,79,1 of 3,1.58u,5.36,
+2027-01-04,Moruya,2,,3,Rogue Nation,WIN,8.32,32.17,0.44,22,2 of 3,2.02u,5.36,
+2027-01-04,Moruya,2,,3,Rogue Nation,WIN,11.80,32.17,2.02,101,3 of 3,4.04u,5.36,opens $11.80+ (2.2x ours): stake doubled
+2027-01-04,Moruya,3,,8,Bourbon Queen,WIN,20.01,91.57,0.48,24,1 of 2,0.48u,15.26,
+2027-01-04,Moruya,3,,8,Bourbon Queen,WIN,25.01,91.57,0.15,8,2 of 2,0.63u,15.26,
+2027-01-04,Moruya,3,,3,Navajo Code,WIN,4.89,23.96,2.27,114,1 of 3,2.27u,3.99,
+2027-01-04,Moruya,3,,3,Navajo Code,WIN,6.11,23.96,0.60,30,2 of 3,2.87u,3.99,
+2027-01-04,Moruya,3,,3,Navajo Code,WIN,8.79,23.96,2.87,144,3 of 3,5.74u,3.99,opens $8.79+ (2.2x ours): stake doubled
+2027-01-04,Moruya,3,,2,Wear The Crown,WIN,5.22,25.50,2.09,104,1 of 3,2.09u,4.25,
+2027-01-04,Moruya,3,,2,Wear The Crown,WIN,6.52,25.50,0.57,28,2 of 3,2.66u,4.25,
+2027-01-04,Moruya,3,,2,Wear The Crown,WIN,9.35,25.50,2.66,133,3 of 3,5.32u,4.25,opens $9.35+ (2.2x ours): stake doubled
+2027-01-04,Moruya,4,,5,Ballet Noir,WIN,12.32,57.73,0.80,40,1 of 2,0.80u,9.62,
+2027-01-04,Moruya,4,,5,Ballet Noir,WIN,15.40,57.73,0.24,12,2 of 2,1.04u,9.62,
+2027-01-04,Moruya,4,,1,Dartanu,WIN,4.26,21.01,2.68,134,1 of 3,2.68u,3.50,
+2027-01-04,Moruya,4,,1,Dartanu,WIN,5.32,21.01,0.70,35,2 of 3,3.38u,3.50,
+2027-01-04,Moruya,4,,1,Dartanu,WIN,7.71,21.01,3.38,169,3 of 3,6.76u,3.50,opens $7.71+ (2.2x ours): stake doubled
+2027-01-04,Moruya,4,,10,Who's Cooking,WIN,7.20,15.01,1.45,72,1 of 3,1.45u,5.77,EARLY: $15 or shorter only
+2027-01-04,Moruya,4,,10,Who's Cooking,WIN,9.00,15.01,0.41,20,2 of 3,1.86u,5.77,EARLY: $15 or shorter only
+2027-01-04,Moruya,4,,10,Who's Cooking,WIN,12.70,15.01,1.86,93,3 of 3,3.72u,5.77,EARLY: $15 or shorter only; opens $12.70+ (2.2x ours): stake doubled
+2027-01-04,Moruya,5,,4,Ain't Seen Mars,WIN,9.17,43.60,1.11,56,1 of 3,1.11u,7.27,
+2027-01-04,Moruya,5,,4,Ain't Seen Mars,WIN,11.46,43.60,0.31,16,2 of 3,1.42u,7.27,
+2027-01-04,Moruya,5,,4,Ain't Seen Mars,WIN,15.99,43.60,1.42,71,3 of 3,2.84u,7.27,opens $15.99+ (2.2x ours): stake doubled
+2027-01-04,Moruya,5,,7,Restless Spirit,WIN,5.49,15.01,1.98,99,1 of 3,1.98u,4.46,EARLY: $15 or shorter only
+2027-01-04,Moruya,5,,7,Restless Spirit,WIN,6.86,15.01,0.54,27,2 of 3,2.52u,4.46,EARLY: $15 or shorter only
+2027-01-04,Moruya,5,,7,Restless Spirit,WIN,9.81,15.01,2.52,126,3 of 3,5.04u,4.46,EARLY: $15 or shorter only; opens $9.81+ (2.2x ours): stake doubled
+2027-01-04,Moruya,5,,3,Will The Thinker,WIN,5.53,26.92,1.96,98,1 of 3,1.96u,4.49,
+2027-01-04,Moruya,5,,3,Will The Thinker,WIN,6.91,26.92,0.54,27,2 of 3,2.50u,4.49,
+2027-01-04,Moruya,5,,3,Will The Thinker,WIN,9.88,26.92,2.50,125,3 of 3,5.00u,4.49,opens $9.88+ (2.2x ours): stake doubled
+2027-01-04,Moruya,6,,12,Atmospheric Rock,WIN,12.26,57.48,0.81,40,1 of 2,0.81u,9.58,
+2027-01-04,Moruya,6,,12,Atmospheric Rock,WIN,15.32,57.48,0.23,12,2 of 2,1.04u,9.58,
+2027-01-04,Moruya,6,,9,Dumebi,WIN,9.69,45.92,1.04,52,1 of 3,1.04u,7.65,
+2027-01-04,Moruya,6,,9,Dumebi,WIN,12.11,45.92,0.31,16,2 of 3,1.35u,7.65,
+2027-01-04,Moruya,6,,9,Dumebi,WIN,16.84,45.92,1.35,68,3 of 3,2.70u,7.65,opens $16.84+ (2.2x ours): stake doubled
+2027-01-04,Moruya,6,,5,Everido,WIN,10.87,15.01,0.92,46,1 of 1,0.92u,8.54,EARLY: $15 or shorter only
+2027-01-04,Moruya,7,,1,Graffiti Tycoon,WIN,2.45,13.09,4.68,234,1 of 4,4.68u,2.18,opens under $4: edge 1.15
+2027-01-04,Moruya,7,,1,Graffiti Tycoon,WIN,3.06,13.09,1.36,68,2 of 4,6.04u,2.18,opens under $4: edge 1.15
+2027-01-04,Moruya,7,,1,Graffiti Tycoon,WIN,4.00,13.09,0.26,13,3 of 4,6.30u,2.18,
+2027-01-04,Moruya,7,,1,Graffiti Tycoon,WIN,4.81,13.09,3.70,185,4 of 4,10.00u,2.18,opens $4.81+ (2.2x ours): stake doubled
+2027-01-04,Moruya,7,,5,Magical Moments,WIN,13.15,61.43,0.75,38,1 of 2,0.75u,10.24,
+2027-01-04,Moruya,7,,5,Magical Moments,WIN,16.44,61.43,0.22,11,2 of 2,0.97u,10.24,
+2027-01-04,Moruya,7,,8,Peleus,WIN,11.61,54.54,0.86,43,1 of 2,0.86u,9.09,
+2027-01-04,Moruya,7,,8,Peleus,WIN,14.51,54.54,0.25,12,2 of 2,1.11u,9.09,
+2027-01-04,Moruya,8,,8,Graynita,WIN,22.00,100.23,0.44,22,1 of 2,0.44u,16.70,
+2027-01-04,Moruya,8,,8,Graynita,WIN,27.50,100.23,0.13,6,2 of 2,0.57u,16.70,
+2027-01-04,Moruya,8,,5,Gunfighter Road,WIN,38.55,170.86,0.25,12,1 of 2,0.25u,28.48,
+2027-01-04,Moruya,8,,5,Gunfighter Road,WIN,48.19,170.86,0.07,4,2 of 2,0.32u,28.48,
+2027-01-04,Moruya,8,,1,Look Here,WIN,30.82,138.08,0.31,16,1 of 2,0.31u,23.01,
+2027-01-04,Moruya,8,,1,Look Here,WIN,38.52,138.08,0.09,4,2 of 2,0.40u,23.01,
