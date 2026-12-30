@@ -1,0 +1,10 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-01-portmacquarie-r2-n9-s1,2,9,Sparrow,2.91,15.01,185,14325796,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r2-n8-s1,2,8,Simple Pleasures,8.21,39.22,62,14325797,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r2-n3-s1,2,3,Probing,11.01,51.88,46,14325798,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r2-n9-s4,2,9,Sparrow,5.65,15.01,248,14325799,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r2-n8-s3,2,8,Simple Pleasures,14.38,39.22,80,14325800,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r2-n9-s2,2,9,Sparrow,3.64,15.01,56,14325801,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r2-n8-s2,2,8,Simple Pleasures,10.26,39.22,18,14325802,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r2-n3-s2,2,3,Probing,13.76,51.88,13,14325803,Notification has been scheduled.
+fk-2027-01-01-portmacquarie-r2-n9-s3,2,9,Sparrow,4.00,15.01,11,14325804,Notification has been scheduled.
