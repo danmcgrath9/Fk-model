@@ -1375,3 +1375,39 @@ TAB's first price alone scores 1.5711 there. Other states (12,560 races): no cha
 **Reading.** They look worth having: our own price gets better in both halves, by about as much as the rest of the inputs left it behind TAB. At the 10% edge we bet at, the units did not move, and 107 to
 158 bets cannot tell the versions apart. **Decision:** not in the live model. The proper test waits for SA's 2025 meetings (then 2024), so the weights can be fitted before 2026 as they were for the
 other states. Live use would also need each new SA meeting read into the tables as it is published.
+
+## Test 41: the proper test of South Australia's sectionals (31 Dec 2026, bw_sa2.py, run 52827650251)
+
+SA's tables now run from August 2018 to 26 December 2026 (2023 to 2025 in full), so the model could learn from them. The founder's words on the last missing files: "surely 2015 doesn't matter".
+
+**Method.** The live paper model built twice on the same races: as it is, and with SA's last 800m, last 400m, whole time, metres beaten and (in races that pass every check) 400m position among its
+inputs from the start. Trees on races before 2026, the weight against TAB's price on July to December 2025, 2026 scored once. Checks: 64,170 of 64,178 runners read, same winner as Betwatch in every
+race both list, the same 157 inputs in both versions. Whether SA gets weights of its own was settled on July to December 2025, before 2026 was scored: it does (1.5876 against 1.5894 with the shared ones).
+
+**The rule, set before the run.** SA goes in only if, on SA's 2026 races, the price with TAB's is better in both halves of the year, the 95% range of the year's gain leaves out nil, and the other
+states are not worse beyond their own range.
+
+| 2026 log loss (lower is better), with TAB's first price | races | now | with SA's | difference (95% range) |
+|---|---|---|---|---|
+| SA, timed | 1,016 | 1.5510 | 1.5432 | -0.0078 (-0.0161 to +0.0005) |
+| - first half | 485 | 1.5881 | 1.5764 | -0.0117 (-0.0216 to -0.0015) |
+| - second half | 531 | 1.5171 | 1.5129 | -0.0043 (-0.0169 to +0.0082) |
+| Queensland | 2,582 | 1.5714 | 1.5741 | +0.0027 (+0.0011 to +0.0042) |
+| all states but SA | 12,598 | 1.6635 | 1.6642 | +0.0008 (+0.0001 to +0.0014) |
+| all | 13,674 | 1.6543 | 1.6544 | +0.0001 (-0.0008 to +0.0009) |
+
+Our price alone on SA's timed races: 1.6055 to 1.5737, -0.0318 (-0.0481 to -0.0165), better in both halves. TAB's first price alone scores 1.5802 there.
+
+| bets at TAB's first price, after deductions | bets, winners | units | ROI (95% range) | worth at TAB's last |
+|---|---|---|---|---|
+| SA now, 10% edge | 144, 52 | +54.5 | +37.8% (+/-34) | +8.7% |
+| SA with SA's, own weights, 10% | 115, 36 | +22.9 | +19.9% (+/-36) | +31.5% |
+| SA with SA's, shared weights, 10% | 167, 65 | +42.4 | +25.4% (+/-27) | +15.0% |
+| SA now, 5% edge | 234, 73 | +19.1 | +8.2% (+/-23) | +6.3% |
+| SA with SA's, own weights, 5% | 205, 57 | +17.1 | +8.4% (+/-27) | +17.8% |
+| all but SA now, 10% | 3,987, 1,133 | +947.9 | +23.8% (+/-10) | +22.5% |
+| all but SA with SA's, 10% | 3,897, 1,082 | +1,035.5 | +26.6% (+/-10) | +23.4% |
+
+**Reading.** Passed: better in both halves. Failed: the year's gain just touches nil, and the other states got slightly worse, Queensland beyond its own range. The gain in SA is real for our own price
+and small once TAB's is in, the same size as in Test 40, but the SA races are mostly the same ones, so that is not a second proof. Bets at 10% made fewer units and were worth more at TAB's last price;
+too few to settle it. **Decision:** not in the live model. Using it for SA's races only would take away the harm elsewhere, but that idea came after seeing 2026, so it can only be judged on races still to come.
