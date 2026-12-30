@@ -1,0 +1,4 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-03-gilgandra-r4-n6-s1,4,6,King Larry,8.48,38.53,70,14318097,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r4-n6-s3,4,6,King Larry,14.13,38.53,86,14318118,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r4-n6-s2,4,6,King Larry,10.60,38.53,16,14318133,Notification has been scheduled.
