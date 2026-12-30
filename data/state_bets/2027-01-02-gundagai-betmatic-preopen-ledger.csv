@@ -1,0 +1,55 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-02-gundagai-r2-n7-s1,2,7,Dirty Dani,2.91,14.69,217,14316056,Notification has been scheduled.
+fk-2027-01-02-gundagai-r3-n3-s1,3,3,Spanish Night,3.16,15.88,194,14316059,Notification has been scheduled.
+fk-2027-01-02-gundagai-r4-n1-s1,4,1,Alice Alice,3.40,17.01,176,14316062,Notification has been scheduled.
+fk-2027-01-02-gundagai-r1-n11-s1,1,11,Cool Idol,3.66,18.23,161,14316065,Notification has been scheduled.
+fk-2027-01-02-gundagai-r1-n7-s1,1,7,Mirraway,3.64,18.17,161,14316068,Notification has been scheduled.
+fk-2027-01-02-gundagai-r5-n2-s1,5,2,Doubtfree,4.91,22.92,130,14316071,Notification has been scheduled.
+fk-2027-01-02-gundagai-r4-n2-s1,4,2,The Lad,6.35,15.01,96,14316073,Notification has been scheduled.
+fk-2027-01-02-gundagai-r6-n9-s1,6,9,Slay Queen,7.19,32.94,84,14316074,Notification has been scheduled.
+fk-2027-01-02-gundagai-r6-n1-s1,6,1,Maritime Express,8.77,39.81,67,14316077,Notification has been scheduled.
+fk-2027-01-02-gundagai-r4-n5-s1,4,5,Racy Thoughts,8.91,40.38,66,14316081,Notification has been scheduled.
+fk-2027-01-02-gundagai-r1-n9-s1,1,9,Princess Prussia,9.23,41.76,64,14316084,Notification has been scheduled.
+fk-2027-01-02-gundagai-r5-n1-s1,5,1,Copperfield,9.73,43.93,60,14316087,Notification has been scheduled.
+fk-2027-01-02-gundagai-r6-n6-s1,6,6,Dubai Fountain,9.83,44.35,60,14316090,Notification has been scheduled.
+fk-2027-01-02-gundagai-r3-n9-s1,3,9,Crispy Leaves,12.55,55.97,46,14316093,Notification has been scheduled.
+fk-2027-01-02-gundagai-r5-n6-s1,5,6,Daze Off,13.17,58.59,44,14316098,Notification has been scheduled.
+fk-2027-01-02-gundagai-r2-n3-s1,2,3,Zaac,14.41,63.82,40,14316101,Notification has been scheduled.
+fk-2027-01-02-gundagai-r3-n6-s1,3,6,Mazemblard,14.29,63.29,40,14316103,Notification has been scheduled.
+fk-2027-01-02-gundagai-r2-n4-s1,2,4,Alotofsoju,23.06,99.80,24,14316105,Notification has been scheduled.
+fk-2027-01-02-gundagai-r3-n3-s4,3,3,Spanish Night,5.83,15.88,249,14316108,Notification has been scheduled.
+fk-2027-01-02-gundagai-r4-n1-s4,4,1,Alice Alice,6.24,17.01,230,14316111,Notification has been scheduled.
+fk-2027-01-02-gundagai-r2-n7-s4,2,7,Dirty Dani,5.39,14.69,221,14316113,Notification has been scheduled.
+fk-2027-01-02-gundagai-r1-n7-s4,1,7,Mirraway,6.67,18.17,212,14316114,Notification has been scheduled.
+fk-2027-01-02-gundagai-r1-n11-s4,1,11,Cool Idol,6.69,18.23,210,14316115,Notification has been scheduled.
+fk-2027-01-02-gundagai-r5-n2-s3,5,2,Doubtfree,8.41,22.92,158,14316116,Notification has been scheduled.
+fk-2027-01-02-gundagai-r4-n2-s3,4,2,The Lad,10.73,15.01,118,14316117,Notification has been scheduled.
+fk-2027-01-02-gundagai-r6-n9-s3,6,9,Slay Queen,12.08,32.94,103,14316118,Notification has been scheduled.
+fk-2027-01-02-gundagai-r4-n5-s3,4,5,Racy Thoughts,14.81,40.38,82,14316119,Notification has been scheduled.
+fk-2027-01-02-gundagai-r6-n1-s3,6,1,Maritime Express,14.60,39.81,82,14316120,Notification has been scheduled.
+fk-2027-01-02-gundagai-r1-n9-s3,1,9,Princess Prussia,15.32,41.76,78,14316121,Notification has been scheduled.
+fk-2027-01-02-gundagai-r5-n1-s3,5,1,Copperfield,16.11,43.93,74,14316122,Notification has been scheduled.
+fk-2027-01-02-gundagai-r6-n6-s3,6,6,Dubai Fountain,16.27,44.35,74,14316123,Notification has been scheduled.
+fk-2027-01-02-gundagai-r2-n7-s2,2,7,Dirty Dani,3.64,14.69,51,14316124,Notification has been scheduled.
+fk-2027-01-02-gundagai-r3-n3-s2,3,3,Spanish Night,3.95,15.88,48,14316127,Notification has been scheduled.
+fk-2027-01-02-gundagai-r4-n1-s3,4,1,Alice Alice,4.49,17.01,38,14316129,Notification has been scheduled.
+fk-2027-01-02-gundagai-r1-n7-s3,1,7,Mirraway,4.81,18.17,36,14316132,Notification has been scheduled.
+fk-2027-01-02-gundagai-r1-n11-s3,1,11,Cool Idol,4.83,18.23,35,14316135,Notification has been scheduled.
+fk-2027-01-02-gundagai-r5-n2-s2,5,2,Doubtfree,6.14,22.92,28,14316138,Notification has been scheduled.
+fk-2027-01-02-gundagai-r4-n2-s2,4,2,The Lad,7.94,15.01,22,14316141,Notification has been scheduled.
+fk-2027-01-02-gundagai-r6-n9-s2,6,9,Slay Queen,8.99,32.94,19,14316144,Notification has been scheduled.
+fk-2027-01-02-gundagai-r4-n1-s2,4,1,Alice Alice,4.00,17.01,16,14316147,Notification has been scheduled.
+fk-2027-01-02-gundagai-r4-n5-s2,4,5,Racy Thoughts,11.14,40.38,16,14316150,Notification has been scheduled.
+fk-2027-01-02-gundagai-r6-n1-s2,6,1,Maritime Express,10.96,39.81,16,14316153,Notification has been scheduled.
+fk-2027-01-02-gundagai-r1-n7-s2,1,7,Mirraway,4.00,18.17,15,14316156,Notification has been scheduled.
+fk-2027-01-02-gundagai-r1-n9-s2,1,9,Princess Prussia,11.54,41.76,15,14316159,Notification has been scheduled.
+fk-2027-01-02-gundagai-r1-n11-s2,1,11,Cool Idol,4.00,18.23,14,14316162,Notification has been scheduled.
+fk-2027-01-02-gundagai-r5-n1-s2,5,1,Copperfield,12.16,43.93,14,14316164,Notification has been scheduled.
+fk-2027-01-02-gundagai-r6-n6-s2,6,6,Dubai Fountain,12.29,44.35,14,14316167,Notification has been scheduled.
+fk-2027-01-02-gundagai-r2-n7-s3,2,7,Dirty Dani,4.00,14.69,11,14316170,Notification has been scheduled.
+fk-2027-01-02-gundagai-r3-n9-s2,3,9,Crispy Leaves,15.69,55.97,11,14316173,Notification has been scheduled.
+fk-2027-01-02-gundagai-r2-n3-s2,2,3,Zaac,18.01,63.82,10,14316175,Notification has been scheduled.
+fk-2027-01-02-gundagai-r3-n6-s2,3,6,Mazemblard,17.86,63.29,10,14316178,Notification has been scheduled.
+fk-2027-01-02-gundagai-r3-n3-s3,3,3,Spanish Night,4.17,15.88,10,14316180,Notification has been scheduled.
+fk-2027-01-02-gundagai-r5-n6-s2,5,6,Daze Off,16.46,58.59,10,14316182,Notification has been scheduled.
+fk-2027-01-02-gundagai-r2-n4-s2,2,4,Alotofsoju,28.82,99.80,6,14316183,Notification has been scheduled.
