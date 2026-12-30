@@ -1,0 +1,62 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-01-longford-r1-n4-s1,1,4,Rousing Levi,2.08,11.21,301,14325421,Notification has been scheduled.
+fk-2027-01-01-longford-r7-n1-s1,7,1,Pitman,2.41,12.89,240,14325422,Notification has been scheduled.
+fk-2027-01-01-longford-r6-n4-s1,6,4,Night People,2.57,13.70,218,14325423,Notification has been scheduled.
+fk-2027-01-01-longford-r2-n1-s1,2,1,Alpine Whiskey,4.37,21.53,130,14325424,Notification has been scheduled.
+fk-2027-01-01-longford-r2-n2-s1,2,2,Boss Bundle,4.95,24.23,112,14325425,Notification has been scheduled.
+fk-2027-01-01-longford-r5-n8-s1,5,8,The Pirate Queen,5.00,24.49,110,14325426,Notification has been scheduled.
+fk-2027-01-01-longford-r1-n6-s1,1,6,Offa More,5.68,27.64,95,14325427,Notification has been scheduled.
+fk-2027-01-01-longford-r3-n7-s1,3,7,The Wizard King,6.16,29.86,86,14325428,Notification has been scheduled.
+fk-2027-01-01-longford-r3-n3-s1,3,3,Gladding,6.37,30.82,83,14325429,Notification has been scheduled.
+fk-2027-01-01-longford-r4-n4-s1,4,4,Within Sight,6.57,31.73,80,14325430,Notification has been scheduled.
+fk-2027-01-01-longford-r2-n7-s1,2,7,Flying Further,6.68,32.27,78,14325431,Notification has been scheduled.
+fk-2027-01-01-longford-r5-n4-s1,5,4,Dancing Wolf,7.46,35.84,70,14325432,Notification has been scheduled.
+fk-2027-01-01-longford-r3-n4-s1,3,4,Popilita,7.55,36.24,68,14325433,Notification has been scheduled.
+fk-2027-01-01-longford-r4-n8-s1,4,8,Baybougg,8.78,41.85,58,14325434,Notification has been scheduled.
+fk-2027-01-01-longford-r5-n6-s1,5,6,Sky Eagle,9.57,45.38,53,14325435,Notification has been scheduled.
+fk-2027-01-01-longford-r6-n3-s1,6,3,Zulu Angel,9.70,45.97,52,14325436,Notification has been scheduled.
+fk-2027-01-01-longford-r6-n5-s1,6,5,Zewinna,10.66,50.31,47,14325437,Notification has been scheduled.
+fk-2027-01-01-longford-r7-n3-s1,7,3,Star Performer,10.81,50.99,46,14325438,Notification has been scheduled.
+fk-2027-01-01-longford-r7-n6-s1,7,6,Time For Snow,10.94,51.56,46,14325439,Notification has been scheduled.
+fk-2027-01-01-longford-r4-n7-s1,4,7,Warrior Smile,11.07,52.13,45,14325440,Notification has been scheduled.
+fk-2027-01-01-longford-r1-n3-s1,1,3,Midnight Wanderer,11.18,52.63,44,14325441,Notification has been scheduled.
+fk-2027-01-01-longford-r6-n4-s4,6,4,Night People,5.03,13.70,204,14325442,Notification has been scheduled.
+fk-2027-01-01-longford-r7-n1-s4,7,1,Pitman,4.73,12.89,178,14325443,Notification has been scheduled.
+fk-2027-01-01-longford-r2-n1-s3,2,1,Alpine Whiskey,7.90,21.53,164,14325444,Notification has been scheduled.
+fk-2027-01-01-longford-r2-n2-s3,2,2,Boss Bundle,8.89,24.23,142,14325445,Notification has been scheduled.
+fk-2027-01-01-longford-r5-n8-s3,5,8,The Pirate Queen,8.99,24.49,140,14325446,Notification has been scheduled.
+fk-2027-01-01-longford-r1-n6-s3,1,6,Offa More,10.14,27.64,121,14325450,Notification has been scheduled.
+fk-2027-01-01-longford-r3-n7-s3,3,7,The Wizard King,10.96,29.86,110,14325454,Notification has been scheduled.
+fk-2027-01-01-longford-r3-n3-s3,3,3,Gladding,11.31,30.82,106,14325456,Notification has been scheduled.
+fk-2027-01-01-longford-r1-n4-s4,1,4,Rousing Levi,4.12,11.21,104,14325457,Notification has been scheduled.
+fk-2027-01-01-longford-r4-n4-s3,4,4,Within Sight,11.64,31.73,103,14325458,Notification has been scheduled.
+fk-2027-01-01-longford-r2-n7-s3,2,7,Flying Further,11.84,32.27,100,14325460,Notification has been scheduled.
+fk-2027-01-01-longford-r5-n4-s3,5,4,Dancing Wolf,13.15,35.84,89,14325462,Notification has been scheduled.
+fk-2027-01-01-longford-r3-n4-s3,3,4,Popilita,13.29,36.24,88,14325463,Notification has been scheduled.
+fk-2027-01-01-longford-r1-n4-s2,1,4,Rousing Levi,2.60,11.21,78,14325464,Notification has been scheduled.
+fk-2027-01-01-longford-r4-n8-s3,4,8,Baybougg,15.35,41.85,74,14325465,Notification has been scheduled.
+fk-2027-01-01-longford-r7-n1-s2,7,1,Pitman,3.01,12.89,69,14325466,Notification has been scheduled.
+fk-2027-01-01-longford-r5-n6-s3,5,6,Sky Eagle,16.64,45.38,68,14325467,Notification has been scheduled.
+fk-2027-01-01-longford-r6-n3-s3,6,3,Zulu Angel,16.86,45.97,67,14325468,Notification has been scheduled.
+fk-2027-01-01-longford-r6-n4-s2,6,4,Night People,3.21,13.70,64,14325469,Notification has been scheduled.
+fk-2027-01-01-longford-r2-n1-s2,2,1,Alpine Whiskey,5.46,21.53,34,14325470,Notification has been scheduled.
+fk-2027-01-01-longford-r2-n2-s2,2,2,Boss Bundle,6.19,24.23,30,14325471,Notification has been scheduled.
+fk-2027-01-01-longford-r5-n8-s2,5,8,The Pirate Queen,6.25,24.49,30,14325472,Notification has been scheduled.
+fk-2027-01-01-longford-r1-n6-s2,1,6,Offa More,7.10,27.64,26,14325473,Notification has been scheduled.
+fk-2027-01-01-longford-r3-n7-s2,3,7,The Wizard King,7.70,29.86,24,14325474,Notification has been scheduled.
+fk-2027-01-01-longford-r3-n3-s2,3,3,Gladding,7.96,30.82,23,14325475,Notification has been scheduled.
+fk-2027-01-01-longford-r2-n7-s2,2,7,Flying Further,8.35,32.27,22,14325476,Notification has been scheduled.
+fk-2027-01-01-longford-r4-n4-s2,4,4,Within Sight,8.21,31.73,22,14325477,Notification has been scheduled.
+fk-2027-01-01-longford-r3-n4-s2,3,4,Popilita,9.44,36.24,20,14325478,Notification has been scheduled.
+fk-2027-01-01-longford-r5-n4-s2,5,4,Dancing Wolf,9.32,35.84,20,14325479,Notification has been scheduled.
+fk-2027-01-01-longford-r1-n4-s3,1,4,Rousing Levi,4.00,11.21,16,14325480,Notification has been scheduled.
+fk-2027-01-01-longford-r4-n8-s2,4,8,Baybougg,10.97,41.85,16,14325481,Notification has been scheduled.
+fk-2027-01-01-longford-r5-n6-s2,5,6,Sky Eagle,11.96,45.38,15,14325482,Notification has been scheduled.
+fk-2027-01-01-longford-r6-n3-s2,6,3,Zulu Angel,12.12,45.97,15,14325483,Notification has been scheduled.
+fk-2027-01-01-longford-r4-n7-s2,4,7,Warrior Smile,13.84,52.13,14,14325484,Notification has been scheduled.
+fk-2027-01-01-longford-r6-n4-s3,6,4,Night People,4.00,13.70,14,14325485,Notification has been scheduled.
+fk-2027-01-01-longford-r6-n5-s2,6,5,Zewinna,13.32,50.31,14,14325486,Notification has been scheduled.
+fk-2027-01-01-longford-r7-n1-s3,7,1,Pitman,4.00,12.89,14,14325487,Notification has been scheduled.
+fk-2027-01-01-longford-r7-n3-s2,7,3,Star Performer,13.51,50.99,14,14325488,Notification has been scheduled.
+fk-2027-01-01-longford-r7-n6-s2,7,6,Time For Snow,13.67,51.56,14,14325489,Notification has been scheduled.
+fk-2027-01-01-longford-r1-n3-s2,1,3,Midnight Wanderer,13.97,52.63,13,14325490,Notification has been scheduled.
