@@ -1,0 +1,75 @@
+# Armidale (NSW) Mon 4 Jan, Dead, final fields; NSW's own model; PAPER ONLY
+1, Platinum Card, 0, 0
+1, Stryke An Icon, 0, 0
+1, Stelletta, 0, 0
+1, Captainthunderbolt, 0, 0
+1, Robards, 0, 0
+1, Gosling, 0, 0
+1, Heligan, 0, 0
+1, Cousin Chuck, 0, 0
+1, She's Ourvalentine, 0, 0
+1, Nautical Twilight, 0, 0
+1, Hot Topic, 0, 0
+2, Tarrant County, 0, 0
+2, Flash Prince, 0, 0
+2, Yianni, 0, 0
+2, Watermelon, 0, 0
+2, Tycoon Lad, 0, 0
+2, Fabs Cuz, 0, 0
+2, Turn Left, 0, 0
+2, Flying Phoenix, 0, 0
+2, Siva Tau, 0, 0
+2, Hard Shell, 0, 0
+3, Mini Magna, 0, 0
+3, Tous, 0, 0
+3, Expanding Power, 0, 0
+3, Idol Bye, 0, 0
+3, Spellecast, 0, 0
+3, Breakage, 0, 0
+3, Spindrift, 0, 0
+3, Another Soiree, 0, 0
+3, Malay Peninsula, 0, 0
+3, Tiger Tiers, 0, 0
+4, Discreet Lady, 0, 0
+4, Griffinstown Girl, 0, 0
+4, Barrieanna, 0, 0
+4, Risk Assessment, 0, 0
+4, Eleanor Nancy, 0, 0
+4, Honey Maker, 0, 0
+4, Perfect Force, 0, 0
+4, Glam, 0, 0
+4, Graffanna, 0, 0
+5, Master Gee, 0, 0
+5, Rembroy, 0, 0
+5, Our Boy Tom, 0, 0
+5, Monaco Flyer, 0, 0
+5, Southampton Nicco, 0, 0
+5, Etoiles, 0, 0
+5, Beyond The Sky, 0, 0
+5, Mongolian Master, 0, 0
+5, Kalim, 0, 0
+5, Wild Romeo, 0, 0
+6, Desert Cougar, 0, 0
+6, Rivoli Star, 0, 0
+6, Hoo Haa, 0, 0
+6, Harriet, 0, 0
+6, Major Makeover, 0, 0
+6, Winged, 0, 0
+6, Jeunetos, 0, 0
+6, Orsum, 0, 0
+6, Zougo Boss, 0, 0
+6, Alabama Girl, 0, 0
+6, Sirleaf, 0, 0
+6, Hidden Detail, 0, 0
+7, Fortheo, 0, 0
+7, Honest Doll, 0, 0
+7, City Gold Speed, 0, 0
+7, Shifa, 0, 0
+7, Twice Az Cool, 0, 0
+7, Evening Delle, 0, 0
+7, Luke Skywalker, 0, 0
+7, Magurtz, 0, 0
+7, Mossrocket, 0, 0
+7, Blackstone Plaza, 0, 0
+7, Avido, 0, 0
+7, Lady Of Malay, 0, 0
