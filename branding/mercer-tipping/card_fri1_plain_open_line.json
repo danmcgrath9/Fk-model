@@ -8,6 +8,24 @@
    "note": "",
    "bets": [
     {
+     "race": 1,
+     "time": "12:51PM",
+     "horse": "Montoya Mak",
+     "price": "$6",
+     "units": "1.89u",
+     "rated": "$4.62",
+     "track": "Burrumbeet"
+    },
+    {
+     "race": 2,
+     "time": "1:26PM",
+     "horse": "Cracked It",
+     "price": "$19",
+     "units": "0.84u",
+     "rated": "$11.65",
+     "track": "Burrumbeet"
+    },
+    {
      "race": 4,
      "time": "3:00PM",
      "horse": "Viasain",
@@ -33,6 +51,15 @@
      "units": "5.56u",
      "rated": "$4.25",
      "track": "Canterbury (NSW)"
+    },
+    {
+     "race": 7,
+     "time": "4:36PM",
+     "horse": "Regal Surge",
+     "price": "$6",
+     "units": "3.02u",
+     "rated": "$3.84",
+     "track": "Burrumbeet"
     },
     {
      "race": 7,
