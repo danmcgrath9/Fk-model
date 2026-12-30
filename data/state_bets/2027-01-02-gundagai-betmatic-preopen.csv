@@ -1,55 +1,55 @@
 date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
-2027-01-02,Gundagai,1,,11,Cool Idol,WIN,3.66,18.23,3.22,161,1 of 4,3.22u,3.04,opens under $4: edge 1.15
-2027-01-02,Gundagai,1,,11,Cool Idol,WIN,4.00,18.23,0.28,14,2 of 4,3.50u,3.04,
-2027-01-02,Gundagai,1,,11,Cool Idol,WIN,4.83,18.23,0.70,35,3 of 4,4.20u,3.04,
-2027-01-02,Gundagai,1,,11,Cool Idol,WIN,6.69,18.23,4.20,210,4 of 4,8.40u,3.04,opens $6.69+ (2.2x ours): stake doubled
-2027-01-02,Gundagai,1,,7,Mirraway,WIN,3.64,18.17,3.22,161,1 of 4,3.22u,3.03,opens under $4: edge 1.15
-2027-01-02,Gundagai,1,,7,Mirraway,WIN,4.00,18.17,0.30,15,2 of 4,3.52u,3.03,
-2027-01-02,Gundagai,1,,7,Mirraway,WIN,4.81,18.17,0.71,36,3 of 4,4.23u,3.03,
-2027-01-02,Gundagai,1,,7,Mirraway,WIN,6.67,18.17,4.23,212,4 of 4,8.46u,3.03,opens $6.67+ (2.2x ours): stake doubled
-2027-01-02,Gundagai,1,,9,Princess Prussia,WIN,9.23,41.76,1.27,64,1 of 3,1.27u,6.96,
-2027-01-02,Gundagai,1,,9,Princess Prussia,WIN,11.54,41.76,0.30,15,2 of 3,1.57u,6.96,
-2027-01-02,Gundagai,1,,9,Princess Prussia,WIN,15.32,41.76,1.57,78,3 of 3,3.14u,6.96,opens $15.32+ (2.2x ours): stake doubled
-2027-01-02,Gundagai,2,,4,Alotofsoju,WIN,23.06,99.80,0.48,24,1 of 2,0.48u,16.63,
-2027-01-02,Gundagai,2,,4,Alotofsoju,WIN,28.82,99.80,0.12,6,2 of 2,0.60u,16.63,
-2027-01-02,Gundagai,2,,7,Dirty Dani,WIN,2.91,14.69,4.34,217,1 of 4,4.34u,2.45,opens under $4: edge 1.15
-2027-01-02,Gundagai,2,,7,Dirty Dani,WIN,3.64,14.69,1.02,51,2 of 4,5.36u,2.45,opens under $4: edge 1.15
-2027-01-02,Gundagai,2,,7,Dirty Dani,WIN,4.00,14.69,0.22,11,3 of 4,5.58u,2.45,
-2027-01-02,Gundagai,2,,7,Dirty Dani,WIN,5.39,14.69,4.42,221,4 of 4,10.00u,2.45,opens $5.39+ (2.2x ours): stake doubled
-2027-01-02,Gundagai,2,,3,Zaac,WIN,14.41,63.82,0.79,40,1 of 2,0.79u,10.64,
-2027-01-02,Gundagai,2,,3,Zaac,WIN,18.01,63.82,0.19,10,2 of 2,0.98u,10.64,
-2027-01-02,Gundagai,3,,9,Crispy Leaves,WIN,12.55,55.97,0.91,46,1 of 2,0.91u,9.33,
-2027-01-02,Gundagai,3,,9,Crispy Leaves,WIN,15.69,55.97,0.22,11,2 of 2,1.13u,9.33,
-2027-01-02,Gundagai,3,,6,Mazemblard,WIN,14.29,63.29,0.79,40,1 of 2,0.79u,10.55,
-2027-01-02,Gundagai,3,,6,Mazemblard,WIN,17.86,63.29,0.20,10,2 of 2,0.99u,10.55,
-2027-01-02,Gundagai,3,,3,Spanish Night,WIN,3.16,15.88,3.88,194,1 of 4,3.88u,2.65,opens under $4: edge 1.15
-2027-01-02,Gundagai,3,,3,Spanish Night,WIN,3.95,15.88,0.95,48,2 of 4,4.83u,2.65,opens under $4: edge 1.15
-2027-01-02,Gundagai,3,,3,Spanish Night,WIN,4.17,15.88,0.19,10,3 of 4,5.02u,2.65,
-2027-01-02,Gundagai,3,,3,Spanish Night,WIN,5.83,15.88,4.98,249,4 of 4,10.00u,2.65,opens $5.83+ (2.2x ours): stake doubled
-2027-01-02,Gundagai,4,,1,Alice Alice,WIN,3.40,17.01,3.53,176,1 of 4,3.53u,2.83,opens under $4: edge 1.15
-2027-01-02,Gundagai,4,,1,Alice Alice,WIN,4.00,17.01,0.31,16,2 of 4,3.84u,2.83,
-2027-01-02,Gundagai,4,,1,Alice Alice,WIN,4.49,17.01,0.75,38,3 of 4,4.59u,2.83,
-2027-01-02,Gundagai,4,,1,Alice Alice,WIN,6.24,17.01,4.59,230,4 of 4,9.18u,2.83,opens $6.24+ (2.2x ours): stake doubled
-2027-01-02,Gundagai,4,,5,Racy Thoughts,WIN,8.91,40.38,1.32,66,1 of 3,1.32u,6.73,
-2027-01-02,Gundagai,4,,5,Racy Thoughts,WIN,11.14,40.38,0.31,16,2 of 3,1.63u,6.73,
-2027-01-02,Gundagai,4,,5,Racy Thoughts,WIN,14.81,40.38,1.63,82,3 of 3,3.26u,6.73,opens $14.81+ (2.2x ours): stake doubled
-2027-01-02,Gundagai,4,,2,The Lad,WIN,6.35,15.01,1.93,96,1 of 3,1.93u,4.88,EARLY: $15 or shorter only
-2027-01-02,Gundagai,4,,2,The Lad,WIN,7.94,15.01,0.43,22,2 of 3,2.36u,4.88,EARLY: $15 or shorter only
-2027-01-02,Gundagai,4,,2,The Lad,WIN,10.73,15.01,2.36,118,3 of 3,4.72u,4.88,EARLY: $15 or shorter only; opens $10.73+ (2.2x ours): stake doubled
-2027-01-02,Gundagai,5,,1,Copperfield,WIN,9.73,43.93,1.20,60,1 of 3,1.20u,7.32,
-2027-01-02,Gundagai,5,,1,Copperfield,WIN,12.16,43.93,0.28,14,2 of 3,1.48u,7.32,
-2027-01-02,Gundagai,5,,1,Copperfield,WIN,16.11,43.93,1.48,74,3 of 3,2.96u,7.32,opens $16.11+ (2.2x ours): stake doubled
-2027-01-02,Gundagai,5,,6,Daze Off,WIN,13.17,58.59,0.87,44,1 of 2,0.87u,9.76,
-2027-01-02,Gundagai,5,,6,Daze Off,WIN,16.46,58.59,0.20,10,2 of 2,1.07u,9.76,
-2027-01-02,Gundagai,5,,2,Doubtfree,WIN,4.91,22.92,2.61,130,1 of 3,2.61u,3.82,
-2027-01-02,Gundagai,5,,2,Doubtfree,WIN,6.14,22.92,0.55,28,2 of 3,3.16u,3.82,
-2027-01-02,Gundagai,5,,2,Doubtfree,WIN,8.41,22.92,3.16,158,3 of 3,6.32u,3.82,opens $8.41+ (2.2x ours): stake doubled
-2027-01-02,Gundagai,6,,6,Dubai Fountain,WIN,9.83,44.35,1.19,60,1 of 3,1.19u,7.39,
-2027-01-02,Gundagai,6,,6,Dubai Fountain,WIN,12.29,44.35,0.28,14,2 of 3,1.47u,7.39,
-2027-01-02,Gundagai,6,,6,Dubai Fountain,WIN,16.27,44.35,1.47,74,3 of 3,2.94u,7.39,opens $16.27+ (2.2x ours): stake doubled
-2027-01-02,Gundagai,6,,1,Maritime Express,WIN,8.77,39.81,1.34,67,1 of 3,1.34u,6.63,
-2027-01-02,Gundagai,6,,1,Maritime Express,WIN,10.96,39.81,0.31,16,2 of 3,1.65u,6.63,
-2027-01-02,Gundagai,6,,1,Maritime Express,WIN,14.60,39.81,1.65,82,3 of 3,3.30u,6.63,opens $14.60+ (2.2x ours): stake doubled
-2027-01-02,Gundagai,6,,9,Slay Queen,WIN,7.19,32.94,1.68,84,1 of 3,1.68u,5.49,
-2027-01-02,Gundagai,6,,9,Slay Queen,WIN,8.99,32.94,0.38,19,2 of 3,2.06u,5.49,
-2027-01-02,Gundagai,6,,9,Slay Queen,WIN,12.08,32.94,2.06,103,3 of 3,4.12u,5.49,opens $12.08+ (2.2x ours): stake doubled
+2027-01-02,Gundagai,1,,11,Cool Idol,WIN,3.47,18.23,2.90,145,1 of 4,2.90u,3.04,opens under $4: edge 1.15
+2027-01-02,Gundagai,1,,11,Cool Idol,WIN,4.00,18.23,0.34,17,2 of 4,3.24u,3.04,
+2027-01-02,Gundagai,1,,11,Cool Idol,WIN,4.59,18.23,0.80,40,3 of 4,4.04u,3.04,
+2027-01-02,Gundagai,1,,11,Cool Idol,WIN,6.69,18.23,4.04,202,4 of 4,8.08u,3.04,opens $6.69+ (2.2x ours): stake doubled
+2027-01-02,Gundagai,1,,7,Mirraway,WIN,3.46,18.17,2.92,146,1 of 4,2.92u,3.03,opens under $4: edge 1.15
+2027-01-02,Gundagai,1,,7,Mirraway,WIN,4.00,18.17,0.32,16,2 of 4,3.24u,3.03,
+2027-01-02,Gundagai,1,,7,Mirraway,WIN,4.56,18.17,0.81,40,3 of 4,4.05u,3.03,
+2027-01-02,Gundagai,1,,7,Mirraway,WIN,6.67,18.17,4.05,202,4 of 4,8.10u,3.03,opens $6.67+ (2.2x ours): stake doubled
+2027-01-02,Gundagai,1,,9,Princess Prussia,WIN,8.76,41.76,1.16,58,1 of 3,1.16u,6.96,
+2027-01-02,Gundagai,1,,9,Princess Prussia,WIN,10.95,41.76,0.34,17,2 of 3,1.50u,6.96,
+2027-01-02,Gundagai,1,,9,Princess Prussia,WIN,15.32,41.76,1.50,75,3 of 3,3.00u,6.96,opens $15.32+ (2.2x ours): stake doubled
+2027-01-02,Gundagai,2,,4,Alotofsoju,WIN,21.91,99.80,0.44,22,1 of 2,0.44u,16.63,
+2027-01-02,Gundagai,2,,4,Alotofsoju,WIN,27.39,99.80,0.13,6,2 of 2,0.57u,16.63,
+2027-01-02,Gundagai,2,,7,Dirty Dani,WIN,2.77,14.69,3.94,197,1 of 4,3.94u,2.45,opens under $4: edge 1.15
+2027-01-02,Gundagai,2,,7,Dirty Dani,WIN,3.46,14.69,1.20,60,2 of 4,5.14u,2.45,opens under $4: edge 1.15
+2027-01-02,Gundagai,2,,7,Dirty Dani,WIN,4.00,14.69,0.23,12,3 of 4,5.37u,2.45,
+2027-01-02,Gundagai,2,,7,Dirty Dani,WIN,5.39,14.69,4.63,232,4 of 4,10.00u,2.45,opens $5.39+ (2.2x ours): stake doubled
+2027-01-02,Gundagai,2,,3,Zaac,WIN,13.69,63.82,0.72,36,1 of 2,0.72u,10.64,
+2027-01-02,Gundagai,2,,3,Zaac,WIN,17.11,63.82,0.21,10,2 of 2,0.93u,10.64,
+2027-01-02,Gundagai,3,,9,Crispy Leaves,WIN,11.93,55.97,0.83,42,1 of 2,0.83u,9.33,
+2027-01-02,Gundagai,3,,9,Crispy Leaves,WIN,14.91,55.97,0.25,12,2 of 2,1.08u,9.33,
+2027-01-02,Gundagai,3,,6,Mazemblard,WIN,13.57,63.29,0.72,36,1 of 2,0.72u,10.55,
+2027-01-02,Gundagai,3,,6,Mazemblard,WIN,16.96,63.29,0.22,11,2 of 2,0.94u,10.55,
+2027-01-02,Gundagai,3,,3,Spanish Night,WIN,3.00,15.88,3.51,176,1 of 4,3.51u,2.65,opens under $4: edge 1.15
+2027-01-02,Gundagai,3,,3,Spanish Night,WIN,3.75,15.88,1.10,55,2 of 4,4.61u,2.65,opens under $4: edge 1.15
+2027-01-02,Gundagai,3,,3,Spanish Night,WIN,4.00,15.88,0.22,11,3 of 4,4.83u,2.65,
+2027-01-02,Gundagai,3,,3,Spanish Night,WIN,5.83,15.88,4.83,242,4 of 4,9.66u,2.65,opens $5.83+ (2.2x ours): stake doubled
+2027-01-02,Gundagai,4,,1,Alice Alice,WIN,3.23,17.01,3.20,160,1 of 4,3.20u,2.83,opens under $4: edge 1.15
+2027-01-02,Gundagai,4,,1,Alice Alice,WIN,4.00,17.01,0.35,18,2 of 4,3.55u,2.83,
+2027-01-02,Gundagai,4,,1,Alice Alice,WIN,4.26,17.01,0.87,44,3 of 4,4.42u,2.83,
+2027-01-02,Gundagai,4,,1,Alice Alice,WIN,6.24,17.01,4.42,221,4 of 4,8.84u,2.83,opens $6.24+ (2.2x ours): stake doubled
+2027-01-02,Gundagai,4,,5,Racy Thoughts,WIN,8.46,40.38,1.21,60,1 of 3,1.21u,6.73,
+2027-01-02,Gundagai,4,,5,Racy Thoughts,WIN,10.58,40.38,0.35,18,2 of 3,1.56u,6.73,
+2027-01-02,Gundagai,4,,5,Racy Thoughts,WIN,14.81,40.38,1.56,78,3 of 3,3.12u,6.73,opens $14.81+ (2.2x ours): stake doubled
+2027-01-02,Gundagai,4,,2,The Lad,WIN,6.03,15.01,1.77,88,1 of 3,1.77u,4.88,EARLY: $15 or shorter only
+2027-01-02,Gundagai,4,,2,The Lad,WIN,7.54,15.01,0.49,24,2 of 3,2.26u,4.88,EARLY: $15 or shorter only
+2027-01-02,Gundagai,4,,2,The Lad,WIN,10.73,15.01,2.26,113,3 of 3,4.52u,4.88,EARLY: $15 or shorter only; opens $10.73+ (2.2x ours): stake doubled
+2027-01-02,Gundagai,5,,1,Copperfield,WIN,9.25,43.93,1.10,55,1 of 3,1.10u,7.32,
+2027-01-02,Gundagai,5,,1,Copperfield,WIN,11.56,43.93,0.31,16,2 of 3,1.41u,7.32,
+2027-01-02,Gundagai,5,,1,Copperfield,WIN,16.11,43.93,1.41,70,3 of 3,2.82u,7.32,opens $16.11+ (2.2x ours): stake doubled
+2027-01-02,Gundagai,5,,6,Daze Off,WIN,12.51,58.59,0.79,40,1 of 2,0.79u,9.76,
+2027-01-02,Gundagai,5,,6,Daze Off,WIN,15.64,58.59,0.23,12,2 of 2,1.02u,9.76,
+2027-01-02,Gundagai,5,,2,Doubtfree,WIN,4.66,22.92,2.40,120,1 of 3,2.40u,3.82,
+2027-01-02,Gundagai,5,,2,Doubtfree,WIN,5.83,22.92,0.63,32,2 of 3,3.03u,3.82,
+2027-01-02,Gundagai,5,,2,Doubtfree,WIN,8.41,22.92,3.03,152,3 of 3,6.06u,3.82,opens $8.41+ (2.2x ours): stake doubled
+2027-01-02,Gundagai,6,,6,Dubai Fountain,WIN,9.34,44.35,1.09,55,1 of 3,1.09u,7.39,
+2027-01-02,Gundagai,6,,6,Dubai Fountain,WIN,11.68,44.35,0.31,16,2 of 3,1.40u,7.39,
+2027-01-02,Gundagai,6,,6,Dubai Fountain,WIN,16.27,44.35,1.40,70,3 of 3,2.80u,7.39,opens $16.27+ (2.2x ours): stake doubled
+2027-01-02,Gundagai,6,,1,Maritime Express,WIN,8.33,39.81,1.23,62,1 of 3,1.23u,6.63,
+2027-01-02,Gundagai,6,,1,Maritime Express,WIN,10.41,39.81,0.35,18,2 of 3,1.58u,6.63,
+2027-01-02,Gundagai,6,,1,Maritime Express,WIN,14.60,39.81,1.58,79,3 of 3,3.16u,6.63,opens $14.60+ (2.2x ours): stake doubled
+2027-01-02,Gundagai,6,,9,Slay Queen,WIN,6.83,32.94,1.54,77,1 of 3,1.54u,5.49,
+2027-01-02,Gundagai,6,,9,Slay Queen,WIN,8.54,32.94,0.43,22,2 of 3,1.97u,5.49,
+2027-01-02,Gundagai,6,,9,Slay Queen,WIN,12.08,32.94,1.97,98,3 of 3,3.94u,5.49,opens $12.08+ (2.2x ours): stake doubled
