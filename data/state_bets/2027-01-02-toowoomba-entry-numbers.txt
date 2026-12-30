@@ -1,0 +1,107 @@
+1|7|My Mama Said|False|False
+1|4|Fully Primed|False|False
+1|2|Neon Tiger|False|False
+1|5|Lady Alice|False|False
+1|6|Mishani Impulse|False|False
+1|3|Ollie's Pride|False|False
+1|1|Rowdy Return|False|False
+2|14|Golden Honour|True|False
+2|3|Fagin|False|False
+2|11|Igotcha|False|False
+2|6|Water Lad|False|False
+2|9|Araminta|False|False
+2|10|Haberfield|False|False
+2|2|Dracena|False|False
+2|4|Narrow Openings|False|False
+2|15|Brooklyn Daisy|True|False
+2|5|She Conquers|False|False
+2|7|African Evening|False|False
+2|13|Neville Bartos|True|False
+2|16|Magic Moz|True|False
+2|17|Turf Gazette|True|False
+2|12|Interro|False|False
+2|8|Deejaywip|False|False
+2|1|Redcloud|False|False
+3|1|Cracker Essgee|False|False
+3|5|Astern Villa|False|False
+3|13|Peach Galantes|True|False
+3|16|Miss Dramatic|True|False
+3|2|Gold Dazzler|False|False
+3|17|Torvecchio|True|False
+3|7|Mondello|False|False
+3|14|Oakfield Montana|True|False
+3|11|Daiquiri Hill|False|False
+3|3|Jakebrake|False|False
+3|8|Dani California|False|False
+3|15|Pellinor|True|False
+3|9|Tartan Tiger|False|False
+3|6|Enterprise Jamayka|False|False
+3|4|Rumble Town|False|False
+3|12|My Shalona|False|False
+3|10|Beelzie|False|False
+4|11|Cracker Essgee|False|False
+4|1|Fighting Idol|False|False
+4|5|Golden Loom|False|False
+4|3|North Court|False|False
+4|7|Doitlikemaxwell|False|False
+4|6|Thats Archies Girl|False|False
+4|2|Funhouse|False|False
+4|4|Krumac|False|False
+4|12|Truck Stop Honey|False|False
+4|9|Queen Jeddah|False|False
+4|8|Problematical|False|False
+4|10|Throw It Back|False|False
+5|1|Xerri|False|False
+5|3|Cool Panels|False|False
+5|5|Miss Cartel|False|False
+5|4|Starboard|False|False
+5|6|Uluwatu|False|False
+5|8|Scruffy|False|False
+5|9|Sir Memphis|False|False
+5|12|Zouslayer|False|False
+5|7|Einstag|False|False
+5|2|Halfachance|False|False
+5|11|Rumble Town|False|False
+5|10|Mishani Vision|False|False
+6|9|Mr Evans|False|False
+6|4|Enterprise Lucia|False|False
+6|6|Rothgo|False|False
+6|11|Panigale|False|False
+6|10|Prucia|False|False
+6|2|Hidden Nugget|False|False
+6|1|Speedy One|False|False
+6|7|Sweet Hesitation|False|False
+6|5|Epic|False|False
+6|3|Seams Logical|False|False
+6|8|Zousain's Choice|False|False
+7|8|Relatives|False|False
+7|16|Sweet Armani|True|False
+7|1|Money Maestro|False|False
+7|5|Don't Doubt Sophie|False|False
+7|15|Kelpum's Keeper|True|False
+7|9|Westies And Eskies|False|False
+7|18|Da Vinci Glow|True|False
+7|10|You Drive Me Crazy|False|False
+7|14|Pick Of The Bunch|True|False
+7|4|Andrefi|False|False
+7|6|Hello Mistress|False|False
+7|7|Lady Angelena|False|False
+7|12|Serene Legacy|False|False
+7|17|Zensen|True|False
+7|2|Scotch Mist|False|False
+7|13|Willa|False|False
+7|3|Storm Passage|False|False
+8|14|Proud Miss|True|False
+8|1|Blood Red|False|False
+8|13|Rativa|True|False
+8|8|Wingeandwin|False|False
+8|7|Magic Graffiti|False|False
+8|2|Rusty Bolt|False|False
+8|6|Lustful Belle|False|False
+8|5|Little Miss Classy|False|False
+8|4|Enterprise Steer|False|False
+8|12|Super Swazey|False|False
+8|10|Coolazcanbe|False|False
+8|11|Last Of The Magic|False|False
+8|9|China Lee Rose|False|False
+8|3|Worthy Star|False|False

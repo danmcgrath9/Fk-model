@@ -1,0 +1,108 @@
+# Toowoomba (QLD) Sat 2 Jan, Dead, final fields; QLD's own model; PAPER ONLY
+1, My Mama Said, 0, 0
+1, Fully Primed, 0, 0
+1, Neon Tiger, 0, 0
+1, Lady Alice, 0, 0
+1, Mishani Impulse, 0, 0
+1, Ollie's Pride, 0, 0
+1, Rowdy Return, 0, 0
+2, Golden Honour, SCR
+2, Fagin, 0, 0
+2, Igotcha, 0, 0
+2, Water Lad, 0, 0
+2, Araminta, 0, 0
+2, Haberfield, 0, 0
+2, Dracena, 0, 0
+2, Narrow Openings, 0, 0
+2, Brooklyn Daisy, SCR
+2, She Conquers, 0, 0
+2, African Evening, 0, 0
+2, Neville Bartos, SCR
+2, Magic Moz, SCR
+2, Turf Gazette, SCR
+2, Interro, 0, 0
+2, Deejaywip, 0, 0
+2, Redcloud, 0, 0
+3, Cracker Essgee, 0, 0
+3, Astern Villa, 0, 0
+3, Peach Galantes, SCR
+3, Miss Dramatic, SCR
+3, Gold Dazzler, 0, 0
+3, Torvecchio, SCR
+3, Mondello, 0, 0
+3, Oakfield Montana, SCR
+3, Daiquiri Hill, 0, 0
+3, Jakebrake, 0, 0
+3, Dani California, 0, 0
+3, Pellinor, SCR
+3, Tartan Tiger, 0, 0
+3, Enterprise Jamayka, 0, 0
+3, Rumble Town, 0, 0
+3, My Shalona, 0, 0
+3, Beelzie, 0, 0
+4, Cracker Essgee, 0, 0
+4, Fighting Idol, 0, 0
+4, Golden Loom, 0, 0
+4, North Court, 0, 0
+4, Doitlikemaxwell, 0, 0
+4, Thats Archies Girl, 0, 0
+4, Funhouse, 0, 0
+4, Krumac, 0, 0
+4, Truck Stop Honey, 0, 0
+4, Queen Jeddah, 0, 0
+4, Problematical, 0, 0
+4, Throw It Back, 0, 0
+5, Xerri, 0, 0
+5, Cool Panels, 0, 0
+5, Miss Cartel, 0, 0
+5, Starboard, 0, 0
+5, Uluwatu, 0, 0
+5, Scruffy, 0, 0
+5, Sir Memphis, 0, 0
+5, Zouslayer, 0, 0
+5, Einstag, 0, 0
+5, Halfachance, 0, 0
+5, Rumble Town, 0, 0
+5, Mishani Vision, 0, 0
+6, Mr Evans, 0, 0
+6, Enterprise Lucia, 0, 0
+6, Rothgo, 0, 0
+6, Panigale, 0, 0
+6, Prucia, 0, 0
+6, Hidden Nugget, 0, 0
+6, Speedy One, 0, 0
+6, Sweet Hesitation, 0, 0
+6, Epic, 0, 0
+6, Seams Logical, 0, 0
+6, Zousain's Choice, 0, 0
+7, Relatives, 0, 0
+7, Sweet Armani, SCR
+7, Money Maestro, 0, 0
+7, Don't Doubt Sophie, 0, 0
+7, Kelpum's Keeper, SCR
+7, Westies And Eskies, 0, 0
+7, Da Vinci Glow, SCR
+7, You Drive Me Crazy, 0, 0
+7, Pick Of The Bunch, SCR
+7, Andrefi, 0, 0
+7, Hello Mistress, 0, 0
+7, Lady Angelena, 0, 0
+7, Serene Legacy, 0, 0
+7, Zensen, SCR
+7, Scotch Mist, 0, 0
+7, Willa, 0, 0
+7, Storm Passage, 0, 0
+8, Proud Miss, SCR
+8, Blood Red, 0, 0
+8, Rativa, SCR
+8, Wingeandwin, 0, 0
+8, Magic Graffiti, 0, 0
+8, Rusty Bolt, 0, 0
+8, Lustful Belle, 0, 0
+8, Little Miss Classy, 0, 0
+8, Enterprise Steer, 0, 0
+8, Super Swazey, 0, 0
+8, Coolazcanbe, 0, 0
+8, Last Of The Magic, 0, 0
+8, China Lee Rose, 0, 0
+8, Worthy Star, 0, 0

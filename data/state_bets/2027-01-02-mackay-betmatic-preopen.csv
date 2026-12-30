@@ -1,0 +1,61 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2027-01-02,Mackay,1,,5,Exotic Dame,WIN,8.34,15.01,1.81,90,1 of 3,1.81u,5.75,EARLY: $15 or shorter only
+2027-01-02,Mackay,1,,5,Exotic Dame,WIN,10.43,15.01,0.28,14,2 of 3,2.09u,5.75,EARLY: $15 or shorter only
+2027-01-02,Mackay,1,,5,Exotic Dame,WIN,12.65,15.01,2.09,104,3 of 3,4.18u,5.75,EARLY: $15 or shorter only; opens $12.65+ (2.2x ours): stake doubled
+2027-01-02,Mackay,1,,3,Stylish Diamond,WIN,5.60,23.60,2.84,142,1 of 3,2.84u,3.93,
+2027-01-02,Mackay,1,,3,Stylish Diamond,WIN,7.00,23.60,0.41,20,2 of 3,3.25u,3.93,
+2027-01-02,Mackay,1,,3,Stylish Diamond,WIN,8.66,23.60,3.25,162,3 of 3,6.50u,3.93,opens $8.66+ (2.2x ours): stake doubled
+2027-01-02,Mackay,1,,2,Wasabi Barbie,WIN,3.67,16.63,4.19,210,1 of 4,4.19u,2.77,opens under $4: edge 1.15
+2027-01-02,Mackay,1,,2,Wasabi Barbie,WIN,4.00,16.63,0.24,12,2 of 4,4.43u,2.77,
+2027-01-02,Mackay,1,,2,Wasabi Barbie,WIN,4.84,16.63,0.56,28,3 of 4,4.99u,2.77,
+2027-01-02,Mackay,1,,2,Wasabi Barbie,WIN,6.10,16.63,4.99,250,4 of 4,9.98u,2.77,opens $6.10+ (2.2x ours): stake doubled
+2027-01-02,Mackay,2,,3,Craving Magic,WIN,9.75,40.03,1.52,76,1 of 3,1.52u,6.67,
+2027-01-02,Mackay,2,,3,Craving Magic,WIN,12.19,40.03,0.24,12,2 of 3,1.76u,6.67,
+2027-01-02,Mackay,2,,3,Craving Magic,WIN,14.68,40.03,1.76,88,3 of 3,3.52u,6.67,opens $14.68+ (2.2x ours): stake doubled
+2027-01-02,Mackay,2,,5,Exodas,WIN,8.28,34.24,1.82,91,1 of 3,1.82u,5.71,
+2027-01-02,Mackay,2,,5,Exodas,WIN,10.35,34.24,0.29,14,2 of 3,2.11u,5.71,
+2027-01-02,Mackay,2,,5,Exodas,WIN,12.56,34.24,2.11,106,3 of 3,4.22u,5.71,opens $12.56+ (2.2x ours): stake doubled
+2027-01-02,Mackay,2,,1,Metalcraft,WIN,2.85,13.09,5.85,292,1 of 4,5.85u,2.18,opens under $4: edge 1.15
+2027-01-02,Mackay,2,,1,Metalcraft,WIN,3.56,13.09,0.83,42,2 of 4,6.68u,2.18,opens under $4: edge 1.15
+2027-01-02,Mackay,2,,1,Metalcraft,WIN,4.00,13.09,0.15,8,3 of 4,6.83u,2.18,
+2027-01-02,Mackay,2,,1,Metalcraft,WIN,4.81,13.09,3.17,158,4 of 4,10.00u,2.18,opens $4.81+ (2.2x ours): stake doubled
+2027-01-02,Mackay,3,,3,Menacing Kaiser,WIN,5.82,24.48,2.72,136,1 of 3,2.72u,4.08,
+2027-01-02,Mackay,3,,3,Menacing Kaiser,WIN,7.28,24.48,0.39,20,2 of 3,3.11u,4.08,
+2027-01-02,Mackay,3,,3,Menacing Kaiser,WIN,8.98,24.48,3.11,156,3 of 3,6.22u,4.08,opens $8.98+ (2.2x ours): stake doubled
+2027-01-02,Mackay,3,,11,Queen's Barics,WIN,12.39,50.27,1.17,58,1 of 2,1.17u,8.38,
+2027-01-02,Mackay,3,,11,Queen's Barics,WIN,15.49,50.27,0.20,10,2 of 2,1.37u,8.38,
+2027-01-02,Mackay,3,,8,Wizard's Star,WIN,3.76,17.04,4.05,202,1 of 4,4.05u,2.84,opens under $4: edge 1.15
+2027-01-02,Mackay,3,,8,Wizard's Star,WIN,4.00,17.04,0.24,12,2 of 4,4.29u,2.84,
+2027-01-02,Mackay,3,,8,Wizard's Star,WIN,4.97,17.04,0.56,28,3 of 4,4.85u,2.84,
+2027-01-02,Mackay,3,,8,Wizard's Star,WIN,6.25,17.04,4.85,242,4 of 4,9.70u,2.84,opens $6.25+ (2.2x ours): stake doubled
+2027-01-02,Mackay,4,,6,Betty's Impact,WIN,11.40,46.43,1.29,64,1 of 3,1.29u,7.74,
+2027-01-02,Mackay,4,,6,Betty's Impact,WIN,14.25,46.43,0.20,10,2 of 3,1.49u,7.74,
+2027-01-02,Mackay,4,,6,Betty's Impact,WIN,17.03,46.43,1.49,74,3 of 3,2.98u,7.74,opens $17.03+ (2.2x ours): stake doubled
+2027-01-02,Mackay,4,,1,Royal Armada,WIN,5.32,22.49,3.01,150,1 of 3,3.01u,3.75,
+2027-01-02,Mackay,4,,1,Royal Armada,WIN,6.65,22.49,0.43,22,2 of 3,3.44u,3.75,
+2027-01-02,Mackay,4,,1,Royal Armada,WIN,8.25,22.49,3.44,172,3 of 3,6.88u,3.75,opens $8.25+ (2.2x ours): stake doubled
+2027-01-02,Mackay,4,,4,Trickemezi,WIN,11.29,46.00,1.30,65,1 of 3,1.30u,7.67,
+2027-01-02,Mackay,4,,4,Trickemezi,WIN,14.11,46.00,0.21,10,2 of 3,1.51u,7.67,
+2027-01-02,Mackay,4,,4,Trickemezi,WIN,16.87,46.00,1.51,76,3 of 3,3.02u,7.67,opens $16.87+ (2.2x ours): stake doubled
+2027-01-02,Mackay,5,,1,Line 'em Up Loui,WIN,11.54,46.98,1.27,64,1 of 3,1.27u,7.83,
+2027-01-02,Mackay,5,,1,Line 'em Up Loui,WIN,14.42,46.98,0.20,10,2 of 3,1.47u,7.83,
+2027-01-02,Mackay,5,,1,Line 'em Up Loui,WIN,17.23,46.98,1.47,74,3 of 3,2.94u,7.83,opens $17.23+ (2.2x ours): stake doubled
+2027-01-02,Mackay,5,,4,Rashford,WIN,19.24,76.39,0.74,37,1 of 2,0.74u,12.73,
+2027-01-02,Mackay,5,,4,Rashford,WIN,24.05,76.39,0.12,6,2 of 2,0.86u,12.73,
+2027-01-02,Mackay,5,,7,Silver Hammer,WIN,18.88,75.04,0.75,38,1 of 2,0.75u,12.51,
+2027-01-02,Mackay,5,,7,Silver Hammer,WIN,23.60,75.04,0.13,6,2 of 2,0.88u,12.51,
+2027-01-02,Mackay,6,,8,Forcefilly,WIN,12.14,15.01,0.82,41,1 of 1,0.82u,8.21,EARLY: $15 or shorter only
+2027-01-02,Mackay,6,,4,Moonspell,WIN,6.64,27.77,2.33,116,1 of 3,2.33u,4.63,
+2027-01-02,Mackay,6,,4,Moonspell,WIN,8.30,27.77,0.35,18,2 of 3,2.68u,4.63,
+2027-01-02,Mackay,6,,4,Moonspell,WIN,10.19,27.77,2.68,134,3 of 3,5.36u,4.63,opens $10.19+ (2.2x ours): stake doubled
+2027-01-02,Mackay,6,,9,Zaya,WIN,11.06,45.10,1.33,66,1 of 3,1.33u,7.52,
+2027-01-02,Mackay,6,,9,Zaya,WIN,13.83,45.10,0.21,10,2 of 3,1.54u,7.52,
+2027-01-02,Mackay,6,,9,Zaya,WIN,16.54,45.10,1.54,77,3 of 3,3.08u,7.52,opens $16.54+ (2.2x ours): stake doubled
+2027-01-02,Mackay,7,,7,Marellity,WIN,5.97,25.11,2.63,132,1 of 3,2.63u,4.18,
+2027-01-02,Mackay,7,,7,Marellity,WIN,7.46,25.11,0.39,20,2 of 3,3.02u,4.18,
+2027-01-02,Mackay,7,,7,Marellity,WIN,9.21,25.11,3.02,151,3 of 3,6.04u,4.18,opens $9.21+ (2.2x ours): stake doubled
+2027-01-02,Mackay,7,,6,She's Got Lyrics,WIN,12.48,50.59,1.17,58,1 of 2,1.17u,8.43,
+2027-01-02,Mackay,7,,6,She's Got Lyrics,WIN,15.60,50.59,0.19,10,2 of 2,1.36u,8.43,
+2027-01-02,Mackay,7,,12,Spec Of Silver,WIN,9.33,38.39,1.60,80,1 of 3,1.60u,6.40,
+2027-01-02,Mackay,7,,12,Spec Of Silver,WIN,11.66,38.39,0.25,12,2 of 3,1.85u,6.40,
+2027-01-02,Mackay,7,,12,Spec Of Silver,WIN,14.08,38.39,1.85,92,3 of 3,3.70u,6.40,opens $14.08+ (2.2x ours): stake doubled

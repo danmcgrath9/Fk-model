@@ -1,0 +1,65 @@
+1|3|Stylish Diamond|False|False
+1|6|Playmate Pamela|False|False
+1|7|Umpqua|False|False
+1|5|Exotic Dame|False|False
+1|2|Wasabi Barbie|False|False
+1|1|Tautara|False|False
+1|4|Sailing Solo|False|False
+2|6|King Jester|False|False
+2|7|Flying Shamus|False|False
+2|4|Wondereach|False|False
+2|3|Craving Magic|False|False
+2|2|Sunnycoast|False|False
+2|1|Metalcraft|False|False
+2|5|Exodas|False|False
+3|4|Mo Spirit|False|False
+3|1|Enterprise Valour|False|False
+3|3|Menacing Kaiser|False|False
+3|8|Wizard's Star|False|False
+3|10|Royal Prophecy|False|False
+3|2|Frosty's Gotcha|False|False
+3|6|Red Rocks Beach|False|False
+3|7|That's Sid|False|False
+3|5|Mr Sheffield|False|False
+3|11|Queen's Barics|False|False
+3|9|Long Tall James|False|False
+4|8|Tell Us Toll|False|False
+4|3|Flying Mean|False|False
+4|9|Boom Crusher|False|False
+4|5|Willow Capri|False|False
+4|1|Royal Armada|False|False
+4|7|Bubbles Time|False|False
+4|2|Farnanheit|False|False
+4|6|Betty's Impact|False|False
+4|4|Trickemezi|False|False
+5|3|Rajnish|False|False
+5|1|Line 'em Up Loui|False|False
+5|7|Silver Hammer|False|False
+5|4|Rashford|False|False
+5|8|Maquisa|False|False
+5|6|Hella Fast|False|False
+5|2|Mishani Reactor|False|False
+5|5|Trapeze Legend|False|False
+6|5|Brazen Breccia|False|False
+6|11|Mr Ferrari|False|False
+6|7|Niven|False|False
+6|1|Brands|False|False
+6|2|Amberinger|False|False
+6|3|Stellar Legend|False|False
+6|6|Maquisa|False|False
+6|8|Forcefilly|False|False
+6|9|Zaya|False|False
+6|10|Bubbles Time|False|False
+6|4|Moonspell|False|False
+7|11|Proof Of Purchase|False|False
+7|12|Spec Of Silver|False|False
+7|6|She's Got Lyrics|False|False
+7|2|Shipping Lane|False|False
+7|8|Ravenite|False|False
+7|10|Hot Torque Invegas|False|False
+7|1|Manoftheland|False|False
+7|7|Marellity|False|False
+7|5|The Kobay Train|False|False
+7|4|Stormy Swey|False|False
+7|9|Astilla|False|False
+7|3|Sailing Solo|False|False

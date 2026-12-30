@@ -1,0 +1,66 @@
+# Mackay (QLD) Sat 2 Jan, Dead, final fields; QLD's own model; PAPER ONLY
+1, Stylish Diamond, 0, 0
+1, Playmate Pamela, 0, 0
+1, Umpqua, 0, 0
+1, Exotic Dame, 0, 0
+1, Wasabi Barbie, 0, 0
+1, Tautara, 0, 0
+1, Sailing Solo, 0, 0
+2, King Jester, 0, 0
+2, Flying Shamus, 0, 0
+2, Wondereach, 0, 0
+2, Craving Magic, 0, 0
+2, Sunnycoast, 0, 0
+2, Metalcraft, 0, 0
+2, Exodas, 0, 0
+3, Mo Spirit, 0, 0
+3, Enterprise Valour, 0, 0
+3, Menacing Kaiser, 0, 0
+3, Wizard's Star, 0, 0
+3, Royal Prophecy, 0, 0
+3, Frosty's Gotcha, 0, 0
+3, Red Rocks Beach, 0, 0
+3, That's Sid, 0, 0
+3, Mr Sheffield, 0, 0
+3, Queen's Barics, 0, 0
+3, Long Tall James, 0, 0
+4, Tell Us Toll, 0, 0
+4, Flying Mean, 0, 0
+4, Boom Crusher, 0, 0
+4, Willow Capri, 0, 0
+4, Royal Armada, 0, 0
+4, Bubbles Time, 0, 0
+4, Farnanheit, 0, 0
+4, Betty's Impact, 0, 0
+4, Trickemezi, 0, 0
+5, Rajnish, 0, 0
+5, Line 'em Up Loui, 0, 0
+5, Silver Hammer, 0, 0
+5, Rashford, 0, 0
+5, Maquisa, 0, 0
+5, Hella Fast, 0, 0
+5, Mishani Reactor, 0, 0
+5, Trapeze Legend, 0, 0
+6, Brazen Breccia, 0, 0
+6, Mr Ferrari, 0, 0
+6, Niven, 0, 0
+6, Brands, 0, 0
+6, Amberinger, 0, 0
+6, Stellar Legend, 0, 0
+6, Maquisa, 0, 0
+6, Forcefilly, 0, 0
+6, Zaya, 0, 0
+6, Bubbles Time, 0, 0
+6, Moonspell, 0, 0
+7, Proof Of Purchase, 0, 0
+7, Spec Of Silver, 0, 0
+7, She's Got Lyrics, 0, 0
+7, Shipping Lane, 0, 0
+7, Ravenite, 0, 0
+7, Hot Torque Invegas, 0, 0
+7, Manoftheland, 0, 0
+7, Marellity, 0, 0
+7, The Kobay Train, 0, 0
+7, Stormy Swey, 0, 0
+7, Astilla, 0, 0
+7, Sailing Solo, 0, 0
