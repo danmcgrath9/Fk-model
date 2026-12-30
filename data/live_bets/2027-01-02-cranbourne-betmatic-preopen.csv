@@ -1,54 +1,54 @@
 date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
-2027-01-02,Cranbourne,1,,3,Excelamidas,WIN,5.41,25.13,2.32,116,1 of 3,2.32u,4.19,
-2027-01-02,Cranbourne,1,,3,Excelamidas,WIN,6.76,25.13,0.51,26,2 of 3,2.83u,4.19,
-2027-01-02,Cranbourne,1,,3,Excelamidas,WIN,9.22,25.13,2.83,142,3 of 3,5.66u,4.19,opens $9.22+ (2.2x ours): stake doubled
-2027-01-02,Cranbourne,1,,4,Gallantry,WIN,6.83,31.35,1.78,89,1 of 3,1.78u,5.22,
-2027-01-02,Cranbourne,1,,4,Gallantry,WIN,8.54,31.35,0.40,20,2 of 3,2.18u,5.22,
-2027-01-02,Cranbourne,1,,4,Gallantry,WIN,11.50,31.35,2.18,109,3 of 3,4.36u,5.22,opens $11.50+ (2.2x ours): stake doubled
-2027-01-02,Cranbourne,1,,10,Slipp Inn,WIN,12.59,15.01,0.50,25,1 of 1,0.50u,9.35,EARLY: $15 or shorter only
-2027-01-02,Cranbourne,2,,12,Bettylou Who,WIN,8.01,36.52,1.48,74,1 of 3,1.48u,6.09,
-2027-01-02,Cranbourne,2,,12,Bettylou Who,WIN,10.01,36.52,0.35,18,2 of 3,1.83u,6.09,
-2027-01-02,Cranbourne,2,,12,Bettylou Who,WIN,13.39,36.52,1.83,92,3 of 3,3.66u,6.09,opens $13.39+ (2.2x ours): stake doubled
-2027-01-02,Cranbourne,2,,5,Joking,WIN,3.89,15.01,2.96,148,1 of 4,2.96u,3.22,EARLY: $15 or shorter only; opens under $4: edge 1.15
-2027-01-02,Cranbourne,2,,5,Joking,WIN,4.11,15.01,0.28,14,2 of 4,3.24u,3.22,EARLY: $15 or shorter only
-2027-01-02,Cranbourne,2,,5,Joking,WIN,5.14,15.01,0.66,33,3 of 4,3.90u,3.22,EARLY: $15 or shorter only
-2027-01-02,Cranbourne,2,,5,Joking,WIN,7.10,15.01,3.90,195,4 of 4,7.80u,3.22,EARLY: $15 or shorter only; opens $7.10+ (2.2x ours): stake doubled
-2027-01-02,Cranbourne,2,,11,Vespers,WIN,15.04,66.48,0.75,38,1 of 2,0.75u,11.08,
-2027-01-02,Cranbourne,2,,11,Vespers,WIN,18.80,66.48,0.18,9,2 of 2,0.93u,11.08,
-2027-01-02,Cranbourne,3,,2,On My Own,WIN,39.51,166.56,0.28,14,1 of 2,0.28u,27.76,
-2027-01-02,Cranbourne,3,,2,On My Own,WIN,49.39,166.56,0.07,4,2 of 2,0.35u,27.76,
-2027-01-02,Cranbourne,3,,11,Roar Talent,WIN,16.11,70.95,0.70,35,1 of 2,0.70u,11.83,
-2027-01-02,Cranbourne,3,,11,Roar Talent,WIN,20.14,70.95,0.17,8,2 of 2,0.87u,11.83,
-2027-01-02,Cranbourne,4,,10,Fox Phire,WIN,7.57,34.61,1.58,79,1 of 3,1.58u,5.77,
-2027-01-02,Cranbourne,4,,10,Fox Phire,WIN,9.46,34.61,0.36,18,2 of 3,1.94u,5.77,
-2027-01-02,Cranbourne,4,,10,Fox Phire,WIN,12.70,34.61,1.94,97,3 of 3,3.88u,5.77,opens $12.70+ (2.2x ours): stake doubled
-2027-01-02,Cranbourne,4,,3,Regal Vanguard,WIN,5.61,15.01,2.23,112,1 of 3,2.23u,4.33,EARLY: $15 or shorter only
-2027-01-02,Cranbourne,4,,3,Regal Vanguard,WIN,7.01,15.01,0.49,24,2 of 3,2.72u,4.33,EARLY: $15 or shorter only
-2027-01-02,Cranbourne,4,,3,Regal Vanguard,WIN,9.54,15.01,2.72,136,3 of 3,5.44u,4.33,EARLY: $15 or shorter only; opens $9.54+ (2.2x ours): stake doubled
-2027-01-02,Cranbourne,4,,5,Stahnado,WIN,9.78,44.13,1.19,60,1 of 3,1.19u,7.35,
-2027-01-02,Cranbourne,4,,5,Stahnado,WIN,12.22,44.13,0.28,14,2 of 3,1.47u,7.35,
-2027-01-02,Cranbourne,4,,5,Stahnado,WIN,16.18,44.13,1.47,74,3 of 3,2.94u,7.35,opens $16.18+ (2.2x ours): stake doubled
-2027-01-02,Cranbourne,5,,4,Illuminance,WIN,11.85,52.97,0.97,48,1 of 2,0.97u,8.83,
-2027-01-02,Cranbourne,5,,4,Illuminance,WIN,14.81,52.97,0.23,12,2 of 2,1.20u,8.83,
-2027-01-02,Cranbourne,5,,2,Radical Dude,WIN,6.11,28.22,2.02,101,1 of 3,2.02u,4.70,
-2027-01-02,Cranbourne,5,,2,Radical Dude,WIN,7.64,28.22,0.45,22,2 of 3,2.47u,4.70,
-2027-01-02,Cranbourne,5,,2,Radical Dude,WIN,10.35,28.22,2.47,124,3 of 3,4.94u,4.70,opens $10.35+ (2.2x ours): stake doubled
-2027-01-02,Cranbourne,5,,6,Vaderlee,WIN,9.46,42.77,1.24,62,1 of 3,1.24u,7.13,
-2027-01-02,Cranbourne,5,,6,Vaderlee,WIN,11.83,42.77,0.29,14,2 of 3,1.53u,7.13,
-2027-01-02,Cranbourne,5,,6,Vaderlee,WIN,15.69,42.77,1.53,76,3 of 3,3.06u,7.13,opens $15.69+ (2.2x ours): stake doubled
-2027-01-02,Cranbourne,6,,3,Hook 'n' Spur,WIN,5.53,25.68,2.26,113,1 of 3,2.26u,4.28,
-2027-01-02,Cranbourne,6,,3,Hook 'n' Spur,WIN,6.91,25.68,0.49,24,2 of 3,2.75u,4.28,
-2027-01-02,Cranbourne,6,,3,Hook 'n' Spur,WIN,9.42,25.68,2.75,138,3 of 3,5.50u,4.28,opens $9.42+ (2.2x ours): stake doubled
-2027-01-02,Cranbourne,6,,4,Sinister Sauce,WIN,10.35,46.60,1.12,56,1 of 3,1.12u,7.77,
-2027-01-02,Cranbourne,6,,4,Sinister Sauce,WIN,12.94,46.60,0.26,13,2 of 3,1.38u,7.77,
-2027-01-02,Cranbourne,6,,4,Sinister Sauce,WIN,17.09,46.60,1.38,69,3 of 3,2.76u,7.77,opens $17.09+ (2.2x ours): stake doubled
-2027-01-02,Cranbourne,6,,5,Watt On Earth,WIN,11.83,52.91,0.97,48,1 of 2,0.97u,8.82,
-2027-01-02,Cranbourne,6,,5,Watt On Earth,WIN,14.79,52.91,0.23,12,2 of 2,1.20u,8.82,
-2027-01-02,Cranbourne,7,,1,Hola Amigos,WIN,5.12,23.85,2.48,124,1 of 3,2.48u,3.98,
-2027-01-02,Cranbourne,7,,1,Hola Amigos,WIN,6.40,23.85,0.53,26,2 of 3,3.01u,3.98,
-2027-01-02,Cranbourne,7,,1,Hola Amigos,WIN,8.75,23.85,3.01,150,3 of 3,6.02u,3.98,opens $8.75+ (2.2x ours): stake doubled
-2027-01-02,Cranbourne,7,,8,Lady Of Lubeck,WIN,11.21,50.24,1.03,52,1 of 2,1.03u,8.37,
-2027-01-02,Cranbourne,7,,8,Lady Of Lubeck,WIN,14.01,50.24,0.24,12,2 of 2,1.27u,8.37,
-2027-01-02,Cranbourne,7,,5,Lots Of Time,WIN,9.70,43.79,1.20,60,1 of 3,1.20u,7.30,
-2027-01-02,Cranbourne,7,,5,Lots Of Time,WIN,12.12,43.79,0.29,14,2 of 3,1.49u,7.30,
-2027-01-02,Cranbourne,7,,5,Lots Of Time,WIN,16.06,43.79,1.49,74,3 of 3,2.98u,7.30,opens $16.06+ (2.2x ours): stake doubled
+2027-01-02,Cranbourne,1,,3,Excelamidas,WIN,5.14,25.13,2.13,106,1 of 3,2.13u,4.19,
+2027-01-02,Cranbourne,1,,3,Excelamidas,WIN,6.42,25.13,0.58,29,2 of 3,2.71u,4.19,
+2027-01-02,Cranbourne,1,,3,Excelamidas,WIN,9.22,25.13,2.71,136,3 of 3,5.42u,4.19,opens $9.22+ (2.2x ours): stake doubled
+2027-01-02,Cranbourne,1,,4,Gallantry,WIN,6.48,31.35,1.63,82,1 of 3,1.63u,5.22,
+2027-01-02,Cranbourne,1,,4,Gallantry,WIN,8.10,31.35,0.45,22,2 of 3,2.08u,5.22,
+2027-01-02,Cranbourne,1,,4,Gallantry,WIN,11.50,31.35,2.08,104,3 of 3,4.16u,5.22,opens $11.50+ (2.2x ours): stake doubled
+2027-01-02,Cranbourne,1,,10,Slipp Inn,WIN,11.96,15.01,0.83,42,1 of 1,0.83u,9.35,EARLY: $15 or shorter only
+2027-01-02,Cranbourne,2,,12,Bettylou Who,WIN,7.61,36.52,1.36,68,1 of 3,1.36u,6.09,
+2027-01-02,Cranbourne,2,,12,Bettylou Who,WIN,9.51,36.52,0.39,20,2 of 3,1.75u,6.09,
+2027-01-02,Cranbourne,2,,12,Bettylou Who,WIN,13.39,36.52,1.75,88,3 of 3,3.50u,6.09,opens $13.39+ (2.2x ours): stake doubled
+2027-01-02,Cranbourne,2,,5,Joking,WIN,3.70,15.01,2.68,134,1 of 4,2.68u,3.22,EARLY: $15 or shorter only; opens under $4: edge 1.15
+2027-01-02,Cranbourne,2,,5,Joking,WIN,4.00,15.01,0.30,15,2 of 4,2.98u,3.22,EARLY: $15 or shorter only
+2027-01-02,Cranbourne,2,,5,Joking,WIN,4.88,15.01,0.76,38,3 of 4,3.74u,3.22,EARLY: $15 or shorter only
+2027-01-02,Cranbourne,2,,5,Joking,WIN,7.10,15.01,3.74,187,4 of 4,7.48u,3.22,EARLY: $15 or shorter only; opens $7.10+ (2.2x ours): stake doubled
+2027-01-02,Cranbourne,2,,11,Vespers,WIN,14.29,66.48,0.69,34,1 of 2,0.69u,11.08,
+2027-01-02,Cranbourne,2,,11,Vespers,WIN,17.86,66.48,0.20,10,2 of 2,0.89u,11.08,
+2027-01-02,Cranbourne,3,,2,On My Own,WIN,37.53,166.56,0.25,12,1 of 2,0.25u,27.76,
+2027-01-02,Cranbourne,3,,2,On My Own,WIN,46.91,166.56,0.08,4,2 of 2,0.33u,27.76,
+2027-01-02,Cranbourne,3,,11,Roar Talent,WIN,15.30,70.95,0.64,32,1 of 2,0.64u,11.83,
+2027-01-02,Cranbourne,3,,11,Roar Talent,WIN,19.12,70.95,0.19,10,2 of 2,0.83u,11.83,
+2027-01-02,Cranbourne,4,,10,Fox Phire,WIN,7.20,34.61,1.45,72,1 of 3,1.45u,5.77,
+2027-01-02,Cranbourne,4,,10,Fox Phire,WIN,9.00,34.61,0.41,20,2 of 3,1.86u,5.77,
+2027-01-02,Cranbourne,4,,10,Fox Phire,WIN,12.70,34.61,1.86,93,3 of 3,3.72u,5.77,opens $12.70+ (2.2x ours): stake doubled
+2027-01-02,Cranbourne,4,,3,Regal Vanguard,WIN,5.33,15.01,2.05,102,1 of 3,2.05u,4.33,EARLY: $15 or shorter only
+2027-01-02,Cranbourne,4,,3,Regal Vanguard,WIN,6.66,15.01,0.56,28,2 of 3,2.61u,4.33,EARLY: $15 or shorter only
+2027-01-02,Cranbourne,4,,3,Regal Vanguard,WIN,9.54,15.01,2.61,130,3 of 3,5.22u,4.33,EARLY: $15 or shorter only; opens $9.54+ (2.2x ours): stake doubled
+2027-01-02,Cranbourne,4,,5,Stahnado,WIN,9.29,44.13,1.09,55,1 of 3,1.09u,7.35,
+2027-01-02,Cranbourne,4,,5,Stahnado,WIN,11.61,44.13,0.32,16,2 of 3,1.41u,7.35,
+2027-01-02,Cranbourne,4,,5,Stahnado,WIN,16.18,44.13,1.41,70,3 of 3,2.82u,7.35,opens $16.18+ (2.2x ours): stake doubled
+2027-01-02,Cranbourne,5,,4,Illuminance,WIN,11.26,52.97,0.89,44,1 of 2,0.89u,8.83,
+2027-01-02,Cranbourne,5,,4,Illuminance,WIN,14.07,52.97,0.26,13,2 of 2,1.15u,8.83,
+2027-01-02,Cranbourne,5,,2,Radical Dude,WIN,5.81,28.22,1.85,92,1 of 3,1.85u,4.70,
+2027-01-02,Cranbourne,5,,2,Radical Dude,WIN,7.26,28.22,0.51,26,2 of 3,2.36u,4.70,
+2027-01-02,Cranbourne,5,,2,Radical Dude,WIN,10.35,28.22,2.36,118,3 of 3,4.72u,4.70,opens $10.35+ (2.2x ours): stake doubled
+2027-01-02,Cranbourne,5,,6,Vaderlee,WIN,8.99,42.77,1.13,56,1 of 3,1.13u,7.13,
+2027-01-02,Cranbourne,5,,6,Vaderlee,WIN,11.24,42.77,0.33,16,2 of 3,1.46u,7.13,
+2027-01-02,Cranbourne,5,,6,Vaderlee,WIN,15.69,42.77,1.46,73,3 of 3,2.92u,7.13,opens $15.69+ (2.2x ours): stake doubled
+2027-01-02,Cranbourne,6,,3,Hook 'n' Spur,WIN,5.26,25.68,2.08,104,1 of 3,2.08u,4.28,
+2027-01-02,Cranbourne,6,,3,Hook 'n' Spur,WIN,6.57,25.68,0.56,28,2 of 3,2.64u,4.28,
+2027-01-02,Cranbourne,6,,3,Hook 'n' Spur,WIN,9.42,25.68,2.64,132,3 of 3,5.28u,4.28,opens $9.42+ (2.2x ours): stake doubled
+2027-01-02,Cranbourne,6,,4,Sinister Sauce,WIN,9.84,46.60,1.03,52,1 of 3,1.03u,7.77,
+2027-01-02,Cranbourne,6,,4,Sinister Sauce,WIN,12.30,46.60,0.29,14,2 of 3,1.32u,7.77,
+2027-01-02,Cranbourne,6,,4,Sinister Sauce,WIN,17.09,46.60,1.32,66,3 of 3,2.64u,7.77,opens $17.09+ (2.2x ours): stake doubled
+2027-01-02,Cranbourne,6,,5,Watt On Earth,WIN,11.24,52.91,0.89,44,1 of 2,0.89u,8.82,
+2027-01-02,Cranbourne,6,,5,Watt On Earth,WIN,14.05,52.91,0.26,13,2 of 2,1.15u,8.82,
+2027-01-02,Cranbourne,7,,1,Hola Amigos,WIN,4.87,23.85,2.28,114,1 of 3,2.28u,3.98,
+2027-01-02,Cranbourne,7,,1,Hola Amigos,WIN,6.09,23.85,0.61,30,2 of 3,2.89u,3.98,
+2027-01-02,Cranbourne,7,,1,Hola Amigos,WIN,8.75,23.85,2.89,144,3 of 3,5.78u,3.98,opens $8.75+ (2.2x ours): stake doubled
+2027-01-02,Cranbourne,7,,8,Lady Of Lubeck,WIN,10.65,50.24,0.94,47,1 of 2,0.94u,8.37,
+2027-01-02,Cranbourne,7,,8,Lady Of Lubeck,WIN,13.31,50.24,0.28,14,2 of 2,1.22u,8.37,
+2027-01-02,Cranbourne,7,,5,Lots Of Time,WIN,9.21,43.79,1.10,55,1 of 3,1.10u,7.30,
+2027-01-02,Cranbourne,7,,5,Lots Of Time,WIN,11.51,43.79,0.32,16,2 of 3,1.42u,7.30,
+2027-01-02,Cranbourne,7,,5,Lots Of Time,WIN,16.06,43.79,1.42,71,3 of 3,2.84u,7.30,opens $16.06+ (2.2x ours): stake doubled
