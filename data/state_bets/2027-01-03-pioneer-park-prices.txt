@@ -1,0 +1,51 @@
+# Alice Springs (NT) Sun 3 Jan, Synthetic, final fields; NT's own model; PAPER ONLY
+1, Supreme Valkyrie, 0, 0
+1, Delusionaldictator, 0, 0
+1, Political Promise, 0, 0
+1, Shujinko, 0, 0
+1, Machine Man, 0, 0
+1, Go Go Dolly, 0, 0
+1, Mapleton Hill, 0, 0
+1, Don't Doubt Dottie, 0, 0
+1, Flying Gentry, 0, 0
+2, Real Valentia, 0, 0
+2, Boy Big, 0, 0
+2, The Final Word, 0, 0
+2, Auxiliary, 0, 0
+2, Tellez, 0, 0
+2, Down The Wicket, 0, 0
+2, Uncle Barry, 0, 0
+2, Vatican Rose, 0, 0
+3, Scissor Me Timbers, 0, 0
+3, Bon's A Lad, 0, 0
+3, In No Doubt, 0, 0
+3, Dad Bod, 0, 0
+3, Secret Hell, 0, 0
+3, Dynasty Reward, 0, 0
+3, Suits, 0, 0
+3, Meet Me At The Bar, 0, 0
+3, Our Squamosa, 0, 0
+4, Exalted Fire, 0, 0
+4, Daniher, 0, 0
+4, Snow Patrol, 0, 0
+4, Rosebud Lass, 0, 0
+4, Dyer, 0, 0
+5, Jackset, 0, 0
+5, Kieffer, 0, 0
+5, Mr Jones, 0, 0
+5, Highlands, 0, 0
+5, Our Couver, 0, 0
+5, Pub Crawl, 0, 0
+5, Rock Revolution, 0, 0
+5, The Accelator, 0, 0
+5, Aggressive, 0, 0
+5, You'resogolden, 0, 0
+6, Taipan Tommy, 0, 0
+6, Kickatorp, 0, 0
+6, Holstein, 0, 0
+6, Anphina, 0, 0
+6, Even Sharper, 0, 0
+6, Frankfurt, 0, 0
+6, Starton, 0, 0
+6, Dolce D'amour, 0, 0
+6, Joseph's Glory, 0, 0

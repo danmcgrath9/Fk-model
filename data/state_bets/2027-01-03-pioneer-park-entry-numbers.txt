@@ -1,0 +1,50 @@
+1|3|Supreme Valkyrie|False|False
+1|4|Delusionaldictator|False|False
+1|7|Political Promise|False|False
+1|2|Shujinko|False|False
+1|5|Machine Man|False|False
+1|6|Go Go Dolly|False|False
+1|8|Mapleton Hill|False|False
+1|9|Don't Doubt Dottie|False|False
+1|1|Flying Gentry|False|False
+2|4|Real Valentia|False|False
+2|2|Boy Big|False|False
+2|5|The Final Word|False|False
+2|1|Auxiliary|False|False
+2|3|Tellez|False|False
+2|6|Down The Wicket|False|False
+2|8|Uncle Barry|False|False
+2|7|Vatican Rose|False|False
+3|2|Scissor Me Timbers|False|False
+3|7|Bon's A Lad|False|False
+3|8|In No Doubt|False|False
+3|3|Dad Bod|False|False
+3|1|Secret Hell|False|False
+3|6|Dynasty Reward|False|False
+3|5|Suits|False|False
+3|4|Meet Me At The Bar|False|False
+3|9|Our Squamosa|False|False
+4|3|Exalted Fire|False|False
+4|4|Daniher|False|False
+4|1|Snow Patrol|False|False
+4|5|Rosebud Lass|False|False
+4|2|Dyer|False|False
+5|9|Jackset|False|False
+5|8|Kieffer|False|False
+5|6|Mr Jones|False|False
+5|1|Highlands|False|False
+5|3|Our Couver|False|False
+5|10|Pub Crawl|False|False
+5|4|Rock Revolution|False|False
+5|2|The Accelator|False|False
+5|7|Aggressive|False|False
+5|5|You'resogolden|False|False
+6|2|Taipan Tommy|False|False
+6|4|Kickatorp|False|False
+6|1|Holstein|False|False
+6|7|Anphina|False|False
+6|8|Even Sharper|False|False
+6|6|Frankfurt|False|False
+6|5|Starton|False|False
+6|3|Dolce D'amour|False|False
+6|9|Joseph's Glory|False|False
