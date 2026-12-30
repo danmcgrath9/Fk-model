@@ -1,0 +1,5 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-03-ascot-r10-n14-s1,10,14,Westbound,3.30,15.03,240,14306892,Notification has been scheduled.
+fk-2027-01-03-ascot-r10-n14-s4,10,14,Westbound,5.52,15.03,215,14306939,Notification has been scheduled.
+fk-2027-01-03-ascot-r10-n14-s3,10,14,Westbound,4.35,15.03,31,14306980,Notification has been scheduled.
+fk-2027-01-03-ascot-r10-n14-s2,10,14,Westbound,4.00,15.03,13,14307005,Notification has been scheduled.
