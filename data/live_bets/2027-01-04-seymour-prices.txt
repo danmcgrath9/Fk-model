@@ -1,0 +1,112 @@
+# Seymour Mon 4 Jan, official going, final fields; no market yet; PROVISIONAL: 26 runners without a rider
+1, Mumbai Maharani, 0, 0
+1, Scusies, 0, 0
+1, Chauhan, 0, 0
+1, Scentrique, 0, 0
+1, Caribbean Thunder, 0, 0
+1, Katie On The Edge, 0, 0
+1, Tandarra, 0, 0
+1, Hammer Head, 0, 0
+1, South Yarra Miss, 0, 0
+1, Stunning Kitty, 0, 0
+1, Dame Of Romance, 0, 0
+2, Anatolian Silver, 0, 0
+2, Setfortakeoff, 0, 0
+2, Gallonetto, 0, 0
+2, Insatiable, 0, 0
+2, Real Tears, 0, 0
+2, Barbielicious, 0, 0
+2, Magna Peak, 0, 0
+2, Vaguely Discreet, 0, 0
+2, Ruska Belle, 0, 0
+3, Hayai Tsuru, 0, 0
+3, Welcometodetroit, 0, 0
+3, The Secret, 0, 0
+3, Luminaza, 0, 0
+3, See Me No More, 0, 0
+3, Spirit Of Omaha, SCR
+3, Rules The Sea, 0, 0
+3, Forceofone, 0, 0
+3, Tagalong Withus, 0, 0
+3, Higher Command, 0, 0
+3, Mercer Island, 0, 0
+3, Victorious Dream, 0, 0
+3, Master In Motion, 0, 0
+3, Lord Elrond, 0, 0
+3, Iron Age, 0, 0
+4, Duke Of Oman, 0, 0
+4, Mag Max, SCR
+4, Pjanoo, 0, 0
+4, Lightning Arrow, 0, 0
+4, Fox Peril, 0, 0
+4, Pacific Heart, 0, 0
+4, The Judge Ruled, 0, 0
+4, Honky Dory, 0, 0
+4, Ciao Time, 0, 0
+4, Celestique, 0, 0
+4, Gokenin, 0, 0
+4, Kiralen, 0, 0
+4, Seven Day Rebels, SCR
+4, Ruff Gamble, SCR
+4, Pitlochry, 0, 0
+4, Pure Pace, SCR
+4, Spriker, 0, 0
+4, Joking, 0, 0
+5, Flying Basil, 0, 0
+5, Warchime, 0, 0
+5, Our Smokeshow, 0, 0
+5, Make It Sweet, 0, 0
+5, Revolver, 0, 0
+5, Bon Fete, 0, 0
+5, Earl Of Gloucester, 0, 0
+5, Lady Thinkabell, 0, 0
+5, Blue Typhoon, SCR
+5, Arabian Prince, 0, 0
+5, Tell Me Why, 0, 0
+5, Which Floor, SCR
+5, Our Pierro, 0, 0
+5, Millsy's Award, 0, 0
+5, Montesquieu, 0, 0
+5, My Rosalie, 0, 0
+6, Master Copy, 0, 0
+6, Jazz Affair, 0, 0
+6, Delta Sky, 0, 0
+6, Brassi Road, 0, 0
+6, Ryanman, 0, 0
+6, Just Jenni, 0, 0
+6, Mr Independent, 0, 0
+6, Octane Reign, 0, 0
+6, Hard Liner, 0, 0
+6, Luxor Gold, 0, 0
+6, Nihancan, 0, 0
+6, Interrogate, 0, 0
+7, Controversial Miss, 0, 0
+7, Mahjing, 0, 0
+7, White Bear, 0, 0
+7, Deadly Force, 0, 0
+7, Smarticon, 0, 0
+7, Mystic Reign, 0, 0
+7, Gisella, 0, 0
+7, Call Me Maura, 0, 0
+7, Pacific Chill, 0, 0
+7, Billund, 0, 0
+7, Stottydoesn'tknow, 0, 0
+7, Amber Smile, 0, 0
+8, Snappy Secret, SCR
+8, Lim's Ida, 0, 0
+8, The Big Short, 0, 0
+8, Yoomee Wonder, 0, 0
+8, Loving Mandy, 0, 0
+8, Cameron Falls, 0, 0
+8, Cecchetti, SCR
+8, Spirit Of Jo, 0, 0
+8, Vaderlee, SCR
+8, Please Me Do, SCR
+8, Geeseven, 0, 0
+8, Impending War, 0, 0
+8, Deliberate Ploy, 0, 0
+8, Eton Affair, 0, 0
+8, Aloisi, 0, 0
+8, Eeteedee, 0, 0
+8, Extreme Turbo, 0, 0
+8, Silent Devotion, 0, 0

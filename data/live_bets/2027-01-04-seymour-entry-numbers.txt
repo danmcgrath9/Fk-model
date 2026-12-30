@@ -1,0 +1,111 @@
+1|7|Mumbai Maharani|False|False
+1|9|Scusies|False|False
+1|2|Chauhan|False|False
+1|8|Scentrique|False|False
+1|1|Caribbean Thunder|False|False
+1|6|Katie On The Edge|False|False
+1|5|Tandarra|False|False
+1|3|Hammer Head|False|False
+1|11|South Yarra Miss|False|False
+1|4|Stunning Kitty|False|False
+1|10|Dame Of Romance|False|False
+2|1|Anatolian Silver|False|False
+2|8|Setfortakeoff|False|False
+2|3|Gallonetto|False|False
+2|4|Insatiable|False|False
+2|6|Real Tears|False|False
+2|2|Barbielicious|False|False
+2|5|Magna Peak|False|False
+2|9|Vaguely Discreet|False|False
+2|7|Ruska Belle|False|False
+3|11|Hayai Tsuru|False|False
+3|6|Welcometodetroit|False|False
+3|14|The Secret|False|False
+3|12|Luminaza|False|False
+3|4|See Me No More|False|False
+3|15|Spirit Of Omaha|True|False
+3|13|Rules The Sea|False|False
+3|1|Forceofone|False|False
+3|5|Tagalong Withus|False|False
+3|2|Higher Command|False|False
+3|3|Mercer Island|False|False
+3|10|Victorious Dream|False|False
+3|9|Master In Motion|False|False
+3|8|Lord Elrond|False|False
+3|7|Iron Age|False|False
+4|1|Duke Of Oman|False|False
+4|15|Mag Max|True|False
+4|11|Pjanoo|False|False
+4|3|Lightning Arrow|False|False
+4|2|Fox Peril|False|False
+4|10|Pacific Heart|False|False
+4|4|The Judge Ruled|False|False
+4|9|Honky Dory|False|False
+4|5|Ciao Time|False|False
+4|12|Celestique|False|False
+4|6|Gokenin|False|False
+4|13|Kiralen|False|False
+4|16|Seven Day Rebels|True|False
+4|18|Ruff Gamble|True|False
+4|14|Pitlochry|False|False
+4|17|Pure Pace|True|False
+4|8|Spriker|False|False
+4|7|Joking|False|False
+5|3|Flying Basil|False|False
+5|10|Warchime|False|False
+5|4|Our Smokeshow|False|False
+5|2|Make It Sweet|False|False
+5|5|Revolver|False|False
+5|11|Bon Fete|False|False
+5|8|Earl Of Gloucester|False|False
+5|12|Lady Thinkabell|False|False
+5|15|Blue Typhoon|True|False
+5|1|Arabian Prince|False|False
+5|14|Tell Me Why|False|False
+5|16|Which Floor|True|False
+5|7|Our Pierro|False|False
+5|9|Millsy's Award|False|False
+5|6|Montesquieu|False|False
+5|13|My Rosalie|False|False
+6|5|Master Copy|False|False
+6|8|Jazz Affair|False|False
+6|11|Delta Sky|False|False
+6|12|Brassi Road|False|False
+6|4|Ryanman|False|False
+6|9|Just Jenni|False|False
+6|3|Mr Independent|False|False
+6|1|Octane Reign|False|False
+6|2|Hard Liner|False|False
+6|10|Luxor Gold|False|False
+6|6|Nihancan|False|False
+6|7|Interrogate|False|False
+7|7|Controversial Miss|False|False
+7|12|Mahjing|False|False
+7|9|White Bear|False|False
+7|6|Deadly Force|False|False
+7|4|Smarticon|False|False
+7|3|Mystic Reign|False|False
+7|11|Gisella|False|False
+7|5|Call Me Maura|False|False
+7|10|Pacific Chill|False|False
+7|1|Billund|False|False
+7|2|Stottydoesn'tknow|False|False
+7|8|Amber Smile|False|False
+8|15|Snappy Secret|True|False
+8|1|Lim's Ida|False|False
+8|4|The Big Short|False|False
+8|12|Yoomee Wonder|False|False
+8|9|Loving Mandy|False|False
+8|6|Cameron Falls|False|False
+8|16|Cecchetti|True|False
+8|13|Spirit Of Jo|False|False
+8|18|Vaderlee|True|False
+8|17|Please Me Do|True|False
+8|5|Geeseven|False|False
+8|7|Impending War|False|False
+8|3|Deliberate Ploy|False|False
+8|2|Eton Affair|False|False
+8|8|Aloisi|False|False
+8|10|Eeteedee|False|False
+8|11|Extreme Turbo|False|False
+8|14|Silent Devotion|False|False
