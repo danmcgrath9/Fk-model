@@ -1,0 +1,82 @@
+# Pinjarra (WA) Mon 4 Jan, Dead, final fields; WA's own model; PAPER ONLY
+1, Adroit, 0, 0
+1, Novalie, 0, 0
+1, Gracious Rose, 0, 0
+1, Just Petty Cash, 0, 0
+1, Rockfair, 0, 0
+1, Lunar Spark, 0, 0
+1, Violet Victory, 0, 0
+1, Right Ripper, 0, 0
+1, May The Gods, 0, 0
+1, Superrific, 0, 0
+1, Victory Session, 0, 0
+2, Jum Khan Run, 0, 0
+2, Triple Impact, 0, 0
+2, Tangibility, 0, 0
+2, Nebula Force, 0, 0
+2, Lucky As, 0, 0
+2, Divine Mirage, 0, 0
+2, Lucy Red, 0, 0
+2, Bessy's Man, 0, 0
+2, Perfect Hit, 0, 0
+2, Caught Looking, 0, 0
+2, Paradise Queen, 0, 0
+2, Hot Deal, 0, 0
+3, Pavliani, 0, 0
+3, Declared Innocent, 0, 0
+3, Milly's Clever Too, 0, 0
+3, Mr Frodo, 0, 0
+3, Can't Catch Me, 0, 0
+3, Gilded Reign, 0, 0
+3, Arpione, 0, 0
+3, Arabian Charm, 0, 0
+4, Oly's Choice, 0, 0
+4, Multinational, 0, 0
+4, Fast Flicker, 0, 0
+4, In Good Order, 0, 0
+4, Platinum Shot, 0, 0
+4, Auto Cruise, 0, 0
+4, September Born, 0, 0
+5, Come On Emma, 0, 0
+5, Magic Carats, 0, 0
+5, Unwanted News, 0, 0
+5, Time To Admire, 0, 0
+5, Godsend Lady, 0, 0
+5, Mr Mellon, 0, 0
+5, Stern Player, 0, 0
+5, Our Spiceman, 0, 0
+5, Ace Queen Suited, 0, 0
+6, Rocket Juice, 0, 0
+6, The King's Uncle, 0, 0
+6, Just Leroy, 0, 0
+6, Beejay Boy, 0, 0
+6, Just Gifted, 0, 0
+6, Glanced, 0, 0
+6, Rising Fame, 0, 0
+6, Leetron, 0, 0
+6, Razorcrest, 0, 0
+6, Sister Mary, 0, 0
+7, Corner Off, 0, 0
+7, Mantua, 0, 0
+7, Overdrive, 0, 0
+7, Rise To Glory, 0, 0
+7, Acorn, 0, 0
+7, Sniper's Son, 0, 0
+7, Capitola, 0, 0
+7, Solar Crest, 0, 0
+7, Merchant Trader, 0, 0
+7, Yamashita's Gold, 0, 0
+7, Friar's Legacy, 0, 0
+8, Zac Luvs To Fly, 0, 0
+8, Blue Can Talk, 0, 0
+8, Imapagethree Girl, 0, 0
+8, Universal Playboy, 0, 0
+8, Zouboltz, 0, 0
+8, Our Rocky Bay, 0, 0
+8, Let's Talk, 0, 0
+8, Cheryl's Shout, 0, 0
+8, Aardvark, 0, 0
+8, Excelindeed, 0, 0
+8, Soldier Of God, 0, 0
+8, Dark Ambition, 0, 0
+8, Elite Beau, 0, 0

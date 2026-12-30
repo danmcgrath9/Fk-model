@@ -1,0 +1,81 @@
+1|1|Adroit|False|False
+1|8|Novalie|False|False
+1|9|Gracious Rose|False|False
+1|7|Just Petty Cash|False|False
+1|5|Rockfair|False|False
+1|10|Lunar Spark|False|False
+1|3|Violet Victory|False|False
+1|11|Right Ripper|False|False
+1|4|May The Gods|False|False
+1|2|Superrific|False|False
+1|6|Victory Session|False|False
+2|5|Jum Khan Run|False|False
+2|3|Triple Impact|False|False
+2|12|Tangibility|False|False
+2|7|Nebula Force|False|False
+2|6|Lucky As|False|False
+2|9|Divine Mirage|False|False
+2|8|Lucy Red|False|False
+2|2|Bessy's Man|False|False
+2|11|Perfect Hit|False|False
+2|1|Caught Looking|False|False
+2|10|Paradise Queen|False|False
+2|4|Hot Deal|False|False
+3|8|Pavliani|False|False
+3|6|Declared Innocent|False|False
+3|7|Milly's Clever Too|False|False
+3|2|Mr Frodo|False|False
+3|3|Can't Catch Me|False|False
+3|4|Gilded Reign|False|False
+3|1|Arpione|False|False
+3|5|Arabian Charm|False|False
+4|3|Oly's Choice|False|False
+4|4|Multinational|False|False
+4|2|Fast Flicker|False|False
+4|1|In Good Order|False|False
+4|6|Platinum Shot|False|False
+4|5|Auto Cruise|False|False
+4|7|September Born|False|False
+5|6|Come On Emma|False|False
+5|2|Magic Carats|False|False
+5|5|Unwanted News|False|False
+5|1|Time To Admire|False|False
+5|9|Godsend Lady|False|False
+5|3|Mr Mellon|False|False
+5|7|Stern Player|False|False
+5|4|Our Spiceman|False|False
+5|8|Ace Queen Suited|False|False
+6|7|Rocket Juice|False|False
+6|5|The King's Uncle|False|False
+6|1|Just Leroy|False|False
+6|8|Beejay Boy|False|False
+6|9|Just Gifted|False|False
+6|3|Glanced|False|False
+6|10|Rising Fame|False|False
+6|6|Leetron|False|False
+6|4|Razorcrest|False|False
+6|2|Sister Mary|False|False
+7|6|Corner Off|False|False
+7|10|Mantua|False|False
+7|3|Overdrive|False|False
+7|7|Rise To Glory|False|False
+7|4|Acorn|False|False
+7|2|Sniper's Son|False|False
+7|5|Capitola|False|False
+7|11|Solar Crest|False|False
+7|9|Merchant Trader|False|False
+7|8|Yamashita's Gold|False|False
+7|1|Friar's Legacy|False|False
+8|12|Zac Luvs To Fly|False|False
+8|10|Blue Can Talk|False|False
+8|6|Imapagethree Girl|False|False
+8|9|Universal Playboy|False|False
+8|13|Zouboltz|False|False
+8|8|Our Rocky Bay|False|False
+8|2|Let's Talk|False|False
+8|5|Cheryl's Shout|False|False
+8|1|Aardvark|False|False
+8|7|Excelindeed|False|False
+8|11|Soldier Of God|False|False
+8|3|Dark Ambition|False|False
+8|4|Elite Beau|False|False

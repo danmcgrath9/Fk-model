@@ -1,0 +1,66 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2027-01-04,Pinjarra,1,,8,Novalie,WIN,14.42,58.04,1.00,50,1 of 2,1.00u,9.67,
+2027-01-04,Pinjarra,1,,8,Novalie,WIN,18.02,58.04,0.17,8,2 of 2,1.17u,9.67,
+2027-01-04,Pinjarra,1,,11,Right Ripper,WIN,6.64,27.75,2.34,117,1 of 3,2.34u,4.62,
+2027-01-04,Pinjarra,1,,11,Right Ripper,WIN,8.30,27.75,0.35,18,2 of 3,2.69u,4.62,
+2027-01-04,Pinjarra,1,,11,Right Ripper,WIN,10.18,27.75,2.69,134,3 of 3,5.38u,4.62,opens $10.18+ (2.2x ours): stake doubled
+2027-01-04,Pinjarra,1,,2,Superrific,WIN,4.82,20.46,3.40,170,1 of 3,3.40u,3.41,
+2027-01-04,Pinjarra,1,,2,Superrific,WIN,6.03,20.46,0.46,23,2 of 3,3.86u,3.41,
+2027-01-04,Pinjarra,1,,2,Superrific,WIN,7.51,20.46,3.86,193,3 of 3,7.72u,3.41,opens $7.51+ (2.2x ours): stake doubled
+2027-01-04,Pinjarra,2,,1,Caught Looking,WIN,5.41,15.01,2.96,148,1 of 3,2.96u,3.81,EARLY: $15 or shorter only
+2027-01-04,Pinjarra,2,,1,Caught Looking,WIN,6.76,15.01,0.42,21,2 of 3,3.38u,3.81,EARLY: $15 or shorter only
+2027-01-04,Pinjarra,2,,1,Caught Looking,WIN,8.38,15.01,3.38,169,3 of 3,6.76u,3.81,EARLY: $15 or shorter only; opens $8.38+ (2.2x ours): stake doubled
+2027-01-04,Pinjarra,2,,10,Paradise Queen,WIN,7.12,29.67,2.16,108,1 of 3,2.16u,4.95,
+2027-01-04,Pinjarra,2,,10,Paradise Queen,WIN,8.90,29.67,0.32,16,2 of 3,2.48u,4.95,
+2027-01-04,Pinjarra,2,,10,Paradise Queen,WIN,10.88,29.67,2.48,124,3 of 3,4.96u,4.95,opens $10.88+ (2.2x ours): stake doubled
+2027-01-04,Pinjarra,2,,11,Perfect Hit,WIN,5.36,22.63,2.99,150,1 of 3,2.99u,3.77,
+2027-01-04,Pinjarra,2,,11,Perfect Hit,WIN,6.70,22.63,0.43,22,2 of 3,3.42u,3.77,
+2027-01-04,Pinjarra,2,,11,Perfect Hit,WIN,8.30,22.63,3.42,171,3 of 3,6.84u,3.77,opens $8.30+ (2.2x ours): stake doubled
+2027-01-04,Pinjarra,3,,5,Arabian Charm,WIN,2.21,10.26,8.54,427,1 of 3,8.54u,1.71,opens under $4: edge 1.15
+2027-01-04,Pinjarra,3,,5,Arabian Charm,WIN,2.76,10.26,0.93,46,2 of 3,9.47u,1.71,opens under $4: edge 1.15
+2027-01-04,Pinjarra,3,,5,Arabian Charm,WIN,3.77,10.26,0.53,26,3 of 3,10.00u,1.71,opens under $4: edge 1.15; opens $3.77+ (2.2x ours): stake doubled
+2027-01-04,Pinjarra,3,,3,Can't Catch Me,WIN,12.17,49.41,1.20,60,1 of 2,1.20u,8.23,
+2027-01-04,Pinjarra,3,,3,Can't Catch Me,WIN,15.21,49.41,0.19,10,2 of 2,1.39u,8.23,
+2027-01-04,Pinjarra,4,,5,Auto Cruise,WIN,5.66,23.87,2.80,140,1 of 3,2.80u,3.98,
+2027-01-04,Pinjarra,4,,5,Auto Cruise,WIN,7.08,23.87,0.41,20,2 of 3,3.21u,3.98,
+2027-01-04,Pinjarra,4,,5,Auto Cruise,WIN,8.76,23.87,3.21,160,3 of 3,6.42u,3.98,opens $8.76+ (2.2x ours): stake doubled
+2027-01-04,Pinjarra,4,,2,Fast Flicker,WIN,7.57,15.01,2.01,100,1 of 3,2.01u,5.24,EARLY: $15 or shorter only
+2027-01-04,Pinjarra,4,,2,Fast Flicker,WIN,9.46,15.01,0.31,16,2 of 3,2.32u,5.24,EARLY: $15 or shorter only
+2027-01-04,Pinjarra,4,,2,Fast Flicker,WIN,11.54,15.01,2.32,116,3 of 3,4.64u,5.24,EARLY: $15 or shorter only; opens $11.54+ (2.2x ours): stake doubled
+2027-01-04,Pinjarra,4,,3,Oly's Choice,WIN,6.68,27.93,2.32,116,1 of 3,2.32u,4.65,
+2027-01-04,Pinjarra,4,,3,Oly's Choice,WIN,8.35,27.93,0.34,17,2 of 3,2.66u,4.65,
+2027-01-04,Pinjarra,4,,3,Oly's Choice,WIN,10.25,27.93,2.66,133,3 of 3,5.32u,4.65,opens $10.25+ (2.2x ours): stake doubled
+2027-01-04,Pinjarra,5,,8,Ace Queen Suited,WIN,8.36,34.57,1.80,90,1 of 3,1.80u,5.76,
+2027-01-04,Pinjarra,5,,8,Ace Queen Suited,WIN,10.45,34.57,0.28,14,2 of 3,2.08u,5.76,
+2027-01-04,Pinjarra,5,,8,Ace Queen Suited,WIN,12.68,34.57,2.08,104,3 of 3,4.16u,5.76,opens $12.68+ (2.2x ours): stake doubled
+2027-01-04,Pinjarra,5,,4,Our Spiceman,WIN,9.04,37.23,1.65,82,1 of 3,1.65u,6.20,
+2027-01-04,Pinjarra,5,,4,Our Spiceman,WIN,11.30,37.23,0.26,13,2 of 3,1.91u,6.20,
+2027-01-04,Pinjarra,5,,4,Our Spiceman,WIN,13.66,37.23,1.91,96,3 of 3,3.82u,6.20,opens $13.66+ (2.2x ours): stake doubled
+2027-01-04,Pinjarra,5,,7,Stern Player,WIN,5.72,24.09,2.77,138,1 of 3,2.77u,4.01,
+2027-01-04,Pinjarra,5,,7,Stern Player,WIN,7.15,24.09,0.40,20,2 of 3,3.17u,4.01,
+2027-01-04,Pinjarra,5,,7,Stern Player,WIN,8.84,24.09,3.17,158,3 of 3,6.34u,4.01,opens $8.84+ (2.2x ours): stake doubled
+2027-01-04,Pinjarra,6,,1,Just Leroy,WIN,8.08,33.47,1.87,94,1 of 3,1.87u,5.58,
+2027-01-04,Pinjarra,6,,1,Just Leroy,WIN,10.10,33.47,0.29,14,2 of 3,2.16u,5.58,
+2027-01-04,Pinjarra,6,,1,Just Leroy,WIN,12.28,33.47,2.16,108,3 of 3,4.32u,5.58,opens $12.28+ (2.2x ours): stake doubled
+2027-01-04,Pinjarra,6,,4,Razorcrest,WIN,4.28,18.30,3.91,196,1 of 3,3.91u,3.05,
+2027-01-04,Pinjarra,6,,4,Razorcrest,WIN,5.35,18.30,0.52,26,2 of 3,4.43u,3.05,
+2027-01-04,Pinjarra,6,,4,Razorcrest,WIN,6.72,18.30,4.43,222,3 of 3,8.86u,3.05,opens $6.72+ (2.2x ours): stake doubled
+2027-01-04,Pinjarra,6,,10,Rising Fame,WIN,11.79,47.92,1.24,62,1 of 3,1.24u,7.99,
+2027-01-04,Pinjarra,6,,10,Rising Fame,WIN,14.74,47.92,0.20,10,2 of 3,1.44u,7.99,
+2027-01-04,Pinjarra,6,,10,Rising Fame,WIN,17.58,47.92,1.44,72,3 of 3,2.88u,7.99,opens $17.58+ (2.2x ours): stake doubled
+2027-01-04,Pinjarra,7,,4,Acorn,WIN,4.51,19.22,3.67,184,1 of 3,3.67u,3.20,
+2027-01-04,Pinjarra,7,,4,Acorn,WIN,5.64,19.22,0.50,25,2 of 3,4.17u,3.20,
+2027-01-04,Pinjarra,7,,4,Acorn,WIN,7.05,19.22,4.17,208,3 of 3,8.34u,3.20,opens $7.05+ (2.2x ours): stake doubled
+2027-01-04,Pinjarra,7,,2,Sniper's Son,WIN,17.62,70.27,0.81,40,1 of 2,0.81u,11.71,
+2027-01-04,Pinjarra,7,,2,Sniper's Son,WIN,22.03,70.27,0.14,7,2 of 2,0.95u,11.71,
+2027-01-04,Pinjarra,7,,11,Solar Crest,WIN,16.62,66.45,0.86,43,1 of 2,0.86u,11.08,
+2027-01-04,Pinjarra,7,,11,Solar Crest,WIN,20.78,66.45,0.14,7,2 of 2,1.00u,11.08,
+2027-01-04,Pinjarra,8,,3,Dark Ambition,WIN,2.54,11.71,6.92,346,1 of 4,6.92u,1.95,opens under $4: edge 1.15
+2027-01-04,Pinjarra,8,,3,Dark Ambition,WIN,3.17,11.71,0.89,44,2 of 4,7.81u,1.95,opens under $4: edge 1.15
+2027-01-04,Pinjarra,8,,3,Dark Ambition,WIN,4.00,11.71,0.16,8,3 of 4,7.97u,1.95,
+2027-01-04,Pinjarra,8,,3,Dark Ambition,WIN,4.30,11.71,2.03,101,4 of 4,10.00u,1.95,opens $4.30+ (2.2x ours): stake doubled
+2027-01-04,Pinjarra,8,,4,Elite Beau,WIN,14.79,59.49,0.97,48,1 of 2,0.97u,9.91,
+2027-01-04,Pinjarra,8,,4,Elite Beau,WIN,18.49,59.49,0.16,8,2 of 2,1.13u,9.91,
+2027-01-04,Pinjarra,8,,7,Excelindeed,WIN,8.76,36.14,1.71,86,1 of 3,1.71u,6.02,
+2027-01-04,Pinjarra,8,,7,Excelindeed,WIN,10.95,36.14,0.27,14,2 of 3,1.98u,6.02,
+2027-01-04,Pinjarra,8,,7,Excelindeed,WIN,13.26,36.14,1.98,99,3 of 3,3.96u,6.02,opens $13.26+ (2.2x ours): stake doubled
