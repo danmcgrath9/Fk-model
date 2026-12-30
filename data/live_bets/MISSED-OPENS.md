@@ -150,3 +150,7 @@ Mon 28 Dec, 10:01am: Hustle In Heels taken by hand, $192 at $8.50, TAB. Every mi
 | Fri 1 Jan | Canterbury (NSW) | 5 | Stunning Future (14) | $5 at about 3:55pm Wed | $3.65 | $210 | $160 at $4.20 | $50 | TAB cut it to $4.20 as the bets went in: the $16 step was not accepted and the $34 step needed $4.83 | $4 at TAB by 3:59pm |
 | Sun 3 Jan | Ascot (WA) | 6 | I Love Ya Money (8) | $8 at about 4:40pm Wed | $7.95 | $95 | $0 | $95 | bet went in at $8 eighteen seconds after the trigger, not accepted; TAB went to $7.50 | $7.50 at TAB by 4:45pm |
 | Sun 3 Jan | Ascot (WA) | 8 | Don't Declare (8) | $3 at about 4:43pm Wed | $2.92 | $283 | $0 | $283 | first price 18 seconds after the trigger; $3.00 was still up at 4:43:44pm and TAB cut it to $2.80 as the bet went in | $2.70 at TAB by 4:47pm |
+| Thu 31 Dec | Port Lincoln (SA) | 4 | The Last Dance (7) | $13 at about 8:31am | $11.69 | $49 | $0 | $49 | paper (founder: rest of the meeting blank) | $8 by 8:32am |
+| Thu 31 Dec | Port Lincoln (SA) | 5 | Lumber Dream (6) | $3.50 at 8:30am | $2.86 | $222 | $148 at $3.30 | $74 | paper | $2.80 by 8:34am |
+| Thu 31 Dec | Port Lincoln (SA) | 7 | Lady Memphis (11) | $9.50 at 8:31am | $6.20 | $121 | $0 | $121 | paper | $6 by 8:34am |
+| Thu 31 Dec | Port Lincoln (SA) | 9 | Welcome Gypsy (9) | $16 at about 8:31am | $9.08 | $159 | $0 | $159 | paper | $9 by 8:37am |

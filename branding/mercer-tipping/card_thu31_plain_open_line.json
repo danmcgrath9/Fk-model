@@ -54,6 +54,15 @@
     },
     {
      "race": 4,
+     "time": "3:48PM",
+     "horse": "The Last Dance",
+     "price": "$13",
+     "units": "0.98u",
+     "rated": "$8.71",
+     "track": "Port Lincoln (SA)"
+    },
+    {
+     "race": 4,
      "time": "4:00PM",
      "horse": "Haiiro",
      "price": "$5.50",
@@ -69,6 +78,15 @@
      "units": "1.27u",
      "rated": "$8.40",
      "track": "Nowra (NSW)"
+    },
+    {
+     "race": 5,
+     "time": "4:25PM",
+     "horse": "Lumber Dream",
+     "price": "$3.50",
+     "units": "4.45u",
+     "rated": "$2.40",
+     "track": "Port Lincoln (SA)"
     },
     {
      "race": 5,
@@ -107,6 +125,15 @@
      "track": "Gosford (NSW)"
     },
     {
+     "race": 7,
+     "time": "5:35PM",
+     "horse": "Lady Memphis",
+     "price": "$9.50",
+     "units": "2.42u",
+     "rated": "$4.77",
+     "track": "Port Lincoln (SA)"
+    },
+    {
      "race": 4,
      "time": "6:00PM",
      "horse": "Inevitable Award",
@@ -114,6 +141,15 @@
      "units": "2.36u",
      "rated": "$3.48",
      "track": "Flemington"
+    },
+    {
+     "race": 9,
+     "time": "6:40PM",
+     "horse": "Welcome Gypsy",
+     "price": "$16",
+     "units": "3.18u",
+     "rated": "$6.86",
+     "track": "Port Lincoln (SA)"
     }
    ]
   }
