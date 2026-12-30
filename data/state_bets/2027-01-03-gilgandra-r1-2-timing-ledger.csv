@@ -1,0 +1,7 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-03-gilgandra-r1-n2-s1,1,2,Talakai,4.23,19.90,156,14318089,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r2-n2-s1,2,2,The Beast,4.96,23.16,128,14318091,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r1-n2-s3,1,2,Talakai,7.30,19.90,188,14318109,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r2-n2-s3,2,2,The Beast,8.50,23.16,156,14318112,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r1-n2-s2,1,2,Talakai,5.29,19.90,32,14318125,Notification has been scheduled.
+fk-2027-01-03-gilgandra-r2-n2-s2,2,2,The Beast,6.20,23.16,28,14318126,Notification has been scheduled.
