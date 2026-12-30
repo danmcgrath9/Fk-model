@@ -1,37 +1,42 @@
 date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
-2027-01-01,Canterbury,1,,30,Benevac,WIN,6.29,29.01,1.95,98,1 of 3,1.95u,4.84,
-2027-01-01,Canterbury,1,,30,Benevac,WIN,7.86,29.01,0.44,22,2 of 3,2.39u,4.84,
-2027-01-01,Canterbury,1,,30,Benevac,WIN,10.64,29.01,2.39,120,3 of 3,4.78u,4.84,opens $10.64+ (2.2x ours): stake doubled
-2027-01-01,Canterbury,1,,80,Horseshoe Hill,WIN,10.23,46.06,1.14,57,1 of 3,1.14u,7.68,
-2027-01-01,Canterbury,1,,80,Horseshoe Hill,WIN,12.79,46.06,0.26,13,2 of 3,1.40u,7.68,
-2027-01-01,Canterbury,1,,80,Horseshoe Hill,WIN,16.90,46.06,1.40,70,3 of 3,2.80u,7.68,opens $16.90+ (2.2x ours): stake doubled
-2027-01-01,Canterbury,1,,100,King Of Roseau,WIN,13.89,61.60,0.82,41,1 of 2,0.82u,10.27,
-2027-01-01,Canterbury,1,,100,King Of Roseau,WIN,17.36,61.60,0.20,10,2 of 2,1.02u,10.27,
-2027-01-01,Canterbury,2,,100,Kingdom Undersiege,WIN,15.69,69.22,0.72,36,1 of 2,0.72u,11.54,
-2027-01-01,Canterbury,2,,100,Kingdom Undersiege,WIN,19.61,69.22,0.17,8,2 of 2,0.89u,11.54,
-2027-01-01,Canterbury,2,,120,Lunaite,WIN,17.56,77.01,0.64,32,1 of 2,0.64u,12.84,
-2027-01-01,Canterbury,2,,120,Lunaite,WIN,21.95,77.01,0.15,8,2 of 2,0.79u,12.84,
-2027-01-01,Canterbury,2,,210,Super Nui,WIN,10.79,48.46,1.07,54,1 of 2,1.07u,8.08,
-2027-01-01,Canterbury,2,,210,Super Nui,WIN,13.49,48.46,0.26,13,2 of 2,1.33u,8.08,
-2027-01-01,Canterbury,3,,10,Alnair,WIN,12.80,57.00,0.89,44,1 of 2,0.89u,9.50,
-2027-01-01,Canterbury,3,,10,Alnair,WIN,16.00,57.00,0.22,11,2 of 2,1.11u,9.50,
-2027-01-01,Canterbury,3,,130,Lunaman,WIN,7.46,34.10,1.61,80,1 of 3,1.61u,5.68,
-2027-01-01,Canterbury,3,,130,Lunaman,WIN,9.32,34.10,0.37,18,2 of 3,1.98u,5.68,
-2027-01-01,Canterbury,3,,130,Lunaman,WIN,12.51,34.10,1.98,99,3 of 3,3.96u,5.68,opens $12.51+ (2.2x ours): stake doubled
-2027-01-01,Canterbury,3,,220,Stunning Future,WIN,10.48,47.15,1.11,56,1 of 3,1.11u,7.86,
-2027-01-01,Canterbury,3,,220,Stunning Future,WIN,13.10,47.15,0.26,13,2 of 3,1.37u,7.86,
-2027-01-01,Canterbury,3,,220,Stunning Future,WIN,17.29,47.15,1.37,68,3 of 3,2.74u,7.86,opens $17.29+ (2.2x ours): stake doubled
-2027-01-01,Canterbury,4,,60,Celestial Charm,WIN,8.57,38.92,1.38,69,1 of 3,1.38u,6.49,
-2027-01-01,Canterbury,4,,60,Celestial Charm,WIN,10.71,38.92,0.32,16,2 of 3,1.70u,6.49,
-2027-01-01,Canterbury,4,,60,Celestial Charm,WIN,14.28,38.92,1.70,85,3 of 3,3.40u,6.49,opens $14.28+ (2.2x ours): stake doubled
-2027-01-01,Canterbury,4,,80,Dark Matter,WIN,11.41,15.01,1.01,50,1 of 1,1.01u,8.52,EARLY: $15 or shorter only
-2027-01-01,Canterbury,4,,150,Noble Pride,WIN,13.55,15.01,0.46,23,1 of 1,0.46u,10.03,EARLY: $15 or shorter only
-2027-01-01,Canterbury,5,,70,Diacon,WIN,18.52,81.03,0.60,30,1 of 2,0.60u,13.51,
-2027-01-01,Canterbury,5,,70,Diacon,WIN,23.15,81.03,0.15,8,2 of 2,0.75u,13.51,
-2027-01-01,Canterbury,5,,170,Lipstick,WIN,12.85,57.24,0.89,44,1 of 2,0.89u,9.54,
-2027-01-01,Canterbury,5,,170,Lipstick,WIN,16.06,57.24,0.21,10,2 of 2,1.10u,9.54,
-2027-01-01,Canterbury,5,,260,Thyme To Go,WIN,14.74,65.22,0.77,38,1 of 2,0.77u,10.87,
-2027-01-01,Canterbury,5,,260,Thyme To Go,WIN,18.43,65.22,0.18,9,2 of 2,0.95u,10.87,
+2027-01-01,Canterbury,1,,2,Dartanu,WIN,26.67,114.60,0.41,20,1 of 2,0.41u,19.10,
+2027-01-01,Canterbury,1,,2,Dartanu,WIN,33.34,114.60,0.11,6,2 of 2,0.52u,19.10,
+2027-01-01,Canterbury,1,,4,Gatineau,WIN,5.40,25.10,2.32,116,1 of 3,2.32u,4.18,
+2027-01-01,Canterbury,1,,4,Gatineau,WIN,6.75,25.10,0.51,26,2 of 3,2.83u,4.18,
+2027-01-01,Canterbury,1,,4,Gatineau,WIN,9.21,25.10,2.83,142,3 of 3,5.66u,4.18,opens $9.21+ (2.2x ours): stake doubled
+2027-01-01,Canterbury,1,,7,Mens Rea,WIN,16.50,72.59,0.68,34,1 of 2,0.68u,12.10,
+2027-01-01,Canterbury,1,,7,Mens Rea,WIN,20.62,72.59,0.17,8,2 of 2,0.85u,12.10,
+2027-01-01,Canterbury,2,,6,Hardanger,WIN,3.70,15.01,3.17,158,1 of 4,3.17u,3.07,EARLY: $15 or shorter only; opens under $4: edge 1.15
+2027-01-01,Canterbury,2,,6,Hardanger,WIN,4.00,15.01,0.28,14,2 of 4,3.45u,3.07,EARLY: $15 or shorter only
+2027-01-01,Canterbury,2,,6,Hardanger,WIN,4.88,15.01,0.70,35,3 of 4,4.15u,3.07,EARLY: $15 or shorter only
+2027-01-01,Canterbury,2,,6,Hardanger,WIN,6.76,15.01,4.15,208,4 of 4,8.30u,3.07,EARLY: $15 or shorter only; opens $6.76+ (2.2x ours): stake doubled
+2027-01-01,Canterbury,3,,7,All Over Harry,WIN,6.21,28.67,1.98,99,1 of 3,1.98u,4.78,
+2027-01-01,Canterbury,3,,7,All Over Harry,WIN,7.76,28.67,0.44,22,2 of 3,2.42u,4.78,
+2027-01-01,Canterbury,3,,7,All Over Harry,WIN,10.52,28.67,2.42,121,3 of 3,4.84u,4.78,opens $10.52+ (2.2x ours): stake doubled
+2027-01-01,Canterbury,3,,8,Aurora Boom,WIN,5.50,25.51,2.29,114,1 of 3,2.29u,4.25,
+2027-01-01,Canterbury,3,,8,Aurora Boom,WIN,6.88,25.51,0.49,24,2 of 3,2.78u,4.25,
+2027-01-01,Canterbury,3,,8,Aurora Boom,WIN,9.36,25.51,2.78,139,3 of 3,5.56u,4.25,opens $9.36+ (2.2x ours): stake doubled
+2027-01-01,Canterbury,3,,10,Cadmean,WIN,7.19,32.95,1.68,84,1 of 3,1.68u,5.49,
+2027-01-01,Canterbury,3,,10,Cadmean,WIN,8.99,32.95,0.38,19,2 of 3,2.06u,5.49,
+2027-01-01,Canterbury,3,,10,Cadmean,WIN,12.09,32.95,2.06,103,3 of 3,4.12u,5.49,opens $12.09+ (2.2x ours): stake doubled
+2027-01-01,Canterbury,4,,9,Heatstroke,WIN,8.65,39.27,1.36,68,1 of 3,1.36u,6.55,
+2027-01-01,Canterbury,4,,9,Heatstroke,WIN,10.81,39.27,0.32,16,2 of 3,1.68u,6.55,
+2027-01-01,Canterbury,4,,9,Heatstroke,WIN,14.40,39.27,1.68,84,3 of 3,3.36u,6.55,opens $14.40+ (2.2x ours): stake doubled
+2027-01-01,Canterbury,4,,10,Hitch,WIN,6.29,15.01,1.95,98,1 of 3,1.95u,4.83,EARLY: $15 or shorter only
+2027-01-01,Canterbury,4,,10,Hitch,WIN,7.86,15.01,0.44,22,2 of 3,2.39u,4.83,EARLY: $15 or shorter only
+2027-01-01,Canterbury,4,,10,Hitch,WIN,10.63,15.01,2.39,120,3 of 3,4.78u,4.83,EARLY: $15 or shorter only; opens $10.63+ (2.2x ours): stake doubled
+2027-01-01,Canterbury,4,,4,Saltwater,WIN,8.25,15.01,1.44,72,1 of 3,1.44u,6.26,EARLY: $15 or shorter only
+2027-01-01,Canterbury,4,,4,Saltwater,WIN,10.31,15.01,0.33,16,2 of 3,1.77u,6.26,EARLY: $15 or shorter only
+2027-01-01,Canterbury,4,,4,Saltwater,WIN,13.77,15.01,1.77,88,3 of 3,3.54u,6.26,EARLY: $15 or shorter only; opens $13.77+ (2.2x ours): stake doubled
+2027-01-01,Canterbury,5,,5,Glastonbury Girl,WIN,14.80,65.44,0.77,38,1 of 2,0.77u,10.91,
+2027-01-01,Canterbury,5,,5,Glastonbury Girl,WIN,18.50,65.44,0.18,9,2 of 2,0.95u,10.91,
+2027-01-01,Canterbury,5,,2,Lunaman,WIN,5.80,26.84,2.15,108,1 of 3,2.15u,4.47,
+2027-01-01,Canterbury,5,,2,Lunaman,WIN,7.25,26.84,0.47,24,2 of 3,2.62u,4.47,
+2027-01-01,Canterbury,5,,2,Lunaman,WIN,9.84,26.84,2.62,131,3 of 3,5.24u,4.47,opens $9.84+ (2.2x ours): stake doubled
+2027-01-01,Canterbury,5,,14,Stunning Future,WIN,3.65,18.21,3.21,160,1 of 4,3.21u,3.04,opens under $4: edge 1.15
+2027-01-01,Canterbury,5,,14,Stunning Future,WIN,4.00,18.21,0.31,16,2 of 4,3.52u,3.04,
+2027-01-01,Canterbury,5,,14,Stunning Future,WIN,4.83,18.21,0.69,34,3 of 4,4.21u,3.04,
+2027-01-01,Canterbury,5,,14,Stunning Future,WIN,6.68,18.21,4.21,210,4 of 4,8.42u,3.04,opens $6.68+ (2.2x ours): stake doubled
 2027-01-01,Canterbury,6,,4,Composed,WIN,8.17,15.01,1.45,72,1 of 3,1.45u,6.20,EARLY: $15 or shorter only
 2027-01-01,Canterbury,6,,4,Composed,WIN,10.21,15.01,0.34,17,2 of 3,1.79u,6.20,EARLY: $15 or shorter only
 2027-01-01,Canterbury,6,,4,Composed,WIN,13.64,15.01,1.79,90,3 of 3,3.58u,6.20,EARLY: $15 or shorter only; opens $13.64+ (2.2x ours): stake doubled

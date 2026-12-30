@@ -1,59 +1,26 @@
 label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
 fk-2027-01-01-canterbury-r7-n8-s1,7,8,Benevac,4.28,20.12,154,14315488,Notification has been scheduled.
-fk-2027-01-01-canterbury-r1-n30-s1,1,30,Benevac,6.29,29.01,98,,SKIPPED: No. 30 is not running (scratched) in BetMatic's schedule
 fk-2027-01-01-canterbury-r6-n8-s1,6,8,Dark Matter,6.42,15.01,96,14315489,Notification has been scheduled.
-fk-2027-01-01-canterbury-r3-n130-s1,3,130,Lunaman,7.46,34.10,80,,SKIPPED: No. 130 is not running (scratched) in BetMatic's schedule
 fk-2027-01-01-canterbury-r7-n2-s1,7,2,Tuned,7.73,35.28,78,14315490,Notification has been scheduled.
 fk-2027-01-01-canterbury-r8-n8-s1,8,8,Super Nui,7.70,35.16,78,14315491,Notification has been scheduled.
 fk-2027-01-01-canterbury-r6-n4-s1,6,4,Composed,8.17,15.01,72,14315492,Notification has been scheduled.
 fk-2027-01-01-canterbury-r6-n5-s1,6,5,Noble Pride,8.25,15.01,72,14315493,Notification has been scheduled.
-fk-2027-01-01-canterbury-r4-n60-s1,4,60,Celestial Charm,8.57,38.92,69,,SKIPPED: No. 60 is not running (scratched) in BetMatic's schedule
 fk-2027-01-01-canterbury-r7-n1-s1,7,1,King Of Roseau,9.59,43.32,61,14315494,Notification has been scheduled.
-fk-2027-01-01-canterbury-r1-n80-s1,1,80,Horseshoe Hill,10.23,46.06,57,,SKIPPED: No. 80 is not running (scratched) in BetMatic's schedule
-fk-2027-01-01-canterbury-r3-n220-s1,3,220,Stunning Future,10.48,47.15,56,,SKIPPED: No. 220 is not running (scratched) in BetMatic's schedule
-fk-2027-01-01-canterbury-r2-n210-s1,2,210,Super Nui,10.79,48.46,54,,SKIPPED: No. 210 is not running (scratched) in BetMatic's schedule
-fk-2027-01-01-canterbury-r4-n80-s1,4,80,Dark Matter,11.41,15.01,50,,SKIPPED: No. 80 is not running (scratched) in BetMatic's schedule
 fk-2027-01-01-canterbury-r8-n9-s1,8,9,Lunaite,12.27,54.76,46,14315495,Notification has been scheduled.
-fk-2027-01-01-canterbury-r3-n10-s1,3,10,Alnair,12.80,57.00,44,,"SKIPPED: No. 10 is 'CADMEAN' on BetMatic, not 'Alnair'"
-fk-2027-01-01-canterbury-r5-n170-s1,5,170,Lipstick,12.85,57.24,44,,SKIPPED: No. 170 is not running (scratched) in BetMatic's schedule
 fk-2027-01-01-canterbury-r8-n4-s1,8,4,Pretty Powerful,13.17,58.60,44,14315496,Notification has been scheduled.
-fk-2027-01-01-canterbury-r1-n100-s1,1,100,King Of Roseau,13.89,61.60,41,,SKIPPED: No. 100 is not running (scratched) in BetMatic's schedule
-fk-2027-01-01-canterbury-r5-n260-s1,5,260,Thyme To Go,14.74,65.22,38,,SKIPPED: No. 260 is not running (scratched) in BetMatic's schedule
-fk-2027-01-01-canterbury-r2-n100-s1,2,100,Kingdom Undersiege,15.69,69.22,36,,SKIPPED: No. 100 is not running (scratched) in BetMatic's schedule
-fk-2027-01-01-canterbury-r2-n120-s1,2,120,Lunaite,17.56,77.01,32,,SKIPPED: No. 120 is not running (scratched) in BetMatic's schedule
-fk-2027-01-01-canterbury-r5-n70-s1,5,70,Diacon,18.52,81.03,30,,SKIPPED: No. 70 is not running (scratched) in BetMatic's schedule
-fk-2027-01-01-canterbury-r4-n150-s1,4,150,Noble Pride,13.55,15.01,23,,SKIPPED: No. 150 is not running (scratched) in BetMatic's schedule
 fk-2027-01-01-canterbury-r7-n8-s3,7,8,Benevac,7.38,20.12,186,14315497,Notification has been scheduled.
-fk-2027-01-01-canterbury-r1-n30-s3,1,30,Benevac,10.64,29.01,120,,SKIPPED: No. 30 is not running (scratched) in BetMatic's schedule
 fk-2027-01-01-canterbury-r6-n8-s3,6,8,Dark Matter,10.85,15.01,116,14315498,Notification has been scheduled.
-fk-2027-01-01-canterbury-r3-n130-s3,3,130,Lunaman,12.51,34.10,99,,SKIPPED: No. 130 is not running (scratched) in BetMatic's schedule
 fk-2027-01-01-canterbury-r8-n8-s3,8,8,Super Nui,12.90,35.16,96,14315499,Notification has been scheduled.
 fk-2027-01-01-canterbury-r7-n2-s3,7,2,Tuned,12.94,35.28,95,14315500,Notification has been scheduled.
 fk-2027-01-01-canterbury-r6-n4-s3,6,4,Composed,13.64,15.01,90,14315501,Notification has been scheduled.
 fk-2027-01-01-canterbury-r6-n5-s3,6,5,Noble Pride,13.78,15.01,88,14315502,Notification has been scheduled.
-fk-2027-01-01-canterbury-r4-n60-s3,4,60,Celestial Charm,14.28,38.92,85,,SKIPPED: No. 60 is not running (scratched) in BetMatic's schedule
 fk-2027-01-01-canterbury-r7-n1-s3,7,1,King Of Roseau,15.89,43.32,75,14315503,Notification has been scheduled.
-fk-2027-01-01-canterbury-r1-n80-s3,1,80,Horseshoe Hill,16.90,46.06,70,,SKIPPED: No. 80 is not running (scratched) in BetMatic's schedule
-fk-2027-01-01-canterbury-r3-n220-s3,3,220,Stunning Future,17.29,47.15,68,,SKIPPED: No. 220 is not running (scratched) in BetMatic's schedule
 fk-2027-01-01-canterbury-r7-n8-s2,7,8,Benevac,5.35,20.12,32,14315504,Notification has been scheduled.
-fk-2027-01-01-canterbury-r1-n30-s2,1,30,Benevac,7.86,29.01,22,,SKIPPED: No. 30 is not running (scratched) in BetMatic's schedule
 fk-2027-01-01-canterbury-r6-n8-s2,6,8,Dark Matter,8.03,15.01,21,14315505,Notification has been scheduled.
-fk-2027-01-01-canterbury-r3-n130-s2,3,130,Lunaman,9.32,34.10,18,,SKIPPED: No. 130 is not running (scratched) in BetMatic's schedule
 fk-2027-01-01-canterbury-r7-n2-s2,7,2,Tuned,9.66,35.28,18,14315506,Notification has been scheduled.
 fk-2027-01-01-canterbury-r8-n8-s2,8,8,Super Nui,9.62,35.16,18,14315507,Notification has been scheduled.
 fk-2027-01-01-canterbury-r6-n4-s2,6,4,Composed,10.21,15.01,17,14315508,Notification has been scheduled.
-fk-2027-01-01-canterbury-r4-n60-s2,4,60,Celestial Charm,10.71,38.92,16,,SKIPPED: No. 60 is not running (scratched) in BetMatic's schedule
 fk-2027-01-01-canterbury-r6-n5-s2,6,5,Noble Pride,10.31,15.01,16,14315509,Notification has been scheduled.
 fk-2027-01-01-canterbury-r7-n1-s2,7,1,King Of Roseau,11.99,43.32,14,14315510,Notification has been scheduled.
-fk-2027-01-01-canterbury-r1-n80-s2,1,80,Horseshoe Hill,12.79,46.06,13,,SKIPPED: No. 80 is not running (scratched) in BetMatic's schedule
-fk-2027-01-01-canterbury-r2-n210-s2,2,210,Super Nui,13.49,48.46,13,,SKIPPED: No. 210 is not running (scratched) in BetMatic's schedule
-fk-2027-01-01-canterbury-r3-n220-s2,3,220,Stunning Future,13.10,47.15,13,,SKIPPED: No. 220 is not running (scratched) in BetMatic's schedule
 fk-2027-01-01-canterbury-r8-n9-s2,8,9,Lunaite,15.34,54.76,12,14315511,Notification has been scheduled.
-fk-2027-01-01-canterbury-r3-n10-s2,3,10,Alnair,16.00,57.00,11,,"SKIPPED: No. 10 is 'CADMEAN' on BetMatic, not 'Alnair'"
-fk-2027-01-01-canterbury-r1-n100-s2,1,100,King Of Roseau,17.36,61.60,10,,SKIPPED: No. 100 is not running (scratched) in BetMatic's schedule
-fk-2027-01-01-canterbury-r5-n170-s2,5,170,Lipstick,16.06,57.24,10,,SKIPPED: No. 170 is not running (scratched) in BetMatic's schedule
 fk-2027-01-01-canterbury-r8-n4-s2,8,4,Pretty Powerful,16.46,58.60,10,14315512,Notification has been scheduled.
-fk-2027-01-01-canterbury-r5-n260-s2,5,260,Thyme To Go,18.43,65.22,9,,SKIPPED: No. 260 is not running (scratched) in BetMatic's schedule
-fk-2027-01-01-canterbury-r2-n100-s2,2,100,Kingdom Undersiege,19.61,69.22,8,,SKIPPED: No. 100 is not running (scratched) in BetMatic's schedule
-fk-2027-01-01-canterbury-r2-n120-s2,2,120,Lunaite,21.95,77.01,8,,SKIPPED: No. 120 is not running (scratched) in BetMatic's schedule
-fk-2027-01-01-canterbury-r5-n70-s2,5,70,Diacon,23.15,81.03,8,,SKIPPED: No. 70 is not running (scratched) in BetMatic's schedule

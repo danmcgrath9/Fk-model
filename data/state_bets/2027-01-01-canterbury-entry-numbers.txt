@@ -1,116 +1,73 @@
-1|170|Who But Roo|False|False
-1|130|Phearson|False|False
-1|60|Cool Jakey|False|False
-1|120|New Forest|False|False
-1|160|Well Timed|False|False
-1|70|Golden Decade|False|False
-1|90|Istolea Merc|False|False
-1|100|King Of Roseau|False|False
-1|20|Arriving Home|False|False
-1|140|Pride To Follow|False|False
-1|40|Big Red Tequila|False|False
-1|10|Althoff|False|False
-1|50|Catch The Glory|False|False
-1|150|Tuned|False|False
-1|80|Horseshoe Hill|False|False
-1|30|Benevac|False|False
-1|110|Nepo Baby|False|False
-2|220|Who But Roo|False|False
-2|20|All Machiavellian|False|False
-2|40|Do Ya Punk|False|False
-2|140|Moor Mumm|False|False
-2|110|Laurel Hill|False|False
-2|50|Fine Vintage|False|False
-2|170|O'ziggy|False|False
-2|130|Miss Emma|False|False
-2|70|Hellova Nature|False|False
-2|30|Broadway Bouncer|False|False
-2|80|Heuristic|False|False
-2|60|Frontex|False|False
-2|160|Overtook|False|False
-2|120|Lunaite|False|False
-2|150|Oakfield Neptune|False|False
-2|10|Ahellbenda|False|False
-2|100|Kingdom Undersiege|False|False
-2|200|Spiv|False|False
-2|210|Super Nui|False|False
-2|190|Shelstein|False|False
-2|180|Pretty Powerful|False|False
-2|230|Yes Siree|False|False
-2|90|Inspired Star|False|False
-3|100|King Kikau|False|False
-3|20|Aussie Nation|False|False
-3|70|Frenchburg|False|False
-3|140|Midnight Luna|False|False
-3|190|Pentagon|False|False
-3|170|Okami Star|False|False
-3|150|Moana Gold|False|False
-3|180|Outta Line|False|False
-3|90|Ivy Legend|False|False
-3|210|Shadashi|False|False
-3|30|Bearings|False|False
-3|120|Kosuke|False|False
-3|200|Pleasure Artist|False|False
-3|80|Glastonbury Girl|False|False
-3|50|Dance With Destiny|False|False
-3|40|Canjustify|False|False
-3|10|Alnair|False|False
-3|130|Lunaman|False|False
-3|60|Flying Arabesque|False|False
-3|230|Verry Stella|False|False
-3|220|Stunning Future|False|False
-3|110|Kosei Top|False|False
-3|160|Mr Bohemian|False|False
-4|230|Young Mister Grace|False|False
-4|30|At Her Mercy|False|False
-4|70|Composed|False|False
-4|180|Precious Girl|False|False
-4|140|National News|False|False
-4|130|Le Smoke|False|False
-4|10|Alice Alice|False|False
-4|100|Gilette|False|False
-4|210|Seven Days|False|False
-4|40|Atlantic Diva|False|False
-4|240|You're The Choice|False|False
-4|160|Ocean Empress|False|False
-4|150|Noble Pride|False|False
-4|170|On Her Merits|False|False
-4|200|Salma's Star|False|False
-4|120|Isawyou|False|False
-4|90|Giddy Girl|False|False
-4|110|Hy|False|False
-4|220|Vingt Neuf Noir|False|False
-4|80|Dark Matter|False|False
-4|20|Artemex|False|False
-4|60|Celestial Charm|False|False
-4|50|Buccaneering|False|False
-4|190|Red Lips|False|False
-5|130|Gunfighter Road|False|False
-5|10|Bondi Blossom|False|False
-5|40|Concorde Jet|False|False
-5|220|Saloon Passage|False|False
-5|50|Cosmic Avenger|False|False
-5|120|Flying Party|False|False
-5|110|Fly The Wind|False|False
-5|180|Mamma Mia|False|False
-5|80|Dynast King|False|False
-5|210|Pompatus|False|False
-5|240|Sheeza Diva|False|False
-5|100|Falstaffian|False|False
-5|30|Claudel|False|False
-5|170|Lipstick|False|False
-5|70|Diacon|False|False
-5|200|Movie Night|False|False
-5|190|Merini|False|False
-5|250|Strike A Pose|False|False
-5|20|Cadillac Sam|False|False
-5|90|Eleven X|False|False
-5|140|Heatstroke|False|False
-5|260|Thyme To Go|False|False
-5|150|Hidden Tycoon|False|False
-5|60|Crunch|False|False
-5|230|Saltwater|False|False
-5|160|Hitch|False|False
+1|11|Triple Seven|False|False
+1|2|Dartanu|False|False
+1|4|Gatineau|False|False
+1|3|Evicus|False|False
+1|5|Like An Eagle|False|False
+1|10|Situationship|False|False
+1|6|Mailman|False|False
+1|7|Mens Rea|False|False
+1|1|Coal Smoke|False|False
+1|8|Nevada Falls|False|False
+1|9|Pray For Dreams|False|False
+1|12|Yeasayer|False|False
+2|1|Cafe Reine|False|False
+2|12|Paddleboard|False|False
+2|3|Flash Legend|False|False
+2|7|Heir Dancer|False|False
+2|10|Lockheed|False|False
+2|5|Golden Goddess|False|False
+2|6|Hardanger|False|False
+2|13|Sail The Seas|False|False
+2|8|Jungle Green|False|False
+2|11|O'so Profound|False|False
+2|2|Fiery Legend|False|False
+2|9|La Folle|False|False
+2|4|Gaillardia|False|False
+2|14|Warrimoo|False|False
+3|1|Autafinna|False|False
+3|2|Mission Strike|False|False
+3|3|Lindos|False|False
+3|15|Amazake|True|False
+3|4|Michonne's Katana|False|False
+3|6|Shocair|False|False
+3|5|Segreto|False|False
+3|14|Wardeel|False|False
+3|8|Aurora Boom|False|False
+3|11|Moon Lander|False|False
+3|7|All Over Harry|False|False
+3|9|Bureau|False|False
+3|19|Opulent Legacy|True|False
+3|20|Sainthood|True|False
+3|16|Savallino|True|False
+3|13|Snitzel A'la Rouge|False|False
+3|18|Autumn Spark|True|False
+3|10|Cadmean|False|False
+3|12|Royal Wootton|False|False
+4|2|Bondi Blossom|False|False
+4|11|Saloon Passage|False|False
+4|8|Dynast King|False|False
+4|5|Pompatus|False|False
+4|7|Lipstick|False|False
+4|12|Movie Night|False|False
+4|6|Merini|False|False
+4|3|Eleven X|False|False
+4|9|Heatstroke|False|False
+4|4|Saltwater|False|False
+4|10|Hitch|False|False
+5|1|King Kikau|False|False
+5|7|Pentagon|False|False
+5|11|Okami Star|False|False
+5|8|Moana Gold|False|False
+5|13|Shadashi|False|False
+5|6|Bearings|False|False
+5|3|Pleasure Artist|False|False
+5|5|Glastonbury Girl|False|False
+5|2|Lunaman|False|False
+5|4|Flying Arabesque|False|False
+5|12|Verry Stella|False|False
+5|14|Stunning Future|False|False
+5|9|Kosei Top|False|False
+5|10|Mr Bohemian|False|False
 6|1|Young Mister Grace|False|False
 6|6|At Her Mercy|False|False
 6|4|Composed|False|False
