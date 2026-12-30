@@ -1,0 +1,66 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-02-toowoomba-r1-n1-s1,1,1,Rowdy Return,3.50,15.01,196,14325608,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r5-n10-s1,5,10,Mishani Vision,3.75,17.84,178,14325609,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r5-n7-s1,5,7,Einstag,4.71,21.01,156,14325610,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r6-n5-s1,6,5,Epic,4.90,21.83,148,14325611,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r3-n7-s1,3,7,Mondello,5.81,25.67,121,14325612,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r8-n8-s1,8,8,Wingeandwin,6.07,26.76,115,14325613,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r7-n6-s1,7,6,Hello Mistress,6.25,15.01,111,14325614,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r8-n10-s1,8,10,Coolazcanbe,6.32,27.82,110,14325615,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r4-n10-s1,4,10,Throw It Back,6.76,29.64,102,14325619,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r8-n3-s1,8,3,Worthy Star,7.16,31.32,96,14325623,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r3-n10-s1,3,10,Beelzie,7.22,31.57,94,14325626,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r4-n6-s1,4,6,Thats Archies Girl,8.33,36.19,80,14325630,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r2-n5-s1,2,5,She Conquers,8.48,36.79,79,14325634,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r6-n6-s1,6,6,Rothgo,8.63,37.42,78,14325638,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r3-n9-s1,3,9,Tartan Tiger,9.25,15.01,72,14325645,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r5-n9-s1,5,9,Sir Memphis,10.61,45.53,62,14325647,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r6-n8-s1,6,8,Zousain's Choice,10.60,45.50,62,14325648,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r2-n7-s1,2,7,African Evening,10.90,46.72,60,14325649,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r2-n3-s1,2,3,Fagin,10.99,47.09,60,14325650,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r4-n3-s1,4,3,North Court,12.04,51.36,54,14325651,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r7-n1-s1,7,1,Money Maestro,12.77,54.31,50,14325652,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r7-n12-s1,7,12,Serene Legacy,15.36,64.72,42,14325653,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r1-n1-s4,1,1,Rowdy Return,6.13,15.01,242,14325654,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r5-n10-s4,5,10,Mishani Vision,6.55,17.84,222,14325655,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r5-n7-s3,5,7,Einstag,7.71,21.01,182,14325656,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r6-n5-s3,6,5,Epic,8.01,21.83,174,14325657,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r3-n7-s3,3,7,Mondello,9.42,25.67,142,14325658,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r8-n8-s3,8,8,Wingeandwin,9.82,26.76,136,14325659,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r7-n6-s3,7,6,Hello Mistress,10.10,15.01,132,14325660,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r8-n10-s3,8,10,Coolazcanbe,10.20,27.82,130,14325661,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r4-n10-s3,4,10,Throw It Back,10.87,29.64,120,14325662,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r8-n3-s3,8,3,Worthy Star,11.49,31.32,113,14325663,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r3-n10-s3,3,10,Beelzie,11.58,31.57,112,14325664,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r4-n6-s3,4,6,Thats Archies Girl,13.27,36.19,96,14325666,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r2-n5-s3,2,5,She Conquers,13.49,36.79,94,14325669,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r6-n6-s3,6,6,Rothgo,13.73,37.42,92,14325672,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r3-n9-s3,3,9,Tartan Tiger,14.66,15.01,86,14325675,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r5-n9-s3,5,9,Sir Memphis,16.70,45.53,74,14325679,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r6-n8-s3,6,8,Zousain's Choice,16.69,45.50,74,14325681,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r2-n7-s3,2,7,African Evening,17.14,46.72,72,14325682,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r2-n3-s3,2,3,Fagin,17.27,47.09,71,14325683,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r1-n1-s3,1,1,Rowdy Return,4.62,15.01,33,14325684,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r5-n10-s3,5,10,Mishani Vision,4.95,17.84,31,14325685,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r5-n7-s2,5,7,Einstag,5.89,21.01,26,14325686,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r6-n5-s2,6,5,Epic,6.12,21.83,26,14325687,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r3-n7-s2,3,7,Mondello,7.26,25.67,22,14325688,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r8-n8-s2,8,8,Wingeandwin,7.59,26.76,21,14325689,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r7-n6-s2,7,6,Hello Mistress,7.81,15.01,20,14325690,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r8-n10-s2,8,10,Coolazcanbe,7.90,27.82,20,14325691,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r3-n10-s2,3,10,Beelzie,9.03,31.57,18,14325692,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r4-n10-s2,4,10,Throw It Back,8.45,29.64,18,14325693,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r8-n3-s2,8,3,Worthy Star,8.95,31.32,18,14325694,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r2-n5-s2,2,5,She Conquers,10.60,36.79,15,14325695,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r4-n6-s2,4,6,Thats Archies Girl,10.41,36.19,15,14325696,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r1-n1-s2,1,1,Rowdy Return,4.00,15.01,14,14325697,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r3-n9-s2,3,9,Tartan Tiger,11.56,15.01,14,14325698,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r6-n6-s2,6,6,Rothgo,10.79,37.42,14,14325699,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r5-n10-s2,5,10,Mishani Vision,4.00,17.84,13,14325702,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r2-n7-s2,2,7,African Evening,13.62,46.72,12,14325703,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r2-n3-s2,2,3,Fagin,13.74,47.09,12,14325704,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r5-n9-s2,5,9,Sir Memphis,13.26,45.53,12,14325705,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r6-n8-s2,6,8,Zousain's Choice,13.25,45.50,12,14325706,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r4-n3-s2,4,3,North Court,15.05,51.36,10,14325707,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r7-n1-s2,7,1,Money Maestro,15.96,54.31,10,14325708,Notification has been scheduled.
+fk-2027-01-02-toowoomba-r7-n12-s2,7,12,Serene Legacy,19.20,64.72,8,14325709,Notification has been scheduled.
