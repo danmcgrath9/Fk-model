@@ -1,0 +1,54 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-02-cranbourne-r2-n5-s1,2,5,Joking,3.70,15.01,134,14325509,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r7-n1-s1,7,1,Hola Amigos,4.87,23.85,114,14325510,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r1-n3-s1,1,3,Excelamidas,5.14,25.13,106,14325511,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r6-n3-s1,6,3,Hook 'n' Spur,5.26,25.68,104,14325512,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r4-n3-s1,4,3,Regal Vanguard,5.33,15.01,102,14325513,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r5-n2-s1,5,2,Radical Dude,5.81,28.22,92,14325514,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r1-n4-s1,1,4,Gallantry,6.48,31.35,82,14325515,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r4-n10-s1,4,10,Fox Phire,7.20,34.61,72,14325516,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r2-n12-s1,2,12,Bettylou Who,7.61,36.52,68,14325517,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r5-n6-s1,5,6,Vaderlee,8.99,42.77,56,14325518,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r4-n5-s1,4,5,Stahnado,9.29,44.13,55,14325519,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r7-n5-s1,7,5,Lots Of Time,9.21,43.79,55,14325520,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r6-n4-s1,6,4,Sinister Sauce,9.84,46.60,52,14325521,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r7-n8-s1,7,8,Lady Of Lubeck,10.65,50.24,47,14325522,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r5-n4-s1,5,4,Illuminance,11.26,52.97,44,14325523,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r6-n5-s1,6,5,Watt On Earth,11.24,52.91,44,14325524,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r1-n10-s1,1,10,Slipp Inn,11.96,15.01,42,14325525,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r2-n11-s1,2,11,Vespers,14.29,66.48,34,14325526,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r3-n11-s1,3,11,Roar Talent,15.30,70.95,32,14325527,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r3-n2-s1,3,2,On My Own,37.53,166.56,12,14325528,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r2-n5-s4,2,5,Joking,7.10,15.01,187,14325529,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r7-n1-s3,7,1,Hola Amigos,8.75,23.85,144,14325530,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r1-n3-s3,1,3,Excelamidas,9.22,25.13,136,14325531,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r6-n3-s3,6,3,Hook 'n' Spur,9.42,25.68,132,14325532,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r4-n3-s3,4,3,Regal Vanguard,9.54,15.01,130,14325536,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r5-n2-s3,5,2,Radical Dude,10.35,28.22,118,14325538,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r1-n4-s3,1,4,Gallantry,11.50,31.35,104,14325539,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r4-n10-s3,4,10,Fox Phire,12.70,34.61,93,14325540,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r2-n12-s3,2,12,Bettylou Who,13.39,36.52,88,14325541,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r5-n6-s3,5,6,Vaderlee,15.69,42.77,73,14325542,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r7-n5-s3,7,5,Lots Of Time,16.06,43.79,71,14325543,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r4-n5-s3,4,5,Stahnado,16.18,44.13,70,14325545,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r6-n4-s3,6,4,Sinister Sauce,17.09,46.60,66,14325546,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r2-n5-s3,2,5,Joking,4.88,15.01,38,14325547,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r7-n1-s2,7,1,Hola Amigos,6.09,23.85,30,14325552,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r1-n3-s2,1,3,Excelamidas,6.42,25.13,29,14325553,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r4-n3-s2,4,3,Regal Vanguard,6.66,15.01,28,14325555,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r6-n3-s2,6,3,Hook 'n' Spur,6.57,25.68,28,14325558,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r5-n2-s2,5,2,Radical Dude,7.26,28.22,26,14325561,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r1-n4-s2,1,4,Gallantry,8.10,31.35,22,14325564,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r2-n12-s2,2,12,Bettylou Who,9.51,36.52,20,14325569,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r4-n10-s2,4,10,Fox Phire,9.00,34.61,20,14325574,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r4-n5-s2,4,5,Stahnado,11.61,44.13,16,14325577,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r5-n6-s2,5,6,Vaderlee,11.24,42.77,16,14325582,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r7-n5-s2,7,5,Lots Of Time,11.51,43.79,16,14325587,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r2-n5-s2,2,5,Joking,4.00,15.01,15,14325590,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r6-n4-s2,6,4,Sinister Sauce,12.30,46.60,14,14325594,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r7-n8-s2,7,8,Lady Of Lubeck,13.31,50.24,14,14325595,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r5-n4-s2,5,4,Illuminance,14.07,52.97,13,14325596,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r6-n5-s2,6,5,Watt On Earth,14.05,52.91,13,14325597,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r2-n11-s2,2,11,Vespers,17.86,66.48,10,14325598,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r3-n11-s2,3,11,Roar Talent,19.12,70.95,10,14325599,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r3-n2-s2,3,2,On My Own,46.91,166.56,4,14325600,Notification has been scheduled.
