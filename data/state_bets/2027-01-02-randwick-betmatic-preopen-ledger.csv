@@ -1,0 +1,73 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-02-randwick-r6-n10-s1,6,10,Cardamom,3.14,15.77,196,14316414,Notification has been scheduled.
+fk-2027-01-02-randwick-r8-n13-s1,8,13,Graffiti Tycoon,3.49,17.45,170,14316417,Notification has been scheduled.
+fk-2027-01-02-randwick-r8-n9-s1,8,9,Enamorada,4.52,21.19,144,14316418,Notification has been scheduled.
+fk-2027-01-02-randwick-r9-n2-s1,9,2,Benevac,4.52,21.17,144,14316419,Notification has been scheduled.
+fk-2027-01-02-randwick-r10-n11-s1,10,11,Escargoes,4.54,21.25,144,14316420,Notification has been scheduled.
+fk-2027-01-02-randwick-r2-n5-s1,2,5,Overzone,4.62,21.61,140,14316421,Notification has been scheduled.
+fk-2027-01-02-randwick-r3-n10-s1,3,10,Spice Baby,4.71,22.01,138,14316422,Notification has been scheduled.
+fk-2027-01-02-randwick-r7-n1-s1,7,1,Graffiti Tycoon,4.86,22.71,132,14316423,Notification has been scheduled.
+fk-2027-01-02-randwick-r7-n11-s1,7,11,Arantu,5.88,27.19,106,14316424,Notification has been scheduled.
+fk-2027-01-02-randwick-r10-n10-s1,10,10,Yoyo Yeezy,6.98,15.01,87,14316425,Notification has been scheduled.
+fk-2027-01-02-randwick-r3-n2-s1,3,2,Aleppo Pine,7.09,32.52,85,14316426,Notification has been scheduled.
+fk-2027-01-02-randwick-r2-n3-s1,2,3,Shortcut,7.75,35.39,77,14316427,Notification has been scheduled.
+fk-2027-01-02-randwick-r9-n4-s1,9,4,Horseshoe Hill,8.02,36.54,74,14316428,Notification has been scheduled.
+fk-2027-01-02-randwick-r5-n11-s1,5,11,O'sheamus,8.66,39.33,68,14316429,Notification has been scheduled.
+fk-2027-01-02-randwick-r4-n5-s1,4,5,Arantu,8.90,40.33,66,14316430,Notification has been scheduled.
+fk-2027-01-02-randwick-r10-n6-s1,10,6,Cassiel,9.02,40.85,65,14316431,Notification has been scheduled.
+fk-2027-01-02-randwick-r1-n1-s1,1,1,Berkshire,9.66,15.01,60,14316432,Notification has been scheduled.
+fk-2027-01-02-randwick-r3-n7-s1,3,7,Krasina,9.70,15.01,60,14316433,Notification has been scheduled.
+fk-2027-01-02-randwick-r7-n5-s1,7,5,Kokatahi,11.50,51.48,50,14316434,Notification has been scheduled.
+fk-2027-01-02-randwick-r4-n2-s1,4,2,Hush Hush,13.07,58.15,44,14316435,Notification has been scheduled.
+fk-2027-01-02-randwick-r5-n16-s1,5,16,La Morra,13.40,59.56,42,14316437,Notification has been scheduled.
+fk-2027-01-02-randwick-r5-n15-s1,5,15,Stealthfire,13.49,59.95,42,14316438,Notification has been scheduled.
+fk-2027-01-02-randwick-r8-n2-s1,8,2,Surf's Up,13.49,59.92,42,14316439,Notification has been scheduled.
+fk-2027-01-02-randwick-r2-n4-s1,2,4,No No No No No,14.48,64.12,39,14316440,Notification has been scheduled.
+fk-2027-01-02-randwick-r6-n8-s1,6,8,Cape Cod,14.48,64.09,39,14316441,Notification has been scheduled.
+fk-2027-01-02-randwick-r9-n9-s1,9,9,Big Red Tequila,14.94,66.06,38,14316442,Notification has been scheduled.
+fk-2027-01-02-randwick-r4-n16-s1,4,16,Saltwater,13.51,15.01,23,14316443,Notification has been scheduled.
+fk-2027-01-02-randwick-r6-n1-s1,6,1,Attractiveness,14.28,15.01,22,14316445,Notification has been scheduled.
+fk-2027-01-02-randwick-r6-n10-s4,6,10,Cardamom,5.79,15.77,247,14316446,Notification has been scheduled.
+fk-2027-01-02-randwick-r8-n13-s4,8,13,Graffiti Tycoon,6.40,17.45,222,14316447,Notification has been scheduled.
+fk-2027-01-02-randwick-r8-n9-s3,8,9,Enamorada,7.77,21.19,174,14316448,Notification has been scheduled.
+fk-2027-01-02-randwick-r9-n2-s3,9,2,Benevac,7.77,21.17,174,14316449,Notification has been scheduled.
+fk-2027-01-02-randwick-r10-n11-s3,10,11,Escargoes,7.80,21.25,174,14316450,Notification has been scheduled.
+fk-2027-01-02-randwick-r2-n5-s3,2,5,Overzone,7.93,21.61,170,14316451,Notification has been scheduled.
+fk-2027-01-02-randwick-r3-n10-s3,3,10,Spice Baby,8.07,22.01,166,14316452,Notification has been scheduled.
+fk-2027-01-02-randwick-r7-n1-s3,7,1,Graffiti Tycoon,8.33,22.71,160,14316455,Notification has been scheduled.
+fk-2027-01-02-randwick-r7-n11-s3,7,11,Arantu,9.98,27.19,129,14316460,Notification has been scheduled.
+fk-2027-01-02-randwick-r10-n10-s3,10,10,Yoyo Yeezy,11.74,15.01,106,14316465,Notification has been scheduled.
+fk-2027-01-02-randwick-r3-n2-s3,3,2,Aleppo Pine,11.93,32.52,104,14316468,Notification has been scheduled.
+fk-2027-01-02-randwick-r2-n3-s3,2,3,Shortcut,12.98,35.39,94,14316473,Notification has been scheduled.
+fk-2027-01-02-randwick-r9-n4-s3,9,4,Horseshoe Hill,13.40,36.54,92,14316476,Notification has been scheduled.
+fk-2027-01-02-randwick-r5-n11-s3,5,11,O'sheamus,14.43,39.33,84,14316480,Notification has been scheduled.
+fk-2027-01-02-randwick-r4-n5-s3,4,5,Arantu,14.79,40.33,82,14316485,Notification has been scheduled.
+fk-2027-01-02-randwick-r10-n6-s3,10,6,Cassiel,14.98,40.85,80,14316490,Notification has been scheduled.
+fk-2027-01-02-randwick-r6-n10-s2,6,10,Cardamom,3.93,15.77,48,14316495,Notification has been scheduled.
+fk-2027-01-02-randwick-r8-n13-s3,8,13,Graffiti Tycoon,4.61,17.45,37,14316499,Notification has been scheduled.
+fk-2027-01-02-randwick-r2-n5-s2,2,5,Overzone,5.78,21.61,30,14316500,Notification has been scheduled.
+fk-2027-01-02-randwick-r8-n9-s2,8,9,Enamorada,5.65,21.19,30,14316501,Notification has been scheduled.
+fk-2027-01-02-randwick-r9-n2-s2,9,2,Benevac,5.65,21.17,30,14316505,Notification has been scheduled.
+fk-2027-01-02-randwick-r10-n11-s2,10,11,Escargoes,5.67,21.25,30,14316510,Notification has been scheduled.
+fk-2027-01-02-randwick-r3-n10-s2,3,10,Spice Baby,5.89,22.01,28,14316511,Notification has been scheduled.
+fk-2027-01-02-randwick-r7-n1-s2,7,1,Graffiti Tycoon,6.08,22.71,28,14316513,Notification has been scheduled.
+fk-2027-01-02-randwick-r7-n11-s2,7,11,Arantu,7.35,27.19,24,14316514,Notification has been scheduled.
+fk-2027-01-02-randwick-r3-n2-s2,3,2,Aleppo Pine,8.86,32.52,20,14316515,Notification has been scheduled.
+fk-2027-01-02-randwick-r10-n10-s2,10,10,Yoyo Yeezy,8.73,15.01,20,14316516,Notification has been scheduled.
+fk-2027-01-02-randwick-r2-n3-s2,2,3,Shortcut,9.69,35.39,18,14316517,Notification has been scheduled.
+fk-2027-01-02-randwick-r9-n4-s2,9,4,Horseshoe Hill,10.02,36.54,18,14316518,Notification has been scheduled.
+fk-2027-01-02-randwick-r4-n5-s2,4,5,Arantu,11.12,40.33,16,14316519,Notification has been scheduled.
+fk-2027-01-02-randwick-r5-n11-s2,5,11,O'sheamus,10.82,39.33,16,14316520,Notification has been scheduled.
+fk-2027-01-02-randwick-r8-n13-s2,8,13,Graffiti Tycoon,4.00,17.45,16,14316521,Notification has been scheduled.
+fk-2027-01-02-randwick-r10-n6-s2,10,6,Cassiel,11.27,40.85,16,14316522,Notification has been scheduled.
+fk-2027-01-02-randwick-r1-n1-s2,1,1,Berkshire,12.07,15.01,14,14316523,Notification has been scheduled.
+fk-2027-01-02-randwick-r3-n7-s2,3,7,Krasina,12.12,15.01,14,14316524,Notification has been scheduled.
+fk-2027-01-02-randwick-r7-n5-s2,7,5,Kokatahi,14.38,51.48,12,14316525,Notification has been scheduled.
+fk-2027-01-02-randwick-r2-n4-s2,2,4,No No No No No,18.10,64.12,10,14316526,Notification has been scheduled.
+fk-2027-01-02-randwick-r4-n2-s2,4,2,Hush Hush,16.34,58.15,10,14316527,Notification has been scheduled.
+fk-2027-01-02-randwick-r5-n16-s2,5,16,La Morra,16.75,59.56,10,14316529,Notification has been scheduled.
+fk-2027-01-02-randwick-r5-n15-s2,5,15,Stealthfire,16.86,59.95,10,14316530,Notification has been scheduled.
+fk-2027-01-02-randwick-r6-n8-s2,6,8,Cape Cod,18.10,64.09,10,14316531,Notification has been scheduled.
+fk-2027-01-02-randwick-r8-n2-s2,8,2,Surf's Up,16.86,59.92,10,14316532,Notification has been scheduled.
+fk-2027-01-02-randwick-r6-n10-s3,6,10,Cardamom,4.14,15.77,9,14316533,Notification has been scheduled.
+fk-2027-01-02-randwick-r9-n9-s2,9,9,Big Red Tequila,18.68,66.06,9,14316534,Notification has been scheduled.
