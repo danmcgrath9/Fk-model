@@ -43,6 +43,10 @@ Tuesday 29 Dec is the test day.
 | Wed 30 Dec (8:43pm Mon, Pinjarra not open) | Swiftbet, WishBet, PicnicBet, Crownbet, PuntX, PonyBet (Ipswich only so far) | 0 | $0 | $0 | too short |
 | Wed 30 Dec (8:43pm Mon, Pinjarra not open) | the other opened accounts | not open yet | | | |
 | Wed 30 Dec (8:43pm Mon, Pinjarra not open) | FatBet (account not opened) | 1 | $190 | $190 | to come |
+| Wed 30 Dec (settled) | TAB | 6 | $952 | $952 | +$1,368 |
+| Wed 30 Dec (settled) | Sportsbet, Neds, Ladbrokes | 2 each | $343 each | $343 each | -$343 each |
+| Wed 30 Dec (settled) | PointsBet, Unibet, Betr, Palmerbet, EliteBet and five more | 1 each | $190 each | $190 each | -$190 each |
+| **Wed 30 Dec (settled)** | **All opened accounts, on top of TAB** | **16** | **$2,929** | | **-$2,929** |
 | Thu 31 Dec to Mon 4 Jan (5:30pm Wed, 127 of 136 races open at TAB) | TAB | 41 | $5,167 | $5,167 | to come |
 | Thu 31 Dec to Mon 4 Jan (5:30pm Wed, 127 of 136 races open at TAB) | Sportsbet | 13 | $1,369 | $1,369 | to come |
 | Thu 31 Dec to Mon 4 Jan (5:30pm Wed, 127 of 136 races open at TAB) | Neds, Ladbrokes | 9 each | $876 each | $876 each | to come |
