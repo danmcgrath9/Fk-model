@@ -6,6 +6,14 @@ Applies to every email, message, reply, tweet and bet. An instruction to send so
 
 Broken on 27 Oct: a follow-up to BetMatic support about the Warrnambool Market Open orders was sent without the founder seeing the wording first.
 
+## Minimums 5% lower at TAB, every state (31 Dec 2026)
+
+Founder, 31 Dec 2026: "Yep do it." Every TAB minimum is 5% lower: 0.9025 where it was 0.95, 0.9975 in Queensland and WA where it was
+1.05 (betmatic_orders.py, pipeline/price_state.sh). Tested first on the field at TAB's open: 2026 $305,874 to $324,187, and 20 seconds
+after the open $277,139 to $298,657, 10 of 12 months up; our own live sheets +$4,640. 10% lower made no more. Meetings not yet open were
+swapped the same morning; the orders taken off are kept as <prefix>-low5-cancel.csv. Meetings already open, and Port Lincoln (31 Dec,
+about to open), stay on the old sheets. The other bookies' paper bets stay on the old minimums. Units stay at $50 until the bot is sorted.
+
 ## Top 3 rated a race (24 Dec 2026)
 
 Founder, 24 Dec 2026, 1:50pm: "Yes cancel and re send." Orders go to BetMatic for our three shortest-rated runners in each race only

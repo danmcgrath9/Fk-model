@@ -53,6 +53,13 @@ def sheet(day, trk):
     return None
 
 
+# From 31 Dec 2026 TAB's minimums are 5% lower (founder); the other bookies' paper bets keep the old ones, because 5% lower lost
+# there from July (t_lower_min_open_field.py). These are the last sheets on the old minimums; every later one is on the new.
+OLD_MIN = {"2027-01-01": {"canterbury", "mornington", "murraybridgegh", "murraybridge"}, "2027-01-02": {"eaglefarm", "gawler", "geelong", "randwick"},
+           "2027-01-03": {"ascot", "gilgandra", "moe"}}
+other_floor = lambda d, t: 1.0 if d < "2027-01-01" or norm(t) in OLD_MIN.get(d, ()) else 1 / 0.95
+
+
 def main():
     p = argparse.ArgumentParser(); p.add_argument("pulls", nargs="+"); p.add_argument("--from", dest="a", required=True)
     p.add_argument("--to", dest="b", required=True); p.add_argument("--unit", type=float, default=50); p.add_argument("--detail", action="store_true")
@@ -69,13 +76,13 @@ def main():
         for k in f: opened[k].add((d, t, rc))
         st = sh[(d, t)].get((rc, h))
         if not st or r["scr_min"] or "tab" not in f: continue
-        units = lambda pr: sum(u for lo, hi, u in st if lo <= pr <= hi)
+        units = lambda pr, fl=1.0: sum(u for lo, hi, u in st if lo * fl <= pr <= hi)
         if not units(f["tab"][0]): continue
         J = dt.datetime.strptime(r["jump_utc"], "%Y-%m-%dT%H:%M")
         done = r["pos"] != ""; won = r["pos"] == "1"
         for k in ["tab"] + OPENED + TO_OPEN:
             if k not in f: continue
-            pr, m = f[k]; u = units(pr)
+            pr, m = f[k]; u = units(pr, 1.0 if k == "tab" else other_floor(d, t))
             bets.append(dict(bk=k, d=d, t=t, rc=rc, h=r["name"], price=pr, tab=f["tab"][0], stake=round(u * a.unit), out=J + dt.timedelta(minutes=m),
                              back=J + dt.timedelta(minutes=15), done=done, won=won, early=m < f["tab"][1], lag=m - f["tab"][1]))
     print(f"{a.a} to {a.b}: {len(races)} races with orders, TAB open on {len(tabraces)}; {sum(b['bk'] == 'tab' for b in bets)} horses were a bet at TAB's open")
