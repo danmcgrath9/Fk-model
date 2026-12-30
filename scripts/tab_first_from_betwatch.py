@@ -9,7 +9,7 @@ Prints, per file, how many runners got a TAB open and every runner Betwatch had 
 import csv, io, os, re, sys
 
 norm = lambda s: re.sub(r"[^a-z0-9]", "", s.lower())
-ALIAS = {"yarraglen": "yarravalley", "murraybridgegh": "murraybridge"}   # Form King names the course by its town, Betwatch by the club
+ALIAS = {"yarraglen": "yarravalley", "murraybridgegh": "murraybridge", "fanniebay": "darwin", "pioneerpark": "alicesprings"}   # Form King names the course by its town, Betwatch by the club
 csv.field_size_limit(10 ** 9)
 bwf, files = sys.argv[1], sys.argv[2:]
 t = open(bwf).read()
