@@ -53,6 +53,15 @@
      "track": "Nowra (NSW)"
     },
     {
+     "race": 5,
+     "time": "4:25PM",
+     "horse": "Lumber Dream",
+     "price": "$3.30",
+     "units": "2.96u",
+     "rated": "$2.40",
+     "track": "Port Lincoln (SA)"
+    },
+    {
      "race": 2,
      "time": "4:50PM",
      "horse": "Maisy",
