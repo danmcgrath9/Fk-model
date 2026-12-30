@@ -1,0 +1,56 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-05-hamilton-r1-n5-s1,1,5,Soaring Legend,2.16,11.58,287,14327837,Notification has been scheduled.
+fk-2027-01-05-hamilton-r5-n4-s1,5,4,The Cellist,2.98,15.74,179,14327838,Notification has been scheduled.
+fk-2027-01-05-hamilton-r7-n6-s1,7,6,Becauseyou're Mine,3.40,17.89,148,14327839,Notification has been scheduled.
+fk-2027-01-05-hamilton-r5-n2-s1,5,2,Skydream,3.90,20.35,125,14327841,Notification has been scheduled.
+fk-2027-01-05-hamilton-r2-n3-s1,2,3,My Uncle Did It,4.73,23.23,118,14327842,Notification has been scheduled.
+fk-2027-01-05-hamilton-r6-n7-s1,6,7,Dobkins,4.80,23.54,116,14327844,Notification has been scheduled.
+fk-2027-01-05-hamilton-r1-n6-s1,1,6,All Moonlite,6.17,29.92,86,14327847,Notification has been scheduled.
+fk-2027-01-05-hamilton-r4-n14-s1,4,14,Vanara Princess,6.97,33.60,75,14327849,Notification has been scheduled.
+fk-2027-01-05-hamilton-r7-n8-s1,7,8,Tommyess,7.11,34.24,74,14327855,Notification has been scheduled.
+fk-2027-01-05-hamilton-r6-n8-s1,6,8,Mosquito Award,7.70,36.92,67,14327858,Notification has been scheduled.
+fk-2027-01-05-hamilton-r2-n7-s1,2,7,Initial Moment,8.08,38.63,64,14327859,Notification has been scheduled.
+fk-2027-01-05-hamilton-r2-n1-s1,2,1,Blindato,8.74,41.63,58,14327861,Notification has been scheduled.
+fk-2027-01-05-hamilton-r5-n1-s1,5,1,French Navy,8.98,42.75,56,14327863,Notification has been scheduled.
+fk-2027-01-05-hamilton-r4-n6-s1,4,6,Toronado Prince,10.16,48.08,50,14327865,Notification has been scheduled.
+fk-2027-01-05-hamilton-r1-n4-s1,1,4,Water Mill,12.53,58.68,40,14327868,Notification has been scheduled.
+fk-2027-01-05-hamilton-r6-n4-s1,6,4,Short Reply,12.23,57.31,40,14327869,Notification has been scheduled.
+fk-2027-01-05-hamilton-r4-n9-s1,4,9,Elusive Trinity,13.55,63.18,36,14327870,Notification has been scheduled.
+fk-2027-01-05-hamilton-r7-n13-s1,7,13,Pentonville Road,14.72,68.40,33,14327872,Notification has been scheduled.
+fk-2027-01-05-hamilton-r3-n2-s1,3,2,Parak,28.90,129.90,16,14327873,Notification has been scheduled.
+fk-2027-01-05-hamilton-r5-n4-s4,5,4,The Cellist,5.78,15.74,244,14327874,Notification has been scheduled.
+fk-2027-01-05-hamilton-r7-n6-s4,7,6,Becauseyou're Mine,6.57,17.89,207,14327875,Notification has been scheduled.
+fk-2027-01-05-hamilton-r5-n2-s4,5,2,Skydream,7.47,20.35,176,14327876,Notification has been scheduled.
+fk-2027-01-05-hamilton-r2-n3-s3,2,3,My Uncle Did It,8.52,23.23,149,14327877,Notification has been scheduled.
+fk-2027-01-05-hamilton-r6-n7-s3,6,7,Dobkins,8.64,23.54,147,14327878,Notification has been scheduled.
+fk-2027-01-05-hamilton-r1-n5-s4,1,5,Soaring Legend,4.25,11.58,123,14327887,Notification has been scheduled.
+fk-2027-01-05-hamilton-r1-n6-s3,1,6,All Moonlite,10.98,29.92,110,14327888,Notification has been scheduled.
+fk-2027-01-05-hamilton-r4-n14-s3,4,14,Vanara Princess,12.32,33.60,96,14327889,Notification has been scheduled.
+fk-2027-01-05-hamilton-r7-n8-s3,7,8,Tommyess,12.56,34.24,94,14327902,Notification has been scheduled.
+fk-2027-01-05-hamilton-r6-n8-s3,6,8,Mosquito Award,13.54,36.92,86,14327904,Notification has been scheduled.
+fk-2027-01-05-hamilton-r2-n7-s3,2,7,Initial Moment,14.17,38.63,82,14327906,Notification has been scheduled.
+fk-2027-01-05-hamilton-r1-n5-s2,1,5,Soaring Legend,2.70,11.58,76,14327907,Notification has been scheduled.
+fk-2027-01-05-hamilton-r2-n1-s3,2,1,Blindato,15.27,41.63,75,14327908,Notification has been scheduled.
+fk-2027-01-05-hamilton-r5-n1-s3,5,1,French Navy,15.68,42.75,73,14327909,Notification has been scheduled.
+fk-2027-01-05-hamilton-r5-n4-s2,5,4,The Cellist,3.73,15.74,55,14327910,Notification has been scheduled.
+fk-2027-01-05-hamilton-r7-n6-s3,7,6,Becauseyou're Mine,4.50,17.89,41,14327912,Notification has been scheduled.
+fk-2027-01-05-hamilton-r5-n2-s3,5,2,Skydream,5.15,20.35,36,14327917,Notification has been scheduled.
+fk-2027-01-05-hamilton-r2-n3-s2,2,3,My Uncle Did It,5.91,23.23,32,14327918,Notification has been scheduled.
+fk-2027-01-05-hamilton-r6-n7-s2,6,7,Dobkins,6.00,23.54,31,14327919,Notification has been scheduled.
+fk-2027-01-05-hamilton-r1-n6-s2,1,6,All Moonlite,7.71,29.92,24,14327920,Notification has been scheduled.
+fk-2027-01-05-hamilton-r4-n14-s2,4,14,Vanara Princess,8.71,33.60,21,14327921,Notification has been scheduled.
+fk-2027-01-05-hamilton-r7-n8-s2,7,8,Tommyess,8.89,34.24,20,14327922,Notification has been scheduled.
+fk-2027-01-05-hamilton-r6-n8-s2,6,8,Mosquito Award,9.62,36.92,19,14327923,Notification has been scheduled.
+fk-2027-01-05-hamilton-r2-n7-s2,2,7,Initial Moment,10.10,38.63,18,14327924,Notification has been scheduled.
+fk-2027-01-05-hamilton-r7-n6-s2,7,6,Becauseyou're Mine,4.00,17.89,18,14327926,Notification has been scheduled.
+fk-2027-01-05-hamilton-r2-n1-s2,2,1,Blindato,10.93,41.63,16,14327927,Notification has been scheduled.
+fk-2027-01-05-hamilton-r5-n1-s2,5,1,French Navy,11.23,42.75,16,14327928,Notification has been scheduled.
+fk-2027-01-05-hamilton-r1-n5-s3,1,5,Soaring Legend,4.00,11.58,14,14327931,Notification has been scheduled.
+fk-2027-01-05-hamilton-r4-n6-s2,4,6,Toronado Prince,12.70,48.08,14,14327932,Notification has been scheduled.
+fk-2027-01-05-hamilton-r5-n2-s2,5,2,Skydream,4.12,20.35,14,14327933,Notification has been scheduled.
+fk-2027-01-05-hamilton-r1-n4-s2,1,4,Water Mill,15.66,58.68,12,14327934,Notification has been scheduled.
+fk-2027-01-05-hamilton-r6-n4-s2,6,4,Short Reply,15.29,57.31,12,14327935,Notification has been scheduled.
+fk-2027-01-05-hamilton-r5-n4-s3,5,4,The Cellist,4.00,15.74,11,14327936,Notification has been scheduled.
+fk-2027-01-05-hamilton-r4-n9-s2,4,9,Elusive Trinity,16.94,63.18,10,14327937,Notification has been scheduled.
+fk-2027-01-05-hamilton-r7-n13-s2,7,13,Pentonville Road,18.40,68.40,10,14327940,Notification has been scheduled.
+fk-2027-01-05-hamilton-r3-n2-s2,3,2,Parak,36.12,129.90,5,14327948,Notification has been scheduled.
