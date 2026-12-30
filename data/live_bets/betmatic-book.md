@@ -1885,3 +1885,10 @@ the time, not where the bet was placed: never use it for this.
   +$468.93 after 6%, Bivouella -$138, Four Inthe Morning -$66); hand bets: Couldthisbetheone -$50, the two multis -$156 and -$41.
 - Refunds, $404: Legin $67 (scratched) and Egotistic $145 (Bowraville abandoned), both "Voided" on BetMatic; Hustle In Heels $192 (hand bet, scratched).
 - 21 Oct to Tue 29 Dec: 69 bets, 19 won, $7,289.50 staked, +$6,703.21, ROI +92%. TAB: 58 bets, 14 won, $5,493.00 staked, +$4,096.47.
+
+## Wednesday 30 Dec settled (Thu 31 Dec, 6:00am)
+
+- Real money: 5 bets, 2 won, $831.35 staked, $2,152.94 back, **+$1,321.59**. BetMatic's own figures for the four it placed (Dream Invader $149, +$810.00;
+  Nordic Star -$190; Kahina -$68; Arctic Bright -$153); hand bet: Courvet $271.35 at $4.40, +$922.59, booked at the open price on his word, "price only".
+- 21 Oct to Wed 30 Dec: 74 bets, 21 won, $8,120.85 staked, +$8,024.80, ROI +99%. TAB: 62 bets, 15 won, $6,053.00 staked, +$4,495.47 (Courvet is not in
+  that line: he has not said which site it was on).

@@ -8,3 +8,7 @@
 
 Wed 30 Dec, 8:32am: he reports TAB's deductions total 28c in the dollar, read as Arctic Bright's race (Ipswich R1, four scratched since the bet, My Queen the
 big one). $153 at $5.50 less 28% pays $605.88, +$452.88 if she wins, about $3.96. BetMatic's settled figure replaces this.
+
+SETTLED (Thu 31 Dec, 6:00am): 5 bets, 2 won, $831.35 staked, **+$1,321.59**. By the bot, BetMatic's own figures: Dream Invader (Coffs Harbour R1) $149 at $6 and $8.50,
++$810; Nordic Star (same race) -$190; Kahina (Coffs Harbour R2) $68 at $16, -$68; Arctic Bright (Ipswich R1) -$153. By hand: Courvet (Bendigo R5) $271.35 at
+$4.40, +$922.59 (price only).

@@ -38,6 +38,10 @@ reported. Totals only; no per-runner market data is kept here.
 | Tue 29 Dec 2026 | NSW | Gosford | 2 | 0 | 4.91u | -4.91u | 1 of 2 |
 | Tue 29 Dec 2026 | NSW | Bowraville (abandoned from R3) | 0 | 0 | 0.00u | 0.00u | |
 | **Tue 29 Dec 2026** | **All other states** | | **3** | **1** | **9.81u** | **+4.47u (+$224)** | **2 of 3** |
+| Wed 30 Dec 2026 | NSW | Coffs Harbour | 4 | 1 | 11.68u | +12.24u | 4 of 4 |
+| Wed 30 Dec 2026 | QLD | Ipswich (races 4 to 7 not run) | 1 | 0 | 3.50u | -3.50u | 1 of 1 |
+| Wed 30 Dec 2026 | WA | Pinjarra | 0 | 0 | 0.00u | 0.00u | |
+| **Wed 30 Dec 2026** | **All other states** | | **5** | **1** | **15.18u** | **+8.74u (+$437)** | **5 of 5** |
 
 Wed 23 Dec notes: two opening bets were scratched and are void (Canterbury R2, Ipswich R5). The Canterbury R2 winner's
 payout is before the deduction for that scratching. BetMatic placed nothing on these meetings (they opened before the
@@ -72,6 +76,9 @@ With Victoria (Stony Creek: 3 bets, 2 won, 3.65u, +24.21u, before deductions) th
 Tue 29 Dec notes: Silver Serenade is at TAB's real payout (6% off, confirmed by BetMatic: $3.10 paid $2.914). Egotistic (Bowraville R4) is void: the meeting was
 abandoned from R3. Since 23 Dec the other states are 53 bets, 15 won, 119.57u staked, +163.78u (+$8,189). With Victoria (Yarra Glen: 2 bets, 0 won, 4.11u,
 -4.11u; three opening bets scratched and void) the country was 5 bets, 1 won, 13.92u staked, +0.36u (+$18).
+
+Wed 30 Dec notes: Facundo (Ipswich R5) is void: Ipswich races 4 to 7 were never run. Since 23 Dec the other states are 58 bets, 16 won, 134.75u staked,
++172.52u (+$8,626). With Victoria (Bendigo: Courvet, 5.46u, +18.56u) the country was 6 bets, 2 won, 20.64u staked, +27.30u (+$1,365).
 
 ## Betfair rules (paper, at Betfair SP), other states, day by day
 
