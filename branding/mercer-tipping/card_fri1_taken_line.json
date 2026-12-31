@@ -1,0 +1,49 @@
+{
+ "day": "Friday",
+ "date": "1 Jan",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "",
+   "note": "",
+   "bets": [
+    {
+     "race": 4,
+     "time": "3:00PM",
+     "horse": "Viasain",
+     "price": "$7.50",
+     "units": "2.02u",
+     "rated": "$4.67",
+     "track": "Mornington"
+    },
+    {
+     "race": 3,
+     "time": "4:00PM",
+     "horse": "All Over Harry",
+     "price": "$7",
+     "units": "1.98u",
+     "rated": "$4.78",
+     "track": "Canterbury (NSW)"
+    },
+    {
+     "race": 3,
+     "time": "4:00PM",
+     "horse": "Aurora Boom",
+     "price": "$7.09",
+     "units": "2.76u",
+     "rated": "$4.25",
+     "track": "Canterbury (NSW)"
+    },
+    {
+     "race": 5,
+     "time": "5:20PM",
+     "horse": "Stunning Future",
+     "price": "$4.20",
+     "units": "3.20u",
+     "rated": "$3.04",
+     "track": "Canterbury (NSW)"
+    }
+   ]
+  }
+ ]
+}
