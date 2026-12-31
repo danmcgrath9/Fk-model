@@ -1,0 +1,9 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-02-illawarragrange-r7-n3-s1,7,3,Dartanu,5.76,28.02,93,14326056,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r4-n2-s1,4,2,Mistadobalina,8.22,15.01,62,14326065,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r7-n10-s1,7,10,Howcani Resistyou,15.70,72.69,31,14326072,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r7-n3-s3,7,3,Dartanu,10.28,28.02,119,14326081,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r4-n2-s3,4,2,Mistadobalina,14.41,15.01,80,14326105,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r7-n3-s2,7,3,Dartanu,7.20,28.02,26,14326116,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r4-n2-s2,4,2,Mistadobalina,10.28,15.01,18,14326125,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r7-n10-s2,7,10,Howcani Resistyou,19.62,72.69,10,14326135,Notification has been scheduled.
