@@ -1,0 +1,69 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-03-albany-r2-n6-s1,2,6,Superrific,2.86,13.79,255,14329064,Notification has been scheduled.
+fk-2027-01-03-albany-r5-n4-s1,5,4,Fiery Spark,3.78,17.97,176,14329065,Notification has been scheduled.
+fk-2027-01-03-albany-r8-n7-s1,8,7,Caladan,5.02,22.33,144,14329066,Notification has been scheduled.
+fk-2027-01-03-albany-r7-n4-s1,7,4,Nicciana,5.38,23.88,132,14329067,Notification has been scheduled.
+fk-2027-01-03-albany-r4-n5-s1,4,5,Shazair,5.54,24.53,128,14329068,Notification has been scheduled.
+fk-2027-01-03-albany-r1-n12-s1,1,12,Dundee Lass,5.58,24.72,126,14329069,Notification has been scheduled.
+fk-2027-01-03-albany-r1-n8-s1,1,8,Miss Banoffee,6.13,15.01,114,14329070,Notification has been scheduled.
+fk-2027-01-03-albany-r6-n9-s1,6,9,Atsui Haru,6.25,15.01,112,14329071,Notification has been scheduled.
+fk-2027-01-03-albany-r3-n3-s1,3,3,Capricious Ruler,6.92,30.34,99,14329072,Notification has been scheduled.
+fk-2027-01-03-albany-r3-n2-s1,3,2,Regal Encounter,7.58,15.01,90,14329073,Notification has been scheduled.
+fk-2027-01-03-albany-r3-n5-s1,3,5,Jotopeli,7.86,34.24,86,14329074,Notification has been scheduled.
+fk-2027-01-03-albany-r7-n2-s1,7,2,Wineaclocksumwhere,7.89,34.34,86,14329075,Notification has been scheduled.
+fk-2027-01-03-albany-r6-n5-s1,6,5,Ravin' Ava,9.12,39.42,73,14329076,Notification has been scheduled.
+fk-2027-01-03-albany-r6-n6-s1,6,6,Brazen Bid,9.19,39.70,72,14329077,Notification has been scheduled.
+fk-2027-01-03-albany-r8-n5-s1,8,5,Daytona Pete,9.20,39.74,72,14329078,Notification has been scheduled.
+fk-2027-01-03-albany-r4-n12-s1,4,12,Swing Dancer,9.53,41.12,70,14329079,Notification has been scheduled.
+fk-2027-01-03-albany-r8-n11-s1,8,11,Superb Vintage,9.64,41.58,68,14329080,Notification has been scheduled.
+fk-2027-01-03-albany-r1-n11-s1,1,11,Star Seed,10.91,46.74,60,14329081,Notification has been scheduled.
+fk-2027-01-03-albany-r4-n2-s1,4,2,I Dreamed A Dream,10.86,46.56,60,14329082,Notification has been scheduled.
+fk-2027-01-03-albany-r2-n3-s1,2,3,Dance Of Dragons,11.52,49.23,56,14329083,Notification has been scheduled.
+fk-2027-01-03-albany-r5-n3-s1,5,3,Storm Away,11.56,49.42,56,14329084,Notification has been scheduled.
+fk-2027-01-03-albany-r7-n8-s1,7,8,Brave Spirit,11.99,15.01,54,14329085,Notification has been scheduled.
+fk-2027-01-03-albany-r5-n11-s1,5,11,Great Deal,12.41,52.84,52,14329086,Notification has been scheduled.
+fk-2027-01-03-albany-r2-n5-s1,2,5,Automatic Man,12.64,53.76,51,14329087,Notification has been scheduled.
+fk-2027-01-03-albany-r5-n4-s4,5,4,Fiery Spark,6.59,17.97,220,14329088,Notification has been scheduled.
+fk-2027-01-03-albany-r2-n6-s4,2,6,Superrific,5.06,13.79,188,14329089,Notification has been scheduled.
+fk-2027-01-03-albany-r8-n7-s3,8,7,Caladan,8.19,22.33,169,14329090,Notification has been scheduled.
+fk-2027-01-03-albany-r7-n4-s3,7,4,Nicciana,8.76,23.88,156,14329091,Notification has been scheduled.
+fk-2027-01-03-albany-r4-n5-s3,4,5,Shazair,9.00,24.53,150,14329092,Notification has been scheduled.
+fk-2027-01-03-albany-r1-n12-s3,1,12,Dundee Lass,9.07,24.72,149,14329093,Notification has been scheduled.
+fk-2027-01-03-albany-r1-n8-s3,1,8,Miss Banoffee,9.90,15.01,134,14329094,Notification has been scheduled.
+fk-2027-01-03-albany-r6-n9-s3,6,9,Atsui Haru,10.09,15.01,132,14329095,Notification has been scheduled.
+fk-2027-01-03-albany-r3-n3-s3,3,3,Capricious Ruler,11.13,30.34,117,14329096,Notification has been scheduled.
+fk-2027-01-03-albany-r3-n2-s3,3,2,Regal Encounter,12.13,15.01,106,14329097,Notification has been scheduled.
+fk-2027-01-03-albany-r3-n5-s3,3,5,Jotopeli,12.56,34.24,102,14329098,Notification has been scheduled.
+fk-2027-01-03-albany-r7-n2-s3,7,2,Wineaclocksumwhere,12.60,34.34,101,14329099,Notification has been scheduled.
+fk-2027-01-03-albany-r6-n5-s3,6,5,Ravin' Ava,14.46,39.42,87,14329100,Notification has been scheduled.
+fk-2027-01-03-albany-r6-n6-s3,6,6,Brazen Bid,14.56,39.70,86,14329101,Notification has been scheduled.
+fk-2027-01-03-albany-r8-n5-s3,8,5,Daytona Pete,14.58,39.74,86,14329102,Notification has been scheduled.
+fk-2027-01-03-albany-r4-n12-s3,4,12,Swing Dancer,15.08,41.12,83,14329103,Notification has been scheduled.
+fk-2027-01-03-albany-r8-n11-s3,8,11,Superb Vintage,15.25,41.58,82,14329104,Notification has been scheduled.
+fk-2027-01-03-albany-r1-n11-s3,1,11,Star Seed,17.14,46.74,72,14329105,Notification has been scheduled.
+fk-2027-01-03-albany-r4-n2-s3,4,2,I Dreamed A Dream,17.08,46.56,72,14329106,Notification has been scheduled.
+fk-2027-01-03-albany-r2-n6-s2,2,6,Superrific,3.57,13.79,48,14329107,Notification has been scheduled.
+fk-2027-01-03-albany-r5-n4-s3,5,4,Fiery Spark,4.99,17.97,31,14329108,Notification has been scheduled.
+fk-2027-01-03-albany-r8-n7-s2,8,7,Caladan,6.27,22.33,26,14329109,Notification has been scheduled.
+fk-2027-01-03-albany-r7-n4-s2,7,4,Nicciana,6.72,23.88,24,14329110,Notification has been scheduled.
+fk-2027-01-03-albany-r1-n12-s2,1,12,Dundee Lass,6.97,24.72,22,14329111,Notification has been scheduled.
+fk-2027-01-03-albany-r4-n5-s2,4,5,Shazair,6.92,24.53,22,14329112,Notification has been scheduled.
+fk-2027-01-03-albany-r1-n8-s2,1,8,Miss Banoffee,7.66,15.01,20,14329113,Notification has been scheduled.
+fk-2027-01-03-albany-r6-n9-s2,6,9,Atsui Haru,7.81,15.01,20,14329114,Notification has been scheduled.
+fk-2027-01-03-albany-r3-n3-s2,3,3,Capricious Ruler,8.65,30.34,18,14329115,Notification has been scheduled.
+fk-2027-01-03-albany-r3-n5-s2,3,5,Jotopeli,9.83,34.24,16,14329116,Notification has been scheduled.
+fk-2027-01-03-albany-r3-n2-s2,3,2,Regal Encounter,9.47,15.01,16,14329117,Notification has been scheduled.
+fk-2027-01-03-albany-r7-n2-s2,7,2,Wineaclocksumwhere,9.86,34.34,16,14329118,Notification has been scheduled.
+fk-2027-01-03-albany-r4-n12-s2,4,12,Swing Dancer,11.91,41.12,14,14329119,Notification has been scheduled.
+fk-2027-01-03-albany-r6-n6-s2,6,6,Brazen Bid,11.49,39.70,14,14329120,Notification has been scheduled.
+fk-2027-01-03-albany-r6-n5-s2,6,5,Ravin' Ava,11.40,39.42,14,14329121,Notification has been scheduled.
+fk-2027-01-03-albany-r8-n5-s2,8,5,Daytona Pete,11.50,39.74,14,14329122,Notification has been scheduled.
+fk-2027-01-03-albany-r5-n4-s2,5,4,Fiery Spark,4.00,17.97,13,14329123,Notification has been scheduled.
+fk-2027-01-03-albany-r8-n11-s2,8,11,Superb Vintage,12.05,41.58,13,14329124,Notification has been scheduled.
+fk-2027-01-03-albany-r1-n11-s2,1,11,Star Seed,13.64,46.74,12,14329125,Notification has been scheduled.
+fk-2027-01-03-albany-r4-n2-s2,4,2,I Dreamed A Dream,13.57,46.56,12,14329126,Notification has been scheduled.
+fk-2027-01-03-albany-r2-n3-s2,2,3,Dance Of Dragons,14.40,49.23,11,14329127,Notification has been scheduled.
+fk-2027-01-03-albany-r5-n3-s2,5,3,Storm Away,14.45,49.42,11,14329128,Notification has been scheduled.
+fk-2027-01-03-albany-r2-n5-s2,2,5,Automatic Man,15.80,53.76,10,14329129,Notification has been scheduled.
+fk-2027-01-03-albany-r5-n11-s2,5,11,Great Deal,15.51,52.84,10,14329130,Notification has been scheduled.
+fk-2027-01-03-albany-r2-n6-s3,2,6,Superrific,4.00,13.79,9,14329131,Notification has been scheduled.
