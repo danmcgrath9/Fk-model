@@ -1,0 +1,13 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-01-hangingrock-r2-n10-s1,2,10,Yakapna,3.28,17.26,156,14325016,Notification has been scheduled.
+fk-2027-01-01-hangingrock-r6-n3-s1,6,3,Cashemcowboy,4.82,23.64,116,14325020,Notification has been scheduled.
+fk-2027-01-01-hangingrock-r4-n10-s1,4,10,Trinity's D'oro,6.28,30.42,84,14325028,Notification has been scheduled.
+fk-2027-01-01-hangingrock-r4-n4-s1,4,4,Amphactor,10.67,50.33,47,14325045,Notification has been scheduled.
+fk-2027-01-01-hangingrock-r2-n10-s4,2,10,Yakapna,6.34,17.26,216,14325049,Notification has been scheduled.
+fk-2027-01-01-hangingrock-r6-n3-s3,6,3,Cashemcowboy,8.67,23.64,146,14325053,Notification has been scheduled.
+fk-2027-01-01-hangingrock-r4-n10-s3,4,10,Trinity's D'oro,11.16,30.42,108,14325060,Notification has been scheduled.
+fk-2027-01-01-hangingrock-r2-n10-s3,2,10,Yakapna,4.33,17.26,42,14325077,Notification has been scheduled.
+fk-2027-01-01-hangingrock-r6-n3-s2,6,3,Cashemcowboy,6.03,23.64,30,14325079,Notification has been scheduled.
+fk-2027-01-01-hangingrock-r4-n10-s2,4,10,Trinity's D'oro,7.85,30.42,24,14325092,Notification has been scheduled.
+fk-2027-01-01-hangingrock-r2-n10-s2,2,10,Yakapna,4.00,17.26,18,14325108,Notification has been scheduled.
+fk-2027-01-01-hangingrock-r4-n4-s2,4,4,Amphactor,13.34,50.33,14,14325122,Notification has been scheduled.
