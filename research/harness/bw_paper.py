@@ -208,6 +208,12 @@ def selftest(m, rows):
     bad += [c for c in CATS if not (a[c].astype(str).to_numpy() == b[c].astype(str).to_numpy()).all()]
     if hasattr(m, "models") and not np.allclose(m.chances(a.reset_index()), b.p_model, rtol=1e-9):
         bad.append("our chance")
+    for c in bad:                                                      # what differs, for how many and by how much: counts only, the log is public (1 Jan 2027)
+        if c in CATS:
+            w = (a[c].astype(str).to_numpy() != b[c].astype(str).to_numpy()); print(f"  {c}: {int(w.sum())} runners", flush=True); continue
+        u, v = (np.asarray(m.chances(a.reset_index()), float), b.p_model.to_numpy(float)) if c == "our chance" else (f(a, c), f(b, c))
+        w = ~np.isclose(u, v, rtol=1e-9, atol=1e-9, equal_nan=True); g = np.abs(u - v)[w]; r = a.reset_index().race.to_numpy()[w]
+        print(f"  {c}: {int(w.sum())} runners in {len(set(r))} races, blank one way only {int((np.isnan(u) != np.isnan(v)).sum())}, largest gap {np.nanmax(g) if np.isfinite(g).any() else float('nan'):.6g}", flush=True)
     print(f"self-test {m.today}: {len(a)} runners in {a.reset_index().race.nunique()} races, {len(m.X)} inputs, card alone {t:.1f}s: " + (f"DIFFERS in {len(bad)}: {bad[:10]}" if bad else "every input and chance agrees"), flush=True)
     return not bad
 
@@ -314,7 +320,9 @@ def main():
     bw = load_betwatch(a.cache).drop_duplicates(["bw_race", "number"], keep="last"); day = lambda d: pd.to_datetime(d.bw_date).dt.date
     if a.selftest:
         rows = same_day_blind(fill_today(bw[day(bw) == today]))
-    elif pd.Timestamp(bw.bw_date.max()).date() < today - timedelta(days=1):
+    if a.selftest and not len(rows):                                    # a day the store does not have yet is fetched, as the morning run does (1 Jan 2027)
+        got = [x for r in B.fetch_day(B._session(), today.isoformat(), ("Harness",), B.AU_STATES) for x in runner_rows(B.compact(r))]; rows = same_day_blind(fill_today(pd.DataFrame(got).drop_duplicates(["bw_race", "number"], keep="last")))
+    if pd.Timestamp(bw.bw_date.max()).date() < today - timedelta(days=1):
         bw = pd.concat([bw, fetch_recent(bw, today - timedelta(days=1))], ignore_index=True).drop_duplicates(["bw_race", "number"], keep="last")
     m = Paper(bw[day(bw) < today], today, a.td, a.rq, load_bf(a.bf)); fit = rescore(m, a.cache)
     print(f"ready in {(time.time() - t0) / 60:.1f} minutes at {now():%H:%M:%S}", flush=True)
