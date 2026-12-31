@@ -75,3 +75,7 @@ timer; keep it that way. The only cancel before an open is an order on a scratch
 **"NOT ACCEPTED" USUALLY MEANS THE PRICE MOVED (founder, 29 Dec 2026, 12:13pm: "I think it's when they move the price so quick, not a rejection"):** BetMatic shows the same "Bet Rejected (Your bet
 has not been accepted.)" for a price that moved during TAB's review and for a real refusal. Check how the price moved straight after the open first. If it moved, say "TAB moved the price before it went through"; call it a refusal,
 or raise the minimum bet rule, only when the price held steady.
+
+## Keep track of everything (31 Dec 2026)
+
+Founder, 31 Dec: "Keep track of everything". Every horse that is a bet at the TAB open goes in MISSED-OPENS.md whether it went on or not, with dollars due, dollars on, the reason and the later price. Each morning it is settled twice: his real money, and every opening bet at the open. The two are never mixed.
