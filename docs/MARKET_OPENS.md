@@ -424,3 +424,13 @@ call, not a proven gain. Every second the bot saves is worth more than a lower m
 - Moe (Sun 3 Jan) opened 2:40pm to 3:08pm Wed 30 Dec, one or two races every three to six minutes. Two bets, both in R5, $178 due, $0 on (cut inside ten seconds).
 - Canterbury (Fri 1 Jan, NSW): R7 opened about 2:50pm Wed 30 Dec, the rest 3:51pm to 4:01pm. Three bets, $586 due, $397 on (All Over Harry $99 of $99, Aurora Boom $138 of $277, Stunning Future $160 of $210).
 - Ascot (Sun 3 Jan, WA): R10 opened 1:08pm Wed 30 Dec, the rest 4:33pm to 4:46pm. Four bets, $676 due, $298 on (Westbound $240, Articole $58; I Love Ya Money $95 and Don't Declare $283 missed).
+
+## Should we bet after a scratching in an open race? (31 Dec 2026)
+
+Founder: "if there are scratchings the race should be re-ran ... and there's a bet sitting there we should take it". Tested on 2026 races, every state (t_after_scratching.py): chances spread over the horses left, TAB's 9am price, only bets that were not bets at the open.
+
+- Races that lost a horse between the open and 9am: 1,228 bets, 1,642u staked, -449u (-27%). Jan to Jun -242u, Jul to Dec -208u.
+- By size: 10% or more of the book out, -246u on 1,199u; 3% to 10% out, -203u on 443u.
+- Same method, same races at the open: the rule makes money in all seven states. TAB re-prices the race when a horse comes out, so the value has gone by 9am.
+- Not tested: the first minutes after a scratching (this data has only the 9am price). Kept on paper from today (ops/rescr.py), nothing sent.
+- A scratching BEFORE the open still means a re-price and new orders without asking.
