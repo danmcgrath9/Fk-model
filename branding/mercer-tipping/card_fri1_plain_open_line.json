@@ -17,6 +17,15 @@
      "track": "Burrumbeet"
     },
     {
+     "race": 1,
+     "time": "12:59PM",
+     "horse": "Commandeur",
+     "price": "$8.50",
+     "units": "7.44u",
+     "rated": "$3.24",
+     "track": "Hanging Rock"
+    },
+    {
      "race": 2,
      "time": "1:26PM",
      "horse": "Cracked It",
@@ -24,6 +33,33 @@
      "units": "0.84u",
      "rated": "$11.65",
      "track": "Burrumbeet"
+    },
+    {
+     "race": 2,
+     "time": "1:34PM",
+     "horse": "Yakapna",
+     "price": "$3.50",
+     "units": "3.13u",
+     "rated": "$2.88",
+     "track": "Hanging Rock"
+    },
+    {
+     "race": 4,
+     "time": "2:44PM",
+     "horse": "Amphactor",
+     "price": "$11",
+     "units": "0.94u",
+     "rated": "$8.39",
+     "track": "Hanging Rock"
+    },
+    {
+     "race": 4,
+     "time": "2:44PM",
+     "horse": "Trinity's D'oro",
+     "price": "$6.50",
+     "units": "1.69u",
+     "rated": "$5.07",
+     "track": "Hanging Rock"
     },
     {
      "race": 4,
@@ -69,6 +105,15 @@
      "units": "5.56u",
      "rated": "$4.25",
      "track": "Canterbury (NSW)"
+    },
+    {
+     "race": 6,
+     "time": "4:04PM",
+     "horse": "Cashemcowboy",
+     "price": "$5",
+     "units": "2.31u",
+     "rated": "$3.94",
+     "track": "Hanging Rock"
     },
     {
      "race": 7,

@@ -161,3 +161,8 @@ Mon 28 Dec, 10:01am: Hustle In Heels taken by hand, $192 at $8.50, TAB. Every mi
 | Fri 1 Jan | Port Macquarie (NSW) | 3 | Bobbiwaa (1) | $5.50 at about 10:36am Thu | $5.02 | $110 | $0 | $110 | paper: skipped 10:35:53, balance | $6 at 10:41am; told him |
 | Fri 1 Jan | Port Macquarie (NSW) | 3 | Prince Of Wants (5) | $5.50 at about 10:36am Thu | $4.59 | $123 | $0 | $123 | paper: skipped 10:35:54, balance | $4.40 at 10:41am, $4.80 Sportsbet; told him |
 | Fri 1 Jan | Port Macquarie (NSW) | 5 | Aerofoil (1) | $6 at about 10:46am Thu | $5.72 | $94 | $0 | $94 | paper: skipped 10:46:29, balance | still $6 at 10:49am, $7 Sportsbet; told him |
+| Fri 1 Jan | Hanging Rock (VIC) | 1 | Commandeur (1) | $8.50 at 10:55am Thu | $3.71 | $372 | $0 | $372 | paper: skipped 10:55:54, balance | $6 at 10:59am, $5.50 at 11:02am; told him at 11:01am |
+| Fri 1 Jan | Hanging Rock (VIC) | 2 | Yakapna (10) | $3.50 at about 10:57am Thu | $3.28 | $156 | $0 | $156 | paper: skipped 10:57am, balance | $2.90 at 11:02am, gone |
+| Fri 1 Jan | Hanging Rock (VIC) | 4 | Trinity's D'oro (10) | $6.50 at about 10:43am Thu | $6.28 | $84 | $0 | $84 | paper: skipped 10:43am, balance | still $6.50 at 11:02am; told him; a bet only on the lower minimums |
+| Fri 1 Jan | Hanging Rock (VIC) | 4 | Amphactor (4) | $11 at about 10:43am Thu | $10.67 | $47 | $0 | $47 | paper: skipped 10:43am, balance | still $11 at 11:02am; told him; a bet only on the lower minimums |
+| Fri 1 Jan | Hanging Rock (VIC) | 6 | Cashemcowboy (3) | $5 at about 11:00am Thu | $4.82 | $116 | $0 | $116 | paper: skipped 11:00am, balance | $5.50 at 11:02am; told him; a bet only on the lower minimums |
