@@ -2561,3 +2561,65 @@ date,meeting,rule,side,race,horse,ours,open,bsp,won,units,late_scr
 2026-12-30,bendigo,L1540x15,LAY,8,Fenestella,11.21,11.0,21.05,0,0.92,1
 2026-12-30,bendigo,L812x16,LAY,8,Perfect Night,5.21,8.0,11.11,0,0.92,1
 2026-12-30,bendigo,L1215drift,LAY,8,Glam Award,12.05,7.0,14.65,0,0.92,1
+2026-12-31,flemington,L1215drift,LAY,1,Silver Bullet,6.59,6.0,13.62,0,0.92,1
+2026-12-31,flemington,B35firm,BACK,1,Vim Vitae,4.97,7.5,3.57,0,-1.0,1
+2026-12-31,flemington,L812firm,LAY,1,Skydream,7.01,15.0,9.86,0,0.92,1
+2026-12-31,flemington,L1540x15,LAY,1,Habitual,10.62,26.0,23.0,0,0.92,1
+2026-12-31,flemington,B47firm,BACK,2,Maisy,5.41,9.5,5.35,0,-1.0,1
+2026-12-31,flemington,L812firm,LAY,2,Aura,16.27,17.0,9.5,0,0.92,1
+2026-12-31,flemington,L1215drift,LAY,2,Options,12.29,9.0,12.54,0,0.92,1
+2026-12-31,flemington,L2540drift2,LAY,2,Alexander Thegreat,20.95,13.0,30.0,0,0.92,1
+2026-12-31,flemington,L2540drift2,LAY,2,Expeetee,46.75,11.0,36.21,0,0.92,1
+2026-12-31,flemington,B35firm,BACK,3,Zou Sensation,3.27,6.0,3.95,0,-1.0,1
+2026-12-31,flemington,L812firm,LAY,3,Enxuto,8.91,15.0,8.68,1,-7.68,1
+2026-12-31,flemington,L812firm,LAY,4,Sir Chartwell,15.61,17.0,10.0,0,0.92,1
+2026-12-31,flemington,L812firm,LAY,5,Spirit Of Wealth,12.37,15.0,8.83,0,0.92,1
+2026-12-31,flemington,B35firm,BACK,5,Ludlum,7.01,7.5,4.08,0,-1.0,1
+2026-12-31,flemington,BfavX16,BACK,5,Ludlum,7.01,7.5,4.08,0,-1.0,1
+2026-12-31,flemington,B47firm,BACK,5,Ludlum,7.01,7.5,4.08,0,-1.0,1
+2026-12-31,flemington,B47x16,BACK,5,Ludlum,7.01,7.5,4.08,0,-1.0,1
+2026-12-31,flemington,L2540worse,LAY,6,Jakivy,67.91,51.0,32.0,0,0.92,1
+2026-12-31,flemington,L2540drift2,LAY,6,Saludar,26.44,13.0,33.88,0,0.92,1
+2026-12-31,flemington,L2540drift2,LAY,6,Bad Blood,11.17,9.0,38.0,0,0.92,1
+2026-12-31,flemington,L1540x15,LAY,6,Bad Blood,11.17,9.0,38.0,0,0.92,1
+2026-12-31,flemington,L1540x15,LAY,7,Hotspur Reale,9.84,17.0,16.5,1,-15.5,1
+2026-12-31,flemington,L1540x15,LAY,7,Maya's Ace,13.76,11.0,21.0,0,0.92,1
+2026-12-31,flemington,L1215drift,LAY,7,Yolo,9.18,7.5,13.5,0,0.92,1
+2026-12-31,flemington,B35firm,BACK,7,Set Me Loose,7.33,6.0,3.26,0,-1.0,1
+2026-12-31,flemington,L1540x15,LAY,7,Presscode,11.17,17.0,29.0,0,0.92,1
+2026-12-31,flemington,L812x16,LAY,8,Rubare,6.22,6.0,10.98,0,0.92,1
+2026-12-31,flemington,L1540x15,LAY,8,Magnabelle Royale,11.19,17.0,33.71,0,0.92,1
+2026-12-31,flemington,L2540drift2,LAY,8,Charmed Run,19.33,11.0,27.47,0,0.92,1
+2026-12-31,warrnambool,L1540x15,LAY,1,Slivi Heaven,17.51,26.0,38.0,0,0.92,1
+2026-12-31,warrnambool,L1540x15,LAY,1,Bjorson,8.4,6.5,16.5,0,0.92,1
+2026-12-31,warrnambool,L1540x15,LAY,1,Superwill,7.87,13.0,22.35,0,0.92,1
+2026-12-31,warrnambool,B47x16,BACK,1,Moab,10.09,5.0,6.25,0,-1.0,1
+2026-12-31,warrnambool,L1215drift,LAY,3,She Excels,6.52,9.0,12.22,0,0.92,1
+2026-12-31,warrnambool,B47firm,BACK,3,Call Me Charlie,5.15,13.0,6.04,0,-1.0,1
+2026-12-31,warrnambool,L1215drift,LAY,4,Lightning Express,12.49,6.5,12.36,0,0.92,1
+2026-12-31,warrnambool,L2540drift2,LAY,4,Dschingis Prestige,16.06,9.5,25.0,1,-24.0,1
+2026-12-31,warrnambool,L1540x15,LAY,4,Dschingis Prestige,16.06,9.5,25.0,1,-24.0,1
+2026-12-31,warrnambool,L2540drift2,LAY,4,Lord Timo,22.99,14.0,29.76,0,0.92,1
+2026-12-31,warrnambool,L1540x15,LAY,4,Crossoverkid,10.89,12.0,17.0,0,0.92,1
+2026-12-31,warrnambool,B47x16,BACK,4,Port Philip,11.84,7.5,5.64,0,-1.0,1
+2026-12-31,warrnambool,B35firm,BACK,5,Thaimor,5.62,11.0,3.95,0,-1.0,0
+2026-12-31,warrnambool,L812x16,LAY,5,Bazzar,5.36,6.0,10.5,0,0.92,0
+2026-12-31,warrnambool,L1215drift,LAY,5,Southern Crescent,13.13,8.0,13.5,1,-12.5,0
+2026-12-31,warrnambool,L1215drift,LAY,5,Wolf Twenty One,12.53,9.5,12.0,0,0.92,0
+2026-12-31,warrnambool,B47x16,BACK,6,Lantana,11.16,7.0,6.8,0,-1.0,1
+2026-12-31,warrnambool,L1540x15,LAY,6,Komito,13.74,7.0,24.0,0,0.92,1
+2026-12-31,warrnambool,B35firm,BACK,6,Le Beau Gosse,4.66,7.0,4.02,0,-1.0,1
+2026-12-31,warrnambool,B47firm,BACK,6,Le Beau Gosse,4.66,7.0,4.02,0,-1.0,1
+2026-12-31,warrnambool,L1540x15,LAY,7,Tuff Tu Mus,12.75,19.0,25.58,0,0.92,0
+2026-12-31,warrnambool,L2540drift2,LAY,7,Think Like Paddy,12.77,10.0,36.0,0,0.92,0
+2026-12-31,warrnambool,L1540x15,LAY,7,Think Like Paddy,12.77,10.0,36.0,0,0.92,0
+2026-12-31,warrnambool,L2540drift2,LAY,7,Kisses From Kelly,11.94,9.0,33.38,0,0.92,0
+2026-12-31,warrnambool,L1540x15,LAY,7,Kisses From Kelly,11.94,9.0,33.38,0,0.92,0
+2026-12-31,warrnambool,B47x16,BACK,7,Taung,7.46,4.4,4.65,0,-1.0,0
+2026-12-31,warrnambool,L1540x15,LAY,7,Ocean Beyond,17.67,34.0,27.67,0,0.92,0
+2026-12-31,warrnambool,L812x16,LAY,8,Epoch,6.21,8.0,11.5,0,0.92,1
+2026-12-31,warrnambool,L1540x15,LAY,8,Sadlers Symphony,12.32,26.0,26.84,0,0.92,1
+2026-12-31,warrnambool,B35firm,BACK,8,Celestial Splendor,4.03,5.0,3.05,0,-1.0,1
+2026-12-31,warrnambool,L1540x15,LAY,8,Contours,12.33,9.5,21.0,0,0.92,1
+2026-12-31,warrnambool,B47firm,BACK,8,Gas Pocket,13.92,9.5,5.4,1,4.048,1
+2026-12-31,warrnambool,B47x16,BACK,8,Gas Pocket,13.92,9.5,5.4,1,4.048,1

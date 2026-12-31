@@ -6,14 +6,15 @@ Rebuilt by research/form_gbm/running_record.py after every settle (founder, 16 N
 
 | Period | Bets | Won | Staked | P/L | ROI | At $50 | Beat BSP | Price / BSP |
 |---|---|---|---|---|---|---|---|---|
-| All settled (2026-11-02 on) | 258 | 57 | 522.57u | +523.94u | +100% | $+26,197 | 203 of 255 | 1.53x |
-| Since 12 Nov (full units) | 217 | 44 | 438.85u | +396.25u | +90% | $+19,812 | 177 of 215 | 1.59x |
-| Last 7 race days | 20 | 8 | 47.39u | +150.46u | +318% | $+7,523 | 15 of 20 | 1.68x |
+| All settled (2026-11-02 on) | 265 | 58 | 536.07u | +523.95u | +98% | $+26,198 | 209 of 262 | 1.53x |
+| Since 12 Nov (full units) | 224 | 45 | 452.35u | +396.26u | +88% | $+19,813 | 183 of 222 | 1.59x |
+| Last 7 race days | 26 | 9 | 59.38u | +151.99u | +256% | $+7,599 | 20 of 26 | 1.66x |
 
 Beat BSP and Price / BSP: the price taken (the open after TAB's reported deduction) against Betfair SP, the ratio weighted by stake.
 
 | Day | Bets | Won | Staked | P/L | ROI | At $50 | Beat BSP | Price / BSP |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-31 | 7 | 1 | 13.50u | +0.01u | +0% | $+1 | 6 of 7 | 1.55x |
 | 2026-12-30 | 1 | 1 | 5.46u | +18.56u | +340% | $+928 | 1 of 1 | 1.38x |
 | 2026-12-29 | 2 | 0 | 4.11u | -4.11u | -100% | $-205 | 1 of 2 | 1.05x |
 | 2026-12-28 | 3 | 2 | 3.65u | +24.21u | +663% | $+1,210 | 2 of 3 | 1.65x |
@@ -85,13 +86,21 @@ The weeks to Sun 1 Nov are the book's own settled entries (betmatic-book.md, 3 N
 | Mon 7 Dec - Sun 13 Dec | 39 | 6 | 79.66u | +30.00u | +38% | $+1,500 |
 | Mon 14 Dec - Sun 20 Dec | 35 | 7 | 64.63u | +46.40u | +72% | $+2,320 |
 | Mon 21 Dec - Sun 27 Dec | 14 | 5 | 34.17u | +111.80u | +327% | $+5,590 |
-| Mon 28 Dec - Wed 30 Dec (week not finished) | 6 | 3 | 13.22u | +38.66u | +292% | $+1,933 |
-| **Since Fri 9 Oct** | **370** | **82** | **761.40u** | **+741.61u** | **+97%** | **$+37,080** |
+| Mon 28 Dec - Thu 31 Dec (week not finished) | 13 | 4 | 26.72u | +38.68u | +145% | $+1,934 |
+| **Since Fri 9 Oct** | **377** | **83** | **774.90u** | **+741.62u** | **+96%** | **$+37,081** |
 
-Running total by day: 11-02 +32.2u, 11-03 +70.3u, 11-04 +96.5u, 11-05 +87.4u, 11-06 +92.9u, 11-07 +97.8u, 11-08 +112.3u, 11-09 +110.8u, 11-10 +124.8u, 11-11 +127.7u, 11-12 +130.8u, 11-13 +144.7u, 11-14 +133.4u, 11-15 +118.1u, 11-16 +107.0u, 11-17 +94.5u, 11-18 +109.1u, 11-19 +173.5u, 11-20 +179.9u, 11-21 +170.4u, 11-22 +203.1u, 11-24 +206.0u, 11-25 +224.3u, 11-26 +249.5u, 11-27 +242.3u, 11-28 +258.8u, 11-29 +263.0u, 11-30 +268.0u, 12-01 +283.3u, 12-02 +280.1u, 12-03 +279.4u, 12-04 +275.0u, 12-05 +282.1u, 12-06 +297.1u, 12-07 +301.9u, 12-08 +313.5u, 12-10 +307.5u, 12-11 +310.7u, 12-12 +334.3u, 12-13 +327.1u, 12-15 +330.1u, 12-16 +344.2u, 12-17 +352.7u, 12-18 +356.1u, 12-19 +369.0u, 12-20 +373.5u, 12-23 +372.0u, 12-24 +373.9u, 12-26 +457.3u, 12-27 +485.3u, 12-28 +509.5u, 12-29 +505.4u, 12-30 +523.9u
+Running total by day: 11-02 +32.2u, 11-03 +70.3u, 11-04 +96.5u, 11-05 +87.4u, 11-06 +92.9u, 11-07 +97.8u, 11-08 +112.3u, 11-09 +110.8u, 11-10 +124.8u, 11-11 +127.7u, 11-12 +130.8u, 11-13 +144.7u, 11-14 +133.4u, 11-15 +118.1u, 11-16 +107.0u, 11-17 +94.5u, 11-18 +109.1u, 11-19 +173.5u, 11-20 +179.9u, 11-21 +170.4u, 11-22 +203.1u, 11-24 +206.0u, 11-25 +224.3u, 11-26 +249.5u, 11-27 +242.3u, 11-28 +258.8u, 11-29 +263.0u, 11-30 +268.0u, 12-01 +283.3u, 12-02 +280.1u, 12-03 +279.4u, 12-04 +275.0u, 12-05 +282.1u, 12-06 +297.1u, 12-07 +301.9u, 12-08 +313.5u, 12-10 +307.5u, 12-11 +310.7u, 12-12 +334.3u, 12-13 +327.1u, 12-15 +330.1u, 12-16 +344.2u, 12-17 +352.7u, 12-18 +356.1u, 12-19 +369.0u, 12-20 +373.5u, 12-23 +372.0u, 12-24 +373.9u, 12-26 +457.3u, 12-27 +485.3u, 12-28 +509.5u, 12-29 +505.4u, 12-30 +523.9u, 12-31 +524.0u
 
 | Date | Meeting | Race | Horse | Units | Open | TAB deduction | Paid at | Result | P/L |
 |---|---|---|---|---|---|---|---|---|---|
+| 2026-12-31 | warrnambool | R5 | Thaimor | 2.00u | $11 | - | $11.00 | 4th | -2.00u |
+| 2026-12-31 | warrnambool | R4 | Haiiro | 2.69u | $5.5 | - | $5.50 | 9th | -2.69u |
+| 2026-12-31 | warrnambool | R3 | Call Me Charlie | 1.87u | $13 | - | $13.00 | 11th | -1.87u |
+| 2026-12-31 | warrnambool | R2 | Balgownie Miss | 2.33u | $6 | 4c | $5.80 | WON | +11.18u |
+| 2026-12-31 | warrnambool | R1 | Superwill | 0.98u | $13 | - | $13.00 | 5th | -0.98u |
+| 2026-12-31 | flemington | R4 | Inevitable Award | 2.36u | $6 | - | $6.00 | 4th | -2.36u |
+| 2026-12-31 | flemington | R3 | Everain | 1.06u | $15 | - | $15.00 | void | +0.00u |
+| 2026-12-31 | flemington | R2 | Maisy | 1.27u | $9.5 | - | $9.50 | 5th | -1.27u |
 | 2026-12-30 | bendigo | R5 | Courvet | 5.46u | $4.4 | - | $4.40 | WON | +18.56u |
 | 2026-12-29 | yarra-glen | R8 | Hustle In Heels | 3.84u | $19 | - | $19.00 | void | +0.00u |
 | 2026-12-29 | yarra-glen | R6 | Couldthisbetheone | 1.00u | $12 | - | $12.00 | 8th | -1.00u |
@@ -369,26 +378,26 @@ The price is the open after TAB's reported deduction.
 
 | Period | Bets with a BSP | Price beat BSP | Price / BSP (stake-weighted) | Winners |
 |---|---|---|---|---|
-| All settled | 255 | 203 | 1.53x | 56 won, 49.6 expected at BSP |
-| Since 12 Nov | 215 | 177 | 1.59x | 43 won, 41.8 expected at BSP |
-| Last 7 race days | 20 | 15 | 1.68x | 8 won, 3.9 expected at BSP |
+| All settled | 262 | 209 | 1.53x | 57 won, 50.9 expected at BSP |
+| Since 12 Nov | 222 | 183 | 1.59x | 44 won, 43.2 expected at BSP |
+| Last 7 race days | 26 | 20 | 1.66x | 9 won, 5.1 expected at BSP |
 
 ## The rules (paper, at Betfair SP)
 
 From data/live_bets/rule-tracker.csv (research/form_gbm/track_rules.py; run it before this file). A rule's P/L is per 1 unit at Betfair SP, 8% commission on winnings. The rules overlap, so the rows do not add up.
 
-| Rule | 12-30 | Since 9 Oct |
+| Rule | 12-31 | Since 9 Oct |
 |---|---|---|
-| Lay $15-$40, BSP >= 1.5x ours (current, failing live) | +6.44u (7 bets, 0 won) | -74.89u (742 bets, 34 won) |
-| Lay $8-$12, BSP >= 1.6x ours (current) | +0.92u (1 bets, 0 won) | -26.07u (134 bets, 15 won) |
-| Back $3-$5, firmed 1.5x from open | -1.00u (1 bets, 0 won) | +16.60u (239 bets, 69 won) |
-| Back $4-$7, firmed 1.5x from open | +6.86u (3 bets, 2 won) | +85.18u (278 bets, 73 won) |
-| Back $4-$7, ours >= 1.6x BSP (any runner) | -1.00u (1 bets, 0 won) | +35.44u (190 bets, 46 won) |
-| Lay $25-$40, drifted 2x from open | +3.68u (4 bets, 0 won) | +102.31u (374 bets, 8 won) |
-| Lay $12-$15, drifted 1.25x from open | +0.92u (1 bets, 0 won) | +66.84u (334 bets, 18 won) |
-| Lay $8-$12, firmed 1.5x from open | +0.92u (1 bets, 0 won) | +79.31u (150 bets, 6 won) |
-| Back BSP fav $4-$7, ours >= 1.6x BSP (current) | - | +17.24u (35 bets, 12 won) |
-| Lay $25-$40, BSP <= ours/1.6 | - | -9.54u (86 bets, 3 won) |
+| Lay $15-$40, BSP >= 1.5x ours (current, failing live) | -24.78u (18 bets, 2 won) | -99.67u (760 bets, 36 won) |
+| Lay $8-$12, BSP >= 1.6x ours (current) | +2.76u (3 bets, 0 won) | -23.31u (137 bets, 15 won) |
+| Back $3-$5, firmed 1.5x from open | -7.00u (7 bets, 0 won) | +9.60u (246 bets, 69 won) |
+| Back $4-$7, firmed 1.5x from open | +0.05u (5 bets, 1 won) | +85.23u (283 bets, 74 won) |
+| Back $4-$7, ours >= 1.6x BSP (any runner) | -0.95u (6 bets, 1 won) | +34.48u (196 bets, 47 won) |
+| Lay $25-$40, drifted 2x from open | -16.64u (9 bets, 1 won) | +85.67u (383 bets, 9 won) |
+| Lay $12-$15, drifted 1.25x from open | -6.98u (7 bets, 1 won) | +59.86u (341 bets, 19 won) |
+| Lay $8-$12, firmed 1.5x from open | -4.00u (5 bets, 1 won) | +75.31u (155 bets, 7 won) |
+| Back BSP fav $4-$7, ours >= 1.6x BSP (current) | -1.00u (1 bets, 0 won) | +16.24u (36 bets, 12 won) |
+| Lay $25-$40, BSP <= ours/1.6 | +0.92u (1 bets, 0 won) | -8.62u (87 bets, 3 won) |
 
 ## The 9am list (the founder's bets, per bookie)
 
