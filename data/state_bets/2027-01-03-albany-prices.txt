@@ -1,0 +1,112 @@
+# Albany (WA) Sun 3 Jan, Dead, final fields; WA's own model; PAPER ONLY
+1, Gets The Girls, 0, 0
+1, Twilight God, 0, 0
+1, Miss Banoffee, 0, 0
+1, Token King, 0, 0
+1, Close Call, 0, 0
+1, Box Of Ginger, 0, 0
+1, Trev's Hope, 0, 0
+1, Yearly Tradition, 0, 0
+1, Blinding Luck, 0, 0
+1, Star Seed, 0, 0
+1, Firm Restraint, 0, 0
+1, Dundee Lass, 0, 0
+1, The Adelicia, 0, 0
+2, I Love Lucy A Lot, 0, 0
+2, Kaihautu, 0, 0
+2, Tasman Queen, 0, 0
+2, Universal Duke, 0, 0
+2, Midnight Deal, 0, 0
+2, No Comebacks, 0, 0
+2, Dance Of Dragons, 0, 0
+2, Mensesh, 0, 0
+2, Zali's Gift, 0, 0
+2, Ronny's Secret, 0, 0
+2, Sheknowseverything, 0, 0
+2, Superrific, 0, 0
+2, Automatic Man, 0, 0
+2, Off The Richter, 0, 0
+3, The Mighty Butch, 0, 0
+3, Petite Vitesse, 0, 0
+3, Holdout, 0, 0
+3, O'so Demanding, 0, 0
+3, Sea Of Galilee, 0, 0
+3, Tasman Jewel, 0, 0
+3, Jotopeli, 0, 0
+3, Whiplash, 0, 0
+3, Capricious Ruler, 0, 0
+3, Crashed And Burned, 0, 0
+3, Regal Encounter, 0, 0
+4, Rock Of Kaha, 0, 0
+4, Deadly And Fast, 0, 0
+4, Magic Mikey, 0, 0
+4, I Dreamed A Dream, 0, 0
+4, Ilgiro Delmondo, 0, 0
+4, Warralea Lass, 0, 0
+4, Shazair, 0, 0
+4, Kirrily, 0, 0
+4, Aurora Queen, 0, 0
+4, Hey True Blue, 0, 0
+4, Roccabye, 0, 0
+4, Swing Dancer, 0, 0
+5, What A Prince, 0, 0
+5, Pro Is Here, 0, 0
+5, Alaskalot, 0, 0
+5, The Mighty Butch, SCR
+5, Arafisio, 0, 0
+5, Our Nemesis, 0, 0
+5, Makin Prophets, 0, 0
+5, Here For Cheques, 0, 0
+5, Great Deal, 0, 0
+5, Sir Bear A Lot, 0, 0
+5, Fight In Flight, 0, 0
+5, Diablo Lad, 0, 0
+5, Gingers Sister, 0, 0
+5, Storm Away, 0, 0
+5, Fiery Spark, 0, 0
+6, American Que Tee, 0, 0
+6, Date Withthe Devil, 0, 0
+6, Ezelove, 0, 0
+6, Brazen Bid, 0, 0
+6, Next Destination, 0, 0
+6, Longtimebeliever, 0, 0
+6, Twisted Trickster, 0, 0
+6, Miss Bickmore, 0, 0
+6, Miss Rompin, 0, 0
+6, Tora Bora, 0, 0
+6, Ravin' Ava, 0, 0
+6, Prasutagus, 0, 0
+6, Crypto Conqueror, 0, 0
+6, Atsui Haru, 0, 0
+6, Lake Baikal, 0, 0
+7, Wild Imagination, 0, 0
+7, Cash Away, 0, 0
+7, Storm Commander, 0, 0
+7, Avoidance, 0, 0
+7, Gift Of The Heart, 0, 0
+7, Playing Rio, 0, 0
+7, Supersession, 0, 0
+7, Brave Spirit, 0, 0
+7, Grand Reserve, 0, 0
+7, Wubin Gold, 0, 0
+7, Hostile Talk, 0, 0
+7, Niccy's Affair, 0, 0
+7, Nicciana, 0, 0
+7, Wineaclocksumwhere, 0, 0
+7, Supernatural, 0, 0
+7, Caladan, SCR
+8, Halatorion, 0, 0
+8, Pray Again, 0, 0
+8, Secret Stones, 0, 0
+8, Invincible Ruby, 0, 0
+8, Hang Glider, 0, 0
+8, Mistress Of Excess, SCR
+8, God Has Drifted, 0, 0
+8, Reggio Calabria, 0, 0
+8, Shooting Spirit, 0, 0
+8, Four Seas, 0, 0
+8, Daytona Pete, 0, 0
+8, Peanut Butter, 0, 0
+8, Caladan, 0, 0
+8, Bannered, 0, 0
+8, Superb Vintage, 0, 0

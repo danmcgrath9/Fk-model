@@ -1,0 +1,111 @@
+1|1|Gets The Girls|False|False
+1|3|Twilight God|False|False
+1|8|Miss Banoffee|False|False
+1|4|Token King|False|False
+1|2|Close Call|False|False
+1|5|Box Of Ginger|False|False
+1|9|Trev's Hope|False|False
+1|10|Yearly Tradition|False|False
+1|7|Blinding Luck|False|False
+1|11|Star Seed|False|False
+1|6|Firm Restraint|False|False
+1|12|Dundee Lass|False|False
+1|13|The Adelicia|False|False
+2|10|I Love Lucy A Lot|False|False
+2|4|Kaihautu|False|False
+2|12|Tasman Queen|False|False
+2|1|Universal Duke|False|False
+2|11|Midnight Deal|False|False
+2|2|No Comebacks|False|False
+2|3|Dance Of Dragons|False|False
+2|13|Mensesh|False|False
+2|9|Zali's Gift|False|False
+2|8|Ronny's Secret|False|False
+2|14|Sheknowseverything|False|False
+2|6|Superrific|False|False
+2|5|Automatic Man|False|False
+2|7|Off The Richter|False|False
+3|11|The Mighty Butch|False|False
+3|10|Petite Vitesse|False|False
+3|8|Holdout|False|False
+3|9|O'so Demanding|False|False
+3|1|Sea Of Galilee|False|False
+3|4|Tasman Jewel|False|False
+3|5|Jotopeli|False|False
+3|6|Whiplash|False|False
+3|3|Capricious Ruler|False|False
+3|7|Crashed And Burned|False|False
+3|2|Regal Encounter|False|False
+4|11|Rock Of Kaha|False|False
+4|1|Deadly And Fast|False|False
+4|4|Magic Mikey|False|False
+4|2|I Dreamed A Dream|False|False
+4|8|Ilgiro Delmondo|False|False
+4|3|Warralea Lass|False|False
+4|5|Shazair|False|False
+4|10|Kirrily|False|False
+4|9|Aurora Queen|False|False
+4|7|Hey True Blue|False|False
+4|6|Roccabye|False|False
+4|12|Swing Dancer|False|False
+5|2|What A Prince|False|False
+5|10|Pro Is Here|False|False
+5|6|Alaskalot|False|False
+5|15|The Mighty Butch|True|False
+5|12|Arafisio|False|False
+5|1|Our Nemesis|False|False
+5|5|Makin Prophets|False|False
+5|8|Here For Cheques|False|False
+5|11|Great Deal|False|False
+5|9|Sir Bear A Lot|False|False
+5|13|Fight In Flight|False|False
+5|7|Diablo Lad|False|False
+5|14|Gingers Sister|False|False
+5|3|Storm Away|False|False
+5|4|Fiery Spark|False|False
+6|12|American Que Tee|False|False
+6|13|Date Withthe Devil|False|False
+6|15|Ezelove|False|False
+6|6|Brazen Bid|False|False
+6|14|Next Destination|False|False
+6|11|Longtimebeliever|False|False
+6|1|Twisted Trickster|False|False
+6|7|Miss Bickmore|False|False
+6|8|Miss Rompin|False|False
+6|10|Tora Bora|False|False
+6|5|Ravin' Ava|False|False
+6|3|Prasutagus|False|False
+6|4|Crypto Conqueror|False|False
+6|9|Atsui Haru|False|False
+6|2|Lake Baikal|False|False
+7|1|Wild Imagination|False|False
+7|9|Cash Away|False|False
+7|15|Storm Commander|False|False
+7|5|Avoidance|False|False
+7|10|Gift Of The Heart|False|False
+7|14|Playing Rio|False|False
+7|7|Supersession|False|False
+7|8|Brave Spirit|False|False
+7|11|Grand Reserve|False|False
+7|3|Wubin Gold|False|False
+7|12|Hostile Talk|False|False
+7|13|Niccy's Affair|False|False
+7|4|Nicciana|False|False
+7|2|Wineaclocksumwhere|False|False
+7|6|Supernatural|False|False
+7|16|Caladan|True|False
+8|6|Halatorion|False|False
+8|3|Pray Again|False|False
+8|9|Secret Stones|False|False
+8|14|Invincible Ruby|False|False
+8|8|Hang Glider|False|False
+8|16|Mistress Of Excess|True|False
+8|1|God Has Drifted|False|False
+8|13|Reggio Calabria|False|False
+8|10|Shooting Spirit|False|False
+8|15|Four Seas|False|False
+8|5|Daytona Pete|False|False
+8|12|Peanut Butter|False|False
+8|7|Caladan|False|False
+8|4|Bannered|False|False
+8|11|Superb Vintage|False|False
