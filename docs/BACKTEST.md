@@ -237,3 +237,13 @@ gap = our chance beats the opening market's by more than the threshold in percen
 | ev 0.15 | weekdays | 3475 | +53.4% | 2390 | +57.7% ±11.9% | +8.9% | 4.8 |
 | ev 0.10 | country and provincial | 4263 | +42.8% | 2789 | +50.9% ±10.6% | +6.7% | 4.8 |
 | ev 0.05 | country and provincial | 5241 | +37.1% | 3454 | +42.7% ±8.9% | +6.5% | 4.8 |
+
+## Should we skip apprentices? (founder, 31 Dec 2026)
+
+2026 opening bets at TAB's first price, top 3 rated a race, current minimums, on the field TAB had at the open
+(`research/form_gbm/t_apprentices.py`, run in scratch own/).
+
+- SA, everything: 415 bets, 833u, +377u, +45%. Without apprentices: 309 bets, 626u, +295u, +47%. The apprentices: 106 bets, 206u, +83u, +40%.
+- SA apprentices made +88u Jan to Jun and lost 5u Jul to Dec. Apprentices claiming 0 to 1.5kg: 38 bets, -29u. Claiming 2kg or more: 68 bets, +111u. Too few bets for a rule.
+- All seven states: apprentices 1,054 bets, 1,974u, +825u, +42%. Only the NT lost (24 bets, -18u).
+- Result: skipping them costs units in SA and moves the return by 2 points, inside the noise. No rule change.
