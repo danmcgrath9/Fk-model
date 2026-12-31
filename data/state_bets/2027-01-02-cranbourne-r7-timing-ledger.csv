@@ -1,0 +1,4 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-02-cranbourne-r7-n1-s1,7,1,Hola Amigos,4.87,23.85,114,14325510,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r7-n1-s3,7,1,Hola Amigos,8.75,23.85,144,14325530,Notification has been scheduled.
+fk-2027-01-02-cranbourne-r7-n1-s2,7,1,Hola Amigos,6.09,23.85,30,14325552,Notification has been scheduled.
