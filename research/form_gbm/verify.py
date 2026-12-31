@@ -109,10 +109,18 @@ def check_sheets(L, today, F):
 
 
 def card_day(d, year):
-    try:
-        return dt.datetime.strptime(f"{d['date']} {year}", "%d %B %Y").date().isoformat()
-    except (KeyError, ValueError):
+    """A card carries a day and a month but no year. On Fri 1 Jan 2027 every 2026 card was read as 2027 and 110 false blocks came up,
+    so the year is the one, of last year, this year and next, where the card's weekday fits its date; else the nearest to today."""
+    got = []
+    for y in (int(year), int(year) - 1, int(year) + 1):
+        try:
+            got.append(dt.datetime.strptime(f"{d['date']} {y}", "%d %B %Y").date())
+        except (KeyError, ValueError):
+            continue
+    if not got:
         return None
+    fits = [x for x in got if str(d.get("day", "")).strip().lower()[:3] == x.strftime("%a").lower()]
+    return min(fits or got, key=lambda x: abs((x - dt.date.today()).days)).isoformat()
 
 
 def prefix_for(L, day, name):
