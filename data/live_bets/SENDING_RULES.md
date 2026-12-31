@@ -79,3 +79,7 @@ or raise the minimum bet rule, only when the price held steady.
 ## Keep track of everything (31 Dec 2026)
 
 Founder, 31 Dec: "Keep track of everything". Every horse that is a bet at the TAB open goes in MISSED-OPENS.md whether it went on or not, with dollars due, dollars on, the reason and the later price. Each morning it is settled twice: his real money, and every opening bet at the open. The two are never mixed.
+
+## After-scratching paper bets are logged silently (1 Jan 2027)
+
+Founder, 1 Jan: "Then why are you telling me bout them?" Bets that only appear after a scratching lose money in the backtest, so they are never sent and never mentioned during the day. They are logged, with one total line in the 5:15am results.
