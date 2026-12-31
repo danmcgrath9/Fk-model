@@ -43,7 +43,8 @@ def pages(s, path, **q):
 
 def fetch_day(s, day, sport="harness", states=None):
     """Every Australian harness race of one day, as greyhound.betwatch.fetch_day gives them (no prices, no Betfair ids)."""
-    a = dt.datetime.fromisoformat(str(day)).replace(tzinfo=Z); ev = pages(s, "/events", sport=sport, country="AU", startFrom=a.isoformat(), startTo=(a + dt.timedelta(hours=23, minutes=59, seconds=59)).isoformat())
+    # from 5am: Perth's night meetings run past midnight in Sydney, and those last races are the evening before's, not this day's (1 Jan 2027: six races already run sat on New Year's Day's card)
+    a = dt.datetime.fromisoformat(str(day)).replace(tzinfo=Z); ev = pages(s, "/events", sport=sport, country="AU", startFrom=a.replace(hour=5).isoformat(), startTo=a.replace(hour=23, minute=59, second=59).isoformat())
     states = {} if states is None else states
     for v in {e["venueId"] for e in ev if e.get("venueId")} - set(states):
         states[v] = get(s, f"/venues/{v}")
