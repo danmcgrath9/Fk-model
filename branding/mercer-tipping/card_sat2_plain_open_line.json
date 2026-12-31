@@ -44,6 +44,15 @@
      "track": "Randwick (NSW)"
     },
     {
+     "race": 1,
+     "time": "2:05PM",
+     "horse": "Yoshida",
+     "price": "$9.50",
+     "units": "2.33u",
+     "rated": "$4.75",
+     "track": "Illawarra Grange (NSW)"
+    },
+    {
      "race": 4,
      "time": "2:49PM",
      "horse": "Zouwin",
@@ -98,6 +107,15 @@
      "track": "Geelong"
     },
     {
+     "race": 4,
+     "time": "3:50PM",
+     "horse": "Mistadobalina",
+     "price": "$11",
+     "units": "1.61u",
+     "rated": "$6.55",
+     "track": "Illawarra Grange (NSW)"
+    },
+    {
      "race": 1,
      "time": "4:49PM",
      "horse": "Market Player",
@@ -116,6 +134,15 @@
      "track": "Geelong"
     },
     {
+     "race": 6,
+     "time": "5:09PM",
+     "horse": "Titan Punch",
+     "price": "$4.20",
+     "units": "3.30u",
+     "rated": "$2.99",
+     "track": "Illawarra Grange (NSW)"
+    },
+    {
      "race": 10,
      "time": "5:40PM",
      "horse": "Mathematician",
@@ -125,6 +152,24 @@
      "track": "Geelong"
     },
     {
+     "race": 7,
+     "time": "5:45PM",
+     "horse": "Dartanu",
+     "price": "$6.50",
+     "units": "1.86u",
+     "rated": "$4.67",
+     "track": "Illawarra Grange (NSW)"
+    },
+    {
+     "race": 7,
+     "time": "5:45PM",
+     "horse": "Howcani Resistyou",
+     "price": "$26",
+     "units": "0.81u",
+     "rated": "$12.12",
+     "track": "Illawarra Grange (NSW)"
+    },
+    {
      "race": 9,
      "time": "6:15PM",
      "horse": "Diamond Epic",
@@ -132,6 +177,15 @@
      "units": "1.54u",
      "rated": "$6.59",
      "track": "Eagle Farm (QLD)"
+    },
+    {
+     "race": 7,
+     "time": "8:25PM",
+     "horse": "Hola Amigos",
+     "price": "$5.50",
+     "units": "2.28u",
+     "rated": "$3.98",
+     "track": "Cranbourne"
     }
    ]
   }
