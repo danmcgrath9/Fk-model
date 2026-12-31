@@ -1,0 +1,11 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-02-gilgandra-r6-n1-s1,6,1,De Joker,3.34,16.75,180,14314241,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r5-n8-s1,5,8,Houdini Spirit,8.78,39.85,67,14314247,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r6-n1-s4,6,1,De Joker,6.15,16.75,234,14314262,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r5-n8-s3,5,8,Houdini Spirit,14.62,39.85,82,14314268,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r6-n1-s3,6,1,De Joker,4.41,16.75,38,14314275,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r5-n8-s2,5,8,Houdini Spirit,10.97,39.85,16,14314283,Notification has been scheduled.
+fk-2027-01-02-gilgandra-r6-n1-s2,6,1,De Joker,4.00,16.75,16,14314284,Notification has been scheduled.
+fk-2027-01-02-mackay-r7-n7-s1,7,7,Marellity,5.67,25.11,124,14325716,Notification has been scheduled.
+fk-2027-01-02-mackay-r7-n7-s3,7,7,Marellity,9.21,25.11,146,14325738,Notification has been scheduled.
+fk-2027-01-02-mackay-r7-n7-s2,7,7,Marellity,7.09,25.11,22,14325754,Notification has been scheduled.
