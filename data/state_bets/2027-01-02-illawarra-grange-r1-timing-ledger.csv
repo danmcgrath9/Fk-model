@@ -1,0 +1,4 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-02-illawarragrange-r1-n4-s1,1,4,Yoshida,5.86,28.49,92,14326057,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r1-n4-s3,1,4,Yoshida,10.45,28.49,116,14326082,Notification has been scheduled.
+fk-2027-01-02-illawarragrange-r1-n4-s2,1,4,Yoshida,7.33,28.49,25,14326118,Notification has been scheduled.
