@@ -1,0 +1,10 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-02-mackay-r7-n12-s1,7,12,Spec Of Silver,6.17,27.18,113,14332108,Notification has been scheduled.
+fk-2027-01-02-mackay-r7-n6-s1,7,6,She's Got Lyrics,8.25,35.82,82,14332109,Notification has been scheduled.
+fk-2027-01-02-mackay-r7-n2-s1,7,2,Shipping Lane,8.71,37.73,76,14332110,Notification has been scheduled.
+fk-2027-01-02-mackay-r7-n12-s3,7,12,Spec Of Silver,9.97,27.18,134,14332111,Notification has been scheduled.
+fk-2027-01-02-mackay-r7-n6-s3,7,6,She's Got Lyrics,13.14,35.82,97,14332112,Notification has been scheduled.
+fk-2027-01-02-mackay-r7-n2-s3,7,2,Shipping Lane,13.84,37.73,92,14332113,Notification has been scheduled.
+fk-2027-01-02-mackay-r7-n12-s2,7,12,Spec Of Silver,7.71,27.18,20,14332114,Notification has been scheduled.
+fk-2027-01-02-mackay-r7-n6-s2,7,6,She's Got Lyrics,10.31,35.82,16,14332115,Notification has been scheduled.
+fk-2027-01-02-mackay-r7-n2-s2,7,2,Shipping Lane,10.89,37.73,15,14332116,Notification has been scheduled.
