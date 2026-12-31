@@ -1,0 +1,10 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2027-01-02,Mackay,7,,6,She's Got Lyrics,WIN,8.25,35.82,1.63,82,1 of 3,1.63u,5.97,
+2027-01-02,Mackay,7,,6,She's Got Lyrics,WIN,10.31,35.82,0.31,16,2 of 3,1.94u,5.97,
+2027-01-02,Mackay,7,,6,She's Got Lyrics,WIN,13.14,35.82,1.94,97,3 of 3,3.88u,5.97,opens $13.14+ (2.2x ours): stake doubled
+2027-01-02,Mackay,7,,2,Shipping Lane,WIN,8.71,37.73,1.53,76,1 of 3,1.53u,6.29,
+2027-01-02,Mackay,7,,2,Shipping Lane,WIN,10.89,37.73,0.30,15,2 of 3,1.83u,6.29,
+2027-01-02,Mackay,7,,2,Shipping Lane,WIN,13.84,37.73,1.83,92,3 of 3,3.66u,6.29,opens $13.84+ (2.2x ours): stake doubled
+2027-01-02,Mackay,7,,12,Spec Of Silver,WIN,6.17,27.18,2.26,113,1 of 3,2.26u,4.53,
+2027-01-02,Mackay,7,,12,Spec Of Silver,WIN,7.71,27.18,0.41,20,2 of 3,2.67u,4.53,
+2027-01-02,Mackay,7,,12,Spec Of Silver,WIN,9.97,27.18,2.67,134,3 of 3,5.34u,4.53,opens $9.97+ (2.2x ours): stake doubled

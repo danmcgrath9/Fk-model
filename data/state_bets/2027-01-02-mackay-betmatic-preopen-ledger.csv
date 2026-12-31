@@ -5,11 +5,9 @@ fk-2027-01-02-mackay-r3-n8-s1,3,8,Wizard's Star,3.58,17.04,190,14325712,Notifica
 fk-2027-01-02-mackay-r4-n1-s1,4,1,Royal Armada,5.06,22.49,142,14325713,Notification has been scheduled.
 fk-2027-01-02-mackay-r1-n3-s1,1,3,Stylish Diamond,5.32,23.60,134,14325714,Notification has been scheduled.
 fk-2027-01-02-mackay-r3-n3-s1,3,3,Menacing Kaiser,5.53,24.48,128,14325715,Notification has been scheduled.
-fk-2027-01-02-mackay-r7-n7-s1,7,7,Marellity,5.67,25.11,124,14325716,Notification has been scheduled.
 fk-2027-01-02-mackay-r6-n4-s1,6,4,Moonspell,6.31,27.77,110,14325717,Notification has been scheduled.
 fk-2027-01-02-mackay-r2-n5-s1,2,5,Exodas,7.86,34.24,86,14325718,Notification has been scheduled.
 fk-2027-01-02-mackay-r1-n5-s1,1,5,Exotic Dame,7.92,15.01,85,14325719,Notification has been scheduled.
-fk-2027-01-02-mackay-r7-n12-s1,7,12,Spec Of Silver,8.87,38.39,75,14325720,Notification has been scheduled.
 fk-2027-01-02-mackay-r2-n3-s1,2,3,Craving Magic,9.27,40.03,72,14325721,Notification has been scheduled.
 fk-2027-01-02-mackay-r6-n9-s1,6,9,Zaya,10.50,45.10,62,14325722,Notification has been scheduled.
 fk-2027-01-02-mackay-r4-n4-s1,4,4,Trickemezi,10.72,46.00,61,14325723,Notification has been scheduled.
@@ -17,7 +15,6 @@ fk-2027-01-02-mackay-r4-n6-s1,4,6,Betty's Impact,10.83,46.43,60,14325724,Notific
 fk-2027-01-02-mackay-r5-n1-s1,5,1,Line 'em Up Loui,10.96,46.98,60,14325726,Notification has been scheduled.
 fk-2027-01-02-mackay-r6-n8-s1,6,8,Forcefilly,11.53,15.01,56,14325727,Notification has been scheduled.
 fk-2027-01-02-mackay-r3-n11-s1,3,11,Queen's Barics,11.77,50.27,55,14325728,Notification has been scheduled.
-fk-2027-01-02-mackay-r7-n6-s1,7,6,She's Got Lyrics,11.85,50.59,55,14325729,Notification has been scheduled.
 fk-2027-01-02-mackay-r5-n7-s1,5,7,Silver Hammer,17.94,75.04,36,14325730,Notification has been scheduled.
 fk-2027-01-02-mackay-r5-n4-s1,5,4,Rashford,18.28,76.39,34,14325731,Notification has been scheduled.
 fk-2027-01-02-mackay-r1-n2-s4,1,2,Wasabi Barbie,6.10,16.63,244,14325732,Notification has been scheduled.
@@ -26,11 +23,9 @@ fk-2027-01-02-mackay-r4-n1-s3,4,1,Royal Armada,8.25,22.49,168,14325734,Notificat
 fk-2027-01-02-mackay-r2-n1-s4,2,1,Metalcraft,4.81,13.09,166,14325735,Notification has been scheduled.
 fk-2027-01-02-mackay-r1-n3-s3,1,3,Stylish Diamond,8.66,23.60,158,14325736,Notification has been scheduled.
 fk-2027-01-02-mackay-r3-n3-s3,3,3,Menacing Kaiser,8.98,24.48,151,14325737,Notification has been scheduled.
-fk-2027-01-02-mackay-r7-n7-s3,7,7,Marellity,9.21,25.11,146,14325738,Notification has been scheduled.
 fk-2027-01-02-mackay-r6-n4-s3,6,4,Moonspell,10.19,27.77,130,14325739,Notification has been scheduled.
 fk-2027-01-02-mackay-r2-n5-s3,2,5,Exodas,12.56,34.24,102,14325740,Notification has been scheduled.
 fk-2027-01-02-mackay-r1-n5-s3,1,5,Exotic Dame,12.65,15.01,101,14325741,Notification has been scheduled.
-fk-2027-01-02-mackay-r7-n12-s3,7,12,Spec Of Silver,14.08,38.39,90,14325742,Notification has been scheduled.
 fk-2027-01-02-mackay-r2-n3-s3,2,3,Craving Magic,14.68,40.03,86,14325743,Notification has been scheduled.
 fk-2027-01-02-mackay-r6-n9-s3,6,9,Zaya,16.54,45.10,74,14325744,Notification has been scheduled.
 fk-2027-01-02-mackay-r4-n4-s3,4,4,Trickemezi,16.87,46.00,73,14325745,Notification has been scheduled.
@@ -42,20 +37,17 @@ fk-2027-01-02-mackay-r3-n8-s3,3,8,Wizard's Star,4.72,17.04,32,14325750,Notificat
 fk-2027-01-02-mackay-r4-n1-s2,4,1,Royal Armada,6.32,22.49,25,14325751,Notification has been scheduled.
 fk-2027-01-02-mackay-r1-n3-s2,1,3,Stylish Diamond,6.65,23.60,24,14325752,Notification has been scheduled.
 fk-2027-01-02-mackay-r3-n3-s2,3,3,Menacing Kaiser,6.91,24.48,23,14325753,Notification has been scheduled.
-fk-2027-01-02-mackay-r7-n7-s2,7,7,Marellity,7.09,25.11,22,14325754,Notification has been scheduled.
 fk-2027-01-02-mackay-r6-n4-s2,6,4,Moonspell,7.89,27.77,20,14325755,Notification has been scheduled.
 fk-2027-01-02-mackay-r1-n5-s2,1,5,Exotic Dame,9.90,15.01,16,14325756,Notification has been scheduled.
 fk-2027-01-02-mackay-r2-n5-s2,2,5,Exodas,9.83,34.24,16,14325757,Notification has been scheduled.
 fk-2027-01-02-mackay-r1-n2-s2,1,2,Wasabi Barbie,4.00,16.63,14,14325758,Notification has been scheduled.
 fk-2027-01-02-mackay-r2-n3-s2,2,3,Craving Magic,11.59,40.03,14,14325759,Notification has been scheduled.
 fk-2027-01-02-mackay-r3-n8-s2,3,8,Wizard's Star,4.00,17.04,14,14325760,Notification has been scheduled.
-fk-2027-01-02-mackay-r7-n12-s2,7,12,Spec Of Silver,11.09,38.39,14,14325761,Notification has been scheduled.
 fk-2027-01-02-mackay-r4-n6-s2,4,6,Betty's Impact,13.54,46.43,12,14325762,Notification has been scheduled.
 fk-2027-01-02-mackay-r4-n4-s2,4,4,Trickemezi,13.40,46.00,12,14325763,Notification has been scheduled.
 fk-2027-01-02-mackay-r5-n1-s2,5,1,Line 'em Up Loui,13.70,46.98,12,14325765,Notification has been scheduled.
 fk-2027-01-02-mackay-r6-n9-s2,6,9,Zaya,13.12,45.10,12,14325767,Notification has been scheduled.
 fk-2027-01-02-mackay-r3-n11-s2,3,11,Queen's Barics,14.71,50.27,11,14325770,Notification has been scheduled.
 fk-2027-01-02-mackay-r2-n1-s3,2,1,Metalcraft,4.00,13.09,10,14325773,Notification has been scheduled.
-fk-2027-01-02-mackay-r7-n6-s2,7,6,She's Got Lyrics,14.81,50.59,10,14325775,Notification has been scheduled.
 fk-2027-01-02-mackay-r5-n4-s2,5,4,Rashford,22.85,76.39,7,14325780,Notification has been scheduled.
 fk-2027-01-02-mackay-r5-n7-s2,5,7,Silver Hammer,22.43,75.04,7,14325782,Notification has been scheduled.

@@ -59,8 +59,8 @@
 7, Ravenite, 0, 0
 7, Hot Torque Invegas, 0, 0
 7, Manoftheland, 0, 0
-7, Marellity, 0, 0
+7, Marellity, SCR
 7, The Kobay Train, 0, 0
 7, Stormy Swey, 0, 0
 7, Astilla, 0, 0
-7, Sailing Solo, 0, 0
+7, Sailing Solo, SCR
