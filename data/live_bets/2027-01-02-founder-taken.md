@@ -10,3 +10,5 @@
   TAB's deduction for the runners scratched since that bet (Without Parallel was about $4).
 - Randwick R6 Cardamom: taken by hand after the open was missed: $196 at $2.60, collects $509.60 (his TAB list, 6:48pm Wed 30 Dec; he had said $2.70). Under the model's $3.14 minimum, so his own bet, not a model bet.
 - TAB's own list at 6:48pm Wed also shows Zouwin $106 at $6.00 and Noah's Ark $55 at $13.00, so both are on (settle at those prices); Yoyo Yeezy's $224 at $4.94 is the last leg of a double whose first leg has won.
+- Thu 31 Dec, about 7:05pm: YOYO YEEZY SCRATCHED from Eagle Farm R2 (Betwatch, seen 8:32pm; still in Randwick R10, which is a different race and no bet). Card redrawn without it.
+  Its $224 was the last leg of a double whose first leg won, so settle at what TAB pays. Benzou (same race) loses a further deduction.
