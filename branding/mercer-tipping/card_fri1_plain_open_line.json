@@ -116,6 +116,15 @@
      "track": "Hanging Rock"
     },
     {
+     "race": 5,
+     "time": "4:28PM",
+     "horse": "The Pirate Queen",
+     "price": "$11",
+     "units": "5.60u",
+     "rated": "$4.08",
+     "track": "Longford (TAS)"
+    },
+    {
      "race": 7,
      "time": "4:36PM",
      "horse": "Regal Surge",
