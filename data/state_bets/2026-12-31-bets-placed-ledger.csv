@@ -1,0 +1,20 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2026-12-31-portlincoln-r5-n6-s1,5,6,Lumber Dream,2.86,14.43,222,14302401,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r5-n6-s4,5,6,Lumber Dream,5.29,14.43,214,14302430,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r5-n6-s2,5,6,Lumber Dream,3.57,14.43,52,14302448,Notification has been scheduled.
+fk-2026-12-31-portlincoln-r5-n6-s3,5,6,Lumber Dream,4.00,14.43,10,14302507,Notification has been scheduled.
+fk-2026-12-31-nowra-r2-n6-s1,2,6,La Pelago,11.13,49.89,52,14301284,Notification has been scheduled.
+fk-2026-12-31-nowra-r5-n9-s1,5,9,Gunfighter Road,11.24,50.40,52,14301285,Notification has been scheduled.
+fk-2026-12-31-nowra-r2-n6-s2,2,6,La Pelago,13.91,49.89,12,14301315,Notification has been scheduled.
+fk-2026-12-31-nowra-r5-n9-s2,5,9,Gunfighter Road,14.05,50.40,12,14301316,Notification has been scheduled.
+fk-2026-12-31-gosford-r4-n10-s1,4,10,The Pacific,23.60,102.05,24,14301237,Notification has been scheduled.
+fk-2026-12-31-gosford-r4-n10-s2,4,10,The Pacific,29.50,102.05,6,14301268,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r2-n13-s1,2,13,Balgownie Miss,5.41,25.12,116,14301008,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r2-n13-s3,2,13,Balgownie Miss,9.22,25.12,142,14301058,Notification has been scheduled.
+fk-2026-12-31-warrnambool-r2-n13-s2,2,13,Balgownie Miss,6.76,25.12,25,14301085,Notification has been scheduled.
+fk-2026-12-31-flemington-r2-n7-s1,2,7,Maisy,8.42,34.66,64,14300894,Notification has been scheduled.
+fk-2026-12-31-flemington-r3-n8-s1,3,8,Everain,11.57,46.68,45,14300905,Notification has been scheduled.
+fk-2026-12-31-flemington-r2-n7-s3,2,7,Maisy,12.71,34.66,74,14300925,Notification has been scheduled.
+fk-2026-12-31-flemington-r3-n8-s3,3,8,Everain,17.12,46.68,53,14300933,Notification has been scheduled.
+fk-2026-12-31-flemington-r2-n7-s2,2,7,Maisy,10.53,34.66,11,14300950,Notification has been scheduled.
+fk-2026-12-31-flemington-r3-n8-s2,3,8,Everain,14.46,46.68,8,14300958,Notification has been scheduled.
