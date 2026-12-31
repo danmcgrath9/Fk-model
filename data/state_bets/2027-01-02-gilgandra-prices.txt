@@ -59,7 +59,7 @@
 5, Eddie's Charm, 0, 0
 5, Tomoe Gozen, 0, 0
 5, Vivek, SCR
-5, Houdini Spirit, 0, 0
+5, Houdini Spirit, SCR
 5, Excuseme Mrofficer, 0, 0
 5, Tassalina, 0, 0
 6, Let Rip, 0, 0
@@ -70,7 +70,7 @@
 6, Street Legend, 0, 0
 6, Houdini Spirit, 0, 0
 6, Blackfish, 0, 0
-6, De Joker, 0, 0
+6, De Joker, SCR
 6, Tucklan, 0, 0
 6, On Me, 0, 0
 6, Zous Apollo, 0, 0

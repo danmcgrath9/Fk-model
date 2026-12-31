@@ -179,6 +179,8 @@ Mon 28 Dec, 10:01am: Hustle In Heels taken by hand, $192 at $8.50, TAB. Every mi
 | Sat 2 Jan | Gundagai (NSW) | 2 | Alotofsoju (4) | $26 at about 10:08am Fri | $21.91 | $22 | $0 | $22 | skipped 10:08am, balance | $31 at 10:11am; told him at 10:12am |
 | Sat 2 Jan | Gundagai (NSW) | 3 | Spanish Night (3) | $3.50 at about 10:08am Fri | $3.00 | $176 | $0 | $176 | skipped 10:08am, balance | $3 at 10:11am; told him at 10:12am |
 | Sat 2 Jan | Gundagai (NSW) | 3 | Mazemblard (6) | $23 at about 10:08am Fri | $13.57 | $47 | $0 | $47 | skipped 10:08am, balance | $14 at 10:11am; told him at 10:12am |
+| Sat 2 Jan | Gilgandra (NSW) | 1 | The Batavia (7) | $9.50 at about 10:12am Fri | $9.14 (old minimum) | $64 | $0 | $64 | skipped 10:12:54, balance | $7.50 at 10:17am, gone |
+| Sat 2 Jan | Gilgandra (NSW) | 2 | Silent Uprising (9) | $17 at about 10:13am Fri | $9.45 (old minimum) | $152 | $0 | $152 | skipped 10:13:15, balance | $13 at 10:17am; told him at 10:20am |
 
 ### Thu 31 Dec settled (Fri 1 Jan)
 
