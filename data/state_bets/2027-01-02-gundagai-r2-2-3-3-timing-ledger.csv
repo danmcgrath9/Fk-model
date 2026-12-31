@@ -1,0 +1,11 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-02-gundagai-r3-n3-s1,3,3,Spanish Night,3.00,15.88,176,14325833,Notification has been scheduled.
+fk-2027-01-02-gundagai-r2-n3-s1,2,3,Zaac,13.69,63.82,36,14325850,Notification has been scheduled.
+fk-2027-01-02-gundagai-r3-n6-s1,3,6,Mazemblard,13.57,63.29,36,14325851,Notification has been scheduled.
+fk-2027-01-02-gundagai-r2-n4-s1,2,4,Alotofsoju,21.91,99.80,22,14325852,Notification has been scheduled.
+fk-2027-01-02-gundagai-r3-n3-s4,3,3,Spanish Night,5.83,15.88,242,14325854,Notification has been scheduled.
+fk-2027-01-02-gundagai-r3-n3-s2,3,3,Spanish Night,3.75,15.88,55,14325892,Notification has been scheduled.
+fk-2027-01-02-gundagai-r3-n6-s2,3,6,Mazemblard,16.96,63.29,11,14325954,Notification has been scheduled.
+fk-2027-01-02-gundagai-r3-n3-s3,3,3,Spanish Night,4.00,15.88,11,14325960,Notification has been scheduled.
+fk-2027-01-02-gundagai-r2-n3-s2,2,3,Zaac,17.11,63.82,10,14325962,Notification has been scheduled.
+fk-2027-01-02-gundagai-r2-n4-s2,2,4,Alotofsoju,27.39,99.80,6,14325966,Notification has been scheduled.
