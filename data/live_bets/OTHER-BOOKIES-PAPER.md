@@ -57,3 +57,11 @@ Tuesday 29 Dec is the test day.
 | Thu 31 Dec to Mon 4 Jan (5:30pm Wed, 127 of 136 races open at TAB) | Palmerbet | 2 | $178 | $178 | to come |
 | Thu 31 Dec to Mon 4 Jan (5:30pm Wed, 127 of 136 races open at TAB) | Swiftbet, WishBet, PicnicBet | 1 each | $160 each | $160 each | to come |
 | **Thu 31 Dec to Mon 4 Jan (5:30pm Wed, 127 of 136 races open at TAB)** | **All opened accounts, on top of TAB** | **55** | **$5,973** | | to come |
+| Thu 31 Dec (settled) | TAB | 15 | $1,433 | $1,433 | -$656 |
+| Thu 31 Dec (settled) | Sportsbet | 8 | $726 | $726 | -$60 |
+| Thu 31 Dec (settled) | Unibet | 3 | $380 | $380 | +$264 |
+| Thu 31 Dec (settled) | Neds, Ladbrokes | 3 each | $182 each | $182 each | -$182 each |
+| Thu 31 Dec (settled) | PointsBet, Betr, Palmerbet | 1 each | $24 each | $24 each | -$24 each |
+| Thu 31 Dec (settled) | EliteBet | 4 | $551 | $551 | +$226 |
+| Thu 31 Dec (settled) | BetRight | 3 | $397 | $397 | +$358 |
+| **Thu 31 Dec (settled)** | **All opened accounts, on top of TAB** | **27** | **$2,490** | | **+$352** |
