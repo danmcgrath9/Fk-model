@@ -174,6 +174,11 @@ Mon 28 Dec, 10:01am: Hustle In Heels taken by hand, $192 at $8.50, TAB. Every mi
 | Sat 2 Jan | Illawarra Grange (NSW) | 4 | Mistadobalina (2) | $11 at about 9:53am Fri | $8.22 | $80 | $0 | $80 | skipped 9:52:55, balance | $12 at 9:58am; told him at 10:00am |
 | Sat 2 Jan | Illawarra Grange (NSW) | 7 | Dartanu (3) | $6.50 at about 9:54am Fri | $5.76 | $93 | $0 | $93 | skipped 9:54:25, balance | $4.80 at 9:58am, gone |
 | Sat 2 Jan | Illawarra Grange (NSW) | 7 | Howcani Resistyou (10) | $26 at about 9:54am Fri | $15.70 | $41 | $0 | $41 | skipped 9:54:25, balance | $19 at 9:58am; told him at 10:00am |
+| Sat 2 Jan | Gundagai (NSW) | 1 | Princess Prussia (9) | $9.50 at about 9:58am Fri | $8.76 | $58 | $0 | $58 | skipped 9:58:24, balance | $8.50 at 10:02am, gone |
+| Sat 2 Jan | Gundagai (NSW) | 2 | Zaac (3) | $19 at about 10:08am Fri | $13.69 | $46 | $0 | $46 | skipped 10:08am, balance | $11 at 10:11am, gone |
+| Sat 2 Jan | Gundagai (NSW) | 2 | Alotofsoju (4) | $26 at about 10:08am Fri | $21.91 | $22 | $0 | $22 | skipped 10:08am, balance | $31 at 10:11am; told him at 10:12am |
+| Sat 2 Jan | Gundagai (NSW) | 3 | Spanish Night (3) | $3.50 at about 10:08am Fri | $3.00 | $176 | $0 | $176 | skipped 10:08am, balance | $3 at 10:11am; told him at 10:12am |
+| Sat 2 Jan | Gundagai (NSW) | 3 | Mazemblard (6) | $23 at about 10:08am Fri | $13.57 | $47 | $0 | $47 | skipped 10:08am, balance | $14 at 10:11am; told him at 10:12am |
 
 ### Thu 31 Dec settled (Fri 1 Jan)
 

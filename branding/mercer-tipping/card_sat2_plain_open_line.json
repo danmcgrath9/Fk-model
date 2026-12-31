@@ -53,6 +53,15 @@
      "track": "Illawarra Grange (NSW)"
     },
     {
+     "race": 1,
+     "time": "2:25PM",
+     "horse": "Princess Prussia",
+     "price": "$9.50",
+     "units": "1.16u",
+     "rated": "$6.96",
+     "track": "Gundagai (NSW)"
+    },
+    {
      "race": 4,
      "time": "2:49PM",
      "horse": "Zouwin",
@@ -60,6 +69,24 @@
      "units": "2.11u",
      "rated": "$4.53",
      "track": "Gawler (SA)"
+    },
+    {
+     "race": 2,
+     "time": "3:00PM",
+     "horse": "Alotofsoju",
+     "price": "$26",
+     "units": "0.44u",
+     "rated": "$16.63",
+     "track": "Gundagai (NSW)"
+    },
+    {
+     "race": 2,
+     "time": "3:00PM",
+     "horse": "Zaac",
+     "price": "$19",
+     "units": "0.93u",
+     "rated": "$10.64",
+     "track": "Gundagai (NSW)"
     },
     {
      "race": 4,
@@ -87,6 +114,24 @@
      "units": "3.93u",
      "rated": "$2.63",
      "track": "Randwick (NSW)"
+    },
+    {
+     "race": 3,
+     "time": "3:35PM",
+     "horse": "Mazemblard",
+     "price": "$23",
+     "units": "0.94u",
+     "rated": "$10.55",
+     "track": "Gundagai (NSW)"
+    },
+    {
+     "race": 3,
+     "time": "3:35PM",
+     "horse": "Spanish Night",
+     "price": "$3.50",
+     "units": "3.51u",
+     "rated": "$2.65",
+     "track": "Gundagai (NSW)"
     },
     {
      "race": 5,
