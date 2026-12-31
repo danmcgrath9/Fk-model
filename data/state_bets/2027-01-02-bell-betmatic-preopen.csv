@@ -1,0 +1,46 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2027-01-02,Bell,1,,1,Cosmic Craig,WIN,2.84,13.69,5.16,258,1 of 4,5.16u,2.28,opens under $4: edge 1.15
+2027-01-02,Bell,1,,1,Cosmic Craig,WIN,3.55,13.69,0.94,47,2 of 4,6.10u,2.28,opens under $4: edge 1.15
+2027-01-02,Bell,1,,1,Cosmic Craig,WIN,4.00,13.69,0.19,10,3 of 4,6.29u,2.28,
+2027-01-02,Bell,1,,1,Cosmic Craig,WIN,5.03,13.69,3.71,186,4 of 4,10.00u,2.28,opens $5.03+ (2.2x ours): stake doubled
+2027-01-02,Bell,1,,3,Fierce Fighter,WIN,13.18,55.95,0.98,49,1 of 2,0.98u,9.33,
+2027-01-02,Bell,1,,3,Fierce Fighter,WIN,16.48,55.95,0.19,10,2 of 2,1.17u,9.33,
+2027-01-02,Bell,1,,5,Hurricane Hank,WIN,17.79,74.43,0.71,36,1 of 2,0.71u,12.40,
+2027-01-02,Bell,1,,5,Hurricane Hank,WIN,22.24,74.43,0.15,8,2 of 2,0.86u,12.40,
+2027-01-02,Bell,2,,5,I'm Lucky Two,WIN,10.32,44.35,1.27,64,1 of 3,1.27u,7.39,
+2027-01-02,Bell,2,,5,I'm Lucky Two,WIN,12.90,44.35,0.25,12,2 of 3,1.52u,7.39,
+2027-01-02,Bell,2,,5,I'm Lucky Two,WIN,16.27,44.35,1.52,76,3 of 3,3.04u,7.39,opens $16.27+ (2.2x ours): stake doubled
+2027-01-02,Bell,2,,2,Starboard,WIN,7.23,31.62,1.88,94,1 of 3,1.88u,5.27,
+2027-01-02,Bell,2,,2,Starboard,WIN,9.04,31.62,0.36,18,2 of 3,2.24u,5.27,
+2027-01-02,Bell,2,,2,Starboard,WIN,11.60,31.62,2.24,112,3 of 3,4.48u,5.27,opens $11.60+ (2.2x ours): stake doubled
+2027-01-02,Bell,2,,6,Truck Stop Honey,WIN,3.60,15.01,3.78,189,1 of 4,3.78u,2.86,EARLY: $15 or shorter only; opens under $4: edge 1.15
+2027-01-02,Bell,2,,6,Truck Stop Honey,WIN,4.00,15.01,0.27,14,2 of 4,4.05u,2.86,EARLY: $15 or shorter only
+2027-01-02,Bell,2,,6,Truck Stop Honey,WIN,4.75,15.01,0.64,32,3 of 4,4.69u,2.86,EARLY: $15 or shorter only
+2027-01-02,Bell,2,,6,Truck Stop Honey,WIN,6.29,15.01,4.69,235,4 of 4,9.38u,2.86,EARLY: $15 or shorter only; opens $6.29+ (2.2x ours): stake doubled
+2027-01-02,Bell,3,,9,Funhouse,WIN,3.48,16.62,3.93,196,1 of 4,3.93u,2.77,opens under $4: edge 1.15
+2027-01-02,Bell,3,,9,Funhouse,WIN,4.00,16.62,0.29,14,2 of 4,4.22u,2.77,
+2027-01-02,Bell,3,,9,Funhouse,WIN,4.60,16.62,0.66,33,3 of 4,4.88u,2.77,
+2027-01-02,Bell,3,,9,Funhouse,WIN,6.10,16.62,4.88,244,4 of 4,9.76u,2.77,opens $6.10+ (2.2x ours): stake doubled
+2027-01-02,Bell,3,,1,Koruto,WIN,10.67,45.77,1.23,62,1 of 3,1.23u,7.63,
+2027-01-02,Bell,3,,1,Koruto,WIN,13.34,45.77,0.24,12,2 of 3,1.47u,7.63,
+2027-01-02,Bell,3,,1,Koruto,WIN,16.79,45.77,1.47,74,3 of 3,2.94u,7.63,opens $16.79+ (2.2x ours): stake doubled
+2027-01-02,Bell,3,,11,Piggietales,WIN,14.81,62.52,0.86,43,1 of 2,0.86u,10.42,
+2027-01-02,Bell,3,,11,Piggietales,WIN,18.51,62.52,0.18,9,2 of 2,1.04u,10.42,
+2027-01-02,Bell,4,,11,Disco Diamond,WIN,8.28,35.97,1.62,81,1 of 3,1.62u,5.99,
+2027-01-02,Bell,4,,11,Disco Diamond,WIN,10.35,35.97,0.31,16,2 of 3,1.93u,5.99,
+2027-01-02,Bell,4,,11,Disco Diamond,WIN,13.19,35.97,1.93,96,3 of 3,3.86u,5.99,opens $13.19+ (2.2x ours): stake doubled
+2027-01-02,Bell,4,,2,Peanuts,WIN,10.70,45.91,1.22,61,1 of 3,1.22u,7.65,
+2027-01-02,Bell,4,,2,Peanuts,WIN,13.38,45.91,0.24,12,2 of 3,1.46u,7.65,
+2027-01-02,Bell,4,,2,Peanuts,WIN,16.84,45.91,1.46,73,3 of 3,2.92u,7.65,opens $16.84+ (2.2x ours): stake doubled
+2027-01-02,Bell,4,,4,Waxed,WIN,9.76,42.07,1.35,68,1 of 3,1.35u,7.01,
+2027-01-02,Bell,4,,4,Waxed,WIN,12.20,42.07,0.26,13,2 of 3,1.61u,7.01,
+2027-01-02,Bell,4,,4,Waxed,WIN,15.43,42.07,1.61,80,3 of 3,3.22u,7.01,opens $15.43+ (2.2x ours): stake doubled
+2027-01-02,Bell,5,,4,Final Voyage,WIN,6.52,28.65,2.12,106,1 of 3,2.12u,4.78,
+2027-01-02,Bell,5,,4,Final Voyage,WIN,8.15,28.65,0.39,20,2 of 3,2.51u,4.78,
+2027-01-02,Bell,5,,4,Final Voyage,WIN,10.51,28.65,2.51,125,3 of 3,5.02u,4.78,opens $10.51+ (2.2x ours): stake doubled
+2027-01-02,Bell,5,,11,Worksmeup,WIN,9.31,40.21,1.42,71,1 of 3,1.42u,6.70,
+2027-01-02,Bell,5,,11,Worksmeup,WIN,11.64,40.21,0.28,14,2 of 3,1.70u,6.70,
+2027-01-02,Bell,5,,11,Worksmeup,WIN,14.75,40.21,1.70,85,3 of 3,3.40u,6.70,opens $14.75+ (2.2x ours): stake doubled
+2027-01-02,Bell,5,,10,Zoubuca Shots,WIN,8.20,35.63,1.64,82,1 of 3,1.64u,5.94,
+2027-01-02,Bell,5,,10,Zoubuca Shots,WIN,10.25,35.63,0.31,16,2 of 3,1.95u,5.94,
+2027-01-02,Bell,5,,10,Zoubuca Shots,WIN,13.07,35.63,1.95,98,3 of 3,3.90u,5.94,opens $13.07+ (2.2x ours): stake doubled

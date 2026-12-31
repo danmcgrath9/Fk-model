@@ -1,0 +1,79 @@
+1|4|Freeman Fury|False|False
+1|9|Heartfelt Award|False|False
+1|7|The Hindustan|False|False
+1|5|Hurricane Hank|False|False
+1|2|Feelen Corny|False|False
+1|17|Zouman|True|False
+1|16|Brave Like Lily|True|False
+1|1|Cosmic Craig|False|False
+1|3|Fierce Fighter|False|False
+1|15|Our Jandy|True|False
+1|13|Spicy Rich|True|False
+1|11|Roth's Romance|False|False
+1|12|Tilia|False|False
+1|6|Josephine's Boy|False|False
+1|10|High Sobriety|False|False
+1|14|Trusty Felina|True|False
+1|8|Wahdishka|False|False
+2|1|Minimal|False|False
+2|9|Life Of Tree|False|False
+2|2|Starboard|False|False
+2|15|Skieda|True|False
+2|10|High Security|False|False
+2|12|Rich And Joyful|False|False
+2|13|She's A Revelation|True|False
+2|7|Vizstar|False|False
+2|8|Interactive|False|False
+2|17|Jerome|True|False
+2|3|Ceekay's Choice|False|False
+2|14|Ucelle|True|False
+2|4|Extra Hands|False|False
+2|6|Truck Stop Honey|False|False
+2|11|Secret Rose|False|False
+2|16|Gluttony|True|False
+2|5|I'm Lucky Two|False|False
+3|1|Koruto|False|False
+3|7|Kat Chinna|False|False
+3|3|Hughie|False|False
+3|5|Geegee Jet By|False|False
+3|10|A Touch From Fayt|False|False
+3|8|Zena Boy|False|False
+3|2|Been A Secret|False|False
+3|4|Harbour Gold|False|False
+3|6|Stratified|False|False
+3|12|Startling Cat|False|False
+3|9|Funhouse|False|False
+3|11|Piggietales|False|False
+4|9|Relatives|False|False
+4|1|Heart'n Valour|False|False
+4|6|Braidwood Rose|False|False
+4|2|Peanuts|False|False
+4|7|Da Vinci Glow|False|False
+4|8|Pick Of The Bunch|False|False
+4|5|Andrefi|False|False
+4|14|Dapper Vee|True|False
+4|15|Pursuant|True|False
+4|10|Show Me The Dough|False|False
+4|17|Trail Boss|True|False
+4|11|Disco Diamond|False|False
+4|3|Paris Blitz|False|False
+4|12|Surrisu|False|False
+4|16|Bellissimo|True|False
+4|4|Waxed|False|False
+4|13|Gritbuster|True|False
+5|17|Redavni|True|False
+5|4|Final Voyage|False|False
+5|15|Kobe Ascot|True|False
+5|11|Worksmeup|False|False
+5|14|Athol Mac|True|False
+5|13|She's My Lady|True|False
+5|8|She's Brutal|False|False
+5|1|Paparacha|False|False
+5|16|The Boss Man|True|False
+5|12|Higher Calling|False|False
+5|7|Prize Writer|False|False
+5|5|Bon Over|False|False
+5|6|New Prospect|False|False
+5|2|Phil Up|False|False
+5|9|Anabia|False|False
+5|10|Zoubuca Shots|False|False

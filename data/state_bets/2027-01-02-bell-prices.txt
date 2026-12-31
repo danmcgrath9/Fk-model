@@ -1,0 +1,80 @@
+# Bell (QLD) Sat 2 Jan, Good, final fields; QLD's own model; PAPER ONLY
+1, Freeman Fury, 0, 0
+1, Heartfelt Award, 0, 0
+1, The Hindustan, 0, 0
+1, Hurricane Hank, 0, 0
+1, Feelen Corny, 0, 0
+1, Zouman, SCR
+1, Brave Like Lily, SCR
+1, Cosmic Craig, 0, 0
+1, Fierce Fighter, 0, 0
+1, Our Jandy, SCR
+1, Spicy Rich, SCR
+1, Roth's Romance, 0, 0
+1, Tilia, 0, 0
+1, Josephine's Boy, 0, 0
+1, High Sobriety, 0, 0
+1, Trusty Felina, SCR
+1, Wahdishka, 0, 0
+2, Minimal, 0, 0
+2, Life Of Tree, 0, 0
+2, Starboard, 0, 0
+2, Skieda, SCR
+2, High Security, 0, 0
+2, Rich And Joyful, 0, 0
+2, She's A Revelation, SCR
+2, Vizstar, 0, 0
+2, Interactive, 0, 0
+2, Jerome, SCR
+2, Ceekay's Choice, 0, 0
+2, Ucelle, SCR
+2, Extra Hands, 0, 0
+2, Truck Stop Honey, 0, 0
+2, Secret Rose, 0, 0
+2, Gluttony, SCR
+2, I'm Lucky Two, 0, 0
+3, Koruto, 0, 0
+3, Kat Chinna, 0, 0
+3, Hughie, 0, 0
+3, Geegee Jet By, 0, 0
+3, A Touch From Fayt, 0, 0
+3, Zena Boy, 0, 0
+3, Been A Secret, 0, 0
+3, Harbour Gold, 0, 0
+3, Stratified, 0, 0
+3, Startling Cat, 0, 0
+3, Funhouse, 0, 0
+3, Piggietales, 0, 0
+4, Relatives, 0, 0
+4, Heart'n Valour, 0, 0
+4, Braidwood Rose, 0, 0
+4, Peanuts, 0, 0
+4, Da Vinci Glow, 0, 0
+4, Pick Of The Bunch, 0, 0
+4, Andrefi, 0, 0
+4, Dapper Vee, SCR
+4, Pursuant, SCR
+4, Show Me The Dough, 0, 0
+4, Trail Boss, SCR
+4, Disco Diamond, 0, 0
+4, Paris Blitz, 0, 0
+4, Surrisu, 0, 0
+4, Bellissimo, SCR
+4, Waxed, 0, 0
+4, Gritbuster, SCR
+5, Redavni, SCR
+5, Final Voyage, 0, 0
+5, Kobe Ascot, SCR
+5, Worksmeup, 0, 0
+5, Athol Mac, SCR
+5, She's My Lady, SCR
+5, She's Brutal, 0, 0
+5, Paparacha, 0, 0
+5, The Boss Man, SCR
+5, Higher Calling, 0, 0
+5, Prize Writer, 0, 0
+5, Bon Over, 0, 0
+5, New Prospect, 0, 0
+5, Phil Up, 0, 0
+5, Anabia, 0, 0
+5, Zoubuca Shots, 0, 0
