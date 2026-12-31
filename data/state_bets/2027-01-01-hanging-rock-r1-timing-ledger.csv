@@ -1,0 +1,5 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-01-hangingrock-r1-n1-s1,1,1,Commandeur,3.71,19.43,133,14325019,Notification has been scheduled.
+fk-2027-01-01-hangingrock-r1-n1-s4,1,1,Commandeur,7.13,19.43,186,14325052,Notification has been scheduled.
+fk-2027-01-01-hangingrock-r1-n1-s3,1,1,Commandeur,4.90,19.43,38,14325078,Notification has been scheduled.
+fk-2027-01-01-hangingrock-r1-n1-s2,1,1,Commandeur,4.00,19.43,15,14325118,Notification has been scheduled.
