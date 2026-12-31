@@ -8,15 +8,6 @@
    "note": "",
    "bets": [
     {
-     "race": 1,
-     "time": "12:35PM",
-     "horse": "Berkshire",
-     "price": "$15",
-     "units": "1.49u",
-     "rated": "$7.27",
-     "track": "Randwick (NSW)"
-    },
-    {
      "race": 2,
      "time": "12:50PM",
      "horse": "Running Rich",
@@ -27,7 +18,7 @@
     },
     {
      "race": 1,
-     "time": "1:03PM",
+     "time": "1:01PM",
      "horse": "Reciprocal",
      "price": "$4.80",
      "units": "3.09u",
@@ -114,6 +105,15 @@
      "units": "1.85u",
      "rated": "$5.05",
      "track": "Geelong"
+    },
+    {
+     "race": 1,
+     "time": "4:49PM",
+     "horse": "Market Player",
+     "price": "$2.25",
+     "units": "7.45u",
+     "rated": "$1.80",
+     "track": "Esperance (WA)"
     },
     {
      "race": 9,

@@ -167,3 +167,4 @@ Mon 28 Dec, 10:01am: Hustle In Heels taken by hand, $192 at $8.50, TAB. Every mi
 | Fri 1 Jan | Hanging Rock (VIC) | 4 | Amphactor (4) | $11 at about 10:43am Thu | $10.67 | $47 | $0 | $47 | paper: skipped 10:43am, balance | still $11 at 11:02am; told him; a bet only on the lower minimums |
 | Fri 1 Jan | Hanging Rock (VIC) | 6 | Cashemcowboy (3) | $5 at about 11:00am Thu | $4.82 | $116 | $0 | $116 | paper: skipped 11:00am, balance | $5.50 at 11:02am; told him; a bet only on the lower minimums |
 | Fri 1 Jan | Longford (TAS) | 5 | The Pirate Queen (8) | $11 at about 11:29am Thu | $5.00 | $280 | $0 | $280 | paper: skipped 11:29:27, balance | $5.50 at 11:34am; told him |
+| Sat 2 Jan | Esperance (WA) | 1 | Market Player (1) | $2.25 at about 12:14pm Thu | $2.21 | $372 | $0 | $372 | paper: skipped 12:14:37, balance | $2.30 at 12:18pm; told him |
