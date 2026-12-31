@@ -1,129 +1,129 @@
 # Port Lincoln (SA) Thu 31 Dec, Dead, final fields; SA's own model; PAPER ONLY
-1, Great City, 0, 0
-1, Crimson Waltz, 0, 0
-1, Social Dancer, 0, 0
-1, Social Storm, 0, 0
+1, Great City, 0, 0, tab_open 13
+1, Crimson Waltz, 0, 0, tab_open 7.5
+1, Social Dancer, 0, 0, tab_open 11
+1, Social Storm, 0, 0, tab_open 13
 1, La Perentie, SCR
-1, Chappa, 0, 0
-1, Velocity Rose, 0, 0
+1, Chappa, 0, 0, tab_open 34
+1, Velocity Rose, 0, 0, tab_open 23
 1, Fomenter, SCR
-1, Queen's Counsel, 0, 0
-1, Here She Is, 0, 0
-1, Artful Flojo, 0, 0
-1, Sauntering, 0, 0
-1, Fear The Zou, 0, 0
-1, Hammertime, 0, 0
+1, Queen's Counsel, 0, 0, tab_open 26
+1, Here She Is, 0, 0, tab_open 4
+1, Artful Flojo, 0, 0, tab_open 81
+1, Sauntering, 0, 0, tab_open 14
+1, Fear The Zou, 0, 0, tab_open 7
+1, Hammertime, 0, 0, tab_open 2.8
 2, Defiant Caesour, SCR
-2, Uncle Tedda, 0, 0
-2, Toast For Becky, 0, 0
+2, Uncle Tedda, 0, 0, tab_open 7.5
+2, Toast For Becky, 0, 0, tab_open 11
 2, Gerace, SCR
-2, Alabama Award, 0, 0
+2, Alabama Award, 0, 0, tab_open 5
 2, Penny Pedrille, SCR
-2, Justa Voucher, 0, 0
-2, Artful Miss, 0, 0
-2, Silent Echo, 0, 0
-2, Spreadsheets, 0, 0
-2, I Am Ole, 0, 0
-2, Vaulted, 0, 0
+2, Justa Voucher, 0, 0, tab_open 14
+2, Artful Miss, 0, 0, tab_open 23
+2, Silent Echo, 0, 0, tab_open 14
+2, Spreadsheets, 0, 0, tab_open 81
+2, I Am Ole, 0, 0, tab_open 6
+2, Vaulted, 0, 0, tab_open 5
 2, End In Tears, 0, 0
-2, Diamond Dawn, 0, 0
-2, Zen Rebel, 0, 0
-3, My Mate Sonny, 0, 0
-3, Ichibansan, 0, 0
-3, Cleitus, 0, 0
-3, I Need A Drink, 0, 0
+2, Diamond Dawn, 0, 0, tab_open 3.2
+2, Zen Rebel, 0, 0, tab_open 41
+3, My Mate Sonny, 0, 0, tab_open 6
+3, Ichibansan, 0, 0, tab_open 7.5
+3, Cleitus, 0, 0, tab_open 15
+3, I Need A Drink, 0, 0, tab_open 3.4
 3, Flash Feeling, 0, 0
-3, I'm A Dexstar, 0, 0
-3, My Mate Cobber, 0, 0
-3, Jamrock, 0, 0
-3, Everlasting Kiss, 0, 0
-3, Unisphere, 0, 0
-3, It's A Solid Deel, 0, 0
-4, Evening Bride, 0, 0
-4, Oriedos, 0, 0
-4, Sino Witness, 0, 0
-4, Maheno, 0, 0
-4, The Last Dance, 0, 0
-4, Over Yonder, 0, 0
-4, I'm A Hottie, 0, 0
-4, Allouvre, 0, 0
-4, Utah, 0, 0
-4, Power Primo, 0, 0
-4, Pick 'n' Mix, 0, 0
-4, Talent Scout, 0, 0
+3, I'm A Dexstar, 0, 0, tab_open 3.3
+3, My Mate Cobber, 0, 0, tab_open 151
+3, Jamrock, 0, 0, tab_open 18
+3, Everlasting Kiss, 0, 0, tab_open 4.8
+3, Unisphere, 0, 0, tab_open 17
+3, It's A Solid Deel, 0, 0, tab_open 51
+4, Evening Bride, 0, 0, tab_open 9.5
+4, Oriedos, 0, 0, tab_open 61
+4, Sino Witness, 0, 0, tab_open 34
+4, Maheno, 0, 0, tab_open 151
+4, The Last Dance, 0, 0, tab_open 13
+4, Over Yonder, 0, 0, tab_open 3.9
+4, I'm A Hottie, 0, 0, tab_open 12
+4, Allouvre, 0, 0, tab_open 15
+4, Utah, 0, 0, tab_open 4.4
+4, Power Primo, 0, 0, tab_open 18
+4, Pick 'n' Mix, 0, 0, tab_open 3.7
+4, Talent Scout, 0, 0, tab_open 8
 4, Me Name's Kenny, SCR
-5, Lumber Dream, 0, 0
-5, Retrospection, 0, 0
-5, Noyers, 0, 0
-5, Kokoro, 0, 0
-5, Super Valentine, 0, 0
-5, Toorak Blaze, 0, 0
-5, Cullen Skink, 0, 0
-5, Fortis In Armis, 0, 0
-5, Divine Fire, 0, 0
+5, Lumber Dream, 0, 0, tab_open 3.5
+5, Retrospection, 0, 0, tab_open 151
+5, Noyers, 0, 0, tab_open 31
+5, Kokoro, 0, 0, tab_open 9.5
+5, Super Valentine, 0, 0, tab_open 10
+5, Toorak Blaze, 0, 0, tab_open 5.5
+5, Cullen Skink, 0, 0, tab_open 26
+5, Fortis In Armis, 0, 0, tab_open 7.5
+5, Divine Fire, 0, 0, tab_open 13
 5, Lion's Instinct, SCR
-5, Cut No Ice, 0, 0
+5, Cut No Ice, 0, 0, tab_open 51
 5, Bona Fide Star, SCR
-5, Burlington Gate, 0, 0
-5, Georgiegina, 0, 0
-5, Largs Legacy, 0, 0
+5, Burlington Gate, 0, 0, tab_open 7.5
+5, Georgiegina, 0, 0, tab_open 6
+5, Largs Legacy, 0, 0, tab_open 16
 6, Flying Step, SCR
-6, Ilovenews, 0, 0
-6, Agreeance, 0, 0
+6, Ilovenews, 0, 0, tab_open 9.5
+6, Agreeance, 0, 0, tab_open 11
 6, Eire To The Jungle, SCR
-6, There Goes My Hero, 0, 0
-6, Artful Tawny, 0, 0
-6, Sir Panama, 0, 0
-6, Star Bling, 0, 0
-6, Lapilli, 0, 0
-6, Midnight Ruler, 0, 0
-6, Tiddy Widdy, 0, 0
-6, Sea Roads, 0, 0
+6, There Goes My Hero, 0, 0, tab_open 8.5
+6, Artful Tawny, 0, 0, tab_open 31
+6, Sir Panama, 0, 0, tab_open 11
+6, Star Bling, 0, 0, tab_open 26
+6, Lapilli, 0, 0, tab_open 2.8
+6, Midnight Ruler, 0, 0, tab_open 15
+6, Tiddy Widdy, 0, 0, tab_open 9.5
+6, Sea Roads, 0, 0, tab_open 15
 6, Diadochos, SCR
 6, Queenoftheair, SCR
-6, Initially, 0, 0
-6, Uniquely Famous, 0, 0
-7, Kublai, 0, 0
+6, Initially, 0, 0, tab_open 5.5
+6, Uniquely Famous, 0, 0, tab_open 11
+7, Kublai, 0, 0, tab_open 7
 7, Sports Choice, SCR
-7, Utilitarian, 0, 0
-7, Chesteray, 0, 0
-7, Cyclone Rupert, 0, 0
-7, Ze Birds'n'zebees, 0, 0
-7, Equine Headline, 0, 0
+7, Utilitarian, 0, 0, tab_open 51
+7, Chesteray, 0, 0, tab_open 7
+7, Cyclone Rupert, 0, 0, tab_open 9.5
+7, Ze Birds'n'zebees, 0, 0, tab_open 5.5
+7, Equine Headline, 0, 0, tab_open 5
 7, Gingermac, SCR
-7, Never Surrender, 0, 0
-7, Renegade Chief, 0, 0
-7, Lady Memphis, 0, 0
-7, Balistique, 0, 0
-7, Offa's Dyke, 0, 0
+7, Never Surrender, 0, 0, tab_open 8
+7, Renegade Chief, 0, 0, tab_open 10
+7, Lady Memphis, 0, 0, tab_open 9.5
+7, Balistique, 0, 0, tab_open 14
+7, Offa's Dyke, 0, 0, tab_open 14
 8, He's Abel, SCR
-8, Prescient, 0, 0
-8, The Hass, 0, 0
-8, Broadway Lane, 0, 0
-8, The Guava, 0, 0
-8, Lava Lad, 0, 0
-8, Game Over, 0, 0
+8, Prescient, 0, 0, tab_open 7.5
+8, The Hass, 0, 0, tab_open 9.5
+8, Broadway Lane, 0, 0, tab_open 4.4
+8, The Guava, 0, 0, tab_open 8.5
+8, Lava Lad, 0, 0, tab_open 12
+8, Game Over, 0, 0, tab_open 10
 8, Howaboutthis, SCR
 8, Belle Inferno, SCR
-8, Zenacity, 0, 0
-8, Following Sea, 0, 0
-8, Grinzinger Gold, 0, 0
-8, Gatsby Crown, 0, 0
-8, Go Ask Alice, 0, 0
-8, Another Bride, 0, 0
-9, Welcome Gypsy, 0, 0
+8, Zenacity, 0, 0, tab_open 21
+8, Following Sea, 0, 0, tab_open 21
+8, Grinzinger Gold, 0, 0, tab_open 31
+8, Gatsby Crown, 0, 0, tab_open 5.5
+8, Go Ask Alice, 0, 0, tab_open 5
+8, Another Bride, 0, 0, tab_open 21
+9, Welcome Gypsy, 0, 0, tab_open 16
 9, Spiritual Gal, SCR
-9, Tenterk, 0, 0
-9, Opportune Chance, 0, 0
-9, Shuttle Run, 0, 0
+9, Tenterk, 0, 0, tab_open 23
+9, Opportune Chance, 0, 0, tab_open 19
+9, Shuttle Run, 0, 0, tab_open 8
 9, Samanth, 0, 0
-9, Russian Bobshark, 0, 0
-9, Mood Killer, 0, 0
+9, Russian Bobshark, 0, 0, tab_open 3.6
+9, Mood Killer, 0, 0, tab_open 41
 9, Solar Gaze, SCR
 9, Bending Away, SCR
-9, Written Gold, 0, 0
-9, Skating On By, 0, 0
-9, Honey Mars, 0, 0
-9, Sassy For Sure, 0, 0
+9, Written Gold, 0, 0, tab_open 8.5
+9, Skating On By, 0, 0, tab_open 8
+9, Honey Mars, 0, 0, tab_open 2.8
+9, Sassy For Sure, 0, 0, tab_open 1.01
 9, Lyra Star, SCR
-9, Dashing Red Star, 0, 0
+9, Dashing Red Star, 0, 0, tab_open 11

@@ -1,114 +1,114 @@
 # Flemington Thu 31 Dec, official going, final fields; no market yet; PROVISIONAL: 9 runners without a rider
-1, Crimson Miss, 0, 0
-1, Seethru, 0, 0
-1, Shrewsbury Road, 0, 0
-1, Desert Anthem, 0, 0
-1, Hey Bella, 0, 0
-1, Habitual, 0, 0
-1, Fearless Monarch, 0, 0
-1, Empress Of Japan, 0, 0
-1, Haze, 0, 0
-1, Flowerdale, 0, 0
-1, Skydream, 0, 0
-1, There Were Roses, 0, 0
-1, Silver Bullet, 0, 0
-1, Mount Sabyinyo, 0, 0
-1, Vim Vitae, 0, 0
-2, Aura, 0, 0
-2, Overactive, 0, 0
-2, Expeetee, 0, 0
-2, Second Fix, 0, 0
-2, Maisy, 0, 0
-2, Coco Jen, 0, 0
-2, Cute Girl, 0, 0
-2, Rogan, 0, 0
-2, Harbour Town, 0, 0
-2, Hurco, 0, 0
-2, Options, 0, 0
-2, Alexander Thegreat, 0, 0
-2, Overcast, 0, 0
-3, Oh Too Good, 0, 0
-3, Zou Sensation, 0, 0
-3, Steparty, 0, 0
-3, Enxuto, 0, 0
-3, Grid Girl, 0, 0
-3, Run Harry Run, 0, 0
-3, Harry's Yacht, 0, 0
-3, Everain, 0, 0
-4, Raging Bull, 0, 0
-4, Slane, 0, 0
-4, Grand Pierro, 0, 0
-4, Crimson Vine, 0, 0
-4, Avenues, 0, 0
-4, Samuel Langhorne, 0, 0
-4, Zarir, 0, 0
-4, Goldenstatewarrior, 0, 0
-4, Don Diego De Vega, 0, 0
-4, Suffolk Star, 0, 0
-4, Inevitable Award, 0, 0
-4, Sir Chartwell, 0, 0
-4, Military Academy, 0, 0
-4, Silvasista, 0, 0
-5, Prancing Spirit, 0, 0
-5, Commands Success, 0, 0
-5, Unriddle, 0, 0
-5, Favour The Bold, 0, 0
-5, Spirit Of Wealth, 0, 0
-5, Marilyn's Edge, 0, 0
-5, Sea Poem, 0, 0
-5, Royal Flare, 0, 0
-5, Bold Bordeaux, 0, 0
-5, Outer Banks, 0, 0
-5, Lightwatch, 0, 0
-5, Sea Trader, 0, 0
-5, Surprisatic, 0, 0
-5, Ludlum, 0, 0
-5, Shining Smile, 0, 0
-5, Arabella Star, 0, 0
-5, Quickaz, 0, 0
-5, Prestar, 0, 0
-6, Fission, 0, 0
-6, She's Pretty Rich, 0, 0
-6, Dirty Grin, 0, 0
-6, Spanish Fox, 0, 0
-6, Jakivy, 0, 0
-6, Silver Magnate, 0, 0
-6, Interest Point, 0, 0
-6, Rattle'n'roll, 0, 0
-6, Art's Alive, 0, 0
-6, Onavuitton, 0, 0
-6, Bacash, 0, 0
-6, Bad Blood, 0, 0
-6, Barari, 0, 0
-6, Here's Matilda, 0, 0
-6, Cinturato, 0, 0
-6, Pray Tell, 0, 0
-6, Restless Wind, 0, 0
-6, Marsept, 0, 0
-6, Saludar, 0, 0
-6, Crank, 0, 0
-7, Barnage, 0, 0
-7, Mafee, 0, 0
-7, Toronado Boom, 0, 0
-7, Normandy Lass, 0, 0
-7, Presscode, 0, 0
-7, Hotspur Reale, 0, 0
-7, Farcited, 0, 0
-7, Set Me Loose, 0, 0
-7, Tallingas Immortal, 0, 0
-7, Yolo, 0, 0
-7, Biologics, 0, 0
-7, Starburst, 0, 0
-7, Maya's Ace, 0, 0
-7, Idmiston, 0, 0
-8, Moor Mumm, 0, 0
-8, Charmed Run, 0, 0
-8, Stellar Mofeed, 0, 0
-8, Miss Cotoletta, 0, 0
-8, Mckeyla, 0, 0
-8, Fluent, 0, 0
-8, Done Leavy, 0, 0
-8, Bardigrub, 0, 0
-8, I'm Foxing, 0, 0
-8, Magnabelle Royale, 0, 0
-8, Rubare, 0, 0
+1, Crimson Miss, 0, 0, tab_open 26
+1, Seethru, 0, 0, tab_open 6
+1, Shrewsbury Road, 0, 0, tab_open 51
+1, Desert Anthem, 0, 0, tab_open 7.5
+1, Hey Bella, 0, 0, tab_open 17
+1, Habitual, 0, 0, tab_open 26
+1, Fearless Monarch, 0, 0, tab_open 51
+1, Empress Of Japan, 0, 0, tab_open 17
+1, Haze, 0, 0, tab_open 51
+1, Flowerdale, 0, 0, tab_open 26
+1, Skydream, 0, 0, tab_open 15
+1, There Were Roses, 0, 0, tab_open 13
+1, Silver Bullet, 0, 0, tab_open 6
+1, Mount Sabyinyo, 0, 0, tab_open 4
+1, Vim Vitae, 0, 0, tab_open 7.5
+2, Aura, 0, 0, tab_open 17
+2, Overactive, 0, 0, tab_open 13
+2, Expeetee, 0, 0, tab_open 11
+2, Second Fix, 0, 0, tab_open 26
+2, Maisy, 0, 0, tab_open 9.5
+2, Coco Jen, 0, 0, tab_open 7.5
+2, Cute Girl, 0, 0, tab_open 17
+2, Rogan, 0, 0, tab_open 26
+2, Harbour Town, 0, 0, tab_open 6
+2, Hurco, 0, 0, tab_open 17
+2, Options, 0, 0, tab_open 9
+2, Alexander Thegreat, 0, 0, tab_open 13
+2, Overcast, 0, 0, tab_open 4
+3, Oh Too Good, 0, 0, tab_open 26
+3, Zou Sensation, 0, 0, tab_open 6
+3, Steparty, 0, 0, tab_open 4
+3, Enxuto, 0, 0, tab_open 15
+3, Grid Girl, 0, 0, tab_open 6
+3, Run Harry Run, 0, 0, tab_open 4
+3, Harry's Yacht, 0, 0, tab_open 4
+3, Everain, 0, 0, tab_open 15
+4, Raging Bull, 0, 0, tab_open 17
+4, Slane, 0, 0, tab_open 17
+4, Grand Pierro, 0, 0, tab_open 6
+4, Crimson Vine, 0, 0, tab_open 51
+4, Avenues, 0, 0, tab_open 51
+4, Samuel Langhorne, 0, 0, tab_open 17
+4, Zarir, 0, 0, tab_open 26
+4, Goldenstatewarrior, 0, 0, tab_open 4.6
+4, Don Diego De Vega, 0, 0, tab_open 9
+4, Suffolk Star, 0, 0, tab_open 17
+4, Inevitable Award, 0, 0, tab_open 6
+4, Sir Chartwell, 0, 0, tab_open 17
+4, Military Academy, 0, 0, tab_open 9
+4, Silvasista, 0, 0, tab_open 7.5
+5, Prancing Spirit, 0, 0, tab_open 9
+5, Commands Success, 0, 0, tab_open 26
+5, Unriddle, 0, 0, tab_open 26
+5, Favour The Bold, 0, 0, tab_open 26
+5, Spirit Of Wealth, 0, 0, tab_open 15
+5, Marilyn's Edge, 0, 0, tab_open 26
+5, Sea Poem, 0, 0, tab_open 11
+5, Royal Flare, 0, 0, tab_open 7.5
+5, Bold Bordeaux, 0, 0, tab_open 26
+5, Outer Banks, 0, 0, tab_open 13
+5, Lightwatch, 0, 0, tab_open 26
+5, Sea Trader, 0, 0, tab_open 11
+5, Surprisatic, 0, 0, tab_open 15
+5, Ludlum, 0, 0, tab_open 7.5
+5, Shining Smile, 0, 0, tab_open 13
+5, Arabella Star, 0, 0, tab_open 26
+5, Quickaz, 0, 0, tab_open 11
+5, Prestar, 0, 0, tab_open 15
+6, Fission, 0, 0, tab_open 26
+6, She's Pretty Rich, 0, 0, tab_open 101
+6, Dirty Grin, 0, 0, tab_open 101
+6, Spanish Fox, 0, 0, tab_open 51
+6, Jakivy, 0, 0, tab_open 51
+6, Silver Magnate, 0, 0, tab_open 13
+6, Interest Point, 0, 0, tab_open 17
+6, Rattle'n'roll, 0, 0, tab_open 51
+6, Art's Alive, 0, 0, tab_open 51
+6, Onavuitton, 0, 0, tab_open 26
+6, Bacash, 0, 0, tab_open 11
+6, Bad Blood, 0, 0, tab_open 9
+6, Barari, 0, 0, tab_open 9
+6, Here's Matilda, 0, 0, tab_open 4.4
+6, Cinturato, 0, 0, tab_open 26
+6, Pray Tell, 0, 0, tab_open 11
+6, Restless Wind, 0, 0, tab_open 26
+6, Marsept, 0, 0, tab_open 7.5
+6, Saludar, 0, 0, tab_open 13
+6, Crank, 0, 0, tab_open 26
+7, Barnage, 0, 0, tab_open 17
+7, Mafee, 0, 0, tab_open 26
+7, Toronado Boom, 0, 0, tab_open 26
+7, Normandy Lass, 0, 0, tab_open 26
+7, Presscode, 0, 0, tab_open 17
+7, Hotspur Reale, 0, 0, tab_open 17
+7, Farcited, 0, 0, tab_open 9
+7, Set Me Loose, 0, 0, tab_open 6
+7, Tallingas Immortal, 0, 0, tab_open 4.6
+7, Yolo, 0, 0, tab_open 7.5
+7, Biologics, 0, 0, tab_open 9
+7, Starburst, 0, 0, tab_open 13
+7, Maya's Ace, 0, 0, tab_open 11
+7, Idmiston, 0, 0, tab_open 13
+8, Moor Mumm, 0, 0, tab_open 11
+8, Charmed Run, 0, 0, tab_open 11
+8, Stellar Mofeed, 0, 0, tab_open 26
+8, Miss Cotoletta, 0, 0, tab_open 7.5
+8, Mckeyla, 0, 0, tab_open 13
+8, Fluent, 0, 0, tab_open 13
+8, Done Leavy, 0, 0, tab_open 6
+8, Bardigrub, 0, 0, tab_open 7.5
+8, I'm Foxing, 0, 0, tab_open 4.4
+8, Magnabelle Royale, 0, 0, tab_open 17
+8, Rubare, 0, 0, tab_open 6

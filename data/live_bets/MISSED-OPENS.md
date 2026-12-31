@@ -168,3 +168,15 @@ Mon 28 Dec, 10:01am: Hustle In Heels taken by hand, $192 at $8.50, TAB. Every mi
 | Fri 1 Jan | Hanging Rock (VIC) | 6 | Cashemcowboy (3) | $5 at about 11:00am Thu | $4.82 | $116 | $0 | $116 | paper: skipped 11:00am, balance | $5.50 at 11:02am; told him; a bet only on the lower minimums |
 | Fri 1 Jan | Longford (TAS) | 5 | The Pirate Queen (8) | $11 at about 11:29am Thu | $5.00 | $280 | $0 | $280 | paper: skipped 11:29:27, balance | $5.50 at 11:34am; told him |
 | Sat 2 Jan | Esperance (WA) | 1 | Market Player (1) | $2.25 at about 12:14pm Thu | $2.21 | $372 | $0 | $372 | paper: skipped 12:14:37, balance | $2.30 at 12:18pm; told him |
+
+### Thu 31 Dec settled (Fri 1 Jan)
+
+Two of what we missed won: the other $90 on Balgownie Miss (+$428 after 4% off) and the other $74 on Lumber Dream (+$185 at $3.50). The rest lost: Welcome Gypsy
+$159, Crimean General $162, Lady Memphis $121, Inevitable Award $118, Thaimor $100, Adeleke $50, Superwill $49, The Last Dance $49, Spring Ruler $30,
+Call Me Charlie $16.50, Gunfighter Road $12, The Pacific $6. Net on what we missed: -$260, so the misses cost nothing on the day.
+
+Bets that only the 5% lower minimums would have made (told him Thu, kept apart from the record): Royal Flare WON at $7.50 (about $70, +$455); Royal Wootton $26,
+Royal Memory $103 and Gatsby Crown $111 lost; Toorak Blaze was SCRATCHED, so void. Net about +$215 on $310, before deductions.
+
+Paper log of bets that appeared after a scratching in an open race (nothing sent): Balgownie Miss WON at $3.60 ($151, +$393 before deductions; already our bet at the
+open); Crickwood $50, Snowy $67, Elusive Domina $130 and Techna $44 lost. Net about +$102 on $442 in total, or -$291 on the four that were new horses.

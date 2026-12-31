@@ -6,3 +6,4 @@
   They count in his real money at those prices, once: the Mildura leg is not a separate bet anywhere.
 - The rest of Warrnambool stays on paper (Superwill, Thaimor), apart from Balgownie Miss $26 at $6 by the bot.
 - Everain (Flemington R3, no. 8), $45 at $15 by the bot: SCRATCHED (his message, 8:45pm Wed 30 Dec). Stake refunded, not a bet. It is also entered at Geelong R6 on Saturday, where TAB opened it $5.50 against our $8.56 minimum: no bet.
+- SETTLED (Fri 1 Jan): Call Me Charlie unplaced, -$77.50; Haiiro unplaced, -$134. Everain refunded, confirmed by BetMatic.

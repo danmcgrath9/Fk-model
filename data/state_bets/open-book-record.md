@@ -42,6 +42,11 @@ reported. Totals only; no per-runner market data is kept here.
 | Wed 30 Dec 2026 | QLD | Ipswich (races 4 to 7 not run) | 1 | 0 | 3.50u | -3.50u | 1 of 1 |
 | Wed 30 Dec 2026 | WA | Pinjarra | 0 | 0 | 0.00u | 0.00u | |
 | **Wed 30 Dec 2026** | **All other states** | | **5** | **1** | **15.18u** | **+8.74u (+$437)** | **5 of 5** |
+| Thu 31 Dec 2026 | NSW | Gosford | 3 | 0 | 4.82u | -4.82u | 1 of 3 |
+| Thu 31 Dec 2026 | NSW | Nowra | 2 | 0 | 1.87u | -1.87u | 2 of 2 |
+| Thu 31 Dec 2026 | SA | Port Lincoln | 4 | 1 | 11.03u | +4.54u | 3 of 4 |
+| Thu 31 Dec 2026 | QLD | Sunshine Coast | 0 | 0 | 0.00u | 0.00u | |
+| **Thu 31 Dec 2026** | **All other states** | | **9** | **1** | **17.72u** | **-2.15u (-$108)** | **6 of 9** |
 
 Wed 23 Dec notes: two opening bets were scratched and are void (Canterbury R2, Ipswich R5). The Canterbury R2 winner's
 payout is before the deduction for that scratching. BetMatic placed nothing on these meetings (they opened before the
@@ -79,6 +84,11 @@ abandoned from R3. Since 23 Dec the other states are 53 bets, 15 won, 119.57u st
 
 Wed 30 Dec notes: Facundo (Ipswich R5) is void: Ipswich races 4 to 7 were never run. Since 23 Dec the other states are 58 bets, 16 won, 134.75u staked,
 +172.52u (+$8,626). With Victoria (Bendigo: Courvet, 5.46u, +18.56u) the country was 6 bets, 2 won, 20.64u staked, +27.30u (+$1,365).
+
+Thu 31 Dec notes: the opening price is the one the bot saw where it differs from the feed (The Pacific $34, Spring Ruler $31, Maisy $9.50, Balgownie Miss $6).
+Void, scratched: La Pelago (Nowra R2), Baciami (Sunshine Coast R3), Everain (Flemington R3). Since 23 Dec the other states are 67 bets, 17 won, 152.47u staked,
++170.37u (+$8,519). With Victoria (Warrnambool: 5 bets, 1 won, 9.87u, +3.55u after TAB's 4% off Balgownie Miss; Flemington: 2 bets, 0 won, 3.63u, -3.63u) the
+country was 16 bets, 2 won, 31.22u staked, -2.22u (-$111).
 
 ## Betfair rules (paper, at Betfair SP), other states, day by day
 

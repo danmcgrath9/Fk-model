@@ -1,54 +1,54 @@
 # Nowra (NSW) Thu 31 Dec, Slow, final fields; NSW's own model; PAPER ONLY
-1, Edorado, 0, 0
-1, Tormanzor, 0, 0
-1, Lindos, 0, 0
-1, Dezignation, 0, 0
-1, Irish Pete, 0, 0
-1, Mochima, 0, 0
-1, Autumn Surf, 0, 0
-1, Leica Fox, 0, 0
-2, William, 0, 0
-2, Seal Team Six, 0, 0
-2, Sneaky Rich, 0, 0
-2, La Pelago, 0, 0
-2, Flying Corsair, 0, 0
-2, Boom Break, 0, 0
-2, Terra Lumina, 0, 0
-2, Sweet Rose, 0, 0
-3, Jackets, 0, 0
-3, Ample Time, 0, 0
-3, Human Shield, 0, 0
-3, Cosmic Attraction, 0, 0
-3, Maritime Express, 0, 0
-3, Royal Memory, 0, 0
-3, Lavender Rose, 0, 0
-3, Folsomprisonhooves, 0, 0
-4, Full Astern, 0, 0
-4, Athena Zosteria, 0, 0
-4, Artistic Lady, 0, 0
-4, El Cool Gee, 0, 0
-4, Cool Ledger, 0, 0
-4, Saltbush Belle, 0, 0
-4, Thronebound, 0, 0
-4, Lipika, 0, 0
-4, November Story, 0, 0
-4, Spring Ruler, 0, 0
-5, Ulysses Blue, 0, 0
-5, More Mischief, 0, 0
-5, Snowy, 0, 0
-5, Ivy Legend, 0, 0
-5, Wish You Were Here, 0, 0
-5, Gunfighter Road, 0, 0
-5, Dynast King, 0, 0
-5, Brundee Tom, 0, 0
-5, Six Kings, 0, 0
-6, Cathedral Cove, 0, 0
-6, Rawano, 0, 0
-6, Let's Be Honest, 0, 0
-6, Farnanaway, 0, 0
-6, Restart, 0, 0
-6, Virtuoso, 0, 0
-6, Renowned, 0, 0
-6, Scorch Fire, 0, 0
-6, Beyond Rogue, 0, 0
-6, Tokoriki, 0, 0
+1, Edorado, 0, 0, tab_open 19
+1, Tormanzor, 0, 0, tab_open 8
+1, Lindos, 0, 0, tab_open 19
+1, Dezignation, 0, 0, tab_open 1.5
+1, Irish Pete, 0, 0, tab_open 51
+1, Mochima, 0, 0, tab_open 3.6
+1, Autumn Surf, 0, 0, tab_open 11
+1, Leica Fox, 0, 0, tab_open 26
+2, William, 0, 0, tab_open 126
+2, Seal Team Six, 0, 0, tab_open 26
+2, Sneaky Rich, 0, 0, tab_open 8.5
+2, La Pelago, 0, 0, tab_open 11
+2, Flying Corsair, 0, 0, tab_open 5.5
+2, Boom Break, 0, 0, tab_open 9
+2, Terra Lumina, 0, 0, tab_open 2.7
+2, Sweet Rose, 0, 0, tab_open 2.5
+3, Jackets, 0, 0, tab_open 81
+3, Ample Time, 0, 0, tab_open 41
+3, Human Shield, 0, 0, tab_open 16
+3, Cosmic Attraction, 0, 0, tab_open 12
+3, Maritime Express, 0, 0, tab_open 4.4
+3, Royal Memory, 0, 0, tab_open 6
+3, Lavender Rose, 0, 0, tab_open 2
+3, Folsomprisonhooves, 0, 0, tab_open 4.2
+4, Full Astern, 0, 0, tab_open 26
+4, Athena Zosteria, 0, 0, tab_open 101
+4, Artistic Lady, 0, 0, tab_open 7.5
+4, El Cool Gee, 0, 0, tab_open 5.5
+4, Cool Ledger, 0, 0, tab_open 3.5
+4, Saltbush Belle, 0, 0, tab_open 7.5
+4, Thronebound, 0, 0, tab_open 4.4
+4, Lipika, 0, 0, tab_open 6
+4, November Story, 0, 0, tab_open 8
+4, Spring Ruler, 0, 0, tab_open 31
+5, Ulysses Blue, 0, 0, tab_open 6
+5, More Mischief, 0, 0, tab_open 11
+5, Snowy, 0, 0, tab_open 5.5
+5, Ivy Legend, 0, 0, tab_open 11
+5, Wish You Were Here, 0, 0, tab_open 12
+5, Gunfighter Road, 0, 0, tab_open 15
+5, Dynast King, 0, 0, tab_open 2.3
+5, Brundee Tom, 0, 0, tab_open 7
+5, Six Kings, 0, 0, tab_open 15
+6, Cathedral Cove, 0, 0, tab_open 8
+6, Rawano, 0, 0, tab_open 101
+6, Let's Be Honest, 0, 0, tab_open 7
+6, Farnanaway, 0, 0, tab_open 81
+6, Restart, 0, 0, tab_open 26
+6, Virtuoso, 0, 0, tab_open 1.85
+6, Renowned, 0, 0, tab_open 9
+6, Scorch Fire, 0, 0, tab_open 12
+6, Beyond Rogue, 0, 0, tab_open 12
+6, Tokoriki, 0, 0, tab_open 5.5

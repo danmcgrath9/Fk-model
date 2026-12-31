@@ -1892,3 +1892,10 @@ the time, not where the bet was placed: never use it for this.
   Nordic Star -$190; Kahina -$68; Arctic Bright -$153); hand bet: Courvet $271.35 at $4.40, +$922.59, booked at the open price on his word, "price only".
 - 21 Oct to Wed 30 Dec: 74 bets, 21 won, $8,120.85 staked, +$8,024.80, ROI +99%. TAB: 62 bets, 15 won, $6,053.00 staked, +$4,495.47 (Courvet is not in
   that line: he has not said which site it was on).
+
+## Thursday 31 Dec settled (Fri 1 Jan, 5:20am)
+
+- Real money: 7 bets, 2 won, $525.50 staked, $638.16 back, **+$112.66**. BetMatic's own figures for the five it placed that ran (Lumber Dream $148, +$340.40;
+  Balgownie Miss $26, +$123.76 after 4%; Maisy -$64; Gunfighter Road -$52; The Pacific -$24); hand bets: Call Me Charlie -$77.50, Haiiro -$134.
+- Refunds, $97: Everain $45 and La Pelago $52, both scratched, "Voided" on BetMatic.
+- 21 Oct to Thu 31 Dec: 81 bets, 23 won, $8,646.35 staked, +$8,137.46, ROI +94%. TAB: 69 bets, 17 won, $6,578.50 staked, +$4,608.13 (Courvet not in that line).
