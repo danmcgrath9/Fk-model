@@ -1,0 +1,79 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-04-gatton-r1-n4-s1,1,4,Astropartical,2.85,13.75,256,14333638,Notification has been scheduled.
+fk-2027-01-04-gatton-r5-n6-s1,5,6,Mondello,3.60,17.15,188,14333639,Notification has been scheduled.
+fk-2027-01-04-gatton-r4-n2-s1,4,2,Laurels,3.75,17.85,178,14333640,Notification has been scheduled.
+fk-2027-01-04-gatton-r2-n1-s1,2,1,Ballistic Star,4.33,19.42,172,14333641,Notification has been scheduled.
+fk-2027-01-04-gatton-r2-n8-s1,2,8,His Lady Bay,4.42,19.81,167,14333642,Notification has been scheduled.
+fk-2027-01-04-gatton-r6-n4-s1,6,4,Mister Mighty,4.82,21.50,151,14333643,Notification has been scheduled.
+fk-2027-01-04-gatton-r3-n4-s1,3,4,Hello Mistress,5.02,15.01,144,14333644,Notification has been scheduled.
+fk-2027-01-04-gatton-r3-n8-s1,3,8,Naughty Nanna,5.42,15.01,131,14333645,Notification has been scheduled.
+fk-2027-01-04-gatton-r7-n7-s1,7,7,Mozzoni,5.52,24.46,128,14333648,Notification has been scheduled.
+fk-2027-01-04-gatton-r8-n2-s1,8,2,Bama Slama,5.72,25.31,123,14333649,Notification has been scheduled.
+fk-2027-01-04-gatton-r1-n8-s1,1,8,Lean Warrior,6.83,29.96,100,14333650,Notification has been scheduled.
+fk-2027-01-04-gatton-r6-n6-s1,6,6,Gas Brigade,7.35,32.12,92,14333651,Notification has been scheduled.
+fk-2027-01-04-gatton-r7-n2-s1,7,2,Copper Star,7.73,33.68,88,14333653,Notification has been scheduled.
+fk-2027-01-04-gatton-r6-n2-s1,6,2,Simply Fun,7.86,34.23,86,14333655,Notification has been scheduled.
+fk-2027-01-04-gatton-r9-n3-s1,9,3,Pewter Pearl,7.79,33.93,86,14333656,Notification has been scheduled.
+fk-2027-01-04-gatton-r9-n5-s1,9,5,Raygun Express,8.06,35.07,84,14333657,Notification has been scheduled.
+fk-2027-01-04-gatton-r8-n4-s1,8,4,Points For Effort,8.46,36.70,79,14333658,Notification has been scheduled.
+fk-2027-01-04-gatton-r4-n7-s1,4,7,Kiwi Raider,8.53,15.01,78,14333659,Notification has been scheduled.
+fk-2027-01-04-gatton-r4-n10-s1,4,10,Chat Mignon,9.12,39.45,72,14333660,Notification has been scheduled.
+fk-2027-01-04-gatton-r8-n9-s1,8,9,Trooper Sam,9.45,40.79,70,14333661,Notification has been scheduled.
+fk-2027-01-04-gatton-r9-n7-s1,9,7,Flying Scarlett,10.42,44.74,63,14333662,Notification has been scheduled.
+fk-2027-01-04-gatton-r1-n3-s1,1,3,Divinity Star,10.89,46.68,60,14333663,Notification has been scheduled.
+fk-2027-01-04-gatton-r5-n4-s1,5,4,Kemal,11.15,47.75,58,14333664,Notification has been scheduled.
+fk-2027-01-04-gatton-r2-n6-s1,2,6,Miss D'mez,11.69,49.93,56,14333665,Notification has been scheduled.
+fk-2027-01-04-gatton-r5-n2-s1,5,2,Maravich,12.82,54.50,50,14333666,Notification has been scheduled.
+fk-2027-01-04-gatton-r7-n12-s1,7,12,Peach Galantes,13.40,56.85,48,14333667,Notification has been scheduled.
+fk-2027-01-04-gatton-r5-n6-s4,5,6,Mondello,6.29,17.15,234,14333668,Notification has been scheduled.
+fk-2027-01-04-gatton-r4-n2-s4,4,2,Laurels,6.55,17.85,222,14333669,Notification has been scheduled.
+fk-2027-01-04-gatton-r2-n1-s3,2,1,Ballistic Star,7.13,19.42,200,14333670,Notification has been scheduled.
+fk-2027-01-04-gatton-r2-n8-s3,2,8,His Lady Bay,7.27,19.81,195,14333671,Notification has been scheduled.
+fk-2027-01-04-gatton-r1-n4-s4,1,4,Astropartical,5.05,13.75,188,14333672,Notification has been scheduled.
+fk-2027-01-04-gatton-r6-n4-s3,6,4,Mister Mighty,7.89,21.50,176,14333673,Notification has been scheduled.
+fk-2027-01-04-gatton-r3-n4-s3,3,4,Hello Mistress,8.19,15.01,169,14333674,Notification has been scheduled.
+fk-2027-01-04-gatton-r3-n8-s3,3,8,Naughty Nanna,8.82,15.01,154,14333675,Notification has been scheduled.
+fk-2027-01-04-gatton-r7-n7-s3,7,7,Mozzoni,8.98,24.46,151,14333676,Notification has been scheduled.
+fk-2027-01-04-gatton-r8-n2-s3,8,2,Bama Slama,9.28,25.31,145,14333677,Notification has been scheduled.
+fk-2027-01-04-gatton-r1-n8-s3,1,8,Lean Warrior,10.99,29.96,119,14333678,Notification has been scheduled.
+fk-2027-01-04-gatton-r6-n6-s3,6,6,Gas Brigade,11.78,32.12,110,14333679,Notification has been scheduled.
+fk-2027-01-04-gatton-r7-n2-s3,7,2,Copper Star,12.35,33.68,104,14333680,Notification has been scheduled.
+fk-2027-01-04-gatton-r9-n3-s3,9,3,Pewter Pearl,12.45,33.93,103,14333681,Notification has been scheduled.
+fk-2027-01-04-gatton-r6-n2-s3,6,2,Simply Fun,12.56,34.23,102,14333682,Notification has been scheduled.
+fk-2027-01-04-gatton-r9-n5-s3,9,5,Raygun Express,12.86,35.07,99,14333683,Notification has been scheduled.
+fk-2027-01-04-gatton-r4-n7-s3,4,7,Kiwi Raider,13.57,15.01,94,14333684,Notification has been scheduled.
+fk-2027-01-04-gatton-r8-n4-s3,8,4,Points For Effort,13.46,36.70,94,14333685,Notification has been scheduled.
+fk-2027-01-04-gatton-r4-n10-s3,4,10,Chat Mignon,14.47,39.45,87,14333686,Notification has been scheduled.
+fk-2027-01-04-gatton-r8-n9-s3,8,9,Trooper Sam,14.96,40.79,84,14333687,Notification has been scheduled.
+fk-2027-01-04-gatton-r9-n7-s3,9,7,Flying Scarlett,16.41,44.74,76,14333688,Notification has been scheduled.
+fk-2027-01-04-gatton-r1-n3-s3,1,3,Divinity Star,17.12,46.68,72,14333689,Notification has been scheduled.
+fk-2027-01-04-gatton-r5-n4-s3,5,4,Kemal,17.51,47.75,70,14333690,Notification has been scheduled.
+fk-2027-01-04-gatton-r1-n4-s2,1,4,Astropartical,3.56,13.75,48,14333691,Notification has been scheduled.
+fk-2027-01-04-gatton-r5-n6-s3,5,6,Mondello,4.75,17.15,32,14333692,Notification has been scheduled.
+fk-2027-01-04-gatton-r4-n2-s3,4,2,Laurels,4.95,17.85,31,14333694,Notification has been scheduled.
+fk-2027-01-04-gatton-r2-n1-s2,2,1,Ballistic Star,5.41,19.42,28,14333698,Notification has been scheduled.
+fk-2027-01-04-gatton-r2-n8-s2,2,8,His Lady Bay,5.53,19.81,28,14333702,Notification has been scheduled.
+fk-2027-01-04-gatton-r6-n4-s2,6,4,Mister Mighty,6.03,21.50,26,14333704,Notification has been scheduled.
+fk-2027-01-04-gatton-r3-n4-s2,3,4,Hello Mistress,6.27,15.01,25,14333706,Notification has been scheduled.
+fk-2027-01-04-gatton-r3-n8-s2,3,8,Naughty Nanna,6.78,15.01,24,14333710,Notification has been scheduled.
+fk-2027-01-04-gatton-r7-n7-s2,7,7,Mozzoni,6.90,24.46,23,14333716,Notification has been scheduled.
+fk-2027-01-04-gatton-r8-n2-s2,8,2,Bama Slama,7.15,25.31,22,14333722,Notification has been scheduled.
+fk-2027-01-04-gatton-r1-n8-s2,1,8,Lean Warrior,8.54,29.96,18,14333724,Notification has been scheduled.
+fk-2027-01-04-gatton-r6-n6-s2,6,6,Gas Brigade,9.19,32.12,18,14333725,Notification has been scheduled.
+fk-2027-01-04-gatton-r6-n2-s2,6,2,Simply Fun,9.83,34.23,16,14333726,Notification has been scheduled.
+fk-2027-01-04-gatton-r7-n2-s2,7,2,Copper Star,9.66,33.68,16,14333727,Notification has been scheduled.
+fk-2027-01-04-gatton-r9-n3-s2,9,3,Pewter Pearl,9.74,33.93,16,14333729,Notification has been scheduled.
+fk-2027-01-04-gatton-r9-n5-s2,9,5,Raygun Express,10.08,35.07,16,14333730,Notification has been scheduled.
+fk-2027-01-04-gatton-r4-n7-s2,4,7,Kiwi Raider,10.66,15.01,15,14333732,Notification has been scheduled.
+fk-2027-01-04-gatton-r8-n4-s2,8,4,Points For Effort,10.58,36.70,15,14333734,Notification has been scheduled.
+fk-2027-01-04-gatton-r4-n10-s2,4,10,Chat Mignon,11.40,39.45,14,14333737,Notification has been scheduled.
+fk-2027-01-04-gatton-r5-n6-s2,5,6,Mondello,4.00,17.15,14,14333738,Notification has been scheduled.
+fk-2027-01-04-gatton-r8-n9-s2,8,9,Trooper Sam,11.81,40.79,14,14333739,Notification has been scheduled.
+fk-2027-01-04-gatton-r4-n2-s2,4,2,Laurels,4.00,17.85,13,14333740,Notification has been scheduled.
+fk-2027-01-04-gatton-r1-n3-s2,1,3,Divinity Star,13.61,46.68,12,14333742,Notification has been scheduled.
+fk-2027-01-04-gatton-r5-n4-s2,5,4,Kemal,13.94,47.75,12,14333743,Notification has been scheduled.
+fk-2027-01-04-gatton-r9-n7-s2,9,7,Flying Scarlett,13.03,44.74,12,14333744,Notification has been scheduled.
+fk-2027-01-04-gatton-r2-n6-s2,2,6,Miss D'mez,14.61,49.93,11,14333745,Notification has been scheduled.
+fk-2027-01-04-gatton-r5-n2-s2,5,2,Maravich,16.02,54.50,10,14333746,Notification has been scheduled.
+fk-2027-01-04-gatton-r7-n12-s2,7,12,Peach Galantes,16.75,56.85,10,14333747,Notification has been scheduled.
+fk-2027-01-04-gatton-r1-n4-s3,1,4,Astropartical,4.00,13.75,9,14333748,Notification has been scheduled.
