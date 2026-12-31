@@ -104,7 +104,8 @@ rule counts in that state only, and a rule and its filtered copy count as one be
 | Mon 28 Dec 2026 | -1.72u (38 bets, 6 won) | -30.02u (20 bets, 2 won) | +3.26u (10 bets, 2 won) | -28.49u |
 | Tue 29 Dec 2026 | +13.05u (18 bets, 3 won) | +5.52u (6 bets, 0 won) | -1.00u (1 bets, 0 won) | +17.57u |
 | Wed 30 Dec 2026 | -14.60u (30 bets, 2 won) | -3.64u (11 bets, 1 won) | -11.08u (5 bets, 1 won) | -29.32u |
-| Since 21 Dec 2026 | +85.35u (376 bets, 47 won) | +35.60u (218 bets, 12 won) | -68.70u (111 bets, 15 won) | +52.25u |
+| Thu 31 Dec 2026 | -10.84u (43 bets, 1 won) | -30.80u (40 bets, 4 won) | +4.07u (9 bets, 2 won) | -37.57u |
+| Since 21 Dec 2026 | +74.51u (419 bets, 48 won) | +4.80u (258 bets, 16 won) | -64.63u (120 bets, 17 won) | +14.68u |
 
 CORRECTED Thu 31 Dec: from Wed 23 Dec the price files carried only TAB's first price (tab_open), which the tracker did not read, so every rule that needs
 the opening price (the firm and drift rules, and several of the states' own) had no bets on those days. The table is re-run with TAB's first price; before the
@@ -130,3 +131,7 @@ Tue 29 Dec: no lay was beaten by a winner in the other states. By state: NSW +5.
 
 Wed 30 Dec (after the fix): two lays were beaten by winners, Pinjarra R7 Showlas at $14.50 (the $12-$15 drifter, -13.50u) and Ipswich R3 Medals at $10.00
 (the $8-$12 lay in the three, and Queensland's own rule, -9.00u each). By state: NSW +3.14u, QLD -21.16u (races 1 to 3 only), WA -11.30u.
+
+Thu 31 Dec: five lays were beaten by winners, Gosford R3 Dashing Triple at $23 ($15-$40, -22.00u), Gosford R6 Dingle Grey at $14 (the $12-$15 drifter, -13.00u),
+Nowra R6 Renowned at $17 ($15-$40, -16.00u), Sunshine Coast R1 Little Bit Spicy at $9.08 (the $8-$12 lay in the three and Queensland's own, -8.08u each) and
+Sunshine Coast R7 Tenbury Wells at $15 ($15-$40, -14.00u). By state: NSW -41.24u, QLD -14.68u, SA +18.35u.

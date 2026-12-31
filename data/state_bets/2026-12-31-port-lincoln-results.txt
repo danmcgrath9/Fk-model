@@ -1,0 +1,105 @@
+## port-lincoln-20261231: 104 entries
+R1 Social Dancer            finish 1  SP 12  BSP 13.47
+R1 Social Storm             finish 2  SP 13  BSP 17.18
+R1 Crimson Waltz            finish 3  SP 19  BSP 20.0
+R1 Hammertime               finish 4  SP 2.8  BSP 3.59
+R1 Artful Flojo             finish 5  SP 101  BSP 150.0
+R1 Chappa                   finish 6  SP 91  BSP 152.38
+R1 Sauntering               finish 7  SP 21  BSP 28.97
+R1 Fear The Zou             finish 8  SP 3.6  BSP 4.98
+R1 Queen's Counsel          finish 9  SP 18  BSP 23.0
+R1 Here She Is              finish 10  SP 9  BSP 10.5
+R1 Velocity Rose            finish 11  SP 12  BSP 12.2
+R2 Artful Miss              finish 0  SP 41  BSP 80.0
+R2 Uncle Tedda              finish 0  SP 15  BSP 19.31
+R2 Silent Echo              finish 0  SP 61  BSP 133.03
+R2 Diamond Dawn             finish 0  SP 4.4  BSP 7.24
+R2 Defiant Caesour          finish 1  SP 26  BSP 33.33
+R2 Alabama Award            finish 2  SP 6  BSP 6.44
+R2 Toast For Becky          finish 3  SP 8  BSP 12.5
+R2 I Am Ole                 finish 4  SP 5.5  BSP 5.17
+R2 Vaulted                  finish 5  SP 3.2  BSP 3.94
+R2 Justa Voucher            finish 6  SP 16  BSP 23.28
+R2 Zen Rebel                finish 7  SP 81  BSP 194.58
+R2 Spreadsheets             finish 8  SP 151  BSP 417.79
+R3 I Need A Drink           finish 1  SP 2.7  BSP 2.96
+R3 Unisphere                finish 2  SP 41  BSP 80.0
+R3 My Mate Sonny            finish 3  SP 4.2  BSP 4.8
+R3 Jamrock                  finish 4  SP 9.5  BSP 12.5
+R3 I'm A Dexstar            finish 5  SP 5.5  BSP 7.0
+R3 Cleitus                  finish 6  SP 26  BSP 42.0
+R3 Everlasting Kiss         finish 7  SP 5.5  BSP 6.62
+R3 Ichibansan               finish 8  SP 15  BSP 20.0
+R3 It's A Solid Deel        finish 9  SP 71  BSP 152.27
+R3 My Mate Cobber           finish 10  SP 91  BSP 170.0
+R4 Over Yonder              finish 1  SP 2.7  BSP 2.99
+R4 Talent Scout             finish 2  SP 5.5  BSP 7.0
+R4 Utah                     finish 3  SP 3.5  BSP 3.63
+R4 Power Primo              finish 4  SP 31  BSP 71.17
+R4 The Last Dance           finish 5  SP 11  BSP 15.0
+R4 I'm A Hottie             finish 6  SP 10  BSP 16.0
+R4 Evening Bride            finish 7  SP 9.5  BSP 11.0
+R4 Sino Witness             finish 8  SP 41  BSP 82.67
+R4 Allouvre                 finish 9  SP 26  BSP 45.11
+R4 Maheno                   finish 10  SP 101  BSP 210.0
+R4 Oriedos                  finish 11  SP 81  BSP 190.0
+R5 Lumber Dream             finish 1  SP 1.9  BSP 1.87
+R5 Fortis In Armis          finish 2  SP 7  BSP 10.0
+R5 Largs Legacy             finish 3  SP 26  BSP 42.0
+R5 Noyers                   finish 4  SP 26  BSP 40.35
+R5 Kokoro                   finish 5  SP 18  BSP 23.27
+R5 Cut No Ice               finish 6  SP 26  BSP 44.16
+R5 Super Valentine          finish 7  SP 7  BSP 9.2
+R5 Burlington Gate          finish 8  SP 21  BSP 41.4
+R5 Cullen Skink             finish 9  SP 31  BSP 70.0
+R5 Georgiegina              finish 10  SP 7.5  BSP 9.8
+R5 Divine Fire              finish 11  SP 31  BSP 75.0
+R5 Retrospection            finish 12  SP 81  BSP 259.65
+R6 Ilovenews                finish 1  SP 6  BSP 8.59
+R6 Lapilli                  finish 2  SP 3.8  BSP 4.33
+R6 Agreeance                finish 3  SP 19  BSP 26.0
+R6 There Goes My Hero       finish 4  SP 18  BSP 22.03
+R6 Midnight Ruler           finish 5  SP 6.5  BSP 7.4
+R6 Initially                finish 6  SP 5  BSP 5.65
+R6 Sir Panama               finish 7  SP 8.5  BSP 10.0
+R6 Tiddy Widdy              finish 8  SP 15  BSP 21.0
+R6 Sea Roads                finish 9  SP 41  BSP 75.0
+R6 Uniquely Famous          finish 10  SP 9.5  BSP 13.41
+R6 Star Bling               finish 11  SP 61  BSP 132.11
+R6 Artful Tawny             finish 12  SP 51  BSP 70.24
+R7 Ze Birds'n'zebees        finish 1  SP 5  BSP 6.25
+R7 Equine Headline          finish 2  SP 5  BSP 7.4
+R7 Balistique               finish 3  SP 9  BSP 13.57
+R7 Utilitarian              finish 4  SP 61  BSP 108.41
+R7 Chesteray                finish 5  SP 5.5  BSP 6.6
+R7 Offa's Dyke              finish 6  SP 41  BSP 70.94
+R7 Lady Memphis             finish 7  SP 3.5  BSP 4.51
+R7 Never Surrender          finish 8  SP 26  BSP 44.0
+R7 Renegade Chief           finish 9  SP 21  BSP 34.0
+R7 Sports Choice            finish 10  SP 10  BSP 15.65
+R7 Cyclone Rupert           finish 11  SP 31  BSP 57.44
+R7 Kublai                   finish None  SP None  BSP None
+R8 Prescient                finish 1  SP 6.5  BSP 10.31
+R8 Game Over                finish 2  SP 11  BSP 17.0
+R8 The Hass                 finish 3  SP 9  BSP 10.0
+R8 The Guava                finish 4  SP 5  BSP 5.04
+R8 Gatsby Crown             finish 5  SP 3.8  BSP 4.19
+R8 Go Ask Alice             finish 6  SP 13  BSP 18.38
+R8 Broadway Lane            finish 7  SP 7  BSP 9.13
+R8 Lava Lad                 finish 8  SP 11  BSP 11.7
+R8 Grinzinger Gold          finish 9  SP 71  BSP 176.07
+R8 Following Sea            finish 10  SP 41  BSP 73.81
+R8 Zenacity                 finish 11  SP 18  BSP 25.0
+R8 Another Bride            finish 12  SP 31  BSP 50.1
+R9 Russian Bobshark         finish 1  SP 3  BSP 3.3
+R9 Shuttle Run              finish 2  SP 4  BSP 4.12
+R9 Lyra Star                finish 3  SP 26  BSP 32.0
+R9 Mood Killer              finish 4  SP 19  BSP 23.8
+R9 Honey Mars               finish 5  SP 20  BSP 36.0
+R9 Skating On By            finish 6  SP 8.5  BSP 12.41
+R9 Opportune Chance         finish 7  SP 31  BSP 80.0
+R9 Welcome Gypsy            finish 8  SP 4.8  BSP 7.06
+R9 Dashing Red Star         finish 9  SP 12  BSP 17.0
+R9 Written Gold             finish 10  SP 16  BSP 23.0
+R9 Tenterk                  finish 11  SP 101  BSP 290.0
+R9 Spiritual Gal            finish 12  SP 81  BSP 160.0

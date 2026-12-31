@@ -1,0 +1,76 @@
+## gosford-20261231: 75 entries
+R1 Broadway Affairs         finish 1  SP 4  BSP 4.37
+R1 Yuwin                    finish 2  SP 2.9  BSP 3.75
+R1 Mildrith                 finish 3  SP 8.5  BSP 11.57
+R1 Remember The Time        finish 4  SP 14  BSP 17.5
+R1 Cold Front               finish 5  SP 7  BSP 8.6
+R1 Danke Schoen             finish 6  SP 8  BSP 9.8
+R1 Yepstaa                  finish 7  SP 10  BSP 14.5
+R1 Perla Iberica            finish 8  SP 21  BSP 30.06
+R2 Zecchini                 finish 1  SP 8.5  BSP 11.0
+R2 Thinkshe's Ausbred       finish 2  SP 14  BSP 16.0
+R2 My Ju Ju                 finish 3  SP 6  BSP 8.0
+R2 Cafe Reine               finish 4  SP 11  BSP 17.5
+R2 Jeroboam                 finish 5  SP 4.4  BSP 5.8
+R2 Quick Dip                finish 6  SP 8  BSP 9.2
+R2 Heir Dancer              finish 7  SP 2.9  BSP 3.49
+R2 Handsome Teddy           finish 8  SP 20  BSP 32.0
+R2 Etiquette                finish 9  SP 51  BSP 120.0
+R3 Dashing Triple           finish 1  SP 14  BSP 23.0
+R3 Queen Of Saxons          finish 2  SP 26  BSP 46.64
+R3 Bronze Cavalla           finish 3  SP 3.7  BSP 3.94
+R3 Ole Olive                finish 4  SP 12  BSP 16.5
+R3 Master Of War            finish 5  SP 51  BSP 120.33
+R3 Royal Wootton            finish 6  SP 6.5  BSP 7.8
+R3 Voler                    finish 7  SP 51  BSP 68.68
+R3 Autafinna                finish 8  SP 15  BSP 28.0
+R3 Virtuoso                 finish 9  SP 3.3  BSP 3.43
+R3 Bureau                   finish 10  SP 12  BSP 13.48
+R3 Milele                   finish 11  SP 31  BSP 29.53
+R3 Aida                     finish 12  SP 15  BSP 23.0
+R3 Lady Winston             finish 13  SP 101  BSP 649.75
+R4 Secret Emperor           finish 1  SP 1.85  BSP 2.32
+R4 Seven Days               finish 2  SP 3.7  BSP 5.5
+R4 Showtime Shadow          finish 3  SP 4.4  BSP 4.5
+R4 The Pacific              finish 4  SP 31  BSP 73.89
+R4 Master Zous              finish 5  SP 71  BSP 143.44
+R4 Aurora Storm             finish 6  SP 91  BSP 250.19
+R4 Algorithmic              finish 7  SP 31  BSP 78.4
+R4 Frosty Bangers           finish 8  SP 101  BSP 420.0
+R4 Sandbi                   finish 9  SP 26  BSP 35.87
+R4 Firework                 finish 10  SP 101  BSP 639.61
+R4 Bobby                    finish 11  SP 91  BSP 360.0
+R4 Gaelic Gem               finish 12  SP 41  BSP 120.0
+R5 Kosuke                   finish 1  SP 21  BSP 40.0
+R5 Mediaro                  finish 2  SP 31  BSP 58.79
+R5 Aussie Nation            finish 3  SP 11  BSP 12.82
+R5 Humanity                 finish 4  SP 4.6  BSP 4.62
+R5 Roses Imminente          finish 5  SP 4.6  BSP 6.79
+R5 Admire Me                finish 6  SP 6  BSP 8.8
+R5 In Iso                   finish 7  SP 151  BSP 1000.0
+R5 Glastonbury Girl         finish 8  SP 4  BSP 4.19
+R5 Renoir                   finish 9  SP 41  BSP 99.51
+R5 Siccius                  finish 10  SP 12  BSP 18.47
+R5 Danish Fortune           finish 11  SP 11  BSP 14.4
+R6 Dingle Grey              finish 1  SP 10  BSP 14.0
+R6 Shoutaboutit             finish 2  SP 13  BSP 14.3
+R6 Adeleke                  finish 3  SP 4.2  BSP 4.6
+R6 Salma's Star             finish 4  SP 31  BSP 37.7
+R6 Hannah's Bridge          finish 5  SP 21  BSP 45.62
+R6 Cosmic Eagle             finish 6  SP 13  BSP 17.5
+R6 Lunaite                  finish 7  SP 3.8  BSP 3.55
+R6 Myalaby                  finish 8  SP 19  BSP 24.0
+R6 Divine Timing            finish 9  SP 14  BSP 22.34
+R6 Mane Character           finish 10  SP 19  BSP 22.38
+R6 Kiss Goodnight           finish 11  SP 5.5  BSP 7.6
+R6 Antilocapra              finish 12  SP 31  BSP 40.0
+R7 Noble Pride              finish 1  SP 1.55  BSP 1.6
+R7 Crimean General          finish 2  SP 3.6  BSP 5.4
+R7 Alfred                   finish 3  SP 101  BSP 553.73
+R7 Jonson                   finish 4  SP 26  BSP 36.61
+R7 Marchon                  finish 4  SP 11  BSP 13.5
+R7 Swag                     finish 6  SP 31  BSP 52.89
+R7 Senshi                   finish 7  SP 101  BSP 487.86
+R7 Bonfire Star             finish 8  SP 18  BSP 34.07
+R7 Tenderize                finish 9  SP 21  BSP 25.34
+R7 Mr Trackside             finish 10  SP 151  BSP 910.0
