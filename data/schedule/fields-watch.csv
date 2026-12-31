@@ -569,3 +569,4 @@ observed_utc,date,state,track,status,races,meeting_id
 2026-12-31T03:42:56+00:00,2026-12-31,NSW,Nowra,INTERIM_RESULTS,6,nowra-20261231
 2026-12-31T03:42:56+00:00,2026-12-31,SA,Port Lincoln,INTERIM_RESULTS,9,port-lincoln-20261231
 2026-12-31T03:58:06+00:00,2026-12-31,VIC,Warrnambool,INTERIM_RESULTS,8,warrnambool-20261231
+2026-12-31T04:13:16+00:00,2027-01-06,VIC,Sandown Hillside,WEIGHTS,8,sandown-hillside-20270106
