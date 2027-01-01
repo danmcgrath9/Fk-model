@@ -1,0 +1,13 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-03-lismore-r4-n13-s1,4,13,Voltessa,5.64,15.01,96,14338528,Notification has been scheduled.
+fk-2027-01-03-lismore-r4-n13-s3,4,13,Voltessa,10.07,15.01,122,14338531,Notification has been scheduled.
+fk-2027-01-03-lismore-r4-n13-s2,4,13,Voltessa,7.05,15.01,26,14338534,Notification has been scheduled.
+fk-2027-01-03-lismore-r6-n7-s1,6,7,Whispering Rogue,4.76,23.34,118,14338537,Notification has been scheduled.
+fk-2027-01-03-lismore-r6-n7-s3,6,7,Whispering Rogue,8.56,23.34,148,14338540,Notification has been scheduled.
+fk-2027-01-03-lismore-r6-n7-s2,6,7,Whispering Rogue,5.95,23.34,31,14338543,Notification has been scheduled.
+fk-2027-01-04-seymour-r3-n10-s1,3,10,Victorious Dream,5.18,25.32,106,14327630,Notification has been scheduled.
+fk-2027-01-04-seymour-r6-n2-s1,6,2,Hard Liner,6.18,15.01,86,14327635,Notification has been scheduled.
+fk-2027-01-04-seymour-r3-n10-s3,3,10,Victorious Dream,9.29,25.32,134,14327654,Notification has been scheduled.
+fk-2027-01-04-seymour-r6-n2-s3,6,2,Hard Liner,10.98,15.01,110,14327662,Notification has been scheduled.
+fk-2027-01-04-seymour-r3-n10-s2,3,10,Victorious Dream,6.47,25.32,29,14327680,Notification has been scheduled.
+fk-2027-01-04-seymour-r6-n2-s2,6,2,Hard Liner,7.72,15.01,24,14327686,Notification has been scheduled.
