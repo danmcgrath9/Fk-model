@@ -19,3 +19,7 @@ Betwatch often has no runners for a country meeting until its market opens, so t
 Every morning, and again at about 5pm, for each waiting meeting with no Betwatch rows: build a sheet with one line a horse from the
 `-betmatic-preopen.csv` files, commit and push it, then run `bash scripts/scratched_dry_run.sh SHEET`. It is a DRY RUN: it sends nothing and prints
 "SKIP ... not running (scratched)" for any horse BetMatic no longer lists. Cancel and re-price those as usual (before the open only).
+
+**CORRECTION, Sat 2 Jan, 10:20am: the dry run is NOT reliable.** At 10:00am it passed Vanara Princess (Hamilton R4, Tue 5 Jan), scratched at 10:08pm the night before:
+BetMatic's field still listed the horse. A "SKIP" from it is real; a clean result proves nothing. The live order on a scratched horse also costs time: the bot retried it from
+10:14:25 to 10:15:08, 43 seconds, while the next races were opening. A fresh Form King runner list is the other source (about 3 credits a race): needs the founder's OK.
