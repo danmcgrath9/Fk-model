@@ -1,0 +1,6 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-03-townsville-r2-n1-s1,2,1,Watch The Fort,4.41,19.76,168,14326418,Notification has been scheduled.
+fk-2027-01-03-townsville-r2-n4-s1,2,4,Top Pick,13.86,58.70,46,14326435,Notification has been scheduled.
+fk-2027-01-03-townsville-r2-n1-s3,2,1,Watch The Fort,7.25,19.76,196,14326441,Notification has been scheduled.
+fk-2027-01-03-townsville-r2-n1-s2,2,1,Watch The Fort,5.51,19.76,28,14326457,Notification has been scheduled.
+fk-2027-01-03-townsville-r2-n4-s2,2,4,Top Pick,17.32,58.70,9,14326478,Notification has been scheduled.

@@ -12,7 +12,7 @@
 2, Leuboom, 0, 0
 2, Volare, 0, 0
 2, Top Pick, 0, 0
-2, Dynamic Legend, 0, 0
+2, Dynamic Legend, SCR
 2, Watch The Fort, 0, 0
 2, Foxtrotting, 0, 0
 2, Power Cruise, 0, 0
