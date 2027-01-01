@@ -81,3 +81,5 @@ runners", or does it sit on the page it first loaded? Can it reload after 2 seco
 - **Seymour R1, R4 (Mon 4 Jan):** orders on two horses scratched on Friday (Mumbai Maharani, The Judge Ruled) were retried about 60 times each once the market opened ("The runner was scratched"). Ours to cancel first: Betwatch did not carry Seymour until it opened, so the scratching check could not see them.
 - **Lismore R6 correction:** Whispering Rogue was bet at $6 and not accepted; the price fell to $3.90.
 - **Terang R4, R5 (Sun 3 Jan), opened Sat 2 Jan:** Somebody Told Me reached the bot 9:57:05, first price $11 at 9:57:32 (opened $12, minimum $11.10). Sotomayor reached it 9:58:47, first price $5 at 9:58:57 (opened $5.50, minimum $5.27). World Action $12 at 9:58:57, bet 9:58:59, cut to $8 in those two seconds.
+- **Hamilton R2 (Tue 5 Jan), opened Sat 2 Jan:** My Uncle Did It reached the bot 10:12:27, bet 10:12:31, $6 cut to $5 the same second, on for $118 at $5 at 10:12:32.
+- **Alice Springs R1 (Sun 3 Jan), opened Sat 2 Jan:** Machine Man reached the bot 10:05:47, first price $7 at 10:06:15, on for $83 at 10:06:16 (Betwatch's first price was $5.50, 8 minutes late).

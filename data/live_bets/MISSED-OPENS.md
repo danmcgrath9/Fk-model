@@ -192,6 +192,7 @@ Mon 28 Dec, 10:01am: Hustle In Heels taken by hand, $192 at $8.50, TAB. Every mi
 | Sun 3 Jan | Terang | 5 | Sotomayor (9) | $5.50 at about 9:58am Sat | $5.27 | $103 | $0 | $103 | bot's first price $5 at 9:58:57, 10 seconds after the order reached it | told him at 10:05am |
 | Sun 3 Jan | Terang | 5 | World Action (12) | $12 (bot's first price, 9:58:57am Sat) | $10.45 | $48 | $0 | $48 | bet 9:58:59, TAB had cut it to $8 | told him at 10:05am |
 | Mon 4 Jan | Seymour | 6 | Hard Liner (2) | $7 at about 9:44am Sat | $6.18 | $86 | $86 by hand at $6.50 (Sat 9:54am) | $0 | fired 9:44:04; $5.50 by the time the bot read it | back to $6.50, he took it |
+| Tue 5 Jan | Hamilton | 2 | My Uncle Did It (3) | $6 at about 10:12am Sat | $4.73 | $149 | $118 at $5 | $31 | second step needed about $5.90; TAB had cut it to $5 as the bot bet, 4 seconds after the order reached it | told him at 10:17am |
 
 ### Thu 31 Dec settled (Fri 1 Jan)
 
