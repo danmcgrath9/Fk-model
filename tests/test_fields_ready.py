@@ -76,3 +76,10 @@ def test_priced_without_tips_is_not_ready():
     f = F.field([run(i, i) for i in range(1, 6)])
     end, looks, _, _ = waited([{"1": {**f, "tips": False}}, {"1": {**f, "tips": True}}], [(0, 0)])
     assert (end, looks) == ("ready", 2)
+
+
+def test_race_types_the_model_reads_cannot_read_or_finds_empty():
+    races = [{"raceId": i} for i in (1, 2, 3, 4)]
+    runs = {1: [{"raceType": "Grade 5"}], 2: [{"raceType": "Special Event"}], 3: [{"raceType": None}], 4: [{}, {"raceType": "Maiden Heat"}]}
+    assert F.class_read(races, runs) == (2, 1, 1, ["Special Event"])
+    assert F.class_read([], {}) == (0, 0, 0, [])
