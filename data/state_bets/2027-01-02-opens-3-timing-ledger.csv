@@ -1,0 +1,128 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-03-lismore-r7-n12-s1,7,12,Testimony,3.56,15.01,140,14326349,Notification has been scheduled.
+fk-2027-01-03-lismore-r2-n2-s1,2,2,Hopeful Cause,3.73,19.52,132,14326350,Notification has been scheduled.
+fk-2027-01-03-lismore-r2-n1-s1,2,1,China Sea,4.36,21.51,130,14326351,Notification has been scheduled.
+fk-2027-01-03-lismore-r1-n3-s1,1,3,Sailhant,4.52,22.22,125,14326352,Notification has been scheduled.
+fk-2027-01-03-lismore-r5-n3-s1,5,3,Latin Lights,5.63,27.42,96,14326356,Notification has been scheduled.
+fk-2027-01-03-lismore-r5-n6-s1,5,6,Tomoyuki,5.95,28.87,90,14326357,Notification has been scheduled.
+fk-2027-01-03-lismore-r1-n1-s1,1,1,Le Starcell,6.74,32.54,78,14326361,Notification has been scheduled.
+fk-2027-01-03-lismore-r1-n2-s1,1,2,Limbazi,7.90,37.82,66,14326363,Notification has been scheduled.
+fk-2027-01-03-lismore-r2-n4-s1,2,4,Righteous Legend,8.35,39.85,62,14326364,Notification has been scheduled.
+fk-2027-01-03-lismore-r5-n1-s1,5,1,Master Artist,8.60,41.00,60,14326365,Notification has been scheduled.
+fk-2027-01-03-lismore-r7-n3-s1,7,3,Farnished,10.97,51.69,46,14326370,Notification has been scheduled.
+fk-2027-01-03-lismore-r7-n2-s1,7,2,City Gold Field,11.21,15.01,44,14326371,Notification has been scheduled.
+fk-2027-01-03-lismore-r7-n12-s4,7,12,Testimony,6.86,15.01,196,14326374,Notification has been scheduled.
+fk-2027-01-03-lismore-r2-n2-s4,2,2,Hopeful Cause,7.16,19.52,185,14326375,Notification has been scheduled.
+fk-2027-01-03-lismore-r2-n1-s3,2,1,China Sea,7.89,21.51,164,14326376,Notification has been scheduled.
+fk-2027-01-03-lismore-r1-n3-s3,1,3,Sailhant,8.15,22.22,158,14326377,Notification has been scheduled.
+fk-2027-01-03-lismore-r5-n3-s3,5,3,Latin Lights,10.06,27.42,122,14326381,Notification has been scheduled.
+fk-2027-01-03-lismore-r5-n6-s3,5,6,Tomoyuki,10.59,28.87,115,14326382,Notification has been scheduled.
+fk-2027-01-03-lismore-r1-n1-s3,1,1,Le Starcell,11.94,32.54,100,14326386,Notification has been scheduled.
+fk-2027-01-03-lismore-r1-n2-s3,1,2,Limbazi,13.87,37.82,84,14326388,Notification has been scheduled.
+fk-2027-01-03-lismore-r2-n4-s3,2,4,Righteous Legend,14.62,39.85,79,14326389,Notification has been scheduled.
+fk-2027-01-03-lismore-r5-n1-s3,5,1,Master Artist,15.04,41.00,76,14326390,Notification has been scheduled.
+fk-2027-01-03-lismore-r7-n12-s3,7,12,Testimony,4.70,15.01,40,14326392,Notification has been scheduled.
+fk-2027-01-03-lismore-r2-n2-s3,2,2,Hopeful Cause,4.92,19.52,38,14326393,Notification has been scheduled.
+fk-2027-01-03-lismore-r2-n1-s2,2,1,China Sea,5.45,21.51,34,14326394,Notification has been scheduled.
+fk-2027-01-03-lismore-r1-n3-s2,1,3,Sailhant,5.65,22.22,32,14326395,Notification has been scheduled.
+fk-2027-01-03-lismore-r5-n3-s2,5,3,Latin Lights,7.04,27.42,26,14326399,Notification has been scheduled.
+fk-2027-01-03-lismore-r5-n6-s2,5,6,Tomoyuki,7.44,28.87,25,14326400,Notification has been scheduled.
+fk-2027-01-03-lismore-r1-n1-s2,1,1,Le Starcell,8.43,32.54,22,14326402,Notification has been scheduled.
+fk-2027-01-03-lismore-r1-n2-s2,1,2,Limbazi,9.88,37.82,18,14326406,Notification has been scheduled.
+fk-2027-01-03-lismore-r2-n4-s2,2,4,Righteous Legend,10.44,39.85,18,14326407,Notification has been scheduled.
+fk-2027-01-03-lismore-r5-n1-s2,5,1,Master Artist,10.75,41.00,17,14326408,Notification has been scheduled.
+fk-2027-01-03-lismore-r7-n12-s2,7,12,Testimony,4.00,15.01,16,14326411,Notification has been scheduled.
+fk-2027-01-03-lismore-r2-n2-s2,2,2,Hopeful Cause,4.00,19.52,15,14326412,Notification has been scheduled.
+fk-2027-01-03-lismore-r7-n3-s2,7,3,Farnished,13.71,51.69,14,14326413,Notification has been scheduled.
+fk-2027-01-03-lismore-r3-n7-s1,3,7,Vengeful Lass,4.29,21.17,132,14338519,Notification has been scheduled.
+fk-2027-01-03-lismore-r3-n12-s1,3,12,Sovereign Style,6.62,31.99,80,14338520,Notification has been scheduled.
+fk-2027-01-03-lismore-r3-n2-s1,3,2,Harmonious Stride,20.94,95.59,23,14338521,Notification has been scheduled.
+fk-2027-01-03-lismore-r3-n7-s3,3,7,Vengeful Lass,7.77,21.17,168,14338522,Notification has been scheduled.
+fk-2027-01-03-lismore-r3-n12-s3,3,12,Sovereign Style,11.73,31.99,101,14338523,Notification has been scheduled.
+fk-2027-01-03-lismore-r3-n7-s2,3,7,Vengeful Lass,5.36,21.17,35,14338524,Notification has been scheduled.
+fk-2027-01-03-lismore-r3-n12-s2,3,12,Sovereign Style,8.28,31.99,22,14338525,Notification has been scheduled.
+fk-2027-01-03-lismore-r3-n2-s2,3,2,Harmonious Stride,26.18,95.59,7,14338526,Notification has been scheduled.
+fk-2027-01-03-lismore-r4-n10-s1,4,10,Astropartical,3.77,19.72,130,14338527,Notification has been scheduled.
+fk-2027-01-03-lismore-r4-n13-s1,4,13,Voltessa,5.64,15.01,96,14338528,Notification has been scheduled.
+fk-2027-01-03-lismore-r4-n14-s1,4,14,If She Dares,8.29,15.01,62,14338529,Notification has been scheduled.
+fk-2027-01-03-lismore-r4-n10-s4,4,10,Astropartical,7.24,19.72,182,14338530,Notification has been scheduled.
+fk-2027-01-03-lismore-r4-n13-s3,4,13,Voltessa,10.07,15.01,122,14338531,Notification has been scheduled.
+fk-2027-01-03-lismore-r4-n14-s3,4,14,If She Dares,14.52,15.01,80,14338532,Notification has been scheduled.
+fk-2027-01-03-lismore-r4-n10-s3,4,10,Astropartical,4.97,19.72,38,14338533,Notification has been scheduled.
+fk-2027-01-03-lismore-r4-n13-s2,4,13,Voltessa,7.05,15.01,26,14338534,Notification has been scheduled.
+fk-2027-01-03-lismore-r4-n14-s2,4,14,If She Dares,10.36,15.01,18,14338535,Notification has been scheduled.
+fk-2027-01-03-lismore-r4-n10-s2,4,10,Astropartical,4.00,19.72,15,14338536,Notification has been scheduled.
+fk-2027-01-03-lismore-r6-n7-s1,6,7,Whispering Rogue,4.76,23.34,118,14338537,Notification has been scheduled.
+fk-2027-01-03-lismore-r6-n8-s1,6,8,Hot Wings,5.02,24.59,110,14338538,Notification has been scheduled.
+fk-2027-01-03-lismore-r6-n3-s1,6,3,Kalumburu,9.03,42.98,56,14338539,Notification has been scheduled.
+fk-2027-01-03-lismore-r6-n7-s3,6,7,Whispering Rogue,8.56,23.34,148,14338540,Notification has been scheduled.
+fk-2027-01-03-lismore-r6-n8-s3,6,8,Hot Wings,9.02,24.59,139,14338541,Notification has been scheduled.
+fk-2027-01-03-lismore-r6-n3-s3,6,3,Kalumburu,15.76,42.98,72,14338542,Notification has been scheduled.
+fk-2027-01-03-lismore-r6-n7-s2,6,7,Whispering Rogue,5.95,23.34,31,14338543,Notification has been scheduled.
+fk-2027-01-03-lismore-r6-n8-s2,6,8,Hot Wings,6.27,24.59,30,14338544,Notification has been scheduled.
+fk-2027-01-03-lismore-r6-n3-s2,6,3,Kalumburu,11.29,42.98,16,14338545,Notification has been scheduled.
+fk-2027-01-04-seymour-r4-n7-s1,4,7,Joking,2.39,12.80,243,14327627,Notification has been scheduled.
+fk-2027-01-04-seymour-r2-n9-s1,2,9,Vaguely Discreet,3.23,15.01,160,14327628,Notification has been scheduled.
+fk-2027-01-04-seymour-r1-n7-s1,1,7,Mumbai Maharani,4.91,24.08,112,14327629,Notification has been scheduled.
+fk-2027-01-04-seymour-r3-n10-s1,3,10,Victorious Dream,5.18,25.32,106,14327630,Notification has been scheduled.
+fk-2027-01-04-seymour-r7-n2-s1,7,2,Stottydoesn'tknow,5.18,15.01,106,14327631,Notification has been scheduled.
+fk-2027-01-04-seymour-r6-n9-s1,6,9,Just Jenni,5.33,15.01,102,14327632,Notification has been scheduled.
+fk-2027-01-04-seymour-r1-n8-s1,1,8,Scentrique,5.41,26.41,100,14327633,Notification has been scheduled.
+fk-2027-01-04-seymour-r5-n1-s1,5,1,Arabian Prince,5.86,28.46,92,14327634,Notification has been scheduled.
+fk-2027-01-04-seymour-r6-n2-s1,6,2,Hard Liner,6.18,15.01,86,14327635,Notification has been scheduled.
+fk-2027-01-04-seymour-r3-n1-s1,3,1,Forceofone,6.35,30.72,84,14327636,Notification has been scheduled.
+fk-2027-01-04-seymour-r6-n3-s1,6,3,Mr Independent,6.76,32.59,78,14327637,Notification has been scheduled.
+fk-2027-01-04-seymour-r3-n8-s1,3,8,Lord Elrond,7.15,15.01,73,14327638,Notification has been scheduled.
+fk-2027-01-04-seymour-r1-n3-s1,1,3,Hammer Head,8.64,41.20,59,14327639,Notification has been scheduled.
+fk-2027-01-04-seymour-r8-n3-s1,8,3,Deliberate Ploy,8.79,41.86,58,14327640,Notification has been scheduled.
+fk-2027-01-04-seymour-r7-n6-s1,7,6,Deadly Force,8.86,42.17,57,14327642,Notification has been scheduled.
+fk-2027-01-04-seymour-r2-n5-s1,2,5,Magna Peak,9.81,46.48,52,14327643,Notification has been scheduled.
+fk-2027-01-04-seymour-r7-n8-s1,7,8,Amber Smile,9.74,46.18,52,14327644,Notification has been scheduled.
+fk-2027-01-04-seymour-r8-n2-s1,8,2,Eton Affair,10.26,48.53,49,14327645,Notification has been scheduled.
+fk-2027-01-04-seymour-r8-n7-s1,8,7,Impending War,10.83,51.06,46,14327646,Notification has been scheduled.
+fk-2027-01-04-seymour-r5-n11-s1,5,11,Bon Fete,12.41,58.15,40,14327647,Notification has been scheduled.
+fk-2027-01-04-seymour-r5-n6-s1,5,6,Montesquieu,13.82,64.38,36,14327648,Notification has been scheduled.
+fk-2027-01-04-seymour-r2-n8-s1,2,8,Setfortakeoff,16.96,78.25,28,14327649,Notification has been scheduled.
+fk-2027-01-04-seymour-r4-n4-s1,4,4,The Judge Ruled,32.23,144.11,14,14327650,Notification has been scheduled.
+fk-2027-01-04-seymour-r2-n9-s4,2,9,Vaguely Discreet,6.25,15.01,221,14327651,Notification has been scheduled.
+fk-2027-01-04-seymour-r4-n7-s4,4,7,Joking,4.70,12.80,174,14327652,Notification has been scheduled.
+fk-2027-01-04-seymour-r1-n7-s3,1,7,Mumbai Maharani,8.83,24.08,142,14327653,Notification has been scheduled.
+fk-2027-01-04-seymour-r3-n10-s3,3,10,Victorious Dream,9.29,25.32,134,14327654,Notification has been scheduled.
+fk-2027-01-04-seymour-r7-n2-s3,7,2,Stottydoesn'tknow,9.29,15.01,134,14327655,Notification has been scheduled.
+fk-2027-01-04-seymour-r6-n9-s3,6,9,Just Jenni,9.54,15.01,130,14327656,Notification has been scheduled.
+fk-2027-01-04-seymour-r1-n8-s3,1,8,Scentrique,9.69,26.41,127,14327657,Notification has been scheduled.
+fk-2027-01-04-seymour-r5-n1-s3,5,1,Arabian Prince,10.44,28.46,117,14327659,Notification has been scheduled.
+fk-2027-01-04-seymour-r6-n2-s3,6,2,Hard Liner,10.98,15.01,110,14327662,Notification has been scheduled.
+fk-2027-01-04-seymour-r3-n1-s3,3,1,Forceofone,11.27,30.72,106,14327664,Notification has been scheduled.
+fk-2027-01-04-seymour-r6-n3-s3,6,3,Mr Independent,11.96,32.59,100,14327665,Notification has been scheduled.
+fk-2027-01-04-seymour-r3-n8-s3,3,8,Lord Elrond,12.62,15.01,94,14327666,Notification has been scheduled.
+fk-2027-01-04-seymour-r1-n3-s3,1,3,Hammer Head,15.11,41.20,76,14327668,Notification has been scheduled.
+fk-2027-01-04-seymour-r7-n6-s3,7,6,Deadly Force,15.47,42.17,74,14327670,Notification has been scheduled.
+fk-2027-01-04-seymour-r8-n3-s3,8,3,Deliberate Ploy,15.35,41.86,74,14327672,Notification has been scheduled.
+fk-2027-01-04-seymour-r4-n7-s2,4,7,Joking,2.99,12.80,68,14327674,Notification has been scheduled.
+fk-2027-01-04-seymour-r7-n8-s3,7,8,Amber Smile,16.94,46.18,67,14327675,Notification has been scheduled.
+fk-2027-01-04-seymour-r2-n5-s3,2,5,Magna Peak,17.05,46.48,66,14327676,Notification has been scheduled.
+fk-2027-01-04-seymour-r2-n9-s3,2,9,Vaguely Discreet,4.26,15.01,44,14327678,Notification has been scheduled.
+fk-2027-01-04-seymour-r1-n7-s2,1,7,Mumbai Maharani,6.14,24.08,30,14327679,Notification has been scheduled.
+fk-2027-01-04-seymour-r3-n10-s2,3,10,Victorious Dream,6.47,25.32,29,14327680,Notification has been scheduled.
+fk-2027-01-04-seymour-r1-n8-s2,1,8,Scentrique,6.76,26.41,28,14327682,Notification has been scheduled.
+fk-2027-01-04-seymour-r6-n9-s2,6,9,Just Jenni,6.66,15.01,28,14327683,Notification has been scheduled.
+fk-2027-01-04-seymour-r7-n2-s2,7,2,Stottydoesn'tknow,6.47,15.01,28,14327684,Notification has been scheduled.
+fk-2027-01-04-seymour-r5-n1-s2,5,1,Arabian Prince,7.33,28.46,25,14327685,Notification has been scheduled.
+fk-2027-01-04-seymour-r6-n2-s2,6,2,Hard Liner,7.72,15.01,24,14327686,Notification has been scheduled.
+fk-2027-01-04-seymour-r3-n1-s2,3,1,Forceofone,7.94,30.72,23,14327687,Notification has been scheduled.
+fk-2027-01-04-seymour-r6-n3-s2,6,3,Mr Independent,8.45,32.59,22,14327688,Notification has been scheduled.
+fk-2027-01-04-seymour-r3-n8-s2,3,8,Lord Elrond,8.94,15.01,20,14327689,Notification has been scheduled.
+fk-2027-01-04-seymour-r2-n9-s2,2,9,Vaguely Discreet,4.00,15.01,18,14327690,Notification has been scheduled.
+fk-2027-01-04-seymour-r1-n3-s2,1,3,Hammer Head,10.80,41.20,17,14327691,Notification has been scheduled.
+fk-2027-01-04-seymour-r7-n6-s2,7,6,Deadly Force,11.07,42.17,16,14327693,Notification has been scheduled.
+fk-2027-01-04-seymour-r8-n3-s2,8,3,Deliberate Ploy,10.99,41.86,16,14327694,Notification has been scheduled.
+fk-2027-01-04-seymour-r2-n5-s2,2,5,Magna Peak,12.26,46.48,15,14327695,Notification has been scheduled.
+fk-2027-01-04-seymour-r7-n8-s2,7,8,Amber Smile,12.18,46.18,15,14327696,Notification has been scheduled.
+fk-2027-01-04-seymour-r4-n7-s3,4,7,Joking,4.00,12.80,14,14327697,Notification has been scheduled.
+fk-2027-01-04-seymour-r8-n2-s2,8,2,Eton Affair,12.82,48.53,14,14327698,Notification has been scheduled.
+fk-2027-01-04-seymour-r8-n7-s2,8,7,Impending War,13.54,51.06,14,14327699,Notification has been scheduled.
+fk-2027-01-04-seymour-r5-n11-s2,5,11,Bon Fete,15.51,58.15,12,14327702,Notification has been scheduled.
+fk-2027-01-04-seymour-r5-n6-s2,5,6,Montesquieu,17.27,64.38,10,14327708,Notification has been scheduled.
+fk-2027-01-04-seymour-r2-n8-s2,2,8,Setfortakeoff,21.20,78.25,8,14327712,Notification has been scheduled.
+fk-2027-01-04-seymour-r4-n4-s2,4,4,The Judge Ruled,40.29,144.11,4,14327718,Notification has been scheduled.
