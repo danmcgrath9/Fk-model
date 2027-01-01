@@ -594,3 +594,5 @@ observed_utc,date,state,track,status,races,meeting_id
 2027-01-01T04:28:09+00:00,2027-01-01,NSW,Canterbury,INTERIM_RESULTS,8,canterbury-20270101
 2027-01-01T06:14:11+00:00,2027-01-01,VIC,Hanging Rock,RESULTED,7,hanging-rock-20270101
 2027-01-01T06:56:13+00:00,2027-01-01,NSW,Port Macquarie,RESULTED,6,port-macquarie-20270101
+2027-01-01T07:11:23+00:00,2027-01-01,VIC,Burrumbeet,RESULTED,8,burrumbeet-20270101
+2027-01-01T07:11:23+00:00,2027-01-01,VIC,Mornington,RESULTED,8,mornington-20270101
