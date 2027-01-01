@@ -1,0 +1,11 @@
+## 2027-01-06 Devonport Synthetic (devonport-synthetic-20270106) {"status": "FINAL_FIELDS", "going": "Synthetic"}
+- R1 {"status": "FINAL_FIELDS", "going": "Synthetic"} odds [] results 0
+- R2 {"status": "FINAL_FIELDS", "going": "Synthetic"} odds [] results 0
+- R3 {"status": "FINAL_FIELDS", "going": "Synthetic"} odds [] results 0
+- R4 {"status": "FINAL_FIELDS", "going": "Synthetic"} odds [] results 0
+- R5 {"status": "FINAL_FIELDS", "going": "Synthetic"} odds [] results 0
+- R6 {"status": "FINAL_FIELDS", "going": "Synthetic"} odds [] results 0
+- R7 {"status": "FINAL_FIELDS", "going": "Synthetic"} odds [] results 0
+- R8 {"status": "FINAL_FIELDS", "going": "Synthetic"} odds [] results 0
+- R9 {"status": "FINAL_FIELDS", "going": "Synthetic"} odds [] results 0
+- R10 {"status": "FINAL_FIELDS", "going": "Synthetic"} odds [] results 0
