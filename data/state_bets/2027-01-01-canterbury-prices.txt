@@ -1,111 +1,111 @@
 # Canterbury (NSW) Fri 1 Jan, Dead, final fields; NSW's own model; PAPER ONLY
-1, Triple Seven, 0, 0
-1, Dartanu, 0, 0
-1, Gatineau, 0, 0
-1, Evicus, 0, 0
-1, Like An Eagle, 0, 0
-1, Situationship, 0, 0
-1, Mailman, 0, 0
-1, Mens Rea, 0, 0
-1, Coal Smoke, 0, 0
-1, Nevada Falls, 0, 0
-1, Pray For Dreams, 0, 0
-1, Yeasayer, 0, 0
-2, Cafe Reine, 0, 0
-2, Paddleboard, 0, 0
-2, Flash Legend, 0, 0
-2, Heir Dancer, 0, 0
-2, Lockheed, 0, 0
-2, Golden Goddess, 0, 0
-2, Hardanger, 0, 0
-2, Sail The Seas, 0, 0
-2, Jungle Green, 0, 0
-2, O'so Profound, 0, 0
-2, Fiery Legend, 0, 0
-2, La Folle, 0, 0
-2, Gaillardia, 0, 0
-2, Warrimoo, 0, 0
-3, Autafinna, 0, 0
-3, Mission Strike, 0, 0
-3, Lindos, 0, 0
+1, Triple Seven, 0, 0, tab_open 101
+1, Dartanu, 0, 0, tab_open 19
+1, Gatineau, 0, 0, tab_open 2.9
+1, Evicus, 0, 0, tab_open 26
+1, Like An Eagle, 0, 0, tab_open 4.6
+1, Situationship, 0, 0, tab_open 19
+1, Mailman, 0, 0, tab_open 5
+1, Mens Rea, 0, 0, tab_open 8
+1, Coal Smoke, 0, 0, tab_open 101
+1, Nevada Falls, 0, 0, tab_open 11
+1, Pray For Dreams, 0, 0, tab_open 34
+1, Yeasayer, 0, 0, tab_open 8
+2, Cafe Reine, 0, 0, tab_open 19
+2, Paddleboard, 0, 0, tab_open 8
+2, Flash Legend, 0, 0, tab_open 11
+2, Heir Dancer, 0, 0, tab_open 19
+2, Lockheed, 0, 0, tab_open 6
+2, Golden Goddess, 0, 0, tab_open 23
+2, Hardanger, 0, 0, tab_open 2.8
+2, Sail The Seas, 0, 0, tab_open 26
+2, Jungle Green, 0, 0, tab_open 11
+2, O'so Profound, 0, 0, tab_open 11
+2, Fiery Legend, 0, 0, tab_open 15
+2, La Folle, 0, 0, tab_open 101
+2, Gaillardia, 0, 0, tab_open 19
+2, Warrimoo, 0, 0, tab_open 15
+3, Autafinna, 0, 0, tab_open 23
+3, Mission Strike, 0, 0, tab_open 23
+3, Lindos, 0, 0, tab_open 23
 3, Amazake, SCR
-3, Michonne's Katana, 0, 0
-3, Shocair, 0, 0
-3, Segreto, 0, 0
-3, Wardeel, 0, 0
-3, Aurora Boom, 0, 0
-3, Moon Lander, 0, 0
-3, All Over Harry, 0, 0
-3, Bureau, 0, 0
+3, Michonne's Katana, 0, 0, tab_open 7
+3, Shocair, 0, 0, tab_open 9.5
+3, Segreto, 0, 0, tab_open 41
+3, Wardeel, 0, 0, tab_open 23
+3, Aurora Boom, 0, 0, tab_open 9.5
+3, Moon Lander, 0, 0, tab_open 41
+3, All Over Harry, 0, 0, tab_open 7
+3, Bureau, 0, 0, tab_open 23
 3, Opulent Legacy, SCR
 3, Sainthood, SCR
 3, Savallino, SCR
-3, Snitzel A'la Rouge, 0, 0
+3, Snitzel A'la Rouge, 0, 0, tab_open 13
 3, Autumn Spark, SCR
-3, Cadmean, 0, 0
-3, Royal Wootton, 0, 0
-4, Bondi Blossom, 0, 0
-4, Saloon Passage, 0, 0
-4, Dynast King, 0, 0
-4, Pompatus, 0, 0
-4, Lipstick, 0, 0
-4, Movie Night, 0, 0
-4, Merini, 0, 0
-4, Eleven X, 0, 0
-4, Heatstroke, 0, 0
-4, Saltwater, 0, 0
-4, Hitch, 0, 0
-5, King Kikau, 0, 0
-5, Pentagon, 0, 0
-5, Okami Star, 0, 0
-5, Moana Gold, 0, 0
-5, Shadashi, 0, 0
-5, Bearings, 0, 0
-5, Pleasure Artist, 0, 0
-5, Glastonbury Girl, 0, 0
-5, Lunaman, 0, 0
-5, Flying Arabesque, 0, 0
-5, Verry Stella, 0, 0
-5, Stunning Future, 0, 0
-5, Kosei Top, 0, 0
-5, Mr Bohemian, 0, 0
+3, Cadmean, 0, 0, tab_open 4
+3, Royal Wootton, 0, 0, tab_open 5
+4, Bondi Blossom, 0, 0, tab_open 15
+4, Saloon Passage, 0, 0, tab_open 26
+4, Dynast King, 0, 0, tab_open 15
+4, Pompatus, 0, 0, tab_open 8
+4, Lipstick, 0, 0, tab_open 6
+4, Movie Night, 0, 0, tab_open 11
+4, Merini, 0, 0, tab_open 15
+4, Eleven X, 0, 0, tab_open 15
+4, Heatstroke, 0, 0, tab_open 8
+4, Saltwater, 0, 0, tab_open 4.4
+4, Hitch, 0, 0, tab_open 4.4
+5, King Kikau, 0, 0, tab_open 26
+5, Pentagon, 0, 0, tab_open 26
+5, Okami Star, 0, 0, tab_open 19
+5, Moana Gold, 0, 0, tab_open 19
+5, Shadashi, 0, 0, tab_open 51
+5, Bearings, 0, 0, tab_open 8
+5, Pleasure Artist, 0, 0, tab_open 8
+5, Glastonbury Girl, 0, 0, tab_open 7
+5, Lunaman, 0, 0, tab_open 4.4
+5, Flying Arabesque, 0, 0, tab_open 19
+5, Verry Stella, 0, 0, tab_open 19
+5, Stunning Future, 0, 0, tab_open 5
+5, Kosei Top, 0, 0, tab_open 13
+5, Mr Bohemian, 0, 0, tab_open 15
 6, Young Mister Grace, 0, 0
-6, At Her Mercy, 0, 0
-6, Composed, 0, 0
-6, Precious Girl, 0, 0
-6, Le Smoke, 0, 0
+6, At Her Mercy, 0, 0, tab_open 8.5
+6, Composed, 0, 0, tab_open 7.5
+6, Precious Girl, 0, 0, tab_open 51
+6, Le Smoke, 0, 0, tab_open 34
 6, Alice Alice, 0, 0
-6, Gilette, 0, 0
-6, You're The Choice, 0, 0
+6, Gilette, 0, 0, tab_open 34
+6, You're The Choice, 0, 0, tab_open 5.5
 6, Ocean Empress, SCR
-6, Noble Pride, 0, 0
+6, Noble Pride, 0, 0, tab_open 3.9
 6, On Her Merits, SCR
-6, Giddy Girl, 0, 0
-6, Dark Matter, 0, 0
-6, Artemex, 0, 0
-6, Buccaneering, 0, 0
-6, Red Lips, 0, 0
-7, Who But Roo, 0, 0
-7, Cool Jakey, 0, 0
-7, New Forest, 0, 0
-7, King Of Roseau, 0, 0
-7, Big Red Tequila, 0, 0
-7, Althoff, 0, 0
-7, Catch The Glory, 0, 0
-7, Tuned, 0, 0
-7, Benevac, 0, 0
-7, Nepo Baby, 0, 0
-8, Do Ya Punk, 0, 0
-8, Fine Vintage, 0, 0
-8, O'ziggy, 0, 0
-8, Hellova Nature, 0, 0
-8, Frontex, 0, 0
-8, Lunaite, 0, 0
-8, Oakfield Neptune, 0, 0
-8, Ahellbenda, 0, 0
-8, Spiv, 0, 0
-8, Super Nui, 0, 0
-8, Shelstein, 0, 0
-8, Pretty Powerful, 0, 0
-8, Yes Siree, 0, 0
-8, Inspired Star, 0, 0
+6, Giddy Girl, 0, 0, tab_open 26
+6, Dark Matter, 0, 0, tab_open 4.4
+6, Artemex, 0, 0, tab_open 10
+6, Buccaneering, 0, 0, tab_open 18
+6, Red Lips, 0, 0, tab_open 34
+7, Who But Roo, 0, 0, tab_open 81
+7, Cool Jakey, 0, 0, tab_open 10
+7, New Forest, 0, 0, tab_open 81
+7, King Of Roseau, 0, 0, tab_open 6.5
+7, Big Red Tequila, 0, 0, tab_open 10
+7, Althoff, 0, 0, tab_open 10
+7, Catch The Glory, 0, 0, tab_open 18
+7, Tuned, 0, 0, tab_open 4.2
+7, Benevac, 0, 0, tab_open 2.6
+7, Nepo Baby, 0, 0, tab_open 7.5
+8, Do Ya Punk, 0, 0, tab_open 101
+8, Fine Vintage, 0, 0, tab_open 26
+8, O'ziggy, 0, 0, tab_open 23
+8, Hellova Nature, 0, 0, tab_open 17
+8, Frontex, 0, 0, tab_open 10
+8, Lunaite, 0, 0, tab_open 7.5
+8, Oakfield Neptune, 0, 0, tab_open 7.5
+8, Ahellbenda, 0, 0, tab_open 10
+8, Spiv, 0, 0, tab_open 19
+8, Super Nui, 0, 0, tab_open 6.5
+8, Shelstein, 0, 0, tab_open 7.5
+8, Pretty Powerful, 0, 0, tab_open 10
+8, Yes Siree, 0, 0, tab_open 19
+8, Inspired Star, 0, 0, tab_open 4.8

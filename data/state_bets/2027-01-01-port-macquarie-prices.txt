@@ -1,72 +1,72 @@
 # Port Macquarie (NSW) Fri 1 Jan, Slow, final fields; NSW's own model; PAPER ONLY
-1, Macc, 0, 0
-1, Cherry Dream, 0, 0
-1, Winterwinds, 0, 0
-1, Just A Sister, 0, 0
-1, Busy Bee, 0, 0
-1, Oakfield Kansas, 0, 0
-1, Peroxide, 0, 0
-1, Prince Of Poetry, 0, 0
-1, Fierce Star, 0, 0
-1, Terrawatt, 0, 0
-2, Cassini, 0, 0
-2, Miss Exceptional, 0, 0
-2, Linda Jane, 0, 0
-2, Escalera Al Cielo, 0, 0
-2, Songbird Yessiree, 0, 0
-2, Final Gift, 0, 0
+1, Macc, 0, 0, tab_open 11
+1, Cherry Dream, 0, 0, tab_open 13
+1, Winterwinds, 0, 0, tab_open 18
+1, Just A Sister, 0, 0, tab_open 6
+1, Busy Bee, 0, 0, tab_open 4.4
+1, Oakfield Kansas, 0, 0, tab_open 5.5
+1, Peroxide, 0, 0, tab_open 34
+1, Prince Of Poetry, 0, 0, tab_open 41
+1, Fierce Star, 0, 0, tab_open 10
+1, Terrawatt, 0, 0, tab_open 2.6
+2, Cassini, 0, 0, tab_open 21
+2, Miss Exceptional, 0, 0, tab_open 11
+2, Linda Jane, 0, 0, tab_open 6.5
+2, Escalera Al Cielo, 0, 0, tab_open 19
+2, Songbird Yessiree, 0, 0, tab_open 18
+2, Final Gift, 0, 0, tab_open 101
 2, La Seeker, SCR
 2, Womensworld, SCR
-2, Simple Pleasures, 0, 0
-2, Sparrow, 0, 0
-2, Probing, 0, 0
-3, Buffett, 0, 0
-3, Einstein's Theory, 0, 0
-3, Prince Of Wants, 0, 0
-3, Mission Strike, 0, 0
-3, Dundee Tales, 0, 0
-3, Saturn Rising, 0, 0
+2, Simple Pleasures, 0, 0, tab_open 4.6
+2, Sparrow, 0, 0, tab_open 2.3
+2, Probing, 0, 0, tab_open 5
+3, Buffett, 0, 0, tab_open 26
+3, Einstein's Theory, 0, 0, tab_open 23
+3, Prince Of Wants, 0, 0, tab_open 5.5
+3, Mission Strike, 0, 0, tab_open 1.8
+3, Dundee Tales, 0, 0, tab_open 23
+3, Saturn Rising, 0, 0, tab_open 5.5
 3, Oakfield Kansas, SCR
-3, Bobbiwaa, 0, 0
-3, Eldarous, 0, 0
-3, Ghayoor, 0, 0
-3, Tibetan Power, 0, 0
-4, Strobing, 0, 0
+3, Bobbiwaa, 0, 0, tab_open 5.5
+3, Eldarous, 0, 0, tab_open 51
+3, Ghayoor, 0, 0, tab_open 14
+3, Tibetan Power, 0, 0, tab_open 34
+4, Strobing, 0, 0, tab_open 9.5
 4, Final Chapter, 0, 0
-4, Bianco Nero, 0, 0
-4, Farraige, 0, 0
+4, Bianco Nero, 0, 0, tab_open 5.5
+4, Farraige, 0, 0, tab_open 17
 4, Snitzenegger, SCR
-4, Killimicat, 0, 0
-4, Disgruntled, 0, 0
+4, Killimicat, 0, 0, tab_open 34
+4, Disgruntled, 0, 0, tab_open 7
 4, Elphaba, SCR
-4, Devilish Sun, 0, 0
-4, Highwire Girl, 0, 0
-4, Son Sillage, 0, 0
-4, Sweet Enchantress, 0, 0
-5, Flycatcher, 0, 0
+4, Devilish Sun, 0, 0, tab_open 7
+4, Highwire Girl, 0, 0, tab_open 3.3
+4, Son Sillage, 0, 0, tab_open 3.6
+4, Sweet Enchantress, 0, 0, tab_open 13
+5, Flycatcher, 0, 0, tab_open 16
 5, Dartbrook, SCR
 5, Legsliketwiggy, SCR
-5, Aye Aye Skipper, 0, 0
+5, Aye Aye Skipper, 0, 0, tab_open 4.4
 5, Gold Melody, SCR
-5, Executive Decision, 0, 0
+5, Executive Decision, 0, 0, tab_open 19
 5, Evil Lover, SCR
-5, Rainbow Lass, 0, 0
-5, King Soleil, 0, 0
-5, Aerofoil, 0, 0
-5, Narukami, 0, 0
+5, Rainbow Lass, 0, 0, tab_open 6.5
+5, King Soleil, 0, 0, tab_open 19
+5, Aerofoil, 0, 0, tab_open 6
+5, Narukami, 0, 0, tab_open 8.5
 5, Stratton, SCR
-5, Fashion Spree, 0, 0
-5, Cook My Goose, 0, 0
-5, The Crusher, 0, 0
-6, Telegraph, 0, 0
+5, Fashion Spree, 0, 0, tab_open 13
+5, Cook My Goose, 0, 0, tab_open 5
+5, The Crusher, 0, 0, tab_open 4.6
+6, Telegraph, 0, 0, tab_open 15
 6, Seeni, SCR
-6, Blue Dane, 0, 0
-6, Fancy Shoulder, 0, 0
-6, Under Twenty Two, 0, 0
-6, Egotistic, 0, 0
+6, Blue Dane, 0, 0, tab_open 5.5
+6, Fancy Shoulder, 0, 0, tab_open 2
+6, Under Twenty Two, 0, 0, tab_open 11
+6, Egotistic, 0, 0, tab_open 6.5
 6, Executive Decision, SCR
-6, Evil Lover, 0, 0
-6, Star Prediction, 0, 0
-6, Savvyrocker, 0, 0
-6, Stormfield, 0, 0
-6, Thunder Lights, 0, 0
+6, Evil Lover, 0, 0, tab_open 16
+6, Star Prediction, 0, 0, tab_open 11
+6, Savvyrocker, 0, 0, tab_open 11
+6, Stormfield, 0, 0, tab_open 14
+6, Thunder Lights, 0, 0, tab_open 23

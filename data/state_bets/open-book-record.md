@@ -47,6 +47,13 @@ reported. Totals only; no per-runner market data is kept here.
 | Thu 31 Dec 2026 | SA | Port Lincoln | 4 | 1 | 11.03u | +4.54u | 3 of 4 |
 | Thu 31 Dec 2026 | QLD | Sunshine Coast | 0 | 0 | 0.00u | 0.00u | |
 | **Thu 31 Dec 2026** | **All other states** | | **9** | **1** | **17.72u** | **-2.15u (-$108)** | **6 of 9** |
+| Fri 1 Jan 2027 | NSW | Canterbury | 3 | 2 | 11.75u | +50.52u | 2 of 3 |
+| Fri 1 Jan 2027 | NSW | Inverell | 1 | 0 | 1.39u | -1.39u | 1 of 1 |
+| Fri 1 Jan 2027 | NSW | Port Macquarie | 2 | 1 | 4.07u | +7.98u | 2 of 2 |
+| Fri 1 Jan 2027 | TAS | Longford | 1 | 1 | 5.60u | +56.00u | 1 of 1 |
+| Fri 1 Jan 2027 | SA | Murray Bridge | 0 | 0 | 0.00u | 0.00u | |
+| Fri 1 Jan 2027 | QLD | Gatton (TAB never opened a real market, all nine races closed) | 0 | 0 | 0.00u | 0.00u | |
+| **Fri 1 Jan 2027** | **All other states** | | **7** | **4** | **22.81u** | **+113.11u (+$5,656)** | **6 of 7** |
 
 Wed 23 Dec notes: two opening bets were scratched and are void (Canterbury R2, Ipswich R5). The Canterbury R2 winner's
 payout is before the deduction for that scratching. BetMatic placed nothing on these meetings (they opened before the
@@ -89,6 +96,12 @@ Thu 31 Dec notes: the opening price is the one the bot saw where it differs from
 Void, scratched: La Pelago (Nowra R2), Baciami (Sunshine Coast R3), Everain (Flemington R3). Since 23 Dec the other states are 67 bets, 17 won, 152.47u staked,
 +170.37u (+$8,519). With Victoria (Warrnambool: 5 bets, 1 won, 9.87u, +3.55u after TAB's 4% off Balgownie Miss; Flemington: 2 bets, 0 won, 3.63u, -3.63u) the
 country was 16 bets, 2 won, 31.22u staked, -2.22u (-$111).
+
+Fri 1 Jan notes: Aurora Boom (Canterbury R3) is after TAB's 8% and Stunning Future (Canterbury R5) after TAB's 35%, both read from BetMatic. Bobbiwaa (Port
+Macquarie R3, a $1.80 chance and Prince Of Wants came out after the open) and The Pirate Queen (Longford R5, a $7 chance came out) are before any deduction: no
+bet of ours was on, so TAB's figure is not known, and Bobbiwaa's would be large. Void, scratched: Prince Of Wants, Can't Be Reel (Mornington R6). Since 23 Dec the
+other states are 74 bets, 21 won, 175.28u staked, +283.48u (+$14,174). With Victoria (Mornington: 1 bet, 0 won, 2.03u, -2.03u; Burrumbeet: 3 bets, 0 won, 5.75u,
+-5.75u; Hanging Rock: 5 bets, 2 won, 15.51u, +6.43u) the country was 16 bets, 6 won, 46.10u staked, +111.76u (+$5,588).
 
 ## Betfair rules (paper, at Betfair SP), other states, day by day
 

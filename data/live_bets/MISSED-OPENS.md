@@ -197,3 +197,12 @@ Royal Memory $103 and Gatsby Crown $111 lost; Toorak Blaze was SCRATCHED, so voi
 
 Paper log of bets that appeared after a scratching in an open race (nothing sent): Balgownie Miss WON at $3.60 ($151, +$393 before deductions; already our bet at the
 open); Crickwood $50, Snowy $67, Elusive Domina $130 and Techna $44 lost. Net about +$102 on $442 in total, or -$291 on the four that were new horses.
+
+### Fri 1 Jan settled (Sat 2 Jan)
+
+Six of what we missed won: The Pirate Queen $280 at $11 (+$2,800), the other $139 on Aurora Boom at $9.50 (+$1,076 after 8%), Bobbiwaa $110 at $5.50 (+$495), Trinity's
+D'oro $84 at $6.50 (+$462), Yakapna $156 at $3.50 (+$390) and the other $50 on Stunning Future at $5 (+$113 after 35%). Lost: Commandeur $372, Regal Surge $151,
+Cashemcowboy $116, Montoya Mak $94, Aerofoil $94, Zamborghini $70, Amphactor $47, Cracked It $42. Net on what we missed: about +$4,350 on $1,805, with no deduction
+taken off The Pirate Queen or Bobbiwaa (both races had scratchings after the open, Bobbiwaa's a $1.80 chance, so the true figure is lower).
+
+Paper log of bets that appeared after a scratching in an open race (nothing sent): 15 bets, none won, $1,506 staked, -$1,506.

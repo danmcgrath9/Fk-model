@@ -1,133 +1,133 @@
 # Gatton (QLD) Fri 1 Jan, Dead, final fields; QLD's own model; PAPER ONLY
 1, Heartfelt Award, 0, 0
 1, Lucky Crimson, SCR
-1, Divinity Star, 0, 0
-1, Miss Firestar, 0, 0
-1, Chayse 'n' Ralph, 0, 0
-1, Astropartical, 0, 0
-1, Queen Victorious, 0, 0
-1, Good Time Fella, 0, 0
-1, Lean Warrior, 0, 0
-1, Polyester Girl, 0, 0
-1, Trusty Felina, 0, 0
-1, Redpro, 0, 0
-1, Art Vega, 0, 0
+1, Divinity Star, 0, 0, tab_open 1.01
+1, Miss Firestar, 0, 0, tab_open 1.01
+1, Chayse 'n' Ralph, 0, 0, tab_open 1.01
+1, Astropartical, 0, 0, tab_open 1.01
+1, Queen Victorious, 0, 0, tab_open 1.01
+1, Good Time Fella, 0, 0, tab_open 1.01
+1, Lean Warrior, 0, 0, tab_open 1.01
+1, Polyester Girl, 0, 0, tab_open 1.01
+1, Trusty Felina, 0, 0, tab_open 1.01
+1, Redpro, 0, 0, tab_open 1.01
+1, Art Vega, 0, 0, tab_open 1.01
 2, Proud Miss, SCR
-2, Miss D'mez, 0, 0
-2, Cheekosway, 0, 0
-2, His Lady Bay, 0, 0
-2, Our Jandy, 0, 0
-2, Koban, 0, 0
-2, Godt Played, 0, 0
-2, Ballistic Star, 0, 0
-2, Shibui, 0, 0
-2, Legas Spirit, 0, 0
-2, Super Swazey, 0, 0
-2, Beluga Barbie, 0, 0
-2, Cause She's Worthy, 0, 0
+2, Miss D'mez, 0, 0, tab_open 1.01
+2, Cheekosway, 0, 0, tab_open 1.01
+2, His Lady Bay, 0, 0, tab_open 1.01
+2, Our Jandy, 0, 0, tab_open 1.01
+2, Koban, 0, 0, tab_open 1.01
+2, Godt Played, 0, 0, tab_open 1.01
+2, Ballistic Star, 0, 0, tab_open 1.01
+2, Shibui, 0, 0, tab_open 1.01
+2, Legas Spirit, 0, 0, tab_open 1.01
+2, Super Swazey, 0, 0, tab_open 1.01
+2, Beluga Barbie, 0, 0, tab_open 1.01
+2, Cause She's Worthy, 0, 0, tab_open 1.01
 3, Bellah's Hope, SCR
 3, Excess Capital, SCR
 3, Egyptian Goddess, SCR
-3, Proffer, 0, 0
-3, Westies And Eskies, 0, 0
-3, Hello Mistress, 0, 0
-3, Lovely Gem, 0, 0
-3, Concluded, 0, 0
-3, Party Trick, 0, 0
+3, Proffer, 0, 0, tab_open 1.01
+3, Westies And Eskies, 0, 0, tab_open 1.01
+3, Hello Mistress, 0, 0, tab_open 1.01
+3, Lovely Gem, 0, 0, tab_open 1.01
+3, Concluded, 0, 0, tab_open 1.01
+3, Party Trick, 0, 0, tab_open 1.01
 3, Jasmintina, SCR
-3, Averykinkygirl, 0, 0
+3, Averykinkygirl, 0, 0, tab_open 1.01
 3, Divine Blessing, SCR
-3, Gritbuster, 0, 0
-3, Lara Beach, 0, 0
-3, Naughty Nanna, 0, 0
+3, Gritbuster, 0, 0, tab_open 1.01
+3, Lara Beach, 0, 0, tab_open 1.01
+3, Naughty Nanna, 0, 0, tab_open 1.01
 4, Shelly's Ace, SCR
 4, Oochie Magucchee, SCR
-4, Rocky Blonde, 0, 0
+4, Rocky Blonde, 0, 0, tab_open 1.01
 4, Panigale, SCR
-4, Synergize, 0, 0
+4, Synergize, 0, 0, tab_open 1.01
 4, Betterindanude, 0, 0
-4, Just Plain Nuts, 0, 0
-4, Sweet Hesitation, 0, 0
-4, Kiwi Raider, 0, 0
+4, Just Plain Nuts, 0, 0, tab_open 1.01
+4, Sweet Hesitation, 0, 0, tab_open 1.01
+4, Kiwi Raider, 0, 0, tab_open 1.01
 4, Switch The Stars, 0, 0
 4, Aeternum, SCR
-4, Laurels, 0, 0
+4, Laurels, 0, 0, tab_open 1.01
 4, Watchman, 0, 0
-4, Chat Mignon, 0, 0
+4, Chat Mignon, 0, 0, tab_open 1.01
 5, Chance With Wolves, SCR
-5, Maravich, 0, 0
-5, Great Aspirations, 0, 0
+5, Maravich, 0, 0, tab_open 1.01
+5, Great Aspirations, 0, 0, tab_open 1.01
 5, Ancient Mission, SCR
-5, Lord Danilo, 0, 0
-5, Fast Blue, 0, 0
-5, Happy Wins, 0, 0
-5, Mondello, 0, 0
-5, Harley Charlie, 0, 0
-5, Kemal, 0, 0
-5, Flirting With Fire, 0, 0
-5, Bambino Di Vino, 0, 0
+5, Lord Danilo, 0, 0, tab_open 1.01
+5, Fast Blue, 0, 0, tab_open 1.01
+5, Happy Wins, 0, 0, tab_open 1.01
+5, Mondello, 0, 0, tab_open 1.01
+5, Harley Charlie, 0, 0, tab_open 1.01
+5, Kemal, 0, 0, tab_open 1.01
+5, Flirting With Fire, 0, 0, tab_open 1.01
+5, Bambino Di Vino, 0, 0, tab_open 1.01
 5, Oakfield Montana, SCR
-5, Strike Me Pink, 0, 0
-5, Always Delivers, 0, 0
+5, Strike Me Pink, 0, 0, tab_open 1.01
+5, Always Delivers, 0, 0, tab_open 1.01
 6, Buddy's Tale, SCR
 6, Roigard, SCR
-6, Don't Stop Me Now, 0, 0
-6, Something Forjo, 0, 0
-6, Spirit Of Nurai, 0, 0
+6, Don't Stop Me Now, 0, 0, tab_open 1.01
+6, Something Forjo, 0, 0, tab_open 1.01
+6, Spirit Of Nurai, 0, 0, tab_open 1.01
 6, Planned Encounter, SCR
-6, Gas Brigade, 0, 0
-6, I Drove All Night, 0, 0
-6, Key Component, 0, 0
-6, Simply Fun, 0, 0
+6, Gas Brigade, 0, 0, tab_open 1.01
+6, I Drove All Night, 0, 0, tab_open 1.01
+6, Key Component, 0, 0, tab_open 1.01
+6, Simply Fun, 0, 0, tab_open 1.01
 6, Painted Wings, 0, 0
-6, Lettie's Lot, 0, 0
-6, Mister Mighty, 0, 0
-6, Rainbow Glitter, 0, 0
-6, Mahmoa, 0, 0
-7, Sian, 0, 0
+6, Lettie's Lot, 0, 0, tab_open 1.01
+6, Mister Mighty, 0, 0, tab_open 1.01
+6, Rainbow Glitter, 0, 0, tab_open 1.01
+6, Mahmoa, 0, 0, tab_open 1.01
+7, Sian, 0, 0, tab_open 1.01
 7, Termite, SCR
-7, Gold Merchant, 0, 0
+7, Gold Merchant, 0, 0, tab_open 1.01
 7, Daunting Instinct, SCR
-7, Peach Galantes, 0, 0
-7, Twilight Steps, 0, 0
-7, Flying Celica, 0, 0
+7, Peach Galantes, 0, 0, tab_open 1.01
+7, Twilight Steps, 0, 0, tab_open 1.01
+7, Flying Celica, 0, 0, tab_open 1.01
 7, Imarealamerican, SCR
-7, Chayse 'n' Penny, 0, 0
-7, Slugworth, 0, 0
-7, Handsome Triumph, 0, 0
-7, Mozzoni, 0, 0
-7, Copper Star, 0, 0
-7, Flying Phoenix, 0, 0
-7, Do What I Say, 0, 0
+7, Chayse 'n' Penny, 0, 0, tab_open 1.01
+7, Slugworth, 0, 0, tab_open 1.01
+7, Handsome Triumph, 0, 0, tab_open 1.01
+7, Mozzoni, 0, 0, tab_open 1.01
+7, Copper Star, 0, 0, tab_open 1.01
+7, Flying Phoenix, 0, 0, tab_open 1.01
+7, Do What I Say, 0, 0, tab_open 1.01
 8, Copper Sunset, 0, 0
 8, Ken'ker, SCR
-8, Jessup, 0, 0
+8, Jessup, 0, 0, tab_open 1.01
 8, Costa Catori, SCR
-8, Bad Forest, 0, 0
-8, Lucky Man, 0, 0
-8, Lope By Night, 0, 0
-8, Perfect Good Star, 0, 0
+8, Bad Forest, 0, 0, tab_open 1.01
+8, Lucky Man, 0, 0, tab_open 1.01
+8, Lope By Night, 0, 0, tab_open 1.01
+8, Perfect Good Star, 0, 0, tab_open 1.01
 8, Pride Of Lanka, SCR
-8, Bama Slama, 0, 0
-8, Points For Effort, 0, 0
-8, Save The Roses, 0, 0
-8, Talleyrand, 0, 0
+8, Bama Slama, 0, 0, tab_open 1.01
+8, Points For Effort, 0, 0, tab_open 1.01
+8, Save The Roses, 0, 0, tab_open 1.01
+8, Talleyrand, 0, 0, tab_open 1.01
 8, Problematical, 0, 0
-8, Trooper Sam, 0, 0
-9, Eye Wanted, 0, 0
-9, Miss Zermatt, 0, 0
+8, Trooper Sam, 0, 0, tab_open 1.01
+9, Eye Wanted, 0, 0, tab_open 1.01
+9, Miss Zermatt, 0, 0, tab_open 1.01
 9, Human Touch, SCR
-9, Riva D'amor, 0, 0
+9, Riva D'amor, 0, 0, tab_open 1.01
 9, Dashing Hope, SCR
-9, Revitup Charlie, 0, 0
+9, Revitup Charlie, 0, 0, tab_open 1.01
 9, Point Be, SCR
 9, Decorative, SCR
 9, Madame Fiocca, 0, 0
 9, In Great Spirit, SCR
-9, Hannabana, 0, 0
-9, Pewter Pearl, 0, 0
-9, Torque Too Easy, 0, 0
-9, Raygun Express, 0, 0
-9, Tuesday, 0, 0
+9, Hannabana, 0, 0, tab_open 1.01
+9, Pewter Pearl, 0, 0, tab_open 1.01
+9, Torque Too Easy, 0, 0, tab_open 1.01
+9, Raygun Express, 0, 0, tab_open 1.01
+9, Tuesday, 0, 0, tab_open 1.01
 9, Burum Beau, 0, 0
-9, Flying Scarlett, 0, 0
+9, Flying Scarlett, 0, 0, tab_open 1.01

@@ -1899,3 +1899,10 @@ the time, not where the bet was placed: never use it for this.
   Balgownie Miss $26, +$123.76 after 4%; Maisy -$64; Gunfighter Road -$52; The Pacific -$24); hand bets: Call Me Charlie -$77.50, Haiiro -$134.
 - Refunds, $97: Everain $45 and La Pelago $52, both scratched, "Voided" on BetMatic.
 - 21 Oct to Thu 31 Dec: 81 bets, 23 won, $8,646.35 staked, +$8,137.46, ROI +94%. TAB: 69 bets, 17 won, $6,578.50 staked, +$4,608.13 (Courvet not in that line).
+
+## Friday 1 Jan settled (Sat 2 Jan, 5:20am)
+
+- Real money: 4 bets, 2 won, $498.00 staked, $1,336.56 back, **+$838.56**. BetMatic's own figures for the three it placed that ran (Aurora Boom $138,
+  +$761.76 after 8%; Stunning Future $160, +$276.80 after 35%; All Over Harry -$99); hand bet: Viasain -$101.
+- Refund, $96: Can't Be Reel, scratched, "Voided" on BetMatic.
+- 21 Oct to Fri 1 Jan: 85 bets, 25 won, $9,144.35 staked, +$8,976.02, ROI +98%. TAB: 73 bets, 19 won, $7,076.50 staked, +$5,446.69 (Courvet not in that line).

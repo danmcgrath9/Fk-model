@@ -1,98 +1,98 @@
 # Hanging Rock Fri 1 Jan, official going (RAIN UNKNOWN: every weather source failed), final fields; no market yet; PROVISIONAL: 16 runners without a rider; NEW VENUE, SENT (the model has 13 races at this venue, 0 since the 3 Jun holdout)
-1, Saraya, 0, 0
-1, Gemofsixteencarats, 0, 0
+1, Saraya, 0, 0, tab_open 34
+1, Gemofsixteencarats, 0, 0, tab_open 61
 1, Juno's Song, SCR
 1, Swift Rosette, SCR
-1, Smart King, 0, 0
+1, Smart King, 0, 0, tab_open 15
 1, Nano Bubbles, 0, 0
-1, Chasing Atlantis, 0, 0
-1, Enough Bucks, 0, 0
+1, Chasing Atlantis, 0, 0, tab_open 4.2
+1, Enough Bucks, 0, 0, tab_open 4.4
 1, It's A Task, SCR
-1, Mysterious Master, 0, 0
-1, Commandeur, 0, 0
+1, Mysterious Master, 0, 0, tab_open 2.2
+1, Commandeur, 0, 0, tab_open 8.5
 1, Thunder Dragon, SCR
-1, Nic The Treasure, 0, 0
-1, Unique Smokey, 0, 0
-2, Slomo, 0, 0
-2, Cold Train, 0, 0
-2, Shades Of Sheriff, 0, 0
+1, Nic The Treasure, 0, 0, tab_open 9.5
+1, Unique Smokey, 0, 0, tab_open 15
+2, Slomo, 0, 0, tab_open 15
+2, Cold Train, 0, 0, tab_open 15
+2, Shades Of Sheriff, 0, 0, tab_open 6
 2, Highland Storm, SCR
 2, Wizardess, SCR
-2, Jezebel Jenni, 0, 0
-2, Chicky Wa Wa, 0, 0
-2, Just Stay, 0, 0
+2, Jezebel Jenni, 0, 0, tab_open 5.5
+2, Chicky Wa Wa, 0, 0, tab_open 3
+2, Just Stay, 0, 0, tab_open 26
 2, Cirque, SCR
-2, Yakapna, 0, 0
-2, Norfolk Victory, 0, 0
-2, Russian Monarch, 0, 0
-2, Evening Tycoon, 0, 0
-3, Bannerton, 0, 0
-3, Knuckle, 0, 0
-3, Geegees Hisword, 0, 0
-3, Lyttelton, 0, 0
-3, Grunnettan, 0, 0
+2, Yakapna, 0, 0, tab_open 3.5
+2, Norfolk Victory, 0, 0, tab_open 26
+2, Russian Monarch, 0, 0, tab_open 41
+2, Evening Tycoon, 0, 0, tab_open 6
+3, Bannerton, 0, 0, tab_open 9
+3, Knuckle, 0, 0, tab_open 16
+3, Geegees Hisword, 0, 0, tab_open 5
+3, Lyttelton, 0, 0, tab_open 15
+3, Grunnettan, 0, 0, tab_open 6
 3, The Cast Off, SCR
-3, Sacred Ingot, 0, 0
+3, Sacred Ingot, 0, 0, tab_open 5.5
 3, Tarshin, SCR
 3, Strummer, SCR
 3, Idling Behind, SCR
-3, All Torque, 0, 0
-3, Runway Ruler, 0, 0
-3, African Grey, 0, 0
-3, Slippery Thinker, 0, 0
+3, All Torque, 0, 0, tab_open 9.5
+3, Runway Ruler, 0, 0, tab_open 6.5
+3, African Grey, 0, 0, tab_open 4
+3, Slippery Thinker, 0, 0, tab_open 19
 4, The Kings Gospel, SCR
-4, Amphactor, 0, 0
+4, Amphactor, 0, 0, tab_open 11
 4, Bellakai, SCR
-4, Trinity's D'oro, 0, 0
-4, King Alla, 0, 0
+4, Trinity's D'oro, 0, 0, tab_open 6.5
+4, King Alla, 0, 0, tab_open 2.3
 4, Mickidamuzz, SCR
-4, Eight Under, 0, 0
-4, Mash And Gravy, 0, 0
+4, Eight Under, 0, 0, tab_open 7
+4, Mash And Gravy, 0, 0, tab_open 10
 4, Brassi Road, SCR
-4, Darken, 0, 0
-4, Without Fail, 0, 0
+4, Darken, 0, 0, tab_open 6.5
+4, Without Fail, 0, 0, tab_open 11
 4, Good Lordy Me, 0, 0
-4, Burning Sensation, 0, 0
-4, The Comanche, 0, 0
+4, Burning Sensation, 0, 0, tab_open 19
+4, The Comanche, 0, 0, tab_open 9.5
 5, Maputo, SCR
-5, Larryoctane, 0, 0
-5, Ring The Sheriff, 0, 0
+5, Larryoctane, 0, 0, tab_open 5.5
+5, Ring The Sheriff, 0, 0, tab_open 21
 5, Shintaro Samurai, SCR
-5, Late Harvest, 0, 0
-5, Eminent Ella, 0, 0
+5, Late Harvest, 0, 0, tab_open 4
+5, Eminent Ella, 0, 0, tab_open 12
 5, Tulchan, SCR
-5, Murgasty, 0, 0
-5, Riozino, 0, 0
+5, Murgasty, 0, 0, tab_open 19
+5, Riozino, 0, 0, tab_open 5
 5, Sasterion, SCR
 5, Iron Legacy, SCR
-5, King Kauffo, 0, 0
-5, Creusa, 0, 0
-5, Julep, 0, 0
-6, Tarakash, 0, 0
-6, Alternate, 0, 0
-6, Elle Mcfearsome, 0, 0
-6, San Marco, 0, 0
-6, Swycho, 0, 0
-6, I'mfallinforyou, 0, 0
+5, King Kauffo, 0, 0, tab_open 10
+5, Creusa, 0, 0, tab_open 5.5
+5, Julep, 0, 0, tab_open 4.6
+6, Tarakash, 0, 0, tab_open 4.6
+6, Alternate, 0, 0, tab_open 7
+6, Elle Mcfearsome, 0, 0, tab_open 15
+6, San Marco, 0, 0, tab_open 4.8
+6, Swycho, 0, 0, tab_open 9
+6, I'mfallinforyou, 0, 0, tab_open 1.01
 6, Clinger, SCR
 6, Gold Gladiator, SCR
-6, Black Frost, 0, 0
-6, Two Stroke Baby, 0, 0
+6, Black Frost, 0, 0, tab_open 9.5
+6, Two Stroke Baby, 0, 0, tab_open 9.5
 6, Bertrand, SCR
 6, Ashen Knight, SCR
-6, Invisible Caravan, 0, 0
-6, Cashemcowboy, 0, 0
+6, Invisible Caravan, 0, 0, tab_open 11
+6, Cashemcowboy, 0, 0, tab_open 5
 7, Bangholme, SCR
-7, The Swooper, 0, 0
+7, The Swooper, 0, 0, tab_open 4
 7, Cumboogle, SCR
-7, White Bear, 0, 0
+7, White Bear, 0, 0, tab_open 34
 7, Shadow Black, SCR
-7, Icy Pole, 0, 0
-7, Close To Midnight, 0, 0
-7, Tesoro Mio, 0, 0
-7, Snapshot, 0, 0
-7, The Birthday Party, 0, 0
+7, Icy Pole, 0, 0, tab_open 10
+7, Close To Midnight, 0, 0, tab_open 5
+7, Tesoro Mio, 0, 0, tab_open 21
+7, Snapshot, 0, 0, tab_open 3.6
+7, The Birthday Party, 0, 0, tab_open 10
 7, Lake Gillear, SCR
-7, Hegely, 0, 0
-7, Longreach Drover, 0, 0
-7, Neotropical, 0, 0
+7, Hegely, 0, 0, tab_open 14
+7, Longreach Drover, 0, 0, tab_open 21
+7, Neotropical, 0, 0, tab_open 4.4

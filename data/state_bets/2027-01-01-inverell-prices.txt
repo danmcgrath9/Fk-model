@@ -1,101 +1,101 @@
 # Inverell (NSW) Fri 1 Jan, Dead, final fields; NSW's own model; PAPER ONLY
-1, Nodefence, 0, 0
-1, All Over It, 0, 0
-1, Fratianno, 0, 0
-1, Concordia's Grace, 0, 0
-1, Side Quest, 0, 0
-1, Una Gentle, 0, 0
-1, Spellecast, 0, 0
-1, Miss Andreas, 0, 0
-1, Acqua Romane, 0, 0
-1, Astra Via, 0, 0
-1, Malay Peninsula, 0, 0
-1, Tiger Tiers, 0, 0
-2, Whittaker, 0, 0
-2, Flats, 0, 0
-2, Uno Fred, 0, 0
-2, Ilana The First, 0, 0
-2, Souls Companion, 0, 0
+1, Nodefence, 0, 0, tab_open 101
+1, All Over It, 0, 0, tab_open 51
+1, Fratianno, 0, 0, tab_open 8
+1, Concordia's Grace, 0, 0, tab_open 101
+1, Side Quest, 0, 0, tab_open 6
+1, Una Gentle, 0, 0, tab_open 15
+1, Spellecast, 0, 0, tab_open 21
+1, Miss Andreas, 0, 0, tab_open 6
+1, Acqua Romane, 0, 0, tab_open 8
+1, Astra Via, 0, 0, tab_open 2.2
+1, Malay Peninsula, 0, 0, tab_open 11
+1, Tiger Tiers, 0, 0, tab_open 21
+2, Whittaker, 0, 0, tab_open 10
+2, Flats, 0, 0, tab_open 26
+2, Uno Fred, 0, 0, tab_open 31
+2, Ilana The First, 0, 0, tab_open 81
+2, Souls Companion, 0, 0, tab_open 26
 2, Cadaques, 0, 0
-2, Vintage Bell, 0, 0
-2, Wolfcraig, 0, 0
-2, Whiskeysippi River, 0, 0
-2, Mossrocket, 0, 0
-2, My Welcomestranger, 0, 0
-3, Summer Sonata, 0, 0
-3, Fort Laramie, 0, 0
-3, Stryke An Icon, 0, 0
-3, Hurricane Hank, 0, 0
-3, Zou De Lagos, 0, 0
-3, Stelletta, 0, 0
-3, Mr Packer, 0, 0
-3, Captainthunderbolt, 0, 0
-3, How To Make Gravy, 0, 0
-3, Pie Chart, 0, 0
-3, Madollmia, 0, 0
-3, On The Fritz, 0, 0
-3, Hot Topic, 0, 0
-3, Underpin, 0, 0
-4, Red Beryl, 0, 0
-4, Maurice's Medad, 0, 0
-4, Five Rings, 0, 0
-4, Feedback, 0, 0
-4, Pappiana, 0, 0
+2, Vintage Bell, 0, 0, tab_open 6
+2, Wolfcraig, 0, 0, tab_open 7
+2, Whiskeysippi River, 0, 0, tab_open 6
+2, Mossrocket, 0, 0, tab_open 4.2
+2, My Welcomestranger, 0, 0, tab_open 2.5
+3, Summer Sonata, 0, 0, tab_open 71
+3, Fort Laramie, 0, 0, tab_open 71
+3, Stryke An Icon, 0, 0, tab_open 7.5
+3, Hurricane Hank, 0, 0, tab_open 71
+3, Zou De Lagos, 0, 0, tab_open 34
+3, Stelletta, 0, 0, tab_open 34
+3, Mr Packer, 0, 0, tab_open 151
+3, Captainthunderbolt, 0, 0, tab_open 16
+3, How To Make Gravy, 0, 0, tab_open 34
+3, Pie Chart, 0, 0, tab_open 71
+3, Madollmia, 0, 0, tab_open 3.3
+3, On The Fritz, 0, 0, tab_open 1.9
+3, Hot Topic, 0, 0, tab_open 7
+3, Underpin, 0, 0, tab_open 71
+4, Red Beryl, 0, 0, tab_open 19
+4, Maurice's Medad, 0, 0, tab_open 11
+4, Five Rings, 0, 0, tab_open 11
+4, Feedback, 0, 0, tab_open 11
+4, Pappiana, 0, 0, tab_open 17
 4, Tycoon Lad, 0, 0
-4, Afloat, 0, 0
-4, Brilliant Knight, 0, 0
-4, Fabs Cuz, 0, 0
-4, Bonfidelity, 0, 0
-4, Hard As Brok, 0, 0
-4, Mr Worthington, 0, 0
-5, On Hold, 0, 0
-5, Rembroy, 0, 0
-5, Play The Record, 0, 0
-5, Kate's Tiara, 0, 0
-5, Ellro, 0, 0
-5, Little Surprise, 0, 0
-5, Shut Eye, 0, 0
-5, Tomoe Gozen, 0, 0
-5, Vierville, 0, 0
-5, Iknowyou, 0, 0
-5, Beyond The Sky, 0, 0
-6, Dream Game, 0, 0
-6, Cool Fizz, 0, 0
-6, Don Pedro, 0, 0
+4, Afloat, 0, 0, tab_open 8.5
+4, Brilliant Knight, 0, 0, tab_open 5
+4, Fabs Cuz, 0, 0, tab_open 51
+4, Bonfidelity, 0, 0, tab_open 34
+4, Hard As Brok, 0, 0, tab_open 3.4
+4, Mr Worthington, 0, 0, tab_open 3.6
+5, On Hold, 0, 0, tab_open 41
+5, Rembroy, 0, 0, tab_open 13
+5, Play The Record, 0, 0, tab_open 34
+5, Kate's Tiara, 0, 0, tab_open 6
+5, Ellro, 0, 0, tab_open 41
+5, Little Surprise, 0, 0, tab_open 16
+5, Shut Eye, 0, 0, tab_open 8.5
+5, Tomoe Gozen, 0, 0, tab_open 1.01
+5, Vierville, 0, 0, tab_open 4
+5, Iknowyou, 0, 0, tab_open 4.8
+5, Beyond The Sky, 0, 0, tab_open 2.7
+6, Dream Game, 0, 0, tab_open 41
+6, Cool Fizz, 0, 0, tab_open 126
+6, Don Pedro, 0, 0, tab_open 16
 6, Kate's Tiara, SCR
-6, Enniroc, 0, 0
-6, Jewels Statement, 0, 0
-6, Grey Effects, 0, 0
-6, Not Written Off, 0, 0
-6, Overtook, 0, 0
-6, Apollo Ridge, 0, 0
-6, Zampano, 0, 0
-6, Mister Bianco, 0, 0
-6, Come On Glamour, 0, 0
-7, Skyforger, 0, 0
-7, Green Shadows, 0, 0
-7, Prancing With Fire, 0, 0
-7, Super Duck, 0, 0
-7, Zamborghini, 0, 0
-7, Shamedy, 0, 0
+6, Enniroc, 0, 0, tab_open 14
+6, Jewels Statement, 0, 0, tab_open 12
+6, Grey Effects, 0, 0, tab_open 6
+6, Not Written Off, 0, 0, tab_open 14
+6, Overtook, 0, 0, tab_open 7
+6, Apollo Ridge, 0, 0, tab_open 8
+6, Zampano, 0, 0, tab_open 21
+6, Mister Bianco, 0, 0, tab_open 3.5
+6, Come On Glamour, 0, 0, tab_open 4
+7, Skyforger, 0, 0, tab_open 23
+7, Green Shadows, 0, 0, tab_open 6.5
+7, Prancing With Fire, 0, 0, tab_open 23
+7, Super Duck, 0, 0, tab_open 11
+7, Zamborghini, 0, 0, tab_open 13
+7, Shamedy, 0, 0, tab_open 9.5
 7, Mr Chips, SCR
-7, Kaihoko, 0, 0
-7, Volcanic Love, 0, 0
-7, Voracious, 0, 0
+7, Kaihoko, 0, 0, tab_open 8.5
+7, Volcanic Love, 0, 0, tab_open 4
+7, Voracious, 0, 0, tab_open 23
 7, News Bound, SCR
 7, Night Fighter, SCR
-7, Tainui, 0, 0
-7, Bingi, 0, 0
+7, Tainui, 0, 0, tab_open 31
+7, Bingi, 0, 0, tab_open 8
 7, Lyon, SCR
-8, Nuts 'n' Bolts, 0, 0
-8, Risk Assessment, 0, 0
-8, Major Makeover, 0, 0
-8, Dubalene, 0, 0
-8, Dub, 0, 0
-8, Ritzsun, 0, 0
-8, Revamped, 0, 0
-8, Sir Herridah, 0, 0
-8, Woodrow, 0, 0
-8, Graphic Image, 0, 0
-8, Our Cielo, 0, 0
-8, Honniball Drive, 0, 0
+8, Nuts 'n' Bolts, 0, 0, tab_open 5
+8, Risk Assessment, 0, 0, tab_open 41
+8, Major Makeover, 0, 0, tab_open 41
+8, Dubalene, 0, 0, tab_open 7
+8, Dub, 0, 0, tab_open 12
+8, Ritzsun, 0, 0, tab_open 7
+8, Revamped, 0, 0, tab_open 21
+8, Sir Herridah, 0, 0, tab_open 12
+8, Woodrow, 0, 0, tab_open 5.5
+8, Graphic Image, 0, 0, tab_open 5
+8, Our Cielo, 0, 0, tab_open 151
+8, Honniball Drive, 0, 0, tab_open 4.6
