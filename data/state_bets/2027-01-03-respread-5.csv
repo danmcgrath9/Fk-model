@@ -1,0 +1,10 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2027-01-03,Terang,3,,11,Crafty Queen,WIN,9.06,43.09,1.12,56,1 of 3,1.12u,7.18,
+2027-01-03,Terang,3,,11,Crafty Queen,WIN,11.33,43.09,0.32,16,2 of 3,1.44u,7.18,
+2027-01-03,Terang,3,,11,Crafty Queen,WIN,15.81,43.09,1.44,72,3 of 3,2.88u,7.18,opens $15.81+ (2.2x ours): stake doubled
+2027-01-03,Terang,3,,6,Istvan,WIN,10.82,51.00,0.93,46,1 of 2,0.93u,8.50,
+2027-01-03,Terang,3,,6,Istvan,WIN,13.53,51.00,0.27,14,2 of 2,1.20u,8.50,
+2027-01-03,Terang,3,,7,The Pallet Man,WIN,2.70,14.34,4.11,206,1 of 4,4.11u,2.39,opens under $4: edge 1.15
+2027-01-03,Terang,3,,7,The Pallet Man,WIN,3.38,14.34,1.20,60,2 of 4,5.31u,2.39,opens under $4: edge 1.15
+2027-01-03,Terang,3,,7,The Pallet Man,WIN,4.00,14.34,0.25,12,3 of 4,5.56u,2.39,
+2027-01-03,Terang,3,,7,The Pallet Man,WIN,5.26,14.34,4.44,222,4 of 4,10.00u,2.39,opens $5.26+ (2.2x ours): stake doubled

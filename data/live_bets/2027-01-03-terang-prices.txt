@@ -33,7 +33,7 @@
 3, Crafty Queen, 0, 0
 3, Keepy Uppy, 0, 0
 3, Tear Apart, 0, 0
-3, Ambisaam, 0, 0
+3, Ambisaam, SCR
 3, Tycoon Iggy, 0, 0
 3, Upcoming, 0, 0
 3, Enzo Charley, 0, 0
@@ -42,7 +42,7 @@
 3, Trigger Warning, 0, 0
 3, Istvan, 0, 0
 3, Dame Of Romance, 0, 0
-3, Wookeeta, 0, 0
+3, Wookeeta, SCR
 4, Duhlata, 0, 0
 4, High Altitude, 0, 0
 4, Harry Devil, 0, 0
