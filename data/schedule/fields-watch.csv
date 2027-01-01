@@ -602,3 +602,4 @@ observed_utc,date,state,track,status,races,meeting_id
 2027-01-01T08:27:15+00:00,2027-01-01,NSW,Canterbury,RESULTED,8,canterbury-20270101
 2027-01-01T08:27:15+00:00,2027-01-01,VIC,Merton,RESULTED,6,merton-20270101
 2027-01-01T18:56:26+00:00,2027-01-09,QLD,Gold Coast,NOMINATIONS,9,gold-coast-20270109
+2027-01-01T23:44:13+00:00,2027-01-06,TAS,Devonport Synthetic,FINAL_FIELDS,10,devonport-synthetic-20270106
