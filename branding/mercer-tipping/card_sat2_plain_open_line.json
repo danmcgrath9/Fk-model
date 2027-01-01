@@ -18,7 +18,7 @@
     },
     {
      "race": 1,
-     "time": "1:01PM",
+     "time": "1:04PM",
      "horse": "Reciprocal",
      "price": "$4.80",
      "units": "3.09u",
@@ -62,6 +62,15 @@
      "track": "Gundagai (NSW)"
     },
     {
+     "race": 1,
+     "time": "2:31PM",
+     "horse": "The Batavia",
+     "price": "$9.50",
+     "units": "1.29u",
+     "rated": "$6.90",
+     "track": "Gilgandra (NSW)"
+    },
+    {
      "race": 4,
      "time": "2:49PM",
      "horse": "Zouwin",
@@ -96,6 +105,15 @@
      "units": "1.73u",
      "rated": "$5.98",
      "track": "Eagle Farm (QLD)"
+    },
+    {
+     "race": 2,
+     "time": "3:06PM",
+     "horse": "Silent Uprising",
+     "price": "$17",
+     "units": "3.06u",
+     "rated": "$7.12",
+     "track": "Gilgandra (NSW)"
     },
     {
      "race": 5,
@@ -224,6 +242,15 @@
      "track": "Eagle Farm (QLD)"
     },
     {
+     "race": 3,
+     "time": "7:43PM",
+     "horse": "Tartan Tiger",
+     "price": "$11",
+     "units": "1.43u",
+     "rated": "$6.66",
+     "track": "Toowoomba (QLD)"
+    },
+    {
      "race": 7,
      "time": "8:25PM",
      "horse": "Hola Amigos",
@@ -231,6 +258,15 @@
      "units": "2.28u",
      "rated": "$3.98",
      "track": "Cranbourne"
+    },
+    {
+     "race": 6,
+     "time": "9:32PM",
+     "horse": "Epic",
+     "price": "$6",
+     "units": "2.96u",
+     "rated": "$3.64",
+     "track": "Toowoomba (QLD)"
     }
    ]
   }
