@@ -18,25 +18,24 @@ date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollar
 2027-01-03,Lismore,2,,4,Righteous Legend,WIN,8.35,39.85,1.23,62,1 of 3,1.23u,6.64,
 2027-01-03,Lismore,2,,4,Righteous Legend,WIN,10.44,39.85,0.35,18,2 of 3,1.58u,6.64,
 2027-01-03,Lismore,2,,4,Righteous Legend,WIN,14.62,39.85,1.58,79,3 of 3,3.16u,6.64,opens $14.62+ (2.2x ours): stake doubled
-2027-01-03,Lismore,3,,10,Parole Denied,WIN,13.30,62.09,0.74,37,1 of 2,0.74u,10.35,
-2027-01-03,Lismore,3,,10,Parole Denied,WIN,16.62,62.09,0.22,11,2 of 2,0.96u,10.35,
-2027-01-03,Lismore,3,,12,Sovereign Style,WIN,7.42,35.65,1.40,70,1 of 3,1.40u,5.94,
-2027-01-03,Lismore,3,,12,Sovereign Style,WIN,9.28,35.65,0.39,20,2 of 3,1.79u,5.94,
-2027-01-03,Lismore,3,,12,Sovereign Style,WIN,13.08,35.65,1.79,90,3 of 3,3.58u,5.94,opens $13.08+ (2.2x ours): stake doubled
-2027-01-03,Lismore,3,,7,Vengeful Lass,WIN,4.81,23.59,2.31,116,1 of 3,2.31u,3.93,
-2027-01-03,Lismore,3,,7,Vengeful Lass,WIN,6.01,23.59,0.62,31,2 of 3,2.93u,3.93,
-2027-01-03,Lismore,3,,7,Vengeful Lass,WIN,8.65,23.59,2.93,146,3 of 3,5.86u,3.93,opens $8.65+ (2.2x ours): stake doubled
-2027-01-03,Lismore,4,,10,Astropartical,WIN,4.59,22.55,2.45,123,1 of 3,2.45u,3.76,
-2027-01-03,Lismore,4,,10,Astropartical,WIN,5.74,22.55,0.64,32,2 of 3,3.09u,3.76,
-2027-01-03,Lismore,4,,10,Astropartical,WIN,8.27,22.55,3.09,154,3 of 3,6.18u,3.76,opens $8.27+ (2.2x ours): stake doubled
-2027-01-03,Lismore,4,,14,If She Dares,WIN,9.54,15.01,1.06,53,1 of 2,1.06u,7.54,EARLY: $15 or shorter only
-2027-01-03,Lismore,4,,14,If She Dares,WIN,11.92,15.01,0.31,16,2 of 2,1.37u,7.54,EARLY: $15 or shorter only
-2027-01-03,Lismore,4,,13,Voltessa,WIN,6.49,15.01,1.63,82,1 of 3,1.63u,5.23,EARLY: $15 or shorter only
-2027-01-03,Lismore,4,,13,Voltessa,WIN,8.11,15.01,0.45,22,2 of 3,2.08u,5.23,EARLY: $15 or shorter only
-2027-01-03,Lismore,4,,13,Voltessa,WIN,11.51,15.01,2.08,104,3 of 3,4.16u,5.23,EARLY: $15 or shorter only; opens $11.51+ (2.2x ours): stake doubled
-2027-01-03,Lismore,4,,9,Vroom Bloom,WIN,9.53,45.24,1.06,53,1 of 3,1.06u,7.54,
-2027-01-03,Lismore,4,,9,Vroom Bloom,WIN,11.91,45.24,0.31,16,2 of 3,1.37u,7.54,
-2027-01-03,Lismore,4,,9,Vroom Bloom,WIN,16.59,45.24,1.37,68,3 of 3,2.74u,7.54,opens $16.59+ (2.2x ours): stake doubled
+2027-01-03,Lismore,3,,2,Harmonious Stride,WIN,20.94,95.59,0.46,23,1 of 2,0.46u,15.93,
+2027-01-03,Lismore,3,,2,Harmonious Stride,WIN,26.18,95.59,0.14,7,2 of 2,0.60u,15.93,
+2027-01-03,Lismore,3,,12,Sovereign Style,WIN,6.62,31.99,1.59,80,1 of 3,1.59u,5.33,
+2027-01-03,Lismore,3,,12,Sovereign Style,WIN,8.28,31.99,0.44,22,2 of 3,2.03u,5.33,
+2027-01-03,Lismore,3,,12,Sovereign Style,WIN,11.73,31.99,2.03,101,3 of 3,4.06u,5.33,opens $11.73+ (2.2x ours): stake doubled
+2027-01-03,Lismore,3,,7,Vengeful Lass,WIN,4.29,21.17,2.65,132,1 of 3,2.65u,3.53,
+2027-01-03,Lismore,3,,7,Vengeful Lass,WIN,5.36,21.17,0.70,35,2 of 3,3.35u,3.53,
+2027-01-03,Lismore,3,,7,Vengeful Lass,WIN,7.77,21.17,3.35,168,3 of 3,6.70u,3.53,opens $7.77+ (2.2x ours): stake doubled
+2027-01-03,Lismore,4,,10,Astropartical,WIN,3.77,19.72,2.60,130,1 of 4,2.60u,3.29,opens under $4: edge 1.15
+2027-01-03,Lismore,4,,10,Astropartical,WIN,4.00,19.72,0.30,15,2 of 4,2.90u,3.29,
+2027-01-03,Lismore,4,,10,Astropartical,WIN,4.97,19.72,0.75,38,3 of 4,3.65u,3.29,
+2027-01-03,Lismore,4,,10,Astropartical,WIN,7.24,19.72,3.65,182,4 of 4,7.30u,3.29,opens $7.24+ (2.2x ours): stake doubled
+2027-01-03,Lismore,4,,14,If She Dares,WIN,8.29,15.01,1.24,62,1 of 3,1.24u,6.60,EARLY: $15 or shorter only
+2027-01-03,Lismore,4,,14,If She Dares,WIN,10.36,15.01,0.35,18,2 of 3,1.59u,6.60,EARLY: $15 or shorter only
+2027-01-03,Lismore,4,,14,If She Dares,WIN,14.52,15.01,1.59,80,3 of 3,3.18u,6.60,EARLY: $15 or shorter only; opens $14.52+ (2.2x ours): stake doubled
+2027-01-03,Lismore,4,,13,Voltessa,WIN,5.64,15.01,1.92,96,1 of 3,1.92u,4.57,EARLY: $15 or shorter only
+2027-01-03,Lismore,4,,13,Voltessa,WIN,7.05,15.01,0.52,26,2 of 3,2.44u,4.57,EARLY: $15 or shorter only
+2027-01-03,Lismore,4,,13,Voltessa,WIN,10.07,15.01,2.44,122,3 of 3,4.88u,4.57,EARLY: $15 or shorter only; opens $10.07+ (2.2x ours): stake doubled
 2027-01-03,Lismore,5,,3,Latin Lights,WIN,5.63,27.42,1.92,96,1 of 3,1.92u,4.57,
 2027-01-03,Lismore,5,,3,Latin Lights,WIN,7.04,27.42,0.52,26,2 of 3,2.44u,4.57,
 2027-01-03,Lismore,5,,3,Latin Lights,WIN,10.06,27.42,2.44,122,3 of 3,4.88u,4.57,opens $10.06+ (2.2x ours): stake doubled
@@ -46,15 +45,15 @@ date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollar
 2027-01-03,Lismore,5,,6,Tomoyuki,WIN,5.95,28.87,1.80,90,1 of 3,1.80u,4.81,
 2027-01-03,Lismore,5,,6,Tomoyuki,WIN,7.44,28.87,0.50,25,2 of 3,2.30u,4.81,
 2027-01-03,Lismore,5,,6,Tomoyuki,WIN,10.59,28.87,2.30,115,3 of 3,4.60u,4.81,opens $10.59+ (2.2x ours): stake doubled
-2027-01-03,Lismore,6,,12,Dreamwriter,WIN,5.40,15.01,2.02,101,1 of 3,2.02u,4.39,EARLY: $15 or shorter only
-2027-01-03,Lismore,6,,12,Dreamwriter,WIN,6.75,15.01,0.54,27,2 of 3,2.56u,4.39,EARLY: $15 or shorter only
-2027-01-03,Lismore,6,,12,Dreamwriter,WIN,9.66,15.01,2.56,128,3 of 3,5.12u,4.39,EARLY: $15 or shorter only; opens $9.66+ (2.2x ours): stake doubled
-2027-01-03,Lismore,6,,8,Hot Wings,WIN,6.66,32.14,1.58,79,1 of 3,1.58u,5.36,
-2027-01-03,Lismore,6,,8,Hot Wings,WIN,8.32,32.14,0.45,22,2 of 3,2.03u,5.36,
-2027-01-03,Lismore,6,,8,Hot Wings,WIN,11.79,32.14,2.03,101,3 of 3,4.06u,5.36,opens $11.79+ (2.2x ours): stake doubled
-2027-01-03,Lismore,6,,7,Whispering Rogue,WIN,6.30,30.51,1.68,84,1 of 3,1.68u,5.09,
-2027-01-03,Lismore,6,,7,Whispering Rogue,WIN,7.88,30.51,0.47,24,2 of 3,2.15u,5.09,
-2027-01-03,Lismore,6,,7,Whispering Rogue,WIN,11.19,30.51,2.15,108,3 of 3,4.30u,5.09,opens $11.19+ (2.2x ours): stake doubled
+2027-01-03,Lismore,6,,8,Hot Wings,WIN,5.02,24.59,2.19,110,1 of 3,2.19u,4.10,
+2027-01-03,Lismore,6,,8,Hot Wings,WIN,6.27,24.59,0.59,30,2 of 3,2.78u,4.10,
+2027-01-03,Lismore,6,,8,Hot Wings,WIN,9.02,24.59,2.78,139,3 of 3,5.56u,4.10,opens $9.02+ (2.2x ours): stake doubled
+2027-01-03,Lismore,6,,3,Kalumburu,WIN,9.03,42.98,1.12,56,1 of 3,1.12u,7.16,
+2027-01-03,Lismore,6,,3,Kalumburu,WIN,11.29,42.98,0.33,16,2 of 3,1.45u,7.16,
+2027-01-03,Lismore,6,,3,Kalumburu,WIN,15.76,42.98,1.45,72,3 of 3,2.90u,7.16,opens $15.76+ (2.2x ours): stake doubled
+2027-01-03,Lismore,6,,7,Whispering Rogue,WIN,4.76,23.34,2.35,118,1 of 3,2.35u,3.89,
+2027-01-03,Lismore,6,,7,Whispering Rogue,WIN,5.95,23.34,0.62,31,2 of 3,2.97u,3.89,
+2027-01-03,Lismore,6,,7,Whispering Rogue,WIN,8.56,23.34,2.97,148,3 of 3,5.94u,3.89,opens $8.56+ (2.2x ours): stake doubled
 2027-01-03,Lismore,7,,2,City Gold Field,WIN,11.21,15.01,0.89,44,1 of 1,0.89u,8.79,EARLY: $15 or shorter only
 2027-01-03,Lismore,7,,3,Farnished,WIN,10.97,51.69,0.91,46,1 of 2,0.91u,8.62,
 2027-01-03,Lismore,7,,3,Farnished,WIN,13.71,51.69,0.27,14,2 of 2,1.18u,8.62,

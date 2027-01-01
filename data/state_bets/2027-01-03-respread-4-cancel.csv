@@ -1,0 +1,7 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-03-lismore-r6-n7-s1,6,7,Whispering Rogue,6.30,30.51,84,14326358,Notification has been scheduled.
+fk-2027-01-03-lismore-r6-n8-s1,6,8,Hot Wings,6.66,32.14,79,14326360,Notification has been scheduled.
+fk-2027-01-03-lismore-r6-n7-s3,6,7,Whispering Rogue,11.19,30.51,108,14326383,Notification has been scheduled.
+fk-2027-01-03-lismore-r6-n8-s3,6,8,Hot Wings,11.79,32.14,101,14326385,Notification has been scheduled.
+fk-2027-01-03-lismore-r6-n7-s2,6,7,Whispering Rogue,7.88,30.51,24,14326401,Notification has been scheduled.
+fk-2027-01-03-lismore-r6-n8-s2,6,8,Hot Wings,8.32,32.14,22,14326404,Notification has been scheduled.

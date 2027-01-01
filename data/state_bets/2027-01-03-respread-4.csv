@@ -1,0 +1,10 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2027-01-03,Lismore,6,,8,Hot Wings,WIN,5.02,24.59,2.19,110,1 of 3,2.19u,4.10,
+2027-01-03,Lismore,6,,8,Hot Wings,WIN,6.27,24.59,0.59,30,2 of 3,2.78u,4.10,
+2027-01-03,Lismore,6,,8,Hot Wings,WIN,9.02,24.59,2.78,139,3 of 3,5.56u,4.10,opens $9.02+ (2.2x ours): stake doubled
+2027-01-03,Lismore,6,,3,Kalumburu,WIN,9.03,42.98,1.12,56,1 of 3,1.12u,7.16,
+2027-01-03,Lismore,6,,3,Kalumburu,WIN,11.29,42.98,0.33,16,2 of 3,1.45u,7.16,
+2027-01-03,Lismore,6,,3,Kalumburu,WIN,15.76,42.98,1.45,72,3 of 3,2.90u,7.16,opens $15.76+ (2.2x ours): stake doubled
+2027-01-03,Lismore,6,,7,Whispering Rogue,WIN,4.76,23.34,2.35,118,1 of 3,2.35u,3.89,
+2027-01-03,Lismore,6,,7,Whispering Rogue,WIN,5.95,23.34,0.62,31,2 of 3,2.97u,3.89,
+2027-01-03,Lismore,6,,7,Whispering Rogue,WIN,8.56,23.34,2.97,148,3 of 3,5.94u,3.89,opens $8.56+ (2.2x ours): stake doubled

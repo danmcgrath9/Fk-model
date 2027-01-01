@@ -29,9 +29,9 @@
 3, Amarillo Sky, SCR
 3, Little Loose, 0, 0
 3, Sovereign Style, 0, 0
-3, Pierabella, 0, 0
+3, Pierabella, SCR
 3, Dingle Red, 0, 0
-3, Parole Denied, 0, 0
+3, Parole Denied, SCR
 3, Belle Reine, 0, 0
 3, Primal Attraction, 0, 0
 4, Bourne, 0, 0
@@ -39,13 +39,13 @@
 4, Macau Prince, 0, 0
 4, Lucky Crimson, 0, 0
 4, Grunt 'n' Groan, 0, 0
-4, Miss Firestar, 0, 0
+4, Miss Firestar, SCR
 4, Astropartical, 0, 0
 4, Takes Two, 0, 0
 4, Voltessa, 0, 0
 4, Amarillo Sky, 0, 0
 4, If She Dares, 0, 0
-4, Vroom Bloom, 0, 0
+4, Vroom Bloom, SCR
 4, My Influence, 0, 0
 4, Prestige Vincent, 0, 0
 4, Prophet Rising, 0, 0
@@ -72,8 +72,8 @@
 6, Enhance, 0, 0
 6, Thunderous, 0, 0
 6, Airhawk, 0, 0
-6, Toroness, 0, 0
-6, Dreamwriter, 0, 0
+6, Toroness, SCR
+6, Dreamwriter, SCR
 6, Zouslayer, SCR
 6, Whispering Rogue, 0, 0
 7, Hare Street, SCR
