@@ -118,7 +118,8 @@ rule counts in that state only, and a rule and its filtered copy count as one be
 | Tue 29 Dec 2026 | +13.05u (18 bets, 3 won) | +5.52u (6 bets, 0 won) | -1.00u (1 bets, 0 won) | +17.57u |
 | Wed 30 Dec 2026 | -14.60u (30 bets, 2 won) | -3.64u (11 bets, 1 won) | -11.08u (5 bets, 1 won) | -29.32u |
 | Thu 31 Dec 2026 | -10.84u (43 bets, 1 won) | -30.80u (40 bets, 4 won) | +4.07u (9 bets, 2 won) | -37.57u |
-| Since 21 Dec 2026 | +74.51u (419 bets, 48 won) | +4.80u (258 bets, 16 won) | -64.63u (120 bets, 17 won) | +14.68u |
+| Fri 1 Jan 2027 | +2.86u (49 bets, 2 won) | +23.56u (44 bets, 1 won) | -27.42u (34 bets, 2 won) | -1.00u |
+| Since 21 Dec 2026 | +77.38u (468 bets, 50 won) | +28.36u (302 bets, 17 won) | -92.05u (154 bets, 19 won) | +13.69u |
 
 CORRECTED Thu 31 Dec: from Wed 23 Dec the price files carried only TAB's first price (tab_open), which the tracker did not read, so every rule that needs
 the opening price (the firm and drift rules, and several of the states' own) had no bets on those days. The table is re-run with TAB's first price; before the
@@ -148,3 +149,6 @@ Wed 30 Dec (after the fix): two lays were beaten by winners, Pinjarra R7 Showlas
 Thu 31 Dec: five lays were beaten by winners, Gosford R3 Dashing Triple at $23 ($15-$40, -22.00u), Gosford R6 Dingle Grey at $14 (the $12-$15 drifter, -13.00u),
 Nowra R6 Renowned at $17 ($15-$40, -16.00u), Sunshine Coast R1 Little Bit Spicy at $9.08 (the $8-$12 lay in the three and Queensland's own, -8.08u each) and
 Sunshine Coast R7 Tenbury Wells at $15 ($15-$40, -14.00u). By state: NSW -41.24u, QLD -14.68u, SA +18.35u.
+
+Fri 1 Jan: four lays were beaten by winners, Canterbury R1 Like An Eagle at $12.06 (the $12-$15 drifter, -11.06u), Inverell R1 Malay Peninsula at $17 ($15-$40, -16.00u),
+and two of Tasmania's own at Longford, R3 Fluffy's Girl at $8.73 (-7.73u) and R6 Fiorente De Legend at $17.49 (-16.49u). By state: NSW -13.66u, SA +19.72u, TAS -7.06u.

@@ -5,7 +5,7 @@ BASE="/home/user/fk-model/data/"; OUT=collections.defaultdict(lambda:[0,0,0.,0.]
 st_of={r["prefix"]:r["state"] for r in csv.DictReader(open(BASE+"state_bets/meetings.csv"))}
 for fo in ("live_bets","state_bets"):
     rr.L=BASE+fo
-    for res in sorted(glob.glob(f"{rr.L}/2026-*-results.txt")):
+    for res in sorted(glob.glob(f"{rr.L}/20??-*-results.txt")):
         P=os.path.basename(res)[:-12]; sh=f"{rr.L}/{P}-betmatic-preopen.csv" if fo=="state_bets" else rr.sheet_for(P); px={}
         if P[:10]<("2026-12-23" if fo=="state_bets" else "2026-10-09") or not os.path.exists(sh) or not os.path.exists(f"{rr.L}/{P}-prices.txt"): continue
         for l in open(f"{rr.L}/{P}-prices.txt"):

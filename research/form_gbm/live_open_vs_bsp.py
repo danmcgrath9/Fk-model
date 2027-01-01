@@ -26,7 +26,7 @@ def res_for(pre):
 
 
 rows, missing = [], []
-for f in sorted(glob.glob(f"{L}/2026-*-betmatic-preopen.csv")):
+for f in sorted(glob.glob(f"{L}/20??-*-betmatic-preopen.csv")):
     pre = os.path.basename(f)[:-len("-betmatic-preopen.csv")]
     if "-test" in pre or pre[:10] >= "2026-11-12": continue
     r = res_for(pre)

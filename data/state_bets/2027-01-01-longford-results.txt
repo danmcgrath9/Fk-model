@@ -1,0 +1,50 @@
+## longford-20270101: 49 entries
+R1 Rousing Levi             finish 1  SP 1.75  BSP 1.88
+R1 Eucumbene                finish 2  SP 16  BSP 26.0
+R1 Geegees Big Bird         finish 3  SP 8.5  BSP 11.5
+R1 Offa More                finish 4  SP 4.6  BSP 6.67
+R1 Midnight Wanderer        finish 5  SP 8.5  BSP 12.95
+R1 Stratovision             finish 6  SP 7.5  BSP 8.18
+R2 Alpine Whiskey           finish 1  SP 2.1  BSP 2.35
+R2 Boss Bundle              finish 2  SP 3.1  BSP 3.39
+R2 Dream Riot               finish 3  SP 8  BSP 11.34
+R2 Flying Further           finish 4  SP 7.5  BSP 9.43
+R2 Sorell Eagles            finish 5  SP 8.5  BSP 11.5
+R2 One More Rozeay          finish 6  SP 81  BSP 274.35
+R2 Worthy Dash              finish 7  SP 26  BSP 55.0
+R3 Fluffy's Girl            finish 1  SP 7.5  BSP 8.73
+R3 Ms Tasmania              finish 2  SP 2.8  BSP 3.65
+R3 The Wizard King          finish 3  SP 9.5  BSP 15.0
+R3 Rubble 'n' Fudd          finish 4  SP 14  BSP 23.0
+R3 Zulu Fields              finish 5  SP 31  BSP 74.83
+R3 Gladding                 finish 6  SP 4.2  BSP 4.4
+R3 Popilita                 finish 7  SP 3.2  BSP 3.92
+R4 Baybougg                 finish 1  SP 3.5  BSP 3.7
+R4 Honest Warrior           finish 2  SP 8  BSP 11.0
+R4 Within Sight             finish 3  SP 7  BSP 10.26
+R4 Star Walkin'             finish 4  SP 9.5  BSP 11.0
+R4 I'm Chev                 finish 5  SP 4.8  BSP 5.24
+R4 Alla Rustica             finish 6  SP 16  BSP 23.22
+R4 Coastal Strike           finish 7  SP 3.3  BSP 4.2
+R5 Belpine Miss             finish 0  SP 0  BSP 41.31
+R5 The Pirate Queen         finish 1  SP 6.5  BSP 7.88
+R5 Sky Eagle                finish 2  SP 4.2  BSP 6.2
+R5 Mateus                   finish 3  SP 6  BSP 7.64
+R5 Dancing Wolf             finish 4  SP 3.6  BSP 3.6
+R5 Pacific Witness          finish 5  SP 8.5  BSP 13.3
+R5 Alpine Honey             finish 6  SP 5.5  BSP 6.0
+R5 Alpine Ruby              finish 7  SP 16  BSP 22.92
+R6 Fiorente De Legend       finish 1  SP 12  BSP 17.49
+R6 Zewinna                  finish 2  SP 5.5  BSP 7.8
+R6 Zurich                   finish 3  SP 16  BSP 21.6
+R6 Wineglass Bay            finish 4  SP 8.5  BSP 10.92
+R6 Native Clan              finish 5  SP 41  BSP 66.21
+R6 Zulu Angel               finish 6  SP 5.5  BSP 9.0
+R6 Miles 'n' Miles          finish 7  SP 26  BSP 50.0
+R6 Night People             finish 8  SP 1.75  BSP 1.89
+R7 Pitman                   finish 1  SP 2.1  BSP 2.7
+R7 Star Performer           finish 2  SP 5  BSP 5.16
+R7 Bulbuk                   finish 3  SP 6.5  BSP 7.37
+R7 Montezulu                finish 4  SP 7.5  BSP 7.73
+R7 Time For Snow            finish 5  SP 7.5  BSP 12.1
+R7 Opensea                  finish 6  SP 9  BSP 12.0

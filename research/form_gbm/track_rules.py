@@ -55,7 +55,7 @@ def results():
                 cur, buf = m.group(1), []; continue
             buf.append(l)
         if cur and buf: res[cur] = parse(buf) or res.get(cur, {})
-    for f in glob.glob(f"{L}/2026-*-results.txt"):
+    for f in glob.glob(f"{L}/20??-*-results.txt"):
         if "partial" in f or "founder" in f: continue
         b = os.path.basename(f)[:-12]; day = b[:10]; mid = f"{b[11:]}-{day.replace('-', '')}"
         d = parse(open(f))
@@ -66,7 +66,7 @@ def results():
 def model_files():
     """{prefix: newest -v6.json committed on or before race day (else the earliest)}."""
     files = collections.defaultdict(list)
-    for f in glob.glob(f"{L}/2026-1*-v6.json"):
+    for f in glob.glob(f"{L}/20??-*-v6.json"):
         b = os.path.basename(f); day = b[:10]
         if day < START: continue
         pre, tag = b[:-8].rsplit("-", 1)

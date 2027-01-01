@@ -87,7 +87,7 @@ def reported_deductions(P):
 
 def open_book():
     rows = []
-    for res in sorted(glob.glob(f"{L}/2026-*-results.txt")):
+    for res in sorted(glob.glob(f"{L}/20??-*-results.txt")):
         P = os.path.basename(res)[:-len("-results.txt")]
         sheet, prices = sheet_for(P), f"{L}/{P}-prices.txt"
         if not (os.path.exists(sheet) and os.path.exists(prices)):
@@ -128,7 +128,7 @@ def open_book():
 
 def nine_am():
     rows = []
-    for f in sorted(glob.glob(f"{L}/2026-*-9am.csv")):
+    for f in sorted(glob.glob(f"{L}/20??-*-9am.csv")):
         P = os.path.basename(f)[:-len("-9am.csv")]
         res = f"{L}/{P}-results.txt"
         if not os.path.exists(res):
@@ -162,7 +162,7 @@ def main():
            "the founder's own bets at the listed price, per bookie, assuming every listed horse was bet.", ""]
 
     bsp = {}
-    for res in glob.glob(f"{L}/2026-*-results.txt"):
+    for res in glob.glob(f"{L}/20??-*-results.txt"):
         P = os.path.basename(res)[:-len("-results.txt")]
         for l in open(res):
             m = re.match(r"R(\d+) (.+?)\s+finish \S+\s+SP \S+\s+BSP (\S+)", l)
