@@ -1,0 +1,7 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-04-moruya-r6-n9-s1,6,9,Dumebi,9.69,45.92,52,14326605,Notification has been scheduled.
+fk-2027-01-04-moruya-r6-n5-s1,6,5,Everido,10.87,15.01,46,14326606,Notification has been scheduled.
+fk-2027-01-04-moruya-r6-n12-s1,6,12,Atmospheric Rock,12.26,57.48,40,14326610,Notification has been scheduled.
+fk-2027-01-04-moruya-r5-n7-s1,5,7,Restless Spirit,3.99,15.01,122,14339980,Notification has been scheduled.
+fk-2027-01-04-moruya-r5-n4-s1,5,4,Ain't Seen Mars,7.04,33.88,74,14339985,Notification has been scheduled.
+fk-2027-01-04-moruya-r5-n1-s1,5,1,Falstaffian,8.62,41.08,60,14339990,Notification has been scheduled.
