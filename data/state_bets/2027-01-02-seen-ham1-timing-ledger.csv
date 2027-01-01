@@ -1,0 +1,4 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-05-hamilton-r1-n5-s1,1,5,Soaring Legend,2.16,11.58,287,14327837,Notification has been scheduled.
+fk-2027-01-05-hamilton-r1-n6-s1,1,6,All Moonlite,6.17,29.92,86,14327847,Notification has been scheduled.
+fk-2027-01-05-hamilton-r1-n4-s1,1,4,Water Mill,12.53,58.68,40,14327868,Notification has been scheduled.
