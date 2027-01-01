@@ -168,10 +168,10 @@ Mon 28 Dec, 10:01am: Hustle In Heels taken by hand, $192 at $8.50, TAB. Every mi
 | Fri 1 Jan | Hanging Rock (VIC) | 6 | Cashemcowboy (3) | $5 at about 11:00am Thu | $4.82 | $116 | $0 | $116 | paper: skipped 11:00am, balance | $5.50 at 11:02am; told him; a bet only on the lower minimums |
 | Fri 1 Jan | Longford (TAS) | 5 | The Pirate Queen (8) | $11 at about 11:29am Thu | $5.00 | $280 | $0 | $280 | paper: skipped 11:29:27, balance | $5.50 at 11:34am; told him |
 | Sat 2 Jan | Esperance (WA) | 1 | Market Player (1) | $2.25 at about 12:14pm Thu | $2.21 | $372 | $0 | $372 | paper: skipped 12:14:37, balance | $2.30 at 12:18pm; told him |
-| Sat 2 Jan | Illawarra Grange (NSW) | 1 | Yoshida (4) | $9.50 at about 9:47am Fri | $5.86 | $117 | $0 | $117 | skipped 9:47:08, balance | $10 at 9:50am; told him at 9:52am |
+| Sat 2 Jan | Illawarra Grange (NSW) | 1 | Yoshida (4) | $9.50 at about 9:47am Fri | $5.86 | $117 | $110 by hand at $10 (Sat 9:20am) | $7 | skipped 9:47:08, balance | $10 at 9:50am; told him at 9:52am |
 | Sat 2 Jan | Cranbourne (VIC) | 7 | Hola Amigos (1) | $5.50 at about 9:49am Fri | $4.87 | $114 | $0 | $114 | skipped 9:49:12, balance | $5 at 9:53am; told him at 9:55am |
 | Sat 2 Jan | Illawarra Grange (NSW) | 6 | Titan Punch (13) | $4.20 at about 9:51am Fri | $3.42 | $164 | $0 | $164 | skipped 9:51:36, balance | $4.20 at 9:53am; told him at 9:55am |
-| Sat 2 Jan | Illawarra Grange (NSW) | 4 | Mistadobalina (2) | $11 at about 9:53am Fri | $8.22 | $80 | $0 | $80 | skipped 9:52:55, balance | $12 at 9:58am; told him at 10:00am |
+| Sat 2 Jan | Illawarra Grange (NSW) | 4 | Mistadobalina (2) | $11 at about 9:53am Fri | $8.22 | $80 | $62 by hand at $8.25 (Sat 9:20am) | $18 | skipped 9:52:55, balance | $12 at 9:58am; told him at 10:00am |
 | Sat 2 Jan | Illawarra Grange (NSW) | 7 | Dartanu (3) | $6.50 at about 9:54am Fri | $5.76 | $93 | $0 | $93 | skipped 9:54:25, balance | $4.80 at 9:58am, gone |
 | Sat 2 Jan | Illawarra Grange (NSW) | 7 | Howcani Resistyou (10) | $26 at about 9:54am Fri | $15.70 | $41 | $0 | $41 | skipped 9:54:25, balance | $19 at 9:58am; told him at 10:00am |
 | Sat 2 Jan | Gundagai (NSW) | 1 | Princess Prussia (9) | $9.50 at about 9:58am Fri | $8.76 | $58 | $0 | $58 | skipped 9:58:24, balance | $8.50 at 10:02am, gone |

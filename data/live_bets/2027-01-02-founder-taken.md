@@ -12,3 +12,5 @@
 - TAB's own list at 6:48pm Wed also shows Zouwin $106 at $6.00 and Noah's Ark $55 at $13.00, so both are on (settle at those prices); Yoyo Yeezy's $224 at $4.94 is the last leg of a double whose first leg has won.
 - Thu 31 Dec, about 7:05pm: YOYO YEEZY SCRATCHED from Eagle Farm R2 (Betwatch, seen 8:32pm; still in Randwick R10, which is a different race and no bet). Card redrawn without it.
   Its $224 was the last leg of a double whose first leg won, so settle at what TAB pays. Benzou (same race) loses a further deduction.
+- Sat 2 Jan, about 9:20am, by hand on his word: **Yoshida (Illawarra Grange R1, no. 4) $110 at $10.00** and **Mistadobalina (Illawarra Grange R4, no. 2) $62 at $8.25**. Both were
+  opening bets the bot skipped on Friday (TAB opened them $9.50 and $11). Hand bets, so BetMatic will not show them: settle at what he says was paid, else price only.

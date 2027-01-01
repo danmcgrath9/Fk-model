@@ -35,6 +35,15 @@
      "track": "Eagle Farm (QLD)"
     },
     {
+     "race": 1,
+     "time": "2:05PM",
+     "horse": "Yoshida",
+     "price": "$10",
+     "units": "2.20u",
+     "rated": "$4.75",
+     "track": "Illawarra Grange (NSW)"
+    },
+    {
      "race": 4,
      "time": "2:49PM",
      "horse": "Zouwin",
@@ -87,6 +96,15 @@
      "units": "1.58u",
      "rated": "$6.47",
      "track": "Eagle Farm (QLD)"
+    },
+    {
+     "race": 4,
+     "time": "3:50PM",
+     "horse": "Mistadobalina",
+     "price": "$8.25",
+     "units": "1.24u",
+     "rated": "$6.55",
+     "track": "Illawarra Grange (NSW)"
     },
     {
      "race": 9,
