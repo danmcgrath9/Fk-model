@@ -195,6 +195,7 @@ Mon 28 Dec, 10:01am: Hustle In Heels taken by hand, $192 at $8.50, TAB. Every mi
 | Mon 4 Jan | Moruya (NSW) | 2 | Rogue Nation (3) | $8 at 10:39:33am Sat (bot) | $6.66 | $79 | $0 | $79 | bet 10:39:33, cut to $6.50 a second later | $6.50 at 10:46am, told him at 10:48am |
 | Mon 4 Jan | Moruya (NSW) | 4 | Who's Cooking (10) | $11 at 10:42:43am Sat (bot) | $7.20 | $93 | $26 at $9 | $67 | bet reduced to what was left in TAB | $9.50 at 10:46am, still takeable; told him at 10:49am |
 | Mon 4 Jan | Moruya (NSW) | 6 | Everido (5) | $11 (Betwatch, seen 10:49am Sat) | $10.87 | $46 | $0 | $46 | bot skipped it at 10:47:21, account balance | $9 at 10:50am, under our minimum |
+| Mon 4 Jan | Moruya (NSW) | 7 | Magical Moments (5) | $15 (Betwatch, seen 10:52am Sat) | $13.15 | $38 | $0 | $38 | bot skipped it at 10:49:11, account balance | $9.50 at 10:52am, under our minimum |
 | Tue 5 Jan | Hamilton | 2 | My Uncle Did It (3) | $6 at about 10:12am Sat | $4.73 | $149 | $118 at $5 | $31 | second step needed about $5.90; TAB had cut it to $5 as the bot bet, 4 seconds after the order reached it | told him at 10:17am |
 | Tue 5 Jan | Hamilton | 6 | Dobkins (7) | $8 at 10:17:13am Sat (bot) | $4.80 | $147 | $116 at $7 | $31 | $116 accepted after review at 10:17:29; the last $31 was not accepted at $7 as the price fell | $4 at 10:20am |
 | Tue 5 Jan | Hamilton | 6 | Mosquito Award (8) | $8 at 10:17:13am Sat (bot) | $7.70 | $67 | $0 | $67 | bet 10:17:14, cut to $6.50 the same second | $4.80 at 10:20am |
