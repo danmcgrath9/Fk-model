@@ -1,0 +1,7 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-04-moruya-r7-n1-s1,7,1,Graffiti Tycoon,2.45,13.09,234,14326592,Notification has been scheduled.
+fk-2027-01-04-moruya-r7-n8-s1,7,8,Peleus,11.61,54.54,43,14326608,Notification has been scheduled.
+fk-2027-01-04-moruya-r7-n5-s1,7,5,Magical Moments,13.15,61.43,38,14326611,Notification has been scheduled.
+fk-2027-01-04-moruya-r8-n8-s1,8,8,Graynita,22.00,100.23,22,14326613,Notification has been scheduled.
+fk-2027-01-04-moruya-r8-n1-s1,8,1,Look Here,30.82,138.08,16,14326614,Notification has been scheduled.
+fk-2027-01-04-moruya-r8-n5-s1,8,5,Gunfighter Road,38.55,170.86,12,14326615,Notification has been scheduled.
