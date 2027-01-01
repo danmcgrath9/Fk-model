@@ -8,6 +8,15 @@
    "note": "",
    "bets": [
     {
+     "race": 3,
+     "time": "2:52PM",
+     "horse": "The Pallet Man",
+     "price": "$2.70",
+     "units": "4.11u",
+     "rated": "$2.39",
+     "track": "Terang"
+    },
+    {
      "race": 4,
      "time": "2:56PM",
      "horse": "King Larry",
@@ -15,6 +24,15 @@
      "units": "3.44u",
      "rated": "$6.42",
      "track": "Gilgandra (NSW)"
+    },
+    {
+     "race": 3,
+     "time": "3:06PM",
+     "horse": "Sovereign Style",
+     "price": "$7.50",
+     "units": "1.59u",
+     "rated": "$5.33",
+     "track": "Lismore (NSW)"
     },
     {
      "race": 5,
@@ -35,6 +53,15 @@
      "track": "Moe"
     },
     {
+     "race": 4,
+     "time": "3:30PM",
+     "horse": "Somebody Told Me",
+     "price": "$12",
+     "units": "0.90u",
+     "rated": "$8.71",
+     "track": "Terang"
+    },
+    {
      "race": 5,
      "time": "3:35PM",
      "horse": "Maryvale",
@@ -42,6 +69,15 @@
      "units": "6.37u",
      "rated": "$2.16",
      "track": "Gilgandra (NSW)"
+    },
+    {
+     "race": 4,
+     "time": "3:45PM",
+     "horse": "Voltessa",
+     "price": "$6",
+     "units": "1.92u",
+     "rated": "$4.57",
+     "track": "Lismore (NSW)"
     },
     {
      "race": 3,
@@ -53,6 +89,24 @@
      "track": "Ascot (WA)"
     },
     {
+     "race": 5,
+     "time": "4:10PM",
+     "horse": "Sotomayor",
+     "price": "$5.50",
+     "units": "2.07u",
+     "rated": "$4.29",
+     "track": "Terang"
+    },
+    {
+     "race": 5,
+     "time": "4:10PM",
+     "horse": "World Action",
+     "price": "$12",
+     "units": "0.96u",
+     "rated": "$8.23",
+     "track": "Terang"
+    },
+    {
      "race": 7,
      "time": "4:55PM",
      "horse": "Overzone",
@@ -60,6 +114,15 @@
      "units": "4.39u",
      "rated": "$2.43",
      "track": "Gilgandra (NSW)"
+    },
+    {
+     "race": 6,
+     "time": "5:05PM",
+     "horse": "Whispering Rogue",
+     "price": "$6",
+     "units": "2.97u",
+     "rated": "$3.89",
+     "track": "Lismore (NSW)"
     },
     {
      "race": 6,

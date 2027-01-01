@@ -187,7 +187,7 @@ Mon 28 Dec, 10:01am: Hustle In Heels taken by hand, $192 at $8.50, TAB. Every mi
 | Sat 2 Jan | Toowoomba (QLD) | 6 | Epic (5) | $6 at about 3:20pm Fri | $4.90 | $148 | $0 | $148 | skipped 15:19:49, balance | $4 at 3:23pm, gone; told him at 3:24pm |
 | Sun 3 Jan | Lismore (NSW) | 3 | Sovereign Style (12) | $7.50 at about 9:37am Sat | $6.62 | $80 | $0 | $80 | bot saw $7.50 at 9:37:02, went to place at 9:37:05, TAB had already cut it to $5.50 | $5.50 at 9:40am, gone; told him at 9:42am |
 | Sun 3 Jan | Lismore (NSW) | 4 | Voltessa (13) | $6 at about 9:43am Sat | $5.64 | $96 | $0 | $96 | fired 9:41:43; $5 by the time the bot read it | $3 at 9:52am, gone; told him at 9:53am |
-| Sun 3 Jan | Lismore (NSW) | 6 | Whispering Rogue (7) | $5 at about 9:47am Sat | $4.76 | $118 | $0 | $118 | fired 9:46:01; the bot bet at $6, TAB did not accept it and the price fell | $3.90 at 9:52am, gone; told him at 9:53am |
+| Sun 3 Jan | Lismore (NSW) | 6 | Whispering Rogue (7) | $6 at 9:46:28am Sat (bot) | $4.76 | $149 | $0 | $149 | fired 9:46:01; the bot bet at $6, TAB did not accept it and the price fell | $3.90 at 9:52am, gone; told him at 9:53am |
 | Sun 3 Jan | Terang | 4 | Somebody Told Me (2) | $12 at about 9:57am Sat | $11.10 | $45 | $0 | $45 | bot's first price $11 at 9:57:32, 27 seconds after the order reached it | told him at 10:05am |
 | Sun 3 Jan | Terang | 5 | Sotomayor (9) | $5.50 at about 9:58am Sat | $5.27 | $103 | $0 | $103 | bot's first price $5 at 9:58:57, 10 seconds after the order reached it | told him at 10:05am |
 | Sun 3 Jan | Terang | 5 | World Action (12) | $12 (bot's first price, 9:58:57am Sat) | $10.45 | $48 | $0 | $48 | bet 9:58:59, TAB had cut it to $8 | told him at 10:05am |

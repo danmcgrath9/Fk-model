@@ -1,0 +1,40 @@
+{
+ "day": "Monday",
+ "date": "4 Jan",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "",
+   "note": "",
+   "bets": [
+    {
+     "race": 2,
+     "time": "2:00PM",
+     "horse": "Setfortakeoff",
+     "price": "$17",
+     "units": "0.57u",
+     "rated": "$13.04",
+     "track": "Seymour"
+    },
+    {
+     "race": 3,
+     "time": "2:30PM",
+     "horse": "Victorious Dream",
+     "price": "$5.50",
+     "units": "2.11u",
+     "rated": "$4.22",
+     "track": "Seymour"
+    },
+    {
+     "race": 6,
+     "time": "4:00PM",
+     "horse": "Hard Liner",
+     "price": "$7",
+     "units": "1.72u",
+     "rated": "$4.99",
+     "track": "Seymour"
+    }
+   ]
+  }
+ ]
+}
