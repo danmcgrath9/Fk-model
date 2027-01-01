@@ -1,0 +1,11 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-05-hamilton-r5-n4-s1,5,4,The Cellist,2.98,15.74,179,14327838,Notification has been scheduled.
+fk-2027-01-05-hamilton-r5-n2-s1,5,2,Skydream,3.90,20.35,125,14327841,Notification has been scheduled.
+fk-2027-01-05-hamilton-r4-n14-s1,4,14,Vanara Princess,6.97,33.60,75,14327849,Notification has been scheduled.
+fk-2027-01-05-hamilton-r5-n1-s1,5,1,French Navy,8.98,42.75,56,14327863,Notification has been scheduled.
+fk-2027-01-05-hamilton-r4-n6-s1,4,6,Toronado Prince,10.16,48.08,50,14327865,Notification has been scheduled.
+fk-2027-01-05-hamilton-r4-n9-s1,4,9,Elusive Trinity,13.55,63.18,36,14327870,Notification has been scheduled.
+fk-2027-01-05-hamilton-r3-n2-s1,3,2,Parak,28.90,129.90,16,14327873,Notification has been scheduled.
+fk-2027-01-03-pioneerpark-r4-n2-s1,4,2,Dyer,2.19,11.76,279,14326527,Notification has been scheduled.
+fk-2027-01-03-pioneerpark-r4-n3-s1,4,3,Exalted Fire,6.81,32.86,77,14326535,Notification has been scheduled.
+fk-2027-01-03-pioneerpark-r4-n5-s1,4,5,Rosebud Lass,8.18,39.08,63,14326540,Notification has been scheduled.
