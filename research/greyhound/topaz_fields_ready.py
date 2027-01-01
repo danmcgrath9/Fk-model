@@ -178,6 +178,19 @@ def said(races: list, runs: dict) -> dict:
             "analystComment": sum(has(r.get("analystComment")) for r in races)}
 
 
+def class_read(races: list, runs: dict) -> tuple:
+    """How many races' raceType the model's race_class reads, can't read, or finds empty, and the texts it can't read
+    (GRV's words, so sealed and never printed). The model takes a race it can't read as having no class."""
+    from topaz_round3 import race_class
+    text = {}
+    for r in races:
+        said_by = [str(u.get("raceType")).strip() for u in runs[r.get("raceId")] if u.get("raceType") not in (None, "")]
+        text[r.get("raceId")] = said_by[0] if said_by else ""
+    t = pd.Series(text, dtype=object)
+    got = race_class(t).notna() if len(t) else pd.Series(dtype=bool)
+    return int(got.sum()), int((~got & t.ne("")).sum()), int((~got & t.eq("")).sum()), sorted(t[~got & t.ne("")])
+
+
 def inputs_main(days: list) -> int:
     """FIELDS_INPUTS=day,day: how much of what our model reads has GRV published, meeting by meeting. Counts only.
     FIELDS_STATE picks the state, one GRV approved (VIC when blank)."""
@@ -188,8 +201,8 @@ def inputs_main(days: list) -> int:
         print(f"not an approved state: {state}")
         return 1
     client = TopazClient(max_per_minute=45)
-    cols = ["races", "dogs", *GRV_SAYS, "tip1", "analystComment"]
-    print("| day | meeting | " + " | ".join(cols) + " |\n|" + "---|" * (len(cols) + 2))
+    cols, unread = ["races", "dogs", *GRV_SAYS, "tip1", "analystComment"], {}
+    print("| day | meeting | " + " | ".join(cols) + " | class read / not read / no race type |\n|" + "---|" * (len(cols) + 3))
     for day in days:
         races = [r for r in (client.races(state, day, day) or []) if isinstance(r, dict)]
         races, _ = P.state_races(P._on_day(races, day), state)
@@ -212,7 +225,14 @@ def inputs_main(days: list) -> int:
                 for k in ("tip1", "tip2", "tip3", "tip4", "analystComment")) + " -->")
         for name, rs in sorted(meet.items()):
             t = said(rs, runs)
-            print(f"| {day} | {name} | " + " | ".join(str(t[c]) for c in cols) + " |")
+            yes, no, none, words = class_read(rs, runs)
+            if words:
+                unread[f"{day} {name}"] = words
+            print(f"| {day} | {name} | " + " | ".join(str(t[c]) for c in cols) + f" | {yes} / {no} / {none} |")
+    if unread:
+        from greyhound.sealed import seal
+        print("\nthe race types not read, sealed (GRV's words are personal use and this log is public):")
+        print("\n".join(seal(json.dumps(unread).encode())[0]))
     return 0
 
 
