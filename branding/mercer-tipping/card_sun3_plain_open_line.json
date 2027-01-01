@@ -8,6 +8,15 @@
    "note": "",
    "bets": [
     {
+     "race": 1,
+     "time": "12:40PM",
+     "horse": "Machine Man",
+     "price": "$7",
+     "units": "1.66u",
+     "rated": "$5.13",
+     "track": "Alice Springs (NT)"
+    },
+    {
      "race": 3,
      "time": "2:52PM",
      "horse": "The Pallet Man",

@@ -1,0 +1,58 @@
+{
+ "day": "Tuesday",
+ "date": "5 Jan",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "",
+   "note": "",
+   "bets": [
+    {
+     "race": 2,
+     "time": "2:00PM",
+     "horse": "My Uncle Did It",
+     "price": "$6",
+     "units": "2.98u",
+     "rated": "$3.87",
+     "track": "Hamilton"
+    },
+    {
+     "race": 6,
+     "time": "4:00PM",
+     "horse": "Dobkins",
+     "price": "$8",
+     "units": "2.94u",
+     "rated": "$3.92",
+     "track": "Hamilton"
+    },
+    {
+     "race": 6,
+     "time": "4:00PM",
+     "horse": "Mosquito Award",
+     "price": "$8",
+     "units": "1.34u",
+     "rated": "$6.15",
+     "track": "Hamilton"
+    },
+    {
+     "race": 7,
+     "time": "4:30PM",
+     "horse": "Becauseyou're Mine",
+     "price": "$3.50",
+     "units": "2.97u",
+     "rated": "$2.98",
+     "track": "Hamilton"
+    },
+    {
+     "race": 7,
+     "time": "4:30PM",
+     "horse": "Pentonville Road",
+     "price": "$16",
+     "units": "0.66u",
+     "rated": "$11.40",
+     "track": "Hamilton"
+    }
+   ]
+  }
+ ]
+}
