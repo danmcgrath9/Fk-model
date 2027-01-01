@@ -1,0 +1,10 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-03-terang-r6-n6-s1,6,6,Vain Champagne,3.61,18.90,138,14326294,Notification has been scheduled.
+fk-2027-01-03-terang-r6-n4-s1,6,4,Wintery,4.67,22.95,120,14326295,Notification has been scheduled.
+fk-2027-01-03-terang-r5-n9-s1,5,9,Sotomayor,5.27,25.75,103,14326296,Notification has been scheduled.
+fk-2027-01-03-terang-r4-n9-s1,4,9,Rose Velvet,5.44,26.53,100,14326297,Notification has been scheduled.
+fk-2027-01-03-terang-r4-n3-s1,4,3,Normandy Peace,5.79,28.13,93,14326298,Notification has been scheduled.
+fk-2027-01-03-terang-r6-n3-s1,6,3,Mongolian Gobi,6.40,30.96,82,14326300,Notification has been scheduled.
+fk-2027-01-03-terang-r5-n12-s1,5,12,World Action,10.45,49.37,48,14326306,Notification has been scheduled.
+fk-2027-01-03-terang-r4-n2-s1,4,2,Somebody Told Me,11.10,52.28,45,14326310,Notification has been scheduled.
+fk-2027-01-03-terang-r5-n10-s1,5,10,Frosty Night,11.33,53.30,44,14326311,Notification has been scheduled.
