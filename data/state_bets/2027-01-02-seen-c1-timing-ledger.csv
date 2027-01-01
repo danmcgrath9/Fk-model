@@ -1,0 +1,10 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-04-moruya-r2-n8-s1,2,8,Nightingale Lass,3.08,16.29,169,14326593,Notification has been scheduled.
+fk-2027-01-04-moruya-r1-n6-s1,1,6,Southern Grace,3.84,20.04,128,14326595,Notification has been scheduled.
+fk-2027-01-04-moruya-r3-n3-s1,3,3,Navajo Code,4.89,23.96,114,14326596,Notification has been scheduled.
+fk-2027-01-04-moruya-r3-n2-s1,3,2,Wear The Crown,5.22,25.50,104,14326597,Notification has been scheduled.
+fk-2027-01-04-moruya-r2-n3-s1,2,3,Rogue Nation,6.66,32.17,79,14326600,Notification has been scheduled.
+fk-2027-01-04-moruya-r1-n1-s1,1,1,Bosco,8.41,40.15,61,14326602,Notification has been scheduled.
+fk-2027-01-04-moruya-r1-n8-s1,1,8,Slay Queen,8.74,41.64,58,14326603,Notification has been scheduled.
+fk-2027-01-04-moruya-r2-n12-s1,2,12,Jenni Moo Moo,11.42,53.70,44,14326607,Notification has been scheduled.
+fk-2027-01-04-moruya-r3-n8-s1,3,8,Bourbon Queen,20.01,91.57,24,14326612,Notification has been scheduled.
