@@ -1,0 +1,22 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-04-armidale-r7-n4-s1,7,4,Mossrocket,5.09,24.90,108,14326661,Notification has been scheduled.
+fk-2027-01-04-armidale-r1-n5-s1,1,5,Stryke An Icon,6.38,30.87,83,14326666,Notification has been scheduled.
+fk-2027-01-04-armidale-r5-n3-s1,5,3,Beyond The Sky,6.77,32.68,78,14326668,Notification has been scheduled.
+fk-2027-01-04-armidale-r6-n5-s1,6,5,Major Makeover,6.85,15.01,76,14326669,Notification has been scheduled.
+fk-2027-01-04-armidale-r7-n4-s3,7,4,Mossrocket,9.14,24.90,137,14326682,Notification has been scheduled.
+fk-2027-01-04-armidale-r1-n5-s3,1,5,Stryke An Icon,11.33,30.87,106,14326686,Notification has been scheduled.
+fk-2027-01-04-armidale-r5-n3-s3,5,3,Beyond The Sky,11.99,32.68,99,14326689,Notification has been scheduled.
+fk-2027-01-04-armidale-r6-n5-s3,6,5,Major Makeover,12.11,15.01,98,14326690,Notification has been scheduled.
+fk-2027-01-04-armidale-r7-n4-s2,7,4,Mossrocket,6.36,24.90,29,14326700,Notification has been scheduled.
+fk-2027-01-04-armidale-r1-n5-s2,1,5,Stryke An Icon,7.97,30.87,23,14326703,Notification has been scheduled.
+fk-2027-01-04-armidale-r5-n3-s2,5,3,Beyond The Sky,8.46,32.68,22,14326707,Notification has been scheduled.
+fk-2027-01-04-armidale-r6-n5-s2,6,5,Major Makeover,8.56,15.01,22,14326708,Notification has been scheduled.
+fk-2027-01-04-moruya-r5-n3-s1,5,3,Will The Thinker,5.53,26.92,98,14326599,Notification has been scheduled.
+fk-2027-01-04-moruya-r5-n3-s3,5,3,Will The Thinker,9.88,26.92,125,14326623,Notification has been scheduled.
+fk-2027-01-04-moruya-r5-n3-s2,5,3,Will The Thinker,6.91,26.92,27,14326637,Notification has been scheduled.
+fk-2027-01-05-taree-r6-n12-s1,6,12,Zecchini,4.48,22.04,126,14327200,Notification has been scheduled.
+fk-2027-01-05-taree-r6-n12-s3,6,12,Zecchini,8.09,22.04,159,14327239,Notification has been scheduled.
+fk-2027-01-05-taree-r6-n12-s2,6,12,Zecchini,5.60,22.04,33,14327271,Notification has been scheduled.
+fk-2027-01-04-gatton-r4-n7-s1,4,7,Kiwi Raider,8.53,15.01,78,14333659,Notification has been scheduled.
+fk-2027-01-04-gatton-r4-n7-s3,4,7,Kiwi Raider,13.57,15.01,94,14333684,Notification has been scheduled.
+fk-2027-01-04-gatton-r4-n7-s2,4,7,Kiwi Raider,10.66,15.01,15,14333732,Notification has been scheduled.
