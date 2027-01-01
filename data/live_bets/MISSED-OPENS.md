@@ -183,6 +183,7 @@ Mon 28 Dec, 10:01am: Hustle In Heels taken by hand, $192 at $8.50, TAB. Every mi
 | Sat 2 Jan | Gilgandra (NSW) | 2 | Silent Uprising (9) | $17 at about 10:13am Fri | $9.45 (old minimum) | $152 | $0 | $152 | skipped 10:13:15, balance | $13 at 10:17am; told him at 10:20am |
 | Sat 2 Jan | Gilgandra (NSW) | 4 | Spicy Wings (5) | $11 at about 10:19am Fri | $10.54 | $48 | $0 | $48 | MY MISS: meeting left on the old minimums (Saturday's Gilgandra mixed up with Sunday's), no order at this price | $9 at 10:20am, gone |
 | Sat 2 Jan | Gilgandra (NSW) | 5 | Yael's Delight (10) | $8.50 at about 10:19am Fri | $7.97 | $64 | $0 | $64 | MY MISS: meeting left on the old minimums (Saturday's Gilgandra mixed up with Sunday's), no order at this price | $6 at 10:20am, gone |
+| Sat 2 Jan | Toowoomba (QLD) | 3 | Tartan Tiger (9) | $11 at about 3:11pm Fri | $9.25 | $72 | $0 | $72 | skipped 15:11:25, balance | $7.50 at 3:16pm, gone; told him at 3:18pm |
 
 ### Thu 31 Dec settled (Fri 1 Jan)
 
