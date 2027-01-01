@@ -1,0 +1,9 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-03-lismore-r3-n7-s1,3,7,Vengeful Lass,4.29,21.17,132,14338519,Notification has been scheduled.
+fk-2027-01-03-lismore-r3-n12-s1,3,12,Sovereign Style,6.62,31.99,80,14338520,Notification has been scheduled.
+fk-2027-01-03-lismore-r3-n2-s1,3,2,Harmonious Stride,20.94,95.59,23,14338521,Notification has been scheduled.
+fk-2027-01-03-lismore-r3-n7-s3,3,7,Vengeful Lass,7.77,21.17,168,14338522,Notification has been scheduled.
+fk-2027-01-03-lismore-r3-n12-s3,3,12,Sovereign Style,11.73,31.99,101,14338523,Notification has been scheduled.
+fk-2027-01-03-lismore-r3-n7-s2,3,7,Vengeful Lass,5.36,21.17,35,14338524,Notification has been scheduled.
+fk-2027-01-03-lismore-r3-n12-s2,3,12,Sovereign Style,8.28,31.99,22,14338525,Notification has been scheduled.
+fk-2027-01-03-lismore-r3-n2-s2,3,2,Harmonious Stride,26.18,95.59,7,14338526,Notification has been scheduled.
