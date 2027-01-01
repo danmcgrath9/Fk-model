@@ -1,0 +1,2 @@
+- Seymour R6 (Mon 4 Jan), about 9:54am Sat 2 Jan, by hand on his word: **Hard Liner (no. 2) $86 at $6.50**. An opening bet ($7 open, minimum $6.18) the bot read at $5.50. Hand bet: BetMatic will not show it.
+- Bot bets on at Seymour (BetMatic's own status, 9:54am Sat): **Setfortakeoff R2 (no. 8) $28 at $17** (placed 9:40:16; Betwatch's first price was $15, TAB's was $17) and **Victorious Dream R3 (no. 10) $106 at $6** (in review, then accepted).
