@@ -1,0 +1,88 @@
+# Devonport Synthetic (TAS) Wed 6 Jan, Synthetic, final fields; TAS's own model; PAPER ONLY
+1, Unfiltered, 0, 0
+1, La Profecia, 0, 0
+1, Adavale, 0, 0
+1, Baganov, 0, 0
+1, Subarashii Express, 0, 0
+1, Redair, 0, 0
+1, Zhavrafrost, 0, 0
+2, Brazen Artist, 0, 0
+2, Ausbred Eclipse, 0, 0
+2, Lyrebird Lady, 0, 0
+2, No Quita, 0, 0
+2, Favourite Deputy, 0, 0
+2, The Breakers, 0, 0
+2, Egyptian For Gold, 0, 0
+3, Al Maximus, 0, 0
+3, Tikken, 0, 0
+3, Skelmorlie, 0, 0
+3, Es And Es, 0, 0
+3, Wolfy, 0, 0
+3, Garcon D'espoir, 0, 0
+3, Azonto, 0, 0
+3, Wolf Junior, 0, 0
+4, City Wok, 0, 0
+4, Diamond Indaruf, 0, 0
+4, Trebilco, 0, 0
+4, Star Territory, 0, 0
+4, Light Work, 0, 0
+4, Paris Winds, 0, 0
+4, Roundle Park, 0, 0
+4, Chef's Kiss, 0, 0
+4, Summit, 0, 0
+5, Smash 'n' Grab, 0, 0
+5, Guber, 0, 0
+5, Beldorado, 0, 0
+5, Kimba, 0, 0
+5, Cool As You, 0, 0
+5, Fist Pump, 0, 0
+5, Strato Ken, 0, 0
+5, Famous Rosy, 0, 0
+5, I'm In A Pickle, 0, 0
+5, Tamar Valley, 0, 0
+6, Alisent, 0, 0
+6, Kireina Marubrah, 0, 0
+6, The Spirit Of Zero, 0, 0
+6, Eaglefurther, 0, 0
+6, Last Tremble, 0, 0
+6, Sounds Of Peace, 0, 0
+6, Who I Think I Am, 0, 0
+7, Bold Instinct, 0, 0
+7, Captain Cam, 0, 0
+7, Alpine Thunder, 0, 0
+7, Glory Mission, 0, 0
+7, Popilita, 0, 0
+7, Blameitontheboogie, 0, 0
+7, Taroona, 0, 0
+7, Sanniya, 0, 0
+8, Cool Conquest, 0, 0
+8, Climbeverymountain, 0, 0
+8, I'm A Machine, 0, 0
+8, Opensea, 0, 0
+8, Stollaway Ned, 0, 0
+8, Just Bobby, 0, 0
+8, Wounded Eagle, 0, 0
+8, Khaleesi's Dream, 0, 0
+8, Sir William, 0, 0
+8, Ramiro, 0, 0
+8, All Intrique, 0, 0
+9, Sushi Express, 0, 0
+9, Zewinna, 0, 0
+9, Asva, 0, 0
+9, Wineglass Bay, 0, 0
+9, Stone Cold Stunner, 0, 0
+9, Earendel, 0, 0
+9, The Pendragon, 0, 0
+9, Tuskegee, 0, 0
+9, Go Jeanie, 0, 0
+9, Night Invader, 0, 0
+9, Magnaprime, 0, 0
+9, Coal River, 0, 0
+9, Vino Novello, 0, 0
+10, Cool Heart, 0, 0
+10, Volkanovski, 0, 0
+10, Novalargo, 0, 0
+10, Ilovethistown, 0, 0
+10, Wild Nights, 0, 0
+10, Outbush, 0, 0
+10, The Real Man, 0, 0
