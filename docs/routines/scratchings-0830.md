@@ -12,3 +12,10 @@ Founder, 24 Dec 2026: "Scratchings? Check at 8:30 and re send everything"; the s
 6. If the previous race day is not settled yet (the 5:14am routine normally has done it), settle it as docs/routines/results-0514.md says.
 
 Orders come first: if a field is waiting to be priced or a market is opening, do that before this. Nothing in this routine places, sends or cancels a bet. Never report a bet as placed unless BetMatic's own status confirms it.
+
+## Meetings Betwatch does not carry yet (added Sat 2 Jan 2027)
+Betwatch often has no runners for a country meeting until its market opens, so the normal scratching check cannot see them
+(Seymour, Mon 4 Jan: two horses scratched on Friday still had live orders at Saturday's open, and the races were never re-priced).
+Every morning, and again at about 5pm, for each waiting meeting with no Betwatch rows: build a sheet with one line a horse from the
+`-betmatic-preopen.csv` files, commit and push it, then run `bash scripts/scratched_dry_run.sh SHEET`. It is a DRY RUN: it sends nothing and prints
+"SKIP ... not running (scratched)" for any horse BetMatic no longer lists. Cancel and re-price those as usual (before the open only).
