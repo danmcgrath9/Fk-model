@@ -1,0 +1,9 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-03-lismore-r6-n12-s1,6,12,Dreamwriter,5.40,15.01,101,14326355,Notification has been scheduled.
+fk-2027-01-03-lismore-r4-n9-s1,4,9,Vroom Bloom,9.53,45.24,53,14326368,Notification has been scheduled.
+fk-2027-01-03-lismore-r3-n10-s1,3,10,Parole Denied,13.30,62.09,37,14326372,Notification has been scheduled.
+fk-2027-01-03-lismore-r6-n12-s3,6,12,Dreamwriter,9.66,15.01,128,14326380,Notification has been scheduled.
+fk-2027-01-03-lismore-r4-n9-s3,4,9,Vroom Bloom,16.59,45.24,68,14326391,Notification has been scheduled.
+fk-2027-01-03-lismore-r6-n12-s2,6,12,Dreamwriter,6.75,15.01,27,14326398,Notification has been scheduled.
+fk-2027-01-03-lismore-r4-n9-s2,4,9,Vroom Bloom,11.91,45.24,16,14326410,Notification has been scheduled.
+fk-2027-01-03-lismore-r3-n10-s2,3,10,Parole Denied,16.62,62.09,11,14326414,Notification has been scheduled.
