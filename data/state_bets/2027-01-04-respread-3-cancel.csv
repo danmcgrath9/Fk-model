@@ -1,0 +1,8 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-04-gatton-r4-n2-s1,4,2,Laurels,3.75,17.85,178,14333640,Notification has been scheduled.
+fk-2027-01-04-gatton-r4-n10-s1,4,10,Chat Mignon,9.12,39.45,72,14333660,Notification has been scheduled.
+fk-2027-01-04-gatton-r4-n2-s4,4,2,Laurels,6.55,17.85,222,14333669,Notification has been scheduled.
+fk-2027-01-04-gatton-r4-n10-s3,4,10,Chat Mignon,14.47,39.45,87,14333686,Notification has been scheduled.
+fk-2027-01-04-gatton-r4-n2-s3,4,2,Laurels,4.95,17.85,31,14333694,Notification has been scheduled.
+fk-2027-01-04-gatton-r4-n10-s2,4,10,Chat Mignon,11.40,39.45,14,14333737,Notification has been scheduled.
+fk-2027-01-04-gatton-r4-n2-s2,4,2,Laurels,4.00,17.85,13,14333740,Notification has been scheduled.

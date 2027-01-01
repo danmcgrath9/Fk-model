@@ -1,0 +1,6 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-04-armidale-r1-n2-s1,1,2,Heligan,5.67,27.58,96,14326663,Notification has been scheduled.
+fk-2027-01-04-armidale-r1-n8-s1,1,8,Nautical Twilight,11.80,55.43,42,14326677,Notification has been scheduled.
+fk-2027-01-04-armidale-r1-n2-s3,1,2,Heligan,10.12,27.58,121,14326685,Notification has been scheduled.
+fk-2027-01-04-armidale-r1-n2-s2,1,2,Heligan,7.09,27.58,26,14326701,Notification has been scheduled.
+fk-2027-01-04-armidale-r1-n8-s2,1,8,Nautical Twilight,14.75,55.43,12,14326717,Notification has been scheduled.

@@ -1,6 +1,6 @@
 # Armidale (NSW) Mon 4 Jan, Dead, final fields; NSW's own model; PAPER ONLY
 1, Platinum Card, 0, 0
-1, Stryke An Icon, 0, 0
+1, Stryke An Icon, SCR
 1, Stelletta, 0, 0
 1, Captainthunderbolt, 0, 0
 1, Robards, 0, 0
@@ -40,12 +40,12 @@
 4, Glam, 0, 0
 4, Graffanna, 0, 0
 5, Master Gee, 0, 0
-5, Rembroy, 0, 0
+5, Rembroy, SCR
 5, Our Boy Tom, 0, 0
 5, Monaco Flyer, 0, 0
 5, Southampton Nicco, 0, 0
 5, Etoiles, 0, 0
-5, Beyond The Sky, 0, 0
+5, Beyond The Sky, SCR
 5, Mongolian Master, 0, 0
 5, Kalim, 0, 0
 5, Wild Romeo, 0, 0
@@ -53,7 +53,7 @@
 6, Rivoli Star, 0, 0
 6, Hoo Haa, 0, 0
 6, Harriet, 0, 0
-6, Major Makeover, 0, 0
+6, Major Makeover, SCR
 6, Winged, 0, 0
 6, Jeunetos, 0, 0
 6, Orsum, 0, 0
@@ -69,7 +69,7 @@
 7, Evening Delle, 0, 0
 7, Luke Skywalker, 0, 0
 7, Magurtz, 0, 0
-7, Mossrocket, 0, 0
+7, Mossrocket, SCR
 7, Blackstone Plaza, 0, 0
 7, Avido, 0, 0
 7, Lady Of Malay, 0, 0

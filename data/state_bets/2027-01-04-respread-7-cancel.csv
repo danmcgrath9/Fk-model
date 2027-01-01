@@ -1,0 +1,7 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-04-armidale-r7-n1-s1,7,1,Magurtz,5.14,25.12,106,14326662,Notification has been scheduled.
+fk-2027-01-04-armidale-r7-n2-s1,7,2,Avido,7.70,36.94,67,14326671,Notification has been scheduled.
+fk-2027-01-04-armidale-r7-n1-s3,7,1,Magurtz,9.22,25.12,136,14326683,Notification has been scheduled.
+fk-2027-01-04-armidale-r7-n2-s3,7,2,Avido,13.55,36.94,86,14326692,Notification has been scheduled.
+fk-2027-01-04-armidale-r7-n1-s2,7,1,Magurtz,6.42,25.12,29,14326699,Notification has been scheduled.
+fk-2027-01-04-armidale-r7-n2-s2,7,2,Avido,9.62,36.94,19,14326710,Notification has been scheduled.

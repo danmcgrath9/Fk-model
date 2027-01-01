@@ -34,15 +34,16 @@ date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollar
 2027-01-04,Moruya,4,,10,Who's Cooking,WIN,7.20,15.01,1.45,72,1 of 3,1.45u,5.77,EARLY: $15 or shorter only
 2027-01-04,Moruya,4,,10,Who's Cooking,WIN,9.00,15.01,0.41,20,2 of 3,1.86u,5.77,EARLY: $15 or shorter only
 2027-01-04,Moruya,4,,10,Who's Cooking,WIN,12.70,15.01,1.86,93,3 of 3,3.72u,5.77,EARLY: $15 or shorter only; opens $12.70+ (2.2x ours): stake doubled
-2027-01-04,Moruya,5,,4,Ain't Seen Mars,WIN,9.17,43.60,1.11,56,1 of 3,1.11u,7.27,
-2027-01-04,Moruya,5,,4,Ain't Seen Mars,WIN,11.46,43.60,0.31,16,2 of 3,1.42u,7.27,
-2027-01-04,Moruya,5,,4,Ain't Seen Mars,WIN,15.99,43.60,1.42,71,3 of 3,2.84u,7.27,opens $15.99+ (2.2x ours): stake doubled
-2027-01-04,Moruya,5,,7,Restless Spirit,WIN,5.49,15.01,1.98,99,1 of 3,1.98u,4.46,EARLY: $15 or shorter only
-2027-01-04,Moruya,5,,7,Restless Spirit,WIN,6.86,15.01,0.54,27,2 of 3,2.52u,4.46,EARLY: $15 or shorter only
-2027-01-04,Moruya,5,,7,Restless Spirit,WIN,9.81,15.01,2.52,126,3 of 3,5.04u,4.46,EARLY: $15 or shorter only; opens $9.81+ (2.2x ours): stake doubled
-2027-01-04,Moruya,5,,3,Will The Thinker,WIN,5.53,26.92,1.96,98,1 of 3,1.96u,4.49,
-2027-01-04,Moruya,5,,3,Will The Thinker,WIN,6.91,26.92,0.54,27,2 of 3,2.50u,4.49,
-2027-01-04,Moruya,5,,3,Will The Thinker,WIN,9.88,26.92,2.50,125,3 of 3,5.00u,4.49,opens $9.88+ (2.2x ours): stake doubled
+2027-01-04,Moruya,5,,4,Ain't Seen Mars,WIN,7.04,33.88,1.49,74,1 of 3,1.49u,5.65,
+2027-01-04,Moruya,5,,4,Ain't Seen Mars,WIN,8.80,33.88,0.41,20,2 of 3,1.90u,5.65,
+2027-01-04,Moruya,5,,4,Ain't Seen Mars,WIN,12.43,33.88,1.90,95,3 of 3,3.80u,5.65,opens $12.43+ (2.2x ours): stake doubled
+2027-01-04,Moruya,5,,1,Falstaffian,WIN,8.62,41.08,1.19,60,1 of 3,1.19u,6.85,
+2027-01-04,Moruya,5,,1,Falstaffian,WIN,10.77,41.08,0.34,17,2 of 3,1.53u,6.85,
+2027-01-04,Moruya,5,,1,Falstaffian,WIN,15.07,41.08,1.53,76,3 of 3,3.06u,6.85,opens $15.07+ (2.2x ours): stake doubled
+2027-01-04,Moruya,5,,7,Restless Spirit,WIN,3.99,15.01,2.44,122,1 of 4,2.44u,3.46,EARLY: $15 or shorter only; opens under $4: edge 1.15
+2027-01-04,Moruya,5,,7,Restless Spirit,WIN,4.21,15.01,0.28,14,2 of 4,2.72u,3.46,EARLY: $15 or shorter only
+2027-01-04,Moruya,5,,7,Restless Spirit,WIN,5.26,15.01,0.70,35,3 of 4,3.42u,3.46,EARLY: $15 or shorter only
+2027-01-04,Moruya,5,,7,Restless Spirit,WIN,7.62,15.01,3.42,171,4 of 4,6.84u,3.46,EARLY: $15 or shorter only; opens $7.62+ (2.2x ours): stake doubled
 2027-01-04,Moruya,6,,12,Atmospheric Rock,WIN,12.26,57.48,0.81,40,1 of 2,0.81u,9.58,
 2027-01-04,Moruya,6,,12,Atmospheric Rock,WIN,15.32,57.48,0.23,12,2 of 2,1.04u,9.58,
 2027-01-04,Moruya,6,,9,Dumebi,WIN,9.69,45.92,1.04,52,1 of 3,1.04u,7.65,

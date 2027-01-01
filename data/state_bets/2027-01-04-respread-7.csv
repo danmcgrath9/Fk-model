@@ -1,0 +1,10 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2027-01-04,Armidale,7,,2,Avido,WIN,5.77,28.04,1.87,94,1 of 3,1.87u,4.67,
+2027-01-04,Armidale,7,,2,Avido,WIN,7.21,28.04,0.51,26,2 of 3,2.38u,4.67,
+2027-01-04,Armidale,7,,2,Avido,WIN,10.29,28.04,2.38,119,3 of 3,4.76u,4.67,opens $10.29+ (2.2x ours): stake doubled
+2027-01-04,Armidale,7,,3,Blackstone Plaza,WIN,10.59,49.99,0.95,48,1 of 2,0.95u,8.33,
+2027-01-04,Armidale,7,,3,Blackstone Plaza,WIN,13.24,49.99,0.27,14,2 of 2,1.22u,8.33,
+2027-01-04,Armidale,7,,1,Magurtz,WIN,3.64,19.07,2.73,136,1 of 4,2.73u,3.18,opens under $4: edge 1.15
+2027-01-04,Armidale,7,,1,Magurtz,WIN,4.00,19.07,0.30,15,2 of 4,3.03u,3.18,
+2027-01-04,Armidale,7,,1,Magurtz,WIN,4.80,19.07,0.78,39,3 of 4,3.81u,3.18,
+2027-01-04,Armidale,7,,1,Magurtz,WIN,7.00,19.07,3.81,190,4 of 4,7.62u,3.18,opens $7.00+ (2.2x ours): stake doubled

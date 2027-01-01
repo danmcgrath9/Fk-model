@@ -45,7 +45,7 @@
 4, Switch The Stars, 0, 0
 4, Betterindanude, 0, 0
 4, Just Plain Nuts, 0, 0
-4, Kiwi Raider, 0, 0
+4, Kiwi Raider, SCR
 4, Rocky Blonde, 0, 0
 4, Synergize, 0, 0
 4, Chat Mignon, 0, 0

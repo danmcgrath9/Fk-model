@@ -1,0 +1,11 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2027-01-04,Moruya,5,,4,Ain't Seen Mars,WIN,7.04,33.88,1.49,74,1 of 3,1.49u,5.65,
+2027-01-04,Moruya,5,,4,Ain't Seen Mars,WIN,8.80,33.88,0.41,20,2 of 3,1.90u,5.65,
+2027-01-04,Moruya,5,,4,Ain't Seen Mars,WIN,12.43,33.88,1.90,95,3 of 3,3.80u,5.65,opens $12.43+ (2.2x ours): stake doubled
+2027-01-04,Moruya,5,,1,Falstaffian,WIN,8.62,41.08,1.19,60,1 of 3,1.19u,6.85,
+2027-01-04,Moruya,5,,1,Falstaffian,WIN,10.77,41.08,0.34,17,2 of 3,1.53u,6.85,
+2027-01-04,Moruya,5,,1,Falstaffian,WIN,15.07,41.08,1.53,76,3 of 3,3.06u,6.85,opens $15.07+ (2.2x ours): stake doubled
+2027-01-04,Moruya,5,,7,Restless Spirit,WIN,3.99,15.01,2.44,122,1 of 4,2.44u,3.46,EARLY: $15 or shorter only; opens under $4: edge 1.15
+2027-01-04,Moruya,5,,7,Restless Spirit,WIN,4.21,15.01,0.28,14,2 of 4,2.72u,3.46,EARLY: $15 or shorter only
+2027-01-04,Moruya,5,,7,Restless Spirit,WIN,5.26,15.01,0.70,35,3 of 4,3.42u,3.46,EARLY: $15 or shorter only
+2027-01-04,Moruya,5,,7,Restless Spirit,WIN,7.62,15.01,3.42,171,4 of 4,6.84u,3.46,EARLY: $15 or shorter only; opens $7.62+ (2.2x ours): stake doubled

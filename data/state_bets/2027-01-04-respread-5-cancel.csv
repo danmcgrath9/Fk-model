@@ -1,0 +1,7 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-04-armidale-r5-n2-s1,5,2,Mongolian Master,2.96,15.68,178,14326658,Notification has been scheduled.
+fk-2027-01-04-armidale-r5-n1-s1,5,1,Master Gee,10.45,49.37,48,14326675,Notification has been scheduled.
+fk-2027-01-04-armidale-r5-n2-s4,5,2,Mongolian Master,5.76,15.68,246,14326679,Notification has been scheduled.
+fk-2027-01-04-armidale-r5-n2-s2,5,2,Mongolian Master,3.70,15.68,56,14326696,Notification has been scheduled.
+fk-2027-01-04-armidale-r5-n1-s2,5,1,Master Gee,13.06,49.37,14,14326715,Notification has been scheduled.
+fk-2027-01-04-armidale-r5-n2-s3,5,2,Mongolian Master,4.00,15.68,12,14326718,Notification has been scheduled.

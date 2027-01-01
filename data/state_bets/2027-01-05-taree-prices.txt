@@ -51,7 +51,7 @@
 5, Celestial Deal, 0, 0
 5, Dam Impact, 0, 0
 5, Clarry's Run, 0, 0
-6, Zecchini, 0, 0
+6, Zecchini, SCR
 6, Sono Immortale, 0, 0
 6, Cherry Jubilee, 0, 0
 6, Royal Ribbons, 0, 0

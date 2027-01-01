@@ -1,0 +1,7 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-04-armidale-r6-n3-s1,6,3,Orsum,7.47,35.86,70,14326670,Notification has been scheduled.
+fk-2027-01-04-armidale-r6-n9-s1,6,9,Hoo Haa,8.15,38.98,63,14326672,Notification has been scheduled.
+fk-2027-01-04-armidale-r6-n3-s3,6,3,Orsum,13.15,35.86,89,14326691,Notification has been scheduled.
+fk-2027-01-04-armidale-r6-n9-s3,6,9,Hoo Haa,14.30,38.98,81,14326693,Notification has been scheduled.
+fk-2027-01-04-armidale-r6-n3-s2,6,3,Orsum,9.34,35.86,20,14326709,Notification has been scheduled.
+fk-2027-01-04-armidale-r6-n9-s2,6,9,Hoo Haa,10.19,38.98,18,14326711,Notification has been scheduled.

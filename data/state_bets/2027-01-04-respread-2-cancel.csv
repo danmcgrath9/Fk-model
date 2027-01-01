@@ -1,0 +1,5 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-05-taree-r6-n14-s1,6,14,Flaunter,15.73,72.85,31,14327227,Notification has been scheduled.
+fk-2027-01-05-taree-r6-n5-s1,6,5,Kalani Kid,16.63,76.78,30,14327228,Notification has been scheduled.
+fk-2027-01-05-taree-r6-n14-s2,6,14,Flaunter,19.66,72.85,9,14327318,Notification has been scheduled.
+fk-2027-01-05-taree-r6-n5-s2,6,5,Kalani Kid,20.79,76.78,8,14327319,Notification has been scheduled.

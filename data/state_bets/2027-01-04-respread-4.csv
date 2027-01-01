@@ -1,0 +1,10 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2027-01-04,Armidale,1,,6,Captainthunderbolt,WIN,9.56,45.37,1.06,53,1 of 3,1.06u,7.56,
+2027-01-04,Armidale,1,,6,Captainthunderbolt,WIN,11.95,45.37,0.30,15,2 of 3,1.36u,7.56,
+2027-01-04,Armidale,1,,6,Captainthunderbolt,WIN,16.64,45.37,1.36,68,3 of 3,2.72u,7.56,opens $16.64+ (2.2x ours): stake doubled
+2027-01-04,Armidale,1,,2,Heligan,WIN,4.52,22.22,2.50,125,1 of 3,2.50u,3.70,
+2027-01-04,Armidale,1,,2,Heligan,WIN,5.65,22.22,0.65,32,2 of 3,3.15u,3.70,
+2027-01-04,Armidale,1,,2,Heligan,WIN,8.15,22.22,3.15,158,3 of 3,6.30u,3.70,opens $8.15+ (2.2x ours): stake doubled
+2027-01-04,Armidale,1,,8,Nautical Twilight,WIN,9.41,44.66,1.08,54,1 of 3,1.08u,7.44,
+2027-01-04,Armidale,1,,8,Nautical Twilight,WIN,11.76,44.66,0.31,16,2 of 3,1.39u,7.44,
+2027-01-04,Armidale,1,,8,Nautical Twilight,WIN,16.38,44.66,1.39,70,3 of 3,2.78u,7.44,opens $16.38+ (2.2x ours): stake doubled

@@ -1,0 +1,11 @@
+date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollars,order,total_if_all_fire,our_price,note
+2027-01-04,Gatton,4,,10,Chat Mignon,WIN,7.91,34.45,1.70,85,1 of 3,1.70u,5.74,
+2027-01-04,Gatton,4,,10,Chat Mignon,WIN,9.89,34.45,0.33,16,2 of 3,2.03u,5.74,
+2027-01-04,Gatton,4,,10,Chat Mignon,WIN,12.63,34.45,2.03,101,3 of 3,4.06u,5.74,opens $12.63+ (2.2x ours): stake doubled
+2027-01-04,Gatton,4,,2,Laurels,WIN,3.25,15.58,4.28,214,1 of 4,4.28u,2.60,opens under $4: edge 1.15
+2027-01-04,Gatton,4,,2,Laurels,WIN,4.00,15.58,0.32,16,2 of 4,4.60u,2.60,
+2027-01-04,Gatton,4,,2,Laurels,WIN,4.30,15.58,0.70,35,3 of 4,5.30u,2.60,
+2027-01-04,Gatton,4,,2,Laurels,WIN,5.72,15.58,4.70,235,4 of 4,10.00u,2.60,opens $5.72+ (2.2x ours): stake doubled
+2027-01-04,Gatton,4,,3,Switch The Stars,WIN,9.55,41.20,1.38,69,1 of 3,1.38u,6.87,
+2027-01-04,Gatton,4,,3,Switch The Stars,WIN,11.94,41.20,0.27,14,2 of 3,1.65u,6.87,
+2027-01-04,Gatton,4,,3,Switch The Stars,WIN,15.11,41.20,1.65,82,3 of 3,3.30u,6.87,opens $15.11+ (2.2x ours): stake doubled

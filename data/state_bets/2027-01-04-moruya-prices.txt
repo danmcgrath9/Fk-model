@@ -49,7 +49,7 @@
 5, Ain't Seen Mars, 0, 0
 5, Reel Crystal, 0, 0
 5, Falstaffian, 0, 0
-5, Will The Thinker, 0, 0
+5, Will The Thinker, SCR
 5, Six Kings, 0, 0
 5, Restless Spirit, 0, 0
 6, King Gutho, 0, 0

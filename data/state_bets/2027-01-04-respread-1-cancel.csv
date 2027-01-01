@@ -1,0 +1,7 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-04-moruya-r5-n7-s1,5,7,Restless Spirit,5.49,15.01,99,14326598,Notification has been scheduled.
+fk-2027-01-04-moruya-r5-n4-s1,5,4,Ain't Seen Mars,9.17,43.60,56,14326604,Notification has been scheduled.
+fk-2027-01-04-moruya-r5-n7-s3,5,7,Restless Spirit,9.81,15.01,126,14326622,Notification has been scheduled.
+fk-2027-01-04-moruya-r5-n4-s3,5,4,Ain't Seen Mars,15.99,43.60,71,14326628,Notification has been scheduled.
+fk-2027-01-04-moruya-r5-n7-s2,5,7,Restless Spirit,6.86,15.01,27,14326636,Notification has been scheduled.
+fk-2027-01-04-moruya-r5-n4-s2,5,4,Ain't Seen Mars,11.46,43.60,16,14326642,Notification has been scheduled.
