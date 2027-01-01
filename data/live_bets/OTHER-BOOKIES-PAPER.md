@@ -65,3 +65,13 @@ Tuesday 29 Dec is the test day.
 | Thu 31 Dec (settled) | EliteBet | 4 | $551 | $551 | +$226 |
 | Thu 31 Dec (settled) | BetRight | 3 | $397 | $397 | +$358 |
 | **Thu 31 Dec (settled)** | **All opened accounts, on top of TAB** | **27** | **$2,490** | | **+$352** |
+| Fri 1 Jan (settled, before deductions) | TAB | 16 | $2,304 | $2,304 | +$6,164 |
+| Fri 1 Jan (settled, before deductions) | Sportsbet | 9 | $1,106 | $1,106 | +$957 |
+| Fri 1 Jan (settled, before deductions) | Unibet | 7 | $823 | $823 | +$1,091 |
+| Fri 1 Jan (settled, before deductions) | PointsBet, Neds, Ladbrokes, Betr | 6 each | $642 each | $642 each | -$37 each |
+| Fri 1 Jan (settled, before deductions) | Palmerbet | 4 | $404 | $404 | +$201 |
+| Fri 1 Jan (settled, before deductions) | EliteBet, RealBookie | 4 each | $427 each | $427 each | -$427 each |
+| Fri 1 Jan (settled, before deductions) | BetRight | 4 | $401 | $401 | -$401 |
+| Fri 1 Jan (settled, before deductions) | Swiftbet, PicnicBet, Crownbet | 5 each | $587 each | $587 each | +$5, +$21, +$5 |
+| Fri 1 Jan (settled, before deductions) | WishBet 1, Colossalbet 2, PuntX 5 | 8 | $875 | | +$697 |
+| **Fri 1 Jan (settled, before deductions)** | **All opened accounts, on top of TAB** | **72** | **$8,077** | | **+$1,309** |

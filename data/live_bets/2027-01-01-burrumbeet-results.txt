@@ -1,0 +1,73 @@
+## burrumbeet-20270101: 72 entries
+R1 Lord Lonny               finish 1  SP 8.0  BSP 10.47
+R1 La Dupeur                finish 2  SP 2.4  BSP 3.2
+R1 Montoya Mak              finish 3  SP 3.3  BSP 3.75
+R1 Star Of Tennyson         finish 4  SP 51.0  BSP 86.88
+R1 Wavelets                 finish 5  SP 5.0  BSP 5.2
+R1 Helichrysum              finish 6  SP 21.0  BSP 47.9
+R1 Ambisaam                 finish 7  SP 11.0  BSP 14.6
+R1 Lakes Entrance           finish 8  SP 71.0  BSP 159.67
+R1 Cirque                   finish 9  SP 71.0  BSP 200.0
+R1 Seminyak Sunrise         finish 10  SP 101.0  BSP 378.25
+R2 Baroness Du Lac          finish 1  SP 2.7  BSP 2.86
+R2 Naughty Jamie            finish 2  SP 7.5  BSP 9.0
+R2 The Lady Venus           finish 3  SP 21.0  BSP 26.18
+R2 Postcards                finish 4  SP 11.0  BSP 18.0
+R2 Cracked It               finish 5  SP 9.0  BSP 10.07
+R2 Chestnut Teal            finish 6  SP 2.8  BSP 3.63
+R2 She's Too Hard           finish 7  SP 71.0  BSP 120.14
+R2 Ricky Stanicky           finish 8  SP 151.0  BSP 438.68
+R2 Ole She Goes             finish 9  SP 31.0  BSP 63.88
+R2 Brazen Madonna           finish 10  SP 14.0  BSP 15.0
+R3 Miss Verona              finish 1  SP 2.8  BSP 2.94
+R3 Frosted Amber            finish 2  SP 4.2  BSP 5.2
+R3 Scusies                  finish 3  SP 12.0  BSP 16.83
+R3 Impede No Moor           finish 4  SP 21.0  BSP 36.0
+R3 Bold Amore               finish 5  SP 12.0  BSP 15.5
+R3 Xtravalon                finish 6  SP 6.0  BSP 6.92
+R3 Sibun                    finish 7  SP 6.0  BSP 6.6
+R3 My Infinity              finish 8  SP 19.0  BSP 27.0
+R4 Hide Your Assets         finish 1  SP 4.4  BSP 5.55
+R4 Foxiet                   finish 2  SP 3.4  BSP 3.58
+R4 Take The Prize           finish 3  SP 8.0  BSP 9.2
+R4 Savethebesttillast       finish 4  SP 2.9  BSP 3.1
+R4 Glorious Machine         finish 5  SP 15.0  BSP 25.0
+R4 Spinhof                  finish 6  SP 12.0  BSP 16.13
+R4 Count Of Anjou           finish 7  SP 13.0  BSP 19.03
+R4 Fiorensact               finish 8  SP 101.0  BSP 250.16
+R5 Iliad                    finish 1  SP 3.9  BSP 4.92
+R5 Amore Lunare             finish 2  SP 8.5  BSP 13.82
+R5 Dissalto                 finish 3  SP 9.0  BSP 12.67
+R5 All In Vain              finish 4  SP 3.4  BSP 3.8
+R5 High Class Roller        finish 5  SP 19.0  BSP 22.03
+R5 Enigmatise               finish 6  SP 3.5  BSP 4.28
+R5 Sweet City Dancer        finish 7  SP 17.0  BSP 21.27
+R5 Titus Augustus           finish 8  SP 21.0  BSP 35.65
+R6 French Reign             finish 1  SP 4.6  BSP 4.8
+R6 Tempt The Gods           finish 2  SP 2.4  BSP 2.4
+R6 Blaze Away               finish 3  SP 9.5  BSP 12.13
+R6 Flying Capital           finish 4  SP 17.0  BSP 26.61
+R6 Royal Infantry           finish 5  SP 11.0  BSP 16.0
+R6 Tacitly                  finish 6  SP 5.0  BSP 7.21
+R6 Black Aces               finish 7  SP 14.0  BSP 17.53
+R6 Keep Thinking            finish 8  SP 21.0  BSP 36.2
+R7 New York Hurricane       finish 1  SP 7.5  BSP 9.31
+R7 Grecian Destiny          finish 2  SP 12.0  BSP 16.88
+R7 Scalextrics              finish 3  SP 5.0  BSP 7.4
+R7 Chief Little Rock        finish 4  SP 12.0  BSP 16.5
+R7 Regal Surge              finish 5  SP 4.2  BSP 4.11
+R7 Happiness                finish 6  SP 19.0  BSP 26.06
+R7 Rich Champagne           finish 7  SP 4.8  BSP 4.8
+R7 Bergasun                 finish 8  SP 5.5  BSP 7.04
+R7 Fierce Flight            finish 9  SP 101.0  BSP 238.41
+R7 Azazel                   finish 10  SP 21.0  BSP 28.78
+R8 The Crusader             finish 1  SP 3.6  BSP 4.27
+R8 Dougie's Dream           finish 2  SP 7.5  BSP 9.4
+R8 Alpinova                 finish 3  SP 13.0  BSP 17.69
+R8 Boltonova                finish 4  SP 6.5  BSP 7.0
+R8 Rain Lord                finish 5  SP 7.0  BSP 9.86
+R8 Smashing Ruby            finish 6  SP 15.0  BSP 14.28
+R8 Wild Roses Grow          finish 7  SP 26.0  BSP 42.46
+R8 Monsoon Reins            finish 8  SP 11.0  BSP 13.0
+R8 Derelict                 finish 9  SP 4.4  BSP 4.82
+R8 Roar Hide                finish 10  SP 101.0  BSP 210.0

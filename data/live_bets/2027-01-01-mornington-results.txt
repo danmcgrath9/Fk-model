@@ -1,0 +1,70 @@
+## mornington-20270101: 69 entries
+R1 Epponnee Rae             finish 1  SP 18.0  BSP 27.0
+R1 Mighty Empress           finish 2  SP 6.5  BSP 8.01
+R1 On A Journey             finish 3  SP 2.8  BSP 3.15
+R1 Lifetime Ban             finish 4  SP 2.25  BSP 2.61
+R1 Avari                    finish 5  SP 71.0  BSP 160.0
+R1 Cherokee Woman           finish 6  SP 17.0  BSP 22.23
+R1 Golden Gossip            finish 7  SP 61.0  BSP 122.14
+R1 Dame Clara               finish 8  SP 8.5  BSP 14.28
+R2 Mumbai Maharani          finish 1  SP 4.4  BSP 4.42
+R2 Brandon Bay              finish 2  SP 2.45  BSP 2.78
+R2 Pierrobid                finish 3  SP 15.0  BSP 17.0
+R2 Just Basil               finish 4  SP 101.0  BSP 250.0
+R2 Cosmic Awe               finish 5  SP 3.2  BSP 4.0
+R2 Sweet Champagne          finish 6  SP 51.0  BSP 70.0
+R2 Chocolate Freckles       finish 7  SP 16.0  BSP 26.31
+R2 Mooz 'n' Steeny          finish 8  SP 31.0  BSP 38.0
+R2 Henley                   finish 9  SP 15.0  BSP 19.0
+R2 Hayai Tsuru              finish 10  SP 101.0  BSP 150.92
+R3 Aerial Icon              finish 1  SP 2.6  BSP 3.43
+R3 Bossy Babe               finish 2  SP 6.0  BSP 5.31
+R3 Lucy's Lightning         finish 3  SP 3.4  BSP 4.24
+R3 Toronia                  finish 4  SP 11.0  BSP 17.75
+R3 Purposeful Peg           finish 5  SP 51.0  BSP 63.13
+R3 Fire Of Kumari           finish 6  SP 7.0  BSP 7.66
+R3 Pjanoo                   finish 7  SP 61.0  BSP 130.0
+R3 Hair Toss                finish 8  SP 21.0  BSP 36.0
+R3 Kensington               finish 9  SP 21.0  BSP 35.8
+R4 Anyways                  finish 1  SP 2.7  BSP 2.62
+R4 Killiana                 finish 2  SP 4.2  BSP 4.7
+R4 Pantoja                  finish 3  SP 21.0  BSP 27.34
+R4 Viasain                  finish 4  SP 3.6  BSP 4.9
+R4 Bring Me Power           finish 5  SP 13.0  BSP 15.0
+R4 Xuxa Kiss                finish 6  SP 6.0  BSP 9.2
+R4 The Gov                  finish 7  SP 21.0  BSP 33.22
+R4 Citaleon                 finish 8  SP 151.0  BSP 438.59
+R5 Helioson                 finish 1  SP 6.5  BSP 7.4
+R5 Callawadda               finish 2  SP 3.8  BSP 4.85
+R5 Zeffirelli               finish 3  SP 5.0  BSP 7.8
+R5 Birdie Time              finish 4  SP 13.0  BSP 13.63
+R5 Grey Sabre               finish 5  SP 21.0  BSP 36.0
+R5 Nicoffhome               finish 6  SP 4.4  BSP 4.9
+R5 Guthrie                  finish 7  SP 61.0  BSP 130.0
+R5 Up And Under             finish 8  SP 4.4  BSP 4.7
+R6 Mighty Mystic            finish 1  SP 9.0  BSP 9.61
+R6 Efferato                 finish 2  SP 3.6  BSP 4.11
+R6 Somethingsostrong        finish 3  SP 13.0  BSP 20.0
+R6 Big Big Knight           finish 4  SP 2.7  BSP 3.33
+R6 Salarae                  finish 5  SP 7.5  BSP 8.13
+R6 Announced Speed          finish 6  SP 12.0  BSP 19.99
+R6 Tauto Bar                finish 7  SP 6.0  BSP 7.2
+R7 Empressive Enuff         finish 1  SP 3.4  BSP 3.99
+R7 Brutal World             finish 2  SP 5.0  BSP 5.89
+R7 Big Kapow                finish 3  SP 3.6  BSP 4.5
+R7 Bencouver                finish 4  SP 26.0  BSP 35.35
+R7 Street Conqueror         finish 5  SP 7.0  BSP 7.59
+R7 Regal Secret             finish 6  SP 8.0  BSP 9.77
+R7 Papal Army               finish 7  SP 14.0  BSP 19.5
+R7 Masterful                finish 8  SP 16.0  BSP 24.0
+R8 Il Cielo                 finish 1  SP 10.0  BSP 19.0
+R8 Fatty Finn               finish 2  SP 4.2  BSP 4.31
+R8 Sacro Catino             finish 3  SP 7.0  BSP 10.45
+R8 Lottaroc                 finish 4  SP 9.5  BSP 11.0
+R8 Diamanda                 finish 5  SP 26.0  BSP 34.95
+R8 Williamstown             finish 6  SP 17.0  BSP 21.26
+R8 Surperb Frost            finish 7  SP 4.0  BSP 4.87
+R8 Foggy Bottom             finish 8  SP 101.0  BSP 220.0
+R8 Interrogate              finish 9  SP 5.0  BSP 5.38
+R8 Confrontational          finish 10  SP 26.0  BSP 36.0
+R8 Launceston               finish 11  SP 31.0  BSP 60.0
