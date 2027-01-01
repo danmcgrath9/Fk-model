@@ -206,6 +206,15 @@
      "track": "Illawarra Grange (NSW)"
     },
     {
+     "race": 6,
+     "time": "5:13PM",
+     "horse": "Forcefilly",
+     "price": "$12",
+     "units": "1.13u",
+     "rated": "$8.21",
+     "track": "Mackay (QLD)"
+    },
+    {
      "race": 10,
      "time": "5:40PM",
      "horse": "Mathematician",
