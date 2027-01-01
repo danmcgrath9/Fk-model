@@ -23,3 +23,9 @@ Every morning, and again at about 5pm, for each waiting meeting with no Betwatch
 **CORRECTION, Sat 2 Jan, 10:20am: the dry run is NOT reliable.** At 10:00am it passed Vanara Princess (Hamilton R4, Tue 5 Jan), scratched at 10:08pm the night before:
 BetMatic's field still listed the horse. A "SKIP" from it is real; a clean result proves nothing. The live order on a scratched horse also costs time: the bot retried it from
 10:14:25 to 10:15:08, 43 seconds, while the next races were opening. A fresh Form King runner list is the other source (about 3 credits a race): needs the founder's OK.
+
+**APPROVED, Sat 2 Jan 2027 (founder: "If we have enough credits left over"), about 120 credits a day.** Once each morning with the 8:30am check, for waiting meetings Betwatch does not carry:
+1. Read the balance in the last fk-allstates log ("live balance now"). Bundle 30,000 a month, resets on the 12th; keep the 5,000 reserve. Skip the pull if the bundle would not last to the 12th at about 900 a day.
+2. `fk-allstates` with `inputs[mode]=pull`, `inputs[date]`, `inputs[states]` (only the states that race), `inputs[force]=yes`.
+3. `bash scripts/scratched_form_king.sh ST:DATE[,DATE] ...` in the background: it waits for the pull, reads the lists and prints any of our horses scratched or missing.
+4. Cancel and re-price those before the open, as usual. Victorian meetings: the same idea through the Victorian pull (fk-price-run).
