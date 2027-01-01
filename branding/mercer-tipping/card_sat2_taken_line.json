@@ -1,0 +1,130 @@
+{
+ "day": "Saturday",
+ "date": "2 Jan",
+ "brand": false,
+ "meetings": [
+  {
+   "name": "",
+   "note": "",
+   "bets": [
+    {
+     "race": 1,
+     "time": "1:04PM",
+     "horse": "Reciprocal",
+     "price": "$4.80",
+     "units": "3.08u",
+     "rated": "$3.35",
+     "track": "Gawler (SA)"
+    },
+    {
+     "race": 2,
+     "time": "1:10PM",
+     "horse": "Overzone",
+     "price": "$5.50",
+     "units": "2.80u",
+     "rated": "$3.60",
+     "track": "Randwick (NSW)"
+    },
+    {
+     "race": 2,
+     "time": "1:53PM",
+     "horse": "Benzou",
+     "price": "$4",
+     "units": "3.00u",
+     "rated": "$6.16",
+     "track": "Eagle Farm (QLD)"
+    },
+    {
+     "race": 4,
+     "time": "2:49PM",
+     "horse": "Zouwin",
+     "price": "$6",
+     "units": "2.12u",
+     "rated": "$4.53",
+     "track": "Gawler (SA)"
+    },
+    {
+     "race": 4,
+     "time": "3:03PM",
+     "horse": "Better Not Slip",
+     "price": "$9",
+     "units": "1.72u",
+     "rated": "$5.98",
+     "track": "Eagle Farm (QLD)"
+    },
+    {
+     "race": 4,
+     "time": "3:03PM",
+     "horse": "Military Tycoon",
+     "price": "$3.10",
+     "units": "2.40u",
+     "rated": "$6.54",
+     "track": "Eagle Farm (QLD)"
+    },
+    {
+     "race": 5,
+     "time": "3:24PM",
+     "horse": "Noah's Ark",
+     "price": "$13",
+     "units": "1.10u",
+     "rated": "$7.97",
+     "track": "Gawler (SA)"
+    },
+    {
+     "race": 6,
+     "time": "3:30PM",
+     "horse": "Cardamom",
+     "price": "$2.60",
+     "units": "3.92u",
+     "rated": "$2.63",
+     "track": "Randwick (NSW)"
+    },
+    {
+     "race": 5,
+     "time": "3:38PM",
+     "horse": "Ted Lasso",
+     "price": "$11",
+     "units": "1.58u",
+     "rated": "$6.47",
+     "track": "Eagle Farm (QLD)"
+    },
+    {
+     "race": 9,
+     "time": "5:05PM",
+     "horse": "Hankee Alpha",
+     "price": "$4",
+     "units": "3.32u",
+     "rated": "$2.97",
+     "track": "Geelong"
+    },
+    {
+     "race": 6,
+     "time": "5:13PM",
+     "horse": "Forcefilly",
+     "price": "$12",
+     "units": "1.12u",
+     "rated": "$8.21",
+     "track": "Mackay (QLD)"
+    },
+    {
+     "race": 10,
+     "time": "5:40PM",
+     "horse": "Mathematician",
+     "price": "$2.40",
+     "units": "6.52u",
+     "rated": "$1.88",
+     "track": "Geelong"
+    },
+    {
+     "race": 9,
+     "time": "6:15PM",
+     "horse": "Diamond Epic",
+     "price": "$10",
+     "units": "1.54u",
+     "rated": "$6.59",
+     "track": "Eagle Farm (QLD)"
+    }
+   ]
+  }
+ ]
+}
