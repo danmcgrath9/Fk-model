@@ -1,7 +1,7 @@
 {
- "day": "off",
- "unit": 100,
+ "day": "every",
+ "unit": 50,
  "stakes": "ladder",
  "states": "VIC,QLD,NSW,TAS,SA,WA",
- "why": "OFF since 29 Dec 2026, 6:59pm: founder, \"Tell harness and greyhound models to cancel all betmatic, prioritising horse\". Back on only on the founder's own words; it was \"every\" day at these settings. Before that: founder, 28 Dec 2026, asked to switch from flat $100 to the edge ladder averaging $100 a bet: \"Yes build and send to betmatic\", then \"Yep so next Betmatic orders and any live ones are ladder\". States and the $100, same day: \"Nope add all, and also $100 units\". Every day since 26 Dec: \"tomorrow not paper we are live\". Take out \"stakes\" for flat."
+ "why": "ON since 2 Jan 2027, 12:25am: founder, \"$50 units on betmatic\". Same plan and states as before: the edge ladder averaging $50 a bet (\"Yep so next Betmatic orders and any live ones are ladder\", \"Nope add all\"). It was OFF from 29 Dec 2026, 6:59pm (\"Tell harness and greyhound models to cancel all betmatic, prioritising horse\"), and $100 before that. Off, or another stake, only on the founder's own words. Take out \"stakes\" for flat."
 }
