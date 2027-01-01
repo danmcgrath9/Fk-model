@@ -185,6 +185,7 @@ Mon 28 Dec, 10:01am: Hustle In Heels taken by hand, $192 at $8.50, TAB. Every mi
 | Sat 2 Jan | Gilgandra (NSW) | 5 | Yael's Delight (10) | $8.50 at about 10:19am Fri | $7.97 | $64 | $0 | $64 | MY MISS: meeting left on the old minimums (Saturday's Gilgandra mixed up with Sunday's), no order at this price | $6 at 10:20am, gone |
 | Sat 2 Jan | Toowoomba (QLD) | 3 | Tartan Tiger (9) | $11 at about 3:11pm Fri | $9.25 | $72 | $0 | $72 | skipped 15:11:25, balance | $7.50 at 3:16pm, gone; told him at 3:18pm |
 | Sat 2 Jan | Toowoomba (QLD) | 6 | Epic (5) | $6 at about 3:20pm Fri | $4.90 | $148 | $0 | $148 | skipped 15:19:49, balance | $4 at 3:23pm, gone; told him at 3:24pm |
+| Sun 3 Jan | Lismore (NSW) | 3 | Sovereign Style (12) | $7.50 at about 9:37am Sat | $6.62 | $80 | $0 | $80 | bot saw $7.50 at 9:37:02, went to place at 9:37:05, TAB had already cut it to $5.50 | $5.50 at 9:40am, gone; told him at 9:42am |
 
 ### Thu 31 Dec settled (Fri 1 Jan)
 
