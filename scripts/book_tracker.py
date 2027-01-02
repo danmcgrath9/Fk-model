@@ -18,7 +18,7 @@ OPENED = ["sportsbet", "noisy", "pulsebet", "surge", "betdeluxe", "betnation", "
           "palmerbet", "elitebet", "betright", "swiftbet", "wishbet", "picnicbet", "crownbet", "realbookie"]
 TO_OPEN = ["colossalbet", "ponybet", "upcoz", "puntx", "fatbet", "upyago", "chasebet", "starsports"]
 MAJ = ["tab", "sportsbet", "ladbrokes", "neds", "pointsbet", "unibet", "betr"]
-ALIAS = {"newcastle": "beaumont", "morphettville": "morphettvilleparks", "yarravalley": "yarraglen", "geraldtont": "geraldton", "murraybridge": "murraybridgegh", "darwin": "fanniebay", "alicesprings": "pioneerpark"}
+ALIAS = {"newcastle": "beaumont", "morphettville": "morphettvilleparks", "yarravalley": "yarraglen", "geraldtont": "geraldton", "murraybridge": "murraybridgegh", "darwin": "fanniebay", "alicesprings": "pioneerpark", "devonport": "devonportsynthetic"}
 norm = lambda s: re.sub(r"[^a-z0-9]", "", re.sub(r"\s*\(\d+e\)\s*$", "", s).lower())
 
 
@@ -42,10 +42,10 @@ def firsts(r):
 
 
 def sheet(day, trk):
-    k = ALIAS.get(norm(trk), norm(trk))
+    ks = {ALIAS.get(norm(trk), norm(trk)), norm(trk)}   # the alias or the plain name (Devonport: turf and synthetic)
     for d in ("data/state_bets/", "data/live_bets/"):
         for f in glob.glob(f"{ROOT}/{d}{day}-*-betmatic-preopen.csv"):
-            if norm(os.path.basename(f)[11:-len("-betmatic-preopen.csv")]) == k:
+            if norm(os.path.basename(f)[11:-len("-betmatic-preopen.csv")]) in ks:
                 o = collections.defaultdict(list)
                 for x in csv.DictReader(open(f)):
                     o[(int(x["race"]), norm(x["horse"]))].append((float(x["min_odds"]), float(x.get("max_odds") or 1e9), float(x["stake_units"])))

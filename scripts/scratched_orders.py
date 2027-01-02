@@ -11,7 +11,7 @@ are left out. Prints counts only.
 import csv, io, os, re, sys
 
 DONE = "data/state_bets/scratched-cancelled.txt"
-ALIAS = {"yarraglen": "yarravalley", "beaumont": "newcastle", "morphettvilleparks": "morphettville", "murraybridgegh": "murraybridge", "fanniebay": "darwin", "pioneerpark": "alicesprings"}
+ALIAS = {"yarraglen": "yarravalley", "beaumont": "newcastle", "morphettvilleparks": "morphettville", "murraybridgegh": "murraybridge", "fanniebay": "darwin", "pioneerpark": "alicesprings", "devonportsynthetic": "devonport"}
 
 
 def key(s):
