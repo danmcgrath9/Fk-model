@@ -29,3 +29,5 @@ BetMatic's field still listed the horse. A "SKIP" from it is real; a clean resul
 2. `fk-allstates` with `inputs[mode]=pull`, `inputs[date]`, `inputs[states]` (only the states that race), `inputs[force]=yes`.
 3. `bash scripts/scratched_form_king.sh ST:DATE[,DATE] ...` in the background: it waits for the pull, reads the lists and prints any of our horses scratched or missing.
 4. Cancel and re-price those before the open, as usual. Victorian meetings: the same idea through the Victorian pull (fk-price-run).
+
+**Dual entries:** when cancelling a scratched horse's orders, match the race as well as the name. On 3 Jan 2027 Looming One was entered in Townsville R7 and R8, and a name-only match cancelled both (the R8 orders went back on within three minutes).
