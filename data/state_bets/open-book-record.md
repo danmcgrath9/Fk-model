@@ -102,6 +102,9 @@ Macquarie R3, a $1.80 chance and Prince Of Wants came out after the open) and Th
 bet of ours was on, so TAB's figure is not known, and Bobbiwaa's would be large. Void, scratched: Prince Of Wants, Can't Be Reel (Mornington R6). Since 23 Dec the
 other states are 74 bets, 21 won, 175.28u staked, +283.48u (+$14,174). With Victoria (Mornington: 1 bet, 0 won, 2.03u, -2.03u; Burrumbeet: 3 bets, 0 won, 5.75u,
 -5.75u; Hanging Rock: 5 bets, 2 won, 15.51u, +6.43u) the country was 16 bets, 6 won, 46.10u staked, +111.76u (+$5,588).
+Estimated deductions for the two with no bet on (founder, 2 Jan: "Well fuck clearly there's reductions"), at the full schedule, 0.95 / last price: The Pirate Queen
+about 15c (Wild Nights $8.50, Belpine Miss $26), +46.8u instead of +56.0u; Bobbiwaa about 73c (Mission Strike $2.30, Prince Of Wants $3), +1.1u instead of +9.9u.
+The country after that estimate: about +93.7u (+$4,690). The table above is still before it. TAB's real figures have run below the schedule.
 
 ## Betfair rules (paper, at Betfair SP), other states, day by day
 
