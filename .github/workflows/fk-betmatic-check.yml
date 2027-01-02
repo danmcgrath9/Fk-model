@@ -71,6 +71,14 @@ jobs:
               seen.update({n["id"]: n for n in got if isinstance(n, dict) and str(n.get("label") or "").startswith("hn-")}); page += 1
               if len(got) < 100:
                   break
+          # the list above goes by the day an order was SENT; since 26 Dec 2026 orders go on up to six days early, so the day's own are also read by label
+          q, lp = f"hn-{day}-", 1
+          while lp <= 40 and os.environ.get("HISTORY"):
+              g = bm.get("/notification/", label=q, page=lp, page_size=100)
+              seen.update({n["id"]: n for n in B.results(g) if isinstance(n, dict) and str(n.get("label") or "").startswith(q)})
+              if not isinstance(g, dict) or lp >= int(g.get("total_pages") or 1):
+                  break
+              lp += 1
           out["harness"] = []
           def steps(i):                           # the bot's own log for the order, account names taken out (sealed anyway)
               try:
