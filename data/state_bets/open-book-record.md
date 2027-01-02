@@ -140,7 +140,8 @@ rule counts in that state only, and a rule and its filtered copy count as one be
 | Wed 30 Dec 2026 | -14.60u (30 bets, 2 won) | -3.64u (11 bets, 1 won) | -11.08u (5 bets, 1 won) | -29.32u |
 | Thu 31 Dec 2026 | -10.84u (43 bets, 1 won) | -30.80u (40 bets, 4 won) | +4.07u (9 bets, 2 won) | -37.57u |
 | Fri 1 Jan 2027 | +2.86u (49 bets, 2 won) | +23.56u (44 bets, 1 won) | -27.42u (34 bets, 2 won) | -1.00u |
-| Since 21 Dec 2026 | +77.38u (468 bets, 50 won) | +28.36u (302 bets, 17 won) | -92.05u (154 bets, 19 won) | +13.69u |
+| Sat 2 Jan 2027 | +45.85u (157 bets, 17 won) | +39.29u (88 bets, 4 won) | -6.61u (38 bets, 3 won) | +78.53u |
+| Since 21 Dec 2026 | +123.23u (625 bets, 67 won) | +67.64u (390 bets, 21 won) | -98.66u (192 bets, 22 won) | +92.22u |
 
 CORRECTED Thu 31 Dec: from Wed 23 Dec the price files carried only TAB's first price (tab_open), which the tracker did not read, so every rule that needs
 the opening price (the firm and drift rules, and several of the states' own) had no bets on those days. The table is re-run with TAB's first price; before the
@@ -173,3 +174,8 @@ Sunshine Coast R7 Tenbury Wells at $15 ($15-$40, -14.00u). By state: NSW -41.24u
 
 Fri 1 Jan: four lays were beaten by winners, Canterbury R1 Like An Eagle at $12.06 (the $12-$15 drifter, -11.06u), Inverell R1 Malay Peninsula at $17 ($15-$40, -16.00u),
 and two of Tasmania's own at Longford, R3 Fluffy's Girl at $8.73 (-7.73u) and R6 Fiorente De Legend at $17.49 (-16.49u). By state: NSW -13.66u, SA +19.72u, TAS -7.06u.
+
+Sat 2 Jan: eight lays were beaten by winners: Eagle Farm R3 Crescendoed at $9.90 (Queensland's own, -8.90u) and R7 Ernaux at $11.05 ($8-$12 firmer, -10.05u); Esperance R2
+I'll Keep Half at $14.50 ($12-$15 drifter, -13.50u); Fannie Bay R3 Scorching Beauty at $8.40 ($8-$12, -7.40u); Gawler R5 Camooweal Girl at $12.83 ($12-$15 drifter and South
+Australia's own, -11.83u each); Gundagai R1 Princess Prussia at $11.13 ($8-$12, -10.13u); Mackay R4 Flying Mean at $21 ($15-$40, -20.00u) and R6 Brazen Breccia at $10 ($8-$12
+firmer, -9.00u). By state: NSW +43.84u, NT -3.20u, QLD +17.57u, SA +9.06u, WA +11.26u.

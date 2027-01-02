@@ -1,0 +1,113 @@
+## randwick-20270102: 112 entries
+R1 Enter My Dreams          finish 1  SP 3.2  BSP 3.65
+R1 Military                 finish 2  SP 5.5  BSP 7.54
+R1 Capitano                 finish 3  SP 6  BSP 7.12
+R1 Monroe                   finish 4  SP 3.7  BSP 3.85
+R1 Miss Tsarina             finish 5  SP 15  BSP 23.0
+R1 I'm Admired              finish 6  SP 11  BSP 16.5
+R1 Jedi Warrior             finish 7  SP 13  BSP 15.5
+R1 Bonnie Who               finish 8  SP 201  BSP 440.0
+R1 Reflection               finish 9  SP 101  BSP 235.36
+R1 Caradoc                  finish 10  SP 71  BSP 140.0
+R1 Holiday Hero             finish 11  SP 81  BSP 190.0
+R2 Restless Spirit          finish 1  SP 17  BSP 18.77
+R2 Southerly Buster         finish 2  SP 10  BSP 12.0
+R2 Maurraqa                 finish 3  SP 26  BSP 34.28
+R2 No No No No No           finish 4  SP 11  BSP 14.0
+R2 Overzone                 finish 5  SP 4  BSP 4.91
+R2 Release Point            finish 6  SP 51  BSP 84.42
+R2 To Dubai We Go           finish 7  SP 6.5  BSP 8.97
+R2 Lord Limerick            finish 8  SP 14  BSP 14.0
+R2 Shipshape                finish 9  SP 151  BSP 312.28
+R2 Shortcut                 finish 10  SP 4.4  BSP 4.8
+R2 Whoopi Do                finish 11  SP 101  BSP 352.99
+R2 Samurai                  finish 12  SP 9.5  BSP 10.1
+R2 In Circles               finish 13  SP 26  BSP 36.79
+R2 Maremoto                 finish 14  SP 21  BSP 21.96
+R3 Spice Baby               finish 1  SP 2.3  BSP 2.49
+R3 Aleppo Pine              finish 2  SP 4.4  BSP 5.64
+R3 Krasina                  finish 3  SP 4.6  BSP 5.73
+R3 Mailata                  finish 4  SP 16  BSP 29.0
+R3 Vingt Neuf Noir          finish 5  SP 14  BSP 21.73
+R3 Shalaa Gold              finish 6  SP 20  BSP 28.79
+R3 Zounaka                  finish 7  SP 31  BSP 43.92
+R3 Apache Breeze            finish 8  SP 51  BSP 123.59
+R3 He's Cool                finish 9  SP 81  BSP 164.5
+R3 Zoukerino                finish 10  SP 101  BSP 415.91
+R3 Century Song             finish 11  SP 41  BSP 65.77
+R3 Spartus                  finish 12  SP 21  BSP 44.0
+R3 Cosy Corner              finish 13  SP 81  BSP 160.0
+R3 Tides Turning            finish 14  SP 101  BSP 210.0
+R4 Hush Hush                finish 1  SP 3.9  BSP 4.4
+R4 Big Tiger                finish 2  SP 5.5  BSP 5.73
+R4 Cosmic Avenger           finish 3  SP 20  BSP 26.0
+R4 Friendly Fire            finish 4  SP 11  BSP 12.55
+R4 Angel City               finish 5  SP 11  BSP 12.05
+R4 Saltwater                finish 6  SP 4.6  BSP 6.75
+R4 Eureka Rebel             finish 7  SP 61  BSP 72.53
+R4 Just Maz                 finish 8  SP 5  BSP 5.71
+R4 I Love Prague            finish 9  SP 9.5  BSP 15.09
+R5 Brave Call               finish 1  SP 15  BSP 16.5
+R5 Stealthfire              finish 2  SP 4.8  BSP 6.16
+R5 Valentiago               finish 3  SP 14  BSP 15.5
+R5 Centenario               finish 4  SP 11  BSP 12.0
+R5 Placid Pearl             finish 5  SP 7.5  BSP 9.98
+R5 Caltsar                  finish 6  SP 31  BSP 40.6
+R5 Geemes                   finish 7  SP 51  BSP 57.88
+R5 Black Babylon            finish 8  SP 26  BSP 32.0
+R5 Luskaire                 finish 9  SP 21  BSP 25.0
+R5 Poisen Point             finish 10  SP 26  BSP 50.35
+R5 Hammoon Sensation        finish 11  SP 11  BSP 12.48
+R5 So Suave                 finish 12  SP 51  BSP 71.87
+R5 O'sheamus                finish 13  SP 3.6  BSP 4.1
+R5 One Step Closer          finish 14  SP 41  BSP 60.0
+R5 Zenmaster                finish 15  SP 31  BSP 48.0
+R6 Perfect Picture          finish 1  SP 14  BSP 19.96
+R6 Peace Bird               finish 2  SP 17  BSP 29.28
+R6 Cardamom                 finish 3  SP 2.4  BSP 2.76
+R6 Celtic Sin               finish 4  SP 91  BSP 118.36
+R6 Diacon                   finish 5  SP 13  BSP 14.0
+R6 Cherish Me               finish 6  SP 21  BSP 22.03
+R6 Lipstick                 finish 7  SP 13  BSP 15.0
+R6 Cape Cod                 finish 8  SP 5.5  BSP 6.13
+R6 Chilli Margs             finish 9  SP 41  BSP 80.65
+R6 Belle Detelle            finish 10  SP 15  BSP 17.5
+R6 Attractiveness           finish 11  SP 6  BSP 6.55
+R7 Promitto                 finish 1  SP 101  BSP 190.0
+R7 Arantu                   finish 2  SP 2.2  BSP 2.28
+R7 Existential Bob          finish 3  SP 10  BSP 14.0
+R7 Champagne Hero           finish 4  SP 4.6  BSP 5.05
+R7 Menthon                  finish 5  SP 17  BSP 28.97
+R7 Kokatahi                 finish 6  SP 5  BSP 6.6
+R7 Aisle Two                finish 7  SP 26  BSP 38.0
+R7 Fiddlers Green           finish 8  SP 17  BSP 30.55
+R7 Chief In Charge          finish 9  SP 26  BSP 60.0
+R7 Iceman                   finish 10  SP 61  BSP 125.22
+R8 Enamorada                finish 1  SP 2.4  BSP 2.45
+R8 Surf's Up                finish 2  SP 8.5  BSP 10.81
+R8 Dark Glitter             finish 3  SP 26  BSP 38.0
+R8 Oakfield Jupiter         finish 4  SP 31  BSP 49.14
+R8 Arriving Home            finish 5  SP 7.5  BSP 11.35
+R8 Mickey's Medal           finish 6  SP 71  BSP 140.0
+R8 Point And Shoot          finish 7  SP 16  BSP 30.32
+R8 Graffiti Tycoon          finish 8  SP 3.2  BSP 3.35
+R8 Midnight Opal            finish 9  SP 31  BSP 46.0
+R8 Well Timed               finish 10  SP 61  BSP 80.0
+R8 Collect Your Cash        finish 11  SP 81  BSP 160.0
+R9 Lightning Glory          finish 1  SP 4.6  BSP 4.34
+R9 Horseshoe Hill           finish 2  SP 2.05  BSP 2.1
+R9 Nepo Baby                finish 3  SP 6  BSP 7.71
+R9 Jellicious               finish 4  SP 7.5  BSP 9.35
+R9 Eye Of The Fire          finish 5  SP 19  BSP 38.26
+R9 Super Norwest            finish 6  SP 26  BSP 40.81
+R9 Phearson                 finish 7  SP 51  BSP 91.25
+R9 Pride To Follow          finish 8  SP 14  BSP 22.96
+R10 Escargoes                finish 1  SP 2.5  BSP 3.0
+R10 Cassiel                  finish 2  SP 10  BSP 12.88
+R10 Zouripper                finish 3  SP 9  BSP 13.15
+R10 Istolea Merc             finish 4  SP 15  BSP 23.0
+R10 Yoyo Yeezy               finish 5  SP 3  BSP 2.86
+R10 Shropshire Lad           finish 6  SP 17  BSP 32.0
+R10 My Mum's Toyboy          finish 7  SP 17  BSP 21.63
+R10 Straand Beauty           finish 8  SP 26  BSP 40.0
+R10 Where's The Circus       finish 9  SP 71  BSP 128.29

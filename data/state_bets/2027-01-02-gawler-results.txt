@@ -1,0 +1,89 @@
+## gawler-20270102: 88 entries
+R1 Reciprocal               finish 1  SP 5.5  BSP 7.01
+R1 Unseen Ruler             finish 2  SP 5  BSP 4.92
+R1 Arugamama                finish 3  SP 4.4  BSP 6.0
+R1 Party Crasher            finish 4  SP 1.85  BSP 2.16
+R1 Akitu                    finish 5  SP 61  BSP 140.0
+R1 Blackhill Boy            finish 6  SP 41  BSP 90.0
+R2 Solar Flare              finish 1  SP 4.8  BSP 5.75
+R2 Wings Of Destiny         finish 2  SP 20  BSP 23.0
+R2 Everyday Elvis           finish 3  SP 1.5  BSP 1.75
+R2 The Pagan Wizard         finish 4  SP 21  BSP 28.54
+R2 Cavaliere Carmelo        finish 5  SP 21  BSP 31.07
+R2 Czech Republic           finish 6  SP 14  BSP 19.0
+R2 Princess Of Smiles       finish 7  SP 41  BSP 67.38
+R2 Balouchi                 finish 8  SP 13  BSP 15.0
+R2 Wheres My Milo           finish 9  SP 201  BSP 544.48
+R2 Starberg                 finish 10  SP 101  BSP 149.6
+R3 Rousing Refrain          finish 1  SP 4.6  BSP 6.66
+R3 Pretty Perky             finish 2  SP 3.8  BSP 4.3
+R3 Orlova                   finish 3  SP 3.4  BSP 4.23
+R3 Back Me Up Benny         finish 4  SP 4.6  BSP 4.8
+R3 Magnetic Edge            finish 5  SP 17  BSP 21.0
+R3 Fox Gem                  finish 6  SP 18  BSP 39.12
+R3 Empirestateofmind        finish 7  SP 10  BSP 15.0
+R4 Bang On Buck             finish 1  SP 3.9  BSP 3.9
+R4 Zouwin                   finish 2  SP 5.5  BSP 6.21
+R4 Chix Diggus              finish 3  SP 18  BSP 21.71
+R4 Barghest                 finish 4  SP 2.15  BSP 2.26
+R4 Morlock                  finish 5  SP 21  BSP 46.0
+R4 Caduceus                 finish 6  SP 9  BSP 11.16
+R4 Portarlington            finish 7  SP 21  BSP 48.72
+R4 Dancing Voyage           finish 8  SP 26  BSP 36.0
+R5 Camooweal Girl           finish 1  SP 11  BSP 12.83
+R5 Regimented               finish 2  SP 6.5  BSP 7.13
+R5 Head Of The Herd         finish 3  SP 6  BSP 7.0
+R5 Noah's Ark               finish 4  SP 11  BSP 12.5
+R5 Annihilate               finish 5  SP 6.5  BSP 8.26
+R5 Causeweluvadelaide       finish 6  SP 13  BSP 15.5
+R5 Paringa                  finish 7  SP 26  BSP 38.24
+R5 Sweet Talkin Gal         finish 8  SP 3.5  BSP 4.3
+R5 Spangled Sipper          finish 9  SP 21  BSP 35.1
+R5 Blakmax                  finish 10  SP 16  BSP 22.88
+R5 Ghemme                   finish 11  SP 151  BSP 373.0
+R5 Wichitall                finish 12  SP 26  BSP 42.0
+R5 Truly Elsa               finish 13  SP 61  BSP 100.0
+R6 Exonumia                 finish 1  SP 5.5  BSP 4.67
+R6 The Jazz Furrier         finish 2  SP 9  BSP 14.24
+R6 Dazelles                 finish 3  SP 4.6  BSP 5.07
+R6 I Am Ralph               finish 4  SP 7.5  BSP 8.8
+R6 Gruelling                finish 5  SP 5  BSP 5.42
+R6 Aliandra                 finish 6  SP 26  BSP 30.55
+R6 Shalhavmusik             finish 7  SP 16  BSP 18.68
+R6 Oui Oui Ma Cherie        finish 8  SP 4.2  BSP 6.8
+R6 Bit Of A Rebel           finish 9  SP 51  BSP 89.92
+R6 Lichester                finish 10  SP 101  BSP 326.55
+R7 Wine Barron              finish 1  SP 4.6  BSP 5.4
+R7 Silent Legacy            finish 2  SP 4  BSP 4.3
+R7 Silvaloa                 finish 3  SP 9.5  BSP 12.66
+R7 Arcturus Star            finish 4  SP 9  BSP 14.0
+R7 Explicable               finish 5  SP 7.5  BSP 10.0
+R7 Conni Island             finish 6  SP 7.5  BSP 7.47
+R7 Longer Route             finish 7  SP 13  BSP 19.63
+R7 Mrs Penny Cracker        finish 8  SP 16  BSP 17.5
+R7 Somewhere Soon           finish 9  SP 14  BSP 22.32
+R7 Taking Omaha             finish 10  SP 17  BSP 22.0
+R8 Miss Slipstream          finish 1  SP 2.25  BSP 2.82
+R8 High On Sugar            finish 2  SP 8.5  BSP 12.5
+R8 Zanthron                 finish 3  SP 18  BSP 20.0
+R8 Declared                 finish 4  SP 6  BSP 5.8
+R8 Blanc Visage             finish 5  SP 10  BSP 13.62
+R8 Zatanna                  finish 6  SP 15  BSP 16.5
+R8 Mt Niseko                finish 7  SP 26  BSP 40.33
+R8 Oak Park Maddison        finish 8  SP 26  BSP 38.0
+R8 Mckeever                 finish 9  SP 31  BSP 40.22
+R8 Omaha Dawn               finish 10  SP 21  BSP 38.0
+R8 Vexatious Dancer         finish 11  SP 20  BSP 23.93
+R8 Clarence                 finish 12  SP 16  BSP 24.0
+R9 Stylish Flipper          finish 1  SP 17  BSP 27.0
+R9 Zerealm                  finish 2  SP 9  BSP 11.9
+R9 Acappella Moon           finish 3  SP 21  BSP 30.0
+R9 Craig The Clown          finish 4  SP 9  BSP 12.54
+R9 Hooked On Wealth         finish 5  SP 8.5  BSP 11.5
+R9 Golden Guru              finish 6  SP 9  BSP 12.47
+R9 Miss Chevalier           finish 7  SP 3.6  BSP 3.73
+R9 Wild Winner              finish 8  SP 101  BSP 304.6
+R9 Classy Kenny             finish 9  SP 51  BSP 57.7
+R9 Tagamate                 finish 10  SP 26  BSP 34.0
+R9 Fluttering Ruby          finish 11  SP 3.9  BSP 3.9
+R9 Extra Hot                finish 12  SP 14  BSP 15.93

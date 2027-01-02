@@ -1,0 +1,82 @@
+## illawarra-grange-20270102: 81 entries
+R1 Hinzel                   finish 1  SP 3.7  BSP 3.73
+R1 Captivating Tycoon       finish 2  SP 8.5  BSP 15.0
+R1 Thorsten                 finish 3  SP 31  BSP 77.92
+R1 Composed                 finish 4  SP 2.9  BSP 3.31
+R1 Yoshida                  finish 5  SP 10  BSP 15.5
+R1 Impuriteze               finish 6  SP 4.2  BSP 4.3
+R1 De Joker                 finish 7  SP 20  BSP 38.0
+R1 Spare                    finish 8  SP 26  BSP 48.0
+R1 Red Lips                 finish 9  SP 31  BSP 58.95
+R1 Li'l Grug                finish 10  SP 101  BSP 457.89
+R2 Two Birds                finish 1  SP 5  BSP 5.47
+R2 Velastra                 finish 2  SP 16  BSP 17.0
+R2 Barr Turn                finish 3  SP 2.9  BSP 6.8
+R2 Superb Thirtyeight       finish 4  SP 21  BSP 25.39
+R2 Meshach                  finish 5  SP 12  BSP 20.86
+R2 Jenni Bassett            finish 6  SP 8  BSP 7.77
+R2 Blue Zone                finish 7  SP 16  BSP 15.5
+R2 Gloria                   finish 8  SP 16  BSP 22.58
+R2 Sugilite                 finish 9  SP 6  BSP 5.95
+R2 Rouladen                 finish 10  SP 21  BSP 23.15
+R2 Titian Highlight         finish 11  SP 151  BSP 370.31
+R2 Adamantine               finish 12  SP 81  BSP 131.28
+R2 Years Gone By            finish 13  SP 201  BSP 1000.0
+R2 Lady Grey                finish 14  SP 101  BSP 280.0
+R3 Bellenth                 finish 1  SP 3.6  BSP 3.55
+R3 Cryptonic                finish 2  SP 12  BSP 13.14
+R3 Dashing Rupert           finish 3  SP 8  BSP 9.44
+R3 Like A Surgeon           finish 4  SP 6  BSP 6.97
+R3 Presides                 finish 5  SP 20  BSP 27.57
+R3 Atlantic Diva            finish 6  SP 51  BSP 70.0
+R3 Donwon                   finish 7  SP 3.8  BSP 4.81
+R3 All Machiavellian        finish 8  SP 15  BSP 18.0
+R3 Bold And Blazen          finish 9  SP 12  BSP 18.0
+R3 Calgary King             finish 10  SP 81  BSP 160.0
+R3 Change The Date          finish 11  SP 151  BSP 559.14
+R3 Stability                finish 12  SP 21  BSP 27.99
+R4 Pampelonne               finish 1  SP 3.3  BSP 3.9
+R4 Gondorff                 finish 2  SP 9  BSP 12.01
+R4 Mistadobalina            finish 3  SP 5.5  BSP 6.56
+R4 Oceanic                  finish 4  SP 9  BSP 12.0
+R4 Hokori                   finish 5  SP 41  BSP 58.57
+R4 Much To Admire           finish 6  SP 21  BSP 24.0
+R4 Mervega                  finish 7  SP 41  BSP 62.04
+R4 Iconography              finish 8  SP 61  BSP 94.95
+R4 Duloc                    finish 9  SP 13  BSP 18.15
+R4 Liaison                  finish 10  SP 3.5  BSP 3.9
+R4 Pacific Titan            finish 11  SP 21  BSP 30.0
+R5 Stonecrest               finish 1  SP 3.5  BSP 3.5
+R5 Harry's Halo             finish 2  SP 5.5  BSP 6.4
+R5 Namaste                  finish 3  SP 16  BSP 21.13
+R5 Temu Tilly               finish 4  SP 7.5  BSP 10.0
+R5 Home Missile             finish 5  SP 21  BSP 40.0
+R5 Molteuno                 finish 6  SP 21  BSP 34.0
+R5 Crimson Wings            finish 7  SP 5.5  BSP 5.51
+R5 Helldeeva                finish 8  SP 20  BSP 31.66
+R5 Prince Harrison          finish 9  SP 16  BSP 26.22
+R5 Tillstrom                finish 10  SP 71  BSP 98.62
+R5 Tannin                   finish 11  SP 6.5  BSP 9.2
+R5 Share The Joy            finish 12  SP 151  BSP 453.88
+R6 Titan Punch              finish 1  SP 2.35  BSP 2.62
+R6 Ultimate Warrior         finish 2  SP 10  BSP 13.76
+R6 Lightness                finish 3  SP 13  BSP 19.0
+R6 Squeezebox               finish 4  SP 15  BSP 18.35
+R6 Earl Of Bantry           finish 5  SP 31  BSP 41.27
+R6 Miss Chastain            finish 6  SP 21  BSP 22.67
+R6 Super Jaie               finish 7  SP 71  BSP 105.2
+R6 Sheeza Diva              finish 8  SP 8.5  BSP 14.22
+R6 Substantial              finish 9  SP 13  BSP 16.5
+R6 Chilly Charlie           finish 10  SP 4.2  BSP 6.77
+R6 Wizards                  finish 11  SP 26  BSP 38.0
+R7 Instant Power            finish 1  SP 12  BSP 15.0
+R7 Yana                     finish 2  SP 14  BSP 20.04
+R7 Te Fiti                  finish 3  SP 21  BSP 32.78
+R7 Box Box                  finish 4  SP 7.5  BSP 7.95
+R7 Valiant Man              finish 5  SP 15  BSP 23.98
+R7 Yesnova                  finish 6  SP 3.6  BSP 4.84
+R7 Emerald Diva             finish 7  SP 21  BSP 32.0
+R7 Hellflight               finish 8  SP 3.3  BSP 3.52
+R7 Howcani Resistyou        finish 9  SP 7.5  BSP 9.6
+R7 Magnanamous              finish 10  SP 71  BSP 140.0
+R7 Our Lady Boogs           finish 11  SP 17  BSP 27.12
