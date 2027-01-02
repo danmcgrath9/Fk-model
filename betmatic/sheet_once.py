@@ -10,6 +10,7 @@ written down as sent BEFORE its first order goes, and is left out of every later
     python betmatic/sheet_once.py pick SHEET.csv SENT.csv OUT.csv [--venues "SANDOWN PARK,THE MEADOWS"] [--ready A.csv ...]
     python betmatic/sheet_once.py mark OUT.csv SENT.csv
     python betmatic/sheet_once.py release SENT.csv LEDGER.csv [LEDGER.csv ...] --pending IDS.txt
+    python betmatic/sheet_once.py answers [--minutes 20]
 
 join puts the states' sheets into one, in the order given (26 Dec 2026, founder: "do all states"); a state with no file did
 not race, or was not priced, and is named. pick writes the sheet's rows for races not in SENT (and, with --venues, only those meetings) and prints counts; it exits
@@ -22,13 +23,19 @@ in Victoria GRV's tips out). A race in none of them waits for a later night; a m
 release (23 Dec 2026, founder: the dogs' waiting orders were in the way of his horses, "cancel your order and put them in
 at 3am") takes a cancelled day's races off the record so they can go in once more. It runs only after a cancel, on his
 word, and refuses the whole day while BetMatic still lists any order from the ledgers as waiting (IDS.txt).
+
+answers (3 Jan 2027: the 3am send died in its first second because betmatic.app's address could not be looked up, and it
+was back soon after) waits until BetMatic's site takes a connection. It logs in to nothing and sends nothing, so the send
+after it still happens once.
 """
 from __future__ import annotations
 
 import argparse
 import csv
 import os
+import socket
 import sys
+import time
 from datetime import datetime, timezone
 
 FIELDS = ["date", "venue", "race", "sent_at"]
@@ -128,6 +135,25 @@ def release(sent: str, ledgers: list, pending: str) -> int:
     return 0
 
 
+def answers(minutes: float = 20, every: float = 20, host: str = "betmatic.app") -> int:
+    """Wait for BetMatic's site to take a connection: 0 when it does, 1 when it has not by the end."""
+    end, misses = time.monotonic() + minutes * 60, 0
+    while True:
+        try:
+            socket.create_connection((host, 443), timeout=15).close()
+            if misses:
+                print(f"BetMatic answered after {misses} missed tries")
+            return 0
+        except OSError as e:
+            misses += 1
+            if misses == 1:
+                print(f"BetMatic is not answering ({type(e).__name__}): waiting up to {minutes:g} minutes")
+            if time.monotonic() >= end:
+                print(f"BetMatic did not answer in {minutes:g} minutes: nothing sent")
+                return 1
+            time.sleep(every)
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     sp = ap.add_subparsers(dest="cmd", required=True)
@@ -146,7 +172,11 @@ if __name__ == "__main__":
     r.add_argument("sent")
     r.add_argument("ledgers", nargs="+")
     r.add_argument("--pending", required=True)
+    w = sp.add_parser("answers")
+    w.add_argument("--minutes", type=float, default=20)
     a = ap.parse_args()
+    if a.cmd == "answers":
+        sys.exit(answers(a.minutes))
     if a.cmd == "join":
         sys.exit(join(a.out, a.parts))
     if a.cmd == "release":
