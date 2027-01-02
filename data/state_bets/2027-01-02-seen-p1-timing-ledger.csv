@@ -1,0 +1,7 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-04-pinjarra-r1-n2-s1,1,2,Superrific,4.58,20.46,160,14326726,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r2-n11-s1,2,11,Perfect Hit,5.09,22.63,142,14326727,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r2-n1-s1,2,1,Caught Looking,5.14,15.01,140,14326728,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r1-n11-s1,1,11,Right Ripper,6.30,27.75,110,14326731,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r2-n10-s1,2,10,Paradise Queen,6.76,29.67,101,14326733,Notification has been scheduled.
+fk-2027-01-04-pinjarra-r1-n8-s1,1,8,Novalie,13.70,58.04,47,14326741,Notification has been scheduled.
