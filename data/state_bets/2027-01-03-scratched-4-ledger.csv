@@ -1,0 +1,6 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-03-townsville-r8-n1-s1,8,1,Looming One,10.14,43.62,65,14326427,Notification has been scheduled.
+fk-2027-01-03-townsville-r7-n2-s1,7,2,Looming One,11.43,48.89,57,14326430,Notification has been scheduled.
+fk-2027-01-03-townsville-r8-n1-s3,8,1,Looming One,16.00,43.62,78,14326451,Notification has been scheduled.
+fk-2027-01-03-townsville-r8-n1-s2,8,1,Looming One,12.68,43.62,12,14326469,Notification has been scheduled.
+fk-2027-01-03-townsville-r7-n2-s2,7,2,Looming One,14.29,48.89,11,14326470,Notification has been scheduled.
