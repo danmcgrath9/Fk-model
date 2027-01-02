@@ -2679,3 +2679,49 @@ date,meeting,rule,side,race,horse,ours,open,bsp,won,units,late_scr
 2027-01-01,mornington,B47firm,BACK,7,Big Kapow,3.93,7.5,4.5,0,-1.0,1
 2027-01-01,mornington,L812firm,LAY,8,Lottaroc,19.35,19.0,11.0,0,0.92,1
 2027-01-01,mornington,L2540worse,LAY,8,Confrontational,59.05,51.0,36.0,0,0.92,1
+2027-01-02,cranbourne,L1215drift,LAY,1,Gallantry,4.74,4.4,12.03,0,0.92,1
+2027-01-02,cranbourne,L2540worse,LAY,2,Banned Witness,59.0,26.0,27.0,0,0.92,1
+2027-01-02,cranbourne,L812x16,LAY,2,Vespers,6.56,7.0,11.0,0,0.92,1
+2027-01-02,cranbourne,B35firm,BACK,2,Moz,7.81,17.0,4.87,0,-1.0,1
+2027-01-02,cranbourne,B47firm,BACK,2,Moz,7.81,17.0,4.87,0,-1.0,1
+2027-01-02,cranbourne,B47x16,BACK,2,Moz,7.81,17.0,4.87,0,-1.0,1
+2027-01-02,cranbourne,L2540worse,LAY,3,Blue Jeans Talk,56.99,21.0,30.0,0,0.92,0
+2027-01-02,cranbourne,L1540x15,LAY,3,Roar Talent,8.83,7.0,24.38,0,0.92,0
+2027-01-02,cranbourne,L1540x15,LAY,4,Bronco Revolution,14.9,10.0,23.0,0,0.92,1
+2027-01-02,cranbourne,L812x16,LAY,4,Fox Phire,4.36,5.0,11.0,1,-10.0,1
+2027-01-02,cranbourne,L812firm,LAY,4,Octrain,24.0,17.0,9.63,0,0.92,1
+2027-01-02,cranbourne,L2540drift2,LAY,4,Shadow Black,37.82,14.0,36.0,0,0.92,1
+2027-01-02,cranbourne,L2540drift2,LAY,5,Alpine Fox,21.46,15.0,30.0,0,0.92,1
+2027-01-02,cranbourne,B35firm,BACK,5,Illuminance,5.27,6.5,3.2,0,-1.0,1
+2027-01-02,cranbourne,L812firm,LAY,6,Good Lordy Me,17.55,21.0,11.47,0,0.92,1
+2027-01-02,cranbourne,L1215drift,LAY,6,Dissident Woods,8.54,5.0,13.8,0,0.92,1
+2027-01-02,cranbourne,B35firm,BACK,6,Watt On Earth,6.36,8.0,4.7,1,3.404,1
+2027-01-02,cranbourne,B47firm,BACK,6,Watt On Earth,6.36,8.0,4.7,1,3.404,1
+2027-01-02,cranbourne,L1540x15,LAY,6,Darn Hot Miss,12.24,23.0,24.0,0,0.92,1
+2027-01-02,cranbourne,L2540drift2,LAY,7,True Spirit,23.06,10.0,26.68,0,0.92,0
+2027-01-02,cranbourne,L1540x15,LAY,7,Noble Work,9.91,14.0,15.5,0,0.92,0
+2027-01-02,geelong,L1540x15,LAY,1,Flowerdale,12.59,8.0,19.02,0,0.92,0
+2027-01-02,geelong,B35firm,BACK,2,Running Rich,3.87,7.0,3.47,0,-1.0,1
+2027-01-02,geelong,L2540drift2,LAY,4,So Brave,13.67,9.5,30.39,0,0.92,1
+2027-01-02,geelong,L1540x15,LAY,4,So Brave,13.67,9.5,30.39,0,0.92,1
+2027-01-02,geelong,L1540x15,LAY,4,Sarapo,16.08,17.0,24.28,0,0.92,1
+2027-01-02,geelong,B47x16,BACK,4,Al's Diemen,11.23,9.5,6.83,1,5.3636,1
+2027-01-02,geelong,B47x16,BACK,5,Overactive,11.3,5.5,5.98,1,4.5816,1
+2027-01-02,geelong,L812x16,LAY,6,Laa De Sha,6.29,7.5,11.0,1,-10.0,1
+2027-01-02,geelong,B47x16,BACK,6,Princess Que,12.94,9.0,6.73,0,-1.0,1
+2027-01-02,geelong,L2540drift2,LAY,6,Brave Miss,17.47,10.0,27.37,0,0.92,1
+2027-01-02,geelong,L1540x15,LAY,6,Brave Miss,17.47,10.0,27.37,0,0.92,1
+2027-01-02,geelong,L1540x15,LAY,6,Keep Your Cool,11.35,9.0,17.34,0,0.92,1
+2027-01-02,geelong,BfavX16,BACK,7,Heiwana Tamashi,8.41,5.5,4.22,0,-1.0,1
+2027-01-02,geelong,B47x16,BACK,7,Heiwana Tamashi,8.41,5.5,4.22,0,-1.0,1
+2027-01-02,geelong,L1215drift,LAY,7,Santa Ana Moon,18.48,9.0,14.0,0,0.92,1
+2027-01-02,geelong,L1540x15,LAY,7,Dramaticus,10.27,12.0,24.0,1,-23.0,1
+2027-01-02,geelong,L1215drift,LAY,7,Ultra Blue,11.44,10.0,14.44,0,0.92,1
+2027-01-02,geelong,B47firm,BACK,8,Roulette King,14.27,15.0,5.5,0,-1.0,1
+2027-01-02,geelong,B47x16,BACK,8,Roulette King,14.27,15.0,5.5,0,-1.0,1
+2027-01-02,geelong,L812x16,LAY,8,Presser,5.95,5.5,11.5,0,0.92,1
+2027-01-02,geelong,L812firm,LAY,8,Holymanz,10.14,17.0,10.76,0,0.92,1
+2027-01-02,geelong,L1215drift,LAY,8,Roadcone,8.8,7.0,13.5,1,-12.5,1
+2027-01-02,geelong,B47x16,BACK,9,Fieldelo,11.53,6.5,4.6,1,3.312,1
+2027-01-02,geelong,L2540drift2,LAY,9,Quiseen,30.58,16.0,32.37,0,0.92,1
+2027-01-02,geelong,L2540drift2,LAY,9,Luna Cat,22.86,14.0,34.0,0,0.92,1
