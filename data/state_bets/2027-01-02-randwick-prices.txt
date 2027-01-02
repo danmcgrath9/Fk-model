@@ -1,170 +1,170 @@
 # Randwick (NSW) Sat 2 Jan, Dead, final fields; NSW's own model; PAPER ONLY
-1, I'm Admired, 0, 0
-1, Holiday Hero, 0, 0
-1, Caradoc, 0, 0
-1, Capitano, 0, 0
-1, Monroe, 0, 0
-1, Reflection, 0, 0
-1, Military, 0, 0
-1, Jedi Warrior, 0, 0
-1, Eagle Jac, 0, 0
-1, Miss Tsarina, 0, 0
-1, Sejata, 0, 0
-1, Bonnie Who, 0, 0
-1, Berkshire, 0, 0
-1, Enter My Dreams, 0, 0
-2, Shipshape, 0, 0
-2, Release Point, 0, 0
-2, Samurai, 0, 0
-2, Manwari, 0, 0
-2, Overzone, 0, 0
+1, I'm Admired, 0, 0, tab_open 8
+1, Holiday Hero, 0, 0, tab_open 51
+1, Caradoc, 0, 0, tab_open 26
+1, Capitano, 0, 0, tab_open 3.1
+1, Monroe, 0, 0, tab_open 4.8
+1, Reflection, 0, 0, tab_open 34
+1, Military, 0, 0, tab_open 8
+1, Jedi Warrior, 0, 0, tab_open 19
+1, Eagle Jac, 0, 0, tab_open 101
+1, Miss Tsarina, 0, 0, tab_open 19
+1, Sejata, 0, 0, tab_open 71
+1, Bonnie Who, 0, 0, tab_open 101
+1, Berkshire, 0, 0, tab_open 15
+1, Enter My Dreams, 0, 0, tab_open 5
+2, Shipshape, 0, 0, tab_open 101
+2, Release Point, 0, 0, tab_open 51
+2, Samurai, 0, 0, tab_open 11
+2, Manwari, 0, 0, tab_open 101
+2, Overzone, 0, 0, tab_open 6
 2, Bails, 0, 0
-2, Faiza Star, 0, 0
-2, Southerly Buster, 0, 0
-2, Ain't Seen Mars, 0, 0
-2, Lord Limerick, 0, 0
-2, Maremoto, 0, 0
-2, Ordinary Angel, 0, 0
-2, Shortcut, 0, 0
-2, Maurraqa, 0, 0
-2, Whoopi Do, 0, 0
-2, In Circles, 0, 0
-2, No No No No No, 0, 0
-2, To Dubai We Go, 0, 0
-2, Restless Spirit, 0, 0
+2, Faiza Star, 0, 0, tab_open 151
+2, Southerly Buster, 0, 0, tab_open 15
+2, Ain't Seen Mars, 0, 0, tab_open 15
+2, Lord Limerick, 0, 0, tab_open 15
+2, Maremoto, 0, 0, tab_open 8
+2, Ordinary Angel, 0, 0, tab_open 34
+2, Shortcut, 0, 0, tab_open 8
+2, Maurraqa, 0, 0, tab_open 11
+2, Whoopi Do, 0, 0, tab_open 51
+2, In Circles, 0, 0, tab_open 15
+2, No No No No No, 0, 0, tab_open 5
+2, To Dubai We Go, 0, 0, tab_open 15
+2, Restless Spirit, 0, 0, tab_open 15
 3, Zoukerino, SCR
-3, Cosy Corner, 0, 0
+3, Cosy Corner, 0, 0, tab_open 26
 3, Apache Breeze, SCR
-3, Broadway Bouncer, 0, 0
-3, Mailata, 0, 0
+3, Broadway Bouncer, 0, 0, tab_open 71
+3, Mailata, 0, 0, tab_open 15
 3, Bremel, SCR
-3, Spartus, 0, 0
-3, Tides Turning, 0, 0
-3, Donwon, 0, 0
-3, Century Song, 0, 0
-3, He's Cool, 0, 0
-3, Shalaa Gold, 0, 0
+3, Spartus, 0, 0, tab_open 26
+3, Tides Turning, 0, 0, tab_open 51
+3, Donwon, 0, 0, tab_open 51
+3, Century Song, 0, 0, tab_open 34
+3, He's Cool, 0, 0, tab_open 17
+3, Shalaa Gold, 0, 0, tab_open 19
 3, Singing Star, SCR
-3, Zounaka, 0, 0
-3, At Her Mercy, 0, 0
-3, Aleppo Pine, 0, 0
-3, Lighthouse Lass, 0, 0
-3, Spice Baby, 0, 0
-3, Vingt Neuf Noir, 0, 0
-3, Krasina, 0, 0
-4, Trapdoor, 0, 0
-4, Cosmic Avenger, 0, 0
-4, Eureka Rebel, 0, 0
-4, Angel City, 0, 0
-4, Erin Jo, 0, 0
-4, Just Maz, 0, 0
-4, Champagne Hero, 0, 0
-4, Arantu, 0, 0
-4, I Love Prague, 0, 0
-4, Congressman, 0, 0
-4, Big Tiger, 0, 0
-4, Hush Hush, 0, 0
-4, Tambeloa, 0, 0
-4, Friendly Fire, 0, 0
-4, Breakout, 0, 0
-4, Saltwater, 0, 0
+3, Zounaka, 0, 0, tab_open 11
+3, At Her Mercy, 0, 0, tab_open 13
+3, Aleppo Pine, 0, 0, tab_open 4.8
+3, Lighthouse Lass, 0, 0, tab_open 51
+3, Spice Baby, 0, 0, tab_open 3
+3, Vingt Neuf Noir, 0, 0, tab_open 15
+3, Krasina, 0, 0, tab_open 8
+4, Trapdoor, 0, 0, tab_open 11
+4, Cosmic Avenger, 0, 0, tab_open 26
+4, Eureka Rebel, 0, 0, tab_open 51
+4, Angel City, 0, 0, tab_open 26
+4, Erin Jo, 0, 0, tab_open 23
+4, Just Maz, 0, 0, tab_open 11
+4, Champagne Hero, 0, 0, tab_open 9.5
+4, Arantu, 0, 0, tab_open 4.8
+4, I Love Prague, 0, 0, tab_open 11
+4, Congressman, 0, 0, tab_open 26
+4, Big Tiger, 0, 0, tab_open 7.5
+4, Hush Hush, 0, 0, tab_open 9.5
+4, Tambeloa, 0, 0, tab_open 51
+4, Friendly Fire, 0, 0, tab_open 16
+4, Breakout, 0, 0, tab_open 14
+4, Saltwater, 0, 0, tab_open 8.5
 5, King Kikau, SCR
-5, Luskaire, 0, 0
-5, Zenmaster, 0, 0
-5, Centenario, 0, 0
-5, Nearing Liberty, 0, 0
+5, Luskaire, 0, 0, tab_open 15
+5, Zenmaster, 0, 0, tab_open 19
+5, Centenario, 0, 0, tab_open 19
+5, Nearing Liberty, 0, 0, tab_open 17
 5, Mornington Pier, SCR
-5, Caltsar, 0, 0
-5, Brave Call, 0, 0
-5, Placid Pearl, 0, 0
-5, Geemes, 0, 0
-5, Black Babylon, 0, 0
-5, Poisen Point, 0, 0
+5, Caltsar, 0, 0, tab_open 23
+5, Brave Call, 0, 0, tab_open 26
+5, Placid Pearl, 0, 0, tab_open 15
+5, Geemes, 0, 0, tab_open 23
+5, Black Babylon, 0, 0, tab_open 51
+5, Poisen Point, 0, 0, tab_open 19
 5, Deepwater Artist, SCR
-5, So Suave, 0, 0
-5, One Step Closer, 0, 0
+5, So Suave, 0, 0, tab_open 101
+5, One Step Closer, 0, 0, tab_open 9
 5, Valentiago, SCR
 5, Lunaman, SCR
-5, Stealthfire, 0, 0
+5, Stealthfire, 0, 0, tab_open 8
 5, Simply Gold, SCR
-5, O'sheamus, 0, 0
-5, Hammoon Sensation, 0, 0
-5, La Morra, 0, 0
-6, Miss Hades, 0, 0
-6, Hurry Miss, 0, 0
-6, Bella Corazon, 0, 0
-6, Perfect Picture, 0, 0
-6, Celtic Sin, 0, 0
-6, Belle Detelle, 0, 0
+5, O'sheamus, 0, 0, tab_open 3.5
+5, Hammoon Sensation, 0, 0, tab_open 8
+5, La Morra, 0, 0, tab_open 11
+6, Miss Hades, 0, 0, tab_open 34
+6, Hurry Miss, 0, 0, tab_open 26
+6, Bella Corazon, 0, 0, tab_open 19
+6, Perfect Picture, 0, 0, tab_open 19
+6, Celtic Sin, 0, 0, tab_open 21
+6, Belle Detelle, 0, 0, tab_open 21
 6, Crime Of Passion, SCR
-6, Cherish Me, 0, 0
-6, Cardamom, 0, 0
-6, Peace Bird, 0, 0
-6, Attractiveness, 0, 0
-6, Cape Cod, 0, 0
-6, Mojave River, 0, 0
+6, Cherish Me, 0, 0, tab_open 34
+6, Cardamom, 0, 0, tab_open 3.6
+6, Peace Bird, 0, 0, tab_open 19
+6, Attractiveness, 0, 0, tab_open 11
+6, Cape Cod, 0, 0, tab_open 11
+6, Mojave River, 0, 0, tab_open 9
 6, Aisle Two, SCR
-6, Lipstick, 0, 0
-6, Diacon, 0, 0
-6, Chilli Margs, 0, 0
-6, Glissando, 0, 0
-7, Indifference, 0, 0
-7, Promitto, 0, 0
-7, New Pharoah, 0, 0
-7, Fiddlers Green, 0, 0
-7, Existential Bob, 0, 0
-7, Chief In Charge, 0, 0
-7, Iceman, 0, 0
-7, Kokatahi, 0, 0
-7, Champagne Hero, 0, 0
-7, Arantu, 0, 0
-7, Aisle Two, 0, 0
-7, Big Tiger, 0, 0
-7, Menthon, 0, 0
-7, Graffiti Tycoon, 0, 0
-7, Breakout, 0, 0
-8, Highlights, 0, 0
-8, Mickey's Medal, 0, 0
-8, Midnight Opal, 0, 0
-8, New Forest, 0, 0
-8, Well Timed, 0, 0
-8, Collect Your Cash, 0, 0
-8, Dark Glitter, 0, 0
-8, Point And Shoot, 0, 0
-8, Arriving Home, 0, 0
-8, Enamorada, 0, 0
-8, Mawjood, 0, 0
-8, Oakfield Jupiter, 0, 0
-8, Surf's Up, 0, 0
-8, Graffiti Tycoon, 0, 0
-9, Phearson, 0, 0
-9, Eye Of The Fire, 0, 0
-9, New Forest, 0, 0
-9, Super Norwest, 0, 0
-9, Lulumon, 0, 0
-9, Istolea Merc, 0, 0
-9, Lightning Glory, 0, 0
-9, Pride To Follow, 0, 0
-9, Big Red Tequila, 0, 0
-9, Jellicious, 0, 0
-9, Oakfield Jupiter, 0, 0
-9, Horseshoe Hill, 0, 0
-9, Benevac, 0, 0
-9, Chix, 0, 0
-9, Ernaux, 0, 0
-9, Nepo Baby, 0, 0
-10, Gracie's Rain, 0, 0
-10, Ready To Shine, 0, 0
-10, Power Of The Brave, 0, 0
-10, Cassiel, 0, 0
-10, My Mum's Toyboy, 0, 0
-10, Istolea Merc, 0, 0
-10, Zouripper, 0, 0
-10, Regimental Colours, 0, 0
-10, Bremel, 0, 0
-10, Overtook, 0, 0
-10, Straand Beauty, 0, 0
-10, Shropshire Lad, 0, 0
-10, Yoyo Yeezy, 0, 0
-10, Escargoes, 0, 0
-10, Where's The Circus, 0, 0
+6, Lipstick, 0, 0, tab_open 8
+6, Diacon, 0, 0, tab_open 9
+6, Chilli Margs, 0, 0, tab_open 19
+6, Glissando, 0, 0, tab_open 34
+7, Indifference, 0, 0, tab_open 71
+7, Promitto, 0, 0, tab_open 101
+7, New Pharoah, 0, 0, tab_open 51
+7, Fiddlers Green, 0, 0, tab_open 15
+7, Existential Bob, 0, 0, tab_open 26
+7, Chief In Charge, 0, 0, tab_open 26
+7, Iceman, 0, 0, tab_open 51
+7, Kokatahi, 0, 0, tab_open 8
+7, Champagne Hero, 0, 0, tab_open 19
+7, Arantu, 0, 0, tab_open 3.5
+7, Aisle Two, 0, 0, tab_open 34
+7, Big Tiger, 0, 0, tab_open 11
+7, Menthon, 0, 0, tab_open 15
+7, Graffiti Tycoon, 0, 0, tab_open 3.5
+7, Breakout, 0, 0, tab_open 8
+8, Highlights, 0, 0, tab_open 101
+8, Mickey's Medal, 0, 0, tab_open 26
+8, Midnight Opal, 0, 0, tab_open 34
+8, New Forest, 0, 0, tab_open 51
+8, Well Timed, 0, 0, tab_open 51
+8, Collect Your Cash, 0, 0, tab_open 34
+8, Dark Glitter, 0, 0, tab_open 19
+8, Point And Shoot, 0, 0, tab_open 15
+8, Arriving Home, 0, 0, tab_open 7
+8, Enamorada, 0, 0, tab_open 3.6
+8, Mawjood, 0, 0, tab_open 19
+8, Oakfield Jupiter, 0, 0, tab_open 26
+8, Surf's Up, 0, 0, tab_open 9
+8, Graffiti Tycoon, 0, 0, tab_open 2.8
+9, Phearson, 0, 0, tab_open 51
+9, Eye Of The Fire, 0, 0, tab_open 26
+9, New Forest, 0, 0, tab_open 51
+9, Super Norwest, 0, 0, tab_open 41
+9, Lulumon, 0, 0, tab_open 34
+9, Istolea Merc, 0, 0, tab_open 26
+9, Lightning Glory, 0, 0, tab_open 12
+9, Pride To Follow, 0, 0, tab_open 12
+9, Big Red Tequila, 0, 0, tab_open 12
+9, Jellicious, 0, 0, tab_open 16
+9, Oakfield Jupiter, 0, 0, tab_open 34
+9, Horseshoe Hill, 0, 0, tab_open 5
+9, Benevac, 0, 0, tab_open 3.9
+9, Chix, 0, 0, tab_open 9
+9, Ernaux, 0, 0, tab_open 9
+9, Nepo Baby, 0, 0, tab_open 12
+10, Gracie's Rain, 0, 0, tab_open 18
+10, Ready To Shine, 0, 0, tab_open 18
+10, Power Of The Brave, 0, 0, tab_open 41
+10, Cassiel, 0, 0, tab_open 5.5
+10, My Mum's Toyboy, 0, 0, tab_open 10
+10, Istolea Merc, 0, 0, tab_open 18
+10, Zouripper, 0, 0, tab_open 8.5
+10, Regimental Colours, 0, 0, tab_open 41
+10, Bremel, 0, 0, tab_open 31
+10, Overtook, 0, 0, tab_open 31
+10, Straand Beauty, 0, 0, tab_open 14
+10, Shropshire Lad, 0, 0, tab_open 31
+10, Yoyo Yeezy, 0, 0, tab_open 4.6
+10, Escargoes, 0, 0, tab_open 3.5
+10, Where's The Circus, 0, 0, tab_open 101

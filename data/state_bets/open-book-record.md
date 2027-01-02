@@ -54,6 +54,17 @@ reported. Totals only; no per-runner market data is kept here.
 | Fri 1 Jan 2027 | SA | Murray Bridge | 0 | 0 | 0.00u | 0.00u | |
 | Fri 1 Jan 2027 | QLD | Gatton (TAB never opened a real market, all nine races closed) | 0 | 0 | 0.00u | 0.00u | |
 | **Fri 1 Jan 2027** | **All other states** | | **7** | **4** | **22.81u** | **+113.11u (+$5,656)** | **6 of 7** |
+| Sat 2 Jan 2027 | QLD | Eagle Farm | 3 | 0 | 4.85u | -4.85u | 1 of 3 |
+| Sat 2 Jan 2027 | NSW | Randwick | 3 | 0 | 8.87u | -8.87u | 3 of 3 |
+| Sat 2 Jan 2027 | SA | Gawler | 3 | 1 | 6.29u | +6.47u | 0 of 3 |
+| Sat 2 Jan 2027 | NSW | Illawarra Grange | 4 | 1 | 8.05u | -6.04u | 3 of 4 |
+| Sat 2 Jan 2027 | QLD | Mackay | 1 | 0 | 1.13u | -1.13u | 1 of 1 |
+| Sat 2 Jan 2027 | QLD | Toowoomba | 2 | 0 | 4.39u | -4.39u | 1 of 1 |
+| Sat 2 Jan 2027 | NSW | Gundagai | 5 | 1 | 6.98u | +3.87u | 3 of 5 |
+| Sat 2 Jan 2027 | NSW | Gilgandra | 2 | 0 | 4.35u | -4.35u | 1 of 2 |
+| Sat 2 Jan 2027 | WA | Esperance | 1 | 1 | 7.45u | +9.31u | 1 of 1 |
+| Sat 2 Jan 2027 | NT | Fannie Bay | 0 | 0 | 0.00u | 0.00u | |
+| **Sat 2 Jan 2027** | **All other states** | | **24** | **4** | **52.36u** | **-9.98u (-$499)** | **14 of 23** |
 
 Wed 23 Dec notes: two opening bets were scratched and are void (Canterbury R2, Ipswich R5). The Canterbury R2 winner's
 payout is before the deduction for that scratching. BetMatic placed nothing on these meetings (they opened before the
@@ -105,6 +116,13 @@ other states are 74 bets, 21 won, 175.28u staked, +283.48u (+$14,174). With Vict
 Estimated deductions for the two with no bet on (founder, 2 Jan: "Well fuck clearly there's reductions"), at the full schedule, 0.95 / last price: The Pirate Queen
 about 15c (Wild Nights $8.50, Belpine Miss $26), +46.8u instead of +56.0u; Bobbiwaa about 73c (Mission Strike $2.30, Prince Of Wants $3), +1.1u instead of +9.9u.
 The country after that estimate: about +93.7u (+$4,690). The table above is still before it. TAB's real figures have run below the schedule.
+
+Sat 2 Jan notes: every winner is after deductions (founder's rule, 2 Jan). TAB's own, read from BetMatic: Reciprocal (Gawler R1) 14%. Estimated, no bet of ours on:
+Titan Punch (Illawarra Grange R6) about 85c, six horses out after the open, so a $4.20 winner lost 1.29u; Princess Prussia (Gundagai R1) about 2c; Market Player
+(Esperance R1) none. Before deductions the day was +4.11u. Void, scratched: Yoyo Yeezy (Eagle Farm R2), Berkshire (Randwick R1), Dartanu (Illawarra Grange R7). Spicy
+Wings and Yael's Delight (Gilgandra R4, R5), my misses on the old minimums, are not in the table: 3rd and 4th. TAB never opened Bell. Since 23 Dec the other states
+are 98 bets, 25 won, 227.64u staked, +255.4u (+$12,772) after deductions, with Friday's two estimates now taken off (+273.5u without them). With Victoria (Geelong: 4
+bets, 1 won, 13.75u, +1.27u after TAB's 8% off Mathematician; Cranbourne: 1 bet, 0 won, 2.28u, -2.28u) the country was 29 bets, 5 won, 68.39u staked, -10.99u (-$550).
 
 ## Betfair rules (paper, at Betfair SP), other states, day by day
 

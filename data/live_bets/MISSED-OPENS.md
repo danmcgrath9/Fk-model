@@ -224,3 +224,11 @@ Cashemcowboy $116, Montoya Mak $94, Aerofoil $94, Zamborghini $70, Amphactor $47
 taken off The Pirate Queen or Bobbiwaa (both races had scratchings after the open, Bobbiwaa's a $1.80 chance, so the true figure is lower).
 
 Paper log of bets that appeared after a scratching in an open race (nothing sent): 15 bets, none won, $1,506 staked, -$1,506.
+
+### Sat 2 Jan settled (Sun 3 Jan)
+
+Three of what we missed won: Market Player $372 at $2.25 (+$465), Princess Prussia $58 at $9.50 (+$482 after about 2c, estimated) and Titan Punch $164 at $4.20 (-$61: about
+85c came off for six scratchings, estimated). The other 19 lost $1,320, the biggest Spanish Night $176, Silent Uprising $152, Epic $148 and Hola Amigos $114. Net on what we
+missed: about -$434 on $1,914, so the misses saved money this time. My two (Spicy Wings $48, Yael's Delight $64) both lost.
+
+Paper log of bets that appeared after a scratching in an open race (nothing sent): 27 bets, 1 won (Fox Phire, Cranbourne R4), $2,434 staked, -$1,874.

@@ -1,42 +1,42 @@
 # Darwin (NT) Sat 2 Jan, Synthetic, final fields; NT's own model; PAPER ONLY
-1, Ankle Rolex, 0, 0
-1, Crazy Brave, 0, 0
-1, Ask Your Mother, 0, 0
-1, Itwasonlyakiss, 0, 0
-1, Kalimna Views, 0, 0
-1, Pafitis, 0, 0
-1, Lady Fireball, 0, 0
-1, Pleasing Smile, 0, 0
-1, Beachbarbeckons, 0, 0
-1, Karmaroa, 0, 0
-2, Damo Dayz, 0, 0
-2, Jumping Power Two, 0, 0
-2, Vintage Star, 0, 0
-2, Chewing Gum, 0, 0
-2, Bollon, 0, 0
-2, Rivers Of Babylon, 0, 0
-3, Macaverty, 0, 0
-3, Fabres, 0, 0
-3, Long Reign, 0, 0
-3, Pierre Le Quill, 0, 0
-3, Milk Foam, 0, 0
-3, Tenacious Zeus, 0, 0
-3, Scorching Beauty, 0, 0
-4, Rising Sphere, 0, 0
-4, Flying Annie, 0, 0
-4, Struck Gold, 0, 0
-4, Crown Waters, 0, 0
-4, Devils Delight, 0, 0
-4, Fly, 0, 0
-4, Tartaglia, 0, 0
-5, Private Tender, 0, 0
-5, Tigers Roar, 0, 0
-5, Miami Vice, 0, 0
-5, Good Onya Darl, 0, 0
-5, Nadege, 0, 0
-5, Time To Baca, 0, 0
-5, Vantante, 0, 0
-5, Si Senora, 0, 0
-5, Sassy Abbey, 0, 0
-5, Snappy Sweetheart, 0, 0
-5, Mistifyzou, 0, 0
+1, Ankle Rolex, 0, 0, tab_open 4.4
+1, Crazy Brave, 0, 0, tab_open 6
+1, Ask Your Mother, 0, 0, tab_open 5.5
+1, Itwasonlyakiss, 0, 0, tab_open 12
+1, Kalimna Views, 0, 0, tab_open 81
+1, Pafitis, 0, 0, tab_open 4.8
+1, Lady Fireball, 0, 0, tab_open 51
+1, Pleasing Smile, 0, 0, tab_open 6.5
+1, Beachbarbeckons, 0, 0, tab_open 9.5
+1, Karmaroa, 0, 0, tab_open 5.5
+2, Damo Dayz, 0, 0, tab_open 13
+2, Jumping Power Two, 0, 0, tab_open 10
+2, Vintage Star, 0, 0, tab_open 3
+2, Chewing Gum, 0, 0, tab_open 4.8
+2, Bollon, 0, 0, tab_open 3.9
+2, Rivers Of Babylon, 0, 0, tab_open 3.5
+3, Macaverty, 0, 0, tab_open 9
+3, Fabres, 0, 0, tab_open 7
+3, Long Reign, 0, 0, tab_open 4.8
+3, Pierre Le Quill, 0, 0, tab_open 2.9
+3, Milk Foam, 0, 0, tab_open 26
+3, Tenacious Zeus, 0, 0, tab_open 16
+3, Scorching Beauty, 0, 0, tab_open 2.4
+4, Rising Sphere, 0, 0, tab_open 23
+4, Flying Annie, 0, 0, tab_open 5.5
+4, Struck Gold, 0, 0, tab_open 2.7
+4, Crown Waters, 0, 0, tab_open 11
+4, Devils Delight, 0, 0, tab_open 23
+4, Fly, 0, 0, tab_open 1.85
+4, Tartaglia, 0, 0, tab_open 31
+5, Private Tender, 0, 0, tab_open 26
+5, Tigers Roar, 0, 0, tab_open 3.5
+5, Miami Vice, 0, 0, tab_open 18
+5, Good Onya Darl, 0, 0, tab_open 6.5
+5, Nadege, 0, 0, tab_open 9.5
+5, Time To Baca, 0, 0, tab_open 6.5
+5, Vantante, 0, 0, tab_open 26
+5, Si Senora, 0, 0, tab_open 3.1
+5, Sassy Abbey, 0, 0, tab_open 41
+5, Snappy Sweetheart, 0, 0, tab_open 6.5
+5, Mistifyzou, 0, 0, tab_open 41

@@ -1,0 +1,2 @@
+# deductions TAB applied to our settled bets, read from BetMatic (average_deduction_percentage). Cents in the dollar, win.
+1, 14  # Reciprocal (BetMatic)

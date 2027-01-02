@@ -1,152 +1,152 @@
 # Eagle Farm (QLD) Sat 2 Jan, Dead, final fields; QLD's own model; PAPER ONLY
 1, Koruto, SCR
-1, Harbourmaster, 0, 0
+1, Harbourmaster, 0, 0, tab_open 41
 1, Fagin, SCR
 1, Kapakiri, SCR
-1, Pulveriser, 0, 0
-1, Luskaire, 0, 0
-1, Ready For The Trip, 0, 0
-1, Shiny New Deel, 0, 0
-1, Trevenson, 0, 0
-1, October, 0, 0
-1, Lupine, 0, 0
-1, Easy Love, 0, 0
-1, Tempranillo, 0, 0
+1, Pulveriser, 0, 0, tab_open 61
+1, Luskaire, 0, 0, tab_open 6
+1, Ready For The Trip, 0, 0, tab_open 6.5
+1, Shiny New Deel, 0, 0, tab_open 7
+1, Trevenson, 0, 0, tab_open 8
+1, October, 0, 0, tab_open 61
+1, Lupine, 0, 0, tab_open 31
+1, Easy Love, 0, 0, tab_open 12
+1, Tempranillo, 0, 0, tab_open 4.2
 1, Angel Feet, SCR
-1, Cobra Club, 0, 0
-1, Swing State, 0, 0
+1, Cobra Club, 0, 0, tab_open 15
+1, Swing State, 0, 0, tab_open 11
 1, Golden Eyes, SCR
-1, Mr Worthington, 0, 0
-1, The Wheelbarrow, 0, 0
-2, Generous Harry, 0, 0
+1, Mr Worthington, 0, 0, tab_open 23
+1, The Wheelbarrow, 0, 0, tab_open 15
+2, Generous Harry, 0, 0, tab_open 21
 2, Bring Me Saki, SCR
-2, Thankyou Henry, 0, 0
-2, Celui, 0, 0
-2, Shirvington, 0, 0
-2, Surprise Honey, 0, 0
-2, Heart And Spirit, 0, 0
-2, Yoyo Yeezy, 0, 0
-2, Benzou, 0, 0
+2, Thankyou Henry, 0, 0, tab_open 34
+2, Celui, 0, 0, tab_open 9
+2, Shirvington, 0, 0, tab_open 11
+2, Surprise Honey, 0, 0, tab_open 7
+2, Heart And Spirit, 0, 0, tab_open 31
+2, Yoyo Yeezy, 0, 0, tab_open 3.6
+2, Benzou, 0, 0, tab_open 3.8
 2, Sea Admiral, 0, 0
-2, Zavega, 0, 0
-2, Vintage Vibes, 0, 0
-2, High Prophet, 0, 0
-3, Iconic Scenes, 0, 0
-3, Better Be Done, 0, 0
-3, Crescendoed, 0, 0
-3, Venus Invicta, 0, 0
-3, Cool Doodie, 0, 0
-3, Happy Masters, 0, 0
-3, Chayse 'n' Mishani, 0, 0
-3, Berkshire, 0, 0
-4, Termagant, 0, 0
-4, Fragile Love, 0, 0
-4, Pipistrelle, 0, 0
-4, Neil, 0, 0
-4, Kingdom Undersiege, 0, 0
+2, Zavega, 0, 0, tab_open 31
+2, Vintage Vibes, 0, 0, tab_open 9
+2, High Prophet, 0, 0, tab_open 9
+3, Iconic Scenes, 0, 0, tab_open 6
+3, Better Be Done, 0, 0, tab_open 41
+3, Crescendoed, 0, 0, tab_open 6
+3, Venus Invicta, 0, 0, tab_open 3.4
+3, Cool Doodie, 0, 0, tab_open 15
+3, Happy Masters, 0, 0, tab_open 3.7
+3, Chayse 'n' Mishani, 0, 0, tab_open 7.5
+3, Berkshire, 0, 0, tab_open 6.5
+4, Termagant, 0, 0, tab_open 101
+4, Fragile Love, 0, 0, tab_open 13
+4, Pipistrelle, 0, 0, tab_open 34
+4, Neil, 0, 0, tab_open 7.5
+4, Kingdom Undersiege, 0, 0, tab_open 12
 4, Ramp It Up, SCR
-4, Cutepi, 0, 0
-4, Without Parallel, 0, 0
-4, Grammar Lad, 0, 0
-4, Better Not Slip, 0, 0
-4, Impervious, 0, 0
-4, Kujenga, 0, 0
+4, Cutepi, 0, 0, tab_open 31
+4, Without Parallel, 0, 0, tab_open 4.6
+4, Grammar Lad, 0, 0, tab_open 17
+4, Better Not Slip, 0, 0, tab_open 9
+4, Impervious, 0, 0, tab_open 13
+4, Kujenga, 0, 0, tab_open 12
 4, Luva Flutta, SCR
 4, Millennium Blade, SCR
-4, Keep It Real, 0, 0
-4, Call Da Vinci, 0, 0
-4, Military Tycoon, 0, 0
+4, Keep It Real, 0, 0, tab_open 26
+4, Call Da Vinci, 0, 0, tab_open 13
+4, Military Tycoon, 0, 0, tab_open 6
 4, Shady Road, SCR
 4, Vintage Vibes, 0, 0
 4, Satomi, SCR
-5, Paula, 0, 0
-5, Spirit Of Torque, 0, 0
-5, King's Coin, 0, 0
-5, Vela Fortune, 0, 0
-5, Dance Day, 0, 0
-5, Mr Bohemian, 0, 0
-5, Opulent Legacy, 0, 0
-5, Alto Luna, 0, 0
-5, Miss Black Betty, 0, 0
-5, Ted Lasso, 0, 0
-5, I Really Think So, 0, 0
-5, Flying Forward, 0, 0
-5, The Autumn Affair, 0, 0
-6, Eye Of The Eagle, 0, 0
-6, Robusto, 0, 0
-6, Liberty Steps, 0, 0
-6, Battlefield, 0, 0
-6, Tavs, 0, 0
-6, Restonica, 0, 0
-6, Kintyre, 0, 0
-6, Lord Penman, 0, 0
-6, Daggers, 0, 0
-6, King Of Minto, 0, 0
-6, Scheherazade, 0, 0
-6, Metaphorically, 0, 0
-6, Little Fella, 0, 0
-7, Wanda Rox, 0, 0
-7, Fragile Love, 0, 0
-7, Poster Girl, 0, 0
-7, Savagery Vibe, 0, 0
-7, Balance The Books, 0, 0
-7, Trafalgar Square, 0, 0
-7, Acapulco Girl, 0, 0
-7, Surprise Honey, 0, 0
-7, Just Precious, 0, 0
-7, Jellicious, 0, 0
-7, Spiethtacular, 0, 0
-7, Without Parallel, 0, 0
-7, Chix, 0, 0
-7, Ernaux, 0, 0
-7, Sylph, 0, 0
-7, Nepo Baby, 0, 0
-7, Sword Of Legacy, 0, 0
-7, Shady Road, 0, 0
-8, Legenderry, 0, 0
-8, Star Of The Bar, 0, 0
-8, Kickup Rocky, 0, 0
-8, Harry's Back, 0, 0
-8, Dream Roca, 0, 0
-8, Acacia Ridge, 0, 0
-8, Beautiful You, 0, 0
-8, Cherry Bomshell, 0, 0
-8, Submarine Mission, 0, 0
-8, Satomi, 0, 0
-8, Legality, 0, 0
-8, Martist, 0, 0
-8, Spicy Miss, 0, 0
-8, Cool Gent, 0, 0
-8, Boomtowns, 0, 0
-9, Our Anchorage, 0, 0
-9, Fawkner Park, 0, 0
-9, Fortune, 0, 0
-9, Etna Rosso, 0, 0
-9, Private Legacy, 0, 0
-9, Diamond Epic, 0, 0
-9, Prince Levi, 0, 0
-9, Leg Drive, 0, 0
-9, You Wahng, 0, 0
-9, Sun Worshipper, 0, 0
-9, Draw Attention, 0, 0
-9, Kaluakoi, 0, 0
-9, Highgrove Rose, 0, 0
-9, Viking Invasion, 0, 0
-10, Eye Of The Eagle, 0, 0
-10, Shihab, 0, 0
-10, Blazing Harry, 0, 0
-10, Aberlour, 0, 0
-10, Just Flying, 0, 0
-10, Jonny Da Wolf, 0, 0
-10, Thunderlips, 0, 0
-10, Heavenly Impact, 0, 0
-10, Noble Decree, 0, 0
-10, Chief In Charge, 0, 0
-10, Tasoraay, 0, 0
-10, Ten Deep, 0, 0
+5, Paula, 0, 0, tab_open 15
+5, Spirit Of Torque, 0, 0, tab_open 6.5
+5, King's Coin, 0, 0, tab_open 18
+5, Vela Fortune, 0, 0, tab_open 8.5
+5, Dance Day, 0, 0, tab_open 81
+5, Mr Bohemian, 0, 0, tab_open 6
+5, Opulent Legacy, 0, 0, tab_open 101
+5, Alto Luna, 0, 0, tab_open 51
+5, Miss Black Betty, 0, 0, tab_open 3.3
+5, Ted Lasso, 0, 0, tab_open 11
+5, I Really Think So, 0, 0, tab_open 17
+5, Flying Forward, 0, 0, tab_open 12
+5, The Autumn Affair, 0, 0, tab_open 7.5
+6, Eye Of The Eagle, 0, 0, tab_open 21
+6, Robusto, 0, 0, tab_open 12
+6, Liberty Steps, 0, 0, tab_open 126
+6, Battlefield, 0, 0, tab_open 41
+6, Tavs, 0, 0, tab_open 51
+6, Restonica, 0, 0, tab_open 5
+6, Kintyre, 0, 0, tab_open 7
+6, Lord Penman, 0, 0, tab_open 12
+6, Daggers, 0, 0, tab_open 3.2
+6, King Of Minto, 0, 0, tab_open 8.5
+6, Scheherazade, 0, 0, tab_open 9
+6, Metaphorically, 0, 0, tab_open 10
+6, Little Fella, 0, 0, tab_open 34
+7, Wanda Rox, 0, 0, tab_open 16
+7, Fragile Love, 0, 0, tab_open 31
+7, Poster Girl, 0, 0, tab_open 9
+7, Savagery Vibe, 0, 0, tab_open 7
+7, Balance The Books, 0, 0, tab_open 19
+7, Trafalgar Square, 0, 0, tab_open 31
+7, Acapulco Girl, 0, 0, tab_open 41
+7, Surprise Honey, 0, 0, tab_open 15
+7, Just Precious, 0, 0, tab_open 21
+7, Jellicious, 0, 0, tab_open 26
+7, Spiethtacular, 0, 0, tab_open 7
+7, Without Parallel, 0, 0, tab_open 19
+7, Chix, 0, 0, tab_open 21
+7, Ernaux, 0, 0, tab_open 18
+7, Sylph, 0, 0, tab_open 9
+7, Nepo Baby, 0, 0, tab_open 13
+7, Sword Of Legacy, 0, 0, tab_open 7.5
+7, Shady Road, 0, 0, tab_open 31
+8, Legenderry, 0, 0, tab_open 26
+8, Star Of The Bar, 0, 0, tab_open 18
+8, Kickup Rocky, 0, 0, tab_open 4.2
+8, Harry's Back, 0, 0, tab_open 61
+8, Dream Roca, 0, 0, tab_open 81
+8, Acacia Ridge, 0, 0, tab_open 26
+8, Beautiful You, 0, 0, tab_open 8
+8, Cherry Bomshell, 0, 0, tab_open 12
+8, Submarine Mission, 0, 0, tab_open 34
+8, Satomi, 0, 0, tab_open 21
+8, Legality, 0, 0, tab_open 5.5
+8, Martist, 0, 0, tab_open 9
+8, Spicy Miss, 0, 0, tab_open 5
+8, Cool Gent, 0, 0, tab_open 61
+8, Boomtowns, 0, 0, tab_open 13
+9, Our Anchorage, 0, 0, tab_open 6
+9, Fawkner Park, 0, 0, tab_open 21
+9, Fortune, 0, 0, tab_open 10
+9, Etna Rosso, 0, 0, tab_open 21
+9, Private Legacy, 0, 0, tab_open 3.8
+9, Diamond Epic, 0, 0, tab_open 10
+9, Prince Levi, 0, 0, tab_open 23
+9, Leg Drive, 0, 0, tab_open 15
+9, You Wahng, 0, 0, tab_open 31
+9, Sun Worshipper, 0, 0, tab_open 18
+9, Draw Attention, 0, 0, tab_open 6
+9, Kaluakoi, 0, 0, tab_open 21
+9, Highgrove Rose, 0, 0, tab_open 11
+9, Viking Invasion, 0, 0, tab_open 21
+10, Eye Of The Eagle, 0, 0, tab_open 11
+10, Shihab, 0, 0, tab_open 15
+10, Blazing Harry, 0, 0, tab_open 34
+10, Aberlour, 0, 0, tab_open 41
+10, Just Flying, 0, 0, tab_open 23
+10, Jonny Da Wolf, 0, 0, tab_open 19
+10, Thunderlips, 0, 0, tab_open 17
+10, Heavenly Impact, 0, 0, tab_open 16
+10, Noble Decree, 0, 0, tab_open 4.2
+10, Chief In Charge, 0, 0, tab_open 17
+10, Tasoraay, 0, 0, tab_open 5.5
+10, Ten Deep, 0, 0, tab_open 9
 10, Little Fella, SCR
-10, Highvol, 0, 0
-10, Kohler Kid, 0, 0
-10, Call Da Vinci, 0, 0
+10, Highvol, 0, 0, tab_open 21
+10, Kohler Kid, 0, 0, tab_open 11
+10, Call Da Vinci, 0, 0, tab_open 14
 10, Worthy Enuff, SCR
-10, Hillier, 0, 0
+10, Hillier, 0, 0, tab_open 23

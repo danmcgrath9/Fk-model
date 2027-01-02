@@ -1,74 +1,74 @@
 # Esperance Bay (WA) Sat 2 Jan, Dead, final fields; WA's own model; PAPER ONLY
-1, Douglah, 0, 0
-1, Enchanted Lass, 0, 0
-1, Secret Intent, 0, 0
-1, Market Player, 0, 0
-1, Desert Madame, 0, 0
-1, Bellona Girl, 0, 0
-1, Winlosewedrinkbooz, 0, 0
-1, Cash On Demand, 0, 0
-1, Social Playboy, 0, 0
-1, Kala Rose, 0, 0
-2, Virikah, 0, 0
-2, Simply Royalty, 0, 0
-2, Silent Amarda, 0, 0
-2, Puissance Playboy, 0, 0
-2, Lady Vanhusen, 0, 0
-2, Mrs Harris, 0, 0
-2, Cannotstop, 0, 0
-2, Import, 0, 0
-2, I'll Keep Half, 0, 0
-3, My Boy Eddy, 0, 0
-3, Satay Chicken, 0, 0
-3, Mocha Dream, 0, 0
-3, Galaxy Affair, 0, 0
-3, True Chance, 0, 0
-3, Angry Skies, 0, 0
-3, Gondrinkin, 0, 0
-3, Razmas, 0, 0
-3, Zadows Landing, 0, 0
-4, Royal Accolade, 0, 0
-4, City Of Sin, 0, 0
-4, Via Monte, 0, 0
-4, Lost Gravity, 0, 0
-4, Oregon Hiker, 0, 0
-4, La Signora Dane, 0, 0
-4, Buster's Girl, 0, 0
-4, Catch Carter, 0, 0
-4, Esquel, 0, 0
-5, Talk Softly, 0, 0
-5, Jackemjames, 0, 0
-5, Our Kiwi Princess, 0, 0
-5, West Coast Warrior, 0, 0
-5, Midnight Rush, 0, 0
-5, Celebrity Prince, 0, 0
-5, Big Opinion, 0, 0
-5, Crunchy Nut, 0, 0
-5, Favaios, 0, 0
-5, Harlequin Prancer, 0, 0
-5, Brullen, 0, 0
-6, Shinboner, 0, 0
-6, Luna Ballet, 0, 0
-6, Royal Talk, 0, 0
-6, Dolce Diva, 0, 0
-6, Golden Opera, 0, 0
-6, Joyhouse Rock, 0, 0
-6, Gingeriffic, 0, 0
-6, Orange, 0, 0
-6, Knockonheavensdoor, 0, 0
-6, Tiger Tank, 0, 0
-6, Guard The Mullah, 0, 0
-6, Celestial Boom, 0, 0
-6, Celestial Crown, 0, 0
-7, False Statement, 0, 0
-7, Dothraki, 0, 0
-7, First Law, 0, 0
-7, Keep Attacking, 0, 0
-7, Under Influence, 0, 0
-7, Star Power, 0, 0
-7, Rocking Gem, 0, 0
-7, Shasfa, 0, 0
-7, Meat Pie Artie, 0, 0
-7, Another Nephew, 0, 0
-7, Dynamic One, 0, 0
-7, The Showvinist, 0, 0
+1, Douglah, 0, 0, tab_open 51
+1, Enchanted Lass, 0, 0, tab_open 2.9
+1, Secret Intent, 0, 0, tab_open 5.5
+1, Market Player, 0, 0, tab_open 2.25
+1, Desert Madame, 0, 0, tab_open 23
+1, Bellona Girl, 0, 0, tab_open 9
+1, Winlosewedrinkbooz, 0, 0, tab_open 41
+1, Cash On Demand, 0, 0, tab_open 26
+1, Social Playboy, 0, 0, tab_open 18
+1, Kala Rose, 0, 0, tab_open 12
+2, Virikah, 0, 0, tab_open 31
+2, Simply Royalty, 0, 0, tab_open 13
+2, Silent Amarda, 0, 0, tab_open 2.8
+2, Puissance Playboy, 0, 0, tab_open 4.6
+2, Lady Vanhusen, 0, 0, tab_open 19
+2, Mrs Harris, 0, 0, tab_open 12
+2, Cannotstop, 0, 0, tab_open 3.1
+2, Import, 0, 0, tab_open 18
+2, I'll Keep Half, 0, 0, tab_open 7
+3, My Boy Eddy, 0, 0, tab_open 26
+3, Satay Chicken, 0, 0, tab_open 23
+3, Mocha Dream, 0, 0, tab_open 12
+3, Galaxy Affair, 0, 0, tab_open 8
+3, True Chance, 0, 0, tab_open 4.2
+3, Angry Skies, 0, 0, tab_open 13
+3, Gondrinkin, 0, 0, tab_open 19
+3, Razmas, 0, 0, tab_open 1.95
+3, Zadows Landing, 0, 0, tab_open 5.5
+4, Royal Accolade, 0, 0, tab_open 7.5
+4, City Of Sin, 0, 0, tab_open 61
+4, Via Monte, 0, 0, tab_open 7.5
+4, Lost Gravity, 0, 0, tab_open 26
+4, Oregon Hiker, 0, 0, tab_open 2.4
+4, La Signora Dane, 0, 0, tab_open 9.5
+4, Buster's Girl, 0, 0, tab_open 8.5
+4, Catch Carter, 0, 0, tab_open 6
+4, Esquel, 0, 0, tab_open 4.2
+5, Talk Softly, 0, 0, tab_open 61
+5, Jackemjames, 0, 0, tab_open 12
+5, Our Kiwi Princess, 0, 0, tab_open 26
+5, West Coast Warrior, 0, 0, tab_open 5
+5, Midnight Rush, 0, 0, tab_open 13
+5, Celebrity Prince, 0, 0, tab_open 12
+5, Big Opinion, 0, 0, tab_open 2.1
+5, Crunchy Nut, 0, 0, tab_open 18
+5, Favaios, 0, 0, tab_open 15
+5, Harlequin Prancer, 0, 0, tab_open 5.5
+5, Brullen, 0, 0, tab_open 12
+6, Shinboner, 0, 0, tab_open 23
+6, Luna Ballet, 0, 0, tab_open 8.5
+6, Royal Talk, 0, 0, tab_open 3.3
+6, Dolce Diva, 0, 0, tab_open 34
+6, Golden Opera, 0, 0, tab_open 61
+6, Joyhouse Rock, 0, 0, tab_open 19
+6, Gingeriffic, 0, 0, tab_open 19
+6, Orange, 0, 0, tab_open 151
+6, Knockonheavensdoor, 0, 0, tab_open 12
+6, Tiger Tank, 0, 0, tab_open 5
+6, Guard The Mullah, 0, 0, tab_open 14
+6, Celestial Boom, 0, 0, tab_open 3.4
+6, Celestial Crown, 0, 0, tab_open 14
+7, False Statement, 0, 0, tab_open 26
+7, Dothraki, 0, 0, tab_open 10
+7, First Law, 0, 0, tab_open 41
+7, Keep Attacking, 0, 0, tab_open 8
+7, Under Influence, 0, 0, tab_open 21
+7, Star Power, 0, 0, tab_open 12
+7, Rocking Gem, 0, 0, tab_open 41
+7, Shasfa, 0, 0, tab_open 9
+7, Meat Pie Artie, 0, 0, tab_open 2.5
+7, Another Nephew, 0, 0, tab_open 13
+7, Dynamic One, 0, 0, tab_open 10
+7, The Showvinist, 0, 0, tab_open 4.4

@@ -1,78 +1,78 @@
 # Gundagai (NSW) Sat 2 Jan, Dead, final fields; NSW's own model; PAPER ONLY
-1, Princess Prussia, 0, 0
-1, Hellofa Gamble, 0, 0
-1, Turquoise Parrot, 0, 0
-1, Star Chic, 0, 0
-1, Flying Betty, 0, 0
-1, Blackbird, 0, 0
-1, Miss Miyake, 0, 0
-1, Ima Vixen, 0, 0
-1, Doctorate, 0, 0
-1, Mirraway, 0, 0
-1, Cool Idol, 0, 0
+1, Princess Prussia, 0, 0, tab_open 9.5
+1, Hellofa Gamble, 0, 0, tab_open 51
+1, Turquoise Parrot, 0, 0, tab_open 31
+1, Star Chic, 0, 0, tab_open 34
+1, Flying Betty, 0, 0, tab_open 16
+1, Blackbird, 0, 0, tab_open 41
+1, Miss Miyake, 0, 0, tab_open 21
+1, Ima Vixen, 0, 0, tab_open 16
+1, Doctorate, 0, 0, tab_open 41
+1, Mirraway, 0, 0, tab_open 2.7
+1, Cool Idol, 0, 0, tab_open 1.85
 2, Uytaahkoo, SCR
 2, Everyone's Mumma, SCR
-2, Summoned Lou, 0, 0
-2, Red Goshawk, 0, 0
-2, Dame De Liban, 0, 0
-2, Alotofsoju, 0, 0
-2, Metro Girl, 0, 0
-2, Dirty Dani, 0, 0
-2, Enough Bucks, 0, 0
-2, Coco Mojo, 0, 0
-2, Zaac, 0, 0
-2, Sloopy Girl, 0, 0
-2, Lawford, 0, 0
+2, Summoned Lou, 0, 0, tab_open 61
+2, Red Goshawk, 0, 0, tab_open 81
+2, Dame De Liban, 0, 0, tab_open 101
+2, Alotofsoju, 0, 0, tab_open 26
+2, Metro Girl, 0, 0, tab_open 11
+2, Dirty Dani, 0, 0, tab_open 2.2
+2, Enough Bucks, 0, 0, tab_open 11
+2, Coco Mojo, 0, 0, tab_open 7
+2, Zaac, 0, 0, tab_open 19
+2, Sloopy Girl, 0, 0, tab_open 15
+2, Lawford, 0, 0, tab_open 3.1
 2, Bernie's Dream, 0, 0
-3, Destined To Dream, 0, 0
-3, Sampson, 0, 0
-3, Spanish Night, 0, 0
-3, Tassy Fox, 0, 0
-3, Mazemblard, 0, 0
-3, My Boy Crippa, 0, 0
-3, Silver Summit, 0, 0
-3, Mane Angel, 0, 0
-3, Russian Gangster, 0, 0
-3, Crispy Leaves, 0, 0
-3, Acrojack, 0, 0
-3, Largo Larrikan, 0, 0
-4, Supreme Honours, 0, 0
-4, The Lad, 0, 0
-4, Finn's The Icon, 0, 0
-4, Justbetryin', 0, 0
+3, Destined To Dream, 0, 0, tab_open 15
+3, Sampson, 0, 0, tab_open 18
+3, Spanish Night, 0, 0, tab_open 3.5
+3, Tassy Fox, 0, 0, tab_open 23
+3, Mazemblard, 0, 0, tab_open 23
+3, My Boy Crippa, 0, 0, tab_open 5.5
+3, Silver Summit, 0, 0, tab_open 8.5
+3, Mane Angel, 0, 0, tab_open 21
+3, Russian Gangster, 0, 0, tab_open 5.5
+3, Crispy Leaves, 0, 0, tab_open 4.2
+3, Acrojack, 0, 0, tab_open 15
+3, Largo Larrikan, 0, 0, tab_open 41
+4, Supreme Honours, 0, 0, tab_open 81
+4, The Lad, 0, 0, tab_open 4.8
+4, Finn's The Icon, 0, 0, tab_open 34
+4, Justbetryin', 0, 0, tab_open 19
 4, Momentice, 0, 0
-4, Zar Zar, 0, 0
-4, Racy Thoughts, 0, 0
-4, Alice Alice, 0, 0
-4, Fire Chat, 0, 0
-4, Royal Rhino, 0, 0
-4, Minks Written, 0, 0
-5, Vella Magic, 0, 0
-5, Copperfield, 0, 0
-5, Battle Abbey, 0, 0
-5, Hell's Itch, 0, 0
-5, Luna Angel, 0, 0
-5, Daze Off, 0, 0
-5, Grouse Mountain, 0, 0
-5, Ziggy Rose, 0, 0
-5, Doubtfree, 0, 0
-5, Taluk, 0, 0
-5, Wish You Were Here, 0, 0
+4, Zar Zar, 0, 0, tab_open 81
+4, Racy Thoughts, 0, 0, tab_open 7.5
+4, Alice Alice, 0, 0, tab_open 2.4
+4, Fire Chat, 0, 0, tab_open 3.2
+4, Royal Rhino, 0, 0, tab_open 26
+4, Minks Written, 0, 0, tab_open 9
+5, Vella Magic, 0, 0, tab_open 18
+5, Copperfield, 0, 0, tab_open 5
+5, Battle Abbey, 0, 0, tab_open 12
+5, Hell's Itch, 0, 0, tab_open 12
+5, Luna Angel, 0, 0, tab_open 15
+5, Daze Off, 0, 0, tab_open 5.5
+5, Grouse Mountain, 0, 0, tab_open 17
+5, Ziggy Rose, 0, 0, tab_open 13
+5, Doubtfree, 0, 0, tab_open 2.7
+5, Taluk, 0, 0, tab_open 18
+5, Wish You Were Here, 0, 0, tab_open 9.5
 6, Sogeri, SCR
 6, Papaver Miner, SCR
 6, Aerobatic Warrior, SCR
-6, Mo Cent, 0, 0
+6, Mo Cent, 0, 0, tab_open 8.5
 6, Black Panther, SCR
 6, Sanzeno, SCR
-6, Fleetly, 0, 0
-6, Reds City, 0, 0
-6, Maritime Express, 0, 0
-6, Larkin, 0, 0
-6, Slay Queen, 0, 0
-6, French Lolly, 0, 0
-6, Dubai Fountain, 0, 0
-6, Brickee, 0, 0
-6, Cosmic Grace, 0, 0
-6, Mystic Air, 0, 0
+6, Fleetly, 0, 0, tab_open 10
+6, Reds City, 0, 0, tab_open 9.5
+6, Maritime Express, 0, 0, tab_open 6.5
+6, Larkin, 0, 0, tab_open 8
+6, Slay Queen, 0, 0, tab_open 5.5
+6, French Lolly, 0, 0, tab_open 17
+6, Dubai Fountain, 0, 0, tab_open 5.5
+6, Brickee, 0, 0, tab_open 6.5
+6, Cosmic Grace, 0, 0, tab_open 26
+6, Mystic Air, 0, 0, tab_open 41
 6, Ta La Masca, SCR
-6, Bella Piazza, 0, 0
+6, Bella Piazza, 0, 0, tab_open 12

@@ -14,3 +14,6 @@
   Its $224 was the last leg of a double whose first leg won, so settle at what TAB pays. Benzou (same race) loses a further deduction.
 - Sat 2 Jan, about 9:20am, by hand on his word: **Yoshida (Illawarra Grange R1, no. 4) $110 at $10.00** and **Mistadobalina (Illawarra Grange R4, no. 2) $62 at $8.25**. Both were
   opening bets the bot skipped on Friday (TAB opened them $9.50 and $11). Hand bets, so BetMatic will not show them: settle at what he says was paid, else price only.
+
+SETTLED (Sun 3 Jan): Cardamom 3rd -$196, Benzou 3rd -$150, Military Tycoon 2nd -$120, Yoshida unplaced -$110, Mistadobalina 3rd -$62. Yoyo Yeezy scratched: the double pays its
+first leg, TAB's figure not known. The rest of the day was the bot's: BetMatic's own figures (Zouwin and Noah's Ark from TAB's list).

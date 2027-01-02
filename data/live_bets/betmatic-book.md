@@ -1906,3 +1906,11 @@ the time, not where the bet was placed: never use it for this.
   +$761.76 after 8%; Stunning Future $160, +$276.80 after 35%; All Over Harry -$99); hand bet: Viasain -$101.
 - Refund, $96: Can't Be Reel, scratched, "Voided" on BetMatic.
 - 21 Oct to Fri 1 Jan: 85 bets, 25 won, $9,144.35 staked, +$8,976.02, ROI +98%. TAB: 73 bets, 19 won, $7,076.50 staked, +$5,446.69 (Courvet not in that line).
+
+## Saturday 2 Jan settled (Sun 3 Jan, 5:20am)
+
+- Real money: 15 bets, 2 won, $1,883.00 staked, $1,355.52 back, **-$527.48**. BetMatic's own figures for eight it placed (Mathematician $326, +$393.81 after 8%;
+  Reciprocal $154, +$481.71 after 14%; Hankee Alpha -$166; Overzone -$140; Better Not Slip -$86; Ted Lasso -$79; Diamond Epic -$77; Forcefilly -$56); Zouwin -$106 and
+  Noah's Ark -$55 from TAB's own list (BetMatic shows no placement); hand bets: Cardamom -$196, Benzou -$150, Military Tycoon -$120, Yoshida -$110, Mistadobalina -$62.
+- Not counted until TAB's figure is known: Yoyo Yeezy (Eagle Farm R2, scratched), the last leg of a $224 double at $4.94 whose first leg won; about $515 back, estimated.
+- 21 Oct to Sat 2 Jan: 100 bets, 27 won, $11,027.35 staked, +$8,448.54, ROI +77%. TAB: 88 bets, 21 won, $8,959.50 staked, +$4,919.21 (Courvet not in that line).
