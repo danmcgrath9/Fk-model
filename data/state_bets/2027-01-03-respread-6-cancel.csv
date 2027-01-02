@@ -1,0 +1,6 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-03-townsville-r7-n5-s1,7,5,Aye Vee Aitch,9.33,40.28,71,14326426,Notification has been scheduled.
+fk-2027-01-03-townsville-r7-n12-s1,7,12,Tarong,13.29,56.41,48,14326434,Notification has been scheduled.
+fk-2027-01-03-townsville-r7-n5-s3,7,5,Aye Vee Aitch,14.77,40.28,85,14326450,Notification has been scheduled.
+fk-2027-01-03-townsville-r7-n5-s2,7,5,Aye Vee Aitch,11.66,40.28,14,14326466,Notification has been scheduled.
+fk-2027-01-03-townsville-r7-n12-s2,7,12,Tarong,16.61,56.41,10,14326475,Notification has been scheduled.

@@ -57,17 +57,17 @@
 6, Colours Of Autumn, 0, 0
 6, Outsmarted, 0, 0
 6, Sand 'n' Power, 0, 0
-7, Mr Ferrari, 0, 0
-7, Catch A Break, 0, 0
-7, Looming One, 0, 0
+7, Mr Ferrari, SCR
+7, Catch A Break, SCR
+7, Looming One, SCR
 7, Kirwans Bridge, 0, 0
-7, Grovers Prediction, 0, 0
+7, Grovers Prediction, SCR
 7, Purpose 'n' Vision, 0, 0
 7, Ohh Errol, 0, 0
 7, Rum Rumble, 0, 0
 7, Naughty Nurse, 0, 0
-7, Gotcha Moment, 0, 0
-7, Not Worth It, 0, 0
+7, Gotcha Moment, SCR
+7, Not Worth It, SCR
 7, Far Beyond, 0, 0
 7, Prince Pier, 0, 0
 7, Tarong, 0, 0

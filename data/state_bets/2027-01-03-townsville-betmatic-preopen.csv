@@ -50,13 +50,14 @@ date,venue,race,jump,number,horse,bet,min_odds,max_odds,stake_units,stake_dollar
 2027-01-03,Townsville,6,,1,Turn Bird,WIN,8.73,37.81,1.53,76,1 of 3,1.53u,6.30,
 2027-01-03,Townsville,6,,1,Turn Bird,WIN,10.91,37.81,0.29,14,2 of 3,1.82u,6.30,
 2027-01-03,Townsville,6,,1,Turn Bird,WIN,13.87,37.81,1.82,91,3 of 3,3.64u,6.30,opens $13.87+ (2.2x ours): stake doubled
-2027-01-03,Townsville,7,,5,Aye Vee Aitch,WIN,9.33,40.28,1.42,71,1 of 3,1.42u,6.71,
-2027-01-03,Townsville,7,,5,Aye Vee Aitch,WIN,11.66,40.28,0.28,14,2 of 3,1.70u,6.71,
-2027-01-03,Townsville,7,,5,Aye Vee Aitch,WIN,14.77,40.28,1.70,85,3 of 3,3.40u,6.71,opens $14.77+ (2.2x ours): stake doubled
-2027-01-03,Townsville,7,,2,Looming One,WIN,11.43,48.89,1.14,57,1 of 2,1.14u,8.15,
-2027-01-03,Townsville,7,,2,Looming One,WIN,14.29,48.89,0.22,11,2 of 2,1.36u,8.15,
-2027-01-03,Townsville,7,,12,Tarong,WIN,13.29,56.41,0.97,48,1 of 2,0.97u,9.40,
-2027-01-03,Townsville,7,,12,Tarong,WIN,16.61,56.41,0.19,10,2 of 2,1.16u,9.40,
+2027-01-03,Townsville,7,,5,Aye Vee Aitch,WIN,6.55,28.78,2.11,106,1 of 3,2.11u,4.80,
+2027-01-03,Townsville,7,,5,Aye Vee Aitch,WIN,8.19,28.78,0.38,19,2 of 3,2.49u,4.80,
+2027-01-03,Townsville,7,,5,Aye Vee Aitch,WIN,10.56,28.78,2.49,125,3 of 3,4.98u,4.80,opens $10.56+ (2.2x ours): stake doubled
+2027-01-03,Townsville,7,,9,Prince Pier,WIN,12.98,55.15,1.00,50,1 of 2,1.00u,9.19,
+2027-01-03,Townsville,7,,9,Prince Pier,WIN,16.23,55.15,0.19,10,2 of 2,1.19u,9.19,
+2027-01-03,Townsville,7,,12,Tarong,WIN,9.33,40.31,1.42,71,1 of 3,1.42u,6.72,
+2027-01-03,Townsville,7,,12,Tarong,WIN,11.66,40.31,0.27,14,2 of 3,1.69u,6.72,
+2027-01-03,Townsville,7,,12,Tarong,WIN,14.79,40.31,1.69,84,3 of 3,3.38u,6.72,opens $14.79+ (2.2x ours): stake doubled
 2027-01-03,Townsville,8,,10,Army Green,WIN,7.70,33.57,1.75,88,1 of 3,1.75u,5.60,
 2027-01-03,Townsville,8,,10,Army Green,WIN,9.62,33.57,0.34,17,2 of 3,2.09u,5.60,
 2027-01-03,Townsville,8,,10,Army Green,WIN,12.32,33.57,2.09,104,3 of 3,4.18u,5.60,opens $12.32+ (2.2x ours): stake doubled
