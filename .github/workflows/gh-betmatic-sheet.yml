@@ -189,6 +189,9 @@ jobs:
                   [ "$LATER" = 0 ] || { echo "no sheet for that day"; continue; }        # a day with no racing does not stop the later ones
                   echo "No sheet for $DAY in the kept cards: the night's price run makes it (gh topaz nightly, gh topaz state)"; exit 1
                 fi
+                # BetMatic's site has to answer first (3 Jan 2027: one failed address lookup at 3:00am lost the night's send).
+                # Before the look at TAB's prices, so that look is never old by the time the orders go
+                python betmatic/sheet_once.py answers || { echo "$DAY not sent"; exit 1; }
                 # a race TAB has already priced is never sent (betmatic/open_now.py): its orders would fire at once
                 rc=0; python betmatic/open_now.py "$F" "$F.closed" --day "$DAY" --states $STATES || rc=$?
                 if [ "$rc" = 3 ]; then echo "Nothing left to send for $DAY"; continue; fi

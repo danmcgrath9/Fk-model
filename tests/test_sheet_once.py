@@ -158,3 +158,31 @@ def test_perths_late_dogs_are_found_on_the_day_they_belong_to(tmp_path, monkeypa
     assert "dry run, would send: 2" in out and "2026-12-30T00:02:00+11:00" in out and "skipped" not in out
     late = entry(1, "2026-12-30T00:02:00+11:00", "B")
     assert S.race_day(late, "Greyhounds") == "2026-12-29" and S.race_day(late, "Harness") == S.race_day(late, "Galloping") == "2026-12-30"
+
+
+def test_a_send_waits_for_betmatic_to_answer_and_gives_up_in_the_end(monkeypatch, capsys):
+    tries, clock = [], [0.0]
+    monkeypatch.setattr(O.time, "monotonic", lambda: clock[0])
+    monkeypatch.setattr(O.time, "sleep", lambda s: clock.__setitem__(0, clock[0] + s))
+
+    def connect(addr, timeout):
+        tries.append(addr)
+        if len(tries) < 4:
+            raise O.socket.gaierror(-5, "No address associated with hostname")
+        return types.SimpleNamespace(close=lambda: None)
+    monkeypatch.setattr(O.socket, "create_connection", connect)
+    assert O.answers(20) == 0 and len(tries) == 4 and clock[0] == 60
+    assert "answered after 3 missed tries" in capsys.readouterr().out
+
+    def never(addr, timeout):
+        raise TimeoutError
+    monkeypatch.setattr(O.socket, "create_connection", never)
+    clock[0] = 0.0
+    assert O.answers(20) == 1 and clock[0] == 1200
+    assert "nothing sent" in capsys.readouterr().out
+
+
+def test_the_wait_comes_before_the_look_at_tabs_prices():
+    yml = open(os.path.join(ROOT, ".github", "workflows", "gh-betmatic-sheet.yml")).read()
+    send = yml[yml.index("            send)"):]
+    assert send.index("sheet_once.py answers") < send.index("open_now.py") < send.index("betmatic_send.py send")
