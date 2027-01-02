@@ -101,7 +101,7 @@ def main():
         dtxt = f"{100 * d:g}c" if d is not None else ("?" if rc in scr_races else "-")
         if rc in late:
             dtxt += ("+" if d is not None else "")
-        eff = 1 + (price - 1) * (1 - d) if d else price
+        eff = price * (1 - (d or 0))   # TAB takes it off the whole return, stake included (3 Jan 2027, 9 of 9 BetMatic payouts)
         res = ""
         if k in void:
             res = "<b>VOID</b>"

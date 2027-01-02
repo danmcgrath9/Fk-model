@@ -6,16 +6,17 @@ Rebuilt by research/form_gbm/running_record.py after every settle (founder, 16 N
 
 | Period | Bets | Won | Staked | P/L | ROI | At $50 | Beat BSP | Price / BSP |
 |---|---|---|---|---|---|---|---|---|
-| All settled (2026-11-02 on) | 274 | 60 | 559.36u | +522.60u | +93% | $+26,130 | 216 of 271 | 1.53x |
-| Since 12 Nov (full units) | 233 | 47 | 475.64u | +394.91u | +83% | $+19,746 | 190 of 231 | 1.58x |
-| Last 7 race days | 31 | 10 | 71.95u | +148.75u | +207% | $+7,437 | 23 of 31 | 1.50x |
+| All settled (2026-11-02 on) | 279 | 61 | 575.39u | +518.91u | +90% | $+25,945 | 221 of 276 | 1.51x |
+| Since 12 Nov (full units) | 238 | 48 | 491.67u | +393.81u | +80% | $+19,690 | 195 of 236 | 1.57x |
+| Last 7 race days | 31 | 9 | 75.89u | +64.22u | +85% | $+3,211 | 25 of 31 | 1.39x |
 
 Beat BSP and Price / BSP: the price taken (the open after TAB's reported deduction) against Betfair SP, the ratio weighted by stake.
 
 | Day | Bets | Won | Staked | P/L | ROI | At $50 | Beat BSP | Price / BSP |
 |---|---|---|---|---|---|---|---|---|
+| 2027-01-02 | 5 | 1 | 16.03u | -1.01u | -6% | $-51 | 5 of 5 | 1.18x |
 | 2027-01-01 | 9 | 2 | 23.29u | -1.35u | -6% | $-68 | 7 of 9 | 1.48x |
-| 2026-12-31 | 7 | 1 | 13.50u | +0.01u | +0% | $+1 | 6 of 7 | 1.55x |
+| 2026-12-31 | 7 | 1 | 13.50u | -0.08u | -1% | $-4 | 6 of 7 | 1.55x |
 | 2026-12-30 | 1 | 1 | 5.46u | +18.56u | +340% | $+928 | 1 of 1 | 1.38x |
 | 2026-12-29 | 2 | 0 | 4.11u | -4.11u | -100% | $-205 | 1 of 2 | 1.05x |
 | 2026-12-28 | 3 | 2 | 3.65u | +24.21u | +663% | $+1,210 | 2 of 3 | 1.65x |
@@ -53,22 +54,22 @@ Beat BSP and Price / BSP: the price taken (the open after TAB's reported deducti
 | 2026-11-20 | 4 | 1 | 8.99u | +6.37u | +71% | $+318 | 4 of 4 | 1.51x |
 | 2026-11-19 | 2 | 2 | 6.14u | +64.40u | +1049% | $+3,220 | 1 of 2 | 0.94x |
 | 2026-11-18 | 1 | 1 | 2.92u | +14.60u | +500% | $+730 | 1 of 1 | 1.43x |
-| 2026-11-17 | 4 | 0 | 12.44u | -12.44u | -100% | $-622 | 3 of 4 | 1.35x |
+| 2026-11-17 | 4 | 0 | 12.44u | -12.44u | -100% | $-622 | 3 of 4 | 1.32x |
 | 2026-11-16 | 6 | 0 | 11.14u | -11.14u | -100% | $-557 | 3 of 5 | 1.01x |
 | 2026-11-15 | 5 | 0 | 15.27u | -15.27u | -100% | $-764 | 5 of 5 | 1.55x |
 | 2026-11-14 | 5 | 0 | 11.31u | -11.31u | -100% | $-566 | 4 of 5 | 1.21x |
 | 2026-11-13 | 5 | 2 | 15.04u | +13.88u | +92% | $+694 | 2 of 5 | 1.25x |
 | 2026-11-12 | 6 | 1 | 10.84u | +3.13u | +29% | $+156 | 4 of 6 | 1.60x |
-| 2026-11-11 | 3 | 1 | 8.02u | +2.84u | +35% | $+142 | 1 of 2 | 0.95x |
-| 2026-11-10 | 5 | 1 | 6.32u | +14.01u | +222% | $+701 | 3 of 5 | 1.25x |
+| 2026-11-11 | 3 | 1 | 8.02u | +1.62u | +20% | $+81 | 1 of 2 | 0.89x |
+| 2026-11-10 | 5 | 1 | 6.32u | +13.69u | +217% | $+684 | 3 of 5 | 1.23x |
 | 2026-11-09 | 2 | 0 | 1.50u | -1.50u | -100% | $-75 | 0 of 2 | 0.80x |
 | 2026-11-08 | 2 | 1 | 6.52u | +14.56u | +223% | $+728 | 0 of 2 | 0.74x |
 | 2026-11-07 | 5 | 1 | 6.60u | +4.84u | +73% | $+242 | 3 of 5 | 1.53x |
 | 2026-11-06 | 3 | 1 | 7.90u | +5.59u | +71% | $+279 | 0 of 3 | 0.84x |
-| 2026-11-05 | 3 | 0 | 9.12u | -9.12u | -100% | $-456 | 2 of 3 | 1.11x |
-| 2026-11-04 | 5 | 2 | 7.17u | +26.22u | +366% | $+1,311 | 5 of 5 | 1.80x |
+| 2026-11-05 | 3 | 0 | 9.12u | -9.12u | -100% | $-456 | 2 of 3 | 1.06x |
+| 2026-11-04 | 5 | 2 | 7.17u | +25.84u | +360% | $+1,292 | 5 of 5 | 1.76x |
 | 2026-11-03 | 8 | 4 | 16.35u | +38.01u | +233% | $+1,901 | 8 of 8 | 1.62x |
-| 2026-11-02 | 5 | 2 | 14.22u | +32.24u | +227% | $+1,612 | 4 of 5 | 1.50x |
+| 2026-11-02 | 5 | 2 | 14.22u | +31.57u | +222% | $+1,578 | 4 of 5 | 1.43x |
 
 ## Since live (Fri 9 Oct)
 
@@ -79,21 +80,26 @@ The weeks to Sun 1 Nov are the book's own settled entries (betmatic-book.md, 3 N
 | Fri 9 - Sun 18 Oct (from the book) | 49 | 9 | 49.53u | +49.15u | +99% | $+2,458 |
 | Mon 19 - Sun 25 Oct (from the book) | 22 | 10 | 61.46u | +135.57u | +221% | $+6,778 |
 | Mon 26 Oct - Sun 1 Nov (from the book) | 41 | 6 | 127.84u | +32.95u | +26% | $+1,648 |
-| Mon 2 Nov - Sun 8 Nov | 31 | 11 | 67.88u | +112.34u | +165% | $+5,617 |
-| Mon 9 Nov - Sun 15 Nov | 31 | 5 | 68.30u | +5.78u | +8% | $+289 |
+| Mon 2 Nov - Sun 8 Nov | 31 | 11 | 67.88u | +111.29u | +164% | $+5,564 |
+| Mon 9 Nov - Sun 15 Nov | 31 | 5 | 68.30u | +4.24u | +6% | $+212 |
 | Mon 16 Nov - Sun 22 Nov | 38 | 8 | 84.24u | +85.00u | +101% | $+4,250 |
 | Mon 23 Nov - Sun 29 Nov | 28 | 6 | 47.17u | +59.90u | +127% | $+2,995 |
 | Mon 30 Nov - Sun 6 Dec | 36 | 6 | 63.30u | +34.05u | +54% | $+1,702 |
 | Mon 7 Dec - Sun 13 Dec | 39 | 6 | 79.66u | +30.00u | +38% | $+1,500 |
 | Mon 14 Dec - Sun 20 Dec | 35 | 7 | 64.63u | +46.40u | +72% | $+2,320 |
 | Mon 21 Dec - Sun 27 Dec | 14 | 5 | 34.17u | +111.80u | +327% | $+5,590 |
-| Mon 28 Dec - Fri 1 Jan (week not finished) | 22 | 6 | 50.01u | +37.33u | +75% | $+1,866 |
-| **Since Fri 9 Oct** | **386** | **85** | **798.19u** | **+740.27u** | **+93%** | **$+37,014** |
+| Mon 28 Dec - Sat 2 Jan (week not finished) | 27 | 7 | 66.04u | +36.22u | +55% | $+1,811 |
+| **Since Fri 9 Oct** | **391** | **86** | **814.22u** | **+736.58u** | **+90%** | **$+36,829** |
 
-Running total by day: 11-02 +32.2u, 11-03 +70.3u, 11-04 +96.5u, 11-05 +87.4u, 11-06 +92.9u, 11-07 +97.8u, 11-08 +112.3u, 11-09 +110.8u, 11-10 +124.8u, 11-11 +127.7u, 11-12 +130.8u, 11-13 +144.7u, 11-14 +133.4u, 11-15 +118.1u, 11-16 +107.0u, 11-17 +94.5u, 11-18 +109.1u, 11-19 +173.5u, 11-20 +179.9u, 11-21 +170.4u, 11-22 +203.1u, 11-24 +206.0u, 11-25 +224.3u, 11-26 +249.5u, 11-27 +242.3u, 11-28 +258.8u, 11-29 +263.0u, 11-30 +268.0u, 12-01 +283.3u, 12-02 +280.1u, 12-03 +279.4u, 12-04 +275.0u, 12-05 +282.1u, 12-06 +297.1u, 12-07 +301.9u, 12-08 +313.5u, 12-10 +307.5u, 12-11 +310.7u, 12-12 +334.3u, 12-13 +327.1u, 12-15 +330.1u, 12-16 +344.2u, 12-17 +352.7u, 12-18 +356.1u, 12-19 +369.0u, 12-20 +373.5u, 12-23 +372.0u, 12-24 +373.9u, 12-26 +457.3u, 12-27 +485.3u, 12-28 +509.5u, 12-29 +505.4u, 12-30 +523.9u, 12-31 +524.0u, 01-01 +522.6u
+Running total by day: 11-02 +31.6u, 11-03 +69.6u, 11-04 +95.4u, 11-05 +86.3u, 11-06 +91.9u, 11-07 +96.7u, 11-08 +111.3u, 11-09 +109.8u, 11-10 +123.5u, 11-11 +125.1u, 11-12 +128.2u, 11-13 +142.1u, 11-14 +130.8u, 11-15 +115.5u, 11-16 +104.4u, 11-17 +92.0u, 11-18 +106.6u, 11-19 +171.0u, 11-20 +177.3u, 11-21 +167.8u, 11-22 +200.5u, 11-24 +203.4u, 11-25 +221.7u, 11-26 +246.9u, 11-27 +239.7u, 11-28 +256.2u, 11-29 +260.4u, 11-30 +265.4u, 12-01 +280.7u, 12-02 +277.5u, 12-03 +276.8u, 12-04 +272.4u, 12-05 +279.5u, 12-06 +294.5u, 12-07 +299.3u, 12-08 +310.9u, 12-10 +304.9u, 12-11 +308.1u, 12-12 +331.7u, 12-13 +324.5u, 12-15 +327.5u, 12-16 +341.6u, 12-17 +350.1u, 12-18 +353.5u, 12-19 +366.4u, 12-20 +370.9u, 12-23 +369.4u, 12-24 +371.3u, 12-26 +454.7u, 12-27 +482.7u, 12-28 +506.9u, 12-29 +502.8u, 12-30 +521.3u, 12-31 +521.3u, 01-01 +519.9u, 01-02 +518.9u
 
 | Date | Meeting | Race | Horse | Units | Open | TAB deduction | Paid at | Result | P/L |
 |---|---|---|---|---|---|---|---|---|---|
+| 2027-01-02 | geelong | R10 | Mathematician | 6.53u | $2.5 | 8c | $2.30 | WON | +8.49u |
+| 2027-01-02 | geelong | R9 | Hankee Alpha | 3.61u | $4.4 | - | $4.40 | 7th | -3.61u |
+| 2027-01-02 | geelong | R7 | Jackpot Park | 1.85u | $7 | - | $7.00 | 7th | -1.85u |
+| 2027-01-02 | geelong | R2 | Running Rich | 1.76u | $7 | - | $7.00 | 2nd | -1.76u |
+| 2027-01-02 | cranbourne | R7 | Hola Amigos | 2.28u | $5.5 | - | $5.50 | 5th | -2.28u |
 | 2027-01-01 | mornington | R6 | Can't Be Reel | 2.37u | $9 | - | $9.00 | void | +0.00u |
 | 2027-01-01 | mornington | R4 | Viasain | 2.03u | $7 | - | $7.00 | 4th | -2.03u |
 | 2027-01-01 | hanging-rock | R6 | Cashemcowboy | 2.31u | $5 | - | $5.00 | 4th | -2.31u |
@@ -107,7 +113,7 @@ Running total by day: 11-02 +32.2u, 11-03 +70.3u, 11-04 +96.5u, 11-05 +87.4u, 11
 | 2026-12-31 | warrnambool | R5 | Thaimor | 2.00u | $11 | - | $11.00 | 4th | -2.00u |
 | 2026-12-31 | warrnambool | R4 | Haiiro | 2.69u | $5.5 | - | $5.50 | 9th | -2.69u |
 | 2026-12-31 | warrnambool | R3 | Call Me Charlie | 1.87u | $13 | - | $13.00 | 11th | -1.87u |
-| 2026-12-31 | warrnambool | R2 | Balgownie Miss | 2.33u | $6 | 4c | $5.80 | WON | +11.18u |
+| 2026-12-31 | warrnambool | R2 | Balgownie Miss | 2.33u | $6 | 4c | $5.76 | WON | +11.09u |
 | 2026-12-31 | warrnambool | R1 | Superwill | 0.98u | $13 | - | $13.00 | 5th | -0.98u |
 | 2026-12-31 | flemington | R4 | Inevitable Award | 2.36u | $6 | - | $6.00 | 4th | -2.36u |
 | 2026-12-31 | flemington | R3 | Everain | 1.06u | $15 | - | $15.00 | void | +0.00u |
@@ -308,11 +314,11 @@ Running total by day: 11-02 +32.2u, 11-03 +70.3u, 11-04 +96.5u, 11-05 +87.4u, 11
 | 2026-11-19 | mornington | R2 | Nitro Sonic | 3.32u | $17 | - | $17.00 | WON | +53.12u |
 | 2026-11-19 | mornington | R1 | Parera | 2.82u | $5 | - | $5.00 | WON | +11.28u |
 | 2026-11-18 | sandown | R5 | Breathless Spirit | 2.92u | $6 | - | $6.00 | WON | +14.60u |
-| 2026-11-17 | kyneton | R8 | Bliss Bomb | 6.79u | $2.6 | 2c | $2.57 | 6th | -6.79u |
-| 2026-11-17 | kyneton | R7 | Marlion's Dream | 1.18u | $51 | 26c | $38.00 | 6th | -1.18u |
-| 2026-11-17 | kyneton | R7 | Hotspur Reale | 1.71u | $7.5 | 26c | $5.81 | 4th | -1.71u |
-| 2026-11-17 | kyneton | R5 | Winning Toast | 2.76u | $21 | 37c | $13.60 | 8th | -2.76u |
-| 2026-11-17 | kyneton | R5 | Hollerasaurous | 0.72u | $26 | 37c | $16.75 | void | +0.00u |
+| 2026-11-17 | kyneton | R8 | Bliss Bomb | 6.79u | $2.6 | 2c | $2.55 | 6th | -6.79u |
+| 2026-11-17 | kyneton | R7 | Marlion's Dream | 1.18u | $51 | 26c | $37.74 | 6th | -1.18u |
+| 2026-11-17 | kyneton | R7 | Hotspur Reale | 1.71u | $7.5 | 26c | $5.55 | 4th | -1.71u |
+| 2026-11-17 | kyneton | R5 | Winning Toast | 2.76u | $21 | 37c | $13.23 | 8th | -2.76u |
+| 2026-11-17 | kyneton | R5 | Hollerasaurous | 0.72u | $26 | 37c | $16.38 | void | +0.00u |
 | 2026-11-16 | wangaratta | R8 | Vaderlee | 1.71u | $8 | - | $8.00 | 9th | -1.71u |
 | 2026-11-16 | wangaratta | R7 | Epic Centre | 0.75u | $26 | - | $26.00 | 2nd | -0.75u |
 | 2026-11-16 | wangaratta | R6 | Dance Lady | 0.83u | $15 | - | $15.00 | 12th | -0.83u |
@@ -342,12 +348,12 @@ Running total by day: 11-02 +32.2u, 11-03 +70.3u, 11-04 +96.5u, 11-05 +87.4u, 11
 | 2026-11-12 | seymour | R1 | Princess Of Sol | 0.88u | $13.5 | - | $13.50 | 4th | -0.88u |
 | 2026-11-11 | ballarat | R7 | Tempt The Gods | 1.01u | $13 | - | $13.00 | 9th | -1.01u |
 | 2026-11-11 | ballarat | R4 | Ladhar | 3.32u | $4.6 | - | $4.60 | 4th | -3.32u |
-| 2026-11-11 | ballarat | R1 | Goodness | 3.69u | $3.9 | 33c | $2.94 | WON | +7.17u |
+| 2026-11-11 | ballarat | R1 | Goodness | 3.69u | $3.9 | 33c | $2.61 | WON | +5.95u |
 | 2026-11-10 | mornington | R8 | It's Gnarly | 1.08u | $19 | - | $19.00 | 9th | -1.08u |
 | 2026-11-10 | mornington | R8 | Express Guard | 0.97u | $19 | - | $19.00 | 12th | -0.97u |
-| 2026-11-10 | mornington | R5 | Tassadar | 0.67u | $34 | 16c | $28.72 | 12th | -0.67u |
-| 2026-11-10 | mornington | R5 | Nightowl | 1.46u | $8.5 | 16c | $7.30 | 8th | -1.46u |
-| 2026-11-10 | mornington | R4 | Marilyn's Edge | 2.14u | $11 | 15c | $9.50 | WON | +18.19u |
+| 2026-11-10 | mornington | R5 | Tassadar | 0.67u | $34 | 16c | $28.56 | 12th | -0.67u |
+| 2026-11-10 | mornington | R5 | Nightowl | 1.46u | $8.5 | 16c | $7.14 | 8th | -1.46u |
+| 2026-11-10 | mornington | R4 | Marilyn's Edge | 2.14u | $11 | 15c | $9.35 | WON | +17.87u |
 | 2026-11-09 | hamilton | R7 | Sweet City Dancer | 0.69u | $17.5 | - | $17.50 | 6th | -0.69u |
 | 2026-11-09 | hamilton | R2 | Al's Diemen | 0.81u | $17 | - | $17.00 | 7th | -0.81u |
 | 2026-11-08 | ararat | R5 | Selita's Fury | 1.73u | $7.5 | - | $7.50 | 8th | -1.73u |
@@ -361,14 +367,14 @@ Running total by day: 11-02 +32.2u, 11-03 +70.3u, 11-04 +96.5u, 11-05 +87.4u, 11
 | 2026-11-06 | warrnambool | R4 | Mamzelle Raine | 1.08u | $13 | - | $13.00 | 7th | -1.08u |
 | 2026-11-06 | warrnambool | R3 | Big Vee | 4.94u | $2.73 | - | $2.73 | WON | +8.55u |
 | 2026-11-06 | cranbourne | R6 | Speir | 1.88u | $8 | - | $8.00 | 7th | -1.88u |
-| 2026-11-05 | flemington | R9 | Ice Kool | 1.52u | $7.5 | 34c | $5.29 | 6th | -1.52u |
+| 2026-11-05 | flemington | R9 | Ice Kool | 1.52u | $7.5 | 34c | $4.95 | 6th | -1.52u |
 | 2026-11-05 | flemington | R8 | De Armas | 2.68u | $4.6 | - | $4.60 | 3rd | -2.68u |
-| 2026-11-05 | flemington | R4 | Sass Appeal | 4.92u | $2.5 | 14c | $2.29 | 2nd | -4.92u |
-| 2026-11-04 | kyneton | R6 | His Finest Hour | 1.05u | $11 | 22c | $8.80 | 8th | -1.05u |
-| 2026-11-04 | kyneton | R6 | Gregolimo | 0.90u | $21 | 22c | $16.60 | WON | +14.04u |
-| 2026-11-04 | kyneton | R3 | Emanating | 1.40u | $15 | 13c | $13.18 | WON | +17.05u |
-| 2026-11-04 | kyneton | R2 | Mongol Heer | 2.63u | $9.5 | 16c | $8.14 | 6th | -2.63u |
-| 2026-11-04 | kyneton | R1 | Sabrina | 1.19u | $11 | 31c | $7.90 | 4th | -1.19u |
+| 2026-11-05 | flemington | R4 | Sass Appeal | 4.92u | $2.5 | 14c | $2.15 | 2nd | -4.92u |
+| 2026-11-04 | kyneton | R6 | His Finest Hour | 1.05u | $11 | 22c | $8.58 | 8th | -1.05u |
+| 2026-11-04 | kyneton | R6 | Gregolimo | 0.90u | $21 | 22c | $16.38 | WON | +13.84u |
+| 2026-11-04 | kyneton | R3 | Emanating | 1.40u | $15 | 13c | $13.05 | WON | +16.87u |
+| 2026-11-04 | kyneton | R2 | Mongol Heer | 2.63u | $9.5 | 16c | $7.98 | 6th | -2.63u |
+| 2026-11-04 | kyneton | R1 | Sabrina | 1.19u | $11 | 31c | $7.59 | 4th | -1.19u |
 | 2026-11-03 | wangaratta | R3 | Startin'sumthin' | 0.89u | $21 | - | $21.00 | 8th | -0.89u |
 | 2026-11-03 | wangaratta | R3 | Just Basil | 2.33u | $6 | - | $6.00 | 7th | -2.33u |
 | 2026-11-03 | flemington | R8 | Ranarsson | 3.25u | $4 | - | $4.00 | WON | +9.75u |
@@ -377,11 +383,11 @@ Running total by day: 11-02 +32.2u, 11-03 +70.3u, 11-04 +96.5u, 11-05 +87.4u, 11
 | 2026-11-03 | echuca | R5 | Celestial Option | 0.96u | $14 | - | $14.00 | WON | +12.48u |
 | 2026-11-03 | echuca | R3 | Frewdamoss | 0.95u | $19 | - | $19.00 | 7th | -0.95u |
 | 2026-11-03 | echuca | R1 | Frozen Tide | 3.39u | $4.4 | - | $4.40 | WON | +11.53u |
-| 2026-11-02 | ballarat | R7 | Catwalk Icon | 2.90u | $4.6 | 42c | $3.09 | 3rd | -2.90u |
-| 2026-11-02 | ballarat | R6 | Wintery | 3.33u | $8 | 19c | $6.67 | WON | +18.88u |
-| 2026-11-02 | ballarat | R5 | Into You | 0.72u | $26 | 2c | $25.50 | 7th | -0.72u |
-| 2026-11-02 | ballarat | R4 | Marco Polo | 0.97u | $26 | 4c | $25.00 | WON | +23.28u |
-| 2026-11-02 | ballarat | R4 | Best Terms | 6.30u | $2.5 | 4c | $2.44 | 5th | -6.30u |
+| 2026-11-02 | ballarat | R7 | Catwalk Icon | 2.90u | $4.6 | 42c | $2.67 | 3rd | -2.90u |
+| 2026-11-02 | ballarat | R6 | Wintery | 3.33u | $8 | 19c | $6.48 | WON | +18.25u |
+| 2026-11-02 | ballarat | R5 | Into You | 0.72u | $26 | 2c | $25.48 | 7th | -0.72u |
+| 2026-11-02 | ballarat | R4 | Marco Polo | 0.97u | $26 | 4c | $24.96 | WON | +23.24u |
+| 2026-11-02 | ballarat | R4 | Best Terms | 6.30u | $2.5 | 4c | $2.40 | 5th | -6.30u |
 
 ## Price taken against Betfair SP
 
@@ -389,9 +395,9 @@ The price is the open after TAB's reported deduction.
 
 | Period | Bets with a BSP | Price beat BSP | Price / BSP (stake-weighted) | Winners |
 |---|---|---|---|---|
-| All settled | 271 | 216 | 1.53x | 59 won, 52.8 expected at BSP |
-| Since 12 Nov | 231 | 190 | 1.58x | 46 won, 45.1 expected at BSP |
-| Last 7 race days | 31 | 23 | 1.50x | 10 won, 6.1 expected at BSP |
+| All settled | 276 | 221 | 1.51x | 60 won, 54.2 expected at BSP |
+| Since 12 Nov | 236 | 195 | 1.57x | 47 won, 46.4 expected at BSP |
+| Last 7 race days | 31 | 25 | 1.39x | 9 won, 6.6 expected at BSP |
 
 ## The rules (paper, at Betfair SP)
 

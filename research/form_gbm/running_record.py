@@ -5,9 +5,10 @@
 
 THE MODEL (the open book): every order on a meeting's sheet of record (<prefix>-betmatic-preopen.csv) that fills at Form
 King's opening price, min_odds <= open <= max_odds, exactly as betmatic_html.py counts it. A WINNER IS PAID AFTER TAB'S
-DEDUCTION FOR ITS RACE AS THE FOUNDER REPORTED IT (<prefix>-deductions-actual.txt, "race, cents"): paid = 1 + (open - 1) x
+DEDUCTION FOR ITS RACE AS THE FOUNDER REPORTED IT (<prefix>-deductions-actual.txt, "race, cents"): paid = open x
 (1 - cents/100), the same sum the day page does (TIPPING_RULES.md, 1 Nov 2026: nothing is estimated, and a bet settles
-at the price taken "unless the founder reports TAB's actual deduction for the race"). The first cut of this file (16 Nov)
+at the price taken "unless the founder reports TAB's actual deduction for the race"). Until 3 Jan 2027 the cut came off the
+winnings only; BetMatic's own settled payouts (9 of 9, 26 Dec to 2 Jan) show TAB takes it off the whole return, stake included. The first cut of this file (16 Nov)
 left the reported deductions out and overstated five winners by 14.51u; the founder, 17 Nov: "Deductions? Are you
 kidding?" No reported figure for a race = the price taken. Units as on the sheet. A runner with no finish (scratched
 after the open) is void. Paper: not what BetMatic placed.
@@ -114,7 +115,7 @@ def open_book():
         for k, b in by.items():
             f = fin.get(k)
             d = ded.get(k[0], 0.0)
-            paid = 1 + (b["open"] - 1) * (1 - d)          # the price after TAB's reported deduction
+            paid = b["open"] * (1 - d)          # the price after TAB's deduction, which comes off the whole return (3 Jan 2027)
             if f in (None, "None", "0"):
                 res_, pl = "void", 0.0
             elif f == "1":
