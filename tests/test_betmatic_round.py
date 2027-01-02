@@ -44,6 +44,15 @@ def test_a_harness_name_may_carry_a_country_of_birth():
     assert n("Kiwinz") == "kiwinz" and n("NZ") == "nz"          # only a separate last word goes
 
 
+def test_a_harness_name_is_compared_as_far_as_betwatch_writes_it():
+    # 3 Jan 2027: Maryborough R2 No. 8 is 'BENNIE AND THE JETS NZ' on BetMatic, cut at 18 characters on Betwatch
+    n = S.name_norm("Harness")
+    assert n("BENNIE AND THE JETS NZ") == n("BENNIE AND THE JET") == n("Bennie and the Jets")
+    assert n("Abcdefgh Ijklmno NZ") == n("ABCDEFGH IJKLMNO N")       # the country itself cut in half
+    assert n("KEAYANG REVOLUTION") == "keayangrevolution" and n("IDEAL AN ACE") != n("IDEAL AN ACES")
+    assert n("JILLIBY ILLUMINATE") != n("JILLIBY ILLUMINATI")
+
+
 def test_gallops_and_greyhound_names_are_compared_exactly_as_before():
     for code in ("Galloping", "Greyhounds", ""):
         n = S.name_norm(code)

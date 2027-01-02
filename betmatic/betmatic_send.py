@@ -151,11 +151,15 @@ VENUE_ALIASES = {"yarraglen": "yarravalley", "sandown": "sandownpark", "sandownp
 def name_norm(code):
     """How a runner's name is compared with BetMatic's, for one code: letters and digits only. Harness also drops a country of birth at the end
     (24 Dec 2026: Gloucester Park R4 No. 7 is 'MUNROES MATE NZ' on BetMatic and 'MUNROES MATE' on Betwatch, so its order was skipped).
+    Only its first 18 characters count, because Betwatch cuts a harness name there (3 Jan 2027: Maryborough R2 No. 8 is 'BENNIE AND THE JETS NZ' on
+    BetMatic and 'BENNIE AND THE JET' on Betwatch), and a country cut in half goes too.
     The number has to match as well. Gallops and greyhounds are compared exactly as before."""
     def norm(s):
         s = str(s).lower()
         if code == "Harness":
             s = re.sub(r"\s+\(?(?:nz|usa|aus)\)?\s*$", "", s)
+            s = re.sub(r"[^a-z0-9 ]", "", s).strip()[:18]
+            s = re.sub(r"\s(?:n|u|us|a|au)$", "", s) if len(s) == 18 else s
         return re.sub(r"[^a-z0-9]", "", s)
     return norm
 
