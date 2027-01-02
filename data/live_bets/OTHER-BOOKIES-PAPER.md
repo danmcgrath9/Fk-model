@@ -65,6 +65,7 @@ Tuesday 29 Dec is the test day.
 | Thu 31 Dec (settled) | EliteBet | 4 | $551 | $551 | +$226 |
 | Thu 31 Dec (settled) | BetRight | 3 | $397 | $397 | +$358 |
 | **Thu 31 Dec (settled)** | **All opened accounts, on top of TAB** | **27** | **$2,490** | | **+$352** |
+| **Thu 31 Dec (corrected Sun 3 Jan, after estimated deductions)** | **All opened accounts, on top of TAB** | **27** | **$2,490** | | **-$442** |
 | Fri 1 Jan (settled, before deductions) | TAB | 16 | $2,304 | $2,304 | +$6,164 |
 | Fri 1 Jan (settled, before deductions) | Sportsbet | 9 | $1,106 | $1,106 | +$957 |
 | Fri 1 Jan (settled, before deductions) | Unibet | 7 | $823 | $823 | +$1,091 |
@@ -75,6 +76,7 @@ Tuesday 29 Dec is the test day.
 | Fri 1 Jan (settled, before deductions) | Swiftbet, PicnicBet, Crownbet | 5 each | $587 each | $587 each | +$5, +$21, +$5 |
 | Fri 1 Jan (settled, before deductions) | WishBet 1, Colossalbet 2, PuntX 5 | 8 | $875 | | +$697 |
 | **Fri 1 Jan (settled, before deductions)** | **All opened accounts, on top of TAB** | **72** | **$8,077** | | **+$1,309** |
+| **Fri 1 Jan (corrected Sun 3 Jan, after estimated deductions)** | **All opened accounts, on top of TAB** | **72** | **$8,077** | | **-$3,630** (Bobbiwaa alone had about 73c taken off; TAB +$3,650) |
 | Sat 2 Jan (settled, after estimated deductions) | TAB | 29 | $3,415 | $3,415 | -$628 |
 | Sat 2 Jan (settled, after estimated deductions) | Sportsbet | 17 | $1,352 | $1,352 | -$77 |
 | Sat 2 Jan (settled, after estimated deductions) | Unibet | 11 | $1,119 | $1,119 | -$434 |
