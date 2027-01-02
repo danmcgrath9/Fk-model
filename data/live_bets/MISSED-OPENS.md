@@ -200,6 +200,7 @@ Mon 28 Dec, 10:01am: Hustle In Heels taken by hand, $192 at $8.50, TAB. Every mi
 | Tue 5 Jan | Hamilton | 6 | Dobkins (7) | $8 at 10:17:13am Sat (bot) | $4.80 | $147 | $116 at $7 | $31 | $116 accepted after review at 10:17:29; the last $31 was not accepted at $7 as the price fell | $4 at 10:20am |
 | Tue 5 Jan | Hamilton | 6 | Mosquito Award (8) | $8 at 10:17:13am Sat (bot) | $7.70 | $67 | $0 | $67 | bet 10:17:14, cut to $6.50 the same second | $4.80 at 10:20am |
 | Tue 5 Jan | Hamilton | 7 | Pentonville Road (13) | $16 at about 10:19am Sat | $14.72 | $33 | $0 | $33 | bot's first price $8.50 at 10:19:32, 28 seconds after the order reached it | $8.50 at 10:20am |
+| Tue 5 Jan | Taree (NSW) | 4 | Moon Flash (8) | $7 (Betwatch, seen 11:17am Sat) | $5.39 | $128 | $0 | $128 | bot skipped it at 11:14:57, account balance | $4.40 at 11:18am, under our minimum |
 
 ### Thu 31 Dec settled (Fri 1 Jan)
 
