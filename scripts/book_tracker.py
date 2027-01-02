@@ -67,6 +67,13 @@ def main():
     for f in a.pulls:
         for r in pull(f):
             if a.a <= r["date"] <= a.b: R[(r["date"], r["track"], int(r["race"]), norm(r["name"]))] = r
+    # estimated deductions (founder, 2 Jan 2027: "clearly there's reductions"): 0.95 / the last TAB price of each runner scratched after
+    # that bookmaker opened, added up, off the whole return. TAB's real figures run about 5c below this. $1.01 is a placeholder.
+    SCR = collections.defaultdict(list)
+    for (d, t, rc, h), r in R.items():
+        try: sm, q = float(r["scr_min"]), float(r["tab_t1"])
+        except (ValueError, KeyError): continue
+        if q > 1.01: SCR[(d, t, rc)].append((sm, q))
     sh = {}; bets = []; tabbets = 0; opened = collections.defaultdict(set); tabraces = set(); races = set()
     for (d, t, rc, h), r in sorted(R.items()):
         if (d, t) not in sh: sh[(d, t)] = sheet(d, t)
@@ -83,10 +90,11 @@ def main():
         for k in ["tab"] + OPENED + TO_OPEN:
             if k not in f: continue
             pr, m = f[k]; u = units(pr, 1.0 if k == "tab" else other_floor(d, t))
-            bets.append(dict(bk=k, d=d, t=t, rc=rc, h=r["name"], price=pr, tab=f["tab"][0], stake=round(u * a.unit), out=J + dt.timedelta(minutes=m),
+            ded = min(0.9, sum(0.95 / q for sm, q in SCR[(d, t, rc)] if sm > m)) if won else 0.0
+            bets.append(dict(ded=ded, bk=k, d=d, t=t, rc=rc, h=r["name"], price=pr, tab=f["tab"][0], stake=round(u * a.unit), out=J + dt.timedelta(minutes=m),
                              back=J + dt.timedelta(minutes=15), done=done, won=won, early=m < f["tab"][1], lag=m - f["tab"][1]))
     print(f"{a.a} to {a.b}: {len(races)} races with orders, TAB open on {len(tabraces)}; {sum(b['bk'] == 'tab' for b in bets)} horses were a bet at TAB's open")
-    print("| Bookie | Races open (of TAB's) | Bets | $ on | Before TAB | Median mins after TAB | Account needed | Settled | Profit |"); print("|---|---|---|---|---|---|---|---|---|")
+    print("| Bookie | Races open (of TAB's) | Bets | $ on | Before TAB | Median mins after TAB | Account needed | Settled | Before deductions | After (estimated) |"); print("|---|---|---|---|---|---|---|---|---|---|")
     tot = collections.Counter()
     for k in ["tab"] + OPENED + TO_OPEN:
         x = [b for b in bets if b["bk"] == k and b["stake"] > 0]; on = sum(b["stake"] for b in x)
@@ -94,11 +102,12 @@ def main():
         need = run = 0
         for _, _, v in ev: run += v; need = max(need, run)
         s = [b for b in x if b["done"]]; pl = sum(b["stake"] * (b["price"] - 1) if b["won"] else -b["stake"] for b in s)
+        net = sum(b["stake"] * (b["price"] * (1 - b["ded"]) - 1) if b["won"] else -b["stake"] for b in s)
         lag = sorted(b["lag"] for b in bets if b["bk"] == k)
-        print(f"| {k} | {len(opened[k] & tabraces)}/{len(tabraces)} | {len(x)} | ${on:,.0f} | {sum(b['early'] for b in x)} | {lag[len(lag) // 2]:.0f} | ${need:,.0f} | {len(s)} | ${pl:+,.0f} |" if lag else f"| {k} | {len(opened[k] & tabraces)}/{len(tabraces)} | - | | | | | | |")
+        print(f"| {k} | {len(opened[k] & tabraces)}/{len(tabraces)} | {len(x)} | ${on:,.0f} | {sum(b['early'] for b in x)} | {lag[len(lag) // 2]:.0f} | ${need:,.0f} | {len(s)} | ${pl:+,.0f} | ${net:+,.0f} |" if lag else f"| {k} | {len(opened[k] & tabraces)}/{len(tabraces)} | - | | | | | | |")
         if k != "tab":
-            g = "opened" if k in OPENED else "to open"; tot[g, "on"] += on; tot[g, "need"] += need; tot[g, "n"] += len(x); tot[g, "pl"] += pl
-    for g in ("opened", "to open"): print(f"TOTAL {g}: {tot[g, 'n']} bets, ${tot[g, 'on']:,.0f} on, accounts need ${tot[g, 'need']:,.0f}, settled profit ${tot[g, 'pl']:+,.0f}")
+            g = "opened" if k in OPENED else "to open"; tot[g, "on"] += on; tot[g, "need"] += need; tot[g, "n"] += len(x); tot[g, "pl"] += pl; tot[g, "net"] += net
+    for g in ("opened", "to open"): print(f"TOTAL {g}: {tot[g, 'n']} bets, ${tot[g, 'on']:,.0f} on, accounts need ${tot[g, 'need']:,.0f}, settled profit ${tot[g, 'pl']:+,.0f} before deductions, ${tot[g, 'net']:+,.0f} after (estimated)")
     if a.detail:
         for b in bets: print(b["d"], b["t"], f"R{b['rc']}", b["h"], b["bk"], b["price"], f"tab {b['tab']}", f"${b['stake']}", f"{b['lag']:+.0f}m")
 
