@@ -193,7 +193,7 @@ Mon 28 Dec, 10:01am: Hustle In Heels taken by hand, $192 at $8.50, TAB. Every mi
 | Sun 3 Jan | Terang | 5 | World Action (12) | $12 (bot's first price, 9:58:57am Sat) | $10.45 | $48 | $0 | $48 | bet 9:58:59, TAB had cut it to $8 | told him at 10:05am |
 | Mon 4 Jan | Seymour | 6 | Hard Liner (2) | $7 at about 9:44am Sat | $6.18 | $86 | $86 by hand at $6.50 (Sat 9:54am) | $0 | fired 9:44:04; $5.50 by the time the bot read it | back to $6.50, he took it |
 | Mon 4 Jan | Moruya (NSW) | 2 | Rogue Nation (3) | $8 at 10:39:33am Sat (bot) | $6.66 | $79 | $0 | $79 | bet 10:39:33, cut to $6.50 a second later | $6.50 at 10:46am, told him at 10:48am |
-| Mon 4 Jan | Moruya (NSW) | 4 | Who's Cooking (10) | $11 at 10:42:43am Sat (bot) | $7.20 | $93 | $26 at $9 | $67 | bet reduced to what was left in TAB | $9.50 at 10:46am, still takeable; told him at 10:49am |
+| Mon 4 Jan | Moruya (NSW) | 4 | Who's Cooking (10) | $11 at 10:42:43am Sat (bot) | $7.20 | $93 | $26 at $9 | $67 | bet reduced to what was left in TAB | $9.50 at 10:46am, told him at 10:49am; topped up by hand about 1:50pm (taken as $67 at $11) |
 | Mon 4 Jan | Moruya (NSW) | 6 | Everido (5) | $11 (Betwatch, seen 10:49am Sat) | $10.87 | $46 | $0 | $46 | bot skipped it at 10:47:21, account balance | $9 at 10:50am, under our minimum |
 | Mon 4 Jan | Moruya (NSW) | 7 | Magical Moments (5) | $15 (Betwatch, seen 10:52am Sat) | $13.15 | $38 | $0 | $38 | bot skipped it at 10:49:11, account balance | $9.50 at 10:52am, under our minimum |
 | Mon 4 Jan | Pinjarra (WA) | 1 | Novalie (8) | $14 (Betwatch, seen 12:25pm Sat) | $13.70 | $47 | $0 | $47 | bot skipped it at 12:21:21, account balance | $10 at 12:25pm, under our minimum |
