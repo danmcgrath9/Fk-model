@@ -1,0 +1,13 @@
+label,race,number,horse,min_odds,max_odds,stake,notification_ids,message
+fk-2027-01-05-taree-r2-n1-s1,2,1,Simply Gold,2.09,11.27,298,14327188,Notification has been scheduled.
+fk-2027-01-05-taree-r1-n2-s1,1,2,Boa Vista,2.78,14.73,196,14327196,Notification has been scheduled.
+fk-2027-01-05-taree-r4-n7-s1,4,7,Jenni Bassett,4.70,15.01,119,14327202,Notification has been scheduled.
+fk-2027-01-05-taree-r1-n5-s1,1,5,Far More Radiant,5.40,26.36,100,14327203,Notification has been scheduled.
+fk-2027-01-05-taree-r4-n8-s1,4,8,Moon Flash,5.39,26.31,100,14327205,Notification has been scheduled.
+fk-2027-01-05-taree-r3-n5-s1,3,5,Tierra,6.25,30.25,85,14327207,Notification has been scheduled.
+fk-2027-01-05-taree-r2-n2-s1,2,2,Currumbin Alley,6.39,30.93,83,14327210,Notification has been scheduled.
+fk-2027-01-05-taree-r3-n2-s1,3,2,Ordinary Angel,7.75,37.14,66,14327215,Notification has been scheduled.
+fk-2027-01-05-taree-r3-n7-s1,3,7,Mr Villa,9.39,44.59,54,14327218,Notification has been scheduled.
+fk-2027-01-05-taree-r2-n3-s1,2,3,Fighting Magnus,22.59,102.75,22,14327229,Notification has been scheduled.
+fk-2027-01-05-taree-r4-n4-s1,4,4,Wodestar,21.71,98.97,22,14327232,Notification has been scheduled.
+fk-2027-01-05-taree-r1-n6-s1,1,6,Soft Launch,39.52,174.94,12,14327233,Notification has been scheduled.
